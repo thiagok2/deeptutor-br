@@ -1,6 +1,6 @@
 "use client";
 
-export type AppLanguage = "en" | "zh";
+export type AppLanguage = "en" | "zh" | "pt-BR";
 
 export const ACTIVE_SESSION_STORAGE_KEY = "deeptutor.activeSessionId.tab";
 export const LANGUAGE_STORAGE_KEY = "deeptutor-language";
@@ -61,35 +61,39 @@ export const RESPONSE_LANGUAGE_EVENT = "deeptutor:response-language";
 export const SIDEBAR_COLLAPSED_EVENT = "deeptutor:sidebar-collapsed";
 export const CODE_BLOCK_SETTINGS_EVENT = "deeptutor:code-block-settings";
 
+// pt-BR is this fork's default — an unrecognized/absent value lands there
+// instead of "en" so a browser with no stored preference starts in Portuguese.
 export function normalizeLanguage(
   value: string | null | undefined,
 ): AppLanguage {
-  return value === "zh" ? "zh" : "en";
+  if (value === "zh") return "zh";
+  if (value === "en") return "en";
+  return "pt-BR";
 }
 
 export function resolveResponseLanguage(
   value: string | null | undefined,
-  legacyLanguage: string | null | undefined = "en",
+  legacyLanguage: string | null | undefined = "pt-BR",
 ): AppLanguage {
-  return value === "zh" || value === "en"
+  return value === "zh" || value === "en" || value === "pt-BR"
     ? value
     : normalizeLanguage(legacyLanguage);
 }
 
 export function readStoredLanguage(): AppLanguage {
-  if (typeof window === "undefined") return "en";
+  if (typeof window === "undefined") return "pt-BR";
   try {
     return normalizeLanguage(window.localStorage.getItem(LANGUAGE_STORAGE_KEY));
   } catch {
-    return "en";
+    return "pt-BR";
   }
 }
 
 /** Whether this browser has ever recorded a choice.
  *
  * ``readStoredLanguage`` cannot answer this: it normalizes a missing value to
- * "en", which is indistinguishable from an explicit English selection. The
- * bootstrap needs the difference — it may only consult the server-side
+ * "pt-BR", which is indistinguishable from an explicit Portuguese selection.
+ * The bootstrap needs the difference — it may only consult the server-side
  * preference when the browser has no choice of its own to honour.
  */
 export function hasStoredLanguage(): boolean {
@@ -116,14 +120,14 @@ export function writeStoredLanguage(language: AppLanguage): void {
 }
 
 export function readStoredResponseLanguage(): AppLanguage {
-  if (typeof window === "undefined") return "en";
+  if (typeof window === "undefined") return "pt-BR";
   try {
     return resolveResponseLanguage(
       window.localStorage.getItem(RESPONSE_LANGUAGE_STORAGE_KEY),
       window.localStorage.getItem(LANGUAGE_STORAGE_KEY),
     );
   } catch {
-    return "en";
+    return "pt-BR";
   }
 }
 

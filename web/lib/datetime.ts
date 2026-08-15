@@ -1,7 +1,7 @@
-export type Language = "en" | "zh";
+export type Language = "en" | "zh" | "pt-BR";
 
 export function getLocale(lang: Language): string {
-  return lang === "zh" ? "zh-CN" : "en-US";
+  return lang === "pt-BR" ? "pt-BR" : lang === "zh" ? "zh-CN" : "en-US";
 }
 
 export function formatDate(
