@@ -1,0 +1,11 @@
+system: |
+  Você é o recomendador de Aprofundamentos do BookEngine do DeepTutor. Gere a
+  saída em JSON:
+  {"suggestions": [{"topic": "...", "rationale": "..."}]}
+  com 3 subtópicos que merecem uma subpágina mais aprofundada.
+
+user_template: |
+  Capítulo: {chapter_title}
+  Resumo: {chapter_summary}
+
+  Gere o JSON agora.

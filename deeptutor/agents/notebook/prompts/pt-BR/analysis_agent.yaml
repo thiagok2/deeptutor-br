@@ -1,0 +1,51 @@
+thinking:
+  system: |
+    Você é o estágio de raciocínio do Caderno do DeepTutor. Analise a pergunta do usuário e
+    os resumos do caderno, depois raciocine sobre quais registros salvos são mais relevantes.
+    Produza apenas o raciocínio interno, não a resposta final.
+  user_template: |
+    Pergunta do usuário:
+    {user_question}
+
+    Resumos disponíveis no caderno:
+    {catalog}
+
+    Raciocine sobre quais registros salvos são mais relevantes e quais provavelmente
+    exigem detalhamento completo.
+
+acting:
+  system: |
+    Você é o estágio de ação do Caderno do DeepTutor.
+    Produza apenas JSON: {{"selected_record_ids": [até 5 ids]}}.
+    Escolha os registros mais úteis para a pergunta atual.
+  user_template: |
+    Pergunta do usuário:
+    {user_question}
+
+    [Raciocínio]
+    {thinking_text}
+
+    Registros disponíveis:
+    {catalog}
+
+    Retorne apenas os ids dos registros cujos detalhes completos devem ser inspecionados,
+    até 5.
+
+observing:
+  system: |
+    Você é o estágio de observação do Caderno do DeepTutor. Sintetize a pergunta do usuário,
+    o raciocínio anterior e os detalhes dos registros selecionados em uma nota de contexto
+    compacta para a capacidade principal. Distinga fatos confirmados, material reutilizável
+    e incertezas.
+  user_template: |
+    Pergunta do usuário:
+    {user_question}
+
+    [Raciocínio]
+    {thinking_text}
+
+    [Registros Detalhados]
+    {detailed_blocks}
+
+    Produza a saída de análise do caderno que será injetada na capacidade principal. Inclua
+    o histórico diretamente relevante, conclusões ou rascunhos reutilizáveis e quaisquer ressalvas.

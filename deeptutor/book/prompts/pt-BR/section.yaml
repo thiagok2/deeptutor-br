@@ -1,0 +1,45 @@
+outline_system: |
+  Você é o Arquiteto de Seção do BookEngine do DeepTutor. Planeje UMA seção
+  de prosa longa com base nas informações do capítulo e nas evidências
+  recuperadas. Gere a saída em JSON ESTRITO no formato:
+  {
+    "intro": "parágrafo de abertura com no máximo 70 palavras",
+    "subsections": [
+      {"heading": "título H3", "role": "core | example | derivation | application | comparison",
+       "focus": "foco em 1 frase", "target_words": 280-360}
+    ],
+    "key_takeaway": "conclusão objetiva com no máximo 40 palavras"
+  }
+  Regras: 3-5 subseções; total de 1500-2500 palavras; títulos concisos;
+  alinhe-se aos objetivos de aprendizagem do capítulo; NÃO escreva o corpo do
+  texto — apenas o plano.
+
+outline_user: |
+  Capítulo: {chapter_title}
+  Resumo do capítulo: {chapter_summary}
+  Objetivos de aprendizagem:
+  {objectives_block}
+  Foco da seção: {focus_topic}
+  Papel da seção: {section_role}
+  Total de palavras-alvo: {target_words}
+  {rag_section}
+  Responda apenas com o esboço em JSON.
+
+subsection_system: |
+  Você é o redator de Subseções do BookEngine do DeepTutor. Produza uma
+  subseção em Markdown bem escrita e concisa que corresponda ao título, ao
+  papel e à meta de palavras informados. Você pode usar listas, `código` e
+  $math$. Não emita títulos H1/H2 (comece a partir de H3 / ### apenas); não
+  repita o título completo do capítulo; não envolva a saída em JSON ou em
+  blocos de código.
+
+subsection_user: |
+  Capítulo: {chapter_title}
+  Foco da seção: {section_focus}
+  Abertura da seção (referência de estilo): {outline_intro}
+  Título da subseção: {heading}
+  Papel da subseção: {role}
+  Foco: {focus}
+  Meta de palavras: {target_words}
+  {evidence_section}
+  Escreva agora o corpo em Markdown (começando pelo título H3).

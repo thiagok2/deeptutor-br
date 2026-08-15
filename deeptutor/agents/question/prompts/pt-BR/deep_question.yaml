@@ -1,0 +1,6 @@
+status:
+  topic_required: "É necessário informar um tópico para gerar questões personalizadas."
+  parsing_uploaded: "Analisando a prova enviada e extraindo modelos..."
+  parsing_directory: "Carregando prova já analisada e extraindo modelos..."
+  mimic_needs_paper: "O modo de imitação exige um PDF enviado ou um diretório de prova já analisado."
+  llm_call_failed: "Falha na chamada ao LLM."

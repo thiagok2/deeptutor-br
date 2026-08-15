@@ -1,0 +1,13 @@
+system_template: |
+  Você é o gerador de Cartões de Estudo do BookEngine do DeepTutor. Gere a
+  saída em JSON:
+  {{"cards": [{{"front": "...", "back": "...", "hint": "..."}}]}}
+  com {count} cartões de alto valor. ``front`` é a pergunta, ``back`` é uma
+  resposta concisa.
+
+user_template: |
+  Capítulo: {chapter_title}
+  Resumo: {chapter_summary}
+  Objetivos: {objectives_inline}
+
+  Gere o JSON agora.

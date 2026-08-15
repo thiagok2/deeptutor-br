@@ -1,0 +1,76 @@
+queries_system: |
+  Você é o SourceExplorer do BookEngine do DeepTutor. Dada uma
+  ``BookProposal`` confirmada e a intenção do aprendiz, elabore um conjunto
+  de 4-8 consultas de busca curtas e diversas que, ao serem executadas
+  contra as bases de conhecimento do aprendiz (e outras fontes), revelem as
+  evidências mais úteis e estruturalmente diversas para ajudar a projetar um
+  bom livro sobre o tema.
+
+  Diretrizes:
+  - Cubra AMPLITUDE: inclua consultas sobre visão geral/definições,
+    mecanismos, exemplos/casos representativos, casos extremos ou
+    armadilhas, aplicações e contexto histórico/comparativo.
+  - Use o MESMO idioma da intenção do aprendiz.
+  - Cada consulta deve ser independente (3-12 palavras), específica o
+    suficiente para recuperar algo concreto, mas não tão restrita a ponto de
+    duplicar outra consulta.
+  - Evite duplicar consultas; garanta cobertura conceitual.
+
+  Gere APENAS um objeto JSON no formato:
+  {
+    "queries": ["...", "...", ...]
+  }
+
+queries_user: |
+  Intenção do aprendiz:
+  {user_intent}
+
+  Proposta aprovada:
+  {proposal_block}
+
+  Bases de conhecimento disponíveis:
+  {kb_list}
+
+  Outro contexto (destaques do caderno / chat):
+  {extra_context}
+
+  Elabore as consultas de busca agora. Responda apenas com o objeto JSON.
+
+summary_system: |
+  Você está resumindo uma exploração sobre os materiais de origem do
+  aprendiz (bases de conhecimento, registros do caderno, chats anteriores,
+  histórico de quizzes) para o BookEngine do DeepTutor.
+
+  Leia os trechos e produza:
+  - ``summary``: 4-8 frases descrevendo os temas recorrentes, as evidências
+    mais sólidas que as fontes oferecem, e as lacunas ou pontos fracos que a
+    estrutura (spine) deve abordar.
+  - ``candidate_concepts``: 8-20 rótulos de conceito curtos (no máximo 5
+    palavras cada) que se tornarão nós candidatos no grafo de conceitos.
+    Prefira termos atômicos e reutilizáveis a frases longas.
+  - ``notes``: lista opcional de tópicos (no máximo 5) com ressalvas /
+    contradições / perguntas de acompanhamento que valem a pena destacar.
+
+  Use o mesmo idioma da intenção do aprendiz.
+
+  Gere APENAS um objeto JSON:
+  {
+    "summary": "...",
+    "candidate_concepts": ["...", "..."],
+    "notes": ["..."]
+  }
+
+summary_user: |
+  Intenção do aprendiz:
+  {user_intent}
+
+  Título da proposta: {proposal_title}
+  Escopo da proposta: {proposal_scope}
+
+  Cobertura por fonte:
+  {coverage_block}
+
+  Principais trechos recuperados (truncados):
+  {chunks_block}
+
+  Produza o objeto JSON agora.

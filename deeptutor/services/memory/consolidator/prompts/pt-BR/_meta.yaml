@@ -1,0 +1,36 @@
+# Foco por superfície e por slot + seções sugeridas (Português).
+# Mesmo formato de dados usado pelo template de prompt de cada modo.
+
+surfaces:
+  chat:
+    focus: "Equívocos recorrentes que o usuário revelou, conceitos que ele demonstrou dominar, e temas duradouros aos quais ele volta com frequência. Descarte a conversa de cada turno individual."
+    sections: ["Equívocos", "Domínio", "Tópicos"]
+  notebook:
+    focus: "Temas recorrentes nas anotações, formatos que o usuário prefere, e perguntas às quais ele volta repetidamente em suas anotações."
+    sections: ["Temas", "Formatos", "Questões em aberto"]
+  quiz:
+    focus: "Padrões de erro ao longo das tentativas de quiz, tópicos com taxa de acerto baixa/alta, e tipos de questão nos quais o usuário tem dificuldade."
+    sections: ["Padrões de erro", "Tópicos fortes", "Tópicos com dificuldade"]
+  kb:
+    focus: "Interesses em documentos, padrões de consulta à base de conhecimento, e lacunas na biblioteca do usuário."
+    sections: ["Interesses", "Consultas frequentes", "Lacunas na biblioteca"]
+  book:
+    focus: "Ritmo de leitura, pontos de dificuldade (páginas reabertas ou pausadas), e tópicos que o usuário anota intensamente."
+    sections: ["Ritmo", "Pontos de dificuldade", "Temas anotados"]
+  partner:
+    focus: "Temas persistentes ao longo das conversas com o parceiro e comportamentos específicos de cada canal."
+    sections: ["Temas", "Canais"]
+  cowriter:
+    focus: "Preferências de estilo de escrita, revisões recorrentes, e tópicos sobre os quais o usuário redige."
+    sections: ["Estilo", "Revisões recorrentes", "Tópicos"]
+
+slots:
+  recent:
+    focus: "Uma linha do tempo contínua do que o usuário tem feito em todas as superfícies nas últimas 1 a 4 semanas. Ancorada no tempo, atribuída à superfície de origem."
+    sections: ["Esta semana", "Anteriormente"]
+  profile:
+    focus: "Identidade duradoura, estilo de aprendizagem e nível de conhecimento. APENAS afirmações sustentadas por múltiplas entradas de L2 em diferentes superfícies. Nenhuma especulação sobre traços não diretamente evidenciados."
+    sections: ["Identidade", "Estilo de aprendizagem", "Nível de conhecimento"]
+  scope:
+    focus: "Conceitos e tópicos com os quais o usuário demonstrou engajamento, com rótulos de confiança (familiar / praticando / incerto) vinculados a evidências de L2."
+    sections: ["Familiar", "Praticando", "Incerto"]

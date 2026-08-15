@@ -1,0 +1,7 @@
+status:
+  code_prepared: "Código Manim preparado."
+  retry: "Tentativa {attempt}: {error}"
+  rendering: "Renderizando {mode} com qualidade={quality}."
+  artifacts_one: "{count} artefato preparado."
+  artifacts_many: "{count} artefatos preparados."
+  llm_call_failed: "Falha na chamada ao LLM."

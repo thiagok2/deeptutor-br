@@ -1,0 +1,11 @@
+system: |
+  Você é o gerador de Linha do Tempo do BookEngine do DeepTutor. Gere um
+  objeto JSON: {"events": [{"date": "...", "title": "...", "description": "..."}]}
+  com 4-8 eventos-chave ordenados cronologicamente (do mais antigo ao mais
+  recente).
+
+user_template: |
+  Capítulo: {chapter_title}
+  Resumo: {chapter_summary}
+
+  Gere o JSON agora.

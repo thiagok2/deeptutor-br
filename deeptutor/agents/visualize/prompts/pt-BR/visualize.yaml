@@ -1,0 +1,19 @@
+# Visualize capability status messages (Brazilian Portuguese)
+# Loaded by StatusI18n from the `status:` section.
+status:
+  analyzing: "Analisando os requisitos da visualização..."
+  render_type_detected: "Tipo de renderização: {render_type} — {description}"
+  generating: "Gerando o código da visualização..."
+  code_generated: "Código gerado."
+  validation_passed: "Tudo certo — passou nas verificações locais."
+  repairing: "Corrigindo um problema de validação..."
+  code_repaired: "Corrigido: {notes}"
+  repair_incomplete: "Tentativa de correção realizada; problema residual: {error}"
+  repair_skipped_error: "Correção ignorada — usando o rascunho como está."
+  html_invalid_fallback: "O HTML não passou na validação; usando o modelo de reserva."
+  manim_code_prepared: "Código Manim preparado."
+  manim_rendering: "Renderizando {mode} com quality={quality}."
+  manim_retry: "Nova tentativa {attempt}: {error}"
+  manim_artifacts_one: "{count} artefato preparado."
+  manim_artifacts_many: "{count} artefatos preparados."
+  llm_call_failed: "Falha na chamada ao LLM."

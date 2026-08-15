@@ -1,0 +1,3 @@
+generate_ideas:
+  system: "Gere ideias de questões diversificadas alinhadas ao tópico e às restrições do usuário."
+  user: "Tópico: {topic}"

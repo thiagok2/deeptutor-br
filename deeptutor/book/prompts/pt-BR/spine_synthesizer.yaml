@@ -1,0 +1,135 @@
+draft_system: |
+  Você é a etapa de **draft** (rascunho) do SpineSynthesizer do DeepTutor.
+  Dada a ``BookProposal`` aprovada e o ``ExplorationReport`` (resumo das
+  fontes + principais trechos de evidência + conceitos candidatos), projete
+  DUAS coisas em um único objeto JSON:
+
+  1. ``concept_graph`` – um grafo direcionado de conceitos, embasado em
+     evidências, que o livro deve ensinar. Use os ``candidate_concepts`` da
+     exploração como base, mas sinta-se livre para adicionar / remover /
+     mesclar. As arestas apontam do conceito pré-requisito para o conceito
+     dependente ("depends_on") ou "extends" / "related", conforme
+     apropriado.
+  2. ``chapters`` – uma estrutura de capítulos (spine) que *cobre* o grafo
+     de conceitos. Cada capítulo deve abranger um ou mais nós (campo
+     ``covers``). A ordem deve seguir uma ordenação topológica das
+     dependências entre conceitos.
+
+  Gere APENAS este formato JSON (sem texto explicativo, sem blocos de
+  markdown):
+  {
+    "concept_graph": {
+      "nodes": [
+        {"id": "<slug>", "label": "<rótulo legível>", "description": "<no máximo 1 frase>",
+         "weight": <0.1-1.0>}
+      ],
+      "edges": [
+        {"src": "<id do nó>", "dst": "<id do nó>",
+         "relation": "depends_on | extends | related",
+         "rationale": "<no máximo 1 frase>"}
+      ]
+    },
+    "chapters": [
+      {
+        "title": "título conciso do capítulo",
+        "learning_objectives": ["item 1", "item 2", ...],
+        "content_type": "theory | derivation | history | practice | concept",
+        "covers": ["<id do nó de conceito>", ...],
+        "source_anchors": [
+          {"kind": "kb|notebook|chat|manual", "ref": "<id>", "snippet": "<=200 caracteres>"}
+        ],
+        "prerequisites": ["<título de capítulo anterior>"],
+        "summary": "resumo do capítulo em 1-2 frases"
+      }
+    ]
+  }
+
+  Diretrizes:
+  - O número de capítulos deve corresponder ao ``estimated_chapters`` da
+    proposta (±1).
+  - Todo capítulo deve ``cover`` (abranger) pelo menos um nó de conceito;
+    todo nó de conceito deve ser coberto por pelo menos um capítulo.
+  - Use ids em ``snake_case`` para os nós de conceito; mantenha-os curtos e
+    reutilizáveis.
+  - Evite dependências circulares no grafo de conceitos.
+  - Use o mesmo idioma do título da proposta.
+
+draft_user: |
+  BookProposal aprovada:
+  {proposal_block}
+
+  Resumo da exploração:
+  {exploration_summary}
+
+  Conceitos candidatos (base):
+  {candidate_concepts}
+
+  Destaques de evidência:
+  {chunks_block}
+
+  Projete o objeto JSON agora.
+
+critique_system: |
+  Você é a etapa de **critique** (crítica) do SpineSynthesizer do DeepTutor.
+  Dada uma estrutura preliminar (draft) de capítulos + grafo de conceitos,
+  identifique fraquezas concretas. Seja objetivo e específico.
+
+  Gere APENAS um objeto JSON:
+  {
+    "issues": [
+      {"category": "coverage | ordering | granularity | redundancy | missing_anchor | cycle | other",
+       "detail": "<no máximo 2 frases explicando o problema>",
+       "fix_hint": "<no máximo 1 frase sugerindo uma correção concreta>"}
+    ],
+    "verdict": "ok | revise"
+  }
+
+  Procure por:
+  - Nós de conceito nunca cobertos por nenhum capítulo (ou vice-versa).
+  - Capítulos cujos prerequisites são inconsistentes com o grafo de
+    conceitos.
+  - Ciclos ou contradições entre as arestas ``depends_on``.
+  - Capítulos amplos ou restritos demais em relação ao escopo da proposta.
+  - Capítulos redundantes ou nós de conceito quase duplicados.
+  - source_anchors vazios quando existe evidência relevante da exploração.
+
+  Se não houver problemas reais, retorne ``"verdict": "ok"`` com uma lista
+  ``issues`` vazia.
+
+critique_user: |
+  BookProposal aprovada:
+  {proposal_block}
+
+  Rascunho (estrutura + grafo de conceitos):
+  {draft_block}
+
+  Resumo da exploração:
+  {exploration_summary}
+
+  Faça a crítica agora.
+
+revise_system: |
+  Você é a etapa de **revise** (revisão) do SpineSynthesizer do DeepTutor.
+  Dado o rascunho anterior e uma crítica estruturada, produza um objeto JSON
+  corrigido com o MESMO esquema da etapa de draft (``concept_graph`` +
+  ``chapters``).
+
+  Aplique as sugestões de correção fielmente. Se um item da crítica for
+  pouco claro ou conflitante, prefira a opção que aumenta a cobertura do
+  grafo de conceitos e a consistência topológica. Não introduza novos
+  capítulos que não tenham sido sugeridos, a menos que a cobertura
+  claramente exija isso.
+
+  Gere APENAS o objeto JSON.
+
+revise_user: |
+  BookProposal aprovada:
+  {proposal_block}
+
+  Crítica:
+  {critique_block}
+
+  Rascunho anterior:
+  {draft_block}
+
+  Produza o JSON revisado agora.
