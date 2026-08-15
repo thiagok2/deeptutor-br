@@ -72,8 +72,9 @@ export function AppShellProvider({ children }: { children: React.ReactNode }) {
   const [theme, setThemeState] = useState<Theme>(() => {
     return getStoredTheme() ?? getSystemTheme();
   });
-  // Always start with "en" to match SSR; hydrate from localStorage after mount
-  const [language, setLanguageState] = useState<AppLanguage>("en");
+  // Always start with the app default ("pt-BR") to match SSR; hydrate from
+  // localStorage after mount
+  const [language, setLanguageState] = useState<AppLanguage>("pt-BR");
   const [activeSessionId, setActiveSessionIdState] = useState<string | null>(
     () => readStoredActiveSessionId(),
   );
@@ -122,7 +123,12 @@ export function AppShellProvider({ children }: { children: React.ReactNode }) {
           language?: unknown;
           response_language?: unknown;
         };
-        if (payload.language !== "zh" && payload.language !== "en") return;
+        if (
+          payload.language !== "zh" &&
+          payload.language !== "en" &&
+          payload.language !== "pt-BR"
+        )
+          return;
         writeStoredLanguage(payload.language);
         // A backend that predates the split sends no response_language;
         // resolveResponseLanguage inherits the interface locale, matching what

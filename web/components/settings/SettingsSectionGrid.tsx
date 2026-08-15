@@ -28,8 +28,13 @@ export default function SettingsSectionGrid({
   categoryKey: string;
 }) {
   const { i18n } = useTranslation();
-  const zh = i18n.language?.toLowerCase().startsWith("zh");
-  const tr = useCallback((l: Lang) => (zh ? l.zh : l.en), [zh]);
+  const lang = i18n.language?.toLowerCase() ?? "";
+  const langKey: keyof Lang = lang.startsWith("zh")
+    ? "zh"
+    : lang.startsWith("pt")
+      ? "pt-BR"
+      : "en";
+  const tr = useCallback((l: Lang) => l[langKey], [langKey]);
 
   const { catalog, catalogEditable, diagnosticsResults } = useSettings();
 
@@ -62,27 +67,31 @@ export default function SettingsSectionGrid({
         return {
           tone: "bad",
           dot: true,
-          label: { zh: "测试失败", en: "Test failed" },
+          label: { zh: "测试失败", en: "Test failed", "pt-BR": "Teste falhou" },
         };
       }
       if (readiness === "passed") {
         return {
           tone: "ok",
           dot: true,
-          label: { zh: "测试通过", en: "Test passed" },
+          label: {
+            zh: "测试通过",
+            en: "Test passed",
+            "pt-BR": "Teste aprovado",
+          },
         };
       }
       if (readiness === "untested") {
         return {
           tone: "neutral",
           dot: true,
-          label: { zh: "已配置", en: "Configured" },
+          label: { zh: "已配置", en: "Configured", "pt-BR": "Configurado" },
         };
       }
       return {
         tone: "neutral",
         dot: false,
-        label: { zh: "未配置", en: "Not set" },
+        label: { zh: "未配置", en: "Not set", "pt-BR": "Não definido" },
       };
     },
     [catalog, catalogEditable, diagnosticsResults],

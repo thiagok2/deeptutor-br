@@ -46,7 +46,7 @@ import type { ServiceName } from "@/components/settings/SettingsContext";
  * breadcrumb trail rendered top-left on every page.
  */
 
-export type Lang = { zh: string; en: string };
+export type Lang = { zh: string; en: string; "pt-BR": string };
 
 export interface SettingsLeaf {
   key: string;
@@ -78,10 +78,11 @@ const MODEL_CHILDREN: SettingsLeaf[] = [
   {
     key: "llm",
     href: "/settings/llm",
-    label: { zh: "LLM", en: "LLM" },
+    label: { zh: "LLM", en: "LLM", "pt-BR": "LLM" },
     blurb: {
       zh: "语言模型供应商与当前档位。",
       en: "Language model providers and active profile.",
+      "pt-BR": "Provedores de modelos de linguagem e perfil ativo.",
     },
     icon: Brain,
     tile: "bg-violet-500/10 text-violet-600 dark:text-violet-400",
@@ -90,10 +91,11 @@ const MODEL_CHILDREN: SettingsLeaf[] = [
   {
     key: "embedding",
     href: "/settings/embedding",
-    label: { zh: "嵌入模型", en: "Embedding" },
+    label: { zh: "嵌入模型", en: "Embedding", "pt-BR": "Embedding" },
     blurb: {
       zh: "向量模型供应商与维度。",
       en: "Embedding model providers and dimensions.",
+      "pt-BR": "Provedores de modelos de embedding e dimensões.",
     },
     icon: Database,
     tile: "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400",
@@ -102,8 +104,12 @@ const MODEL_CHILDREN: SettingsLeaf[] = [
   {
     key: "search",
     href: "/settings/search",
-    label: { zh: "搜索", en: "Search" },
-    blurb: { zh: "联网搜索供应商。", en: "Web search providers." },
+    label: { zh: "搜索", en: "Search", "pt-BR": "Pesquisar" },
+    blurb: {
+      zh: "联网搜索供应商。",
+      en: "Web search providers.",
+      "pt-BR": "Provedores de busca na web.",
+    },
     icon: Search,
     tile: "bg-amber-500/10 text-amber-600 dark:text-amber-400",
     service: "search",
@@ -111,10 +117,12 @@ const MODEL_CHILDREN: SettingsLeaf[] = [
   {
     key: "tts",
     href: "/settings/tts",
-    label: { zh: "语音合成", en: "Text-to-Speech" },
+    label: { zh: "语音合成", en: "Text-to-Speech", "pt-BR": "Texto para Fala" },
     blurb: {
       zh: "朗读助手回复的 TTS 供应商。",
       en: "Text-to-speech for reading replies aloud.",
+      "pt-BR":
+        "Provedor de conversão de texto em fala para ler as respostas em voz alta.",
     },
     icon: AudioLines,
     tile: "bg-rose-500/10 text-rose-600 dark:text-rose-400",
@@ -123,10 +131,12 @@ const MODEL_CHILDREN: SettingsLeaf[] = [
   {
     key: "stt",
     href: "/settings/stt",
-    label: { zh: "语音识别", en: "Speech-to-Text" },
+    label: { zh: "语音识别", en: "Speech-to-Text", "pt-BR": "Fala para Texto" },
     blurb: {
       zh: "转写麦克风录音的 STT 供应商。",
       en: "Speech-to-text for the composer microphone.",
+      "pt-BR":
+        "Provedor de reconhecimento de fala para o microfone do compositor.",
     },
     icon: Mic,
     tile: "bg-pink-500/10 text-pink-600 dark:text-pink-400",
@@ -135,10 +145,15 @@ const MODEL_CHILDREN: SettingsLeaf[] = [
   {
     key: "imagegen",
     href: "/settings/image",
-    label: { zh: "文生图", en: "Image Generation" },
+    label: {
+      zh: "文生图",
+      en: "Image Generation",
+      "pt-BR": "Geração de Imagens",
+    },
     blurb: {
       zh: "chat imagegen 工具使用的文生图模型。",
       en: "Text-to-image model for the chat imagegen tool.",
+      "pt-BR": "Modelo de texto para imagem usado pela ferramenta imagegen do chat.",
     },
     icon: ImageIcon,
     tile: "bg-fuchsia-500/10 text-fuchsia-600 dark:text-fuchsia-400",
@@ -147,10 +162,15 @@ const MODEL_CHILDREN: SettingsLeaf[] = [
   {
     key: "videogen",
     href: "/settings/video",
-    label: { zh: "文生视频", en: "Video Generation" },
+    label: {
+      zh: "文生视频",
+      en: "Video Generation",
+      "pt-BR": "Geração de Vídeos",
+    },
     blurb: {
       zh: "chat videogen 工具使用的文生视频模型。",
       en: "Text-to-video model for the chat videogen tool.",
+      "pt-BR": "Modelo de texto para vídeo usado pela ferramenta videogen do chat.",
     },
     icon: Clapperboard,
     tile: "bg-indigo-500/10 text-indigo-600 dark:text-indigo-400",
@@ -162,10 +182,11 @@ const CHAT_CHILDREN: SettingsLeaf[] = [
   {
     key: "tools",
     href: "/settings/tools",
-    label: { zh: "工具", en: "Tools" },
+    label: { zh: "工具", en: "Tools", "pt-BR": "Ferramentas" },
     blurb: {
       zh: "对话智能体可调用的内置工具。",
       en: "Built-in tools the chat agent can invoke.",
+      "pt-BR": "Ferramentas integradas que o agente de chat pode invocar.",
     },
     icon: Wrench,
     tile: "bg-orange-500/10 text-orange-600 dark:text-orange-400",
@@ -173,10 +194,11 @@ const CHAT_CHILDREN: SettingsLeaf[] = [
   {
     key: "capabilities",
     href: "/settings/capabilities",
-    label: { zh: "能力", en: "Capabilities" },
+    label: { zh: "能力", en: "Capabilities", "pt-BR": "Capacidades" },
     blurb: {
       zh: "各能力的 LLM 参数与运行时旋钮。",
       en: "Per-capability LLM parameters and runtime knobs.",
+      "pt-BR": "Parâmetros de LLM e ajustes de runtime por capacidade.",
     },
     icon: SlidersHorizontal,
     tile: "bg-lime-500/10 text-lime-600 dark:text-lime-400",
@@ -184,10 +206,12 @@ const CHAT_CHILDREN: SettingsLeaf[] = [
   {
     key: "attachments",
     href: "/settings/attachments",
-    label: { zh: "附件", en: "Attachments" },
+    label: { zh: "附件", en: "Attachments", "pt-BR": "Anexos" },
     blurb: {
       zh: "聊天附件的大小上限与文本提取预算。",
       en: "Upload caps and extraction budgets for chat attachments.",
+      "pt-BR":
+        "Limites de envio e orçamentos de extração para anexos do chat.",
     },
     icon: Paperclip,
     tile: "bg-teal-500/10 text-teal-600 dark:text-teal-400",
@@ -199,10 +223,12 @@ const AGENT_CHILDREN: SettingsLeaf[] = [
   {
     key: "agent-claude-code",
     href: "/settings/agents/claude-code",
-    label: { zh: "Claude Code", en: "Claude Code" },
+    label: { zh: "Claude Code", en: "Claude Code", "pt-BR": "Claude Code" },
     blurb: {
       zh: "DeepTutor 调用本机 Claude Code 时的模型、推理强度与运行参数。",
       en: "Model, reasoning effort, and run params for the local Claude Code.",
+      "pt-BR":
+        "Modelo, nível de esforço de raciocínio e parâmetros de execução para o Claude Code local.",
     },
     // Brand glyph shares the lucide call signature (size/className).
     icon: ClaudeGlyph as unknown as LucideIcon,
@@ -212,10 +238,12 @@ const AGENT_CHILDREN: SettingsLeaf[] = [
   {
     key: "agent-codex",
     href: "/settings/agents/codex",
-    label: { zh: "Codex", en: "Codex" },
+    label: { zh: "Codex", en: "Codex", "pt-BR": "Codex" },
     blurb: {
       zh: "DeepTutor 调用本机 Codex 时的模型、推理强度与运行参数。",
       en: "Model, reasoning effort, and run params for the local Codex.",
+      "pt-BR":
+        "Modelo, nível de esforço de raciocínio e parâmetros de execução para o Codex local.",
     },
     icon: CodexGlyph as unknown as LucideIcon,
     tile: "bg-blue-500/10 text-blue-600 dark:text-blue-400",
@@ -224,10 +252,11 @@ const AGENT_CHILDREN: SettingsLeaf[] = [
   {
     key: "agent-gemini",
     href: "/settings/agents/gemini",
-    label: { zh: "Gemini CLI", en: "Gemini CLI" },
+    label: { zh: "Gemini CLI", en: "Gemini CLI", "pt-BR": "Gemini CLI" },
     blurb: {
       zh: "DeepTutor 调用本机 Gemini CLI 时的模型与运行参数。",
       en: "Model and run params for the local Gemini CLI.",
+      "pt-BR": "Modelo e parâmetros de execução para a Gemini CLI local.",
     },
     icon: GeminiGlyph as unknown as LucideIcon,
     tile: "bg-sky-500/10 text-sky-600 dark:text-sky-400",
@@ -236,10 +265,11 @@ const AGENT_CHILDREN: SettingsLeaf[] = [
   {
     key: "agent-kimi",
     href: "/settings/agents/kimi",
-    label: { zh: "Kimi CLI", en: "Kimi CLI" },
+    label: { zh: "Kimi CLI", en: "Kimi CLI", "pt-BR": "Kimi CLI" },
     blurb: {
       zh: "DeepTutor 调用本机 Kimi CLI 时的模型与运行参数。",
       en: "Model and run params for the local Kimi CLI.",
+      "pt-BR": "Modelo e parâmetros de execução para a Kimi CLI local.",
     },
     icon: KimiGlyph as unknown as LucideIcon,
     tile: "bg-zinc-500/10 text-zinc-700 dark:text-zinc-300",
@@ -248,10 +278,12 @@ const AGENT_CHILDREN: SettingsLeaf[] = [
   {
     key: "agent-opencode",
     href: "/settings/agents/opencode",
-    label: { zh: "opencode", en: "opencode" },
+    label: { zh: "opencode", en: "opencode", "pt-BR": "opencode" },
     blurb: {
       zh: "DeepTutor 调用本机 opencode 时的模型、推理强度与运行参数。",
       en: "Model, reasoning effort, and run params for the local opencode.",
+      "pt-BR":
+        "Modelo, nível de esforço de raciocínio e parâmetros de execução para o opencode local.",
     },
     icon: OpencodeGlyph as unknown as LucideIcon,
     tile: "bg-neutral-500/10 text-neutral-700 dark:text-neutral-300",
@@ -260,10 +292,12 @@ const AGENT_CHILDREN: SettingsLeaf[] = [
   {
     key: "agent-mimo",
     href: "/settings/agents/mimo",
-    label: { zh: "MiMo Code", en: "MiMo Code" },
+    label: { zh: "MiMo Code", en: "MiMo Code", "pt-BR": "MiMo Code" },
     blurb: {
       zh: "DeepTutor 调用本机 MiMo Code 时的模型、推理强度与运行参数。",
       en: "Model, reasoning effort, and run params for the local MiMo Code.",
+      "pt-BR":
+        "Modelo, nível de esforço de raciocínio e parâmetros de execução para o MiMo Code local.",
     },
     icon: MimoGlyph as unknown as LucideIcon,
     tile: "bg-orange-500/10 text-orange-600 dark:text-orange-400",
@@ -274,27 +308,33 @@ const AGENT_CHILDREN: SettingsLeaf[] = [
 export const SETTINGS_CATEGORIES: SettingsCategory[] = [
   {
     key: "appearance",
-    label: { zh: "外观", en: "Appearance" },
-    blurb: { zh: "视觉主题与界面语言", en: "Theme and interface language" },
+    label: { zh: "外观", en: "Appearance", "pt-BR": "Aparência" },
+    blurb: {
+      zh: "视觉主题与界面语言",
+      en: "Theme and interface language",
+      "pt-BR": "Tema visual e idioma da interface",
+    },
     icon: Palette,
     href: "/settings/appearance",
   },
   {
     key: "network",
-    label: { zh: "网络", en: "Network" },
+    label: { zh: "网络", en: "Network", "pt-BR": "Rede" },
     blurb: {
       zh: "端口、浏览器 API 地址与 CORS",
       en: "Ports, browser API base, and CORS",
+      "pt-BR": "Portas, endereço base da API do navegador e CORS",
     },
     icon: Network,
     href: "/settings/network",
   },
   {
     key: "models",
-    label: { zh: "模型", en: "Models" },
+    label: { zh: "模型", en: "Models", "pt-BR": "Modelos" },
     blurb: {
       zh: "语言、向量、搜索、语音与生成模型",
       en: "Language, embedding, search, voice, and generation models",
+      "pt-BR": "Modelos de linguagem, embedding, busca, voz e geração",
     },
     icon: Boxes,
     href: "/settings/models",
@@ -302,17 +342,22 @@ export const SETTINGS_CATEGORIES: SettingsCategory[] = [
   },
   {
     key: "knowledge",
-    label: { zh: "知识库", en: "Knowledge Base" },
-    blurb: { zh: "文档解析引擎", en: "Document parsing engine" },
+    label: { zh: "知识库", en: "Knowledge Base", "pt-BR": "Base de Conhecimento" },
+    blurb: {
+      zh: "文档解析引擎",
+      en: "Document parsing engine",
+      "pt-BR": "Mecanismo de análise de documentos",
+    },
     icon: Library,
     href: "/settings/document-parsing",
   },
   {
     key: "chat",
-    label: { zh: "聊天", en: "Chat" },
+    label: { zh: "聊天", en: "Chat", "pt-BR": "Chat" },
     blurb: {
       zh: "工具、能力与附件",
       en: "Tools, capabilities, and attachments",
+      "pt-BR": "Ferramentas, capacidades e anexos",
     },
     icon: MessagesSquare,
     href: "/settings/chat",
@@ -320,10 +365,15 @@ export const SETTINGS_CATEGORIES: SettingsCategory[] = [
   },
   {
     key: "agents",
-    label: { zh: "伙伴和智能体", en: "Partners & Agents" },
+    label: {
+      zh: "伙伴和智能体",
+      en: "Partners & Agents",
+      "pt-BR": "Parceiros e Agentes",
+    },
     blurb: {
       zh: "配置可在对话中调用的子智能体",
       en: "Configure the subagents you can call on in chat",
+      "pt-BR": "Configure os subagentes que você pode chamar no chat",
     },
     icon: Bot,
     href: "/settings/agents",
@@ -331,10 +381,11 @@ export const SETTINGS_CATEGORIES: SettingsCategory[] = [
   },
   {
     key: "memory",
-    label: { zh: "记忆", en: "Memory" },
+    label: { zh: "记忆", en: "Memory", "pt-BR": "Memória" },
     blurb: {
       zh: "分块、预算、去重与引用策略",
       en: "Chunking, budget, dedup, and reference policies",
+      "pt-BR": "Políticas de fragmentação, orçamento, deduplicação e referências",
     },
     icon: BrainCircuit,
     href: "/settings/memory",
@@ -342,7 +393,7 @@ export const SETTINGS_CATEGORIES: SettingsCategory[] = [
 ];
 
 export const SETTINGS_HUB_HREF = "/settings";
-const HUB_LABEL: Lang = { zh: "设置", en: "Settings" };
+const HUB_LABEL: Lang = { zh: "设置", en: "Settings", "pt-BR": "Configurações" };
 
 /** Routes that are pure navigation (hub + sub-hubs) — no Save/Apply toolbar. */
 const NAV_ONLY_ROUTES = new Set<string>([

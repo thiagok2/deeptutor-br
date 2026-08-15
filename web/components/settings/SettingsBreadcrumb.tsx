@@ -14,8 +14,13 @@ import { breadcrumbFor, type Lang } from "@/lib/settings-nav";
 export default function SettingsBreadcrumb() {
   const pathname = usePathname() ?? "";
   const { t, i18n } = useTranslation();
-  const zh = i18n.language?.toLowerCase().startsWith("zh");
-  const tr = (l: Lang) => (zh ? l.zh : l.en);
+  const lang = i18n.language?.toLowerCase() ?? "";
+  const langKey: keyof Lang = lang.startsWith("zh")
+    ? "zh"
+    : lang.startsWith("pt")
+      ? "pt-BR"
+      : "en";
+  const tr = (l: Lang) => l[langKey];
 
   const crumbs = breadcrumbFor(pathname);
 

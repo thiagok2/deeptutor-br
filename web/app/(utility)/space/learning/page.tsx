@@ -37,8 +37,17 @@ import { newMasteryPathChatUrl } from "@/lib/mastery-path-navigation";
  */
 export default function MasteryPathPage() {
   const { i18n } = useTranslation();
-  const zh = i18n.language?.toLowerCase().startsWith("zh");
-  const tr = useCallback((cn: string, en: string) => (zh ? cn : en), [zh]);
+  const langRaw = i18n.language?.toLowerCase() ?? "";
+  const lang: "zh" | "en" | "pt-BR" = langRaw.startsWith("zh")
+    ? "zh"
+    : langRaw.startsWith("pt")
+      ? "pt-BR"
+      : "en";
+  const tr = useCallback(
+    (cn: string, en: string, pt: string) =>
+      lang === "zh" ? cn : lang === "pt-BR" ? pt : en,
+    [lang],
+  );
   const router = useRouter();
 
   const [paths, setPaths] = useState<ProgressSummary[]>([]);
@@ -93,7 +102,11 @@ export default function MasteryPathPage() {
     async (pathId: string) => {
       if (
         !window.confirm(
-          tr("确定删除这条精通之路？", "Delete this mastery path?"),
+          tr(
+            "确定删除这条精通之路？",
+            "Delete this mastery path?",
+            "Excluir esta trilha de domínio?",
+          ),
         )
       )
         return;
@@ -111,6 +124,7 @@ export default function MasteryPathPage() {
           tr(
             "重置进度？知识点保留，但掌握度与复习计划清空。",
             "Reset progress? Objectives are kept, but mastery and reviews are cleared.",
+            "Reiniciar o progresso? Os objetivos são mantidos, mas o domínio e a revisão são zerados.",
           ),
         )
       )
@@ -130,13 +144,14 @@ export default function MasteryPathPage() {
           <div className="flex items-center gap-2 text-[var(--foreground)]">
             <GraduationCap className="w-4 h-4" />
             <h1 className="text-sm font-semibold">
-              {tr("精通之路", "Mastery Path")}
+              {tr("精通之路", "Mastery Path", "Trilha de Domínio")}
             </h1>
           </div>
           <p className="mt-1 text-xs text-[var(--muted-foreground)]">
             {tr(
               "掌握式学习：硬门槛 + 间隔复习",
               "Mastery-based learning: hard gate + spaced review",
+              "Aprendizado baseado em domínio: barreira rígida + revisão espaçada",
             )}
           </p>
         </header>
@@ -150,6 +165,7 @@ export default function MasteryPathPage() {
               {tr(
                 "还没有精通之路。去「对话」选择 Mastery Path 模式，让导师根据你的材料建一条。",
                 "No paths yet. Open Chat, pick Mastery Path mode, and ask the tutor to build one from your materials.",
+                "Ainda não há trilhas de domínio. Abra o Chat, escolha o modo Trilha de Domínio e peça ao tutor para criar uma a partir dos seus materiais.",
               )}
             </p>
           ) : (
@@ -167,7 +183,8 @@ export default function MasteryPathPage() {
                   {path.name}
                 </div>
                 <div className="mt-0.5 text-xs text-[var(--muted-foreground)]">
-                  {path.kp_count} {tr("个知识点", "objectives")} ·{" "}
+                  {path.kp_count} {tr("个知识点", "objectives", "objetivos")}{" "}
+                  ·{" "}
                   {path.avg_mastery_pct}%
                 </div>
               </button>
@@ -180,7 +197,7 @@ export default function MasteryPathPage() {
             className="w-full flex items-center justify-center gap-1.5 px-3 py-2 text-sm rounded-md bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition-opacity cursor-pointer"
           >
             <MessageSquare className="w-3.5 h-3.5" />
-            {tr("新建（在对话中）", "New (in Chat)")}
+            {tr("新建（在对话中）", "New (in Chat)", "Nova (no Chat)")}
           </button>
         </footer>
       </aside>
@@ -198,13 +215,13 @@ export default function MasteryPathPage() {
               {tr(
                 "选择一条精通之路查看进度地图，或在「对话」里用 Mastery Path 模式开始。",
                 "Select a path to see its progress map, or start one in Chat with Mastery Path mode.",
+                "Selecione uma trilha para ver o mapa de progresso, ou comece uma no Chat com o modo Trilha de Domínio.",
               )}
             </p>
           </div>
         ) : (
           <MapView
             result={detail}
-            zh={!!zh}
             tr={tr}
             onContinue={() =>
               selected && router.push(newMasteryPathChatUrl(selected))
@@ -220,27 +237,59 @@ export default function MasteryPathPage() {
 
 const STATUS_META: Record<
   ObjectiveStatus,
-  { cn: string; en: string; className: string }
+  { cn: string; en: string; "pt-BR": string; className: string }
 > = {
-  mastered: { cn: "已掌握", en: "Mastered", className: "text-green-500" },
-  learning: { cn: "学习中", en: "Learning", className: "text-yellow-500" },
+  mastered: {
+    cn: "已掌握",
+    en: "Mastered",
+    "pt-BR": "Dominado",
+    className: "text-green-500",
+  },
+  learning: {
+    cn: "学习中",
+    en: "Learning",
+    "pt-BR": "Aprendendo",
+    className: "text-yellow-500",
+  },
   new: {
     cn: "未开始",
     en: "Not started",
+    "pt-BR": "Não iniciado",
     className: "text-[var(--muted-foreground)]",
   },
 };
 
-const ACTION_LABEL: Record<string, { cn: string; en: string }> = {
-  probe: { cn: "先探查是否已掌握", en: "Probe — test out first" },
-  practice: { cn: "练习直到达标", en: "Practice until the gate clears" },
-  assess: { cn: "用自己的话解释", en: "Explain it in your own words" },
-  review: { cn: "到期复习", en: "Due for review" },
+const ACTION_LABEL: Record<string, { cn: string; en: string; "pt-BR": string }> = {
+  probe: {
+    cn: "先探查是否已掌握",
+    en: "Probe — test out first",
+    "pt-BR": "Sondar — testar antes",
+  },
+  practice: {
+    cn: "练习直到达标",
+    en: "Practice until the gate clears",
+    "pt-BR": "Praticar até atingir a barreira",
+  },
+  assess: {
+    cn: "用自己的话解释",
+    en: "Explain it in your own words",
+    "pt-BR": "Explicar com suas próprias palavras",
+  },
+  review: {
+    cn: "到期复习",
+    en: "Due for review",
+    "pt-BR": "Revisão pendente",
+  },
   answer_pending: {
     cn: "有待回答的问题",
     en: "A question is awaiting your answer",
+    "pt-BR": "Há uma pergunta aguardando sua resposta",
   },
-  complete: { cn: "已全部掌握 🎉", en: "All mastered 🎉" },
+  complete: {
+    cn: "已全部掌握 🎉",
+    en: "All mastered 🎉",
+    "pt-BR": "Tudo dominado 🎉",
+  },
 };
 
 function StatusIcon({ status }: { status: ObjectiveStatus }) {
@@ -252,15 +301,13 @@ function StatusIcon({ status }: { status: ObjectiveStatus }) {
 
 function MapView({
   result,
-  zh,
   tr,
   onContinue,
   onRedo,
   onDelete,
 }: {
   result: MasteryMapResult;
-  zh: boolean;
-  tr: (cn: string, en: string) => string;
+  tr: (cn: string, en: string, pt: string) => string;
   onContinue: () => void;
   onRedo: () => void;
   onDelete: () => void;
@@ -272,6 +319,7 @@ function MapView({
   const action = ACTION_LABEL[next.action] ?? {
     cn: next.reason,
     en: next.reason,
+    "pt-BR": next.reason,
   };
 
   return (
@@ -282,11 +330,13 @@ function MapView({
           <div className="flex items-center gap-2 text-sm text-[var(--muted-foreground)]">
             <span>
               {map.counts.mastered}/{map.counts.total}{" "}
-              {tr("已掌握", "mastered")}
+              {tr("已掌握", "mastered", "dominado")}
             </span>
             {map.due_reviews > 0 && (
               <span className="text-yellow-600">
-                · {map.due_reviews} {tr("项待复习", "due for review")}
+                ·{" "}
+                {map.due_reviews}{" "}
+                {tr("项待复习", "due for review", "para revisar")}
               </span>
             )}
           </div>
@@ -300,14 +350,14 @@ function MapView({
         <div className="flex items-center gap-1.5 shrink-0">
           <button
             onClick={onRedo}
-            title={tr("重置进度", "Reset progress")}
+            title={tr("重置进度", "Reset progress", "Reiniciar progresso")}
             className="p-1.5 rounded-md text-[var(--muted-foreground)] hover:bg-[var(--accent)] cursor-pointer"
           >
             <RotateCcw className="w-4 h-4" />
           </button>
           <button
             onClick={onDelete}
-            title={tr("删除", "Delete")}
+            title={tr("删除", "Delete", "Excluir")}
             className="p-1.5 rounded-md text-[var(--muted-foreground)] hover:bg-red-500/10 hover:text-red-500 cursor-pointer"
           >
             <Trash2 className="w-4 h-4" />
@@ -321,15 +371,19 @@ function MapView({
         className="mt-4 w-full text-left rounded-lg border border-[var(--border)] hover:border-[var(--primary)]/40 hover:bg-[var(--accent)] p-3 transition-colors cursor-pointer"
       >
         <div className="text-xs text-[var(--muted-foreground)]">
-          {tr("接下来", "Next")}
+          {tr("接下来", "Next", "A seguir")}
         </div>
         <div className="mt-0.5 text-sm font-medium text-[var(--foreground)]">
           {next.action === "complete"
-            ? tr(action.cn, action.en)
-            : `${next.knowledge_point_name} — ${tr(action.cn, action.en)}`}
+            ? tr(action.cn, action.en, action["pt-BR"])
+            : `${next.knowledge_point_name} — ${tr(action.cn, action.en, action["pt-BR"])}`}
         </div>
         <div className="mt-1 text-xs text-[var(--primary)]">
-          {tr("在对话中继续辅导 →", "Continue tutoring in Chat →")}
+          {tr(
+            "在对话中继续辅导 →",
+            "Continue tutoring in Chat →",
+            "Continuar a tutoria no Chat →",
+          )}
         </div>
       </button>
 
@@ -361,7 +415,11 @@ function MapView({
                   <span
                     className={`text-xs ${STATUS_META[kp.status].className}`}
                   >
-                    {zh ? STATUS_META[kp.status].cn : STATUS_META[kp.status].en}
+                    {tr(
+                      STATUS_META[kp.status].cn,
+                      STATUS_META[kp.status].en,
+                      STATUS_META[kp.status]["pt-BR"],
+                    )}
                   </span>
                 </div>
               ))}

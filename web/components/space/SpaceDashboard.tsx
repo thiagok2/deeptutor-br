@@ -33,7 +33,7 @@ import { fetchAllProgress } from "@/lib/learning-api";
  * section page (which keeps the mini-nav for lateral movement).
  */
 
-type Lang = { zh: string; en: string };
+type Lang = { zh: string; en: string; "pt-BR": string };
 
 type DashKey =
   | "chat_history"
@@ -65,18 +65,23 @@ interface DashboardGroup {
 
 const GROUPS: DashboardGroup[] = [
   {
-    label: { zh: "对话与资料", en: "Conversations & Materials" },
+    label: {
+      zh: "对话与资料",
+      en: "Conversations & Materials",
+      "pt-BR": "Conversas e Materiais",
+    },
     items: [
       {
         key: "chat_history",
         href: "/space/chat-history",
         icon: History,
-        title: { zh: "聊天历史", en: "Chat History" },
+        title: { zh: "聊天历史", en: "Chat History", "pt-BR": "Histórico de Chat" },
         blurb: {
           zh: "回顾并继续此前的对话。",
           en: "Review and reopen previous conversations.",
+          "pt-BR": "Revise e reabra conversas anteriores.",
         },
-        unit: { zh: "段对话", en: "conversations" },
+        unit: { zh: "段对话", en: "conversations", "pt-BR": "conversas" },
         tile: "bg-sky-500/10 text-sky-600 dark:text-sky-400",
         load: async () => (await listSessions(200, 0, { force: true })).length,
       },
@@ -84,12 +89,14 @@ const GROUPS: DashboardGroup[] = [
         key: "notebooks",
         href: "/space/notebooks",
         icon: NotebookPen,
-        title: { zh: "笔记本", en: "Notebooks" },
+        title: { zh: "笔记本", en: "Notebooks", "pt-BR": "Cadernos" },
         blurb: {
           zh: "整理来自对话、研究、智能写作等的产出。",
           en: "Organize saved outputs from chat, research, Co-Writer, and more.",
+          "pt-BR":
+            "Organize resultados salvos de chat, pesquisa, Co-Writer e mais.",
         },
-        unit: { zh: "个笔记本", en: "notebooks" },
+        unit: { zh: "个笔记本", en: "notebooks", "pt-BR": "cadernos" },
         tile: "bg-amber-500/10 text-amber-600 dark:text-amber-400",
         load: async () => (await listNotebooks()).length,
       },
@@ -97,30 +104,37 @@ const GROUPS: DashboardGroup[] = [
         key: "question_bank",
         href: "/space/questions",
         icon: ClipboardList,
-        title: { zh: "题库", en: "Question Bank" },
+        title: { zh: "题库", en: "Question Bank", "pt-BR": "Banco de Questões" },
         blurb: {
           zh: "跨会话回顾和整理测验题目。",
           en: "Review and organize quiz questions across sessions.",
+          "pt-BR": "Revise e organize questões de quiz entre sessões.",
         },
-        unit: { zh: "道题", en: "questions" },
+        unit: { zh: "道题", en: "questions", "pt-BR": "questões" },
         tile: "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400",
         load: async () => (await listNotebookEntries({ limit: 1 })).total,
       },
     ],
   },
   {
-    label: { zh: "个性化", en: "Personalization" },
+    label: { zh: "个性化", en: "Personalization", "pt-BR": "Personalização" },
     items: [
       {
         key: "mastery_path",
         href: "/space/learning",
         icon: GraduationCap,
-        title: { zh: "精通之路", en: "Mastery Path" },
+        title: {
+          zh: "精通之路",
+          en: "Mastery Path",
+          "pt-BR": "Trilha de Domínio",
+        },
         blurb: {
           zh: "掌握式学习：硬门槛与间隔复习。",
           en: "Mastery-based learning: hard gate and spaced review.",
+          "pt-BR":
+            "Aprendizado baseado em domínio: barreira rígida e revisão espaçada.",
         },
-        unit: { zh: "条路径", en: "paths" },
+        unit: { zh: "条路径", en: "paths", "pt-BR": "trilhas" },
         tile: "bg-teal-500/10 text-teal-600 dark:text-teal-400",
         load: async () =>
           (await fetchAllProgress()).summaries.filter((s) => s.kp_count > 0)
@@ -130,12 +144,14 @@ const GROUPS: DashboardGroup[] = [
         key: "personas",
         href: "/space/personas",
         icon: UserRound,
-        title: { zh: "Personas", en: "Personas" },
+        title: { zh: "Personas", en: "Personas", "pt-BR": "Personas" },
         blurb: {
           zh: "可在每轮对话中套用的行为预设。",
           en: "Behavior presets you can apply per chat turn.",
+          "pt-BR":
+            "Predefinições de comportamento que você pode aplicar a cada turno de chat.",
         },
-        unit: { zh: "个预设", en: "personas" },
+        unit: { zh: "个预设", en: "personas", "pt-BR": "personas" },
         tile: "bg-rose-500/10 text-rose-600 dark:text-rose-400",
         load: async () => (await listPersonas()).length,
       },
@@ -143,12 +159,13 @@ const GROUPS: DashboardGroup[] = [
         key: "skills",
         href: "/space/skills",
         icon: Wand2,
-        title: { zh: "技能", en: "Skills" },
+        title: { zh: "技能", en: "Skills", "pt-BR": "Habilidades" },
         blurb: {
           zh: "模型按需读取的能力手册。",
           en: "Capability playbooks the model reads on demand.",
+          "pt-BR": "Manuais de capacidades que o modelo consulta sob demanda.",
         },
-        unit: { zh: "个技能", en: "skills" },
+        unit: { zh: "个技能", en: "skills", "pt-BR": "habilidades" },
         tile: "bg-indigo-500/10 text-indigo-600 dark:text-indigo-400",
         load: async () => (await listSkills()).length,
       },
@@ -156,12 +173,14 @@ const GROUPS: DashboardGroup[] = [
         key: "mcp",
         href: "/space/mcp",
         icon: Plug,
-        title: { zh: "MCP 服务", en: "MCP Services" },
+        title: { zh: "MCP 服务", en: "MCP Services", "pt-BR": "Serviços MCP" },
         blurb: {
           zh: "连接托管 MCP 服务，把它们的工具带进对话。",
           en: "Connect hosted MCP services and bring their tools into chat.",
+          "pt-BR":
+            "Conecte serviços MCP hospedados e traga as ferramentas deles para o chat.",
         },
-        unit: { zh: "个服务", en: "services" },
+        unit: { zh: "个服务", en: "services", "pt-BR": "serviços" },
         tile: "bg-blue-500/10 text-blue-600 dark:text-blue-400",
         // The account's own servers only: the deployment's are shown on the page
         // but are not this reader's to count.
@@ -172,12 +191,14 @@ const GROUPS: DashboardGroup[] = [
         key: "cli_apps",
         href: "/space/cli-apps",
         icon: Terminal,
-        title: { zh: "CLI 应用", en: "CLI Apps" },
+        title: { zh: "CLI 应用", en: "CLI Apps", "pt-BR": "Apps de CLI" },
         blurb: {
           zh: "来自 CLI-Anything 目录的命令行工具，启用后对话可直接调用。",
           en: "Command-line tools from the CLI-Anything catalog, callable from chat.",
+          "pt-BR":
+            "Ferramentas de linha de comando do catálogo CLI-Anything, chamáveis a partir do chat.",
         },
-        unit: { zh: "个应用", en: "apps" },
+        unit: { zh: "个应用", en: "apps", "pt-BR": "apps" },
         tile: "bg-violet-500/10 text-violet-600 dark:text-violet-400",
         // What this reader can actually use, not what the deployment installed:
         // an app they were not granted is visible on the page but is not theirs.
@@ -193,8 +214,13 @@ const ALL_ITEMS = GROUPS.flatMap((g) => g.items);
 
 export default function SpaceDashboard() {
   const { i18n } = useTranslation();
-  const zh = i18n.language?.toLowerCase().startsWith("zh");
-  const tr = useCallback((l: Lang) => (zh ? l.zh : l.en), [zh]);
+  const lang = i18n.language?.toLowerCase() ?? "";
+  const langKey: keyof Lang = lang.startsWith("zh")
+    ? "zh"
+    : lang.startsWith("pt")
+      ? "pt-BR"
+      : "en";
+  const tr = useCallback((l: Lang) => l[langKey], [langKey]);
 
   const [counts, setCounts] = useState<Partial<Record<DashKey, number>>>({});
 
@@ -221,12 +247,18 @@ export default function SpaceDashboard() {
     <div>
       <header className="mb-8">
         <h1 className="font-serif text-[24px] font-semibold leading-tight tracking-tight text-[var(--foreground)]">
-          {tr({ zh: "学习空间", en: "Learning Space" })}
+          {tr({
+            zh: "学习空间",
+            en: "Learning Space",
+            "pt-BR": "Espaço de Aprendizado",
+          })}
         </h1>
         <p className="mt-1.5 max-w-xl text-[13px] leading-relaxed text-[var(--muted-foreground)]">
           {tr({
             zh: "你的对话、智能体、笔记与练习，集中在一处 —— 从这里进入。",
             en: "Your conversations, agents, notebooks, and practice in one place — enter from here.",
+            "pt-BR":
+              "Suas conversas, agentes, cadernos e exercícios em um só lugar — comece por aqui.",
           })}
         </p>
       </header>

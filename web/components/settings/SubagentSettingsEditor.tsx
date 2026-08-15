@@ -22,7 +22,7 @@ import {
   type SubagentBackendOptions,
 } from "@/lib/subagents-api";
 
-type Lang = { zh: string; en: string };
+type Lang = { zh: string; en: string; "pt-BR": string };
 
 /** The CLI default sentinel — empty model/effort means "let the CLI decide". */
 const CUSTOM = "__custom__";
@@ -150,22 +150,32 @@ const SYSTEM_PROMPT_HINT: Record<string, Lang> = {
   claude_code: {
     zh: "追加到该智能体的系统提示（--append-system-prompt）。",
     en: "Appended to the agent's system prompt (--append-system-prompt).",
+    "pt-BR":
+      "Anexado ao prompt de sistema do agente (--append-system-prompt).",
   },
   gemini: {
     zh: "Gemini CLI 没有系统提示 flag——该指令会前缀在每个新会话的第一条消息上。",
     en: "Gemini CLI has no system-prompt flag — the instruction is prefixed to each new session's first message.",
+    "pt-BR":
+      "A Gemini CLI não tem uma flag de prompt de sistema — a instrução é adicionada como prefixo à primeira mensagem de cada nova sessão.",
   },
   kimi: {
     zh: "Kimi CLI 没有系统提示 flag——该指令会前缀在每个新会话的第一条消息上。",
     en: "Kimi CLI has no system-prompt flag — the instruction is prefixed to each new session's first message.",
+    "pt-BR":
+      "A Kimi CLI não tem uma flag de prompt de sistema — a instrução é adicionada como prefixo à primeira mensagem de cada nova sessão.",
   },
   opencode: {
     zh: "通过服务器 API 的 system 字段注入到每个新会话。",
     en: "Injected into each new session via the server API's system field.",
+    "pt-BR":
+      "Injetado em cada nova sessão através do campo system da API do servidor.",
   },
   mimo: {
     zh: "通过服务器 API 的 system 字段注入到每个新会话。",
     en: "Injected into each new session via the server API's system field.",
+    "pt-BR":
+      "Injetado em cada nova sessão através do campo system da API do servidor.",
   },
 };
 
@@ -175,45 +185,90 @@ const PERMISSION_MODES: { value: string; label: Lang }[] = [
     label: {
       zh: "绕过权限 · 全自主（推荐）",
       en: "Bypass permissions · autonomous (recommended)",
+      "pt-BR": "Ignorar permissões · autônomo (recomendado)",
     },
   },
   {
     value: "acceptEdits",
-    label: { zh: "自动接受编辑", en: "Accept edits automatically" },
+    label: {
+      zh: "自动接受编辑",
+      en: "Accept edits automatically",
+      "pt-BR": "Aceitar edições automaticamente",
+    },
   },
   {
     value: "default",
-    label: { zh: "默认 · 可能等待确认", en: "Default · may wait for prompts" },
+    label: {
+      zh: "默认 · 可能等待确认",
+      en: "Default · may wait for prompts",
+      "pt-BR": "Padrão · pode aguardar confirmações",
+    },
   },
   {
     value: "plan",
-    label: { zh: "计划模式 · 只读", en: "Plan mode · read-only" },
+    label: {
+      zh: "计划模式 · 只读",
+      en: "Plan mode · read-only",
+      "pt-BR": "Modo de planejamento · somente leitura",
+    },
   },
 ];
 
 const SANDBOXES: { value: string; label: Lang }[] = [
-  { value: "read-only", label: { zh: "只读", en: "Read-only" } },
+  {
+    value: "read-only",
+    label: { zh: "只读", en: "Read-only", "pt-BR": "Somente leitura" },
+  },
   {
     value: "workspace-write",
-    label: { zh: "工作目录可写（推荐）", en: "Workspace write (recommended)" },
+    label: {
+      zh: "工作目录可写（推荐）",
+      en: "Workspace write (recommended)",
+      "pt-BR": "Diretório de trabalho gravável (recomendado)",
+    },
   },
-  { value: "danger-full-access", label: { zh: "完全访问", en: "Full access" } },
+  {
+    value: "danger-full-access",
+    label: { zh: "完全访问", en: "Full access", "pt-BR": "Acesso total" },
+  },
   {
     value: "bypass",
-    label: { zh: "绕过沙箱与审批", en: "Bypass sandbox & approvals" },
+    label: {
+      zh: "绕过沙箱与审批",
+      en: "Bypass sandbox & approvals",
+      "pt-BR": "Ignorar sandbox e aprovações",
+    },
   },
 ];
 
 const APPROVALS: { value: string; label: Lang }[] = [
   {
     value: "never",
-    label: { zh: "从不询问（推荐）", en: "Never ask (recommended)" },
+    label: {
+      zh: "从不询问（推荐）",
+      en: "Never ask (recommended)",
+      "pt-BR": "Nunca perguntar (recomendado)",
+    },
   },
-  { value: "on-failure", label: { zh: "失败时询问", en: "On failure" } },
-  { value: "on-request", label: { zh: "按需询问", en: "On request" } },
+  {
+    value: "on-failure",
+    label: {
+      zh: "失败时询问",
+      en: "On failure",
+      "pt-BR": "Em caso de falha",
+    },
+  },
+  {
+    value: "on-request",
+    label: { zh: "按需询问", en: "On request", "pt-BR": "Sob demanda" },
+  },
   {
     value: "untrusted",
-    label: { zh: "不可信命令时询问", en: "Untrusted commands" },
+    label: {
+      zh: "不可信命令时询问",
+      en: "Untrusted commands",
+      "pt-BR": "Comandos não confiáveis",
+    },
   },
 ];
 
@@ -225,6 +280,7 @@ const GEMINI_PERMISSION_MODES: { value: string; label: Lang }[] = [
     label: {
       zh: "YOLO · 全自主（推荐）",
       en: "YOLO · autonomous (recommended)",
+      "pt-BR": "YOLO · autônomo (recomendado)",
     },
   },
   {
@@ -232,6 +288,7 @@ const GEMINI_PERMISSION_MODES: { value: string; label: Lang }[] = [
     label: {
       zh: "自动接受编辑（auto_edit）",
       en: "Auto-accept edits (auto_edit)",
+      "pt-BR": "Aceitar edições automaticamente (auto_edit)",
     },
   },
   {
@@ -239,18 +296,29 @@ const GEMINI_PERMISSION_MODES: { value: string; label: Lang }[] = [
     label: {
       zh: "默认 · 无人值守下改动会被拒绝",
       en: "Default · mutating tools are denied headless",
+      "pt-BR":
+        "Padrão · ferramentas que alteram dados são negadas sem supervisão",
     },
   },
   {
     value: "plan",
-    label: { zh: "计划模式 · 只读", en: "Plan mode · read-only" },
+    label: {
+      zh: "计划模式 · 只读",
+      en: "Plan mode · read-only",
+      "pt-BR": "Modo de planejamento · somente leitura",
+    },
   },
 ];
 
 export function SubagentSettingsEditor({ kind }: { kind: string }) {
   const { i18n } = useTranslation();
-  const zh = i18n.language?.toLowerCase().startsWith("zh");
-  const tr = useCallback((l: Lang) => (zh ? l.zh : l.en), [zh]);
+  const lang = i18n.language?.toLowerCase() ?? "";
+  const langKey: keyof Lang = lang.startsWith("zh")
+    ? "zh"
+    : lang.startsWith("pt")
+      ? "pt-BR"
+      : "en";
+  const tr = useCallback((l: Lang) => l[langKey], [langKey]);
 
   const [options, setOptions] = useState<SubagentBackendOptions | null>(null);
   const [config, setConfig] = useState<SubagentBackendConfig>({ ...DEFAULTS });
@@ -370,13 +438,14 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
         description={tr({
           zh: `DeepTutor 通过 consult_subagent 调用本机 ${displayName} 时使用的模型、推理强度与运行参数。设置后即覆盖 CLI 的默认值；留空表示沿用 CLI 默认。`,
           en: `Model, reasoning effort, and run parameters DeepTutor drives the local ${displayName} with when consulting it. These override the CLI defaults; leave blank to keep the CLI's own default.`,
+          "pt-BR": `Modelo, nível de esforço de raciocínio e parâmetros de execução que o DeepTutor usa ao consultar o ${displayName} local via consult_subagent. Esses valores substituem os padrões da CLI; deixe em branco para manter o padrão da própria CLI.`,
         })}
       />
 
       {loading && (
         <div className="flex items-center gap-2 text-[13px] text-[var(--muted-foreground)]">
           <Loader2 className="h-4 w-4 animate-spin" />
-          {tr({ zh: "加载中…", en: "Loading…" })}
+          {tr({ zh: "加载中…", en: "Loading…", "pt-BR": "Carregando…" })}
         </div>
       )}
 
@@ -391,14 +460,24 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
           {/* Availability + sync. The model/effort lists change over time, so
               the user can re-pull them on demand. */}
           <SettingSection
-            title={tr({ zh: "连接与同步", en: "Connection & sync" })}
+            title={tr({
+              zh: "连接与同步",
+              en: "Connection & sync",
+              "pt-BR": "Conexão e sincronização",
+            })}
             description={tr({
               zh: "供应商会不定期增删模型与推理档位——随时点同步即可重新拉取最新列表。",
               en: "Vendors add and retire models and effort levels over time — sync any time to re-pull the latest lists.",
+              "pt-BR":
+                "Os fornecedores adicionam e removem modelos e níveis de esforço com o tempo — sincronize a qualquer momento para buscar as listas mais recentes.",
             })}
           >
             <SettingRow
-              title={tr({ zh: "本机状态", en: "On this machine" })}
+              title={tr({
+                zh: "本机状态",
+                en: "On this machine",
+                "pt-BR": "Nesta máquina",
+              })}
               description={
                 options.available
                   ? options.version
@@ -406,6 +485,7 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
                     tr({
                       zh: "未在 PATH 上找到该 CLI。",
                       en: "CLI not found on PATH.",
+                      "pt-BR": "CLI não encontrada no PATH.",
                     })
               }
               control={
@@ -423,22 +503,37 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
                     <XCircle className="h-3.5 w-3.5" />
                   )}
                   {options.available
-                    ? tr({ zh: "已安装", en: "Installed" })
-                    : tr({ zh: "未检测到", en: "Not detected" })}
+                    ? tr({
+                        zh: "已安装",
+                        en: "Installed",
+                        "pt-BR": "Instalado",
+                      })
+                    : tr({
+                        zh: "未检测到",
+                        en: "Not detected",
+                        "pt-BR": "Não detectado",
+                      })}
                 </span>
               }
             />
             <SettingRow
-              title={tr({ zh: "模型列表", en: "Model list" })}
+              title={tr({
+                zh: "模型列表",
+                en: "Model list",
+                "pt-BR": "Lista de modelos",
+              })}
               description={
                 options.synced_at
                   ? tr({
-                      zh: `上次同步：${formatTs(options.synced_at, zh)}`,
-                      en: `Last synced: ${formatTs(options.synced_at, zh)}`,
+                      zh: `上次同步：${formatTs(options.synced_at, langKey)}`,
+                      en: `Last synced: ${formatTs(options.synced_at, langKey)}`,
+                      "pt-BR": `Última sincronização: ${formatTs(options.synced_at, langKey)}`,
                     })
                   : tr({
                       zh: "该 CLI 无可枚举的模型接口，下方为常用别名，可自定义任意模型名。",
                       en: "This CLI has no model-list API; below are the common aliases, and any model name is accepted.",
+                      "pt-BR":
+                        "Esta CLI não possui uma API de listagem de modelos; abaixo estão os apelidos comuns, e qualquer nome de modelo é aceito.",
                     })
               }
               control={
@@ -451,24 +546,28 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
                   <RefreshCw
                     className={`h-3.5 w-3.5 ${syncing ? "animate-spin" : ""}`}
                   />
-                  {tr({ zh: "同步", en: "Sync" })}
+                  {tr({ zh: "同步", en: "Sync", "pt-BR": "Sincronizar" })}
                 </button>
               }
             />
           </SettingSection>
 
           <SettingSection
-            title={tr({ zh: "模型", en: "Model" })}
+            title={tr({ zh: "模型", en: "Model", "pt-BR": "Modelo" })}
             description={tr({
               zh: "DeepTutor 调用该智能体时使用的模型与推理强度。",
               en: "The model and reasoning effort DeepTutor consults this agent with.",
+              "pt-BR":
+                "O modelo e o nível de esforço de raciocínio com que o DeepTutor consulta este agente.",
             })}
           >
             <SettingRow
-              title={tr({ zh: "启用", en: "Enabled" })}
+              title={tr({ zh: "启用", en: "Enabled", "pt-BR": "Ativado" })}
               description={tr({
                 zh: "关闭后，DeepTutor 不会在对话中调用该智能体。",
                 en: "When off, DeepTutor won't consult this agent in chat.",
+                "pt-BR":
+                  "Quando desativado, o DeepTutor não consultará este agente no chat.",
               })}
               control={
                 <Toggle
@@ -479,7 +578,7 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
               }
             />
             <SettingRow
-              title={tr({ zh: "模型", en: "Model" })}
+              title={tr({ zh: "模型", en: "Model", "pt-BR": "Modelo" })}
               control={
                 <div className="flex w-[260px] flex-col items-end gap-2">
                   <select
@@ -489,7 +588,11 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
                     onChange={(e) => onModelSelect(e.target.value)}
                   >
                     <option value="">
-                      {tr({ zh: "CLI 默认", en: "CLI default" })}
+                      {tr({
+                        zh: "CLI 默认",
+                        en: "CLI default",
+                        "pt-BR": "Padrão da CLI",
+                      })}
                     </option>
                     {options.models.map((m) => (
                       <option key={m.slug} value={m.slug}>
@@ -498,7 +601,11 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
                     ))}
                     {options.allow_custom_model && (
                       <option value={CUSTOM}>
-                        {tr({ zh: "自定义…", en: "Custom…" })}
+                        {tr({
+                          zh: "自定义…",
+                          en: "Custom…",
+                          "pt-BR": "Personalizado…",
+                        })}
                       </option>
                     )}
                   </select>
@@ -509,6 +616,7 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
                       placeholder={tr({
                         zh: "输入模型名",
                         en: "Enter a model name",
+                        "pt-BR": "Digite um nome de modelo",
                       })}
                       value={config.model ?? ""}
                       onChange={(e) =>
@@ -524,7 +632,11 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
             />
             {features.effort && (
               <SettingRow
-                title={tr({ zh: "推理强度", en: "Reasoning effort" })}
+                title={tr({
+                  zh: "推理强度",
+                  en: "Reasoning effort",
+                  "pt-BR": "Nível de esforço de raciocínio",
+                })}
                 control={
                   <select
                     className={`${selectClass} w-[260px]`}
@@ -533,7 +645,11 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
                     onChange={(e) => void save({ effort: e.target.value })}
                   >
                     <option value="">
-                      {tr({ zh: "CLI 默认", en: "CLI default" })}
+                      {tr({
+                        zh: "CLI 默认",
+                        en: "CLI default",
+                        "pt-BR": "Padrão da CLI",
+                      })}
                     </option>
                     {effortChoices.map((eff) => (
                       <option key={eff} value={eff}>
@@ -548,12 +664,18 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
 
           {features.systemPrompt && (
             <SettingSection
-              title={tr({ zh: "系统提示", en: "System prompt" })}
+              title={tr({
+                zh: "系统提示",
+                en: "System prompt",
+                "pt-BR": "Prompt de sistema",
+              })}
               description={`${tr(
                 SYSTEM_PROMPT_HINT[kind] ?? SYSTEM_PROMPT_HINT.claude_code,
               )} ${tr({
                 zh: "留空则使用 DeepTutor 的默认委派提示。",
                 en: "Blank uses DeepTutor's default delegate instruction.",
+                "pt-BR":
+                  "Deixe em branco para usar a instrução de delegação padrão do DeepTutor.",
               })}`}
             >
               <div className="py-4">
@@ -563,6 +685,7 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
                   placeholder={tr({
                     zh: "（留空使用默认委派提示）",
                     en: "(blank uses the default delegate instruction)",
+                    "pt-BR": "(em branco usa a instrução de delegação padrão)",
                   })}
                   value={config.system_prompt ?? ""}
                   onChange={(e) =>
@@ -575,18 +698,30 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
           )}
 
           <SettingSection
-            title={tr({ zh: "运行参数", en: "Run parameters" })}
+            title={tr({
+              zh: "运行参数",
+              en: "Run parameters",
+              "pt-BR": "Parâmetros de execução",
+            })}
             description={tr({
               zh: "DeepTutor 无人值守地驱动该智能体——默认值确保它不会卡在等待确认上。",
               en: "DeepTutor drives the agent unattended — the defaults ensure it never stalls waiting for an approval prompt.",
+              "pt-BR":
+                "O DeepTutor conduz o agente sem supervisão — os padrões garantem que ele nunca fique travado esperando uma confirmação.",
             })}
           >
             {features.permissionMode && (
               <SettingRow
-                title={tr({ zh: "权限模式", en: "Permission mode" })}
+                title={tr({
+                  zh: "权限模式",
+                  en: "Permission mode",
+                  "pt-BR": "Modo de permissão",
+                })}
                 description={tr({
                   zh: "非「绕过权限」的模式可能让无人值守的运行卡住等待确认。",
                   en: "Modes other than bypass may stall an unattended run waiting for a prompt.",
+                  "pt-BR":
+                    'Modos diferentes de "ignorar permissões" podem travar uma execução sem supervisão à espera de confirmação.',
                 })}
                 control={
                   <select
@@ -612,10 +747,16 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
 
             {features.autoApprove && (
               <SettingRow
-                title={tr({ zh: "自动批准", en: "Auto-approve" })}
+                title={tr({
+                  zh: "自动批准",
+                  en: "Auto-approve",
+                  "pt-BR": "Aprovação automática",
+                })}
                 description={tr({
                   zh: "自动批准该智能体的权限请求。关闭后请求将被拒绝——无人值守运行无法交互确认。",
                   en: "Approve the agent's permission asks automatically. When off they are rejected — an unattended run can't confirm interactively.",
+                  "pt-BR":
+                    "Aprova automaticamente os pedidos de permissão do agente. Quando desativado, os pedidos são rejeitados — uma execução sem supervisão não pode confirmar interativamente.",
                 })}
                 control={
                   <Toggle
@@ -629,10 +770,15 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
 
             {features.thinking && (
               <SettingRow
-                title={tr({ zh: "思考过程", en: "Thinking" })}
+                title={tr({
+                  zh: "思考过程",
+                  en: "Thinking",
+                  "pt-BR": "Raciocínio",
+                })}
                 description={tr({
                   zh: "流式展示模型的思考过程（--thinking）。",
                   en: "Stream the model's thinking (--thinking).",
+                  "pt-BR": "Transmite o raciocínio do modelo em tempo real (--thinking).",
                 })}
                 control={
                   <Toggle
@@ -647,7 +793,11 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
             {features.codexSandbox && (
               <>
                 <SettingRow
-                  title={tr({ zh: "沙箱", en: "Sandbox" })}
+                  title={tr({
+                    zh: "沙箱",
+                    en: "Sandbox",
+                    "pt-BR": "Sandbox",
+                  })}
                   control={
                     <select
                       className={`${selectClass} w-[260px]`}
@@ -664,10 +814,16 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
                   }
                 />
                 <SettingRow
-                  title={tr({ zh: "审批策略", en: "Approval policy" })}
+                  title={tr({
+                    zh: "审批策略",
+                    en: "Approval policy",
+                    "pt-BR": "Política de aprovação",
+                  })}
                   description={tr({
                     zh: "非「从不询问」可能让无人值守的运行卡住。",
                     en: "Anything but never may stall an unattended run.",
+                    "pt-BR":
+                      'Qualquer opção diferente de "nunca" pode travar uma execução sem supervisão.',
                   })}
                   control={
                     <select
@@ -685,10 +841,16 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
                   }
                 />
                 <SettingRow
-                  title={tr({ zh: "命令联网", en: "Command network access" })}
+                  title={tr({
+                    zh: "命令联网",
+                    en: "Command network access",
+                    "pt-BR": "Acesso à rede para comandos",
+                  })}
                   description={tr({
                     zh: "允许模型运行的 shell 命令访问网络（工作目录可写模式默认离线）。内置 web search 不受影响。",
                     en: "Let the model's shell commands reach the network (workspace-write is offline by default). The built-in web search is unaffected.",
+                    "pt-BR":
+                      "Permite que os comandos de shell executados pelo modelo acessem a rede (o modo de diretório gravável fica offline por padrão). A busca web integrada não é afetada.",
                   })}
                   control={
                     <Toggle
@@ -699,10 +861,15 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
                   }
                 />
                 <SettingRow
-                  title={tr({ zh: "临时会话", en: "Ephemeral session" })}
+                  title={tr({
+                    zh: "临时会话",
+                    en: "Ephemeral session",
+                    "pt-BR": "Sessão temporária",
+                  })}
                   description={tr({
                     zh: "不在 ~/.codex/sessions 下持久化本次会话。",
                     en: "Don't persist the session under ~/.codex/sessions.",
+                    "pt-BR": "Não persiste esta sessão em ~/.codex/sessions.",
                   })}
                   control={
                     <Toggle
@@ -717,10 +884,16 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
 
             {features.forwardImages && (
               <SettingRow
-                title={tr({ zh: "转发图片", en: "Forward images" })}
+                title={tr({
+                  zh: "转发图片",
+                  en: "Forward images",
+                  "pt-BR": "Encaminhar imagens",
+                })}
                 description={tr({
                   zh: "允许 DeepTutor 把本轮对话中的图片附件转发给该智能体。",
                   en: "Let DeepTutor forward image attachments from the chat turn to this agent.",
+                  "pt-BR":
+                    "Permite que o DeepTutor encaminhe anexos de imagem da conversa para este agente.",
                 })}
                 control={
                   <Toggle
@@ -738,10 +911,12 @@ export function SubagentSettingsEditor({ kind }: { kind: string }) {
   );
 }
 
-function formatTs(value: string, zh: boolean): string {
+function formatTs(value: string, langKey: keyof Lang): string {
   const parsed = new Date(value);
   if (Number.isNaN(parsed.getTime())) return value;
-  return parsed.toLocaleString(zh ? "zh-CN" : "en-US", {
+  const locale =
+    langKey === "zh" ? "zh-CN" : langKey === "pt-BR" ? "pt-BR" : "en-US";
+  return parsed.toLocaleString(locale, {
     dateStyle: "medium",
     timeStyle: "short",
   });

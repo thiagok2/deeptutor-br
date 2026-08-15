@@ -50,7 +50,12 @@ type Tab = "installed" | "store";
  */
 export default function CliAppsSection() {
   const { t, i18n } = useTranslation();
-  const zh = i18n.language?.toLowerCase().startsWith("zh");
+  const lang = i18n.language?.toLowerCase() ?? "";
+  const langKey: "zh" | "en" | "pt-BR" = lang.startsWith("zh")
+    ? "zh"
+    : lang.startsWith("pt")
+      ? "pt-BR"
+      : "en";
   const { isAdmin, loading: authLoading } = useAuthStatus();
 
   const [state, setState] = useState<CliAppState | null>(null);
@@ -130,7 +135,7 @@ export default function CliAppsSection() {
         <Installed
           state={state}
           isAdmin={isAdmin}
-          zh={zh}
+          langKey={langKey}
           onChanged={setState}
           onBrowse={() => setTab("store")}
         />
@@ -144,13 +149,13 @@ export default function CliAppsSection() {
 function Installed({
   state,
   isAdmin,
-  zh,
+  langKey,
   onChanged,
   onBrowse,
 }: {
   state: CliAppState | null;
   isAdmin: boolean;
-  zh: boolean;
+  langKey: "zh" | "en" | "pt-BR";
   onChanged: (next: CliAppState) => void;
   onBrowse: () => void;
 }) {
@@ -246,7 +251,7 @@ function Installed({
                 <p className="mt-1.5 text-[11px] text-[var(--muted-foreground)]/80">
                   {app.installed_at
                     ? t("Installed {{when}}", {
-                        when: formatDay(app.installed_at, zh),
+                        when: formatDay(app.installed_at, langKey),
                       })
                     : ""}
                   {app.pin ? ` · ${app.pin.slice(0, 12)}` : ""}
@@ -1012,10 +1017,12 @@ function messageOf(error: unknown): string {
   return "";
 }
 
-function formatDay(iso: string, zh: boolean): string {
+function formatDay(iso: string, langKey: "zh" | "en" | "pt-BR"): string {
   const date = new Date(iso);
   if (Number.isNaN(date.getTime())) return iso;
-  return date.toLocaleDateString(zh ? "zh-CN" : "en-US", {
+  const locale =
+    langKey === "zh" ? "zh-CN" : langKey === "pt-BR" ? "pt-BR" : "en-US";
+  return date.toLocaleDateString(locale, {
     year: "numeric",
     month: "short",
     day: "numeric",

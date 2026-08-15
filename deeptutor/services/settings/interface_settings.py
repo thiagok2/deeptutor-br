@@ -16,8 +16,8 @@ from deeptutor.services.path_service import get_path_service
 DEFAULT_UI_SETTINGS: dict[str, Any] = {
     # "snow" is the pure-white neutral theme, shown as "Default" in the UI.
     "theme": "snow",
-    "language": "en",
-    "response_language": "en",
+    "language": "pt-BR",
+    "response_language": "pt-BR",
 }
 
 
@@ -28,11 +28,12 @@ def _interface_settings_file():
     return get_path_service().get_settings_file("interface")
 
 
-def _normalize_language(language: Any, default: str = "en") -> str:
+def _normalize_language(language: Any, default: str = "pt-BR") -> str:
     """
     Normalize language codes:
     - en/english -> en
     - zh/chinese/cn -> zh
+    - pt-br/pt_br/pt/portuguese -> pt-BR
     """
     if language is None or language == "":
         language = default
@@ -43,11 +44,13 @@ def _normalize_language(language: Any, default: str = "en") -> str:
             return "en"
         if s in {"zh", "chinese", "cn"}:
             return "zh"
+        if s in {"pt-br", "pt_br", "pt", "portuguese"}:
+            return "pt-BR"
 
     # Fall back to default
     if isinstance(default, str):
-        return _normalize_language(default, "en")
-    return "en"
+        return _normalize_language(default, "pt-BR")
+    return "pt-BR"
 
 
 def resolve_languages(saved: Mapping[str, Any]) -> dict[str, str]:
@@ -93,20 +96,20 @@ def get_ui_settings() -> dict[str, Any]:
     return DEFAULT_UI_SETTINGS.copy()
 
 
-def get_ui_language(default: str = "en") -> str:
+def get_ui_language(default: str = "pt-BR") -> str:
     """
     Get current UI language.
 
     Priority:
     1) interface.json
     2) provided default
-    3) 'en'
+    3) 'pt-BR'
     """
     settings = get_ui_settings()
     return _normalize_language(settings.get("language"), default)
 
 
-def get_response_language(default: str = "en") -> str:
+def get_response_language(default: str = "pt-BR") -> str:
     """Get the preferred reader-facing model output language."""
     settings = get_ui_settings()
     return _normalize_language(settings.get("response_language"), default)

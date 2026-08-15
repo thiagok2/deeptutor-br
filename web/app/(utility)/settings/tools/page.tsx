@@ -60,9 +60,12 @@ type ToolSection = {
 
 // Display labels for capability-owned tool sections, keyed by the backend's
 // capability id. Falls back to the raw id for any unmapped capability.
-const CAPABILITY_LABELS: Record<string, { zh: string; en: string }> = {
-  solve: { zh: "深度解题", en: "Deep Solve" },
-  mastery: { zh: "精通路径", en: "Mastery Path" },
+const CAPABILITY_LABELS: Record<
+  string,
+  { zh: string; en: string; "pt-BR": string }
+> = {
+  solve: { zh: "深度解题", en: "Deep Solve", "pt-BR": "Resolução Profunda" },
+  mastery: { zh: "精通路径", en: "Mastery Path", "pt-BR": "Trilha de Domínio" },
 };
 
 export default function ToolsSettingsPage() {
@@ -141,6 +144,8 @@ export default function ToolsSettingsPage() {
   const sections = useMemo<ToolSection[] | null>(() => {
     if (!tools) return null;
     const zh = language === "zh";
+    const langKey: "zh" | "en" | "pt-BR" =
+      language === "zh" ? "zh" : language === "pt-BR" ? "pt-BR" : "en";
     // Buckets: toggleable (体验增强) first, then locked-on built-ins, then one
     // section per capability for its owned tools. Backend order is preserved
     // within each bucket (mirrors USER_TOGGLEABLE_TOOL_NAMES / the
@@ -164,31 +169,49 @@ export default function ToolsSettingsPage() {
     if (experience.length) {
       out.push({
         key: "experience",
-        label: zh ? "体验增强" : "Experience Enhancement",
+        label: zh
+          ? "体验增强"
+          : langKey === "pt-BR"
+            ? "Aprimoramento de Experiência"
+            : "Experience Enhancement",
         hint: zh
           ? "用户可选；按需为 chat agent 开启或关闭。"
-          : "User-toggleable. Switch on or off to shape the chat agent's behavior.",
+          : langKey === "pt-BR"
+            ? "Ativável pelo usuário. Ative ou desative para moldar o comportamento do chat agent."
+            : "User-toggleable. Switch on or off to shape the chat agent's behavior.",
         tools: experience,
       });
     }
     if (builtin.length) {
       out.push({
         key: "builtin",
-        label: zh ? "内置工具" : "Built-in Tools",
+        label: zh
+          ? "内置工具"
+          : langKey === "pt-BR"
+            ? "Ferramentas Integradas"
+            : "Built-in Tools",
         hint: zh
           ? "Chat agent 在需要时自动挂载，无需手动开关。"
-          : "Mounted automatically by the chat agent when needed. Not user-toggleable.",
+          : langKey === "pt-BR"
+            ? "Montadas automaticamente pelo chat agent quando necessário. Não ativável pelo usuário."
+            : "Mounted automatically by the chat agent when needed. Not user-toggleable.",
         tools: builtin,
       });
     }
     for (const [cap, list] of capabilities) {
-      const label = CAPABILITY_LABELS[cap]?.[zh ? "zh" : "en"] ?? cap;
+      const label = CAPABILITY_LABELS[cap]?.[langKey] ?? cap;
       out.push({
         key: `cap:${cap}`,
-        label: zh ? `${label} · 能力工具` : `${label} · Capability Tools`,
+        label: zh
+          ? `${label} · 能力工具`
+          : langKey === "pt-BR"
+            ? `${label} · Ferramentas da Capacidade`
+            : `${label} · Capability Tools`,
         hint: zh
           ? "该能力的专属工具，仅在此能力运行时挂载。"
-          : "Tools specific to this capability; mounted only when it runs.",
+          : langKey === "pt-BR"
+            ? "Ferramentas específicas desta capacidade; montadas somente quando ela é executada."
+            : "Tools specific to this capability; mounted only when it runs.",
         tools: list,
       });
     }
@@ -255,7 +278,11 @@ export default function ToolsSettingsPage() {
                 <div className="overflow-hidden rounded-xl border border-[var(--border)]/60 bg-[var(--card)]/40">
                   {list.map((tool, idx) => {
                     const isOpen = expanded.has(tool.name);
-                    const hints = tool.hints[language];
+                    // ``tool.hints`` is backend-provided content that only
+                    // ships en/zh variants today; pt-BR falls back to
+                    // English until a dedicated bundle exists.
+                    const hints =
+                      tool.hints[language === "zh" ? "zh" : "en"];
                     const isPending = pending.has(tool.name);
                     const isComingSoon = !!tool.coming_soon;
                     const isEnabled =
@@ -304,7 +331,9 @@ export default function ToolsSettingsPage() {
                                   <span className="inline-flex items-center gap-1 rounded-full border border-[var(--border)] bg-[var(--muted)]/40 px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide text-[var(--muted-foreground)]">
                                     {language === "zh"
                                       ? "敬请期待"
-                                      : "Coming soon"}
+                                      : language === "pt-BR"
+                                        ? "Em breve"
+                                        : "Coming soon"}
                                   </span>
                                 )}
                               </div>
@@ -333,7 +362,11 @@ export default function ToolsSettingsPage() {
                                   /* locked */
                                 }}
                                 label={
-                                  language === "zh" ? "敬请期待" : "Coming soon"
+                                  language === "zh"
+                                    ? "敬请期待"
+                                    : language === "pt-BR"
+                                      ? "Em breve"
+                                      : "Coming soon"
                                 }
                               />
                             ) : tool.toggleable ? (
