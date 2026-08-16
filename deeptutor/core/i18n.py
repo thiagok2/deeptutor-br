@@ -9,6 +9,8 @@ def _parse_language(language: str | None) -> str:
     raw = (language or "en").strip().lower()
     if raw.startswith("zh") or raw in {"cn", "chinese"}:
         return "zh"
+    if raw.startswith("pt") or raw in {"pt-br", "pt_br", "portuguese"}:
+        return "pt-BR"
     return "en"
 
 

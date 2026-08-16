@@ -170,7 +170,7 @@ export default function SoulPicker({
                   : "border-[var(--border)] text-[var(--muted-foreground)] hover:border-[var(--ring)] hover:text-[var(--foreground)]"
               }`}
             >
-              {soul.name}
+              {t(soul.name)}
               {savedId === soul.id && (
                 <Check className="ml-1 inline h-3.5 w-3.5 text-[var(--primary)]" />
               )}
