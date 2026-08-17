@@ -14,7 +14,6 @@ import { useParams, useRouter } from "next/navigation";
 import {
   BarChart3,
   BrainCircuit,
-  Clapperboard,
   Code2,
   Compass,
   Database,
@@ -38,6 +37,8 @@ import type { ContextBudget } from "@/components/chat/home/ContextBudgetChip";
 import { ChatMessageList } from "@/components/chat/home/ChatMessages";
 import { TurnNavigator } from "@/components/chat/home/TurnNavigator";
 import SessionLoadingView from "@/components/chat/home/SessionLoadingView";
+import { LogoMark } from "@/components/branding/Logo";
+import { Watermark } from "@/components/branding/Watermark";
 // Imported eagerly so the drawer shell is always mounted off-screen —
 // clicking a chip becomes a single CSS class flip, no chunk fetch + double
 // render. The heavy renderers inside still load lazily.
@@ -180,8 +181,7 @@ type ToolName =
   | "code_execution"
   | "reason"
   | "paper_search"
-  | "imagegen"
-  | "videogen";
+  | "imagegen";
 
 interface ToolDef {
   name: ToolName;
@@ -189,6 +189,9 @@ interface ToolDef {
   icon: LucideIcon;
 }
 
+// Video generation (videogen) is deliberately absent — parked in
+// COMING_SOON_TOOL_TYPES on the backend for cost control. Re-add here if it
+// ever ships again.
 const ALL_TOOLS: ToolDef[] = [
   { name: "brainstorm", label: "Brainstorm", icon: Lightbulb },
   { name: "geogebra_analysis", label: "GeoGebra", icon: Compass },
@@ -197,7 +200,6 @@ const ALL_TOOLS: ToolDef[] = [
   { name: "reason", label: "Reason", icon: Sparkles },
   { name: "paper_search", label: "Arxiv Search", icon: FileSearch },
   { name: "imagegen", label: "Image Gen", icon: ImageIcon },
-  { name: "videogen", label: "Video Gen", icon: Clapperboard },
 ];
 
 interface CapabilityDef {
@@ -228,7 +230,6 @@ const CAPABILITIES: CapabilityDef[] = [
       "reason",
       "paper_search",
       "imagegen",
-      "videogen",
     ],
     defaultTools: [],
   },
@@ -1910,9 +1911,26 @@ export default function ChatPage() {
           // hand-tune it without fighting Tailwind's arbitrary-value parser.
           data-preview-open={previewSource ? "true" : "false"}
           data-viewer-open={viewerPanelOpen ? "true" : "false"}
-          className="chat-preview-shell flex h-full flex-col overflow-hidden bg-[var(--background)]"
+          className="chat-preview-shell relative flex h-full flex-col overflow-hidden bg-[var(--background)]"
         >
-          <div className="mx-auto flex w-full max-w-[960px] flex-wrap items-center justify-between gap-x-3 gap-y-1.5 px-6 pt-3 pb-0">
+          {/* Institutional watermark — decoration only, mirrors the
+              auth-page treatment. Siblings below get `relative` so they
+              paint above it (positioned elements stack by DOM order). */}
+          <Watermark
+            size={560}
+            className="-bottom-28 -left-28"
+            opacityClassName="opacity-[0.05]"
+          />
+          <div
+            aria-hidden
+            className="pointer-events-none absolute bottom-6 left-8 flex flex-col items-start text-[var(--foreground)] opacity-[0.09]"
+          >
+            <span className="font-serif text-2xl font-semibold tracking-tight">
+              Tutor Inteligente
+            </span>
+            <span className="text-sm">Colégio Vértice</span>
+          </div>
+          <div className="relative mx-auto flex w-full max-w-[960px] flex-wrap items-center justify-between gap-x-3 gap-y-1.5 px-6 pt-3 pb-0">
             <div className="group/title min-w-0 flex flex-1 items-center gap-2">
               {sessionTitleEditing ? (
                 <input
@@ -1978,7 +1996,7 @@ export default function ChatPage() {
               />
             </div>
           </div>
-          <div className="flex w-full flex-1 min-h-0 flex-col">
+          <div className="relative flex w-full flex-1 min-h-0 flex-col">
             {sessionLoading ? (
               <div className="flex w-full flex-1 min-h-0 justify-center px-6">
                 <div className="h-full w-full max-w-[960px]">
@@ -1988,14 +2006,7 @@ export default function ChatPage() {
             ) : !hasMessages ? (
               <div className="flex w-full flex-1 min-h-0 items-end justify-center pb-14 animate-fade-in px-6">
                 <div className="w-full max-w-[960px] flex items-center justify-center gap-4">
-                  <img
-                    src="/logo_black.png"
-                    alt="DeepTutor"
-                    width={40}
-                    height={40}
-                    className="h-10 w-10 select-none"
-                    draggable={false}
-                  />
+                  <LogoMark size={40} className="select-none text-[var(--foreground)]" />
                   <h1 className="font-serif text-[40px] font-medium leading-[1.1] tracking-[-0.015em] text-[var(--foreground)]">
                     {t(welcomeGreeting)}
                   </h1>

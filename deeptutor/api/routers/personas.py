@@ -19,7 +19,8 @@ from __future__ import annotations
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, Field
 
-from deeptutor.core.i18n import t
+from deeptutor.core.i18n import current_language, t
+from deeptutor.i18n.metadata_i18n import localized_description, persona_description_i18n
 from deeptutor.multi_user.context import get_current_user
 from deeptutor.multi_user.paths import get_admin_path_service
 from deeptutor.services.persona import (
@@ -31,6 +32,17 @@ from deeptutor.services.persona import (
 )
 
 router = APIRouter()
+
+
+def _localize(entry: dict[str, object]) -> dict[str, object]:
+    """Override the description of a bundled preset (peer/teacher/research-
+    assistant) with a localized one; user-authored personas pass through
+    unchanged since they have no entry in ``_PERSONA_DESCRIPTIONS``."""
+    name = str(entry.get("name") or "")
+    values = persona_description_i18n(name)
+    if len(values) > 1:  # more than just the {"en": fallback} miss-case
+        entry["description"] = localized_description(values, current_language())
+    return entry
 
 
 class CreatePersonaRequest(BaseModel):
@@ -52,7 +64,7 @@ def _admin_persona_service() -> PersonaService:
 @router.get("/list")
 async def list_personas() -> dict[str, list[dict[str, object]]]:
     service = get_persona_service()
-    own = [info.to_dict() for info in service.list_personas()]
+    own = [_localize(info.to_dict()) for info in service.list_personas()]
     user = get_current_user()
     if user.is_admin:
         return {"personas": own}
@@ -61,7 +73,7 @@ async def list_personas() -> dict[str, list[dict[str, object]]]:
     for preset in _admin_persona_service().list_personas():
         if preset.name in own_names:
             continue
-        entry = preset.to_dict()
+        entry = _localize(preset.to_dict())
         entry.update({"source": "admin", "read_only": True})
         merged.append(entry)
     return {"personas": merged}
@@ -71,7 +83,7 @@ async def list_personas() -> dict[str, list[dict[str, object]]]:
 async def get_persona(name: str) -> dict[str, object]:
     service = get_persona_service()
     try:
-        return service.get_detail(name).to_dict()
+        return _localize(service.get_detail(name).to_dict())
     except PersonaNotFoundError:
         pass
     except InvalidPersonaNameError as exc:
@@ -80,7 +92,7 @@ async def get_persona(name: str) -> dict[str, object]:
     user = get_current_user()
     if not user.is_admin:
         try:
-            detail = _admin_persona_service().get_detail(name).to_dict()
+            detail = _localize(_admin_persona_service().get_detail(name).to_dict())
             detail.update({"source": "admin", "read_only": True})
             return detail
         except (PersonaNotFoundError, InvalidPersonaNameError):

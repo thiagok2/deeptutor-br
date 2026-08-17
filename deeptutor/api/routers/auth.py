@@ -1,6 +1,7 @@
 """Auth router — login, logout, status, registration, profile, and user-management endpoints."""
 
 from contextvars import Token as _CtxToken
+from datetime import date
 import logging
 import re
 
@@ -82,6 +83,86 @@ def _cookie_attrs() -> dict:
 # Schemas
 # ---------------------------------------------------------------------------
 
+# Fixed set so grade data stays consistent across accounts (no free-text
+# typos) — mirrors the BR fundamental/médio structure. "" means "not set".
+GRADE_OPTIONS: tuple[str, ...] = (
+    "",
+    "6º Ano EF",
+    "7º Ano EF",
+    "8º Ano EF",
+    "9º Ano EF",
+    "1ª Série EM",
+    "2ª Série EM",
+    "3ª Série EM",
+    "Concluído",
+    "Outro",
+)
+
+
+# Shared by RegisterRequest (bootstrap /register and admin-create /users) and
+# UpdateProfileRequest (self-service PUT /profile) — same fields, same rules,
+# regardless of who's filling them in or when.
+def _validate_full_name(v: str | None) -> str | None:
+    if v is None:
+        return v
+    v = v.strip()
+    if len(v) > 100:
+        raise ValueError("full_name must be 100 characters or fewer")
+    return v
+
+
+def _validate_bio(v: str | None) -> str | None:
+    if v is None:
+        return v
+    v = v.strip()
+    if len(v) > 500:
+        raise ValueError("bio must be 500 characters or fewer")
+    return v
+
+
+def _validate_grade(v: str | None) -> str | None:
+    if v is None:
+        return v
+    v = v.strip()
+    if v not in GRADE_OPTIONS:
+        raise ValueError(f"grade must be one of {GRADE_OPTIONS!r}")
+    return v
+
+
+_PROFILE_FIELD_NAMES = ("full_name", "bio", "grade", "birth_date")
+
+
+def _extract_profile_fields(body: BaseModel) -> dict[str, str]:
+    """Pull the non-``None`` extended profile fields out of a request body.
+
+    Shared by registration (bootstrap + admin-create) and the self-service
+    profile update — all three carry the same four optional fields.
+    """
+    return {
+        name: value
+        for name in _PROFILE_FIELD_NAMES
+        if (value := getattr(body, name, None)) is not None
+    }
+
+
+def _validate_birth_date(v: str | None) -> str | None:
+    if v is None:
+        return v
+    v = v.strip()
+    if not v:
+        return ""
+    try:
+        parsed = date.fromisoformat(v)
+    except ValueError as exc:
+        raise ValueError("birth_date must be an ISO date (YYYY-MM-DD)") from exc
+    today = date.today()
+    if parsed > today:
+        raise ValueError("birth_date cannot be in the future")
+    age_years = (today - parsed).days / 365.25
+    if age_years > 100:
+        raise ValueError("birth_date is out of the accepted range (max 100 years)")
+    return v
+
 
 class LoginRequest(BaseModel):
     """Payload for the POST /login endpoint."""
@@ -91,10 +172,19 @@ class LoginRequest(BaseModel):
 
 
 class RegisterRequest(BaseModel):
-    """Payload for the POST /register endpoint."""
+    """Payload for the POST /register and POST /users (admin-create) endpoints.
+
+    The profile fields are optional on both: a bootstrap admin usually skips
+    them, while an admin creating a student account can fill them in on the
+    spot instead of the student having to visit their own Profile page later.
+    """
 
     username: str
     password: str
+    full_name: str | None = None
+    bio: str | None = None
+    grade: str | None = None
+    birth_date: str | None = None
 
     @field_validator("username")
     @classmethod
@@ -118,6 +208,11 @@ class RegisterRequest(BaseModel):
         if len(v) < 8:
             raise ValueError("Password must be at least 8 characters")
         return v
+
+    _full_name_valid = field_validator("full_name")(_validate_full_name)
+    _bio_valid = field_validator("bio")(_validate_bio)
+    _grade_valid = field_validator("grade")(_validate_grade)
+    _birth_date_valid = field_validator("birth_date")(_validate_birth_date)
 
 
 class SetRoleRequest(BaseModel):
@@ -154,6 +249,10 @@ class UserInfo(BaseModel):
     created_at: str
     disabled: bool = False
     avatar: str = ""
+    full_name: str = ""
+    bio: str = ""
+    grade: str = ""
+    birth_date: str = ""
 
 
 # Markers settable through PUT /profile. Image markers ("img:<version>") are
@@ -168,17 +267,34 @@ _USER_ID_RE = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
 
 
 class UpdateProfileRequest(BaseModel):
-    """Payload for the PUT /profile endpoint."""
+    """Payload for the PUT /profile endpoint.
 
-    avatar: str
+    Every field is optional — this is a partial update: only fields
+    explicitly provided (non-``None``) are changed. Introduced alongside
+    ``avatar`` (which used to be the only field) when the extended profile
+    fields (full_name/bio/grade/birth_date) were added.
+    """
+
+    avatar: str | None = None
+    full_name: str | None = None
+    bio: str | None = None
+    grade: str | None = None
+    birth_date: str | None = None
 
     @field_validator("avatar")
     @classmethod
-    def avatar_valid(cls, v: str) -> str:
+    def avatar_valid(cls, v: str | None) -> str | None:
+        if v is None:
+            return v
         v = v.strip()
         if v and not _ICON_MARKER_RE.match(v):
             raise ValueError("Avatar must be empty or 'icon:<name>:<color>'")
         return v
+
+    _full_name_valid = field_validator("full_name")(_validate_full_name)
+    _bio_valid = field_validator("bio")(_validate_bio)
+    _grade_valid = field_validator("grade")(_validate_grade)
+    _birth_date_valid = field_validator("birth_date")(_validate_birth_date)
 
 
 # ---------------------------------------------------------------------------
@@ -547,6 +663,11 @@ async def register(body: RegisterRequest) -> dict:
         )
 
     add_user(body.username, body.password)
+    profile_fields = _extract_profile_fields(body)
+    if profile_fields:
+        from deeptutor.multi_user.identity import update_profile_fields
+
+        update_profile_fields(body.username, profile_fields)
     user_id = ""
     role = "user"
     for item in list_users():
@@ -630,20 +751,37 @@ async def update_profile(
     body: UpdateProfileRequest,
     payload: TokenPayload | None = Depends(require_auth),
 ) -> dict:
-    """Update the current user's own avatar marker (icon choice or reset).
+    """Partial update of the current user's own profile.
 
-    Only the validated ``icon:<name>:<color>`` form (or empty string) is
-    accepted here; ``img:`` markers are owned by the upload endpoint.
+    Every field in ``body`` is optional; only the ones explicitly provided
+    (non-``None``) are changed. ``avatar`` keeps its original semantics —
+    only the validated ``icon:<name>:<color>`` form (or empty string) is
+    accepted here, and setting it drops any previously uploaded image
+    (``img:`` markers are owned by the upload endpoint). The four extended
+    fields (full_name/bio/grade/birth_date) are plain self-service text.
     """
     current = _require_profile_identity(payload)
-    if not set_avatar(current.username, body.avatar):
-        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="User not found")
-    # The marker no longer references an uploaded image, so drop the file.
-    from deeptutor.multi_user.identity import delete_avatar_file
+    changed: dict[str, str] = {}
 
-    if current.user_id and _USER_ID_RE.match(current.user_id):
-        delete_avatar_file(current.user_id)
-    return {"ok": True, "avatar": body.avatar}
+    if body.avatar is not None:
+        if not set_avatar(current.username, body.avatar):
+            raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="User not found")
+        # The marker no longer references an uploaded image, so drop the file.
+        from deeptutor.multi_user.identity import delete_avatar_file
+
+        if current.user_id and _USER_ID_RE.match(current.user_id):
+            delete_avatar_file(current.user_id)
+        changed["avatar"] = body.avatar
+
+    profile_fields = _extract_profile_fields(body)
+    if profile_fields:
+        from deeptutor.multi_user.identity import update_profile_fields
+
+        if not update_profile_fields(current.username, profile_fields):
+            raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="User not found")
+        changed.update(profile_fields)
+
+    return {"ok": True, **changed}
 
 
 @router.put("/profile/avatar")
@@ -799,6 +937,11 @@ async def admin_create_user(
         )
 
     add_user(body.username, body.password)
+    profile_fields = _extract_profile_fields(body)
+    if profile_fields:
+        from deeptutor.multi_user.identity import update_profile_fields
+
+        update_profile_fields(body.username, profile_fields)
     user_id = ""
     role = "user"
     for item in list_users():

@@ -2,6 +2,7 @@
 
 from deeptutor.services.sandbox.service import (
     SandboxService,
+    exec_allowed_for_user,
     exec_capability_available,
     get_sandbox_service,
     reset_sandbox_service,
@@ -21,6 +22,7 @@ __all__ = [
     "Mount",
     "ResourceLimits",
     "SandboxService",
+    "exec_allowed_for_user",
     "exec_capability_available",
     "get_sandbox_service",
     "reset_sandbox_service",

@@ -2,7 +2,6 @@
 
 import { Suspense, useState, useEffect } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import Link from "next/link";
 import { useTranslation } from "react-i18next";
 import { login, fetchAuthStatus, checkIsFirstUser } from "@/lib/auth";
 
@@ -26,7 +25,10 @@ function LoginPageContent() {
         router.replace(next);
         return;
       }
-      // No users registered yet — send straight to the registration page
+      // No users registered yet — send straight to the registration page.
+      // If one already exists, self-registration is closed for good (see
+      // RegisterPage below), which is why this page never links to it —
+      // by the time login renders, /register is always a dead end.
       checkIsFirstUser().then((first) => {
         if (first) router.replace("/register");
       });
@@ -53,7 +55,7 @@ function LoginPageContent() {
       {/* Logo / Title */}
       <div className="text-center mb-8">
         <h1 className="font-serif text-2xl font-semibold text-[var(--foreground)] tracking-tight">
-          DeepTutor
+          Tutor Inteligente
         </h1>
         <p className="mt-1 text-sm text-[var(--muted-foreground)]">
           {t("Sign in to your account")}
@@ -68,7 +70,7 @@ function LoginPageContent() {
       )}
 
       {/* Card */}
-      <div className="bg-[var(--card)] border border-[var(--border)] rounded-2xl shadow-sm px-8 py-8">
+      <div className="surface-card bg-[var(--card)] border border-[var(--border)] rounded-2xl shadow-sm px-8 py-8">
         <form onSubmit={handleSubmit} className="space-y-5">
           {/* Email or username */}
           <div>
@@ -140,18 +142,8 @@ function LoginPageContent() {
         </form>
       </div>
 
-      <p className="mt-6 text-center text-sm text-[var(--muted-foreground)]">
-        {t("Don't have an account?")}{" "}
-        <Link
-          href="/register"
-          className="text-[var(--primary)] hover:underline font-medium"
-        >
-          {t("Create one")}
-        </Link>
-      </p>
-
-      <p className="mt-3 text-center text-xs text-[var(--muted-foreground)]">
-        DeepTutor · Agent-Native Learning
+      <p className="mt-6 text-center text-xs text-[var(--muted-foreground)]">
+        Uma instância do Colégio Vértice · Preparação ENEM
       </p>
     </div>
   );

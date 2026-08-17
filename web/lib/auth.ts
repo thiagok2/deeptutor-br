@@ -80,9 +80,17 @@ function extractDetail(detail: unknown): string {
 /**
  * Register a new account. The first user to register becomes admin.
  */
+export interface RegisterProfileFields {
+  full_name?: string;
+  bio?: string;
+  grade?: string;
+  birth_date?: string;
+}
+
 export async function register(
   username: string,
   password: string,
+  profileFields?: RegisterProfileFields,
 ): Promise<{
   ok: boolean;
   role?: string;
@@ -93,7 +101,7 @@ export async function register(
     const res = await apiFetch(apiUrl("/api/v1/auth/register"), {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ username, password }),
+      body: JSON.stringify({ username, password, ...profileFields }),
       // Registration validation failures (e.g. 400/401) should surface inline
       // rather than bounce the user through the global login redirect.
       skipAuthRedirect: true,

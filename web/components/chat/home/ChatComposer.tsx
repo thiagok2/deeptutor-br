@@ -122,7 +122,7 @@ function CapMenuItem({
         <div className="truncate text-[12.5px] font-medium leading-snug text-[var(--foreground)]">
           {t(cap.label)}
         </div>
-        <div className="truncate text-[11px] leading-snug text-[var(--muted-foreground)]">
+        <div className="text-[11px] leading-snug text-[var(--muted-foreground)]">
           {t(cap.description)}
         </div>
       </div>
@@ -157,6 +157,11 @@ type SendState = "idle" | "blocked" | "ready" | "streaming";
  * the hover state here; the fill deliberately doesn't shift, which also keeps
  * it from having to mix in a direction that reads right on all four themes.
  */
+// Product toggle: no STT provider is configured for this deployment, so the
+// mic button would be dead UI (recording, then a transcription call with
+// nowhere to go). Flip back on once Settings → Models → STT has a provider.
+const VOICE_INPUT_ENABLED = false;
+
 const SEND_STATE_CLASS: Record<SendState, string> = {
   idle: "cursor-default text-[var(--muted-foreground)] ring-1 ring-inset ring-[var(--border)]",
   // The glyph goes to `--foreground`, not `--primary-foreground`: this fill is
@@ -883,7 +888,7 @@ export default memo(function ChatComposer({
                 {capMenuOpen && (
                   <div
                     ref={capMenuRef}
-                    className="dt-popup-up absolute bottom-full left-0 z-50 mb-1.5 w-[260px] overflow-visible rounded-xl border border-[var(--border)] bg-[var(--popover)] py-1 shadow-lg backdrop-blur-md"
+                    className="dt-popup-up absolute bottom-full left-0 z-50 mb-1.5 w-[min(340px,calc(100vw-32px))] overflow-visible rounded-xl border border-[var(--border)] bg-[var(--popover)] py-1 shadow-lg backdrop-blur-md"
                   >
                     {capabilities
                       .filter((cap) => !cap.loopEngine)
@@ -943,7 +948,7 @@ export default memo(function ChatComposer({
                               <div className="truncate text-[12.5px] font-medium leading-snug text-[var(--foreground)]">
                                 {t("More Capabilities")}
                               </div>
-                              <div className="truncate text-[11px] leading-snug text-[var(--muted-foreground)]">
+                              <div className="text-[11px] leading-snug text-[var(--muted-foreground)]">
                                 {t("Agent-loop driven modes")}
                               </div>
                             </div>
@@ -963,7 +968,7 @@ export default memo(function ChatComposer({
                                 : "invisible opacity-0"
                             }`}
                           >
-                            <div className="w-[240px] overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--popover)] py-1 shadow-lg backdrop-blur-md">
+                            <div className="w-[min(320px,calc(100vw-32px))] overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--popover)] py-1 shadow-lg backdrop-blur-md">
                               {loopCaps.map((cap) => (
                                 <CapMenuItem
                                   key={cap.value}
@@ -1075,40 +1080,42 @@ export default memo(function ChatComposer({
                   <ContextBudgetChip budget={contextBudget} />
                 ) : null}
 
-                <button
-                  type="button"
-                  onClick={recorder.toggle}
-                  disabled={recorder.state === "transcribing" || isStreaming}
-                  className={`group relative inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[10px] transition-[background-color,color,transform] duration-150 active:scale-90 disabled:opacity-40 ${
-                    recorder.state === "recording"
-                      ? "bg-red-500/15 text-red-500"
-                      : "text-[var(--muted-foreground)] hover:bg-[var(--muted)]/55 hover:text-[var(--foreground)]"
-                  }`}
-                  aria-label={
-                    recorder.state === "recording"
-                      ? t("Stop recording")
-                      : t("Record voice")
-                  }
-                  title={
-                    recorder.error ||
-                    (recorder.state === "recording"
-                      ? t("Stop recording")
-                      : t("Record voice"))
-                  }
-                >
-                  {recorder.state === "recording" && (
-                    <span className="pointer-events-none absolute inset-0 rounded-[10px] border border-red-500/40 animate-pulse" />
-                  )}
-                  {recorder.state === "transcribing" ? (
-                    <Loader2
-                      size={16}
-                      strokeWidth={1.9}
-                      className="animate-spin"
-                    />
-                  ) : (
-                    <Mic size={16} strokeWidth={1.9} />
-                  )}
-                </button>
+                {VOICE_INPUT_ENABLED && (
+                  <button
+                    type="button"
+                    onClick={recorder.toggle}
+                    disabled={recorder.state === "transcribing" || isStreaming}
+                    className={`group relative inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[10px] transition-[background-color,color,transform] duration-150 active:scale-90 disabled:opacity-40 ${
+                      recorder.state === "recording"
+                        ? "bg-red-500/15 text-red-500"
+                        : "text-[var(--muted-foreground)] hover:bg-[var(--muted)]/55 hover:text-[var(--foreground)]"
+                    }`}
+                    aria-label={
+                      recorder.state === "recording"
+                        ? t("Stop recording")
+                        : t("Record voice")
+                    }
+                    title={
+                      recorder.error ||
+                      (recorder.state === "recording"
+                        ? t("Stop recording")
+                        : t("Record voice"))
+                    }
+                  >
+                    {recorder.state === "recording" && (
+                      <span className="pointer-events-none absolute inset-0 rounded-[10px] border border-red-500/40 animate-pulse" />
+                    )}
+                    {recorder.state === "transcribing" ? (
+                      <Loader2
+                        size={16}
+                        strokeWidth={1.9}
+                        className="animate-spin"
+                      />
+                    ) : (
+                      <Mic size={16} strokeWidth={1.9} />
+                    )}
+                  </button>
+                )}
 
                 {/* The thing you press is the thing that's working is the
                     thing you press to stop — one element for the whole turn,

@@ -54,14 +54,22 @@ export interface CreatedUser {
   is_admin: boolean;
 }
 
+export interface CreateUserProfileFields {
+  full_name?: string;
+  bio?: string;
+  grade?: string;
+  birth_date?: string;
+}
+
 export async function createUser(
   username: string,
   password: string,
+  profileFields?: CreateUserProfileFields,
 ): Promise<CreatedUser> {
   const res = await apiFetch(apiUrl("/api/v1/auth/users"), {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ username, password }),
+    body: JSON.stringify({ username, password, ...profileFields }),
   });
   if (!res.ok) {
     const data = await res.json().catch(() => ({}));

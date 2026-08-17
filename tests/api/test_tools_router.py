@@ -46,7 +46,6 @@ async def test_list_builtin_tools_marks_toggleable_set(
         "reason",
         "geogebra_analysis",
         "imagegen",
-        "videogen",
     }
 
     # Locked-on (non-toggleable, non-coming-soon) tools always report

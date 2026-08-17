@@ -85,7 +85,7 @@ from deeptutor.services.llm import get_llm_config, prepare_multimodal_messages
 from deeptutor.services.path_service import get_path_service
 from deeptutor.services.prompt import get_prompt_manager
 from deeptutor.services.prompt.language import append_language_directive
-from deeptutor.services.sandbox import exec_capability_available
+from deeptutor.services.sandbox import exec_allowed_for_user
 from deeptutor.utils.json_parser import parse_json_response
 
 logger = logging.getLogger(__name__)
@@ -437,6 +437,15 @@ class ResearchPipeline:
             logger.warning("Failed to load research pipeline prompts: %s", exc)
             self._prompts = {}
 
+        # Set by run() — mirrors chat's AgenticChatPipeline._exec_enabled.
+        # Computed once (async: it checks isolation level + current user) and
+        # read synchronously from _block_tool_names(). Must NOT be replaced
+        # by a bare exec_capability_available() call — that only checks "is
+        # a backend configured", not the admin-only-under-APPLICATION-
+        # isolation policy, and would let a non-admin reach unsandboxed exec
+        # here even though chat would have blocked them.
+        self._exec_enabled = False
+
     # ------------------------------------------------------------------
     # Public entry points
     # ------------------------------------------------------------------
@@ -458,6 +467,7 @@ class ResearchPipeline:
         skips Phase 1+2 (the user already saw the questions and approved
         a structure) and runs Phase 3+4 directly.
         """
+        self._exec_enabled = await exec_allowed_for_user()
         attachments = list(attachments or [])
         image_attachments = [a for a in attachments if getattr(a, "type", "") == "image"]
         client = self._build_client()
@@ -1810,7 +1820,7 @@ class ResearchPipeline:
                 has_sources=False,
                 has_memory=user_has_memory(),
                 has_notebooks=user_has_notebooks(),
-                has_code=exec_capability_available(),
+                has_code=getattr(self, "_exec_enabled", False),
             ),
         )
         names = [

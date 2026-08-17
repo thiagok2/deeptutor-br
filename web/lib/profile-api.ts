@@ -1,5 +1,20 @@
 import { apiFetch, apiUrl } from "@/lib/api";
 
+// Fixed set, mirrors GRADE_OPTIONS in deeptutor/api/routers/auth.py — keep
+// both lists in sync if the school-year structure ever changes.
+export const GRADE_OPTIONS = [
+  "",
+  "6º Ano EF",
+  "7º Ano EF",
+  "8º Ano EF",
+  "9º Ano EF",
+  "1ª Série EM",
+  "2ª Série EM",
+  "3ª Série EM",
+  "Concluído",
+  "Outro",
+] as const;
+
 export interface ProfileInfo {
   id: string;
   username: string;
@@ -8,6 +23,17 @@ export interface ProfileInfo {
   disabled?: boolean;
   /** Avatar marker: "", "icon:<name>:<color>", or "img:<version>". */
   avatar?: string;
+  full_name?: string;
+  bio?: string;
+  grade?: string;
+  birth_date?: string;
+}
+
+export interface ProfileFieldsUpdate {
+  full_name?: string;
+  bio?: string;
+  grade?: string;
+  birth_date?: string;
 }
 
 function extractDetail(data: unknown, fallback: string): string {
@@ -42,6 +68,26 @@ export async function setAvatarMarker(avatar: string): Promise<string> {
   }
   const data = await res.json();
   return String(data.avatar ?? avatar);
+}
+
+/**
+ * Persist the extended self-service profile fields (full name, bio, grade,
+ * birth date). Partial update — only the keys present in `fields` are sent
+ * and changed; omitted fields are left untouched server-side.
+ */
+export async function updateProfileFields(
+  fields: ProfileFieldsUpdate,
+): Promise<ProfileInfo> {
+  const res = await apiFetch(apiUrl("/api/v1/auth/profile"), {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(fields),
+  });
+  if (!res.ok) {
+    const data = await res.json().catch(() => ({}));
+    throw new Error(extractDetail(data, "Failed to update profile"));
+  }
+  return getProfile();
 }
 
 /** Upload an avatar image (already cropped/resized client-side). */

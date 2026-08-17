@@ -62,3 +62,54 @@ compartilhada. Merge preserva o histórico e não precisa de force-push.
 - `custom-pt-br` — branch original onde a localização pt-BR foi desenvolvida (estrutura de
   i18n, traduções de UI e prompts do backend, default de idioma). Mantida como registro
   histórico; o trabalho ativo continua na `develop`.
+
+## Estratégia de `data/` (config vs. dado real de usuário)
+
+`data/` nunca é versionada neste repositório (está no `.gitignore` — contém API keys e outros
+segredos). Isso resolve o problema de segredo, mas cria outro: sem histórico, fica difícil saber
+o que mudou e o que é seguro reenviar pro servidor sem apagar uso real de aluno.
+
+### Rastreamento local
+
+`data/` tem seu **próprio repositório git**, independente deste (`data/.git`, com seu próprio
+`.gitignore` — exclui `parse_cache/`, `user/logs/` e os índices de KB, que não são portáveis e
+precisam ser reconstruídos em cada ambiente). O repo principal não enxerga isso, já que `data/`
+está totalmente ignorada por ele.
+
+```bash
+cd data
+git log --oneline        # histórico de mudanças na configuração
+git diff                 # o que mudou desde o último commit
+git add -A && git commit -m "descrição da mudança"
+```
+
+Rode um commit aqui sempre que fizer uma mudança deliberada (criar um Partner, montar uma KB,
+ajustar Settings) — isso vira seu registro de "o que precisa ir pro servidor".
+
+### Config vs. dado real — a distinção que importa pro deploy
+
+| Tipo | Exemplos | Regra |
+|---|---|---|
+| **Config** (você constrói, seguro reenviar) | `partners/*/config.yaml`, `partners/_souls.yaml`, `knowledge_bases/*/raw/` (documentos originais), `user/settings/*.json` | Pode sobrescrever no servidor a qualquer momento — é intencional |
+| **Dado real** (se acumula com uso, nunca sobrescrever depois do primeiro deploy) | `system/auth/users.json` (contas), `users/` (dados por usuário, multi-user), `partners/*/sessions/` (histórico de conversa), `partners/*/workspace/memory/` (memória aprendida do partner), `user/chat_history.db`, `memory/` | Depois que o servidor tiver usuário real, um `rsync`/cópia por cima **apaga isso**. Nunca reenviar depois do go-live |
+| **Índice de KB** (regenerável, não portável) | `knowledge_bases/*/version-*/` | Nem config nem dado real — recalculado. Sempre reindexar após restaurar em ambiente novo (caminho absoluto, ver `data/README_RESTORE.md`) |
+
+### Deploy: primeira vez vs. depois
+
+- **Primeiro deploy**: servidor está vazio, sem risco — copia tudo (`data/README_RESTORE.md` tem o passo a passo).
+- **Deploys seguintes**: envie só a camada de **Config**, nunca a pasta inteira. Exemplo com `rsync`:
+  ```bash
+  rsync -avz \
+    --exclude 'system/auth/users.json' \
+    --exclude 'users/' \
+    --exclude '*/sessions/' \
+    --exclude '*/workspace/memory/' \
+    --exclude 'user/chat_history.db' \
+    --exclude 'memory/' \
+    --exclude '*/version-*/' \
+    --exclude 'parse_cache/' \
+    --exclude 'user/logs/' \
+    data/ usuario@servidor:/caminho/deep-tutor-br/data/
+  ```
+  Revise essa lista de exclusão sempre que uma nova categoria de dado real aparecer (ex: ao
+  ligar `auth_enabled` pra multi-usuário, `data/users/` passa a existir de verdade).

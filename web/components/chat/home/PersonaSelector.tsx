@@ -153,7 +153,7 @@ export default function PersonaSelector({
 
       {open && (
         <div
-          className={`absolute right-0 z-50 ${menuPlacementClass} w-[min(280px,calc(100vw-32px))] overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--popover)] shadow-lg backdrop-blur-md`}
+          className={`absolute right-0 z-50 ${menuPlacementClass} w-[min(360px,calc(100vw-32px))] overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--popover)] shadow-lg backdrop-blur-md`}
         >
           <div className="border-b border-[var(--border)]/50 p-2">
             <div className="flex items-center gap-1.5 rounded-lg border border-[var(--border)]/60 bg-[var(--background)] px-2 py-1">
@@ -201,7 +201,7 @@ export default function PersonaSelector({
                   <div className="truncate text-[12.5px] font-medium leading-snug text-[var(--foreground)]">
                     {defaultLabel}
                   </div>
-                  <div className="truncate text-[11px] leading-snug text-[var(--muted-foreground)]">
+                  <div className="text-[11px] leading-snug text-[var(--muted-foreground)]">
                     {t("No persona — the assistant's standard behavior")}
                   </div>
                 </div>
@@ -248,7 +248,7 @@ export default function PersonaSelector({
                       )}
                     </div>
                     {persona.description ? (
-                      <div className="truncate text-[11px] leading-snug text-[var(--muted-foreground)]">
+                      <div className="text-[11px] leading-snug text-[var(--muted-foreground)]">
                         {persona.description}
                       </div>
                     ) : null}

@@ -1582,10 +1582,10 @@ BUILTIN_TOOL_TYPES: tuple[type[BaseTool], ...] = (
     # Image → GeoGebra figure reconstruction. User-toggleable in chat; the
     # solve loop capability force-mounts it for diagram problems.
     GeoGebraAnalysisTool,
-    # Text-to-image / text-to-video generation. User-toggleable + per-user
-    # grant-gated; the chat pipeline only mounts them when a model is configured.
+    # Text-to-image generation. User-toggleable + per-user grant-gated; the
+    # chat pipeline only mounts it when a model is configured. VideogenTool is
+    # parked in COMING_SOON_TOOL_TYPES below — cost control, not a redesign.
     ImagegenTool,
-    VideogenTool,
     # Mastery Path + Solve + Obsidian tools — globally registered so schemas/API
     # stay stable; the chat loop capabilities decide when to auto-mount them for
     # a turn. Obsidian is a knowledge capability: when its vault is selected it
@@ -1607,11 +1607,13 @@ BUILTIN_TOOL_TYPES: tuple[type[BaseTool], ...] = (
     PartnerSearchTool,
 )
 
-# No tools are parked right now. When a tool's implementation is being
-# redesigned, list its type here: it stays OUT of the runtime registry (the
-# chat agent cannot invoke it) while the settings page still surfaces it with
-# a "Coming soon" badge. Re-add to ``BUILTIN_TOOL_TYPES`` when ready to ship.
-COMING_SOON_TOOL_TYPES: tuple[type[BaseTool], ...] = ()
+# Tools parked here stay OUT of the runtime registry (the chat agent cannot
+# invoke them) while the settings page still surfaces them with a "Coming
+# soon" badge. Originally meant for tools under redesign; VideogenTool is
+# parked for cost control instead — video generation is the most expensive
+# per-call tool in the toggleable set. Re-add to ``BUILTIN_TOOL_TYPES`` to
+# ship it again.
+COMING_SOON_TOOL_TYPES: tuple[type[BaseTool], ...] = (VideogenTool,)
 
 BUILTIN_TOOL_NAMES: tuple[str, ...] = tuple(tool_type().name for tool_type in BUILTIN_TOOL_TYPES)
 
@@ -1631,7 +1633,6 @@ USER_TOGGLEABLE_TOOL_NAMES: tuple[str, ...] = (
     "reason",
     "geogebra_analysis",
     "imagegen",
-    "videogen",
 )
 
 # Built-in tools the chat agent loop auto-mounts under context gates (a KB

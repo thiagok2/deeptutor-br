@@ -2707,7 +2707,7 @@
   "Promote to admin": "Promover a administrador",
   "Cannot delete your own account": "Não é possível excluir sua própria conta",
   "Delete {{username}}": "Excluir {{username}}",
-  "DeepTutor Admin · User Management": "Administração do DeepTutor · Gerenciamento de Usuários",
+  "Tutor Inteligente Admin · User Management": "Administração do Tutor Inteligente · Gerenciamento de Usuários",
   "Delete user": "Excluir usuário",
   "Promote": "Promover",
   "Demote": "Rebaixar",
@@ -2980,5 +2980,15 @@
   "Math Tutor": "Tutor de Matemática",
   "Coding Assistant": "Assistente de Código",
   "Research Helper": "Assistente de Pesquisa",
-  "Language Tutor": "Tutor de Idiomas"
+  "Language Tutor": "Tutor de Idiomas",
+  "Generate charts, diagrams, interactive pages, or math animations": "Gera gráficos, diagramas, páginas interativas ou animações matemáticas",
+  "No persona — the assistant's standard behavior": "Sem persona — o comportamento padrão do assistente",
+  "Search personas by name or description": "Buscar personas por nome ou descrição",
+  "Choose a behavior persona to apply, or pick No persona to use the default.": "Escolha uma persona de comportamento pra aplicar, ou selecione Sem persona pra usar o padrão.",
+  "Personal information": "Informações pessoais",
+  "Full name": "Nome completo",
+  "Bio": "Bio",
+  "Tell us a bit about yourself": "Conte um pouco sobre você",
+  "Grade / Year": "Série/Ano",
+  "Date of birth": "Data de nascimento"
 }

@@ -195,6 +195,34 @@ def tool_description_i18n(name: str, fallback: str = "") -> dict[str, str]:
     return {"en": fallback, "zh": fallback}
 
 
+# Bundled preset personas (deeptutor/services/persona/presets/*/PERSONA.md)
+# only carry a single-language ``description`` in their frontmatter — there's
+# no per-language frontmatter format. This dict overrides the description for
+# just these three known preset names; user-authored personas are unaffected
+# and keep whatever single description they were written with.
+_PERSONA_DESCRIPTIONS: dict[str, dict[str, str]] = {
+    "peer": {
+        "en": "Curious study partner who thinks alongside you, challenges ideas, and explores together",
+        "pt-BR": "Colega de estudos curioso que pensa ao seu lado, questiona ideias e explora junto com você",
+    },
+    "research-assistant": {
+        "en": "Rigorous research assistant focused on citations, methodology, and critical analysis",
+        "pt-BR": "Assistente de pesquisa rigoroso, focado em citações, metodologia e análise crítica",
+    },
+    "teacher": {
+        "en": "Patient Socratic tutor who guides through questions instead of giving direct answers",
+        "pt-BR": "Tutor socrático paciente que guia através de perguntas em vez de dar respostas diretas",
+    },
+}
+
+
+def persona_description_i18n(name: str, fallback: str = "") -> dict[str, str]:
+    values = _PERSONA_DESCRIPTIONS.get(name)
+    if values:
+        return dict(values)
+    return {"en": fallback}
+
+
 def localized_description(values: dict[str, str], language: str) -> str:
     normalized = (language or "en").lower()
     if normalized.startswith("zh"):
@@ -215,5 +243,6 @@ def localized_description(values: dict[str, str], language: str) -> str:
 __all__ = [
     "capability_description_i18n",
     "localized_description",
+    "persona_description_i18n",
     "tool_description_i18n",
 ]

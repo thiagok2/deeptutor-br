@@ -15,6 +15,7 @@ import { GrantEditor } from "@/features/multi-user/components/GrantEditor";
 import { UserAvatar } from "@/components/UserAvatar";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { filterUsersByQuery } from "@/lib/admin-users";
+import { GRADE_OPTIONS } from "@/lib/profile-api";
 import {
   Search,
   Shield,
@@ -62,6 +63,10 @@ export default function AdminUsersPage() {
   const [confirmBusy, setConfirmBusy] = useState(false);
   const [createUsername, setCreateUsername] = useState("");
   const [createPassword, setCreatePassword] = useState("");
+  const [createFullName, setCreateFullName] = useState("");
+  const [createGrade, setCreateGrade] = useState("");
+  const [createBirthDate, setCreateBirthDate] = useState("");
+  const [createBio, setCreateBio] = useState("");
   const [createSubmitting, setCreateSubmitting] = useState(false);
   const [createError, setCreateError] = useState("");
 
@@ -96,6 +101,10 @@ export default function AdminUsersPage() {
   function openCreateDialog() {
     setCreateUsername("");
     setCreatePassword("");
+    setCreateFullName("");
+    setCreateGrade("");
+    setCreateBirthDate("");
+    setCreateBio("");
     setCreateError("");
     setShowCreateDialog(true);
   }
@@ -120,7 +129,12 @@ export default function AdminUsersPage() {
     }
     setCreateSubmitting(true);
     try {
-      await createUser(username, createPassword);
+      await createUser(username, createPassword, {
+        full_name: createFullName.trim() || undefined,
+        grade: createGrade || undefined,
+        birth_date: createBirthDate || undefined,
+        bio: createBio.trim() || undefined,
+      });
       setShowCreateDialog(false);
       await load();
     } catch (e) {
@@ -466,7 +480,7 @@ export default function AdminUsersPage() {
         </div>
 
         <p className="mt-8 text-center text-xs text-[var(--muted-foreground)]">
-          {t("DeepTutor Admin · User Management")}
+          {t("Tutor Inteligente Admin · User Management")}
         </p>
       </div>
 
@@ -550,7 +564,7 @@ export default function AdminUsersPage() {
           <form
             onClick={(e) => e.stopPropagation()}
             onSubmit={handleCreateSubmit}
-            className="w-full max-w-sm rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 shadow-xl"
+            className="surface-card max-h-[85vh] w-full max-w-sm overflow-y-auto rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 shadow-xl"
           >
             <div className="mb-4 flex items-center justify-between">
               <h2 className="text-base font-semibold text-[var(--foreground)]">
@@ -589,6 +603,65 @@ export default function AdminUsersPage() {
                 disabled={createSubmitting}
                 autoComplete="new-password"
                 className="mt-1 w-full rounded-lg border border-[var(--border)] bg-transparent px-3 py-2 text-sm text-[var(--foreground)] outline-none focus:border-[var(--ring)]"
+              />
+            </label>
+
+            <p className="mb-2 text-xs font-medium text-[var(--muted-foreground)]">
+              {t("Optional")}
+            </p>
+
+            <label className="mb-3 block text-xs text-[var(--muted-foreground)]">
+              {t("Full name")}
+              <input
+                type="text"
+                value={createFullName}
+                onChange={(e) => setCreateFullName(e.target.value)}
+                disabled={createSubmitting}
+                autoComplete="off"
+                maxLength={100}
+                className="mt-1 w-full rounded-lg border border-[var(--border)] bg-transparent px-3 py-2 text-sm text-[var(--foreground)] outline-none focus:border-[var(--ring)]"
+              />
+            </label>
+
+            <div className="mb-3 grid grid-cols-2 gap-2">
+              <label className="block text-xs text-[var(--muted-foreground)]">
+                {t("Grade / Year")}
+                <select
+                  value={createGrade}
+                  onChange={(e) => setCreateGrade(e.target.value)}
+                  disabled={createSubmitting}
+                  className="mt-1 w-full rounded-lg border border-[var(--border)] bg-transparent px-3 py-2 text-sm text-[var(--foreground)] outline-none focus:border-[var(--ring)]"
+                >
+                  {GRADE_OPTIONS.map((option) => (
+                    <option key={option} value={option}>
+                      {option || t("Not set")}
+                    </option>
+                  ))}
+                </select>
+              </label>
+
+              <label className="block text-xs text-[var(--muted-foreground)]">
+                {t("Date of birth")}
+                <input
+                  type="date"
+                  value={createBirthDate}
+                  onChange={(e) => setCreateBirthDate(e.target.value)}
+                  disabled={createSubmitting}
+                  className="mt-1 w-full rounded-lg border border-[var(--border)] bg-transparent px-3 py-2 text-sm text-[var(--foreground)] outline-none focus:border-[var(--ring)]"
+                />
+              </label>
+            </div>
+
+            <label className="mb-4 block text-xs text-[var(--muted-foreground)]">
+              {t("Bio")}
+              <textarea
+                rows={2}
+                maxLength={500}
+                value={createBio}
+                onChange={(e) => setCreateBio(e.target.value)}
+                disabled={createSubmitting}
+                placeholder={t("Tell us a bit about yourself") as string}
+                className="mt-1 w-full resize-none rounded-lg border border-[var(--border)] bg-transparent px-3 py-2 text-sm text-[var(--foreground)] outline-none focus:border-[var(--ring)]"
               />
             </label>
 

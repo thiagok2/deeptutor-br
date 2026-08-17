@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
 import { register, checkIsFirstUser, fetchAuthStatus } from "@/lib/auth";
+import { GRADE_OPTIONS } from "@/lib/profile-api";
 
 export default function RegisterPage() {
   const { t } = useTranslation();
@@ -13,6 +14,10 @@ export default function RegisterPage() {
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
+  const [fullName, setFullName] = useState("");
+  const [grade, setGrade] = useState("");
+  const [birthDate, setBirthDate] = useState("");
+  const [bio, setBio] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const [isFirst, setIsFirst] = useState(false);
@@ -24,8 +29,15 @@ export default function RegisterPage() {
       if (status?.authenticated) router.replace("/");
     });
 
-    // Check if this will be the first (admin) user
+    // Self-registration only exists to bootstrap the first admin — once any
+    // user exists the backend closes /register (403), so a direct visit
+    // here (bookmark, typed URL) should bounce to login instead of showing
+    // a form that can only fail on submit.
     checkIsFirstUser().then((first) => {
+      if (!first) {
+        router.replace("/login");
+        return;
+      }
       setIsFirst(first);
       setCheckingFirst(false);
     });
@@ -41,7 +53,12 @@ export default function RegisterPage() {
     }
 
     setLoading(true);
-    const result = await register(username, password);
+    const result = await register(username, password, {
+      full_name: fullName || undefined,
+      grade: grade || undefined,
+      birth_date: birthDate || undefined,
+      bio: bio || undefined,
+    });
 
     if (result.ok) {
       router.replace("/login?registered=1");
@@ -56,7 +73,7 @@ export default function RegisterPage() {
       {/* Logo / Title */}
       <div className="text-center mb-8">
         <h1 className="font-serif text-2xl font-semibold text-[var(--foreground)] tracking-tight">
-          DeepTutor
+          Tutor Inteligente
         </h1>
         <p className="mt-1 text-sm text-[var(--muted-foreground)]">
           {t("Create your account")}
@@ -74,7 +91,7 @@ export default function RegisterPage() {
       )}
 
       {/* Card */}
-      <div className="bg-[var(--card)] border border-[var(--border)] rounded-2xl shadow-sm px-8 py-8">
+      <div className="surface-card bg-[var(--card)] border border-[var(--border)] rounded-2xl shadow-sm px-8 py-8">
         <form onSubmit={handleSubmit} className="space-y-5">
           {/* Email or username */}
           <div>
@@ -151,6 +168,102 @@ export default function RegisterPage() {
             />
           </div>
 
+          {/* Extended profile fields — optional, same set as the Profile page */}
+          <div className="space-y-4 border-t border-[var(--border)] pt-4">
+            <p className="text-xs font-medium text-[var(--muted-foreground)]">
+              {t("Optional")}
+            </p>
+
+            <div>
+              <label
+                htmlFor="fullName"
+                className="block text-sm font-medium text-[var(--foreground)] mb-1.5"
+              >
+                {t("Full name")}
+              </label>
+              <input
+                id="fullName"
+                type="text"
+                autoComplete="name"
+                maxLength={100}
+                value={fullName}
+                onChange={(e) => setFullName(e.target.value)}
+                className="w-full px-3.5 py-2.5 rounded-lg border border-[var(--border)]
+                           bg-[var(--background)] text-[var(--foreground)]
+                           placeholder:text-[var(--muted-foreground)]
+                           focus:outline-none focus:ring-2 focus:ring-[var(--primary)] focus:border-transparent
+                           transition-shadow text-sm"
+              />
+            </div>
+
+            <div className="grid grid-cols-2 gap-3">
+              <div>
+                <label
+                  htmlFor="grade"
+                  className="block text-sm font-medium text-[var(--foreground)] mb-1.5"
+                >
+                  {t("Grade / Year")}
+                </label>
+                <select
+                  id="grade"
+                  value={grade}
+                  onChange={(e) => setGrade(e.target.value)}
+                  className="w-full px-3.5 py-2.5 rounded-lg border border-[var(--border)]
+                             bg-[var(--background)] text-[var(--foreground)]
+                             focus:outline-none focus:ring-2 focus:ring-[var(--primary)] focus:border-transparent
+                             transition-shadow text-sm"
+                >
+                  {GRADE_OPTIONS.map((option) => (
+                    <option key={option} value={option}>
+                      {option || t("Not set")}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label
+                  htmlFor="birthDate"
+                  className="block text-sm font-medium text-[var(--foreground)] mb-1.5"
+                >
+                  {t("Date of birth")}
+                </label>
+                <input
+                  id="birthDate"
+                  type="date"
+                  value={birthDate}
+                  onChange={(e) => setBirthDate(e.target.value)}
+                  className="w-full px-3.5 py-2.5 rounded-lg border border-[var(--border)]
+                             bg-[var(--background)] text-[var(--foreground)]
+                             focus:outline-none focus:ring-2 focus:ring-[var(--primary)] focus:border-transparent
+                             transition-shadow text-sm"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label
+                htmlFor="bio"
+                className="block text-sm font-medium text-[var(--foreground)] mb-1.5"
+              >
+                {t("Bio")}
+              </label>
+              <textarea
+                id="bio"
+                rows={2}
+                maxLength={500}
+                value={bio}
+                onChange={(e) => setBio(e.target.value)}
+                placeholder={t("Tell us a bit about yourself") as string}
+                className="w-full px-3.5 py-2.5 rounded-lg border border-[var(--border)]
+                           bg-[var(--background)] text-[var(--foreground)]
+                           placeholder:text-[var(--muted-foreground)]
+                           focus:outline-none focus:ring-2 focus:ring-[var(--primary)] focus:border-transparent
+                           transition-shadow text-sm resize-none"
+              />
+            </div>
+          </div>
+
           {/* Error message */}
           {error && (
             <p className="text-sm text-red-500 bg-red-500/10 rounded-lg px-3 py-2">
@@ -184,7 +297,7 @@ export default function RegisterPage() {
       </p>
 
       <p className="mt-3 text-center text-xs text-[var(--muted-foreground)]">
-        DeepTutor · Agent-Native Learning
+        Uma instância do Colégio Vértice · Preparação ENEM
       </p>
     </div>
   );

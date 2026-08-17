@@ -118,10 +118,53 @@ def exec_capability_available(kind: str = "shell") -> bool:
     backend is configured at all; the per-run health probe still gates
     actual execution, so a configured-but-down runner won't silently run
     unsandboxed.
+
+    NOTE: this does not encode the exec *policy* (isolation level + admin +
+    per-user grant) — only "is a backend configured". Any caller that mounts
+    the ``exec``/``code_execution`` tools for an end user must additionally
+    check :func:`exec_allowed_for_user`, or a non-admin can reach unsandboxed
+    execution under APPLICATION isolation. See that function's docstring.
     """
     if kind not in ("", "shell"):
         return False
     return get_sandbox_service()._backend is not None
+
+
+async def exec_allowed_for_user() -> bool:
+    """Whether the *current* user may see/use exec, per the product policy:
+    SYSTEM isolation serves everyone (subject to their per-user grant
+    override); APPLICATION isolation (no real OS jail — e.g. the local
+    subprocess fallback) is admin-only, full stop, regardless of grant.
+
+    This is the shared policy chat's turn pipeline enforces
+    (``AgenticChatPipeline._exec_allowed``); question/pipeline.py and
+    research/pipeline.py must call this too when computing ``has_code`` —
+    ``exec_capability_available()`` alone does not carry this check, so
+    using it in isolation lets a non-admin reach unsandboxed exec via those
+    capabilities even though chat would have blocked them.
+    """
+    if not exec_capability_available():
+        return False
+    try:
+        level = await get_sandbox_service().isolation_level()
+    except Exception:
+        logger.warning("isolation_level() failed; defaulting to disallow exec", exc_info=True)
+        return False
+
+    if level is IsolationLevel.SYSTEM:
+        from deeptutor.multi_user.tool_access import exec_override
+
+        return exec_override() is not False
+    if level is IsolationLevel.APPLICATION:
+        try:
+            from deeptutor.multi_user.context import get_current_user
+
+            return bool(get_current_user().is_admin)
+        except Exception:
+            # Single-user local runtime: APPLICATION isolation is the same
+            # explicit opt-in posture the local dev launcher uses.
+            return True
+    return False
 
 
 __all__ = [

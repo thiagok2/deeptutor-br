@@ -9,8 +9,10 @@ import { useTranslation } from "react-i18next";
 import { fetchAuthStatus, logout } from "@/lib/auth";
 import {
   getProfile,
+  GRADE_OPTIONS,
   removeAvatarImage,
   setAvatarMarker,
+  updateProfileFields,
   uploadAvatarImage,
   type ProfileInfo,
 } from "@/lib/profile-api";
@@ -103,6 +105,16 @@ export default function ProfilePage() {
   const [error, setError] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
+  // Extended profile fields — local draft state, saved together via one
+  // button (unlike avatar, which applies immediately on click).
+  const [fullName, setFullName] = useState("");
+  const [bio, setBio] = useState("");
+  const [grade, setGrade] = useState("");
+  const [birthDate, setBirthDate] = useState("");
+  const [savingFields, setSavingFields] = useState(false);
+  const [fieldsError, setFieldsError] = useState<string | null>(null);
+  const [fieldsSaved, setFieldsSaved] = useState(false);
+
   useEffect(() => {
     let cancelled = false;
     (async () => {
@@ -118,7 +130,13 @@ export default function ProfilePage() {
       }
       try {
         const info = await getProfile();
-        if (!cancelled) setProfile(info);
+        if (!cancelled) {
+          setProfile(info);
+          setFullName(info.full_name ?? "");
+          setBio(info.bio ?? "");
+          setGrade(info.grade ?? "");
+          setBirthDate(info.birth_date ?? "");
+        }
       } catch {
         if (!cancelled) setError(t("Failed to load profile"));
       } finally {
@@ -176,6 +194,33 @@ export default function ProfilePage() {
       setBusy(false);
     }
   }, []);
+
+  const fieldsDirty =
+    !!profile &&
+    (fullName !== (profile.full_name ?? "") ||
+      bio !== (profile.bio ?? "") ||
+      grade !== (profile.grade ?? "") ||
+      birthDate !== (profile.birth_date ?? ""));
+
+  const handleSaveFields = useCallback(async () => {
+    setSavingFields(true);
+    setFieldsError(null);
+    setFieldsSaved(false);
+    try {
+      const updated = await updateProfileFields({
+        full_name: fullName,
+        bio,
+        grade,
+        birth_date: birthDate,
+      });
+      setProfile(updated);
+      setFieldsSaved(true);
+    } catch (err) {
+      setFieldsError(err instanceof Error ? err.message : String(err));
+    } finally {
+      setSavingFields(false);
+    }
+  }, [fullName, bio, grade, birthDate]);
 
   const handleSignOut = useCallback(async () => {
     await logout();
@@ -271,6 +316,111 @@ export default function ProfilePage() {
                     </p>
                   )}
                 </div>
+              </div>
+            </div>
+
+            {/* Personal information card */}
+            <div className="mt-4 rounded-2xl border border-[var(--border)] bg-[var(--card)] p-6 shadow-sm">
+              <h2 className="text-sm font-semibold text-[var(--foreground)]">
+                {t("Personal information")}
+              </h2>
+
+              {fieldsError && (
+                <div className="mt-3 rounded-lg border border-red-500/30 bg-red-500/10 px-3 py-2 text-sm text-red-600 dark:text-red-400">
+                  {fieldsError}
+                </div>
+              )}
+
+              <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                <label className="block sm:col-span-2">
+                  <span className="mb-1 block text-xs font-medium uppercase tracking-wider text-[var(--muted-foreground)]">
+                    {t("Full name")}
+                  </span>
+                  <input
+                    type="text"
+                    value={fullName}
+                    onChange={(e) => {
+                      setFullName(e.target.value);
+                      setFieldsSaved(false);
+                    }}
+                    maxLength={100}
+                    disabled={savingFields}
+                    className="w-full rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 py-1.5 text-sm text-[var(--foreground)] outline-none focus:border-[var(--primary)] disabled:opacity-50"
+                  />
+                </label>
+
+                <label className="block">
+                  <span className="mb-1 block text-xs font-medium uppercase tracking-wider text-[var(--muted-foreground)]">
+                    {t("Grade / Year")}
+                  </span>
+                  <select
+                    value={grade}
+                    onChange={(e) => {
+                      setGrade(e.target.value);
+                      setFieldsSaved(false);
+                    }}
+                    disabled={savingFields}
+                    className="w-full rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 py-1.5 text-sm text-[var(--foreground)] outline-none focus:border-[var(--primary)] disabled:opacity-50"
+                  >
+                    {GRADE_OPTIONS.map((option) => (
+                      <option key={option} value={option}>
+                        {option || t("Select...")}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+
+                <label className="block">
+                  <span className="mb-1 block text-xs font-medium uppercase tracking-wider text-[var(--muted-foreground)]">
+                    {t("Date of birth")}
+                  </span>
+                  <input
+                    type="date"
+                    value={birthDate}
+                    max={new Date().toISOString().slice(0, 10)}
+                    onChange={(e) => {
+                      setBirthDate(e.target.value);
+                      setFieldsSaved(false);
+                    }}
+                    disabled={savingFields}
+                    className="w-full rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 py-1.5 text-sm text-[var(--foreground)] outline-none focus:border-[var(--primary)] disabled:opacity-50"
+                  />
+                </label>
+
+                <label className="block sm:col-span-2">
+                  <span className="mb-1 block text-xs font-medium uppercase tracking-wider text-[var(--muted-foreground)]">
+                    {t("Bio")}
+                  </span>
+                  <textarea
+                    value={bio}
+                    onChange={(e) => {
+                      setBio(e.target.value);
+                      setFieldsSaved(false);
+                    }}
+                    maxLength={500}
+                    rows={3}
+                    placeholder={t("Tell us a bit about yourself")}
+                    disabled={savingFields}
+                    className="w-full resize-none rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 py-1.5 text-sm text-[var(--foreground)] outline-none focus:border-[var(--primary)] disabled:opacity-50"
+                  />
+                </label>
+              </div>
+
+              <div className="mt-4 flex items-center gap-3">
+                <button
+                  onClick={() => void handleSaveFields()}
+                  disabled={savingFields || !fieldsDirty}
+                  className="flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm
+                             border border-[var(--border)] text-[var(--foreground)]
+                             hover:bg-[var(--background)]/60 disabled:opacity-50 transition-colors"
+                >
+                  {savingFields ? t("Saving...") : t("Save changes")}
+                </button>
+                {fieldsSaved && !fieldsDirty && (
+                  <span className="text-sm text-[var(--muted-foreground)]">
+                    {t("Saved")}
+                  </span>
+                )}
               </div>
             </div>
 

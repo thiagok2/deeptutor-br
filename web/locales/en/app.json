@@ -2706,7 +2706,7 @@
   "Promote to admin": "Promote to admin",
   "Cannot delete your own account": "Cannot delete your own account",
   "Delete {{username}}": "Delete {{username}}",
-  "DeepTutor Admin · User Management": "DeepTutor Admin · User Management",
+  "Tutor Inteligente Admin · User Management": "Tutor Inteligente Admin · User Management",
   "Delete user": "Delete user",
   "Promote": "Promote",
   "Demote": "Demote",
@@ -2979,5 +2979,15 @@
   "Math Tutor": "Math Tutor",
   "Coding Assistant": "Coding Assistant",
   "Research Helper": "Research Helper",
-  "Language Tutor": "Language Tutor"
+  "Language Tutor": "Language Tutor",
+  "Generate charts, diagrams, interactive pages, or math animations": "Generate charts, diagrams, interactive pages, or math animations",
+  "No persona — the assistant's standard behavior": "No persona — the assistant's standard behavior",
+  "Search personas by name or description": "Search personas by name or description",
+  "Choose a behavior persona to apply, or pick No persona to use the default.": "Choose a behavior persona to apply, or pick No persona to use the default.",
+  "Personal information": "Personal information",
+  "Full name": "Full name",
+  "Bio": "Bio",
+  "Tell us a bit about yourself": "Tell us a bit about yourself",
+  "Grade / Year": "Grade / Year",
+  "Date of birth": "Date of birth"
 }

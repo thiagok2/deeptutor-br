@@ -52,6 +52,10 @@ def _canonical_record(
             "created_at": utc_now(),
             "disabled": False,
             "avatar": "",
+            "full_name": "",
+            "bio": "",
+            "grade": "",
+            "birth_date": "",
         }
     if not isinstance(value, dict):
         return None
@@ -68,6 +72,10 @@ def _canonical_record(
         "created_at": str(value.get("created_at") or utc_now()),
         "disabled": bool(value.get("disabled", False)),
         "avatar": str(value.get("avatar") or ""),
+        "full_name": str(value.get("full_name") or ""),
+        "bio": str(value.get("bio") or ""),
+        "grade": str(value.get("grade") or ""),
+        "birth_date": str(value.get("birth_date") or ""),
     }
 
 
@@ -184,6 +192,10 @@ def save_user(username: str, hashed_password: str, role: Role = "user") -> dict[
             "created_at": str(existing.get("created_at") or utc_now()),
             "disabled": bool(existing.get("disabled", False)),
             "avatar": str(existing.get("avatar") or ""),
+            "full_name": str(existing.get("full_name") or ""),
+            "bio": str(existing.get("bio") or ""),
+            "grade": str(existing.get("grade") or ""),
+            "birth_date": str(existing.get("birth_date") or ""),
         }
         users[username] = record
         _write_users(users)
@@ -202,6 +214,10 @@ def list_user_info(  # nosec B107 - empty defaults mean "no env fallback supplie
             "created_at": record.get("created_at", ""),
             "disabled": bool(record.get("disabled", False)),
             "avatar": str(record.get("avatar") or ""),
+            "full_name": str(record.get("full_name") or ""),
+            "bio": str(record.get("bio") or ""),
+            "grade": str(record.get("grade") or ""),
+            "birth_date": str(record.get("birth_date") or ""),
         }
         for username, record in load_users(env_username, env_password_hash).items()
     ]
@@ -238,6 +254,29 @@ def set_avatar(username: str, avatar: str) -> bool:
         if username not in users:
             return False
         users[username]["avatar"] = avatar
+        _write_users(users)
+    return True
+
+
+PROFILE_FIELD_NAMES = ("full_name", "bio", "grade", "birth_date")
+
+
+def update_profile_fields(username: str, fields: dict[str, str]) -> bool:
+    """Update one or more self-service profile fields for an existing user.
+
+    ``fields`` is expected to be pre-validated by the API layer (length caps,
+    grade enum, birth_date sanity) — this just persists whatever ends up in
+    ``PROFILE_FIELD_NAMES``, ignoring anything else. Returns True on success.
+    """
+    if not USERS_FILE.exists():
+        return False
+    with _USERS_WRITE_LOCK:
+        users = load_users()
+        if username not in users:
+            return False
+        for name in PROFILE_FIELD_NAMES:
+            if name in fields:
+                users[username][name] = str(fields[name] or "")
         _write_users(users)
     return True
 
