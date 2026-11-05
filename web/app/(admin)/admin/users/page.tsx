@@ -480,7 +480,7 @@ export default function AdminUsersPage() {
         </div>
 
         <p className="mt-8 text-center text-xs text-[var(--muted-foreground)]">
-          {t("Tutor Inteligente Admin · User Management")}
+          {t("Meu Tutor EPT Admin · User Management")}
         </p>
       </div>
 

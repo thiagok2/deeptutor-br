@@ -204,7 +204,7 @@ export function SidebarShell({
         <div className="relative mb-2 flex h-9 w-9 items-center justify-center">
           <Link
             href="/"
-            aria-label="Colégio Vértice"
+            aria-label="Meu Tutor EPT"
             className="flex items-center justify-center transition-opacity duration-150 group-hover/sb:opacity-0"
           >
             <LogoMark size={22} />

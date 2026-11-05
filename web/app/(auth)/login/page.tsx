@@ -55,7 +55,7 @@ function LoginPageContent() {
       {/* Logo / Title */}
       <div className="text-center mb-8">
         <h1 className="font-serif text-2xl font-semibold text-[var(--foreground)] tracking-tight">
-          Tutor Inteligente
+          Meu Tutor EPT
         </h1>
         <p className="mt-1 text-sm text-[var(--muted-foreground)]">
           {t("Sign in to your account")}
@@ -143,7 +143,7 @@ function LoginPageContent() {
       </div>
 
       <p className="mt-6 text-center text-xs text-[var(--muted-foreground)]">
-        Uma instância do Colégio Vértice · Preparação ENEM
+        Preparação ENEM
       </p>
     </div>
   );

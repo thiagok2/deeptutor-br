@@ -664,7 +664,7 @@ export default function ChatPage() {
     if (hour >= 5 && hour < 12) {
       bucket = [
         "Good morning.",
-        "Morning — let's learn something.",
+        "Morning — let's explore vocational education and the job market.",
         "What would you like to learn?",
       ];
     } else if (hour >= 12 && hour < 17) {
@@ -1917,8 +1917,8 @@ export default function ChatPage() {
               auth-page treatment. Siblings below get `relative` so they
               paint above it (positioned elements stack by DOM order). */}
           <Watermark
-            size={560}
-            className="-bottom-28 -left-28"
+            size={900}
+            className="-bottom-6 -left-10"
             opacityClassName="opacity-[0.05]"
           />
           <div
@@ -1926,9 +1926,8 @@ export default function ChatPage() {
             className="pointer-events-none absolute bottom-6 left-8 flex flex-col items-start text-[var(--foreground)] opacity-[0.09]"
           >
             <span className="font-serif text-2xl font-semibold tracking-tight">
-              Tutor Inteligente
+              Meu Tutor EPT
             </span>
-            <span className="text-sm">Colégio Vértice</span>
           </div>
           <div className="relative mx-auto flex w-full max-w-[960px] flex-wrap items-center justify-between gap-x-3 gap-y-1.5 px-6 pt-3 pb-0">
             <div className="group/title min-w-0 flex flex-1 items-center gap-2">

@@ -4,6 +4,29 @@ Este é um fork do [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor), mantid
 localização pt-BR e customizações próprias, enquanto continua recebendo as atualizações do
 projeto original.
 
+## Como rodar (terminal)
+
+Este checkout já está configurado (venv em `.venv/`, workspace em `data/`) — não precisa repetir
+`pip install` nem `deeptutor init`:
+
+```bash
+cd ~/desenv/workspace/deep-tutor/deep-tutor-br
+source .venv/bin/activate
+deeptutor start --dev
+```
+
+- `--dev` roda o frontend Next.js com hot-reload. Sem essa flag, `deeptutor start` builda o
+  front pra produção e reusa o build.
+- Abre em [http://localhost:3782](http://localhost:3782) — o backend sobe junto em
+  `http://127.0.0.1:8001`.
+- `Ctrl+C` no terminal para backend e frontend juntos.
+- **Login:** autenticação está desativada (`data/user/settings/auth.json` →
+  `"enabled": false`) — acessa direto, sem tela de login. Pra reativar, edite esse arquivo
+  (`"enabled": true`) e reinicie; veja `deeptutor/services/auth.py` para o fluxo de criar
+  usuário/senha.
+- Na primeira execução, o terminal pode ficar alguns segundos sem imprimir nada (compilando
+  bytecode das dependências) — não é travamento, é só esperar.
+
 ## Remotes
 
 | Remote | Aponta para | Uso |

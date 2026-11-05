@@ -60,8 +60,8 @@ export default function AboutPage() {
   return (
     <div className="relative h-screen overflow-y-auto bg-[var(--background)] [scrollbar-gutter:stable]">
       <Watermark
-        size={560}
-        className="-top-24 -left-40"
+        size={800}
+        className="-top-6 -left-10"
         opacityClassName="opacity-[0.06]"
       />
 
@@ -69,23 +69,18 @@ export default function AboutPage() {
         <div className="mb-10 text-center">
           <Logo size={28} className="justify-center" textClassName="text-lg" />
           <p className="mt-3 text-sm text-[var(--muted-foreground)]">
-            Plataforma de tutoria do Colégio Vértice
+            Plataforma de tutoria para preparação do ENEM
           </p>
         </div>
 
         <div className="rounded-lg border border-[var(--border)] bg-[var(--card)] p-6 text-sm leading-relaxed text-[var(--foreground)]">
           <p>
-            O <strong className="font-medium">Colégio Vértice</strong> é uma
-            instituição dedicada à preparação de estudantes para o Exame
-            Nacional do Ensino Médio e para os principais vestibulares
-            militares do país.
-          </p>
-          <p className="mt-4">
-            O <strong className="font-medium">Tutor Inteligente</strong> é a
-            plataforma de estudos do colégio: um tutor orientado por
-            inteligência artificial que acompanha cada aluno de perto,
-            respeitando seu próprio ritmo de aprendizado. Esta é a
-            instância do Tutor Inteligente operada pelo Colégio Vértice.
+            O <strong className="font-medium">Meu Tutor EPT</strong> é uma
+            plataforma de estudos dedicada à preparação de estudantes para o
+            Exame Nacional do Ensino Médio e para os principais vestibulares
+            militares do país: um tutor orientado por inteligência artificial
+            que acompanha cada aluno de perto, respeitando seu próprio ritmo
+            de aprendizado.
           </p>
           <p className="mt-4">
             O estudo é organizado em frentes — chamadas aqui de Parceiros —

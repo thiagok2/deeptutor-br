@@ -11,8 +11,8 @@ export default function AuthLayout({
       {/* Subtle institutional watermark, same treatment as the book-card
           diagonal pattern in BookLibrary.tsx — decoration only. */}
       <Watermark
-        size={640}
-        className="-bottom-32 -right-32"
+        size={900}
+        className="-bottom-8 -right-10"
         opacityClassName="opacity-[0.07]"
       />
       <div className="relative flex flex-1 items-center justify-center py-10">

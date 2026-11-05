@@ -2,10 +2,9 @@ import Link from "next/link";
 import { Facebook, Instagram, MessageCircle, Youtube } from "lucide-react";
 import { LogoMark } from "@/components/branding/Logo";
 
-// Placeholder handles — the school is fictional, so these intentionally
-// don't resolve anywhere real. Kept here only so the footer reads as
-// "complete" rather than empty; swap for real profiles if the institution
-// ever gets actual social accounts.
+// Placeholder handles — these intentionally don't resolve anywhere real.
+// Kept here only so the footer reads as "complete" rather than empty; swap
+// for real profiles once actual social accounts exist.
 const SOCIAL_LINKS = [
   { icon: Instagram, label: "Instagram", href: "#" },
   { icon: Facebook, label: "Facebook", href: "#" },
@@ -27,10 +26,7 @@ export function Footer() {
         <div className="flex items-center gap-1.5 text-[var(--foreground)]">
           <LogoMark size={14} />
           <span className="font-serif font-semibold tracking-tight">
-            Tutor Inteligente
-          </span>
-          <span className="text-[var(--muted-foreground)]">
-            · Colégio Vértice
+            Meu Tutor EPT
           </span>
         </div>
 
@@ -45,7 +41,7 @@ export function Footer() {
               <Icon size={14} strokeWidth={1.8} />
             </a>
           ))}
-          <span>© 2026 Colégio Vértice</span>
+          <span>© 2026 Meu Tutor EPT</span>
           <Link href="/about" className="hover:text-[var(--foreground)] hover:underline">
             Sobre
           </Link>

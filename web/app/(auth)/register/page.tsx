@@ -73,7 +73,7 @@ export default function RegisterPage() {
       {/* Logo / Title */}
       <div className="text-center mb-8">
         <h1 className="font-serif text-2xl font-semibold text-[var(--foreground)] tracking-tight">
-          Tutor Inteligente
+          Meu Tutor EPT
         </h1>
         <p className="mt-1 text-sm text-[var(--muted-foreground)]">
           {t("Create your account")}
@@ -297,7 +297,7 @@ export default function RegisterPage() {
       </p>
 
       <p className="mt-3 text-center text-xs text-[var(--muted-foreground)]">
-        Uma instância do Colégio Vértice · Preparação ENEM
+        Preparação ENEM
       </p>
     </div>
   );

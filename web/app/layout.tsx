@@ -21,8 +21,8 @@ const fontSerif = Lora({
 });
 
 export const metadata: Metadata = {
-  title: "Tutor Inteligente",
-  description: "Tutor inteligente do Colégio Vértice para preparação do ENEM",
+  title: "Meu Tutor EPT",
+  description: "Meu Tutor EPT para preparação do ENEM",
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },
