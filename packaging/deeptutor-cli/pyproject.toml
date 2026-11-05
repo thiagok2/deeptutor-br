@@ -29,7 +29,10 @@ dependencies = [
     "typer>=0.9.0",
     "rich>=13.0.0",
     "prompt_toolkit>=3.0.36",
-    "anthropic>=0.30.0",
+    # Capped below 3.0: SDK 1.0 dropped temperature/top_p/top_k from the
+    # Messages API; the provider gates them by SDK version and the ceiling
+    # keeps a future major from breaking chat silently.
+    "anthropic>=2.0.0,<3.0.0",
     "dashscope>=1.14.0",
     "perplexityai>=0.1.0",
     "oauth-cli-kit>=0.1.1",

@@ -38,7 +38,11 @@ dependencies = [
     "prompt_toolkit>=3.0.36",
     "pyte>=0.8.1",  # in-memory terminal emulator: scrape Claude Code's /model TUI on sync
     # Full app dependencies included by default for `pip install deeptutor`.
-    "anthropic>=0.30.0",
+    # Capped below 3.0: SDK 1.0 dropped temperature/top_p/top_k from the
+    # Messages API (and stream() typed them out), so an open pin let a new
+    # major break chat. The provider gates these params by SDK version; the
+    # ceiling keeps a future 3.x from reintroducing surprises.
+    "anthropic>=2.0.0,<3.0.0",
     "dashscope>=1.14.0",
     "perplexityai>=0.1.0",
     "oauth-cli-kit>=0.1.1",
@@ -83,7 +87,8 @@ deeptutor = "deeptutor_cli.main:main"
 # under `packaging/deeptutor-cli` uses the same list without Web assets/server deps.
 cli = [
     # LLM provider SDKs
-    "anthropic>=0.30.0",
+    # Capped below 3.0 — see note on the core `anthropic` pin above.
+    "anthropic>=2.0.0,<3.0.0",
     "dashscope>=1.14.0",
     "perplexityai>=0.1.0",
     "oauth-cli-kit>=0.1.1",

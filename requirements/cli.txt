@@ -17,7 +17,11 @@ openai>=1.30.0
 tiktoken>=0.5.0
 
 # --- LLM provider SDKs ---
-anthropic>=0.30.0
+# Capped below 3.0: the SDK 1.0 major dropped temperature/top_p/top_k from the
+# Messages API (and stream() typed them out of its signature), so an open pin
+# let a new major break chat. The provider now gates these params by SDK
+# version; the ceiling keeps a future 3.x from reintroducing surprises.
+anthropic>=2.0.0,<3.0.0
 dashscope>=1.14.0
 perplexityai>=0.1.0
 oauth-cli-kit>=0.1.1; python_version >= "3.11"

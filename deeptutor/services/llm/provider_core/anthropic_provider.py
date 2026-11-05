@@ -19,6 +19,26 @@ from deeptutor.services.llm.provider_core.base import LLMProvider, LLMResponse, 
 
 _ALNUM = string.ascii_letters + string.digits
 
+
+def _anthropic_supports_sampling_params() -> bool:
+    """Whether the installed Anthropic SDK still accepts temperature/top_p/top_k.
+
+    The SDK dropped these sampling params from the Messages API in the 1.0
+    major (and the API version 2026-10-21 rejects them with a 400 even at
+    their default values). On >= 1.0, ``messages.stream()`` typed them out of
+    its signature entirely, so passing ``temperature`` raises
+    ``TypeError: got an unexpected keyword argument 'temperature'``. Omit them
+    on new SDKs; keep sending them on the old 0.x line we were written for.
+    """
+    try:
+        from anthropic import __version__ as _ver
+
+        major = int(_ver.split(".", 1)[0])
+    except Exception:
+        # Unknown/odd version string: assume a modern SDK and stay safe.
+        return False
+    return major < 1
+
 # Effort-based model families from Opus 4.7 onward. These REJECT both the
 # `temperature` parameter and `thinking: {type: "enabled", budget_tokens: N}`
 # with a 400 — adaptive is their only thinking on-mode. Opus 4.6 and
@@ -412,9 +432,11 @@ class AnthropicProvider(LLMProvider):
             budget = budget_map.get(effort, 4096)
             kwargs["thinking"] = {"type": "enabled", "budget_tokens": budget}
             kwargs["max_tokens"] = max(max_tokens, budget + 4096)
-            kwargs["temperature"] = 1.0
+            if _anthropic_supports_sampling_params():
+                kwargs["temperature"] = 1.0
         elif not effort_based:
-            kwargs["temperature"] = temperature
+            if _anthropic_supports_sampling_params():
+                kwargs["temperature"] = temperature
 
         if anthropic_tools:
             kwargs["tools"] = anthropic_tools
@@ -506,6 +528,9 @@ class AnthropicProvider(LLMProvider):
         )
         for key in ("response_format", "seed", "logit_bias", "stream", "stream_options"):
             extra_kwargs.pop(key, None)
+        if not _anthropic_supports_sampling_params():
+            for key in ("temperature", "top_p", "top_k"):
+                extra_kwargs.pop(key, None)
         kwargs.update({k: v for k, v in extra_kwargs.items() if v is not None})
         try:
             response = await self._client.messages.create(**kwargs)
@@ -537,6 +562,9 @@ class AnthropicProvider(LLMProvider):
         )
         for key in ("response_format", "seed", "logit_bias", "stream", "stream_options"):
             extra_kwargs.pop(key, None)
+        if not _anthropic_supports_sampling_params():
+            for key in ("temperature", "top_p", "top_k"):
+                extra_kwargs.pop(key, None)
         kwargs.update({k: v for k, v in extra_kwargs.items() if v is not None})
         idle_timeout_s = 90
         try:

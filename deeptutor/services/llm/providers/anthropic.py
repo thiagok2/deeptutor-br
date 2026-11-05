@@ -85,9 +85,18 @@ def _sanitize_kwargs(kwargs: dict[str, object]) -> dict[str, object]:
     """
     import logging
 
+    from deeptutor.services.llm.provider_core.anthropic_provider import (
+        _anthropic_supports_sampling_params,
+    )
+
+    disallowed = set(_DISALLOWED_KWARGS)
+    if not _anthropic_supports_sampling_params():
+        # SDK >= 1.0 / API 2026-10-21 reject these sampling params with a 400.
+        disallowed |= {"temperature", "top_p", "top_k"}
+
     sanitized = dict(kwargs)
     removed_keys = []
-    for key in _DISALLOWED_KWARGS:
+    for key in disallowed:
         if key in sanitized:
             removed_keys.append(key)
             sanitized.pop(key)
