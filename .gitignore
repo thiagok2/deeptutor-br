@@ -7,6 +7,10 @@
 # ============================================
 # Runtime data (knowledge bases, tutorbot workspaces, memory, etc.)
 data/
+# Local backups / snapshots of the runtime data dir (e.g. data 2,
+# data-clean-backup-<ts>, data-skeleton-aside). Never meant to be versioned.
+data[ -]*/
+data-*/
 /multi-user/
 run_code_workspace/
 deeptutor/agents/question/reference_papers/
