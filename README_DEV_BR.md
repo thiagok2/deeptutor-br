@@ -4,13 +4,104 @@ Este é um fork do [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor), mantid
 localização pt-BR e customizações próprias, enquanto continua recebendo as atualizações do
 projeto original.
 
+## TL;DR — qual seção eu sigo?
+
+**Já tem `.venv/` e `data/` configurados neste checkout?** Pule direto pra
+[Como rodar](#como-rodar-terminal) — é só:
+
+```bash
+cd /caminho/para/o/checkout
+source .venv/bin/activate
+deeptutor start --dev
+```
+
+**Checkout novo / máquina nova (sem `.venv/` ou sem `data/`)?** Siga a sequência completa em
+[Setup inicial](#setup-inicial-checkout-novo--máquina-nova) antes de rodar o comando acima.
+
+## Setup inicial (checkout novo / máquina nova)
+
+Se você acabou de clonar o repositório — ou está numa máquina onde a `.venv/` e a `data/` ainda
+não existem — siga esta seção. Se o checkout já está montado, volte para o
+[TL;DR](#tldr--qual-seção-eu-sigo) acima.
+
+### Pré-requisitos
+
+| Requisito | Versão | Observação |
+|---|---|---|
+| Python | **3.11, 3.12 ou 3.13** | O projeto **recusa 3.14** de propósito (`requires-python = ">=3.11,<3.14"` no `pyproject.toml`) — não há wheels para deps compiladas como `faiss-cpu`. |
+| Node.js | **20+** (22 LTS casa com CI) | O `deeptutor start` sobe um frontend Next.js. |
+| npm | vem com o Node | — |
+
+> **Atenção:** se o `python3` da sua máquina for 3.14, o `pip install` vai falhar. Use o caminho
+> com [`uv`](https://docs.astral.sh/uv/) abaixo — ele provisiona um Python 3.13 isolado sem mexer
+> no Python do sistema. Confira com `python3 --version`, `node --version` e `uv --version`.
+
+### Instalação (recomendado: `uv`)
+
+A partir da raiz do projeto:
+
+```bash
+# 1. Provisiona um Python 3.13 isolado (não altera o Python do sistema)
+uv python install 3.13
+
+# 2. Cria a virtualenv do projeto em .venv (gitignored)
+uv venv --python 3.13 .venv
+
+# 3. Instala o backend em modo editável
+uv pip install --python .venv/bin/python --editable .
+
+# 4. Instala as dependências do frontend
+( cd web && npm ci --legacy-peer-deps )
+```
+
+> Venvs criadas pelo `uv` **não** trazem `pip`. Use `uv pip install ...` (como acima), não
+> `python -m pip`.
+
+<details>
+<summary><b>Alternativa sem <code>uv</code></b> (se você já tem Python 3.11–3.13)</summary>
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -e .
+( cd web && npm ci --legacy-peer-deps )
+```
+
+</details>
+
+### Configuração (credenciais e idioma)
+
+A config de runtime vive em `data/user/settings/*.json` (gitignored — contém API keys). Há dois
+caminhos, dependendo de onde você está começando:
+
+**Opção A — suas próprias credenciais (checkout limpo).** Rode o assistente interativo:
+
+```bash
+.venv/bin/deeptutor init
+```
+
+Ele pergunta portas (padrão `8001`/`3782`), provedor LLM (base URL, API key, modelo) e, opcional,
+embedding e web search. Só o provedor LLM é obrigatório para o chat funcionar. Depois, ajuste o
+idioma para pt-BR em dois lugares: `interface.json` (`"language"` e `"response_language"`) e
+`main.yaml` (`system.language`).
+
+**Opção B — reaproveitar uma config existente (migração de outra máquina).** Se você já tem um
+`data/user/settings/` de outro ambiente, copie-o por cima. Ele já traz LLM, idioma e KBs
+configurados. Só confira que `main.yaml` → `system.language` está em `pt-BR` (a UI usa
+`interface.json`, mas os prompts do backend seguem o `main.yaml`).
+
+> **Idioma:** a interface (`interface.json`) e o backend (`main.yaml`) têm chaves de idioma
+> separadas. Para tudo em português, as duas precisam estar em `pt-BR`.
+
+Feito o setup, siga para [Como rodar](#como-rodar-terminal).
+
 ## Como rodar (terminal)
 
-Este checkout já está configurado (venv em `.venv/`, workspace em `data/`) — não precisa repetir
+Com o checkout já configurado (venv em `.venv/`, workspace em `data/`) — não precisa repetir
 `pip install` nem `deeptutor init`:
 
 ```bash
-cd ~/desenv/workspace/deep-tutor/deep-tutor-br
+cd /caminho/para/o/checkout    # a raiz do repositório
 source .venv/bin/activate
 deeptutor start --dev
 ```
@@ -79,6 +170,15 @@ mudanças de código do upstream.
 A `develop` (e a `custom-pt-br`, que a originou) já foi enviada para o `origin` — rebasear
 repetidamente exigiria `push --force` a cada sincronização, o que é arriscado numa branch
 compartilhada. Merge preserva o histórico e não precisa de force-push.
+
+## Notas de compatibilidade
+
+- **SDK Anthropic (temperature):** o SDK `anthropic` 1.0+ removeu `temperature`/`top_p`/`top_k`
+  do Messages API, e o `messages.stream()` passou a rejeitar esses kwargs — o que quebrava o chat
+  com `unexpected keyword argument 'temperature'`. O provider
+  (`deeptutor/services/llm/provider_core/anthropic_provider.py`) agora omite esses parâmetros por
+  detecção de versão do SDK, e o pin foi fechado para `anthropic>=2.0.0,<3.0.0`. Se você precisar
+  subir ou baixar a major do SDK, revise esse gate.
 
 ## Histórico
 
