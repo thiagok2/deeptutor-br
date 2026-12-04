@@ -28,6 +28,10 @@ _CAPABILITY_DESCRIPTIONS: dict[str, dict[str, str]] = {
         "zh": "使用 Manim 生成数学动画或分镜图。",
         "pt-BR": "Gera animações matemáticas ou imagens de storyboard com o Manim.",
     },
+    "video_lesson": {
+        "en": "Generate an animated video lesson (Remotion) that plays in the browser.",
+        "zh": "生成可在浏览器中播放的讲解动画视频（Remotion）。",
+    },
     "mastery_path": {
         "en": "Structured mastery-based learning with spaced repetition.",
         "zh": "结构化掌握式学习，结合间隔复习。",
@@ -37,6 +41,10 @@ _CAPABILITY_DESCRIPTIONS: dict[str, dict[str, str]] = {
         "en": "Create visual explanations such as SVG, charts, Mermaid, HTML, or Manim.",
         "zh": "生成 SVG、图表、Mermaid、HTML 或 Manim 等可视化讲解。",
         "pt-BR": "Cria explicações visuais como SVG, gráficos, Mermaid, HTML ou Manim.",
+    },
+    "immersive_reading": {
+        "en": "Read a document with the assistant, cited page by page.",
+        "zh": "与助手一起阅读文档，逐页标明出处。",
     },
 }
 
@@ -50,15 +58,10 @@ _TOOL_DESCRIPTIONS: dict[str, dict[str, str]] = {
             "problema antes de fechar em uma resposta."
         ),
     },
-    "code_execution": {
-        "en": "Run sandboxed Python code for computation and data exploration.",
-        "zh": "在沙箱中运行 Python，用于计算和数据探索。",
-        "pt-BR": "Executa código Python em sandbox para cálculos e exploração de dados.",
-    },
     "exec": {
-        "en": "Run shell commands inside an isolated sandbox workspace.",
-        "zh": "在隔离沙箱工作区中运行 shell 命令。",
-        "pt-BR": "Executa comandos de shell em um ambiente de sandbox isolado.",
+        "en": "Run source code or shell scripts inside an isolated workspace.",
+        "zh": "在隔离工作区中运行源码或 shell 脚本。",
+        "pt-BR": "Executa código-fonte ou scripts de shell em um ambiente de trabalho isolado.",
     },
     "kb_files": {
         "en": "List the documents a knowledge base holds, with the total count.",
@@ -73,6 +76,10 @@ _TOOL_DESCRIPTIONS: dict[str, dict[str, str]] = {
             "autores, resumo e link — útil para perguntas de cunho acadêmico "
             "ou de pesquisa."
         ),
+    },
+    "zotero_search": {
+        "en": "Search a user-supplied Zotero library for references.",
+        "zh": "搜索用户提供的 Zotero 文献库。",
     },
     "reason": {
         "en": "Use a dedicated reasoning model call for hard reasoning tasks.",

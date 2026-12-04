@@ -2,34 +2,18 @@ import i18n, { type Resource } from "i18next";
 import { initReactI18next } from "react-i18next";
 
 import enApp from "@/locales/en/app.json";
-import ptBRApp from "@/locales/pt-BR/app.json";
+import { normalizeLanguage, type AppLanguage } from "./languages";
 
-export type AppLanguage = "en" | "zh" | "pt-BR";
-
-// pt-BR is this fork's default — normalize unrecognized/absent values to it
-// instead of "en" so a fresh browser with no stored/backend preference lands
-// in Portuguese.
-export function normalizeLanguage(lang: unknown): AppLanguage {
-  if (!lang) return "pt-BR";
-  const s = String(lang).toLowerCase();
-  if (s === "zh" || s === "cn" || s === "chinese") return "zh";
-  if (s === "en" || s === "english") return "en";
-  if (s === "pt-br" || s === "pt_br" || s === "pt" || s === "portuguese")
-    return "pt-BR";
-  return "pt-BR";
-}
+export { APP_LANGUAGES, isAppLanguage, normalizeLanguage } from "./languages";
+export type { AppLanguage } from "./languages";
 
 let _initialized = false;
 
 export function initI18n(language?: unknown) {
   if (_initialized) return i18n;
 
-  // en and pt-BR are bundled eagerly (pt-BR is the default, en is the
-  // universal fallback for any key gap); zh stays lazy-loaded via
-  // ensureLanguage() since it's an opt-in secondary language.
   const resources: Resource = {
     en: { app: enApp },
-    "pt-BR": { app: ptBRApp },
   };
 
   i18n.use(initReactI18next).init({
@@ -38,9 +22,11 @@ export function initI18n(language?: unknown) {
     fallbackLng: "en",
     // Use a single default namespace to keep lookups simple.
     // We intentionally keep keySeparator disabled so keys like "Generating..." remain valid.
+    // nsSeparator too: keys like "Query:" or "http://localhost:8080" would otherwise split as ns:key.
     defaultNS: "app",
     ns: ["app"],
     keySeparator: false,
+    nsSeparator: false,
     interpolation: {
       escapeValue: false,
     },
@@ -54,11 +40,72 @@ export function initI18n(language?: unknown) {
 
 export async function ensureLanguage(language: AppLanguage) {
   if (i18n.hasResourceBundle(language, "app")) return;
+
   if (language === "zh") {
     const zhApp = (await import("@/locales/zh/app.json")).default;
     i18n.addResourceBundle("zh", "app", zhApp, true, true);
-  } else if (language === "pt-BR") {
-    const ptBRApp = (await import("@/locales/pt-BR/app.json")).default;
-    i18n.addResourceBundle("pt-BR", "app", ptBRApp, true, true);
   }
+
+  if (language === "zh-tw") {
+    const zhTwApp = (await import("@/locales/zh-tw/app.json")).default;
+    i18n.addResourceBundle("zh-tw", "app", zhTwApp, true, true);
+  }
+
+  if (language === "fr") {
+    const frApp = (await import("@/locales/fr/app.json")).default;
+    i18n.addResourceBundle("fr", "app", frApp, true, true);
+  }
+
+  if (language === "de") {
+    const deApp = (await import("@/locales/de/app.json")).default;
+    i18n.addResourceBundle("de", "app", deApp, true, true);
+  }
+
+  if (language === "uk") {
+    const ukApp = (await import("@/locales/uk/app.json")).default;
+    i18n.addResourceBundle("uk", "app", ukApp, true, true);
+  }
+
+  if (language === "pl") {
+    const plApp = (await import("@/locales/pl/app.json")).default;
+    i18n.addResourceBundle("pl", "app", plApp, true, true);
+  }
+
+  if (language === "pt") {
+    const ptApp = (await import("@/locales/pt/app.json")).default;
+    i18n.addResourceBundle("pt", "app", ptApp, true, true);
+    // Fork overlay: this fork's Brazilian Portuguese wording and its own keys,
+    // layered over the upstream `pt` bundle (overwrite = true, so ours wins).
+    // Lives in web/overlays/, NOT web/locales/: every folder under locales/ is
+    // treated by upstream tests and the i18n audit as a complete catalog.
+    const ptBRApp = (await import("@/overlays/pt-BR.json")).default;
+    i18n.addResourceBundle("pt", "app", ptBRApp, true, true);
+  }
+
+  if (language === "vi") {
+    const viApp = (await import("@/locales/vi/app.json")).default;
+    i18n.addResourceBundle("vi", "app", viApp, true, true);
+  }
+
+  if (language === "ja") {
+    const jaApp = (await import("@/locales/ja/app.json")).default;
+    i18n.addResourceBundle("ja", "app", jaApp, true, true);
+  }
+  if (language === "tr") {
+    const trApp = (await import("@/locales/tr/app.json")).default;
+    i18n.addResourceBundle("tr", "app", trApp, true, true);
+  }
+  if (language === "ko") {
+    const koApp = (await import("@/locales/ko/app.json")).default;
+    i18n.addResourceBundle("ko", "app", koApp, true, true);
+  }
+  if (language === "it") {
+    const itApp = (await import("@/locales/it/app.json")).default;
+    i18n.addResourceBundle("it", "app", itApp, true, true);
+  }
+  if (language === "hu") {
+    const huApp = (await import("@/locales/hu/app.json")).default;
+    i18n.addResourceBundle("hu", "app", huApp, true, true);
+  }
+
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import Tooltip from "@/shared/ui/Tooltip";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   AlertTriangle,
@@ -17,6 +18,8 @@ import {
   Trash2,
 } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { normalizeLanguage } from "@/i18n/languages";
+import { formatDate } from "@/lib/datetime";
 
 import BrandIcon, { TrademarkNote } from "@/components/common/BrandIcon";
 import SpaceSectionHeader from "@/components/space/SpaceSectionHeader";
@@ -50,12 +53,7 @@ type Tab = "installed" | "store";
  */
 export default function CliAppsSection() {
   const { t, i18n } = useTranslation();
-  const lang = i18n.language?.toLowerCase() ?? "";
-  const langKey: "zh" | "en" | "pt-BR" = lang.startsWith("zh")
-    ? "zh"
-    : lang.startsWith("pt")
-      ? "pt-BR"
-      : "en";
+  const zh = i18n.language?.toLowerCase().startsWith("zh");
   const { isAdmin, loading: authLoading } = useAuthStatus();
 
   const [state, setState] = useState<CliAppState | null>(null);
@@ -91,7 +89,6 @@ export default function CliAppsSection() {
   return (
     <div className="space-y-6">
       <SpaceSectionHeader
-        icon={Terminal}
         title={t("CLI Apps")}
         description={t(
           "Command-line tools from the CLI-Anything catalog. Once enabled, the chat agent can call them directly.",
@@ -135,7 +132,7 @@ export default function CliAppsSection() {
         <Installed
           state={state}
           isAdmin={isAdmin}
-          langKey={langKey}
+          zh={zh}
           onChanged={setState}
           onBrowse={() => setTab("store")}
         />
@@ -149,17 +146,17 @@ export default function CliAppsSection() {
 function Installed({
   state,
   isAdmin,
-  langKey,
+  zh,
   onChanged,
   onBrowse,
 }: {
   state: CliAppState | null;
   isAdmin: boolean;
-  langKey: "zh" | "en" | "pt-BR";
+  zh: boolean;
   onChanged: (next: CliAppState) => void;
   onBrowse: () => void;
 }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [busy, setBusy] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -251,7 +248,7 @@ function Installed({
                 <p className="mt-1.5 text-[11px] text-[var(--muted-foreground)]/80">
                   {app.installed_at
                     ? t("Installed {{when}}", {
-                        when: formatDay(app.installed_at, langKey),
+                        when: formatDay(app.installed_at, i18n.language),
                       })
                     : ""}
                   {app.pin ? ` · ${app.pin.slice(0, 12)}` : ""}
@@ -280,27 +277,29 @@ function Installed({
                   />
                 )}
                 {isAdmin && (
-                  <button
-                    type="button"
-                    disabled={busy === app.id}
-                    onClick={() => {
-                      if (
-                        typeof window !== "undefined" &&
-                        !window.confirm(
-                          t('Remove "{{name}}" from this deployment?', {
-                            name: app.display_name,
-                          }),
-                        )
-                      ) {
-                        return;
-                      }
-                      void act(app.id, () => uninstallCliApp(app.id));
-                    }}
-                    title={t("Uninstall")}
-                    className="rounded-md p-1.5 text-[var(--muted-foreground)] transition-colors hover:bg-[var(--muted)] hover:text-red-500 disabled:opacity-50"
-                  >
-                    <Trash2 size={14} />
-                  </button>
+                  <Tooltip label={t("Uninstall")} side="top">
+                    <button
+                      type="button"
+                      disabled={busy === app.id}
+                      onClick={() => {
+                        if (
+                          typeof window !== "undefined" &&
+                          !window.confirm(
+                            t('Remove "{{name}}" from this deployment?', {
+                              name: app.display_name,
+                            }),
+                          )
+                        ) {
+                          return;
+                        }
+                        void act(app.id, () => uninstallCliApp(app.id));
+                      }}
+                      aria-label={t("Uninstall")}
+                      className="rounded-md p-1.5 text-[var(--muted-foreground)] transition-colors hover:bg-[var(--muted)] hover:text-red-500 disabled:opacity-50"
+                    >
+                      <Trash2 size={14} />
+                    </button>
+                  </Tooltip>
                 )}
               </div>
             </div>
@@ -1017,14 +1016,8 @@ function messageOf(error: unknown): string {
   return "";
 }
 
-function formatDay(iso: string, langKey: "zh" | "en" | "pt-BR"): string {
+function formatDay(iso: string, language: string): string {
   const date = new Date(iso);
   if (Number.isNaN(date.getTime())) return iso;
-  const locale =
-    langKey === "zh" ? "zh-CN" : langKey === "pt-BR" ? "pt-BR" : "en-US";
-  return date.toLocaleDateString(locale, {
-    year: "numeric",
-    month: "short",
-    day: "numeric",
-  });
+  return formatDate(date, normalizeLanguage(language));
 }

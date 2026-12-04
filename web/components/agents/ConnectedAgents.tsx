@@ -1,62 +1,36 @@
 "use client";
 
+import { pageActionClass, pageGridClass } from '@/components/layout/FeaturePage'
+import Tooltip from "@/shared/ui/Tooltip";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { Cpu, Loader2, Plug, Plus, Trash2, X } from "lucide-react";
+import { Cpu, Loader2, Plug, Plus, Trash2, X, Bot } from "lucide-react";
 
-import { agentGlyph } from "@/components/agents/agent-icons";
-import PartnerAvatar from "@/components/partners/PartnerAvatar";
+import { agentGlyph, agentKindLabel } from "@/components/agents/agent-icons";
 import SpaceSectionHeader from "@/components/space/SpaceSectionHeader";
 import {
   connectSubagent,
   detectSubagents,
   disconnectSubagent,
-  listConnectablePartners,
   listSubagentConnections,
-  type ConnectablePartner,
   type SubagentBackendInfo,
   type SubagentConnection,
 } from "@/lib/subagents-api";
 
-/**
- * Connected agents — live agents the chat composer can select and consult in
- * real time: Claude Code / Codex on the user's machine, or one of their
- * partners. Distinct from the imported-history agents below it: those replay
- * past transcripts, these drive the live agent now. CLI detection is
- * machine-global (is the CLI installed here); partners come from the user's
- * partner list. Consulting a partner opens a fresh session on it — every
- * consult within one DeepTutor chat is archived as one partner session.
- */
+/** Live local and remote agents, separate from imported histories. */
 
-const PARTNER_KIND = "partner";
+const REMOTE_HERMES_KIND = "hermes_remote";
 
-type Lang = { zh: string; en: string; "pt-BR": string };
+type Lang = { zh: string; en: string };
 
-function backendLabel(kind: string, tr: (l: Lang) => string): string {
-  if (kind === "claude_code") return "Claude Code";
-  if (kind === "codex") return "Codex";
-  if (kind === "gemini") return "Gemini CLI";
-  if (kind === "kimi") return "Kimi CLI";
-  if (kind === "opencode") return "opencode";
-  if (kind === "mimo") return "MiMo Code";
-  if (kind === PARTNER_KIND)
-    return tr({ zh: "伙伴", en: "Partner", "pt-BR": "Parceiro" });
-  return kind;
-}
+const backendLabel = agentKindLabel;
 
 export default function ConnectedAgents() {
-  const { i18n } = useTranslation();
-  const lang = i18n.language?.toLowerCase() ?? "";
-  const langKey: keyof Lang = lang.startsWith("zh")
-    ? "zh"
-    : lang.startsWith("pt")
-      ? "pt-BR"
-      : "en";
-  const tr = useCallback((l: Lang) => l[langKey], [langKey]);
+  const { t } = useTranslation();
+  const tr = useCallback((l: Lang) => t(l.en), [t]);
 
   const [backends, setBackends] = useState<SubagentBackendInfo[]>([]);
   const [connections, setConnections] = useState<SubagentConnection[]>([]);
-  const [partners, setPartners] = useState<ConnectablePartner[]>([]);
   const [loading, setLoading] = useState(true);
   const [modalOpen, setModalOpen] = useState(false);
   const [busyName, setBusyName] = useState<string | null>(null);
@@ -64,14 +38,12 @@ export default function ConnectedAgents() {
   const load = useCallback(async () => {
     setLoading(true);
     try {
-      const [detected, conns, parts] = await Promise.all([
+      const [detected, conns] = await Promise.all([
         detectSubagents().catch(() => [] as SubagentBackendInfo[]),
         listSubagentConnections().catch(() => [] as SubagentConnection[]),
-        listConnectablePartners().catch(() => [] as ConnectablePartner[]),
       ]);
       setBackends(detected);
       setConnections(conns);
-      setPartners(parts);
     } finally {
       setLoading(false);
     }
@@ -85,22 +57,16 @@ export default function ConnectedAgents() {
     () => backends.filter((b) => b.available),
     [backends],
   );
-  // Something is connectable when a CLI is installed here or a partner exists.
-  const canConnect = available.length > 0 || partners.length > 0;
-  const partnerName = useCallback(
-    (id: string) => partners.find((p) => p.partner_id === id)?.name || id,
-    [partners],
-  );
+  const canConnect = available.length > 0;
 
   const handleDisconnect = useCallback(
     async (name: string) => {
       if (
         !window.confirm(
-          tr({
-            zh: `断开「${name}」？这只会移除连接，不影响本机的智能体配置。`,
-            en: `Disconnect “${name}”? This only removes the connection; your local agent is untouched.`,
-            "pt-BR": `Desconectar "${name}"? Isso apenas remove a conexão; seu agente local não é afetado.`,
-          }),
+          t(
+            "Disconnect “{{name}}”? This only removes the connection; your local agent is untouched.",
+            { name },
+          ),
         )
       )
         return;
@@ -112,37 +78,27 @@ export default function ConnectedAgents() {
         setBusyName(null);
       }
     },
-    [load, tr],
+    [load, t],
   );
 
   return (
     <section className="space-y-4">
       <SpaceSectionHeader
-        icon={Plug}
-        title={tr({
-          zh: "连接的智能体",
-          en: "Connected agents",
-          "pt-BR": "Agentes conectados",
-        })}
+        icon={Bot}
+        title={tr({ zh: "连接的智能体", en: "Connected agents" })}
         description={tr({
-          zh: "把本机的 Claude Code、Codex、Gemini CLI、Kimi CLI、opencode、MiMo Code 或你的伙伴接进来，在对话中选中后直接向它提问 —— 它的完整运行过程会实时展示。",
-          en: "Bring in the Claude Code, Codex, Gemini CLI, Kimi CLI, opencode, or MiMo Code on this machine, or one of your partners — select one in chat to consult it directly, with its full run shown live.",
-          "pt-BR":
-            "Conecte o Claude Code, Codex, Gemini CLI, Kimi CLI, opencode ou MiMo Code desta máquina, ou um dos seus parceiros — selecione um no chat para consultá-lo diretamente, com toda a execução exibida ao vivo.",
+          zh: "把本机智能体或已配置的远程 Hermes 网关接进来，在对话中选中后直接向它提问——运行过程会实时展示。",
+          en: "Bring in a supported local agent or a configured remote Hermes gateway. Select it in chat to consult it directly and see its run live.",
         })}
         action={
           canConnect ? (
             <button
               type="button"
               onClick={() => setModalOpen(true)}
-              className="inline-flex items-center gap-1.5 rounded-lg bg-[var(--foreground)] px-3 py-1.5 text-[12px] font-medium text-[var(--background)] shadow-sm transition-opacity hover:opacity-90"
+              className={pageActionClass()}
             >
               <Plus className="h-3.5 w-3.5" />
-              {tr({
-                zh: "连接智能体",
-                en: "Connect agent",
-                "pt-BR": "Conectar agente",
-              })}
+              {tr({ zh: "连接智能体", en: "Connect agent" })}
             </button>
           ) : null
         }
@@ -151,55 +107,31 @@ export default function ConnectedAgents() {
       {loading ? (
         <div className="flex items-center gap-2 px-1 text-[12px] text-[var(--muted-foreground)]">
           <Loader2 className="h-3.5 w-3.5 animate-spin" />
-          {tr({
-            zh: "检测本机智能体…",
-            en: "Detecting local agents…",
-            "pt-BR": "Detectando agentes locais…",
-          })}
+          {tr({ zh: "检测可用智能体…", en: "Detecting available agents…" })}
         </div>
       ) : !canConnect ? (
         <div className="rounded-xl border border-dashed border-[var(--border)] bg-[var(--card)]/40 px-4 py-5 text-[12.5px] leading-relaxed text-[var(--muted-foreground)]">
           {tr({
-            zh: "未在本机检测到可用的智能体 CLI（Claude Code、Codex、Gemini CLI、Kimi CLI、opencode、MiMo Code），也还没有任何伙伴。安装并登录其中任一 CLI，或在「伙伴」里新建一个，即可连接。",
-            en: "No agent CLI detected on this machine (Claude Code, Codex, Gemini CLI, Kimi CLI, opencode, MiMo Code), and no partners yet. Install and log in to any of them, or create a partner, to connect one.",
-            "pt-BR":
-              "Nenhuma CLI de agente detectada nesta máquina (Claude Code, Codex, Gemini CLI, Kimi CLI, opencode, MiMo Code), e ainda não há parceiros. Instale e faça login em uma delas, ou crie um parceiro, para conectar um.",
+            zh: "未检测到可用的本机智能体或已配置的远程 Hermes 网关。安装并登录受支持的 CLI 或配置远程网关，即可连接。",
+            en: "No supported local agent or configured remote Hermes gateway is available. Set up a local CLI or configure the gateway to connect one.",
           })}
         </div>
       ) : connections.length === 0 ? (
         <div className="rounded-xl border border-dashed border-[var(--border)] bg-[var(--card)]/40 px-4 py-5 text-[12.5px] leading-relaxed text-[var(--muted-foreground)]">
           {tr({
-            zh: "尚未连接任何智能体。点击「连接智能体」把本机检测到的智能体 CLI 或你的伙伴接进来。",
-            en: "No agents connected yet. Click “Connect agent” to bring in a detected local agent CLI, or a partner.",
-            "pt-BR":
-              'Nenhum agente conectado ainda. Clique em "Conectar agente" para trazer uma CLI de agente local detectada, ou um parceiro.',
+            zh: "尚未连接任何智能体。点击「连接智能体」接入本机智能体或远程 Hermes 网关。",
+            en: "No agents connected yet. Click “Connect agent” to add a local agent or remote Hermes gateway.",
           })}
         </div>
       ) : (
-        <div className="grid gap-3 sm:grid-cols-2">
+        <div className={pageGridClass(2)}>
           {connections.map((conn) => {
             const Glyph = agentGlyph(conn.agent_kind);
-            // A partner connection wears its own face (the avatar set on the
-            // partner page), not the generic heart glyph.
-            const partner =
-              conn.agent_kind === PARTNER_KIND
-                ? partners.find((p) => p.partner_id === conn.partner_id)
-                : undefined;
             return (
               <div
                 key={conn.name}
                 className="group flex items-center gap-3 rounded-2xl border border-[var(--border)] bg-[var(--card)] px-4 py-3"
               >
-                {partner ? (
-                  <PartnerAvatar
-                    name={partner.name}
-                    emoji={partner.emoji}
-                    color={partner.color}
-                    image={partner.avatar}
-                    size={40}
-                    className="shrink-0"
-                  />
-                ) : (
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[var(--border)]/60 bg-[var(--background)] text-[var(--foreground)]">
                     {Glyph ? (
                       <Glyph size={20} />
@@ -207,44 +139,30 @@ export default function ConnectedAgents() {
                       <Cpu size={18} strokeWidth={1.6} />
                     )}
                   </span>
-                )}
                 <div className="min-w-0 flex-1">
                   <div className="truncate text-[13.5px] font-semibold tracking-tight text-[var(--foreground)]">
                     {conn.name}
                   </div>
                   <div className="mt-0.5 truncate text-[11.5px] text-[var(--muted-foreground)]">
-                    {backendLabel(conn.agent_kind, tr)}
-                    {conn.agent_kind === PARTNER_KIND
-                      ? conn.partner_id
-                        ? ` · ${partnerName(conn.partner_id)}`
-                        : ""
-                      : conn.cwd
-                        ? ` · ${conn.cwd}`
-                        : ""}
+                    {backendLabel(conn.agent_kind)}
+                    {conn.cwd ? ` · ${conn.cwd}` : ""}
                   </div>
                 </div>
-                <button
-                  type="button"
-                  onClick={() => void handleDisconnect(conn.name)}
-                  disabled={busyName === conn.name}
-                  title={tr({
-                    zh: "断开",
-                    en: "Disconnect",
-                    "pt-BR": "Desconectar",
-                  })}
-                  aria-label={tr({
-                    zh: "断开",
-                    en: "Disconnect",
-                    "pt-BR": "Desconectar",
-                  })}
-                  className="rounded-lg border border-[var(--border)]/50 p-2 text-[var(--muted-foreground)] transition-colors hover:border-red-300 hover:text-red-600 disabled:opacity-50 dark:hover:border-red-900 dark:hover:text-red-400"
-                >
-                  {busyName === conn.name ? (
-                    <Loader2 className="h-3.5 w-3.5 animate-spin" />
-                  ) : (
-                    <Trash2 className="h-3.5 w-3.5" />
-                  )}
-                </button>
+                <Tooltip label={tr({ zh: "断开", en: "Disconnect" })} side="top">
+                  <button
+                    type="button"
+                    onClick={() => void handleDisconnect(conn.name)}
+                    disabled={busyName === conn.name}
+                    aria-label={tr({ zh: "断开", en: "Disconnect" })}
+                    className="rounded-lg border border-[var(--border)]/50 p-2 text-[var(--muted-foreground)] transition-colors hover:border-red-300 hover:text-red-600 disabled:opacity-50 dark:hover:border-red-900 dark:hover:text-red-400"
+                  >
+                    {busyName === conn.name ? (
+                      <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                    ) : (
+                      <Trash2 className="h-3.5 w-3.5" />
+                    )}
+                  </button>
+                </Tooltip>
               </div>
             );
           })}
@@ -254,7 +172,6 @@ export default function ConnectedAgents() {
       {modalOpen && (
         <ConnectModal
           backends={available}
-          partners={partners}
           existingNames={connections.map((c) => c.name)}
           tr={tr}
           onClose={() => setModalOpen(false)}
@@ -270,63 +187,34 @@ export default function ConnectedAgents() {
 
 function ConnectModal({
   backends,
-  partners,
   existingNames,
   tr,
   onClose,
   onConnected,
 }: {
   backends: SubagentBackendInfo[];
-  partners: ConnectablePartner[];
   existingNames: string[];
   tr: (l: Lang) => string;
   onClose: () => void;
   onConnected: () => void;
 }) {
-  // The agent-type choices: each detected CLI, plus "Partner" when any exist.
   const options = useMemo(
-    () => [
-      ...backends.map((b) => ({ kind: b.kind, label: b.display_name })),
-      ...(partners.length
-        ? [
-            {
-              kind: PARTNER_KIND,
-              label: tr({ zh: "伙伴", en: "Partner", "pt-BR": "Parceiro" }),
-            },
-          ]
-        : []),
-    ],
-    [backends, partners, tr],
+    () => backends.map((b) => ({ kind: b.kind, label: b.display_name })),
+    [backends],
   );
 
   const [kind, setKind] = useState(options[0]?.kind ?? "");
   const [name, setName] = useState("");
-  const [nameTouched, setNameTouched] = useState(false);
   const [cwd, setCwd] = useState("");
-  const [partnerId, setPartnerId] = useState(partners[0]?.partner_id ?? "");
   const [error, setError] = useState("");
   const [submitting, setSubmitting] = useState(false);
 
-  const isPartner = kind === PARTNER_KIND;
-
-  // While the user hasn't renamed the connection, mirror the chosen partner's
-  // name so the connection reads as that partner by default.
-  useEffect(() => {
-    if (!isPartner || nameTouched) return;
-    const picked = partners.find((p) => p.partner_id === partnerId);
-    setName(picked?.name ?? "");
-  }, [isPartner, nameTouched, partnerId, partners]);
+  const isRemote = kind === REMOTE_HERMES_KIND;
 
   const submit = useCallback(async () => {
     const trimmed = name.trim();
     if (!trimmed) {
-      setError(
-        tr({
-          zh: "请填写名称。",
-          en: "Please enter a name.",
-          "pt-BR": "Por favor, preencha um nome.",
-        }),
-      );
+      setError(tr({ zh: "请填写名称。", en: "Please enter a name." }));
       return;
     }
     if (existingNames.includes(trimmed)) {
@@ -334,17 +222,6 @@ function ConnectModal({
         tr({
           zh: "已存在同名连接。",
           en: "A connection with this name already exists.",
-          "pt-BR": "Já existe uma conexão com este nome.",
-        }),
-      );
-      return;
-    }
-    if (isPartner && !partnerId) {
-      setError(
-        tr({
-          zh: "请选择一个伙伴。",
-          en: "Please pick a partner.",
-          "pt-BR": "Por favor, escolha um parceiro.",
         }),
       );
       return;
@@ -353,9 +230,9 @@ function ConnectModal({
     setError("");
     try {
       await connectSubagent(
-        isPartner
-          ? { name: trimmed, agent_kind: PARTNER_KIND, partner_id: partnerId }
-          : { name: trimmed, agent_kind: kind, cwd: cwd.trim() },
+        isRemote
+            ? { name: trimmed, agent_kind: kind }
+            : { name: trimmed, agent_kind: kind, cwd: cwd.trim() },
       );
       onConnected();
     } catch (e) {
@@ -363,7 +240,7 @@ function ConnectModal({
     } finally {
       setSubmitting(false);
     }
-  }, [name, kind, cwd, isPartner, partnerId, existingNames, onConnected, tr]);
+  }, [name, kind, cwd, isRemote, existingNames, onConnected, tr]);
 
   return (
     <div
@@ -376,17 +253,13 @@ function ConnectModal({
       >
         <div className="mb-4 flex items-center justify-between">
           <h2 className="font-serif text-[16px] font-semibold tracking-tight text-[var(--foreground)]">
-            {tr({
-              zh: "连接智能体",
-              en: "Connect an agent",
-              "pt-BR": "Conectar um agente",
-            })}
+            {tr({ zh: "连接智能体", en: "Connect an agent" })}
           </h2>
           <button
             type="button"
             onClick={onClose}
             className="rounded-lg p-1 text-[var(--muted-foreground)] hover:bg-[var(--muted)]/60 hover:text-[var(--foreground)]"
-            aria-label={tr({ zh: "关闭", en: "Close", "pt-BR": "Fechar" })}
+            aria-label={tr({ zh: "关闭", en: "Close" })}
           >
             <X size={16} />
           </button>
@@ -395,9 +268,9 @@ function ConnectModal({
         <div className="space-y-3.5">
           <div>
             <label className="mb-1.5 block text-[12px] font-medium text-[var(--foreground)]">
-              {tr({ zh: "智能体", en: "Agent", "pt-BR": "Agente" })}
+              {tr({ zh: "智能体", en: "Agent" })}
             </label>
-            {/* Two per row — up to six CLIs plus Partner can be on offer. */}
+            {/* Two per row; the detected backend list is registry-driven. */}
             <div className="grid grid-cols-2 gap-2">
               {options.map((opt) => {
                 const Glyph = agentGlyph(opt.kind);
@@ -420,54 +293,31 @@ function ConnectModal({
             </div>
           </div>
 
-          {isPartner && (
-            <div>
-              <label className="mb-1.5 block text-[12px] font-medium text-[var(--foreground)]">
-                {tr({ zh: "伙伴", en: "Partner", "pt-BR": "Parceiro" })}
-              </label>
-              <select
-                value={partnerId}
-                onChange={(e) => setPartnerId(e.target.value)}
-                className="w-full rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 py-2 text-[13px] text-[var(--foreground)] outline-none focus:border-[var(--ring)]"
-              >
-                {partners.map((p) => (
-                  <option key={p.partner_id} value={p.partner_id}>
-                    {p.emoji ? `${p.emoji} ` : ""}
-                    {p.name}
-                    {p.description ? ` — ${p.description}` : ""}
-                  </option>
-                ))}
-              </select>
-            </div>
-          )}
 
           <div>
             <label className="mb-1.5 block text-[12px] font-medium text-[var(--foreground)]">
-              {tr({ zh: "名称", en: "Name", "pt-BR": "Nome" })}
+              {tr({ zh: "名称", en: "Name" })}
             </label>
             <input
               autoFocus
               value={name}
               onChange={(e) => {
                 setName(e.target.value);
-                setNameTouched(true);
               }}
               placeholder={tr({
                 zh: "例如：我的代码助手",
                 en: "e.g. My coding agent",
-                "pt-BR": "ex.: Meu agente de código",
               })}
               className="w-full rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 py-2 text-[13px] text-[var(--foreground)] outline-none focus:border-[var(--ring)]"
             />
           </div>
 
-          {!isPartner && (
+          {!isRemote && (
             <div>
               <label className="mb-1.5 block text-[12px] font-medium text-[var(--foreground)]">
                 {tr({
                   zh: "工作目录（可选）",
                   en: "Working directory (optional)",
-                  "pt-BR": "Diretório de trabalho (opcional)",
                 })}
               </label>
               <input
@@ -476,23 +326,10 @@ function ConnectModal({
                 placeholder={tr({
                   zh: "例如：/Users/you/project —— 智能体将在此目录运行",
                   en: "e.g. /Users/you/project — the agent runs here",
-                  "pt-BR":
-                    "ex.: /Users/you/project — o agente será executado neste diretório",
                 })}
                 className="w-full rounded-lg border border-[var(--border)] bg-[var(--background)] px-3 py-2 font-mono text-[12px] text-[var(--foreground)] outline-none focus:border-[var(--ring)]"
               />
             </div>
-          )}
-
-          {isPartner && (
-            <p className="text-[11.5px] leading-relaxed text-[var(--muted-foreground)]">
-              {tr({
-                zh: "在对话中咨询该伙伴时，会像在伙伴页开启一个新 session；同一对话里的多次咨询都会归档为同一个 session。",
-                en: "Consulting this partner in chat opens a session on it, just like the partner page; every consult within one chat is archived as the same session.",
-                "pt-BR":
-                  "Consultar este parceiro no chat abre uma sessão nele, assim como na página de parceiros; cada consulta dentro de um mesmo chat é arquivada como a mesma sessão.",
-              })}
-            </p>
           )}
 
           {error && (
@@ -508,7 +345,7 @@ function ConnectModal({
             onClick={onClose}
             className="rounded-lg px-3 py-1.5 text-[12.5px] font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)]"
           >
-            {tr({ zh: "取消", en: "Cancel", "pt-BR": "Cancelar" })}
+            {tr({ zh: "取消", en: "Cancel" })}
           </button>
           <button
             type="button"
@@ -521,7 +358,7 @@ function ConnectModal({
             ) : (
               <Plug className="h-3.5 w-3.5" />
             )}
-            {tr({ zh: "连接", en: "Connect", "pt-BR": "Conectar" })}
+            {tr({ zh: "连接", en: "Connect" })}
           </button>
         </div>
       </div>

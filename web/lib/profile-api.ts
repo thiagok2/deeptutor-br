@@ -1,4 +1,38 @@
 import { apiFetch, apiUrl } from "@/lib/api";
+import type { AccountRole } from "@/lib/account-role";
+
+export interface LearnerProfile {
+  age?: number;
+  grade_level?: string;
+  curriculum?: string;
+  language?: string;
+  reading_level?: string;
+  explanation_style?: string;
+}
+
+export async function getOwnLearnerProfile(): Promise<LearnerProfile | null> {
+  const res = await apiFetch(apiUrl("/api/auth/profile/learner-profile"));
+  if (!res.ok) throw new Error("Failed to fetch learner profile");
+  const data = (await res.json()) as {
+    learner_profile?: LearnerProfile | null;
+  };
+  return data.learner_profile ?? null;
+}
+
+export async function setOwnLearnerProfile(
+  profile: LearnerProfile,
+): Promise<LearnerProfile | null> {
+  const res = await apiFetch(apiUrl("/api/auth/profile/learner-profile"), {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(profile),
+  });
+  if (!res.ok) throw new Error("Failed to save learner profile");
+  const data = (await res.json()) as {
+    learner_profile?: LearnerProfile | null;
+  };
+  return data.learner_profile ?? null;
+}
 
 // Fixed set, mirrors GRADE_OPTIONS in deeptutor/api/routers/auth.py — keep
 // both lists in sync if the school-year structure ever changes.
@@ -18,9 +52,12 @@ export const GRADE_OPTIONS = [
 export interface ProfileInfo {
   id: string;
   username: string;
-  role: "admin" | "user";
+  role: AccountRole;
   created_at: string;
   disabled?: boolean;
+  /** True while the account still uses an administrator-assigned password. */
+  must_change_password?: boolean;
+  can_change_password?: boolean;
   /** Avatar marker: "", "icon:<name>:<color>", or "img:<version>". */
   avatar?: string;
   full_name?: string;
@@ -44,9 +81,32 @@ function extractDetail(data: unknown, fallback: string): string {
   return fallback;
 }
 
+/** Change the signed-in user's own password (requires the current one). */
+export async function changeOwnPassword(
+  currentPassword: string,
+  newPassword: string,
+): Promise<void> {
+  const res = await apiFetch(apiUrl("/api/auth/profile/password"), {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      current_password: currentPassword,
+      new_password: newPassword,
+    }),
+  });
+  if (res.ok) return;
+  let data: unknown = null;
+  try {
+    data = await res.json();
+  } catch {
+    // Non-JSON error body: fall through to the generic message.
+  }
+  throw new Error(extractDetail(data, "Failed to change password"));
+}
+
 /** Fetch the signed-in user's own profile. */
 export async function getProfile(): Promise<ProfileInfo> {
-  const res = await apiFetch(apiUrl("/api/v1/auth/profile"));
+  const res = await apiFetch(apiUrl("/api/auth/profile"));
   if (!res.ok) throw new Error("Failed to fetch profile");
   return res.json();
 }
@@ -57,7 +117,7 @@ export async function getProfile(): Promise<ProfileInfo> {
  * `uploadAvatarImage`.
  */
 export async function setAvatarMarker(avatar: string): Promise<string> {
-  const res = await apiFetch(apiUrl("/api/v1/auth/profile"), {
+  const res = await apiFetch(apiUrl("/api/auth/profile"), {
     method: "PUT",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ avatar }),
@@ -78,7 +138,7 @@ export async function setAvatarMarker(avatar: string): Promise<string> {
 export async function updateProfileFields(
   fields: ProfileFieldsUpdate,
 ): Promise<ProfileInfo> {
-  const res = await apiFetch(apiUrl("/api/v1/auth/profile"), {
+  const res = await apiFetch(apiUrl("/api/auth/profile"), {
     method: "PUT",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(fields),
@@ -94,7 +154,7 @@ export async function updateProfileFields(
 export async function uploadAvatarImage(blob: Blob): Promise<string> {
   const form = new FormData();
   form.append("file", blob, "avatar");
-  const res = await apiFetch(apiUrl("/api/v1/auth/profile/avatar"), {
+  const res = await apiFetch(apiUrl("/api/auth/profile/avatar"), {
     method: "PUT",
     body: form,
   });
@@ -108,7 +168,7 @@ export async function uploadAvatarImage(blob: Blob): Promise<string> {
 
 /** Remove the uploaded avatar image and reset the marker. */
 export async function removeAvatarImage(): Promise<void> {
-  const res = await apiFetch(apiUrl("/api/v1/auth/profile/avatar"), {
+  const res = await apiFetch(apiUrl("/api/auth/profile/avatar"), {
     method: "DELETE",
   });
   if (!res.ok) {
@@ -121,6 +181,6 @@ export async function removeAvatarImage(): Promise<void> {
 export function avatarImageUrl(userId: string, marker: string): string {
   const version = marker.startsWith("img:") ? marker.slice(4) : "0";
   return apiUrl(
-    `/api/v1/auth/avatar/${encodeURIComponent(userId)}?v=${encodeURIComponent(version)}`,
+    `/api/auth/avatar/${encodeURIComponent(userId)}?v=${encodeURIComponent(version)}`,
   );
 }

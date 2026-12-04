@@ -1,5 +1,6 @@
 "use client";
 
+import Tooltip from "@/shared/ui/Tooltip";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import dynamic from "next/dynamic";
 import { useTranslation } from "react-i18next";
@@ -58,18 +59,8 @@ export default function EduHubImportModal({
   /** Names of skills already installed locally — shown as "已导入". */
   installedNames?: Set<string>;
 }) {
-  const { i18n } = useTranslation();
-  const lang = i18n.language?.toLowerCase() ?? "";
-  const langKey: "zh" | "en" | "pt-BR" = lang.startsWith("zh")
-    ? "zh"
-    : lang.startsWith("pt")
-      ? "pt-BR"
-      : "en";
-  const tr = useCallback(
-    (cn: string, en: string, pt: string) =>
-      langKey === "zh" ? cn : langKey === "pt-BR" ? pt : en,
-    [langKey],
-  );
+  const { t } = useTranslation();
+  const tr = useCallback((_cn: string, en: string) => t(en), [t]);
 
   const [skills, setSkills] = useState<HubSkillListing[] | null>(null);
   const [webUrl, setWebUrl] = useState<string>(EDUHUB_FALLBACK);
@@ -193,11 +184,7 @@ export default function EduHubImportModal({
               className="shrink-0 text-[var(--muted-foreground)]"
             />
             <h3 className="truncate text-[14px] font-semibold text-[var(--foreground)]">
-              {tr(
-                "从 EduHub 导入技能",
-                "Import skills from EduHub",
-                "Importar habilidades do EduHub",
-              )}
+              {tr("从 EduHub 导入技能", "Import skills from EduHub")}
             </h3>
           </div>
           <div className="flex shrink-0 items-center gap-1">
@@ -208,11 +195,11 @@ export default function EduHubImportModal({
               className="inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-[12px] text-[var(--muted-foreground)] transition-colors hover:bg-[var(--muted)] hover:text-[var(--foreground)]"
             >
               <ExternalLink size={13} />
-              {tr("在 EduHub 打开", "Open EduHub", "Abrir no EduHub")}
+              {tr("在 EduHub 打开", "Open EduHub")}
             </a>
             <button
               onClick={onClose}
-              aria-label={tr("关闭", "Close", "Fechar")}
+              aria-label={tr("关闭", "Close")}
               className="rounded-md p-1.5 text-[var(--muted-foreground)] transition-colors hover:bg-[var(--muted)] hover:text-[var(--foreground)]"
             >
               <X size={16} />
@@ -277,7 +264,7 @@ function ListView({
   query: string;
   installState: Record<string, InstallState>;
   installedLocal: Set<string>;
-  tr: (cn: string, en: string, pt: string) => string;
+  tr: (cn: string, en: string) => string;
   onQueryChange: (q: string) => void;
   onRetry: () => void;
   onOpen: (skill: HubSkillListing) => void;
@@ -295,11 +282,7 @@ function ListView({
           <input
             value={query}
             onChange={(e) => onQueryChange(e.target.value)}
-            placeholder={tr(
-              "搜索技能名称或描述…",
-              "Search skills…",
-              "Buscar habilidades…",
-            )}
+            placeholder={tr("搜索技能名称或描述…", "Search skills…")}
             className="w-full rounded-lg border border-[var(--border)] bg-[var(--card)] py-2 pl-9 pr-3 text-[13px] text-[var(--foreground)] outline-none transition-colors placeholder:text-[var(--muted-foreground)]/70 focus:border-[var(--foreground)]/30"
           />
         </div>
@@ -313,13 +296,7 @@ function ListView({
         ) : error ? (
           <div className="mx-auto max-w-md rounded-lg border border-amber-500/20 bg-amber-500/10 px-4 py-3 text-center text-[12.5px] text-amber-700 dark:text-amber-400">
             <AlertTriangle size={16} className="mx-auto mb-1.5" />
-            <p>
-              {tr(
-                "无法连接 EduHub。",
-                "Couldn't reach EduHub.",
-                "Não foi possível conectar ao EduHub.",
-              )}
-            </p>
+            <p>{tr("无法连接 EduHub。", "Couldn't reach EduHub.")}</p>
             <p className="mt-0.5 break-words text-[11.5px] opacity-80">
               {error}
             </p>
@@ -328,22 +305,14 @@ function ListView({
               className="mt-2.5 inline-flex items-center gap-1.5 rounded-md border border-[var(--border)] bg-[var(--card)] px-3 py-1 text-[12px] font-medium text-[var(--foreground)] transition-colors hover:bg-[var(--muted)]"
             >
               <RefreshCw size={12} />
-              {tr("重试", "Retry", "Tentar novamente")}
+              {tr("重试", "Retry")}
             </button>
           </div>
         ) : skills.length === 0 ? (
           <div className="py-16 text-center text-[13px] text-[var(--muted-foreground)]">
             {total === 0
-              ? tr(
-                  "EduHub 上暂时还没有技能。",
-                  "No skills on EduHub yet.",
-                  "Ainda não há habilidades no EduHub.",
-                )
-              : tr(
-                  "没有匹配的技能。",
-                  "No skills match your search.",
-                  "Nenhuma habilidade corresponde à sua busca.",
-                )}
+              ? tr("EduHub 上暂时还没有技能。", "No skills on EduHub yet.")
+              : tr("没有匹配的技能。", "No skills match your search.")}
           </div>
         ) : (
           <ul className="grid gap-3 sm:grid-cols-2">
@@ -376,80 +345,83 @@ function SkillCard({
   skill: HubSkillListing;
   state?: InstallState;
   installed: boolean;
-  tr: (cn: string, en: string, pt: string) => string;
+  tr: (cn: string, en: string) => string;
   onOpen: () => void;
   onInstall: (slug: string, opts?: { force?: boolean }) => void;
 }) {
   return (
-    <li
-      role="button"
-      tabIndex={0}
-      onClick={onOpen}
-      onKeyDown={(e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          onOpen();
-        }
-      }}
-      title={tr("查看详情", "View details", "Ver detalhes")}
-      className="group relative flex cursor-pointer flex-col rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 shadow-sm transition-all hover:border-[var(--foreground)]/30 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]/40"
-    >
-      <div className="flex items-start gap-2.5">
-        <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[var(--border)]/60 bg-[var(--background)] text-[var(--muted-foreground)]">
-          <Wand2 size={13} strokeWidth={1.6} />
-        </span>
-        <div className="min-w-0 flex-1">
-          <div className="flex items-center gap-1.5">
-            <span className="truncate text-[14px] font-semibold tracking-tight text-[var(--foreground)]">
-              {skill.name}
-            </span>
-            {installed ? (
-              <span className="inline-flex shrink-0 items-center gap-1 rounded-md bg-emerald-500/12 px-1.5 py-0.5 text-[10px] font-medium text-emerald-600 dark:text-emerald-400">
-                <CheckCircle2 size={9} />
-                {tr("已导入", "Installed", "Importado")}
+    <Tooltip label={tr("查看详情", "View details")} as="li" side="top">
+      <div
+        role="button"
+        tabIndex={0}
+        aria-label={`${tr("查看详情", "View details")}: ${skill.name}`}
+        onClick={onOpen}
+        onKeyDown={(e) => {
+          if (e.target !== e.currentTarget) return;
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            onOpen();
+          }
+        }}
+        className="group relative flex h-full cursor-pointer flex-col rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 shadow-sm transition-all hover:border-[var(--foreground)]/30 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]/40"
+      >
+        <div className="flex items-start gap-2.5">
+          <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[var(--border)]/60 bg-[var(--background)] text-[var(--muted-foreground)]">
+            <Wand2 size={13} strokeWidth={1.6} />
+          </span>
+          <div className="min-w-0 flex-1">
+            <div className="flex items-center gap-1.5">
+              <span className="truncate text-[14px] font-semibold tracking-tight text-[var(--foreground)]">
+                {skill.name}
               </span>
+              {installed ? (
+                <span className="inline-flex shrink-0 items-center gap-1 rounded-md bg-emerald-500/12 px-1.5 py-0.5 text-[10px] font-medium text-emerald-600 dark:text-emerald-400">
+                  <CheckCircle2 size={9} />
+                  {tr("已导入", "Installed")}
+                </span>
+              ) : null}
+            </div>
+            {skill.summary ? (
+              <p className="mt-0.5 line-clamp-2 text-[12px] leading-relaxed text-[var(--muted-foreground)]">
+                {skill.summary}
+              </p>
+            ) : (
+              <p className="mt-0.5 text-[12px] italic text-[var(--muted-foreground)]/60">
+                {tr("暂无描述。", "No description.")}
+              </p>
+            )}
+          </div>
+        </div>
+
+        <div className="mt-3 flex items-center justify-between gap-2 pt-2">
+          <div className="flex min-w-0 items-center gap-2.5 text-[11px] text-[var(--muted-foreground)]">
+            <span className="inline-flex items-center gap-1">
+              <Download size={11} />
+              {skill.downloads}
+            </span>
+            <span className="inline-flex items-center gap-1">
+              <Star size={11} />
+              {skill.stars}
+            </span>
+            {skill.owner ? (
+              <span className="truncate">· {skill.owner}</span>
             ) : null}
           </div>
-          {skill.summary ? (
-            <p className="mt-0.5 line-clamp-2 text-[12px] leading-relaxed text-[var(--muted-foreground)]">
-              {skill.summary}
-            </p>
-          ) : (
-            <p className="mt-0.5 text-[12px] italic text-[var(--muted-foreground)]/60">
-              {tr("暂无描述。", "No description.", "Sem descrição.")}
-            </p>
-          )}
+          <InstallButton
+            state={state}
+            installed={installed}
+            tr={tr}
+            onClick={(force) => onInstall(skill.slug, { force })}
+          />
         </div>
-      </div>
 
-      <div className="mt-3 flex items-center justify-between gap-2 pt-2">
-        <div className="flex min-w-0 items-center gap-2.5 text-[11px] text-[var(--muted-foreground)]">
-          <span className="inline-flex items-center gap-1">
-            <Download size={11} />
-            {skill.downloads}
-          </span>
-          <span className="inline-flex items-center gap-1">
-            <Star size={11} />
-            {skill.stars}
-          </span>
-          {skill.owner ? (
-            <span className="truncate">· {skill.owner}</span>
-          ) : null}
-        </div>
-        <InstallButton
-          state={state}
-          installed={installed}
-          tr={tr}
-          onClick={(force) => onInstall(skill.slug, { force })}
-        />
+        {state?.kind === "error" ? (
+          <p className="mt-2 line-clamp-2 text-[11px] text-amber-700 dark:text-amber-400">
+            {state.message}
+          </p>
+        ) : null}
       </div>
-
-      {state?.kind === "error" ? (
-        <p className="mt-2 line-clamp-2 text-[11px] text-amber-700 dark:text-amber-400">
-          {state.message}
-        </p>
-      ) : null}
-    </li>
+    </Tooltip>
   );
 }
 
@@ -474,10 +446,11 @@ function DetailView({
   installState?: InstallState;
   installed: boolean;
   webUrl: string;
-  tr: (cn: string, en: string, pt: string) => string;
+  tr: (cn: string, en: string) => string;
   onBack: () => void;
   onInstall: (slug: string, opts?: { force?: boolean }) => void;
 }) {
+  const { t } = useTranslation();
   const version = detail?.version || skill.version;
   return (
     <>
@@ -487,7 +460,7 @@ function DetailView({
           className="inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-[12.5px] text-[var(--muted-foreground)] transition-colors hover:bg-[var(--muted)] hover:text-[var(--foreground)]"
         >
           <ArrowLeft size={13} />
-          {tr("返回", "Back", "Voltar")}
+          {tr("返回", "Back")}
         </button>
         <div className="flex items-center gap-1.5">
           <a
@@ -497,7 +470,7 @@ function DetailView({
             className="inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-[12px] text-[var(--muted-foreground)] transition-colors hover:bg-[var(--muted)] hover:text-[var(--foreground)]"
           >
             <ExternalLink size={13} />
-            {tr("在 EduHub 查看", "View on EduHub", "Ver no EduHub")}
+            {tr("在 EduHub 查看", "View on EduHub")}
           </a>
           <InstallButton
             state={installState}
@@ -522,7 +495,7 @@ function DetailView({
         <div className="mb-4 flex flex-wrap items-center gap-3 text-[11.5px] text-[var(--muted-foreground)]">
           <span className="inline-flex items-center gap-1">
             <Download size={12} />
-            {skill.downloads} {tr("次下载", "downloads", "downloads")}
+            {t("{{count}} downloads", { count: skill.downloads })}
           </span>
           <span className="inline-flex items-center gap-1">
             <Star size={12} />
@@ -546,8 +519,7 @@ function DetailView({
 
         {installState?.kind === "error" ? (
           <div className="mb-4 rounded-lg border border-amber-500/20 bg-amber-500/10 px-3 py-2 text-[12px] text-amber-700 dark:text-amber-400">
-            {tr("导入失败：", "Import failed: ", "Falha ao importar: ")}
-            {installState.message}
+            {t("Import failed: {{message}}", { message: installState.message })}
           </div>
         ) : null}
 
@@ -579,24 +551,24 @@ function InstallButton({
 }: {
   state?: InstallState;
   installed: boolean;
-  tr: (cn: string, en: string, pt: string) => string;
+  tr: (cn: string, en: string) => string;
   onClick: (force: boolean) => void;
 }) {
   if (state?.kind === "installing") {
     return (
       <span className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-[var(--muted)] px-3 py-1.5 text-[12px] font-medium text-[var(--muted-foreground)]">
         <Loader2 size={12} className="animate-spin" />
-        {tr("下载中…", "Downloading…", "Baixando…")}
+        {tr("下载中…", "Downloading…")}
       </span>
     );
   }
 
   const label =
     state?.kind === "error"
-      ? tr("重试", "Retry", "Tentar novamente")
+      ? tr("重试", "Retry")
       : installed
-        ? tr("重新下载", "Re-download", "Baixar novamente")
-        : tr("下载", "Download", "Baixar");
+        ? tr("重新下载", "Re-download")
+        : tr("下载", "Download");
   const Icon = installed ? RefreshCw : Download;
 
   return (
