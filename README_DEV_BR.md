@@ -155,6 +155,9 @@ foi commitado direto nela por engano.
 
 ## Trazer as atualizações do `main` para dentro da `develop`
 
+> **Não faça este merge direto na `develop`.** Use o roteiro com branch descartável, baseline e
+> testes em [`SYNC_UPSTREAM_BR.md`](SYNC_UPSTREAM_BR.md). Os comandos abaixo mostram só a ideia.
+
 ```bash
 git checkout develop
 git merge main
