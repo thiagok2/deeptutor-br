@@ -28,6 +28,7 @@ aplicação: merge do upstream v1.7.x, em dez/2026.
 | Marca (Meu Tutor EPT) | `web/components/branding/*`, `SidebarShell.tsx` | |
 | Perfil do aluno (nome, série, nascimento, bio) | `identity.py`, `auth.py`, `profile-api.ts`, páginas de registro, perfil e admin | O `_canonical_record` do upstream descarta campos desconhecidos: os 4 campos precisam ser mantidos lá, senão o perfil some na próxima gravação. |
 | Política de `exec` nos pipelines de pergunta e pesquisa | `agents/question/pipeline.py`, `agents/research/pipeline.py` | Guardada por `tests/fork/test_exec_policy_in_pipelines.py`. |
+| Modelo removido não trava conversa | `services/model_selection/stale_fallback.py` + 4 linhas em `services/session/turns/request_preparer.py` | Guardada por `tests/fork/test_stale_llm_selection.py`. |
 | Pin de dependências | `deeptutor/modules/manifests/*.json` | `anthropic>=2,<3` e `opentelemetry-*<1.46` (o FastAPI atual quebra com otel mais novo). |
 
 Testes do upstream que divergem de propósito do fork e foram ajustados: ver
@@ -93,9 +94,8 @@ e conferir `GET /api/auth/status`, `/chat` e os logs.
 
 ## Armadilhas já encontradas
 
-- **Seleção de modelo antiga no navegador** (`Invalid LLM selection: selected
-  profile/model was not found`): acontece depois de recriar a configuração de
-  modelos. Abrir conversa nova, aba anônima ou limpar os dados do site.
+- **Seleção de modelo antiga** (`Invalid LLM selection: selected profile/model
+  was not found`): o fork agora troca sozinho pelo modelo ativo (ver tabela).
 - **Formato de modelos mudou** (`connections` + `profiles`). O modelo antigo não
   foi migrado: reconfigurar em `/settings/quick-setup`.
 - **Chave de API**: a OpenAI mostra a chave uma única vez. Uma chave por

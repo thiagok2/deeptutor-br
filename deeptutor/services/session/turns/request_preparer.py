@@ -545,6 +545,10 @@ class TurnRequestPreparer:
             llm_selection = _llm_selection_dict(raw_llm_selection)
         except ValueError as exc:
             raise RuntimeError(str(exc)) from exc
+        # Fork: a model removed in Settings must not strand old conversations.
+        from deeptutor.services.model_selection.stale_fallback import replace_stale_llm_selection
+
+        llm_selection = replace_stale_llm_selection(llm_selection, preferences.get("llm_selection"))
         from deeptutor.multi_user.model_access import (
             apply_allowed_llm_selection,
             has_capability_access,
