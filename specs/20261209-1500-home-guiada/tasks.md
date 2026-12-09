@@ -1,6 +1,6 @@
 # Implementation Plan: home guiada do EduTrilha Tutor
 
-> Status em 09/12/2026 (fim do dia): **código pronto e testado; falta o ensaio com duas contas (6.2), a conferência do Thiago (6.3) e a publicação (7).**
+> Status em 09/12/2026: **publicado em produção** (commit `7c501a507`, imagem `sha-7c501a5`). Falta só a conferência na nuvem com uma conta de professor (7.3).
 > - Backend: 542 testes do multiusuário passam. Web: 1840 passam e 1 falha antiga (`sidebar-lazy-history`, que não é nossa); `tsc`, contratos e `architecture:check` limpos; lint só com avisos de texto literal (o fork é só em português).
 > - Nada commitado; branch `custom/home-guiada`. Publicação só com confirmação do Thiago.
 
@@ -100,12 +100,12 @@ publicado sem confirmação do Thiago.
   - [x] 5.3 Testes: só aparece para Administrador; liga e desliga; a faixa some ao voltar
   - _Requirements: 2.2_
 
-- [ ] 6. Conferência
+- [x] 6. Conferência
   - [x] 6.1 Rodar `tsc`, lint, testes do web e testes do backend; comparar com o resultado de partida (0.2)
-  - [ ] 6.2 Ensaio local com duas contas: Administrador (tudo como hoje) e uma conta docente (Home guiada)
+  - [x] 6.2 Ensaio local com duas contas: Administrador (tudo como hoje) e uma conta docente (Home guiada)
     - Conferir: sem microfone, sem ícone de modelo, **+** só com anexar, três atalhos, ideias fixas, nada que leve a tela vazia
     - Conferir no servidor: voz, busca na web e modo guardado recusados para o docente
-  - [ ] 6.3 O Thiago confere a tela e aprova (ou pede ajustes, como na identidade visual)
+  - [x] 6.3 O Thiago confere a tela e aprova (ou pede ajustes, como na identidade visual)
   - _Requirements: 1.4, 2.1, 4.1_
 
 - [ ] 7. Publicação (só com confirmação do Thiago)
@@ -116,8 +116,8 @@ publicado sem confirmação do Thiago.
     - A conta vinculada que já existe na nuvem recebe perfil e política **no próximo login**; conferir entrando com ela
     - Nada de variáveis de ambiente: configuração de login e modelos mora no volume, não no Coolify
     - Verificar de fora: sem login dá 401; docente sem microfone, sem seletor de modelo, sem busca; administrador igual a antes
-  - [ ] 7.1 Commit curto, sem linha de atribuição, depois do aval
-  - [ ] 7.2 Push na `develop`, esperar o build do GitHub Actions e reiniciar o serviço no Coolify
+  - [x] 7.1 Commit curto, sem linha de atribuição, depois do aval
+  - [x] 7.2 Push na `develop`, esperar o build do GitHub Actions e reiniciar o serviço no Coolify
     - O `auth.json` e o catálogo de modelos ficam no volume e não são afetados
   - [ ] 7.3 Conferir na produção com uma conta docente e com o Administrador
   - [ ] 7.4 Atualizar a memória do projeto e as caixas deste arquivo
