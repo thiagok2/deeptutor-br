@@ -22,6 +22,8 @@ import { BookPermissionEditor } from "@/features/multi-user/components/BookPermi
 import { LearnerProfileEditor } from "@/features/multi-user/components/LearnerProfileEditor";
 import { GuardianRelationshipsEditor } from "@/features/multi-user/components/GuardianRelationshipsEditor";
 import { UserAvatar } from "@/components/UserAvatar";
+import { DisableAccountButton } from "@/features/edutrilha/DisableAccountButton";
+import { displayName } from "@/features/edutrilha/display-name";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { filterUsersByQuery } from "@/lib/admin-users";
 import { accountRoleLabelKey } from "@/lib/account-role";
@@ -544,7 +546,7 @@ export default function AdminUsersPage() {
                             disabled={isSelf}
                             onChange={() => toggleSelectedUsername(user.username)}
                             aria-label={t("Select {{username}}", {
-                              username: user.username,
+                              username: displayName(user),
                             })}
                             className="h-4 w-4 rounded border-[var(--border)] accent-[var(--foreground)] disabled:opacity-30"
                           />
@@ -552,14 +554,19 @@ export default function AdminUsersPage() {
                         <td className="px-5 py-3">
                           <div className="flex items-center gap-3">
                             <UserAvatar
-                              username={user.username}
+                              username={displayName(user)}
                               userId={user.id}
                               avatar={user.avatar}
                               role={user.role}
                               size={32}
                             />
                             <span className="min-w-0 truncate font-medium text-[var(--foreground)]">
-                              {user.username}
+                              {displayName(user)}
+                              {user.disabled && (
+                                <span className="ml-2 text-xs font-normal text-red-500">
+                                  {t("Deactivated")}
+                                </span>
+                              )}
                               {isSelf && (
                                 <span className="ml-2 text-xs font-normal text-[var(--muted-foreground)]">
                                   {t("(you)")}
@@ -621,9 +628,11 @@ export default function AdminUsersPage() {
                             <Tooltip label={
                                 isSelf
                                   ? t("Cannot change your own role")
-                                  : user.role === "admin"
-                                    ? t("Demote to user")
-                                    : t("Promote to admin")
+                                  : user.linked
+                                    ? t("Role is set in EduTrilha")
+                                    : user.role === "admin"
+                                      ? t("Demote to user")
+                                      : t("Promote to admin")
                               } side="top">
                               <button
                                 onClick={() =>
@@ -632,13 +641,15 @@ export default function AdminUsersPage() {
                                     user,
                                   })
                                 }
-                                disabled={isSelf}
+                                disabled={isSelf || user.linked}
                                 aria-label={
                                   isSelf
                                     ? t("Cannot change your own role")
-                                    : user.role === "admin"
-                                      ? t("Demote to user")
-                                      : t("Promote to admin")
+                                    : user.linked
+                                      ? t("Role is set in EduTrilha")
+                                      : user.role === "admin"
+                                        ? t("Demote to user")
+                                        : t("Promote to admin")
                                 }
                                 className="rounded-lg p-1.5 text-[var(--muted-foreground)]
                                          hover:bg-[var(--background)] hover:text-[var(--foreground)]
@@ -651,11 +662,27 @@ export default function AdminUsersPage() {
                                 )}
                               </button>
                             </Tooltip>
+                            <DisableAccountButton
+                              username={user.username}
+                              name={displayName(user)}
+                              disabled={Boolean(user.disabled)}
+                              isSelf={isSelf}
+                              onError={setActionError}
+                              onChange={(disabled) =>
+                                setUsers((prev) =>
+                                  prev.map((u) =>
+                                    u.username === user.username
+                                      ? { ...u, disabled }
+                                      : u,
+                                  ),
+                                )
+                              }
+                            />
                             <Tooltip label={
                                 isSelf
                                   ? t("Cannot delete your own account")
                                   : t("Delete {{username}}", {
-                                      username: user.username,
+                                      username: displayName(user),
                                     })
                               } side="top">
                               <button
@@ -667,7 +694,7 @@ export default function AdminUsersPage() {
                                   isSelf
                                     ? t("Cannot delete your own account")
                                     : t("Delete {{username}}", {
-                                        username: user.username,
+                                        username: displayName(user),
                                       })
                                 }
                                 className="rounded-lg p-1.5 text-[var(--muted-foreground)]
@@ -749,7 +776,7 @@ export default function AdminUsersPage() {
           <>
             <div className="flex items-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--background)]/50 px-3 py-2.5">
               <UserAvatar
-                username={confirmTarget.user.username}
+                username={displayName(confirmTarget.user)}
                 userId={confirmTarget.user.id}
                 avatar={confirmTarget.user.avatar}
                 role={confirmTarget.user.role}
@@ -757,7 +784,7 @@ export default function AdminUsersPage() {
               />
               <div className="min-w-0">
                 <p className="truncate text-sm font-medium text-[var(--foreground)]">
-                  {confirmTarget.user.username}
+                  {displayName(confirmTarget.user)}
                 </p>
                 <p className="text-xs text-[var(--muted-foreground)]">
                   {t("{{role}} · joined {{date}}", {

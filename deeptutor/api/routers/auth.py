@@ -36,6 +36,8 @@ from deeptutor.services.config import load_auth_settings
 _SECURE = bool(load_auth_settings()["cookie_secure"])
 _SAMESITE = "none" if _SECURE else "lax"
 
+from deeptutor.edutrilha.auth import is_linked, set_disabled
+from deeptutor.edutrilha.login import sign_in
 from deeptutor.multi_user.audit import log_admin_action, log_usage
 from deeptutor.multi_user.context import (
     reset_current_user,
@@ -385,6 +387,12 @@ class AdminResetPasswordRequest(BaseModel):
         return v
 
 
+class SetDisabledRequest(BaseModel):
+    """Fork (EduTrilha): desativar ou reativar uma conta."""
+
+    disabled: bool
+
+
 class SetRoleRequest(BaseModel):
     """Payload for the PUT /users/{username}/role endpoint."""
 
@@ -444,6 +452,8 @@ class AuthStatusResponse(BaseModel):
     avatar: str = ""
     preset: AccountPreset | None = None
     learning_policy: dict | None = None
+    # Fork (EduTrilha): nome da pessoa quando o usuário é um identificador técnico.
+    display_name: str | None = None
 
 
 class UserInfo(BaseModel):
@@ -454,6 +464,7 @@ class UserInfo(BaseModel):
     role: str
     created_at: str
     disabled: bool = False
+    linked: bool = False
     avatar: str = ""
     preset: AccountPreset = "standard"
     must_change_password: bool = False
@@ -1013,8 +1024,11 @@ async def auth_status(
     avatar = ""
     preset: AccountPreset | None = None
     learning_policy = None
+    display_name: str | None = None
     if payload is not None:
         info = get_user_info(payload.username)
+        if info and info.get("linked"):
+            display_name = str(info.get("full_name") or "") or None
         if info:
             avatar = str(info.get("avatar") or "")
             raw_preset = str(info.get("preset") or "standard")
@@ -1043,6 +1057,7 @@ async def auth_status(
         avatar=avatar,
         preset=preset,
         learning_policy=learning_policy,
+        display_name=display_name,
     )
 
 
@@ -1076,7 +1091,8 @@ async def login(body: LoginRequest, request: Request, response: Response) -> dic
         }
 
     # Standard JWT + bcrypt mode
-    result = authenticate(body.username, body.password)
+    # Fork (EduTrilha): CPF é conferido pelo EduTrilha; o resto, aqui, com limite.
+    result = await sign_in(body.username, body.password, request, local=authenticate)
     if not result:
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
@@ -1497,7 +1513,8 @@ async def get_profile(
             role=current.role,
             created_at="",
         )
-    return UserInfo(**info, can_change_password=not POCKETBASE_ENABLED)
+    # Fork (EduTrilha): quem vem do EduTrilha troca a senha lá.
+    return UserInfo(**info, can_change_password=not (POCKETBASE_ENABLED or info.get("linked")))
 
 
 @router.put("/profile")
@@ -1649,6 +1666,15 @@ def _require_local_password_auth() -> None:
         )
 
 
+def _refuse_linked_password(record: dict | None) -> None:
+    """Fork (EduTrilha): conta vinculada não tem senha aqui."""
+    if is_linked(record):
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Esta conta troca a senha no EduTrilha.",
+        )
+
+
 @router.put("/profile/password", status_code=status.HTTP_200_OK)
 async def change_password(
     body: ChangePasswordRequest,
@@ -1671,6 +1697,7 @@ async def change_password(
     record = get_user(current.username)
     if record is None:
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="User not found")
+    _refuse_linked_password(record)
 
     if not verify_password(body.current_password, record.get("hash", "")):
         raise HTTPException(
@@ -2179,6 +2206,29 @@ async def batch_remove_users(
     }
 
 
+@router.put("/users/{username}/disabled", status_code=status.HTTP_200_OK)
+async def update_user_disabled(
+    username: str,
+    body: SetDisabledRequest,
+    current: TokenPayload = Depends(require_admin),
+) -> dict:
+    """Fork (EduTrilha): desativa ou reativa uma conta. Vale no próximo pedido."""
+    if current and username == current.username:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="You cannot disable your own account",
+        )
+    if not set_disabled(username, body.disabled):
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="User not found")
+    logger.info(
+        "Admin '%s' set '%s' disabled=%s",
+        current.username if current else "local",
+        username,
+        body.disabled,
+    )
+    return {"ok": True, "username": username, "disabled": body.disabled}
+
+
 @router.put("/users/{username}/role", status_code=status.HTTP_200_OK)
 async def update_user_role(
     username: str,
@@ -2215,10 +2265,11 @@ async def admin_reset_password(
     """
     _require_local_password_auth()
 
-    from deeptutor.multi_user.identity import set_must_change_password
+    from deeptutor.multi_user.identity import get_user, set_must_change_password
     from deeptutor.multi_user.identity import set_password as _set_password
     from deeptutor.services.auth import hash_password
 
+    _refuse_linked_password(get_user(username))
     if _set_password(username, hash_password(body.new_password)) is None:
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="User not found")
 

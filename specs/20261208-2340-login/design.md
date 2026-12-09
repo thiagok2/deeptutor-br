@@ -33,7 +33,10 @@ validado por assinatura porque chega direto do EduTrilha, na resposta HTTPS.
 |---|---|
 | `deeptutor/edutrilha/auth.py` (novo) | chama o EduTrilha e traduz a resposta em pessoa autorizada ou motivo de recusa |
 | `deeptutor/edutrilha/throttle.py` (novo) | limite de tentativas das contas locais |
-| `deeptutor/api/routers/auth.py` | no `/login`, escolhe o caminho; rota nova para desativar e reativar conta; confere a conta a cada pedido |
+| `deeptutor/edutrilha/login.py` (novo) | escolhe entre CPF e conta local |
+| `deeptutor/edutrilha/session.py` (novo) | diz se a conta da sessão ainda vale e qual o papel |
+| `deeptutor/api/routers/auth.py` | `/login` chama o módulo; rota nova para desativar e reativar; nome no status da sessão |
+| `deeptutor/services/auth.py` | confere a conta ao ler a sessão |
 | `deeptutor/multi_user/identity.py` | campo `edutrilha_id`, preservado nas duas funções que regravam o registro |
 | `deeptutor/services/config/runtime_settings.py` | opção `edutrilha_url` (variável `EDUTRILHA_URL`) |
 | `web/app/(auth)/login/page.tsx` | campo "CPF ou e-mail"; sem o link de cadastro |
@@ -66,6 +69,14 @@ A cada pedido autenticado, o Tutor confere no cadastro (já lido hoje a cada
 pedido) se a conta existe, não está desativada e qual é o papel atual. O papel
 do cadastro vale mais que o do token.
 
+A conferência é feita na leitura do token, então vale para pedidos HTTP e para a
+abertura de WebSocket. Uma conexão WebSocket que já estava aberta não é cortada
+ao desativar a conta; ela cai na reconexão.
+
+Na tela de usuários, o papel de uma conta vinculada não pode ser alterado: ele
+vem do EduTrilha e é regravado a cada login. Para tirar o acesso de alguém,
+desativa-se a conta; apagar não basta, porque o próximo login a recria.
+
 ## Error Handling
 
 | Situação | Resposta | Mensagem |
@@ -83,7 +94,7 @@ do cadastro vale mais que o do token.
 - `edutrilha_url` precisa começar com `https://`, salvo `localhost` no desenvolvimento. Redirecionamentos não são seguidos.
 - CPF, senha e token do EduTrilha não vão para log nem para disco.
 - O Tutor envia o endereço da pessoa em `X-Forwarded-For`, para o limite por origem do EduTrilha não somar todos os professores.
-- Limite local: 5 erros em 15 minutos, por conta e por origem, em memória (um processo).
+- Limite local: 5 erros em 15 minutos, por conta e por origem, em memória (um processo). A origem só conta quando o endereço real da pessoa é conhecido, para não somar todos atrás do mesmo proxy.
 
 ## Publicação
 

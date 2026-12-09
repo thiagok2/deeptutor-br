@@ -37,6 +37,8 @@ def _handoff_client(
     monkeypatch.setattr(auth_service, "AUTH_ENABLED", True)
     monkeypatch.setattr(auth_service, "AUTH_SECRET", "test-secret")
     monkeypatch.setattr(auth_service, "TOKEN_EXPIRE_HOURS", 24)
+    # Fork (EduTrilha): o token do teste é de uma conta que não está no cadastro.
+    monkeypatch.setattr(auth_service, "current_role", lambda *_: "user")
     monkeypatch.setattr(auth_router, "AUTH_ENABLED", True)
     monkeypatch.setattr(auth_router, "POCKETBASE_ENABLED", pocketbase)
     monkeypatch.setattr(auth_router, "PRIVATE_LOGIN_HOSTS", frozenset({"private.example:8443"}))

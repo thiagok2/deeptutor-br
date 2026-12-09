@@ -2992,5 +2992,13 @@
   "Grade / Year": "Série/Ano",
   "Date of birth": "Data de nascimento",
   "Morning — let's learn something.": "Bom dia vamos melhorar seu conhecimento!",
-  "DeepTutor Admin · User Management": "Administração do Meu Tutor EPT · Gerenciamento de Usuários"
+  "DeepTutor Admin · User Management": "Administração do Meu Tutor EPT · Gerenciamento de Usuários",
+  "CPF or email": "CPF ou e-mail",
+  "Incorrect username or password": "Usuário ou senha inválidos",
+  "Could not reach the server": "Não foi possível falar com o servidor",
+  "Deactivate {{name}}": "Desativar {{name}}",
+  "Reactivate {{name}}": "Reativar {{name}}",
+  "Deactivated": "Desativada",
+  "Failed to update the account": "Não foi possível atualizar a conta",
+  "Role is set in EduTrilha": "O papel é definido no EduTrilha"
 }

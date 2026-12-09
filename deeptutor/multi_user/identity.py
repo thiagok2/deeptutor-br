@@ -98,6 +98,9 @@ def _canonical_record(
     }
     if "book_permission" in value:
         record["book_permission"] = canonical_book_permission(value.get("book_permission"))
+    # Fork (EduTrilha): vínculo da conta; precisa sobreviver à regravação.
+    if value.get("edutrilha_id"):
+        record["edutrilha_id"] = str(value["edutrilha_id"])
     if "learner_profile" in value:
         record["learner_profile"] = normalize_profile(value.get("learner_profile"))
     return record
@@ -382,6 +385,8 @@ def save_user(
             "grade": str(existing.get("grade") or ""),
             "birth_date": str(existing.get("birth_date") or ""),
         }
+        if existing.get("edutrilha_id"):
+            record["edutrilha_id"] = existing["edutrilha_id"]
         users[username] = record
         _write_users(users)
     return record
@@ -394,6 +399,7 @@ def public_user_info(username: str, record: dict[str, Any]) -> dict[str, Any]:
         "role": record.get("role", "user"),
         "created_at": record.get("created_at", ""),
         "disabled": bool(record.get("disabled", False)),
+        "linked": bool(record.get("edutrilha_id")),
         "avatar": str(record.get("avatar") or ""),
         "preset": str(record.get("preset") or "standard"),
         "must_change_password": bool(record.get("must_change_password", False)),

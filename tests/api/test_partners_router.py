@@ -377,6 +377,8 @@ class TestChannelOnboarding:
         # route from a merely authenticated one.
         monkeypatch.setattr(auth_service, "AUTH_SECRET", "test-secret")
         monkeypatch.setattr(auth_service, "POCKETBASE_ENABLED", False)
+        # Fork (EduTrilha): o token do teste é de uma conta que não está no cadastro.
+        monkeypatch.setattr(auth_service, "current_role", lambda *_: "user")
         token = auth_service.create_token("not-an-admin", role="user", user_id="u-1")
         # No context manager: this must not run the app's lifespan.
         client = TestClient(api_main.app)

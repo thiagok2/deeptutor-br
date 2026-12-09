@@ -28,6 +28,7 @@ from datetime import datetime, timedelta, timezone
 import logging
 from typing import Any
 
+from deeptutor.edutrilha.session import current_role
 from deeptutor.multi_user.models import AccountPreset, Role
 from deeptutor.services.config import load_auth_settings, load_integrations_settings
 
@@ -334,9 +335,13 @@ def decode_token(token: str) -> TokenPayload | None:
                 device_session_nonce,
             ):
                 return None
+        # Fork (EduTrilha): a sessão vale enquanto a conta valer, com o papel atual.
+        role = current_role(_load_users(), str(username), user_id)
+        if role is None:
+            return None
         return TokenPayload(
             username=username,
-            role=payload.get("role", "user"),
+            role=role,
             user_id=user_id,
             device_credential_id=device_credential_id,
             device_session_nonce=device_session_nonce,
@@ -432,6 +437,9 @@ def authenticate(username: str, password: str) -> TokenPayload | None:
 
     record = users.get(username)
     if not record:
+        return None
+    # Fork (EduTrilha): conta desativada não entra, e conta vinculada só pelo EduTrilha.
+    if isinstance(record, dict) and (record.get("disabled") or record.get("edutrilha_id")):
         return None
 
     hashed = record.get("hash", "") if isinstance(record, dict) else record

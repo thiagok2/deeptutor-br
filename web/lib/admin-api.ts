@@ -9,6 +9,9 @@ export interface UserRecord {
   role: AccountRole;
   created_at: string;
   disabled?: boolean;
+  /** Fork (EduTrilha): conta vinculada e o nome da pessoa. */
+  linked?: boolean;
+  full_name?: string;
   /** Avatar marker: "", "icon:<name>:<color>", or "img:<version>". */
   avatar?: string;
   preset?: AccountPreset;

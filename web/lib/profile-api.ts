@@ -64,6 +64,8 @@ export interface ProfileInfo {
   bio?: string;
   grade?: string;
   birth_date?: string;
+  /** Fork (EduTrilha): conta vinculada. */
+  linked?: boolean;
 }
 
 export interface ProfileFieldsUpdate {

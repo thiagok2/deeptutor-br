@@ -16,6 +16,8 @@ export interface AuthStatus {
   authenticated: boolean;
   user_id?: string;
   username?: string;
+  /** Fork (EduTrilha): nome da pessoa em contas vinculadas. */
+  display_name?: string | null;
   role?: string;
   is_admin?: boolean;
   /** Server-side account preset; null for identities without a local account. */

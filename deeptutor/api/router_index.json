@@ -1,5 +1,5 @@
 {
-  "fingerprint": "5556d9610c30587f6ebfec9097279150051f75681c571b27cbf13f0502e35a6d",
+  "fingerprint": "43ac0ccff65d8fe025ebc4e9ce27d12122a3a9c39d9c19a8688354b27d90efef",
   "routers": {
     "deeptutor.api.routers.auth:router": [
       {
@@ -232,6 +232,14 @@
         "kind": "http",
         "methods": [
           "POST"
+        ]
+      },
+      {
+        "path": "/users/{username}/disabled",
+        "name": "update_user_disabled",
+        "kind": "http",
+        "methods": [
+          "PUT"
         ]
       },
       {

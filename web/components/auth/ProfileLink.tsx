@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { useTranslation } from "react-i18next";
 import { fetchAuthStatus, type AuthStatus } from "@/lib/auth";
 import { UserAvatar } from "@/components/UserAvatar";
+import { displayName } from "@/features/edutrilha/display-name";
 import Tooltip from "@/shared/ui/Tooltip";
 
 interface ProfileLinkProps {
@@ -29,7 +30,7 @@ export function ProfileLink({ collapsed = false }: ProfileLinkProps) {
   const active = pathname.startsWith("/profile");
   const avatar = (
     <UserAvatar
-      username={status.username}
+      username={displayName(status)}
       userId={status.user_id}
       avatar={status.avatar}
       role={status.role}
@@ -40,7 +41,7 @@ export function ProfileLink({ collapsed = false }: ProfileLinkProps) {
 
   if (collapsed) {
     return (
-      <Tooltip label={`${t("My profile")} — ${status.username}`} side="right">
+      <Tooltip label={`${t("My profile")} — ${displayName(status)}`} side="right">
         <Link
           href="/profile"
           className={`rounded-lg p-2 transition-colors
@@ -69,7 +70,7 @@ export function ProfileLink({ collapsed = false }: ProfileLinkProps) {
           }`}
       >
         {avatar}
-        <span className="truncate">{status.username}</span>
+        <span className="truncate">{displayName(status)}</span>
       </Link>
     </Tooltip>
   );

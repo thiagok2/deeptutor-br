@@ -266,10 +266,14 @@ export interface paths {
     readonly get: operations["get_profile_api_auth_profile_get"];
     /**
      * Update Profile
-     * @description Update the current user's own avatar marker (icon choice or reset).
+     * @description Partial update of the current user's own profile.
      *
-     *     Only the validated ``icon:<name>:<color>`` form (or empty string) is
-     *     accepted here; ``img:`` markers are owned by the upload endpoint.
+     *     Every field in ``body`` is optional; only the ones explicitly provided
+     *     (non-``None``) are changed. ``avatar`` keeps its original semantics —
+     *     only the validated ``icon:<name>:<color>`` form (or empty string) is
+     *     accepted here, and setting it drops any previously uploaded image
+     *     (``img:`` markers are owned by the upload endpoint). The four extended
+     *     fields (full_name/bio/grade/birth_date) are plain self-service text.
      */
     readonly put: operations["update_profile_api_auth_profile_put"];
     readonly post?: never;
@@ -501,6 +505,26 @@ export interface paths {
      * @description Delete a user. Admins cannot delete their own account.
      */
     readonly delete: operations["remove_user_api_auth_users__username__delete"];
+    readonly options?: never;
+    readonly head?: never;
+    readonly patch?: never;
+    readonly trace?: never;
+  };
+  readonly "/api/auth/users/{username}/disabled": {
+    readonly parameters: {
+      readonly query?: never;
+      readonly header?: never;
+      readonly path?: never;
+      readonly cookie?: never;
+    };
+    readonly get?: never;
+    /**
+     * Update User Disabled
+     * @description Fork (EduTrilha): desativa ou reativa uma conta. Vale no próximo pedido.
+     */
+    readonly put: operations["update_user_disabled_api_auth_users__username__disabled_put"];
+    readonly post?: never;
+    readonly delete?: never;
     readonly options?: never;
     readonly head?: never;
     readonly patch?: never;
@@ -12343,6 +12367,14 @@ export interface components {
      *     A preset configures an ordinary account; it never becomes a third role.
      */
     readonly AdminCreateUserRequest: {
+      /** Bio */
+      readonly bio?: string | null;
+      /** Birth Date */
+      readonly birth_date?: string | null;
+      /** Full Name */
+      readonly full_name?: string | null;
+      /** Grade */
+      readonly grade?: string | null;
       /** Password */
       readonly password: string;
       /**
@@ -12615,6 +12647,8 @@ export interface components {
        * @default
        */
       readonly avatar: string;
+      /** Display Name */
+      readonly display_name?: string | null;
       /** Enabled */
       readonly enabled: boolean;
       /**
@@ -12720,10 +12754,7 @@ export interface components {
     };
     /** Body_admin_import_users_api_auth_users_import_post */
     readonly Body_admin_import_users_api_auth_users_import_post: {
-      /**
-       * File
-       * Format: binary
-       */
+      /** File */
       readonly file: string;
     };
     /** Body_create_knowledge_base_api_knowledge_bases_post */
@@ -12767,18 +12798,12 @@ export interface components {
     };
     /** Body_import_docx_api_documents_import_docx_post */
     readonly Body_import_docx_api_documents_import_docx_post: {
-      /**
-       * File
-       * Format: binary
-       */
+      /** File */
       readonly file: string;
     };
     /** Body_import_preview_api_question_notebook_practice_import_preview_post */
     readonly Body_import_preview_api_question_notebook_practice_import_preview_post: {
-      /**
-       * File
-       * Format: binary
-       */
+      /** File */
       readonly file: string;
       /**
        * Target
@@ -12789,17 +12814,13 @@ export interface components {
     };
     /** Body_import_visualizer_api_visualizers_import_post */
     readonly Body_import_visualizer_api_visualizers_import_post: {
-      /**
-       * File
-       * Format: binary
-       */
+      /** File */
       readonly file: string;
     };
     /** Body_library_add */
     readonly Body_library_add: {
       /**
        * File
-       * Format: binary
        * @description Raw file bytes
        */
       readonly file: string;
@@ -12821,10 +12842,7 @@ export interface components {
     };
     /** Body_preview_office_upload_api_file_preview_pdf_post */
     readonly Body_preview_office_upload_api_file_preview_pdf_post: {
-      /**
-       * File
-       * Format: binary
-       */
+      /** File */
       readonly file: string;
     };
     /** Body_reindex_knowledge_base_api_knowledge_bases__kb_name__reindex_post */
@@ -12847,20 +12865,14 @@ export interface components {
     };
     /** Body_speech_to_text_api_voice_stt_post */
     readonly Body_speech_to_text_api_voice_stt_post: {
-      /**
-       * File
-       * Format: binary
-       */
+      /** File */
       readonly file: string;
       /** Language */
       readonly language?: string | null;
     };
     /** Body_upload_avatar_api_auth_profile_avatar_put */
     readonly Body_upload_avatar_api_auth_profile_avatar_put: {
-      /**
-       * File
-       * Format: binary
-       */
+      /** File */
       readonly file: string;
     };
     /** Body_upload_files_api_knowledge_bases__kb_name__upload_post */
@@ -12881,18 +12893,12 @@ export interface components {
     };
     /** Body_upload_material_api_reading_materials_post */
     readonly Body_upload_material_api_reading_materials_post: {
-      /**
-       * File
-       * Format: binary
-       */
+      /** File */
       readonly file: string;
     };
     /** Body_upload_note_asset_api_documents__doc_id__assets_post */
     readonly Body_upload_note_asset_api_documents__doc_id__assets_post: {
-      /**
-       * File
-       * Format: binary
-       */
+      /** File */
       readonly file: string;
     };
     /** BookEdit */
@@ -17200,9 +17206,21 @@ export interface components {
     };
     /**
      * RegisterRequest
-     * @description Payload for the POST /register endpoint.
+     * @description Payload for the POST /register and POST /users (admin-create) endpoints.
+     *
+     *     The profile fields (fork) are optional on both: a bootstrap admin usually
+     *     skips them, while an admin creating a student account can fill them in on
+     *     the spot instead of the student visiting their own Profile page later.
      */
     readonly RegisterRequest: {
+      /** Bio */
+      readonly bio?: string | null;
+      /** Birth Date */
+      readonly birth_date?: string | null;
+      /** Full Name */
+      readonly full_name?: string | null;
+      /** Grade */
+      readonly grade?: string | null;
       /** Password */
       readonly password: string;
       /** Username */
@@ -17667,6 +17685,14 @@ export interface components {
       readonly task_ids?: readonly string[];
       /** Workspace Id */
       readonly workspace_id: string;
+    };
+    /**
+     * SetDisabledRequest
+     * @description Fork (EduTrilha): desativar ou reativar uma conta.
+     */
+    readonly SetDisabledRequest: {
+      /** Disabled */
+      readonly disabled: boolean;
     };
     /**
      * SetRoleRequest
@@ -18820,10 +18846,21 @@ export interface components {
     /**
      * UpdateProfileRequest
      * @description Payload for the PUT /profile endpoint.
+     *
+     *     Every field is optional — a partial update: only fields explicitly
+     *     provided (non-``None``) are changed.
      */
     readonly UpdateProfileRequest: {
       /** Avatar */
-      readonly avatar: string;
+      readonly avatar?: string | null;
+      /** Bio */
+      readonly bio?: string | null;
+      /** Birth Date */
+      readonly birth_date?: string | null;
+      /** Full Name */
+      readonly full_name?: string | null;
+      /** Grade */
+      readonly grade?: string | null;
     };
     /**
      * UpdateRecordRequest
@@ -19139,6 +19176,16 @@ export interface components {
        */
       readonly avatar: string;
       /**
+       * Bio
+       * @default
+       */
+      readonly bio: string;
+      /**
+       * Birth Date
+       * @default
+       */
+      readonly birth_date: string;
+      /**
        * Can Change Password
        * @default false
        */
@@ -19151,10 +19198,25 @@ export interface components {
        */
       readonly disabled: boolean;
       /**
+       * Full Name
+       * @default
+       */
+      readonly full_name: string;
+      /**
+       * Grade
+       * @default
+       */
+      readonly grade: string;
+      /**
        * Id
        * @default
        */
       readonly id: string;
+      /**
+       * Linked
+       * @default false
+       */
+      readonly linked: boolean;
       /**
        * Must Change Password
        * @default false
@@ -19975,6 +20037,8 @@ export type SchemaSessionStoreCapabilities =
   components["schemas"]["SessionStoreCapabilities"];
 export type SchemaSessionSummary = components["schemas"]["SessionSummary"];
 export type SchemaSessionTaskLinks = components["schemas"]["SessionTaskLinks"];
+export type SchemaSetDisabledRequest =
+  components["schemas"]["SetDisabledRequest"];
 export type SchemaSetRoleRequest = components["schemas"]["SetRoleRequest"];
 export type SchemaSetSessionModeRequest =
   components["schemas"]["SetSessionModeRequest"];
@@ -21066,6 +21130,47 @@ export interface operations {
       };
     };
     readonly requestBody?: never;
+    readonly responses: {
+      /** @description Successful Response */
+      readonly 200: {
+        headers: {
+          readonly [name: string]: unknown;
+        };
+        content: {
+          readonly "application/json": {
+            readonly [key: string]: unknown;
+          };
+        };
+      };
+      /** @description Validation Error */
+      readonly 422: {
+        headers: {
+          readonly [name: string]: unknown;
+        };
+        content: {
+          readonly "application/json": components["schemas"]["HTTPValidationError"];
+        };
+      };
+    };
+  };
+  readonly update_user_disabled_api_auth_users__username__disabled_put: {
+    readonly parameters: {
+      readonly query?: never;
+      readonly header?: {
+        readonly Authorization?: string | null;
+      };
+      readonly path: {
+        readonly username: string;
+      };
+      readonly cookie?: {
+        readonly dt_token?: string | null;
+      };
+    };
+    readonly requestBody: {
+      readonly content: {
+        readonly "application/json": components["schemas"]["SetDisabledRequest"];
+      };
+    };
     readonly responses: {
       /** @description Successful Response */
       readonly 200: {

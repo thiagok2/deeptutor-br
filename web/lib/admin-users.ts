@@ -5,13 +5,18 @@
  * Generic over `{ username }` (rather than importing UserRecord) so the
  * module stays alias-free and loadable by the node unit tests.
  */
-export function filterUsersByQuery<T extends { username: string }>(
+export function filterUsersByQuery<
+  T extends { username: string; linked?: boolean; full_name?: string },
+>(
   users: T[],
   query: string,
 ): T[] {
   const normalized = query.trim().toLowerCase();
   if (!normalized) return users;
-  return users.filter((user) =>
-    user.username.toLowerCase().includes(normalized),
+  return users.filter(
+    (user) =>
+      user.username.toLowerCase().includes(normalized) ||
+      // Fork (EduTrilha): conta vinculada é procurada pelo nome da pessoa.
+      (user.linked && user.full_name?.toLowerCase().includes(normalized)),
   );
 }

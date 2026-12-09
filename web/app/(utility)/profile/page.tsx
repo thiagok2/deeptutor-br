@@ -26,6 +26,7 @@ import {
   fallbackAvatarFor,
   UserAvatar,
 } from "@/components/UserAvatar";
+import { displayName } from "@/features/edutrilha/display-name";
 import { parseAvatarMarker } from "@/lib/avatar";
 import { formatDate, type Language } from "@/lib/datetime";
 import { normalizeLanguage } from "@/i18n/languages";
@@ -325,7 +326,7 @@ export default function ProfilePage() {
             <div className="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-6 shadow-sm">
               <div className="flex items-center gap-5">
                 <UserAvatar
-                  username={profile.username}
+                  username={displayName(profile)}
                   userId={profile.id}
                   avatar={profile.avatar}
                   role={profile.role}
@@ -334,7 +335,7 @@ export default function ProfilePage() {
                 <div className="min-w-0">
                   <div className="flex items-center gap-2.5">
                     <span className="truncate text-lg font-semibold text-[var(--foreground)]">
-                      {profile.username}
+                      {displayName(profile)}
                     </span>
                     <span
                       className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium ${
