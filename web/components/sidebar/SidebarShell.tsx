@@ -304,7 +304,7 @@ export function SidebarShell({
         {/* The open sidebar's header, stood on end: the workspace (with its
             menu of settings and account), the way back out, then search. */}
         {bodySlot ? (
-          <Link href={brandHref} prefetch={false} aria-label="Meu Tutor EPT" className="dt-rail-brand">
+          <Link href={brandHref} prefetch={false} aria-label="EduTrilha Tutor" className="dt-rail-brand">
             <LogoMark size={22} />
           </Link>
         ) : (

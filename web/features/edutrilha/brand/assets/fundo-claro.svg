@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMax slice">
+  <!-- Fundo claro do Tutor: o brilho e as ondas do login do EduTrilha e, por cima,
+       uma trilha com estações. Feito para ir sobre o conteúdo com mix-blend-multiply. -->
+  <defs>
+    <linearGradient id="w1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.07"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="80"/></filter>
+  </defs>
+  <circle cx="12%" cy="18%" r="320" fill="#3b82f6" opacity="0.14" filter="url(#blur)"/>
+  <circle cx="92%" cy="84%" r="380" fill="#6366f1" opacity="0.11" filter="url(#blur)"/>
+  <path d="M0,700 C320,880 640,620 960,750 C1280,880 1600,620 1920,700 L1920,1080 L0,1080 Z" fill="url(#w1)"/>
+  <!-- A trilha: leito largo e esmaecido, linha tracejada por cima. -->
+  <path d="M-60,930 C260,850 380,1010 660,890 C940,770 1020,640 1240,760 C1460,880 1560,990 1760,780 C1900,640 1900,470 2000,420" fill="none" stroke="#2563eb" stroke-opacity="0.06" stroke-width="26" stroke-linecap="round"/>
+  <path d="M-60,930 C260,850 380,1010 660,890 C940,770 1020,640 1240,760 C1460,880 1560,990 1760,780 C1900,640 1900,470 2000,420" fill="none" stroke="#2563eb" stroke-opacity="0.17" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 24"/>
+  <circle cx="346" cy="929" r="27" fill="#2563eb" opacity="0.03"/>
+  <circle cx="346" cy="929" r="17" fill="#eff6ff" stroke="#2563eb" stroke-opacity="0.17" stroke-width="4"/>
+  <circle cx="346" cy="929" r="6" fill="#2563eb" fill-opacity="0.17"/>
+  <circle cx="660" cy="890" r="36" fill="#2563eb" opacity="0.03"/>
+  <circle cx="660" cy="890" r="26" fill="#eff6ff" stroke="#2563eb" stroke-opacity="0.17" stroke-width="4"/>
+  <circle cx="660" cy="890" r="10" fill="#2563eb" fill-opacity="0.17"/>
+  <circle cx="1031" cy="717" r="27" fill="#2563eb" opacity="0.03"/>
+  <circle cx="1031" cy="717" r="17" fill="#eff6ff" stroke="#2563eb" stroke-opacity="0.17" stroke-width="4"/>
+  <circle cx="1031" cy="717" r="6" fill="#2563eb" fill-opacity="0.17"/>
+  <circle cx="1484" cy="888" r="27" fill="#2563eb" opacity="0.03"/>
+  <circle cx="1484" cy="888" r="17" fill="#eff6ff" stroke="#2563eb" stroke-opacity="0.17" stroke-width="4"/>
+  <circle cx="1484" cy="888" r="6" fill="#2563eb" fill-opacity="0.17"/>
+  <circle cx="1760" cy="780" r="36" fill="#2563eb" opacity="0.03"/>
+  <circle cx="1760" cy="780" r="26" fill="#eff6ff" stroke="#2563eb" stroke-opacity="0.17" stroke-width="4"/>
+  <circle cx="1760" cy="780" r="10" fill="#2563eb" fill-opacity="0.17"/>
+  <circle cx="1916" cy="521" r="27" fill="#2563eb" opacity="0.03"/>
+  <circle cx="1916" cy="521" r="17" fill="#eff6ff" stroke="#2563eb" stroke-opacity="0.17" stroke-width="4"/>
+  <circle cx="1916" cy="521" r="6" fill="#2563eb" fill-opacity="0.17"/>
+  
+  <!-- A conquista: uma estação dourada no fim da trilha (a estrela da imagem de prévia do EduTrilha). -->
+  <circle cx="1760" cy="780" r="40" fill="#f59e0b" opacity="0.06"/>
+  <circle cx="1760" cy="780" r="27" fill="#fef3c7" stroke="#f59e0b" stroke-opacity="0.34" stroke-width="4"/>
+  <polygon points="1760,764 1766,776 1779,778 1769,787 1772,800 1760,793 1748,800 1751,787 1741,778 1754,776" fill="#f59e0b" fill-opacity="0.34"/>
+</svg>

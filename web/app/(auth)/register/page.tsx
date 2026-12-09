@@ -1,5 +1,6 @@
 "use client";
 
+import { EduTrilhaMark } from "@/features/edutrilha/brand/EduTrilhaMark";
 import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
@@ -72,10 +73,11 @@ export default function RegisterPage() {
     <div className="w-full max-w-sm">
       {/* Logo / Title */}
       <div className="text-center mb-8">
-        <h1 className="font-serif text-2xl font-semibold text-[var(--foreground)] tracking-tight">
-          Meu Tutor EPT
+        <EduTrilhaMark size={56} className="mx-auto mb-4 drop-shadow-lg" />
+        <h1 className="text-3xl tracking-tight text-white">
+          <span className="font-black">EduTrilha</span> Tutor
         </h1>
-        <p className="mt-1 text-sm text-[var(--muted-foreground)]">
+        <p className="mt-1 text-sm text-white/70">
           {t("Create your account")}
         </p>
       </div>
@@ -286,19 +288,16 @@ export default function RegisterPage() {
         </form>
       </div>
 
-      <p className="mt-6 text-center text-sm text-[var(--muted-foreground)]">
+      <p className="mt-6 text-center text-sm text-white/70">
         {t("Already have an account?")}{" "}
         <Link
           href="/login"
-          className="text-[var(--primary)] hover:underline font-medium"
+          className="text-white hover:underline font-medium"
         >
           {t("Sign in")}
         </Link>
       </p>
 
-      <p className="mt-3 text-center text-xs text-[var(--muted-foreground)]">
-        Preparação ENEM
-      </p>
     </div>
   );
 }

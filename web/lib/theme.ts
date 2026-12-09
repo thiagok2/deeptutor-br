@@ -6,6 +6,8 @@
 
 import { browserStorage } from "@/shared/storage";
 
+import { FORCED_THEME } from "@/features/edutrilha/theme";
+
 export type Theme = "light" | "dark" | "glass" | "snow";
 
 /** Explicit palette, or "system" to follow prefers-color-scheme. */
@@ -84,6 +86,7 @@ export function getStoredThemePreference(): ThemePreference | null {
  * can fall through to the live OS palette without treating it as a choice.
  */
 export function getStoredTheme(): Theme | null {
+  if (FORCED_THEME) return null;
   const preference = getStoredThemePreference();
   if (!preference || preference === "system") return null;
   return preference;
@@ -110,6 +113,7 @@ export function saveThemeToStorage(theme: ThemePreference): boolean {
  * get "dark". Must stay in sync with the inline ThemeScript fallback.
  */
 export function getSystemTheme(): Theme {
+  if (FORCED_THEME) return FORCED_THEME;
   if (typeof window === "undefined" || typeof window.matchMedia !== "function") {
     return "snow";
   }
@@ -119,6 +123,7 @@ export function getSystemTheme(): Theme {
 
 /** Resolve a preference to the palette that should be on the document. */
 export function resolveTheme(preference: ThemePreference | null): Theme {
+  if (FORCED_THEME) return FORCED_THEME;
   if (preference && preference !== "system") return preference;
   return getSystemTheme();
 }
@@ -126,8 +131,9 @@ export function resolveTheme(preference: ThemePreference | null): Theme {
 /**
  * Apply a resolved palette to the document.
  */
-export function applyThemeToDocument(theme: Theme): void {
+export function applyThemeToDocument(requested: Theme): void {
   if (typeof document === "undefined") return;
+  const theme: Theme = FORCED_THEME ?? requested;
 
   const html = document.documentElement;
 
@@ -168,7 +174,7 @@ function syncSystemThemeSubscription(preference: ThemePreference | null): void {
       detachSystemThemeListener();
       return;
     }
-    const next: Theme = event.matches ? "dark" : "snow";
+    const next: Theme = FORCED_THEME ?? (event.matches ? "dark" : "snow");
     applyThemeToDocument(next);
     notifyThemeChange(next);
   };

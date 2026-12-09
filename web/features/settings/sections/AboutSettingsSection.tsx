@@ -1,5 +1,6 @@
 "use client";
 
+import { SHOW_UPSTREAM_LINKS } from "@/features/edutrilha/upstream-links";
 import { useSettings } from "@/features/settings/store/SettingsStore";
 import { useStagedSettings } from "@/features/settings/store/useStagedSettings";
 import Image from "next/image";
@@ -406,47 +407,51 @@ export default function AboutSettingsPage() {
         )}
       </SettingSection>
 
-      <SettingSection title={t("Project")}>
-        <ResourceRow
-          title={t("GitHub")}
-          description={t("Source code, issues, and contributions")}
-          href="https://github.com/HKUDS/DeepTutor"
-          icon={<Github className="h-4 w-4" />}
-        />
-        <ResourceRow
-          title={t("Documentation")}
-          description={t("Installation, configuration, and guides")}
-          href="https://docs.deeptutor.info"
-          icon={<ArrowUpRight className="h-4 w-4" />}
-        />
-      </SettingSection>
+      {SHOW_UPSTREAM_LINKS && (
+        <>
+        <SettingSection title={t("Project")}>
+          <ResourceRow
+            title={t("GitHub")}
+            description={t("Source code, issues, and contributions")}
+            href="https://github.com/HKUDS/DeepTutor"
+            icon={<Github className="h-4 w-4" />}
+          />
+          <ResourceRow
+            title={t("Documentation")}
+            description={t("Installation, configuration, and guides")}
+            href="https://docs.deeptutor.info"
+            icon={<ArrowUpRight className="h-4 w-4" />}
+          />
+        </SettingSection>
 
-      <SettingSection title={t("Technology partner")}>
-        <p className="mb-3 pt-3.5 text-[13px] leading-relaxed text-[var(--muted-foreground)]">
-          {t("Thanks to SiliconFlow for supporting DeepTutor with model inference services.")}
-        </p>
-        <a
-          href="https://www.siliconflow.cn/"
-          target="_blank"
-          rel="noreferrer noopener"
-          className="inline-block max-w-full rounded-md focus-visible:outline-2 focus-visible:outline-offset-2"
-        >
-          <Image
-            src="/partners/powered-by-siliconflow.svg"
-            alt={t("Powered by SiliconFlow")}
-            width={199}
-            height={53}
-            className="h-auto max-w-full dark:hidden"
-          />
-          <Image
-            src="/partners/powered-by-siliconflow-dark.svg"
-            alt={t("Powered by SiliconFlow")}
-            width={199}
-            height={53}
-            className="hidden h-auto max-w-full dark:block"
-          />
-        </a>
-      </SettingSection>
+        <SettingSection title={t("Technology partner")}>
+          <p className="mb-3 pt-3.5 text-[13px] leading-relaxed text-[var(--muted-foreground)]">
+            {t("Thanks to SiliconFlow for supporting DeepTutor with model inference services.")}
+          </p>
+          <a
+            href="https://www.siliconflow.cn/"
+            target="_blank"
+            rel="noreferrer noopener"
+            className="inline-block max-w-full rounded-md focus-visible:outline-2 focus-visible:outline-offset-2"
+          >
+            <Image
+              src="/partners/powered-by-siliconflow.svg"
+              alt={t("Powered by SiliconFlow")}
+              width={199}
+              height={53}
+              className="h-auto max-w-full dark:hidden"
+            />
+            <Image
+              src="/partners/powered-by-siliconflow-dark.svg"
+              alt={t("Powered by SiliconFlow")}
+              width={199}
+              height={53}
+              className="hidden h-auto max-w-full dark:block"
+            />
+          </a>
+        </SettingSection>
+        </>
+      )}
 
       <ConfirmDialog
         open={confirmOpen}

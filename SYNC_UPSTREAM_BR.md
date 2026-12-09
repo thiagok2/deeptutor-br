@@ -25,7 +25,8 @@ aplicação: merge do upstream v1.7.x, em dez/2026.
 | Prompts em português | `deeptutor/**/prompts/pt/` | A regra de matemática é `{{shared:math_latex}}`. |
 | Idioma padrão | `interface_settings.py` e `web/i18n/languages.ts` | Padrão `pt`. |
 | Voz desligada por padrão | `web/lib/page-customization.ts` | |
-| Marca (Meu Tutor EPT) | `web/components/branding/*`, `SidebarShell.tsx` | |
+| Marca (EduTrilha Tutor) | `web/features/edutrilha/brand/`, `web/features/edutrilha/theme.css`, `web/components/branding/*`, `public/brand/*` (gerados por `web/scripts/build-brand-images.mjs`) | Se um sync trouxer imagens novas em `public/brand/`, rode o script de novo. Lista dos arquivos do upstream tocados: `specs/docs/como-estender-o-fork.md`. |
+| Idioma fixo em português | `web/features/edutrilha/language.ts`, `web/i18n/I18nProvider.tsx`, `SettingsOverview.tsx` | Guardado por `web/tests/edutrilha-identidade.spec.tsx`. |
 | Perfil do aluno (nome, série, nascimento, bio) | `identity.py`, `auth.py`, `profile-api.ts`, páginas de registro, perfil e admin | O `_canonical_record` do upstream descarta campos desconhecidos: os 4 campos precisam ser mantidos lá, senão o perfil some na próxima gravação. |
 | Política de `exec` nos pipelines de pergunta e pesquisa | `agents/question/pipeline.py`, `agents/research/pipeline.py` | Guardada por `tests/fork/test_exec_policy_in_pipelines.py`. |
 | Modelo removido não trava conversa | `services/model_selection/stale_fallback.py` + 4 linhas em `services/session/turns/request_preparer.py` | Guardada por `tests/fork/test_stale_llm_selection.py`. |
@@ -71,6 +72,39 @@ git merge --no-commit upstream/main     # rerere reaproveita resoluções antiga
 5. **Subir o app local** (`deeptutor start --dev`) e conferir idioma, marca,
    registro/perfil e um chat. As dependências novas pedem `uv pip install -r
    requirements.txt` e `npm ci` no ambiente principal.
+
+### Depois do merge: o que é automático e o que é manual
+
+O fork já foi preparado para o sync (o que não evita o trabalho, mas o torna
+visível):
+
+- **Os conflitos são poucos e de uma linha.** Cada arquivo do upstream que o
+  fork toca está em `specs/docs/como-estender-o-fork.md`, com o motivo. O resto
+  mora em `deeptutor/edutrilha/` e `web/features/edutrilha/`, que o upstream não
+  conhece.
+- **Se um sync apagar uma ligação, um teste falha:** `tests/multi_user/test_edutrilha_login.py`
+  (login), `web/tests/edutrilha-login.spec.tsx` e `web/tests/edutrilha-identidade.spec.tsx`
+  (marca, idioma e tema fixos, rodapé, fundo, links escondidos, textos).
+
+O que continua **manual** depois de resolver os conflitos:
+
+```bash
+# Arquivos gerados: refazer, não mesclar
+python scripts/build_router_index.py
+python scripts/export_frontend_contracts.py && (cd web && npm run contracts:generate)
+
+# Imagens da marca: o upstream pode trazer PNGs novos em web/public/brand/
+(cd web && node scripts/build-brand-images.mjs)
+
+# Frase nova do upstream com "DeepTutor" no catálogo pt: acrescentar a entrada
+# no overlay (o teste de identidade diz qual). Troque o nome, mas deixe endereços
+# (HKUDS/DeepTutor) e o crédito à SiliconFlow como estão.
+```
+
+Também revisar à mão, sem teste que avise: componentes **novos** do upstream que
+mostrem divulgação, patrocínio ou links externos (esconder por
+`SHOW_UPSTREAM_LINKS`), e telas novas com cores escritas direto (o tema fixo só
+cobre o que usa as variáveis).
 
 ### Promoção
 

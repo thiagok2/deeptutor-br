@@ -107,6 +107,7 @@ Variáveis no serviço do Coolify, definidas antes do primeiro deploy:
 | `AUTH_TOKEN_EXPIRE_HOURS` | `168` |
 | `AUTH_COOKIE_SECURE` | `true` |
 | `EDUTRILHA_URL` | `https://edutrilha.com.br` |
+| `SITE_URL` | endereço do Tutor, para a prévia do link (identidade visual); opcional |
 
 Antes: copiar o volume `deeptutor-data`, anotar a imagem atual e corrigir o
 certificado HTTPS. A publicação é um passo à parte, com a sua confirmação.

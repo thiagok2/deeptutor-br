@@ -39,6 +39,15 @@ Use o primeiro nível que resolver:
 | `web/app/(utility)/profile/page.tsx, web/components/auth/ProfileLink.tsx` | mostrar o nome | [login](../20261208-2340-login/design.md) |
 | `web/lib/auth.ts, admin-api.ts, profile-api.ts` | campos novos nos tipos | [login](../20261208-2340-login/design.md) |
 | `web/lib/admin-users.ts` | buscar conta vinculada pelo nome | [login](../20261208-2340-login/design.md) |
+| `web/app/layout.tsx` | título, descrição, ícones, `lang="pt-BR"` e import do `theme.css` | [identidade visual](../20261208-2250-identidade-visual-edutrilha-tutor/design.md) |
+| `web/i18n/I18nProvider.tsx`, `web/components/settings/SettingsOverview.tsx` | idioma fixo em português; seletor desabilitado | [identidade visual](../20261208-2250-identidade-visual-edutrilha-tutor/design.md) |
+| `web/app/(auth)/login/page.tsx`, `register/page.tsx`, `layout.tsx` | marca, fundo do EduTrilha e livro depois do login | [identidade visual](../20261208-2250-identidade-visual-edutrilha-tutor/design.md) |
+| `web/components/layout/AppShell.tsx` | fundo da marca, rodapé do EduTrilha, nome nos `alt`, e esconde o cartão de patrocínio do upstream | [identidade visual](../20261208-2250-identidade-visual-edutrilha-tutor/design.md) |
+| `web/lib/theme.ts`, `web/components/ThemeScript.tsx`, `AppearanceSettingsSection.tsx` (e `tests/theme-follow-system.spec.tsx`) | tema claro fixo (`FORCED_THEME`); o seletor mostra só ele | [identidade visual](../20261208-2250-identidade-visual-edutrilha-tutor/design.md) |
+| `web/components/chat/home/SessionLoadingView.tsx` | o livro no lugar do círculo girando | [identidade visual](../20261208-2250-identidade-visual-edutrilha-tutor/design.md) |
+| `AppShell.tsx`, `ClassicSidebarShell.tsx`, `ChatWorkspace.tsx`, `SidebarShell.tsx`, `TracePresentation.tsx` (e `tests/chat-streaming-status.spec.tsx`, que confere o nome padrão) | só o nome ("EduTrilha Tutor") | [identidade visual](../20261208-2250-identidade-visual-edutrilha-tutor/design.md) |
+| `web/features/settings/sections/AboutSettingsSection.tsx` | esconde GitHub, documentação e parceiro do upstream (`SHOW_UPSTREAM_LINKS`) | [identidade visual](../20261208-2250-identidade-visual-edutrilha-tutor/design.md) |
+| `web/components/settings/ThemePreviewCard.tsx` | cores da prévia dos temas | [identidade visual](../20261208-2250-identidade-visual-edutrilha-tutor/design.md) |
 
 O fork já tem customizações anteriores a esta lista (marca, perfil, tradução).
 Elas entram conforme forem revisitadas. O roteiro de atualização está em

@@ -4,6 +4,8 @@ import { Suspense, useCallback, useState, useEffect } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useTranslation } from "react-i18next";
 import { login, fetchAuthStatus, checkIsFirstUser } from "@/lib/auth";
+import { EduTrilhaMark } from "@/features/edutrilha/brand/EduTrilhaMark";
+import { EntrandoNoAmbiente } from "@/features/edutrilha/EntrandoNoAmbiente";
 import {
   inheritLoginHash,
   normalizeInternalReturnPath,
@@ -29,6 +31,10 @@ function LoginPageContent() {
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
+  // Depois do login: o livro folheando enquanto o ambiente é aberto.
+  const [entering, setEntering] = useState<{ to: string; name?: string } | null>(
+    null,
+  );
 
   useEffect(() => {
     // If already authenticated, skip login
@@ -54,9 +60,10 @@ function LoginPageContent() {
     if (result.ok) {
       // A password an admin assigned is temporary by definition — send the
       // owner straight to the form rather than letting them settle in with it.
-      router.replace(
-        result.mustChangePassword ? "/profile?change=1" : resolvedNext(),
-      );
+      const to = result.mustChangePassword ? "/profile?change=1" : resolvedNext();
+      const status = await fetchAuthStatus();
+      router.prefetch(to);
+      setEntering({ to, name: status?.display_name ?? status?.username });
     } else {
       // Mensagens do EduTrilha já vêm em português e passam sem tradução.
       setError(t(result.error ?? "Login failed"));
@@ -64,14 +71,29 @@ function LoginPageContent() {
     }
   }
 
+  if (entering) {
+    return (
+      <EntrandoNoAmbiente
+        nome={entering.name}
+        onPronto={() => router.replace(entering.to)}
+      />
+    );
+  }
+
   return (
     <div className="w-full max-w-sm">
       {/* Logo / Title */}
       <div className="text-center mb-8">
-        <h1 className="font-serif text-2xl font-semibold text-[var(--foreground)] tracking-tight">
-          EduTrilha Tutor
+        <EduTrilhaMark size={56} className="mx-auto mb-4 drop-shadow-lg" />
+        <h1 className="text-3xl tracking-tight text-white">
+          <span className="font-black">EduTrilha</span> Tutor
         </h1>
-        <p className="mt-1 text-sm text-[var(--muted-foreground)]">
+        <p className="mt-2 text-base font-medium leading-snug text-white">
+          Cada estudante, uma trilha.
+          <br />
+          <span className="text-[#fde68a]">Cada trilha, uma conquista.</span>
+        </p>
+        <p className="mt-3 text-sm text-white/60">
           {t("Sign in to your account")}
         </p>
       </div>

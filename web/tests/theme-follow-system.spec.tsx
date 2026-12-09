@@ -12,6 +12,10 @@ import {
   subscribeToThemeChanges,
 } from "@/lib/theme";
 
+// Fork: o Tutor fixa o tema claro; este arquivo confere o comportamento do
+// upstream (seguir o sistema), então desliga a trava.
+vi.mock("@/features/edutrilha/theme", () => ({ FORCED_THEME: null }));
+
 type SchemeListener = (event: { matches: boolean; media: string }) => void;
 
 function installColorScheme(initialDark: boolean) {

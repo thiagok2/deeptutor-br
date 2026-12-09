@@ -1,6 +1,6 @@
 # Implementation Plan: login pelo EduTrilha
 
-> Status: aprovado; em implementação. Falta o teste no servidor (1.1), o ensaio (6.2) e a publicação. Documentos: [requirements](requirements.md) e [design](design.md).
+> Status: aprovado; em implementação. Falta fechar o ensaio (6.2) e a publicação. Documentos: [requirements](requirements.md) e [design](design.md).
 
 ## Overview
 
@@ -15,10 +15,11 @@ código vem com os testes dela.
     - Confirmar antes de versionar as specs que hoje estão fora do git
   - [x] 0.2 Rodar os testes de autenticação e multiusuário (backend e web) e anotar o resultado de partida
 
-- [ ] 1. Provar a chamada ao EduTrilha
-  - [ ] 1.1 Testar, deste computador e do servidor do Tutor, se a Cloudflare deixa passar um `POST /api/auth/login`
+- [x] 1. Provar a chamada ao EduTrilha
+  - [x] 1.1 Testar, deste computador e do servidor do Tutor, se a Cloudflare deixa passar um `POST /api/auth/login`
     - Usar um CPF inválido, uma única vez em cada lugar; esperado: 401 em JSON
     - Se for barrado, parar e decidir a regra na Cloudflare
+    - Feito em 09/12/2026: do servidor, 401 em JSON ("CPF ou senha invalidos")
     - _Requirements: 2.1, 2.6_
 
 - [x] 2. Módulo do fork `deeptutor/edutrilha/`

@@ -1,8 +1,9 @@
 "use client";
 
+import { LivroCarregando } from "@/features/edutrilha/brand/LivroCarregando";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { Loader2, RotateCw, TriangleAlert, X } from "lucide-react";
+import { RotateCw, TriangleAlert, X } from "lucide-react";
 
 /**
  * Indeterminate loading overlay shown while a chat session is fetched from
@@ -56,22 +57,12 @@ export default function SessionLoadingView({
         </button>
       ) : null}
 
-      {/* Logo + spinner (or the failure mark) */}
-      <div className="flex items-center gap-3">
-        <img
-          src="/brand/black-logo.png"
-          alt="DeepTutor"
-          width={32}
-          height={32}
-          className="h-8 w-8 select-none dark:invert"
-          draggable={false}
-        />
-        {failed ? (
-          <TriangleAlert className="h-5 w-5 text-[var(--destructive)]" />
-        ) : (
-          <Loader2 className="h-5 w-5 animate-spin text-[var(--primary)]" />
-        )}
-      </div>
+      {/* Fork: o livro do EduTrilha (ou a marca de falha) */}
+      {failed ? (
+        <TriangleAlert className="h-6 w-6 text-[var(--destructive)]" />
+      ) : (
+        <LivroCarregando className="w-[min(16rem,70vw)]" />
+      )}
 
       {/* Primary message */}
       <p className="text-sm font-medium text-[var(--foreground)]">

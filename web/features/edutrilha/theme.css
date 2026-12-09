@@ -1,0 +1,69 @@
+/* Cores do EduTrilha Tutor (spec identidade visual, 09/12/2026).
+   Fora de `@layer`, para vencer as paletas do `globals.css` sem editá-lo.
+   Fonte: sis2tea-frontend `src/index.css` — azul #2563EB e neutros slate. */
+
+/* Padrão: neutros slate do EduTrilha. O seletor repete o de
+   `features/ui-layout/modern/modern.css` (que deixa o tema claro cinza-quente)
+   e acrescenta `html`, para vencer qualquer ordem de carga. */
+html:root.theme-snow,
+html:root[data-ui-layout].theme-snow {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --card-foreground: #0f172a;
+  --popover-foreground: #0f172a;
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  /* O azul entra nas superfícies, não só nos botões: a barra lateral e os
+     itens ativos usam a escala brand do EduTrilha (50, 100, 900). */
+  --secondary: #eff6ff;
+  --secondary-foreground: #0f172a;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+  --accent: #dbeafe;
+  --accent-foreground: #1e3a8a;
+  --border: #dbe4f0;
+  --input: #cbd5e1;
+  --ring: #2563eb;
+}
+
+/* Creme: a cor principal deixa de ser terracota. */
+:root {
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  --ring: #2563eb;
+}
+
+/* Escuro: azul mais claro, com texto escuro (contraste 4,8:1). */
+.dark {
+  --primary: #3b82f6;
+  --primary-foreground: #1a1918;
+  --ring: #3b82f6;
+}
+
+/* Vidro: o roxo vira azul. */
+.theme-glass {
+  --primary: #3b82f6;
+  --primary-foreground: #0e0d1a;
+  --ring: #3b82f6;
+}
+
+/* Painéis laterais que abrem e fecham: a mesma moldura da área de conteúdo —
+   faixa de cor no alto e borda azul-clara. */
+.dt-viewer-panel {
+  border-color: #bfdbfe;
+}
+.dt-viewer-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(90deg, #1e40af, #3b82f6, #818cf8);
+}
+/* Barra lateral (aberta ou recolhida): borda azul-clara e uma linha de cor no alto. */
+html:root.theme-snow .dt-product-sidebar,
+html:root.theme-snow .dt-rail {
+  border-right-color: #bfdbfe;
+  box-shadow: inset 0 3px 0 0 #2563eb;
+}

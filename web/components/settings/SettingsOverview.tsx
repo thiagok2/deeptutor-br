@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useCallback, type SetStateAction } from "react";
 import { ArrowRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { FORCED_LANGUAGE } from "@/features/edutrilha/language";
 import { APP_LANGUAGES, isAppLanguage, type AppLanguage } from "@/i18n/init";
 import AgentSetupHelp from "@/components/settings/AgentSetupHelp";
 import {
@@ -38,7 +39,10 @@ function LanguageSelect({
     <select
       aria-label={label}
       className={`${selectClass} min-w-[200px]`}
-      value={value}
+      // Fork: o Tutor é só em português.
+      disabled
+      title={t("The Tutor is available in Portuguese only")}
+      value={FORCED_LANGUAGE}
       onChange={(event) => {
         const next = event.currentTarget.value;
         if (isAppLanguage(next)) onChange(next);

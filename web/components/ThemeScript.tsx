@@ -1,3 +1,4 @@
+import { FORCED_THEME } from "@/features/edutrilha/theme";
 import {
   DEFAULT_UI_LAYOUT,
   UI_LAYOUT_ATTRIBUTE,
@@ -21,7 +22,10 @@ export default function ThemeScript() {
 
         document.documentElement.classList.remove('dark', 'theme-glass', 'theme-snow');
 
-        if (stored === 'dark') {
+        // Fork: só o tema claro do EduTrilha (features/edutrilha/theme.ts).
+        if (${JSON.stringify(FORCED_THEME)}) {
+          document.documentElement.classList.add('theme-snow');
+        } else if (stored === 'dark') {
           document.documentElement.classList.add('dark');
         } else if (stored === 'glass') {
           document.documentElement.classList.add('dark', 'theme-glass');

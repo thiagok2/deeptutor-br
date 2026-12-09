@@ -34,7 +34,7 @@ describe("login", () => {
     render(<LoginPage />);
     expect(screen.getByLabelText("CPF or email")).toBeTruthy();
     expect(document.querySelector('a[href="/register"]')).toBeNull();
-    expect(screen.getByText("EduTrilha Tutor")).toBeTruthy();
+    expect(document.body.textContent).toContain("EduTrilha Tutor");
     expect(document.body.textContent).not.toContain("DeepTutor");
   });
 

@@ -1,5 +1,6 @@
 "use client";
 
+import { FORCED_THEME } from "@/features/edutrilha/theme";
 import dynamic from "next/dynamic";
 import type { CSSProperties } from "react";
 import {
@@ -101,21 +102,23 @@ export default function AppearanceSettingsPage() {
                 { id: "dark", label: t("Dark") },
                 { id: "glass", label: t("Glass") },
               ] as const
-            ).map(({ id, label }) => (
+            )
+              // Fork: só o tema claro do EduTrilha (features/edutrilha/theme.ts).
+              .filter(({ id }) => !FORCED_THEME || id === FORCED_THEME)
+              .map(({ id, label }) => (
               <ThemePreviewCard
                 key={id}
                 theme={id}
                 label={label}
-                selected={theme === id}
+                selected={FORCED_THEME ? true : theme === id}
                 onSelect={updateTheme}
               />
             ))}
           </div>
           <p className="mt-4 text-[11.5px] leading-relaxed text-[var(--muted-foreground)]/80">
-            {t("System follows the device's light or dark appearance.")}{" "}
-            {t(
-              "Default is a clean pure-white theme with a blue accent. Cream is warm and paper-like with a terracotta accent. Dark keeps Cream's warmth on near-black. Glass adds translucent purple panels on a deep gradient.",
-            )}
+            {FORCED_THEME
+              ? t("The Tutor uses the EduTrilha light theme. More themes will come.")
+              : t("System follows the device's light or dark appearance.")}
           </p>
         </div>
       </SettingSection>

@@ -13,6 +13,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu } from "lucide-react";
 import { PageChromeProvider } from "./PageChrome";
+import { Footer } from "@/components/branding/Footer";
+import { SHOW_UPSTREAM_LINKS } from "@/features/edutrilha/upstream-links";
+import { BrandBackdrop } from "@/features/edutrilha/brand/BrandBackdrop";
 import { useTranslation } from "react-i18next";
 import { useDevice } from "@/hooks/useDevice";
 import { ModelGoPromoCard } from "@/components/sidebar/ModelGoPromoCard";
@@ -108,8 +111,9 @@ export default function AppShell({ sidebar, pageBar, children, homeHref = "/" }:
 
         <main
           data-desktop-main
-          className="flex min-w-0 flex-1 flex-col overflow-hidden bg-[var(--background)]"
+          className="relative isolate flex min-w-0 flex-1 flex-col overflow-hidden bg-[var(--background)]"
         >
+          <BrandBackdrop />
           <div className="flex h-11 shrink-0 items-center gap-1 border-b border-[var(--border)] px-2 md:hidden">
             <button
               type="button"
@@ -123,14 +127,14 @@ export default function AppShell({ sidebar, pageBar, children, homeHref = "/" }:
             <Link href={homeHref} className="flex items-center gap-1.5">
               <Image
                 src="/brand/color-logo.png"
-                alt="DeepTutor"
+                alt="EduTrilha Tutor"
                 width={20}
                 height={20}
                 className="h-5 w-5"
               />
               <Image
                 src="/brand/color-word.png"
-                alt="DeepTutor"
+                alt="EduTrilha Tutor"
                 width={1200}
                 height={310}
                 className="h-[18px] w-auto"
@@ -148,8 +152,9 @@ export default function AppShell({ sidebar, pageBar, children, homeHref = "/" }:
               </Suspense>
             </div>
           </PageChromeProvider>
+          <Footer brand />
         </main>
-        <ModelGoPromoCard />
+        {SHOW_UPSTREAM_LINKS && <ModelGoPromoCard />}
       </div>
     </SidebarDrawerContext.Provider>
   );

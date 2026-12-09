@@ -1,5 +1,6 @@
 "use client";
 
+import { FORCED_LANGUAGE } from "@/features/edutrilha/language";
 import { useEffect, useState } from "react";
 import i18n from "i18next";
 
@@ -28,7 +29,9 @@ export function I18nProvider({
   enabled?: boolean;
   children: React.ReactNode;
 }) {
-  const nextLang = normalizeLanguage(language);
+  // Fork: o Tutor é só em português; o idioma guardado é ignorado.
+  void language;
+  const nextLang = normalizeLanguage(FORCED_LANGUAGE);
   const [readyLanguage, setReadyLanguage] = useState<AppLanguage | null>(() =>
     enabled &&
     i18n.language === nextLang &&
