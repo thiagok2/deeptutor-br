@@ -96,6 +96,7 @@ import {
   type LLMOption,
 } from "@/lib/llm-options";
 import { notify } from "@/lib/notifications";
+import { connectionLossHint } from "@/features/edutrilha/connection-diagnosis";
 import { forwardReaderAction } from "@/lib/reading-reader-action";
 import {
   normalizeReadingMaterialId,
@@ -2598,6 +2599,10 @@ export function ChatStateAdapterProvider({
                   tone: "error",
                   durationMs: 6000,
                 },
+              );
+              // fork: explica a causa da queda (spec identidade visual, 9)
+              void connectionLossHint().then((hint) =>
+                notify(hint, { tone: "error", durationMs: 12000 }),
               );
             }
           },
