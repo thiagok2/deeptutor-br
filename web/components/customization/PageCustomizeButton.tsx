@@ -8,6 +8,7 @@ import { useTranslation } from 'react-i18next'
 import Tooltip from '@/shared/ui/Tooltip'
 import type { CapabilityDef } from '@/features/capabilities/presentation'
 import { usePageCustomization } from '@/context/PageCustomizationContext'
+import { useListaGuiada } from '@/features/edutrilha/useListaGuiada'
 
 const PageCustomizeDialog = dynamic(() => import('./PageCustomizeDialog'))
 
@@ -25,6 +26,8 @@ export function PageCustomizeButton({
   const { t } = useTranslation()
   const [open, setOpen] = useState(false)
   const { value, loading, error, reload } = usePageCustomization()
+  // fork (EduTrilha): o professor não personaliza a página; a lista é do produto
+  if (useListaGuiada()) return null
   return (
     <>
       <Tooltip label={t(error ? 'customize.loadError' : 'customize.title')}>

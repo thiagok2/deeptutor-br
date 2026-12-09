@@ -18,6 +18,8 @@ export interface AuthStatus {
   username?: string;
   /** Fork (EduTrilha): nome da pessoa em contas vinculadas. */
   display_name?: string | null;
+  /** Fork (EduTrilha): perfil no EduTrilha (DOCENTE, GESTOR_ESCOLAR, GESTOR_REDE). */
+  perfil?: string | null;
   role?: string;
   is_admin?: boolean;
   /** Server-side account preset; null for identities without a local account. */

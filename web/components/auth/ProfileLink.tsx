@@ -7,6 +7,7 @@ import { useTranslation } from "react-i18next";
 import { fetchAuthStatus, type AuthStatus } from "@/lib/auth";
 import { UserAvatar } from "@/components/UserAvatar";
 import { displayName } from "@/features/edutrilha/display-name";
+import { PreviaProfessor } from "@/features/edutrilha/GuiadaComposer";
 import Tooltip from "@/shared/ui/Tooltip";
 
 interface ProfileLinkProps {
@@ -59,19 +60,22 @@ export function ProfileLink({ collapsed = false }: ProfileLinkProps) {
   }
 
   return (
-    <Tooltip label={t("My profile")} as="div" className="w-full" side="right">
-      <Link
-        href="/profile"
-        className={`flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-[13.5px] transition-colors
-          ${
-            active
-              ? "bg-[var(--primary)]/10 text-[var(--primary)]"
-              : "text-[var(--muted-foreground)] hover:bg-[var(--background)]/50 hover:text-[var(--foreground)]"
-          }`}
-      >
-        {avatar}
-        <span className="truncate">{displayName(status)}</span>
-      </Link>
-    </Tooltip>
+    <>
+      <PreviaProfessor />
+      <Tooltip label={t("My profile")} as="div" className="w-full" side="right">
+        <Link
+          href="/profile"
+          className={`flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-[13.5px] transition-colors
+            ${
+              active
+                ? "bg-[var(--primary)]/10 text-[var(--primary)]"
+                : "text-[var(--muted-foreground)] hover:bg-[var(--background)]/50 hover:text-[var(--foreground)]"
+            }`}
+        >
+          {avatar}
+          <span className="truncate">{displayName(status)}</span>
+        </Link>
+      </Tooltip>
+    </>
   );
 }

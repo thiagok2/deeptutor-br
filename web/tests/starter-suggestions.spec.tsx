@@ -4,6 +4,8 @@ import StarterSuggestions from '@/components/chat/home/StarterSuggestions'
 
 const fetcher = vi.hoisted(() => vi.fn())
 vi.mock('@/lib/api', () => ({ apiFetch: fetcher, apiUrl: (path: string) => path }))
+// fork (EduTrilha): estes testes são da tela completa; a home guiada tem testes próprios
+vi.mock('@/features/edutrilha/useListaGuiada', () => ({ useListaGuiada: () => null }))
 vi.mock('react-i18next', () => ({ useTranslation: () => ({ t: (key: string) => key }) }))
 const response = (payload: object) => ({ ok: true, json: async () => payload })
 beforeEach(() => fetcher.mockReset())

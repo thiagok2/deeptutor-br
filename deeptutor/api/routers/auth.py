@@ -38,6 +38,7 @@ _SAMESITE = "none" if _SECURE else "lax"
 
 from deeptutor.edutrilha.auth import is_linked, set_disabled
 from deeptutor.edutrilha.login import sign_in
+from deeptutor.edutrilha.politica_docente import perfil_da_conta
 from deeptutor.multi_user.audit import log_admin_action, log_usage
 from deeptutor.multi_user.context import (
     reset_current_user,
@@ -454,6 +455,8 @@ class AuthStatusResponse(BaseModel):
     learning_policy: dict | None = None
     # Fork (EduTrilha): nome da pessoa quando o usuário é um identificador técnico.
     display_name: str | None = None
+    # Fork (EduTrilha): perfil no EduTrilha (DOCENTE, GESTOR_ESCOLAR, GESTOR_REDE).
+    perfil: str | None = None
 
 
 class UserInfo(BaseModel):
@@ -745,6 +748,12 @@ async def ws_require_auth(ws: WebSocket) -> _CtxToken | _WsAuthFailed:
         token = ws.query_params.get("token") or ws.cookies.get(_COOKIE_NAME)
         payload = decode_token(token) if token else None
         if not payload:
+            # fork: deixa a recusa visível no log do servidor (antes era muda)
+            logger.warning(
+                "WebSocket recusado: %s (origin=%s)",
+                "sem credencial" if not token else "credencial inválida ou vencida",
+                ws.headers.get("origin", "-"),
+            )
             await ws.close(code=4001)
             return ws_auth_failed
     user_token = _install_current_user(payload)
@@ -885,7 +894,10 @@ def _learning_surface_for_path(
     # the resolved route template like the settings writes above: matching the
     # /api/voice prefix would also admit the admin voice-catalog routes (#2437).
     if route_path and (method.upper(), route_path) in _LEARNER_VOICE_ROUTES:
-        return "chat"
+        # fork (EduTrilha): o professor não usa voz, que gasta (politica_docente.py)
+        from deeptutor.edutrilha.politica_docente import superficie_da_voz
+
+        return superficie_da_voz()
     # Choosing the model for a chat turn is part of chat. The handler is
     # already grant-filtered. Match this exact path only: a prefix of
     # /api/settings would also open catalog writes on the same router (#1222).
@@ -1058,6 +1070,7 @@ async def auth_status(
         preset=preset,
         learning_policy=learning_policy,
         display_name=display_name,
+        perfil=perfil_da_conta(payload.user_id) if payload else None,
     )
 
 

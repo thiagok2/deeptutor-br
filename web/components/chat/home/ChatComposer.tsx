@@ -64,6 +64,8 @@ import ComposerResources, {
 } from "./ComposerResources";
 import KnowledgeSelector from "./KnowledgeSelector";
 import ModelSelector from "./ModelSelector";
+import { RecursosOuAnexar } from "@/features/edutrilha/GuiadaComposer";
+import { useListaGuiada } from "@/features/edutrilha/useListaGuiada";
 import styles from "./ChatComposer.module.css";
 import { ComposerTray, type TrayCreate, type TrayMode } from "./ComposerTray";
 import type { AnswerModeProps, PartnerLinkProps } from "./AnswerModeMenu";
@@ -514,6 +516,7 @@ export default memo(function ChatComposer({
   const capabilityLabel = useCapabilityLabel();
   const { value: pageCustomization } = usePageCustomization();
   const controls = customizable ? pageCustomization.chat.controls : undefined;
+  const guiada = useListaGuiada(); // fork (EduTrilha): home guiada do professor
   const capabilities = customizable ? allCapabilities.filter(cap => !pageCustomization.chat.hidden_modes.includes(cap.value)) : allCapabilities;
   // The modern layout picks the mode in the tray and writes it at the start
   // of the message; the classic one keeps its chip in the toolbar.
@@ -1545,6 +1548,7 @@ export default memo(function ChatComposer({
             <div className={styles.toolbar}>
               <div className={styles.context}>
                 {
+                  <RecursosOuAnexar anexar={handlePickFiles}>
                   <ComposerResources
                     selectedCount={contextTreeItems.length}
                     items={resourceItems}
@@ -1583,6 +1587,7 @@ export default memo(function ChatComposer({
                       />
                     )}
                   />
+                  </RecursosOuAnexar>
                 }
 
                 {selectedKnowledgeNames.length > 0 ? (
@@ -1728,7 +1733,7 @@ export default memo(function ChatComposer({
               </div>
 
               <div className={styles.actions}>
-                {!modelSelectorInTray ? (
+                {!modelSelectorInTray && !(guiada && !guiada.seletorDeModelo) ? (
                   <ModelSelector
                     options={llmOptions}
                     activeDefault={activeLLMDefault}

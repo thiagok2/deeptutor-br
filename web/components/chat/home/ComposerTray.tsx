@@ -177,7 +177,7 @@ export function ComposerTray({
         />
       </Tooltip>
       <div id={rowId} className="dt-tray-bar" inert={fold.away}>
-        {mode && <ModeMenu {...mode} placement={placement} />}
+        {mode && controls?.mode !== false && <ModeMenu {...mode} placement={placement} />}
         {resources && controls?.skills !== false && <SkillsMenu {...resources} placement={placement} />}
         {resources && controls?.mcp !== false && <ConnectorsMenu {...resources} placement={placement} />}
         {create && controls?.create !== false && <CreateMenu {...create} placement={placement} />}

@@ -86,6 +86,8 @@ const fixture = vi.hoisted(() => ({
   },
 }))
 
+// fork (EduTrilha): estes testes são da tela completa; a home guiada tem testes próprios
+vi.mock("@/features/edutrilha/useListaGuiada", () => ({ useListaGuiada: () => null }))
 vi.mock('@/features/chat/ChatStateAdapter', () => ({
   useChatStateAdapter: () => fixture.adapter,
 }))

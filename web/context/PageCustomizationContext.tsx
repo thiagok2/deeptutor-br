@@ -12,6 +12,8 @@ import {
 } from 'react'
 import { apiFetch, apiUrl } from '@/lib/api'
 import { DEFAULT_PAGE_CUSTOMIZATION, type PageCustomization } from '@/lib/page-customization'
+import { telaDoProfessor } from '@/features/edutrilha/home-guiada'
+import { useListaGuiada } from '@/features/edutrilha/useListaGuiada'
 
 interface PageCustomizationState {
   value: PageCustomization
@@ -90,9 +92,10 @@ export function PageCustomizationProvider({ children }: { children: ReactNode })
     },
     []
   )
+  const guiada = useListaGuiada() // fork (EduTrilha): home guiada do professor
   const state = useMemo(
-    () => ({ value, loading, error, reload, save }),
-    [value, loading, error, reload, save]
+    () => ({ value: telaDoProfessor(value, guiada ?? null), loading, error, reload, save }),
+    [value, guiada, loading, error, reload, save]
   )
   return <Context.Provider value={state}>{children}</Context.Provider>
 }

@@ -101,6 +101,8 @@ def _canonical_record(
     # Fork (EduTrilha): vínculo da conta; precisa sobreviver à regravação.
     if value.get("edutrilha_id"):
         record["edutrilha_id"] = str(value["edutrilha_id"])
+    if value.get("edutrilha_role"):
+        record["edutrilha_role"] = str(value["edutrilha_role"])
     if "learner_profile" in value:
         record["learner_profile"] = normalize_profile(value.get("learner_profile"))
     return record
@@ -387,6 +389,8 @@ def save_user(
         }
         if existing.get("edutrilha_id"):
             record["edutrilha_id"] = existing["edutrilha_id"]
+        if existing.get("edutrilha_role"):
+            record["edutrilha_role"] = existing["edutrilha_role"]
         users[username] = record
         _write_users(users)
     return record

@@ -24,6 +24,8 @@ logger = logging.getLogger(__name__)
 TIMEOUT_SECONDS = 10.0
 ADMIN_ROLE = "ADMINISTRADOR"
 ALLOWED_ROLES = frozenset({ADMIN_ROLE, "GESTOR_REDE", "GESTOR_ESCOLAR", "DOCENTE"})
+# Do mais para o menos abrangente: quem tem mais de uma função fica com a maior.
+ROLE_PRIORITY = (ADMIN_ROLE, "GESTOR_REDE", "GESTOR_ESCOLAR", "DOCENTE")
 USERNAME_PREFIX = "edu_"
 
 _CPF = re.compile(r"\d{3}\.?\d{3}\.?\d{3}-?\d{2}")
@@ -42,6 +44,7 @@ class Person:
     edutrilha_id: str
     name: str
     is_admin: bool
+    perfil: str = "DOCENTE"
 
 
 def _refuse(reason: tuple[int, str]) -> HTTPException:
@@ -96,6 +99,7 @@ def _person(claims: dict) -> Person:
         edutrilha_id=str(UUID(str(claims["sub"]))),
         name=str(claims.get("nome") or "").strip()[:200],
         is_admin=ADMIN_ROLE in roles,
+        perfil=next(role for role in ROLE_PRIORITY if role in roles),
     )
 
 
@@ -162,6 +166,7 @@ def link_account(person: Person) -> tuple[str, dict]:
         record["role"] = "admin" if person.is_admin else "user"
         record["full_name"] = person.name
         record["edutrilha_id"] = person.edutrilha_id
+        record["edutrilha_role"] = person.perfil
         users[username] = record
         identity._write_users(users)
     return username, record

@@ -12660,6 +12660,8 @@ export interface components {
       readonly learning_policy?: {
         readonly [key: string]: unknown;
       } | null;
+      /** Perfil */
+      readonly perfil?: string | null;
       /** Preset */
       readonly preset?: ("standard" | "learner" | "custom") | null;
       /** Role */

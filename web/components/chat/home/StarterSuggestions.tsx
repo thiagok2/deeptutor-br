@@ -19,6 +19,8 @@ import { activeWorkspaceId, scopedUrl } from "@/lib/workspace-scope";
 import { usePageCustomization } from "@/context/PageCustomizationContext";
 import { starterPrompts, type StarterGroup } from "@/lib/page-customization";
 import { apiFetch, apiUrl } from "@/lib/api";
+import { proximaIdeia } from "@/features/edutrilha/ideias";
+import { useListaGuiada } from "@/features/edutrilha/useListaGuiada";
 
 interface Suggestion {
   /** The line the learner reads — names the specific thing worth doing next. */
@@ -102,6 +104,16 @@ export default function StarterSuggestions({
 }) {
   const { t } = useTranslation();
   const { value: { chat } } = usePageCustomization();
+  // fork (EduTrilha): ideias fixas de educação, sem chamada ao modelo (spec home guiada)
+  const listaGuiada = useListaGuiada();
+  const aguardandoStatus = listaGuiada === undefined; // não pedir ao modelo antes de saber quem é
+  const ideiasFixas = Boolean(listaGuiada?.ideiasFixas);
+  const ultimaIdeia = useRef<string | undefined>(undefined);
+  const ideiaFixa = useCallback((): SuggestionPayload => {
+    const ideia = proximaIdeia(ultimaIdeia.current);
+    ultimaIdeia.current = ideia;
+    return { suggestions: [{ label: ideia, prompt: ideia }], stale: false, status: "ready" };
+  }, []);
   const [view, setView] = useState<View>({ kind: "loading" });
   const [open, setOpen] = useState<string | null>(null);
   const panelId = useId();
@@ -114,6 +126,7 @@ export default function StarterSuggestions({
 
   const load = useCallback(
     async (signal?: AbortSignal): Promise<SuggestionPayload | null> => {
+      if (ideiasFixas) return ideiaFixa();
       try {
         const response = await apiFetch(apiUrl(scopedUrl("/api/dashboard/suggestions", workspaceId)), {
           signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(REQUEST_TIMEOUT_MS)]) : AbortSignal.timeout(REQUEST_TIMEOUT_MS),
@@ -125,10 +138,11 @@ export default function StarterSuggestions({
         return null;
       }
     },
-    [workspaceId],
+    [workspaceId, ideiasFixas, ideiaFixa],
   );
 
   useEffect(() => {
+    if (aguardandoStatus) return;
     const generation = ++generationRef.current;
     const controller = new AbortController();
     setView({ kind: "loading" });
@@ -176,10 +190,15 @@ export default function StarterSuggestions({
       refreshRef.current?.abort();
       if (timerRef.current) clearTimeout(timerRef.current);
     };
-  }, [load]);
+  }, [load, aguardandoStatus]);
 
   const generate = useCallback(async () => {
     if (timerRef.current) clearTimeout(timerRef.current);
+    if (ideiasFixas) {
+      generationRef.current += 1;
+      setView(ready(ideiaFixa().suggestions));
+      return;
+    }
     const generation = ++generationRef.current;
     refreshRef.current?.abort();
     const controller = new AbortController();
@@ -200,7 +219,7 @@ export default function StarterSuggestions({
       if (!controller.signal.aborted && generation === generationRef.current)
         setView({ kind: "idle", note: "error", asked: true });
     }
-  }, [workspaceId]);
+  }, [workspaceId, ideiasFixas, ideiaFixa]);
 
   const suggestion = view.kind === "ready" ? view.item : null;
   let advice: ReactNode = null;

@@ -48,6 +48,19 @@ Use o primeiro nível que resolver:
 | `AppShell.tsx`, `ClassicSidebarShell.tsx`, `ChatWorkspace.tsx`, `SidebarShell.tsx`, `TracePresentation.tsx` (e `tests/chat-streaming-status.spec.tsx`, que confere o nome padrão) | só o nome ("EduTrilha Tutor") | [identidade visual](../20261208-2250-identidade-visual-edutrilha-tutor/design.md) |
 | `web/features/settings/sections/AboutSettingsSection.tsx` | esconde GitHub, documentação e parceiro do upstream (`SHOW_UPSTREAM_LINKS`) | [identidade visual](../20261208-2250-identidade-visual-edutrilha-tutor/design.md) |
 | `web/components/settings/ThemePreviewCard.tsx` | cores da prévia dos temas | [identidade visual](../20261208-2250-identidade-visual-edutrilha-tutor/design.md) |
+| `web/features/chat/ChatStateAdapter.tsx` (e `tests/edutrilha-conexao.spec.ts`) | quando a conexão cai, explica a causa (`connectionLossHint`) | identidade visual (09/12/2026) |
+| `deeptutor/api/routers/auth.py` (`ws_require_auth`) | registra no log o WebSocket recusado | identidade visual (09/12/2026) |
+| `deeptutor/multi_user/learning_access.py` (`learning_policy_for_user`) | para conta vinculada que não é administradora, devolve a política do fork (`edutrilha/politica_docente.py`) | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `deeptutor/api/routers/auth.py` (`_learning_surface_for_path`, status) | voz recusada ao professor; `/api/auth/status` devolve o `perfil` | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `deeptutor/multi_user/identity.py` | preserva `edutrilha_role` ao regravar a conta | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/context/PageCustomizationContext.tsx` | entrega a personalização pela lista do professor (`telaDoProfessor`) | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/components/customization/PageCustomizeButton.tsx` | professor não personaliza a página | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/components/chat/home/ChatComposer.tsx` | esconde o seletor de modelo; o "+" vira "Anexar arquivo" (`RecursosOuAnexar`) | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/components/chat/home/StarterSuggestions.tsx` | ideias fixas, sem chamar o modelo, e só depois de saber quem é a pessoa | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/components/auth/ProfileLink.tsx`, `web/components/layout/AppShell.tsx` | item "Ver como professor" e a faixa da prévia (só Administrador) | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/lib/auth.ts` | campo `perfil` no status | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/tests/starter-suggestions.spec.tsx`, `web/tests/chat/ChatWorkspace.smoke.spec.tsx` | simulam a tela completa (a home guiada tem `edutrilha-home-guiada.spec.tsx`) | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/components/chat/home/ComposerTray.tsx`, `web/lib/page-customization.ts` | esconde o menu Modo para o professor (campo `mode` em `controls`) | [home guiada](../20261209-1500-home-guiada/design.md) |
 
 O fork já tem customizações anteriores a esta lista (marca, perfil, tradução).
 Elas entram conforme forem revisitadas. O roteiro de atualização está em

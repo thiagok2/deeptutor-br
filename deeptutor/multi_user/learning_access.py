@@ -13,6 +13,11 @@ def learning_policy_for_user(user_id: str, *, is_admin: bool = False) -> dict[st
     """Return the sanitized public policy for an account."""
     if is_admin:
         return None
+    # fork (EduTrilha): política do professor e dos gestores, ver edutrilha/politica_docente.py
+    from deeptutor.edutrilha.politica_docente import politica_da_conta
+
+    if (fork_policy := politica_da_conta(user_id)) is not None:
+        return fork_policy
     loaded = load_grant(user_id)
     policy = loaded.get("learning_policy")
     if policy is None:

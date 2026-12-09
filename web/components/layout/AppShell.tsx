@@ -16,6 +16,7 @@ import { PageChromeProvider } from "./PageChrome";
 import { Footer } from "@/components/branding/Footer";
 import { SHOW_UPSTREAM_LINKS } from "@/features/edutrilha/upstream-links";
 import { BrandBackdrop } from "@/features/edutrilha/brand/BrandBackdrop";
+import { FaixaPrevia } from "@/features/edutrilha/GuiadaComposer";
 import { useTranslation } from "react-i18next";
 import { useDevice } from "@/hooks/useDevice";
 import { ModelGoPromoCard } from "@/components/sidebar/ModelGoPromoCard";
@@ -145,6 +146,7 @@ export default function AppShell({ sidebar, pageBar, children, homeHref = "/" }:
           {/* The bar and the page share slots: a page header hands its
               actions up into the bar (see PageChrome). */}
           <PageChromeProvider>
+            <FaixaPrevia />
             {pageBar}
             <div className="min-h-0 flex-1 overflow-hidden">
               <Suspense fallback={<div aria-busy="true" className="h-full bg-[var(--background)]" />}>

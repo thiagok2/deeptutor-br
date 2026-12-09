@@ -52,6 +52,10 @@ async def sign_in(
     if url:
         person = await edutrilha.verify(cpf, password, url=url, origin=origin)
         username, record = edutrilha.link_account(person)
+        if not person.is_admin:
+            from deeptutor.edutrilha import politica_docente
+
+            politica_docente.conceder_modelo(record["id"])
         return TokenPayload(username=username, role=record["role"], user_id=record["id"])
 
     account_key = f"user:{identifier.strip().lower()}"

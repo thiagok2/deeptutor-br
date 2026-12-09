@@ -844,6 +844,17 @@
             ],
             "title": "Learning Policy"
           },
+          "perfil": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Perfil"
+          },
           "preset": {
             "anyOf": [
               {
