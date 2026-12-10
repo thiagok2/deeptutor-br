@@ -1,0 +1,13 @@
+{
+  "versao": 1,
+  "ativa": true,
+  "fuso": "America/Maceio",
+  "janela_horas": 5,
+  "pesos": {"entrada": 1.0, "cache": 0.1, "saida": 4.0},
+  "por_mensagem_max_uu": 150000,
+  "media_inicial_uu": 12000,
+  "perfis": {
+    "padrao": {"janela_uu": 1000000, "semana_uu": 8000000}
+  },
+  "perfil_por_funcao": {"DOCENTE": "padrao", "GESTOR_ESCOLAR": "padrao", "GESTOR_REDE": "padrao"}
+}

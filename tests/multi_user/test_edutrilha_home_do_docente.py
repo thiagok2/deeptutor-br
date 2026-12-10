@@ -36,3 +36,21 @@ def test_configuracoes_do_servidor_ficam_fechadas_ao_professor(tutor, catalogo):
     api = _professor(tutor)
     for caminho in ("/api/settings", "/api/settings/catalog", "/api/system/status", "/api/partners"):
         assert api.get(caminho).status_code == 403, caminho
+
+
+def test_professor_guarda_notas_e_cadernos(tutor, catalogo):  # noqa: F811
+    api = _professor(tutor)
+    assert api.get("/api/notebooks").status_code == 200
+    criado = api.post("/api/notebooks", json={"name": "Aulas de frações", "description": ""})
+    assert criado.status_code == 200, criado.text
+
+
+def test_professor_so_abre_os_websockets_do_chat(tutor, catalogo):  # noqa: F811
+    import pytest
+    from starlette.websockets import WebSocketDisconnect
+
+    api = _professor(tutor)
+    with pytest.raises(WebSocketDisconnect) as fechado:
+        with api.websocket_connect("/ws/questions/generate"):
+            pass
+    assert fechado.value.code == 4003

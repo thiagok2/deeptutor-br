@@ -78,6 +78,31 @@ def superficie_da_voz() -> str:
     return "chat"
 
 
+# WebSockets que a conta guiada abre: o chat, o caminho de domínio e o juiz de questões.
+# Todo o resto (geração de questões, livros, parceiros...) gasta modelo e fica fechado.
+WS_DA_CONTA_GUIADA = ("/ws", "/ws/mastery-paths", "/ws/questions/judge")
+
+
+def ws_permitido(path: str) -> bool:
+    """Conta guiada só abre os WebSockets da lista; as demais seguem o upstream."""
+    from deeptutor.multi_user.learning_access import current_learning_policy
+
+    policy = current_learning_policy()
+    if policy is None or not policy.get("guiada"):
+        return True
+    return str(path or "").rstrip("/") in WS_DA_CONTA_GUIADA
+
+
+def superficie_dos_cadernos() -> str:
+    """Cadernos e notas: só a conta da home guiada os usa; as demais seguem o upstream (bloqueado)."""
+    from deeptutor.multi_user.learning_access import current_learning_policy
+
+    policy = current_learning_policy()
+    if policy is not None and policy.get("guiada"):
+        return "chat"
+    return ""
+
+
 def superficie_das_bases() -> str:
     """Superfície da leitura da lista de bases de conhecimento.
 

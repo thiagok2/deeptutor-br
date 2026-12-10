@@ -48,6 +48,13 @@ def apply_learning_policy(payload: dict[str, Any]) -> dict[str, Any]:
         raise PermissionError(
             "This learning account cannot use this mode. Please choose an allowed learning mode."
         )
+    # fork (EduTrilha): cota de uso; falha aberta, só barra por limite (edutrilha/cota/verificacao.py)
+    try:
+        from deeptutor.edutrilha.cota.verificacao import verificar_turno
+    except Exception:  # a cota nunca pode impedir o turno
+        verificar_turno = None
+    if verificar_turno is not None:
+        verificar_turno(policy, payload)
     return {
         **payload,
         "persona": str(policy.get("locked_persona") or ""),

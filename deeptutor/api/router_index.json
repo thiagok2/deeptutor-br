@@ -1,5 +1,5 @@
 {
-  "fingerprint": "e8146105174aae12db3b60cc297229c7035d3cdb467d6950110dd33d072d1936",
+  "fingerprint": "1744fb9f2206559438fc1a67b056b1af869b489b41c2b6fc969db0c0e76b0da3",
   "routers": {
     "deeptutor.api.routers.auth:router": [
       {
@@ -6097,6 +6097,48 @@
         "kind": "http",
         "methods": [
           "POST"
+        ]
+      }
+    ],
+    "deeptutor.edutrilha.cota.api:router": [
+      {
+        "path": "",
+        "name": "minha_cota",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/equipe",
+        "name": "equipe",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/{user_id}/zerar",
+        "name": "zerar",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/{user_id}/extra",
+        "name": "dar_extra",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/historico",
+        "name": "historico",
+        "kind": "http",
+        "methods": [
+          "GET"
         ]
       }
     ],

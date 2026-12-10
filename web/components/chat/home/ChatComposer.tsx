@@ -59,6 +59,7 @@ import type { SelectedReadingReference } from "@/lib/reading-references";
 import { usePartnerRoster } from "@/hooks/usePartnerRoster";
 import { usePartnerGroups } from "@/hooks/usePartnerGroups";
 import ContextBudgetChip, { type ContextBudget } from "./ContextBudgetChip";
+import { MedidorDeCota } from "@/features/edutrilha/cota/MedidorDeCota"; // fork (EduTrilha)
 import ComposerResources, {
   type ComposerResourceItem,
 } from "./ComposerResources";
@@ -1748,6 +1749,7 @@ export default memo(function ChatComposer({
                 ) : null}
 
                 {contextBudget ? <ContextBudgetChip budget={contextBudget} /> : null}
+                <MedidorDeCota terminou={isStreaming} />
 
                 {(controls?.voice !== false || recorder.state !== "idle") && <Tooltip
                   label={recorder.state === "recording" ? t("Stop recording") : t("Record voice")}

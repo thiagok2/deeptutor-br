@@ -757,6 +757,14 @@ async def ws_require_auth(ws: WebSocket) -> _CtxToken | _WsAuthFailed:
             await ws.close(code=4001)
             return ws_auth_failed
     user_token = _install_current_user(payload)
+    # fork (EduTrilha): conta guiada só abre os WebSockets da lista (politica_docente.py)
+    from deeptutor.edutrilha.politica_docente import ws_permitido
+
+    if not ws_permitido(ws.url.path):
+        logger.warning("WebSocket fora da lista da conta guiada: %s", ws.url.path)
+        reset_current_user(user_token)
+        await ws.close(code=4003)
+        return ws_auth_failed
     try:
         _install_request_workspace(ws)
     except HTTPException:
@@ -885,6 +893,11 @@ def _learning_surface_for_path(
         from deeptutor.edutrilha.politica_docente import superficie_das_bases
 
         return superficie_das_bases()
+    if normalized == "/api/notebooks" or normalized.startswith("/api/notebooks/"):
+        # fork (EduTrilha): o professor guarda notas e cadernos (politica_docente.py)
+        from deeptutor.edutrilha.politica_docente import superficie_dos_cadernos
+
+        return superficie_dos_cadernos()
     # Learner-safe settings/workspace writes, matched on the resolved route
     # template like the KB reads above: the same URL prefixes also host
     # admin-grade operations (catalog apply, data migration), so a plain
@@ -962,6 +975,13 @@ async def require_learning_surface(
                 route_path=route_path,
             )
         )
+        # fork (EduTrilha): rotas que gastam modelo fora do chat passam pela cota (edutrilha/cota/rotas.py)
+        try:
+            from deeptutor.edutrilha.cota.rotas import verificar_rota
+        except Exception:  # a cota nunca pode derrubar a rota
+            verificar_rota = None
+        if verificar_rota is not None:
+            verificar_rota(request.method, route_path)
     except PermissionError as exc:
         raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail=str(exc)) from exc
 

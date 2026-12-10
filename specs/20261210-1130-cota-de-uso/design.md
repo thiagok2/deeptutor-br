@@ -213,7 +213,7 @@ nome e função (sem dados de aluno).
 
 | Risco | Tratamento |
 |---|---|
-| Rota que gasta IA fora do bloqueio | Fase 0 mapeia; teste falha para rota nova não classificada |
+| Rota que gasta IA fora do bloqueio | Fase 0 mapeia; teste só avisa (nunca falha, para não travar o sync) sobre rota nova não classificada |
 | Medida diferente do custo real | pesos em configuração; uma semana de medição antes de fixar limites |
 | Estado corrompido ou arquivo sumido | leitura tolerante: cria estado vazio e registra; nunca bloqueia por erro (falha aberta com log e alerta ao admin) |
 | Duas mensagens simultâneas furam o limite | aceito: o excesso é de uma resposta e a seguinte bloqueia; sem trava global |
