@@ -1,5 +1,6 @@
 "use client";
 
+import { SoAdmin } from "@/features/edutrilha/SoAdmin"; // fork (EduTrilha): configurações só para quem vê tudo
 import { navigateTask } from "@/lib/workspace-scope";
 import { Logo, LogoMark } from "@/components/branding/Logo";
 import dynamic from "next/dynamic";
@@ -347,11 +348,13 @@ export function SidebarShell({
                 <SquarePen size={17} strokeWidth={1.6} />
               </Link>
             </Tooltip>
+            <SoAdmin>
             <Tooltip label={t("Settings")} side="right">
               <Link prefetch={false} href="/settings" onClick={() => drawer?.close()} aria-label={t("Settings")} className="dt-nav-icon">
                 <Settings size={17} strokeWidth={1.6} />
               </Link>
             </Tooltip>
+            </SoAdmin>
           </div>
         )}
         {palette}
@@ -430,11 +433,13 @@ export function SidebarShell({
               <span className="truncate">{t("navigation.newChat")}</span>
             </Link>
           </Tooltip>
+          <SoAdmin>
           <Tooltip label={t("Settings")} side="top">
             <Link prefetch={false} href="/settings" onClick={() => drawer?.close()} aria-label={t("Settings")} className="dt-sidebar-settings">
               <Settings size={17} strokeWidth={1.65} />
             </Link>
           </Tooltip>
+          </SoAdmin>
         </div>
       )}
       {!isMobile && (

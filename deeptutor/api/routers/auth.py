@@ -881,7 +881,10 @@ def _learning_surface_for_path(
         and (normalized == "/api/knowledge-bases" or normalized.startswith("/api/knowledge-bases/"))
         and route_path in _LEARNER_KB_READ_ROUTES
     ):
-        return "reading"
+        # fork (EduTrilha): o chat da home guiada lê a lista de bases (politica_docente.py)
+        from deeptutor.edutrilha.politica_docente import superficie_das_bases
+
+        return superficie_das_bases()
     # Learner-safe settings/workspace writes, matched on the resolved route
     # template like the KB reads above: the same URL prefixes also host
     # admin-grade operations (catalog apply, data migration), so a plain

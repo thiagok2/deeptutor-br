@@ -26,6 +26,8 @@ POLITICA_DOCENTE: dict[str, Any] = {
     "allowed_capabilities": ["chat", "deep_question", "mastery_path"],
     "default_capability": "chat",
     "allowed_surfaces": ["chat"],
+    # Marca a conta da home guiada (lida por ``superficie_das_bases``).
+    "guiada": True,
     "reading": {"allow_upload": True, "material_ids": [], "extensions": []},
     # Lido por ``superficie_da_voz``: o microfone e a leitura em voz alta gastam.
     "voice": False,
@@ -74,6 +76,23 @@ def superficie_da_voz() -> str:
     if policy is not None and policy.get("voice") is False:
         return "voice"
     return "chat"
+
+
+def superficie_das_bases() -> str:
+    """Superfície da leitura da lista de bases de conhecimento.
+
+    O chat abre perguntando quais bases existem e não deixa enviar a primeira
+    mensagem sem essa resposta. O upstream manda essa leitura para ``reading``,
+    que o professor não tem; sem este desvio ele recebia "Falha ao carregar
+    bases de conhecimento". A resposta continua filtrada pela política (sem
+    bases), então o desvio não abre nada.
+    """
+    from deeptutor.multi_user.learning_access import current_learning_policy
+
+    policy = current_learning_policy()
+    if policy is not None and policy.get("guiada"):
+        return "chat"
+    return "reading"
 
 
 def conceder_modelo(user_id: str) -> bool:

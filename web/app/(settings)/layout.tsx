@@ -1,5 +1,6 @@
 import { CapabilityAccessProvider } from "@/components/access/CapabilityAccessContext";
 import CapabilityGate from "@/components/access/CapabilityGate";
+import { ProtegeRotaDeAdmin } from "@/features/edutrilha/SoAdmin"; // fork (EduTrilha)
 
 /** Settings owns its navigation, independently of the conversation sidebar. */
 export default function SettingsRouteLayout({
@@ -9,7 +10,9 @@ export default function SettingsRouteLayout({
 }) {
   return (
     <CapabilityAccessProvider>
-      <CapabilityGate>{children}</CapabilityGate>
+      <ProtegeRotaDeAdmin>
+        <CapabilityGate>{children}</CapabilityGate>
+      </ProtegeRotaDeAdmin>
     </CapabilityAccessProvider>
   );
 }

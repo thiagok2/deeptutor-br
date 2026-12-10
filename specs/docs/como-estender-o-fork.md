@@ -61,6 +61,9 @@ Use o primeiro nível que resolver:
 | `web/components/chat/home/ContextBudgetChip.tsx` | professor vê só a % e uma frase simples (sem tokens, segmentos nem modelo) | [home guiada](../20261209-1500-home-guiada/design.md) |
 | `web/features/chat/messages/ChatMessageList.tsx` | importa `UsageFooter` de `features/edutrilha/UsageFooterGuiado` (some para professor: tokens/cache) | [home guiada](../20261209-1500-home-guiada/design.md) |
 | `web/components/voice/SpeechButton.tsx` | `PlayAudioButton` é envoltório que some para o professor (voz gasta; volta depois para quem precisar de acessibilidade) | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `deeptutor/api/routers/auth.py` (`_learning_surface_for_path`) | leitura da lista de bases do chat vai para `superficie_das_bases()`: sem ela o professor não envia a primeira mensagem ("Falha ao carregar bases de conhecimento") | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/components/sidebar/SidebarShell.tsx`, `CommandPalette.tsx` | link de Configurações só para quem vê tudo (`SoAdmin`, `useVeTudo`) | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/app/(settings)/layout.tsx` | `ProtegeRotaDeAdmin`: quem não vê tudo vai para a Home ao abrir /settings pelo endereço | [home guiada](../20261209-1500-home-guiada/design.md) |
 | `web/features/chat/messages/ChatMessageList.tsx` | seletor de velocidade da voz dentro de `<SoCompleto>` | [home guiada](../20261209-1500-home-guiada/design.md) |
 | `web/components/chat/home/ViewerLauncher.tsx` | só as ferramentas da lista (`ferramentas`) | [home guiada](../20261209-1500-home-guiada/design.md) |
 | `SideChatResponderMenu`, `ResponderList`, `SessionViewerPanel`, `QuizFollowupTabBody` | nome "Dito" literal vira `t("Dito")`; overlay pt-BR traduz para "Edu" | [home guiada](../20261209-1500-home-guiada/design.md) |

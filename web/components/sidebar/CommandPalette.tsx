@@ -7,6 +7,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { useRouter } from 'next/navigation'
 import { Columns3, CornerDownLeft, MessageCircle, MessagesSquare, PenLine, Search, Settings, Users, type LucideIcon } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
+import { useVeTudo } from '@/features/edutrilha/SoAdmin'
 import PartnerAvatar from '@/components/partners/PartnerAvatar'
 import { DASHBOARD_GROUPS, PERSONALIZATION_GROUPS, visibleGroups } from '@/components/space/dashboard-groups'
 import { useCapabilityFilter } from '@/features/capabilities/useCapabilityCatalog'
@@ -57,6 +58,7 @@ export function CommandPalette({
   onNewChat: () => void
 }) {
   const { t } = useTranslation()
+  const veTudo = useVeTudo() // fork (EduTrilha)
   const router = useRouter()
   const available = useCapabilityFilter()
   const { sources } = useLearningIndex(open)
@@ -104,7 +106,8 @@ export function CommandPalette({
             }))
         )
       ),
-      { id: 'settings', label: t('Settings'), icon: glyph(Settings), run: go('/settings') },
+      // fork (EduTrilha): configurações só para quem vê tudo
+      ...(veTudo ? [{ id: 'settings', label: t('Settings'), icon: glyph(Settings), run: go('/settings') }] : []),
     ]
     const conversations: PaletteItem[] = sessions
       .filter(
@@ -177,7 +180,7 @@ export function CommandPalette({
       { title: t('navigation.learning'), items: pick(learning, q ? 6 : 0) },
       { title: t('navigation.partners'), items: pick(partners, q ? 6 : 0) },
     ].filter(group => group.items.length > 0)
-  }, [query, categories, allowedSurfaces, available, sessions, sources, partnerData, onSelectSession, onNewChat, router.push, t])
+  }, [query, categories, allowedSurfaces, available, sessions, sources, partnerData, onSelectSession, onNewChat, router.push, t, veTudo])
 
   const flat = groups.flatMap(group => group.items)
   const current = Math.min(activeIndex, Math.max(0, flat.length - 1))

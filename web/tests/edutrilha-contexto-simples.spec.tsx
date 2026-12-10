@@ -57,3 +57,33 @@ describe("voz poupada para o professor", () => {
     expect(b.container.innerHTML).toContain("x");
   });
 });
+
+import { ProtegeRotaDeAdmin, SoAdmin } from "@/features/edutrilha/SoAdmin";
+
+const replace = vi.hoisted(() => vi.fn());
+vi.mock("next/navigation", () => ({ useRouter: () => ({ replace, push: vi.fn() }) }));
+
+describe("configurações só para quem vê tudo", () => {
+  it("professor não vê o item e é mandado para a Home ao abrir a rota", () => {
+    guiada.lista = { seletorDeModelo: false };
+    const a = render(<SoAdmin><b>Configurações</b></SoAdmin>);
+    expect(a.container.innerHTML).toBe("");
+    a.unmount();
+    const b = render(<ProtegeRotaDeAdmin><b>painel</b></ProtegeRotaDeAdmin>);
+    expect(b.container.innerHTML).toBe("");
+    expect(replace).toHaveBeenCalledWith("/chat");
+  });
+
+  it("enquanto o status não chega, esconde; o administrador vê", () => {
+    guiada.lista = undefined;
+    const a = render(<SoAdmin><b>Configurações</b></SoAdmin>);
+    expect(a.container.innerHTML).toBe("");
+    a.unmount();
+    guiada.lista = null;
+    replace.mockClear();
+    const b = render(<><SoAdmin><b>Configurações</b></SoAdmin><ProtegeRotaDeAdmin><i>painel</i></ProtegeRotaDeAdmin></>);
+    expect(b.container.innerHTML).toContain("Configurações");
+    expect(b.container.innerHTML).toContain("painel");
+    expect(replace).not.toHaveBeenCalled();
+  });
+});
