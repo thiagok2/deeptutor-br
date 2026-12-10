@@ -1,7 +1,8 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { UsageFooter } from "./UsageFooter";
+import { SoCompleto } from "@/features/edutrilha/SoCompleto";
+import { UsageFooter } from "@/features/edutrilha/UsageFooterGuiado"; // fork (EduTrilha): some para professor
 import { cumulativeMessageUsage, messageUsage } from "./usage-summary";
 import {
   memo,
@@ -2407,7 +2408,7 @@ export const ChatMessageList = memo(function ChatMessageList({
                           }
                         />
                         {i === lastRenderedAssistantIndex && (
-                          <select
+                          <SoCompleto><select
                             aria-label={t("Playback speed")}
                             className="rounded bg-transparent px-1 text-xs text-[var(--muted-foreground)]"
                             value={voiceRate}
@@ -2416,7 +2417,7 @@ export const ChatMessageList = memo(function ChatMessageList({
                             {VOICE_PLAYBACK_RATES.map((rate) => (
                               <option key={rate} value={rate}>{rate}×</option>
                             ))}
-                          </select>
+                          </select></SoCompleto>
                         )}
                       </>
                     )}

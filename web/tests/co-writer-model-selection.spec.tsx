@@ -6,6 +6,8 @@ import { apiFetch } from "@/lib/api";
 
 const fetcher = vi.hoisted(() => vi.fn());
 
+// fork (EduTrilha): estes testes são da tela completa; a home guiada tem testes próprios
+vi.mock("@/features/edutrilha/useListaGuiada", () => ({ useListaGuiada: () => null }));
 vi.mock("next/navigation", () => ({ useRouter: () => ({ push: vi.fn() }) }));
 // The header's workspace chip has its own tests; it reads the workspace list.
 vi.mock("@/components/sidebar/PageBar", () => ({ ScopeChip: () => null }));

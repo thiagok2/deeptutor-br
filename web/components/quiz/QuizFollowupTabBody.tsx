@@ -155,7 +155,7 @@ export default function QuizFollowupTabBody({
   const isCoding = context.question.question_type === "coding";
   const sideChat = context.sideChat;
   const responder = sideChat?.responder;
-  const responderName = !responder || responder.kind === "dito" ? "Dito" : responder.name;
+  const responderName = !responder || responder.kind === "dito" ? t("Dito") : responder.name;
 
   // The tab pill already names the thread, so the body opens straight on what
   // it is pinned to — no title strip repeating the tab.

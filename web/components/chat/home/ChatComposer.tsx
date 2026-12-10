@@ -515,8 +515,9 @@ export default memo(function ChatComposer({
   const { t } = useTranslation();
   const capabilityLabel = useCapabilityLabel();
   const { value: pageCustomization } = usePageCustomization();
-  const controls = customizable ? pageCustomization.chat.controls : undefined;
   const guiada = useListaGuiada(); // fork (EduTrilha): home guiada do professor
+  // Na conversa ao lado (Edu) o professor também não vê Criar, Habilidades etc.
+  const controls = customizable ? pageCustomization.chat.controls : guiada?.composer;
   const capabilities = customizable ? allCapabilities.filter(cap => !pageCustomization.chat.hidden_modes.includes(cap.value)) : allCapabilities;
   // The modern layout picks the mode in the tray and writes it at the start
   // of the message; the classic one keeps its chip in the toolbar.

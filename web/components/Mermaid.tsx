@@ -2,11 +2,17 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
+import { createPortal } from "react-dom";
+import { X } from "lucide-react";
 import { subscribeToThemeChanges } from "@/lib/theme";
+import DiagramActions from "@/components/DiagramActions";
+import { findSvg } from "@/lib/diagram-export";
 
 interface MermaidProps {
   chart: string;
   className?: string;
+  /** Mostra expandir/baixar/imprimir sob o diagrama (desligado quando quem usa já oferece os seus). */
+  actions?: boolean;
 }
 
 let mermaidLoader: Promise<(typeof import("mermaid"))["default"]> | null = null;
@@ -76,7 +82,7 @@ let mermaidIdCounter = 0;
 
 const DEBOUNCE_MS = 600;
 
-export const Mermaid: React.FC<MermaidProps> = ({ chart, className = "" }) => {
+export const Mermaid: React.FC<MermaidProps> = ({ chart, className = "", actions = true }) => {
   const { t } = useTranslation();
   const containerRef = useRef<HTMLDivElement>(null);
   const [svg, setSvg] = useState<string>("");
@@ -85,6 +91,7 @@ export const Mermaid: React.FC<MermaidProps> = ({ chart, className = "" }) => {
   const [id] = useState(() => `mermaid-${++mermaidIdCounter}`);
   const [themeToken, setThemeToken] = useState(0);
   const lastChartRef = useRef(chart);
+  const [expanded, setExpanded] = useState(false);
 
   useEffect(() => {
     lastChartRef.current = chart;
@@ -169,12 +176,51 @@ export const Mermaid: React.FC<MermaidProps> = ({ chart, className = "" }) => {
     );
   }
 
-  return (
+  const diagram = (
     <div
       ref={containerRef}
       className={`my-6 flex justify-center overflow-x-auto ${className}`}
       dangerouslySetInnerHTML={{ __html: svg }}
     />
+  );
+  if (!actions || !svg) return diagram;
+  return (
+    <div>
+      {diagram}
+      <DiagramActions
+        className="-mt-3 mb-4 justify-center"
+        getSvg={() => findSvg(containerRef.current)}
+        onExpand={() => setExpanded(true)}
+      />
+      {expanded &&
+        createPortal(
+          <div
+            className="fixed inset-0 z-[120] flex flex-col bg-black/85 p-4 backdrop-blur-sm"
+            onClick={() => setExpanded(false)}
+          >
+            <div className="mb-2 flex shrink-0 justify-end">
+              <button
+                type="button"
+                onClick={() => setExpanded(false)}
+                className="inline-flex items-center gap-1 rounded-md bg-white/10 px-2.5 py-1.5 text-[11px] font-medium text-white hover:bg-white/20"
+              >
+                <X size={12} strokeWidth={1.8} />
+                {t("Close")}
+              </button>
+            </div>
+            <div
+              className="flex flex-1 overflow-auto rounded-xl bg-[var(--card)] p-6 shadow-2xl"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div
+                className="m-auto w-full max-w-[1600px] [&_svg]:h-auto [&_svg]:w-full [&_svg]:max-w-none"
+                dangerouslySetInnerHTML={{ __html: svg }}
+              />
+            </div>
+          </div>,
+          document.body,
+        )}
+    </div>
   );
 };
 

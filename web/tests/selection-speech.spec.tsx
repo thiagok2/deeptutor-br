@@ -6,6 +6,8 @@ import SelectionActions from '@/features/chat/components/SelectionActions'
 import { SelectionSpeechToolbar } from '@/components/voice/SelectionSpeechToolbar'
 
 const mock = vi.hoisted(() => ({ fetch: vi.fn(), notify: vi.fn(), audio: [] as MockAudio[] }))
+// fork (EduTrilha): estes testes são da tela completa; a home guiada tem testes próprios
+vi.mock('@/features/edutrilha/useListaGuiada', () => ({ useListaGuiada: () => null }))
 vi.mock('@/lib/api', () => ({
   apiUrl: (url: string) => url,
   apiFetch: (...args: unknown[]) => mock.fetch(...args),

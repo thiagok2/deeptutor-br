@@ -57,6 +57,13 @@ Use o primeiro nível que resolver:
 | `web/components/customization/PageCustomizeButton.tsx` | professor não personaliza a página | [home guiada](../20261209-1500-home-guiada/design.md) |
 | `web/components/chat/home/ChatComposer.tsx` | esconde o seletor de modelo; o "+" vira "Anexar arquivo" (`RecursosOuAnexar`) | [home guiada](../20261209-1500-home-guiada/design.md) |
 | `web/components/chat/home/StarterSuggestions.tsx` | ideias fixas, sem chamar o modelo, e só depois de saber quem é a pessoa | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/components/chat/home/ModelSelector.tsx` | professor não vê seletor de modelo (envoltório sobre o componente original) | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/components/chat/home/ContextBudgetChip.tsx` | professor vê só a % e uma frase simples (sem tokens, segmentos nem modelo) | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/features/chat/messages/ChatMessageList.tsx` | importa `UsageFooter` de `features/edutrilha/UsageFooterGuiado` (some para professor: tokens/cache) | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/components/voice/SpeechButton.tsx` | `PlayAudioButton` é envoltório que some para o professor (voz gasta; volta depois para quem precisar de acessibilidade) | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/features/chat/messages/ChatMessageList.tsx` | seletor de velocidade da voz dentro de `<SoCompleto>` | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/components/chat/home/ViewerLauncher.tsx` | só as ferramentas da lista (`ferramentas`) | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `SideChatResponderMenu`, `ResponderList`, `SessionViewerPanel`, `QuizFollowupTabBody` | nome "Dito" literal vira `t("Dito")`; overlay pt-BR traduz para "Edu" | [home guiada](../20261209-1500-home-guiada/design.md) |
 | `web/components/auth/ProfileLink.tsx`, `web/components/layout/AppShell.tsx` | item "Ver como professor" e a faixa da prévia (só Administrador) | [home guiada](../20261209-1500-home-guiada/design.md) |
 | `web/lib/auth.ts` | campo `perfil` no status | [home guiada](../20261209-1500-home-guiada/design.md) |
 | `web/tests/starter-suggestions.spec.tsx`, `web/tests/chat/ChatWorkspace.smoke.spec.tsx` | simulam a tela completa (a home guiada tem `edutrilha-home-guiada.spec.tsx`) | [home guiada](../20261209-1500-home-guiada/design.md) |

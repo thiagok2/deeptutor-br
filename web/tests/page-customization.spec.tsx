@@ -15,6 +15,8 @@ const harness = vi.hoisted(() => ({
   available: vi.fn(),
   allowed: null as string[] | null,
 }))
+// fork (EduTrilha): estes testes são da tela completa; a home guiada tem testes próprios
+vi.mock('@/features/edutrilha/useListaGuiada', () => ({ useListaGuiada: () => null }))
 vi.mock('@/context/PageCustomizationContext', () => ({
   usePageCustomization: () => ({
     value: harness.value,

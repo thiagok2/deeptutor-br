@@ -36,7 +36,7 @@ export default function ResponderList({
       <MenuSection label={t("Open a side chat with")}>
         <MenuRow
           icon={<MessagesSquare size={15} strokeWidth={1.7} />}
-          label="Dito"
+          label={t("Dito")}
           detail={
             aboutConversation ? t("Has read this conversation") : undefined
           }

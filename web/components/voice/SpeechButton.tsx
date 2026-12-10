@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Loader2, Play, Square, Volume2 } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
+import { useListaGuiada } from '@/features/edutrilha/useListaGuiada'
 import Tooltip from '@/shared/ui/Tooltip'
 import { apiFetch, apiUrl } from '@/lib/api'
 import { notify } from '@/lib/notifications'
@@ -43,7 +44,7 @@ async function ttsErrorMessage(resp: Response): Promise<string> {
   return ''
 }
 
-export function PlayAudioButton({
+function PlayAudioButtonCompleto({
   content,
   conversationKey,
   autoPlayFresh,
@@ -256,4 +257,11 @@ export function PlayAudioButton({
       </Tooltip>
     </div>
   )
+}
+
+/** Fork (EduTrilha): ouvir a resposta gasta voz paga; some para o professor por enquanto (volta para quem precisar de acessibilidade). */
+export function PlayAudioButton(props: React.ComponentProps<typeof PlayAudioButtonCompleto>) {
+  const guiada = useListaGuiada()
+  if (guiada) return null
+  return <PlayAudioButtonCompleto {...props} />
 }

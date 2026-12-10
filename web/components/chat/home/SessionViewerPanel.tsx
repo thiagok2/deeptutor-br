@@ -785,8 +785,8 @@ function SessionViewerPanelInner(
     [groups, partners],
   );
   const responderLabel = useCallback(
-    (responder: SideChatResponder) => (responder.kind === "dito" ? "Dito" : responder.name),
-    [],
+    (responder: SideChatResponder) => (responder.kind === "dito" ? t("Dito") : responder.name),
+    [t],
   );
 
   /** Open (or focus) one side chat. */

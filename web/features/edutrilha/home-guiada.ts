@@ -43,8 +43,17 @@ export interface ListaDeLiberacao {
     voice: boolean;
     create: boolean;
   };
-  /** Seletor de modelo na caixa de mensagem: o professor usa o modelo do Administrador. */
+  /** Seletor e nome do modelo, em qualquer caixa de mensagem: o professor usa o modelo do Administrador. */
   seletorDeModelo: boolean;
+  /** Ferramentas do painel do Edu (conversa ao lado). Só o que não gasta modelo ou ajuda a aula. */
+  ferramentas: {
+    /** "Perguntar a outra pessoa": parceiros, grupos e agentes. */
+    outrosRespondentes: boolean;
+    nota: boolean;
+    arquivo: boolean;
+    geogebra: boolean;
+    endereco: boolean;
+  };
   /** Menu do "+": só o anexo, até os outros tipos terem conteúdo. */
   menuMais: readonly "anexar-arquivo"[];
   /** Modos visíveis; os demais ficam guardados. */
@@ -66,6 +75,7 @@ const BASE_PROFESSOR: ListaDeLiberacao = {
     create: false,
   },
   seletorDeModelo: false,
+  ferramentas: { outrosRespondentes: false, nota: false, arquivo: true, geogebra: true, endereco: false },
   menuMais: ["anexar-arquivo"],
   modos: ["chat", "deep_question", "mastery_path"],
   atalhos: ["explain", "plan", "practice"],

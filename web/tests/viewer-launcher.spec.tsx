@@ -11,6 +11,8 @@ import { QuizFollowupProvider } from "@/context/QuizFollowupContext";
 import { initI18n } from "@/i18n/init";
 import { buildSessionActivity } from "@/lib/session-activity";
 
+// fork (EduTrilha): estes testes são da tela completa; a home guiada tem testes próprios
+vi.mock("@/features/edutrilha/useListaGuiada", () => ({ useListaGuiada: () => null }));
 vi.mock("@/components/tasks/TaskPanelSection", () => ({ default: () => null }));
 // Responder names come from the shared rosters; these tests name them directly.
 vi.mock("@/hooks/usePartnerRoster", () => ({

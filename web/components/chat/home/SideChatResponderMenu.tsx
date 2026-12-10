@@ -65,7 +65,7 @@ export default function SideChatResponderMenu({
         ? (group?.name ?? value.name)
         : value.kind === "subagent"
           ? value.name
-          : "Dito";
+          : t("Dito");
 
   return (
     <TrayMenu
@@ -102,7 +102,7 @@ export default function SideChatResponderMenu({
               {row(
                 DITO,
                 <MessagesSquare size={14} strokeWidth={1.7} />,
-                "Dito",
+                t("Dito"),
                 aboutConversation ? t("Has read this conversation") : undefined,
               )}
             </TraySection>

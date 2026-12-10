@@ -44,6 +44,7 @@ import { RecordTime } from "@/components/sidebar/RecordList";
 import { DITO, type SideChatResponder } from "@/lib/side-chat";
 import { isMacPlatform, shortcutKeys, type Shortcut } from "@/lib/shortcuts";
 import Tooltip from "@/shared/ui/Tooltip";
+import { useListaGuiada } from "@/features/edutrilha/useListaGuiada";
 
 /** A side chat of this conversation that is not open as a tab. */
 export interface LauncherThread {
@@ -99,6 +100,8 @@ export default function ViewerLauncher({
   onReopenTab,
 }: ViewerLauncherProps) {
   const { t } = useTranslation();
+  // fork (EduTrilha): o professor vê só as ferramentas liberadas (spec home guiada)
+  const ferramentas = useListaGuiada()?.ferramentas;
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const handleFileSelect = useCallback(
@@ -114,7 +117,7 @@ export default function ViewerLauncher({
 
   return (
     <div className="h-full space-y-5 overflow-y-auto px-3 pb-8 pt-1 sm:px-3.5">
-      <AddressBar onOpenUrl={onOpenUrl} />
+      {(!ferramentas || ferramentas.endereco) && <AddressBar onOpenUrl={onOpenUrl} />}
 
       <section>
         <h2 className={ACTIVITY_LABEL}>{t("Tools")}</h2>
@@ -129,25 +132,32 @@ export default function ViewerLauncher({
             agents={sideChatAgents}
             shortcut={sideChatShortcut}
             onOpen={onOpenSideChat}
+            soEdu={ferramentas ? !ferramentas.outrosRespondentes : false}
           />
-          <ToolTile
-            icon={NotebookPen}
-            label={t("Markdown note")}
-            description={t("A scratch page kept with this conversation.")}
-            onClick={onOpenMarkdownNote}
-          />
-          <ToolTile
-            icon={FileUp}
-            label={t("Open a local file")}
-            description={t("Preview a PDF, image, video, document or code file.")}
-            onClick={() => fileInputRef.current?.click()}
-          />
-          <ToolTile
-            icon={Compass}
-            label={t("GeoGebra board")}
-            description={t("A blank board for drawing figures and graphing functions.")}
-            onClick={onOpenGeogebraBoard}
-          />
+          {(!ferramentas || ferramentas.nota) && (
+            <ToolTile
+              icon={NotebookPen}
+              label={t("Markdown note")}
+              description={t("A scratch page kept with this conversation.")}
+              onClick={onOpenMarkdownNote}
+            />
+          )}
+          {(!ferramentas || ferramentas.arquivo) && (
+            <ToolTile
+              icon={FileUp}
+              label={t("Open a local file")}
+              description={t("Preview a PDF, image, video, document or code file.")}
+              onClick={() => fileInputRef.current?.click()}
+            />
+          )}
+          {(!ferramentas || ferramentas.geogebra) && (
+            <ToolTile
+              icon={Compass}
+              label={t("GeoGebra board")}
+              description={t("A blank board for drawing figures and graphing functions.")}
+              onClick={onOpenGeogebraBoard}
+            />
+          )}
         </div>
       </section>
 
@@ -329,12 +339,15 @@ function SideChatTile({
   agents,
   shortcut,
   onOpen,
+  soEdu = false,
 }: {
   description: string;
   aboutConversation: boolean;
   agents: { name: string; kind?: string }[];
   shortcut?: Shortcut;
   onOpen: (responder: SideChatResponder) => void;
+  /** fork (EduTrilha): sem a lista de outros respondentes. */
+  soEdu?: boolean;
 }) {
   const { t } = useTranslation();
   const [menuOpen, setMenuOpen] = useState(false);
@@ -380,7 +393,7 @@ function SideChatTile({
             <span className="min-w-0 flex-1 truncate">{t("Ask Dito")}</span>
           </button>
         </Tooltip>
-        <button
+        {!soEdu && <button
           type="button"
           aria-label={t("Ask someone else")}
           aria-haspopup="menu"
@@ -394,9 +407,9 @@ function SideChatTile({
             aria-hidden="true"
             className={`transition-transform ${menuOpen ? "rotate-180" : ""}`}
           />
-        </button>
+        </button>}
       </div>
-      {menuOpen ? (
+      {menuOpen && !soEdu ? (
         <div
           role="menu"
           className="absolute left-0 top-full z-20 mt-1.5 max-h-[320px] w-[248px] overflow-y-auto rounded-xl border border-[var(--border)] bg-[var(--popover,var(--card))] p-1 text-[var(--foreground)] shadow-lg"

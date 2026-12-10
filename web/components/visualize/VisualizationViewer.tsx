@@ -3,6 +3,8 @@
 import dynamic from "next/dynamic";
 import { useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import { createPortal } from "react-dom";
+import DiagramActions from "@/components/DiagramActions";
+import { findSvg } from "@/lib/diagram-export";
 import { Code2, Copy, Check, ExternalLink, Maximize2, X } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Mermaid } from "@/components/Mermaid";
@@ -474,7 +476,7 @@ function CanvasVisualization({ result }: { result: VisualizeCanvasResult }) {
     return <SvgRenderer svg={result.code.content} />;
   }
   if (renderer === "mermaid" || renderer === "mindmap") {
-    return <Mermaid chart={result.code.content} />;
+    return <Mermaid chart={result.code.content} actions={false} />;
   }
   if (renderer === "html") {
     return <HtmlRenderer html={result.code.content} />;
@@ -546,6 +548,7 @@ export default function VisualizationViewer({
   const [showCode, setShowCode] = useState(false);
   const [copied, setCopied] = useState(false);
   const [fullscreen, setFullscreen] = useState(false);
+  const areaRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (!fullscreen) return;
@@ -572,6 +575,12 @@ export default function VisualizationViewer({
     result.renderer.target !== "iframe" &&
     result.renderer.native_renderer !== "html";
 
+  // Só os desenhos em SVG (diagramas e SVG direto) podem virar arquivo/impressão.
+  const motor = result.renderer.native_renderer || result.render_type;
+  const podeBaixar =
+    result.renderer.target !== "iframe" &&
+    (motor === "svg" || motor === "mermaid" || motor === "mindmap");
+
   const handleCopy = async () => {
     try {
       await navigator.clipboard.writeText(result.code.content);
@@ -586,6 +595,7 @@ export default function VisualizationViewer({
     <div className="space-y-3">
       {/* Visualization area */}
       <div
+        ref={areaRef}
         className={`relative ${
           result.renderer.target === "iframe" ||
           result.renderer.native_renderer === "html"
@@ -629,6 +639,13 @@ export default function VisualizationViewer({
           )}
           {copied ? t("Copied") : t("Copy code")}
         </button>
+
+        {podeBaixar && (
+          <DiagramActions
+            getSvg={() => findSvg(areaRef.current)}
+            name={result.presentation?.title || "diagrama"}
+          />
+        )}
 
         <span className="ml-auto text-[10px] uppercase tracking-wider text-[var(--muted-foreground)]/50">
           {visualizationLabel(result)}

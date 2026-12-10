@@ -1,5 +1,6 @@
 "use client";
 
+import { useListaGuiada } from "@/features/edutrilha/useListaGuiada";
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 
@@ -175,6 +176,8 @@ export default function ContextBudgetChip({
   budget: ContextBudget;
 }) {
   const { t } = useTranslation();
+  const guiada = useListaGuiada(); // fork (EduTrilha): o professor não vê o nome do modelo
+  const simples = !!guiada; // nem a conta de tokens: só a porcentagem e uma frase simples
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
 
@@ -256,12 +259,31 @@ export default function ContextBudgetChip({
           style={{ transformOrigin: "bottom right" }}
           className="dt-popup-up absolute bottom-full right-0 z-50 mb-1.5 w-[min(300px,calc(100vw-32px))] overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--popover)] shadow-lg backdrop-blur-md"
         >
+          {simples ? (
+            <div className="px-3 py-2.5">
+              <span className="text-[12.5px] font-semibold text-[var(--foreground)]">
+                {t("Memória da conversa")}
+              </span>
+              <div className="mt-2 flex h-1.5 w-full overflow-hidden rounded-full bg-[var(--muted)]">
+                <div
+                  className="bg-[#6366f1]"
+                  style={{ width: `${Math.min(100, usedShare)}%` }}
+                />
+              </div>
+              <p className="mt-2 text-[11.5px] leading-[1.5] text-[var(--muted-foreground)]">
+                {nearFull
+                  ? t("Esta conversa já está bem longa. Para melhores respostas, comece uma conversa nova.")
+                  : t("É o quanto desta conversa o Edu consegue lembrar. Quando encher, comece uma conversa nova.")}
+              </p>
+            </div>
+          ) : (
+          <>
           <div className="px-3 pb-2.5 pt-2.5">
             <div className="flex items-baseline justify-between gap-2">
               <span className="shrink-0 text-[10.5px] font-semibold uppercase tracking-wide text-[var(--muted-foreground)]">
                 {t("contextBudget.title")}
               </span>
-              {budget.model ? (
+              {budget.model && !simples ? (
                 <span className="min-w-0 truncate text-[10.5px] text-[var(--muted-foreground)]/70">
                   {budget.model}
                   {budget.reasoning_effort ? (
@@ -337,6 +359,8 @@ export default function ContextBudgetChip({
                 </p>
               )}
             </div>
+          )}
+          </>
           )}
         </div>
       )}

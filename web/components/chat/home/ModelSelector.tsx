@@ -1,12 +1,13 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ComponentProps } from "react";
 import { AlertCircle, Bot, Brain, Check, ChevronDown, ChevronRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useLingerExpand } from "@/hooks/use-linger-expand";
 import { useOutsideClick } from "@/hooks/use-outside-click";
 import Tooltip from "@/shared/ui/Tooltip";
 import ToolbarLabel from "./ToolbarLabel";
+import { useListaGuiada } from "@/features/edutrilha/useListaGuiada";
 import ProviderIcon from "@/components/common/ProviderIcon";
 import type { LLMSelection } from "@/features/chat/model/protocol";
 import {
@@ -310,7 +311,14 @@ function ModelOptionRow({
   );
 }
 
-export default function ModelSelector({
+/** fork (EduTrilha): o professor não vê o modelo, em nenhuma caixa de mensagem. */
+export default function ModelSelector(props: ComponentProps<typeof ModelSelectorCompleto>) {
+  const guiada = useListaGuiada();
+  if (guiada && !guiada.seletorDeModelo) return null;
+  return <ModelSelectorCompleto {...props} />;
+}
+
+function ModelSelectorCompleto({
   options,
   activeDefault,
   value,
