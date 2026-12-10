@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { LogoMark } from "@/components/branding/Logo";
+import { SeloDeBuild } from "@/features/edutrilha/MarcaDeDesenvolvimento";
 
 /**
  * Single-row, compact by design — mounted in AppShell (so it sits under every
@@ -45,7 +46,8 @@ export function Footer({
           ) : null}
         </div>
 
-        <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <SeloDeBuild />
           <span>© 2026 EduTrilha Tutor</span>
           {brand ? (
             <a

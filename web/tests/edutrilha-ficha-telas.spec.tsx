@@ -102,13 +102,21 @@ describe("SaudacaoDoProfessor", () => {
   });
 });
 
-import { MarcaDeDesenvolvimento, formatarBuild } from "@/features/edutrilha/MarcaDeDesenvolvimento";
+import { MarcaDeDesenvolvimento, SeloDeBuild, formatarBuild, formatarBuildCurto } from "@/features/edutrilha/MarcaDeDesenvolvimento";
 
 describe("marca de desenvolvimento", () => {
   it("formata a data do build em Maceió e avisa quando falta", () => {
     expect(formatarBuild("2026-12-10T14:05:00Z")).toBe("10/12/2026 às 11:05");
     expect(formatarBuild(undefined)).toContain("indisponível");
     expect(formatarBuild("lixo")).toContain("indisponível");
+  });
+  it("o selo do rodapé traz a data curta e a marca não repete o texto de build", () => {
+    expect(formatarBuildCurto("2026-12-10T14:05:00Z")).toBe("10/12 11:05");
+    expect(formatarBuildCurto(undefined)).toBe("");
+    const { container } = render(<SeloDeBuild />);
+    expect(container.textContent).toContain("Em desenvolvimento");
+    const marca = render(<MarcaDeDesenvolvimento />);
+    expect(marca.container.textContent).not.toContain("build");
   });
   it("aparece sem capturar cliques", () => {
     const { container } = render(<MarcaDeDesenvolvimento />);

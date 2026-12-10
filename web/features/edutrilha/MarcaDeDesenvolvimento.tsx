@@ -18,19 +18,41 @@ export function formatarBuild(iso: string | undefined): string {
   return partes.replace(",", " às");
 }
 
+/** Data curta para o rodapé: "10/12 14:30". */
+export function formatarBuildCurto(iso: string | undefined): string {
+  if (!iso) return "";
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return "";
+  return new Intl.DateTimeFormat("pt-BR", {
+    timeZone: "America/Maceio",
+    day: "2-digit",
+    month: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+  })
+    .format(d)
+    .replace(",", "");
+}
+
+/** Selo discreto dentro do rodapé (não flutua sobre os outros itens). */
+export function SeloDeBuild() {
+  if (process.env.NEXT_PUBLIC_MARCA_DESENVOLVIMENTO === "0") return null;
+  const curto = formatarBuildCurto(process.env.NEXT_PUBLIC_BUILD_DATE);
+  return (
+    <span title={`Em desenvolvimento · build de ${formatarBuild(process.env.NEXT_PUBLIC_BUILD_DATE)}`} className="whitespace-nowrap opacity-80">
+      Em desenvolvimento{curto ? ` · build ${curto}` : ""}
+    </span>
+  );
+}
+
+/** Marca d'água diagonal, pequena o bastante para caber inteira em qualquer tela. */
 export function MarcaDeDesenvolvimento() {
   if (process.env.NEXT_PUBLIC_MARCA_DESENVOLVIMENTO === "0") return null;
-  const build = formatarBuild(process.env.NEXT_PUBLIC_BUILD_DATE);
   return (
-    <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-[60] select-none overflow-hidden">
-      <div className="absolute inset-0 flex items-center justify-center">
-        <span className="-rotate-[24deg] whitespace-nowrap text-[clamp(40px,9vw,120px)] font-black uppercase tracking-widest text-[#1e3a8a] opacity-[0.05] dark:text-white">
-          Em desenvolvimento
-        </span>
-      </div>
-      <div className="absolute bottom-1 left-1/2 -translate-x-1/2 rounded-full bg-[var(--background)]/80 px-2.5 py-0.5 text-[10.5px] text-[var(--muted-foreground)] ring-1 ring-[var(--border)]">
-        Em desenvolvimento · build de {build}
-      </div>
+    <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-[60] flex select-none items-center justify-center overflow-hidden">
+      <span className="-rotate-[20deg] whitespace-nowrap text-[clamp(20px,5vw,56px)] font-black uppercase tracking-[0.2em] text-[#1e3a8a] opacity-[0.05] dark:text-white">
+        Em desenvolvimento
+      </span>
     </div>
   );
 }
