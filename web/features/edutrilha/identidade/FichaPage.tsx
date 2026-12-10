@@ -60,7 +60,7 @@ export function FichaPage({ userId }: { userId?: string }) {
   const { conta, ficha } = dados;
   const perfil = conta.perfil ? (ROTULO_PERFIL[conta.perfil] ?? conta.perfil) : "";
   return (
-    <div className="mx-auto w-full max-w-2xl px-6 py-10">
+    <div className="h-full overflow-y-auto"><div className="mx-auto w-full max-w-2xl px-6 py-10">
       {voltar}
       <h1 className="mt-2 text-lg font-semibold">{ficha?.nome || conta.nome}</h1>
       <p className="text-[13px] text-[var(--muted-foreground)]">
@@ -79,28 +79,44 @@ export function FichaPage({ userId }: { userId?: string }) {
               Mostrando a última leitura guardada; o EduTrilha não respondeu agora.
             </p>
           ) : null}
-          <h2 className="mt-6 text-[13px] font-semibold uppercase text-[var(--muted-foreground)]">Escolas</h2>
-          <ul className="mt-2 space-y-1 text-[13.5px]">
-            {ficha.escolas.map((e) => (
-              <li key={e.id}>
-                {e.nome}
-                {e.rede ? <span className="text-[var(--muted-foreground)]"> · {e.rede}</span> : null}
-              </li>
-            ))}
-            {ficha.escolas.length === 0 ? <li className="text-[var(--muted-foreground)]">Nenhuma escola vinculada.</li> : null}
-          </ul>
-          <h2 className="mt-6 text-[13px] font-semibold uppercase text-[var(--muted-foreground)]">Turmas</h2>
-          <ul className="mt-2 space-y-2">
-            {ficha.turmas.map((t) => (
-              <Turma key={t.id} turma={t} />
-            ))}
-            {ficha.turmas.length === 0 ? (
-              <li className="text-[13px] text-[var(--muted-foreground)]">Nenhuma turma vinculada.</li>
-            ) : null}
-          </ul>
+          <h2 className="mt-6 text-[13px] font-semibold uppercase text-[var(--muted-foreground)]">Escolas e turmas</h2>
+          {ficha.escolas.length === 0 ? (
+            <p className="mt-2 text-[13px] text-[var(--muted-foreground)]">Nenhuma escola vinculada.</p>
+          ) : null}
+          {ficha.escolas.map((e) => {
+            const turmas = ficha.turmas.filter((t) => t.escola_id === e.id);
+            return (
+              <section key={e.id} className="mt-4">
+                <h3 className="text-[14px] font-medium">
+                  {e.nome}
+                  {e.rede ? <span className="font-normal text-[var(--muted-foreground)]"> · {e.rede}</span> : null}
+                </h3>
+                <ul className="mt-2 space-y-2">
+                  {turmas.map((t) => (
+                    <Turma key={t.id} turma={t} />
+                  ))}
+                  {turmas.length === 0 ? (
+                    <li className="text-[13px] text-[var(--muted-foreground)]">Nenhuma turma nesta escola.</li>
+                  ) : null}
+                </ul>
+              </section>
+            );
+          })}
+          {ficha.turmas.some((t) => !ficha.escolas.some((e) => e.id === t.escola_id)) ? (
+            <section className="mt-4">
+              <h3 className="text-[14px] font-medium">Outras turmas</h3>
+              <ul className="mt-2 space-y-2">
+                {ficha.turmas
+                  .filter((t) => !ficha.escolas.some((e) => e.id === t.escola_id))
+                  .map((t) => (
+                    <Turma key={t.id} turma={t} />
+                  ))}
+              </ul>
+            </section>
+          ) : null}
           <p className="mt-8 text-[11.5px] text-[var(--muted-foreground)]">Dados da integração com o EduTrilha.</p>
         </>
       )}
-    </div>
+    </div></div>
   );
 }

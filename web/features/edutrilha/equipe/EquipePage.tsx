@@ -61,7 +61,7 @@ export function EquipePage() {
   };
 
   return (
-    <div className="mx-auto w-full max-w-3xl px-6 py-10">
+    <div className="h-full overflow-y-auto"><div className="mx-auto w-full max-w-3xl px-6 py-10">
       <h1 className="text-lg font-semibold text-[var(--foreground)]">Uso da equipe</h1>
       <p className="mt-1 text-[13px] text-[var(--muted-foreground)]">
         Quanto cada professor já usou do limite. Zerar libera o professor sem apagar o histórico de uso.
@@ -122,6 +122,6 @@ export function EquipePage() {
       >
         {zerar ? `Isto libera ${zerar.linha.nome} zerando ${ROTULO[zerar.alvo]}. O histórico de uso continua guardado.` : null}
       </ConfirmDialog>
-    </div>
+    </div></div>
   );
 }

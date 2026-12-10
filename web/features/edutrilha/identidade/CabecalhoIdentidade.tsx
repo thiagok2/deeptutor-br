@@ -24,8 +24,8 @@ export function CabecalhoIdentidade() {
   }, []);
   const ficha = useFicha(undefined, quem !== null);
   if (!quem || !quem.nome) return null;
-  const escola = ficha?.ficha?.escolas[0]?.nome;
-  const partes = [quem.nome, ROTULO_PERFIL[quem.perfil] ?? "Docente", escola].filter(Boolean);
+  const escolas = (ficha?.ficha?.escolas ?? []).map((e) => e.nome).filter(Boolean).join(" / ");
+  const partes = [quem.nome, ROTULO_PERFIL[quem.perfil] ?? "Docente", escolas].filter(Boolean);
   return (
     <div className="flex justify-end px-4 pt-1.5 text-[12px] text-[var(--muted-foreground)]">
       <Link

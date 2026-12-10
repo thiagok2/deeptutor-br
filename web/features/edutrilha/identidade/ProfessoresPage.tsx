@@ -57,7 +57,7 @@ export function ProfessoresPage() {
   const campo = "rounded-md border border-[var(--border)] bg-transparent px-2.5 py-1.5 text-[13px]";
 
   return (
-    <div className="mx-auto w-full max-w-4xl px-6 py-10">
+    <div className="h-full overflow-y-auto"><div className="mx-auto w-full max-w-4xl px-6 py-10">
       <h1 className="text-lg font-semibold">Professores</h1>
       <p className="mt-1 text-[12.5px] text-[var(--muted-foreground)]">Dados da integração com o EduTrilha.</p>
       <div className="mt-4 flex flex-wrap gap-2">
@@ -111,6 +111,6 @@ export function ProfessoresPage() {
           </div>
         </>
       ) : null}
-    </div>
+    </div></div>
   );
 }
