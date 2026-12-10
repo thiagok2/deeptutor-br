@@ -336,6 +336,12 @@ export default function AdminUsersPage() {
               </p>
             </div>
             <div className="flex shrink-0 items-center gap-2">
+              <Link
+                href="/professores"
+                className="flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm border border-[var(--border)] text-[var(--foreground)] hover:bg-[var(--card)] transition-colors"
+              >
+                Professores (EduTrilha)
+              </Link>
               <button
                 onClick={openCreateDialog}
                 className="flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm

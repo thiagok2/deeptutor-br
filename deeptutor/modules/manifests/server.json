@@ -361,6 +361,17 @@
       },
       "auth": "authenticated",
       "order": 846
+    },
+    {
+      "reference": "deeptutor.edutrilha.ficha.api:router",
+      "options": {
+        "prefix": "/api/edutrilha",
+        "tags": [
+          "edutrilha-ficha"
+        ]
+      },
+      "auth": "authenticated",
+      "order": 847
     }
   ],
   "commands": [],
@@ -376,7 +387,8 @@
     "bcrypt>=4.0.0",
     "python-jose[cryptography]>=3.3.0",
     "pocketbase>=0.12.0",
-    "redis>=5.0.0,<7.0.0"
+    "redis>=5.0.0,<7.0.0",
+    "psycopg[binary]>=3.2,<4.0"
   ],
   "executables": []
 }

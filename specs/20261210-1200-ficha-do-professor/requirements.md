@@ -1,6 +1,7 @@
 # Requirements Document: ficha do professor
 
 > Versão 1 (10/12/2026), rascunho para aprovação. Nada foi alterado no código.
+> **Decisão de 10/12/2026 (Thiago): a Ficha é uma consulta direta ao banco do EduTrilha** (views `tutor_leitura`), não uma API. O requisito 1 (API) e a validade de 24 h do requisito 2 valem assim: consulta direta, cache curto em memória (10 min) e cópia em JSON só como reserva por até 24 h se o banco cair. Banco inacessível = sem ficha (`None`), nunca erro. Implementação: `deeptutor/edutrilha/ficha/`; SQL para a equipe: `views_tutor_leitura.sql`.
 
 ## Introduction
 

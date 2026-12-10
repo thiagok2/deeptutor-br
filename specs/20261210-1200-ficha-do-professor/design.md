@@ -1,6 +1,7 @@
 # Design Document: ficha do professor
 
 > Versão 1 (10/12/2026), rascunho para aprovação. Nada foi alterado no código.
+> **Decisão de 10/12/2026: consulta direta ao banco** (ver requisitos). Módulo `deeptutor/edutrilha/ficha/`: `consultas.py` (uma definição serve às views `tutor_leitura` em produção e ao modo `cru` em desenvolvimento), `fonte.py` (psycopg, somente leitura, prazo de 4 s, sem registrar o URL), `__init__.py` (cache + reserva). Conexão por `EDUTRILHA_DATABASE_URL`; sem ela, a Ficha fica desligada.
 
 ## 1. Visão geral
 

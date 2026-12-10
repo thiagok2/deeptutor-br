@@ -1,6 +1,7 @@
 # Implementation Plan: ficha do professor
 
 > Status em 10/12/2026: **rascunho para aprovação**. Nada foi alterado no código.
+> **Progresso 10/12/2026:** consulta, cache, reserva e modelos prontos e testados, inclusive contra o banco de desenvolvimento (20 professores com turma, todos com escola e rede). Falta: máscara de dados pessoais, tela e uso pelas outras frentes. Para produção: aplicar `views_tutor_leitura.sql` e configurar `EDUTRILHA_DATABASE_URL` com o papel `tutor_app`.
 > - Depende de uma resposta do lado do EduTrilha (Pergunta 1): a API existe ou será criada? Enquanto isso, tudo é feito com uma fonte falsa de teste.
 
 ## Overview

@@ -1,6 +1,26 @@
-# Pedido à equipe do EduTrilha: acesso do Tutor ao banco
+# Pedidos do Tutor à equipe do EduTrilha (lista única)
 
-> Rascunho de 10/12/2026 para o Thiago encaminhar. O SQL abaixo é **proposta**: foi escrito contra as colunas reais do banco (consulta somente leitura), mas **não foi executado**. Cabe à equipe do EduTrilha revisar, ajustar e aplicar como migração.
+> Rascunho de 10/12/2026 para o Thiago encaminhar. **Este é o documento único dos pedidos**: toda nova necessidade do Tutor em relação ao EduTrilha entra aqui, na tabela abaixo. O SQL é **proposta**: foi escrito contra as colunas reais do banco (consulta somente leitura), mas **não foi executado**. Cabe à equipe do EduTrilha revisar, ajustar e aplicar.
+
+> **SQL pronto para aplicar (pedidos 1 e 2):** [`views_tutor_leitura.sql`](../20261210-1200-ficha-do-professor/views_tutor_leitura.sql), gerado das mesmas consultas que o Tutor executa e coberto por teste. O bloco de SQL mais abaixo é o rascunho histórico; vale o arquivo.
+
+## Índice de pedidos
+
+| # | Pedido | Para quê (spec) | Prioridade | Estado |
+|---|---|---|---|---|
+| 1 | Papel `tutor_app`, esquema `tutor`, esquema `tutor_leitura` com views | ficha, cota no banco ([ficha](../20261210-1200-ficha-do-professor/design.md), [cota](../20261210-1130-cota-de-uso/design.md)) | Bloqueia a Ficha | SQL pronto |
+| 2 | Escola **e rede** do professor na view (`escola_nome`, `rede_nome`) | cabeçalho, saudação e tela de usuários ([identidade](../20261210-1530-identidade-e-boas-vindas/requirements.md) Req. 1 e 5) | Bloqueia a Ficha | SQL pronto |
+| 3 | **Entrada única**: abrir o EduTrilha já logado a partir do Tutor | link do rodapé ([identidade](../20261210-1530-identidade-e-boas-vindas/requirements.md) Req. 4) | Desejável | a pedir |
+| 4 | Campo de **formação** do professor | ficha, tom das respostas | Importante | a decidir |
+| 5 | Ligação **habilidade ↔ faixa de estação** | sugestão de conteúdo na saudação | Importante | a decidir |
+| 6 | View com **id e nome dos alunos** (só para a máscara e a tela) | máscara reversível da ficha | Importante | a definir colunas |
+| 7 | Estações: **rodada vigente** x histórico; linhas repetidas do 9º ano | ficha, saudação | Importante | a confirmar |
+| 8 | **Conteúdos por etapa** (para sugerir atividades na saudação) | saudação com turma e conteúdo ([identidade](../20261210-1530-identidade-e-boas-vindas/requirements.md) Req. 2) | Desejável | a perguntar |
+| 9 | **Lista de recursos do EduTrilha** mantida por vocês (texto/JSON) | tooltip do link no rodapé | Desejável | a pedir |
+| 10 | Operação do banco: TLS, cópia de segurança, quem mantém o servidor | produção | Importante | a perguntar |
+| 11 | Infra do Tutor: recuperar acesso ao Oracle Cloud e **liberar TCP 80** (certificado Let's Encrypt) | HTTPS confiável ([registro de falhas](registro-de-falhas.md)) | Importante | a resolver |
+
+Como ler: **Bloqueia** = sem isso a frente não sai; **Importante** = melhora muito e tem alternativa provisória; **Desejável** = pode esperar.
 
 ## Contexto
 
@@ -38,12 +58,15 @@ SELECT u.id            AS professor_id,
        e.id            AS escola_id,
        e.nome          AS escola_nome,
        e.codigo_inep,
-       e.rede_id
+       e.rede_id,
+       r.nome          AS rede_nome,   -- pedido 2: o Tutor mostra escola e rede e filtra por elas
+       r.municipio     AS rede_municipio
 FROM identidade.users u
 JOIN identidade.vinculos_escola v
   ON v.user_id = u.id AND v.deleted_at IS NULL
  AND (v.fim IS NULL OR v.fim >= current_date)
 JOIN identidade.escolas e ON e.id = v.escola_id AND e.deleted_at IS NULL
+LEFT JOIN identidade.redes r ON r.id = e.rede_id AND r.deleted_at IS NULL
 WHERE u.deleted_at IS NULL AND u.is_active;
 
 -- turmas do professor
@@ -89,6 +112,50 @@ Observações para quem revisar:
 
 Esquema `tutor` com as tabelas de cota (configuração, estado, zeragens, resumo de uso, auditoria) e cópia da ficha; leitura só das views acima; máscara de dados pessoais antes de qualquer envio à IA; reserva em JSON se o banco ficar indisponível. Detalhes em `specs/20261210-1130-cota-de-uso/` e `specs/20261210-1200-ficha-do-professor/`.
 
+## Pedido 3: entrada única (detalhe)
+
+**Necessidade.** O professor entra no Tutor com a conta do EduTrilha. Ao clicar
+no link do EduTrilha no rodapé, queremos abrir o EduTrilha **já autenticado**,
+sem pedir senha. Hoje o EduTrilha não tem rota de entrada por link seguro.
+
+**Proposta A (recomendada): token curto assinado pelo Tutor.** O Tutor gera um
+JWT com `sub` (id do professor), `aud` = EduTrilha, `iss` = `tutor`, validade de
+**30 segundos** e `jti` de uso único, assinado com uma **chave do Tutor** (o
+EduTrilha só guarda a chave pública). O link é `…/entrar?token=…`; o EduTrilha
+valida assinatura, `aud`, `exp` e `jti` não usado, cria a sessão normal e
+redireciona. Não há chamada de volta ao Tutor.
+
+**Proposta B: código trocado por API.** O Tutor chama uma rota de serviço do
+EduTrilha (credencial de serviço) que devolve um código de 30 s; o navegador
+abre `…/entrar?codigo=…` e o EduTrilha troca por sessão. Exige credencial de
+serviço guardada no Tutor.
+
+**Regras para qualquer proposta:** uso único; validade de segundos; nunca
+registrar o token em log; só para contas ativas e com função permitida; o Tutor
+**nunca** guarda nem repete a senha do professor.
+
+**Enquanto não existir:** o link abre a página comum do EduTrilha.
+
+## Pedido 2: escola e rede (detalhe)
+
+O banco já tem `identidade.escolas.rede_id` e `identidade.redes(nome, municipio,
+esfera, uf)`. Pedimos que a view `tutor_leitura.professor_escolas` entregue
+`escola_nome`, `rede_id`, `rede_nome` (já no SQL abaixo). Usos: cabeçalho do
+professor, tela de usuários do administrador (com busca por escola e por rede) e
+saudação. Sem dado pessoal de estudante.
+
+## Pedido 8 e 9: conteúdo para a saudação e lista de recursos
+
+- **Conteúdos por etapa:** a saudação sugere um tema para uma turma da etapa do
+  professor. Perguntamos se o EduTrilha tem uma lista de habilidades/descritores
+  por etapa e componente que possa virar uma view `tutor_leitura.conteudos_da_etapa`
+  (etapa, componente, código, descrição curta). Se não, o Tutor começa com um
+  banco próprio e editável.
+- **Recursos do EduTrilha:** uma lista curta, mantida por vocês (título e frase
+  de uma linha por recurso), para o Tutor mostrar no tooltip do link. Pode ser um
+  arquivo JSON público ou um trecho das notas de versão. O Tutor guarda uma cópia
+  e funciona sem ela.
+
 ## Perguntas ao EduTrilha
 
 1. Quem mantém o servidor do banco, o TLS e a cópia de segurança?
@@ -96,3 +163,7 @@ Esquema `tutor` com as tabelas de cota (configuração, estado, zeragens, resumo
 3. Ligação habilidade ↔ faixa de estação: onde está?
 4. Estações: só a rodada atual ou também o histórico?
 5. Quais colunas de `pedagogico.estudantes` podem ir na view dos nomes (para a máscara)?
+6. Entrada única: a equipe prefere a Proposta A (token assinado) ou a B (código por API)? Quem cuida da chave?
+7. Existe lista de habilidades/descritores por etapa que possamos expor em view?
+8. Onde vive a lista oficial de recursos do EduTrilha (para o tooltip)?
+9. Quem tem acesso ao Oracle Cloud do Tutor para liberar a porta 80?

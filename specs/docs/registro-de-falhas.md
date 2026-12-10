@@ -11,6 +11,8 @@ Falhas reais do projeto, com causa, correção e o que fazer para não repetir. 
 - **Sintoma:** após deploy, o chat não enviava; o filtro WS do navegador não mostrava nada. Voltou a funcionar sozinho depois de alguns minutos.
 - **O que se viu:** certificado padrão do Traefik (Let's Encrypt não renovava: porta 80 fechada no firewall da Oracle); nenhuma tentativa de WebSocket do navegador chegava ao servidor.
 - **Causa provável (não confirmada):** janela logo após o reinício, em que o front (Next) já responde e o back ainda importa módulos, somada ao certificado inválido.
+- **Medição após o reinício das 06:31 (imagem `1469177a0`):** do reinício até +5 s tudo respondia (contêiner antigo); de +5 s a +38 s o site devolveu 502/503 (cerca de **33 s fora do ar**); de +38 s em diante página, API e WebSocket (403 sem login, ou seja, chegando ao backend) ficaram estáveis por mais de 3 min. **Não há "aquecimento de minutos"**: a janela ruim é de ~30 s logo após cada reinício. Professores que enviam mensagem nesse intervalo veem "Conexão perdida"; basta tentar de novo.
+- **Observação:** o certificado padrão do Traefik é regerado a cada reinício do serviço (`notBefore` igual ao horário do reinício), o que sugere que o Coolify também recarrega o proxy; ele continua sem Let's Encrypt.
 - **Pendente:** liberar a porta 80 no Oracle Cloud (sem acesso hoje) ou usar DNS-01 do DuckDNS; medir o tempo de estabilização após cada reinício.
 
 ### 2. Cota ligada, medidor invisível

@@ -53,6 +53,7 @@ Use o primeiro nível que resolver:
 | `deeptutor/modules/manifests/server.json` | uma entrada de rota: `/api/edutrilha/cota` → `deeptutor.edutrilha.cota.api:router` (auth `authenticated`); regerar `router_index.json` | cota de uso · `test_edutrilha_cota_api` |
 | `web/components/chat/home/ChatComposer.tsx` (cota) | uma linha: `<MedidorDeCota terminou={isStreaming} />` ao lado do medidor de contexto; some para admin, cota desligada ou erro de rede | cota de uso · `web/tests/edutrilha-cota.spec.tsx` |
 | `web/components/sidebar/SidebarShell.tsx` (equipe) | ícone "Uso da equipe" (`/equipe`) dentro do `<SoAdmin>`, junto de Configurações; a página é `web/app/(utility)/equipe/page.tsx` (fork) | cota de uso · `web/tests/edutrilha-equipe.spec.tsx` |
+| `deeptutor/modules/manifests/server.json` (`requirements`) | dependência nova `psycopg[binary]` para a Ficha ler o Postgres do EduTrilha; `requirements/modules/server.txt` regerado por `scripts/sync_module_requirements.py` | ficha do professor · `tests/multi_user/test_edutrilha_ficha.py` |
 | `deeptutor/api/routers/auth.py` (`_learning_surface_for_path`, cadernos) | `/api/notebooks` vai para `superficie_dos_cadernos()`: o professor guarda notas e cadernos (teste `test_professor_guarda_notas_e_cadernos`) | pedido do usuário (10/12/2026) |
 | `deeptutor/api/routers/auth.py` (`ws_require_auth`) | registra no log o WebSocket recusado | identidade visual (09/12/2026) |
 | `deeptutor/multi_user/learning_access.py` (`learning_policy_for_user`) | para conta vinculada que não é administradora, devolve a política do fork (`edutrilha/politica_docente.py`) | [home guiada](../20261209-1500-home-guiada/design.md) |
@@ -76,6 +77,12 @@ Use o primeiro nível que resolver:
 | `web/lib/auth.ts` | campo `perfil` no status | [home guiada](../20261209-1500-home-guiada/design.md) |
 | `web/tests/starter-suggestions.spec.tsx`, `web/tests/chat/ChatWorkspace.smoke.spec.tsx` | simulam a tela completa (a home guiada tem `edutrilha-home-guiada.spec.tsx`) | [home guiada](../20261209-1500-home-guiada/design.md) |
 | `web/components/chat/home/ComposerTray.tsx`, `web/lib/page-customization.ts` | esconde o menu Modo para o professor (campo `mode` em `controls`) | [home guiada](../20261209-1500-home-guiada/design.md) |
+| `web/components/layout/AppShell.tsx` | `<CabecalhoIdentidade />` (nome · perfil · escola) logo após a faixa da prévia | identidade e boas-vindas · `web/tests/edutrilha-ficha-telas.spec.tsx` |
+| `web/features/chat/components/ChatWorkspace.tsx` | `<SaudacaoDoProfessor />` sob o título da Home (envolve o título num `div`) | identidade e boas-vindas · `web/tests/edutrilha-ficha-telas.spec.tsx` |
+| `web/components/branding/Footer.tsx` | link "EduTrilha ↗" (`NEXT_PUBLIC_EDUTRILHA_URL`, padrão https://edutrilha.com.br/) | identidade e boas-vindas |
+| `web/components/sidebar/SidebarShell.tsx` | ícone "Professores" (`/professores`) dentro do `<SoAdmin>` | identidade e boas-vindas |
+| `web/app/(admin)/admin/users/page.tsx` | link "Professores (EduTrilha)" ao lado de "Add user" | identidade e boas-vindas |
+| `deeptutor/modules/manifests/server.json` | rotas `/api/edutrilha/{ficha,usuarios}` (gestor de rede só vê a própria rede) | ficha do professor · `tests/multi_user/test_edutrilha_ficha_api.py` |
 
 O fork já tem customizações anteriores a esta lista (marca, perfil, tradução).
 Elas entram conforme forem revisitadas. O roteiro de atualização está em

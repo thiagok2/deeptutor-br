@@ -47,6 +47,17 @@ export function Footer({
 
         <div className="flex items-center gap-3">
           <span>© 2026 EduTrilha Tutor</span>
+          {brand ? (
+            <a
+              href={process.env.NEXT_PUBLIC_EDUTRILHA_URL || "https://edutrilha.com.br/"}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Abrir o EduTrilha: turmas, trilhas e acompanhamento dos seus alunos"
+              className="hover:text-white hover:underline"
+            >
+              EduTrilha ↗
+            </a>
+          ) : null}
           <Link
             href="/about"
             className={light ? "hover:text-[var(--foreground)] hover:underline" : "hover:text-white hover:underline"}

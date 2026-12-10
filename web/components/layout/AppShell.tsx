@@ -13,6 +13,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu } from "lucide-react";
 import { PageChromeProvider } from "./PageChrome";
+import { CabecalhoIdentidade } from "@/features/edutrilha/identidade/CabecalhoIdentidade";
 import { Footer } from "@/components/branding/Footer";
 import { SHOW_UPSTREAM_LINKS } from "@/features/edutrilha/upstream-links";
 import { BrandBackdrop } from "@/features/edutrilha/brand/BrandBackdrop";
@@ -147,6 +148,7 @@ export default function AppShell({ sidebar, pageBar, children, homeHref = "/" }:
               actions up into the bar (see PageChrome). */}
           <PageChromeProvider>
             <FaixaPrevia />
+            <CabecalhoIdentidade />
             {pageBar}
             <div className="min-h-0 flex-1 overflow-hidden">
               <Suspense fallback={<div aria-busy="true" className="h-full bg-[var(--background)]" />}>

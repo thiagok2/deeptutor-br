@@ -1,5 +1,5 @@
 {
-  "fingerprint": "1744fb9f2206559438fc1a67b056b1af869b489b41c2b6fc969db0c0e76b0da3",
+  "fingerprint": "9e439276ccab79004207a64334c326fea84b7746ca95617e891e41153ea8a778",
   "routers": {
     "deeptutor.api.routers.auth:router": [
       {
@@ -6136,6 +6136,32 @@
       {
         "path": "/historico",
         "name": "historico",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      }
+    ],
+    "deeptutor.edutrilha.ficha.api:router": [
+      {
+        "path": "/ficha",
+        "name": "minha_ficha",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/ficha/{user_id}",
+        "name": "ficha_do_professor",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/usuarios",
+        "name": "usuarios",
         "kind": "http",
         "methods": [
           "GET"

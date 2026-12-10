@@ -1,0 +1,103 @@
+/** Cabeçalho de identidade, página-resumo e lista de professores. */
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+
+import { CabecalhoIdentidade } from "@/features/edutrilha/identidade/CabecalhoIdentidade";
+import { FichaPage } from "@/features/edutrilha/identidade/FichaPage";
+import { ProfessoresPage } from "@/features/edutrilha/identidade/ProfessoresPage";
+
+const rede = vi.hoisted(() => ({ fetch: vi.fn(), status: vi.fn() }));
+vi.mock("@/lib/api", () => ({ apiFetch: rede.fetch, apiUrl: (p: string) => p }));
+vi.mock("@/lib/auth", () => ({ fetchAuthStatus: rede.status }));
+
+const ficha = {
+  conta: { id: "u1", nome: "Maria Silva", perfil: "DOCENTE" },
+  integracao: true,
+  ficha: {
+    nome: "Maria Silva", cargo: "Professora", especialidade: "", demonstracao: false, atual: true,
+    escolas: [{ id: "e1", nome: "Escola Nabuco", funcao: "PROFESSOR", rede: "Rede Maceió" }],
+    turmas: [{ id: "t1", nome: "5º A", etapa: "FUNDAMENTAL_I", ano: "5", escola_id: "e1", vinculo: "TITULAR",
+      faixas: [{ componente: "MAT", faixa: "F2", nome: "Estação 2", nivel: 2, quantidade: 7 }] }],
+  },
+};
+const ok = (corpo: unknown) => ({ ok: true, status: 200, json: async () => corpo });
+
+beforeEach(() => {
+  rede.fetch.mockReset();
+  rede.status.mockReset();
+});
+afterEach(cleanup);
+
+describe("CabecalhoIdentidade", () => {
+  it("mostra nome, perfil e escola e leva ao resumo", async () => {
+    rede.status.mockResolvedValue({ display_name: "Maria Silva", perfil: "DOCENTE" });
+    rede.fetch.mockResolvedValue(ok(ficha));
+    render(<CabecalhoIdentidade />);
+    const link = await screen.findByText("Maria Silva · Docente · Escola Nabuco");
+    expect(link.closest("a")?.getAttribute("href")).toBe("/ficha");
+  });
+
+  it("sem ficha mostra só nome e perfil", async () => {
+    rede.status.mockResolvedValue({ display_name: "Maria Silva", perfil: "DOCENTE" });
+    rede.fetch.mockRejectedValue(new Error("fora"));
+    render(<CabecalhoIdentidade />);
+    expect(await screen.findByText("Maria Silva · Docente")).toBeTruthy();
+  });
+
+  it("conta sem perfil do EduTrilha não mostra nada e não consulta a ficha", async () => {
+    rede.status.mockResolvedValue({ username: "admin", perfil: null });
+    const { container } = render(<CabecalhoIdentidade />);
+    await waitFor(() => expect(rede.status).toHaveBeenCalled());
+    expect(container.textContent).toBe("");
+    expect(rede.fetch).not.toHaveBeenCalled();
+  });
+});
+
+describe("FichaPage", () => {
+  it("lista escolas, turmas e estações, e pede a ficha do professor escolhido", async () => {
+    rede.fetch.mockResolvedValue(ok(ficha));
+    render(<FichaPage userId="u1" />);
+    expect(await screen.findByText("5º A")).toBeTruthy();
+    expect(screen.getByText(/Estação 2 · 7 alunos/)).toBeTruthy();
+    expect(rede.fetch.mock.calls[0][0]).toBe("/api/edutrilha/ficha/u1");
+  });
+
+  it("falha ou sem permissão mostra aviso, não quebra", async () => {
+    rede.fetch.mockResolvedValue({ ok: false, status: 403, json: async () => ({}) });
+    render(<FichaPage userId="u1" />);
+    expect(await screen.findByText(/Não consegui abrir/)).toBeTruthy();
+  });
+});
+
+describe("ProfessoresPage", () => {
+  it("busca no servidor, pagina e aponta cada professor para a ficha", async () => {
+    rede.fetch.mockResolvedValue(
+      ok({ integracao: true, total: 45, itens: [{ id: "u1", nome: "Maria Silva", perfil: "DOCENTE", escola: "Escola Nabuco", rede: "Rede Maceió", outras_escolas: 0 }] }),
+    );
+    render(<ProfessoresPage />);
+    const nome = await screen.findByText("Maria Silva");
+    expect(nome.closest("a")?.getAttribute("href")).toBe("/ficha/u1");
+    fireEvent.change(screen.getByLabelText("Filtrar por escola"), { target: { value: "nabuco" } });
+    await waitFor(() => expect(rede.fetch.mock.calls.at(-1)?.[0]).toContain("escola=nabuco"));
+    expect(rede.fetch.mock.calls.at(-1)?.[0]).toContain("pagina=1");
+    fireEvent.click(screen.getByText("Próxima"));
+    await waitFor(() => expect(rede.fetch.mock.calls.at(-1)?.[0]).toContain("pagina=2"));
+  });
+});
+
+import { SaudacaoDoProfessor } from "@/features/edutrilha/identidade/SaudacaoDoProfessor";
+
+describe("SaudacaoDoProfessor", () => {
+  it("chama pelo primeiro nome e sugere uma das turmas; sem ficha não mostra nada", async () => {
+    rede.fetch.mockResolvedValue(ok(ficha));
+    const { container } = render(<SaudacaoDoProfessor />);
+    expect(await screen.findByText(/Maria, que tal uma atividade para o 5º A/)).toBeTruthy();
+    fireEvent.click(screen.getByText("Outra ideia"));
+    expect(container.textContent).toContain("5º A");
+    cleanup();
+    rede.fetch.mockResolvedValue({ ok: false, status: 500, json: async () => ({}) });
+    const vazio = render(<SaudacaoDoProfessor />);
+    await waitFor(() => expect(rede.fetch).toHaveBeenCalled());
+    expect(vazio.container.textContent).toBe("");
+  });
+});
