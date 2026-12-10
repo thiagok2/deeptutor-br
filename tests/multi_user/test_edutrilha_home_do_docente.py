@@ -45,12 +45,9 @@ def test_professor_guarda_notas_e_cadernos(tutor, catalogo):  # noqa: F811
     assert criado.status_code == 200, criado.text
 
 
-def test_professor_so_abre_os_websockets_do_chat(tutor, catalogo):  # noqa: F811
-    import pytest
-    from starlette.websockets import WebSocketDisconnect
-
+def test_professor_cria_e_le_notas_no_painel_nota(tutor, catalogo):  # noqa: F811
     api = _professor(tutor)
-    with pytest.raises(WebSocketDisconnect) as fechado:
-        with api.websocket_connect("/ws/questions/generate"):
-            pass
-    assert fechado.value.code == 4003
+    assert api.get("/api/documents").status_code == 200
+    criada = api.post("/api/documents", json={"title": "Plano de aula", "content": "# Frações"})
+    assert criada.status_code == 200, criada.text
+    assert api.get(f"/api/documents/{criada.json()['id']}").status_code == 200

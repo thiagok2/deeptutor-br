@@ -171,43 +171,6 @@ def test_turno_do_docente_corta_o_que_gasta(tutor, catalogo):  # noqa: F811
         reset_current_user(token)
 
 
-# --- 2.2: voz ----------------------------------------------------------------
-
-
-def test_voz_e_recusada_ao_docente_e_liberada_ao_administrador(tutor, catalogo):  # noqa: F811
-    from deeptutor.api.routers.auth import _learning_surface_for_path
-    from deeptutor.multi_user.context import reset_current_user, set_current_user
-    from deeptutor.multi_user.models import CurrentUser, UserScope
-
-    client, connect = tutor
-    connect(_ok(["DOCENTE"]))
-    user_id = _sign_in(client).json()["user_id"]
-
-    def superficie(role: str, uid: str) -> str:
-        usuario = CurrentUser(
-            id=uid, username="x", role=role,
-            scope=UserScope(kind="user", user_id=uid, root=Path("/tmp") / uid),
-        )
-        token = set_current_user(usuario)
-        try:
-            return _learning_surface_for_path("/api/voice/stt", "POST", route_path="/api/voice/stt")
-        finally:
-            reset_current_user(token)
-
-    docente = superficie("user", user_id)
-    assert docente == "voice"
-    token = set_current_user(
-        CurrentUser(id=user_id, username="x", role="user",
-                    scope=UserScope(kind="user", user_id=user_id, root=Path("/tmp") / user_id))
-    )
-    try:
-        with pytest.raises(PermissionError):
-            learning_access.assert_learning_surface(docente)
-    finally:
-        reset_current_user(token)
-    assert superficie("admin", "u_admin") == "chat"
-
-
 # --- 2.3: o modelo do docente ------------------------------------------------
 
 
@@ -257,5 +220,5 @@ def test_ligacoes_no_upstream_continuam_no_lugar():
     raiz = Path(__file__).resolve().parents[2] / "deeptutor"
     assert "politica_da_conta" in (raiz / "multi_user/learning_access.py").read_text()
     roteador = (raiz / "api/routers/auth.py").read_text()
-    assert "superficie_da_voz" in roteador and "perfil_da_conta" in roteador
+    assert "perfil_da_conta" in roteador
     assert "edutrilha_role" in (raiz / "multi_user/identity.py").read_text()

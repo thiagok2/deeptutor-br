@@ -200,3 +200,24 @@ def test_o_cota_json_de_exemplo_da_spec_e_valido_e_largo():
     perfil = cfg.perfil_da_funcao("DOCENTE")
     assert perfil == {"janela_uu": 1_000_000.0, "semana_uu": 8_000_000.0}
     assert perfil["janela_uu"] / cfg.media_inicial_uu > 50  # largo: ninguém esbarra na semana de medição
+
+
+def test_a_configuracao_vem_da_pasta_do_sistema_e_nao_da_do_professor(tmp_path, monkeypatch):
+    """Bug de 10/12/2026: o professor lia a própria pasta de configurações e nunca achava o cota.json do admin."""
+    from deeptutor.multi_user import paths
+
+    admin = tmp_path / "admin"
+    (admin / "settings").mkdir(parents=True)
+    (admin / "settings" / "cota.json").write_text(json.dumps({"ativa": True}), "utf-8")
+
+    class _Servico:
+        def get_settings_dir(self):
+            return admin / "settings"
+
+    monkeypatch.setattr(paths, "get_admin_path_service", lambda: _Servico())
+    monkeypatch.setattr(
+        "deeptutor.services.path_service.get_path_service",
+        lambda: (_ for _ in ()).throw(AssertionError("não pode usar a pasta do usuário")),
+    )
+    cfgmod._cache.clear()
+    assert cfgmod.carregar().ativa is True

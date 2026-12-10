@@ -29,8 +29,6 @@ POLITICA_DOCENTE: dict[str, Any] = {
     # Marca a conta da home guiada (lida por ``superficie_das_bases``).
     "guiada": True,
     "reading": {"allow_upload": True, "material_ids": [], "extensions": []},
-    # Lido por ``superficie_da_voz``: o microfone e a leitura em voz alta gastam.
-    "voice": False,
 }
 
 POLITICA_POR_PERFIL: dict[str, dict[str, Any]] = {
@@ -66,31 +64,6 @@ def politica_da_conta(user_id: str) -> dict[str, Any] | None:
     if found is not None and found[1].get("role") == "admin":
         return None
     return deepcopy(POLITICA_POR_PERFIL.get(perfil, POLITICA_DOCENTE))
-
-
-def superficie_da_voz() -> str:
-    """Superfície das rotas de voz: ``chat`` (liberada) ou ``voice`` (recusada)."""
-    from deeptutor.multi_user.learning_access import current_learning_policy
-
-    policy = current_learning_policy()
-    if policy is not None and policy.get("voice") is False:
-        return "voice"
-    return "chat"
-
-
-# WebSockets que a conta guiada abre: o chat, o caminho de domínio e o juiz de questões.
-# Todo o resto (geração de questões, livros, parceiros...) gasta modelo e fica fechado.
-WS_DA_CONTA_GUIADA = ("/ws", "/ws/mastery-paths", "/ws/questions/judge")
-
-
-def ws_permitido(path: str) -> bool:
-    """Conta guiada só abre os WebSockets da lista; as demais seguem o upstream."""
-    from deeptutor.multi_user.learning_access import current_learning_policy
-
-    policy = current_learning_policy()
-    if policy is None or not policy.get("guiada"):
-        return True
-    return str(path or "").rstrip("/") in WS_DA_CONTA_GUIADA
 
 
 def superficie_dos_cadernos() -> str:

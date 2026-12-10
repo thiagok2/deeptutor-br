@@ -757,14 +757,6 @@ async def ws_require_auth(ws: WebSocket) -> _CtxToken | _WsAuthFailed:
             await ws.close(code=4001)
             return ws_auth_failed
     user_token = _install_current_user(payload)
-    # fork (EduTrilha): conta guiada só abre os WebSockets da lista (politica_docente.py)
-    from deeptutor.edutrilha.politica_docente import ws_permitido
-
-    if not ws_permitido(ws.url.path):
-        logger.warning("WebSocket fora da lista da conta guiada: %s", ws.url.path)
-        reset_current_user(user_token)
-        await ws.close(code=4003)
-        return ws_auth_failed
     try:
         _install_request_workspace(ws)
     except HTTPException:
@@ -893,7 +885,10 @@ def _learning_surface_for_path(
         from deeptutor.edutrilha.politica_docente import superficie_das_bases
 
         return superficie_das_bases()
-    if normalized == "/api/notebooks" or normalized.startswith("/api/notebooks/"):
+    if any(
+        normalized == raiz or normalized.startswith(f"{raiz}/")
+        for raiz in ("/api/notebooks", "/api/documents")  # cadernos e notas (Co-Writer)
+    ):
         # fork (EduTrilha): o professor guarda notas e cadernos (politica_docente.py)
         from deeptutor.edutrilha.politica_docente import superficie_dos_cadernos
 
@@ -910,10 +905,7 @@ def _learning_surface_for_path(
     # the resolved route template like the settings writes above: matching the
     # /api/voice prefix would also admit the admin voice-catalog routes (#2437).
     if route_path and (method.upper(), route_path) in _LEARNER_VOICE_ROUTES:
-        # fork (EduTrilha): o professor não usa voz, que gasta (politica_docente.py)
-        from deeptutor.edutrilha.politica_docente import superficie_da_voz
-
-        return superficie_da_voz()
+        return "chat"
     # Choosing the model for a chat turn is part of chat. The handler is
     # already grant-filtered. Match this exact path only: a prefix of
     # /api/settings would also open catalog writes on the same router (#1222).
@@ -975,13 +967,6 @@ async def require_learning_surface(
                 route_path=route_path,
             )
         )
-        # fork (EduTrilha): rotas que gastam modelo fora do chat passam pela cota (edutrilha/cota/rotas.py)
-        try:
-            from deeptutor.edutrilha.cota.rotas import verificar_rota
-        except Exception:  # a cota nunca pode derrubar a rota
-            verificar_rota = None
-        if verificar_rota is not None:
-            verificar_rota(request.method, route_path)
     except PermissionError as exc:
         raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail=str(exc)) from exc
 

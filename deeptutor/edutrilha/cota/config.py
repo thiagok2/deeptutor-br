@@ -72,9 +72,11 @@ def carregar(caminho: Path | None = None, *, agora: float | None = None) -> Conf
     """Lê ``cota.json`` (cache de 30 s). Qualquer problema vira ``Config()`` (desligada)."""
     try:
         if caminho is None:
-            from deeptutor.services.path_service import get_path_service
+            # Configuração do SISTEMA (pasta do admin), igual para todos: o caminho do
+            # usuário logado seria a pasta do próprio professor, que não tem o arquivo.
+            from deeptutor.multi_user.paths import get_admin_path_service
 
-            caminho = get_path_service().get_settings_dir() / "cota.json"
+            caminho = get_admin_path_service().get_settings_dir() / "cota.json"
         chave = str(caminho)
         t = time.time() if agora is None else agora
         guardado = _cache.get(chave)
