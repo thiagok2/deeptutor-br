@@ -1,6 +1,6 @@
 # Design Document: cota de uso do professor
 
-> Versão 1 (10/12/2026), rascunho para aprovação. Nada foi alterado no código.
+> Versão 2 (10/12/2026), rascunho para aprovação. **§3, §4 e §7 descrevem a primeira ideia (arquivos JSON por conta); a §12 prevalece: tudo no esquema `tutor` do Postgres.** Nada foi alterado no código.
 
 ## 1. Visão geral
 
@@ -220,31 +220,28 @@ nome e função (sem dados de aluno).
 | Professor não entende o bloqueio | texto com limite, hora e o que ainda funciona (Req. 4.7) |
 | Relógio e fuso | tudo em UTC no estado; fuso só para a semana e para exibir; teste de virada de semana |
 
-## 12. Alinhamento com a governança de IA que o EduTrilha já tem (achado de 10/12/2026)
+## 12. Tudo no esquema `tutor` (decisão de 10/12/2026)
 
-O banco do EduTrilha já tem um esquema `ia`:
+O EduTrilha tem um esquema `ia` (agentes, gateways, cotas, execuções), mas ele
+**pode mudar sem aviso**, e a janela de horas não existe lá. Decisão do Thiago:
+**o Tutor concentra tudo no seu próprio esquema `tutor`** e não lê nem escreve
+em `ia.*`.
 
-| Tabela | O que guarda |
+Tabelas do Tutor (migradas por ele, com `tutor.alembic_version`):
+
+| Tabela | Conteúdo |
 |---|---|
-| `ia.cotas_ia` | cota por escopo e usuário: `limite_tokens`, `limite_requisicoes`, janela (**DIA, SEMANA ou MES**), consumo, `reinicia_em`; hoje vazia |
-| `ia.execucoes_ia` | registro de cada execução: solicitante, tokens de entrada e saída, custo estimado, resultado (SUCESSO, RECUSA, ERRO, FALLBACK), motivo de recusa (inclui **COTA_EXCEDIDA**); hoje com 6 linhas |
-| `ia.agentes_ia` | agentes com finalidade, base legal e papéis autorizados (já existe "Assistente pedagógico do professor") |
-| `ia.gateways_ia` | provedores, país de processamento e se vedam uso para treinamento (Anthropic e OpenAI ativos, ambos vedando) |
+| `tutor.cota_config` | perfis e limites (o que hoje é `cota.json`), com histórico de versões |
+| `tutor.cota_estado` | por professor: início da janela, marcadores de zeragem, extra e avisos (o que hoje é o JSON por conta) |
+| `tutor.uso` | uma linha por chamada ao modelo: professor, instante, origem, entrada, cache, saída, resultado, motivo de recusa; é a **fonte da cota** (os totais da janela e da semana são somas aqui) |
+| `tutor.cota_zeragens` | quem zerou, de quem, quando, o quê |
+| `tutor.auditoria` | alterações de cota e acessos à tela da equipe |
+| `tutor.ficha_cache` | cópia da ficha do professor (ver spec da ficha) |
 
-Isso importa por três motivos: **governança (LGPD)**, **consistência** com o
-que a escola vê no EduTrilha, e **não duplicar** um conceito que a equipe já
-modelou. Mas a janela do EduTrilha não tem "5 horas", e o Tutor precisa
-decidir a cota **na hora**, sem ida à rede.
+Consequências para o design:
 
-**Proposta (a decidir):**
-
-1. **A cota é aplicada no Tutor** (rápida, em tempo real, com janela de horas e semana), como no design acima.
-2. **O Tutor informa cada execução ao EduTrilha** (`ia.execucoes_ia`, pela nova API, em lote e sem travar a resposta), com solicitante, tokens, resultado e, quando recusar por limite, o motivo `COTA_EXCEDIDA`. Assim a rede enxerga o uso do Tutor no mesmo lugar do uso do resto do portal.
-3. **Os limites podem vir de `ia.cotas_ia`** quando existirem (janela SEMANA hoje; a janela de horas continua do Tutor). Sem registro lá, vale o `cota.json`.
-4. **O Tutor se cadastra como agente** em `ia.agentes_ia` (finalidade, base legal, papéis DOCENTE, GESTOR_ESCOLAR, GESTOR_REDE) para a rede saber o que ele faz.
-5. **A tela da equipe** no Tutor mostra o uso do Tutor; o EduTrilha mostra o consolidado.
-
-**Pergunta ao Thiago:** a fonte da verdade dos limites fica no Tutor
-(`cota.json`) ou migra para `ia.cotas_ia`? Minha recomendação: começar no Tutor
-e reportar ao EduTrilha, e migrar os limites depois que a janela de horas
-existir lá.
+- **A medida passa a vir de `tutor.uso`**, escrito pelo Tutor ao fim de cada chamada (um gancho no ponto em que o registro de uso do upstream já é gravado, em segundo plano, sem travar a resposta). O `usage.sqlite3` do upstream continua existindo para as estatísticas dele; a cota não depende dele.
+- **Lista da equipe, zerar e extra** viram consultas em `tutor.*`, atômicas e corretas com mais de um processo.
+- **O EduTrilha vê o uso** se quiser, criando uma view sua sobre `tutor.uso_resumo`. O Tutor não depende disso.
+- **Nada de `ia.*`:** sem função de registro, sem cadastro de agente, sem leitura de `ia.cotas_ia`.
+- **Falha aberta e reserva:** se o banco estiver fora do ar, a verificação registra o erro e deixa passar; o uso pendente fica numa fila local e é gravado depois.

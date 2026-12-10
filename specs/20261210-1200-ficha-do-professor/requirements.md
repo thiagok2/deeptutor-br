@@ -93,7 +93,7 @@ Abordagem (decisão de 10/12/2026): em vez de proibir o professor de citar aluno
 
 ## Perguntas em aberto
 
-1. **Resolvida:** a API será criada (decisão de 10/12/2026); o contrato do design §3 serve de pedido.
+1. **Resolvida:** acesso direto ao banco por views de contrato (decisão de 10/12/2026). O pedido à equipe do EduTrilha está em `specs/docs/pedido-ao-edutrilha-acesso-do-tutor.md`; a API deixou de ser o caminho.
 1b. **Resolvida em 10/12/2026:** o banco do EduTrilha (Postgres) foi consultado em modo leitura; os campos reais estão no design §3. As conexões Oracle do MCP não eram o banco certo.
 2. Estações: o EduTrilha tem faixas por turma e componente (`trilhas.grupos`). Entram só as da rodada atual ou também o histórico?
 3. **Formação** não existe no banco; há `cargo`, `especialidade` e `tags`. O EduTrilha cria o campo ou usamos esses?

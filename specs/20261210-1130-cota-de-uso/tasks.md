@@ -20,7 +20,7 @@ um medidor bonito sem bloqueio não protege o custo. Os recursos guardados
     - Co-Writer, leitura, quizzes, vídeo, áudio, sugestões do dashboard, resumo/título automáticos, memória
   - [ ] 0.3 Ver se a camada de chamada ao modelo (`usage_frame`/fábrica de LLM) oferece **um** ponto para a segunda trava
   - [ ] 0.4 Ler um manifesto de `deeptutor/modules/manifests/` e confirmar que um `edutrilha.json` novo basta para montar as rotas
-  - [ ] 0.4b Decidir a fonte dos limites e como reportar ao `ia.execucoes_ia` (design §12); pedir à equipe do EduTrilha o endpoint de registro de execuções
+  - [ ] 0.4b Decidido: tudo em `tutor.*` (design §12). Achar o ponto onde o upstream grava o registro de uso, para gravar `tutor.uso` junto
   - [ ] 0.5 Medir o uso real de hoje (conversa curta, longa, com anexo) no registro de uso e anotar os números que embasam os limites iniciais
 
 - [ ] 1. Núcleo puro (`deeptutor/edutrilha/cota/`)
@@ -40,7 +40,7 @@ um medidor bonito sem bloqueio não protege o custo. Os recursos guardados
   - [ ] 2.5 Teste de ponta a ponta: professor com limite pequeno envia mensagens até bloquear; a resposta em andamento termina; admin nunca bloqueia
 
 - [ ] 3. API
-  - [ ] 3.0 Relatar execuções do Tutor ao EduTrilha (lote, assíncrono, sem travar a resposta; falha do EduTrilha só registra) — depende da API do EduTrilha
+  - [ ] 3.0 Gravar `tutor.uso` ao fim de cada chamada (em segundo plano, com fila local se o banco cair)
   - [ ] 3.1 `api.py` + `edutrilha.json` no catálogo de módulos: `GET /api/edutrilha/cota` (própria conta, com consumo da última resposta e avisos pendentes)
   - [ ] 3.2 `GET /equipe`, `POST /{id}/zerar`, `POST /{id}/extra`, `GET /historico` com permissão no servidor (admin e gestor de rede veem tudo; gestor escolar só a própria escola; sem Ficha só o admin)
   - [ ] 3.3 Zerar e extra gravam no log de auditoria do multiusuário

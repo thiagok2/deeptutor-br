@@ -49,8 +49,8 @@ documento ("serviços REST ou *views* de leitura"). A avaliação:
 
 **Por que é bom:** um caminho só e sem servidor novo para manter; a cota fica
 **central** (lista da equipe, zerar e extra viram uma consulta, sem varrer um
-arquivo de uso por professor), correta com mais de um processo, e o registro de
-uso aparece no mesmo banco que a rede já audita (`ia.execucoes_ia`).
+arquivo de uso por professor), correta com mais de um processo, e o uso fica
+no banco, onde o EduTrilha pode criar a sua própria visão (view sobre `tutor.uso_resumo`) sem o Tutor depender dela.
 
 **Riscos reais e como se tratam:**
 
@@ -58,7 +58,7 @@ uso aparece no mesmo banco que a rede já audita (`ia.execucoes_ia`).
 |---|---|
 | A credencial do `.env` hoje é **superusuário** do banco inteiro | O Tutor **não** a usa em produção. Criar um papel próprio `tutor_app` (ver abaixo); o `.env` de superusuário fica só para quem administra |
 | Acoplar o Tutor às tabelas internas do EduTrilha (renomear coluna quebra o Tutor) | O Tutor lê **só views de contrato** no esquema `tutor_leitura`, mantidas pela equipe do EduTrilha; as tabelas podem mudar por trás |
-| Escrever em tabelas do EduTrilha pode violar regras deles | O Tutor **não** faz `INSERT` nas tabelas `ia.*`. Escreve em `tutor.*` (dele) e registra execução por uma **função** do EduTrilha (`ia.registrar_execucao_tutor(...)`, `SECURITY DEFINER`), que aplica as regras deles |
+| Depender de tabelas do EduTrilha que podem mudar (`ia.*`) | O Tutor **não lê nem escreve** em `ia.*`. Tudo dele (cota, uso, auditoria, cópia da ficha) vive no esquema `tutor`, criado e migrado pelo Tutor |
 | O Tutor lê mais do que precisa (nomes, laudos, saúde) | O papel não tem acesso às tabelas cruas: só às views, que já nascem sem laudo, saúde, CPF e telefone; nomes de aluno só na view usada pela máscara |
 | Migrações do EduTrilha (Alembic) apagarem ou alterarem o esquema `tutor` | As migrações do EduTrilha **ignoram** `tutor`; as do Tutor ficam no repositório do Tutor, com tabela de versão própria |
 | Banco fora do ar | O Tutor continua com a última cópia em JSON (ficha) e a cota **falha aberta** (registra e deixa passar) |
@@ -75,14 +75,12 @@ EduTrilha (donos: equipe EduTrilha)            Tutor (dono: este repositório)
   tutor_leitura.turma_faixas(prof_id)
   tutor_leitura.alunos_da_turma(prof_id) ← só máscara/tela
         ▲                          papel tutor_app:
-        └──────────── SELECT em tutor_leitura; ALL em tutor; EXECUTE em ia.registrar_execucao_tutor
+        └──────────── SELECT em tutor_leitura; ALL em tutor
 ```
 
 **Limites no Tutor, como pedido:** a cota (janela de horas, semana, extra,
 zeragem) nasce no esquema `tutor`, que o Tutor controla; o que o `ia.cotas_ia`
-faz hoje (dia, semana ou mês) não cobre a janela de horas. O Tutor pode ler
-`ia.cotas_ia` como piso ou teto institucional, se a rede quiser impor um limite
-acima do dele.
+faz hoje (dia, semana ou mês) não cobre a janela de horas. O Tutor **não** consulta `ia.cotas_ia`; se a rede quiser impor um teto, ele entra como configuração do Tutor.
 
 **O que continua no volume:** conversas, memória e configurações do upstream
 (o Tutor não suporta Postgres para isso). Só o que é **nosso** vai para

@@ -69,9 +69,9 @@ Pontos que mudam o plano:
 - **Alunos por identificador já é o formato do EduTrilha** (`estudantes_ids`): a ficha da IA carrega só contagens e ids; os nomes só entram na tabela da **máscara** (§4) e na tela.
 - **Existem dados de demonstração** (`demonstracao = true` em turmas e usuários): a ficha deve carregar a marca, para o Tutor não tratar demonstração como dado real.
 - **Estação** no Tutor hoje é um código de habilidade (ex.: 5N1.8). No EduTrilha, "estação" é a **faixa de proficiência** da turma (Insuficiente a Avançado) por componente; as habilidades ficam em `trilhas.habilidades` e `descritores`. A ligação entre os dois (habilidade ↔ faixa) precisa ser especificada na API.
-- O EduTrilha já tem **governança de IA** (`ia.agentes_ia`, `ia.gateways_ia`, `ia.cotas_ia`, `ia.execucoes_ia`); ver a spec da cota, §12.
+- O EduTrilha tem um esquema `ia` (agentes, gateways, cotas, execuções), mas o Tutor **não depende dele**: tudo do Tutor vive em `tutor.*` (spec da cota, §12).
 
-**Contrato pedido (API a criar):** `GET /api/tutor/professores/{id}/ficha` (conta de
+**Contrato pedido (agora por views, não por API; ver `specs/docs/pedido-ao-edutrilha-acesso-do-tutor.md`):** `GET /api/tutor/professores/{id}/ficha` (conta de
 serviço do Tutor, só leitura) devolve escolas ativas, turmas, faixas e
 **contagens + ids** por faixa; e `GET /api/tutor/professores/{id}/alunos`, em
 chamada separada, devolve os nomes (só para a tela e a máscara). Erros: 404

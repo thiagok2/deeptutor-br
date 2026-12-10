@@ -165,6 +165,6 @@ até lá, só o Administrador acompanha.
 
 ## Perguntas em aberto
 
-1. **Fonte dos limites:** ficam no Tutor ou em `ia.cotas_ia` do EduTrilha? Recomendação e motivo no design §12.
+1. **Resolvida em 10/12/2026:** limites e uso ficam no esquema `tutor`; o Tutor não depende de `ia.*` (design §12).
 2. Aviso aos gestores quando um professor bater o limite repetidamente?
 3. O modal de boas práticas precisa de texto revisado por alguém da pedagogia antes de publicar?
