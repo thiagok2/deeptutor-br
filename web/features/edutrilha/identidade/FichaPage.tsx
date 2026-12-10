@@ -11,6 +11,9 @@ const ETAPA: Record<string, string> = {
   MEDIO: "Ensino Médio",
 };
 
+/** A base guarda só o código do componente; o nome por extenso vem daqui. */
+const COMPONENTE: Record<string, string> = { LP: "Língua Portuguesa", MT: "Matemática" };
+
 function Turma({ turma }: { turma: FichaTurma }) {
   const etapa = ETAPA[turma.etapa] ?? turma.etapa;
   return (
@@ -27,7 +30,7 @@ function Turma({ turma }: { turma: FichaTurma }) {
               className="rounded-full bg-[var(--muted)] px-2 py-0.5 text-[11.5px]"
               title="Estação em que os alunos estão agora"
             >
-              {f.componente} · {f.nome || f.faixa} · {f.quantidade} {f.quantidade === 1 ? "aluno" : "alunos"}
+              {COMPONENTE[f.componente] ?? f.componente} · {f.nome || f.faixa} · {f.quantidade} {f.quantidade === 1 ? "aluno" : "alunos"}
             </li>
           ))}
         </ul>

@@ -17,7 +17,7 @@ const ficha = {
     nome: "Maria Silva", cargo: "Professora", especialidade: "", demonstracao: false, atual: true,
     escolas: [{ id: "e1", nome: "Escola Nabuco", funcao: "PROFESSOR", rede: "Rede Maceió" }],
     turmas: [{ id: "t1", nome: "5º A", etapa: "FUNDAMENTAL_I", ano: "5", escola_id: "e1", vinculo: "TITULAR",
-      faixas: [{ componente: "MAT", faixa: "F2", nome: "Estação 2", nivel: 2, quantidade: 7 }] }],
+      faixas: [{ componente: "MT", faixa: "F2", nome: "Estação 2", nivel: 2, quantidade: 7 }] }],
   },
 };
 const ok = (corpo: unknown) => ({ ok: true, status: 200, json: async () => corpo });
@@ -58,7 +58,7 @@ describe("FichaPage", () => {
     rede.fetch.mockResolvedValue(ok(ficha));
     render(<FichaPage userId="u1" />);
     expect(await screen.findByText("5º A")).toBeTruthy();
-    expect(screen.getByText(/Estação 2 · 7 alunos/)).toBeTruthy();
+    expect(screen.getByText(/Matemática · Estação 2 · 7 alunos/)).toBeTruthy();
     expect(rede.fetch.mock.calls[0][0]).toBe("/api/edutrilha/ficha/u1");
   });
 
@@ -99,5 +99,20 @@ describe("SaudacaoDoProfessor", () => {
     const vazio = render(<SaudacaoDoProfessor />);
     await waitFor(() => expect(rede.fetch).toHaveBeenCalled());
     expect(vazio.container.textContent).toBe("");
+  });
+});
+
+import { MarcaDeDesenvolvimento, formatarBuild } from "@/features/edutrilha/MarcaDeDesenvolvimento";
+
+describe("marca de desenvolvimento", () => {
+  it("formata a data do build em Maceió e avisa quando falta", () => {
+    expect(formatarBuild("2026-12-10T14:05:00Z")).toBe("10/12/2026 às 11:05");
+    expect(formatarBuild(undefined)).toContain("indisponível");
+    expect(formatarBuild("lixo")).toContain("indisponível");
+  });
+  it("aparece sem capturar cliques", () => {
+    const { container } = render(<MarcaDeDesenvolvimento />);
+    expect(container.textContent).toContain("Em desenvolvimento");
+    expect(container.firstElementChild?.className).toContain("pointer-events-none");
   });
 });

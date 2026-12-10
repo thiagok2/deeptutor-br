@@ -53,12 +53,17 @@ jobs:
             type=raw,value=latest
             type=sha,prefix=sha-
 
+      - name: Data do build
+        run: echo "BUILD_DATE=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
+
       - name: Build and push
         uses: docker/build-push-action@v6
         with:
           context: .
           file: ./Dockerfile
           target: production
+          build-args: |
+            BUILD_DATE=${{ env.BUILD_DATE }}
           platforms: linux/amd64,linux/arm64
           push: true
           tags: ${{ steps.meta.outputs.tags }}

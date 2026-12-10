@@ -10,6 +10,7 @@ import MotionProvider from "@/components/common/MotionProvider";
 import SettingsReturnTracker from "@/components/settings/SettingsReturnTracker";
 import { WorkspaceNavigation } from "@/components/workspaces/WorkspaceNavigation";
 import { AppShellProvider } from "@/context/AppShellContext";
+import { MarcaDeDesenvolvimento } from "@/features/edutrilha/MarcaDeDesenvolvimento";
 import { I18nClientBridge } from "@/i18n/I18nClientBridge";
 
 // Geist matches the public site (deeptutor.info) and stays crisp at the
@@ -95,6 +96,7 @@ export default function RootLayout({
             <I18nClientBridge>{children}</I18nClientBridge>
           </MotionProvider>
           <ToastViewport />
+          <MarcaDeDesenvolvimento />
         </AppShellProvider>
       </body>
     </html>
