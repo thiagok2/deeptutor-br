@@ -19,6 +19,8 @@
 | 9 | **Lista de recursos do EduTrilha** mantida por vocês (texto/JSON) | tooltip do link no rodapé | Desejável | a pedir |
 | 10 | Operação do banco: TLS, cópia de segurança, quem mantém o servidor | produção | Importante | a perguntar |
 | 11 | Infra do Tutor: recuperar acesso ao Oracle Cloud e **liberar TCP 80** (certificado Let's Encrypt) | HTTPS confiável ([registro de falhas](registro-de-falhas.md)) | Importante | a resolver |
+| 12 | View **"PEI pedagógico"** por aluno: objetivos, estratégias (comunicação, rotina, sensorial), avaliação adaptada, materiais, o que evitar, data da revisão. **Sem** laudo, CID, saúde, anamnese nem texto livre clínico | o Tutor se adapta ao PEI ([especialistas](../20261210-1700-especialistas/requirements.md), Req. PEI) | Importante | a pedir (spec 052) |
+| 13 | **Atividades aplicadas** por turma e estação (o que foi feito em sala, quando, resultado) | o especialista retoma de onde parou ([especialistas](../20261210-1700-especialistas/design.md)) | Desejável | a pedir |
 
 Como ler: **Bloqueia** = sem isso a frente não sai; **Importante** = melhora muito e tem alternativa provisória; **Desejável** = pode esperar.
 
@@ -167,3 +169,13 @@ saudação. Sem dado pessoal de estudante.
 7. Existe lista de habilidades/descritores por etapa que possamos expor em view?
 8. Onde vive a lista oficial de recursos do EduTrilha (para o tooltip)?
 9. Quem tem acesso ao Oracle Cloud do Tutor para liberar a porta 80?
+
+## Pedido 12: PEI pedagógico para o Tutor (detalhe)
+
+O que é específico de um aluno vive no PEI (spec 052). Queremos que o Tutor **adapte as atividades ao PEI**, sem nunca receber dado protegido.
+
+- **Fronteira no EduTrilha**: uma view `tutor_leitura.pei_pedagogico` (um registro por aluno e período) só com os campos pedagógicos acima. Campos clínicos e textos livres que possam citar condição ficam **fora da view**, e não filtrados pelo Tutor.
+- **Escopo**: só alunos das turmas do professor que consulta.
+- **Revisão**: a data da última revisão vai junto, para o Tutor avisar quando o plano estiver velho ou vazio.
+- **Escrita**: o Tutor **não escreve** no PEI; só sugere à professora registrar o que funcionou.
+- Perguntas: os campos "sensorial" e "o que evitar" são texto livre? Podem citar condição? Existe versão estruturada (marcadores)?
