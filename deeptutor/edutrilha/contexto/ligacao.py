@@ -1,0 +1,93 @@
+"""Ligação do contexto da conversa ao turno (design §3.1). Falha aberta: erro aqui nunca derruba o chat.
+
+Dois passos, cada um chamado por uma linha do upstream:
+
+* ``aplicar``  (``apply_learning_policy``): só para o docente; valida a seleção que veio em ``config.edutrilha_contexto`` e a
+  guarda como ``edutrilha_selecao`` (só identificadores). Todo valor vindo do cliente com o nome do
+  bloco é descartado: o texto nunca vem do navegador (P1).
+* ``juntar``   (``executor``): monta o texto na hora, a partir da Ficha do servidor, e o junta ao
+  ``learner_profile_prompt``. O texto não é gravado com o turno; só os identificadores.
+"""
+
+from __future__ import annotations
+
+import logging
+from typing import Any
+
+from deeptutor.edutrilha.contexto.avaliacao import ler_estacao
+from deeptutor.edutrilha.contexto.bloco import montar_bloco
+from deeptutor.edutrilha.contexto.selecao import Selecao
+
+logger = logging.getLogger(__name__)
+
+CHAVE = "edutrilha_selecao"
+CHAVES_PROIBIDAS = (CHAVE, "edutrilha_contexto_bloco")
+
+
+def _selecao_para_dict(s: Selecao) -> dict[str, str]:
+    return {k: v for k, v in (("turma_id", s.turma_id), ("componente", s.componente), ("faixa", s.faixa)) if v}
+
+
+PERFIS_COM_CONTEXTO = frozenset({"DOCENTE"})  # o recurso é do docente; o gestor ganha o seu depois
+
+
+def e_docente() -> bool:
+    from deeptutor.edutrilha.politica_docente import perfil_da_conta
+    from deeptutor.multi_user.context import get_current_user
+
+    user = get_current_user()
+    return not user.is_admin and perfil_da_conta(user.id) in PERFIS_COM_CONTEXTO
+
+
+def aplicar(policy: dict[str, Any] | None, payload: dict[str, Any]) -> dict[str, Any]:
+    limpo = {k: v for k, v in payload.items() if k not in CHAVES_PROIBIDAS}
+    try:
+        if not (policy and policy.get("guiada")) or not e_docente():
+            return limpo
+        bruto = (payload.get("config") or {}).get("edutrilha_contexto")
+        return {**limpo, CHAVE: _selecao_para_dict(Selecao.de_dict(bruto))}
+    except Exception:
+        logger.warning("contexto: erro inesperado ao ler a seleção; turno segue sem contexto", exc_info=True)
+        return limpo
+
+
+def ficha_da_conta(user_id: str):
+    """Ficha do professor logado (cache da própria Ficha) ou ``None``."""
+    from deeptutor.edutrilha import ficha as ficha_mod
+    from deeptutor.multi_user.identity import get_user_by_id
+    from deeptutor.multi_user.paths import get_path_service_for_scope, scope_for_user
+
+    found = get_user_by_id(user_id)
+    eid = found[1].get("edutrilha_id") if found else None
+    if not eid:
+        return None
+    raiz = get_path_service_for_scope(scope_for_user(user_id, is_admin=False)).get_user_root()
+    return ficha_mod.ficha_do_professor(eid, raiz=raiz)
+
+
+def texto_do_contexto(user_id: str, selecao_bruta: dict[str, Any]) -> str:
+    from deeptutor.edutrilha.politica_docente import perfil_da_conta
+
+    ficha = ficha_da_conta(user_id)
+    selecao = Selecao.de_dict(selecao_bruta)
+    dados = ler_estacao(ficha, selecao) if selecao.tem_estacao else None
+    return montar_bloco(ficha, selecao, dados, perfil_da_conta(user_id) or "DOCENTE")
+
+
+def juntar(atual: str, payload: dict[str, Any]) -> str:
+    """``atual`` + o bloco do contexto, ou ``atual`` sem mudança em qualquer dúvida. Síncrona (pode ler o banco)."""
+    try:
+        if CHAVE not in payload:
+            return atual
+        from deeptutor.multi_user.context import get_current_user
+
+        user = get_current_user()
+        if user.is_admin:
+            return atual
+        texto = texto_do_contexto(user.id, payload.get(CHAVE) or {})
+        if not texto:
+            return atual
+        return f"{atual}\n\n{texto}" if atual else texto
+    except Exception:
+        logger.warning("contexto: erro inesperado; turno segue sem contexto", exc_info=True)
+        return atual

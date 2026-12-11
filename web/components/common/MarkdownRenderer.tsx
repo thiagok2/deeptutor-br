@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 import { hasMarkdownMath } from "@/lib/latex";
 import SimpleMarkdownRenderer from "./SimpleMarkdownRenderer";
 import type { MarkdownRendererProps } from "./markdown-renderer-types";
+import { useNomesDosAlunos } from "@/features/edutrilha/contexto/nomes"; // fork (EduTrilha): código do aluno -> nome, só na tela
 
 export type { MarkdownRendererProps } from "./markdown-renderer-types";
 
@@ -41,6 +42,7 @@ export default function MarkdownRenderer({
   allowHtml,
   trackSourceLines,
 }: MarkdownRendererProps) {
+  content = useNomesDosAlunos(content);
   const resolvedEnableMath = enableMath ?? hasMarkdownMath(content);
   const resolvedEnableCode = enableCode ?? detectCodeContent(content);
   const resolvedEnableMermaid = enableMermaid ?? detectMermaidContent(content);

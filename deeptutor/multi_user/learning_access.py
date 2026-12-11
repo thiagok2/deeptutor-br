@@ -55,6 +55,14 @@ def apply_learning_policy(payload: dict[str, Any]) -> dict[str, Any]:
         verificar_turno = None
     if verificar_turno is not None:
         verificar_turno(policy, payload)
+    # fork (EduTrilha): seleção de turma/estação do contexto da conversa; só guarda identificadores,
+    # falha aberta (edutrilha/contexto/ligacao.py)
+    try:
+        from deeptutor.edutrilha.contexto.ligacao import aplicar as aplicar_contexto
+
+        payload = aplicar_contexto(policy, payload)
+    except Exception:  # o contexto nunca pode impedir o turno
+        pass
     return {
         **payload,
         "persona": str(policy.get("locked_persona") or ""),

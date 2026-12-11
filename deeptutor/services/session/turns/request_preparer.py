@@ -215,6 +215,7 @@ class TurnRequestPreparer:
         linked_task_ids = raw_config.pop("linked_task_ids", None)
         resource_reuse = raw_config.pop("_resource_reuse", None)
         persistent_kbs = raw_config.pop("_persistent_knowledge_bases", None)
+        raw_config.pop("edutrilha_contexto", None)  # fork (EduTrilha): lido por contexto/ligacao.py
         per_turn_auto_route = payload.get("auto_route")
         if per_turn_auto_route is None:
             from deeptutor.services.config.runtime_settings import load_system_settings

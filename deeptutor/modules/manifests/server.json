@@ -372,6 +372,17 @@
       },
       "auth": "authenticated",
       "order": 847
+    },
+    {
+      "reference": "deeptutor.edutrilha.contexto.api:router",
+      "options": {
+        "prefix": "/api/edutrilha/contexto",
+        "tags": [
+          "edutrilha-contexto"
+        ]
+      },
+      "auth": "authenticated",
+      "order": 848
     }
   ],
   "commands": [],

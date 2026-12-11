@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 
+import { anoPorExtenso } from "../contexto/modelo";
 import { ROTULO_PERFIL, useFicha, type FichaTurma } from "./useFicha";
 
 const ETAPA: Record<string, string> = {
@@ -20,7 +21,7 @@ function Turma({ turma }: { turma: FichaTurma }) {
     <li className="rounded-lg border border-[var(--border)] p-3">
       <div className="text-[13.5px] font-medium">{turma.nome}</div>
       <div className="text-[12px] text-[var(--muted-foreground)]">
-        {[etapa, turma.ano ? `${turma.ano}º ano` : ""].filter(Boolean).join(" · ")}
+        {[etapa, anoPorExtenso(turma.ano)].filter(Boolean).join(" · ")}
       </div>
       {turma.faixas.length > 0 ? (
         <ul className="mt-2 flex flex-wrap gap-1.5">

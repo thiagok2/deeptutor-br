@@ -6168,6 +6168,32 @@
         ]
       }
     ],
+    "deeptutor.edutrilha.contexto.api:router": [
+      {
+        "path": "/estacao",
+        "name": "estacao",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/nomes",
+        "name": "nomes",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/turma/{turma_id}",
+        "name": "turma",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      }
+    ],
     "deeptutor.api.routers.modules:router": [
       {
         "path": "",

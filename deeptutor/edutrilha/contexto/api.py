@@ -1,0 +1,98 @@
+"""Rotas do contexto: ``/api/edutrilha/contexto``. Registradas em ``modules/manifests/server.json``.
+
+* ``GET /estacao``  resumo do grupo da estação (sem alunos), para o widget;
+* ``GET /nomes``    nomes dos identificadores ``ALUNO_...`` que a tela encontrou numa resposta (só para a tela);
+* ``GET /turma/{id}``  página da turma: detalhes, período letivo, estações e alunos pelo nome.
+
+Só leitura; a turma é conferida contra a Ficha do próprio professor. Falha vira resposta vazia.
+"""
+
+from __future__ import annotations
+
+import logging
+
+from fastapi import APIRouter, Query
+
+from deeptutor.edutrilha.contexto import codigos as cod
+from deeptutor.edutrilha.contexto.avaliacao import ler_estacao
+from deeptutor.edutrilha.contexto.bloco import descritores_frageis_do_grupo, estacoes_da_turma, proxima_estacao
+from deeptutor.edutrilha.contexto.ligacao import e_docente, ficha_da_conta
+from deeptutor.edutrilha.contexto.selecao import Selecao
+from deeptutor.edutrilha.contexto.turma import ler_turma, nomes_dos_codigos
+from deeptutor.multi_user.context import get_current_user
+
+logger = logging.getLogger(__name__)
+router = APIRouter()
+MAX_CODIGOS = 60
+
+
+def _dados(turma_id: str, componente: str, faixa: str):
+    user = get_current_user()
+    if not e_docente():
+        return None, None, Selecao()
+    selecao = Selecao.de_dict({"turma_id": turma_id, "componente": componente, "faixa": faixa})
+    ficha = ficha_da_conta(user.id)
+    return ficha, (ler_estacao(ficha, selecao) if selecao.tem_estacao else None), selecao
+
+
+@router.get("/estacao")
+async def estacao(turma_id: str = Query(...), componente: str = Query(...), faixa: str = Query(...)):
+    try:
+        ficha, dados, selecao = _dados(turma_id, componente, faixa)
+        if dados is None or ficha is None:
+            return {"disponivel": False}
+        turma = next(t for t in ficha.turmas if t.turma_id == selecao.turma_id)
+        proxima = proxima_estacao(turma, selecao.componente, selecao.faixa)
+        atual = next(
+            (f for f in estacoes_da_turma(turma) if f.componente.upper() == selecao.componente and f.faixa == selecao.faixa),
+            None,
+        )
+        com_resultado = tuple(a for a in dados.alunos if a.tem_resultado)
+        return {
+            "disponivel": True,
+            "nome": atual.nome if atual else "",
+            "alunos": len(dados.alunos),
+            "sem_resultado": len(dados.alunos) - len(com_resultado),
+            "proxima": proxima.nome if proxima else None,
+            "demonstracao": dados.demonstracao,
+            "descritores": [
+                {
+                    "codigo": c,
+                    "descricao": dados.descritores[c].descricao if c in dados.descritores else "",
+                    "acerto_pct": round(taxa * 100),
+                }
+                for c, taxa in descritores_frageis_do_grupo(com_resultado)
+            ],
+        }
+    except Exception:
+        logger.warning("contexto: erro no resumo da estação", exc_info=True)
+        return {"disponivel": False}
+
+
+@router.get("/nomes")
+async def nomes(codigos: str = Query("", max_length=1500)):
+    """Nome de cada identificador pedido, só dos alunos das turmas da própria Ficha. O modelo nunca recebe isto."""
+    try:
+        user = get_current_user()
+        pedidos = [c for c in dict.fromkeys(codigos.split(",")) if cod.PADRAO.fullmatch(c)][:MAX_CODIGOS]
+        if user.is_admin or not pedidos:
+            return {"nomes": {}}
+        return {"nomes": nomes_dos_codigos(ficha_da_conta(user.id), pedidos) or {}}
+    except Exception:
+        logger.warning("contexto: erro nos nomes dos alunos", exc_info=True)
+        return {"nomes": {}}
+
+
+@router.get("/turma/{turma_id}")
+async def turma(turma_id: str):
+    """Página da turma. Só para turma da Ficha da própria conta; senão ``{"disponivel": false}``."""
+    try:
+        user = get_current_user()
+        selecao = Selecao.de_dict({"turma_id": turma_id})
+        if user.is_admin or not selecao.tem_turma:
+            return {"disponivel": False}
+        pagina = ler_turma(ficha_da_conta(user.id), selecao.turma_id)
+        return pagina or {"disponivel": False}
+    except Exception:
+        logger.warning("contexto: erro na página da turma", exc_info=True)
+        return {"disponivel": False}

@@ -631,6 +631,16 @@ class TurnExecutor:
                 account = get_user_by_id(current_user.id)
                 if account and str(account[1].get("preset") or "standard") == "learner":
                     learner_profile_prompt = prompt_block(account[1].get("learner_profile"))
+            # fork (EduTrilha): contexto da conversa (turma/estação) no mesmo espaço do perfil do aprendiz;
+            # falha aberta, e a leitura do banco sai da thread do loop (edutrilha/contexto/ligacao.py)
+            try:
+                import asyncio as _asyncio
+
+                from deeptutor.edutrilha.contexto.ligacao import juntar as juntar_contexto
+
+                learner_profile_prompt = await _asyncio.to_thread(juntar_contexto, learner_profile_prompt, payload)
+            except Exception:
+                pass
             requested_persona = str(payload.get("persona") or "").strip()
             persona_context = (
                 load_visible_for_context(

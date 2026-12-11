@@ -42,9 +42,9 @@ describe("lista de liberação", () => {
     expect(listaDoAcesso({ isAdmin: true, previa: true })).toBe(POR_PERFIL.DOCENTE);
   });
 
-  it("docente e gestores partem iguais, e perfil desconhecido cai no docente", () => {
-    expect(POR_PERFIL.GESTOR_ESCOLAR).toEqual(POR_PERFIL.DOCENTE);
-    expect(POR_PERFIL.GESTOR_REDE).toEqual(POR_PERFIL.DOCENTE);
+  it("docente e gestores partem iguais (menos o contexto da conversa, só do docente), e perfil desconhecido cai no docente", () => {
+    expect(POR_PERFIL.GESTOR_ESCOLAR).toEqual({ ...POR_PERFIL.DOCENTE, contexto: false });
+    expect(POR_PERFIL.GESTOR_REDE).toEqual({ ...POR_PERFIL.DOCENTE, contexto: false });
     expect(listaDoAcesso({ isAdmin: false, perfil: "GESTOR_REDE" })).toBe(POR_PERFIL.GESTOR_REDE);
     expect(listaDoAcesso({ isAdmin: false, perfil: "OUTRO" })).toBe(POR_PERFIL.DOCENTE);
     expect(listaDoAcesso({ isAdmin: false, perfil: null })).toBe(POR_PERFIL.DOCENTE);

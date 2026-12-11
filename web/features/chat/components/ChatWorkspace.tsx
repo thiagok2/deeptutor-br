@@ -1,6 +1,10 @@
 "use client";
 
 import { SaudacaoDoProfessor } from "@/features/edutrilha/identidade/SaudacaoDoProfessor";
+import { AtalhosDoContexto, useTemContexto } from "@/features/edutrilha/contexto/AtalhosDoContexto";
+import { ContextoDaConversa } from "@/features/edutrilha/contexto/ContextoDaConversa";
+import { SeloDeContexto } from "@/features/edutrilha/contexto/SeloDeContexto";
+import { contextoParaEnvio } from "@/features/edutrilha/contexto/selecao";
 import { COMMAND_CONFIRMATION_FAILED } from "@/features/chat/transport/command-delivery";
 
 import { useChatPartnerChoice } from "@/features/chat/controllers/useChatPartnerChoice";
@@ -828,6 +832,7 @@ export default function ChatWorkspace() {
   // Time-of-day greeting: seeded once on mount from the user's local clock so
   // the heading stays stable while they're on the page. State (not useMemo)
   // because the random pick would otherwise mismatch SSR ↔ client hydration.
+  const temContextoEdu = useTemContexto(); // fork (EduTrilha): turma/estação como contexto
   const [welcomeGreeting, setWelcomeGreeting] = useState<string>(
     "What would you like to learn?",
   );
@@ -2237,6 +2242,9 @@ export default function ChatWorkspace() {
       if (!state.sessionId && draftTaskIds.length) {
         config = { ...(config ?? {}), linked_task_ids: draftTaskIds };
       }
+      // fork (EduTrilha): turma/estação escolhidas; só ids, o servidor monta o texto
+      const contextoEdu = contextoParaEnvio();
+      if (contextoEdu) config = { ...(config ?? {}), edutrilha_contexto: contextoEdu };
       const memoryPayload = [...memoryReferencesPayload];
       const messageContent =
         content ||
@@ -2842,10 +2850,9 @@ export default function ChatWorkspace() {
                   </div>
                 </div>
               ) : !hasMessages ? (
-                // Clipped rather than pushed under the header when a short
-                // window leaves the greeting no room.
-                <div className="flex w-full flex-1 min-h-0 items-end justify-center overflow-hidden pb-14 animate-fade-in px-6">
-                  <div className="w-full max-w-[960px]">
+                // fork (EduTrilha): rola em vez de cortar quando as turmas/estações não cabem.
+                <div className="flex w-full flex-1 min-h-0 flex-col overflow-y-auto pb-14 animate-fade-in px-6">
+                  <div className="mx-auto mt-auto w-full max-w-[960px]">
                   <div className="flex items-center justify-center gap-4">
                     <img
                       src="/brand/black-logo.png"
@@ -2860,6 +2867,12 @@ export default function ChatWorkspace() {
                     </h1>
                   </div>
                   <SaudacaoDoProfessor />
+                  <ContextoDaConversa
+                    aoEscolherEstacao={(pedido) => {
+                      shouldAutoScrollRef.current = true;
+                      void handleSend(pedido);
+                    }}
+                  />
                   </div>
                 </div>
               ) : (
@@ -3032,6 +3045,7 @@ export default function ChatWorkspace() {
                   </div>
                 </div>
               ) : null}
+              <SeloDeContexto />
               <ChatComposer
                 customizable
                 composerRef={composerRef}
@@ -3182,17 +3196,21 @@ export default function ChatWorkspace() {
                 moment the conversation has a first message. Picking one only
                 writes it into the composer: sending stays the learner's. */}
               {!hasMessages ? (
-                <StarterSuggestions
-                  workspaceId={state.workspaceId || ""}
-                  onPick={handlePrefillComposer}
-                  disabled={state.isStreaming}
-                />
+                temContextoEdu ? (
+                  <AtalhosDoContexto onPick={handlePrefillComposer} disabled={state.isStreaming} />
+                ) : (
+                  <StarterSuggestions
+                    workspaceId={state.workspaceId || ""}
+                    onPick={handlePrefillComposer}
+                    disabled={state.isStreaming}
+                  />
+                )
               ) : null}
               <div
                 aria-hidden="true"
                 className="shrink-0"
                 style={{
-                  flexGrow: hasMessages ? 0 : 1.4,
+                  flexGrow: hasMessages ? 0 : temContextoEdu ? 0.15 : 1.4, // fork: com turmas, o campo desce e libera espaço
                   transition: "flex-grow 650ms cubic-bezier(0.16, 1, 0.3, 1)",
                 }}
               />

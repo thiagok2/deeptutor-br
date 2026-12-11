@@ -62,6 +62,8 @@ export interface ListaDeLiberacao {
   atalhos: readonly ("explain" | "solve" | "practice" | "plan" | "research")[];
   /** Ideias fixas (sem chamada ao modelo). */
   ideiasFixas: boolean;
+  /** Turmas e estações como contexto da conversa (spec contexto da conversa): só o Docente por ora. */
+  contexto: boolean;
 }
 
 const BASE_PROFESSOR: ListaDeLiberacao = {
@@ -80,11 +82,12 @@ const BASE_PROFESSOR: ListaDeLiberacao = {
   modos: ["chat", "deep_question", "mastery_path"],
   atalhos: ["explain", "plan", "practice"],
   ideiasFixas: true,
+  contexto: false,
 };
 
 /** Perfis do EduTrilha. Hoje iguais; amanhã, uma linha por perfil. */
 export const POR_PERFIL: Record<string, ListaDeLiberacao> = {
-  DOCENTE: BASE_PROFESSOR,
+  DOCENTE: { ...BASE_PROFESSOR, contexto: true },
   GESTOR_ESCOLAR: BASE_PROFESSOR,
   GESTOR_REDE: BASE_PROFESSOR,
 };

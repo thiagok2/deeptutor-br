@@ -5,8 +5,7 @@ import { useState } from "react";
 import { obterEstacoes } from "../contexto-professor";
 import { useFicha, type FichaTurma } from "./useFicha";
 
-/** "5" → "5º ano" (como `contexto-professor` escreve o ano). */
-const anoPorExtenso = (ano: string) => (ano ? `${ano}º ano` : "");
+import { anoPorExtenso } from "../contexto/modelo";
 
 /**
  * Fork (EduTrilha): chama o professor pelo primeiro nome e sugere uma atividade para uma das

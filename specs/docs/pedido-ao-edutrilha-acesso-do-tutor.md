@@ -13,14 +13,16 @@
 | 3 | **Entrada única**: abrir o EduTrilha já logado a partir do Tutor | link do rodapé ([identidade](../20261210-1530-identidade-e-boas-vindas/requirements.md) Req. 4) | Desejável | a pedir |
 | 4 | Campo de **formação** do professor | ficha, tom das respostas | Importante | a decidir |
 | 5 | Ligação **habilidade ↔ faixa de estação** | sugestão de conteúdo na saudação | Importante | a decidir |
-| 6 | View com **id e nome dos alunos** (só para a máscara e a tela) | máscara reversível da ficha | Importante | a definir colunas |
+| 6 | View com **id e nome dos alunos** (só para a máscara e a tela) | máscara reversível da ficha | Importante | coberto pelo pedido 15 (`turma_estudantes`) |
 | 7 | Estações: **rodada vigente** x histórico; linhas repetidas do 9º ano | ficha, saudação | Importante | a confirmar |
 | 8 | **Conteúdos por etapa** (para sugerir atividades na saudação) | saudação com turma e conteúdo ([identidade](../20261210-1530-identidade-e-boas-vindas/requirements.md) Req. 2) | Desejável | a perguntar |
 | 9 | **Lista de recursos do EduTrilha** mantida por vocês (texto/JSON) | tooltip do link no rodapé | Desejável | a pedir |
 | 10 | Operação do banco: TLS, cópia de segurança, quem mantém o servidor | produção | Importante | a perguntar |
 | 11 | Infra do Tutor: recuperar acesso ao Oracle Cloud e **liberar TCP 80** (certificado Let's Encrypt) | HTTPS confiável ([registro de falhas](registro-de-falhas.md)) | Importante | a resolver |
 | 12 | View **"PEI pedagógico"** por aluno: objetivos, estratégias (comunicação, rotina, sensorial), avaliação adaptada, materiais, o que evitar, data da revisão. **Sem** laudo, CID, saúde, anamnese nem texto livre clínico | o Tutor se adapta ao PEI ([especialistas](../20261210-1700-especialistas/requirements.md), Req. PEI) | Importante | a pedir (spec 052) |
-| 13 | **Atividades aplicadas** por turma e estação (o que foi feito em sala, quando, resultado) | o especialista retoma de onde parou ([especialistas](../20261210-1700-especialistas/design.md)) | Desejável | a pedir |
+| 13 | ~~Atividades aplicadas por turma e estação~~ | **Retirado** (10/12/2026): o EduTrilha ainda não é usado de fato (aulas e atividades do banco são carga de teste, criadas em 3 dias). O histórico fica no caderno de encontros do Tutor | n/a | Retirado |
+| 14 | Views **`estacao_resultados`** (aluno por estação com proficiência, nível, acertos e acertos por descritor, **sem nome**) e **`descritores`** (texto) | contexto da conversa: ao escolher a estação, o Edu conhece a avaliação de cada aluno ([contexto](../20261211-1000-contexto-da-conversa/design.md) §2) | Bloqueia a produção da frente | SQL pronto ([`views_estacao.sql`](../20261211-1000-contexto-da-conversa/views_estacao.sql)); testado só por leitura no desenvolvimento |
+| 15 | Views da **página da turma**: `turma_detalhes`, `turma_estudantes` (só nome de exibição; nome social respeitado; sem CPF, nascimento, matrícula, laudo ou tags), `estacao_objetivos` (texto oficial dos níveis da faixa) e `turma_periodos` (período letivo: turma, escola com períodos, rede, base). **Atende também o pedido 6** (nomes dos alunos). Peço confirmar a regra do período letivo | página da turma ([contexto](../20261211-1000-contexto-da-conversa/design.md) §10) | Bloqueia a produção da frente | SQL pronto ([`views_turma.sql`](../20261211-1000-contexto-da-conversa/views_turma.sql)); testado só por leitura no desenvolvimento |
 
 Como ler: **Bloqueia** = sem isso a frente não sai; **Importante** = melhora muito e tem alternativa provisória; **Desejável** = pode esperar.
 
