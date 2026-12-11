@@ -6,7 +6,7 @@ import { apiFetch, apiUrl } from "@/lib/api";
 
 /**
  * O modelo só vê o identificador do aluno (`ALUNO_7F3A9C21B4`, o mesmo em qualquer turma ou estação).
- * Aqui, só na tela, ele é trocado pelo nome (spec contexto da conversa, R8.10). O servidor só devolve o
+ * Aqui, só na tela, o nome aparece junto do código (spec contexto da conversa, R8.10). O servidor só devolve o
  * nome de aluno das turmas do próprio professor; o que ele não conhecer continua como código.
  */
 const PADRAO = /ALUNO_[0-9A-F]{10}/g;
@@ -31,10 +31,16 @@ export function acharCodigos(texto: string): string[] {
   return texto.includes("ALUNO_") ? [...new Set(texto.match(PADRAO) ?? [])] : [];
 }
 
-/** Troca os códigos já conhecidos pelo nome; o resto fica como está. */
+/**
+ * Mostra o nome com o código ao lado ("Beatriz Lima (ALUNO_7F3A9C21B4)"): a professora pode usar o código
+ * ao perguntar e o modelo sabe de quem se fala. Código desconhecido fica como está.
+ */
 export function trocarCodigos(texto: string): string {
   if (!texto.includes("ALUNO_")) return texto;
-  return texto.replace(PADRAO, (c) => nomes.get(c) ?? c);
+  return texto.replace(PADRAO, (c) => {
+    const nome = nomes.get(c);
+    return nome ? `${nome} (${c})` : c;
+  });
 }
 
 async function buscar(codigos: string[]): Promise<void> {

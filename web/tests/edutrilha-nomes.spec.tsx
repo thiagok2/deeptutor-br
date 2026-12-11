@@ -27,17 +27,17 @@ describe("troca de código por nome", () => {
   it("mostra o nome no lugar do código em qualquer mensagem, e mantém o código que o servidor não conhece", async () => {
     rede.fetch.mockResolvedValue(ok({ nomes: { [A]: "Beatriz Lima" } }));
     render(<MarkdownRenderer content={`Comece pelo ${A}; o ${B} segue igual.`} />);
-    expect(await screen.findByText(/Comece pelo Beatriz Lima; o ALUNO_0123456789 segue igual\./)).toBeTruthy();
+    expect(await screen.findByText(/Comece pelo Beatriz Lima \(ALUNO_7F3A9C21B4\); o ALUNO_0123456789 segue igual\./)).toBeTruthy();
     expect(rede.fetch.mock.calls[0][0]).toBe(`/api/edutrilha/contexto/nomes?codigos=${A},${B}`);
   });
 
   it("outra mensagem com o mesmo aluno usa o nome já conhecido, sem nova consulta", async () => {
     rede.fetch.mockResolvedValue(ok({ nomes: { [A]: "Beatriz Lima" } }));
     const { unmount } = render(<MarkdownRenderer content={`Olhe o ${A}.`} />);
-    await screen.findByText(/Olhe o Beatriz Lima\./);
+    await screen.findByText(/Olhe o Beatriz Lima \(ALUNO_7F3A9C21B4\)\./);
     unmount();
     render(<MarkdownRenderer content={`Mensagem antiga sobre o ${A}.`} />);
-    expect(await screen.findByText(/Mensagem antiga sobre o Beatriz Lima\./)).toBeTruthy();
+    expect(await screen.findByText(/Mensagem antiga sobre o Beatriz Lima \(ALUNO_7F3A9C21B4\)\./)).toBeTruthy();
     expect(rede.fetch).toHaveBeenCalledTimes(1);
   });
 
@@ -58,5 +58,10 @@ describe("troca de código por nome", () => {
   it("o MarkdownRenderer chama a troca (falha se um sync apagar)", async () => {
     const { readFileSync } = await import("node:fs");
     expect(readFileSync("components/common/MarkdownRenderer.tsx", "utf-8")).toContain("useNomesDosAlunos(content)");
+  });
+
+  it("o ritmo do texto das respostas está no globals.css (falha se um sync apagar)", async () => {
+    const { readFileSync } = await import("node:fs");
+    expect(readFileSync("app/globals.css", "utf-8")).toContain("ritmo do texto das respostas no chat");
   });
 });
