@@ -149,8 +149,8 @@ def montar(componente: str, ano: int, pdf: str) -> str:
     o.append(
         "## Como o especialista usa este documento\n\n"
         "1. Parte com a **estação** do grupo (Parte 1) e o que o aluno **já faz** naquele nível (Parte 2).\n"
-        "2. Escolhe o **tema** (Parte 3) e olha os **descritores** que a prova mede e as **habilidades do ReCAL** com as sugestões de trabalho (DESDP).\n"
-        "3. Monta o encontro **no nível do grupo**, com foco na próxima estação, e deixa claro o que é nível estimado.\n"
+        "2. Escolhe o **tema** (Parte 3) e olha as **habilidades do ReCAL** com as sugestões de trabalho (DESDP) e os **descritores** que a prova mede.\n"
+        "3. Monta os módulos **no nível do grupo**, com foco na próxima estação, e deixa claro o que é nível estimado.\n"
         "4. Usa as **sequências prontas** (Parte 5) como modelo, adaptando ao grupo.\n\n"
         "**Para o Igor:** as Partes 1 a 3 são **referência** (do Saeb e do ReCAL): basta conferir por amostra. "
         "As Partes 4 a 6 são **propostas nossas** e é onde mais precisamos da sua validação.\n"
@@ -222,7 +222,7 @@ def montar(componente: str, ano: int, pdf: str) -> str:
             o.extend(_bloco_habilidade(h) for h in sem)
 
     # Partes pedagógicas (escritas por nós, em especialistas/fontes/); entram antes das lacunas
-    extra = os.path.join(os.path.dirname(__file__), "..", "especialistas", "conteudo", f"{nome_arquivo(componente, ano)}-metodos.md")
+    extra = os.path.join(os.path.dirname(__file__), "..", "especialistas", "fontes", f"{nome_arquivo(componente, ano)}-metodos.md")
     if os.path.exists(extra):
         o.append(open(extra, encoding="utf-8").read().rstrip() + "\n")
 
@@ -230,8 +230,10 @@ def montar(componente: str, ano: int, pdf: str) -> str:
     o.append("## Lacunas conhecidas\n")
     o.append("- A ligação descritor a descritor com as habilidades **não existe** no EduTrilha; a juntada acima é por tema **[Proposta]**.")
     o.append("- Diretrizes e atividades por descritor e nível: **vazias** no EduTrilha. É o que o especialista ajuda a construir com o Igor.")
-    o.append("- O texto introdutório do ReCAL (abordagem do componente) ainda **não foi lido**.")
-    o.append("- Não há material sobre o **Ideb** escrito para professor.")
+    o.append("- O texto introdutório do ReCAL (abordagem do componente) está em `especialistas/fontes/recal-introducao.md` (fonte oficial, com páginas do PDF).")
+    o.append("- O texto do **Ideb** está em `especialistas/fontes/ideb-para-professor.md` (fontes do Inep).")
+    o.append("- O texto do **Saveal e do IDEAL** (Seduc/AL) está em `especialistas/fontes/saveal-e-ideal.md`; a fórmula do IDEAL atual não está em documento oficial encontrado.")
+    o.append("- O **banco de questões** já existe no EduTrilha (`trilhas.itens`, com nível de Bloom). Faltam mais itens revisados e o Tutor ainda não o lê.")
     if faltam:
         o.append("- Habilidades que a leitura automática do ReCAL **não localizou**, para conferir no PDF: " + ", ".join(faltam) + ".")
     return "\n".join(o) + "\n"
