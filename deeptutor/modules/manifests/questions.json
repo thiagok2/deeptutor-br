@@ -43,6 +43,10 @@
     "question_bank": {
       "class_path": "deeptutor.tools.builtin:QuestionBankTool",
       "order": 21
+    },
+    "banco_questoes": {
+      "class_path": "deeptutor.edutrilha.banco_questoes.ferramenta:BancoQuestoesTool",
+      "order": 21.5
     }
   },
   "routes": [

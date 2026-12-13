@@ -2,6 +2,7 @@
 
 * ``GET /estacao``  resumo do grupo da estação (sem alunos), para o widget;
 * ``GET /nomes``    nomes dos identificadores ``ALUNO_...`` que a tela encontrou numa resposta (só para a tela);
+* ``GET /figura/{questao_id}.svg``  figura (SVG validado) de uma questão do banco, para a impressão;
 * ``GET /turma/{id}``  página da turma: detalhes, período letivo, estações e alunos pelo nome.
 
 Só leitura; a turma é conferida contra a Ficha do próprio professor. Falha vira resposta vazia.
@@ -11,7 +12,7 @@ from __future__ import annotations
 
 import logging
 
-from fastapi import APIRouter, Query
+from fastapi import APIRouter, HTTPException, Query, Response
 
 from deeptutor.edutrilha.contexto import codigos as cod
 from deeptutor.edutrilha.contexto.avaliacao import ler_estacao
@@ -96,3 +97,28 @@ async def turma(turma_id: str):
     except Exception:
         logger.warning("contexto: erro na página da turma", exc_info=True)
         return {"disponivel": False}
+
+
+@router.get("/figura/{questao_id}.svg")
+async def figura(questao_id: str):
+    """SVG de uma questão do banco. Questões são compartilhadas; basta estar logado. Servido como imagem isolada."""
+    import asyncio
+
+    from deeptutor.edutrilha.banco_questoes import multiplicador, repositorio
+
+    try:
+        svg = await asyncio.to_thread(repositorio.figura_de, questao_id)
+    except Exception:
+        logger.warning("figura: banco indisponível", exc_info=False)
+        svg = None
+    if not svg or multiplicador.svg_invalido(svg):
+        raise HTTPException(status_code=404, detail="Figura não encontrada")
+    return Response(
+        content=svg,
+        media_type="image/svg+xml",
+        headers={
+            "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+            "X-Content-Type-Options": "nosniff",
+            "Cache-Control": "private, max-age=3600",
+        },
+    )

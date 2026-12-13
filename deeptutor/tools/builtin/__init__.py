@@ -2595,6 +2595,7 @@ CONFIGURABLE_BUILTIN_TOOL_NAMES: tuple[str, ...] = (
     "save_favorite",
     "search_notes",
     "question_bank",
+    "banco_questoes",  # fork EduTrilha
     "web_fetch",
     "github",
     "exec",

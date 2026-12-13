@@ -6192,6 +6192,14 @@
         "methods": [
           "GET"
         ]
+      },
+      {
+        "path": "/figura/{questao_id}.svg",
+        "name": "figura",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
       }
     ],
     "deeptutor.api.routers.modules:router": [

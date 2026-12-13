@@ -75,6 +75,23 @@ export function extrairFolhas(markdown: string): Folha[] {
   return folhas;
 }
 
+const MARCADOR_FIGURA = /\[\[figura:([A-Za-z0-9_-]+)\]\]/g;
+
+/** Parte o texto nos marcadores `[[figura:ID]]` que o banco de questões coloca antes de cada questão com figura. */
+export function partirEmFiguras(markdown: string): { texto: string; figura?: string }[] {
+  const partes: { texto: string; figura?: string }[] = [];
+  let ultimo = 0;
+  for (const m of markdown.matchAll(MARCADOR_FIGURA)) {
+    const antes = markdown.slice(ultimo, m.index);
+    if (antes.trim()) partes.push({ texto: antes });
+    partes.push({ texto: "", figura: m[1] });
+    ultimo = (m.index ?? 0) + m[0].length;
+  }
+  const resto = markdown.slice(ultimo);
+  if (resto.trim() || partes.length === 0) partes.push({ texto: resto });
+  return partes;
+}
+
 /** A resposta inteira, para quando não há folhas separadas. */
 export function respostaInteira(markdown: string): Folha {
   const primeiro = /^#{1,6}\s+(.+)$/m.exec(markdown);
