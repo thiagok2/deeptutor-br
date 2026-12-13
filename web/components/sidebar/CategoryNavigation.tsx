@@ -19,6 +19,7 @@ import Tooltip from '@/shared/ui/Tooltip'
 import { categoryForPath, type NavigationCategory } from '@/lib/navigation'
 import { navVisibleUnderPolicy } from './nav-entries'
 import { useAuthStatus } from '@/hooks/useAuthStatus'
+import { useListaGuiada } from '@/features/edutrilha/useListaGuiada'
 import { navigateTask } from '@/lib/workspace-scope'
 import { NavigationRow, OverviewRow, Section } from './NavigationPrimitives'
 import { SHORTCUTS } from '@/lib/shortcuts'
@@ -60,8 +61,13 @@ export const CATEGORIES = [
 export function useCategoryNavigation() {
   const pathname = usePathname()
   const { learningPolicy } = useAuthStatus()
-  const categories = CATEGORIES.filter(item =>
-    navVisibleUnderPolicy(item.href, learningPolicy?.allowedSurfaces ?? null)
+  const guiada = useListaGuiada() // fork (EduTrilha): professor na home guiada
+  const categories = CATEGORIES.filter(
+    item =>
+      navVisibleUnderPolicy(item.href, learningPolicy?.allowedSurfaces ?? null) &&
+      // "Aprendizagem" (Livros, Trilha de Domínio, Prática, Leitura imersiva) é do estudante que aprende sozinho:
+      // para o professor fica vazia e confunde. A tela continua existindo para o Administrador.
+      !(guiada && item.id === 'learning')
   )
   const [visited, setVisited] = useState<NavigationCategory[]>([])
   const [selection, setSelection] = useState<{
