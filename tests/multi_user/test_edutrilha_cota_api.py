@@ -30,7 +30,7 @@ def _id_do_professor():
 def test_professor_ve_a_propria_cota_e_nao_a_equipe(tutor, catalogo):  # noqa: F811
     api = _professor(tutor)
     propria = api.get(BASE)
-    assert propria.status_code == 200 and propria.json()["ativa"] is False  # desligada: livre
+    assert propria.status_code == 200 and propria.json()["ativa"] is True  # sempre ligada
     alvo = _id_do_professor()
     assert api.get(f"{BASE}/equipe").status_code == 403
     assert api.post(f"{BASE}/{alvo}/zerar", json={"alvo": "janela"}).status_code == 403

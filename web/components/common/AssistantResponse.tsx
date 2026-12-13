@@ -19,6 +19,7 @@ import {
 } from "@/lib/reading-citations";
 import { linkifyMediaTimestamps } from "@/lib/reading-media-citations";
 import { parseModelThinkingSegments } from "@/lib/think-segments";
+import { abrirImpressao, extrairFolhas } from "@/lib/folhas-impressao";
 import { useSmoothStreamText } from "@/hooks/useSmoothStreamText";
 import { AnswerCard } from "@/features/chat/inline-answers/AnswerCard";
 import {
@@ -135,6 +136,12 @@ function AssistantResponseImpl({
     });
   }, [segments]);
 
+  // EduTrilha: botões para imprimir a folha do aluno / do professor.
+  const folhas = useMemo(
+    () => (isStreaming ? [] : extrairFolhas(content)),
+    [content, isStreaming],
+  );
+
   if (!hasRenderableSegment) return null;
 
   // role="article" lets screen-reader users locate each assistant turn as a
@@ -203,6 +210,28 @@ function AssistantResponseImpl({
           </Fragment>
         );
       })}
+      {folhas.length > 0 && (
+        <div className="mt-5 flex flex-wrap items-center gap-3 rounded-xl border border-[var(--primary)]/25 bg-[var(--primary)]/5 px-4 py-3 print:hidden">
+          <span className="text-[13px] font-medium text-[var(--foreground)]">
+            Material pronto para imprimir:
+          </span>
+          {folhas.map((f) => (
+            <button
+              key={f.tipo}
+              type="button"
+              onClick={() => abrirImpressao(f)}
+              className={
+                f.tipo === "aluno"
+                  ? "inline-flex items-center gap-2 rounded-lg bg-[var(--primary)] px-4 py-2 text-[14px] font-semibold text-[var(--primary-foreground)] shadow-sm transition hover:opacity-90"
+                  : "inline-flex items-center gap-2 rounded-lg border border-[var(--primary)] bg-[var(--background)] px-4 py-2 text-[14px] font-semibold text-[var(--primary)] shadow-sm transition hover:bg-[var(--primary)]/10"
+              }
+            >
+              <span aria-hidden>🖨</span>
+              {f.tipo === "aluno" ? "Folha do aluno" : "Folha do professor"}
+            </button>
+          ))}
+        </div>
+      )}
     </div>
   );
 }

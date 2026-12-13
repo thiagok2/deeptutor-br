@@ -4683,7 +4683,7 @@
   "Keep related conversations and their files together. A conversation bound to a workspace can read every file in its folder.": "Mantenha juntas as conversas relacionadas e seus arquivos. Uma conversa vinculada a um espaço de trabalho pode ler todos os arquivos da pasta.",
   "Built-in workspaces": "Espaços de trabalho integrados",
   "System workspace": "Espaço de trabalho do sistema",
-  "General workspace": "Espaço de trabalho geral",
+  "General workspace": "Meu espaço",
   "Sanitized configuration snapshots, Skill files and MCP inventory. API keys and tokens stay in private configuration.": "Instantâneos das configurações sem dados sensíveis, arquivos de habilidades e inventário MCP. Chaves de API e tokens permanecem nas configurações privadas.",
   "Conversations without a workspace share the files in this folder.": "Conversas sem um espaço de trabalho compartilham os arquivos desta pasta.",
   "Storage location": "Local de armazenamento",

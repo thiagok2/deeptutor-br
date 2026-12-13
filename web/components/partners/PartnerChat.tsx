@@ -1286,7 +1286,7 @@ export default function PartnerChat({
             </div>
           </div>
         ) : (
-          <div className="mx-auto flex max-w-2xl flex-col gap-5">
+          <div className="mx-auto flex max-w-4xl flex-col gap-5">
             {olderBefore !== null ? (
               <button
                 type="button"
@@ -1434,7 +1434,7 @@ export default function PartnerChat({
         )}
       </div>
 
-      <div className="mx-auto w-full max-w-2xl px-1 pb-4">
+      <div className="mx-auto w-full max-w-4xl px-1 pb-4">
         {!connected ? (
           <p className="mb-1 text-center text-[11px] text-[var(--muted-foreground)]">
             {t("Connecting…")}

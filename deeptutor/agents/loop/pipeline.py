@@ -1157,7 +1157,10 @@ class AgenticLoopPipeline:
             # (own workspace writable, owner's memory read-only) lives in those
             # tools, not in chat's.
             forced=PARTNER_BUILTIN_TOOL_NAMES if is_partner else (),
-            suppressed=_PARTNER_SUPPRESSED_TOOLS if is_partner else (),
+            suppressed=(
+                *(_PARTNER_SUPPRESSED_TOOLS if is_partner else ()),
+                *self._capability_suppressed_tools(context),
+            ),
         )
         composed = drop_unconfigured_generation_tools(composed)
         if self._typescript_engine_requested():
@@ -1165,7 +1168,11 @@ class AgenticLoopPipeline:
             # forward ``call_tool``; it keeps loading schemas into ``tools[]``.
             composed = [name for name in composed if name != "call_tool"]
         lookup_get = getattr(self.tool_lookup, "get", None)
-        if callable(lookup_get) and lookup_get("workspace_export") is not None:
+        if (
+            callable(lookup_get)
+            and lookup_get("workspace_export") is not None
+            and "workspace_export" not in self._capability_suppressed_tools(context)
+        ):
             composed.append("workspace_export")
         # Locally deferred tools arrive through the loader (``attach``), never
         # through the composed list — even when this turn would have mounted
@@ -1273,7 +1280,20 @@ class AgenticLoopPipeline:
         """
         names: list[str] = []
         for cap in self._active_loop_capabilities(context):
-            names.extend(getattr(cap, "coexisting_tools", ()) or ())
+            per_turn = getattr(cap, "coexisting_tools_for", None)
+            if callable(per_turn):
+                names.extend(per_turn(context) or ())
+            else:
+                names.extend(getattr(cap, "coexisting_tools", ()) or ())
+        return tuple(names)
+
+    def _capability_suppressed_tools(self, context: UnifiedContext) -> tuple[str, ...]:
+        """Tools an active capability removes from the turn (EduTrilha)."""
+        names: list[str] = []
+        for cap in self._active_loop_capabilities(context):
+            per_turn = getattr(cap, "suppressed_tools_for", None)
+            if callable(per_turn):
+                names.extend(per_turn(context) or ())
         return tuple(names)
 
     def _capability_rebinding_tools(self, context: UnifiedContext) -> frozenset[str]:
@@ -1560,10 +1580,14 @@ class AgenticLoopPipeline:
         Declared explicitly rather than inferred, because the two groups are
         indistinguishable from their hooks: both define ``finish_instruction``.
         """
-        return any(
-            bool(getattr(cap, "buffers_visible_output", False))
-            for cap in self._active_loop_capabilities(context)
-        )
+        for cap in self._active_loop_capabilities(context):
+            per_turn = getattr(cap, "buffers_visible_output_for", None)
+            if callable(per_turn):
+                if per_turn(context):
+                    return True
+            elif bool(getattr(cap, "buffers_visible_output", False)):
+                return True
+        return False
 
     async def _capability_pre_loop_briefings(
         self,

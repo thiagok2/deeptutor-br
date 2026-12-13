@@ -241,6 +241,47 @@ async def test_consult_streams_events_and_threads_session(monkeypatch) -> None:
     assert backend.calls[1] == ("Q2", "sess-1")
 
 
+class _FakePartner:
+    kind = "partner"
+
+    def __init__(self, rounds):
+        self.rounds = rounds
+
+    async def consult(self, question, *, on_event, cwd, session_id, config, images=None, partner_id=None):
+        for merge_id, running in self.rounds:
+            await on_event(SubagentEvent(kind="text", text=running, meta={"merge_id": merge_id}))
+        return ConsultResult(final_text=self.rounds[-1][1], session_id="dt-x", success=True, event_count=3)
+
+
+@pytest.mark.asyncio
+async def test_partner_answer_streams_only_the_long_round(monkeypatch) -> None:
+    """Frases curtas de "vou consultar a base" não vão para a resposta; a rodada longa aparece aos poucos."""
+    longo = "Resposta do especialista. " * 12  # > 200 caracteres
+    rounds = [
+        ("text:r1", "Vou conferir a base."),          # curta: fica de fora
+        ("text:r2", longo[:150]),                       # ainda abaixo do mínimo
+        ("text:r2", longo[:260]),                       # passa do mínimo: começa
+        ("text:r2", longo),                             # continua
+    ]
+    monkeypatch.setattr(
+        "deeptutor.services.subagent.partner.PartnerBackend", lambda: _FakePartner(rounds)
+    )
+    monkeypatch.setattr("deeptutor.edutrilha.cota.especialista.atribuir_ao_professor", lambda *a, **k: 0)
+    state: dict = {"count": 0, "session_id": None, "name": "Panda"}
+    deltas: list[str] = []
+
+    async def sink(event_type, message, metadata=None):
+        if event_type == "answer_delta":
+            deltas.append(message)
+
+    spec = {**_spec(state), "kind": "partner", "partner_id": "panda", "name": "Panda", "budget": 1}
+    res = await ConsultSubagentTool().execute(question="Q", _subagent=spec, event_sink=sink)
+    assert res.success and state["answer"] == longo
+    assert "".join(deltas) == longo  # o que apareceu aos poucos é a resposta inteira
+    assert len(deltas) == 2          # começou ao passar de 200 caracteres
+    assert state["_live"]["text"] == longo
+
+
 @pytest.mark.asyncio
 async def test_consult_budget_is_authoritative(monkeypatch) -> None:
     backend = _FakeBackend()
@@ -336,6 +377,83 @@ def test_partner_selected_directly_without_connection_kb(monkeypatch):
     conn = connection_for_turn(context)
     assert conn == {"name": "Panda", "kind": "partner", "partner_id": "panda", "cwd": ""}
     assert SubagentCapability().finish_instruction(context, "Must consult first")
+
+
+def test_partner_turn_is_closed_and_forwards_message_unchanged(monkeypatch):
+    """EduTrilha: com um parceiro, a mensagem segue sem reescrita, sem web, uma consulta."""
+    monkeypatch.setattr(
+        "deeptutor.multi_user.partner_access.visible_partner_cards",
+        lambda: [{"partner_id": "panda", "name": "Panda"}],
+    )
+    context = UnifiedContext(
+        user_message="Registre a oficina de hoje: Oficina 1, turma 9ºA",
+        runtime=TurnRuntimeContext(consult_partner_id="panda"),
+    )
+    cap = SubagentCapability()
+    assert cap.coexisting_tools_for(context) == ()
+    assert "write_note" in cap.suppressed_tools_for(context)
+    spec = cap.augment_kwargs("consult_subagent", {"question": "reescrita"}, context)["_subagent"]
+    assert spec["original_question"] == "Registre a oficina de hoje: Oficina 1, turma 9ºA"
+    assert spec["budget"] == 1
+    text = cap.system_block(context, language="pt", prompts={}).content
+    assert "exactly as it came" in text
+
+
+def test_partner_answer_is_published_verbatim_after_consult(monkeypatch):
+    """EduTrilha: a resposta do parceiro é a do turno; o modelo do chat não a reescreve."""
+    monkeypatch.setattr(
+        "deeptutor.multi_user.partner_access.visible_partner_cards",
+        lambda: [{"partner_id": "panda", "name": "Panda"}],
+    )
+    context = UnifiedContext(
+        user_message="Registre a oficina", runtime=TurnRuntimeContext(consult_partner_id="panda")
+    )
+    cap = SubagentCapability()
+    assert cap.buffers_visible_output_for(context)
+    assert "workspace_export" in cap.suppressed_tools_for(context)
+    # antes da consulta não há o que publicar
+    assert cap.final_text_override(context, "") is None
+    spec = cap.augment_kwargs("consult_subagent", {}, context)["_subagent"]
+    spec["state"]["answer"] = "Rascunho do parceiro, **inteiro**."
+    assert cap.final_text_override(context, "texto reescrito") == "Rascunho do parceiro, **inteiro**."
+
+
+def test_partner_receives_the_conversation_context_block(monkeypatch):
+    monkeypatch.setattr(
+        "deeptutor.multi_user.partner_access.visible_partner_cards",
+        lambda: [{"partner_id": "panda", "name": "Panda"}],
+    )
+    context = UnifiedContext(
+        user_message="Monte a oficina",
+        runtime=TurnRuntimeContext(consult_partner_id="panda"),
+        metadata={"learner_profile_prompt": "Turma 9º A: 12 alunos no Básico"},
+    )
+    spec = SubagentCapability().augment_kwargs("consult_subagent", {}, context)["_subagent"]
+    assert spec["context_block"] == "Turma 9º A: 12 alunos no Básico"
+    assert spec["original_question"] == "Monte a oficina"
+
+
+def test_partner_failure_does_not_improvise(monkeypatch):
+    monkeypatch.setattr(
+        "deeptutor.multi_user.partner_access.visible_partner_cards",
+        lambda: [{"partner_id": "panda", "name": "Panda"}],
+    )
+    context = UnifiedContext(
+        user_message="Q", runtime=TurnRuntimeContext(consult_partner_id="panda")
+    )
+    cap = SubagentCapability()
+    spec = cap.augment_kwargs("consult_subagent", {}, context)["_subagent"]
+    spec["state"]["failed"] = True
+    text = cap.final_text_override(context, "improviso do chat")
+    assert text and "especialista" in text and "improviso" not in text
+
+
+def test_other_subagents_keep_web_tools(monkeypatch):
+    _bind(monkeypatch, kind="claude_code")
+    context = UnifiedContext(user_message="Q", knowledge_bases=["myagent"])
+    assert SubagentCapability().coexisting_tools_for(context) == ("web_search", "web_fetch")
+    assert not SubagentCapability().buffers_visible_output_for(context)
+    assert SubagentCapability().final_text_override(context, "x") is None
 
 
 def test_legacy_partner_kb_is_not_a_subagent_selection(monkeypatch):

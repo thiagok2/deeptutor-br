@@ -1,0 +1,7 @@
+{
+  "versao": 1,
+  "descricao": "De/para (componente, ano da turma) -> parceiro (especialista). Quem anexa bases e atribui o parceiro ao docente é o administrador; aqui só se escolhe qual atende. Ver spec 20261212-1400-roteamento-parceiro.",
+  "parceiros": [
+    {"componente": "MT", "ano": "9", "parceiro": "parceiro-de-matem-tica-9-ano"}
+  ]
+}

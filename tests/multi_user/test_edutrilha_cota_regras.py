@@ -55,11 +55,12 @@ def test_soma_respeita_o_intervalo():
 
 
 # --- configuração ----------------------------------------------------------
-def test_sem_arquivo_ou_quebrado_a_cota_fica_desligada(tmp_path):
-    assert carregar_(tmp_path / "nao-existe.json").ativa is False
+def test_sem_arquivo_ou_quebrado_a_cota_fica_ligada_com_o_padrao(tmp_path):
+    assert carregar_(tmp_path / "nao-existe.json").ativa is True
     ruim = tmp_path / "cota.json"
     ruim.write_text("{quebrado", "utf-8")
-    assert carregar_(ruim).ativa is False
+    cfg = carregar_(ruim)
+    assert cfg.ativa is True and cfg.perfis["padrao"]["janela_uu"] == 400_000.0
 
 
 def carregar_(caminho):
@@ -71,27 +72,29 @@ def test_valores_invalidos_caem_no_padrao():
     cfg = interpretar({"ativa": True, "janela_horas": -3, "pesos": {"saida": "x"}, "perfis": {"padrao": {"janela_uu": "a"}}})
     assert cfg.janela_horas == 5.0 and cfg.pesos["saida"] == 4.0
     assert cfg.perfis["padrao"]["janela_uu"] == 400_000.0
-    assert interpretar("lixo").ativa is False
+    assert interpretar("lixo").ativa is True
 
 
-def test_so_ativa_com_true_de_verdade():
-    assert interpretar({"ativa": "false"}).ativa is False
-    assert interpretar({"ativa": True}).ativa is True
+def test_a_cota_nao_tem_interruptor():
+    """Decisão de 13/12/2026: sempre ligada; o arquivo só ajusta números."""
+    assert interpretar({"ativa": False}).ativa is True
+    assert interpretar({"ativa": "false"}).ativa is True
+    assert interpretar({}).ativa is True
 
 
 def test_le_o_arquivo_e_guarda_30_segundos(tmp_path):
     p = tmp_path / "cota.json"
-    p.write_text(json.dumps({"ativa": True}), "utf-8")
+    p.write_text(json.dumps({"janela_horas": 2}), "utf-8")
     cfgmod._cache.clear()
-    assert cfgmod.carregar(p, agora=100.0).ativa is True
-    p.write_text(json.dumps({"ativa": False}), "utf-8")
-    assert cfgmod.carregar(p, agora=110.0).ativa is True  # ainda no cache
-    assert cfgmod.carregar(p, agora=140.0).ativa is False
+    assert cfgmod.carregar(p, agora=100.0).janela_horas == 2.0
+    p.write_text(json.dumps({"janela_horas": 3}), "utf-8")
+    assert cfgmod.carregar(p, agora=110.0).janela_horas == 2.0  # ainda no cache
+    assert cfgmod.carregar(p, agora=140.0).janela_horas == 3.0
 
 
 # --- regras ----------------------------------------------------------------
-def test_desligada_admin_ou_sem_perfil_e_livre():
-    assert estado(_t(10), 9e9, 9e9, {}, Config(), "DOCENTE").livre
+def test_admin_e_livre_e_o_docente_barra_no_limite():
+    assert not estado(_t(10), 9e9, 9e9, {}, Config(), "DOCENTE").livre
     assert estado(_t(10), 9e9, 9e9, {}, _cfg(), "DOCENTE", admin=True).livre
 
 

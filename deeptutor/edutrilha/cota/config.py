@@ -1,4 +1,4 @@
-"""Configuração da cota. Arquivo ausente, quebrado ou ``ativa: false`` = tudo livre."""
+"""Configuração da cota. **Sempre ligada**: não há interruptor. Arquivo ausente ou quebrado usa os limites padrão; o arquivo só ajusta números."""
 
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ CACHE_SEGUNDOS = 30.0
 
 @dataclass(frozen=True)
 class Config:
-    ativa: bool = False  # desligada até o admin ligar: o padrão é deixar usar
+    ativa: bool = True  # sempre ligada (decisão de 13/12/2026); o administrador só ajusta os limites
     fuso: str = "America/Maceio"
     janela_horas: float = 5.0
     pesos: dict[str, float] = field(default_factory=lambda: dict(PESOS_PADRAO))
@@ -54,7 +54,7 @@ def interpretar(bruto: Any) -> Config:
             }
     perfis.setdefault("padrao", dict(PERFIL_PADRAO))
     return Config(
-        ativa=bruto.get("ativa") is True,
+        ativa=True,  # sem interruptor
         fuso=str(bruto.get("fuso") or "America/Maceio"),
         janela_horas=_numero(bruto.get("janela_horas"), 5.0, minimo=0.1),
         pesos=pesos,
@@ -69,7 +69,7 @@ _cache: dict[str, tuple[float, Config]] = {}
 
 
 def carregar(caminho: Path | None = None, *, agora: float | None = None) -> Config:
-    """Lê ``cota.json`` (cache de 30 s). Qualquer problema vira ``Config()`` (desligada)."""
+    """Lê ``cota.json`` (cache de 30 s). Qualquer problema vira ``Config()`` (limites padrão, cota ligada)."""
     try:
         if caminho is None:
             # Configuração do SISTEMA (pasta do admin), igual para todos: o caminho do
@@ -86,5 +86,5 @@ def carregar(caminho: Path | None = None, *, agora: float | None = None) -> Conf
         _cache[chave] = (t, cfg)
         return cfg
     except Exception:
-        logger.warning("cota.json ilegível; cota desligada (deixa usar)", exc_info=True)
+        logger.warning("cota.json ilegível; usando os limites padrão", exc_info=True)
         return Config()

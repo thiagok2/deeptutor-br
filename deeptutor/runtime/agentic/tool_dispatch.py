@@ -793,6 +793,30 @@ async def execute_tool_call(
         message: str = "",
         metadata: dict[str, Any] | None = None,
     ) -> None:
+        if event_type == "answer_delta":
+            # EduTrilha: a resposta do especialista aparece aos poucos como resposta do turno
+            # (mesma forma do texto final: um evento de conteúdo com trace_kind llm_output).
+            if message:
+                # Mesmo trace_id da resposta final do turno: fora do bloco da ferramenta.
+                base_id = f"{source}-final-response"
+                await stream.content(
+                    message,
+                    source=source,
+                    stage=stage,
+                    metadata=merge_trace_metadata(
+                        build_trace_metadata(
+                            call_id=f"{base_id}-live",
+                            phase=stage,
+                            label="Final response",
+                            call_kind="llm_final_response",
+                            trace_id=base_id,
+                            trace_role="response",
+                            trace_group="stage",
+                        ),
+                        {"trace_kind": "llm_output"},
+                    ),
+                )
+            return
         if status_meta is None or not message:
             return
         await stream.progress(

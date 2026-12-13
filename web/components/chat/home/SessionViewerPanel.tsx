@@ -1023,7 +1023,10 @@ function SessionViewerPanelInner(
         }
         return [...prev, tab];
       });
-      if (isNew || focus) {
+      // EduTrilha: a consulta ao parceiro não abre o painel sozinha (duplica a
+      // resposta do chat). Só abre por clique explícito (focus = true).
+      void isNew;
+      if (focus) {
         setActiveTabId(id);
         onAutoOpen();
       }

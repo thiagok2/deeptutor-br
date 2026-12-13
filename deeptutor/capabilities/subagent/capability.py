@@ -39,6 +39,57 @@ class SubagentCapability(KnowledgeCapability):
     def is_active(self, context: UnifiedContext) -> bool:
         return connection_for_turn(context) is not None
 
+    def coexisting_tools_for(self, context: UnifiedContext) -> tuple[str, ...]:
+        # EduTrilha: com um parceiro (especialista) o caminho é fechado, sem web
+        # ao lado dele. Os demais subagentes mantêm o comportamento original.
+        conn = connection_for_turn(context)
+        if conn and conn.get("kind") == "partner":
+            return ()
+        return self.coexisting_tools
+
+    def buffers_visible_output_for(self, context: UnifiedContext) -> bool:
+        # EduTrilha: com um parceiro, o texto do modelo do chat não aparece; quem
+        # responde é o parceiro (final_text_override).
+        conn = connection_for_turn(context)
+        return bool(conn and conn.get("kind") == "partner")
+
+    def final_text_override(self, context: UnifiedContext, final_text: str) -> str | None:
+        """Publica a resposta do parceiro como a resposta do turno, sem reescrita."""
+        _ = final_text
+        conn = connection_for_turn(context)
+        if not conn or conn.get("kind") != "partner":
+            return None
+        state = context.extension(self.name).get("session", {})
+        answer = str(state.get("answer") or "").strip()
+        if answer:
+            # Se o texto já foi mostrado aos poucos e é o mesmo da resposta final, não o
+            # publicamos de novo (a tela ficaria com a resposta duas vezes).
+            live = state.get("_live") or {}
+            streamed = str(live.get("text") or "").strip()
+            if streamed and streamed == answer:
+                context.capability_output.answer_published = True
+            return answer
+        if state.get("failed"):
+            # Sem o especialista o chat não improvisa uma resposta no lugar dele.
+            return (
+                "Não consegui falar com o especialista agora, então prefiro não inventar uma "
+                "resposta. Tente de novo em instantes. Se continuar assim, avise a coordenação "
+                "ou o administrador do Tutor."
+            )
+        return None
+
+    def suppressed_tools_for(self, context: UnifiedContext) -> tuple[str, ...]:
+        # EduTrilha: com um parceiro, o chat principal não escreve nem lê notas e
+        # arquivos do espaço do professor por conta própria (o parceiro é quem
+        # trabalha e grava). Sem isso, o modelo do chat criava uma nota e dizia
+        # "salvo com sucesso" antes de consultar o parceiro.
+        conn = connection_for_turn(context)
+        if conn and conn.get("kind") == "partner":
+            from deeptutor.agents._shared.tool_composition import WORKSPACE_BASELINE_TOOLS
+
+            return (*WORKSPACE_BASELINE_TOOLS, "workspace_export")
+        return ()
+
     def owned_kbs(self, context: UnifiedContext) -> set[str]:
         # The selected subagent ref(s) are consulted via consult_subagent, never
         # rag — exclude them so co-selected LlamaIndex KBs keep rag (issue #650).
@@ -123,7 +174,17 @@ class SubagentCapability(KnowledgeCapability):
             "state": state,
             "images": images,
             "session_key": skey,
-            "original_question": context.user_message if conn["kind"] == "partner_group" else "",
+            # EduTrilha: o bloco de contexto da turma/estação (montado no servidor, com
+            # códigos no lugar de nomes de alunos) acompanha a mensagem ao parceiro.
+            "context_block": (
+                str((context.metadata or {}).get("learner_profile_prompt") or "")
+                if conn["kind"] == "partner"
+                else ""
+            ),
+            # EduTrilha: com um parceiro, a mensagem do professor segue sem reescrita.
+            "original_question": (
+                context.user_message if conn["kind"] in {"partner_group", "partner"} else ""
+            ),
         }
         return updated
 
@@ -170,7 +231,7 @@ def _resolve_budget(context: UnifiedContext) -> int:
     from deeptutor.services.subagent.config import CONSULT_BUDGET_MAX, CONSULT_BUDGET_MIN
 
     conn = connection_for_turn(context)
-    if conn and conn["kind"] == "partner_group":
+    if conn and conn["kind"] in {"partner_group", "partner"}:
         return 1
     raw = context.runtime.subagent_consult_budget
     if raw is not None:
@@ -237,6 +298,18 @@ def _system_text(language: str, name: str, budget: int, kind: str = "") -> str:
             f"Consult it with the `consult_subagent` tool, delegating work it is better "
             f"placed to do on the user's machine — inspecting a codebase, reproducing a "
             f"bug, running commands. Its full run is shown to the user live."
+        )
+    if is_partner:
+        # EduTrilha: o parceiro é o interlocutor do professor. Repassa a resposta
+        # dele inteira, sem resumir nem reescrever.
+        return (
+            f"{framing}\n\n"
+            f"- Call `consult_subagent` exactly once. The user's message is forwarded to "
+            f"the partner unchanged; do not rephrase it and do not search the web.\n"
+            f"- Then present the partner's answer to the user **exactly as it came**: "
+            f"complete, same language, same structure and formatting. Do not summarize, "
+            f"add, reorder or comment on it. If the partner asks the user a question, "
+            f"pass that question on as it is."
         )
     return (
         f"{framing}\n\n"

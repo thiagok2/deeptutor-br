@@ -22,6 +22,7 @@ agent session and it keeps context across the model's questions.
 from __future__ import annotations
 
 import logging
+import time
 from typing import TYPE_CHECKING, Any
 
 from deeptutor.core.tool_protocol import BaseTool, ToolDefinition, ToolParameter, ToolResult
@@ -29,6 +30,8 @@ from deeptutor.core.tool_protocol import BaseTool, ToolDefinition, ToolParameter
 if TYPE_CHECKING:  # avoid importing the services package at module-load time (cycle)
     from deeptutor.services.subagent import SubagentEvent
     from deeptutor.services.subagent.base import SubagentBackend
+
+_MIN_STREAM_CHARS = 200
 
 logger = logging.getLogger(__name__)
 
@@ -86,6 +89,14 @@ class ConsultSubagentTool(BaseTool):
         if not question:
             return ToolResult(
                 content="consult_subagent needs a non-empty 'question'.", success=False
+            )
+
+        # EduTrilha: o parceiro recebe o contexto da conversa junto com a mensagem do professor.
+        bloco = str(spec.get("context_block") or "").strip()
+        if bloco and spec.get("kind") == "partner":
+            question = (
+                "[Contexto desta conversa, dado pelo Tutor. Use sem repetir e sem inventar o que "
+                f"não está nele.]\n{bloco}\n\n[Mensagem do professor]\n{question}"
             )
 
         state = spec["state"]
@@ -151,7 +162,37 @@ class ConsultSubagentTool(BaseTool):
                 metadata["subagent_merge_id"] = f"{consult_index}:{merge_id}"
             await event_sink(_TRACE_KIND, text, metadata)
 
+        # EduTrilha: com um parceiro, o texto da resposta dele aparece aos poucos como resposta
+        # do turno. Só começa quando a rodada passa de ``_MIN_STREAM_CHARS`` (frases curtas de
+        # "vou consultar a base" ficam de fora) e só acompanha uma rodada; se outra rodada longa
+        # aparecer, para. A resposta final continua sendo a do parceiro (final_text_override).
+        is_partner = spec.get("kind") == "partner"
+        live = state.setdefault("_live", {"round": None, "sent": 0, "dead": False, "text": ""})
+
+        async def _stream_answer(event: SubagentEvent) -> None:
+            if event_sink is None or live["dead"]:
+                return
+            round_id = str((event.meta or {}).get("merge_id") or "")
+            running = event.text or ""
+            if live["round"] is None:
+                if len(running) < _MIN_STREAM_CHARS:
+                    return
+                live["round"] = round_id
+            if round_id != live["round"]:
+                live["dead"] = True
+                return
+            delta = running[live["sent"] :]
+            if delta:
+                live["sent"] = len(running)
+                live["text"] = running
+                await event_sink("answer_delta", delta, {})
+
         async def on_event(event: SubagentEvent) -> None:
+            if is_partner and event.kind == "text":
+                # EduTrilha: o texto do especialista vira a resposta do turno (ao vivo);
+                # não repetir cada trecho como linha dentro do bloco da ferramenta.
+                await _stream_answer(event)
+                return
             await _stream(event.kind, event.text, event.meta)
 
         # Materialize any forwarded images (gated by the per-backend
@@ -163,6 +204,7 @@ class ConsultSubagentTool(BaseTool):
         # the transcript reads as a dialogue (esp. across several consults).
         await _stream("question", question)
 
+        consulta_desde = time.time()
         try:
             result = await backend.consult(
                 question,
@@ -176,12 +218,25 @@ class ConsultSubagentTool(BaseTool):
         except Exception as exc:  # pragma: no cover - defensive: surface, don't crash the turn
             logger.warning("consult_subagent failed: %s", exc, exc_info=True)
             await _stream("error", str(exc))
+            if spec.get("kind") == "partner":
+                state["failed"] = True
             return ToolResult(content=f"The subagent run failed: {exc}", success=False)
         finally:
             if image_dir is not None:
                 import shutil
 
                 shutil.rmtree(image_dir, ignore_errors=True)
+
+        if spec.get("kind") == "partner" and result.session_id:
+            # EduTrilha: o gasto do especialista entra na cota de quem perguntou.
+            try:
+                from deeptutor.edutrilha.cota.especialista import atribuir_ao_professor
+
+                atribuir_ao_professor(
+                    str(spec.get("partner_id") or ""), result.session_id, consulta_desde
+                )
+            except Exception:  # a cota nunca derruba a resposta
+                logger.warning("cota do especialista falhou", exc_info=True)
 
         if result.session_id:
             state["session_id"] = result.session_id
@@ -208,11 +263,18 @@ class ConsultSubagentTool(BaseTool):
         if not result.final_text:
             detail = result.error or "the agent produced no final answer text"
             await _stream("error", detail)
+            if spec.get("kind") == "partner":
+                state["failed"] = True
             return ToolResult(
                 content=f"[The agent returned no answer: {detail}]",
                 success=False,
                 metadata=metadata,
             )
+
+        # EduTrilha: guarda a resposta inteira do parceiro; a capability a publica
+        # como a resposta do turno (final_text_override), sem reescrita.
+        if spec.get("kind") == "partner" and result.success:
+            state["answer"] = result.final_text
 
         budget_note = (
             f"\n\n[{remaining} consult(s) left with {name} this turn.]"

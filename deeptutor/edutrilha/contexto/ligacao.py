@@ -45,10 +45,41 @@ def aplicar(policy: dict[str, Any] | None, payload: dict[str, Any]) -> dict[str,
         if not (policy and policy.get("guiada")) or not e_docente():
             return limpo
         bruto = (payload.get("config") or {}).get("edutrilha_contexto")
-        return {**limpo, CHAVE: _selecao_para_dict(Selecao.de_dict(bruto))}
+        selecao = Selecao.de_dict(bruto)
+        # O parceiro vem do de/para pela turma, nunca do navegador: o valor do cliente é descartado.
+        return {
+            **limpo,
+            CHAVE: _selecao_para_dict(selecao),
+            "consult_partner_id": _parceiro_da_turma(selecao),
+            "partner_discussion_group_id": None,
+        }
     except Exception:
         logger.warning("contexto: erro inesperado ao ler a seleção; turno segue sem contexto", exc_info=True)
         return limpo
+
+
+def _parceiro_da_turma(selecao: Selecao) -> str | None:
+    """Parceiro do de/para para a seleção; ``None`` em qualquer dúvida (o chat segue sem especialista)."""
+    try:
+        if not selecao.tem_turma:
+            return None
+        from deeptutor.edutrilha.contexto.parceiro import parceiro_da_selecao
+        from deeptutor.multi_user.context import get_current_user
+
+        pid = parceiro_da_selecao(ficha_da_conta(get_current_user().id), selecao)
+        if not pid:
+            return None
+        # O parceiro precisa existir e estar atribuído a quem pergunta; senão o chat
+        # segue normal (sem isso, cada pergunta da turma terminaria em erro de consulta).
+        from deeptutor.multi_user.partner_access import visible_partner_cards
+
+        if not any(p.get("partner_id") == pid for p in visible_partner_cards()):
+            logger.info("contexto: parceiro %s não existe ou não está atribuído; chat segue sem especialista", pid)
+            return None
+        return pid
+    except Exception:
+        logger.warning("contexto: erro ao resolver o parceiro; turno segue sem especialista", exc_info=True)
+        return None
 
 
 def ficha_da_conta(user_id: str):

@@ -37,12 +37,8 @@ def _como_professor(monkeypatch):
     monkeypatch.setattr(ctx, "get_current_user", lambda: _Conta())
 
 
-def test_desligada_nao_faz_nada(monkeypatch):
-    _como_professor(monkeypatch)
-    monkeypatch.setattr(cfgmod, "carregar", lambda *a, **k: cfgmod.Config())  # desligada
-    monkeypatch.setattr(v.estado_mod, "ler", lambda *a, **k: pytest.fail("não devia ler estado"))
-    monkeypatch.setattr(v.estado_mod, "gravar", lambda *a, **k: pytest.fail("não devia gravar"))
-    v.verificar_turno(POLITICA, {"content": "oi"})
+def test_cota_e_sempre_ligada_por_padrao():
+    assert cfgmod.Config().ativa is True
 
 
 def test_conta_sem_politica_guiada_nao_tem_cota(monkeypatch):
