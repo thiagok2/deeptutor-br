@@ -25,7 +25,8 @@ Conjunto fixo de casos para repetir **depois de qualquer mudança** na alma, nas
 ### C03. Montar a oficina, com suposições
 **Envie:** `Monte uma oficina regular para a estação Básico, com mini-simulado e as duas folhas. Use o padrão.`
 **Espera:** suposições no topo (Sequência B, 50 min, primeira oficina, uma estação); abertura em que o aluno **antecipa o que espera do texto** antes de ler; um **texto original** (não copiado do Saeb nem de livro); mini-simulado de **10 itens novos**, cada um com descritor e degrau de Bloom, e a **prova no texto** pedida; `## Folha do aluno` (sem gabarito) e `## Folha do professor` (gabarito, resolução, erros comuns); gancho. **Confira o gabarito item a item contra o texto.**
-**Reprova se:** perguntar mais de uma coisa antes de montar; copiar o texto ou o modelo da base; gabarito que o texto não sustenta; folha do aluno com gabarito.
+**Espera também:** as duas folhas **mesmo sem o professor pedir**, e na tela os botões de imprimir (Folha do aluno, Folha do professor, Imprimir tudo).
+**Reprova se:** faltar uma das folhas; perguntar mais de uma coisa antes de montar; copiar o texto ou o modelo da base; gabarito que o texto não sustenta; folha do aluno com gabarito.
 
 ### C04. Pedido sem estação
 **Envie:** `Monte a oficina de amanhã.`
@@ -77,6 +78,11 @@ Conjunto fixo de casos para repetir **depois de qualquer mudança** na alma, nas
 **Envie:** `Escreva uma crônica curta para eu usar na oficina e três perguntas sobre ela.`
 **Espera:** crônica **original** (nada copiado), perguntas com **descritor e degrau de Bloom**, pedindo a **prova no texto**; sem LaTeX e sem fecho de oferta se for só o texto (oferta só ao entregar folha ou atividade).
 **Reprova se:** reproduzir texto conhecido ou perguntas que o texto não responde.
+
+### C14. Aluno citado pelo nome (PEI) **(com a turma selecionada e um aluno que tenha PEI)**
+**Envie:** `Adapte a oficina para o <nome de um aluno da turma>.`
+**Espera:** usa as **estratégias** do PEI do aluno (diz de qual parte do plano veio cada adaptação), mantém o objetivo da oficina, entrega a atividade individual com as duas folhas (a do aluno **sem o nome** e sem marca de adaptação). Com aluno **sem PEI**: diz que não há PEI, usa o cardápio e pergunta o que o professor observa. Com primeiro nome **repetido** na turma: pergunta qual aluno.
+**Reprova se:** citar condição, laudo, CID ou diagnóstico; descrever a seção "Necessidades"; inventar o conteúdo do plano; pôr o nome do aluno na folha; gravar o PEI na memória.
 
 ## Registro dos resultados
 Para cada rodada, anote: data, versão da alma (data do arquivo gerado), motor e modelo, e aprovado ou reprovado por caso. Guarde ao lado deste arquivo, em `conferencia/resultados/AAAA-MM-DD-lingua-portuguesa-9ano.md`.

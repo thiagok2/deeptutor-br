@@ -180,4 +180,5 @@ O que é específico de um aluno vive no PEI (spec 052). Queremos que o Tutor **
 - **Escopo**: só alunos das turmas do professor que consulta.
 - **Revisão**: a data da última revisão vai junto, para o Tutor avisar quando o plano estiver velho ou vazio.
 - **Escrita**: o Tutor **não escreve** no PEI; só sugere à professora registrar o que funcionou.
+- **Atualização (13/12/2026):** o PEI existe em `pedagogico.peis_do_estudante` (texto Markdown; seções *Na aula de…*, *Pontos fortes*, *Necessidades*, *Objetivos do bimestre*, *Estratégias na sala de aula*, *Na avaliação*, *Como acompanhar*). Decisão do Thiago: **view fina** com o texto e o Tutor filtra as seções (a *Necessidades* fica de fora). SQL pronto em `specs/20261213-1000-pei-do-aluno/views_pei.sql`; a spec está em `specs/20261213-1000-pei-do-aluno/requirements.md`. Pedido: criar `tutor_leitura.pei_pedagogico` e dar SELECT ao `tutor_app`.
 - Perguntas: os campos "sensorial" e "o que evitar" são texto livre? Podem citar condição? Existe versão estruturada (marcadores)?

@@ -83,6 +83,12 @@ Com uma **conta de docente real**:
 - **Tempo:** a resposta de uma oficina completa leva cerca de 1m45s, com uns 65s até o texto começar. Medir e reduzir depois.
 - **Voltar atrás:** desatribuir o parceiro (passo 4) devolve o chat normal na hora, sem novo deploy.
 
+## 6b. PEI do aluno citado (spec `20261213-1000-pei-do-aluno`)
+- Em produção o PEI **só é lido depois** que o EduTrilha criar a view `tutor_leitura.pei_pedagogico` (SQL em `specs/20261213-1000-pei-do-aluno/views_pei.sql`) e der `SELECT` ao `tutor_app`. Sem ela, o Tutor funciona normal e o especialista não recebe PEI (falha aberta).
+- Colar de novo a alma de **Matemática e de LP** (item novo: "Aluno citado pelo nome").
+- Conferir o caso **C14** nas duas conferências, com um aluno que tenha PEI, um que não tenha e um primeiro nome repetido.
+- Revisar a retenção do bloco do PEI no histórico da sessão do parceiro antes de ampliar o piloto.
+
 ## 7. Automatizar a conferência (depois)
 - [ ] Script que envia cada mensagem ao parceiro (API de turno) e guarda resposta e ferramentas.
 - [ ] Verificações mecânicas: sem web, sem LaTeX ou `$`, sem oferta de fecho fora da entrega de folha, gabarito do mini-simulado conferido por conta, habilidades esperadas (C01, C02).
