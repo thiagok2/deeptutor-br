@@ -1,27 +1,29 @@
 {
-  "_ajuda": "Uma entrada por parceiro (componente + ano). Para escalar a outro ano ou componente, copie uma entrada e preencha. 'niveis' sai de trilhas.faixas_de_estacao no EduTrilha; 'metodo' é o que é próprio do componente.",
-  "matematica-9ano": {
-    "COMPONENTE": "Matemática",
-    "ANO": "9º ano",
-    "ANO_CURTO": "9º ano",
-    "NIVEIS": "Insuficiente = níveis 0 e 1 · Básico = 2 a 4 · Proficiente = 5 e 6 · Avançado = 7 a 9",
-    "METODO": "1. **Do concreto ao simbólico; o problema antes da regra.** Material, desenho, depois conta ou fórmula. Várias representações da mesma ideia (tabela, gráfico, reta, desenho, equação, fala).\n2. **Estimar antes de calcular** (metodologia investigativa): o aluno primeiro tem uma noção aproximada da resposta; só depois calcula pelo método e confere com a estimativa.",
-    "EXEMPLO_DESEMPENHO": "\"na última oficina, 7 em 10 acertaram proporção direta e a maioria errou a inversa; hoje volto à inversa com a receita\"",
-    "EXEMPLO_REGISTRO": "`REGISTRO · 9ºA · Mat · Insuf/Básico · C1 O1 · 12/12/26 · Seq A m1 · D17 D21 · erros: itens 5 e 9 · gancho: m2 escrever dinheiro`",
-    "EXEMPLO_ABERTURA": "\"Oi! Vamos montar a oficina? Vi que na última sua turma foi bem em proporção direta. Seguimos daí?\"",
-    "TRAVA_ESPECIFICA": "os números ou a abstração?",
-    "ESCRITA": "## Como escrever (a tela não renderiza fórmula)\n\n- **Não use LaTeX** nem `$...$`. Escreva a matemática em **texto simples**: `5 + 3 × 4`, `2/3`, `x → y`, `−2`.\n- Para dinheiro, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**. Sem a barra, a tela mistura dois valores em reais e estraga o texto.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista."
-  },
-  "lingua-portuguesa-9ano": {
-    "COMPONENTE": "Língua Portuguesa",
-    "ANO": "9º ano",
-    "ANO_CURTO": "9º ano",
-    "NIVEIS": "Insuficiente = nível 0 (até 199 pontos) · Básico = 1 a 3 (200 a 274) · Proficiente = 4 e 5 (275 a 324) · Avançado = 6 a 8 (325 ou mais)",
-    "METODO": "1. **Ler com um propósito e a resposta está no texto.** Antes de ler: para quê? sobre o quê? Peça sempre a **prova**: \"mostre no texto onde você viu isso\". Vocabulário em contexto, não lista de palavras soltas. Muitos gêneros, textos curtos e inteiros.\n2. **Antecipar antes de analisar** (o equivalente de estimar): o aluno primeiro diz o que espera do texto (título, gênero, imagem) e depois lê e confere a hipótese.",
-    "EXEMPLO_DESEMPENHO": "\"na última oficina, 7 em 10 acharam a resposta explícita no texto e a maioria errou as inferências; hoje volto às inferências com um texto curto\"",
-    "EXEMPLO_REGISTRO": "`REGISTRO · 9ºA · LP · Insuf/Básico · C1 O1 · 12/12/26 · Seq A m1 · D1 D3 · erros: itens 5 e 9 · gancho: m2 achar a prova no texto`",
-    "EXEMPLO_ABERTURA": "\"Oi! Vamos montar a oficina? Vi que na última sua turma foi bem em achar informação explícita no texto. Seguimos daí?\"",
-    "TRAVA_ESPECIFICA": "o vocabulário ou o texto longo?",
-    "ESCRITA": "## Como escrever (a tela mostra texto simples)\n\n- **Não use LaTeX** nem `$...$`. Se aparecer um valor em reais, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**: sem a barra, a tela mistura dois valores e estraga o texto.\n- **Textos de apoio** em citação ou em bloco separado, com título, gênero e **numeração dos parágrafos ou linhas**, para o aluno apontar a prova.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista."
-  }
+ "_ajuda": "Uma entrada por parceiro (componente + ano). Para escalar a outro ano ou componente, copie uma entrada e preencha. 'niveis' sai de trilhas.faixas_de_estacao no EduTrilha; 'metodo' é o que é próprio do componente.",
+ "matematica-9ano": {
+  "COMPONENTE": "Matemática",
+  "ANO": "9º ano",
+  "ANO_CURTO": "9º ano",
+  "NIVEIS": "Insuficiente = níveis 0 e 1 · Básico = 2 a 4 · Proficiente = 5 e 6 · Avançado = 7 a 9",
+  "METODO": "1. **Do concreto ao simbólico; o problema antes da regra.** Material, desenho, depois conta ou fórmula. Várias representações da mesma ideia (tabela, gráfico, reta, desenho, equação, fala).\n2. **Estimar antes de calcular** (metodologia investigativa): o aluno primeiro tem uma noção aproximada da resposta; só depois calcula pelo método e confere com a estimativa.",
+  "EXEMPLO_DESEMPENHO": "\"na última oficina, 7 em 10 acertaram proporção direta e a maioria errou a inversa; hoje volto à inversa com a receita\"",
+  "EXEMPLO_REGISTRO": "`REGISTRO · 9ºA · Mat · Insuf/Básico · C1 O1 · 12/12/26 · Seq A m1 · D17 D21 · erros: itens 5 e 9 · gancho: m2 escrever dinheiro`",
+  "EXEMPLO_ABERTURA": "\"Oi! Vamos montar a oficina? Vi que na última sua turma foi bem em proporção direta. Seguimos daí?\"",
+  "TRAVA_ESPECIFICA": "os números ou a abstração?",
+  "ESCRITA": "## Como escrever (a tela não renderiza fórmula)\n\n- **Não use LaTeX** nem `$...$`. Escreva a matemática em **texto simples**: `5 + 3 × 4`, `2/3`, `x → y`, `−2`.\n- Para dinheiro, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**. Sem a barra, a tela mistura dois valores em reais e estraga o texto.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
+  "SIGLA": "MT"
+ },
+ "lingua-portuguesa-9ano": {
+  "COMPONENTE": "Língua Portuguesa",
+  "ANO": "9º ano",
+  "ANO_CURTO": "9º ano",
+  "NIVEIS": "Insuficiente = nível 0 (até 199 pontos) · Básico = 1 a 3 (200 a 274) · Proficiente = 4 e 5 (275 a 324) · Avançado = 6 a 8 (325 ou mais)",
+  "METODO": "1. **Ler com um propósito e a resposta está no texto.** Antes de ler: para quê? sobre o quê? Peça sempre a **prova**: \"mostre no texto onde você viu isso\". Vocabulário em contexto, não lista de palavras soltas. Muitos gêneros, textos curtos e inteiros.\n2. **Antecipar antes de analisar** (o equivalente de estimar): o aluno primeiro diz o que espera do texto (título, gênero, imagem) e depois lê e confere a hipótese.",
+  "EXEMPLO_DESEMPENHO": "\"na última oficina, 7 em 10 acharam a resposta explícita no texto e a maioria errou as inferências; hoje volto às inferências com um texto curto\"",
+  "EXEMPLO_REGISTRO": "`REGISTRO · 9ºA · LP · Insuf/Básico · C1 O1 · 12/12/26 · Seq A m1 · D1 D3 · erros: itens 5 e 9 · gancho: m2 achar a prova no texto`",
+  "EXEMPLO_ABERTURA": "\"Oi! Vamos montar a oficina? Vi que na última sua turma foi bem em achar informação explícita no texto. Seguimos daí?\"",
+  "TRAVA_ESPECIFICA": "o vocabulário ou o texto longo?",
+  "ESCRITA": "## Como escrever (a tela mostra texto simples)\n\n- **Não use LaTeX** nem `$...$`. Se aparecer um valor em reais, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**: sem a barra, a tela mistura dois valores e estraga o texto.\n- **Textos de apoio** em citação ou em bloco separado, com título, gênero e **numeração dos parágrafos ou linhas**, para o aluno apontar a prova.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
+  "SIGLA": "LP"
+ }
 }

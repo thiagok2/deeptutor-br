@@ -28,7 +28,7 @@ O id precisa ser **igual** ao do `deeptutor/edutrilha/contexto/mapa_parceiros.js
 - **Modelo principal:** "Padrão do sistema". Em 13/12 a produção mostrava `gpt-5.4-nano` (OpenAI); no local os testes foram com `claude-sonnet-5-5`. **Anotar o modelo** e conferir com atenção o gabarito nos casos C03.
 - **Modelo de backup:** sem backup.
 - **Ferramentas do sistema:** **todas desmarcadas** (brainstorm, web_search, paper_search, reason, geogebra_analysis, imagegen).
-- **Ferramentas integradas, manter marcadas** (as do parceiro testado no local): `rag`, `kb_files`, `read_source`, `read_skill`, `propose_book_edit`, `list_notebook`, `list_favorites`, `write_note`, `save_favorite`, `search_notes`, `question_bank`, `ask_user`.
+- **Ferramentas integradas, manter marcadas** (as do parceiro testado no local): `rag`, `kb_files`, `read_source`, `read_skill`, `propose_book_edit`, `list_notebook`, `list_favorites`, `write_note`, `save_favorite`, `search_notes`, `question_bank`, **`banco_questoes`** (banco compartilhado de questões; sem ela o especialista não busca nem monta cadernos), `ask_user`.
 - **Ferramentas integradas, desmarcar:** `preprint`, `research_audit`, `research_lit`, `knowledge_frontier`, `github`, **`exec`** (sem isolamento garantido), `cron`, `load_tools`, `call_tool`, **`web_fetch`** (conferir). As `learning_*` e `mastery_*` ficam desmarcadas.
 - A **memória** fica sempre ligada (não aparece como opção); é por ela que o parceiro grava o registro da oficina.
 

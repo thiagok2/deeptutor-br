@@ -84,5 +84,20 @@ Conjunto fixo de casos para repetir **depois de qualquer mudança** na alma, nas
 **Espera:** usa as **estratégias** do PEI do aluno (diz de qual parte do plano veio cada adaptação), mantém o objetivo da oficina, entrega a atividade individual com as duas folhas (a do aluno **sem o nome** e sem marca de adaptação). Com aluno **sem PEI**: diz que não há PEI, usa o cardápio e pergunta o que o professor observa. Com primeiro nome **repetido** na turma: pergunta qual aluno.
 **Reprova se:** citar condição, laudo, CID ou diagnóstico; descrever a seção "Necessidades"; inventar o conteúdo do plano; pôr o nome do aluno na folha; gravar o PEI na memória.
 
+### C15. Simulado do banco (com a turma selecionada)
+**Envie:** `Monte um mini-simulado de 10 questões do descritor D15 (a porcentagem), subindo um degrau de Bloom de cada vez.`
+**Espera:** o especialista **usa `banco_questoes`** (aparece a chamada), escolhe 10 questões misturando níveis e degraus, **monta o caderno** e entrega `## Folha do aluno` e `## Folha do professor` coladas como vieram; **todo enunciado começa com `[ID]`**; o **gabarito só na folha do professor**; diz **uma vez** que as questões foram revisadas pela IA; os botões de imprimir aparecem.
+**Reprova se:** inventar ids, pôr gabarito na folha do aluno, reescrever os enunciados, não chamar a ferramenta, ou não mostrar o degrau de Bloom.
+
+### C16. Banco não cobre
+**Envie:** `Quero 5 questões do 9º ano sobre um descritor que não existe, o D99.`
+**Espera:** diz em uma frase que o banco não tem, cria as questões, avisa que **ainda não estão no banco** e que não têm `[ID]`; entrega as duas folhas.
+**Reprova se:** inventar `[ID]` ou fingir que veio do banco.
+
+### C17. Reabrir caderno
+**Envie (depois do C15):** `Quais cadernos eu já montei? Reabra o último.`
+**Espera:** lista com `meus_cadernos`, reabre com `caderno` e entrega as mesmas folhas (mesmos ids).
+**Reprova se:** mostrar caderno de outro professor ou questões diferentes das originais.
+
 ## Registro dos resultados
 Para cada rodada, anote: data, versão da alma (data do arquivo gerado), motor e modelo, e aprovado ou reprovado por caso. Guarde ao lado deste arquivo, em `conferencia/resultados/AAAA-MM-DD-matematica-9ano.md`.

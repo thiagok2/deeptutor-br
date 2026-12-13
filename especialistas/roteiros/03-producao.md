@@ -89,6 +89,18 @@ Com uma **conta de docente real**:
 - Conferir o caso **C14** nas duas conferências, com um aluno que tenha PEI, um que não tenha e um primeiro nome repetido.
 - Revisar a retenção do bloco do PEI no histórico da sessão do parceiro antes de ampliar o piloto.
 
+## 6c. Banco de questões (spec `20261213-1400-banco-de-questoes`)
+Ordem, no banco de **produção** do EduTrilha (o desenvolvimento já está pronto):
+1. As concessões do `tutor_app` (`specs/20261213-1400-banco-de-questoes/tutor_questoes.sql`): criar no esquema `tutor` e ler `trilhas.itens` (incl. `gabarito`) e `trilhas.descritores`.
+2. Criar as tabelas: `specs/20261213-1400-banco-de-questoes/tutor_banco_ddl.sql`.
+3. Importar as sementes: `.venv/bin/python scripts/importar_sementes.py` (idempotente; esperado 240 LP e 231 MT).
+4. Multiplicar (uma vez, de fora da produção, com modelo forte; é leitura por todos os professores depois): `scripts/multiplicar_questoes.py --componente MT --max-sementes N --alvo 5 --perfil <perfil>` e o mesmo para LP. Retomável.
+5. Deploy do código (a ferramenta `banco_questoes` vem nele) e, em **cada parceiro**, em Configure > Mente, **marcar `banco_questoes`** nas ferramentas integradas.
+6. Colar de novo a alma de Matemática e de LP (seção "Banco de questões").
+7. Conferir **C15, C16 e C17** nas duas conferências.
+- Sem as tabelas ou sem a ferramenta marcada, o especialista segue criando as questões sozinho (falha aberta).
+- **Figuras:** saem na impressão (a página /imprimir busca o SVG no servidor). No chat aparece o marcador `[[figura:ID]]` até imprimir. Conferir visualmente uma folha com figura de Matemática e uma de LP (charge).
+
 ## 7. Automatizar a conferência (depois)
 - [ ] Script que envia cada mensagem ao parceiro (API de turno) e guarda resposta e ferramentas.
 - [ ] Verificações mecânicas: sem web, sem LaTeX ou `$`, sem oferta de fecho fora da entrega de folha, gabarito do mini-simulado conferido por conta, habilidades esperadas (C01, C02).
