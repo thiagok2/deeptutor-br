@@ -75,7 +75,18 @@ JOIN pedagogico.periodos_letivos p ON p.ano_letivo_id = al.id AND p.deleted_at I
 WHERE t.deleted_at IS NULL""",
 }
 
+# PEI do aluno (spec 20261213-1000-pei-do-aluno, `views_pei.sql`). Fina por escolha do Thiago (13/12/2026):
+# entrega o texto do PEI e quem filtra as seções pedagógicas é o Tutor (contexto/pei.py). Só alunos ativos.
+CORPOS_PEI: dict[str, str] = {
+    "pei_pedagogico": """
+SELECT s.turma_id, p.estudante_id, p.texto, p.updated_at
+FROM pedagogico.peis_do_estudante p
+JOIN pedagogico.estudantes s ON s.id = p.estudante_id AND s.deleted_at IS NULL AND s.is_active
+WHERE p.deleted_at IS NULL""",
+}
+
 FILTROS = {
+    "pei_pedagogico": "turma_id = %s::uuid",
     "estacao_resultados": "turma_id = %s::uuid AND componente = %s AND faixa = %s::int",
     "descritores": "componente = %s AND ano_avaliado = %s",
     "turma_detalhes": "turma_id = %s::uuid",
@@ -93,7 +104,7 @@ def sql_das_views(corpos: dict[str, str], schema: str = "tutor_leitura") -> str:
 
 def montar(nome: str, modo: str = "views", schema: str = "tutor_leitura", *, por_turma: bool = False, por_turmas: bool = False) -> str:
     filtro = FILTRO_POR_TURMAS if por_turmas else FILTRO_POR_TURMA if por_turma else FILTROS[nome]
-    corpo = {**CORPOS, **CORPOS_TURMA}[nome]
+    corpo = {**CORPOS, **CORPOS_TURMA, **CORPOS_PEI}[nome]
     if modo == "cru":
         return f"WITH {nome} AS ({corpo}) SELECT * FROM {nome} WHERE {filtro}"
     return f"SELECT * FROM {schema}.{nome} WHERE {filtro}"

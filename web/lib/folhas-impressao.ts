@@ -1,7 +1,8 @@
-// EduTrilha: separa, na resposta do especialista, a "Folha do aluno" e a
-// "Folha do professor" (títulos padronizados pela alma) para imprimir cada uma.
+// EduTrilha: impressão do material do especialista.
+// Sempre há uma forma de imprimir: a "Folha do aluno" e a "Folha do professor" quando a resposta
+// as traz (títulos padronizados pela alma, aceitando variações), ou a resposta inteira.
 
-export type TipoFolha = "aluno" | "professor";
+export type TipoFolha = "aluno" | "professor" | "tudo";
 
 export interface Folha {
   tipo: TipoFolha;
@@ -11,33 +12,77 @@ export interface Folha {
 
 export const CHAVE_IMPRESSAO = "edutrilha:imprimir";
 
-const TITULO = /^(#{1,4})\s*(?:\*\*)?\s*folha\s+(?:do|da)\s+(aluno|professor|professora)\b.*$/i;
+/** Respostas muito curtas (cumprimento, pergunta) não ganham o botão de imprimir. */
+export const MIN_CARACTERES_PARA_IMPRIMIR = 400;
 
-/** Devolve as folhas encontradas (0, 1 ou 2). Cada folha vai do seu título até o próximo título do mesmo nível ou superior. */
+// "## Folha do aluno", "### Versão do professor", "**Material do aluno**", "## 2. Folha da professora"...
+const ALUNO = /\b(aluno|aluna|alunos|estudante|estudantes)\b/i;
+const PROFESSOR = /\b(professor|professora|docente)\b/i;
+const NATUREZA = /\b(folha|vers[ãa]o|material|caderno|atividade)\b/i;
+
+interface Titulo {
+  indice: number;
+  nivel: number; // 1..6 para "#", 7 para linha só em negrito
+  tipo: "aluno" | "professor";
+  texto: string;
+}
+
+function lerTitulo(linha: string, indice: number): Titulo | null {
+  const t = linha.trim();
+  let nivel = 0;
+  let texto = "";
+  const h = /^(#{1,6})\s+(.*)$/.exec(t);
+  if (h) {
+    nivel = h[1].length;
+    texto = h[2];
+  } else {
+    const b = /^\*\*([^*]+)\*\*:?$/.exec(t);
+    if (!b) return null;
+    nivel = 7;
+    texto = b[1];
+  }
+  texto = texto.replace(/\*\*/g, "").replace(/^\d+[.)]\s*/, "").trim();
+  if (texto.length > 80 || !NATUREZA.test(texto)) return null;
+  const aluno = ALUNO.test(texto);
+  const prof = PROFESSOR.test(texto);
+  if (aluno === prof) return null; // nenhum, ou os dois no mesmo título
+  return { indice, nivel, tipo: aluno ? "aluno" : "professor", texto };
+}
+
+/** Folhas encontradas na resposta (0, 1 ou 2). Cada uma vai do título até o próximo título de nível igual ou superior. */
 export function extrairFolhas(markdown: string): Folha[] {
   const linhas = markdown.split("\n");
   const folhas: Folha[] = [];
   for (let i = 0; i < linhas.length; i += 1) {
-    const m = TITULO.exec(linhas[i].trim());
-    if (!m) continue;
-    const nivel = m[1].length;
+    const t = lerTitulo(linhas[i], i);
+    if (!t || folhas.some((f) => f.tipo === t.tipo)) continue;
     let fim = linhas.length;
     for (let j = i + 1; j < linhas.length; j += 1) {
       const h = /^(#{1,6})\s/.exec(linhas[j]);
-      if (h && h[1].length <= nivel) {
+      const outra = lerTitulo(linhas[j], j);
+      // Título "##" (ou "#") termina no próximo do mesmo nível; "###" e negrito só terminam
+      // num título mais forte ou na outra folha (assim "Erros comuns" fica na folha do professor).
+      const limite = t.nivel <= 2 ? t.nivel : Math.min(t.nivel, 7) - 1;
+      if ((h && h[1].length <= limite) || (outra && outra.tipo !== t.tipo)) {
         fim = j;
         break;
       }
     }
-    const tipo: TipoFolha = m[2].toLowerCase() === "aluno" ? "aluno" : "professor";
-    if (folhas.some((f) => f.tipo === tipo)) continue;
-    folhas.push({
-      tipo,
-      titulo: linhas[i].replace(/^#+\s*/, "").replace(/\*\*/g, "").trim(),
-      conteudo: linhas.slice(i + 1, fim).join("\n").trim(),
-    });
+    const conteudo = linhas.slice(i + 1, fim).join("\n").trim();
+    if (conteudo.length < 40) continue;
+    folhas.push({ tipo: t.tipo, titulo: t.texto, conteudo });
   }
   return folhas;
+}
+
+/** A resposta inteira, para quando não há folhas separadas. */
+export function respostaInteira(markdown: string): Folha {
+  const primeiro = /^#{1,6}\s+(.+)$/m.exec(markdown);
+  return {
+    tipo: "tudo",
+    titulo: (primeiro?.[1] ?? "Material para imprimir").replace(/\*\*/g, "").trim(),
+    conteudo: markdown.trim(),
+  };
 }
 
 export function abrirImpressao(folha: Folha): void {

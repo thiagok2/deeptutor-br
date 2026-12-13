@@ -19,7 +19,12 @@ import {
 } from "@/lib/reading-citations";
 import { linkifyMediaTimestamps } from "@/lib/reading-media-citations";
 import { parseModelThinkingSegments } from "@/lib/think-segments";
-import { abrirImpressao, extrairFolhas } from "@/lib/folhas-impressao";
+import {
+  abrirImpressao,
+  extrairFolhas,
+  MIN_CARACTERES_PARA_IMPRIMIR,
+  respostaInteira,
+} from "@/lib/folhas-impressao";
 import { useSmoothStreamText } from "@/hooks/useSmoothStreamText";
 import { AnswerCard } from "@/features/chat/inline-answers/AnswerCard";
 import {
@@ -141,6 +146,9 @@ function AssistantResponseImpl({
     () => (isStreaming ? [] : extrairFolhas(content)),
     [content, isStreaming],
   );
+  // Imprimir está sempre disponível numa resposta de verdade (não em cumprimentos).
+  const podeImprimir =
+    !isStreaming && content.trim().length >= MIN_CARACTERES_PARA_IMPRIMIR;
 
   if (!hasRenderableSegment) return null;
 
@@ -210,10 +218,10 @@ function AssistantResponseImpl({
           </Fragment>
         );
       })}
-      {folhas.length > 0 && (
+      {podeImprimir && (
         <div className="mt-5 flex flex-wrap items-center gap-3 rounded-xl border border-[var(--primary)]/25 bg-[var(--primary)]/5 px-4 py-3 print:hidden">
           <span className="text-[13px] font-medium text-[var(--foreground)]">
-            Material pronto para imprimir:
+            Imprimir:
           </span>
           {folhas.map((f) => (
             <button
@@ -230,6 +238,18 @@ function AssistantResponseImpl({
               {f.tipo === "aluno" ? "Folha do aluno" : "Folha do professor"}
             </button>
           ))}
+          <button
+            type="button"
+            onClick={() => abrirImpressao(respostaInteira(content))}
+            className={
+              folhas.length > 0
+                ? "inline-flex items-center gap-2 rounded-lg px-3 py-2 text-[13px] font-medium text-[var(--muted-foreground)] underline-offset-2 transition hover:underline"
+                : "inline-flex items-center gap-2 rounded-lg bg-[var(--primary)] px-4 py-2 text-[14px] font-semibold text-[var(--primary-foreground)] shadow-sm transition hover:opacity-90"
+            }
+          >
+            {folhas.length === 0 && <span aria-hidden>🖨</span>}
+            {folhas.length > 0 ? "Imprimir tudo" : "Imprimir esta resposta"}
+          </button>
         </div>
       )}
     </div>

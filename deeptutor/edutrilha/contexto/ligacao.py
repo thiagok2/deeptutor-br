@@ -96,13 +96,20 @@ def ficha_da_conta(user_id: str):
     return ficha_mod.ficha_do_professor(eid, raiz=raiz)
 
 
-def texto_do_contexto(user_id: str, selecao_bruta: dict[str, Any]) -> str:
+def texto_do_contexto(user_id: str, selecao_bruta: dict[str, Any], mensagem: str = "") -> str:
     from deeptutor.edutrilha.politica_docente import perfil_da_conta
 
     ficha = ficha_da_conta(user_id)
     selecao = Selecao.de_dict(selecao_bruta)
     dados = ler_estacao(ficha, selecao) if selecao.tem_estacao else None
-    return montar_bloco(ficha, selecao, dados, perfil_da_conta(user_id) or "DOCENTE")
+    bloco = montar_bloco(ficha, selecao, dados, perfil_da_conta(user_id) or "DOCENTE")
+    # Aluno citado pelo nome na mensagem: o PEI dele (só a parte pedagógica) entra no contexto.
+    from deeptutor.edutrilha.contexto.pei import ler_pei_dos_citados
+
+    pei = ler_pei_dos_citados(ficha, selecao, mensagem)
+    if pei:
+        bloco = f"{bloco}\n\n{pei}" if bloco else pei
+    return bloco
 
 
 def juntar(atual: str, payload: dict[str, Any]) -> str:
@@ -115,7 +122,8 @@ def juntar(atual: str, payload: dict[str, Any]) -> str:
         user = get_current_user()
         if user.is_admin:
             return atual
-        texto = texto_do_contexto(user.id, payload.get(CHAVE) or {})
+        mensagem = str(payload.get("content") or payload.get("message") or "")
+        texto = texto_do_contexto(user.id, payload.get(CHAVE) or {}, mensagem)
         if not texto:
             return atual
         return f"{atual}\n\n{texto}" if atual else texto

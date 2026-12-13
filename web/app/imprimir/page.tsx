@@ -43,8 +43,10 @@ export default function ImprimirPage() {
       <h1 style={{ fontSize: 22, fontWeight: 700, marginBottom: 4 }}>{folha.titulo}</h1>
       {folha.tipo === "aluno" ? (
         <p style={{ margin: "0 0 16px" }}>Nome: ______________________________ &nbsp; Turma: ________ &nbsp; Data: ___/___/_____</p>
-      ) : (
+      ) : folha.tipo === "professor" ? (
         <p style={{ margin: "0 0 16px", fontStyle: "italic" }}>Material do professor. Não distribuir aos alunos.</p>
+      ) : (
+        <p style={{ margin: "0 0 16px", fontStyle: "italic" }}>Material completo (inclui orientações ao professor). Confira antes de distribuir aos alunos.</p>
       )}
       <MarkdownRenderer content={folha.conteudo} variant="prose" className="text-[#111]" />
     </main>

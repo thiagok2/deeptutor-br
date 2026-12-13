@@ -165,3 +165,21 @@ def test_rotas_nao_entregam_dados_a_quem_nao_e_docente(tutor, catalogo, monkeypa
     prof = _professor(tutor)
     assert prof.get("/api/edutrilha/contexto/estacao", params=SEL).json() == {"disponivel": False}
     assert prof.get(f"/api/edutrilha/contexto/nomes?codigos={codigo_do_aluno('x')}").json() == {"nomes": {}}
+
+
+def test_juntar_leva_o_pei_do_aluno_citado_na_mensagem(monkeypatch):
+    from deeptutor.edutrilha.contexto import pei
+
+    monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: SimpleNamespace(id="u1", is_admin=False))
+    monkeypatch.setattr(ligacao, "ficha_da_conta", lambda uid: _ficha())
+    monkeypatch.setattr(avaliacao, "_consultar", lambda s: _dados())
+    monkeypatch.setattr("deeptutor.edutrilha.politica_docente.perfil_da_conta", lambda uid: "DOCENTE")
+    vistas = []
+    monkeypatch.setattr(pei, "_consultar", lambda turma, msg: vistas.append(msg) or "PEI de João: Estratégias: enunciados curtos")
+    texto = ligacao.juntar("", {ligacao.CHAVE: SEL, "content": "adapte para o João"})
+    assert "PEI de João: Estratégias: enunciados curtos" in texto and texto.startswith("[Contexto do professor]")
+    assert vistas == ["adapte para o João"]
+    # sem turma selecionada, ninguém é consultado
+    vistas.clear()
+    ligacao.juntar("", {ligacao.CHAVE: {}, "content": "adapte para o João"})
+    assert vistas == []
