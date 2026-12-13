@@ -63,12 +63,14 @@ def json_de(texto: str) -> dict | None:
         return None
 
 
-def prompt_gerar(s: Questao, anteriores: list[str], n: int) -> str:
+def prompt_gerar(s: Questao, anteriores: list[str], n: int, feedback: str = "") -> str:
     ja = "\n".join(f"- {t}" for t in anteriores) or "(nenhuma ainda)"
     fig = (
         '\nO item da semente tem FIGURA. Escreva também "figura_descricao" (o que a figura mostra, para leitor de tela) e '
         '"figura_svg" (SVG simples, preto e branco, com viewBox, sem script, sem link e sem imagem externa, no máximo '
-        "3500 caracteres, coerente com o enunciado e com o gabarito)."
+        "3500 caracteres, coerente com o enunciado e com o gabarito). A figura é PARTE da questão: o aluno só acerta lendo a "
+        "figura, então os dados dela têm de bater com o enunciado e com o gabarito. Figura da semente: "
+        f"{s.figura_descricao}. SVG da semente (use como modelo de estilo e de estrutura, mudando o conteúdo): {(s.figura_svg or '')[:9000]}"
         if s.figura_svg
         else '\nSem figura: use "figura_descricao": null e "figura_svg": null.'
     )
@@ -88,6 +90,7 @@ Escreva a VARIANTE nº {n} desta semente. Regras:
 4. Em Matemática, confira a conta antes de responder. Em Língua Portuguesa, a resposta deve estar sustentada pelo texto-base.
 5. Não repita estas variantes já aceitas:
 {ja}
+{('6. A tentativa anterior foi REPROVADA: ' + feedback + ' Corrija isso nesta variante.') if feedback else ''}
 
 JSON: {{"texto_base": ..., "enunciado": ..., "alternativas": ["...","...","...","..."], "gabarito": "A|B|C|D", "nota_pedagogica": "Nível {s.nivel} da escala: ... e o erro de cada distrator", "figura_descricao": ..., "figura_svg": ...}}"""
 
@@ -108,8 +111,14 @@ Alternativas: A) {alt[0]}  B) {alt[1]}  C) {alt[2]}  D) {alt[3]}
 JSON: {{"resolucao": "...", "resposta": "A|B|C|D", "outras_corretas": ["letras"], "ambiguo": true|false}}"""
 
 
-def prompt_fidelidade(s: Questao, v: dict) -> str:
-    return f"""Compare a SEMENTE e a VARIANTE. Responda se a variante mantém o descritor, o nível da escala e o degrau de Bloom, se tem a mesma dificuldade, e se os distratores representam erros distintos e plausíveis.
+def prompt_fidelidade(s: Questao, v: dict, com_imagem: bool = False) -> str:
+    fig = ""
+    if s.figura_svg:
+        fig = (
+            f"\nA questão depende de uma FIGURA. Figura da semente: {s.figura_descricao}. "
+            + ("A figura da variante está na imagem anexa: julgue os distratores e o gabarito olhando para ela." if com_imagem else f"Figura da variante: {v.get('figura_descricao')}.")
+        )
+    return f"""Compare a SEMENTE e a VARIANTE.{fig} Responda se a variante mantém o descritor, o nível da escala e o degrau de Bloom, se tem a mesma dificuldade, e se os distratores representam erros distintos e plausíveis.
 
 Descritor {s.descritor_codigo} | nível {s.nivel} | Bloom {s.bloom}
 SEMENTE: {s.enunciado} {json.dumps(s.alternativas, ensure_ascii=False)}
@@ -134,8 +143,12 @@ def similaridade(a: str, b: str) -> float:
     return difflib.SequenceMatcher(None, a or "", b or "").ratio()
 
 
-def _corpo(texto_base: str | None, enunciado: str) -> str:
-    return f"{texto_base or ''} {enunciado}"
+def _corpo(texto_base: str | None, enunciado: str, alternativas: list[str] | None = None, figura: str | None = None) -> str:
+    """O que torna um item diferente de outro: texto-base, enunciado, alternativas e o que a figura mostra.
+
+    Só o enunciado engana nas charges ("O que o autor critica nessa cena?" é igual em itens bem diferentes).
+    """
+    return f"{texto_base or ''} {enunciado} {' '.join(alternativas or [])} {figura or ''}"
 
 
 async def portao(s: Questao, v: dict, anteriores: list[Questao], completar: Completar) -> tuple[bool, str, dict]:
@@ -155,12 +168,12 @@ async def portao(s: Questao, v: dict, anteriores: list[Questao], completar: Comp
         erro = svg_invalido(v["figura_svg"])
         if erro:
             return False, erro, info
-    corpo = _corpo(v.get("texto_base"), v["enunciado"])
-    info["sim_semente"] = round(similaridade(corpo, _corpo(s.texto_base, s.enunciado)), 2)
+    corpo = _corpo(v.get("texto_base"), v["enunciado"], alt, v.get("figura_descricao"))
+    info["sim_semente"] = round(similaridade(corpo, _corpo(s.texto_base, s.enunciado, s.alternativas, s.figura_descricao)), 2)
     if info["sim_semente"] > SIMILARIDADE_MAXIMA:
         return False, "cópia da semente", info
     for a in anteriores:
-        if similaridade(corpo, _corpo(a.texto_base, a.enunciado)) > SIMILARIDADE_MAXIMA:
+        if similaridade(corpo, _corpo(a.texto_base, a.enunciado, a.alternativas, a.figura_descricao)) > SIMILARIDADE_MAXIMA:
             return False, "cópia de variante aceita", info
     imagem = None
     if s.figura_svg:
@@ -175,7 +188,7 @@ async def portao(s: Questao, v: dict, anteriores: list[Questao], completar: Comp
         return False, "gabarito não confere", info
     if r.get("ambiguo") or r.get("outras_corretas"):
         return False, "ambíguo (mais de uma correta)", info
-    f = json_de(await completar(prompt_fidelidade(s, v), SIST_VERIF, 0.0, 1500))
+    f = json_de(await completar(prompt_fidelidade(s, v, imagem is not None), SIST_VERIF, 0.0, 1500, imagem=imagem))
     info["fidelidade"] = f
     if not f:
         return False, "juiz sem JSON", info
@@ -216,13 +229,16 @@ async def multiplicar(
     res = Resultado(semente=s.id)
     anteriores = list(existentes)
     proximo = 1
+    feedback = ""
     while len(existentes) + len(res.aceitas) < alvo and res.tentativas < max_tentativas:
+        if len(res.reprovas) >= 4 and len(set(res.reprovas[-4:])) == 1:
+            break  # disjuntor: o mesmo motivo quatro vezes seguidas, não adianta insistir
         res.tentativas += 1
         while f"T-{s.id}-{proximo}" in usados:
             proximo += 1
         try:
             v = json_de(await completar(
-                prompt_gerar(s, [_corpo(a.texto_base, a.enunciado)[:200] for a in anteriores], len(anteriores) + 1),
+                prompt_gerar(s, [_corpo(a.texto_base, a.enunciado)[:200] for a in anteriores], len(anteriores) + 1, feedback),
                 SIST_GERADOR, 0.9, 6000,
             ))
             if not v:
@@ -235,7 +251,10 @@ async def multiplicar(
             continue
         if not ok:
             res.reprovas.append(motivo)
+            detalhe = (info.get("fidelidade") or {}).get("motivo") or ""
+            feedback = f"{motivo}. {detalhe}".strip()[:400]
             continue
+        feedback = ""
         q = _para_questao(s, v, proximo, info)
         usados.add(q.id)
         anteriores.append(q)

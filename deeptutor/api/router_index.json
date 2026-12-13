@@ -6200,6 +6200,14 @@
         "methods": [
           "GET"
         ]
+      },
+      {
+        "path": "/turma/{turma_id}/pei/{codigo}",
+        "name": "pei_do_aluno",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
       }
     ],
     "deeptutor.api.routers.modules:router": [

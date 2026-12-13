@@ -11,7 +11,7 @@ import logging
 import unicodedata
 from typing import Any
 
-from deeptutor.edutrilha.contexto import consultas
+from deeptutor.edutrilha.contexto import consultas, pei
 from deeptutor.edutrilha.contexto.codigos import codigo_do_aluno
 from deeptutor.edutrilha.contexto.bloco import estacoes_da_turma, proxima_estacao, rotulo_ano, rotulo_componente
 from deeptutor.edutrilha.ficha import fonte
@@ -63,6 +63,7 @@ def montar_pagina(
     objetivos: list[dict],
     periodos: list[dict],
     hoje: date | None = None,
+    com_pei: set[str] | None = None,
 ) -> dict | None:
     """Função pura. ``None`` se a turma não é da Ficha (P10)."""
     turma = next((t for t in ficha.turmas if t.turma_id == turma_id), None)
@@ -111,7 +112,9 @@ def montar_pagina(
 
     alunos_turma = sorted(
         ({
+            "codigo": codigo_do_aluno(eid),
             "nome": nome,
+            "tem_pei": eid in (com_pei or set()),
             "estacoes": sorted(
                 por_aluno.get(eid, []),
                 key=lambda x: (x["componente"], x["faixa"]),
@@ -164,7 +167,8 @@ def ler_turma(ficha: Ficha | None, turma_id: str) -> dict | None:
                 resultados = _linhas(cur, "estacao_resultados", turma_id, por_turma=True)
                 objetivos = _linhas(cur, "estacao_objetivos", turma_id)
                 periodos = _linhas(cur, "turma_periodos", turma_id)
-        return montar_pagina(ficha, turma_id, detalhes, estudantes, resultados, objetivos, periodos)
+                com_pei = pei.estudantes_com_pei(cur, turma_id)
+        return montar_pagina(ficha, turma_id, detalhes, estudantes, resultados, objetivos, periodos, com_pei=com_pei)
     except Exception as exc:  # sem ``exc_info``: a mensagem de conexão pode repetir a senha
         logger.warning("contexto: não consegui montar a página da turma (%s)", type(exc).__name__)
         return None

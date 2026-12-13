@@ -96,18 +96,21 @@ export default function StarterSuggestions({
   onPick,
   disabled = false,
   workspaceId = activeWorkspaceId(),
+  atalhosGenericos = true,
 }: {
   /** Put this text in the composer for the learner to send. */
   onPick: (prompt: string) => void;
   disabled?: boolean;
   workspaceId?: string;
+  /** fork (EduTrilha): ``false`` esconde Explicar/Resolver/Praticar/Planejar/Pesquisar e deixa só a ideia fixa. */
+  atalhosGenericos?: boolean;
 }) {
   const { t } = useTranslation();
   const { value: { chat } } = usePageCustomization();
   // fork (EduTrilha): ideias fixas de educação, sem chamada ao modelo (spec home guiada)
   const listaGuiada = useListaGuiada();
   const aguardandoStatus = listaGuiada === undefined; // não pedir ao modelo antes de saber quem é
-  const ideiasFixas = Boolean(listaGuiada?.ideiasFixas);
+  const ideiasFixas = Boolean(listaGuiada?.ideiasFixas) || !atalhosGenericos;
   const ultimaIdeia = useRef<string | undefined>(undefined);
   const ideiaFixa = useCallback((): SuggestionPayload => {
     const ideia = proximaIdeia(ultimaIdeia.current);

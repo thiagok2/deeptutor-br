@@ -243,3 +243,34 @@ async def test_endpoint_da_figura(monkeypatch):
         with pytest.raises(HTTPException) as e:
             await api.figura(ruim)
         assert e.value.status_code == 404
+
+
+@pytest.mark.asyncio
+async def test_charges_com_mesmo_enunciado_mas_figura_e_alternativas_diferentes_nao_sao_copia():
+    s = _semente()
+    s.figura_svg, s.figura_descricao = _SVG, "praia com banhista jogando lixo"
+    s.enunciado, s.texto_base = "Observe a charge. O que o autor critica nessa cena?", None
+    v = {"enunciado": s.enunciado, "alternativas": ["a fila do banco", "o uso do celular à mesa", "o preço do ônibus", "o barulho na rua"],
+         "gabarito": "B", "figura_svg": _SVG, "figura_descricao": "família à mesa, todos olhando o celular"}
+    ok, motivo, _ = await mult.portao(s, v, [], _Modelo())
+    assert motivo != "cópia da semente"
+
+
+@pytest.mark.asyncio
+async def test_disjuntor_para_apos_quatro_reprovas_iguais():
+    r = await mult.multiplicar(_semente(), alvo=5, max_tentativas=10, completar=_Modelo(resposta="C"))
+    assert r.tentativas == 4
+
+
+@pytest.mark.asyncio
+async def test_motivo_da_reprova_volta_para_o_gerador():
+    prompts = []
+
+    class M(_Modelo):
+        async def __call__(self, prompt, sistema, temp, max_tokens, imagem=None):
+            if sistema == mult.SIST_GERADOR:
+                prompts.append(prompt)
+            return await super().__call__(prompt, sistema, temp, max_tokens, imagem)
+
+    await mult.multiplicar(_semente(), alvo=1, max_tentativas=2, completar=M(resposta="C"))
+    assert "REPROVADA: gabarito não confere" in prompts[1] and "REPROVADA" not in prompts[0]

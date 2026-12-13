@@ -128,3 +128,58 @@ def test_consulta_do_pei_nos_dois_modos():
     cru = consultas.montar("pei_pedagogico", "cru")
     assert "pedagogico.peis_do_estudante" in cru and "turma_id = %s::uuid" in cru
     assert consultas.montar("pei_pedagogico", "views") == "SELECT * FROM tutor_leitura.pei_pedagogico WHERE turma_id = %s::uuid"
+
+
+import pytest  # noqa: E402
+
+# ---- PEI inteiro na página da turma ----
+import asyncio  # noqa: E402
+import json as _json  # noqa: E402
+
+
+def test_endpoint_pei_so_para_docente(monkeypatch):
+    from fastapi import HTTPException
+
+    from deeptutor.edutrilha.contexto import api
+
+    monkeypatch.setattr(api, "e_docente", lambda: False)
+    with pytest.raises(HTTPException) as e:
+        asyncio.run(api.pei_do_aluno("t", "a"))
+    assert e.value.status_code == 403
+
+
+def test_endpoint_pei_devolve_texto_sem_cache(monkeypatch):
+    from deeptutor.edutrilha.contexto import api, pei as pei_mod
+
+    monkeypatch.setattr(api, "e_docente", lambda: True)
+    monkeypatch.setattr(api, "ficha_da_conta", lambda uid: object())
+    monkeypatch.setattr(pei_mod, "ler_pei_completo", lambda f, t, a: {"existe": True, "texto": "# PEI\n## Necessidades\nx", "atualizado_em": "01/12/2026"})
+    r = asyncio.run(api.pei_do_aluno("t", "a"))
+    assert r.headers["cache-control"] == "no-store"
+    assert _json.loads(r.body)["texto"].startswith("# PEI")
+
+
+def test_endpoint_pei_turma_alheia_vira_404(monkeypatch):
+    from fastapi import HTTPException
+
+    from deeptutor.edutrilha.contexto import api, pei as pei_mod
+
+    monkeypatch.setattr(api, "e_docente", lambda: True)
+    monkeypatch.setattr(api, "ficha_da_conta", lambda uid: object())
+    monkeypatch.setattr(pei_mod, "ler_pei_completo", lambda f, t, a: None)
+    with pytest.raises(HTTPException) as e:
+        asyncio.run(api.pei_do_aluno("t", "a"))
+    assert e.value.status_code == 404
+
+
+def test_ler_pei_completo_exige_turma_da_ficha():
+    from deeptutor.edutrilha.contexto import pei as pei_mod
+
+    assert pei_mod.ler_pei_completo(None, "t", "a") is None
+
+
+def test_pagina_da_turma_marca_quem_tem_pei():
+    from deeptutor.edutrilha.contexto import turma as turma_mod
+    import inspect
+
+    assert "com_pei" in inspect.signature(turma_mod.montar_pagina).parameters

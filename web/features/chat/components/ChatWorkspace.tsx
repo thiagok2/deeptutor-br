@@ -51,6 +51,7 @@ import {
 } from "@/lib/session-load";
 import { PageCustomizeButton } from "@/components/customization/PageCustomizeButton";
 import StarterSuggestions from "@/components/chat/home/StarterSuggestions";
+import FundoEducacional from "@/features/edutrilha/FundoEducacional";
 import { buildSessionActivity } from "@/lib/session-activity";
 import Tooltip from "@/shared/ui/Tooltip";
 import SessionViewerPanel, {
@@ -2838,7 +2839,8 @@ export default function ChatWorkspace() {
                 />
               </PageBarSlot>
             </div>
-            <div className="flex w-full flex-1 min-h-0 flex-col">
+            <div className="relative isolate flex w-full flex-1 min-h-0 flex-col">
+              {!hasMessages && !sessionLoading && !sessionLoadFailed ? <FundoEducacional /> : null}
               {sessionLoading || sessionLoadFailed ? (
                 <div className="flex w-full flex-1 min-h-0 justify-center px-6">
                   <div className="h-full w-full max-w-[960px]">
@@ -3203,6 +3205,7 @@ export default function ChatWorkspace() {
                     workspaceId={state.workspaceId || ""}
                     onPick={handlePrefillComposer}
                     disabled={state.isStreaming}
+                    atalhosGenericos={false}
                   />
                 )
               ) : null}

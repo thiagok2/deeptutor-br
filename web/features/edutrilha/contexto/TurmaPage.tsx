@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 
+import MarkdownRenderer from "@/components/common/MarkdownRenderer";
 import { apiFetch, apiUrl } from "@/lib/api";
 
 export interface PaginaDaTurma {
@@ -15,7 +16,7 @@ export interface PaginaDaTurma {
     objetivos: { nivel: number | null; descricao: string }[];
     alunos: { nome: string; proficiencia: number | null; nivel: number | null }[];
   }[];
-  alunos?: { nome: string; estacoes: { componente: string; faixa: string; estacao: string; proficiencia: number | null; nivel: number | null }[] }[];
+  alunos?: { codigo: string; nome: string; tem_pei: boolean; estacoes: { componente: string; faixa: string; estacao: string; proficiencia: number | null; nivel: number | null }[] }[];
 }
 
 const ETAPA: Record<string, string> = {
@@ -23,6 +24,38 @@ const ETAPA: Record<string, string> = {
   ENSINO_FUNDAMENTAL: "Ensino Fundamental", MEDIO: "Ensino Médio",
 };
 const COMPONENTE: Record<string, string> = { LP: "Língua Portuguesa", MT: "Matemática" };
+
+/** PEI inteiro do aluno, para o professor da turma. Só nesta tela: não vai ao modelo e não fica guardado aqui. */
+function PeiDoAluno({ turmaId, codigo, nome }: { turmaId: string; codigo: string; nome: string }) {
+  const [estado, setEstado] = useState<{ texto: string; atualizado: string } | "carregando" | "vazio" | "erro">("carregando");
+  useEffect(() => {
+    let vivo = true;
+    (async () => {
+      try {
+        const r = await apiFetch(apiUrl(`/api/edutrilha/contexto/turma/${encodeURIComponent(turmaId)}/pei/${encodeURIComponent(codigo)}`), { skipAuthRedirect: true });
+        if (!r.ok) return vivo && setEstado("erro");
+        const d = (await r.json()) as { existe: boolean; texto?: string; atualizado_em?: string };
+        if (vivo) setEstado(d.existe && d.texto ? { texto: d.texto, atualizado: d.atualizado_em ?? "" } : "vazio");
+      } catch {
+        if (vivo) setEstado("erro");
+      }
+    })();
+    return () => {
+      vivo = false;
+    };
+  }, [turmaId, codigo]);
+  if (estado === "carregando") return <p className="text-[13px] text-[var(--muted-foreground)]">Abrindo o PEI…</p>;
+  if (estado === "erro") return <p className="text-[13px]">Não consegui abrir o PEI agora. Tente de novo em instantes.</p>;
+  if (estado === "vazio") return <p className="text-[13px]">{nome} ainda não tem PEI registrado no EduTrilha.</p>;
+  return (
+    <div>
+      <p className="mb-2 text-[12px] text-[var(--muted-foreground)]">
+        PEI de {nome}{estado.atualizado ? ` · atualizado em ${estado.atualizado}` : ""} · conteúdo do EduTrilha, só para você
+      </p>
+      <MarkdownRenderer content={estado.texto} variant="prose" className="text-[var(--foreground)]" />
+    </div>
+  );
+}
 
 /** "2026-04-21" → "21/04". */
 const dia = (iso: string | null) => (iso ? `${iso.slice(8, 10)}/${iso.slice(5, 7)}` : "");
@@ -54,6 +87,7 @@ function usePaginaDaTurma(id: string): PaginaDaTurma | null | undefined {
  */
 export function TurmaPage({ turmaId }: { turmaId: string }) {
   const pagina = usePaginaDaTurma(turmaId);
+  const [peiAberto, setPeiAberto] = useState<string | null>(null);
   const voltar = (
     <Link href="/" className="text-[12.5px] text-[var(--muted-foreground)] underline">
       ← Voltar à conversa
@@ -145,21 +179,45 @@ export function TurmaPage({ turmaId }: { turmaId: string }) {
           <thead className="text-[12px] text-[var(--muted-foreground)]">
             <tr>
               <th className="py-1 pr-3 font-normal">Aluno</th>
-              <th className="py-1 font-normal">Estação atual</th>
+              <th className="py-1 pr-3 font-normal">Estação atual</th>
+              <th className="py-1 font-normal">PEI</th>
             </tr>
           </thead>
           <tbody>
             {pagina.alunos.map((a, i) => (
-              <tr key={`${a.nome}-${i}`} className="border-t border-[var(--border)]">
-                <td className="py-1 pr-3">{a.nome}</td>
-                <td className="py-1 text-[var(--muted-foreground)]">
-                  {a.estacoes.length
-                    ? a.estacoes
-                        .map((x) => `${COMPONENTE[x.componente] ?? x.componente}: ${x.estacao || "sem resultado"}${x.proficiencia !== null ? ` (${Math.round(x.proficiencia)})` : ""}`)
-                        .join(" · ")
-                    : "sem resultado nesta rodada"}
-                </td>
-              </tr>
+              <Fragment key={`${a.codigo}-${i}`}>
+                <tr className="border-t border-[var(--border)]">
+                  <td className="py-1 pr-3">{a.nome}</td>
+                  <td className="py-1 pr-3 text-[var(--muted-foreground)]">
+                    {a.estacoes.length
+                      ? a.estacoes
+                          .map((x) => `${COMPONENTE[x.componente] ?? x.componente}: ${x.estacao || "sem resultado"}${x.proficiencia !== null ? ` (${Math.round(x.proficiencia)})` : ""}`)
+                          .join(" · ")
+                      : "sem resultado nesta rodada"}
+                  </td>
+                  <td className="py-1">
+                    {a.tem_pei ? (
+                      <button
+                        type="button"
+                        onClick={() => setPeiAberto(peiAberto === a.codigo ? null : a.codigo)}
+                        aria-expanded={peiAberto === a.codigo}
+                        className="rounded-md border border-[var(--primary)] px-2.5 py-1 text-[12.5px] font-semibold text-[var(--primary)] transition hover:bg-[var(--primary)]/10"
+                      >
+                        {peiAberto === a.codigo ? "Fechar PEI" : "Abrir PEI"}
+                      </button>
+                    ) : (
+                      <span className="text-[12px] text-[var(--muted-foreground)]">sem PEI</span>
+                    )}
+                  </td>
+                </tr>
+                {peiAberto === a.codigo && (
+                  <tr>
+                    <td colSpan={3} className="border-t border-[var(--border)] bg-[var(--muted)]/30 px-4 py-3">
+                      <PeiDoAluno turmaId={turmaId} codigo={a.codigo} nome={a.nome} />
+                    </td>
+                  </tr>
+                )}
+              </Fragment>
             ))}
           </tbody>
         </table>

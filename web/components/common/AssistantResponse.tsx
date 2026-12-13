@@ -1,6 +1,7 @@
 "use client";
 
 import { Fragment, memo, useMemo } from "react";
+import { Printer } from "lucide-react";
 
 import MarkdownRenderer from "@/components/common/MarkdownRenderer";
 import ModelThinkingCard from "@/components/common/ModelThinkingCard";
@@ -219,37 +220,47 @@ function AssistantResponseImpl({
         );
       })}
       {podeImprimir && (
-        <div className="mt-5 flex flex-wrap items-center gap-3 rounded-xl border border-[var(--primary)]/25 bg-[var(--primary)]/5 px-4 py-3 print:hidden">
-          <span className="text-[13px] font-medium text-[var(--foreground)]">
-            Imprimir:
-          </span>
-          {folhas.map((f) => (
+        <div className="mt-6 rounded-2xl border-2 border-[var(--primary)]/40 bg-[var(--primary)]/[0.06] p-4 print:hidden">
+          <div className="mb-3 flex items-center gap-2 text-[15px] font-semibold text-[var(--foreground)]">
+            <Printer size={20} aria-hidden />
+            {folhas.length > 0 ? "Material pronto para imprimir" : "Imprimir esta resposta"}
+          </div>
+          <div className="flex flex-wrap gap-3">
+            {folhas.map((f) => (
+              <button
+                key={f.tipo}
+                type="button"
+                onClick={() => abrirImpressao(f)}
+                className={
+                  f.tipo === "aluno"
+                    ? "flex min-w-[220px] flex-1 items-center gap-3 rounded-xl bg-[var(--primary)] px-5 py-4 text-left text-[var(--primary-foreground)] shadow-md transition hover:-translate-y-0.5 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--ring)]"
+                    : "flex min-w-[220px] flex-1 items-center gap-3 rounded-xl border-2 border-[var(--primary)] bg-[var(--background)] px-5 py-4 text-left text-[var(--primary)] shadow-md transition hover:-translate-y-0.5 hover:bg-[var(--primary)]/10 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--ring)]"
+                }
+              >
+                <Printer size={28} aria-hidden className="shrink-0" />
+                <span className="flex flex-col">
+                  <span className="text-[17px] font-bold leading-tight">
+                    {f.tipo === "aluno" ? "Folha do aluno" : "Folha do professor"}
+                  </span>
+                  <span className="text-[12.5px] font-medium opacity-85">
+                    {f.tipo === "aluno" ? "Para entregar à turma, sem gabarito" : "Com gabarito e resolução"}
+                  </span>
+                </span>
+              </button>
+            ))}
             <button
-              key={f.tipo}
               type="button"
-              onClick={() => abrirImpressao(f)}
+              onClick={() => abrirImpressao(respostaInteira(content))}
               className={
-                f.tipo === "aluno"
-                  ? "inline-flex items-center gap-2 rounded-lg bg-[var(--primary)] px-4 py-2 text-[14px] font-semibold text-[var(--primary-foreground)] shadow-sm transition hover:opacity-90"
-                  : "inline-flex items-center gap-2 rounded-lg border border-[var(--primary)] bg-[var(--background)] px-4 py-2 text-[14px] font-semibold text-[var(--primary)] shadow-sm transition hover:bg-[var(--primary)]/10"
+                folhas.length > 0
+                  ? "self-center rounded-lg px-3 py-2 text-[13px] font-medium text-[var(--muted-foreground)] underline underline-offset-2 transition hover:text-[var(--foreground)]"
+                  : "flex min-w-[220px] flex-1 items-center gap-3 rounded-xl bg-[var(--primary)] px-5 py-4 text-left text-[17px] font-bold text-[var(--primary-foreground)] shadow-md transition hover:-translate-y-0.5 hover:shadow-lg"
               }
             >
-              <span aria-hidden>🖨</span>
-              {f.tipo === "aluno" ? "Folha do aluno" : "Folha do professor"}
+              {folhas.length === 0 && <Printer size={28} aria-hidden className="shrink-0" />}
+              {folhas.length > 0 ? "Imprimir tudo" : "Imprimir esta resposta"}
             </button>
-          ))}
-          <button
-            type="button"
-            onClick={() => abrirImpressao(respostaInteira(content))}
-            className={
-              folhas.length > 0
-                ? "inline-flex items-center gap-2 rounded-lg px-3 py-2 text-[13px] font-medium text-[var(--muted-foreground)] underline-offset-2 transition hover:underline"
-                : "inline-flex items-center gap-2 rounded-lg bg-[var(--primary)] px-4 py-2 text-[14px] font-semibold text-[var(--primary-foreground)] shadow-sm transition hover:opacity-90"
-            }
-          >
-            {folhas.length === 0 && <span aria-hidden>🖨</span>}
-            {folhas.length > 0 ? "Imprimir tudo" : "Imprimir esta resposta"}
-          </button>
+          </div>
         </div>
       )}
     </div>

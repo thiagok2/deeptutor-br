@@ -22,6 +22,7 @@ from datetime import date, datetime
 from typing import Any
 
 from deeptutor.edutrilha.contexto import consultas
+from deeptutor.edutrilha.contexto.codigos import codigo_do_aluno
 from deeptutor.edutrilha.contexto.selecao import Selecao
 from deeptutor.edutrilha.ficha import fonte
 from deeptutor.edutrilha.ficha.modelos import Ficha
@@ -185,3 +186,55 @@ def ler_pei_dos_citados(ficha: Ficha | None, selecao: Selecao, mensagem: str) ->
     except Exception as exc:  # sem ``exc_info``: a mensagem de conexão pode repetir a senha
         logger.warning("contexto: não consegui ler o PEI (%s)", type(exc).__name__)
         return ""
+
+
+def estudantes_com_pei(cur: Any, turma_id: str) -> set[str]:
+    """Ids dos alunos da turma que têm PEI (só os ids; o texto não é lido). Falha vira conjunto vazio."""
+    try:
+        cur.execute(
+            "SELECT DISTINCT p.estudante_id FROM pedagogico.peis_do_estudante p "
+            "JOIN pedagogico.estudantes s ON s.id = p.estudante_id AND s.deleted_at IS NULL "
+            "WHERE s.turma_id = %s::uuid AND p.deleted_at IS NULL",
+            (turma_id,),
+        )
+        return {str(r[0]) for r in cur.fetchall()}
+    except Exception as exc:
+        logger.warning("contexto: não consegui listar quem tem PEI (%s)", type(exc).__name__)
+        return set()
+
+
+def ler_pei_completo(ficha: Ficha | None, turma_id: str, codigo: str) -> dict | None:
+    """PEI inteiro de um aluno, para o professor da turma abrir na tela (não vai ao modelo). ``None`` se não pode ler.
+
+    O aluno vem pelo código pseudônimo (``ALUNO_...``), resolvido só entre os alunos da turma do professor.
+    ``{"existe": False}`` quando o aluno é da turma mas não tem PEI.
+    """
+    if ficha is None or not any(t.turma_id == turma_id for t in ficha.turmas):
+        return None
+    destino = fonte.conexao()
+    if not destino:
+        return None
+    try:
+        import psycopg
+
+        argumentos = destino if isinstance(destino, dict) else {"conninfo": destino}
+        with psycopg.connect(**argumentos, connect_timeout=fonte.PRAZO_SEGUNDOS, autocommit=True) as conn:
+            conn.read_only = True
+            with conn.cursor() as cur:
+                cur.execute(f"SET statement_timeout = {fonte.PRAZO_SEGUNDOS * 1000}")
+                cur.execute("SELECT id FROM pedagogico.estudantes WHERE turma_id = %s::uuid AND deleted_at IS NULL", (turma_id,))
+                ids = [str(r[0]) for r in cur.fetchall() if codigo_do_aluno(str(r[0])) == codigo]
+                if len(ids) != 1:
+                    return None
+                cur.execute(
+                    "SELECT texto, updated_at FROM pedagogico.peis_do_estudante "
+                    "WHERE estudante_id = %s::uuid AND deleted_at IS NULL ORDER BY updated_at DESC LIMIT 1",
+                    (ids[0],),
+                )
+                linha = cur.fetchone()
+        if not linha or not str(linha[0] or "").strip():
+            return {"existe": False}
+        return {"existe": True, "texto": str(linha[0]), "atualizado_em": linha[1].strftime("%d/%m/%Y") if linha[1] else ""}
+    except Exception as exc:  # sem ``exc_info``: a mensagem de conexão pode repetir a senha
+        logger.warning("contexto: não consegui ler o PEI completo (%s)", type(exc).__name__)
+        return None

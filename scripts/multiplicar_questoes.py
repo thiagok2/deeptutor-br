@@ -19,22 +19,27 @@ from pathlib import Path
 
 from deeptutor.edutrilha.banco_questoes import multiplicador, repositorio
 
+USO = {"entrada": 0, "saida": 0, "chamadas": 0}  # caracteres; ~3,5 por token em português
 CATALOGO = Path(__file__).resolve().parents[1] / "data" / "user" / "settings" / "model_catalog.json"
 
 
-def completar_com_perfil(perfil: str):
+def completar_com_perfil(perfil: str, modelo_forcado: str | None = None):
     from deeptutor.services.llm import factory
 
     dados = json.loads(CATALOGO.read_text(encoding="utf-8"))
     p = next(p for p in dados["services"]["llm"]["profiles"] if p["id"] == perfil)
-    modelo = p["models"][0]["model"]
+    modelo = modelo_forcado or p["models"][0]["model"]
 
     async def completar(prompt, sistema, temp, max_tokens, imagem=None):
+        USO["entrada"] += len(prompt) + len(sistema)
         extra = {"image_data": base64.b64encode(imagem).decode(), "image_mime_type": "image/png"} if imagem else {}
-        return await factory.complete(
+        saida = await factory.complete(
             prompt=prompt, system_prompt=sistema, model=modelo, api_key=p.get("api_key"),
             base_url=p.get("base_url") or None, binding=p.get("binding"), temperature=temp, max_tokens=max_tokens, **extra,
         )
+        USO["saida"] += len(saida or "")
+        USO["chamadas"] += 1
+        return saida
 
     return completar, modelo
 
@@ -47,7 +52,10 @@ async def processar(s, alvo, max_tent, completar, sem, seco):
         if not seco:
             for q in r.aceitas:
                 gravadas += await asyncio.to_thread(repositorio.gravar, q)
-        print(f"{s.id}: +{len(r.aceitas)} (tinha {len(existentes)}), {r.tentativas} tentativas, gravadas {gravadas}", flush=True)
+        from collections import Counter
+
+        motivos = "; ".join(f"{m} x{n}" for m, n in Counter(r.reprovas).most_common(3))
+        print(f"{s.id}: +{len(r.aceitas)} (tinha {len(existentes)}), {r.tentativas} tentativas, gravadas {gravadas}" + (f" | reprovas: {motivos}" if motivos else ""), flush=True)
         return r
 
 
@@ -60,10 +68,11 @@ async def main() -> None:
     ap.add_argument("--max-sementes", type=int, default=3)
     ap.add_argument("--simultaneos", type=int, default=4)
     ap.add_argument("--perfil", default="llm-profile-default")
+    ap.add_argument("--modelo", default=None, help="troca o modelo do perfil (ex.: gpt-4.1)")
     ap.add_argument("--figuras", default="sem", choices=["sem", "so", "todas"], help="sementes sem figura (padrão), só com figura ou todas")
     ap.add_argument("--seco", action="store_true", help="não grava")
     a = ap.parse_args()
-    completar, modelo = completar_com_perfil(a.perfil)
+    completar, modelo = completar_com_perfil(a.perfil, a.modelo)
     sementes = repositorio.sementes_sem_variantes(a.componente, a.ano, a.alvo, a.max_sementes, a.figuras)
     print(f"modelo={modelo} sementes={len(sementes)} alvo={a.alvo}", flush=True)
     t0 = time.time()
@@ -71,6 +80,7 @@ async def main() -> None:
     res = await asyncio.gather(*(processar(s, a.alvo, a.max_tentativas, completar, sem, a.seco) for s in sementes))
     ok = sum(len(r.aceitas) for r in res)
     tent = sum(r.tentativas for r in res)
+    print(f"uso estimado: {USO['chamadas']} chamadas, ~{USO['entrada'] / 3.5 / 1e6:.2f} M tokens de entrada, ~{USO['saida'] / 3.5 / 1e6:.2f} M de saída (sem contar imagens e raciocínio interno)")
     print(f"aprovadas {ok} em {tent} tentativas ({ok / max(tent, 1):.0%}), {time.time() - t0:.0f}s")
 
 

@@ -3,6 +3,7 @@
 * ``GET /estacao``  resumo do grupo da estação (sem alunos), para o widget;
 * ``GET /nomes``    nomes dos identificadores ``ALUNO_...`` que a tela encontrou numa resposta (só para a tela);
 * ``GET /figura/{questao_id}.svg``  figura (SVG validado) de uma questão do banco, para a impressão;
+* ``GET /turma/{id}/pei/{codigo}``  PEI inteiro, só para o professor da turma, só para a tela (nunca vai ao modelo);
 * ``GET /turma/{id}``  página da turma: detalhes, período letivo, estações e alunos pelo nome.
 
 Só leitura; a turma é conferida contra a Ficha do próprio professor. Falha vira resposta vazia.
@@ -10,6 +11,7 @@ Só leitura; a turma é conferida contra a Ficha do próprio professor. Falha vi
 
 from __future__ import annotations
 
+import json
 import logging
 
 from fastapi import APIRouter, HTTPException, Query, Response
@@ -121,4 +123,27 @@ async def figura(questao_id: str):
             "X-Content-Type-Options": "nosniff",
             "Cache-Control": "private, max-age=3600",
         },
+    )
+
+
+@router.get("/turma/{turma_id}/pei/{codigo}")
+async def pei_do_aluno(turma_id: str, codigo: str):
+    """O PEI completo, como o professor vê no EduTrilha. Só da turma dele; nada é guardado nem logado."""
+    import asyncio
+
+    from deeptutor.edutrilha.contexto.pei import ler_pei_completo
+
+    if not e_docente():
+        raise HTTPException(status_code=403, detail="Só para professores")
+    ficha = ficha_da_conta(get_current_user().id)
+    try:
+        dados = await asyncio.to_thread(ler_pei_completo, ficha, turma_id, codigo)
+    except Exception:
+        dados = None
+    if dados is None:
+        raise HTTPException(status_code=404, detail="PEI indisponível")
+    return Response(
+        content=json.dumps(dados, ensure_ascii=False),
+        media_type="application/json",
+        headers={"Cache-Control": "no-store"},
     )
