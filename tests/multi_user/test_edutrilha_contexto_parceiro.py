@@ -47,7 +47,7 @@ def test_turma_com_dois_componentes_sem_estacao_fica_sem_parceiro():
 
 def test_sem_par_no_mapa_ou_sem_turma():
     assert parceiro.parceiro_da_selecao(_ficha(), Selecao(T7, "MT", "2")) is None  # 7º ano ainda não tem
-    assert parceiro.parceiro_da_selecao(_ficha(), Selecao(T9, "LP", "2")) is None  # LP ainda não tem
+    assert parceiro.parceiro_da_selecao(_ficha(), Selecao(T9, "CN", "2")) is None  # Ciências ainda não tem
     assert parceiro.parceiro_da_selecao(None, Selecao(T9)) is None
     assert parceiro.parceiro_da_selecao(_ficha(), Selecao()) is None
 
@@ -99,3 +99,7 @@ def test_parceiro_inexistente_ou_nao_atribuido_cai_no_chat_normal(docente, monke
     monkeypatch.setattr("deeptutor.multi_user.partner_access.visible_partner_cards", lambda: [])
     payload = {"content": "oi", "edutrilha_contexto": {"turma_id": "t1", "componente": "MT"}}
     assert ligacao.aplicar(GUIADA, payload)["consult_partner_id"] is None
+
+
+def test_lp_do_9_ano_tem_par():
+    assert parceiro.parceiro_da_selecao(_ficha(), Selecao(T9, "LP", "2")) == "parceiro-de-l-ngua-portuguesa-9-ano"

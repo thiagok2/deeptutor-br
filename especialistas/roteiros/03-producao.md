@@ -27,11 +27,15 @@ Em **Knowledge bases** > **Create knowledge base** > **Create new**, motor **Lla
 |---|---|
 | `matematica-9ano` | os 8 de `especialistas/base/matematica-9ano/` |
 | `comum` | os 4 de `especialistas/base/comum/` |
+| `lingua-portuguesa-9ano` | os 8 de `especialistas/base/lingua-portuguesa-9ano/` |
+
+Envie os arquivos **desta versão do repositório** (a `04a-sequencia-a.md` foi corrigida: a folha do aluno não leva gabarito). A base de Matemática do ambiente local foi indexada com o texto antigo; não vale copiar de lá.
 
 - Antes: conferir o **modelo de embeddings** e a **chave do provedor** em Settings > Embedding (a indexação falha sem ela). A chave fica só nas configurações de produção, nunca em arquivo versionado.
 - Esperar o selo de status ficar pronto nas duas.
 
-## 3. Criar o parceiro (roteiro 1)
+## 3. Criar o parceiro
+**Passo a passo completo, tela por tela, em `04-criar-parceiro-na-producao.md`** (valores de Matemática e de Língua Portuguesa, ferramentas, bases, habilidades, atribuição e conferência). O resumo abaixo fica só como visão geral.
 **Partners > New**, cinco passos:
 
 | Passo | Valor |
@@ -39,7 +43,7 @@ Em **Knowledge bases** > **Create knowledge base** > **Create new**, motor **Lla
 | Identity | Name `Parceiro de Matemática 9º ano`; Description e Reply language (Português Brasil) conforme `especialistas/almas/geradas/matematica-9ano.md` |
 | Soul | **Write your own**; colar de `# Alma` até o fim do arquivo gerado (sem a linha `---`). Se mudar `_modelo.md`, rodar `python scripts/montar_alma.py` e colar de novo |
 | Mind | modelo padrão do sistema; sem backup |
-| Library | vazio por ora |
+| Library | espaço privado do parceiro; as duas bases do componente; habilidades docx, pdf, pptx, skill-creator, xlsx |
 | Review | criar |
 
 **Conferir o id:** o id do parceiro criado precisa ser `parceiro-de-matem-tica-9-ano` (é gerado do nome). Se for outro, corrigir `deeptutor/edutrilha/contexto/mapa_parceiros.json` e subir de novo.
@@ -49,13 +53,25 @@ Depois, em **Configure**:
 - **Tools:** deixar `rag` ligado; **desligar `web_search` e `web_fetch`**; **desligar `exec`** se a produção não tiver sandbox em contêiner (o parceiro não precisa dele).
 - **Language:** `pt`.
 
+### 3b. Parceiro de Língua Portuguesa 9º ano
+Mesmos passos, com estes valores:
+
+| Item | Valor |
+|---|---|
+| Name | `Parceiro de Língua Portuguesa 9º ano` (o id gerado deve ser `parceiro-de-l-ngua-portuguesa-9-ano`, já no `mapa_parceiros.json`) |
+| Description e alma | `especialistas/almas/geradas/lingua-portuguesa-9ano.md` |
+| Library | bases `lingua-portuguesa-9ano` e `comum` |
+| Tools e Language | iguais às de Matemática |
+
+Conferência: `especialistas/conferencia/lingua-portuguesa-9ano.md` (C01 a C13; começar por C03, C11, C12, C13).
+
 ## 4. Atribuir o parceiro aos docentes
 **Admin > Usuários** > usuário (ou grupo) > **Parceiros**: marcar o parceiro. Sem isso o professor não o enxerga e o chat cai no modo normal. Repetir para cada docente piloto.
 
 ## 5. Conferência na produção
 Com uma **conta de docente real**:
 1. Selecionar a turma do 9º ano com Matemática: o chat deve mostrar "Perguntar ao parceiro" e a resposta deve vir **aos poucos**.
-2. Selecionar Língua Portuguesa (sem parceiro): o chat segue normal, sem erro.
+2. Selecionar Língua Portuguesa: com o parceiro de LP criado e atribuído, vai a ele; sem ele, o chat segue normal, sem erro.
 3. Pedir uma oficina com as duas folhas: devem aparecer os botões **Folha do aluno** e **Folha do professor**, e cada um abre a impressão certa (a do aluno sem gabarito).
 4. Rodar à mão **C03, C11, C12 e C13** de `conferencia/matematica-9ano.md` e anotar em `conferencia/resultados/AAAA-MM-DD-matematica-9ano.md`.
 5. No Admin, ver se o consumo da docente aparece na **cota**.
@@ -74,5 +90,4 @@ Com uma **conta de docente real**:
 - [ ] Rodar a cada mudança de alma ou base, e antes de cada subida.
 
 ## 8. Depois
-- [ ] Parceiro de Língua Portuguesa (`montar_base.py lingua-portuguesa-9ano`, mesma estrutura, base `comum` reaproveitada) e nova linha no `mapa_parceiros.json`.
 - [ ] Registro de oficina estruturado e dados pedagógicos dos alunos (pedidos ao EduTrilha).

@@ -5,7 +5,7 @@
 > **Atualização.** A unidade de encontro é a **oficina**: **um ou dois módulos mais o mini-simulado de 10 itens**. Na **oficina regular**, a turma tem as quatro estações na mesma sala, e cada sequência abaixo é a **trilha da sua estação** dentro da oficina; o especialista monta **uma estação de cada vez** no chat. A **Sequência A** traz o **modelo de mini-simulado**; para as demais, o especialista o gera.
 > Os problemas e números são **originais**, nenhum vem de prova do Saeb ou de livro.
 > Os itens seguem a **taxonomia de Bloom**: cada módulo e cada item diz o degrau, e a folha sobe **de um degrau por vez**.
-> Toda folha tem **duas versões**: a do aluno traz só o **gabarito com a resposta final**; a do professor traz a **resolução detalhada** e os erros comuns.
+> Toda folha tem **duas versões**: a do aluno traz só os enunciados e o espaço de resposta, **sem gabarito**; a do professor traz o **gabarito com a resposta final**, a **resolução detalhada** e os erros comuns.
 > Em **todas**, o professor pode oferecer as **adaptações** da seção "Para todos e para cada um" do documento de base "Cardápio de caminhos para adaptar a atividade". Quando houver um aluno com **PEI**, o especialista parte do que o plano prevê. A primeira folha da Sequência A aparece também em **versão adaptada**, como exemplo do que o especialista gera.
 
 
