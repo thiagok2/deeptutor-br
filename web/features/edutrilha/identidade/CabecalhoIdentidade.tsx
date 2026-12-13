@@ -27,7 +27,13 @@ export function CabecalhoIdentidade() {
   const escolas = (ficha?.ficha?.escolas ?? []).map((e) => e.nome).filter(Boolean).join(" / ");
   const partes = [quem.nome, ROTULO_PERFIL[quem.perfil] ?? "Docente", escolas].filter(Boolean);
   return (
-    <div className="flex justify-end px-4 pt-1.5 text-[12px] text-[var(--muted-foreground)]">
+    <div className="relative flex items-center justify-end px-4 pt-1.5 text-[12px] text-[var(--muted-foreground)]">
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute left-1/2 top-1 -translate-x-1/2 select-none text-[13px] font-semibold uppercase tracking-[0.32em] text-[#1e3a8a] dark:text-[#93b4ff]"
+      >
+        EduTrilha
+      </span>
       <Link
         href="/ficha"
         prefetch={false}

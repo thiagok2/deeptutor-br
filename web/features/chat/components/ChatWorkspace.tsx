@@ -1,7 +1,7 @@
 "use client";
 
 import { SaudacaoDoProfessor } from "@/features/edutrilha/identidade/SaudacaoDoProfessor";
-import { AtalhosDoContexto, useTemContexto } from "@/features/edutrilha/contexto/AtalhosDoContexto";
+import { useTemContexto } from "@/features/edutrilha/contexto/AtalhosDoContexto";
 import { ContextoDaConversa } from "@/features/edutrilha/contexto/ContextoDaConversa";
 import { SeloDeContexto } from "@/features/edutrilha/contexto/SeloDeContexto";
 import { contextoParaEnvio } from "@/features/edutrilha/contexto/selecao";
@@ -2840,7 +2840,7 @@ export default function ChatWorkspace() {
               </PageBarSlot>
             </div>
             <div className="relative isolate flex w-full flex-1 min-h-0 flex-col">
-              {!hasMessages && !sessionLoading && !sessionLoadFailed ? <FundoEducacional /> : null}
+              {!sessionLoading && !sessionLoadFailed ? <FundoEducacional suave={hasMessages} /> : null}
               {sessionLoading || sessionLoadFailed ? (
                 <div className="flex w-full flex-1 min-h-0 justify-center px-6">
                   <div className="h-full w-full max-w-[960px]">
@@ -3198,9 +3198,7 @@ export default function ChatWorkspace() {
                 moment the conversation has a first message. Picking one only
                 writes it into the composer: sending stays the learner's. */}
               {!hasMessages ? (
-                temContextoEdu ? (
-                  <AtalhosDoContexto onPick={handlePrefillComposer} disabled={state.isStreaming} />
-                ) : (
+                temContextoEdu ? null : (
                   <StarterSuggestions
                     workspaceId={state.workspaceId || ""}
                     onPick={handlePrefillComposer}

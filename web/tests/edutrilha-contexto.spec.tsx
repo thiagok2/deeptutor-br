@@ -186,7 +186,7 @@ describe("Ligação no upstream", () => {
   it("o ChatWorkspace monta os widgets, o selo, os atalhos e envia só os ids (falha se um sync apagar)", async () => {
     const { readFileSync } = await import("node:fs");
     const fonte = readFileSync("features/chat/components/ChatWorkspace.tsx", "utf-8");
-    for (const marca of ["<ContextoDaConversa", "aoEscolherEstacao", "<SeloDeContexto />", "<AtalhosDoContexto", "edutrilha_contexto: contextoEdu"]) {
+    for (const marca of ["<ContextoDaConversa", "aoEscolherEstacao", "<SeloDeContexto />", "edutrilha_contexto: contextoEdu"]) {
       expect(fonte).toContain(marca);
     }
   });

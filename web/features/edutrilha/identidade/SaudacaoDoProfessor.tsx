@@ -24,7 +24,7 @@ export function SaudacaoDoProfessor({ ativo = true }: { ativo?: boolean }) {
   const conteudo = doAno.length ? doAno[Math.floor(pseudo(rodada + 7, doAno.length))] : null;
 
   return (
-    <p className="mt-3 text-center text-[15px] text-[var(--muted-foreground)]">
+    <p className="mt-3 text-center text-[16px] font-medium text-[#1e293b]">
       {primeiroNome ? `${primeiroNome}, ` : ""}que tal uma atividade para o {turma.nome}
       {conteudo ? ` sobre ${conteudo.titulo.toLowerCase()}` : ""}?{" "}
       <button type="button" onClick={() => setRodada((r) => r + 1)} className="underline underline-offset-2">

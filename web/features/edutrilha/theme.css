@@ -67,3 +67,30 @@ html:root.theme-snow .dt-rail {
   border-right-color: #bfdbfe;
   box-shadow: inset 0 3px 0 0 #2563eb;
 }
+
+/* Home: os elementos ficam nítidos; só a ilustração de fundo é suave.
+   Caixa de mensagem opaca, com borda azul e sombra que a destacam do fundo. */
+html:root.theme-snow .dt-composer-surface {
+  background: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 0 0 1.5px #93b4f5, 0 2px 4px rgb(30 58 138 / 0.08), 0 14px 32px -12px rgb(30 58 138 / 0.28);
+}
+html:root.theme-snow .dt-composer-surface:focus-within {
+  box-shadow: 0 0 0 2px #2563eb, 0 2px 4px rgb(30 58 138 / 0.1), 0 16px 36px -12px rgb(30 58 138 / 0.34);
+}
+html:root.theme-snow .dt-composer-surface textarea::placeholder {
+  color: #475569;
+}
+
+/* Nuvem de capacidades da entrada: flutuação leve, desligada para quem pede menos movimento. */
+@keyframes dt-nuvem-flutua {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.dt-nuvem-tag {
+  animation: dt-nuvem-flutua 7s ease-in-out infinite;
+  backdrop-filter: blur(2px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .dt-nuvem-tag { animation: none; }
+}

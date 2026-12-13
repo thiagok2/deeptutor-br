@@ -13,8 +13,8 @@ const cartao =
   "rounded-2xl border px-4 py-3 text-left text-[13px] shadow-sm backdrop-blur-sm transition duration-150 hover:-translate-y-0.5 hover:shadow-md focus-visible:outline focus-visible:outline-2";
 const marcado =
   "border-[#1e3a8a] bg-[#1e3a8a] text-white shadow-md ring-2 ring-[#1e3a8a]/20 [&_*]:!text-white";
-const comum = "border-[#1e3a8a]/15 bg-white/80 hover:border-[#1e3a8a]/40";
-const titulo = "text-[11px] font-semibold uppercase tracking-wide text-[#1e3a8a]";
+const comum = "border-[#1e3a8a]/30 bg-white shadow-sm hover:border-[#1e3a8a]/60";
+const titulo = "text-[12px] font-bold uppercase tracking-wide text-[#1e3a8a]";
 
 /**
  * Fork (EduTrilha): turmas no topo e, depois de escolher uma, só as estações dela logo abaixo
