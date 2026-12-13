@@ -18,7 +18,7 @@ O PEI do aluno vive no EduTrilha (`pedagogico.peis_do_estudante`: um texto em Ma
 6. **Sem cache, sem escrita:** o texto do PEI não é guardado em cache nem gravado com o turno; o Tutor não escreve no PEI.
 
 ## Pendências e riscos
-- **Produção:** o papel `tutor_app` precisa da view `tutor_leitura.pei_pedagogico` (`views_pei.sql`, a pedir ao EduTrilha: pedido 12). Até lá, em produção, o PEI não é lido (a leitura falha aberta). Em desenvolvimento, `EDUTRILHA_FICHA_RELACOES=cru` lê a tabela direto.
+- **Produção:** o `tutor_app` lê `pedagogico.peis_do_estudante` e `pedagogico.estudantes` por colunas liberadas (`tutor_questoes.sql`); sem view e sem modo especial (decisão de 13/12).
 - **Banco local:** não tem a tabela de PEI; o teste com PEI real foi só por unidade. Só há 1 PEI no banco de desenvolvimento.
 - **Histórico do parceiro:** o bloco com o PEI fica no histórico da sessão do especialista. **Revisar a retenção** antes de ampliar o piloto.
 - **Filtro de condições é de melhor esforço** (lista de termos). A segunda barreira é a alma, que manda ignorar e não repetir dado clínico. Pedir ao EduTrilha, no futuro, seções estruturadas.

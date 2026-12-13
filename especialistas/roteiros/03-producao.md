@@ -84,7 +84,7 @@ Com uma **conta de docente real**:
 - **Voltar atrás:** desatribuir o parceiro (passo 4) devolve o chat normal na hora, sem novo deploy.
 
 ## 6b. PEI do aluno citado (spec `20261213-1000-pei-do-aluno`)
-- Em produção o PEI **só é lido depois** que o EduTrilha criar a view `tutor_leitura.pei_pedagogico` (SQL em `specs/20261213-1000-pei-do-aluno/views_pei.sql`) e der `SELECT` ao `tutor_app`. Sem ela, o Tutor funciona normal e o especialista não recebe PEI (falha aberta).
+- O PEI lê a **tabela direto** (colunas liberadas ao `tutor_app` em `tutor_questoes.sql`, bloco do PEI); não precisa de view nem de modo especial. O modo `EDUTRILHA_FICHA_RELACOES` foi **removido**: em produção, **apague essa variável** do serviço no Coolify.
 - Colar de novo a alma de **Matemática e de LP** (item novo: "Aluno citado pelo nome").
 - Conferir o caso **C14** nas duas conferências, com um aluno que tenha PEI, um que não tenha e um primeiro nome repetido.
 - Revisar a retenção do bloco do PEI no histórico da sessão do parceiro antes de ampliar o piloto.
@@ -109,3 +109,6 @@ Ordem, no banco de **produção** do EduTrilha (o desenvolvimento já está pron
 
 ## 8. Depois
 - [ ] Registro de oficina estruturado e dados pedagógicos dos alunos (pedidos ao EduTrilha).
+
+## 9. Trocar o usuário do banco pelo `tutor_app` (menor privilégio)
+No serviço do Tutor no Coolify: `EDUTRILHA_DB_USER` e `EDUTRILHA_DB_PASSWORD` do `tutor_app`; **apagar** `EDUTRILHA_FICHA_RELACOES`; reiniciar. Conferir: widgets da turma, página da turma, PEI (C14) e o banco de questões (C15).

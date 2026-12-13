@@ -163,7 +163,8 @@ def _consultar(turma_id: str, mensagem: str) -> str:
             citados, ambiguos = alunos_citados(mensagem, estudantes)
             peis: dict[str, dict[str, Any]] = {}
             if citados:
-                cur.execute(consultas.montar("pei_pedagogico", fonte.modo()), (turma_id,))
+                # O PEI lê a tabela direto (decisão do Thiago), em qualquer modo: não há view, e o papel tutor_app tem só as colunas liberadas.
+                cur.execute(consultas.montar("pei_pedagogico", "cru"), (turma_id,))
                 colunas = [c.name for c in cur.description]
                 ids = {str(a["estudante_id"]) for a in citados}
                 for r in cur.fetchall():

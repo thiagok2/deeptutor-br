@@ -106,7 +106,7 @@ def test_buscar_com_banco_inalcancavel_devolve_none():
 
 @pytest.mark.skipif(not os.environ.get("EDUTRILHA_TEST_DB_HOST"), reason="sem banco de desenvolvimento do EduTrilha")
 def test_contra_o_banco_de_desenvolvimento(monkeypatch):
-    """Somente leitura, no modo cru (as views ainda não existem). Escolhe um professor real com turma."""
+    """Somente leitura, pelas views de contrato. Escolhe um professor real com turma."""
     import psycopg
 
     partes = {
@@ -114,7 +114,6 @@ def test_contra_o_banco_de_desenvolvimento(monkeypatch):
         "dbname": os.environ["EDUTRILHA_TEST_DB_NAME"], "user": os.environ["EDUTRILHA_TEST_DB_USER"],
         "password": os.environ["EDUTRILHA_TEST_DB_PASSWORD"],
     }
-    monkeypatch.setenv("EDUTRILHA_FICHA_RELACOES", "cru")
     with psycopg.connect(**partes, autocommit=True) as conn:
         conn.read_only = True
         achado = conn.execute(

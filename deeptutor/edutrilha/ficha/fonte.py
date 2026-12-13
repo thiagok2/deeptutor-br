@@ -47,7 +47,8 @@ def url_do_banco() -> str:
 
 
 def modo() -> str:
-    return "cru" if os.environ.get("EDUTRILHA_FICHA_RELACOES", "views") == "cru" else "views"
+    """Sempre ``views``: o Tutor lê as views de contrato ``tutor_leitura.*`` (a exceção é o PEI, que lê a tabela direto)."""
+    return "views"
 
 
 def _linhas(cur, nome: str, valores: list[str]) -> list[dict[str, Any]]:

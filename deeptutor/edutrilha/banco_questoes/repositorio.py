@@ -102,13 +102,14 @@ def variantes_de(semente_id: str) -> list[Questao]:
         return [_para_questao(r) for r in cur.fetchall()]
 
 
-def sementes_sem_variantes(componente: str, ano_avaliado: str, alvo: int, limite: int) -> list[Questao]:
+def sementes_sem_variantes(componente: str, ano_avaliado: str, alvo: int, limite: int, figuras: str = "todas") -> list[Questao]:
     """Sementes (origem EDUTRILHA) com menos de ``alvo`` variantes, as mais carentes primeiro."""
+    filtro_figura = {"sem": "and s.figura_svg is null", "so": "and s.figura_svg is not null"}.get(figuras, "")
     with _cursor() as cur:
         cur.execute(
             f"""select {', '.join('s.' + c for c in _COLUNAS)} from tutor.questoes s
                 left join tutor.questoes v on v.semente_id = s.id and v.removido_em is null
-                where s.origem = 'EDUTRILHA' and s.removido_em is null and s.componente = %s and s.ano_avaliado = %s
+                where s.origem = 'EDUTRILHA' and s.removido_em is null {filtro_figura} and s.componente = %s and s.ano_avaliado = %s
                 group by s.id having count(v.id) < %s order by count(v.id), s.id limit %s""",
             (componente, ano_avaliado, alvo, limite),
         )

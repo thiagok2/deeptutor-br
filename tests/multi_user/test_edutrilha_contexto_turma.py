@@ -140,7 +140,6 @@ def test_contra_o_banco_de_desenvolvimento(monkeypatch):
               "password": os.environ["EDUTRILHA_TEST_DB_PASSWORD"]}
     for k, v in {"HOST": "host", "PORT": "port", "NAME": "dbname", "USER": "user", "PASSWORD": "password"}.items():
         monkeypatch.setenv(f"EDUTRILHA_DB_{k}", partes[v])
-    monkeypatch.setenv("EDUTRILHA_FICHA_RELACOES", os.environ.get("EDUTRILHA_TEST_MODO", "views"))
     with psycopg.connect(**partes, autocommit=True) as conn:
         conn.read_only = True
         achado = conn.execute(
