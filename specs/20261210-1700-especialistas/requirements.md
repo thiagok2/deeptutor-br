@@ -33,6 +33,7 @@ conhecimento do projeto. O primeiro será de **Matemática e Língua Portuguesa*
 11. **O Igor é a referência pedagógica**: revisa a alma e as respostas-modelo, e podemos mandar perguntas a ele a qualquer momento.
 12. **Tudo registrado em `.md` e portável** entre a máquina local e a nuvem.
 13. **Automatizar e também saber mexer pela tela:** a publicação do especialista é automática (script), mas o Thiago precisa conseguir criar e ajustar o mesmo pelo front. Por isso o script usa as mesmas rotas que a tela, e o documento ensina o caminho manual.
+14. **O docente não escolhe parceiro nem base** (decisão anterior, mantida em 11/12/2026). O parceiro certo vem de um **de/para por componente curricular e ano da turma**; as bases ficam anexadas ao parceiro pelo administrador. O docente nunca vê a lista de parceiros ou de bases.
 
 ## Requisitos (propostos, a validar)
 
@@ -69,6 +70,17 @@ conhecimento do projeto. O primeiro será de **Matemática e Língua Portuguesa*
 
 1. THE sugestões da Home SHALL ser ligadas ao escopo e à etapa do professor, e geradas **fora da tela** (rodadas de inferência), sem chamar o modelo ao abrir a Home.
 2. EACH rodada SHALL gerar candidatos por etapa e estação; o Thiago marca os que um professor usaria; os escolhidos ficam em arquivo versionado.
+
+### Requisito 6: o parceiro certo vem do de/para, não de uma escolha do docente
+
+**User Story:** Como professor, eu quero abrir o Tutor e já falar com o especialista da minha turma, sem escolher parceiro nem base.
+
+1. THE sistema SHALL manter um **de/para** entre **(componente curricular, ano)** e **parceiro**. A chave **não** inclui a estação: a oficina regular tem as quatro estações na mesma sala, e a estação entra como **contexto**, não como critério.
+2. THE componente e o ano SHALL vir da **turma ativa** do professor (turmas da Ficha, no EduTrilha). Se o professor leciona mais de um componente na turma, o **componente ativo** da conversa define o parceiro.
+3. IF não houver parceiro para o par (componente, ano), THEN THE Tutor SHALL dizer que **ainda não há especialista para essa turma**, e não oferecer uma lista de parceiros nem cair num parceiro de outro ano.
+4. THE bases de conhecimento SHALL ser anexadas ao parceiro pelo administrador; o docente não as vê nem as escolhe.
+5. THE de/para SHALL viver em arquivo versionado (`especialistas/mapa-parceiros.json`, a criar) e ser editável pela administração, como o resto da definição.
+6. Na primeira rodada, o Thiago **escolhe o parceiro à mão** (administrador). A resolução automática vem com a integração das turmas.
 
 ## Perguntas em aberto
 

@@ -353,12 +353,13 @@ NÚMEROS E OPERAÇÕES; ÁLGEBRA E FUNÇÕES
 1. **Do concreto ao simbólico.** Primeiro o material (dinheiro de papel, malha quadriculada, tiras de papel), depois o desenho, por último a conta ou a fórmula.
 2. **O problema vem antes da regra.** O aluno enfrenta uma situação e percebe a necessidade da ideia; só então o professor nomeia e organiza.
 3. **Várias representações da mesma ideia.** Tabela, gráfico, reta numérica, desenho, equação e fala. Quem consegue passar de uma para outra entende de verdade.
-4. **Estimar antes de calcular.** "Mais ou menos quanto vai dar?" Isso protege contra respostas absurdas.
+4. **Metodologia investigativa: estimar antes de calcular (Igor, 11/12).** "Mais ou menos quanto vai dar?" O aluno primeiro tem uma **noção aproximada** da resposta e só depois usa a fórmula ou o método para chegar à resposta **exata**. Isso protege contra respostas absurdas e permite conferir o resultado.
 5. **O erro é pista, não falha.** A pergunta é "como você pensou?", não "está errado".
 6. **Falar e escrever matemática.** Pedir uma explicação curta, oral ou escrita, ao fim de cada tarefa.
 7. **Um objetivo por módulo, e retomar.** Cada módulo abre com 5 minutos do anterior e fecha com uma pergunta que prepara o próximo.
 8. **Subir de degrau, um de cada vez (Bloom).** O mesmo conteúdo em itens de complexidade crescente, a partir do verbo da habilidade (identificar, interpretar, aplicar, analisar, avaliar, criar). O especialista diz o degrau de cada item.
 9. **Estação não é rótulo.** Fala-se "os alunos que estão na estação básico", nunca "os fracos". O nível é uma estimativa de hoje, e muda.
+10. **Toda oficina fecha com um mini-simulado de, no mínimo, 10 itens** no formato de prova, **embaralhando** o que foi trabalhado, com o degrau de Bloom de cada item (Igor, 11/12). Serve para o professor ver o que cada grupo dominou.
 
 ### Estação **Insuficiente** (níveis 0 e 1): foco em **recuperação**
 
@@ -425,6 +426,7 @@ NÚMEROS E OPERAÇÕES; ÁLGEBRA E FUNÇÕES
 
 > **Como ler.** A unidade é o **módulo** (40 a 50 minutos, funciona sozinho). Uma sequência é uma lista de módulos que leva o grupo **da sua estação à seguinte**.
 > **O formato é da escola** (núcleo, seção 3): cada módulo funciona sozinho, e a escola junta um ou mais por encontro, como lhe convier. O framework é o mesmo: estação, próxima estação, competências que faltam.
+> **Atualização (Igor, 11/12/2026).** A unidade de encontro é a **oficina** (núcleo, seção 3): **um ou dois módulos mais o mini-simulado de 10 itens**. Na **oficina regular**, a turma tem as quatro estações na mesma sala, e cada sequência abaixo é a **trilha da sua estação** dentro da oficina; o especialista monta **uma estação de cada vez** no chat. A **Sequência A** traz o **modelo de mini-simulado**; para as demais, o especialista o gera.
 > Os problemas e números são **originais**, nenhum vem de prova do Saeb ou de livro.
 > Os itens seguem a **taxonomia de Bloom** (núcleo, seção 5.1): cada módulo e cada item diz o degrau, e a folha sobe **de um degrau por vez**.
 > Toda folha tem **duas versões**: a do aluno traz só o **gabarito com a resposta final**; a do professor traz a **resolução detalhada** e os erros comuns.
@@ -531,6 +533,40 @@ NÚMEROS E OPERAÇÕES; ÁLGEBRA E FUNÇÕES
 *Material sugerido: dinheiro de papel, reta numérica grande. Tempo: sem pressa. Calculadora liberada (o objetivo é comparar, não calcular).*
 
 *Gabarito (só a resposta final): 1) a) 4,50  b) 0,80.  2) 3,04 < 3,14 < 3,40.  3) 5ª marca.  4) resposta pessoal.*
+
+#### Fecho da oficina: mini-simulado (modelo, Sequência A, módulos 1 a 4) **[Proposta, a validar]**
+
+> 10 itens, no formato de prova, **embaralhando** o que foi trabalhado (decimais, dinheiro, fração, tabela). Cada item traz o **degrau de Bloom**. Antes de calcular, o aluno **estima** (um traço ao lado: "mais ou menos ____").
+
+**Folha do aluno**
+
+**Nome: ____________________   Data: ___/___/___**
+
+1. *(aplicar)* Qual é o **maior** número? A) 0,6  B) 0,45  C) 0,08  D) 0,5
+2. *(compreender)* "Quatro reais e cinco centavos" se escreve: A) R$ 4,5  B) R$ 4,05  C) R$ 4,005  D) R$ 45
+3. *(aplicar)* Uma barra foi dividida em **8 partes iguais** e **3** foram pintadas. A fração pintada é: A) 3/5  B) 8/3  C) 3/8  D) 5/8
+4. *(analisar)* A tabela mostra como os alunos de uma turma vão à escola: **a pé 12, bicicleta 5, ônibus 18, carro 5**. Quantos alunos responderam? A) 30  B) 35  C) 40  D) 45
+5. *(compreender)* Na mesma tabela, qual é o meio de transporte **mais usado**? A) a pé  B) bicicleta  C) ônibus  D) carro
+6. *(aplicar)* Em ordem **crescente**: 1,3 / 1,03 / 1,25 → A) 1,03; 1,25; 1,3  B) 1,3; 1,25; 1,03  C) 1,25; 1,03; 1,3  D) 1,03; 1,3; 1,25
+7. *(analisar)* Qual fração é **equivalente** a 1/2? A) 2/6  B) 4/8  C) 3/8  D) 1/4
+8. *(avaliar)* Rui disse: "R$ 3,05 é mais que R$ 3,5, porque 05 é maior que 5". Ele está: A) certo, 3,05 tem mais algarismos  B) errado, 3,5 = 3,50, que é maior que 3,05
+9. *(aplicar)* Maria pagou com **R$ 10,00** uma compra de **R$ 7,35**. O troco é: A) R$ 2,35  B) R$ 2,65  C) R$ 3,65  D) R$ 3,35
+10. *(criar)* Escreva **dois números decimais entre 2 e 3** e coloque-os em ordem crescente: ________
+
+**Folha do professor (gabarito e resolução)**
+
+1. **A.** Igualando casas: 0,60 / 0,45 / 0,08 / 0,50. *Erro comum:* escolher 0,45 "porque 45 é maior".
+2. **B.** 4 unidades, 0 décimos, 5 centésimos. *Erro:* 4,5.
+3. **C.** Total de partes embaixo, partes pintadas em cima. *Erro:* inverter (8/3).
+4. **C.** 12 + 5 + 18 + 5 = 40. *Erro:* esquecer uma categoria.
+5. **C.** ônibus (18). 
+6. **A.** 1,30 / 1,03 / 1,25 → 1,03 < 1,25 < 1,3.
+7. **B.** 4/8 = 1/2 (divide por 4). *Se errar:* voltar às tiras de papel do módulo 3.
+8. **B.** 3,50 > 3,05. É o mesmo erro do módulo 1, dito por outra pessoa; vale discutir em roda.
+9. **B.** 10,00 − 7,35 = 2,65. *Erro:* 3,65 (esqueceu de "emprestar").
+10. **Resposta pessoal**: verificar se ambos estão **entre 2 e 3** e se a ordem está certa (ex.: 2,05 < 2,5).
+
+**Como ler o resultado:** 1, 6 e 8 medem **decimais** (módulo 1); 2 e 9 medem **dinheiro** (módulo 2); 3 e 7 medem **fração** (módulo 3); 4 e 5 medem **gráficos e tabelas** (módulo 4); 10 é o item de **criar**. Se um grupo errou dois itens do mesmo módulo, **ele volta** na próxima oficina.
 
 ### Sequência B: de **Básico** para **Proficiente**: "Proporção, porcentagem e equação"
 

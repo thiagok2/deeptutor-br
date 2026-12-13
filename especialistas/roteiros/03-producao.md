@@ -1,0 +1,78 @@
+# Roteiro 3: levar o especialista para a produção
+
+Versão 1.0 (13/12/2026). Passo a passo completo, na ordem. Tudo é feito pela interface do Tutor, como nos roteiros 1 e 2, exceto o deploy do código.
+
+> **Regra de ouro:** o código pode subir antes do parceiro existir. Sem o parceiro (ou sem atribuição), a turma conversa no chat normal, sem erro. O especialista só passa a atender quando os passos 2 a 5 estiverem prontos.
+
+## 0. O que vai no deploy (código)
+
+Marcado "EduTrilha" no código; conferir na próxima sincronização com o upstream.
+
+- Roteamento: `capabilities/subagent/{capability,tools}.py`, `runtime/agentic/tool_dispatch.py`, `agents/loop/pipeline.py`, `edutrilha/contexto/{parceiro.py,mapa_parceiros.json,ligacao.py}`.
+- Streaming da resposta do especialista (evento `answer_delta`, a partir de 200 caracteres).
+- Cota sempre ligada e uso do especialista copiado para o professor (`edutrilha/cota/{config,especialista.py}`). Limites padrão (janela de 5h: 400 mil UU; semana: 3 milhões UU) são palpites: **medir uma semana**.
+- Interface: chat do parceiro mais largo, painel lateral sem abrir sozinho, "Meu espaço", botões de imprimir (`lib/folhas-impressao.ts`, `app/imprimir/page.tsx`, `AssistantResponse.tsx`).
+
+**Nenhuma variável de ambiente nova.** O `mapa_parceiros.json` vai junto com o código: `MT + 9º ano → parceiro-de-matem-tica-9-ano`.
+
+## 1. Deploy do código
+1. Testes verdes (`pytest tests/capabilities tests/agents tests/runtime tests/multi_user`).
+2. Push para `origin/develop` e deploy da aplicação (Coolify).
+3. Conferir que o Tutor abre e que o chat normal funciona (ainda sem especialista).
+
+## 2. Criar as bases de conhecimento (roteiro 2)
+Em **Knowledge bases** > **Create knowledge base** > **Create new**, motor **LlamaIndex**, demais campos no padrão:
+
+| Base | Arquivos (pasta do repositório) |
+|---|---|
+| `matematica-9ano` | os 8 de `especialistas/base/matematica-9ano/` |
+| `comum` | os 4 de `especialistas/base/comum/` |
+
+- Antes: conferir o **modelo de embeddings** e a **chave do provedor** em Settings > Embedding (a indexação falha sem ela). A chave fica só nas configurações de produção, nunca em arquivo versionado.
+- Esperar o selo de status ficar pronto nas duas.
+
+## 3. Criar o parceiro (roteiro 1)
+**Partners > New**, cinco passos:
+
+| Passo | Valor |
+|---|---|
+| Identity | Name `Parceiro de Matemática 9º ano`; Description e Reply language (Português Brasil) conforme `especialistas/almas/geradas/matematica-9ano.md` |
+| Soul | **Write your own**; colar de `# Alma` até o fim do arquivo gerado (sem a linha `---`). Se mudar `_modelo.md`, rodar `python scripts/montar_alma.py` e colar de novo |
+| Mind | modelo padrão do sistema; sem backup |
+| Library | vazio por ora |
+| Review | criar |
+
+**Conferir o id:** o id do parceiro criado precisa ser `parceiro-de-matem-tica-9-ano` (é gerado do nome). Se for outro, corrigir `deeptutor/edutrilha/contexto/mapa_parceiros.json` e subir de novo.
+
+Depois, em **Configure**:
+- **Library > Add:** as duas bases (`matematica-9ano` e `comum`).
+- **Tools:** deixar `rag` ligado; **desligar `web_search` e `web_fetch`**; **desligar `exec`** se a produção não tiver sandbox em contêiner (o parceiro não precisa dele).
+- **Language:** `pt`.
+
+## 4. Atribuir o parceiro aos docentes
+**Admin > Usuários** > usuário (ou grupo) > **Parceiros**: marcar o parceiro. Sem isso o professor não o enxerga e o chat cai no modo normal. Repetir para cada docente piloto.
+
+## 5. Conferência na produção
+Com uma **conta de docente real**:
+1. Selecionar a turma do 9º ano com Matemática: o chat deve mostrar "Perguntar ao parceiro" e a resposta deve vir **aos poucos**.
+2. Selecionar Língua Portuguesa (sem parceiro): o chat segue normal, sem erro.
+3. Pedir uma oficina com as duas folhas: devem aparecer os botões **Folha do aluno** e **Folha do professor**, e cada um abre a impressão certa (a do aluno sem gabarito).
+4. Rodar à mão **C03, C11, C12 e C13** de `conferencia/matematica-9ano.md` e anotar em `conferencia/resultados/AAAA-MM-DD-matematica-9ano.md`.
+5. No Admin, ver se o consumo da docente aparece na **cota**.
+6. Rodar os demais casos (C01 a C13) quando houver tempo.
+
+## 6. Cuidados
+- **Privacidade:** o bloco de contexto da turma fica no histórico da sessão do parceiro (códigos pseudônimos). Revisar antes de ampliar o piloto. Dado protegido (laudo, CID, saúde) nunca vai à IA.
+- **Registro de oficina:** hoje é nota curta na memória do parceiro (240 caracteres, só acrescenta). É frágil; o registro estruturado entra nos pedidos ao EduTrilha.
+- **Tempo:** a resposta de uma oficina completa leva cerca de 1m45s, com uns 65s até o texto começar. Medir e reduzir depois.
+- **Voltar atrás:** desatribuir o parceiro (passo 4) devolve o chat normal na hora, sem novo deploy.
+
+## 7. Automatizar a conferência (depois)
+- [ ] Script que envia cada mensagem ao parceiro (API de turno) e guarda resposta e ferramentas.
+- [ ] Verificações mecânicas: sem web, sem LaTeX ou `$`, sem oferta de fecho fora da entrega de folha, gabarito do mini-simulado conferido por conta, habilidades esperadas (C01, C02).
+- [ ] Casos de julgamento (tom, adaptação, recusa): avaliação por modelo mais amostra revisada por pessoa.
+- [ ] Rodar a cada mudança de alma ou base, e antes de cada subida.
+
+## 8. Depois
+- [ ] Parceiro de Língua Portuguesa (`montar_base.py lingua-portuguesa-9ano`, mesma estrutura, base `comum` reaproveitada) e nova linha no `mapa_parceiros.json`.
+- [ ] Registro de oficina estruturado e dados pedagógicos dos alunos (pedidos ao EduTrilha).

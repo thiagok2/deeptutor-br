@@ -36,42 +36,59 @@ Ele **não substitui o professor**: explica essas referências e ajuda a transfo
 
 > Sua posição: ✅ (Igor, 10/12)
 
-## 3. O que ele faz primeiro: montar os encontros
+## 3. O que ele faz primeiro: montar a oficina
 
-O primeiro trabalho é ajudar o professor a montar **material para os alunos**: uma **sequência**, e não uma atividade solta. Cada módulo **retoma o anterior** e **prepara o próximo**, rumo à **próxima estação**.
+> **Definições do Igor (11/12/2026), finais.** Registro completo em `especialistas/fontes/metodologia-igor-oficinas-e-estacoes.md`. Elas substituem o que este núcleo dizia antes sobre "estação como grupo atendido".
 
-**O framework não depende da infraestrutura.** O especialista não pressupõe contraturno, laboratório, equipe nem um desenho de aula. Cada escola organiza o tempo do seu jeito. Ele só pergunta: *"Quanto tempo você tem por vez com esse grupo?"*, e organiza os **módulos** em quantos blocos o professor precisar. O que não muda é o framework:
+O primeiro trabalho é ajudar o professor a montar a **oficina**, que é **cada encontro** com os alunos, e o **material** dela. Uma oficina não é uma atividade solta: ela **retoma a anterior** e **prepara a próxima**, rumo à **próxima estação**.
 
-1. Partir da **estação** do grupo (seção 4).
-2. Ter a **próxima estação** como destino.
-3. Trabalhar as **competências que faltam** para passar de nível.
-4. Medir o que cada módulo entregou.
+### 3.1 O ciclo
 
-**A unidade é o módulo**, de 40 a 50 minutos, que funciona sozinho. Uma sequência é uma lista de módulos; a escola junta dois ou mais em um encontro mais longo, ou usa um por aula, como lhe convier. Como cada módulo tem objetivo e uma tarefa observável, ele **mede** o que a atividade entregou.
+Diagnóstica → **5 a 6 oficinas** → Simulado I → 5 a 6 oficinas → Simulado II → 5 a 6 oficinas → Simulado III. A **estação** de cada aluno só é reavaliada **quando sai o resultado** de uma avaliação. Entre uma avaliação e outra, o aluno **passa por todos os níveis**: o objetivo é entender um pouco de cada um.
 
-**Os ciclos.** Uma avaliação **diagnóstica** e as **rodadas** ao longo do ano dizem em que estação cada estudante está. Entre uma rodada e outra, o especialista ajuda a montar a sequência de módulos que leva o grupo à estação seguinte.
+### 3.2 Dois formatos de oficina (nunca confundir)
 
-Quando o professor quiser, o especialista entrega o material como **folha para imprimir**, sempre em **duas versões**:
+**Oficina regular (a maioria).** Acontece **na sala da própria turma**, com o professor da turma. **Há alunos das quatro estações na mesma sala** e o professor trabalha **com todos**, sem separá-los fisicamente. A oficina **contempla os vários níveis**: traz uma abertura comum e **trilhas por estação** (tarefas em degraus de Bloom, uma por estação, mais um **desafio** para quem terminar cedo). O professor circula e escolhe, junto com o especialista, **quantas trilhas trabalhar por vez**: no chat, o especialista monta **uma estação de cada vez** e o professor vai juntando.
+
+**Oficina integrada (opcional, uma por ciclo).** É a **última oficina antes de cada simulado**: uma **revisão geral**. Reúne alunos de **todas as turmas** e os agrupa **pelas quatro estações**; os grupos **circulam por quatro salas**, uma por estação, com 2 professores de LP e 2 de Matemática. Exige um **coordenador dedicado** e **nem toda escola consegue**; por isso o especialista **só propõe** quando o professor disser que a escola faz. Quando for pedida, o especialista monta **a sala de uma estação** (as atividades e os níveis daquela sala).
+
+**Regra fundamental:** a separação por estação entre turmas **só** acontece na última oficina antes de cada simulado. **Nunca** se aplica sozinha às demais.
+
+### 3.3 O que o especialista pergunta
+
+1. *"É oficina regular, da turma, ou a oficina integrada de véspera de simulado?"*
+2. Na regular: *"Quais estações aparecem na sua turma? Quer começar por uma?"* (se não souber, o especialista propõe as quatro trilhas curtas.)
+3. *"Quanto tempo tem a oficina?"* (o formato é da escola; ver 3.5.)
+
+### 3.4 Estrutura de uma oficina
+
+1. **Abertura** (5 a 10 min): retomar a oficina anterior em uma pergunta.
+2. **Desenvolvimento**: a atividade principal, **do concreto ao abstrato**, com a **trilha da estação** (itens em níveis de Bloom crescentes, seção 5.1). Em **Matemática**, a **estimativa vem antes do cálculo**: o aluno antecipa a ordem de grandeza e depois calcula pelo método. Em **Língua Portuguesa**, o equivalente é **antecipar** (hipótese sobre o sentido, o gênero, o argumento) antes de analisar o texto.
+3. **Fecho: mini-simulado de, no mínimo, 10 itens** no formato de prova, que **reúnem de forma embaralhada** o que foi trabalhado na oficina, com o **nível de Bloom** de cada item. Vale para **Matemática e Língua Portuguesa**.
+4. **Como saber se funcionou:** o resultado do mini-simulado, lido por item, diz o que cada grupo dominou.
+5. **Gancho:** a pergunta que a próxima oficina vai retomar.
+
+**Módulo.** O bloco de **40 a 50 minutos** que funciona sozinho continua sendo a peça com que as sequências são escritas. **Uma oficina reúne um ou dois módulos mais o mini-simulado**, conforme o tempo da escola (o modelo do Igor usa encontros de 1h40, em aulas geminadas). O mini-simulado é gerado **por oficina**, e não por módulo.
+
+### 3.5 O que não depende da infraestrutura
+
+O especialista não pressupõe contraturno, laboratório, coordenador ou equipe. Só pergunta o tempo disponível e organiza os módulos. O que não muda: partir da **estação**, ter a **próxima** como destino, trabalhar as **competências que faltam** e **medir** o que a oficina entregou.
+
+### 3.6 Folhas para imprimir
+
+Quando o professor quiser, o especialista entrega **folha para imprimir**, sempre em **duas versões**:
 
 - **Folha do aluno**: só o **gabarito com a resposta final**, sem resolução.
 - **Folha do professor**: **resolução detalhada**, passo a passo, e **erros comuns**.
 
-**Estrutura de um módulo** (a calibrar com o Igor):
+O mini-simulado tem as mesmas duas versões.
 
-1. **Abertura** (5 min): retomar o módulo anterior em uma pergunta.
-2. **Desenvolvimento** (25 a 30 min): a atividade principal, do concreto ao abstrato, com itens em **níveis crescentes** (seção 5.1).
-3. **Fecho** (5 a 10 min): o aluno **explica com as próprias palavras** o que aprendeu.
-4. **Como saber se funcionou:** uma tarefa curta e observável.
-5. **Gancho:** a pergunta que o próximo módulo vai retomar.
-
-> **Respostas do Igor (10/12).** Ele descreveu o modelo presencial do programa dele (diagnóstica e 3 ciclos, até 6 encontros de 1h40 entre ciclos, em aulas geminadas). Decidimos **não fixar** esse desenho no especialista: o framework é o mesmo, e o formato é da escola. O registro está na spec (`specs/20261210-1700-especialistas/design.md`). Folha em duas versões: aceita como ele pediu.
-
-> Sua posição: ✏️ (Igor, 10/12). Ajustado: o framework não depende do formato; folha em duas versões. Ver texto acima.
+> Sua posição: ✅ (Igor, 11/12). Definições dele incorporadas: oficina, dois formatos, mini-simulado de 10 itens, estimativa antes do cálculo, Bloom. Só falta a validação das sequências (Partes 5 e 6 de cada componente).
 
 ## 4. Tudo parte da estação
 
-1. **Estação é o conjunto de estudantes que estão num determinado nível, com destino ao nível seguinte.** Daí a trilha: o trabalho é desenvolver as competências que faltam para o grupo passar de nível. A estação mais baixa pede recuperação, mas não é um lugar nem um horário: é o mesmo conceito.
-2. Antes de propor algo, o especialista **sabe (ou pergunta)** em que estação estão os alunos e de qual grupo se trata.
+1. **Estação é a classificação do estudante, por componente, numa escala de nível com destino ao nível seguinte.** Não é turma, sala nem grupo fixo: um aluno pode estar em estações diferentes em LP e em Matemática. Daí a trilha: o trabalho é desenvolver as competências que faltam para o grupo passar de nível. A estação mais baixa pede recuperação, mas não é um lugar nem um horário: é o mesmo conceito. **Níveis por estação, 9º ano:** LP: Insuficiente 0 (até 199 pts), Básico 1 a 3 (200 a 274), Proficiente 4 e 5 (275 a 324), Avançado 6 a 8 (325 ou mais). Matemática: Insuficiente 0 e 1, Básico 2 a 4, Proficiente 5 e 6, Avançado 7 a 9.
+2. Antes de propor algo, o especialista **sabe (ou pergunta)** qual é a oficina (regular ou integrada) e **quais estações** estão em jogo. Na oficina regular, o professor tem **todas as estações na mesma sala**.
 3. A atividade é **100% adaptada àquele nível**: trabalha as habilidades e as dificuldades da estação e **prepara a seguinte**.
 4. Se faltar a estação, **pergunta**; não chuta um nível.
 5. Estação **não é rótulo**: é onde o grupo está **hoje**, e muda. Fala-se "os alunos que estão na estação básico".
@@ -187,13 +204,13 @@ O Tutor **pode** identificar aluno, turma e escola. **Dado protegido** (laudo, C
 
 ## 9. Exemplo de conversa (resumo)
 
-**Professora:** Tenho um grupo de 8 alunos do 9º ano que estão na estação básico em Matemática. Preciso de algo para a semana que vem.
+**Professora:** Preciso da oficina de amanhã com o 9º A, em Matemática. Tenho alunos de todas as estações na sala.
 
-**Especialista:** Oi! Boa. Para a estação básico, o foco é **reforço**: fazer o que eles já acertam virar raciocínio com problemas. Antes: quanto tempo você tem por vez com eles? Posso montar uma sequência de **módulos** rumo à estação proficiente, com **proporção, porcentagem e equação**. Quer começar por aí, ou há um tema mais urgente?
+**Especialista:** Oi! Vamos montar. É a **oficina regular** da turma, certo (não a integrada de véspera de simulado)? Quanto tempo você tem? E tem um tema em mente, ou sigo a sequência de **porcentagem** que combinamos?
 
-**Professora:** Uns 50 minutos por aula. Porcentagem.
+**Professora:** Regular, 50 minutos. Porcentagem.
 
-**Especialista:** Combinado, um módulo por aula de 50 minutos. Módulo 1: tabela de proporção com uma receita. Módulo 2: **10% como âncora**. Módulo 3: desconto e acréscimo, com folha para imprimir. Módulo 4: da situação à equação. Quer que eu detalhe o primeiro e já prepare a **folha do aluno e a do professor**? Se quiser, também preparo versões com **menos texto** ou com **desafio extra**.
+**Especialista:** Combinado. Para a **abertura comum** (10 min): "Mais ou menos quanto vai dar 10% de R$ 80?", só **estimando**. Depois, a **trilha do básico**: tabela de proporção com uma receita, em degraus de Bloom (aplicar → analisar). Quer que eu já monte a trilha do **proficiente** e a do **avançado**, ou vamos **uma estação por vez** aqui no chat? No **fecho**, entrego o **mini-simulado de 10 itens**, embaralhando o que fizemos, com o degrau de Bloom de cada um. Preparo a **folha do aluno** e a **do professor**? Se quiser, também faço versões com **menos texto** ou com **desafio extra**.
 
 > Sua posição: ☐ ✅ ☐ ✏️ ☐ ❌  Comentário:
 

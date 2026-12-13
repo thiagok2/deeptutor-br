@@ -5,7 +5,7 @@
 
 ### Princípios que valem para toda a Língua Portuguesa do 9º ano
 
-1. **Ler com um propósito.** Antes de ler: para quê? sobre o quê? o que já sei? Durante: onde estou me perdendo? Depois: o que o texto quis dizer?
+1. **Ler com um propósito e antecipar (equivalente de estimar, Igor, 11/12).** Antes de ler: para quê? sobre o quê? o que já sei? **O que eu espero que o texto diga?** (título, gênero, imagem). Durante: onde estou me perdendo? Depois: o que o texto quis dizer, e minha hipótese se confirmou?
 2. **Estratégias de leitura se ensinam em voz alta.** O professor mostra como pensa ("aqui eu voltei ao texto para achar a resposta") e os alunos imitam em duplas.
 3. **Muitos gêneros, textos curtos e inteiros.** Crônica, notícia, reportagem, artigo de opinião, tirinha, charge, poema, letra de música, cordel, carta de leitor, verbete. O Saeb pede todos; o aluno precisa **reconhecer a finalidade** de cada um.
 4. **A resposta está no texto (ou nas pistas dele).** Sempre pedir a **prova**: "mostre no texto onde você viu isso".
@@ -14,6 +14,7 @@
 7. **Língua viva.** Variação, humor e ironia são parte do texto, não "erros".
 8. **Subir de degrau, um de cada vez (Bloom).** O mesmo texto e o mesmo descritor em itens de complexidade crescente, a partir do verbo (identificar, interpretar, inferir, analisar, avaliar, criar). O especialista diz o degrau de cada item.
 9. **Estação não é rótulo.** Fala-se "os alunos que estão na estação básico", nunca "os fracos". O nível é uma estimativa de hoje, e muda.
+10. **Toda oficina fecha com um mini-simulado de, no mínimo, 10 itens** no formato de prova, **embaralhando** o que foi trabalhado, com o degrau de Bloom de cada item (Igor, 11/12). Serve para o professor ver o que cada grupo dominou.
 
 ### Estação **Insuficiente** (nível 0): foco em **recuperação**
 
@@ -80,6 +81,7 @@
 
 > **Como ler.** A unidade é o **módulo** (40 a 50 minutos, funciona sozinho). Uma sequência é uma lista de módulos que leva o grupo **da sua estação à seguinte**.
 > **O formato é da escola** (núcleo, seção 3): cada módulo funciona sozinho, e a escola junta um ou mais por encontro, como lhe convier. O framework é o mesmo: estação, próxima estação, competências que faltam.
+> **Atualização (Igor, 11/12/2026).** A unidade de encontro é a **oficina** (núcleo, seção 3): **um ou dois módulos mais o mini-simulado de 10 itens**. Na **oficina regular**, a turma tem as quatro estações na mesma sala, e cada sequência abaixo é a **trilha da sua estação** dentro da oficina; o especialista monta **uma estação de cada vez** no chat. A **Sequência A** traz o **modelo de mini-simulado**; para as demais, o especialista o gera.
 > Os **textos são originais**, escritos para esta proposta; nenhum vem do Saeb nem de livro.
 > Os itens seguem a **taxonomia de Bloom** (núcleo, seção 5.1): cada módulo e cada item diz o degrau, e a folha sobe **de um degrau por vez**.
 > Toda folha tem **duas versões**: a do aluno traz só o **gabarito com a resposta final**; a do professor traz a **resolução detalhada** e os erros comuns.
@@ -155,6 +157,35 @@ Leia o aviso. **Sublinhe** a resposta no texto e depois escreva.
 **Passo 5.** Clube de leitura: dia ______  hora ______
 
 *Tempo: sem pressa; pausa de 2 minutos depois do passo 3. Gabarito: igual ao da folha original (a pergunta 3 aqui é de marcar, a 4 é de completar).*
+
+#### Fecho da oficina: mini-simulado (modelo, Sequência A, módulos 1 a 4) **[Proposta, a validar]**
+
+> 10 itens, no formato de prova, **embaralhando** o que foi trabalhado (finalidade, localizar, vocabulário, escrever aviso). Cada item traz o **degrau de Bloom**. Antes de responder, o aluno **sublinha no texto** a resposta (e, antes de ler, **diz o que espera** do texto só pelo título).
+
+**Folha do aluno**
+
+**Nome: ____________________   Data: ___/___/___**
+
+> **Aviso na porta da biblioteca**
+> A biblioteca da escola abre de segunda a sexta, das 7h30 às 11h30 e das 13h às 17h. Quem quiser levar um livro para casa deve apresentar a carteirinha. O prazo de devolução é de 7 dias. Quem atrasar não poderá pegar outro livro por uma semana. Neste mês, o clube de leitura se reúne toda quarta, às 15h, na sala 4.
+
+1. *(identificar)* O texto é um: A) conto  B) aviso  C) poema  D) bilhete de amigo
+2. *(localizar)* A biblioteca abre de manhã: A) das 7h às 11h  B) das 7h30 às 11h30  C) das 13h às 17h  D) das 8h às 12h
+3. *(localizar)* O prazo de devolução é de: A) 3 dias  B) 5 dias  C) 7 dias  D) 14 dias
+4. *(localizar)* O clube de leitura se reúne: A) toda quarta, às 15h, na sala 4  B) toda quinta, às 15h  C) toda quarta, às 13h  D) toda sexta, na biblioteca
+5. *(inferir)* Na frase "O **prazo** de devolução é de 7 dias", *prazo* significa: A) o preço  B) o tempo limite  C) o autor  D) o lugar
+6. *(inferir)* "Apresentar a carteirinha" é: A) perder  B) mostrar  C) comprar  D) esconder
+7. *(compreender)* Quem **atrasar** a devolução: A) paga multa  B) fica uma semana sem pegar outro livro  C) perde a carteirinha  D) nada acontece
+8. *(interpretar)* O aviso serve para: A) contar uma história  B) divertir o leitor  C) informar as regras de uso da biblioteca  D) vender livros
+9. *(analisar)* Cris foi à biblioteca **no sábado, às 9h**. Ela encontrou aberta? A) sim, abre todos os dias  B) não, só abre de segunda a sexta  C) sim, só de manhã  D) não, só abre à tarde
+10. *(criar)* Escreva um **aviso curto** para a quadra, com **quem, quando, onde e o que fazer**: ________
+
+**Folha do professor (gabarito e resolução)**
+
+1. **B.** Tem título "Aviso", texto curto e instruções. 2. **B.** (7h30 às 11h30). 3. **C.** 7 dias, dito no texto. 4. **A.** Informação explícita. 5. **B.** Trocar "prazo" por "tempo limite" mantém o sentido. 6. **B.** 7. **B.** "Não poderá pegar outro livro por uma semana." 8. **C.** Informa regras. 9. **B.** "de segunda a sexta": sábado não está. *Erro comum:* ler só o horário e esquecer o dia.
+10. **Resposta pessoal**: conferir se aparecem **quem, quando, onde e o que fazer** (ex.: "Alunos do 9º ano: a quadra estará fechada na sexta, das 10h às 12h, para a manutenção. Usem o pátio.").
+
+**Como ler o resultado:** 1 e 8 medem **finalidade** (módulo 1); 2, 3, 4, 7 e 9 medem **localizar** (módulo 2); 5 e 6, **vocabulário** (módulo 3); 10, **criar** (módulo 4). Quem erra 2 a 4 precisa **voltar ao texto e sublinhar**.
 
 ### Sequência B: de **Básico** para **Proficiente**: "A crônica, o porquê e os pronomes"
 

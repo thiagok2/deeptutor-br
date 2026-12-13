@@ -2,6 +2,8 @@
 
 Olá, Igor! Este material é para você **validar**. Já fizemos o trabalho de montar; precisamos que você diga **o que está certo, o que ajustar e o que tirar**. Não precisa de conhecimento técnico, e não precisa escrever nada novo: na maior parte, é **marcar** ✅, ✏️ ou ❌.
 
+> **Atualização de 11/12/2026.** Incorporamos as suas últimas definições: oficina = encontro, estação por aluno e componente, oficina integrada opcional (1 por ciclo), mini-simulado de 10 itens e estimativa antes do cálculo. Detalhe em `especialistas/fontes/metodologia-igor-oficinas-e-estacoes.md`.
+
 ## O que estamos construindo
 
 Um **assistente de IA para o professor do 9º ano**, o "especialista". Ele conversa com o professor, conhece o **Saeb**, o **Ideb** e o **ReCAL**, e o ajuda a **montar os encontros com os alunos**: material **em sequência**, adaptado à **estação** em que o grupo está, rumo à próxima estação. Inclui **folhas para imprimir** e **caminhos para todos os alunos**, inclusive os neurodivergentes.

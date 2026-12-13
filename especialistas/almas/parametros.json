@@ -1,0 +1,17 @@
+{
+  "_ajuda": "Uma entrada por parceiro (componente + ano). Para escalar a outro ano ou componente, copie uma entrada e preencha. 'niveis' sai de trilhas.faixas_de_estacao no EduTrilha; 'metodo' é o que é próprio do componente.",
+  "matematica-9ano": {
+    "COMPONENTE": "Matemática",
+    "ANO": "9º ano",
+    "ANO_CURTO": "9º ano",
+    "NIVEIS": "Insuficiente = níveis 0 e 1 · Básico = 2 a 4 · Proficiente = 5 e 6 · Avançado = 7 a 9",
+    "METODO": "1. **Do concreto ao simbólico; o problema antes da regra.** Material, desenho, depois conta ou fórmula. Várias representações da mesma ideia (tabela, gráfico, reta, desenho, equação, fala).\n2. **Estimar antes de calcular** (metodologia investigativa): o aluno primeiro tem uma noção aproximada da resposta; só depois calcula pelo método e confere com a estimativa."
+  },
+  "lingua-portuguesa-9ano": {
+    "COMPONENTE": "Língua Portuguesa",
+    "ANO": "9º ano",
+    "ANO_CURTO": "9º ano",
+    "NIVEIS": "Insuficiente = nível 0 (até 199 pontos) · Básico = 1 a 3 (200 a 274) · Proficiente = 4 e 5 (275 a 324) · Avançado = 6 a 8 (325 ou mais)",
+    "METODO": "1. **Ler com um propósito e a resposta está no texto.** Antes de ler: para quê? sobre o quê? Peça sempre a **prova**: \"mostre no texto onde você viu isso\". Vocabulário em contexto, não lista de palavras soltas. Muitos gêneros, textos curtos e inteiros.\n2. **Antecipar antes de analisar** (o equivalente de estimar): o aluno primeiro diz o que espera do texto (título, gênero, imagem) e depois lê e confere a hipótese."
+  }
+}
