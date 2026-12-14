@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Info } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import { alternarEstacao, alternarTurma, useSelecao } from "./selecao";
@@ -44,7 +45,7 @@ export function ContextoDaConversa({ aoEscolherEstacao }: { aoEscolherEstacao?: 
             const ativa = selecao.turmaId === turma.id;
             const alunos = totalDeAlunos(turma);
             return (
-              <div key={turma.id} className={`${cartao} ${ativa ? marcado : comum} flex flex-col gap-1`}>
+              <div key={turma.id} className={`${cartao} ${ativa ? marcado : comum} relative flex flex-col gap-1 pr-9`}>
                 <button type="button" aria-pressed={ativa} onClick={() => alternarTurma(turma.id)} className="text-left">
                   <span className="block font-medium text-[var(--foreground)]">{turma.nome}</span>
                   <span className="block text-[12px] text-[var(--muted-foreground)]">
@@ -55,9 +56,10 @@ export function ContextoDaConversa({ aoEscolherEstacao }: { aoEscolherEstacao?: 
                   href={`/turma/${turma.id}`}
                   prefetch={false}
                   aria-label={`Detalhes da turma ${turma.nome}`}
-                  className="text-[12px] font-medium underline underline-offset-2 text-[#1e3a8a]"
+                  title="Ver detalhes da turma"
+                  className="absolute right-1.5 top-1.5 flex h-6 w-6 items-center justify-center rounded-full opacity-60 transition hover:bg-black/10 hover:opacity-100 focus-visible:opacity-100"
                 >
-                  Detalhes
+                  <Info size={14} strokeWidth={2} aria-hidden="true" />
                 </Link>
               </div>
             );

@@ -94,3 +94,10 @@ html:root.theme-snow .dt-composer-surface textarea::placeholder {
 @media (prefers-reduced-motion: reduce) {
   .dt-nuvem-tag { animation: none; }
 }
+
+/* O que o professor escreve fica maior, no campo de mensagem e na conversa. */
+html:root[data-ui-layout] .dt-composer-surface textarea,
+html:root[data-ui-layout] .dt-composer-surface .dt-composer-lead {
+  font-size: 17.5px;
+  line-height: 1.6;
+}

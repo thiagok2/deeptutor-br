@@ -2719,7 +2719,7 @@ export default function ChatWorkspace() {
             {/* 「聊天 / this conversation」 and the conversation's actions go
                 up into the page bar; without one (phones, the classic layout)
                 they stay in this row, which is then all that is left of it. */}
-            <div className="dt-chat-head mx-auto flex w-full max-w-[960px] flex-wrap items-center justify-between gap-x-3 gap-y-1.5 px-6 pt-3 pb-0">
+            <div className="dt-chat-head mx-auto flex w-full max-w-[1120px] flex-wrap items-center justify-between gap-x-3 gap-y-1.5 px-6 pt-3 pb-0">
               <PageBarSlot name="instance" className="group/title min-w-0 flex flex-1 items-center gap-2">
                 {titleInBar ? (
                   sessionTitleEditing ? (
@@ -2920,7 +2920,7 @@ export default function ChatWorkspace() {
                   >
                     <div
                       data-chat-column="true"
-                      className="mx-auto w-full max-w-[960px] space-y-9 px-6"
+                      className="mx-auto w-full max-w-[1120px] space-y-9 px-6"
                     >
                       <InlineAnswersProvider value={inlineAnswersValue}>
                         <ChatMessageList
@@ -3007,7 +3007,7 @@ export default function ChatWorkspace() {
                 <div
                   role="alert"
                   data-submission-error="true"
-                  className="mx-auto w-full max-w-[960px] px-6 pb-1"
+                  className="mx-auto w-full max-w-[1120px] px-6 pb-1"
                 >
                   <div className="flex w-full items-center gap-2 rounded-xl border border-[var(--destructive)]/30 bg-[var(--destructive)]/5 px-3 py-2">
                     <AlertCircle

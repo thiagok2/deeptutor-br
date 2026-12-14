@@ -219,46 +219,75 @@ function AssistantResponseImpl({
           </Fragment>
         );
       })}
-      {podeImprimir && (
+      {podeImprimir && folhas.length === 0 && (
+        // Resposta sem folhas: impressão genérica, discreta (não é material de sala).
+        <div className="mt-3 flex justify-end print:hidden">
+          <button
+            type="button"
+            onClick={() => abrirImpressao(respostaInteira(content))}
+            className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-[12.5px] font-medium text-[var(--muted-foreground)] transition hover:bg-[var(--muted)] hover:text-[var(--foreground)]"
+          >
+            <Printer size={14} aria-hidden />
+            Imprimir esta resposta
+          </button>
+        </div>
+      )}
+      {podeImprimir && folhas.length > 0 && (
         <div className="mt-6 rounded-2xl border-2 border-[var(--primary)]/40 bg-[var(--primary)]/[0.06] p-4 print:hidden">
           <div className="mb-3 flex items-center gap-2 text-[15px] font-semibold text-[var(--foreground)]">
             <Printer size={20} aria-hidden />
-            {folhas.length > 0 ? "Material pronto para imprimir" : "Imprimir esta resposta"}
+            Material pronto para imprimir
           </div>
           <div className="flex flex-wrap gap-3">
-            {folhas.map((f) => (
-              <button
-                key={f.tipo}
-                type="button"
-                onClick={() => abrirImpressao(f)}
-                className={
-                  f.tipo === "aluno"
-                    ? "flex min-w-[220px] flex-1 items-center gap-3 rounded-xl bg-[var(--primary)] px-5 py-4 text-left text-[var(--primary-foreground)] shadow-md transition hover:-translate-y-0.5 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--ring)]"
-                    : "flex min-w-[220px] flex-1 items-center gap-3 rounded-xl border-2 border-[var(--primary)] bg-[var(--background)] px-5 py-4 text-left text-[var(--primary)] shadow-md transition hover:-translate-y-0.5 hover:bg-[var(--primary)]/10 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--ring)]"
-                }
-              >
-                <Printer size={28} aria-hidden className="shrink-0" />
-                <span className="flex flex-col">
-                  <span className="text-[17px] font-bold leading-tight">
-                    {f.tipo === "aluno" ? "Folha do aluno" : "Folha do professor"}
+            {(["aluno", "professor"] as const).map((tipo) => {
+              const f = folhas.find((x) => x.tipo === tipo);
+              const base =
+                "flex min-w-[220px] flex-1 items-center gap-3 rounded-xl px-5 py-4 text-left shadow-md transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--ring)]";
+              const titulo = tipo === "aluno" ? "Folha do aluno" : "Folha do professor";
+              if (!f) {
+                // A folha do aluno nunca vai sozinha: se o gabarito não veio, o botão avisa em vez de sumir.
+                return (
+                  <div
+                    key={tipo}
+                    className={`${base} cursor-not-allowed border-2 border-dashed border-[var(--primary)]/40 text-[var(--muted-foreground)] shadow-none`}
+                  >
+                    <Printer size={28} aria-hidden className="shrink-0 opacity-50" />
+                    <span className="flex flex-col">
+                      <span className="text-[17px] font-bold leading-tight">{titulo}</span>
+                      <span className="text-[12.5px] font-medium">
+                        Não veio nesta resposta. Peça: &ldquo;inclua a folha do professor com gabarito&rdquo;
+                      </span>
+                    </span>
+                  </div>
+                );
+              }
+              return (
+                <button
+                  key={tipo}
+                  type="button"
+                  onClick={() => abrirImpressao(f)}
+                  className={
+                    tipo === "aluno"
+                      ? `${base} bg-[var(--primary)] text-[var(--primary-foreground)] hover:-translate-y-0.5 hover:shadow-lg`
+                      : `${base} border-2 border-[var(--primary)] bg-[var(--background)] text-[var(--primary)] hover:-translate-y-0.5 hover:bg-[var(--primary)]/10 hover:shadow-lg`
+                  }
+                >
+                  <Printer size={28} aria-hidden className="shrink-0" />
+                  <span className="flex flex-col">
+                    <span className="text-[17px] font-bold leading-tight">{titulo}</span>
+                    <span className="text-[12.5px] font-medium opacity-85">
+                      {tipo === "aluno" ? "Para entregar à turma, sem gabarito" : "Com gabarito e resolução"}
+                    </span>
                   </span>
-                  <span className="text-[12.5px] font-medium opacity-85">
-                    {f.tipo === "aluno" ? "Para entregar à turma, sem gabarito" : "Com gabarito e resolução"}
-                  </span>
-                </span>
-              </button>
-            ))}
+                </button>
+              );
+            })}
             <button
               type="button"
               onClick={() => abrirImpressao(respostaInteira(content))}
-              className={
-                folhas.length > 0
-                  ? "self-center rounded-lg px-3 py-2 text-[13px] font-medium text-[var(--muted-foreground)] underline underline-offset-2 transition hover:text-[var(--foreground)]"
-                  : "flex min-w-[220px] flex-1 items-center gap-3 rounded-xl bg-[var(--primary)] px-5 py-4 text-left text-[17px] font-bold text-[var(--primary-foreground)] shadow-md transition hover:-translate-y-0.5 hover:shadow-lg"
-              }
+              className="self-center rounded-lg px-3 py-2 text-[13px] font-medium text-[var(--muted-foreground)] underline underline-offset-2 transition hover:text-[var(--foreground)]"
             >
-              {folhas.length === 0 && <Printer size={28} aria-hidden className="shrink-0" />}
-              {folhas.length > 0 ? "Imprimir tudo" : "Imprimir esta resposta"}
+              Imprimir tudo
             </button>
           </div>
         </div>

@@ -1640,7 +1640,7 @@ export const UserMessage = memo(function UserMessage({
           </div>
         ) : null}
         {editing ? (
-          <div className="w-[min(620px,75vw)] rounded-2xl border border-[var(--primary)]/40 bg-[var(--secondary)] px-3 py-2.5 text-[14px] leading-relaxed text-[var(--foreground)] shadow-sm">
+          <div className="w-[min(620px,75vw)] rounded-2xl border border-[var(--primary)]/40 bg-[var(--secondary)] px-3 py-2.5 text-[17px] leading-relaxed text-[var(--foreground)] shadow-sm">
             <textarea
               autoFocus
               value={draft}
@@ -1661,7 +1661,7 @@ export const UserMessage = memo(function UserMessage({
               onCompositionStart={onCompositionStart}
               onCompositionEnd={onCompositionEnd}
               rows={Math.min(8, Math.max(2, draft.split("\n").length))}
-              className="w-full resize-none border-0 bg-transparent text-[14px] leading-relaxed text-[var(--foreground)] outline-none focus:outline-none"
+              className="w-full resize-none border-0 bg-transparent text-[17px] leading-relaxed text-[var(--foreground)] outline-none focus:outline-none"
             />
             <div className="mt-1 flex items-center justify-between gap-2">
               <span className="text-[10.5px] text-[var(--muted-foreground)]/80">
@@ -1691,7 +1691,7 @@ export const UserMessage = memo(function UserMessage({
         ) : (
           <div
             data-turn-bubble="true"
-            className="rounded-2xl bg-[var(--secondary)] px-4 py-2.5 text-[14px] leading-relaxed text-[var(--foreground)] shadow-sm"
+            className="rounded-2xl bg-[var(--secondary)] px-5 py-3 text-[17.5px] leading-relaxed text-[var(--foreground)] shadow-sm"
           >
             {snap?.readingSelection ? (
               <ReadingPassageQuote

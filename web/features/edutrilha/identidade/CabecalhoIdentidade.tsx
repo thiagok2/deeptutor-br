@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 import { fetchAuthStatus } from "@/lib/auth";
+import { EduTrilhaMark } from "../brand/EduTrilhaMark";
 import { ROTULO_PERFIL, useFicha } from "./useFicha";
 
 /**
@@ -27,12 +28,15 @@ export function CabecalhoIdentidade() {
   const escolas = (ficha?.ficha?.escolas ?? []).map((e) => e.nome).filter(Boolean).join(" / ");
   const partes = [quem.nome, ROTULO_PERFIL[quem.perfil] ?? "Docente", escolas].filter(Boolean);
   return (
-    <div className="relative flex items-center justify-end px-4 pt-1.5 text-[12px] text-[var(--muted-foreground)]">
+    <div className="relative flex min-h-[44px] items-center justify-end px-4 text-[12px] text-[var(--muted-foreground)]">
       <span
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-1 -translate-x-1/2 select-none text-[13px] font-semibold uppercase tracking-[0.32em] text-[#1e3a8a] dark:text-[#93b4ff]"
+        className="pointer-events-none absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 select-none items-center gap-2.5"
       >
-        EduTrilha
+        <EduTrilhaMark size={30} className="drop-shadow-sm" />
+        <span className="text-[22px] font-black uppercase leading-none tracking-[0.22em] text-[#1e3a8a] dark:text-[#93b4ff]">
+          EduTrilha
+        </span>
       </span>
       <Link
         href="/ficha"
