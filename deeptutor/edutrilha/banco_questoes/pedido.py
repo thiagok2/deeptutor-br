@@ -14,12 +14,26 @@ from typing import Any
 
 logger = logging.getLogger(__name__)
 
-PEDIDO = re.compile(
-    r"(produz|cri[aeo]|mont[aeo]|faz\b|fa[çc]a|fazer|ger[ae]|prepar|elabor|d[êe]-me|me d[aáeê]|quero|preciso|sugir|traga|manda|pode (fazer|criar|montar|gerar))",
+# Reconhecer o pedido por INTENÇÃO, não por frase: o professor pode pedir de muitos jeitos
+# ("material de aula pronto para imprimir", "uma atividade para a turma", "tem folha para eles treinarem?",
+# "preciso de algo para reforçar D9", "monta o mini-simulado"). Basta citar o OBJETO (algo para os alunos
+# fazerem ou imprimir), a menos que a mensagem seja claramente outra coisa (explicação, registro, boas-vindas).
+OBJETO = re.compile(
+    r"(exerc[ií]cio|quest[ãa]o|quest[õo]es|simulado|\bprova|avalia[çc][ãa]o|\bteste|\btreino|treinar|\blista\b|"
+    r"atividades?\b|\btarefa|folha|\bmaterial|imprim|impress[ãa]o|caderno|apostila|\bfixa[çc][ãa]o|"
+    r"revis[ãa]o|refor[çc]|recupera[çc][ãa]o|lição|\bpraticar|dever de casa|"
+    r"plano de aula|\baula\b|oficina|sequ[êe]ncia did[aá]tica|"
+    r"exercitar|\bfixar|fixa[çc][ãa]o|resolver|\bproblemas?\b|\bitens\b|\bitem\b|mini[- ]?simulado|diagn[óo]stic|sondagem|"
+    r"desafio|\bpara (casa|amanh[ãa]|segunda|a turma|a sala|eles|elas|os alunos|as crian[çc]as)|tema de casa|"
+    r"folhinha|\bxerox|fotoc[óo]pia|\bpdf\b|\bword\b|\bdocx?\b|arquivo|baixar|"
+    r"roteiro de (aula|estudo|atividade)|\bestudo dirigido|trilha|descritor|\bD\d{1,2}\b)",
     re.I,
 )
-OBJETO = re.compile(
-    r"(exerc[ií]cio|quest[ãa]o|quest[õo]es|simulado|\bprova|avalia[çc][ãa]o|\bteste|\btreino|lista de|atividade avaliativa|folha)",
+OBJETO_FORTE = re.compile(r"(exerc[ií]cio|quest[ãa]o|quest[õo]es|simulado|\bprova|\bteste|folha|imprim|impress[ãa]o|caderno|atividades?\b|\bmaterial)", re.I)
+# Mensagens que NÃO pedem material: o modelo responde sozinho, sem caderno injetado.
+OUTRA_COISA = re.compile(
+    r"(boas-vindas|\bexplique\b|\bexplica\b|o que [ée]\b|\bpor que\b|\bregistr|pode gravar|"
+    r"como (funciona|imprimir|baixar)|\bsignifica)",
     re.I,
 )
 QUANTIDADE = re.compile(r"\b(\d{1,2})\s*(quest|exerc|itens?\b)", re.I)
@@ -37,7 +51,112 @@ _PRAZO = 600.0
 
 
 def e_pedido_de_questoes(mensagem: str) -> bool:
-    return bool(mensagem and PEDIDO.search(mensagem) and OBJETO.search(mensagem))
+    return bool(mensagem and OBJETO.search(mensagem) and not OUTRA_COISA.search(mensagem))
+
+
+# ── Roteador de intenção ─────────────────────────────────────────────────────────────────────────────
+# REGRA DE OURO: o roteador só LÊ a mensagem. Ele nunca a reescreve, resume nem troca: a pergunta do professor
+# segue intacta para a base de conhecimento (RAG) e para o modelo. O que sai daqui é um rótulo fechado e,
+# no máximo, uma dica curta anexada ao contexto. Qualquer falha: sem rótulo, tudo como antes.
+MATERIAL, BASE, PLANO, ADAPTACAO, REGISTRO, OUTRO = "MATERIAL", "BASE", "PLANO", "ADAPTACAO", "REGISTRO", "OUTRO"
+ROTULOS = (MATERIAL, BASE, PLANO, ADAPTACAO, REGISTRO, OUTRO)
+
+REGISTRO_RE = re.compile(r"(\bregistr|pode gravar|grave (isso|o registro)|anota(r)? (isso|na mem))", re.I)
+CONCEITUAL_RE = re.compile(r"(\bexplique\b|\bexplica\b|o que [ée]\b|\bpor que\b|\bsignifica|qual (a|é a) diferen[çc]a|\bhabilidade\b|\bBNCC\b|\bReCAL\b|\bSaeb\b|\bIdeb\b|matriz de refer)", re.I)
+SO_IMPRESSAO_RE = re.compile(r"(como (funciona|imprimir|baixar))", re.I)
+
+_SISTEMA_ROTEADOR = (
+    "Você só rotula a intenção de uma mensagem de um professor do 9º ano (Matemática ou Língua Portuguesa) "
+    "a um assistente de ensino. Responda com UMA palavra, exatamente uma destas:\n"
+    "MATERIAL = quer receber algo para os alunos usarem ou imprimirem (atividade, exercícios, questões, folha, treino, revisão, simulado), mesmo pedido de forma indireta ou vaga.\n"
+    "BASE = pergunta sobre currículo, habilidades, descritores, escala do Saeb, níveis, Ideb, estações ou conceitos do componente.\n"
+    "PLANO = quer planejar uma aula, oficina ou sequência.\n"
+    "ADAPTACAO = fala de um aluno específico ou de adaptar uma tarefa.\n"
+    "REGISTRO = quer registrar ou lembrar o que foi feito na oficina.\n"
+    "OUTRO = cumprimento, agradecimento, conversa ou qualquer coisa que não se encaixe.\n"
+    "Se não tiver certeza, responda OUTRO. Não explique, não reescreva a mensagem, não responda a ela."
+)
+
+_DICAS = {
+    BASE: (
+        "[ROTA DA PERGUNTA: BASE] Pergunta sobre currículo, Saeb, descritores, níveis ou conceitos. Consulte a base de "
+        "conhecimento ANTES de responder e responda a partir dela; cite habilidade, descritor ou nível. Se não achar, diga "
+        "\"não encontrei isso na base\". Mantenha a pergunta do professor como ela foi escrita."
+    ),
+    PLANO: (
+        "[ROTA DA PERGUNTA: PLANO] Planejamento de aula ou oficina. Parta do histórico e das fragilidades da estação, "
+        "use a base para habilidades e descritores, e termine com a ## Folha do aluno e a ## Folha do professor, com questões do banco."
+    ),
+    ADAPTACAO: (
+        "[ROTA DA PERGUNTA: ADAPTAÇÃO] Adaptação para um aluno. Aplique o PEI do contexto, se houver (só a parte pedagógica); "
+        "entregue a atividade individual nas duas folhas, sem nome e sem marca de adaptação."
+    ),
+    REGISTRO: (
+        "[ROTA DA PERGUNTA: REGISTRO] Registro da oficina. Mostre o rascunho no formato fixo e só grave na memória depois do \"pode gravar\"."
+    ),
+}
+
+_rotas: dict[str, tuple[float, str]] = {}
+
+
+def _pergunta_ao_modelo(mensagem: str) -> str:
+    """Rótulo fechado de um modelo, só quando as palavras não decidiram. Qualquer falha ou resposta fora da lista: OUTRO."""
+    import asyncio
+
+    async def _chamar() -> str:
+        from deeptutor.services.llm import complete
+
+        return await asyncio.wait_for(
+            complete(
+                prompt=f"Mensagem do professor:\n\"\"\"{mensagem.strip()[:600]}\"\"\"\nRótulo:",
+                system_prompt=_SISTEMA_ROTEADOR,
+                temperature=0,
+                max_tokens=6,
+                max_retries=0,
+            ),
+            timeout=8,
+        )
+
+    try:
+        resposta = asyncio.run(_chamar())  # roda numa thread de trabalho (juntar), sem loop próprio
+    except Exception:
+        logger.debug("banco_questoes: roteador indisponível; vale só a regra de palavras", exc_info=True)
+        return OUTRO
+    palavra = re.sub(r"[^A-Za-zÀ-ú]", "", (resposta.strip().split() or [""])[0]).upper().replace("Ã", "A").replace("Ç", "C")
+    return palavra if palavra in ROTULOS else OUTRO
+
+
+def rotear(mensagem: str) -> str:
+    """Rótulo de intenção da mensagem. Palavras primeiro (barato e previsível); o modelo só decide o que sobrou."""
+    texto = (mensagem or "").strip()
+    if not texto or "boas-vindas" in texto.lower():
+        return OUTRO
+    if REGISTRO_RE.search(texto):
+        return REGISTRO
+    if SO_IMPRESSAO_RE.search(texto):
+        return OUTRO
+    if CONCEITUAL_RE.search(texto) and not OBJETO_FORTE.search(texto):
+        return BASE
+    if OBJETO.search(texto):
+        return MATERIAL
+    if len(texto) < 10 or len(texto) > 600:
+        return OUTRO
+    agora = time.time()
+    guardado = _rotas.get(texto)
+    if guardado and agora - guardado[0] < _PRAZO:
+        return guardado[1]
+    rotulo = _pergunta_ao_modelo(texto)
+    _rotas[texto] = (agora, rotulo)
+    return rotulo
+
+
+def dica_de_rota(rotulo: str) -> str:
+    """Dica curta para o contexto (``""`` quando não há). Nunca altera a mensagem do professor."""
+    return _DICAS.get(rotulo, "")
+
+
+def e_pedido_de_material(mensagem: str) -> bool:
+    return rotear(mensagem) == MATERIAL
 
 
 def quantidade_pedida(mensagem: str) -> int:
@@ -80,6 +199,46 @@ def _distribuir(candidatas: list[Any], descritores: list[str], quantidade: int) 
     return escolhidas
 
 
+def _garantir_figuras(
+    escolhidas: list[Any], componente: str, ano: str, descritores: list[str], nivel_min: int, nivel_max: int, quantidade: int,
+) -> list[Any]:
+    """Mistura questões COM figura (mapa, gráfico, croqui) ao caderno, dentro do nível da estação.
+
+    Sem isto, as figuras quase nunca saíam: elas estão concentradas em poucos descritores e níveis, e a escolha
+    pelos descritores frágeis as deixava de fora. Cota: um quarto do caderno (de 2 a 6), só se o banco tiver
+    figuras no nível da estação. Troca as últimas questões sem figura; nunca sobe de nível.
+    """
+    from deeptutor.edutrilha.banco_questoes import repositorio
+
+    cota = min(max(2, quantidade // 4), 6)
+    ja = sum(1 for q in escolhidas if q.figura_svg)
+    if ja >= cota:
+        return escolhidas
+    try:
+        ids = [q.id for q in escolhidas]
+        base = dict(componente=componente, ano_avaliado=ano, nivel_min=nivel_min, nivel_max=nivel_max, excluir_ids=ids, so_figura=True)
+        # Uma só ida ao banco (cada conexão custa ~1 s com o banco remoto); a preferência pelos descritores frágeis é aqui.
+        todas = repositorio.candidatas(limite=80, **base)
+        achadas = [q for q in todas if q.descritor_codigo in descritores] + [q for q in todas if q.descritor_codigo not in descritores]
+    except Exception:
+        logger.debug("banco_questoes: sem figuras extras", exc_info=True)
+        return escolhidas
+    sementes = {q.semente_id or q.id for q in escolhidas}
+    novas: list[Any] = []
+    for q in achadas:
+        chave = q.semente_id or q.id
+        if chave in sementes or len(novas) >= cota - ja:
+            continue
+        sementes.add(chave)
+        novas.append(q)
+    if not novas:
+        return escolhidas
+    sem_figura = [q for q in escolhidas if not q.figura_svg]
+    sai = {id(q) for q in sem_figura[len(sem_figura) - len(novas):]} if len(sem_figura) >= len(novas) else set()
+    mantidas = [q for q in escolhidas if id(q) not in sai]
+    return mantidas + novas if len(mantidas) + len(novas) <= quantidade or not sai else mantidas + novas
+
+
 def montar(
     *, professor_id: str | None, turma_id: str, componente: str, faixa: str, frageis: list[str],
     mensagem: str, ano: str = "9º ano",
@@ -103,6 +262,7 @@ def montar(
         escolhidas += _distribuir(mais, [], quantidade - len(escolhidas))
     if not escolhidas:
         return ""
+    escolhidas = _garantir_figuras(escolhidas, componente, ano, descritores, nivel_min, nivel_max, quantidade)
     titulo = f"Exercícios de {'Matemática' if componente == 'MT' else 'Língua Portuguesa'}"
     try:
         if professor_id:
@@ -117,8 +277,10 @@ def montar(
     falta = quantidade - len(qs)
     return (
         "[CADERNO PRONTO DO BANCO DE QUESTÕES]\n"
-        f"O professor pediu questões. O servidor já montou, do banco compartilhado, o caderno {cid} com {len(qs)} questão(ões) "
-        f"({', '.join(cobertos)}), todas do nível da estação da turma (níveis {nivel_min} a {nivel_max}). Sua resposta é entregar ESTE caderno:\n"
+        f"O professor pediu material para a turma. O servidor já montou, do banco compartilhado, o caderno {cid} com {len(qs)} questão(ões) "
+        f"({', '.join(cobertos)}), todas do nível da estação da turma (níveis {nivel_min} a {nivel_max})"
+        + (f", escolhidas pelas fragilidades do grupo ({', '.join(descritores)})" if descritores else "")
+        + ". Sua resposta é entregar ESTE caderno, seja qual for o jeito em que o professor pediu (material, atividade, folha, treino, revisão, simulado):\n"
         "0. NÃO faça perguntas de volta (estação, foco, quantidade): turma, estação e quantidade já estão definidos pelo servidor. Entregue agora.\n"
         "1. Abra com UMA frase (estação, descritores cobertos, 'revisadas pela IA: vale uma olhada antes de aplicar').\n"
         "2. Cole as duas folhas abaixo EXATAMENTE como estão, com os títulos `## Folha do aluno` e `## Folha do professor`. "
@@ -133,7 +295,7 @@ def montar(
 def bloco_do_pedido(*, user_id: str, mensagem: str, selecao: Any, dados: Any, ficha: Any) -> str:
     """Caderno pronto para o contexto, ou ``""``. Só quando o pedido é de questões e há estação escolhida."""
     try:
-        if not e_pedido_de_questoes(mensagem) or not getattr(selecao, "tem_estacao", False) or dados is None:
+        if not getattr(selecao, "tem_estacao", False) or dados is None or not e_pedido_de_material(mensagem):
             return ""
         chave = (user_id, f"{selecao.turma_id}|{selecao.componente}|{selecao.faixa}|{mensagem.strip()}")
         agora = time.time()

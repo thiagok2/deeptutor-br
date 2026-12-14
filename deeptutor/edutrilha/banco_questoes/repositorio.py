@@ -107,7 +107,7 @@ def buscar(
 
 def candidatas(
     *, componente: str, ano_avaliado: str, descritores: list[str] | None = None, nivel_min: int | None = None, nivel_max: int | None = None,
-    excluir_ids: list[str] | None = None, limite: int = 300,
+    excluir_ids: list[str] | None = None, limite: int = 300, so_figura: bool = False,
 ) -> list[Questao]:
     """Questões para montar um caderno: de qualquer um dos descritores, até um nível, as menos usadas primeiro."""
     cond = ["componente = %s", "ano_avaliado = %s", "removido_em is null", "situacao_revisao <> 'APOSENTADO'"]
@@ -124,6 +124,8 @@ def candidatas(
     if excluir_ids:
         cond.append("not (id = any(%s))")
         args.append(list(excluir_ids))
+    if so_figura:
+        cond.append("figura_svg is not null")
     args.append(max(1, min(limite, 500)))
     with _cursor() as cur:
         cur.execute(

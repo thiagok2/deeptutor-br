@@ -110,11 +110,20 @@ def texto_do_contexto(user_id: str, selecao_bruta: dict[str, Any], mensagem: str
     if pei:
         bloco = f"{bloco}\n\n{pei}" if bloco else pei
     # Pedido de questões/exercícios/simulado: o caderno do banco já vai montado (banco_questoes/pedido.py).
+    from deeptutor.edutrilha.banco_questoes import pedido as pedido_mod
     from deeptutor.edutrilha.banco_questoes.pedido import bloco_do_pedido
 
     caderno = bloco_do_pedido(user_id=user_id, mensagem=mensagem, selecao=selecao, dados=dados, ficha=ficha)
     if caderno:
         bloco = f"{bloco}\n\n{caderno}" if bloco else caderno
+    else:
+        # Sem caderno: uma dica curta da rota da pergunta (base, plano, adaptação, registro). A mensagem não é tocada.
+        try:
+            dica = pedido_mod.dica_de_rota(pedido_mod.rotear(mensagem))
+        except Exception:
+            dica = ""
+        if dica:
+            bloco = f"{bloco}\n\n{dica}" if bloco else dica
     return bloco
 
 
