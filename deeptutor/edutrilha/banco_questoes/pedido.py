@@ -119,9 +119,10 @@ def montar(
         "[CADERNO PRONTO DO BANCO DE QUESTÕES]\n"
         f"O professor pediu questões. O servidor já montou, do banco compartilhado, o caderno {cid} com {len(qs)} questão(ões) "
         f"({', '.join(cobertos)}), todas do nível da estação da turma (níveis {nivel_min} a {nivel_max}). Sua resposta é entregar ESTE caderno:\n"
+        "0. NÃO faça perguntas de volta (estação, foco, quantidade): turma, estação e quantidade já estão definidos pelo servidor. Entregue agora.\n"
         "1. Abra com UMA frase (estação, descritores cobertos, 'revisadas pela IA: vale uma olhada antes de aplicar').\n"
         "2. Cole as duas folhas abaixo EXATAMENTE como estão, com os títulos `## Folha do aluno` e `## Folha do professor`. "
-        "Não reescreva, não troque questões, não crie outras, não apague [ID] nem as linhas [[figura:...]].\n"
+        "Não reescreva, não troque questões, não crie outras, não apague [ID] nem as linhas [[figura:...]]: cada linha [[figura:ID]] é obrigatória, sozinha numa linha, logo antes da questão dela (sem ela a figura some na impressão).\n"
         + (f"3. O banco trouxe {len(qs)} de {quantidade} pedidas; diga isso, explique que não subiu de nível para completar e ofereça gerar mais depois.\n" if falta > 0 else "")
         + "Se a mensagem do professor, lida com atenção, NÃO pedir questões prontas (dúvida conceitual, planejamento sem questões), ignore este bloco.\n"
         "Não ofereça arquivo, PDF ou link: a impressão sai pelos botões abaixo da resposta.\n\n"

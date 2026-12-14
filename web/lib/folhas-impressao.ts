@@ -8,6 +8,8 @@ export interface Folha {
   tipo: TipoFolha;
   titulo: string;
   conteudo: string;
+  /** `[ID]` das questões do banco citadas na resposta: a impressão refaz as folhas a partir deles. */
+  ids?: string[];
 }
 
 export const CHAVE_IMPRESSAO = "edutrilha:imprimir";
@@ -49,8 +51,22 @@ function lerTitulo(linha: string, indice: number): Titulo | null {
   return { indice, nivel, tipo: aluno ? "aluno" : "professor", texto };
 }
 
+const ID_DO_BANCO = /\[([A-Z][A-Za-z0-9]*(?:-[A-Za-z0-9]+)+)\]/g;
+
+/** `[ID]` de questões do banco (ex.: MT9-5A26F4, T-LP9-8CAC4E-3) na ordem em que aparecem, sem repetir. */
+export function idsDoBanco(markdown: string): string[] {
+  const ids: string[] = [];
+  for (const m of markdown.matchAll(ID_DO_BANCO)) if (!ids.includes(m[1])) ids.push(m[1]);
+  return ids;
+}
+
 /** Folhas encontradas na resposta (0, 1 ou 2). Cada uma vai do título até o próximo título de nível igual ou superior. */
 export function extrairFolhas(markdown: string): Folha[] {
+  const ids = idsDoBanco(markdown);
+  return extrairFolhasSemIds(markdown).map((f) => (ids.length > 0 ? { ...f, ids } : f));
+}
+
+function extrairFolhasSemIds(markdown: string): Folha[] {
   const linhas = markdown.split("\n");
   const folhas: Folha[] = [];
   for (let i = 0; i < linhas.length; i += 1) {

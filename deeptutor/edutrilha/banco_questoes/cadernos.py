@@ -90,8 +90,8 @@ def _item(n: int, q: Questao) -> list[str]:
 
 def folhas(titulo: str, caderno_id: str, questoes: list[Questao]) -> str:
     """Markdown com as duas folhas; os títulos são os que a impressão reconhece."""
-    aluno = ["## Folha do aluno", f"**{titulo}**", f"*Caderno {caderno_id}. Nome: ________________  Turma: ______  Data: ___/___/_____*", ""]
-    prof = ["## Folha do professor", f"**{titulo}**", f"*Caderno {caderno_id}*", "", "**Gabarito:** " + " · ".join(f"{n}) {q.gabarito}" for n, q in enumerate(questoes, 1)), ""]
+    aluno = ["## Folha do aluno", f"**{titulo}**", (f"*Caderno {caderno_id}. " if caderno_id else "*") + "Nome: ________________  Turma: ______  Data: ___/___/_____*", ""]
+    prof = ["## Folha do professor", f"**{titulo}**", (f"*Caderno {caderno_id}*" if caderno_id else ""), "", "**Gabarito:** " + " · ".join(f"{n}) {q.gabarito}" for n, q in enumerate(questoes, 1)), ""]
     for n, q in enumerate(questoes, 1):
         aluno += _item(n, q)
         prof.append(f"**{n}. [{q.id}]** {q.descritor_codigo} · nível {q.nivel} · {q.bloom}")

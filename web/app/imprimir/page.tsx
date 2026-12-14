@@ -4,7 +4,7 @@
 import { useEffect, useState } from "react";
 
 import MarkdownRenderer from "@/components/common/MarkdownRenderer";
-import { apiUrl, requestBlob } from "@/lib/api";
+import { apiUrl, requestBlob, requestJson } from "@/lib/api";
 import { fetchAuthStatus } from "@/lib/auth";
 import { ROTULO_PERFIL } from "@/features/edutrilha/identidade/useFicha";
 import { CHAVE_IMPRESSAO, partirEmFiguras, type Folha } from "@/lib/folhas-impressao";
@@ -57,13 +57,37 @@ export default function ImprimirPage() {
   }, []);
 
   useEffect(() => {
+    let lida: Folha | null = null;
     try {
       const bruto = localStorage.getItem(CHAVE_IMPRESSAO);
-      if (bruto) setFolha(JSON.parse(bruto) as Folha);
-      else setVazio(true);
+      if (bruto) lida = JSON.parse(bruto) as Folha;
     } catch {
-      setVazio(true);
+      lida = null;
     }
+    if (!lida) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setVazio(true);
+      return;
+    }
+    setFolha(lida);
+    // Segurança dupla: se a resposta cita questões do banco, a folha é refeita do banco (com [ID], descritor,
+    // nível, Bloom, gabarito e figuras), mesmo que o modelo tenha encurtado. Qualquer falha: fica o texto da resposta.
+    const { tipo, ids } = lida;
+    if ((tipo !== "aluno" && tipo !== "professor") || !ids || ids.length === 0) return;
+    let vivo = true;
+    const titulo = encodeURIComponent(lida.titulo.replace(/^folha (do|da) (aluno|professor)a?\s*[-–:]?\s*/i, "").slice(0, 80) || "Questões");
+    void requestJson<{ disponivel?: boolean; encontrados?: number; aluno?: string; professor?: string }>(
+      apiUrl(`/api/edutrilha/contexto/folhas-do-banco?ids=${encodeURIComponent(ids.join(","))}&titulo=${titulo}`),
+    )
+      .then((d) => {
+        if (!vivo || !d || !d.disponivel || d.encontrados !== ids.length) return; // tem questão fora do banco: não troca
+        const conteudo = tipo === "aluno" ? d.aluno : d.professor;
+        if (typeof conteudo === "string" && conteudo.length > 40) setFolha((f) => (f ? { ...f, conteudo, ids: undefined } : f));
+      })
+      .catch(() => undefined);
+    return () => {
+      vivo = false;
+    };
   }, []);
 
   if (vazio) return <p style={{ padding: 24 }}>Nada para imprimir. Volte à conversa e escolha a folha.</p>;

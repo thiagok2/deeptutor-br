@@ -71,6 +71,18 @@ def ver(id_: str) -> Questao | None:
     return _para_questao(linha) if linha else None
 
 
+def por_ids(ids: list[str]) -> list[Questao]:
+    """Questões pelos ids, na ordem pedida; ids que não existem ficam de fora."""
+    if not ids:
+        return []
+    with _cursor() as cur:
+        cur.execute(
+            f"select {', '.join(_COLUNAS)} from tutor.questoes where id = any(%s) and removido_em is null", (list(ids),)
+        )
+        achadas = {q.id: q for q in (_para_questao(r) for r in cur.fetchall())}
+    return [achadas[i] for i in ids if i in achadas]
+
+
 def buscar(
     *, componente: str, ano_avaliado: str, descritor_codigo: str | None = None, nivel: int | None = None,
     bloom: str | None = None, excluir_ids: list[str] | None = None, limite: int = 20,

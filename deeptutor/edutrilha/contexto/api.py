@@ -3,6 +3,7 @@
 * ``GET /estacao``  resumo do grupo da estação (sem alunos), para o widget;
 * ``GET /nomes``    nomes dos identificadores ``ALUNO_...`` que a tela encontrou numa resposta (só para a tela);
 * ``GET /figura/{questao_id}.svg``  figura (SVG validado) de uma questão do banco, para a impressão;
+* ``GET /folhas-do-banco``  folhas aluno/professor refeitas do banco pelos [ID], para a impressão;
 * ``GET /turma/{id}/pei/{codigo}``  PEI inteiro, só para o professor da turma, só para a tela (nunca vai ao modelo);
 * ``GET /turma/{id}``  página da turma: detalhes, período letivo, estações e alunos pelo nome.
 
@@ -124,6 +125,46 @@ async def figura(questao_id: str):
             "Cache-Control": "private, max-age=3600",
         },
     )
+
+
+@router.get("/folhas-do-banco")
+async def folhas_do_banco(ids: str = Query(..., max_length=2000), titulo: str = Query("Questões", max_length=80)):
+    """Folha do aluno e do professor refeitas do banco a partir dos ``[ID]`` da resposta.
+
+    Garante na impressão o que o modelo às vezes encurta: ``[ID]``, descritor, nível, Bloom, gabarito e nota.
+    Questões são compartilhadas; basta estar logado. Se algo falhar, a tela imprime o texto da resposta.
+    """
+    import asyncio
+    import re
+
+    from deeptutor.edutrilha.banco_questoes import cadernos, repositorio
+
+    pedidos = []
+    for i in ids.split(","):
+        i = i.strip()
+        if re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{2,60}", i) and i not in pedidos:
+            pedidos.append(i)
+    pedidos = pedidos[:40]
+    try:
+        achadas = await asyncio.to_thread(repositorio.por_ids, pedidos)
+    except Exception:
+        logger.warning("folhas-do-banco: banco indisponível", exc_info=False)
+        return {"disponivel": False}
+    if not achadas:
+        return {"disponivel": False}
+    texto = cadernos.folhas(titulo.strip() or "Questões", "", achadas)
+    aluno, _, prof = texto.partition("## Folha do professor")
+    def corte(md: str) -> str:  # a tela já escreve título e linha de nome; aqui só o miolo
+        linhas = [l for l in md.strip().splitlines()[1:] if not l.startswith(("**" + titulo.strip(), "*Nome", "*Caderno"))]
+        return "\n".join(linhas).strip()
+
+    return {
+        "disponivel": True,
+        "pedidos": len(pedidos),
+        "encontrados": len(achadas),
+        "aluno": corte(aluno),
+        "professor": corte("## Folha do professor" + prof),
+    }
 
 
 @router.get("/turma/{turma_id}/pei/{codigo}")
