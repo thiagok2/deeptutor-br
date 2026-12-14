@@ -93,6 +93,34 @@ def buscar(
         return [_para_questao(r) for r in cur.fetchall()]
 
 
+def candidatas(
+    *, componente: str, ano_avaliado: str, descritores: list[str] | None = None, nivel_min: int | None = None, nivel_max: int | None = None,
+    excluir_ids: list[str] | None = None, limite: int = 300,
+) -> list[Questao]:
+    """Questões para montar um caderno: de qualquer um dos descritores, até um nível, as menos usadas primeiro."""
+    cond = ["componente = %s", "ano_avaliado = %s", "removido_em is null", "situacao_revisao <> 'APOSENTADO'"]
+    args: list[Any] = [componente, ano_avaliado]
+    if descritores:
+        cond.append("descritor_codigo = any(%s)")
+        args.append(list(descritores))
+    if nivel_min is not None:
+        cond.append("nivel >= %s")
+        args.append(nivel_min)
+    if nivel_max is not None:
+        cond.append("nivel <= %s")
+        args.append(nivel_max)
+    if excluir_ids:
+        cond.append("not (id = any(%s))")
+        args.append(list(excluir_ids))
+    args.append(max(1, min(limite, 500)))
+    with _cursor() as cur:
+        cur.execute(
+            f"select {', '.join(_COLUNAS)} from tutor.questoes where {' and '.join(cond)} order by usos, random() limit %s",
+            args,
+        )
+        return [_para_questao(r) for r in cur.fetchall()]
+
+
 def variantes_de(semente_id: str) -> list[Questao]:
     with _cursor() as cur:
         cur.execute(

@@ -109,6 +109,12 @@ def texto_do_contexto(user_id: str, selecao_bruta: dict[str, Any], mensagem: str
     pei = ler_pei_dos_citados(ficha, selecao, mensagem)
     if pei:
         bloco = f"{bloco}\n\n{pei}" if bloco else pei
+    # Pedido de questões/exercícios/simulado: o caderno do banco já vai montado (banco_questoes/pedido.py).
+    from deeptutor.edutrilha.banco_questoes.pedido import bloco_do_pedido
+
+    caderno = bloco_do_pedido(user_id=user_id, mensagem=mensagem, selecao=selecao, dados=dados, ficha=ficha)
+    if caderno:
+        bloco = f"{bloco}\n\n{caderno}" if bloco else caderno
     return bloco
 
 

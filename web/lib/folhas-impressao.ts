@@ -72,7 +72,26 @@ export function extrairFolhas(markdown: string): Folha[] {
     if (conteudo.length < 40) continue;
     folhas.push({ tipo: t.tipo, titulo: t.texto, conteudo });
   }
-  return folhas;
+  return folhas.length > 0 ? folhas : folhasPeloGabarito(linhas);
+}
+
+// Resposta sem títulos de folha, mas com uma seção "Gabarito" (ou "do professor") no fim:
+// o que vem antes é a folha do aluno; a do professor leva tudo, com o gabarito.
+function folhasPeloGabarito(linhas: string[]): Folha[] {
+  const GAB = /\bgabarito\b|\b(do|para o) professor\b/i;
+  for (let i = 1; i < linhas.length; i += 1) {
+    const t = linhas[i].trim().replace(/^#{1,6}\s+/, "").replace(/\*\*/g, "").replace(/:$/, "").trim();
+    const ehTitulo = /^#{1,6}\s/.test(linhas[i].trim()) || /^\*\*[^*]+\*\*:?$/.test(linhas[i].trim());
+    if (!ehTitulo || t.length > 60 || !GAB.test(t)) continue;
+    const aluno = linhas.slice(0, i).join("\n").trim();
+    const tudo = linhas.join("\n").trim();
+    if (aluno.length < 200) return [];
+    return [
+      { tipo: "aluno", titulo: "Folha do aluno", conteudo: aluno },
+      { tipo: "professor", titulo: "Folha do professor (com gabarito)", conteudo: tudo },
+    ];
+  }
+  return [];
 }
 
 const MARCADOR_FIGURA = /\[\[figura:([A-Za-z0-9_-]+)\]\]/g;
