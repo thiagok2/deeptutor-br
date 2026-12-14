@@ -6,6 +6,7 @@ import { obterEstacoes } from "../contexto-professor";
 import { useFicha, type FichaTurma } from "./useFicha";
 
 import { anoPorExtenso } from "../contexto/modelo";
+import { useSelecao } from "../contexto/selecao";
 
 /**
  * Fork (EduTrilha): chama o professor pelo primeiro nome e sugere uma atividade para uma das
@@ -15,7 +16,10 @@ import { anoPorExtenso } from "../contexto/modelo";
 export function SaudacaoDoProfessor({ ativo = true }: { ativo?: boolean }) {
   const dados = useFicha(undefined, ativo);
   const [rodada, setRodada] = useState(0);
+  const selecao = useSelecao();
   const turmas = dados?.ficha?.turmas ?? [];
+  // Com uma turma escolhida a ideia sai de cena: o professor já decidiu.
+  if (selecao.turmaId) return null;
   if (!dados?.ficha || turmas.length === 0) return null;
 
   const primeiroNome = (dados.ficha.nome || dados.conta.nome).trim().split(/\s+/)[0];

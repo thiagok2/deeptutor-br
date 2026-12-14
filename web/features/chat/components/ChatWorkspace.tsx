@@ -889,6 +889,22 @@ export default function ChatWorkspace() {
   // In the page bar the title is the conversation crumb (it switches); in
   // place it is the old click-to-rename heading.
   const titleInBar = usePageBarOffers("instance");
+  const saudacaoNaBarra = usePageBarOffers("meta");
+  const saudacaoDaHome = (
+    <>
+      <img
+        src="/brand/black-logo.png"
+        alt=""
+        width={22}
+        height={22}
+        className="h-[22px] w-[22px] select-none opacity-50 dark:invert"
+        draggable={false}
+      />
+      <h1 className="bg-gradient-to-r from-[#1e3a8a] via-[#3b82f6] to-[#93c5fd] bg-clip-text font-serif text-[20px] font-medium leading-[1.2] tracking-[-0.01em] text-transparent opacity-75">
+        {t(welcomeGreeting)}
+      </h1>
+    </>
+  );
   const [sessionTitleSaving, setSessionTitleSaving] = useState(false);
   const [sessionTitleError, setSessionTitleError] = useState<string | null>(
     null,
@@ -2806,6 +2822,11 @@ export default function ChatWorkspace() {
                   </span>
                 ) : null}
               </PageBarSlot>
+              {!hasMessages && saudacaoNaBarra && (
+                <PageBarSlot name="meta">
+                  <div className="saudacao-home flex items-center justify-center gap-2">{saudacaoDaHome}</div>
+                </PageBarSlot>
+              )}
               <PageBarSlot name="actions" className="flex shrink-0 items-center gap-0.5">
                 <PageCustomizeButton page="chat" capabilities={visibleCapabilities} compact />
                 <HeaderActionButton
@@ -2854,23 +2875,16 @@ export default function ChatWorkspace() {
               ) : !hasMessages ? (
                 // fork (EduTrilha): rola em vez de cortar quando as turmas/estações não cabem.
                 <div className="flex w-full flex-1 min-h-0 flex-col overflow-y-auto pb-14 animate-fade-in px-6">
-                  <div className="mx-auto mt-auto w-full max-w-[960px]">
-                  <div className="flex items-center justify-center gap-4">
-                    <img
-                      src="/brand/black-logo.png"
-                      alt="EduTrilha Tutor"
-                      width={40}
-                      height={40}
-                      className="h-10 w-10 select-none dark:invert"
-                      draggable={false}
-                    />
-                    <h1 className="font-serif text-[40px] font-medium leading-[1.1] tracking-[-0.015em] text-[#1e3a8a]">
-                      {t(welcomeGreeting)}
-                    </h1>
-                  </div>
+                  {/* fork (EduTrilha): a pergunta vai para dentro da barra da página (dt-page-bar); sem a barra (celular), fica aqui no alto. */}
+                  {!saudacaoNaBarra && (
+                    <div className="mx-auto flex w-full max-w-[960px] items-center justify-center gap-2.5 pt-0">
+                      {saudacaoDaHome}
+                    </div>
+                  )}
+                  <div className="mx-auto mt-2 w-full max-w-[960px]">
                   <SaudacaoDoProfessor />
                   <ContextoDaConversa
-                    aoEscolherEstacao={(pedido) => {
+                    aoIniciar={(pedido) => {
                       shouldAutoScrollRef.current = true;
                       void handleSend(pedido);
                     }}
@@ -3047,7 +3061,6 @@ export default function ChatWorkspace() {
                   </div>
                 </div>
               ) : null}
-              <SeloDeContexto />
               <ChatComposer
                 customizable
                 composerRef={composerRef}
@@ -3193,6 +3206,7 @@ export default function ChatWorkspace() {
                 inputPlaceholder={askHint || undefined}
                 inputPlaceholderCompletion={askHint}
               />
+              <SeloDeContexto />
               {/* Starters sit between the composer and the spacer, so they ride
                 up with the composer on the empty screen and disappear the
                 moment the conversation has a first message. Picking one only

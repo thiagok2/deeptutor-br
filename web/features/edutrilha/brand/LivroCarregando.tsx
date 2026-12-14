@@ -56,7 +56,7 @@ function Pagina({
 }
 
 export function LivroCarregando({
-  className = "w-[min(32rem,88vw)]",
+  className = "w-[min(52rem,94vw)]",
 }: {
   className?: string;
 }) {

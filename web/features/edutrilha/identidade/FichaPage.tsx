@@ -1,5 +1,7 @@
 "use client";
 
+import { CarregandoPagina } from "@/features/edutrilha/brand/CarregandoPagina";
+import { PAINEL_DA_PAGINA } from "@/features/edutrilha/brand/painel";
 import Link from "next/link";
 
 import { anoPorExtenso } from "../contexto/modelo";
@@ -52,7 +54,7 @@ export function FichaPage({ userId }: { userId?: string }) {
     </Link>
   ) : null;
 
-  if (dados === undefined) return <div className="p-10 text-[13px]">Carregando…</div>;
+  if (dados === undefined) return <CarregandoPagina />;
   if (dados === null)
     return (
       <div className="mx-auto max-w-2xl px-6 py-10 text-[13px]">
@@ -64,7 +66,7 @@ export function FichaPage({ userId }: { userId?: string }) {
   const { conta, ficha } = dados;
   const perfil = conta.perfil ? (ROTULO_PERFIL[conta.perfil] ?? conta.perfil) : "";
   return (
-    <div className="h-full overflow-y-auto"><div className="mx-auto w-full max-w-2xl px-6 py-10">
+    <div className="h-full overflow-y-auto"><div className={`mx-auto max-w-2xl ${PAINEL_DA_PAGINA}`}>
       {voltar}
       <h1 className="mt-2 text-lg font-semibold">{ficha?.nome || conta.nome}</h1>
       <p className="text-[13px] text-[var(--muted-foreground)]">

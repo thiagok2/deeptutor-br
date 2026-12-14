@@ -1,5 +1,7 @@
 "use client";
 
+import { CarregandoPagina } from "@/features/edutrilha/brand/CarregandoPagina";
+import { PAINEL_DA_PAGINA } from "@/features/edutrilha/brand/painel";
 import Link from "next/link";
 import { Fragment, useEffect, useState } from "react";
 
@@ -93,18 +95,19 @@ export function TurmaPage({ turmaId }: { turmaId: string }) {
       ← Voltar à conversa
     </Link>
   );
-  if (pagina === undefined) return <div className="p-10 text-[13px]">Carregando…</div>;
+  if (pagina === undefined) return <CarregandoPagina />;
   if (pagina === null || !pagina.turma)
     return (
-      <div className="mx-auto max-w-2xl px-6 py-10 text-[13px]">
+      <div className="h-full overflow-y-auto"><div className="mx-auto max-w-2xl px-6 py-10 text-[13px]">
         {voltar}
         <p className="mt-3">Não consegui abrir esta turma agora, ou ela não é uma das suas turmas.</p>
-      </div>
+      </div></div>
     );
   const t = pagina.turma;
   const detalhes = [ETAPA[t.etapa] ?? t.etapa, t.ano, t.turno].filter(Boolean).join(" · ");
   return (
-    <div className="mx-auto max-w-3xl px-6 py-8 text-[13.5px]">
+    <div className="h-full overflow-y-auto">
+    <div className={`mx-auto max-w-3xl text-[13.5px] ${PAINEL_DA_PAGINA}`}>
       {voltar}
       <h1 className="mt-3 font-serif text-[28px] font-medium text-[#1e3a8a]">
         {t.nome}
@@ -224,6 +227,7 @@ export function TurmaPage({ turmaId }: { turmaId: string }) {
       ) : (
         <p className="mt-2 text-[var(--muted-foreground)]">Não encontrei alunos para esta turma.</p>
       )}
+    </div>
     </div>
   );
 }

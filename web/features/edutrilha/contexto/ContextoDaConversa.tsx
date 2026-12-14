@@ -22,7 +22,7 @@ const titulo = "text-[12px] font-bold uppercase tracking-wide text-[#1e3a8a]";
  * (spec contexto da conversa, R2 a R4). Nada aqui chama o modelo. Sem turmas ou fora do perfil
  * Docente, não aparece nada.
  */
-export function ContextoDaConversa({ aoEscolherEstacao }: { aoEscolherEstacao?: (pedido: string) => void } = {}) {
+export function ContextoDaConversa({ aoIniciar }: { aoIniciar?: (pedido: string) => void } = {}) {
   const ctx = useContextoDaTela();
   const selecao = useSelecao();
   const [todas, setTodas] = useState(false);
@@ -74,7 +74,6 @@ export function ContextoDaConversa({ aoEscolherEstacao }: { aoEscolherEstacao?: 
 
       {ctx.turma && ctx.estacoes.length > 0 ? (
         <div ref={estacoesRef}>
-          <p className={`mb-2 ${titulo}`}>Quer focar em uma estação de {ctx.turma.nome}? (opcional)</p>
           <div className="flex flex-wrap gap-2">
             {ctx.estacoes.map((e) => {
               const ativa = ctx.estacao?.componente === e.componente && ctx.estacao.faixa === e.faixa;
@@ -84,8 +83,8 @@ export function ContextoDaConversa({ aoEscolherEstacao }: { aoEscolherEstacao?: 
                   type="button"
                   aria-pressed={ativa}
                   onClick={() => {
+                    // Escolher só mostra os dados da estação; a conversa começa no botão "Iniciar conversa".
                     alternarEstacao(e.componente, e.faixa);
-                    if (!ativa && ctx.turma) aoEscolherEstacao?.(boasVindas(ctx.turma, e));
                   }}
                   className={`${cartao} ${ativa ? marcado : comum}`}
                 >
@@ -100,15 +99,49 @@ export function ContextoDaConversa({ aoEscolherEstacao }: { aoEscolherEstacao?: 
               );
             })}
           </div>
-          {resumo?.descritores?.length ? (
-            <ul className="mt-3 list-disc rounded-xl border border-[#1e3a8a]/10 bg-white/60 py-2 pl-7 pr-3 text-[12px] text-[var(--muted-foreground)]">
-              {resumo.descritores.slice(0, 3).map((d) => (
-                <li key={d.codigo}>
-                  {d.codigo}
-                  {d.descricao ? `: ${d.descricao}` : ""} · acerto do grupo {d.acerto_pct}%
-                </li>
-              ))}
-            </ul>
+          {ctx.estacao ? (
+            <div
+              aria-label={`Dados da estação ${ctx.estacao.nome}`}
+              className="mt-3 rounded-2xl border border-[#1e3a8a]/20 bg-white/85 p-4 shadow-md backdrop-blur-sm"
+            >
+              <div className="flex flex-wrap items-start justify-between gap-3">
+                <div>
+                  <p className={titulo}>
+                    {rotuloComponente(ctx.estacao.componente)} · {ctx.estacao.nome}
+                  </p>
+                  <p className="mt-1 text-[13px] text-[var(--foreground)]">
+                    {ctx.estacao.quantidade} alunos
+                    {resumo?.sem_resultado ? ` (${resumo.sem_resultado} sem resultado nesta rodada)` : ""}
+                    {" · "}
+                    {ctx.estacao.proxima ? `próxima estação: ${ctx.estacao.proxima}` : "estação mais avançada"}
+                  </p>
+                </div>
+                {ctx.turma ? (
+                  <button
+                    type="button"
+                    onClick={() => ctx.turma && ctx.estacao && aoIniciar?.(boasVindas(ctx.turma, ctx.estacao))}
+                    className="rounded-xl bg-[#1e3a8a] px-5 py-2.5 text-[14px] font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-[#1e40af] hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1e3a8a]"
+                  >
+                    Iniciar conversa
+                  </button>
+                ) : null}
+              </div>
+              {resumo?.descritores?.length ? (
+                <div className="mt-3">
+                  <p className="text-[12px] font-semibold text-[#1e3a8a]">Onde o grupo mais erra</p>
+                  <ul className="mt-1 list-disc pl-5 text-[12.5px] text-[var(--muted-foreground)]">
+                    {resumo.descritores.slice(0, 5).map((d) => (
+                      <li key={d.codigo}>
+                        {d.codigo}
+                        {d.descricao ? `: ${d.descricao}` : ""} · acerto do grupo {d.acerto_pct}%
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : resumo === null ? (
+                <p className="mt-3 text-[12px] text-[var(--muted-foreground)]">Carregando os dados da estação…</p>
+              ) : null}
+            </div>
           ) : null}
         </div>
       ) : null}

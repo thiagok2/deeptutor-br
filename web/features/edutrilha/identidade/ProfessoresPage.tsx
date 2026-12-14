@@ -1,5 +1,7 @@
 "use client";
 
+import { CarregandoPagina } from "@/features/edutrilha/brand/CarregandoPagina";
+import { PAINEL_DA_PAGINA } from "@/features/edutrilha/brand/painel";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 
@@ -57,7 +59,7 @@ export function ProfessoresPage() {
   const campo = "rounded-md border border-[var(--border)] bg-transparent px-2.5 py-1.5 text-[13px]";
 
   return (
-    <div className="h-full overflow-y-auto"><div className="mx-auto w-full max-w-4xl px-6 py-10">
+    <div className="h-full overflow-y-auto"><div className={`mx-auto max-w-4xl ${PAINEL_DA_PAGINA}`}>
       <h1 className="text-lg font-semibold">Professores</h1>
       <p className="mt-1 text-[12.5px] text-[var(--muted-foreground)]">Dados da integração com o EduTrilha.</p>
       <div className="mt-4 flex flex-wrap gap-2">
@@ -65,6 +67,7 @@ export function ProfessoresPage() {
         <input className={campo} placeholder="Escola" value={escola} onChange={mudar(setEscola)} aria-label="Filtrar por escola" />
         <input className={campo} placeholder="Rede" value={rede} onChange={mudar(setRede)} aria-label="Filtrar por rede" />
       </div>
+      {lista === null && !erro ? <CarregandoPagina dentro /> : null}
       {erro ? <p className="mt-4 rounded-md bg-amber-500/10 p-3 text-[13px]">{erro}</p> : null}
       {lista && !lista.integracao ? (
         <p className="mt-4 rounded-md bg-amber-500/10 p-3 text-[12.5px]">

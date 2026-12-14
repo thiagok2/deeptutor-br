@@ -1,5 +1,7 @@
 "use client";
 
+import { CarregandoPagina } from "@/features/edutrilha/brand/CarregandoPagina";
+import { PAINEL_DA_PAGINA } from "@/features/edutrilha/brand/painel";
 import { useCallback, useEffect, useState } from "react";
 
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
@@ -61,12 +63,13 @@ export function EquipePage() {
   };
 
   return (
-    <div className="h-full overflow-y-auto"><div className="mx-auto w-full max-w-3xl px-6 py-10">
+    <div className="h-full overflow-y-auto"><div className={`mx-auto max-w-3xl px-6 ${PAINEL_DA_PAGINA}`}>
       <h1 className="text-lg font-semibold text-[var(--foreground)]">Uso da equipe</h1>
       <p className="mt-1 text-[13px] text-[var(--muted-foreground)]">
         Quanto cada professor já usou do limite. Zerar libera o professor sem apagar o histórico de uso.
       </p>
       {erro ? <p className="mt-4 rounded-md bg-amber-500/10 p-3 text-[13px]">{erro}</p> : null}
+      {linhas === null && !erro ? <CarregandoPagina dentro /> : null}
       {linhas && linhas.length === 0 ? <p className="mt-6 text-[13px]">Nenhum professor com conta ainda.</p> : null}
       {linhas && linhas.length > 0 ? (
         <table className="mt-5 w-full text-left text-[13px]">

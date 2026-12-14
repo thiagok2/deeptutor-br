@@ -71,18 +71,20 @@ describe("ContextoDaConversa", () => {
     expect(lerSelecao()).toEqual({});
   });
 
-  it("escolher uma estação inicia a conversa com as boas-vindas; desmarcar ou escolher só a turma não", async () => {
+  it("escolher uma estação só mostra os dados; a conversa começa no botão Iniciar conversa", async () => {
     monta();
     const inicia = vi.fn();
-    render(<ContextoDaConversa aoEscolherEstacao={inicia} />);
+    render(<ContextoDaConversa aoIniciar={inicia} />);
     fireEvent.click(await screen.findByText("7º A"));
     expect(inicia).not.toHaveBeenCalled();
+    expect(screen.queryByText("Iniciar conversa")).toBeNull();
     fireEvent.click(await screen.findByText("Insuficiente"));
+    expect(inicia).not.toHaveBeenCalled(); // escolher não dispara
+    expect(await screen.findByLabelText(/Dados da estação Insuficiente/)).toBeTruthy();
+    fireEvent.click(screen.getByText("Iniciar conversa"));
     expect(inicia).toHaveBeenCalledTimes(1);
     expect(inicia.mock.calls[0][0]).toMatch(/boas-vindas/);
     expect(inicia.mock.calls[0][0]).toMatch(/Insuficiente/);
-    fireEvent.click(screen.getByText("Insuficiente"));
-    expect(inicia).toHaveBeenCalledTimes(1);
   });
 
   it("com estação mostra os descritores frágeis do grupo (busca só então)", async () => {
@@ -186,7 +188,7 @@ describe("Ligação no upstream", () => {
   it("o ChatWorkspace monta os widgets, o selo, os atalhos e envia só os ids (falha se um sync apagar)", async () => {
     const { readFileSync } = await import("node:fs");
     const fonte = readFileSync("features/chat/components/ChatWorkspace.tsx", "utf-8");
-    for (const marca of ["<ContextoDaConversa", "aoEscolherEstacao", "<SeloDeContexto />", "edutrilha_contexto: contextoEdu"]) {
+    for (const marca of ["<ContextoDaConversa", "aoIniciar", "<SeloDeContexto />", "edutrilha_contexto: contextoEdu"]) {
       expect(fonte).toContain(marca);
     }
   });

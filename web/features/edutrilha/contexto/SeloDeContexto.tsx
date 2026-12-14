@@ -16,7 +16,7 @@ export function SeloDeContexto() {
     estacao ? `estação ${estacao.nome}` : "",
   ].filter(Boolean);
   return (
-    <div className="mb-1.5 flex items-center justify-center">
+    <div className="mt-2 flex items-center justify-center">
       <span className="inline-flex max-w-full items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--muted)] px-3 py-1 text-[12px] text-[var(--foreground)]">
         <span className="truncate">Conversando sobre: {partes.join(" · ")}</span>
         <button
