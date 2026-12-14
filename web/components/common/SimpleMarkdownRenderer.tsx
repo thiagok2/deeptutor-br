@@ -361,6 +361,13 @@ export default function SimpleMarkdownRenderer({
         );
       }
 
+      // EduTrilha: o modelo às vezes inventa links para "arquivos" que não existem; clicar recarregaria a página.
+      // Só viram link: http(s), mailto, tel, âncora (#) e caminho absoluto do próprio app (/...).
+      const destinoValido = !!href && /^(https?:|mailto:|tel:|#|\/(?!\/))/i.test(href.trim());
+      if (!destinoValido) {
+        return <span>{children}</span>;
+      }
+
       const link = (
         <a
           href={href}

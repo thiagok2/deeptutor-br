@@ -77,8 +77,8 @@ export function pedidoDoContexto(
   const rotulo = `${{ explain: "Explicar", plan: "Planejar", practice: "Praticar" }[grupo]}: ${comp} · ${estacao.nome}`;
   const prompt = {
     explain: `Explique, para ${grupoTxt}, o que precisam dominar, com exemplos do dia a dia e uma forma de verificar se entenderam.${foco}${rumo}`,
-    plan: `Monte um plano de aula de 50 minutos para ${grupoTxt}, com início, desenvolvimento, atividade e fechamento.${foco}${rumo}`,
-    practice: `Crie 5 questões com gabarito comentado para ${grupoTxt}, de complexidade adequada à estação.${foco}${rumo}`,
+    plan: `Monte um plano de aula de 50 minutos para ${grupoTxt}, com início, desenvolvimento, atividade e fechamento. Termine com a ## Folha do aluno e a ## Folha do professor (com gabarito), prontas para imprimir.${foco}${rumo}`,
+    practice: `Crie 5 questões para ${grupoTxt}, de complexidade adequada à estação, já na ## Folha do aluno e na ## Folha do professor (gabarito comentado), prontas para imprimir.${foco}${rumo}`,
   }[grupo];
   return { label: rotulo, prompt };
 }
@@ -89,6 +89,7 @@ export function boasVindas(turma: FichaTurma, estacao: EstacaoDaTurma): string {
   return (
     `Escolhi a estação ${estacao.nome} em ${rotuloComponente(estacao.componente)} da turma ${onde}. ` +
     "Dê as boas-vindas a este trabalho: apresente a turma em poucas linhas (quantos alunos, onde estão mais fortes e onde mais erram), " +
-    "diga por onde começar e proponha o primeiro passo, terminando com uma pergunta para eu escolher o caminho."
+    "diga por onde começar e proponha o primeiro passo, terminando com uma pergunta para eu escolher o caminho. " +
+    "Meu foco é material de sala: quando eu escolher, entregue a Folha do aluno e a Folha do professor, prontas para imprimir."
   );
 }

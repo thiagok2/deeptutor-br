@@ -1,53 +1,100 @@
 /**
  * Nuvem de palavras da entrada: o que o EduTrilha Tutor sabe fazer, em tamanhos
- * diferentes (o tamanho é a ênfase). Fica nas laterais, atrás do cartão de login,
+ * diferentes (o tamanho é a ênfase). Fica só na faixa superior, atrás do cartão de login,
  * sem interação, e some em telas estreitas. Só afirma o que já existe: o banco tem
  * mais de 1.800 questões e o parceiro cobre Matemática e Língua Portuguesa do 9º ano.
  */
-// Cada palavra tem posição própria (% da tela) e uma inclinação: de propósito fora de ordem, como uma
-// nuvem de palavras. O miolo fica livre para o cartão de entrada; as palavras se espalham no alto e nas laterais.
-type Tag = { texto: string; peso: 1 | 2 | 3; x: number; y: number; giro: number; destaque?: boolean };
+// Faixa só no alto da tela: as palavras fluem em linhas (sem posição fixa, para não se sobrepor), com tamanho
+// pelo peso e uma leve inclinação. Ordem embaralhada de propósito, como uma nuvem de palavras.
+type Tag = { texto: string; peso: 1 | 2 | 3 | 4; destaque?: boolean };
 
 const TAGS: Tag[] = [
-  { texto: "Saeb", peso: 3, x: 8, y: 7, giro: -6, destaque: true },
-  { texto: "Descritores", peso: 1, x: 24, y: 3, giro: 4 },
-  { texto: "Taxonomia de Bloom", peso: 2, x: 33, y: 10, giro: -3, destaque: true },
-  { texto: "Ideb", peso: 3, x: 52, y: 4, giro: 5 },
-  { texto: "Oficinas", peso: 2, x: 63, y: 12, giro: -7 },
-  { texto: "+1.800 questões", peso: 3, x: 71, y: 5, giro: 3, destaque: true },
-  { texto: "PEI", peso: 1, x: 90, y: 9, giro: -4 },
-  { texto: "ReCAL", peso: 3, x: 3, y: 24, giro: 7 },
-  { texto: "Mini-simulado", peso: 1, x: 14, y: 33, giro: -5 },
-  { texto: "Estações do saber", peso: 2, x: 2, y: 46, giro: 4 },
-  { texto: "BNCC", peso: 1, x: 17, y: 56, giro: -8 },
-  { texto: "Matemática 9º ano", peso: 2, x: 3, y: 68, giro: -3 },
-  { texto: "Plano de aula", peso: 1, x: 15, y: 79, giro: 6 },
-  { texto: "Caderno para imprimir", peso: 2, x: 77, y: 23, giro: -4, destaque: true },
-  { texto: "Proficiência", peso: 1, x: 88, y: 33, giro: 7 },
-  { texto: "Língua Portuguesa 9º ano", peso: 2, x: 72, y: 45, giro: 3 },
-  { texto: "Gabarito comentado", peso: 1, x: 84, y: 56, giro: -6 },
-  { texto: "Adaptação por aluno", peso: 2, x: 74, y: 67, giro: 5 },
-  { texto: "Figuras e gráficos", peso: 1, x: 87, y: 78, giro: -3 },
-  { texto: "Trilhas do saber", peso: 2, x: 8, y: 88, giro: -4 },
+  { texto: "Saeb", peso: 4, destaque: true },
+  { texto: "Descritores", peso: 2 },
+  { texto: "Taxonomia de Bloom", peso: 3, destaque: true },
+  { texto: "Ideb", peso: 4 },
+  { texto: "Oficinas", peso: 3 },
+  { texto: "+1.800 questões", peso: 4, destaque: true },
+  { texto: "PEI", peso: 2 },
+  { texto: "ReCAL", peso: 4 },
+  { texto: "Mini-simulado", peso: 2 },
+  { texto: "Estações do saber", peso: 3 },
+  { texto: "BNCC", peso: 2 },
+  { texto: "Matemática", peso: 3 },
+  { texto: "Língua Portuguesa", peso: 3 },
+  { texto: "Plano de aula", peso: 2 },
+  { texto: "Caderno para imprimir", peso: 3, destaque: true },
+  { texto: "Proficiência", peso: 2 },
+  { texto: "Gabarito comentado", peso: 2 },
+  { texto: "Adaptação por aluno", peso: 3 },
+  { texto: "Figuras e gráficos", peso: 1 },
+  { texto: "Trilhas do saber", peso: 3 },
+  { texto: "Alfabetização", peso: 2 },
+  { texto: "Letramento", peso: 2 },
+  { texto: "Numeramento", peso: 1 },
+  { texto: "Interpretação de texto", peso: 2 },
+  { texto: "Leitura e escrita", peso: 1 },
+  { texto: "Resolução de problemas", peso: 2 },
+  { texto: "Aprendizagem", peso: 3 },
+  { texto: "Avaliação diagnóstica", peso: 2 },
+  { texto: "Avaliação formativa", peso: 1 },
+  { texto: "Simulado", peso: 3 },
+  { texto: "Sequência didática", peso: 2 },
+  { texto: "Habilidades", peso: 2 },
+  { texto: "Competências", peso: 2 },
+  { texto: "Currículo de Alagoas", peso: 2 },
+  { texto: "Alagoas", peso: 3, destaque: true },
+  { texto: "Professor", peso: 3 },
+  { texto: "Turma", peso: 2 },
+  { texto: "Sala de aula", peso: 1 },
+  { texto: "Recomposição das aprendizagens", peso: 1 },
+  { texto: "Reforço escolar", peso: 1 },
+  { texto: "Intervenção pedagógica", peso: 1 },
+  { texto: "Inclusão", peso: 2 },
+  { texto: "Acessibilidade", peso: 1 },
+  { texto: "Educação básica", peso: 2 },
+  { texto: "Ensino Fundamental", peso: 2 },
+  { texto: "9º ano", peso: 3 },
+  { texto: "Insuficiente", peso: 1 },
+  { texto: "Básico", peso: 1 },
+  { texto: "Proficiente", peso: 1 },
+  { texto: "Avançado", peso: 1 },
+  { texto: "Frações", peso: 1 },
+  { texto: "Porcentagem", peso: 1 },
+  { texto: "Geometria", peso: 1 },
+  { texto: "Álgebra", peso: 1 },
+  { texto: "Gêneros textuais", peso: 1 },
+  { texto: "Inferência", peso: 1 },
+  { texto: "Coesão e coerência", peso: 1 },
+  { texto: "Folha do aluno", peso: 2 },
+  { texto: "Folha do professor", peso: 2 },
+  { texto: "Planejamento", peso: 2 },
+  { texto: "Metas de aprendizagem", peso: 1 },
+  { texto: "Evolução da turma", peso: 1 },
+  { texto: "Rumo à próxima estação", peso: 2 },
 ];
 
 const TAMANHO: Record<Tag["peso"], string> = {
-  1: "text-[12px] px-2.5 py-0.5",
-  2: "text-[15px] px-3 py-1",
-  3: "text-[20px] px-3.5 py-1.5",
+  1: "text-[15px] px-3 py-1",
+  2: "text-[19px] px-3.5 py-1.5",
+  3: "text-[25px] px-4 py-2",
+  4: "text-[34px] px-5 py-2.5",
 };
 
 export function NuvemDeCapacidades() {
   return (
     <div aria-hidden="true" className="pointer-events-none absolute inset-0 select-none overflow-hidden">
-      {/* A opacidade fica no conjunto, para o cartão continuar sendo o foco. */}
-      <div className="absolute inset-0 hidden opacity-[0.36] md:block">
-        {TAGS.map((t, i) => (
-          <span
-            key={t.texto}
-            className="absolute"
-            style={{ left: `${t.x}%`, top: `${t.y}%`, transform: `rotate(${t.giro}deg)` }}
-          >
+      {/* Só na faixa superior; a opacidade fica no conjunto, para o cartão continuar sendo o foco. */}
+      <div
+        className="absolute inset-x-0 top-0 hidden h-[38vh] overflow-hidden opacity-[0.42] md:block"
+        style={{
+          maskImage: "linear-gradient(to bottom, black 0%, black 65%, transparent 100%)",
+          WebkitMaskImage: "linear-gradient(to bottom, black 0%, black 65%, transparent 100%)",
+        }}
+      >
+        <div className="flex flex-wrap content-start items-center justify-center gap-x-3 gap-y-2 px-6 pt-3">
+          {TAGS.map((t, i) => (
+            <span key={t.texto} className="inline-block" style={{ transform: `rotate(${((i * 5) % 9) - 4}deg)` }}>
             <span
               className={`dt-nuvem-tag inline-block whitespace-nowrap rounded-full border font-semibold tracking-tight ${TAMANHO[t.peso]} ${
                 t.destaque
@@ -58,8 +105,9 @@ export function NuvemDeCapacidades() {
             >
               {t.texto}
             </span>
-          </span>
-        ))}
+            </span>
+          ))}
+        </div>
       </div>
       {/* A sala de aula da Home, ainda mais suave, no pé da página. */}
       {/* eslint-disable-next-line @next/next/no-img-element */}

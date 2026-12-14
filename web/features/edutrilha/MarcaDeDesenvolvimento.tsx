@@ -49,7 +49,7 @@ export function SeloDeBuild() {
 export function MarcaDeDesenvolvimento() {
   if (process.env.NEXT_PUBLIC_MARCA_DESENVOLVIMENTO === "0") return null;
   return (
-    <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-[60] flex select-none items-center justify-center overflow-hidden">
+    <div aria-hidden="true" className="marca-dev pointer-events-none fixed inset-0 z-[60] flex select-none items-center justify-center overflow-hidden">
       <span className="-rotate-[20deg] whitespace-nowrap text-[clamp(20px,5vw,56px)] font-black uppercase tracking-[0.2em] text-[#1e3a8a] opacity-[0.05] dark:text-white">
         Em desenvolvimento
       </span>

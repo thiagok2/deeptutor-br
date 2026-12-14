@@ -4,35 +4,13 @@
 import { useEffect, useState } from "react";
 
 import MarkdownRenderer from "@/components/common/MarkdownRenderer";
-import { apiUrl, requestBlob, requestJson } from "@/lib/api";
+import { apiUrl, requestJson } from "@/lib/api";
+import { FiguraDaQuestao } from "@/features/edutrilha/impressao/FiguraDaQuestao";
 import { fetchAuthStatus } from "@/lib/auth";
 import { ROTULO_PERFIL } from "@/features/edutrilha/identidade/useFicha";
 import { CHAVE_IMPRESSAO, partirEmFiguras, type Folha } from "@/lib/folhas-impressao";
 
-/** Figura de uma questão do banco: busca o SVG no servidor (com a sessão) e desenha como imagem isolada. */
-function Figura({ id }: { id: string }) {
-  const [url, setUrl] = useState<string | null>(null);
-  const [erro, setErro] = useState(false);
-  useEffect(() => {
-    let objeto: string | null = null;
-    let vivo = true;
-    requestBlob(apiUrl(`/api/edutrilha/contexto/figura/${encodeURIComponent(id)}.svg`))
-      .then((b) => {
-        if (!vivo) return;
-        objeto = URL.createObjectURL(b);
-        setUrl(objeto);
-      })
-      .catch(() => vivo && setErro(true));
-    return () => {
-      vivo = false;
-      if (objeto) URL.revokeObjectURL(objeto);
-    };
-  }, [id]);
-  if (erro) return <p style={{ fontStyle: "italic" }}>[Figura da questão {id} indisponível]</p>;
-  if (!url) return <p className="nao-imprimir">Carregando figura…</p>;
-  // eslint-disable-next-line @next/next/no-img-element
-  return <img src={url} alt={`Figura da questão ${id}`} style={{ maxWidth: "100%", maxHeight: 280, margin: "8px 0", breakInside: "avoid" }} />;
-}
+const Figura = ({ id }: { id: string }) => <FiguraDaQuestao id={id} naImpressao />;
 
 export default function ImprimirPage() {
   const [folha, setFolha] = useState<Folha | null>(null);
@@ -96,21 +74,32 @@ export default function ImprimirPage() {
   return (
     <div className="folha">
     <main
-      className={`conteudo-folha ${economico ? "eco" : ""} ${economico && folha.tipo === "aluno" ? "eco-colunas" : ""}`}
-      style={{ maxWidth: economico ? "none" : 780, margin: "0 auto", padding: economico ? "10px 16px 40px" : "24px 32px 48px", background: "transparent", color: "#111" }}
+      className={`conteudo-folha ${economico ? "eco" : ""} ${economico ? "eco-colunas" : ""}`}
+      style={{ maxWidth: economico ? "none" : 780, margin: "0 auto", padding: economico ? "6px 0 40px" : "24px 32px 48px", background: "transparent", color: "#111" }}
     >
       <style>{`
-        @media print { .nao-imprimir { display: none !important; } @page { margin: 9mm 9mm 12mm; } }
+        @media print { .nao-imprimir { display: none !important; } @page { margin: 6mm 6mm 11mm; } }
+        /* a marca "em desenvolvimento" do app não vai na folha: só a marca da própria folha (sem sobrepor) */
+        .marca-dev { display: none !important; }
+        /* na tela, a margem imita a da página impressa (6mm + respiro); no papel quem manda é o @page */
+        main.conteudo-folha { padding-left: 7mm !important; padding-right: 7mm !important; }
+        @media print { main.conteudo-folha { padding-left: 0 !important; padding-right: 0 !important; } }
+        main.eco ul, main.eco ol { padding-left: 1.3em !important; margin-left: 0 !important; list-style-position: outside; }
         /* o app trava a rolagem do body: a página rola por conta própria */
         .folha { position: fixed; inset: 0; overflow-y: auto; background: #fff; }
-        @media print { .folha { position: static; overflow: visible; } }
+        @media print {
+          .folha { position: static; overflow: visible; }
+          /* o app trava html/body em 100% da altura com overflow oculto: sem isto só a 1ª página sai e o resto é cortado */
+          html, body { height: auto !important; overflow: visible !important; }
+          main.conteudo-folha { width: 100% !important; max-width: none !important; }
+        }
         /* marca-d'água e rodapé: elementos fixos se repetem em cada página impressa */
         .marca-dagua { position: fixed; inset: 0; z-index: 0; pointer-events: none; display: flex; align-items: center; justify-content: center; overflow: hidden; }
         .marca-dagua span { transform: rotate(-30deg); font-size: 110px; font-weight: 900; letter-spacing: 0.2em; color: rgba(30, 58, 138, 0.07); white-space: nowrap; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
         .rodape-impressao { position: fixed; left: 0; right: 0; bottom: 0; z-index: 2; padding: 4px 16px; font-size: 10.5px; color: #475569; border-top: 1px solid #cbd5e1; background: #fff; display: flex; justify-content: space-between; gap: 12px; }
         main.conteudo-folha { position: relative; z-index: 1; padding-bottom: 48px; }
         /* modo econômico: texto menor, espaços curtos, aluno em 2 colunas, nada de questão cortada ao meio */
-        main.eco { font-size: 12px; line-height: 1.32; }
+        main.eco { width: 100%; font-size: 12px; line-height: 1.32; }
         main.eco h1 { font-size: 16px !important; margin: 0 0 2px !important; }
         main.eco h2, main.eco h3, main.eco h4 { font-size: 13px !important; margin: 6px 0 2px !important; }
         main.eco p, main.eco ul, main.eco ol, main.eco blockquote { margin: 0 0 3px !important; padding-top: 0 !important; padding-bottom: 0 !important; }
@@ -119,8 +108,11 @@ export default function ImprimirPage() {
         main.eco img { max-height: 120px !important; margin: 2px 0 !important; }
         main.eco-colunas { column-count: 2; column-gap: 7mm; column-rule: 1px solid #e2e8f0; }
         main.eco-colunas > h1, main.eco-colunas > p:first-of-type { column-span: all; }
-        main.eco-colunas p, main.eco-colunas img, main.eco-colunas blockquote { break-inside: avoid; }
-        main.eco-colunas .prose { max-width: none !important; }
+        main.eco-colunas p, main.eco-colunas img, main.eco-colunas blockquote, main.eco-colunas li, main.eco-colunas table { break-inside: avoid; }
+        main.eco .prose, main.eco .prose > * { max-width: none !important; width: 100%; }
+        main.eco * { overflow-wrap: anywhere; }
+        main.eco img { max-width: 100% !important; }
+        main.eco-colunas h2, main.eco-colunas h3, main.eco-colunas h4 { break-after: avoid; }
       `}</style>
       <div className="marca-dagua" aria-hidden="true"><span>EDUTRILHA</span></div>
       <div className="rodape-impressao"><span>{rodape}</span><span>EduTrilha Tutor · material gerado com apoio de IA, revisar antes de usar</span></div>

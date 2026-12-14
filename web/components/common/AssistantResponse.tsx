@@ -2,6 +2,7 @@
 
 import { Fragment, memo, useMemo } from "react";
 import { Printer } from "lucide-react";
+import { FiguraDaQuestao } from "@/features/edutrilha/impressao/FiguraDaQuestao";
 
 import MarkdownRenderer from "@/components/common/MarkdownRenderer";
 import ModelThinkingCard from "@/components/common/ModelThinkingCard";
@@ -23,6 +24,7 @@ import { parseModelThinkingSegments } from "@/lib/think-segments";
 import {
   abrirImpressao,
   extrairFolhas,
+  partirEmFiguras,
   MIN_CARACTERES_PARA_IMPRIMIR,
   respostaInteira,
 } from "@/lib/folhas-impressao";
@@ -207,13 +209,20 @@ function AssistantResponseImpl({
                   disabled={isStreaming || messageId === undefined}
                 />
               ) : hasVisibleMarkdownContent(part.content) ? (
-                <MarkdownRenderer
-                  key={`text-${index}-${partIndex}`}
-                  content={part.content}
-                  variant="prose"
-                  learningTextSize={16}
-                  className="text-[var(--foreground)]"
-                />
+                // EduTrilha: as linhas [[figura:ID]] do banco de questões viram a imagem também na conversa.
+                partirEmFiguras(part.content).map((trecho, k) =>
+                  trecho.figura ? (
+                    <FiguraDaQuestao key={`fig-${index}-${partIndex}-${k}`} id={trecho.figura} />
+                  ) : hasVisibleMarkdownContent(trecho.texto) ? (
+                    <MarkdownRenderer
+                      key={`text-${index}-${partIndex}-${k}`}
+                      content={trecho.texto}
+                      variant="prose"
+                      learningTextSize={16}
+                      className="text-[var(--foreground)]"
+                    />
+                  ) : null,
+                )
               ) : null,
             )}
           </Fragment>

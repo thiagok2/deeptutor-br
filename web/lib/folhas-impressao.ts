@@ -143,5 +143,7 @@ export function abrirImpressao(folha: Folha): void {
   } catch {
     return;
   }
-  window.open("/imprimir", "_blank");
+  // Se o navegador bloquear a nova aba (pop-up), abre na própria aba: o botão nunca fica "morto".
+  const aba = window.open("/imprimir", "_blank");
+  if (!aba) window.location.assign("/imprimir");
 }
