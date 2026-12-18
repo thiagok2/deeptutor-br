@@ -16,6 +16,7 @@ Gerado por `catalogo.py`. Não editar à mão. Cada indicador tem nome, conta e 
 | Aprendizagem | Crianças alfabetizadas | 4 | 2023 a 2030 | 4 | 3 | 0 |
 | Trajetória escolar | Distorção idade-série | 12 | 2023 a 2025 | 12 | 12 | 0 |
 | Profissionais da educação | Formação e vínculo dos docentes | 108 | 2019 a 2025 | 108 | 84 | 0 |
+| Profissionais da educação | Salário e vínculos (RAIS) | 83 | 2018 a 2025 | 83 | 83 | 60 |
 | Rede e oferta | Matrículas, escolas e turmas | 122 | 2019 a 2025 | 122 | 122 | 0 |
 | Rede e oferta | Tempo integral | 80 | 2019 a 2025 | 80 | 80 | 0 |
 
@@ -40,6 +41,7 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 | Inep, Indicadores Educacionais (adequação da formação docente) | Inep, Indicadores Educacionais, AFD | Anual, 2023 a 2025 | staging.inep_formacao_docente | 5571 de 5571 | Município, UF e Brasil. |
 | Inep, Indicadores Educacionais (distorção idade-série) | Inep, Indicadores Educacionais, TDI | Anual, 2023 a 2025 | staging.inep_distorcao_municipio | 5571 de 5571 | Município, UF e Brasil. |
 | Inep, Criança Alfabetizada | Inep, Avaliação da Alfabetização (2º ano, Saeb) | 2023 a 2025; metas até 2030 | staging.inep_alfabetizacao_municipio, staging.inep_alfabetizacao_uf | 5518 de 5571 | Município: rede municipal. UF e Brasil: rede pública. |
+| RAIS e CAGED (base do NEES) | RAIS e CAGED por município e ocupação, da base soutec-dados-dev do NEES (só leitura) | Anual, 2018 a 2025 (RAIS); 2026 é cópia de 2025 e não entra | staging.rais_educacao_municipio | 5567 de 5571 | 50 ocupações da educação (grupos: professores, apoio ao estudante, pedagógico e gestão); só as publicadas em 23 indicadores. Vínculo no município do empregador. |
 | FNDE, SIOPE | FNDE, SIOPE (dados abertos, Olinda) | Anual | staging.fnde_siope_indicador, staging.fnde_siope_subfuncao | 102 de 5571 | Só 2024; os outros anos aguardam o serviço do FNDE. |
 | FNDE, VAAR do Fundeb | FNDE, portaria das condicionalidades do VAAR | Anual | staging.fnde_vaar | 5569 de 5571 | Sim ou não; participação exata no Saeb não é publicada. |
 | FNDE, VAAR do Fundeb em reais | FNDE, valores do VAAR (2023–2025 apurado, 2026 previsto) | Anual | staging.fnde_vaar_valor | 4363 de 5571 |  |
@@ -65,8 +67,8 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 | Registro Civil (IBGE) no lugar do Sinasc (DataSUS) | Em uso | Já vem por município no mesmo serviço do Censo; o último ano pode estar incompleto. |
 | Atlas do Desenvolvimento Humano (IDHM) e Gini | Não carregado | IDHM só de 2010; Gini do Censo 2022 não verificado. O relatório do TCE-AL de Maceió cita os dois. |
 | IFDM Educação (Firjan) | Não verificado | Citado no relatório do TCE-AL de Maceió; disponibilidade atual desconhecida. |
-| PNAD Contínua (IBGE) | Não carregado | Só por UF e Brasil; serviria para salário docente (meta 17) e escolaridade por renda. |
-| RAIS | Não carregado | Vínculos e salários; acesso e uso por município não verificados. |
+| PNAD Contínua (IBGE) | Não carregado | Só por UF e Brasil; serviria para escolaridade por renda. O salário docente (meta 17) vem agora da RAIS. |
+| RAIS (microdados, MTE) | Em uso, via base do NEES | 50 ocupações da educação por município, 2018 a 2025. Vínculo no município do empregador (rede estadual na capital, hipótese); o apoio operacional (merenda, limpeza, segurança) ficou de fora porque a ocupação é genérica. |
 | Painel de Monitoramento do PNE (Inep) | Sem uso | É um painel Power BI sem planilha nem API; refazemos os indicadores com as fontes acima. |
 | Indicadores oficiais do novo PNE 2026–2036 (Inep) | Não publicados até onde achei | Prazo legal ~out/2026; conferir de novo. |
 | QEdu | Recusa acesso automático | Não usado. |
@@ -441,6 +443,92 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `vinculo_pre_escola_efetivo_percentual`: Professores efetivo na rede municipal (pré escola) (%)
 - `vinculo_pre_escola_temporario_percentual`: Professores temporário na rede municipal (pré escola) (%)
 - `vinculo_pre_escola_terceirizado_percentual`: Professores terceirizado na rede municipal (pré escola) (%)
+
+**Salário e vínculos (RAIS)**
+
+- `rais_apoio_estudante_salario_25h`: Salário médio, 25 horas: apoio ao estudante (R$)
+- `rais_apoio_estudante_salario_25h_corrigido_ipca`: Salário médio, 25 horas: apoio ao estudante (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_apoio_estudante_salario_40h`: Salário médio, 40 horas: apoio ao estudante (R$)
+- `rais_apoio_estudante_salario_40h_corrigido_ipca`: Salário médio, 40 horas: apoio ao estudante (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_apoio_estudante_vinculos`: Vínculos: apoio ao estudante (vínculos)
+- `rais_cbo_131310_salario_40h`: Salário médio, 40 horas: Diretor de instituição educacional pública (R$)
+- `rais_cbo_131310_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Diretor de instituição educacional pública (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_131310_vinculos`: Vínculos: Diretor de instituição educacional pública (vínculos)
+- `rais_cbo_131320_salario_40h`: Salário médio, 40 horas: Gerente de serviços educacionais da área pública (R$)
+- `rais_cbo_131320_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Gerente de serviços educacionais da área pública (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_131320_vinculos`: Vínculos: Gerente de serviços educacionais da área pública (vínculos)
+- `rais_cbo_239405_salario_40h`: Salário médio, 40 horas: Coordenador pedagógico (R$)
+- `rais_cbo_239405_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Coordenador pedagógico (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_239405_vinculos`: Vínculos: Coordenador pedagógico (vínculos)
+- `rais_cbo_239410_salario_40h`: Salário médio, 40 horas: Orientador educacional (R$)
+- `rais_cbo_239410_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Orientador educacional (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_239410_vinculos`: Vínculos: Orientador educacional (vínculos)
+- `rais_cbo_239415_salario_40h`: Salário médio, 40 horas: Pedagogo (R$)
+- `rais_cbo_239415_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Pedagogo (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_239415_vinculos`: Vínculos: Pedagogo (vínculos)
+- `rais_cbo_239425_salario_40h`: Salário médio, 40 horas: Psicopedagogo (R$)
+- `rais_cbo_239425_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Psicopedagogo (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_239425_vinculos`: Vínculos: Psicopedagogo (vínculos)
+- `rais_cbo_239430_salario_40h`: Salário médio, 40 horas: Supervisor de ensino (R$)
+- `rais_cbo_239430_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Supervisor de ensino (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_239430_vinculos`: Vínculos: Supervisor de ensino (vínculos)
+- `rais_cbo_251505_salario_40h`: Salário médio, 40 horas: Psicólogo educacional (R$)
+- `rais_cbo_251505_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Psicólogo educacional (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_251505_vinculos`: Vínculos: Psicólogo educacional (vínculos)
+- `rais_cbo_252320_salario_40h`: Salário médio, 40 horas: Tecnólogo em secretariado escolar (R$)
+- `rais_cbo_252320_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Tecnólogo em secretariado escolar (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_252320_vinculos`: Vínculos: Tecnólogo em secretariado escolar (vínculos)
+- `rais_cbo_261205_salario_40h`: Salário médio, 40 horas: Bibliotecário (R$)
+- `rais_cbo_261205_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Bibliotecário (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_261205_vinculos`: Vínculos: Bibliotecário (vínculos)
+- `rais_cbo_261425_salario_40h`: Salário médio, 40 horas: Intérprete de língua de sinais (R$)
+- `rais_cbo_261425_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Intérprete de língua de sinais (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_261425_vinculos`: Vínculos: Intérprete de língua de sinais (vínculos)
+- `rais_cbo_331110_salario_40h`: Salário médio, 40 horas: Auxiliar de desenvolvimento infantil (R$)
+- `rais_cbo_331110_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Auxiliar de desenvolvimento infantil (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_331110_vinculos`: Vínculos: Auxiliar de desenvolvimento infantil (vínculos)
+- `rais_cbo_334110_salario_40h`: Salário médio, 40 horas: Inspetor de alunos de escola pública (R$)
+- `rais_cbo_334110_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Inspetor de alunos de escola pública (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_334110_vinculos`: Vínculos: Inspetor de alunos de escola pública (vínculos)
+- `rais_cbo_334115_salario_40h`: Salário médio, 40 horas: Monitor de transporte escolar (R$)
+- `rais_cbo_334115_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Monitor de transporte escolar (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_334115_vinculos`: Vínculos: Monitor de transporte escolar (vínculos)
+- `rais_cbo_515305_salario_40h`: Salário médio, 40 horas: Educador social (R$)
+- `rais_cbo_515305_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Educador social (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_515305_vinculos`: Vínculos: Educador social (vínculos)
+- `rais_cbo_515325_salario_40h`: Salário médio, 40 horas: Socioeducador (R$)
+- `rais_cbo_515325_salario_40h_corrigido_ipca`: Salário médio, 40 horas: Socioeducador (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_cbo_515325_vinculos`: Vínculos: Socioeducador (vínculos)
+- `rais_pedagogico_gestao_salario_25h`: Salário médio, 25 horas: pedagógico e gestão (R$)
+- `rais_pedagogico_gestao_salario_25h_corrigido_ipca`: Salário médio, 25 horas: pedagógico e gestão (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_pedagogico_gestao_salario_40h`: Salário médio, 40 horas: pedagógico e gestão (R$)
+- `rais_pedagogico_gestao_salario_40h_corrigido_ipca`: Salário médio, 40 horas: pedagógico e gestão (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_pedagogico_gestao_vinculos`: Vínculos: pedagógico e gestão (vínculos)
+- `rais_professores_especial_salario_25h`: Salário médio, 25 horas: professores de alunos com deficiência (R$)
+- `rais_professores_especial_salario_25h_corrigido_ipca`: Salário médio, 25 horas: professores de alunos com deficiência (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_professores_especial_salario_40h`: Salário médio, 40 horas: professores de alunos com deficiência (R$)
+- `rais_professores_especial_salario_40h_corrigido_ipca`: Salário médio, 40 horas: professores de alunos com deficiência (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_professores_especial_vinculos`: Vínculos: professores de alunos com deficiência (vínculos)
+- `rais_professores_fundamental_salario_25h`: Salário médio, 25 horas: professores do ensino fundamental e da eja (R$)
+- `rais_professores_fundamental_salario_25h_corrigido_ipca`: Salário médio, 25 horas: professores do ensino fundamental e da eja (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_professores_fundamental_salario_40h`: Salário médio, 40 horas: professores do ensino fundamental e da eja (R$)
+- `rais_professores_fundamental_salario_40h_corrigido_ipca`: Salário médio, 40 horas: professores do ensino fundamental e da eja (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_professores_fundamental_vinculos`: Vínculos: professores do ensino fundamental e da eja (vínculos)
+- `rais_professores_infantil_salario_25h`: Salário médio, 25 horas: professores da educação infantil (R$)
+- `rais_professores_infantil_salario_25h_corrigido_ipca`: Salário médio, 25 horas: professores da educação infantil (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_professores_infantil_salario_40h`: Salário médio, 40 horas: professores da educação infantil (R$)
+- `rais_professores_infantil_salario_40h_corrigido_ipca`: Salário médio, 40 horas: professores da educação infantil (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_professores_infantil_vinculos`: Vínculos: professores da educação infantil (vínculos)
+- `rais_professores_medio_salario_25h`: Salário médio, 25 horas: professores do ensino médio (R$)
+- `rais_professores_medio_salario_25h_corrigido_ipca`: Salário médio, 25 horas: professores do ensino médio (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_professores_medio_salario_40h`: Salário médio, 40 horas: professores do ensino médio (R$)
+- `rais_professores_medio_salario_40h_corrigido_ipca`: Salário médio, 40 horas: professores do ensino médio (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_professores_medio_vinculos`: Vínculos: professores do ensino médio (vínculos)
+- `rais_professores_salario_25h`: Salário médio, 25 horas: professores (R$)
+- `rais_professores_salario_25h_corrigido_ipca`: Salário médio, 25 horas: professores (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_professores_salario_40h`: Salário médio, 40 horas: professores (R$)
+- `rais_professores_salario_40h_corrigido_ipca`: Salário médio, 40 horas: professores (R$ de 2025, corrigido pelo IPCA) (R$)
+- `rais_professores_vinculos`: Vínculos: professores (vínculos)
 
 ### Rede e oferta
 

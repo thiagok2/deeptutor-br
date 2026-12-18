@@ -32,6 +32,7 @@ O valor do estado é o do estado (`contexto_uf`), nunca a média dos municípios
 municípios (conferidas contra a Sinopse: bate em 2019–2025).
 
 ### R3. Cada número explica a si mesmo
+Regra de exibição: o texto curto aparece na tela; quando o texto do dicionário é longo, a tela mostra só o ícone de informação e o texto inteiro abre nele. Hipóteses entram sempre rotuladas como hipótese.
 Botão de informação com nome, unidade, fonte, anos, como se calcula e cuidado, lidos de `observatorio.dicionario`. Dinheiro
 vem rotulado "R$ do ano, sem correção pela inflação" e tem um seletor para ver em R$ de 2025 (campo `_corrigido_ipca`, tarefa 8 da spec 1700, já pronto).
 
@@ -58,6 +59,7 @@ Aparecem junto do número, não só no botão de informação:
 - **Formação e distorção**: percentual de docências (não de professores) e de matrículas da rede indicada.
 - **Gasto por aluno**: ver R9. Município que não declarou ao Tesouro fica "sem dado".
 - **Percentuais de grupos pequenos** (por cor, em município pequeno): aviso de oscilação.
+- **Salário e vínculos (RAIS)**: o aviso curto fica junto do número (média da RAIS, rede pública e privada juntas; vínculos não são pessoas; o município é o do empregador, então a rede estadual tende a aparecer na capital e há prefeituras com pouca declaração; série com quebra em 2022). O texto inteiro, com as hipóteses e os números que as apoiam, fica no botão de informação (`cuidado` do dicionário). O salário de 25 h aparece ao lado do de 40 h, com "40 h × 25/40" explicado. Spec 20261218-1600.
 
 ### R9. Gasto por aluno
 Uma medida em destaque (**Tesouro, liquidado**, disponível para todos os municípios de 2019 a 2025) e as outras (Tesouro empenhado,
