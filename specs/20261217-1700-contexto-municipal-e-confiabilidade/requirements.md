@@ -28,7 +28,7 @@ agropecuária e cadastro de empresas, e qualquer dado que identifique pessoa.
 | Aprovação, reprovação e abandono por série | escola | Inep, taxas de rendimento 2025 | **viável** |
 | Participação no Saeb: atingiu 80%? (sim ou não) | rede do município | FNDE, Portaria 1.068/2026 (VAAR, condicionalidade II) | **viável:** 5.569 municípios; 155 não atingiram, nenhum em Alagoas |
 | Participação no Saeb: percentual | UF | microdados do Saeb 2023, `TS_ESCOLA` | por escola e município **não está nos arquivos abertos** (códigos mascarados) |
-| Alunos por nível de proficiência | município, rede e localização | Inep, planilha municipal do Saeb 2025 e 2021 | **viável** (achada em 17/12) |
+| Alunos por nível de proficiência | município, rede e localização | Inep, planilha municipal do Saeb 2019, 2021, 2023 e 2025 | **viável:** carregado |
 
 ### 2. Contexto do município, gasto e programas sociais
 | Tema | Exemplos | Fonte | Situação |
@@ -36,6 +36,7 @@ agropecuária e cadastro de empresas, e qualquer dado que identifique pessoa.
 | **Gasto por aluno** (prioridade) | despesa liquidada em educação ÷ matrículas da rede municipal | Tesouro, Siconfi + Censo | **viável:** 101 dos 102 de AL em 2024 |
 | Outros dados de gasto | aplicação mínima, Fundeb, professor por aluno, despesa por subfunção | FNDE, SIOPE | **viável:** 102 de AL |
 | Regras do Fundeb (VAAR) | diretor escolhido por mérito, redução de desigualdade, currículo | FNDE, mesma Portaria | **viável** |
+| **VAAR recebido** (dinheiro por resultado) | complementação por rede: apurada de 2023 a 2025, prevista para 2026 | FNDE | **viável:** carregado |
 | Despesa por função | saúde, assistência | Tesouro, Siconfi | **viável** |
 | **Programas sociais** (prioridade) | famílias no Bolsa Família e no CadÚnico, BPC, condicionalidade de educação | MDS | **viável:** 509 campos por município e mês |
 | População | total, urbana e rural, idade, cor ou raça, indígena e quilombola, densidade | IBGE, Censo 2022 | publicado por município |
@@ -67,7 +68,7 @@ Não se tenta descobrir qual escola está por trás de um código mascarado.
 ## Requisitos
 1. **Alcance:** dados de município para os 5.570 municípios do Brasil, menos o **gasto (Siconfi e SIOPE), só Alagoas nesta
    rodada**. Dados de escola: Brasil no ano mais recente e
-   Alagoas em 2023 e 2025.
+   Alagoas de 2019 a 2025.
 2. **Série:** gasto e programas sociais por ano, de 2019 ao mais recente disponível; Censo 2022 é uma foto.
 3. **Ligação:** código IBGE do município e código Inep da escola. O que não casar é contado e listado.
 4. **Origem:** cada linha diz fonte, tabela de origem, ano de referência e data da carga.
@@ -100,6 +101,8 @@ Maceió 2024: R$ 18.705, R$ 12.031 e R$ 13.692.
 - Censo 2022 descreve um momento; não explica mudança ao longo dos anos.
 
 ## Fora desta spec
+- **ICMS educacional** (política nacional, EC 108/2020; em Alagoas, índice IQEAL): investigação à parte, a partir dos
+  índices da SEFAZ e da norma estadual.
 - Calcular relações com o Ideb (fica na spec 20261217-0930, com a lista de fatores escrita antes).
 - Telas.
 

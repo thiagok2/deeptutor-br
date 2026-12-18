@@ -15,7 +15,9 @@ Em `sis2tea-backend/scripts/observatorio/contexto/`, um por fonte, todos com `DE
 | `fontes.py` | endereço, ano e data de cada arquivo, num lugar só |
 | `inep_escola.py` | rendimento, HAD, IED, ATU, DSU |
 | `inep_municipio.py` | Sinopse (vínculo), níveis do Saeb, questionário do secretário |
-| `fnde.py` | Portaria do VAAR e SIOPE |
+| `fnde.py` | Portaria do VAAR |
+| `fnde_valor.py` | VAAR em reais por rede |
+| `siope.py` | indicadores e despesa por subfunção declarados ao FNDE |
 | `tesouro.py` | Siconfi |
 | `mds.py` | Bolsa Família, CadÚnico, BPC |
 | `ibge.py` | Censo 2022 e PIB |
@@ -37,7 +39,7 @@ Uma tabela por fonte, para cada uma poder ser recarregada sozinha e cada linha d
 | `rendimento_da_instituicao` | código Inep, ano | aprovação, reprovação e abandono por etapa (Brasil no ano mais recente, AL nos anteriores) |
 | `indicadores_de_contexto_da_instituicao` | código Inep, ano | HAD, IED, ATU, DSU |
 | `contexto_municipio` | código IBGE, ano, indicador | gasto, programas sociais, IBGE, vínculo, VAAR |
-| `saeb_do_municipio` | código IBGE, ano, rede, série, componente | média e percentual de alunos por nível (2021 e 2025) |
+| `saeb_do_municipio` | código IBGE, ano, rede, série, componente | média e percentual de alunos por nível (2019 a 2025) |
 | `rede_municipio` | código IBGE, ano, pergunta | respostas do secretário |
 | `dicionario` | indicador | nome simples, unidade, fonte, como se calcula, cuidado de leitura |
 
@@ -63,6 +65,20 @@ Cada carga informa o tamanho das tabelas. As estimativas não são teto: o recor
 - **Sinal de valor estranho:** gasto por aluno abaixo da metade ou acima do dobro da mediana da UF. Sinaliza, não apaga.
 - **Programas sociais:** foto de dezembro de cada ano (ou o último mês), em número e em % da população. Média de meses
   fica fora, para não misturar mudança de regra do programa.
+
+## Campos em dinheiro (para a correção pela inflação)
+Todos estão em **reais do ano** (`ano_referencia`), sem correção. Depois entra um campo novo, já corrigido, ao lado do
+original. Cada carga nova com dinheiro acrescenta sua linha aqui.
+
+| Tabela | Campo | O que é dinheiro |
+|---|---|---|
+| `observatorio.contexto_municipio` | `valor` | só os indicadores `despesa_*`, `gasto_aluno_tesouro_liquidado`, `gasto_aluno_tesouro_empenhado`, `gasto_aluno_siope_*`, `gasto_professor_por_aluno_siope`, `vaar_valor`, `vaar_valor_previsto` |
+| `staging.tesouro_despesa_funcao` | `valor` | todas as linhas |
+| `staging.fnde_siope_subfuncao` | `empenhada`, `liquidada`, `paga` | todas as linhas |
+| `staging.fnde_siope_indicador` | `valor` | códigos 2.10, 4.1 a 4.11, 4.14, 4.15, 7.x e 8.x; os demais são percentuais |
+| `staging.fnde_vaar_valor` | `valor`, `ja_repassado` | todas as linhas |
+
+Percentuais e marcas 0 ou 1 (como `gasto_aluno_tesouro_valor_estranho`) não se corrigem.
 
 ## Fontes que pedem cuidado
 - **VAAR:** PDF de 138 páginas; lido com `pypdf`. A carga falha se não vierem 5.569 municípios e 27 UFs.
