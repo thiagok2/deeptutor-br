@@ -9,7 +9,7 @@
 - [ ] 7. **Publicar no observatorio e dicionário**, rodar duas vezes, cobertura por tabela. _Requisitos 6, 8; aceites 3 a 5._
 - [ ] 8. **Correção pela inflação:** campo novo, já calculado, sem substituir o original, para os campos em dinheiro listados no `design.md`.
 - [x] 7b. **Alfabetização (Criança Alfabetizada)** por município 2023–2025, metas 2024–2030 e UF: carregada no banco local (5.518 municípios; Maceió 39,23% / 41% / 50%).
-- [ ] 10. **Dados citados nos planos (PME e PEE):** carregar o que falta da tabela do `design.md` (seção "Dados dos planos de educação"), começando pelas lacunas de prioridade alta.
+- [ ] 10. **Dados citados nos planos (PME e PEE):** carregar o que falta da tabela do `design.md` (seção "Dados dos planos de educação"). Feito (local): população por idade simples e por faixa (0–3, 4–5, 6–14, 15–17, 18–24), matrículas por etapa e rede (Brasil, 2024) com EJA e educação especial, atendimento da creche e pré-escola, despesa sobre o PIB. Falta: adequação da formação docente (Inep), escolaridade média por cor e renda, Sinasc, MUNIC, série de matrículas de anos anteriores (uma Sinopse por ano), totais do estado.
 - [ ] 9. **Produção**, só com confirmação.
 
 ## Segunda rodada (depois desta)
