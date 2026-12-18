@@ -1,34 +1,44 @@
 # Design
 
 ## Dados
-Leitura de `observatorio.contexto_municipio`, `observatorio.contexto_uf` e `observatorio.dicionario`, que já existem.
-Nada novo a carregar. O backend só lê (o esquema `observatorio` é de leitura para a API), e o isolamento do módulo
-(`isolamento.test.ts`) continua valendo.
+Leitura de `observatorio.contexto_municipio` (11,8 milhões de linhas, 2015–2030), `contexto_uf` e `dicionario`, já em produção.
+Nada novo a carregar. O backend só lê (conexão própria somente leitura) e o isolamento do módulo (`isolamento.test.ts`, e o teste
+de que o módulo não importa `app.*`) continua valendo. A tabela é grande: toda consulta filtra por `codigo_ibge` (chave primária
+começa por ele) e pelos indicadores da aba; nunca varre a tabela.
 
-## Configuração única dos grupos
-Partir de `scripts/observatorio/contexto/segmentos.py` (já existe: área, grupo e fonte de cada indicador; o catálogo
-`conhecimento/catalogo.md` sai dele). Para a API, mover para `app/observatorio/contexto_eixos.py` e fazer o script importar de lá. Acrescentar: lista de eixos, grupos e, em cada grupo, os
-indicadores com a ordem e o tipo de gráfico (série, barras por faixa, composição).
-Exemplo de grupo: Demografia → "Crianças e jovens em idade escolar" → populacao_faixa_0_a_3_anos … 18_a_24_anos,
-nascidos_vivos (série), frequencia_escolar_* (barras por faixa). O gerador de `.md` lê o mesmo arquivo.
-Teste: todo indicador configurado existe no dicionário e tem valor para ao menos um município de AL.
+## Configuração única das seções
+Partir de `scripts/observatorio/contexto/segmentos.py` (área, grupo e fonte de cada indicador; o catálogo sai dele). Para a API,
+mover para `app/observatorio/contexto_abas.py` e fazer o script importar de lá. Acrescentar por seção: lista de indicadores
+(ordem), tipo de gráfico (série, barras por faixa, composição, número único) e o aviso do R8, quando houver.
+
+Seções por aba (grupos do catálogo, com a quantidade de indicadores):
+- **Rede e profissionais**: Matrículas, escolas e turmas (122) em blocos por etapa e rede; Tempo integral (80); Formação e vínculo dos docentes (108).
+  Muitos indicadores têm o padrão `<medida>_<etapa>_<rede>`: a configuração gera o seletor de **etapa** e de **rede** em vez de listar um a um.
+- **Demografia**: População e território (49); Escolaridade e frequência (58); Renda, pobreza e programas (23); Domicílios e deslocamento (21).
+- **Financiamento**: Despesa e gasto por aluno (13); Limites legais (2); VAAR (7).
+- **Resultados** (2ª entrega): Crianças alfabetizadas (4); Distorção idade-série (12), ao lado do Ideb e do rendimento que já existem.
+
+Teste: todo indicador configurado existe no dicionário e tem valor para ao menos um município de AL; todo indicador do catálogo cai
+em alguma seção ou numa lista explícita de "só base".
 
 ## API (somente leitura)
-- `GET /observatorio/v1/contexto/{codigo_ibge}` → eixos, grupos e indicadores do município com série; estado e Brasil
-  no mesmo formato; descrição do dicionário; `situacao` por ponto (`ok`, `sem_dado`, `suprimido`).
-- `GET /observatorio/v1/contexto/uf/{sigla}` → o mesmo, para a UF (e BR).
-Um pedido por tela, cache curto; resposta pequena (só indicadores configurados).
+- `GET /observatorio/v1/contexto/{codigo_ibge}?aba=<rede|demografia|financiamento>` → seções e indicadores da aba com série
+  por ano, estado e Brasil no mesmo formato, descrição do dicionário e `situacao` por ponto (`ok`, `sem_dado`, `suprimido`, `sem_declaracao`).
+- `GET /observatorio/v1/contexto/uf/{sigla}?aba=...` → o mesmo para a UF, com Brasil.
+Um pedido por aba, cache curto, resposta só com os indicadores configurados (nunca a tabela inteira). Sem listas de municípios ordenadas.
 
 ## Frontend
-Novas páginas em `src/observatorio/paginas/` (`Demografia.tsx`, `Financiamento.tsx`), reaproveitando `graficos.tsx` e
-`ui.tsx`. Botão de informação reaproveita o glossário atual, alimentado pelo dicionário. Gasto por aluno: componente
-próprio que mostra a medida em destaque e as outras explicadas (decisão 3).
+`Explorar.tsx` ganha navegação por abas (rotas filhas `demografia`, `financiamento`, `rede`, `resultados`; a atual vira `resultados`).
+Páginas novas em `src/observatorio/paginas/` (`Demografia.tsx`, `Financiamento.tsx`, `RedeEProfissionais.tsx`), reaproveitando
+`graficos.tsx` (`Historico`) e `ui.tsx` (`Cartao`, `Tile`, `Comparado`, `Aviso`). Botão de informação alimentado pelo dicionário
+em vez de `glossario.ts` fixo. Atalhos de seção no topo da aba (rolagem), seletor de etapa e rede na aba Rede. Gasto por aluno:
+componente próprio (R9).
 
 ## Cuidados
-- Dinheiro sempre com o rótulo de ano e "sem correção"; quando houver campo corrigido, o seletor alterna os dois.
-- Alfabetização: no município é a rede municipal, na UF a rede pública; o aviso do dicionário aparece junto.
-- Percentuais de pequenos grupos (por cor, em município pequeno) mostram aviso de oscilação.
+- Dinheiro sempre com o ano e "sem correção"; quando houver campo corrigido, o seletor alterna.
+- Os avisos do R8 ficam junto do número.
+- Peso: série de até 7 anos por indicador; carregar a aba sob demanda, não todas de uma vez.
 
 ## Testes
-Contas e regras que erram em silêncio: série com ano faltando não vira zero, comparação com estado usa contexto_uf,
-configuração só aponta para indicador existente, sem ordenação de municípios na resposta.
+Contas e regras que erram em silêncio: série com ano faltando não vira zero; comparação com estado usa `contexto_uf`; configuração só aponta
+para indicador existente; sem ordenação de municípios na resposta; resposta de uma aba cabe em poucos KB (limite no teste).
