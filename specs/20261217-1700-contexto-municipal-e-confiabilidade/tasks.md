@@ -23,8 +23,9 @@
   quando o Inep renumera (2019 muda a numeração); se o desenho das colunas mudar, a carga para. Resultado de 2024 idêntico ao
   da carga antiga (md5). Gasto por aluno do Brasil de 2019 a 2025 (mediana R$ 7,5 mil em 2019, R$ 16,2 mil em 2025).
   Banco local em 8,6 GB com a Sinopse 2025 (o contexto subiu de 0,7 para 2,3 GB: 1,3 milhão de valores por ano).
-- **Sinopse 2025:** baixada e guardada inteira na base compacta (259 tabelas, ≈460 MB) e em `fontes/sinopse`, mas o Inep mudou o desenho
-  (rede privada por categoria, 30 colunas em vez de 11); a carga de indicadores para nela de propósito. Falta mapear as colunas novas.
+- **Sinopse 2025:** o Inep refez o desenho (rede privada por categoria, 30 colunas em vez de 11, tabelas renumeradas). Leitor próprio
+  (`carregar_2025`), que confere título e colunas de cada tabela; 1,29 milhão de valores, série contínua com 2024 (Brasil: 46,0 milhões de
+  matrículas, 2,56 milhões de docentes).
 - **Falta:** SIOPE dos outros anos e do Brasil; Siconfi dos estados fora de Alagoas
   (`uf_tesouro.py` só carrega AL); entender o salto do gasto por aluno em 2022 (8,2 mil em 2021, 11,5 mil em 2022); a
   Sinopse de 2021 e 2022 traz tempo integral muito baixo em muitos municípios (checar se é pandemia ou regra do Censo);

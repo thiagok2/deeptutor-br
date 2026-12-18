@@ -7,7 +7,7 @@ Gerado por `catalogo.py`. Não editar à mão. Cada indicador tem nome, conta e 
 | Área | Grupo | Indicadores | Anos | Com valor por município | Com valor por UF e Brasil | Em dinheiro |
 |---|---|---|---|---|---|---|
 | Demografia e contexto social | Domicílios e deslocamento | 21 | 2022 | 21 | 21 | 0 |
-| Demografia e contexto social | Escolaridade e frequência da população | 58 | 2019 a 2024 | 58 | 55 | 0 |
+| Demografia e contexto social | Escolaridade e frequência da população | 58 | 2019 a 2025 | 58 | 55 | 0 |
 | Demografia e contexto social | População e território | 49 | 2015 a 2024 | 49 | 44 | 0 |
 | Demografia e contexto social | Renda, pobreza e programas sociais | 23 | 2019 a 2026 | 23 | 16 | 11 |
 | Financiamento | Complementação VAAR do Fundeb | 7 | 2023 a 2027 | 7 | 0 | 2 |
@@ -16,8 +16,8 @@ Gerado por `catalogo.py`. Não editar à mão. Cada indicador tem nome, conta e 
 | Aprendizagem | Crianças alfabetizadas | 4 | 2023 a 2030 | 4 | 3 | 0 |
 | Trajetória escolar | Distorção idade-série | 12 | 2023 a 2025 | 12 | 12 | 0 |
 | Profissionais da educação | Formação e vínculo dos docentes | 108 | 2019 a 2025 | 108 | 84 | 0 |
-| Rede e oferta | Matrículas, escolas e turmas | 122 | 2019 a 2024 | 122 | 122 | 0 |
-| Rede e oferta | Tempo integral | 80 | 2019 a 2024 | 80 | 0 | 0 |
+| Rede e oferta | Matrículas, escolas e turmas | 122 | 2019 a 2025 | 122 | 122 | 0 |
+| Rede e oferta | Tempo integral | 80 | 2019 a 2025 | 80 | 0 | 0 |
 
 Já nas telas ou só na base, fora de `contexto_municipio`:
 
@@ -36,7 +36,7 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 |---|---|---|---|---|---|
 | IBGE | IBGE, API de agregados (Censo 2022, PIB dos municípios, Registro Civil) | Censo 2022 uma vez; PIB anual até 2023; nascimentos até 2024 | staging.ibge_municipio | 5570 de 5571 | Município e UF/Brasil direto da fonte. |
 | Inep, Sinopse Estatística da Educação Básica | Inep, Sinopse do Censo Escolar 2024 (vínculo dos docentes) | Anual | staging.inep_sinopse_vinculo | 5568 de 5571 | Só 2024. |
-| Inep, Sinopse Estatística da Educação Básica (matrículas) | Inep, Sinopse do Censo Escolar (matrículas, escolas, turmas, docentes, tempo integral) | Anual, 2019 a 2024 | staging.inep_sinopse_compacta, staging.inep_sinopse_abas | 5570 de 5571 | A Sinopse inteira (165 tabelas por município) está na base compacta; o contexto traz o que alimenta indicadores. |
+| Inep, Sinopse Estatística da Educação Básica (matrículas) | Inep, Sinopse do Censo Escolar (matrículas, escolas, turmas, docentes, tempo integral) | Anual, 2019 a 2025 | staging.inep_sinopse_compacta, staging.inep_sinopse_abas | 5571 de 5571 | A Sinopse inteira (165 tabelas por município) está na base compacta; o contexto traz o que alimenta indicadores. |
 | Inep, Indicadores Educacionais (adequação da formação docente) | Inep, Indicadores Educacionais, AFD | Anual, 2023 a 2025 | staging.inep_formacao_docente | 5571 de 5571 | Município, UF e Brasil. |
 | Inep, Indicadores Educacionais (distorção idade-série) | Inep, Indicadores Educacionais, TDI | Anual, 2023 a 2025 | staging.inep_distorcao_municipio | 5571 de 5571 | Município, UF e Brasil. |
 | Inep, Criança Alfabetizada | Inep, Avaliação da Alfabetização (2º ano, Saeb) | 2023 a 2025; metas até 2030 | staging.inep_alfabetizacao_municipio, staging.inep_alfabetizacao_uf | 5518 de 5571 | Município: rede municipal. UF e Brasil: rede pública. |
@@ -58,7 +58,7 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 | Finbra, "Consultar Finbra" no site do Siconfi | Em uso (download manual, 2023 a 2025) | A página tem captcha (hCaptcha), então não automatizamos. Uma pessoa baixa um arquivo por ano (Contas Anuais, todos os municípios) e o EduTrilha carrega. |
 | SIOPE, dados abertos (Olinda do FNDE) | Parcial (2024, Alagoas) | Serviço lento ou fora do ar nos outros anos; chamadas de até 10 min. |
 | Finbra de 2019 a 2022 | Pendente (download manual) | Mesmo caminho dos arquivos de 2023 a 2025. |
-| Sinopse do Censo Escolar de outros anos | Em uso (2019 a 2024) | Inteira em staging.inep_sinopse_compacta (≈200 MB por ano); originais guardados em deeptutor-br/fontes/sinopse. Falta a de 2025 (publicada pelo Inep). |
+| Sinopse do Censo Escolar de outros anos | Em uso (2019 a 2025) | Inteira em staging.inep_sinopse_compacta (≈200 MB por ano); originais guardados em deeptutor-br/fontes/sinopse. A de 2025 tem desenho novo e leitor próprio. |
 | Microdados do Censo Escolar 2024 | Em uso só como tabela de escolas | O pacote aberto não traz matrícula nem docente por pessoa; AEE e pós-graduação docente não saem daqui. |
 | MUNIC (IBGE) | Pendente | Plano de carreira, conselhos e gestão democrática (metas 18 e 19 do PNE). Formato e acesso ainda não verificados. |
 | Registro Civil (IBGE) no lugar do Sinasc (DataSUS) | Em uso | Já vem por município no mesmo serviço do Censo; o último ano pode estar incompleto. |
