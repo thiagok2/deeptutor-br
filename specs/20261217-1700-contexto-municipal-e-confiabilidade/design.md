@@ -104,3 +104,30 @@ Dependências novas (`openpyxl`, `pypdf`) ficam num `requirements.txt` da pasta;
 ## Testes
 Só das contas e das leituras que podem errar em silêncio: parser do VAAR, supressão vira vazio, gasto por aluno,
 repetir a carga sem duplicar.
+
+## Dados dos planos de educação (PME e PEE)
+Objetivo: ter na base os dados que os municípios e o estado citam no diagnóstico, nas metas e no monitoramento dos planos,
+para apoiar a construção. Base de comparação: as 20 metas do PNE 2014–2024 (que os planos municipais copiaram) e as
+metas do PNE 2026–2036 (Lei 15.388/2026). Os indicadores oficiais por meta do novo PNE (prazo do Inep: ~out/2026) não
+foram encontrados publicados; conferir de novo antes de fechar a lista.
+
+| Tema do plano | Dado citado | Situação na base | O que falta e fonte provável |
+|---|---|---|---|
+| Demografia | população por idade, sexo, cor, rural/urbana | Censo 2022 carregado (faixas largas) | população por idade simples (0 a 3, 4 e 5, 6 a 14, 15 a 17, 18 a 24): tabela SIDRA do Censo; projeção por idade só existe por UF (IBGE) |
+| Demografia | nascimentos (demanda futura de creche) | falta | Sinasc (DataSUS), por município e ano |
+| Renda e pobreza | renda, CadÚnico, Bolsa Família, BPC, PIB | carregado | IDH-M (Atlas, só 2010) se o plano citar |
+| Metas 1 a 3 (atendimento) | matrículas por etapa e rede; taxa de atendimento | matrículas no Censo Escolar por escola; falta somar por município e dividir pela população da faixa | agregado municipal por etapa + população por idade |
+| Meta 4 (inclusão) | matrículas de educação especial, AEE, classes comuns | falta no nível município | Censo Escolar (já baixado por escola); deficiência no Censo 2022 |
+| Meta 5 (alfabetização) | crianças alfabetizadas, metas | script pronto (tarefa 7b); analfabetismo 15+ do Censo 2022 já carregado | — |
+| Meta 6 (tempo integral) | % de matrículas e escolas em tempo integral | carregado (2025) | série de anos anteriores |
+| Meta 7 (Ideb e fluxo) | Ideb, metas, aprovação, Saeb | carregado | — |
+| Meta 8 (escolaridade média) | anos de estudo 18 a 29, rural, mais pobres, negros e brancos | só níveis de instrução do Censo 2022 | tabelas SIDRA do Censo por cor e situação |
+| Meta 9 e 10 (EJA) | matrículas de EJA, EJA integrada à profissional | falta | Censo Escolar |
+| Metas 11 a 14 (técnico, superior) | matrículas, taxas | fora do alcance municipal desta rodada | Censo da Educação Superior, só se o plano pedir |
+| Metas 15 a 18 (profissionais) | formação adequada, vínculo, remuneração, plano de carreira | vínculo e indicadores ATU, DSU, ESF carregados | adequação da formação docente (Inep, grupos 1 a 5), salário médio do professor (RAIS/PNAD, só UF), plano de carreira (MUNIC, IBGE) |
+| Meta 19 (gestão democrática) | critério de escolha do diretor, conselhos | VAAR e questionário do secretário | MUNIC (IBGE) para conselhos e fórum |
+| Meta 20 (financiamento) | gasto por aluno, % da receita em MDE, Fundeb, % do PIB | despesa por função e MDE 2024; PIB | SIOPE de 2019 a 2023 e 2025 (serviço fora do ar), receita do Fundeb, % do PIB calculável (despesa ÷ PIB) |
+
+Prioridade alta (todo plano cita): população por idade simples, matrículas por etapa e atendimento, educação especial,
+EJA, formação docente adequada, % do PIB em educação. Prioridade média: Sinasc, escolaridade média por grupo, MUNIC.
+O estado precisa dos mesmos dados somados na UF (Censo via IBGE nível UF, Siconfi do ente 27), nunca a média dos municípios.

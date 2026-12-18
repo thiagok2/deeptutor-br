@@ -8,6 +8,8 @@
 - [x] 6. **Novos indicadores do Inep e secretário:** HAD, IED, ATU, DSU, vínculo, questionário. _Requisito 1._
 - [ ] 7. **Publicar no observatorio e dicionário**, rodar duas vezes, cobertura por tabela. _Requisitos 6, 8; aceites 3 a 5._
 - [ ] 8. **Correção pela inflação:** campo novo, já calculado, sem substituir o original, para os campos em dinheiro listados no `design.md`.
+- [x] 7b. **Alfabetização (Criança Alfabetizada)** por município 2023–2025, metas 2024–2030 e UF: carregada no banco local (5.518 municípios; Maceió 39,23% / 41% / 50%).
+- [ ] 10. **Dados citados nos planos (PME e PEE):** carregar o que falta da tabela do `design.md` (seção "Dados dos planos de educação"), começando pelas lacunas de prioridade alta.
 - [ ] 9. **Produção**, só com confirmação.
 
 ## Segunda rodada (depois desta)
@@ -16,6 +18,7 @@
 - **SIOPE para o Brasil**, junto com o Siconfi, para os três campos de gasto terem o mesmo alcance.
 
 ## Em aberto, sem travar as tarefas
+- **Prova de repetição completa (tarefa 7):** encerrada no SIOPE porque o serviço do FNDE leva até 10 min por chamada. Refazer `rodar_tudo.sh` duas vezes e comparar o conteúdo quando o serviço responder; aproveitar para carregar o SIOPE de 2019–2023 e 2025.
 - **SIOPE de 2019 a 2023 e 2025:** o serviço do FNDE estava fora do ar em 17/12 (só 2024 carregado). Rodar `siope.py` de novo.
 - Percentual de participação no Saeb por município: não achado nos arquivos abertos. Dá para pedir ao Inep pelo Fala.BR
   ou olhar no Sistema Saeb com a secretaria de Maceió.
