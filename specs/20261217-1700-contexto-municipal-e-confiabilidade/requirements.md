@@ -65,6 +65,10 @@ e a do Inep entra em `staging` com o nome da fonte.
 
 Não se tenta descobrir qual escola está por trás de um código mascarado.
 
+**Perfil do secretário** (sexo, escolaridade, se ligada à educação, funções já exercidas e experiência): entra para a
+análise do Brasil. Como há um por município, a resposta individual fica só no `staging` e o `observatorio` recebe totais
+por estado e do país. Idade, cor, deficiência e textos livres não entram.
+
 ## Requisitos
 1. **Alcance:** dados de município para os 5.570 municípios do Brasil, menos o **gasto (Siconfi e SIOPE), só Alagoas nesta
    rodada**. Dados de escola: Brasil no ano mais recente e

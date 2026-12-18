@@ -5,7 +5,7 @@
 - [x] 3. **Gasto:** Siconfi e SIOPE de AL, três campos, sinal de valor estranho; conferir Maceió. _Requisitos 2, 7; aceite 1._
 - [x] 4. **Programas sociais:** MDS, 2019 ao mais recente; conferir Maceió. _Requisito 2; aceite 1._
 - [x] 5. **IBGE:** Censo 2022 e PIB. _Requisitos 1, 5._
-- [ ] 6. **Novos indicadores do Inep e secretário:** HAD, IED, ATU, DSU, vínculo, questionário. _Requisito 1._
+- [x] 6. **Novos indicadores do Inep e secretário:** HAD, IED, ATU, DSU, vínculo, questionário. _Requisito 1._
 - [ ] 7. **Publicar no observatorio e dicionário**, rodar duas vezes, cobertura por tabela. _Requisitos 6, 8; aceites 3 a 5._
 - [ ] 8. **Correção pela inflação:** campo novo, já calculado, sem substituir o original, para os campos em dinheiro listados no `design.md`.
 - [ ] 9. **Produção**, só com confirmação.
@@ -28,4 +28,5 @@
   frequência acompanhada não vem em 2021 e 2022.
 - IBGE: 63 indicadores de 2022 e PIB de 2019 a 2023. Os percentuais de tempo de deslocamento somam um pouco menos de 100
   (Maceió: 98,3). Na tarefa 7, calcular programas sociais sobre a população de 2022.
+- Indicadores do Inep por escola: 2023 (AL) e 2025 (Brasil). Vínculo: Sinopse 2024, rede municipal. Questionário: 2023.
 - Gasto está em reais de cada ano, sem correção pela inflação: corrigir antes de comparar anos.

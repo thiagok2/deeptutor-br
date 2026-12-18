@@ -13,8 +13,11 @@ Em `sis2tea-backend/scripts/observatorio/contexto/`, um por fonte, todos com `DE
 |---|---|
 | `comum.py` | baixar (com cópia local e conferência de tamanho), ler zip/xlsx/csv, gravar lote |
 | `fontes.py` | endereço, ano e data de cada arquivo, num lugar só |
-| `inep_escola.py` | rendimento, HAD, IED, ATU, DSU |
-| `inep_municipio.py` | Sinopse (vínculo), níveis do Saeb, questionário do secretário |
+| `inep_escola.py` | rendimento |
+| `inep_municipio.py` | níveis do Saeb |
+| `inep_indicadores.py` | HAD, IED, ATU, DSU por escola |
+| `inep_vinculo.py` | vínculo dos professores (Sinopse) |
+| `inep_secretario.py` | questionário do secretário |
 | `fnde.py` | Portaria do VAAR |
 | `fnde_valor.py` | VAAR em reais por rede |
 | `siope.py` | indicadores e despesa por subfunção declarados ao FNDE |
@@ -40,7 +43,8 @@ Uma tabela por fonte, para cada uma poder ser recarregada sozinha e cada linha d
 | `indicadores_de_contexto_da_instituicao` | código Inep, ano | HAD, IED, ATU, DSU |
 | `contexto_municipio` | código IBGE, ano, indicador | gasto, programas sociais, IBGE, vínculo, VAAR |
 | `saeb_do_municipio` | código IBGE, ano, rede, série, componente | média e percentual de alunos por nível (2019 a 2025) |
-| `rede_municipio` | código IBGE, ano, pergunta | respostas do secretário |
+| `rede_municipio` e `rede_municipio_pergunta` | código IBGE, ano, pergunta | respostas do secretário sobre a rede |
+| `perfil_secretario` | UF ou BR, ano, pergunta, resposta | sexo, formação e experiência, somados |
 | `dicionario` | indicador | nome simples, unidade, fonte, como se calcula, cuidado de leitura |
 
 As tabelas de escola são gravadas pelo próprio script da fonte; o `staging` guarda o detalhe (todas as séries) de AL.
