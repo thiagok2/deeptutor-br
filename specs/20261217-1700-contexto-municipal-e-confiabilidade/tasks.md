@@ -3,11 +3,11 @@
 - [x] 1. **Base comum e rendimento por escola:** `comum.py`, `fontes.py`, taxas 2025 (e 2023 de AL); conferir a 27013928. _Requisitos 1, 3 a 6; aceite 2._
 - [x] 2. **Saeb e regras do Fundeb:** VAAR (com a edição do Saeb confirmada na norma) e níveis de proficiência por município. _Requisitos 1, 4, 5._
 - [x] 3. **Gasto:** Siconfi e SIOPE de AL, três campos, sinal de valor estranho; conferir Maceió. _Requisitos 2, 7; aceite 1._
-- [ ] 4. **Programas sociais:** MDS, 2019 ao mais recente; conferir Maceió. _Requisito 2; aceite 1._
+- [x] 4. **Programas sociais:** MDS, 2019 ao mais recente; conferir Maceió. _Requisito 2; aceite 1._
 - [ ] 5. **IBGE:** Censo 2022 e PIB. _Requisitos 1, 5._
 - [ ] 6. **Novos indicadores do Inep e secretário:** HAD, IED, ATU, DSU, vínculo, questionário. _Requisito 1._
 - [ ] 7. **Publicar no observatorio e dicionário**, rodar duas vezes, cobertura por tabela. _Requisitos 6, 8; aceites 3 a 5._
-- [ ] 8. **Correção pela inflação:** campo novo, já calculado, para os campos em dinheiro listados no `design.md`.
+- [ ] 8. **Correção pela inflação:** campo novo, já calculado, sem substituir o original, para os campos em dinheiro listados no `design.md`.
 - [ ] 9. **Produção**, só com confirmação.
 
 ## Segunda rodada (depois desta)
@@ -23,4 +23,7 @@
 - Sem declaração ao Tesouro em AL: 2707701 em 2020 e 2701506 em 2022.
 - Alguns municípios entregaram a declaração sem a função Educação (4 em 2019, 3 em 2021, 1 em 2020, 2022 e 2024):
   ficam sem gasto, não com zero.
+- Programas sociais: dezembro de cada ano (2026: outubro, último mês completo). Falta o percentual sobre a população (vem
+  com o IBGE, tarefa 5). Valor médio de 2020 é distorcido pelo Auxílio Emergencial (Maceió: R$ 16); não usar. A taxa de
+  frequência acompanhada não vem em 2021 e 2022.
 - Gasto está em reais de cada ano, sem correção pela inflação: corrigir antes de comparar anos.
