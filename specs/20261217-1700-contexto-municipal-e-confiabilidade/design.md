@@ -131,3 +131,34 @@ foram encontrados publicados; conferir de novo antes de fechar a lista.
 Prioridade alta (todo plano cita): população por idade simples, matrículas por etapa e atendimento, educação especial,
 EJA, formação docente adequada, % do PIB em educação. Prioridade média: Sinasc, escolaridade média por grupo, MUNIC.
 O estado precisa dos mesmos dados somados na UF (Censo via IBGE nível UF, Siconfi do ente 27), nunca a média dos municípios.
+
+### Conferência com um relatório real (TCE-AL, Radiografia da Educação Básica 2019 de Maceió)
+Único relatório com dados de Maceió achado na web (17/12/2026). Não achamos relatório de monitoramento do PME de Maceió
+pela prefeitura nem do PEE-AL (só a Lei 7.795/2016). O que o TCE-AL cita e a situação na base:
+carregado: população, renda, matrículas por etapa e rede, docentes por vínculo, horas-aula, Ideb, rendimento, MDE 25%,
+Fundeb na remuneração (SIOPE só 2024), atendimento da creche e pré-escola (metas 1).
+falta: IDHM e Gini (Atlas e IBGE), IFDM Educação (Firjan), estabelecimentos e turmas por município (Sinopse 3 e 4),
+rendimento rural e urbano por município, SIOPE de 2019 a 2023 e 2025 (serviço fora do ar), valor por aluno do Fundeb
+(cálculo "perdas do Fundeb": vagas a criar × valor por aluno).
+
+### O que planos de outras cidades e estados citam (pesquisa de 17/12/2026)
+Lidos: relatórios de monitoramento do PME de Goiânia (2025), Rio de Janeiro (2025), Maricá (2015–2025), Francisco Beltrão (2024),
+Pontal do Araguaia (2024) e dos PEE da Bahia (2025) e de Goiás (2016). Todos seguem os **indicadores oficiais das 20 metas do
+PNE 2014–2024** (1A, 1B, 2A … 20B), com dados do Inep (Censo Escolar, Saeb, Ideb), IBGE (Censo, PNAD), SIOPE e Fundeb.
+Pouco citam IDH, Gini, Sinasc ou CadÚnico (os de Maceió/TCE-AL citam IDHM e Gini). Francisco Beltrão escreve "Nenhum" nas metas
+8, 9, 12 e 13 e diz que não há dado oficial por município para parte delas: é a lacuna que o município sente.
+O Inep publica o Painel de Monitoramento do PNE só como painel Power BI (sem planilha); não há API.
+
+Situação por indicador oficial (42): **temos 18**, **parcial 11**, **faltam 13** (7 de ensino superior, fora do escopo).
+"Temos" quer dizer variável comparável, não a mesma conta oficial (1A e 1B usam PNAD/Censo; aqui matrícula ÷ população e Censo 2022).
+- Temos: 1A, 1B, 3A, 4B, 5A–C (Criança Alfabetizada), 6A, 6B, 7A–C, 8A, 8D, 9A, 11A, 15, 20A.
+- Parcial (dá para fechar com fonte já baixada ou tabela do Censo 2022): 2A e 2B (concluintes aos 14 e 16 anos), 3B (15–17 no ensino
+  médio), 4A (deficiência que frequenta escola: tabelas 10139 e 10140 do Censo), 4C (AEE: microdados do Censo Escolar),
+  10 (EJA integrada à profissional: Censo Escolar), 11B e 11C (expansão da EPT: série de matrículas), 16A e 16B (pós-graduação e
+  formação continuada: Censo Escolar, docentes), 20B (Fundeb: valor por aluno).
+- Faltam: 8B e 8C (rural e 25% mais pobres, Censo 2022 sem recorte municipal), 9B (analfabetismo funcional), 17 (salário docente,
+  só PNAD por UF), 18 (plano de carreira, MUNIC), 19 (gestão democrática, MUNIC e Saeb), 12–14 (superior).
+Fontes a acrescentar, por ordem de ganho: (1) Censo Escolar 2024 já baixado: AEE, pós-graduação docente, EJA integrada, tempo
+integral, escolas por localização; (2) indicadores do Inep por município: distorção idade-série (citada em quase todos os
+relatórios; não carregada); (3) tabelas do Censo 2022 por nível de ensino e deficiência; (4) série de matrículas de anos
+anteriores (Sinopse de cada ano); (5) MUNIC do IBGE; (6) SIOPE dos outros anos quando o serviço voltar.

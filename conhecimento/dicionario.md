@@ -25,6 +25,30 @@ Gerado por `publicar.py`. Não editar à mão. Vazio quer dizer sem dado, nunca 
 | `alfabetizacao_participacao_percentual` | Participação na avaliação de alfabetização | % | Inep, Criança Alfabetizada | 2023 a 2025 | Alunos avaliados em Língua Portuguesa. | Só 2023 e 2025. |
 | `alfabetizacao_preta` | Alfabetização de 15 anos ou mais (preta) | % | IBGE | 2022 | IBGE, Censo 2022. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
 | `alfabetizacao_total` | Alfabetização de 15 anos ou mais (total) | % | IBGE | 2022 | IBGE, Censo 2022. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `analfabetismo_taxa_18_a_24_anos_branca` | Taxa de analfabetismo, 15 anos ou mais (18 a 24 anos branca) | % | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `analfabetismo_taxa_18_a_24_anos_parda` | Taxa de analfabetismo, 15 anos ou mais (18 a 24 anos parda) | % | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `analfabetismo_taxa_18_a_24_anos_preta` | Taxa de analfabetismo, 15 anos ou mais (18 a 24 anos preta) | % | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `analfabetismo_taxa_18_a_24_anos_total` | Taxa de analfabetismo, 15 anos ou mais (18 a 24 anos total) | % | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `analfabetismo_taxa_60_anos_ou_mais_branca` | Taxa de analfabetismo, 15 anos ou mais (60 anos ou mais branca) | % | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `analfabetismo_taxa_60_anos_ou_mais_parda` | Taxa de analfabetismo, 15 anos ou mais (60 anos ou mais parda) | % | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `analfabetismo_taxa_60_anos_ou_mais_preta` | Taxa de analfabetismo, 15 anos ou mais (60 anos ou mais preta) | % | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `analfabetismo_taxa_60_anos_ou_mais_total` | Taxa de analfabetismo, 15 anos ou mais (60 anos ou mais total) | % | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `analfabetismo_taxa_total_branca` | Taxa de analfabetismo, 15 anos ou mais (total branca) | % | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `analfabetismo_taxa_total_parda` | Taxa de analfabetismo, 15 anos ou mais (total parda) | % | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `analfabetismo_taxa_total_preta` | Taxa de analfabetismo, 15 anos ou mais (total preta) | % | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `analfabetismo_taxa_total_total` | Taxa de analfabetismo, 15 anos ou mais (total total) | % | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `anos_estudo_medio_18_a_24_anos_branca` | Anos de estudo em média (18 a 24 anos branca) | anos | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. Recorte pequeno (município com poucos pretos, por exemplo) oscila muito. |
+| `anos_estudo_medio_18_a_24_anos_parda` | Anos de estudo em média (18 a 24 anos parda) | anos | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. Recorte pequeno (município com poucos pretos, por exemplo) oscila muito. |
+| `anos_estudo_medio_18_a_24_anos_preta` | Anos de estudo em média (18 a 24 anos preta) | anos | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. Recorte pequeno (município com poucos pretos, por exemplo) oscila muito. |
+| `anos_estudo_medio_18_a_24_anos_total` | Anos de estudo em média (18 a 24 anos total) | anos | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. Recorte pequeno (município com poucos pretos, por exemplo) oscila muito. |
+| `anos_estudo_medio_25_a_29_anos_branca` | Anos de estudo em média (25 a 29 anos branca) | anos | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. Recorte pequeno (município com poucos pretos, por exemplo) oscila muito. |
+| `anos_estudo_medio_25_a_29_anos_parda` | Anos de estudo em média (25 a 29 anos parda) | anos | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. Recorte pequeno (município com poucos pretos, por exemplo) oscila muito. |
+| `anos_estudo_medio_25_a_29_anos_preta` | Anos de estudo em média (25 a 29 anos preta) | anos | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. Recorte pequeno (município com poucos pretos, por exemplo) oscila muito. |
+| `anos_estudo_medio_25_a_29_anos_total` | Anos de estudo em média (25 a 29 anos total) | anos | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. Recorte pequeno (município com poucos pretos, por exemplo) oscila muito. |
+| `anos_estudo_medio_25_anos_ou_mais_branca` | Anos de estudo em média (25 anos ou mais branca) | anos | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. Recorte pequeno (município com poucos pretos, por exemplo) oscila muito. |
+| `anos_estudo_medio_25_anos_ou_mais_parda` | Anos de estudo em média (25 anos ou mais parda) | anos | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. Recorte pequeno (município com poucos pretos, por exemplo) oscila muito. |
+| `anos_estudo_medio_25_anos_ou_mais_preta` | Anos de estudo em média (25 anos ou mais preta) | anos | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. Recorte pequeno (município com poucos pretos, por exemplo) oscila muito. |
+| `anos_estudo_medio_25_anos_ou_mais_total` | Anos de estudo em média (25 anos ou mais total) | anos | IBGE | 2022 | IBGE, Censo 2022, por faixa de idade e cor ou raça. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. Recorte pequeno (município com poucos pretos, por exemplo) oscila muito. |
 | `aplicacao_mde_percentual` | Receita de impostos aplicada em ensino (mínimo 25%) | % | FNDE, SIOPE | 2024 | SIOPE. | Declarado pelo próprio município. |
 | `area_km2` | Área do município | km² | IBGE | 2022 | IBGE. |  |
 | `atendimento_creche_matriculas_percentual` | Matrículas na creche sobre a população da faixa | % | EduTrilha: contas sobre dados carregados | 2024 | Matrículas de até 3 anos (creche) ou de 4 a 5 anos (pré-escola) em 2024 ÷ população da faixa no Censo 2022. | Não é a taxa de frequência do Censo (essa está em frequencia_escolar_*). Denominador de 2022, numerador de 2024. |
@@ -115,8 +139,14 @@ Gerado por `publicar.py`. Não editar à mão. Vazio quer dizer sem dado, nunca 
 | `formacao_sem_superior_medio_total_percentual` | Docências sem formação superior (médio, rede total) | % | Inep, Indicadores Educacionais (adequação da formação docente) | 2023 a 2025 | Inep, grupo 5: docentes sem formação superior. | É percentual de docências (professor contado por turma e disciplina), não de professores. Vazio = sem docente. |
 | `frequencia_escolar_0_a_3_anos` | Frequência à escola, 0 a 3 anos | % | IBGE | 2022 | IBGE, Censo 2022. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
 | `frequencia_escolar_15_a_17_anos` | Frequência à escola, 15 a 17 anos | % | IBGE | 2022 | IBGE, Censo 2022. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `frequencia_escolar_15_a_17_anos_branca` | Frequência à escola, 15 a 17 anos branca | % | IBGE | 2022 | IBGE, Censo 2022. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `frequencia_escolar_15_a_17_anos_parda` | Frequência à escola, 15 a 17 anos parda | % | IBGE | 2022 | IBGE, Censo 2022. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `frequencia_escolar_15_a_17_anos_preta` | Frequência à escola, 15 a 17 anos preta | % | IBGE | 2022 | IBGE, Censo 2022. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
 | `frequencia_escolar_4_a_5_anos` | Frequência à escola, 4 a 5 anos | % | IBGE | 2022 | IBGE, Censo 2022. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
 | `frequencia_escolar_6_a_14_anos` | Frequência à escola, 6 a 14 anos | % | IBGE | 2022 | IBGE, Censo 2022. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `frequencia_escolar_6_a_14_anos_branca` | Frequência à escola, 6 a 14 anos branca | % | IBGE | 2022 | IBGE, Censo 2022. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `frequencia_escolar_6_a_14_anos_parda` | Frequência à escola, 6 a 14 anos parda | % | IBGE | 2022 | IBGE, Censo 2022. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `frequencia_escolar_6_a_14_anos_preta` | Frequência à escola, 6 a 14 anos preta | % | IBGE | 2022 | IBGE, Censo 2022. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
 | `fundeb_remuneracao_percentual` | Fundeb usado em remuneração (mínimo 70%) | % | FNDE, SIOPE | 2024 | SIOPE. | Declarado pelo próprio município. |
 | `gasto_aluno_siope_basica` | Investimento por aluno publicado pelo SIOPE (básica) | R$ por aluno | FNDE, SIOPE | 2024 | Como o FNDE publica. | Não comparar municípios: despesa de administração geral parece entrar na conta. R$ do próprio ano, sem correção pela inflação. |
 | `gasto_aluno_siope_fundamental` | Investimento por aluno publicado pelo SIOPE (fundamental) | R$ por aluno | FNDE, SIOPE | 2024 | Como o FNDE publica. | Não comparar municípios: despesa de administração geral parece entrar na conta. R$ do próprio ano, sem correção pela inflação. |
@@ -191,6 +221,7 @@ Gerado por `publicar.py`. Não editar à mão. Vazio quer dizer sem dado, nunca 
 | `matriculas_profissional_rural` | Matrículas em profissional (rural) | matrículas | EduTrilha: soma dos municípios; Inep, Sinopse Estatística da Educação Básica (matrículas) | 2024 | Inep, Sinopse do Censo Escolar; rede = soma de urbana e rural. Rural = todas as redes. | Escola de uma rede com turma de outra pode aparecer nas duas; confira com o total. |
 | `matriculas_profissional_total` | Matrículas em profissional (total) | matrículas | EduTrilha: soma dos municípios; Inep, Sinopse Estatística da Educação Básica (matrículas) | 2024 | Inep, Sinopse do Censo Escolar; rede = soma de urbana e rural. Rural = todas as redes. | Escola de uma rede com turma de outra pode aparecer nas duas; confira com o total. |
 | `moradores_por_domicilio` | Moradores por domicílio | pessoas | IBGE | 2022 | IBGE, Censo 2022. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
+| `nascidos_vivos` | Nascidos vivos no ano, pela residência da mãe | nascimentos | IBGE | 2015 a 2024 | IBGE, Estatísticas do Registro Civil. | Conta registros do ano; o último ano pode estar incompleto. Serve para projetar a demanda de creche seis anos à frente. |
 | `pib_mil_reais` | PIB do município | mil R$ | IBGE | 2019 a 2023 | IBGE. | R$ do próprio ano, sem correção pela inflação. Em milhares. |
 | `populacao` | População | habitantes | IBGE | 2022 | IBGE, Censo 2022. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
 | `populacao_2_mais_pessoa_com_deficiencia_percentual` | Pessoa com deficiência (2 anos ou mais) | % | IBGE | 2022 | Contagem ÷ população de 2 anos ou mais. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
@@ -282,24 +313,32 @@ Gerado por `publicar.py`. Não editar à mão. Vazio quer dizer sem dado, nunca 
 
 | Tabela | Ano | Municípios, escolas ou locais | Linhas |
 |---|---|---|---|
-| contexto_municipio | 2019 | 5570 | 78900 |
-| contexto_municipio | 2020 | 5570 | 78963 |
-| contexto_municipio | 2021 | 5570 | 73390 |
-| contexto_municipio | 2022 | 5570 | 569805 |
-| contexto_municipio | 2023 | 5570 | 265807 |
-| contexto_municipio | 2024 | 5571 | 717839 |
+| contexto_municipio | 2015 | 5570 | 5570 |
+| contexto_municipio | 2016 | 5569 | 5569 |
+| contexto_municipio | 2017 | 5569 | 5569 |
+| contexto_municipio | 2018 | 5569 | 5569 |
+| contexto_municipio | 2019 | 5570 | 84470 |
+| contexto_municipio | 2020 | 5570 | 84532 |
+| contexto_municipio | 2021 | 5570 | 78960 |
+| contexto_municipio | 2022 | 5570 | 742475 |
+| contexto_municipio | 2023 | 5570 | 271377 |
+| contexto_municipio | 2024 | 5571 | 723409 |
 | contexto_municipio | 2025 | 5571 | 264891 |
 | contexto_municipio | 2026 | 5571 | 86524 |
 | contexto_municipio | 2027 | 5569 | 33363 |
 | contexto_municipio | 2028 | 5518 | 5518 |
 | contexto_municipio | 2029 | 5518 | 5518 |
 | contexto_municipio | 2030 | 5518 | 5518 |
-| contexto_uf | 2019 | 28 | 233 |
-| contexto_uf | 2020 | 28 | 233 |
-| contexto_uf | 2021 | 28 | 233 |
-| contexto_uf | 2022 | 28 | 2613 |
-| contexto_uf | 2023 | 28 | 1359 |
-| contexto_uf | 2024 | 28 | 3094 |
+| contexto_uf | 2015 | 28 | 28 |
+| contexto_uf | 2016 | 28 | 28 |
+| contexto_uf | 2017 | 28 | 28 |
+| contexto_uf | 2018 | 28 | 28 |
+| contexto_uf | 2019 | 28 | 261 |
+| contexto_uf | 2020 | 28 | 261 |
+| contexto_uf | 2021 | 28 | 261 |
+| contexto_uf | 2022 | 28 | 3481 |
+| contexto_uf | 2023 | 28 | 1387 |
+| contexto_uf | 2024 | 28 | 3122 |
 | contexto_uf | 2025 | 28 | 1388 |
 | contexto_uf | 2026 | 28 | 222 |
 | contexto_uf | 2027 | 26 | 26 |
