@@ -7,7 +7,7 @@ Gerado por `catalogo.py`. Não editar à mão. Cada indicador tem nome, conta e 
 | Área | Grupo | Indicadores | Anos | Com valor por município | Com valor por UF e Brasil | Em dinheiro |
 |---|---|---|---|---|---|---|
 | Demografia e contexto social | Domicílios e deslocamento | 21 | 2022 | 21 | 21 | 0 |
-| Demografia e contexto social | Escolaridade e frequência da população | 58 | 2022 a 2024 | 58 | 55 | 0 |
+| Demografia e contexto social | Escolaridade e frequência da população | 58 | 2019 a 2024 | 58 | 55 | 0 |
 | Demografia e contexto social | População e território | 49 | 2015 a 2024 | 49 | 44 | 0 |
 | Demografia e contexto social | Renda, pobreza e programas sociais | 23 | 2019 a 2026 | 23 | 16 | 11 |
 | Financiamento | Complementação VAAR do Fundeb | 7 | 2023 a 2027 | 7 | 0 | 2 |
@@ -15,8 +15,9 @@ Gerado por `catalogo.py`. Não editar à mão. Cada indicador tem nome, conta e 
 | Financiamento | Limites legais (ensino e Fundeb) | 2 | 2024 | 2 | 0 | 0 |
 | Aprendizagem | Crianças alfabetizadas | 4 | 2023 a 2030 | 4 | 3 | 0 |
 | Trajetória escolar | Distorção idade-série | 12 | 2023 a 2025 | 12 | 12 | 0 |
-| Profissionais da educação | Formação e vínculo dos docentes | 108 | 2023 a 2025 | 108 | 84 | 0 |
-| Rede e oferta | Matrículas, escolas e turmas | 122 | 2024 | 122 | 122 | 0 |
+| Profissionais da educação | Formação e vínculo dos docentes | 108 | 2019 a 2025 | 108 | 84 | 0 |
+| Rede e oferta | Matrículas, escolas e turmas | 122 | 2019 a 2024 | 122 | 122 | 0 |
+| Rede e oferta | Tempo integral | 80 | 2019 a 2024 | 80 | 0 | 0 |
 
 Já nas telas ou só na base, fora de `contexto_municipio`:
 
@@ -35,19 +36,19 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 |---|---|---|---|---|---|
 | IBGE | IBGE, API de agregados (Censo 2022, PIB dos municípios, Registro Civil) | Censo 2022 uma vez; PIB anual até 2023; nascimentos até 2024 | staging.ibge_municipio | 5570 de 5571 | Município e UF/Brasil direto da fonte. |
 | Inep, Sinopse Estatística da Educação Básica | Inep, Sinopse do Censo Escolar 2024 (vínculo dos docentes) | Anual | staging.inep_sinopse_vinculo | 5568 de 5571 | Só 2024. |
-| Inep, Sinopse Estatística da Educação Básica (matrículas) | Inep, Sinopse do Censo Escolar 2024 (matrículas, escolas, turmas, docentes) | Anual | staging.inep_sinopse_matricula | 5570 de 5571 | Só 2024; uma Sinopse por ano dá a série. |
+| Inep, Sinopse Estatística da Educação Básica (matrículas) | Inep, Sinopse do Censo Escolar (matrículas, escolas, turmas, docentes, tempo integral) | Anual, 2019 a 2024 | staging.inep_sinopse_compacta, staging.inep_sinopse_abas | 5570 de 5571 | A Sinopse inteira (165 tabelas por município) está na base compacta; o contexto traz o que alimenta indicadores. |
 | Inep, Indicadores Educacionais (adequação da formação docente) | Inep, Indicadores Educacionais, AFD | Anual, 2023 a 2025 | staging.inep_formacao_docente | 5571 de 5571 | Município, UF e Brasil. |
 | Inep, Indicadores Educacionais (distorção idade-série) | Inep, Indicadores Educacionais, TDI | Anual, 2023 a 2025 | staging.inep_distorcao_municipio | 5571 de 5571 | Município, UF e Brasil. |
 | Inep, Criança Alfabetizada | Inep, Avaliação da Alfabetização (2º ano, Saeb) | 2023 a 2025; metas até 2030 | staging.inep_alfabetizacao_municipio, staging.inep_alfabetizacao_uf | 5518 de 5571 | Município: rede municipal. UF e Brasil: rede pública. |
 | FNDE, SIOPE | FNDE, SIOPE (dados abertos, Olinda) | Anual | staging.fnde_siope_indicador, staging.fnde_siope_subfuncao | 102 de 5571 | Só 2024; os outros anos aguardam o serviço do FNDE. |
 | FNDE, VAAR do Fundeb | FNDE, portaria das condicionalidades do VAAR | Anual | staging.fnde_vaar | 5569 de 5571 | Sim ou não; participação exata no Saeb não é publicada. |
 | FNDE, VAAR do Fundeb em reais | FNDE, valores do VAAR (2023–2025 apurado, 2026 previsto) | Anual | staging.fnde_vaar_valor | 4363 de 5571 |  |
-| Tesouro Nacional, Siconfi | Tesouro Nacional, Siconfi, DCA anexo I-E (API para Alagoas 2019–2022; arquivos do Finbra para 2023–2025, Brasil) | Anual | staging.tesouro_despesa_funcao | 5566 de 5571 | Brasil em 2023 a 2025 (Finbra); 2019 a 2022 só Alagoas. Gasto por aluno: Brasil só em 2024 e 2025 (matrículas), Alagoas todos os anos. |
+| Tesouro Nacional, Siconfi | Tesouro Nacional, Siconfi, DCA anexo I-E (API para Alagoas 2019–2022; arquivos do Finbra para 2023–2025, Brasil) | Anual | staging.tesouro_despesa_funcao | 5569 de 5571 | Brasil em 2023 a 2025 (Finbra); 2019 a 2022 só Alagoas. Gasto por aluno: Brasil só em 2024 e 2025 (matrículas), Alagoas todos os anos. |
 | MDS, dados de programas sociais por município | MDS, VIS DATA (CadÚnico, Bolsa Família, BPC) | Mensal; guardamos dezembro de cada ano | staging.mds_programas_municipio | 5571 de 5571 |  |
 | EduTrilha: soma dos municípios | Conta do EduTrilha: soma das contagens dos municípios por UF e Brasil | Refeita a cada carga | — | — de 5571 | Nunca média de percentuais. |
 | EduTrilha: contas sobre dados carregados | Conta do EduTrilha (faixas de idade, atendimento, despesa sobre o PIB, ensino médio 15 a 17) | Refeita a cada carga | — | 5570 de 5571 |  |
 | EduTrilha: MDS e Censo 2022 | Conta do EduTrilha: programas sociais sobre a população de 2022 | Refeita a cada carga | — | 5570 de 5571 |  |
-| EduTrilha: Siconfi e Censo Escolar | Conta do EduTrilha: despesa ÷ matrículas da rede | Refeita a cada carga | — | 5560 de 5571 | Três medidas de gasto por aluno, guardadas separadas. |
+| EduTrilha: Siconfi e Censo Escolar | Conta do EduTrilha: despesa ÷ matrículas da rede | Refeita a cada carga | — | 5569 de 5571 | Três medidas de gasto por aluno, guardadas separadas. |
 
 ## Fontes olhadas e não carregadas, ou só em parte
 
@@ -57,7 +58,7 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 | Finbra, "Consultar Finbra" no site do Siconfi | Em uso (download manual, 2023 a 2025) | A página tem captcha (hCaptcha), então não automatizamos. Uma pessoa baixa um arquivo por ano (Contas Anuais, todos os municípios) e o EduTrilha carrega. |
 | SIOPE, dados abertos (Olinda do FNDE) | Parcial (2024, Alagoas) | Serviço lento ou fora do ar nos outros anos; chamadas de até 10 min. |
 | Finbra de 2019 a 2022 | Pendente (download manual) | Mesmo caminho dos arquivos de 2023 a 2025. |
-| Sinopse do Censo Escolar de outros anos | Pendente | Dá a série de matrículas, escolas, turmas e docentes; ~90 MB por ano. |
+| Sinopse do Censo Escolar de outros anos | Em uso (2019 a 2024) | Inteira em staging.inep_sinopse_compacta (≈200 MB por ano); originais guardados em deeptutor-br/fontes/sinopse. Falta a de 2025 (publicada pelo Inep). |
 | Microdados do Censo Escolar 2024 | Em uso só como tabela de escolas | O pacote aberto não traz matrícula nem docente por pessoa; AEE e pós-graduação docente não saem daqui. |
 | MUNIC (IBGE) | Pendente | Plano de carreira, conselhos e gestão democrática (metas 18 e 19 do PNE). Formato e acesso ainda não verificados. |
 | Registro Civil (IBGE) no lugar do Sinasc (DataSUS) | Em uso | Já vem por município no mesmo serviço do Censo; o último ano pode estar incompleto. |
@@ -538,3 +539,86 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `turmas_pre_escola_privada`: Turmas: pré escola (privada) (quantidade)
 - `turmas_pre_escola_rural`: Turmas: pré escola (rural) (quantidade)
 - `turmas_pre_escola_total`: Turmas: pré escola (total) (quantidade)
+
+**Tempo integral**
+
+- `estabelecimentos_tempo_integral_ate_5_estadual`: Escolas da educação básica por faixa de matrículas em tempo integral (até 5, rede estadual) (escolas)
+- `estabelecimentos_tempo_integral_ate_5_federal`: Escolas da educação básica por faixa de matrículas em tempo integral (até 5, rede federal) (escolas)
+- `estabelecimentos_tempo_integral_ate_5_municipal`: Escolas da educação básica por faixa de matrículas em tempo integral (até 5, rede municipal) (escolas)
+- `estabelecimentos_tempo_integral_ate_5_privada`: Escolas da educação básica por faixa de matrículas em tempo integral (até 5, rede privada) (escolas)
+- `estabelecimentos_tempo_integral_ate_5_total`: Escolas da educação básica por faixa de matrículas em tempo integral (até 5, rede total) (escolas)
+- `estabelecimentos_tempo_integral_mais_20_ate_50_estadual`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 20 até 50, rede estadual) (escolas)
+- `estabelecimentos_tempo_integral_mais_20_ate_50_federal`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 20 até 50, rede federal) (escolas)
+- `estabelecimentos_tempo_integral_mais_20_ate_50_municipal`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 20 até 50, rede municipal) (escolas)
+- `estabelecimentos_tempo_integral_mais_20_ate_50_privada`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 20 até 50, rede privada) (escolas)
+- `estabelecimentos_tempo_integral_mais_20_ate_50_total`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 20 até 50, rede total) (escolas)
+- `estabelecimentos_tempo_integral_mais_50_ate_70_estadual`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 50 até 70, rede estadual) (escolas)
+- `estabelecimentos_tempo_integral_mais_50_ate_70_federal`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 50 até 70, rede federal) (escolas)
+- `estabelecimentos_tempo_integral_mais_50_ate_70_municipal`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 50 até 70, rede municipal) (escolas)
+- `estabelecimentos_tempo_integral_mais_50_ate_70_privada`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 50 até 70, rede privada) (escolas)
+- `estabelecimentos_tempo_integral_mais_50_ate_70_total`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 50 até 70, rede total) (escolas)
+- `estabelecimentos_tempo_integral_mais_5_ate_20_estadual`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 5 até 20, rede estadual) (escolas)
+- `estabelecimentos_tempo_integral_mais_5_ate_20_federal`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 5 até 20, rede federal) (escolas)
+- `estabelecimentos_tempo_integral_mais_5_ate_20_municipal`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 5 até 20, rede municipal) (escolas)
+- `estabelecimentos_tempo_integral_mais_5_ate_20_privada`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 5 até 20, rede privada) (escolas)
+- `estabelecimentos_tempo_integral_mais_5_ate_20_total`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 5 até 20, rede total) (escolas)
+- `estabelecimentos_tempo_integral_mais_70_estadual`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 70, rede estadual) (escolas)
+- `estabelecimentos_tempo_integral_mais_70_federal`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 70, rede federal) (escolas)
+- `estabelecimentos_tempo_integral_mais_70_municipal`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 70, rede municipal) (escolas)
+- `estabelecimentos_tempo_integral_mais_70_privada`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 70, rede privada) (escolas)
+- `estabelecimentos_tempo_integral_mais_70_total`: Escolas da educação básica por faixa de matrículas em tempo integral (mais 70, rede total) (escolas)
+- `estabelecimentos_tempo_integral_nenhuma_estadual`: Escolas da educação básica por faixa de matrículas em tempo integral (nenhuma, rede estadual) (escolas)
+- `estabelecimentos_tempo_integral_nenhuma_federal`: Escolas da educação básica por faixa de matrículas em tempo integral (nenhuma, rede federal) (escolas)
+- `estabelecimentos_tempo_integral_nenhuma_municipal`: Escolas da educação básica por faixa de matrículas em tempo integral (nenhuma, rede municipal) (escolas)
+- `estabelecimentos_tempo_integral_nenhuma_privada`: Escolas da educação básica por faixa de matrículas em tempo integral (nenhuma, rede privada) (escolas)
+- `estabelecimentos_tempo_integral_nenhuma_total`: Escolas da educação básica por faixa de matrículas em tempo integral (nenhuma, rede total) (escolas)
+- `matriculas_tempo_integral_anos_finais_estadual`: Matrículas em tempo integral (anos finais, rede estadual) (matrículas)
+- `matriculas_tempo_integral_anos_finais_estadual_percentual`: Matrículas em tempo integral sobre o total (anos finais, rede estadual) (%)
+- `matriculas_tempo_integral_anos_finais_federal`: Matrículas em tempo integral (anos finais, rede federal) (matrículas)
+- `matriculas_tempo_integral_anos_finais_federal_percentual`: Matrículas em tempo integral sobre o total (anos finais, rede federal) (%)
+- `matriculas_tempo_integral_anos_finais_municipal`: Matrículas em tempo integral (anos finais, rede municipal) (matrículas)
+- `matriculas_tempo_integral_anos_finais_municipal_percentual`: Matrículas em tempo integral sobre o total (anos finais, rede municipal) (%)
+- `matriculas_tempo_integral_anos_finais_privada`: Matrículas em tempo integral (anos finais, rede privada) (matrículas)
+- `matriculas_tempo_integral_anos_finais_privada_percentual`: Matrículas em tempo integral sobre o total (anos finais, rede privada) (%)
+- `matriculas_tempo_integral_anos_finais_total`: Matrículas em tempo integral (anos finais, rede total) (matrículas)
+- `matriculas_tempo_integral_anos_finais_total_percentual`: Matrículas em tempo integral sobre o total (anos finais, rede total) (%)
+- `matriculas_tempo_integral_anos_iniciais_estadual`: Matrículas em tempo integral (anos iniciais, rede estadual) (matrículas)
+- `matriculas_tempo_integral_anos_iniciais_estadual_percentual`: Matrículas em tempo integral sobre o total (anos iniciais, rede estadual) (%)
+- `matriculas_tempo_integral_anos_iniciais_federal`: Matrículas em tempo integral (anos iniciais, rede federal) (matrículas)
+- `matriculas_tempo_integral_anos_iniciais_federal_percentual`: Matrículas em tempo integral sobre o total (anos iniciais, rede federal) (%)
+- `matriculas_tempo_integral_anos_iniciais_municipal`: Matrículas em tempo integral (anos iniciais, rede municipal) (matrículas)
+- `matriculas_tempo_integral_anos_iniciais_municipal_percentual`: Matrículas em tempo integral sobre o total (anos iniciais, rede municipal) (%)
+- `matriculas_tempo_integral_anos_iniciais_privada`: Matrículas em tempo integral (anos iniciais, rede privada) (matrículas)
+- `matriculas_tempo_integral_anos_iniciais_privada_percentual`: Matrículas em tempo integral sobre o total (anos iniciais, rede privada) (%)
+- `matriculas_tempo_integral_anos_iniciais_total`: Matrículas em tempo integral (anos iniciais, rede total) (matrículas)
+- `matriculas_tempo_integral_anos_iniciais_total_percentual`: Matrículas em tempo integral sobre o total (anos iniciais, rede total) (%)
+- `matriculas_tempo_integral_creche_estadual`: Matrículas em tempo integral (creche, rede estadual) (matrículas)
+- `matriculas_tempo_integral_creche_estadual_percentual`: Matrículas em tempo integral sobre o total (creche, rede estadual) (%)
+- `matriculas_tempo_integral_creche_federal`: Matrículas em tempo integral (creche, rede federal) (matrículas)
+- `matriculas_tempo_integral_creche_federal_percentual`: Matrículas em tempo integral sobre o total (creche, rede federal) (%)
+- `matriculas_tempo_integral_creche_municipal`: Matrículas em tempo integral (creche, rede municipal) (matrículas)
+- `matriculas_tempo_integral_creche_municipal_percentual`: Matrículas em tempo integral sobre o total (creche, rede municipal) (%)
+- `matriculas_tempo_integral_creche_privada`: Matrículas em tempo integral (creche, rede privada) (matrículas)
+- `matriculas_tempo_integral_creche_privada_percentual`: Matrículas em tempo integral sobre o total (creche, rede privada) (%)
+- `matriculas_tempo_integral_creche_total`: Matrículas em tempo integral (creche, rede total) (matrículas)
+- `matriculas_tempo_integral_creche_total_percentual`: Matrículas em tempo integral sobre o total (creche, rede total) (%)
+- `matriculas_tempo_integral_medio_estadual`: Matrículas em tempo integral (médio, rede estadual) (matrículas)
+- `matriculas_tempo_integral_medio_estadual_percentual`: Matrículas em tempo integral sobre o total (médio, rede estadual) (%)
+- `matriculas_tempo_integral_medio_federal`: Matrículas em tempo integral (médio, rede federal) (matrículas)
+- `matriculas_tempo_integral_medio_federal_percentual`: Matrículas em tempo integral sobre o total (médio, rede federal) (%)
+- `matriculas_tempo_integral_medio_municipal`: Matrículas em tempo integral (médio, rede municipal) (matrículas)
+- `matriculas_tempo_integral_medio_municipal_percentual`: Matrículas em tempo integral sobre o total (médio, rede municipal) (%)
+- `matriculas_tempo_integral_medio_privada`: Matrículas em tempo integral (médio, rede privada) (matrículas)
+- `matriculas_tempo_integral_medio_privada_percentual`: Matrículas em tempo integral sobre o total (médio, rede privada) (%)
+- `matriculas_tempo_integral_medio_total`: Matrículas em tempo integral (médio, rede total) (matrículas)
+- `matriculas_tempo_integral_medio_total_percentual`: Matrículas em tempo integral sobre o total (médio, rede total) (%)
+- `matriculas_tempo_integral_pre_escola_estadual`: Matrículas em tempo integral (pré escola, rede estadual) (matrículas)
+- `matriculas_tempo_integral_pre_escola_estadual_percentual`: Matrículas em tempo integral sobre o total (pré escola, rede estadual) (%)
+- `matriculas_tempo_integral_pre_escola_federal`: Matrículas em tempo integral (pré escola, rede federal) (matrículas)
+- `matriculas_tempo_integral_pre_escola_federal_percentual`: Matrículas em tempo integral sobre o total (pré escola, rede federal) (%)
+- `matriculas_tempo_integral_pre_escola_municipal`: Matrículas em tempo integral (pré escola, rede municipal) (matrículas)
+- `matriculas_tempo_integral_pre_escola_municipal_percentual`: Matrículas em tempo integral sobre o total (pré escola, rede municipal) (%)
+- `matriculas_tempo_integral_pre_escola_privada`: Matrículas em tempo integral (pré escola, rede privada) (matrículas)
+- `matriculas_tempo_integral_pre_escola_privada_percentual`: Matrículas em tempo integral sobre o total (pré escola, rede privada) (%)
+- `matriculas_tempo_integral_pre_escola_total`: Matrículas em tempo integral (pré escola, rede total) (matrículas)
+- `matriculas_tempo_integral_pre_escola_total_percentual`: Matrículas em tempo integral sobre o total (pré escola, rede total) (%)
