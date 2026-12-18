@@ -72,12 +72,14 @@ original. Cada carga nova com dinheiro acrescenta sua linha aqui.
 
 | Tabela | Campo | O que é dinheiro |
 |---|---|---|
-| `observatorio.contexto_municipio` | `valor` | só os indicadores `despesa_*`, `gasto_aluno_tesouro_liquidado`, `gasto_aluno_tesouro_empenhado`, `gasto_aluno_siope_*`, `gasto_professor_por_aluno_siope`, `vaar_valor`, `vaar_valor_previsto`, `transferencia_renda_valor_medio`, `bpc_valor_mes` |
+| `observatorio.contexto_municipio` | `valor` | só os indicadores `despesa_*`, `gasto_aluno_tesouro_liquidado`, `gasto_aluno_tesouro_empenhado`, `gasto_aluno_siope_*`, `gasto_professor_por_aluno_siope`, `vaar_valor`, `vaar_valor_previsto`, `transferencia_renda_valor_medio`, `bpc_valor_mes`, `renda_domiciliar_per_capita_*`, `pib_mil_reais` (em milhares de R$) |
 | `staging.tesouro_despesa_funcao` | `valor` | todas as linhas |
 | `staging.fnde_siope_subfuncao` | `empenhada`, `liquidada`, `paga` | todas as linhas |
 | `staging.fnde_siope_indicador` | `valor` | códigos 2.10, 4.1 a 4.11, 4.14, 4.15, 7.x e 8.x; os demais são percentuais |
 | `staging.fnde_vaar_valor` | `valor`, `ja_repassado` | todas as linhas |
 | `staging.mds_programas_municipio` | `pbf_vlr_medio_benef_f`, `pab_valor_medio_d`, `pab_valor_pago_d`, `bpc_val_f` | todas as linhas |
+
+| `staging.ibge_municipio` | `valor` | variáveis 13431 e 13534 (renda) e 37 (PIB, em milhares) |
 
 Percentuais e marcas 0 ou 1 (como `gasto_aluno_tesouro_valor_estranho`) não se corrigem.
 
