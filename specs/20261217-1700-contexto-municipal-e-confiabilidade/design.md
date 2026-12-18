@@ -162,3 +162,8 @@ Fontes a acrescentar, por ordem de ganho: (1) Censo Escolar 2024 já baixado: AE
 integral, escolas por localização; (2) indicadores do Inep por município: distorção idade-série (citada em quase todos os
 relatórios; não carregada); (3) tabelas do Censo 2022 por nível de ensino e deficiência; (4) série de matrículas de anos
 anteriores (Sinopse de cada ano); (5) MUNIC do IBGE; (6) SIOPE dos outros anos quando o serviço voltar.
+
+Atualização (tarefa 11): entraram 3B (aproximado, 15 a 17 anos no ensino médio regular ÷ população) e 4A (taxa de escolarização com
+e sem deficiência), mais distorção idade-série, estabelecimentos, turmas e docentes. Com isso: **temos 20**, **parcial 9**, faltam 13.
+16A e 16B (pós-graduação e formação continuada de docentes) não têm fonte aberta por município: o microdado aberto do Censo
+Escolar só traz a tabela de escolas, e a Sinopse não separa pós-graduação.
