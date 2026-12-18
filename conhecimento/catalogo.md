@@ -17,7 +17,7 @@ Gerado por `catalogo.py`. Não editar à mão. Cada indicador tem nome, conta e 
 | Trajetória escolar | Distorção idade-série | 12 | 2023 a 2025 | 12 | 12 | 0 |
 | Profissionais da educação | Formação e vínculo dos docentes | 108 | 2019 a 2025 | 108 | 84 | 0 |
 | Rede e oferta | Matrículas, escolas e turmas | 122 | 2019 a 2025 | 122 | 122 | 0 |
-| Rede e oferta | Tempo integral | 80 | 2019 a 2025 | 80 | 0 | 0 |
+| Rede e oferta | Tempo integral | 80 | 2019 a 2025 | 80 | 80 | 0 |
 
 Já nas telas ou só na base, fora de `contexto_municipio`:
 
