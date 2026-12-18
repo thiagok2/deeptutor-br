@@ -6,7 +6,8 @@ Nada novo a carregar. O backend só lê (o esquema `observatorio` é de leitura 
 (`isolamento.test.ts`) continua valendo.
 
 ## Configuração única dos grupos
-Arquivo no backend `app/observatorio/contexto_eixos.py` (ou JSON ao lado): lista de eixos, grupos e, em cada grupo, os
+Partir de `scripts/observatorio/contexto/segmentos.py` (já existe: área, grupo e fonte de cada indicador; o catálogo
+`conhecimento/catalogo.md` sai dele). Para a API, mover para `app/observatorio/contexto_eixos.py` e fazer o script importar de lá. Acrescentar: lista de eixos, grupos e, em cada grupo, os
 indicadores com a ordem e o tipo de gráfico (série, barras por faixa, composição).
 Exemplo de grupo: Demografia → "Crianças e jovens em idade escolar" → populacao_faixa_0_a_3_anos … 18_a_24_anos,
 nascidos_vivos (série), frequencia_escolar_* (barras por faixa). O gerador de `.md` lê o mesmo arquivo.

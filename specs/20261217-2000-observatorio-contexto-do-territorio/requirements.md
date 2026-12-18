@@ -11,7 +11,11 @@ Depois de ver as telas e ajustar, gerar o `.md` de conhecimento com mais maturid
 ## 2. Requisitos
 
 ### R1. Duas áreas novas por território
-Proposta de lugar: **abas dentro da página do município e da página do estado** (hoje `/observatorio/municipio/:codigo` e `/uf/:codigo`), ao lado da área atual de Ideb e escolas, com endereço próprio (`.../demografia`, `.../financiamento`) para compartilhar link. Não são áreas principais do menu. O Brasil (`/observatorio`) mostra só as referências.
+Lugar (decidido pelo usuário em 17/12/2026): **abas novas na página do município e na do estado** (`/observatorio/municipio/:codigo`
+e `/uf/:codigo`), ao lado da aba que hoje existe e é a mais acadêmica (Ideb, Saeb, rendimento, escolas). A ordem proposta é:
+**Educação** (a atual), **Demografia**, **Financiamento**, e as próximas áreas do catálogo (Aprendizagem, Trajetória, Profissionais,
+Rede e oferta) como novas abas depois. Cada aba tem endereço próprio (`.../demografia`, `.../financiamento`) para compartilhar o
+link. O Brasil (`/observatorio`) mostra só as referências.
 O visitante escolhe município ou estado e vê **Demografia e contexto social** e **Financiamento**, cada uma com grupos de
 indicadores. Brasil entra como referência, nunca como tela principal.
 - Demografia e contexto social: população por idade e faixas da escola (0–3, 4–5, 6–14, 15–17, 18–24), nascidos vivos,
@@ -53,8 +57,10 @@ Mudar Dockerfile, deploy ou infra: não.
 Os dados precisam estar na base de produção (tarefa 9 da spec 1700, só com confirmação). Sem isso as telas funcionam só
 no banco local.
 
-## 4. Decisões a confirmar
-1. Nomes das áreas: "Demografia e contexto social" e "Financiamento" estão bons?
-2. Entrada pelo município (como hoje) com o estado como segunda opção, ou duas entradas iguais?
-3. Gasto por aluno: mostrar as três medidas juntas com o aviso, ou só a do Tesouro (liquidado) e as outras atrás de "ver
-   outras medidas"? Recomendo a segunda: uma medida em destaque, as outras explicadas.
+## 4. Decisões
+Resolvidas: o lugar (abas dentro das páginas do município e do estado, ver R1). Os nomes das áreas e as abas seguem o catálogo
+`conhecimento/catalogo.md`, gerado de `segmentos.py`.
+A confirmar:
+1. Nomes das abas: "Demografia" e "Financiamento" (a área se chama "Demografia e contexto social" no catálogo) estão bons?
+2. Gasto por aluno: uma medida em destaque (Tesouro, liquidado) e as outras atrás de "ver outras medidas", ou as três lado a lado?
+   Recomendo a primeira.

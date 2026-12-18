@@ -1,6 +1,6 @@
 # Tasks
 
-- [ ] 1. **Configuração dos grupos** (eixos, grupos, indicadores, gráfico) e teste contra o dicionário. _R1, R7._
+- [ ] 1. **Configuração dos grupos**, a partir de `segmentos.py` (ordem, tipo de gráfico) e teste contra o dicionário. _R1, R7._
 - [ ] 2. **API de contexto** para município e UF, com série, estado, Brasil e descrição. _R2, R3, R4._
 - [ ] 3. **Página Demografia e contexto social.** _R1 a R6._
 - [ ] 4. **Página Financiamento**, com o componente de gasto por aluno. _R1 a R6._

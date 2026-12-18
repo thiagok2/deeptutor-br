@@ -235,8 +235,8 @@ Gerado por `publicar.py`. Não editar à mão. Vazio quer dizer sem dado, nunca 
 | `fundeb_remuneracao_percentual` | Fundeb usado em remuneração (mínimo 70%) | % | FNDE, SIOPE | 2024 | SIOPE. | Declarado pelo próprio município. |
 | `gasto_aluno_siope_basica` | Investimento por aluno publicado pelo SIOPE (básica) | R$ por aluno | FNDE, SIOPE | 2024 | Como o FNDE publica. | Não comparar municípios: despesa de administração geral parece entrar na conta. R$ do próprio ano, sem correção pela inflação. |
 | `gasto_aluno_siope_fundamental` | Investimento por aluno publicado pelo SIOPE (fundamental) | R$ por aluno | FNDE, SIOPE | 2024 | Como o FNDE publica. | Não comparar municípios: despesa de administração geral parece entrar na conta. R$ do próprio ano, sem correção pela inflação. |
-| `gasto_aluno_tesouro_empenhado` | Gasto em educação por aluno (empenhado) | R$ por aluno | EduTrilha: Siconfi e Censo Escolar | 2019 a 2025 | Despesa da função Educação, sem intraorçamentárias, ÷ matrículas da rede municipal no Censo. | Declarado pelo próprio município. R$ do próprio ano, sem correção pela inflação. |
-| `gasto_aluno_tesouro_liquidado` | Gasto em educação por aluno (liquidado) | R$ por aluno | EduTrilha: Siconfi e Censo Escolar | 2019 a 2025 | Despesa da função Educação, sem intraorçamentárias, ÷ matrículas da rede municipal no Censo. | Declarado pelo próprio município. R$ do próprio ano, sem correção pela inflação. |
+| `gasto_aluno_tesouro_empenhado` | Gasto em educação por aluno (empenhado) | R$ por aluno | EduTrilha: Siconfi e Censo Escolar | 2019 a 2025 | Despesa da função Educação, sem intraorçamentárias, ÷ matrículas da rede municipal (Censo Escolar; em 2024 fora de Alagoas, Sinopse). | Declarado pelo próprio município. R$ do próprio ano, sem correção pela inflação. Município que não declarou a despesa fica sem valor. Despesa da função Educação inclui inativos e outras despesas, não só o custo da escola. |
+| `gasto_aluno_tesouro_liquidado` | Gasto em educação por aluno (liquidado) | R$ por aluno | EduTrilha: Siconfi e Censo Escolar | 2019 a 2025 | Despesa da função Educação, sem intraorçamentárias, ÷ matrículas da rede municipal (Censo Escolar; em 2024 fora de Alagoas, Sinopse). | Declarado pelo próprio município. R$ do próprio ano, sem correção pela inflação. Município que não declarou a despesa fica sem valor. Despesa da função Educação inclui inativos e outras despesas, não só o custo da escola. |
 | `gasto_aluno_tesouro_valor_estranho` | Gasto por aluno fora do esperado | 0 ou 1 | EduTrilha: Siconfi e Censo Escolar | 2019 a 2025 | 1 quando o liquidado está abaixo da metade ou acima do dobro da mediana do estado. | Sinal para conferir, não é erro. |
 | `gasto_professor_por_aluno_siope` | Despesa com professores por aluno | R$ por aluno | FNDE, SIOPE | 2024 | Como o FNDE publica. | Declarado pelo próprio município. R$ do próprio ano, sem correção pela inflação. |
 | `instrucao_25_mais_fundamental_completo_e_medio_incompleto_percentual` | Adultos de 25 anos ou mais: fundamental completo e médio incompleto | % | IBGE | 2022 | Contagem ÷ total de 25 anos ou mais. | Censo 2022: retrato de um momento, não explica mudança ao longo dos anos. |
@@ -448,9 +448,9 @@ Gerado por `publicar.py`. Não editar à mão. Vazio quer dizer sem dado, nunca 
 | contexto_municipio | 2020 | 5570 | 84532 |
 | contexto_municipio | 2021 | 5570 | 78960 |
 | contexto_municipio | 2022 | 5570 | 814885 |
-| contexto_municipio | 2023 | 5570 | 323798 |
-| contexto_municipio | 2024 | 5571 | 1343748 |
-| contexto_municipio | 2025 | 5571 | 317019 |
+| contexto_municipio | 2023 | 5570 | 361975 |
+| contexto_municipio | 2024 | 5571 | 1392769 |
+| contexto_municipio | 2025 | 5571 | 365762 |
 | contexto_municipio | 2026 | 5571 | 86524 |
 | contexto_municipio | 2027 | 5569 | 33363 |
 | contexto_municipio | 2028 | 5518 | 5518 |

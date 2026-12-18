@@ -11,12 +11,14 @@
 - [x] 7b. **Alfabetização (Criança Alfabetizada)** por município 2023–2025, metas 2024–2030 e UF: carregada no banco local (5.518 municípios; Maceió 39,23% / 41% / 50%).
 - [ ] 10. **Dados citados nos planos (PME e PEE):** carregar o que falta da tabela do `design.md` (seção "Dados dos planos de educação"). Feito (local): população por idade simples e por faixa (0–3, 4–5, 6–14, 15–17, 18–24), matrículas por etapa e rede (Brasil, 2024) com EJA e educação especial, atendimento da creche e pré-escola, despesa sobre o PIB, adequação da formação docente 2023–2025 (grupos 1 e 5, por etapa, redes total, municipal e estadual). Totais do estado e do Brasil em `observatorio.contexto_uf` (IBGE por UF, matrículas e programas somados dos municípios, formação docente e alfabetização do Inep, despesa e gasto por aluno da rede estadual só de AL). Também carregados: anos de estudo e analfabetismo por faixa de idade e cor (Censo 2022), frequência escolar por cor e nascidos vivos 2015–2024 (Registro Civil do IBGE, no lugar do Sinasc). Falta: renda por faixa de idade, MUNIC (conselhos, plano de carreira), série de matrículas de anos anteriores, gasto estadual das outras UFs (segunda rodada).
 - [ ] 11. **Indicadores oficiais do PNE como espinha** (seção do `design.md`). Feito (local): distorção idade-série 2023–2025 (município, UF, Brasil), estabelecimentos, turmas e docentes por etapa e rede (Sinopse 2024), taxa de escolarização com e sem deficiência e ensino médio dos 15 a 17 anos (Censo 2022). Falta: AEE e EJA integrada (o microdado aberto do Censo Escolar só traz escolas, sem matrícula por aluno; ver Sinopse), pós-graduação e formação continuada de docentes (sem fonte aberta por município), MUNIC, série de matrículas de anos anteriores.
+- [x] 12. **Catálogo dos dados** (`conhecimento/catalogo.md`, gerado por `catalogo.py` a partir de `segmentos.py`): áreas, grupos, fontes, cobertura e o que falta.
 - [ ] 9. **Produção**, só com confirmação.
 
 ## Segunda rodada (depois desta)
-- **Gasto (Siconfi) para o Brasil**, 2019 a 2025. Primeiro testar o arquivo anual consolidado do Tesouro (FINBRA). Sem ele,
-  são cerca de 39 mil chamadas (um município e um ano por vez), umas 15 horas em segundo plano, continuando de onde parar.
-- **SIOPE para o Brasil**, junto com o Siconfi, para os três campos de gasto terem o mesmo alcance.
+- **Feito:** Siconfi do Brasil de 2023 a 2025 pelos arquivos do Finbra (`finbra.py`; download manual por causa do captcha;
+  conferido contra a API em Alagoas: valores idênticos). Gasto por aluno do Brasil em 2024 (matrículas da Sinopse) e 2025 (Censo).
+- **Falta:** Finbra de 2019 a 2022 (baixar os arquivos); Sinopse de cada ano para as matrículas e a série do gasto por aluno;
+  SIOPE dos outros anos e do Brasil; Siconfi dos estados fora de Alagoas (`uf_tesouro.py` só carrega AL).
 
 ## Em aberto, sem travar as tarefas
 - **Prova de repetição completa (tarefa 7):** encerrada no SIOPE porque o serviço do FNDE leva até 10 min por chamada. Refazer `rodar_tudo.sh` duas vezes e comparar o conteúdo quando o serviço responder; aproveitar para carregar o SIOPE de 2019–2023 e 2025.
