@@ -7,7 +7,7 @@
 - [x] 5. **IBGE:** Censo 2022 e PIB. _Requisitos 1, 5._
 - [x] 6. **Novos indicadores do Inep e secretário:** HAD, IED, ATU, DSU, vínculo, questionário. _Requisito 1._
 - [ ] 7. **Publicar no observatorio e dicionário**, rodar duas vezes, cobertura por tabela. _Requisitos 6, 8; aceites 3 a 5._
-- [ ] 8. **Correção pela inflação:** campo novo, já calculado, sem substituir o original, para os campos em dinheiro listados no `design.md`.
+- [x] 8. **Correção pela inflação**, em campo novo ao lado do original: `<indicador>_corrigido_ipca`, em R$ médios de 2025 (IPCA médio do ano, SIDRA 1737, `ipca.py` guarda os índices e `publicar.py` gera os campos; 468 mil valores municipais e 2,2 mil de UF e Brasil). O original nunca muda. Maceió, gasto por aluno liquidado: R$ 6.769 em 2019 e R$ 13.082 em 2025 nominais; em reais de 2025, R$ 9.479 e R$ 13.082.
 - [x] 7b. **Alfabetização (Criança Alfabetizada)** por município 2023–2025, metas 2024–2030 e UF: carregada no banco local (5.518 municípios; Maceió 39,23% / 41% / 50%).
 - [ ] 10. **Dados citados nos planos (PME e PEE):** carregar o que falta da tabela do `design.md` (seção "Dados dos planos de educação"). Feito (local): população por idade simples e por faixa (0–3, 4–5, 6–14, 15–17, 18–24), matrículas por etapa e rede (Brasil, 2024) com EJA e educação especial, atendimento da creche e pré-escola, despesa sobre o PIB, adequação da formação docente 2023–2025 (grupos 1 e 5, por etapa, redes total, municipal e estadual). Totais do estado e do Brasil em `observatorio.contexto_uf` (IBGE por UF, matrículas e programas somados dos municípios, formação docente e alfabetização do Inep, despesa e gasto por aluno da rede estadual só de AL). Também carregados: anos de estudo e analfabetismo por faixa de idade e cor (Censo 2022), frequência escolar por cor e nascidos vivos 2015–2024 (Registro Civil do IBGE, no lugar do Sinasc). Falta: renda por faixa de idade, MUNIC (conselhos, plano de carreira), série de matrículas de anos anteriores, gasto estadual das outras UFs (segunda rodada).
 - [ ] 11. **Indicadores oficiais do PNE como espinha** (seção do `design.md`). Feito (local): distorção idade-série 2023–2025 (município, UF, Brasil), estabelecimentos, turmas e docentes por etapa e rede (Sinopse 2019–2024), taxa de escolarização com e sem deficiência e ensino médio dos 15 a 17 anos (Censo 2022). Falta: AEE e EJA integrada (o microdado aberto do Censo Escolar só traz escolas, sem matrícula por aluno; ver Sinopse), pós-graduação e formação continuada de docentes (sem fonte aberta por município), MUNIC, série de matrículas (feita: Sinopse 2019–2024).
@@ -26,10 +26,9 @@
 - **Sinopse 2025:** o Inep refez o desenho (rede privada por categoria, 30 colunas em vez de 11, tabelas renumeradas). Leitor próprio
   (`carregar_2025`), que confere título e colunas de cada tabela; 1,29 milhão de valores, série contínua com 2024 (Brasil: 46,0 milhões de
   matrículas, 2,56 milhões de docentes).
-- **Falta:** SIOPE dos outros anos e do Brasil; Siconfi dos estados fora de Alagoas
-  (`uf_tesouro.py` só carrega AL); entender o salto do gasto por aluno em 2022 (8,2 mil em 2021, 11,5 mil em 2022); a
-  Sinopse de 2021 e 2022 traz tempo integral muito baixo em muitos municípios (checar se é pandemia ou regra do Censo);
-  indicadores sobre sexo, cor, faixa etária, série, deficiência e escolaridade docente saem da base compacta quando
+- **Feito (18/12, segunda leva):** despesa dos 27 estados (Siconfi, 2019–2025) e gasto por aluno da rede estadual (matrícula estadual da Sinopse; inclui ensino superior estadual, ver dicionário); gasto por aluno dos municípios somados por UF e Brasil (soma da despesa ÷ soma das matrículas, só quem declarou, sem os marcados como fora do esperado; 5.471 municípios em 2024) com a quantidade incluída.
+- **Investigado:** o salto da despesa de 2021 para 2022 (R$ 189,7 bi para R$ 258,3 bi; 76% dos municípios com alta acima de 30%) é nacional, não erro da carga (Alagoas idêntico à API do Tesouro); causas prováveis: nova regra do Fundeb, inflação e receitas, não verificadas uma a uma. A queda do tempo integral começa em 2020 (49% dos municípios abaixo da metade de 2019 em 2021) e se recupera; o aviso do dicionário foi corrigido.
+- **Falta:** SIOPE dos outros anos e do Brasil; indicadores sobre sexo, cor, faixa etária, série, deficiência e escolaridade docente saem da base compacta quando
   forem pedidos nas telas. Se faltar espaço: o contexto repete rede rural e federal, que quase ninguém usa.
 
 ## Em aberto, sem travar as tarefas

@@ -33,7 +33,7 @@ municípios (conferidas contra a Sinopse: bate em 2019–2025).
 
 ### R3. Cada número explica a si mesmo
 Botão de informação com nome, unidade, fonte, anos, como se calcula e cuidado, lidos de `observatorio.dicionario`. Dinheiro
-vem rotulado "R$ do ano, sem correção pela inflação" até existir o campo corrigido (tarefa 8 da spec 1700).
+vem rotulado "R$ do ano, sem correção pela inflação" e tem um seletor para ver em R$ de 2025 (campo `_corrigido_ipca`, tarefa 8 da spec 1700, já pronto).
 
 ### R4. Vazio nunca vira zero
 Sem dado, a tela diz "sem dado" e por quê quando se sabe (suprimido, município sem declaração ao Tesouro, ano não publicado).
@@ -65,7 +65,7 @@ SIOPE) atrás de "ver outras medidas", com a explicação de cada uma. Valores m
 aparecem com aviso.
 
 ### R10. Fora do escopo desta spec
-Correção pela inflação, gasto estadual das outras UFs e SIOPE de outros anos (spec 1700, segunda rodada); sexo, cor, faixa etária,
+SIOPE de outros anos (spec 1700, segunda rodada); sexo, cor, faixa etária,
 série, deficiência e escolaridade docente da Sinopse (estão na base compacta, viram indicador quando pedidos); Dockerfile, deploy ou
 infra: não.
 

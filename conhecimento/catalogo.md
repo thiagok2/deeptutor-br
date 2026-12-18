@@ -9,9 +9,9 @@ Gerado por `catalogo.py`. Não editar à mão. Cada indicador tem nome, conta e 
 | Demografia e contexto social | Domicílios e deslocamento | 21 | 2022 | 21 | 21 | 0 |
 | Demografia e contexto social | Escolaridade e frequência da população | 58 | 2019 a 2025 | 58 | 55 | 0 |
 | Demografia e contexto social | População e território | 49 | 2015 a 2024 | 49 | 44 | 0 |
-| Demografia e contexto social | Renda, pobreza e programas sociais | 23 | 2019 a 2026 | 23 | 16 | 11 |
-| Financiamento | Complementação VAAR do Fundeb | 7 | 2023 a 2027 | 7 | 0 | 2 |
-| Financiamento | Despesa e gasto por aluno | 13 | 2019 a 2025 | 13 | 9 | 11 |
+| Demografia e contexto social | Renda, pobreza e programas sociais | 34 | 2019 a 2026 | 34 | 25 | 22 |
+| Financiamento | Complementação VAAR do Fundeb | 8 | 2023 a 2027 | 8 | 0 | 3 |
+| Financiamento | Despesa e gasto por aluno | 29 | 2019 a 2025 | 24 | 22 | 26 |
 | Financiamento | Limites legais (ensino e Fundeb) | 2 | 2024 | 2 | 0 | 0 |
 | Aprendizagem | Crianças alfabetizadas | 4 | 2023 a 2030 | 4 | 3 | 0 |
 | Trajetória escolar | Distorção idade-série | 12 | 2023 a 2025 | 12 | 12 | 0 |
@@ -45,6 +45,7 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 | FNDE, VAAR do Fundeb em reais | FNDE, valores do VAAR (2023–2025 apurado, 2026 previsto) | Anual | staging.fnde_vaar_valor | 4363 de 5571 |  |
 | Tesouro Nacional, Siconfi | Tesouro Nacional, Siconfi, DCA anexo I-E (API para Alagoas 2019–2022; arquivos do Finbra para 2023–2025, Brasil) | Anual | staging.tesouro_despesa_funcao | 5569 de 5571 | Brasil em 2023 a 2025 (Finbra); 2019 a 2022 só Alagoas. Gasto por aluno: Brasil só em 2024 e 2025 (matrículas), Alagoas todos os anos. |
 | MDS, dados de programas sociais por município | MDS, VIS DATA (CadÚnico, Bolsa Família, BPC) | Mensal; guardamos dezembro de cada ano | staging.mds_programas_municipio | 5571 de 5571 |  |
+| IBGE, IPCA aplicado pelo EduTrilha | IBGE, SIDRA tabela 1737 (IPCA, número-índice mensal) | Mensal; média anual de 2015 a 2025 | staging.ibge_ipca | 5571 de 5571 | Base 2025: valor × (IPCA médio de 2025 ÷ IPCA médio do ano). Campos *_corrigido_ipca ao lado dos originais. |
 | EduTrilha: soma dos municípios | Conta do EduTrilha: soma das contagens dos municípios por UF e Brasil | Refeita a cada carga | — | — de 5571 | Nunca média de percentuais. |
 | EduTrilha: contas sobre dados carregados | Conta do EduTrilha (faixas de idade, atendimento, despesa sobre o PIB, ensino médio 15 a 17) | Refeita a cada carga | — | 5570 de 5571 |  |
 | EduTrilha: MDS e Censo 2022 | Conta do EduTrilha: programas sociais sobre a população de 2022 | Refeita a cada carga | — | 5570 de 5571 |  |
@@ -223,23 +224,34 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `bpc_beneficiarios_deficiencia`: Beneficiários do BPC com deficiência (pessoas)
 - `bpc_beneficiarios_percentual_populacao`: Bpc beneficiarios em relação à população (%)
 - `bpc_valor_mes`: Valor pago de BPC no mês (R$)
+- `bpc_valor_mes_corrigido_ipca`: Valor pago de BPC no mês (R$ de 2025, corrigido pelo IPCA) (R$)
 - `cadunico_familias`: Famílias no Cadastro Único (quantidade)
 - `cadunico_familias_ate_meio_salario`: Famílias no Cadastro Único (até meio salário) (famílias)
 - `cadunico_familias_pobreza`: Famílias no Cadastro Único (pobreza) (famílias)
 - `cadunico_pessoas`: Pessoas no Cadastro Único (quantidade)
 - `cadunico_pessoas_percentual_populacao`: Cadunico pessoas em relação à população (%)
 - `pib_mil_reais`: PIB do município (mil R$)
+- `pib_mil_reais_corrigido_ipca`: PIB do município (R$ de 2025, corrigido pelo IPCA) (mil R$)
 - `renda_domiciliar_per_capita_media_branca`: Renda por pessoa do domicílio, média (branca) (R$)
+- `renda_domiciliar_per_capita_media_branca_corrigido_ipca`: Renda por pessoa do domicílio, média (branca) (R$ de 2025, corrigido pelo IPCA) (R$)
 - `renda_domiciliar_per_capita_media_parda`: Renda por pessoa do domicílio, média (parda) (R$)
+- `renda_domiciliar_per_capita_media_parda_corrigido_ipca`: Renda por pessoa do domicílio, média (parda) (R$ de 2025, corrigido pelo IPCA) (R$)
 - `renda_domiciliar_per_capita_media_preta`: Renda por pessoa do domicílio, média (preta) (R$)
+- `renda_domiciliar_per_capita_media_preta_corrigido_ipca`: Renda por pessoa do domicílio, média (preta) (R$ de 2025, corrigido pelo IPCA) (R$)
 - `renda_domiciliar_per_capita_media_total`: Renda por pessoa do domicílio, média (total) (R$)
+- `renda_domiciliar_per_capita_media_total_corrigido_ipca`: Renda por pessoa do domicílio, média (total) (R$ de 2025, corrigido pelo IPCA) (R$)
 - `renda_domiciliar_per_capita_mediana_branca`: Renda por pessoa do domicílio, mediana (branca) (R$)
+- `renda_domiciliar_per_capita_mediana_branca_corrigido_ipca`: Renda por pessoa do domicílio, mediana (branca) (R$ de 2025, corrigido pelo IPCA) (R$)
 - `renda_domiciliar_per_capita_mediana_parda`: Renda por pessoa do domicílio, mediana (parda) (R$)
+- `renda_domiciliar_per_capita_mediana_parda_corrigido_ipca`: Renda por pessoa do domicílio, mediana (parda) (R$ de 2025, corrigido pelo IPCA) (R$)
 - `renda_domiciliar_per_capita_mediana_preta`: Renda por pessoa do domicílio, mediana (preta) (R$)
+- `renda_domiciliar_per_capita_mediana_preta_corrigido_ipca`: Renda por pessoa do domicílio, mediana (preta) (R$ de 2025, corrigido pelo IPCA) (R$)
 - `renda_domiciliar_per_capita_mediana_total`: Renda por pessoa do domicílio, mediana (total) (R$)
+- `renda_domiciliar_per_capita_mediana_total_corrigido_ipca`: Renda por pessoa do domicílio, mediana (total) (R$ de 2025, corrigido pelo IPCA) (R$)
 - `transferencia_renda_familias`: Famílias no Bolsa Família ou Auxílio Brasil (famílias)
 - `transferencia_renda_familias_por_100_habitantes`: Famílias em transferência de renda por 100 habitantes (famílias)
 - `transferencia_renda_valor_medio`: Valor médio do Bolsa Família ou Auxílio Brasil (R$ por família)
+- `transferencia_renda_valor_medio_corrigido_ipca`: Valor médio do Bolsa Família ou Auxílio Brasil (R$ de 2025, corrigido pelo IPCA) (R$ por família)
 
 ### Financiamento
 
@@ -251,23 +263,40 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `vaar_reducao_desigualdade`: Reduziu desigualdades de aprendizagem (0 ou 1)
 - `vaar_saeb_80`: Atingiu 80% de participação no Saeb (0 ou 1)
 - `vaar_valor`: Complementação VAAR do Fundeb, valor apurado (R$)
+- `vaar_valor_corrigido_ipca`: Complementação VAAR do Fundeb, valor apurado (R$ de 2025, corrigido pelo IPCA) (R$)
 - `vaar_valor_previsto`: Complementação VAAR do Fundeb, previsto (R$)
 
 **Despesa e gasto por aluno**
 
 - `despesa_assistencia_empenhada`: Despesa em assistência (empenhada) (R$)
+- `despesa_assistencia_empenhada_corrigido_ipca`: Despesa em assistência (empenhada) (R$ de 2025, corrigido pelo IPCA) (R$)
 - `despesa_assistencia_liquidada`: Despesa em assistência (liquidada) (R$)
+- `despesa_assistencia_liquidada_corrigido_ipca`: Despesa em assistência (liquidada) (R$ de 2025, corrigido pelo IPCA) (R$)
 - `despesa_educacao_empenhada`: Despesa em educação (empenhada) (R$)
+- `despesa_educacao_empenhada_corrigido_ipca`: Despesa em educação (empenhada) (R$ de 2025, corrigido pelo IPCA) (R$)
 - `despesa_educacao_liquidada`: Despesa em educação (liquidada) (R$)
+- `despesa_educacao_liquidada_corrigido_ipca`: Despesa em educação (liquidada) (R$ de 2025, corrigido pelo IPCA) (R$)
 - `despesa_educacao_percentual_pib`: Despesa liquidada em educação sobre o PIB do município (%)
 - `despesa_saude_empenhada`: Despesa em saúde (empenhada) (R$)
+- `despesa_saude_empenhada_corrigido_ipca`: Despesa em saúde (empenhada) (R$ de 2025, corrigido pelo IPCA) (R$)
 - `despesa_saude_liquidada`: Despesa em saúde (liquidada) (R$)
+- `despesa_saude_liquidada_corrigido_ipca`: Despesa em saúde (liquidada) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `gasto_aluno_municipios_empenhado`: Gasto em educação por aluno dos municípios somados (empenhado) (R$ por aluno)
+- `gasto_aluno_municipios_empenhado_corrigido_ipca`: Gasto em educação por aluno dos municípios somados (empenhado) (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
+- `gasto_aluno_municipios_liquidado`: Gasto em educação por aluno dos municípios somados (liquidado) (R$ por aluno)
+- `gasto_aluno_municipios_liquidado_corrigido_ipca`: Gasto em educação por aluno dos municípios somados (liquidado) (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
+- `gasto_aluno_municipios_quantidade`: Municípios incluídos no gasto por aluno somado (municípios)
 - `gasto_aluno_siope_basica`: Investimento por aluno publicado pelo SIOPE (básica) (R$ por aluno)
+- `gasto_aluno_siope_basica_corrigido_ipca`: Investimento por aluno publicado pelo SIOPE (básica) (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
 - `gasto_aluno_siope_fundamental`: Investimento por aluno publicado pelo SIOPE (fundamental) (R$ por aluno)
+- `gasto_aluno_siope_fundamental_corrigido_ipca`: Investimento por aluno publicado pelo SIOPE (fundamental) (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
 - `gasto_aluno_tesouro_empenhado`: Gasto em educação por aluno (empenhado) (R$ por aluno)
+- `gasto_aluno_tesouro_empenhado_corrigido_ipca`: Gasto em educação por aluno (empenhado) (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
 - `gasto_aluno_tesouro_liquidado`: Gasto em educação por aluno (liquidado) (R$ por aluno)
+- `gasto_aluno_tesouro_liquidado_corrigido_ipca`: Gasto em educação por aluno (liquidado) (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
 - `gasto_aluno_tesouro_valor_estranho`: Gasto por aluno fora do esperado (0 ou 1)
 - `gasto_professor_por_aluno_siope`: Despesa com professores por aluno (R$ por aluno)
+- `gasto_professor_por_aluno_siope_corrigido_ipca`: Despesa com professores por aluno (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
 
 **Limites legais (ensino e Fundeb)**
 
