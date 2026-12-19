@@ -51,6 +51,13 @@ Mesmo padrão da spec 067: carrega rápido, gráficos legíveis em tela pequena,
 Quais indicadores aparecem em cada seção fica numa configuração única, usada pelas telas e depois pelo gerador de `.md`.
 Falha se um indicador configurado não existir no dicionário.
 
+### R11. Cartões sob o gráfico e a cor do Brasil (pedido de 19/12/2026)
+Sob todo gráfico de série: três cartões pequenos (território, estado, Brasil) com o **último ano** e o **crescimento dos últimos 3 anos** em destaque; o território aparece em relação ao estado e ao Brasil (% acima ou abaixo; em contagens, a fatia do total). Em dinheiro, a taxa é em R$ de 2025. Sem os dois pontos, o cartão diz "sem 3 anos de série". O **Brasil é sempre amarelo** (`--cor-brasil`) nas linhas e nos cartões, em todo o sistema. Nos indicadores da RAIS, a janela de 3 anos atravessa a quebra de 2022 a 2023: o aviso da seção cobre isso.
+**Vale para todo gráfico de série do Observatório** (decisão de 19/12/2026): o componente `Historico` desenha os cartões sozinho (`CartoesDaSerie`), com a primeira série como território e as outras comparadas a ela; metas e séries só de tabela ficam de fora. Em série bienal (Ideb) a janela usa a edição mais próxima com 3 anos ou mais ("+20% em 4 anos"). Percentuais mostram a variação em pontos percentuais. Exceções: as páginas de contexto usam o `UltimoAno` (que sabe de R$ de 2025, fatia do total e estado), e `HistoricoDoCenso` mantém o seu bloco de número com julgamento (acima/abaixo em azul e vermelho). Fora do Observatório (painéis das escolas e redes) o padrão não se aplica: não há estado nem Brasil, e as séries são por bimestre ou rodada.
+
+### R12. Termos técnicos explicados e a seção "Evolução ano a ano" (pedido de 19/12/2026)
+Todo termo que o público leigo não conhece (nível socioeconômico, formação adequada, permanência dos professores, distorção idade-série, complexidade de gestão e os indicadores do contexto) tem um botão (?) clicável que abre uma janela com a explicação em linguagem simples; o texto vem do glossário (`glossario.ts`) ou do dicionário (`observatorio.dicionario`). Escolhi a janela, e não o tooltip de passar o mouse, porque o tooltip não funciona no toque. A antiga dobra "Ver infraestrutura, corpo técnico e indicadores ano a ano" virou uma seção sempre visível, com título, descrição, seletor de assunto (infraestrutura, corpo técnico, indicadores do Inep) e os gráficos do assunto, cada um desenhado só quando chega perto da tela.
+
 ### R8. Avisos obrigatórios (vêm do que a base mostrou)
 Aparecem junto do número, não só no botão de informação:
 - **Atendimento** (matrículas sobre população): passa de 100% em muitos municípios (população do Censo 2022, matrícula do ano). Nunca como cobertura exata.

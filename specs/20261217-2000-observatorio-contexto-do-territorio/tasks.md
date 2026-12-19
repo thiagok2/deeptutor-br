@@ -12,6 +12,10 @@ Requisitos v2 aprovados em 18/12/2026. Design e tasks seguem o combinado.
 - [ ] 8. **2ª entrega:** alfabetização e distorção idade-série dentro de Resultados. _R1._
 - [ ] 9. **Ajustes depois de ver as telas** e então o gerador do `.md` a partir da mesma configuração. _R7._
 
+## Situação em 19/12/2026 (conferida no código)
+As tarefas 3 a 6 já estão no código do frontend (rotas `rede`, `demografia` e `financiamento` do município e da UF, página `Contexto.tsx`, commits 30bc974 a 539bbec) e as caixas acima não tinham sido marcadas. Falta o usuário conferir nas telas (tarefa 7) e o que sobrou das tarefas 8 e 9.
+- [x] 10. **Salário e vínculos (RAIS)** na aba Rede e profissionais, seção `salarios` (aviso curto, texto completo no (i), unidade "R$ por mês" fora do gráfico em índice). A despesa em saúde saiu do Financiamento e ficou só na base (decisão de 18/12). Testes do backend e do frontend passam; falta publicar (dicionário em produção com a unidade nova e deploy do sis2tea).
+
 ## Achados da API
 - **Gasto por aluno do Brasil e das UFs:** resolvido na spec 1700 (18/12). Na página do município, a referência do estado e do Brasil é `gasto_aluno_municipios_*` (municípios somados, nunca média); a linha `gasto_aluno_tesouro_*` do estado é a rede estadual e só aparece na página do estado.
 - **Valor corrigido:** cada indicador em dinheiro traz `corrigido` (R$ de 2025) na resposta; a tela alterna.
