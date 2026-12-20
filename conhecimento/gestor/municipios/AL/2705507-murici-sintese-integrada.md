@@ -11,8 +11,8 @@ Uso: ponto de partida para quem precisa entender a rede municipal de Murici numa
 | Ideb anos iniciais (rede municipal) | 6,9 | 9,2 |
 | Ideb anos finais (rede municipal) | 5,2 | 8,0 |
 | Alfabetização no 2º ano | 53,1% | 91,0% (84,0% em 2024) |
-| Distorção idade-série, fundamental municipal | 13,3% | 4,8% (2024) |
-| Educação profissional municipal (matrículas) | 1.923 (2024) | 0 |
+| Distorção idade-série, fundamental municipal | 13,3% | 5,1% (4,8% em 2024: a queda ocorre já em 2024) |
+| Educação profissional municipal (matrículas) | 1.396 (1.923 em 2024) | 0 |
 | Despesa liquidada em educação (IPCA) | R$ 70 milhões | R$ 80 milhões (R$ 141 milhões em 2024) |
 
 Outros sinais do mesmo tipo: o Saeb de Matemática médio das escolas passou de 258 para 308 pontos em dois anos; no painel das 5 escolas com Ideb em 2019 e 2025 o Ideb médio subiu +3,56 e o Saeb de Matemática +90,9 pontos; o ganho de Matemática da coorte 2021→2025 do 5º ao 9º ano seria de +118 pontos, contra 29 a 57 no Brasil. A aprovação é de 100%. (Arquivos de desvios e de coortes.)

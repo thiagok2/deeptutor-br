@@ -134,3 +134,6 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 ## 4ª revisão por amostra (20/12/2026)
 - 558 blocos: sem problemas em percentil × posição, Tem × Não declara, seções duplicadas, alunos/turma > 60; leitura de 4 blocos (EJA/profissionalizante, rural, indígena).
 - Ajuste: "bairro Zona Rural/Distrito …" passa a "localidade …" (6 blocos).
+
+## Revisão das sínteses integradas (20/12/2026)
+Números conferidos contra os arquivos de detalhe. Correções: Maceió (título do achado 6, que sugeria "aprende menos" sem base causal); Murici (tabela do aviso: distorção 2025 = 5,1% e educação profissional 2023 = 1.396, antes com valores de 2024 na coluna errada); Palmeira (achado 5: ganho acima de Alagoas em 3 de 4 coortes, não em todas); Seduc (achado 8: persistência de quartis do ensino médio estava com números de outro recorte, agora 76 de 196, 49% e 43%).
