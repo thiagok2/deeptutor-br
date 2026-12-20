@@ -1,6 +1,6 @@
 # Perguntas-teste: Maceió (para rodar no DeepTutor depois do upload)
 
-Arquivos esperados na base: `2704302-maceio-escolas-municipais.md`, `...-rede-rankings.md`, `...-serie-historica-e-sintese.md`, `...-metas-pme.md`, `brasil/pme-repertorio-de-metas.md`.
+Arquivos esperados na base: `2704302-maceio-escolas-municipais.md`, `...-rede-rankings.md`, `...-serie-historica-e-sintese.md`, `...-metas-pme.md`, `pme-repertorio-de-metas.md`.
 Critério de acerto: número correto, fonte citada, ressalva honesta (sem inventar causa) e, quando couber, comparação.
 
 ## A. Agente respondendo perguntas diversas (rankings e escolas)

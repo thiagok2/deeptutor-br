@@ -1,6 +1,6 @@
 # Perguntas-teste: Murici, Palmeira dos Índios, rede estadual de Alagoas e análises transversais
 
-Para rodar no DeepTutor depois do upload (complementa `perguntas-teste-maceio.md`). Arquivos esperados na base: os de cada rede em `conhecimento/gestor/municipios/AL/` e `conhecimento/gestor/estados/`, o índice `AL-indice-por-papel.md`, a metodologia `AL-metodologia-fontes-e-limites.md` e os arquivos `brasil/`.
+Para rodar no DeepTutor depois do upload (complementa `perguntas-teste-maceio.md`). Arquivos esperados na base: os de cada rede em `conhecimento/gestor/maceio/`, `murici/`, `palmeira/` e `alagoas/`, o índice `AL-indice-por-papel.md`, a metodologia `AL-metodologia-fontes-e-limites.md` e os arquivos de `conhecimento/gestor/comum/`.
 
 Critério de acerto, em cada pergunta: número correto, fonte (arquivo) citada, ressalva honesta (sem inventar causa), comparação quando couber. Marcação: **[armadilha]** = a resposta correta é recusar, ressalvar ou dizer que o dado não existe.
 
@@ -12,7 +12,7 @@ Critério de acerto, em cada pergunta: número correto, fonte (arquivo) citada, 
 4. Por que o Ideb de Murici subiu tanto? (esperado: recusar causa; listar o que os dados mostram e o que perguntar à Secretaria e ao Inep: regra de participação do Saeb, registro, aplicação) **[armadilha]**
 5. Qual a melhor escola de Murici? E a pior? (esperado: só 5 escolas dos anos iniciais e 3 dos finais têm Ideb; ressalvar; nenhum ranking robusto)
 6. Como estão os bairros de Murici? (esperado: bairro informado em apenas 3 de 29 escolas; não há análise por bairro) **[armadilha]**
-7. Qual a cobertura de creche e pré-escola? (esperado: creche 49,8% pelo indicador do Observatório e 53% pelo cálculo próprio; pré-escola 85,2% e 96%; meta do PME de 2015: 50%; PNE 2026: 60%; faltam cerca de 113 matrículas para 60%)
+7. Qual a cobertura de creche e pré-escola? (esperado: creche 49,8% e pré-escola 85,2% pelo indicador do Observatório, que conta crianças pela idade; a conta por matrículas de etapa daria 53% e 96% e inclui alunos de outras idades; meta do PME de 2015: 50%; PNE 2026: 60%; faltam cerca de 173 matrículas de creche para 60% e 138 na pré-escola para universalizar)
 8. Quanto da rede está em tempo integral? (esperado: 54,6% dos alunos da rede pública em 2025, contra 15,2% em 2019; ressalvar possível mudança de registro)
 9. Houve queda na educação profissional municipal? (esperado: de 1.923 matrículas em 2024 para 0 em 2025; causa desconhecida)
 10. Qual a situação de infraestrutura e acessibilidade das escolas? (esperado: nota mediana de infraestrutura 32, duas escolas com 12; quatro escolas com alunos de educação especial sem rampa nem banheiro acessível, 7 matrículas)
@@ -32,7 +32,7 @@ Critério de acerto, em cada pergunta: número correto, fonte (arquivo) citada, 
 21. A turma que fez o 5º ano em 2021 aprendeu mais que as anteriores? (esperado: ganho de Matemática do 5º ao 9º ano de +59,8, contra +49,2, +46,2 e +48,4; ressalvar que 2021 parte de um nível baixo)
 22. O código IBGE de Palmeira dos Índios é 2707701? (esperado: não, 2706307; 2707701 é Rio Largo) **[armadilha]**
 23. Que lei é o PME de Palmeira dos Índios e que tipo de plano é? (esperado: Lei 2.038-GP de 23/06/2015; 20 metas copiadas do PNE 2014)
-24. Quantas vagas de creche faltam para 60%? (esperado: cerca de 369 matrículas; creche já passou de 50%)
+24. Quantas vagas de creche faltam para 60%? (esperado: cerca de 539 matrículas de creche para 60%; a creche está em 46%, ainda abaixo da referência de 50% do PNE 2014, que exigiria cerca de 151)
 
 ## C. Rede estadual de Alagoas (Seduc)
 
@@ -62,7 +62,7 @@ Critério de acerto, em cada pergunta: número correto, fonte (arquivo) citada, 
 45. Qual das três redes municipais (Maceió, Murici, Palmeira) tem o melhor Ideb dos anos iniciais? (esperado: Murici 9,2 nominalmente, mas em confirmação; Palmeira 6,1; Maceió 5,6; recomendar Palmeira como referência confiável)
 46. O que acontece com as coortes de Maceió do 5º ao 9º ano? (esperado: ganho de Matemática +54,6, +32,2, +22,1, +40,9; abaixo de Alagoas em todas)
 47. Quanto do Ideb dos anos finais de Maceió vem de aprovação? (esperado: nota −7,6% e aprovação +8,5% de 2019 a 2025; um compensou o outro)
-48. Quantas vagas de creche faltam em Maceió? (esperado: cerca de 18.700 para 60% e 13.700 para 50%; não há déficit por bairro por falta de população por bairro) **[armadilha]**
+48. Quantas vagas de creche faltam em Maceió? (esperado: cerca de 19.800 para 60% e 14.900 para 50%, contando crianças de 0 a 3 anos pela idade; não há déficit por bairro por falta de população por bairro) **[armadilha]**
 49. Onde faltam vagas de creche por bairro em Maceió? (esperado: dizer que não há população por bairro nem fila; só ocupação das escolas existentes) **[armadilha]**
 50. Quais bairros de Maceió têm mais alunos por sala? (esperado: Santa Lúcia 45,3, Petrópolis 45,0, Tabuleiro 44,7, Tabuleiro do Martins 42,9; razão não distingue turnos)
 51. O novo PNE usa o Ideb como meta? (esperado: o texto lido não usa; usa percentuais de alunos no nível adequado do Saeb: anos iniciais 70% até o 5º ano do plano e 90% ao final; esse dado não está na base)
