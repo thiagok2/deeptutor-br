@@ -40,6 +40,9 @@ SMALL = {"de", "da", "do", "das", "dos", "e", "a", "o"}
 KEEP = {"CMEI", "EMEF", "EMEI", "EJA", "II", "III", "IV", "AL", "UFAL", "CAIC", "NEI"}
 
 
+_ROM = __import__("re").compile(r"(?<![\wÀ-ÿ])(ii|iii|iv|vi|vii|viii|ix|xi|xii)(?![\wÀ-ÿ])", __import__("re").I)
+
+
 def titulo(s):
     out = []
     for i, w in enumerate(s.split()):
@@ -49,7 +52,7 @@ def titulo(s):
             out.append(w.lower())
         else:
             out.append(w.capitalize())
-    return " ".join(out)
+    return _ROM.sub(lambda m: m.group(1).upper(), " ".join(out))
 
 
 V = {"ACIMA": "acima", "NA_FAIXA": "na faixa", "ABAIXO": "abaixo"}

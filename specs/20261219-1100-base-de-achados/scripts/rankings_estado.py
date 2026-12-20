@@ -15,6 +15,9 @@ def sg(x): return ("+" if x >= 0 else "−") + n1(abs(x))
 
 SMALL = {"de", "da", "do", "das", "dos", "e", "a", "o"}
 KEEP = {"CEPA", "EEEP", "EE", "CE", "EJA", "II", "III", "IV", "AL", "UFAL", "CAIC", "NEI", "CEEM", "CETI", "CEI"}
+_ROM = __import__("re").compile(r"(?<![\wÀ-ÿ])(ii|iii|iv|vi|vii|viii|ix|xi|xii)(?![\wÀ-ÿ])", __import__("re").I)
+
+
 def titulo(s):
     out = []
     ws = s.split()
@@ -22,7 +25,7 @@ def titulo(s):
         if len(w) == 1 and ((i > 0 and len(ws[i - 1]) == 1) or (i + 1 < len(ws) and len(ws[i + 1]) == 1)):
             out.append(w.upper()); continue
         out.append(w.upper() if w.upper() in KEEP else (w.lower() if w.lower() in SMALL and i > 0 else w.capitalize()))
-    return " ".join(out)
+    return _ROM.sub(lambda m: m.group(1).upper(), " ".join(out))
 
 ETR = {"ENSINO_MEDIO": "ensino médio", "ANOS_FINAIS": "anos finais", "ANOS_INICIAIS": "anos iniciais"}
 esc = q("""select i.codigo_inep, i.nome, i.localizacao, m.nome as municipio, m.codigo_ibge, c.matriculas_total, c.matriculas_ensino_medio, c.matriculas_anos_finais, c.matriculas_anos_iniciais, c.matriculas_eja,

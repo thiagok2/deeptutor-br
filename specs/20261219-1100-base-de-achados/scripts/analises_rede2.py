@@ -57,9 +57,12 @@ def semacento(s):
     return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
 
 
+_ROM = __import__("re").compile(r"(?<![\wÀ-ÿ])(ii|iii|iv|vi|vii|viii|ix|xi|xii)(?![\wÀ-ÿ])", __import__("re").I)
+
+
 def tit(s):
     small = {"de", "da", "do", "das", "dos", "e"}
-    return " ".join(w.lower() if w.lower() in small and i else w.capitalize() for i, w in enumerate(s.split()))
+    return _ROM.sub(lambda m: m.group(1).upper(), " ".join(w.lower() if w.lower() in small and i else w.capitalize() for i, w in enumerate(s.split())))
 
 
 def ranks(v):

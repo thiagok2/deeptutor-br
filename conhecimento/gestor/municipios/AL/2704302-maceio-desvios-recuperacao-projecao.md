@@ -26,7 +26,7 @@ Contexto: Maceió, rede municipal, anos iniciais, 2025. Referência: 40009 escol
 | Escola Municipal Dom Antonio Brandao | Tabuleiro do Martins | 6,5 | 5,8 | +0,65 | 4,60 | 374 |
 | Escola Municipal Monsenhor Antonio Assuncao Araujo | Serraria | 6,8 | 6,2 | +0,55 | 5,04 | 192 |
 | Escola Municipal Maria de Lourdes de Melo Pimentel | Cidade Universitaria | 6,4 | 5,8 | +0,55 | 4,60 | 308 |
-| Escola de Ensino Fundamental Luiz Pedro da Silva Iv | Cidade Universitaria | 6,4 | 5,9 | +0,53 | 4,62 | 249 |
+| Escola de Ensino Fundamental Luiz Pedro da Silva IV | Cidade Universitaria | 6,4 | 5,9 | +0,53 | 4,62 | 249 |
 | Escola Municipal Pedro Suruagy | Tabuleiro do Martins | 6,2 | 5,7 | +0,49 | 4,45 | 249 |
 
 **Abaixo do esperado (anos iniciais).** Contexto: Maceió, rede municipal.

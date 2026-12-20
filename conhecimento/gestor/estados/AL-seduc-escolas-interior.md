@@ -5352,7 +5352,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 ---
 
-## Escola Estadual de Xingo Ii- Eex-ii — Piranhas/AL, rede estadual (INEP 27004368) — anos finais, ensino médio
+## Escola Estadual de Xingo II- Eex-II — Piranhas/AL, rede estadual (INEP 27004368) — anos finais, ensino médio
 
 **Identificação.** Escola estadual urbana de Piranhas, bairro Nossa Senhora da Saude (rede estadual de Alagoas, Seduc). Matrículas: anos finais 229; ensino médio 162 (total 391). 14 turmas, 34 docentes, 16 salas utilizadas. Censo 2025. Matrículas de educação profissional: 85. Matrículas em tempo integral: 391 (100% do total).
 

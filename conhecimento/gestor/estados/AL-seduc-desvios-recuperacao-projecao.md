@@ -69,7 +69,7 @@ Contexto: Alagoas, rede estadual, anos finais, 2025. Referência: 32584 escolas 
 |---|---|---|---|---|---|---|
 | Escola Estadual Dr Jose Maria Correia das Neves | Maceió | 3,6 | 4,7 | −1,12 | 4,45 | 687 |
 | Escola Estadual Professora Rosalva Pereira Viana | Maceió | 3,7 | 4,8 | −1,11 | 4,57 | 808 |
-| Escola Estadual Joao Paulo Ii | Maceió | 3,8 | 4,9 | −1,08 | 4,67 | 472 |
+| Escola Estadual Joao Paulo II | Maceió | 3,8 | 4,9 | −1,08 | 4,67 | 472 |
 | Escola Indigena Estadual Jose Maximo de Oliveira | Joaquim Gomes | 3,7 | 4,7 | −0,96 | 4,37 | 393 |
 | Escola Estadual Alfredo Gaspar de Mendonca | Maceió | 4,0 | 4,9 | −0,88 | 4,68 | 1.175 |
 | Escola Estadual Profº Benedito Moraes | Maceió | 4,0 | 4,8 | −0,83 | 4,61 | 258 |
