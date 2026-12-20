@@ -1,3 +1,5 @@
+> **Correção de 20/12/2026:** os números atribuídos a Palmeira dos Índios nesta rodada eram de Rio Largo (código IBGE 2707701 usado por engano; o de Palmeira é 2706307). Ver rodada 28. Valores corretos de 2025: creche 46,1%, pré-escola 89,6%, tempo integral 31,1%, Ideb 6,1 e 5,4, alfabetização 52,0%.
+
 # Rodada 32 — Placar do PME de Fortaleza (Lei 10.371/2015)
 
 Município: Fortaleza (CE), IBGE 2304400. Plano com autoria local e alvos para 2024 (rodada 31). Fontes: `contexto_municipio`, `ideb_do_municipio` (edições até 2025), Censo 2022.

@@ -65,3 +65,11 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 - 20/12: revisão dos blocos "sem destaque" (49): agora mostram posição na rede com números (rank, mediana, variação) e, nos CMEIs, turma/docente/porte; autoteste das 30 perguntas corrigiu bairro com acento diferente, plural, aviso de zona rural (1 escola) e nota sobre escala da infraestrutura. Indícios Gigantinhos: unidades novas em Antares, Santos Dumont e Chá da Jaqueira.
 - 20/12: criado `brasil/pme-roteiro-novo-plano.md` (lei x boa prática, 9 etapas com cronograma sugerido até o mês 15, ficha de meta, monitoramento, erros, conduta do agente, lacunas de Maceió). Pendente: confirmar data de início do prazo do art. 34 e ler objetivos 8–13 do PNE.
 - 20/12: rankings ganhou trajetória 2015–2025 por escola (classes por regra fixa: alta consistente/com recuo/estável/oscilante/queda; 2021 pandêmico); criado `pedido-de-dados-semed-maceio.md` (10 itens). Itens 3, 4 e 5 da lista concluídos.
+
+## 20/12 — ERRO CORRIGIDO: código IBGE de Palmeira dos Índios
+- Nas rodadas 27–32 e no repertório de metas, "Palmeira dos Índios" foi consultada com o código 2707701, que é **Rio Largo**. O correto é **2706307**. O texto do plano (Lei 2.038-GP) lido era de Palmeira e vale; os números do placar (rodada 28), das tabelas de comparação (29, 30, 32) e da coluna de Palmeira no repertório eram de Rio Largo.
+- Corrigida a coluna do repertório (creche 46,1%; pré 89,6%; tempo integral 31,1%; escolas 56%; Ideb 6,1/5,4; alfabetização 52,0%). Rodadas 28, 29, 30 e 32 receberam aviso. O placar de Palmeira será refeito no trabalho novo.
+- Regra daqui em diante: pegar o código IBGE no banco pelo nome (`observatorio.municipios`) e conferir o nome antes de usar. Outros códigos conferidos: Maceió 2704302, Goiânia 5208707, Sobral 2312908, Fortaleza 2304400, Murici 2705507.
+
+## 20/12 — Novo escopo (decisão do usuário)
+- Trabalho similar ao de Maceió em **Murici** (2705507), **Palmeira dos Índios** (2706307) e para o **Estado de Alagoas**, este com foco nas atribuições da Secretaria de Estado da Educação (Seduc). Revoga em parte a decisão de foco só em Maceió: agora são quatro frentes.

@@ -1,3 +1,5 @@
+> **Correção de 20/12/2026:** os números atribuídos a Palmeira dos Índios nesta rodada eram de Rio Largo (código IBGE 2707701 usado por engano; o de Palmeira é 2706307). Ver rodada 28. Valores corretos de 2025: creche 46,1%, pré-escola 89,6%, tempo integral 31,1%, Ideb 6,1 e 5,4, alfabetização 52,0%.
+
 # Rodada 29 (corrigida pela rodada 31: Fortaleza não é "cópia alinhada ao PNE" e tem alvos locais; ver 31) — Amostra ampliada de PMEs: Goiânia, Fortaleza, Sobral (e primeiro repertório)
 
 Fontes lidas (extração de texto dos PDFs oficiais): Goiânia, Lei 9.606/2015 (PME) e "Relatório de Monitoramento do PME 2024" (SME Goiânia, 55 pp.); Fortaleza, Lei 10.371/2015 com Anexo (80 pp.; **leitura por amostragem**, não integral); Sobral, Lei 1.477/2015 com Anexo Único (extrato de 12 pp. do Diário Oficial; 15 metas). Mais as já lidas: Maceió, Palmeira dos Índios.

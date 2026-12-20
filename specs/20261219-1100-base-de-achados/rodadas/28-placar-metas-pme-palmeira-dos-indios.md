@@ -1,3 +1,5 @@
+> **INVALIDADA em 20/12/2026.** Esta rodada usou o código IBGE 2707701, que é **Rio Largo**, e não Palmeira dos Índios (**2706307**). Todos os números abaixo são de Rio Largo; o texto do plano (Lei 2.038-GP) é de Palmeira dos Índios e permanece válido (rodada 27). O placar correto será refeito no trabalho de Palmeira dos Índios. Valores corretos de 2025 para Palmeira (2706307): creche 46,1%, pré-escola 89,6%, tempo integral 31,1% dos alunos da rede pública, Ideb municipal 6,1 (anos iniciais) e 5,4 (anos finais), alfabetização no 2º ano 52,0%.
+
 # Rodada 28 — Placar das metas do PME de Palmeira dos Índios (2015–2025)
 
 Município: Palmeira dos Índios (AL), IBGE 2707701. Plano: Lei Municipal 2.038-GP, 23/06/2015 (rodada 27).

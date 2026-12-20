@@ -56,16 +56,16 @@ Contexto: PME 2015–2025, resultados observados (Censo Escolar, Censo 2022, Ine
 
 | Indicador (2025) | Maceió | Palmeira dos Índios | Goiânia | Sobral | Fortaleza |
 |---|---|---|---|---|---|
-| Creche, matrículas sobre a população de 2022 | 20,0% | 27,4% | 35,1% | 46,3% | 34,7% |
-| Pré-escola, mesmo cálculo | 59,5% | 80,9% | 75,6% | 90,6% | 80,2% |
-| Alunos da rede pública em tempo integral | 18,9% | 11,0% | 28,3% | 47,0% | 55,6% |
-| Escolas públicas com alguma matrícula integral | 57% | 64% | 76% | 96% | 96% |
-| Ideb municipal, anos iniciais | 5,6 | 5,7 | 6,6 | 9,6 | 6,1 |
-| Ideb municipal, anos finais | 4,3 | 4,6 | 5,4 | 8,0 | 5,2 |
+| Creche, matrículas sobre a população de 2022 | 20,0% | 46,1% | 35,1% | 46,3% | 34,7% |
+| Pré-escola, mesmo cálculo | 59,5% | 89,6% | 75,6% | 90,6% | 80,2% |
+| Alunos da rede pública em tempo integral | 18,9% | 31,1% | 28,3% | 47,0% | 55,6% |
+| Escolas públicas com alguma matrícula integral | 57% | 56% | 76% | 96% | 96% |
+| Ideb municipal, anos iniciais | 5,6 | 6,1 | 6,6 | 9,6 | 6,1 |
+| Ideb municipal, anos finais | 4,3 | 5,4 | 5,4 | 8,0 | 5,2 |
 | Alfabetização no 2º ano (rede municipal) | 50,0% | 52,0% | 80,0% | 97,0% | 73,0% |
 
 - A creche não chegou a 50% em nenhum dos cinco. A meta de 50% foi a mais repetida e a menos cumprida.
-- O tempo integral foi cumprido em Goiânia, Sobral e Fortaleza, e não em Maceió nem em Palmeira dos Índios.
+- O tempo integral dos alunos passou do que cada plano pedia em Palmeira dos Índios (31,1% contra 25%), Goiânia, Sobral e Fortaleza, e não em Maceió.
 - Em Fortaleza, o plano prometia Ideb de 7,0 e 6,0 em 2024; os resultados de 2025 foram 6,1 e 5,2. O plano local era mais exigente do que a meta do Inep, que foi cumprida em todas as edições até 2021.
 - A EJA perdeu matrículas nos cinco municípios entre 2019 e 2025.
 - Sobral atingiu quase tudo que dá para medir. Isso descreve resultado, não prova que o plano causou o resultado.

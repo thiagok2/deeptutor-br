@@ -1,3 +1,5 @@
+> **Correção de 20/12/2026:** os números atribuídos a Palmeira dos Índios nesta rodada eram de Rio Largo (código IBGE 2707701 usado por engano; o de Palmeira é 2706307). Ver rodada 28. Valores corretos de 2025: creche 46,1%, pré-escola 89,6%, tempo integral 31,1%, Ideb 6,1 e 5,4, alfabetização 52,0%.
+
 # Rodada 30 — Placar dos PMEs de Goiânia (5208707) e Sobral (2312908)
 
 Planos: Goiânia, Lei 9.606/2015 (cópia do PNE com ajustes locais); Sobral, Lei 1.477/2015 (autoria local, 15 metas). Ver rodada 29.
