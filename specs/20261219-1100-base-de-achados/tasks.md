@@ -130,3 +130,7 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 ## 3ª revisão por amostra (20/12/2026)
 - 558 blocos, checagens cruzadas: soma de matrículas ≤ total, "Leitura" 2023→2025 igual à tabela, posição ordinal ≤ n do grupo, 0 turmas × alunos por turma: sem problemas.
 - Achado: 9 escolas (3 Maceió municipal, 3 Seduc Maceió, 3 Seduc interior) com "Ideb 5,5, acima da meta (5,53)" — a classificação do Observatório usa o Ideb não arredondado (só temos 1 casa decimal). Agora o bloco traz uma nota explicando.
+
+## 4ª revisão por amostra (20/12/2026)
+- 558 blocos: sem problemas em percentil × posição, Tem × Não declara, seções duplicadas, alunos/turma > 60; leitura de 4 blocos (EJA/profissionalizante, rural, indígena).
+- Ajuste: "bairro Zona Rural/Distrito …" passa a "localidade …" (6 blocos).

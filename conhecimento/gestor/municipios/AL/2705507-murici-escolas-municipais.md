@@ -528,7 +528,7 @@ Contexto: Murici, rede municipal, panorama. Escolas com Ideb divulgado em 2025 e
 
 ## Grupo Escolar Municipal Manoel Dubeux Leao — Murici/AL (INEP 27219364) — creche, pré-escola, anos iniciais
 
-**Identificação.** Escola municipal rural de Murici, bairro Zona Rural. Matrículas: creche 2; pré-escola 4; anos iniciais 7 (total 13). 1 turmas, 1 docentes, 1 salas utilizadas (0 climatizadas). Censo 2025. Matrículas em tempo integral: 13 (100% do total).
+**Identificação.** Escola municipal rural de Murici, localidade Zona Rural. Matrículas: creche 2; pré-escola 4; anos iniciais 7 (total 13). 1 turmas, 1 docentes, 1 salas utilizadas (0 climatizadas). Censo 2025. Matrículas em tempo integral: 13 (100% do total).
 
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede). Posição na rede: alunos por turma 13,0 (mediana da rede 18,0).
 

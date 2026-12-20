@@ -1641,7 +1641,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 ## Escola Estadual Pedro Nepomuceno dos Santos — Delmiro Gouveia/AL, rede estadual (INEP 27054438) — ensino médio
 
-**Identificação.** Escola estadual rural de Delmiro Gouveia, bairro Distrito de Barragem Leste (rede estadual de Alagoas, Seduc). Matrículas: ensino médio 169 (total 169). 6 turmas, 16 docentes, 12 salas utilizadas. Censo 2025. Matrículas de educação profissional: 77. Matrículas em tempo integral: 169 (100% do total).
+**Identificação.** Escola estadual rural de Delmiro Gouveia, localidade Distrito de Barragem Leste (rede estadual de Alagoas, Seduc). Matrículas: ensino médio 169 (total 169). 6 turmas, 16 docentes, 12 salas utilizadas. Censo 2025. Matrículas de educação profissional: 77. Matrículas em tempo integral: 169 (100% do total).
 
 **Destaques (relativos à rede estadual de Alagoas e aos pares).**
 - (+) Nota de infraestrutura 96,0, entre as 10% mais altas da rede estadual (mediana 78,0).
@@ -1999,7 +1999,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 ## Escola Estadual Gregorio Caldas — Ibateguara/AL, rede estadual (INEP 27022625)
 
-**Identificação.** Escola estadual rural de Ibateguara, bairro Distrito Canastra (rede estadual de Alagoas, Seduc). **Sem matrículas de escolarização registradas no Censo 2025** (provável unidade de apoio, de atendimento especializado ou sem preenchimento); — salas utilizadas. Não tratar como escola em funcionamento regular sem confirmar com a Seduc.
+**Identificação.** Escola estadual rural de Ibateguara, localidade Distrito Canastra (rede estadual de Alagoas, Seduc). **Sem matrículas de escolarização registradas no Censo 2025** (provável unidade de apoio, de atendimento especializado ou sem preenchimento); — salas utilizadas. Não tratar como escola em funcionamento regular sem confirmar com a Seduc.
 
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede estadual). Posição na rede: sem Ideb divulgado em 2025.
 
@@ -2620,7 +2620,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 ## Escola Indigena Estadual Profª Marlene Marques dos Santos — Joaquim Gomes/AL, rede estadual (INEP 27216721) — anos iniciais, anos finais, creche, pré-escola
 
-**Identificação.** Escola estadual rural de Joaquim Gomes, bairro Zona Rural (rede estadual de Alagoas, Seduc). Matrículas: anos iniciais 37; anos finais 53; creche 15; pré-escola 25 (total 130). 9 turmas, 13 docentes, 6 salas utilizadas. Censo 2025.
+**Identificação.** Escola estadual rural de Joaquim Gomes, localidade Zona Rural (rede estadual de Alagoas, Seduc). Matrículas: anos iniciais 37; anos finais 53; creche 15; pré-escola 25 (total 130). 9 turmas, 13 docentes, 6 salas utilizadas. Censo 2025.
 
 **Destaques (relativos à rede estadual de Alagoas e aos pares).**
 - (−) Nota de infraestrutura 44,0, entre as 10% mais baixas da rede estadual (mediana 78,0).
@@ -4402,7 +4402,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 ## Escola Estadual do Machado — Pão de Açúcar/AL, rede estadual (INEP 27006034)
 
-**Identificação.** Escola estadual rural de Pão de Açúcar, bairro Zona Rural (rede estadual de Alagoas, Seduc). **Sem matrículas de escolarização registradas no Censo 2025** (provável unidade de apoio, de atendimento especializado ou sem preenchimento); — salas utilizadas. Não tratar como escola em funcionamento regular sem confirmar com a Seduc.
+**Identificação.** Escola estadual rural de Pão de Açúcar, localidade Zona Rural (rede estadual de Alagoas, Seduc). **Sem matrículas de escolarização registradas no Censo 2025** (provável unidade de apoio, de atendimento especializado ou sem preenchimento); — salas utilizadas. Não tratar como escola em funcionamento regular sem confirmar com a Seduc.
 
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede estadual). Posição na rede: sem Ideb divulgado em 2025.
 
@@ -5544,7 +5544,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 ## Escola Estadual Indigena Paje Francisco Queiroz Suira — Porto Real do Colégio/AL, rede estadual (INEP 27046265) — anos iniciais, anos finais, ensino médio, EJA, pré-escola
 
-**Identificação.** Escola estadual rural de Porto Real do Colégio, bairro Zona Rural (rede estadual de Alagoas, Seduc). Matrículas: anos iniciais 214; anos finais 200; ensino médio 128; EJA 64; pré-escola 32 (total 638). 27 turmas, 30 docentes, 8 salas utilizadas. Censo 2025. Matrículas de educação profissional: 87.
+**Identificação.** Escola estadual rural de Porto Real do Colégio, localidade Zona Rural (rede estadual de Alagoas, Seduc). Matrículas: anos iniciais 214; anos finais 200; ensino médio 128; EJA 64; pré-escola 32 (total 638). 27 turmas, 30 docentes, 8 salas utilizadas. Censo 2025. Matrículas de educação profissional: 87.
 
 **Destaques (relativos à rede estadual de Alagoas e aos pares).**
 - (+) Uma das maiores altas da rede estadual nos anos iniciais entre 2023 e 2025: Ideb +1,4 (1º de 38 escolas).

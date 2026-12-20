@@ -382,7 +382,7 @@ def bloco(e):
     loc = "urbana" if e["localizacao"].upper().startswith("URB") else "rural"
     cab = f"## {nome} — Maceió/AL (INEP {cod})" + (" — " + ", ".join(r for r, _ in etapas) if etapas else "")
     L = [cab, ""]
-    ident = f"**Identificação.** {tipo} {loc} de Maceió" + (f", bairro {BAIRRO[cod]}" if BAIRRO.get(cod) else "") + ". " + ("Matrículas: " + "; ".join(f"{r} {ints(n)}" for r, n in etapas) + f" (total {ints(mat['matriculas_total'])}). " if etapas else ("**Sem matrículas registradas no Censo 2025** (provável unidade inativa, de apoio ou sem preenchimento; confirmar com a Secretaria antes de tratar como escola em funcionamento). " if mat["matriculas_total"] == 0 else f"Matrículas: {ints(mat['matriculas_total'])}. "))
+    ident = f"**Identificação.** {tipo} {loc} de Maceió" + (f", {'localidade' if BAIRRO[cod].lower().startswith(('zona ', 'distrito', 'povoado', 'sitio', 'assentamento')) else 'bairro'} {BAIRRO[cod]}" if BAIRRO.get(cod) else "") + ". " + ("Matrículas: " + "; ".join(f"{r} {ints(n)}" for r, n in etapas) + f" (total {ints(mat['matriculas_total'])}). " if etapas else ("**Sem matrículas registradas no Censo 2025** (provável unidade inativa, de apoio ou sem preenchimento; confirmar com a Secretaria antes de tratar como escola em funcionamento). " if mat["matriculas_total"] == 0 else f"Matrículas: {ints(mat['matriculas_total'])}. "))
     ident += f"{ints(e['turmas_total'])} turmas, {ints(e['docentes_total'])} docentes, {ints(e['salas_utilizadas'])} salas utilizadas"
     ident += f" ({ints(e['salas_climatizadas'])} climatizadas). Censo 2025."
     integ = sum(int(float(e[k] or 0)) for k in ("matriculas_integral_creche", "matriculas_integral_pre_escola", "matriculas_integral_anos_iniciais", "matriculas_integral_anos_finais"))

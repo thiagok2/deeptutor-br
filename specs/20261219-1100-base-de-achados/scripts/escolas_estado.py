@@ -358,7 +358,7 @@ def bloco(e):
     etapas += outros
     loc = "urbana" if e["localizacao"].upper().startswith("URB") else "rural"
     L = [f"## {nome} — {mun}/AL, rede estadual (INEP {cod})" + (" — " + ", ".join(r for r, _ in etapas) if etapas else ""), ""]
-    ident = f"**Identificação.** Escola estadual {loc} de {mun}" + (f", bairro {BAIRRO[cod]}" if BAIRRO.get(cod) else "") + " (rede estadual de Alagoas, Seduc). "
+    ident = f"**Identificação.** Escola estadual {loc} de {mun}" + (f", {'localidade' if BAIRRO[cod].lower().startswith(('zona ', 'distrito', 'povoado', 'sitio', 'assentamento')) else 'bairro'} {BAIRRO[cod]}" if BAIRRO.get(cod) else "") + " (rede estadual de Alagoas, Seduc). "
     if etapas:
         ident += "Matrículas: " + "; ".join(f"{r} {ints(n)}" for r, n in etapas) + f" (total {ints(mat['matriculas_total'])}). " + f"{ints(e['turmas_total'])} turmas, {ints(e['docentes_total'])} docentes, {ints(e['salas_utilizadas'])} salas utilizadas. Censo 2025."
     else:
