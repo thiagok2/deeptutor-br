@@ -95,3 +95,8 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 - [x] `scripts/escolas_estado.py SAIDA_MACEIO SAIDA_INTERIOR`: 334 blocos (106 de Maceió, 228 do interior), três etapas (anos iniciais, finais, ensino médio), destaques relativos à rede estadual, posição vs. pares, leitura, ressalvas, estrutura.
 - [x] Saídas: `conhecimento/gestor/estados/AL-seduc-escolas-maceio.md` e `AL-seduc-escolas-interior.md` (~157 mil palavras no total).
 - Ressalva: 19 unidades sem matrículas de escolarização no Censo 2025 (apoio/atendimento especializado ou sem preenchimento) — confirmar com a Seduc.
+
+## Agregações e quartis (rede a rede)
+- [x] `scripts/agregados_rede.py` (mun IBGE Nome | estado AL): médias/medianas por etapa, quartis do Ideb 2025 com perfil de cada quarto, correlações (Spearman), quem mais subiu/caiu, bairro (município; no Estado, município e bairros de Maceió), zona urbana/rural, e seção "Por setor" via `--setores setores.csv` (codigo_inep,setor).
+- [x] Saídas: `*-agregados-quartis-bairros.md` (Maceió, Murici, Palmeira), `estados/AL-seduc-agregados-quartis-municipios.md`; CSVs por escola em `dados/`.
+- Limites: Murici só 3 escolas com Ideb e bairro em 3 de 29; Maceió anos finais só 17 escolas.

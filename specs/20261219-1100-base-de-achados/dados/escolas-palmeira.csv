@@ -1,0 +1,38 @@
+codigo_inep,escola,municipio,bairro,setor,etapa,ideb_2025,aprovacao,saeb_mt,saeb_lp,delta_2023_2025,inse,matriculas,alunos_por_turma,infra,integral,rural
+27014304,Escola Municipal Irma Bernadete,Palmeira dos Índios,Xucurus,,ANOS_INICIAIS,6.7,1.0,247.82,222.88,1.1000000000000005,3,145.0,20.714285714285715,66.0,0.0,0
+27013910,Escola Municipal Profª Doutora Celia Margarida,Palmeira dos Índios,Sao Francisco,,ANOS_INICIAIS,6.1,1.0,231.7,206.64,0.09999999999999964,3,331.0,23.642857142857142,77.0,0.0,0
+27014070,Escola de 1º Grau Profª Marinete Neves,Palmeira dos Índios,Vila Maria,,ANOS_INICIAIS,6.3,1.0,231.45,213.06,0.8999999999999995,3,1483.0,27.9811320754717,100.0,0.24140256237356708,0
+27014525,Escola Municipal Profª Vera Lucia Gama Moura,Palmeira dos Índios,Juca Sampaio,,ANOS_INICIAIS,8.3,1.0,294.54,257.98,0.7000000000000011,4,215.0,19.545454545454547,84.0,0.0,0
+27014649,Escola Municipal Sidraque Nonato de Almeida,Palmeira dos Índios,,,ANOS_INICIAIS,4.9,1.0,193.1,176.29,-0.1999999999999993,3,162.0,18.0,62.0,0.0,1
+27014738,Escola Municipal Belarmino Texeira Cavalcante,Palmeira dos Índios,Area Rural,,ANOS_INICIAIS,5.5,0.94167,205.97,214.38,,3,217.0,16.692307692307693,66.0,0.0,1
+27014789,Escola Municipal Ludugerio Amancio da Silva,Palmeira dos Índios,,,ANOS_INICIAIS,5.4,1.0,196.67,203.99,0.10000000000000053,3,309.0,30.9,76.0,0.0,1
+27014819,Escola Municipal Professora Rosinha Pimentel,Palmeira dos Índios,Paraiso,,ANOS_INICIAIS,6.6,1.0,238.85,223.67,0.2999999999999998,4,197.0,28.142857142857142,60.0,0.0,0
+27014827,Escola Municipal Vereador Eloi Barbosa,Palmeira dos Índios,Area Rural,,ANOS_INICIAIS,6.2,1.0,224.11,215.52,1.0,4,389.0,24.3125,74.0,0.03598971722365039,1
+27014860,Escola Municipal Deputado Jose Sampaio,Palmeira dos Índios,Jardim Brasil,,ANOS_INICIAIS,5.0,1.0,199.73,178.78,-0.5999999999999996,3,126.0,21.0,80.0,0.0,0
+27014878,Escola Municipal Pedro Rodrigues Gaia,Palmeira dos Índios,,,ANOS_INICIAIS,5.5,1.0,210.34,193.99,-0.09999999999999964,3,281.0,23.416666666666668,74.0,0.0035587188612099642,1
+27014886,Escola Municipal Nadir de Castro Araujo,Palmeira dos Índios,Ribeira,,ANOS_INICIAIS,5.7,0.978508,214.86,206.26,0.7999999999999998,3,227.0,18.916666666666668,74.0,0.42731277533039647,0
+27014975,Escola Municipal Antonio Fernandes da Costa,Palmeira dos Índios,,,ANOS_INICIAIS,5.4,1.0,205.83,195.25,1.1000000000000005,3,485.0,25.526315789473685,86.0,0.0,1
+27014983,Escola Municipal Francisco Pinto Pimentel,Palmeira dos Índios,,,ANOS_INICIAIS,4.6,0.987554,181.49,176.42,0.09999999999999964,3,413.0,22.944444444444443,83.0,0.0,1
+27015076,Movimento Pro Desenv Comum - Escola Oasis,Palmeira dos Índios,Centro,,ANOS_INICIAIS,5.3,1.0,203.97,188.36,-0.40000000000000036,3,134.0,14.88888888888889,61.0,0.26865671641791045,0
+27049183,Escola Municipal Professor Douglas Apratto Tenorio,Palmeira dos Índios,Palmeira de Fora,,ANOS_INICIAIS,5.2,1.0,195.09,191.77,-0.09999999999999964,3,408.0,25.5,76.0,0.0,0
+27053830,Escola Municipal Mauro Tavares da Silva,Palmeira dos Índios,,,ANOS_INICIAIS,5.8,1.0,212.25,208.99,0.0,3,225.0,25.0,74.0,0.0,1
+27053911,Escola Municipal Olivia Pereira de Melo,Palmeira dos Índios,Jardim Brasil,,ANOS_INICIAIS,6.3,1.0,230.45,217.06,0.8999999999999995,4,239.0,21.727272727272727,80.0,0.0,0
+27053920,Escola Municipal Marcelo Minervo dos Santos Pimentel,Palmeira dos Índios,Paraiso,,ANOS_INICIAIS,5.6,1.0,212.48,196.55,0.39999999999999947,3,448.0,26.352941176470587,76.0,0.0,0
+27055590,Escola Municipal Noe Simplicio do Nascimento,Palmeira dos Índios,,,ANOS_INICIAIS,5.8,1.0,216.13,205.4,,,437.0,21.85,96.0,0.0,1
+27219240,Escola Municipal Antonio Barbosa Leite,Palmeira dos Índios,,,ANOS_INICIAIS,5.6,1.0,209.51,197.97,0.5,3,300.0,33.333333333333336,96.0,0.0,1
+27219275,Escola Municipal Hilton Muniz de Almeida,Palmeira dos Índios,Vila Maria,,ANOS_INICIAIS,6.2,1.0,228.89,213.95,1.4000000000000004,4,135.0,19.285714285714285,48.0,0.0,0
+27013910,Escola Municipal Profª Doutora Celia Margarida,Palmeira dos Índios,Sao Francisco,,ANOS_FINAIS,5.2,0.973847,252.67,269.7,1.0,3,331.0,23.642857142857142,77.0,0.0,0
+27014070,Escola de 1º Grau Profª Marinete Neves,Palmeira dos Índios,Vila Maria,,ANOS_FINAIS,5.8,1.0,270.19,276.3,0.0,3,1483.0,27.9811320754717,100.0,0.24140256237356708,0
+27014649,Escola Municipal Sidraque Nonato de Almeida,Palmeira dos Índios,,,ANOS_FINAIS,4.9,1.0,256.02,239.26,0.5,3,162.0,18.0,62.0,0.0,1
+27014738,Escola Municipal Belarmino Texeira Cavalcante,Palmeira dos Índios,Area Rural,,ANOS_FINAIS,3.8,0.892182,229.47,224.17,0.2999999999999998,3,217.0,16.692307692307693,66.0,0.0,1
+27014746,Escola Municipal Dr Gerson Jatoba Leite,Palmeira dos Índios,Jardim Brasil,,ANOS_FINAIS,5.2,0.989549,257.26,255.58,0.0,4,622.0,31.1,100.0,0.0,0
+27014789,Escola Municipal Ludugerio Amancio da Silva,Palmeira dos Índios,,,ANOS_FINAIS,4.5,0.973407,241.32,238.64,,3,309.0,30.9,76.0,0.0,1
+27014827,Escola Municipal Vereador Eloi Barbosa,Palmeira dos Índios,Area Rural,,ANOS_FINAIS,5.4,1.0,268.09,254.86,0.0,4,389.0,24.3125,74.0,0.03598971722365039,1
+27014878,Escola Municipal Pedro Rodrigues Gaia,Palmeira dos Índios,,,ANOS_FINAIS,5.3,0.961517,275.59,258.11,0.8999999999999995,3,281.0,23.416666666666668,74.0,0.0035587188612099642,1
+27014975,Escola Municipal Antonio Fernandes da Costa,Palmeira dos Índios,,,ANOS_FINAIS,4.7,1.0,234.66,245.28,0.40000000000000036,3,485.0,25.526315789473685,86.0,0.0,1
+27014983,Escola Municipal Francisco Pinto Pimentel,Palmeira dos Índios,,,ANOS_FINAIS,4.7,0.933141,258.69,245.35,-0.09999999999999964,3,413.0,22.944444444444443,83.0,0.0,1
+27049183,Escola Municipal Professor Douglas Apratto Tenorio,Palmeira dos Índios,Palmeira de Fora,,ANOS_FINAIS,5.5,1.0,261.51,265.74,1.0999999999999996,3,408.0,25.5,76.0,0.0,0
+27053830,Escola Municipal Mauro Tavares da Silva,Palmeira dos Índios,,,ANOS_FINAIS,5.2,1.0,255.03,255.8,0.6000000000000005,3,225.0,25.0,74.0,0.0,1
+27053920,Escola Municipal Marcelo Minervo dos Santos Pimentel,Palmeira dos Índios,Paraiso,,ANOS_FINAIS,5.8,0.99389,291.43,257.4,,3,448.0,26.352941176470587,76.0,0.0,0
+27055590,Escola Municipal Noe Simplicio do Nascimento,Palmeira dos Índios,,,ANOS_FINAIS,4.6,1.0,240.42,237.71,,,437.0,21.85,96.0,0.0,1
+27219240,Escola Municipal Antonio Barbosa Leite,Palmeira dos Índios,,,ANOS_FINAIS,4.2,0.985538,231.43,226.65,0.30000000000000027,3,300.0,33.333333333333336,96.0,0.0,1
