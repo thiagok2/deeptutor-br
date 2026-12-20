@@ -120,7 +120,7 @@ L = [f"# {NOMEMUN} ({'AL, IBGE ' + IBGE if IBGE else 'estado'}): {rede_txt}, des
      "## Como ler", "",
      "- **Ideb esperado:** reta ajustada (mínimos quadrados) entre o INSE médio da escola e o Ideb 2025, usando como referência **todas as escolas municipais e estaduais do Brasil** com os dois dados na mesma etapa (padrão nacional: escolas de mesmo INSE no país). **Em Alagoas o Ideb 2025 quase não acompanha o INSE** (veja a correlação em cada etapa), diferente do padrão nacional; por isso o desvio mede a distância para o que se vê no Brasil, e não para o padrão de Alagoas. \"Desvio\" é Ideb observado menos esperado. É descrição do padrão estadual, **não prova de que a escola é boa ou ruim**: INSE mede só parte do contexto, e escolas pequenas oscilam muito.",
      "- **Pós-pandemia:** compara Ideb 2025 com 2019. A edição 2021 tem muitos casos sem divulgação; por isso a base de comparação usa só escolas com resultado nas duas edições (painel balanceado) e informa quantas são.",
-     "- **Projeção:** extrapolação linear de ritmos passados, **não previsão**. Serve para dimensionar o esforço (quanto falta e em que ritmo), não para prometer resultado. As referências de Ideb (6,0 anos iniciais, 5,5 anos finais, 5,2 ensino médio) são as metas do PNE 2014–2024 (meta 7, para 2021); o Inep não divulgou metas de Ideb para 2023 e 2025 neste banco; o PNE 2026–2036 pode fixar outras.", ""]
+     "- **Projeção:** extrapolação linear de ritmos passados, **não previsão**. Serve para dimensionar o esforço (quanto falta e em que ritmo), não para prometer resultado. As referências de Ideb (6,0 anos iniciais, 5,5 anos finais, 5,2 ensino médio) são as médias nacionais da meta 7 do PNE 2014–2024 para 2021 (conferidas no texto da lei); o banco não traz metas de Ideb para 2023 e 2025, e **o PNE 2026–2036 não usa o Ideb como meta**: fixa percentuais de alunos nos níveis básico e adequado do Saeb (por exemplo, anos iniciais: 70% no adequado até o 5º ano do plano e 90% ao final), dado que não está nesta base. As demais referências usam o PNE 2026–2036 quando há meta comparável (creche, pré-escola, tempo integral, alfabetização).", ""]
 
 # ======================= 1. desvios do INSE
 L += ["## 1. Escolas acima e abaixo do esperado para o INSE (padrão nacional)", ""]
@@ -234,13 +234,13 @@ L += ["", "Leitura: compare o ritmo necessário com o ritmo recente e com o pré
 
 # indicadores anuais
 if modo == "mun":
-    IND = [("atendimento_creche_matriculas_percentual", "Atendimento de creche (matrículas ÷ população, todas as redes)", 50.0, "PNE 2014, meta 1: 50% (referência; o PNE 2026–2036 pode fixar outra)"),
-           ("atendimento_pre_escola_matriculas_percentual", "Atendimento de pré-escola (matrículas ÷ população, todas as redes)", 100.0, "PNE 2014, meta 1: 100% (referência)"),
+    IND = [("atendimento_creche_matriculas_percentual", "Atendimento de creche (matrículas ÷ população, todas as redes)", 60.0, "PNE 2026–2036, meta 1.a: pelo menos 60% das crianças de até 3 anos ao final do plano (o PNE 2014 pedia 50%); a meta também exige atender 100% da demanda manifesta, que não está na base"),
+           ("atendimento_pre_escola_matriculas_percentual", "Atendimento de pré-escola (matrículas ÷ população, todas as redes)", 100.0, "PNE 2026–2036, meta 1.c: universalizar a pré-escola (4 a 5 anos) até o 2º ano do plano"),
            ("alfabetizacao_alunos_percentual", "Alfabetização no 2º ano (rede pública do município)", None, "meta anual do Inep (Compromisso Criança Alfabetizada), até 2030"),
            ("distorcao_idade_serie_anos_iniciais_municipal_percentual", "Distorção idade-série, anos iniciais (rede municipal)", None, "sem referência fixa: tendência"),
            ("distorcao_idade_serie_anos_finais_municipal_percentual", "Distorção idade-série, anos finais (rede municipal)", None, "sem referência fixa: tendência"),
-           ("matriculas_tempo_integral_anos_iniciais_municipal_percentual", "Tempo integral, anos iniciais (rede municipal)", 25.0, "PNE 2014, meta 6: 25% dos alunos (referência aproximada: a meta usa toda a educação básica)"),
-           ("matriculas_tempo_integral_anos_finais_municipal_percentual", "Tempo integral, anos finais (rede municipal)", 25.0, "PNE 2014, meta 6: 25% dos alunos (referência aproximada)")]
+           ("matriculas_tempo_integral_anos_iniciais_municipal_percentual", "Tempo integral, anos iniciais (rede municipal)", 50.0, "PNE 2026–2036, meta 6.a: 35% dos alunos até o 5º ano do plano e 50% ao final, em jornada de pelo menos 7 horas por dia ou 35 por semana; referência aproximada, porque o Censo mede tempo integral de forma mais frouxa e a meta cobre toda a educação básica"),
+           ("matriculas_tempo_integral_anos_finais_municipal_percentual", "Tempo integral, anos finais (rede municipal)", 50.0, "PNE 2026–2036, meta 6.a (50% dos alunos ao final; referência aproximada, ver nota anterior)")]
     qi = f"select indicador, ano_referencia, valor from observatorio.contexto_municipio where codigo_ibge={IBGE}"
 else:
     IND = [("alfabetizacao_alunos_percentual", "Alfabetização no 2º ano (rede pública de Alagoas)", None, "meta anual do Inep, até 2030"),

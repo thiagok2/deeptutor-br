@@ -126,7 +126,7 @@ Contexto: Palmeira dos Índios, todas as redes. População do Censo 2022 e matr
 | Fundamental (6 a 14 anos; anos iniciais + finais) | 9.673 | 11.272 | 9.901 | −12,2% | 102% |
 | Ensino médio (15 a 17 anos) | 3.430 | 3.407 | 3.791 | 11,3% | 111% |
 
-**Vagas para as referências do PNE 2014.** Para chegar a 50% da população de 0 a 3 anos em creche (meta 1 do PNE 2014; o PNE 2026–2036 pode fixar outra) faltam cerca de 0 matrículas de creche em todas as redes (hoje 1.958, 50% da população). Para a pré-escola, a referência de 100% exige cerca de 48 matrículas a mais (hoje 1.944, 98%). Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
+**Vagas para as metas do PNE 2026–2036.** Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, já atingido) faltam cerca de 369 matrículas de creche em todas as redes (hoje 1.958, 50% da população). Para a pré-escola, a meta de universalizar exige cerca de 48 matrículas a mais (hoje 1.944, 98%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
 
 **Uso das salas (escolas da rede, Censo 2025).** Alunos por sala utilizada: mediana 23,9; 10% das escolas acima de 41,3; 5 escolas com 40 alunos por sala ou mais (matrículas ÷ salas, que não distingue turnos) e 2 com menos de 15 (possível folga ou escola pequena). A razão não considera turnos duplos: uma sala usada em dois turnos aparece com o dobro de alunos.
 

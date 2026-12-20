@@ -11,7 +11,7 @@ Uso: ponto de partida para quem precisa entender a rede municipal de Palmeira do
 ## Os dez achados principais
 
 1. **A rede municipal encolheu.** Matrículas da educação básica municipal: 13.252 (2019) → 10.194 (2025), −23%; todas as redes somadas caíram menos (−16%). A maior perda foi a EJA municipal (3.533 → 1.008). (Série histórica e síntese.)
-2. **Cobertura de creche e pré-escola altas.** Indicador do Observatório: creche 46,1% e pré-escola 89,6% em 2025. Cálculo próprio sobre a população do Censo 2022: creche 50% e pré-escola 98% (diferença de denominador, a esclarecer). Pela referência de 50% do PNE 2014 na creche, não faltam vagas; a pré-escola precisaria de cerca de 48 matrículas a mais. O ensino médio tem 111% (3.791 matrículas para 3.430 jovens de 15 a 17 anos), o que sugere alunos de outros municípios ou fora da faixa etária; **não confirmado**. (Coortes, equidade e demanda.)
+2. **Cobertura de creche e pré-escola altas.** Indicador do Observatório: creche 46,1% e pré-escola 89,6% em 2025. Cálculo próprio sobre a população do Censo 2022: creche 50% e pré-escola 98% (diferença de denominador, a esclarecer). A referência de 50% do PNE 2014 na creche já foi atingida; pela meta de 60% do PNE 2026–2036 faltariam cerca de 369 matrículas, e a pré-escola precisaria de cerca de 48 a mais para universalizar. O ensino médio tem 111% (3.791 matrículas para 3.430 jovens de 15 a 17 anos), o que sugere alunos de outros municípios ou fora da faixa etária; **não confirmado**. (Coortes, equidade e demanda.)
 3. **Ideb em alta nos dois ciclos.** Anos iniciais: 5,3 (2019) → 6,1 (2025); anos finais: 4,4 → 5,4. Os anos iniciais superam a referência de 6,0 do PNE 2014; os anos finais ficam 0,1 abaixo de 5,5. A rede supera a estadual nos anos finais (5,0). (Desvios, recuperação e projeção.)
 4. **A alta vem sobretudo da aprendizagem.** Entre 2019 e 2025, 91% da alta dos anos iniciais e 72% da dos anos finais vêm da nota do Saeb; a aprovação já é de 99,8% e 98,6%, quase no teto. O Saeb de Matemática médio por escola subiu 11,5 pontos nos anos iniciais e 16,1 nos finais (painel de escolas). (Coortes, equidade e demanda; desvios.)
 5. **A turma que sai do 5º para o 9º ano ganha mais do que a média de Alagoas.** Ganho de Matemática: +49,2 (coorte 2015→2019), +46,2 (2017→2021), +48,4 (2019→2023), +59,8 (2021→2025), contra +39 a +56 em Alagoas (rede pública). A coorte 2021→2025 parte de um 5º ano baixo. (Coortes, equidade e demanda.)
@@ -23,7 +23,7 @@ Uso: ponto de partida para quem precisa entender a rede municipal de Palmeira do
 
 ## Para onde apontam as tendências
 
-No ritmo de 2019 a 2025, os anos iniciais chegam a 7,4 e os finais a 7,1 em 2035. A creche (+0,4 ponto por ano) já está no necessário para 50%; a pré-escola (+1,7) basta para 100% em 2030. A alfabetização (+9,9 por ano com série curta) supera o ritmo necessário de +5,6 para 80% em 2030. Extrapolação linear, não previsão.
+No ritmo de 2019 a 2025, os anos iniciais chegam a 7,4 e os finais a 7,1 em 2035. A creche (+0,4 ponto por ano) fica abaixo do ritmo de +1,3 necessário para 60% em 2036; a pré-escola (+1,7) basta para 100% em 2030. A alfabetização (+9,9 por ano com série curta) supera o ritmo necessário de +5,6 para 80% em 2030. Extrapolação linear, não previsão.
 
 ## O que se sabe e o que não se sabe
 

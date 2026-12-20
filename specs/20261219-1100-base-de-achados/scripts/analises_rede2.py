@@ -313,7 +313,7 @@ if modo == "mun":
     cr, pr = pop["populacao_faixa_0_a_3_anos"], pop["populacao_faixa_4_a_5_anos"]
     m_cr, m_pr = mt("matriculas_creche_total", 2025), mt("matriculas_pre_escola_total", 2025)
     if cr and m_cr is not None:
-        L += [f"**Vagas para as referências do PNE 2014.** Para chegar a 50% da população de 0 a 3 anos em creche (meta 1 do PNE 2014; o PNE 2026–2036 pode fixar outra) faltam cerca de {mil(max(0, 0.5 * cr - m_cr))} matrículas de creche em todas as redes (hoje {mil(m_cr)}, {pc(m_cr / cr)} da população). Para a pré-escola, a referência de 100% exige cerca de {mil(max(0, pr - m_pr))} matrículas a mais (hoje {mil(m_pr)}, {pc(m_pr / pr)}). Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.", ""]
+        L += [f"**Vagas para as metas do PNE 2026–2036.** Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, {'já atingido' if 0.5 * cr <= m_cr else 'o que exigiria cerca de ' + mil(0.5 * cr - m_cr) + ' matrículas'}) faltam cerca de {mil(max(0, 0.6 * cr - m_cr))} matrículas de creche em todas as redes (hoje {mil(m_cr)}, {pc(m_cr / cr)} da população). Para a pré-escola, a meta de universalizar exige cerca de {mil(max(0, pr - m_pr))} matrículas a mais (hoje {mil(m_pr)}, {pc(m_pr / pr)}). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.", ""]
     # salas
     ocup = {c: S[c]["matriculas_total"] / S[c]["salas_utilizadas"] for c in S if S[c]["salas_utilizadas"] and 0 < S[c]["salas_utilizadas"] < 40 and S[c]["matriculas_total"] > 0}
     if len(ocup) >= 8:

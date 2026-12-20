@@ -43,13 +43,13 @@ Contexto: Alagoas, rede estadual, anos iniciais. 39 escolas com Ideb em 2019 e 2
 | Quartil em 2019 \ em 2025 | Q4 (topo) | Q3 | Q2 | Q1 (base) | Total |
 |---|---|---|---|---|---|
 | Q4 (topo) | 6 | 2 | 1 | 1 | 10 |
-| Q3 | 2 | 2 | 4 | 2 | 10 |
-| Q2 | 2 | 4 | 3 | 1 | 10 |
+| Q3 | 2 | 2 | 5 | 1 | 10 |
+| Q2 | 2 | 4 | 2 | 2 | 10 |
 | Q1 (base) | 0 | 2 | 2 | 5 | 9 |
 
-**Leitura.** 16 de 39 escolas (41%) ficam no mesmo quartil em 2019 e 2025 (ao acaso esperaria-se 25%). Do quarto de cima em 2019, 60% continuam no topo; do quarto de baixo, 56% continuam na base. Correlação de postos 2019–2025: 0,57; 2023–2025: 0,70. 8 escolas mudaram dois quartis ou mais.
+**Leitura.** 15 de 39 escolas (38%) ficam no mesmo quartil em 2019 e 2025 (ao acaso esperaria-se 25%). Do quarto de cima em 2019, 60% continuam no topo; do quarto de baixo, 56% continuam na base. Correlação de postos 2019–2025: 0,57; 2023–2025: 0,70. 7 escolas mudaram dois quartis ou mais.
 
-Subiram dois quartis ou mais: Escola Estadual Profª Malba Lins Costa (Q2 → Q4 (topo), Ideb 5,1 → 6,9); Escola Estadual Maj Eduardo Emiliano da Fonseca (Q2 → Q4 (topo), Ideb 5,0 → 6,2); Escola Estadual Prof Sebastiao da Hora (Q1 (base) → Q3, Ideb 4,2 → 5,9); Escola Estadual Indigena Paje Francisco Queiroz Suira (Q1 (base) → Q3, Ideb 4,5 → 6,2). Caíram dois quartis ou mais: Escola Estadual Lions Maceio Pajucara (Q4 (topo) → Q1 (base), Ideb 5,5 → 5,0); Escola Estadual Maria Rosalia Ambrozzio (Q3 → Q1 (base), Ideb 5,3 → 4,7); Escola Indigena Ancelmo Bispo de Souza (Q3 → Q1 (base), Ideb 5,2 → 5,2); Escola Estadual Professor Liberalino Bonfim de Oliveira (Q4 (topo) → Q2, Ideb 5,7 → 5,4). Escola pequena troca de quartil com facilidade; confirmar com a série completa antes de concluir.
+Subiram dois quartis ou mais: Escola Estadual Maj Eduardo Emiliano da Fonseca (Q2 → Q4 (topo), Ideb 5,0 → 6,2); Escola Estadual Prof Sebastiao da Hora (Q1 (base) → Q3, Ideb 4,2 → 5,9); Escola Estadual Profª Malba Lins Costa (Q2 → Q4 (topo), Ideb 5,1 → 6,9); Escola Estadual Indigena Paje Francisco Queiroz Suira (Q1 (base) → Q3, Ideb 4,5 → 6,2). Caíram dois quartis ou mais: Escola Estadual Lions Maceio Pajucara (Q4 (topo) → Q1 (base), Ideb 5,5 → 5,0); Escola Estadual Maria Rosalia Ambrozzio (Q3 → Q1 (base), Ideb 5,3 → 4,7); Escola Estadual Professor Liberalino Bonfim de Oliveira (Q4 (topo) → Q2, Ideb 5,7 → 5,4). Escola pequena troca de quartil com facilidade; confirmar com a série completa antes de concluir.
 
 ### Anos finais
 
@@ -57,14 +57,14 @@ Contexto: Alagoas, rede estadual, anos finais. 83 escolas com Ideb em 2019 e 202
 
 | Quartil em 2019 \ em 2025 | Q4 (topo) | Q3 | Q2 | Q1 (base) | Total |
 |---|---|---|---|---|---|
-| Q4 (topo) | 12 | 5 | 4 | 0 | 21 |
-| Q3 | 2 | 12 | 4 | 3 | 21 |
-| Q2 | 5 | 1 | 8 | 7 | 21 |
+| Q4 (topo) | 13 | 4 | 4 | 0 | 21 |
+| Q3 | 2 | 12 | 5 | 2 | 21 |
+| Q2 | 4 | 2 | 7 | 8 | 21 |
 | Q1 (base) | 2 | 3 | 5 | 10 | 20 |
 
-**Leitura.** 42 de 83 escolas (51%) ficam no mesmo quartil em 2019 e 2025 (ao acaso esperaria-se 25%). Do quarto de cima em 2019, 57% continuam no topo; do quarto de baixo, 50% continuam na base. Correlação de postos 2019–2025: 0,62; 2023–2025: 0,52. 17 escolas mudaram dois quartis ou mais.
+**Leitura.** 42 de 83 escolas (51%) ficam no mesmo quartil em 2019 e 2025 (ao acaso esperaria-se 25%). Do quarto de cima em 2019, 62% continuam no topo; do quarto de baixo, 50% continuam na base. Correlação de postos 2019–2025: 0,62; 2023–2025: 0,52. 15 escolas mudaram dois quartis ou mais.
 
-Subiram dois quartis ou mais: Escola Estadual Campos Teixeira (Q1 (base) → Q3, Ideb 3,8 → 4,7); Escola Estadual Professora Ana Coelho Palmeira (Q2 → Q4 (topo), Ideb 4,3 → 5,0); Escola Estadual Prof Eduardo da Mota Trigueiros (Q2 → Q4 (topo), Ideb 3,9 → 5,1); Escola Estadual Profª Maria Jose Loureiro (Q2 → Q4 (topo), Ideb 4,3 → 5,2); Escola Estadual Romeu de Avelar (Q1 (base) → Q3, Ideb 3,8 → 4,8); Escola Estadual Prof Sebastiao da Hora (Q1 (base) → Q3, Ideb 3,4 → 4,9). Caíram dois quartis ou mais: Escola Estadual Santa Cruz do Deserto (Q4 (topo) → Q2, Ideb 4,8 → 4,6); Escola Estadual Teotonio Vilela (Q4 (topo) → Q2, Ideb 5,7 → 4,4); Escola Estadual Deputado Nenoi Pinto (Q4 (topo) → Q2, Ideb 5,1 → 4,3); Escola Estadual Professor Jose Remi Lima (Q3 → Q1 (base), Ideb 4,7 → 4,3); Escola Estadual de Xingo Ii- Eex-ii (Q4 (topo) → Q2, Ideb 4,9 → 4,6); Escola Indigena Estadual Jose Maximo de Oliveira (Q3 → Q1 (base), Ideb 4,4 → 3,7). Escola pequena troca de quartil com facilidade; confirmar com a série completa antes de concluir.
+Subiram dois quartis ou mais: Escola Estadual Profª Maria Jose Loureiro (Q2 → Q4 (topo), Ideb 4,3 → 5,2); Escola Estadual Romeu de Avelar (Q1 (base) → Q3, Ideb 3,8 → 4,8); Escola Estadual Prof Sebastiao da Hora (Q1 (base) → Q3, Ideb 3,4 → 4,9); Escola Estadual Monsenhor Macedo (Q2 → Q4 (topo), Ideb 4,3 → 5,4); Escola Estadual Campos Teixeira (Q1 (base) → Q3, Ideb 3,8 → 4,7); Escola Estadual Prof Eduardo da Mota Trigueiros (Q2 → Q4 (topo), Ideb 3,9 → 5,1). Caíram dois quartis ou mais: Escola Estadual de Xingo Ii- Eex-ii (Q4 (topo) → Q2, Ideb 4,9 → 4,6); Escola Estadual Professora Adeilza Mª Oliveira (Q4 (topo) → Q2, Ideb 5,3 → 4,7); Escola Estadual Teotonio Vilela (Q4 (topo) → Q2, Ideb 5,7 → 4,4); Escola Estadual Deputado Nenoi Pinto (Q4 (topo) → Q2, Ideb 5,1 → 4,3); Escola Indigena Estadual Jose Maximo de Oliveira (Q3 → Q1 (base), Ideb 4,4 → 3,7); Escola Estadual Profª Maria Lucia Lins de Freitas (Q3 → Q1 (base), Ideb 4,5 → 4,3). Escola pequena troca de quartil com facilidade; confirmar com a série completa antes de concluir.
 
 ### Ensino médio
 
@@ -72,14 +72,14 @@ Contexto: Alagoas, rede estadual, ensino médio. 196 escolas com Ideb em 2019 e 
 
 | Quartil em 2019 \ em 2025 | Q4 (topo) | Q3 | Q2 | Q1 (base) | Total |
 |---|---|---|---|---|---|
-| Q4 (topo) | 23 | 13 | 11 | 2 | 49 |
-| Q3 | 11 | 18 | 10 | 10 | 49 |
-| Q2 | 9 | 10 | 15 | 15 | 49 |
-| Q1 (base) | 6 | 8 | 13 | 22 | 49 |
+| Q4 (topo) | 24 | 12 | 11 | 2 | 49 |
+| Q3 | 10 | 18 | 11 | 10 | 49 |
+| Q2 | 9 | 11 | 13 | 16 | 49 |
+| Q1 (base) | 6 | 8 | 14 | 21 | 49 |
 
-**Leitura.** 78 de 196 escolas (40%) ficam no mesmo quartil em 2019 e 2025 (ao acaso esperaria-se 25%). Do quarto de cima em 2019, 47% continuam no topo; do quarto de baixo, 45% continuam na base. Correlação de postos 2019–2025: 0,43; 2023–2025: 0,52. 46 escolas mudaram dois quartis ou mais.
+**Leitura.** 76 de 196 escolas (39%) ficam no mesmo quartil em 2019 e 2025 (ao acaso esperaria-se 25%). Do quarto de cima em 2019, 49% continuam no topo; do quarto de baixo, 43% continuam na base. Correlação de postos 2019–2025: 0,43; 2023–2025: 0,52. 46 escolas mudaram dois quartis ou mais.
 
-Subiram dois quartis ou mais: Escola Estadual Santos Ferraz (Q2 → Q4 (topo), Ideb 3,4 → 4,4); Escola Estadual Conego Amando Gusmao (Q2 → Q4 (topo), Ideb 3,6 → 4,5); Escola Estadual Dr Edson dos Santos Bernardes (Q1 (base) → Q3, Ideb 3,2 → 4,3); Escola Estadual Onelia Campelo (Q2 → Q4 (topo), Ideb 3,6 → 4,6); Escola Estadual Ormindo Barros (Q2 → Q4 (topo), Ideb 3,5 → 4,4); Escola Estadual Inaura Casado Costa (Q1 (base) → Q3, Ideb 3,1 → 4,2). Caíram dois quartis ou mais: Escola Estadual Santa Cruz do Deserto (Q4 (topo) → Q1 (base), Ideb 4,1 → 3,6); Escola Estadual Professora Adeilza Mª Oliveira (Q4 (topo) → Q1 (base), Ideb 4,2 → 3,8); Escola Estadual Luiz Bastos (Q4 (topo) → Q2, Ideb 4,2 → 4,1); Escola Estadual de Ensino Medio Nezinho Pereira (Q4 (topo) → Q2, Ideb 4,2 → 4,0); Escola Estadual de Jaramataia (Q4 (topo) → Q2, Ideb 4,3 → 4,1); Escola Estadual de Monteiropolis (Q3 → Q1 (base), Ideb 3,9 → 3,8). Escola pequena troca de quartil com facilidade; confirmar com a série completa antes de concluir.
+Subiram dois quartis ou mais: Escola Estadual Inaura Casado Costa (Q1 (base) → Q3, Ideb 3,1 → 4,2); Escola Estadual Torquato Cabral (Q1 (base) → Q3, Ideb 3,1 → 4,2); Escola Estadual Moreira e Silva (Q1 (base) → Q3, Ideb 3,2 → 4,3); Escola Estadual Professor Theonilo Gama (Q2 → Q4 (topo), Ideb 3,5 → 4,4); Escola Estadual Ormindo Barros (Q2 → Q4 (topo), Ideb 3,5 → 4,4); Escola Estadual Antonia Macedo (Q2 → Q4 (topo), Ideb 3,8 → 4,8). Caíram dois quartis ou mais: Escola Estadual Professora Adeilza Mª Oliveira (Q4 (topo) → Q1 (base), Ideb 4,2 → 3,8); Escola Estadual Muniz Falcao (Q4 (topo) → Q1 (base), Ideb 4,4 → 3,9); Escola Estadual Romeu de Avelar (Q3 → Q1 (base), Ideb 4,0 → 3,8); Escola Estadual Fernandina Malta (Q3 → Q1 (base), Ideb 3,9 → 3,9); Escola Estadual Odete Bonfim (Q4 (topo) → Q2, Ideb 4,2 → 4,0); Escola Estadual Humberto Mendes (Q4 (topo) → Q2, Ideb 4,1 → 4,1). Escola pequena troca de quartil com facilidade; confirmar com a série completa antes de concluir.
 
 ## 3. Fluxo × aprendizagem: de onde vem a variação do Ideb
 
@@ -142,7 +142,7 @@ Contexto: Alagoas, rede estadual, anos finais, 2025, 96 escolas com Ideb.
 
 − Por proporção de alunos pretos e pardos entre os que declaram cor/raça (94 escolas): menor quarto: Ideb 4,85 | maior quarto: Ideb 4,76; diferença −0,09 ponto(s); correlação de postos −0,02.
 − Por INSE médio da escola (94 escolas): menor quarto: Ideb 4,49 | maior quarto: Ideb 5,10; diferença +0,61 ponto(s); correlação de postos 0,36.
-- **Quantos alunos estudam nas escolas do quarto mais baixo do Ideb:** 8.317 matrículas de anos finais em 24 escolas, 29% das 28.589 matrículas de anos finais da rede (inclui escolas sem Ideb no total).
+- **Quantos alunos estudam nas escolas do quarto mais baixo do Ideb:** 7.943 matrículas de anos finais em 24 escolas, 28% das 28.589 matrículas de anos finais da rede (inclui escolas sem Ideb no total).
 - Escolas urbanas: 85 escolas, Ideb médio 4,77.
 - Escolas rurais: 11 escolas, Ideb médio 4,51.
 
@@ -152,7 +152,7 @@ Contexto: Alagoas, rede estadual, ensino médio, 2025, 232 escolas com Ideb.
 
 − Por proporção de alunos pretos e pardos entre os que declaram cor/raça (230 escolas): menor quarto: Ideb 4,49 | maior quarto: Ideb 4,02; diferença −0,47 ponto(s); correlação de postos −0,26.
 − Por INSE médio da escola (229 escolas): menor quarto: Ideb 4,16 | maior quarto: Ideb 4,33; diferença +0,16 ponto(s); correlação de postos 0,19.
-- **Quantos alunos estudam nas escolas do quarto mais baixo do Ideb:** 25.024 matrículas de ensino médio em 58 escolas, 25% das 98.748 matrículas de ensino médio da rede (inclui escolas sem Ideb no total).
+- **Quantos alunos estudam nas escolas do quarto mais baixo do Ideb:** 24.828 matrículas de ensino médio em 58 escolas, 25% das 98.748 matrículas de ensino médio da rede (inclui escolas sem Ideb no total).
 - Escolas urbanas: 206 escolas, Ideb médio 4,22.
 - Escolas rurais: 26 escolas, Ideb médio 4,08.
 

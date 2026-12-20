@@ -85,10 +85,10 @@ Contexto: PME novo, alinhado ao PNE 2026–2036.
 3. Separar "meta que o município controla" (matrícula, tempo integral, formação) de "meta de resultado" (Ideb, alfabetização), que depende de várias redes.
 4. Dizer de antemão quais metas o município não consegue medir e que dado seria necessário (por exemplo, tipo de contratação por rede).
 5. Prever o monitoramento anual e a divulgação pública.
-6. O PNE 2026 dá 15 meses para os municípios publicarem planos alinhados (art. 34) e prevê monitoramento bienal pelo Inep até 31 de março.
+6. O PNE 2026 (Lei 15.388, de 14 de abril de 2026, publicada em 15 de abril) dá 15 meses aos municípios e 12 meses aos estados para publicarem seus planos (art. 34), contados da publicação, e prevê monitoramento bienal pelo Inep.
 
 ## 9. O que não se sabe
 - Quantos municípios do país copiaram o PNE: a amostra é de 5 (um copiou; quatro têm graus diferentes de autoria local).
 - Se Fortaleza e Sobral publicaram relatório de monitoramento.
 - Se há plano novo ou prorrogação em cada município (o texto de Maceió é preliminar e não traz a lei).
-- A meta de educação especial do PNE 2026 (objetivos 8 a 13) não foi lida na íntegra.
+- O novo PNE tem 19 objetivos; os objetivos 8 a 13 foram lidos (sustentabilidade; educação indígena, do campo e quilombola; educação especial inclusiva e bilíngue de surdos; EJA; educação profissional e tecnológica). Parte final do texto (estratégias 19.4 em diante e anexos III e IV) não foi lida.

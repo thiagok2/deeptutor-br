@@ -25,7 +25,7 @@ Uso: para pesquisadores, auditores e gestores que precisam citar, reproduzir ou 
 - **Maceió, distorção idade-série:** 17,2% é o valor de todas as redes; da rede municipal é 21,0% (ensino fundamental). Confundir os dois altera a meta e a leitura.
 - **Rede estadual, 19 unidades sem matrículas de escolarização no Censo 2025** (apoio, atendimento especializado ou sem preenchimento): confirmar com a Seduc antes de tratá-las como escolas em funcionamento.
 - **Censo, salas utilizadas:** há casos de valor improvável (salas muito acima das turmas e do Censo anterior); marcados como erro provável nos blocos de escola e não usados.
-- **Ideb sem metas recentes:** o banco não traz metas oficiais do Ideb para 2023 e 2025; as referências de Ideb nas projeções são as do PNE 2014–2024.
+- **Ideb sem metas recentes:** o banco não traz metas oficiais do Ideb para 2023 e 2025; as referências de Ideb nas projeções são as médias nacionais da meta 7 do PNE 2014 para 2021 (6,0 anos iniciais, 5,5 anos finais, 5,2 ensino médio; conferidas no texto da Lei 13.005/2014). **O PNE 2026–2036 não usa o Ideb como meta**: usa o percentual de alunos nos níveis básico e adequado do Saeb (meta 5), dado que não está na base.
 
 ## 3. Limites de interpretação
 
@@ -34,13 +34,13 @@ Uso: para pesquisadores, auditores e gestores que precisam citar, reproduzir ou 
 - **Comparar com Brasil ou outros municípios** serve para dimensionar, não para copiar: contexto, população e regras de matrícula diferem.
 - **Dados declarados:** qualquer informação de estrutura (rampa, banheiro acessível, biblioteca) é declaração da escola.
 - **Código IBGE conferido por nome no banco:** Maceió 2704302, Murici 2705507, Palmeira dos Índios 2706307, Alagoas 27.
-- **Planos:** o PME de Maceió disponível é texto preliminar de agosto de 2015 (a lei de aprovação não consta do documento e não deve ser citada); Murici: Lei Municipal 513/2015; Palmeira dos Índios: Lei 2.038-GP de 2015; PEE-AL: Lei Estadual 7.795/2016. PNE 2026–2036: Lei 15.388/2026 (art. 34: prazo de 12 meses para estados e 15 meses para municípios elaborarem ou adequarem seus planos; a data exata de início da contagem precisa de confirmação).
+- **Planos:** o PME de Maceió disponível é texto preliminar de agosto de 2015 (a lei de aprovação não consta do documento e não deve ser citada); Murici: Lei Municipal 513/2015; Palmeira dos Índios: Lei 2.038-GP de 2015; PEE-AL: Lei Estadual 7.795/2016. PNE 2026–2036: Lei 15.388, de 14 de abril de 2026 (publicada no DOU de 15 de abril de 2026; vigência na publicação; art. 34: 12 meses para estados e Distrito Federal e 15 meses para municípios publicarem seus planos, contados da publicação, ou seja, cerca de abril e julho de 2027). Metas conferidas no texto: creche 100% da demanda manifesta e pelo menos 60% das crianças de até 3 anos ao final do plano; pré-escola universal no 2º ano; tempo integral (jornada de 7 horas ou 35 horas semanais) em 50% das escolas e 35% dos alunos até o 5º ano e 65% e 50% ao final; alfabetização de pelo menos 80% ao fim do 2º ano até o 5º ano; no máximo 30% dos docentes sem cargo efetivo até o 5º ano; razão mínima de 90% entre grupos sociais nas metas 3.c, 5.c e 5.e.
 
 ## 4. Pendências e hipóteses não testadas
 
 - Confirmar com as Secretarias e o Inep as rupturas de Murici (item 2).
 - Obter a lista das unidades do Gigantinhos para medir o efeito na creche de Maceió.
-- Ler literalmente os objetivos 8 a 13 do PNE 2026–2036 (não lidos integralmente) e extrair a tabela de Ideb da meta 7 do PEE-AL.
+- Ler a parte final do PNE 2026–2036 (estratégias 19.4 em diante e anexos III e IV, não lidas) e extrair a tabela de Ideb da meta 7 do PEE-AL. Obter do Inep o percentual de alunos por nível de proficiência do Saeb por rede.
 - Verificar se há novo PEE enviado à Assembleia.
 - Mapa escola → setor/regional para agregação territorial (os scripts já aceitam o CSV).
 - Pedido de dados à Semed de Maceió (10 itens) ainda não enviado.

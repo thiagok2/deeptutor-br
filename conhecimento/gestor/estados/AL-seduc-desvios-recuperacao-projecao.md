@@ -6,7 +6,7 @@ Uso: três análises para gestão e pesquisa sobre a rede estadual de Alagoas: (
 
 - **Ideb esperado:** reta ajustada (mínimos quadrados) entre o INSE médio da escola e o Ideb 2025, usando como referência **todas as escolas municipais e estaduais do Brasil** com os dois dados na mesma etapa (padrão nacional: escolas de mesmo INSE no país). **Em Alagoas o Ideb 2025 quase não acompanha o INSE** (veja a correlação em cada etapa), diferente do padrão nacional; por isso o desvio mede a distância para o que se vê no Brasil, e não para o padrão de Alagoas. "Desvio" é Ideb observado menos esperado. É descrição do padrão estadual, **não prova de que a escola é boa ou ruim**: INSE mede só parte do contexto, e escolas pequenas oscilam muito.
 - **Pós-pandemia:** compara Ideb 2025 com 2019. A edição 2021 tem muitos casos sem divulgação; por isso a base de comparação usa só escolas com resultado nas duas edições (painel balanceado) e informa quantas são.
-- **Projeção:** extrapolação linear de ritmos passados, **não previsão**. Serve para dimensionar o esforço (quanto falta e em que ritmo), não para prometer resultado. As referências de Ideb (6,0 anos iniciais, 5,5 anos finais, 5,2 ensino médio) são as metas do PNE 2014–2024 (meta 7, para 2021); o Inep não divulgou metas de Ideb para 2023 e 2025 neste banco; o PNE 2026–2036 pode fixar outras.
+- **Projeção:** extrapolação linear de ritmos passados, **não previsão**. Serve para dimensionar o esforço (quanto falta e em que ritmo), não para prometer resultado. As referências de Ideb (6,0 anos iniciais, 5,5 anos finais, 5,2 ensino médio) são as médias nacionais da meta 7 do PNE 2014–2024 para 2021 (conferidas no texto da lei); o banco não traz metas de Ideb para 2023 e 2025, e **o PNE 2026–2036 não usa o Ideb como meta**: fixa percentuais de alunos nos níveis básico e adequado do Saeb (por exemplo, anos iniciais: 70% no adequado até o 5º ano do plano e 90% ao final), dado que não está nesta base. As demais referências usam o PNE 2026–2036 quando há meta comparável (creche, pré-escola, tempo integral, alfabetização).
 
 ## 1. Escolas acima e abaixo do esperado para o INSE (padrão nacional)
 
@@ -139,8 +139,8 @@ Contexto: Alagoas, rede estadual, anos iniciais. Ideb oficial da rede (todas as 
 |---|---|---|---|---|---|---|
 | Escola Indigena Cacique Alfredo Celestino | Palmeira dos Índios | 5,5 | 4,7 | — | 7,8 | +2,3 |
 | Escola Estadual Profª Malba Lins Costa | Maceió | 5,1 | 5,7 | 6,4 | 6,9 | +1,8 |
-| Escola Estadual Indigena Paje Francisco Queiroz Suira | Porto Real do Colégio | 4,5 | 4,0 | 4,8 | 6,2 | +1,7 |
 | Escola Estadual Prof Sebastiao da Hora | Maceió | 4,2 | — | 4,6 | 5,9 | +1,7 |
+| Escola Estadual Indigena Paje Francisco Queiroz Suira | Porto Real do Colégio | 4,5 | 4,0 | 4,8 | 6,2 | +1,7 |
 | Escola Indigena Estadual Jose Manoel de Souza | Joaquim Gomes | 3,6 | — | 4,0 | 5,3 | +1,7 |
 | Escola Estadual Professor Jose Vitorino da Rocha | Maceió | 5,4 | 4,8 | 6,3 | 6,9 | +1,5 |
 
@@ -152,8 +152,8 @@ Contexto: Alagoas, rede estadual, anos iniciais. Ideb oficial da rede (todas as 
 | Escola Estadual Lions Maceio Pajucara | Maceió | 5,5 | — | 4,7 | 5,0 | −0,5 |
 | Escola Estadual Professor Liberalino Bonfim de Oliveira | Maceió | 5,7 | 5,6 | 5,6 | 5,4 | −0,3 |
 | Escola Estadual Indigena Juvino Henrique da Silva | Pariconha | 4,4 | 4,1 | 4,0 | 4,2 | −0,2 |
-| Escola Indigena Ancelmo Bispo de Souza | Inhapi | 5,2 | 4,3 | — | 5,2 | +0,0 |
 | Escola Estadual Thomaz Espindola | Maceió | 5,9 | 4,7 | 4,9 | 5,9 | +0,0 |
+| Escola Indigena Ancelmo Bispo de Souza | Inhapi | 5,2 | 4,3 | — | 5,2 | +0,0 |
 
 Escolas fora do painel (sem Ideb em 2019 ou em 2025) não entram nestas contagens. Variações de 0,3 ou menos podem ser ruído, sobretudo em escola pequena.
 
@@ -191,8 +191,8 @@ Contexto: Alagoas, rede estadual, anos finais. Ideb oficial da rede (todas as es
 |---|---|---|---|---|---|---|
 | Escola Estadual Teotonio Vilela | Maceió | 5,7 | 5,4 | 5,7 | 4,4 | −1,3 |
 | Escola Estadual Deputado Nenoi Pinto | Maceió | 5,1 | 4,8 | 4,9 | 4,3 | −0,8 |
-| Esc Estadual Prof Edmilson de Vasconcelos Pontes | Maceió | 5,7 | 5,3 | 4,9 | 5,0 | −0,7 |
 | Escola Indigena Estadual Jose Maximo de Oliveira | Joaquim Gomes | 4,4 | 3,9 | 4,3 | 3,7 | −0,7 |
+| Esc Estadual Prof Edmilson de Vasconcelos Pontes | Maceió | 5,7 | 5,3 | 4,9 | 5,0 | −0,7 |
 | Escola Estadual Professora Adeilza Mª Oliveira | Maceió | 5,3 | 4,4 | 5,0 | 4,7 | −0,6 |
 | Escola Estadual Professor Jose Remi Lima | Maceió | 4,7 | 4,3 | 4,3 | 4,3 | −0,4 |
 
@@ -234,8 +234,8 @@ Contexto: Alagoas, rede estadual, ensino médio. Ideb oficial da rede (todas as 
 | Escola Estadual Muniz Falcao | Cacimbinhas | 4,4 | 3,4 | 4,2 | 3,9 | −0,5 |
 | Escola Estadual Senador Rui Palmeira | Arapiraca | 4,8 | — | 4,6 | 4,3 | −0,5 |
 | Escola Estadual Santa Cruz do Deserto | Mata Grande | 4,1 | 3,8 | 3,6 | 3,6 | −0,5 |
-| Esc Estadual Prof Edmilson de Vasconcelos Pontes | Maceió | 4,9 | — | 4,8 | 4,5 | −0,4 |
 | Escola Estadual Professora Laura Maria Chagas de Assis | Santana do Ipanema | 5,0 | 4,9 | 5,0 | 4,6 | −0,4 |
+| Esc Estadual Prof Edmilson de Vasconcelos Pontes | Maceió | 4,9 | — | 4,8 | 4,5 | −0,4 |
 
 Escolas fora do painel (sem Ideb em 2019 ou em 2025) não entram nestas contagens. Variações de 0,3 ou menos podem ser ruído, sobretudo em escola pequena.
 
