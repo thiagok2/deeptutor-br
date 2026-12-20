@@ -84,3 +84,9 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 - PME de Murici: Lei Municipal 513/2015 (23/06/2015), 17 metas, PDF em murici.al.gov.br (85 páginas) lido; monitoramento por Comissão Permanente de Avaliação bienal.
 - Gerados em `conhecimento/gestor/municipios/AL/`: `2705507-murici-escolas-municipais.md` (29 blocos), `-rede-rankings.md`, `-serie-historica-e-sintese.md` (síntese em `sinteses/murici.md`), `-metas-pme.md` (placar: A2, P5, N3, S7).
 - **Quebras de série 2023→2025 a confirmar com Secretaria/Inep:** Ideb 6,9/5,2 → 9,2/8,0; alfabetização 53,1% → 91,0%; distorção do fundamental 13,3% → 4,8%; educação profissional municipal 1.923 → 0; despesa liquidada R$ 70 mi → 141 mi → 80 mi.
+
+## 20/12 — Estado de Alagoas (rede estadual, Seduc): arquivos gerados
+- Gerados em `conhecimento/gestor/estados/`: `AL-seduc-rede-estadual-rankings.md` (334 escolas; rankings EM/anos finais/anos iniciais, altas e quedas, por município, metas, tempo integral, profissional, EJA, acessibilidade), `AL-seduc-serie-historica-e-sintese.md` (atribuições da Seduc + síntese de 12 pontos + séries; síntese em `sinteses/alagoas-seduc.md`), `AL-seduc-metas-pee.md` (PEE-AL, Lei 7.795/2016, 20 metas lidas no texto da Assembleia; placar A1, P6, N3, S10).
+- Scripts novos: `rankings_estado.py`, `serie_estado.py`.
+- Decisão tomada: **sem blocos escola a escola** para as 334 escolas estaduais (tabelas completas nos rankings). Oferecer blocos se o usuário quiser.
+- Pendências: quadro de metas do Ideb da meta 7 do PEE (não saiu do PDF); confirmar se o novo PEE foi enviado; atribuições (CF art. 211 e LDB art. 10) escritas em resumo, sem reler o texto vigente; salto da educação profissional estadual (13.837 → 41.507, 2023–2025); regionais da Seduc; blocos por escola, se pedidos.

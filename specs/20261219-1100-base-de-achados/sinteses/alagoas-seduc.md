@@ -1,0 +1,30 @@
+## Atribuições da Secretaria de Estado da Educação (Seduc) e síntese
+
+Contexto: Alagoas, rede estadual de ensino (Secretaria de Estado da Educação, Seduc), atribuições legais e síntese de 2019 a 2025 (Ideb desde 2009).
+
+### O que cabe ao Estado
+
+Contexto: Alagoas, atribuições do Estado na educação básica (resumo). **Resumo das normas gerais, feito sem reler o texto vigente nesta sessão; conferir a redação atual antes de citar artigo.**
+- **Constituição, art. 211:** União, Estados, Distrito Federal e Municípios organizam seus sistemas de ensino em regime de colaboração. Os **Estados e o Distrito Federal atuam prioritariamente no ensino fundamental e no ensino médio**; os Municípios, prioritariamente no ensino fundamental e na educação infantil.
+- **LDB (Lei 9.394/1996), art. 10, em resumo:** cabe aos Estados organizar, manter e desenvolver os órgãos e instituições oficiais do seu sistema de ensino; definir com os Municípios formas de colaboração na oferta do ensino fundamental (com distribuição proporcional das responsabilidades pela população atendida e pelos recursos); elaborar e executar políticas e planos educacionais em consonância com os nacionais; autorizar, reconhecer, credenciar, supervisionar e avaliar os estabelecimentos do seu sistema; baixar normas complementares; **assegurar o ensino fundamental e oferecer, com prioridade, o ensino médio a todos que o demandarem**; e assumir o transporte escolar dos alunos da rede estadual.
+- **Plano Estadual de Educação:** a imprensa e buscas indicam a Lei estadual nº 7.795, de 22 de janeiro de 2016, como o PEE de Alagoas; **não lemos o texto**. O PNE 2026 (Lei 15.388/2026, art. 34) dá 12 meses aos Estados para publicar planos alinhados.
+- **Na prática, em Alagoas (2025):** a rede estadual tem 98.748 matrículas de ensino médio, ou 80% de todo o ensino médio do Estado (a rede municipal não tem ensino médio); 28.589 de anos finais, 7.948 de anos iniciais, 24.550 de EJA e 41.507 de educação profissional. A educação infantil estadual é residual (980 matrículas).
+- **O que o Estado compartilha com os municípios:** o ensino fundamental. Em 2019, a rede estadual tinha 19% das matrículas de anos finais do Estado; em 2025, 15%. Nos anos iniciais, de 3,5% para 3,3%.
+- **O que os dados não mostram:** regionais de educação, transporte escolar, alimentação, obras, contratos, concursos, salários e carreira.
+
+### Síntese: o que os números mostram
+
+Contexto: Alagoas, rede estadual de ensino (Seduc), síntese de 2019 a 2025. Todos os números estão nas tabelas abaixo.
+
+1. **A rede estadual encolheu e se concentrou no ensino médio.** Matrículas da educação básica estadual: 174.932 (2019) → 160.816 (2025), queda de 8%. O ensino médio (98.748) é 61% da rede. Os anos finais caíram 30% (40.596 → 28.589) e os anos iniciais 16% (9.432 → 7.948), movimento compatível com transferência de matrículas para os municípios; **os dados não confirmam a causa**. O ensino médio subiu 6% (92.858 → 98.748).
+2. **Ideb do ensino médio estadual: 4,2 em 2025, melhora lenta, abaixo da rede privada (5,1).** Série: 2,8 (2015), 3,6 (2019), 3,5 (2021), 4,0 (2023), 4,2 (2025). A rede ficou abaixo da meta do Inep em todas as edições com meta (2009 a 2021); em 2021, 3,5 contra a meta de 4,6. A aprovação subiu de 86,7% (2021) para 97,3% (2025), então parte do ganho do Ideb vem de fluxo.
+3. **Nos três ciclos a rede estadual fica abaixo da média da rede pública do Estado.** Anos iniciais 5,7 contra 6,3; anos finais 4,7 contra 5,1. Isso indica que os municípios puxam a média pública (em parte porque algumas redes municipais têm Ideb muito alto), e **não deve ser lido como desempenho dos municípios ou do Estado isoladamente**.
+4. **Grande desigualdade entre escolas.** Entre 232 escolas estaduais com Ideb do ensino médio em 2025, a nota vai de 3,0 a 7,5 (mediana 4,1); 83 atingiram a meta do Inep e 139 não. As maiores notas estão em União dos Palmares (a mediana das quatro escolas é 6,2), São José da Laje e em um colégio da Polícia Militar em Arapiraca. Ver o arquivo de rankings.
+5. **A educação profissional virou a principal expansão.** Matrículas na rede estadual: 5.552 (2019) → 13.837 (2023) → 41.507 (2025), ou 7,5 vezes; a rede estadual passou de 14% para 50% das matrículas de educação profissional do Estado. 229 das 334 escolas declaram matrículas profissionais. **A definição do que o Censo conta aqui (incluindo formação inicial e continuada) precisa de confirmação com a Seduc.**
+6. **Tempo integral cresceu no ensino médio.** Matrículas de ensino médio em tempo integral: 12.223 (2019) → 29.560 (2025); 13,2% → 29,9% das matrículas de ensino médio estadual (cálculo próprio). 223 das 334 escolas declaram alguma matrícula integral e 57 têm 90% ou mais das matrículas em tempo integral. O PNE 2026 pede 35% dos alunos em tempo integral nas escolas públicas.
+7. **Fluxo ainda é problema.** Distorção idade-série na rede estadual em 2025: 25,5% nos anos finais e 21,3% no ensino médio (26,5% em 2023).
+8. **Formação docente.** Formação adequada em 2025: ensino médio 77,6% (80,2% em 2024), anos finais 79,5% e EJA do médio apenas 45,7%. A parcela sem curso superior é baixa (1,5% no ensino médio).
+9. **Educação especial e EJA.** Matrículas de educação especial em classes comuns: 3.249 → 7.596 (×2,3). 16 escolas com alunos de educação especial declaram não ter rampa nem banheiro acessível (427 matrículas de educação especial). EJA estadual: 31.545 → 24.550; 22,6% da EJA do Estado.
+10. **Despesa em educação do Estado** (liquidada, corrigida pelo IPCA): R$ 1,79 bilhão (2019) → R$ 2,53 bilhões (2025), alta de 42%. A série tem oscilações fortes em 2020 e 2021 que não foram investigadas.
+11. **Alfabetização.** O Inep informa 64% das crianças alfabetizadas no 2º ano em Alagoas em 2025 (44% em 2023), com meta de 56%. É indicador de toda a rede pública do Estado, não só da rede estadual; em 2023 e 2024 vem de sistemas estaduais de avaliação.
+12. **O que os números não mostram:** causas, qualidade da gestão, resultados por raça e renda dentro da rede, vínculo e salário dos profissionais, transporte, alimentação, obras e regionais.
