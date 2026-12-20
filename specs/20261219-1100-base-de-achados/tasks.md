@@ -109,3 +109,8 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 ## Coortes, persistência, fluxo × aprendizagem, equidade e demanda × oferta
 - [x] `scripts/analises_rede2.py` (mun | estado): gera `*-coortes-equidade-demanda.md` para Maceió, Murici, Palmeira e Estado.
 - Limites: sem população por bairro (só município), então demanda por bairro = só ocupação das salas; cor/raça com % de não declarado; coorte é da rede, não de turma nominal; Murici com poucas escolas e possível ruptura de série.
+
+## Índice por papel, sínteses integradas e pedido à Semed
+- [x] `conhecimento/gestor/AL-indice-por-papel.md`: mapa dos arquivos e roteiro de perguntas por papel (gestor passado, gestor futuro, pesquisador) e regras de conduta.
+- [x] Sínteses integradas: Maceió, Murici (com aviso principal de rupturas), Palmeira, Estado.
+- [x] `pedido-de-dados-semed-maceio.md` atualizado (prioridades ★, itens 11–12, perguntas de contexto); `mensagens-semed-maceio.md` (WhatsApp e e-mail).

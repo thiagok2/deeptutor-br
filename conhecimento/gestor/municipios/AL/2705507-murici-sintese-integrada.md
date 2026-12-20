@@ -1,0 +1,46 @@
+# Murici (AL, IBGE 2705507): rede municipal, síntese integrada dos achados
+
+Uso: ponto de partida para quem precisa entender a rede municipal de Murici numa leitura só (gestor analisando resultados, gestor escrevendo o próximo PME, pesquisador). Reúne os achados dos demais arquivos do município e diz onde cada um está detalhado. Contexto: Murici, rede municipal, 29 escolas no Censo 2025; só 5 escolas dos anos iniciais e 3 dos anos finais têm Ideb divulgado em 2025.
+
+## Aviso principal
+
+**Vários resultados de 2025 em Murici mudam de forma abrupta e incompatível com mudança real de aprendizagem em dois anos.** Eles estão registrados como divulgados pelo Inep ou pelo Censo, **em confirmação**. O agente e o leitor **não devem apresentar Murici como referência de sucesso** nem usar esses valores para metas e projeções até a Secretaria ou o Inep explicarem.
+
+| Indicador | 2023 | 2025 |
+|---|---|---|
+| Ideb anos iniciais (rede municipal) | 6,9 | 9,2 |
+| Ideb anos finais (rede municipal) | 5,2 | 8,0 |
+| Alfabetização no 2º ano | 53,1% | 91,0% (84,0% em 2024) |
+| Distorção idade-série, fundamental municipal | 13,3% | 4,8% (2024) |
+| Educação profissional municipal (matrículas) | 1.923 (2024) | 0 |
+| Despesa liquidada em educação (IPCA) | R$ 70 milhões | R$ 80 milhões (R$ 141 milhões em 2024) |
+
+Outros sinais do mesmo tipo: o Saeb de Matemática médio das escolas passou de 258 para 308 pontos em dois anos; no painel das 5 escolas com Ideb em 2019 e 2025 o Ideb médio subiu +3,56 e o Saeb de Matemática +90,9 pontos; o ganho de Matemática da coorte 2021→2025 do 5º ao 9º ano seria de +118 pontos, contra 29 a 57 no Brasil. A aprovação é de 100%. (Arquivos de desvios e de coortes.)
+
+## O que é mais confiável
+
+Os dados do Censo Escolar (matrículas, turmas, estrutura) e a série longa são menos sujeitos a esse problema, embora também apareçam quebras em educação profissional e EJA. Os achados abaixo usam esses dados.
+
+1. **Rede pequena e estável.** 6.443 matrículas municipais em 2025 (6.221 em 2019), com pico de 8.031 em 2023 por causa da EJA (2.392 em 2022; 929 em 2025). O ensino médio é só estadual (920 matrículas). Docentes: 273 → 285. (Série histórica e síntese.)
+2. **Cobertura de creche e pré-escola.** Indicador do Observatório: creche 26,4% (2019) → 49,8% (2025); pré-escola 85,2% (99,5% em 2023). Cálculo próprio sobre a população do Censo 2022: creche 53% (900 matrículas para 1.688 crianças de 0 a 3 anos) e pré-escola 96%. A meta de 50% do PME de 2015 foi atingida na creche. (Coortes, equidade e demanda; metas do PME.)
+3. **Tempo integral cresceu muito.** Alunos da rede pública em tempo integral: 15,2% (2019) → 54,6% (2025); todas as 29 escolas declaram alguma matrícula integral; creche e pré-escola municipais 100%. Verificar se parte da alta é mudança de registro. (Série histórica.)
+4. **Infraestrutura é o ponto frágil.** Nota mediana de infraestrutura das escolas: 32; duas escolas têm 12. Turmas de mediana 18 alunos, mas a Escola Pedro Tenório Raposo tem 36,5 alunos por turma. Quatro escolas com alunos de educação especial declaram não ter rampa nem banheiro acessível (7 matrículas). (Escolas uma a uma; rankings.)
+5. **Formação docente com lacunas.** Formação adequada em 2025: educação infantil 73,5%, anos iniciais 68,6%, anos finais 50,1%. A parcela sem curso superior caiu (anos iniciais 27,9% → 20,8%; anos finais 18,6% → 11,5%, 2023 a 2025). (Série histórica.)
+6. **Financiamento.** Aplicação em manutenção e desenvolvimento do ensino: 27,84% (2024), acima do mínimo de 25%.
+
+## Limites de análise em Murici
+
+- Só 5 escolas dos anos iniciais e 3 dos anos finais têm Ideb; **não há quartis estáveis nem análise por bairro** (bairro informado em 3 de 29 escolas). A análise de zona urbana e rural também não é possível com poucas escolas.
+- As projeções de Ideb e de alfabetização foram marcadas como não confiáveis.
+- O desvio em relação ao INSE (+3,57 ponto na rede) é efeito dos valores de 2025, não prova de desempenho.
+
+## O que perguntar à Secretaria e ao Inep
+
+1. O que mudou entre 2023 e 2025 que explique a variação do Ideb, da alfabetização e da distorção (política, avaliação, participação, registro)?
+2. Houve mudança na regra de participação do Saeb ou no conjunto de escolas avaliadas em 2025?
+3. Por que as matrículas de educação profissional municipal foram a zero em 2025?
+4. O que explica a despesa de R$ 141 milhões em 2024, quase o dobro de 2023 e 2025?
+
+## Onde está o detalhe
+
+Escolas uma a uma: `2705507-murici-escolas-municipais.md`. Rankings: `2705507-murici-rede-rankings.md`. Série histórica e quebras: `2705507-murici-serie-historica-e-sintese.md`. Metas do PME: `2705507-murici-metas-pme.md`. Agregações: `2705507-murici-agregados-quartis-bairros.md`. Desvios, recuperação e projeção: `2705507-murici-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `2705507-murici-coortes-equidade-demanda.md`.

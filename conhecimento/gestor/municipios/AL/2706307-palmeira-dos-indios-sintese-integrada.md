@@ -1,0 +1,36 @@
+# Palmeira dos Índios (AL, IBGE 2706307): rede municipal, síntese integrada dos achados
+
+Uso: ponto de partida para quem precisa entender a rede municipal de Palmeira dos Índios numa leitura só (gestor analisando resultados, gestor escrevendo o próximo PME, pesquisador). Reúne os achados dos demais arquivos do município e diz onde cada um está detalhado. Contexto: Palmeira dos Índios, rede municipal, 37 escolas no Censo 2025, Ideb 2025 em 22 escolas dos anos iniciais e 15 dos anos finais.
+
+## Como usar esta síntese
+
+- Cada ponto traz número e o arquivo onde está o detalhe. **Antes de citar, conferir no arquivo indicado.**
+- Os dados mostram o que aconteceu, não por quê. Limites e anomalias: `estados/AL-metodologia-fontes-e-limites.md`.
+- Fontes: Inep (Ideb, Saeb, Censo Escolar), Censo Demográfico 2022, Observatório.
+
+## Os dez achados principais
+
+1. **A rede municipal encolheu.** Matrículas da educação básica municipal: 13.252 (2019) → 10.194 (2025), −23%; todas as redes somadas caíram menos (−16%). A maior perda foi a EJA municipal (3.533 → 1.008). (Série histórica e síntese.)
+2. **Cobertura de creche e pré-escola altas.** Indicador do Observatório: creche 46,1% e pré-escola 89,6% em 2025. Cálculo próprio sobre a população do Censo 2022: creche 50% e pré-escola 98% (diferença de denominador, a esclarecer). Pela referência de 50% do PNE 2014 na creche, não faltam vagas; a pré-escola precisaria de cerca de 48 matrículas a mais. O ensino médio tem 111% (3.791 matrículas para 3.430 jovens de 15 a 17 anos), o que sugere alunos de outros municípios ou fora da faixa etária; **não confirmado**. (Coortes, equidade e demanda.)
+3. **Ideb em alta nos dois ciclos.** Anos iniciais: 5,3 (2019) → 6,1 (2025); anos finais: 4,4 → 5,4. Os anos iniciais superam a referência de 6,0 do PNE 2014; os anos finais ficam 0,1 abaixo de 5,5. A rede supera a estadual nos anos finais (5,0). (Desvios, recuperação e projeção.)
+4. **A alta vem sobretudo da aprendizagem.** Entre 2019 e 2025, 91% da alta dos anos iniciais e 72% da dos anos finais vêm da nota do Saeb; a aprovação já é de 99,8% e 98,6%, quase no teto. O Saeb de Matemática médio por escola subiu 11,5 pontos nos anos iniciais e 16,1 nos finais (painel de escolas). (Coortes, equidade e demanda; desvios.)
+5. **A turma que sai do 5º para o 9º ano ganha mais do que a média de Alagoas.** Ganho de Matemática: +49,2 (coorte 2015→2019), +46,2 (2017→2021), +48,4 (2019→2023), +59,8 (2021→2025), contra +39 a +56 em Alagoas (rede pública). A coorte 2021→2025 parte de um 5º ano baixo. (Coortes, equidade e demanda.)
+6. **Recuperação de 2019.** Nos anos iniciais, 12 de 17 escolas do painel (71%) estão acima do Ideb de 2019; nos anos finais, 6 de 10 (60%). Das escolas que tinham caído 0,3 ou mais em 2021, 5 de 7 (anos iniciais) e 1 de 2 (anos finais) já estavam de volta ao nível de 2019. (Desvios, recuperação e projeção.)
+7. **Aqui o nível socioeconômico acompanha o Ideb dos anos iniciais** (correlação 0,62 em 21 escolas), ao contrário do padrão de Alagoas (0,04). A rede está acima do padrão nacional para o mesmo INSE (+0,20 ponto nos anos iniciais; +0,41 nos finais). Uma escola destoa: a Escola Municipal Professora Vera Lúcia Gama Moura tem Ideb 8,3, e a segunda colocada 6,7; **o valor deve ser conferido com o Inep**. (Agregações e quartis; desvios.)
+8. **Zona rural pesa nos anos finais.** Ideb médio dos anos finais: 5,50 nas escolas urbanas e 4,73 nas rurais, e 10 das 15 escolas com Ideb nessa etapa são rurais; a localização explica cerca de 43% da variação. Nos anos iniciais a diferença é 6,11 contra 5,47. (Agregações e quartis.)
+9. **A posição das escolas é razoavelmente estável.** Nos anos iniciais, 35% das escolas ficam no mesmo quartil entre 2019 e 2025 e 60% das do topo permanecem; só 2 mudaram dois quartis ou mais. (Coortes, equidade e demanda.)
+10. **Tempo integral dos anos iniciais despencou sem explicação.** 32,8% (2023) → 4,5% (2024) → 6,2% (2025); a educação infantil permanece quase toda em tempo integral (84,0% na creche e 70,3% na pré-escola em 2025). **A causa não aparece nos dados** (oferta ou registro). A alfabetização do 2º ano passou de 32,2% a 52,0% (meta do Inep em 2025: 46,6%). (Série histórica; desvios, recuperação e projeção.)
+
+## Para onde apontam as tendências
+
+No ritmo de 2019 a 2025, os anos iniciais chegam a 7,4 e os finais a 7,1 em 2035. A creche (+0,4 ponto por ano) já está no necessário para 50%; a pré-escola (+1,7) basta para 100% em 2030. A alfabetização (+9,9 por ano com série curta) supera o ritmo necessário de +5,6 para 80% em 2030. Extrapolação linear, não previsão.
+
+## O que se sabe e o que não se sabe
+
+- **Se sabe:** o Ideb subiu nos dois ciclos, com forte componente de aprendizagem, e a rede encolheu.
+- **Não se sabe:** o que explica a alta; por que o tempo integral dos anos iniciais caiu; se o Ideb de 8,3 de uma escola é correto; o desempenho da zona rural nos anos finais por escola e a oferta de transporte; vínculo e salário dos professores.
+- **Cautelas:** poucas escolas por etapa; grupos pequenos; informação de bairro disponível, mas poucos bairros com mais de 3 escolas.
+
+## Onde está o detalhe
+
+Escolas uma a uma: `2706307-palmeira-dos-indios-escolas-municipais.md`. Rankings: `2706307-palmeira-dos-indios-rede-rankings.md`. Série histórica: `2706307-palmeira-dos-indios-serie-historica-e-sintese.md`. Metas do PME: `2706307-palmeira-dos-indios-metas-pme.md`. Agregações: `2706307-palmeira-dos-indios-agregados-quartis-bairros.md`. Desvios, recuperação e projeção: `2706307-palmeira-dos-indios-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `2706307-palmeira-dos-indios-coortes-equidade-demanda.md`.

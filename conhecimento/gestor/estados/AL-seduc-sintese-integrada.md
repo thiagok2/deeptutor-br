@@ -1,0 +1,34 @@
+# Alagoas: rede estadual (Seduc), síntese integrada dos achados
+
+Uso: ponto de partida para quem precisa entender a rede estadual de Alagoas numa leitura só (gestor da Secretaria de Estado da Educação, gestor escrevendo o próximo PEE, pesquisador). Reúne os achados dos demais arquivos da rede estadual e diz onde cada um está detalhado. Contexto: Alagoas, rede estadual (Seduc), 334 escolas no Censo 2025; Ideb 2025 em 46 escolas dos anos iniciais, 96 dos anos finais e 232 do ensino médio.
+
+## Como usar esta síntese
+
+- Cada ponto traz número e o arquivo onde está o detalhe. **Antes de citar, conferir no arquivo indicado.**
+- Os dados mostram o que aconteceu, não por quê. Limites e anomalias: `AL-metodologia-fontes-e-limites.md`.
+- A rede estadual é o foco; as redes municipais de Maceió, Murici e Palmeira dos Índios têm arquivos próprios.
+
+## Os doze achados principais
+
+1. **A rede encolheu e se concentrou no ensino médio.** Matrículas da educação básica estadual: 174.932 (2019) → 160.816 (2025), −8%. O ensino médio (98.748) é 61% da rede e 80% de todo o ensino médio de Alagoas. Os anos finais caíram 30%, movimento compatível com transferência para os municípios; **os dados não confirmam a causa**. (Série histórica e síntese.)
+2. **Ideb do ensino médio: 4,2, abaixo da referência de 5,2.** Série: 2,8 (2015), 3,6 (2019), 3,5 (2021), 4,0 (2023), 4,2 (2025). Abaixo da meta do Inep em todas as edições com meta; a rede privada de Alagoas tem 5,1. No ritmo recente (+0,20 por edição) chegaria a 5,2 em 2035, e esse é exatamente o ritmo necessário: **não há folga**. (Desvios, recuperação e projeção.)
+3. **A melhora do ensino médio é sobretudo de fluxo.** Entre 2019 e 2025, 72% da variação do Ideb vem da aprovação (87% → 97%) e 28% da nota do Saeb. No painel de 196 escolas, o Saeb subiu +6,7 pontos em Matemática e +3,5 em Português. (Coortes, equidade e demanda.)
+4. **Anos finais estaduais: aprendizagem quase parada.** Ideb 4,7 em 2025 (4,4 em 2019); 91% da alta vem do fluxo, e a nota padronizada subiu só 0,6%. No painel de 83 escolas, o Saeb de Matemática subiu +0,9 ponto. A rede estadual fica abaixo da pública de Alagoas (5,1). (Coortes, equidade e demanda.)
+5. **Anos iniciais estaduais: poucas escolas e grande dispersão.** 46 escolas, Ideb 5,7; o quarto mais alto tem média 6,67 e o mais baixo 4,67; 50% atingiram a meta. (Agregações e quartis.)
+6. **Grande desigualdade entre escolas do ensino médio.** Entre 232 escolas, o Ideb vai de 3,0 a 7,5 (mediana 4,1); 83 de 222 (37%) atingiram a meta do Inep. O quarto mais alto tem Ideb 4,86, 49% de tempo integral e infraestrutura 84,8; o mais baixo tem 3,68, 19% de tempo integral, infraestrutura 78,8 e escolas maiores (686 contra 551 matrículas). A correlação do Ideb com tempo integral é +0,26 e com INSE +0,24 (fracas; o INSE no Brasil chega a 0,42). **Associação, não causa.** (Agregações e quartis.)
+7. **Os municípios explicam parte da diferença.** No ensino médio, cerca de 40% da variação do Ideb entre escolas é diferença entre municípios; União dos Palmares fica 1,86 acima do esperado para o INSE e Marechal Deodoro 0,53 abaixo. As escolas estaduais de Maceió (47 com Ideb no ensino médio) ficam 0,20 abaixo do esperado. (Desvios, recuperação e projeção.)
+8. **Posições mudam pouco no topo e na base.** No ensino médio, 23 de 49 escolas do quarto mais alto em 2019 continuam nele em 2025 (47%) e 22 de 49 do mais baixo permanecem (45%). (Coortes, equidade e demanda.)
+9. **A educação profissional virou a principal expansão.** Matrículas profissionais estaduais: 5.552 (2019) → 41.507 (2025), 7,5 vezes; 229 das 334 escolas declaram matrículas profissionais. **A definição do que o Censo conta precisa de confirmação.** O tempo integral do ensino médio foi de 13,2% a 29,9%; no ritmo recente chegaria a 58,5% em 2036. (Série histórica; desvios.)
+10. **Demanda de ensino médio e oferta.** Em Alagoas, as matrículas de ensino médio equivalem a 80% da população de 15 a 17 anos. As menores razões estão em Dois Riachos (45%), Coqueiro Seco (54%) e Santa Luzia do Norte (55%), que também perdeu 27% das matrículas desde 2019. A rede estadual detém só 59% do ensino médio de Maceió e 62% do de Palmeira dos Índios. (Coortes, equidade e demanda.)
+11. **Fluxo, formação e alfabetização.** Distorção idade-série: 25,5% nos anos finais e 21,3% no ensino médio (26,5% em 2023). Formação adequada no ensino médio: 77,6%. Alfabetização no 2º ano de Alagoas: 64% em 2025, contra meta de 56% (indicador de toda a rede pública). (Série histórica.)
+12. **Educação especial e acessibilidade.** 16 escolas com alunos de educação especial declaram não ter rampa nem banheiro acessível (427 matrículas). Cálculos de coortes mostram ganho de Matemática entre o 5º e o 9º ano de +54,6 (2015→2019), +39,5, +37,7 e +48,1 (2021→2025), mas a rede estadual tem poucos alunos nos anos iniciais, então a coorte não acompanha a mesma turma. (Coortes, equidade e demanda.)
+
+## O que se sabe e o que não se sabe
+
+- **Se sabe:** a Seduc concentra o ensino médio, e a melhora de Ideb vem do fluxo; o ensino médio ainda está abaixo da referência e sem folga no ritmo; a desigualdade entre escolas é grande.
+- **Não se sabe:** a causa da queda dos anos finais estaduais; a definição exata de educação profissional no Censo; por que o INSE quase não acompanha o Ideb em Alagoas; o efeito dos colégios militares e de tempo integral no resultado; regionais, transporte, alimentação, obras, contratos, carreira.
+- **Cautelas:** escolas pequenas oscilam; as projeções são extrapolação linear; razões de alunos por sala não distinguem turnos (valores acima de 100 sugerem erro de preenchimento).
+
+## Onde está o detalhe
+
+Escolas uma a uma: `AL-seduc-escolas-maceio.md` e `AL-seduc-escolas-interior.md`. Rankings: `AL-seduc-rede-estadual-rankings.md`. Série histórica e atribuições: `AL-seduc-serie-historica-e-sintese.md`. Metas do PEE: `AL-seduc-metas-pee.md`. Agregações: `AL-seduc-agregados-quartis-municipios.md`. Desvios, recuperação e projeção: `AL-seduc-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `AL-seduc-coortes-equidade-demanda.md`. Metodologia e limites: `AL-metodologia-fontes-e-limites.md`.
