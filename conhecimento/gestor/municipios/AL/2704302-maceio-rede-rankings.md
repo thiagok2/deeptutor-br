@@ -220,10 +220,18 @@ Resumo: 61 escolas subiram, 20 caíram e 3 ficaram estáveis (±0,0).
 
 Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2025. Escolas com ao menos 4 resultados de Ideb nos anos iniciais, incluindo 2025. Classificação por regra fixa: alta consistente = subiu 1,0 ou mais entre a primeira e a última edição sem queda de 0,5 ou mais entre duas edições seguidas; alta com recuo = subiu 1,0 ou mais mas teve queda de 0,5 ou mais em algum intervalo; queda = caiu 0,5 ou mais; oscilante = amplitude de 2,0 ou mais, ou salto de 0,8 ou mais para cima e para baixo; estável = o restante. A edição de 2021 foi afetada pela pandemia: queda em 2021 seguida de recuperação conta como oscilação. A trajetória descreve o número, não a causa.
 
-Resumo: alta consistente 23; alta com recuo 17; estável 14; oscilante 28; queda 1.
+Resumo: alta consistente 31; alta com recuo 21; estável 14; oscilante 16; queda 1.
 
 | Escola (INEP) | Bairro | 2015 | 2017 | 2019 | 2021 | 2023 | 2025 | Primeira→última | Classe |
 |---|---|---|---|---|---|---|---|---|---|
+| Escola de Ensino Fundamental Luiz Pedro da Silva I (27218155) | Petropolis | 2,5 | 4,0 | 4,7 | — | 4,9 | 5,7 | +3,2 (2015→2025) | alta consistente |
+| Escola Municipal Arnon Afonso Farias de Melo (27036090) | Jacintinho | 3,6 | — | 5,0 | — | 4,9 | 6,2 | +2,6 (2015→2025) | alta consistente |
+| Escola Municipal Professora Maria Jose Carrascosa (27226417) | Poco | 3,5 | 3,9 | 5,0 | 4,9 | 5,7 | 6,1 | +2,6 (2015→2025) | alta consistente |
+| Escola Municipal Professora Neide de Freitas Franca (27216489) | Ipioca | 2,3 | 4,2 | 4,1 | — | 4,0 | 4,8 | +2,5 (2015→2025) | alta consistente |
+| Escola Municipal Maria de Fatima Lyra (27226980) | Benedito Bentes | 3,9 | 5,0 | 5,3 | 4,9 | 5,3 | 6,2 | +2,3 (2015→2025) | alta consistente |
+| Escola Municipal Audival Amelio da Silva (27240606) | Sao Jorge | 3,8 | 4,4 | 4,8 | — | 5,0 | 5,8 | +2,0 (2015→2025) | alta consistente |
+| Escola Municipal Dom Antonio Brandao (27036120) | Tabuleiro do Martins | 4,5 | 5,3 | 5,9 | — | 6,4 | 6,5 | +2,0 (2015→2025) | alta consistente |
+| Escola Municipal Tereza de Jesus (27038645) | Prado | 4,5 | 5,8 | 5,8 | 5,9 | 6,3 | 6,5 | +2,0 (2015→2025) | alta consistente |
 | Escola Municipal Doutor Jose Haroldo da Costa (27036189) | Tabuleiro do Martins | 3,6 | 4,4 | 5,5 | 5,2 | 5,3 | 5,6 | +2,0 (2015→2025) | alta consistente |
 | Escola Municipal Maria de Lourdes de Melo Pimentel (27226999) | Cidade Universitaria | 4,5 | 4,9 | 5,1 | — | 5,7 | 6,4 | +1,9 (2015→2025) | alta consistente |
 | Escola Municipal Cesar Augusto de Oliveira (27230104) | Santos Dumont | 4,7 | 6,2 | 6,0 | 5,7 | 5,4 | 6,6 | +1,9 (2015→2025) | alta consistente |
@@ -247,6 +255,10 @@ Resumo: alta consistente 23; alta com recuo 17; estável 14; oscilante 28; queda
 | Escola Municipal Doutor Baltazar de Mendonca (27037568) | Jacintinho | 4,2 | 4,6 | 5,0 | — | 5,3 | 5,3 | +1,1 (2015→2025) | alta consistente |
 | Escola Municipal Almeida Leite (27036286) | Ponta Grossa | 4,8 | 5,0 | 4,8 | — | 5,1 | 5,8 | +1,0 (2015→2025) | alta consistente |
 | Escola Municipal Maria Cecilia Pontes Carnauba (27238601) | Antares I | 4,6 | 5,1 | 5,5 | 5,4 | 5,3 | 5,6 | +1,0 (2015→2025) | alta consistente |
+| Escola Municipal Professora Zilka de Oliveira Graca (27230236) | Tabuleiro do Martins | 2,7 | 4,8 | 5,8 | — | 6,1 | 5,3 | +2,6 (2015→2025) | alta com recuo |
+| Escola Municipal Professora Geruza Costa Lima (27226360) | Jacintinho | 3,8 | 4,4 | 5,5 | — | 5,0 | 6,1 | +2,3 (2015→2025) | alta com recuo |
+| Escola Municipal Doutor Denisson Luiz Cerqueira Menezes (27226409) | Cidade Universitaria | 4,0 | 4,4 | 5,4 | 4,9 | 5,1 | 6,1 | +2,1 (2015→2025) | alta com recuo |
+| Escola Municipal Monsenhor Antonio Assuncao Araujo (27230171) | Serraria | 5,1 | 6,8 | 6,9 | 6,2 | 7,2 | 6,8 | +1,7 (2015→2025) | alta com recuo |
 | Escola Municipal Benedita da Silva Santos (27230090) | Benedito Bentes | 4,2 | 4,7 | 5,6 | 4,9 | 4,8 | 5,8 | +1,6 (2015→2025) | alta com recuo |
 | Escola Municipal Zaneli Caldas (27036049) | Poco | 5,0 | 6,0 | 6,3 | 5,6 | 6,4 | 6,6 | +1,6 (2015→2025) | alta com recuo |
 | Escola Municipal Professora Jarede Viana de Oliveira (27046397) | Clima Bom | 4,2 | 4,8 | 5,8 | 5,0 | 5,5 | 5,7 | +1,5 (2015→2025) | alta com recuo |
@@ -278,21 +290,9 @@ Resumo: alta consistente 23; alta com recuo 17; estável 14; oscilante 28; queda
 | Escola Municipal Olavo Bilac (27230120) | Feitosa | 4,8 | — | 4,6 | — | 4,2 | 4,7 | −0,1 (2015→2025) | estável |
 | Escola Municipal Professor Deraldo Campos (27036863) | Vergel do Lago | 4,3 | 4,4 | 4,6 | — | 4,0 | 4,2 | −0,1 (2015→2025) | estável |
 | Escola Municipal Professora Marilucia Macedo dos Santos (27230155) | Jacintinho | 4,8 | — | 5,4 | — | 5,4 | 4,5 | −0,3 (2015→2025) | estável |
-| Escola de Ensino Fundamental Luiz Pedro da Silva I (27218155) | Petropolis | 2,5 | 4,0 | 4,7 | — | 4,9 | 5,7 | +3,2 (2015→2025) | oscilante |
 | Escola Municipal Padre Brandao Lima (27227090) | Benedito Bentes | 2,8 | 5,3 | 4,0 | — | 6,0 | 5,9 | +3,1 (2015→2025) | oscilante |
-| Escola Municipal Arnon Afonso Farias de Melo (27036090) | Jacintinho | 3,6 | — | 5,0 | — | 4,9 | 6,2 | +2,6 (2015→2025) | oscilante |
-| Escola Municipal Professora Maria Jose Carrascosa (27226417) | Poco | 3,5 | 3,9 | 5,0 | 4,9 | 5,7 | 6,1 | +2,6 (2015→2025) | oscilante |
-| Escola Municipal Professora Zilka de Oliveira Graca (27230236) | Tabuleiro do Martins | 2,7 | 4,8 | 5,8 | — | 6,1 | 5,3 | +2,6 (2015→2025) | oscilante |
-| Escola Municipal Professora Neide de Freitas Franca (27216489) | Ipioca | 2,3 | 4,2 | 4,1 | — | 4,0 | 4,8 | +2,5 (2015→2025) | oscilante |
 | Escola de Ensino Fundamental Nosso Lar I (27222373) | Levada | 2,9 | 3,3 | 5,0 | — | 3,9 | 5,3 | +2,4 (2015→2025) | oscilante |
-| Escola Municipal Maria de Fatima Lyra (27226980) | Benedito Bentes | 3,9 | 5,0 | 5,3 | 4,9 | 5,3 | 6,2 | +2,3 (2015→2025) | oscilante |
-| Escola Municipal Professora Geruza Costa Lima (27226360) | Jacintinho | 3,8 | 4,4 | 5,5 | — | 5,0 | 6,1 | +2,3 (2015→2025) | oscilante |
-| Escola Municipal Doutor Denisson Luiz Cerqueira Menezes (27226409) | Cidade Universitaria | 4,0 | 4,4 | 5,4 | 4,9 | 5,1 | 6,1 | +2,1 (2015→2025) | oscilante |
-| Escola Municipal Audival Amelio da Silva (27240606) | Sao Jorge | 3,8 | 4,4 | 4,8 | — | 5,0 | 5,8 | +2,0 (2015→2025) | oscilante |
-| Escola Municipal Dom Antonio Brandao (27036120) | Tabuleiro do Martins | 4,5 | 5,3 | 5,9 | — | 6,4 | 6,5 | +2,0 (2015→2025) | oscilante |
-| Escola Municipal Tereza de Jesus (27038645) | Prado | 4,5 | 5,8 | 5,8 | 5,9 | 6,3 | 6,5 | +2,0 (2015→2025) | oscilante |
 | Escola Municipal Silvestre Pericles (27036359) | Pontal da Barra | 4,2 | 5,8 | 6,5 | — | 5,5 | 6,1 | +1,9 (2015→2025) | oscilante |
-| Escola Municipal Monsenhor Antonio Assuncao Araujo (27230171) | Serraria | 5,1 | 6,8 | 6,9 | 6,2 | 7,2 | 6,8 | +1,7 (2015→2025) | oscilante |
 | Escola Municipal Higino Belo (27036413) | Farol | 4,9 | 5,5 | 6,0 | 5,0 | 6,0 | 6,2 | +1,3 (2015→2025) | oscilante |
 | Escola Municipal Doutora Nise da Silveira (27224775) | Antares | 5,0 | 5,5 | 5,7 | — | 4,7 | 6,2 | +1,2 (2015→2025) | oscilante |
 | Escola Municipal Dom Helder Camara (27222942) | Feitosa | 4,6 | 5,7 | 5,4 | 4,4 | 4,9 | 5,7 | +1,1 (2015→2025) | oscilante |
@@ -359,10 +359,11 @@ Resumo: 7 escolas subiram, 5 caíram e 0 ficaram estáveis (±0,0).
 
 Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2025. Escolas com ao menos 4 resultados de Ideb nos anos finais, incluindo 2025. Classificação por regra fixa: alta consistente = subiu 1,0 ou mais entre a primeira e a última edição sem queda de 0,5 ou mais entre duas edições seguidas; alta com recuo = subiu 1,0 ou mais mas teve queda de 0,5 ou mais em algum intervalo; queda = caiu 0,5 ou mais; oscilante = amplitude de 2,0 ou mais, ou salto de 0,8 ou mais para cima e para baixo; estável = o restante. A edição de 2021 foi afetada pela pandemia: queda em 2021 seguida de recuperação conta como oscilação. A trajetória descreve o número, não a causa.
 
-Resumo: alta consistente 2; alta com recuo 1; estável 6; oscilante 3.
+Resumo: alta consistente 3; alta com recuo 1; estável 6; oscilante 2.
 
 | Escola (INEP) | Bairro | 2015 | 2017 | 2019 | 2021 | 2023 | 2025 | Primeira→última | Classe |
 |---|---|---|---|---|---|---|---|---|---|
+| Escola Municipal Doutor Jose Haroldo da Costa (27036189) | Tabuleiro do Martins | 2,5 | 3,6 | 5,1 | 5,0 | 4,7 | 4,6 | +2,1 (2015→2025) | alta consistente |
 | Escola Municipal Arnon Afonso Farias de Melo (27036090) | Jacintinho | 3,2 | — | 4,3 | 4,3 | 4,1 | 5,0 | +1,8 (2015→2025) | alta consistente |
 | Escola Municipal Pio X (27230066) | Prado | 3,1 | — | 3,8 | — | 3,7 | 4,4 | +1,3 (2015→2025) | alta consistente |
 | Escola Municipal Professor Antidio Vieira (27036405) | Trapiche | 3,0 | — | 4,4 | — | 3,9 | 4,7 | +1,7 (2015→2025) | alta com recuo |
@@ -372,7 +373,6 @@ Resumo: alta consistente 2; alta com recuo 1; estável 6; oscilante 3.
 | Escola Municipal Doutor Pompeu Sarmento (27036138) | Clima Bom | 3,9 | 3,7 | 3,9 | — | 3,9 | 4,1 | +0,2 (2015→2025) | estável |
 | Escola Municipal Padre Pinho (27036251) | Cruz das Almas | 3,3 | — | 4,2 | 4,6 | 4,1 | 3,4 | +0,1 (2015→2025) | estável |
 | Escola Municipal Professora Hevia Valeria Maia Amorim (27219585) | Tabuleiro | 3,8 | 3,6 | 4,3 | — | 4,6 | 3,7 | −0,1 (2015→2025) | estável |
-| Escola Municipal Doutor Jose Haroldo da Costa (27036189) | Tabuleiro do Martins | 2,5 | 3,6 | 5,1 | 5,0 | 4,7 | 4,6 | +2,1 (2015→2025) | oscilante |
 | Escola Municipal Jaime Amorim Miranda (27230112) | Santa Lucia | 3,4 | 4,2 | 4,7 | — | 3,9 | 4,4 | +1,0 (2015→2025) | oscilante |
 | Escola Municipal Tradutor Joao Sampaio (27216977) | Conj Joao Sampaio I | 3,9 | 4,9 | 3,7 | — | 4,4 | 4,8 | +0,9 (2015→2025) | oscilante |
 

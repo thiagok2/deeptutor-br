@@ -71,14 +71,17 @@ Resumo: 14 escolas subiram, 5 caíram e 1 ficou estável (±0,0).
 
 Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal, Ideb 2025 e Censo Escolar 2025. Escolas com ao menos 4 resultados de Ideb nos anos iniciais, incluindo 2025. Classificação por regra fixa: alta consistente = subiu 1,0 ou mais entre a primeira e a última edição sem queda de 0,5 ou mais entre duas edições seguidas; alta com recuo = subiu 1,0 ou mais mas teve queda de 0,5 ou mais em algum intervalo; queda = caiu 0,5 ou mais; oscilante = amplitude de 2,0 ou mais, ou salto de 0,8 ou mais para cima e para baixo; estável = o restante. A edição de 2021 foi afetada pela pandemia: queda em 2021 seguida de recuperação conta como oscilação. A trajetória descreve o número, não a causa.
 
-Resumo: alta consistente 4; alta com recuo 4; estável 4; oscilante 6.
+Resumo: alta consistente 6; alta com recuo 5; estável 4; oscilante 3.
 
 | Escola (INEP) | Bairro | 2015 | 2017 | 2019 | 2021 | 2023 | 2025 | Primeira→última | Classe |
 |---|---|---|---|---|---|---|---|---|---|
+| Escola Municipal Profª Vera Lucia Gama Moura (27014525) | Juca Sampaio | 4,7 | 5,1 | 5,4 | 6,0 | 7,6 | 8,3 | +3,6 (2015→2025) | alta consistente |
+| Escola Municipal Irma Bernadete (27014304) | Xucurus | 4,2 | 5,0 | 5,3 | 5,4 | 5,6 | 6,7 | +2,5 (2015→2025) | alta consistente |
 | Escola Municipal Professora Rosinha Pimentel (27014819) | Paraiso | 4,8 | 6,3 | 5,9 | 5,8 | 6,3 | 6,6 | +1,8 (2015→2025) | alta consistente |
 | Escola Municipal Nadir de Castro Araujo (27014886) | Ribeira | 4,5 | 5,1 | 5,2 | 4,9 | 4,9 | 5,7 | +1,2 (2015→2025) | alta consistente |
 | Escola Municipal Antonio Barbosa Leite (27219240) | bairro não informado | 4,5 | 4,5 | 4,8 | 4,7 | 5,1 | 5,6 | +1,1 (2015→2025) | alta consistente |
 | Escola Municipal Professor Douglas Apratto Tenorio (27049183) | Palmeira de Fora | 4,2 | 4,5 | 4,1 | 4,8 | 5,3 | 5,2 | +1,0 (2015→2025) | alta consistente |
+| Escola Municipal Vereador Eloi Barbosa (27014827) | Area Rural | 4,2 | 4,9 | 5,6 | 4,9 | 5,2 | 6,2 | +2,0 (2015→2025) | alta com recuo |
 | Escola Municipal Belarmino Texeira Cavalcante (27014738) | Area Rural | 3,8 | 3,6 | 5,1 | 4,6 | — | 5,5 | +1,7 (2015→2025) | alta com recuo |
 | Escola Municipal Hilton Muniz de Almeida (27219275) | Vila Maria | — | 4,9 | — | 5,4 | 4,8 | 6,2 | +1,3 (2017→2025) | alta com recuo |
 | Escola Municipal Ludugerio Amancio da Silva (27014789) | bairro não informado | 4,2 | 5,9 | 5,2 | 4,9 | 5,3 | 5,4 | +1,2 (2015→2025) | alta com recuo |
@@ -87,9 +90,6 @@ Resumo: alta consistente 4; alta com recuo 4; estável 4; oscilante 6.
 | Escola Municipal Sidraque Nonato de Almeida (27014649) | bairro não informado | 4,1 | 3,7 | 4,9 | 4,3 | 5,1 | 4,9 | +0,8 (2015→2025) | estável |
 | Escola Municipal Deputado Jose Sampaio (27014860) | Jardim Brasil | 4,2 | 4,7 | 5,8 | 5,4 | 5,6 | 5,0 | +0,8 (2015→2025) | estável |
 | Movimento Pro Desenv Comum - Escola Oasis (27015076) | Centro | — | 4,7 | 4,7 | 5,5 | 5,7 | 5,3 | +0,6 (2017→2025) | estável |
-| Escola Municipal Profª Vera Lucia Gama Moura (27014525) | Juca Sampaio | 4,7 | 5,1 | 5,4 | 6,0 | 7,6 | 8,3 | +3,6 (2015→2025) | oscilante |
-| Escola Municipal Irma Bernadete (27014304) | Xucurus | 4,2 | 5,0 | 5,3 | 5,4 | 5,6 | 6,7 | +2,5 (2015→2025) | oscilante |
-| Escola Municipal Vereador Eloi Barbosa (27014827) | Area Rural | 4,2 | 4,9 | 5,6 | 4,9 | 5,2 | 6,2 | +2,0 (2015→2025) | oscilante |
 | Escola de 1º Grau Profª Marinete Neves (27014070) | Vila Maria | 4,4 | 4,7 | 5,6 | 4,7 | 5,4 | 6,3 | +1,9 (2015→2025) | oscilante |
 | Escola Municipal Profª Doutora Celia Margarida (27013910) | Sao Francisco | 4,5 | 5,0 | 6,0 | 4,9 | 6,0 | 6,1 | +1,6 (2015→2025) | oscilante |
 | Escola Municipal Francisco Pinto Pimentel (27014983) | bairro não informado | 4,6 | 3,7 | 5,2 | 4,3 | 4,5 | 4,6 | +0,0 (2015→2025) | oscilante |
@@ -143,18 +143,18 @@ Resumo: 8 escolas subiram, 1 caiu e 3 ficaram estáveis (±0,0).
 
 Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal, Ideb 2025 e Censo Escolar 2025. Escolas com ao menos 4 resultados de Ideb nos anos finais, incluindo 2025. Classificação por regra fixa: alta consistente = subiu 1,0 ou mais entre a primeira e a última edição sem queda de 0,5 ou mais entre duas edições seguidas; alta com recuo = subiu 1,0 ou mais mas teve queda de 0,5 ou mais em algum intervalo; queda = caiu 0,5 ou mais; oscilante = amplitude de 2,0 ou mais, ou salto de 0,8 ou mais para cima e para baixo; estável = o restante. A edição de 2021 foi afetada pela pandemia: queda em 2021 seguida de recuperação conta como oscilação. A trajetória descreve o número, não a causa.
 
-Resumo: alta consistente 2; alta com recuo 1; estável 2; oscilante 5.
+Resumo: alta consistente 5; alta com recuo 1; estável 2; oscilante 2.
 
 | Escola (INEP) | Bairro | 2015 | 2017 | 2019 | 2021 | 2023 | 2025 | Primeira→última | Classe |
 |---|---|---|---|---|---|---|---|---|---|
+| Escola de 1º Grau Profª Marinete Neves (27014070) | Vila Maria | 2,7 | 3,8 | 3,8 | 4,9 | 5,8 | 5,8 | +3,1 (2015→2025) | alta consistente |
+| Escola Municipal Professor Douglas Apratto Tenorio (27049183) | Palmeira de Fora | — | 3,3 | 3,5 | 4,1 | 4,4 | 5,5 | +2,2 (2017→2025) | alta consistente |
+| Escola Municipal Antonio Fernandes da Costa (27014975) | bairro não informado | 2,7 | 3,3 | 4,4 | 4,6 | 4,3 | 4,7 | +2,0 (2015→2025) | alta consistente |
 | Escola Municipal Sidraque Nonato de Almeida (27014649) | bairro não informado | — | 3,6 | 4,4 | 4,5 | 4,4 | 4,9 | +1,3 (2017→2025) | alta consistente |
 | Escola Municipal Dr Gerson Jatoba Leite (27014746) | Jardim Brasil | 4,2 | 3,9 | 4,7 | 4,6 | 5,2 | 5,2 | +1,0 (2015→2025) | alta consistente |
 | Escola Municipal Francisco Pinto Pimentel (27014983) | bairro não informado | 3,1 | 3,8 | 4,8 | 4,2 | 4,8 | 4,7 | +1,6 (2015→2025) | alta com recuo |
 | Escola Municipal Antonio Barbosa Leite (27219240) | bairro não informado | — | 3,6 | 4,3 | 4,3 | 3,9 | 4,2 | +0,6 (2017→2025) | estável |
 | Escola Municipal Vereador Eloi Barbosa (27014827) | Area Rural | — | 5,6 | 4,4 | 5,0 | 5,4 | 5,4 | −0,2 (2017→2025) | estável |
-| Escola de 1º Grau Profª Marinete Neves (27014070) | Vila Maria | 2,7 | 3,8 | 3,8 | 4,9 | 5,8 | 5,8 | +3,1 (2015→2025) | oscilante |
-| Escola Municipal Professor Douglas Apratto Tenorio (27049183) | Palmeira de Fora | — | 3,3 | 3,5 | 4,1 | 4,4 | 5,5 | +2,2 (2017→2025) | oscilante |
-| Escola Municipal Antonio Fernandes da Costa (27014975) | bairro não informado | 2,7 | 3,3 | 4,4 | 4,6 | 4,3 | 4,7 | +2,0 (2015→2025) | oscilante |
 | Escola Municipal Pedro Rodrigues Gaia (27014878) | bairro não informado | 4,0 | 4,0 | 3,8 | 5,6 | 4,4 | 5,3 | +1,3 (2015→2025) | oscilante |
 | Escola Municipal Belarmino Texeira Cavalcante (27014738) | Area Rural | — | 3,0 | — | 4,6 | 3,5 | 3,8 | +0,8 (2017→2025) | oscilante |
 

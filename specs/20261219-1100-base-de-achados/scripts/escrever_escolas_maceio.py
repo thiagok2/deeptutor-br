@@ -584,7 +584,7 @@ def classe_traj(vals):
     v = [x for _, x in vals]
     liq = v[-1] - v[0]
     passos = [b - a for a, b in zip(v, v[1:])]
-    if max(v) - min(v) >= 2.0 or (min(passos) <= -0.8 and max(passos) >= 0.8):
+    if ((max(v) - min(v) >= 2.0) and (max(v) - min(v) - abs(liq) >= 1.0)) or (min(passos) <= -0.8 and max(passos) >= 0.8):
         return "oscilante"
     if liq >= 1.0 and min(passos) > -0.5:
         return "alta consistente"
@@ -622,6 +622,8 @@ def tabela_trajetoria(et, rot):
 
 
 def por_bairro(et, rot):
+    if sum(1 for c in NOME if c not in BAIRRO) >= 0.8 * len(NOME):
+        return []
     g = defaultdict(list)
     for c in I25[et]:
         g[nb(c)].append(c)

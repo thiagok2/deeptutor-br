@@ -79,3 +79,8 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 - Gerados em `conhecimento/gestor/municipios/AL/`: `2706307-palmeira-dos-indios-escolas-municipais.md` (37 blocos), `-rede-rankings.md`, `-serie-historica-e-sintese.md`, `-metas-pme.md` (placar: A1, P6, N3, S10). Placar corrigido substitui a rodada 28 (dados de Rio Largo).
 - Correção no gerador: listas de "maiores quedas" mostram só quedas reais; singular/plural. Arquivos de Maceió não mudaram com isso.
 - Para conferir com a Secretaria: queda do tempo integral nos anos iniciais em 2024 (32,8% → 4,5%), queda de 23% nas matrículas municipais, Ideb 8,3 da Escola Vera Lucia Gama Moura (Saeb +24,5 em matemática de 2023 para 2025).
+
+## 20/12 — Murici (2705507): arquivos gerados
+- PME de Murici: Lei Municipal 513/2015 (23/06/2015), 17 metas, PDF em murici.al.gov.br (85 páginas) lido; monitoramento por Comissão Permanente de Avaliação bienal.
+- Gerados em `conhecimento/gestor/municipios/AL/`: `2705507-murici-escolas-municipais.md` (29 blocos), `-rede-rankings.md`, `-serie-historica-e-sintese.md` (síntese em `sinteses/murici.md`), `-metas-pme.md` (placar: A2, P5, N3, S7).
+- **Quebras de série 2023→2025 a confirmar com Secretaria/Inep:** Ideb 6,9/5,2 → 9,2/8,0; alfabetização 53,1% → 91,0%; distorção do fundamental 13,3% → 4,8%; educação profissional municipal 1.923 → 0; despesa liquidada R$ 70 mi → 141 mi → 80 mi.
