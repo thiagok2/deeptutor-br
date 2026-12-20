@@ -1837,7 +1837,7 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 | 2025 | 6,2 | 97,1% | 228,4 | 225,5 |
 
 **Posição em 2025.**
-- Anos iniciais: Ideb 6,2, acima da meta (6,21). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 4) na faixa, Alagoas abaixo.
+- Anos iniciais: Ideb 6,2, acima da meta (6,21) — classificação do Observatório, que usa o Ideb não arredondado; com o valor de uma casa decimal exibido aqui parece o contrário. Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 4) na faixa, Alagoas abaixo.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb subiu (4,7 → 6,2); aprovação 92,3% → 97,1%; Matemática +32,7 pontos; Português +37,4 pontos. Em relação ao ponto mais baixo (2023, 4,7), o Ideb de 2025 está 1,5 pontos acima.
 
@@ -1970,7 +1970,7 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 | 2025 | 5,5 | 94,9% | 214,1 | 206,0 |
 
 **Posição em 2025.**
-- Anos iniciais: Ideb 5,5, acima da meta (5,53). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
+- Anos iniciais: Ideb 5,5, acima da meta (5,53) — classificação do Observatório, que usa o Ideb não arredondado; com o valor de uma casa decimal exibido aqui parece o contrário. Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb caiu (6,0 → 5,5); aprovação 97,6% → 94,9%; Matemática −7,6 pontos; Português −8,6 pontos. Em relação ao ponto mais baixo (2017, 4,1), o Ideb de 2025 está 1,4 pontos acima. Série instável (Ideb entre 4,1 e 6,0; aprovação entre 80% e 99%): não ler a variação entre duas edições como tendência.
 
@@ -2955,7 +2955,7 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 | 2025 | 5,6 | 92,3% | 219,2 | 214,7 |
 
 **Posição em 2025.**
-- Anos iniciais: Ideb 5,6, acima da meta (5,62). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
+- Anos iniciais: Ideb 5,6, acima da meta (5,62) — classificação do Observatório, que usa o Ideb não arredondado; com o valor de uma casa decimal exibido aqui parece o contrário. Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb ficou estável (5,3 → 5,6); aprovação 93,0% → 92,3%; Matemática +6,3 pontos; Português +13,1 pontos. Em relação ao ponto mais baixo (2017, 4,6), o Ideb de 2025 está 1,0 pontos acima.
 

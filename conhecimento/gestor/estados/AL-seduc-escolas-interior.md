@@ -3150,7 +3150,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 100,0% | 257,7 | 264,3 |
 
 **Posição em 2025.**
-- Ensino médio: Ideb 4,3, acima da meta (4,31). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 2) acima, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa.
+- Ensino médio: Ideb 4,3, acima da meta (4,31) — classificação do Observatório, que usa o Ideb não arredondado; com o valor de uma casa decimal exibido aqui parece o contrário. Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 2) acima, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,1 → 4,3); aprovação 100,0% → 100,0%; Matemática +5,8 pontos; Português +4,3 pontos.
 
@@ -4377,7 +4377,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Posição em 2025.**
 - Anos finais: sem Ideb divulgado em 2025.
-- Ensino médio: Ideb 4,1, acima da meta (4,13). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
+- Ensino médio: Ideb 4,1, acima da meta (4,13) — classificação do Observatório, que usa o Ideb não arredondado; com o valor de uma casa decimal exibido aqui parece o contrário. Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Anos finais: só há um resultado de Ideb; sem tendência. Ensino médio: entre 2021 e 2025, o Ideb subiu (3,6 → 4,1); aprovação 90,2% → 97,9%; Matemática +10,9 pontos; Português +1,1 pontos. A variação vem do fluxo (aprovação), não do Saeb.
@@ -6311,7 +6311,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Posição em 2025.**
 - Anos finais: sem Ideb divulgado em 2025.
-- Ensino médio: Ideb 3,5, acima da meta (3,52). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 2) abaixo, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 2) abaixo, Alagoas abaixo.
+- Ensino médio: Ideb 3,5, acima da meta (3,52) — classificação do Observatório, que usa o Ideb não arredondado; com o valor de uma casa decimal exibido aqui parece o contrário. Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 2) abaixo, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 2) abaixo, Alagoas abaixo.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
 

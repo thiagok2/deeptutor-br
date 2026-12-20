@@ -178,6 +178,9 @@ def posicao(cod, etapa, rot):
     linha = f"{rot}: Ideb {n1(f(r['valor']))}"
     if meta is not None:
         linha += f", {'acima da meta' if r['atingiu_meta']=='t' else 'abaixo da meta'} ({n2(meta)})"
+        _v = f(r['valor'])
+        if _v is not None and (round(_v, 1) >= meta) != (r['atingiu_meta'] == 't'):
+            linha += " — classificação do Observatório, que usa o Ideb não arredondado; com o valor de uma casa decimal exibido aqui parece o contrário"
     inse = r["inse_nivel"]
     veredito = {}
     for k, nome in (("ideb", "Ideb"), ("matematica", "Matemática"), ("portugues", "Português"), ("aprovacao", "aprovação")):

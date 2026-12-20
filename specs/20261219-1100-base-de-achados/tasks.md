@@ -126,3 +126,7 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 ## 2ª revisão por amostra (20/12/2026)
 - 558 blocos: sem None/nan, espaços ou pontuação duplicados; leitura manual de 9 blocos novos.
 - Erro achado no ajuste anterior: a ressalva "etapa sem matrícula; resultados históricos" e as linhas "sem Ideb divulgado em 2025" apareciam para etapas sem nenhuma tabela exibida (ex.: Escola Rui Barbosa, Anadia). Agora só valem quando a tabela da etapa é exibida.
+
+## 3ª revisão por amostra (20/12/2026)
+- 558 blocos, checagens cruzadas: soma de matrículas ≤ total, "Leitura" 2023→2025 igual à tabela, posição ordinal ≤ n do grupo, 0 turmas × alunos por turma: sem problemas.
+- Achado: 9 escolas (3 Maceió municipal, 3 Seduc Maceió, 3 Seduc interior) com "Ideb 5,5, acima da meta (5,53)" — a classificação do Observatório usa o Ideb não arredondado (só temos 1 casa decimal). Agora o bloco traz uma nota explicando.
