@@ -1164,11 +1164,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 
 **Posição em 2025.**
 - Anos iniciais: Ideb 5,8, abaixo da meta (6,33). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas abaixo.
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb subiu (5,1 → 5,8); aprovação 98,1% → 98,9%; Matemática +18,7 pontos; Português +18,1 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** Edições sem resultado divulgado: anos iniciais 2021 (ND). ND = participantes insuficientes no Saeb. A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: anos iniciais 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 23,7 (Brasil na faixa, Alagoas na faixa); alunos por professor 17,8 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 5,9 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 41,0 (Brasil abaixo, Alagoas abaixo). Tem: internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, parque infantil, rampa, banheiro acessível, esgoto da rede pública. Atende 38 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado. **Declara não ter rampa nem banheiro acessível** (dado declarado ao Censo; não verificado em campo, e uma escola térrea pode não precisar de rampa).
 
@@ -1196,11 +1195,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 - Anos iniciais: Ideb 5,4, abaixo da meta (6,26). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil na faixa; Brasil de mesmo INSE (nível 3) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb subiu (4,8 → 5,4); aprovação 94,5% → 95,9%; Matemática +15,7 pontos; Português +16,2 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Série instável (Ideb entre 4,3 e 5,4; aprovação entre 78% e 96%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Edições sem resultado divulgado: anos iniciais 2021 (ND). ND = participantes insuficientes no Saeb. A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: anos iniciais 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 25,0 (Brasil abaixo, Alagoas abaixo); alunos por professor 26,7 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 6,0 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 70,0 (Brasil na faixa, Alagoas na faixa). Tem: laboratório de informática, rampa, internet. Não declara: biblioteca, quadra de esportes, parque infantil, banheiro acessível, esgoto da rede pública. Atende 61 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1600,11 +1598,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 
 **Posição em 2025.**
 - Anos iniciais: Ideb 6,1, acima da meta (5,75). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa.
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb subiu (5,1 → 6,1); aprovação 99,2% → 100,0%; Matemática +27,2 pontos; Português +25,6 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Série instável (Ideb entre 4,0 e 6,1; aprovação entre 89% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 24,4 (Brasil na faixa, Alagoas na faixa); alunos por professor 21,3 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 4,7 (Brasil acima, Alagoas na faixa); nota de infraestrutura 66,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, rampa, banheiro acessível, internet. Não declara: quadra de esportes, laboratório de informática, parque infantil, esgoto da rede pública. Atende 83 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1686,11 +1683,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 
 **Posição em 2025.**
 - Anos iniciais: Ideb 5,6, abaixo da meta (6,11). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 4) abaixo, Alagoas abaixo.
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb ficou estável (5,7 → 5,6); aprovação 91,8% → 87,8%; Matemática +10,3 pontos; Português −2,4 pontos. Em relação ao ponto mais baixo (2017, 4,4), o Ideb de 2025 está 1,2 pontos acima.
 
-**Ressalvas.** A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 15,1 (Brasil acima, Alagoas acima); alunos por professor 12,8 (Brasil acima, Alagoas acima); técnicos de apoio (por escola) 7,2 (Brasil acima, Alagoas na faixa); nota de infraestrutura 71,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: quadra de esportes, parque infantil. Atende 46 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1762,11 +1758,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 
 **Posição em 2025.**
 - Anos iniciais: Ideb 6,0, abaixo da meta (6,62). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 5) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 5) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 5) na faixa, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 5) abaixo, Alagoas abaixo.
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb ficou estável (5,9 → 6,0); aprovação 96,0% → 94,4%; Matemática +3,7 pontos; Português +6,0 pontos.
 
-**Ressalvas.** A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 21,7 (Brasil acima, Alagoas na faixa); alunos por professor 19,4 (Brasil na faixa, Alagoas acima); técnicos de apoio (por escola) 7,5 (Brasil acima, Alagoas acima); nota de infraestrutura 90,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: parque infantil. Atende 80 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2005,11 +2000,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 
 **Posição em 2025.**
 - Anos iniciais: Ideb 6,2, acima da meta (6,12). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas abaixo.
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb ficou estável (6,0 → 6,2); aprovação 95,9% → 99,0%; Matemática +1,7 pontos; Português −3,8 pontos.
 
-**Ressalvas.** A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 22,6 (Brasil na faixa, Alagoas na faixa); alunos por professor 18,8 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 3,8 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 69,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, internet. Não declara: quadra de esportes, parque infantil, rampa, banheiro acessível, esgoto da rede pública. Atende 30 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado. **Declara não ter rampa nem banheiro acessível** (dado declarado ao Censo; não verificado em campo, e uma escola térrea pode não precisar de rampa).
 
@@ -2034,14 +2028,13 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 | 2025 | 4,4 | 95,0% | 236,5 | 242,1 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 4,4, abaixo da meta (4,60). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 4) na faixa, Alagoas abaixo; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas abaixo.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil na faixa; Brasil de mesmo INSE (nível 4) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 4) na faixa).
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb subiu (3,9 → 4,4); aprovação 88,4% → 95,0%; Matemática +5,1 pontos; Português +5,8 pontos. A variação vem do fluxo (aprovação), não do Saeb. Série instável (Ideb entre 3,4 e 4,7; aprovação entre 77% e 95%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** O Censo 2025 registra 60 salas utilizadas (10 em 2023, 22 turmas), valor que parece erro de preenchimento; não usar. Edições sem resultado divulgado: anos finais 2021 (ND). ND = participantes insuficientes no Saeb. A unidade não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** O Censo 2025 registra 60 salas utilizadas (10 em 2023, 22 turmas), valor que parece erro de preenchimento; não usar. Edições sem resultado divulgado: anos finais 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 38,3 (Brasil abaixo, Alagoas abaixo); alunos por professor 22,8 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 4,6 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 80,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, banheiro acessível, internet. Não declara: parque infantil, rampa, esgoto da rede pública. Atende 90 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2070,11 +2063,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 **Posição em 2025.**
 - Anos iniciais: Ideb 5,6, abaixo da meta (6,15). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas abaixo; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 4) abaixo, Alagoas abaixo.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil na faixa; Brasil de mesmo INSE (nível 4) na faixa).
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb subiu (5,1 → 5,6); aprovação 89,8% → 89,7%; Matemática +13,8 pontos; Português +14,2 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Em relação ao ponto mais baixo (2021, 4,5), o Ideb de 2025 está 1,1 pontos acima.
 
-**Ressalvas.** A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 24,7 (Brasil na faixa, Alagoas na faixa); alunos por professor 23,7 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 2,7 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 92,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, banheiro acessível, internet. Não declara: parque infantil, rampa, esgoto da rede pública. Atende 93 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2234,11 +2226,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 
 **Posição em 2025.**
 - Anos iniciais: Ideb 5,8, abaixo da meta (6,10). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 4) abaixo, Alagoas abaixo.
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb ficou estável (5,5 → 5,8); aprovação 93,8% → 92,6%; Matemática +1,5 pontos; Português +20,1 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: anos iniciais 2021 (ND). ND = participantes insuficientes no Saeb. A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: anos iniciais 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 21,7 (Brasil na faixa, Alagoas na faixa); alunos por professor 24,6 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 7,9 (Brasil acima, Alagoas na faixa); nota de infraestrutura 80,0 (Brasil acima, Alagoas acima). Tem: quadra de esportes, laboratório de informática, banheiro acessível, internet. Não declara: biblioteca, parque infantil, rampa, esgoto da rede pública. Atende 53 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2263,11 +2254,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 
 **Posição em 2025.**
 - Anos iniciais: Ideb 6,0, acima da meta (5,99). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas abaixo.
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb ficou estável (6,0 → 6,0); aprovação 100,0% → 99,3%; Matemática +1,2 pontos; Português −0,3 pontos.
 
-**Ressalvas.** A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 14,6 (Brasil na faixa, Alagoas na faixa); alunos por professor 16,2 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 7,5 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 45,0 (Brasil na faixa, Alagoas na faixa). Tem: internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, parque infantil, rampa, banheiro acessível, esgoto da rede pública. Atende 17 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado. **Declara não ter rampa nem banheiro acessível** (dado declarado ao Censo; não verificado em campo, e uma escola térrea pode não precisar de rampa).
 
@@ -2296,7 +2286,6 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 **Posição em 2025.**
 - Anos iniciais: Ideb 6,0, abaixo da meta (6,11). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas abaixo; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas abaixo.
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil na faixa; Brasil de mesmo INSE (nível 4) na faixa).
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb subiu (5,3 → 6,0); aprovação 96,3% → 97,7%; Matemática +6,2 pontos; Português +26,2 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
@@ -2356,11 +2345,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 **Posição em 2025.**
 - Anos iniciais: Ideb 5,6, abaixo da meta (5,98). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb ficou estável (5,8 → 5,6); aprovação 100,0% → 100,0%; Matemática −1,6 pontos; Português −9,2 pontos.
 
-**Ressalvas.** A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 23,1 (Brasil na faixa, Alagoas na faixa); alunos por professor 24,4 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 4,1 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 56,0 (Brasil abaixo, Alagoas na faixa). Tem: quadra de esportes, rampa, banheiro acessível. Não declara: biblioteca, laboratório de informática, parque infantil, esgoto da rede pública, internet. Atende 26 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2413,11 +2401,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 
 **Posição em 2025.**
 - Anos iniciais: Ideb 5,6, abaixo da meta (6,37). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 4) abaixo, Alagoas abaixo.
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb ficou estável (5,3 → 5,6); aprovação 92,2% → 95,2%; Matemática +6,1 pontos; Português +3,6 pontos. Série instável (Ideb entre 4,6 e 5,6; aprovação entre 83% e 99%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 22,4 (Brasil na faixa, Alagoas na faixa); alunos por professor 18,4 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 4,0 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 78,0 (Brasil na faixa, Alagoas acima). Tem: biblioteca, laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: quadra de esportes, parque infantil. Atende 26 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2637,12 +2624,11 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 | 2025 | 3,4 | 79,3% | 228,0 | 228,2 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 3,4, abaixo da meta (5,64). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb caiu (4,1 → 3,4); aprovação 84,8% → 79,3%; Matemática −16,9 pontos; Português −17,8 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo. Em relação ao pico de 2021 (4,6), o Ideb de 2025 está 1,2 pontos abaixo. Série instável (Ideb entre 3,3 e 4,6; aprovação entre 62% e 93%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Edições sem resultado divulgado: anos finais 2017 (ND). ND = participantes insuficientes no Saeb. A unidade não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: anos finais 2017 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 29,8 (Brasil na faixa, Alagoas na faixa); alunos por professor 17,6 (Brasil na faixa, Alagoas acima); técnicos de apoio (por escola) 4,8 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 80,0 (Brasil na faixa, Alagoas na faixa). Tem: quadra de esportes, laboratório de informática, banheiro acessível, internet. Não declara: biblioteca, parque infantil, rampa, esgoto da rede pública. Atende 61 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2733,11 +2719,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 
 **Posição em 2025.**
 - Anos iniciais: Ideb 4,5, abaixo da meta (5,70). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb caiu (5,3 → 4,5); aprovação 97,6% → 95,3%; Matemática −16,9 pontos; Português −21,7 pontos.
 
-**Ressalvas.** A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 19,9 (Brasil na faixa, Alagoas acima); alunos por professor 18,4 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 5,9 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 64,0 (Brasil na faixa, Alagoas na faixa). Tem: rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, parque infantil. Atende 15 alunos de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -2823,12 +2808,11 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 | 2025 | 4,7 | 93,6% | 244,1 | 254,5 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 4,7, abaixo da meta (5,19). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas abaixo.
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb subiu (3,9 → 4,7); aprovação 78,4% → 93,6%; Matemática +4,5 pontos; Português −6,0 pontos. A variação vem do fluxo (aprovação), não do Saeb. Série instável (Ideb entre 3,0 e 4,7; aprovação entre 61% e 94%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Edições sem resultado divulgado: anos finais 2017 (ND), anos finais 2021 (ND). ND = participantes insuficientes no Saeb. A unidade não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: anos finais 2017 (ND), anos finais 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 26,8 (Brasil na faixa, Alagoas na faixa); alunos por professor 15,6 (Brasil na faixa, Alagoas acima); técnicos de apoio (por escola) 4,5 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 74,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: laboratório de informática, parque infantil. Atende 57 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2883,11 +2867,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 **Posição em 2025.**
 - Anos iniciais: Ideb 5,4, abaixo da meta (6,08). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 4) na faixa, Alagoas abaixo; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 4) abaixo, Alagoas abaixo.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 4) na faixa).
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb ficou estável (5,3 → 5,4); aprovação 93,1% → 93,8%; Matemática +3,3 pontos; Português +0,2 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: anos iniciais 2019 (ND), anos iniciais 2021 (ND). ND = participantes insuficientes no Saeb. A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: anos iniciais 2019 (ND), anos iniciais 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 27,5 (Brasil abaixo, Alagoas abaixo); alunos por professor 22,2 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 3,5 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 76,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, rampa, banheiro acessível, internet. Não declara: laboratório de informática, parque infantil, esgoto da rede pública. Atende 72 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2944,11 +2927,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 
 **Posição em 2025.**
 - Anos iniciais: Ideb 5,8, abaixo da meta (6,60). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 4) abaixo, Alagoas abaixo.
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb ficou estável (6,1 → 5,8); aprovação 95,3% → 96,2%; Matemática −18,7 pontos; Português −2,6 pontos.
 
-**Ressalvas.** A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 19,8 (Brasil na faixa, Alagoas acima); alunos por professor 19,8 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 4,0 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 83,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, esgoto da rede pública, internet. Não declara: parque infantil, rampa, banheiro acessível. Atende 28 alunos de educação especial; tem sala de atendimento especial; não declara atendimento educacional especializado. **Declara não ter rampa nem banheiro acessível** (dado declarado ao Censo; não verificado em campo, e uma escola térrea pode não precisar de rampa).
 
@@ -2974,11 +2956,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 
 **Posição em 2025.**
 - Anos iniciais: Ideb 5,6, acima da meta (5,62). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb ficou estável (5,3 → 5,6); aprovação 93,0% → 92,3%; Matemática +6,3 pontos; Português +13,1 pontos. Em relação ao ponto mais baixo (2017, 4,6), o Ideb de 2025 está 1,0 pontos acima.
 
-**Ressalvas.** Edições sem resultado divulgado: anos iniciais 2021 (ND). ND = participantes insuficientes no Saeb. A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: anos iniciais 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 21,2 (Brasil acima, Alagoas acima); alunos por professor 20,5 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 4,9 (Brasil acima, Alagoas na faixa); nota de infraestrutura 90,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, banheiro acessível, esgoto da rede pública, internet. Não declara: parque infantil, rampa. Atende 68 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -3550,11 +3531,10 @@ Contexto: Maceió, rede municipal, panorama. Escolas com Ideb divulgado em 2025 
 
 **Posição em 2025.**
 - Anos iniciais: Ideb 5,6, abaixo da meta (6,12). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 4) na faixa, Alagoas abaixo.
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb subiu (5,1 → 5,6); aprovação 94,7% → 96,3%; Matemática +11,8 pontos; Português +9,9 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** Edições sem resultado divulgado: anos iniciais 2021 (ND). ND = participantes insuficientes no Saeb. A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: anos iniciais 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 23,9 (Brasil na faixa, Alagoas na faixa); alunos por professor 25,6 (Brasil na faixa, Alagoas abaixo); técnicos de apoio (por escola) 3,1 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 96,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, rampa, banheiro acessível, internet. Não declara: parque infantil, esgoto da rede pública. Atende 66 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 

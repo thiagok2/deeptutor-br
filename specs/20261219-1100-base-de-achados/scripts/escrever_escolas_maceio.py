@@ -411,7 +411,7 @@ def bloco(e):
         for et, rot in et_rot:
             p = posicao(cod, et, rot.capitalize())
             if p[0] is None:
-                if com_ideb(cod, et) or serie(cod, et):
+                if quadro(cod, et):
                     L.append(f"- {rot.capitalize()}: sem Ideb divulgado em 2025.")
                 continue
             linha, partes, mud = p
@@ -439,7 +439,7 @@ def bloco(e):
             cods_f = sorted({x[x.rfind("(")+1:-1] for x in faltas})
             res.append("Edições sem resultado divulgado: " + ", ".join(faltas) + ". " + "; ".join(f"{c} = {LEG.get(c, c)}" for c in cods_f) + ".")
         _mk = {"ANOS_INICIAIS": "matriculas_anos_iniciais", "ANOS_FINAIS": "matriculas_anos_finais"}
-        hist = [rot for et, rot in et_rot if serie(cod, et) and mat[_mk[et]] == 0]
+        hist = [rot for et, rot in et_rot if quadro(cod, et) and mat[_mk[et]] == 0]
         if hist:
             res.append("A unidade não registra matrículas de " + " nem de ".join(hist) + " no Censo 2025; os resultados dessa etapa são históricos.")
         res.append("Os dados não dizem o que mudou na escola.")

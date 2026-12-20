@@ -203,11 +203,10 @@ Contexto: Murici, rede municipal, panorama. Escolas com Ideb divulgado em 2025 e
 
 **Posição em 2025.**
 - Anos iniciais: Ideb 9,2, acima da meta (5,36). Ideb: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Matemática: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Português: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
-- Anos finais: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb subiu (5,5 → 9,2); aprovação 100,0% → 100,0%; Matemática +76,4 pontos; Português +124,1 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Série instável (Ideb entre 4,6 e 9,2; aprovação entre 100% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 25,8 (Brasil abaixo, Alagoas abaixo); alunos por professor 23,1 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 6,8 (Brasil acima, Alagoas na faixa); nota de infraestrutura 76,0 (Brasil na faixa, Alagoas acima). Tem: biblioteca, quadra de esportes, rampa, esgoto da rede pública, internet. Não declara: laboratório de informática, parque infantil, banheiro acessível. Atende 52 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -263,12 +262,11 @@ Contexto: Murici, rede municipal, panorama. Escolas com Ideb divulgado em 2025 e
 | 2025 | 8,2 | 100,0% | 353,0 | 337,1 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 8,2, acima da meta (5,97). Ideb: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Matemática: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Português: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; aprovação: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas na faixa.
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb subiu (5,4 → 8,2); aprovação 100,0% → 100,0%; Matemática +92,5 pontos; Português +76,1 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Série instável (Ideb entre 3,7 e 8,2; aprovação entre 83% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A unidade não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 36,5 (Brasil abaixo, Alagoas abaixo); alunos por professor 32,4 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 3,7 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 75,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: laboratório de informática, parque infantil. Atende 67 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 

@@ -387,7 +387,7 @@ def bloco(e):
                 L += [f"**Resultado — {rot}.**", "", q_, ""]
         L.append("**Posição em 2025.**")
         for et, rot in et_rot:
-            if not serie(cod, et):
+            if not quadro(cod, et):
                 continue
             p = posicao(cod, et, rot.capitalize())
             if p[0] is None:
@@ -418,7 +418,7 @@ def bloco(e):
             cf = sorted({x[x.rfind("(") + 1:-1] for x in faltas})
             res.append("Edições sem resultado divulgado: " + ", ".join(faltas) + ". " + "; ".join(f"{c} = {LEG.get(c, c)}" for c in cf) + ".")
         _mk = {"ANOS_INICIAIS": "matriculas_anos_iniciais", "ANOS_FINAIS": "matriculas_anos_finais", "ENSINO_MEDIO": "matriculas_ensino_medio"}
-        hist = [rot for et, rot in et_rot if serie(cod, et) and mat[_mk[et]] == 0]
+        hist = [rot for et, rot in et_rot if quadro(cod, et) and mat[_mk[et]] == 0]
         if hist:
             res.append("A escola não registra matrículas de " + " nem de ".join(hist) + " no Censo 2025; os resultados dessa etapa são históricos.")
         res.append("Os dados não dizem o que mudou na escola.")

@@ -122,3 +122,7 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 - Varredura automática dos 566 blocos: sem títulos duplicados, sem contradições (+/−), sem valores impossíveis, sem verbos trocados.
 - Leitura manual de ~16 blocos levou a 3 ajustes nos geradores: (1) ressalva "não registra matrículas da etapa no Censo 2025; resultados históricos" quando há Ideb de etapa sem matrícula atual; (2) "Centro de Educação Infantil" agora rotulado como unidade de educação infantil; (3) gramática "Nos anos finais/Do ensino médio" e sinal de menos tipográfico (−) em deltas.
 - Arquivos de escolas regenerados (Maceió, Murici, Palmeira, Seduc Maceió e interior); rankings e séries inalterados. Alerta de salas (Padre Brandão Lima, 78 salas) já presente.
+
+## 2ª revisão por amostra (20/12/2026)
+- 558 blocos: sem None/nan, espaços ou pontuação duplicados; leitura manual de 9 blocos novos.
+- Erro achado no ajuste anterior: a ressalva "etapa sem matrícula; resultados históricos" e as linhas "sem Ideb divulgado em 2025" apareciam para etapas sem nenhuma tabela exibida (ex.: Escola Rui Barbosa, Anadia). Agora só valem quando a tabela da etapa é exibida.

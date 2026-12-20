@@ -35,14 +35,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,2 | 99,0% | 263,1 | 257,9 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,2, abaixo da meta (4,85). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Anos finais: entre 2017 e 2019, o Ideb subiu (3,4 → 4,4); aprovação 79,8% → 98,1%; Matemática +11,2 pontos; Português −0,6 pontos. A variação vem do fluxo (aprovação), não do Saeb. Ensino médio: entre 2023 e 2025, o Ideb subiu (3,7 → 4,2); aprovação 95,7% → 99,0%; Matemática +13,0 pontos; Português +10,6 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 32,9 (Brasil na faixa, Alagoas acima); alunos por professor 32,9 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 4,2 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 62,0 (Brasil abaixo, Alagoas abaixo). Tem: laboratório de informática, rampa, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, banheiro acessível. Atende 33 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -92,12 +91,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,4 | 98,6% | 266,9 | 269,2 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,4, acima da meta (4,39). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,5 → 4,4); aprovação 99,5% → 98,6%; Matemática −2,4 pontos; Português +0,4 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 35,2 (Brasil abaixo, Alagoas abaixo); alunos por professor 13,5 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 7,1 (Brasil acima, Alagoas na faixa); nota de infraestrutura 95,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: nenhum item faltante entre os listados. Atende 22 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -120,15 +118,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,7 | 94,1% | 254,7 | 247,8 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,7, abaixo da meta (3,85). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,6 → 3,7); aprovação 91,1% → 94,1%; Matemática +4,5 pontos; Português −1,0 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 37,2 (Brasil abaixo, Alagoas na faixa); alunos por professor 30,5 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 3,0 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 73,0 (Brasil abaixo, Alagoas na faixa). Tem: biblioteca, laboratório de informática, rampa, banheiro acessível, internet. Não declara: quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 28 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -180,9 +176,8 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede estadual). Posição na rede: sem Ideb divulgado em 2025.
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Tem: nenhum dos itens listados. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não registra matrículas de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -244,12 +239,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 5,0 | 97,9% | 253,7 | 254,0 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 5,0, abaixo da meta (5,43). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa.
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb ficou estável (4,8 → 5,0); aprovação 98,8% → 97,9%; Matemática +13,1 pontos; Português +3,7 pontos. Série instável (Ideb entre 2,2 e 5,0; aprovação entre 49% e 99%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 28,5 (Brasil na faixa, Alagoas acima); alunos por professor 11,4 (Brasil acima, Alagoas acima); técnicos de apoio (por escola) 12,7 (Brasil acima, Alagoas acima); nota de infraestrutura 74,0 (Brasil na faixa, Alagoas na faixa). Tem: quadra de esportes, rampa, banheiro acessível, internet. Não declara: biblioteca, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 7 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -287,13 +281,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 98,5% | 263,8 | 263,9 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 5,4, abaixo da meta (5,54). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas acima.
 - Ensino médio: Ideb 4,3, abaixo da meta (4,77). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa.
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb ficou estável (5,4 → 5,4); aprovação 99,2% → 99,5%; Matemática +1,0 pontos; Português −6,0 pontos. Série instável (Ideb entre 3,5 e 5,4; aprovação entre 73% e 99%): não ler a variação entre duas edições como tendência. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,1 → 4,3); aprovação 92,9% → 98,5%; Matemática −0,1 pontos; Português −5,8 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 44,0 (Brasil abaixo, Alagoas abaixo); alunos por professor 24,4 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 2,6 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 76,0 (Brasil abaixo, Alagoas abaixo). Tem: quadra de esportes, rampa, banheiro acessível, internet. Não declara: biblioteca, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 27 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -318,12 +311,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 97,8% | 260,8 | 270,4 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,3, acima da meta (3,91). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,0 → 4,3); aprovação 91,3% → 97,8%; Matemática −1,5 pontos; Português −1,0 pontos. Série instável (Ideb entre 2,9 e 4,3; aprovação entre 69% e 98%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 38,3 (Brasil abaixo, Alagoas abaixo); alunos por professor 13,7 (Brasil acima, Alagoas acima); técnicos de apoio (por escola) 5,4 (Brasil acima, Alagoas acima); nota de infraestrutura 86,0 (Brasil na faixa, Alagoas na faixa). Tem: laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, esgoto da rede pública. Atende 21 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -425,12 +417,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,7 | 98,1% | 275,1 | 282,6 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,7, abaixo da meta (4,84). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (4,3 → 4,7); aprovação 97,8% → 98,1%; Matemática +15,6 pontos; Português +10,0 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 42,8 (Brasil abaixo, Alagoas abaixo); alunos por professor 27,9 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 5,0 (Brasil acima, Alagoas acima); nota de infraestrutura 100,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: nenhum item faltante entre os listados. Atende 35 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -493,12 +484,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 5,3 | 94,5% | 268,9 | 267,1 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 5,3, acima da meta (4,83). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 4) abaixo, Alagoas abaixo.
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb subiu (4,7 → 5,3); aprovação 94,7% → 94,5%; Matemática +23,8 pontos; Português +17,1 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Série instável (Ideb entre 2,9 e 5,3; aprovação entre 59% e 95%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 35,1 (Brasil abaixo, Alagoas abaixo); alunos por professor 19,1 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 3,3 (Brasil abaixo, Alagoas abaixo); nota de infraestrutura 66,0 (Brasil abaixo, Alagoas na faixa). Tem: rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 15 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -533,13 +523,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 98,8% | 257,8 | 269,0 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 5,0, acima da meta (4,84). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas acima.
 - Ensino médio: Ideb 4,3, abaixo da meta (4,62). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa.
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb ficou estável (4,7 → 5,0); aprovação 99,8% → 99,6%; Matemática +6,7 pontos; Português +12,0 pontos. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,1 → 4,3); aprovação 95,2% → 98,8%; Matemática −3,1 pontos; Português +7,2 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 41,5 (Brasil abaixo, Alagoas abaixo); alunos por professor 25,5 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 2,5 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 84,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, laboratório de ciências, banheiro acessível, internet. Não declara: quadra de esportes, rampa, esgoto da rede pública. Atende 34 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -619,12 +608,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,8 | 98,0% | 276,3 | 290,0 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,8, acima da meta (3,97). Ideb: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Português: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas acima.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (4,1 → 4,8); aprovação 88,0% → 98,0%; Matemática +4,1 pontos; Português +12,1 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo. Série instável (Ideb entre 3,0 e 4,8; aprovação entre 68% e 98%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 44,0 (Brasil abaixo, Alagoas abaixo); alunos por professor 33,3 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 2,2 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 76,0 (Brasil abaixo, Alagoas abaixo). Tem: biblioteca, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: quadra de esportes, laboratório de informática, esgoto da rede pública. Atende 45 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -720,12 +708,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 90,8% | 270,0 | 282,6 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,3, abaixo da meta (4,78). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,6 → 4,3); aprovação 95,0% → 90,8%; Matemática −3,0 pontos; Português −3,5 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 34,3 (Brasil abaixo, Alagoas na faixa); alunos por professor 14,1 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 5,4 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 100,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: nenhum item faltante entre os listados. Atende 18 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -753,14 +740,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,1 | 99,1% | 253,0 | 257,9 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,1, acima da meta (3,92). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima.
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,9 → 4,1); aprovação 95,4% → 99,1%; Matemática −2,8 pontos; Português +2,3 pontos. Série instável (Ideb entre 2,9 e 4,1; aprovação entre 77% e 99%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 41,3 (Brasil abaixo, Alagoas na faixa); alunos por professor 36,3 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 2,1 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 100,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: nenhum item faltante entre os listados. Atende 56 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -785,14 +771,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,8 | 92,1% | 259,9 | 252,1 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,8, abaixo da meta (4,28). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
   - Ideb: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,1 → 3,8); aprovação 97,9% → 92,1%; Matemática +2,0 pontos; Português −4,4 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 46,1 (Brasil abaixo, Alagoas abaixo); alunos por professor 41,5 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 2,2 (Brasil abaixo, Alagoas abaixo); nota de infraestrutura 74,0 (Brasil abaixo, Alagoas na faixa). Tem: biblioteca, laboratório de informática, rampa, banheiro acessível, internet. Não declara: quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 36 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -818,13 +803,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,2 | 97,1% | 260,0 | 268,0 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,2, abaixo da meta (4,56). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,3 → 4,2); aprovação 77,6% → 97,1%; Matemática −1,7 pontos; Português +5,4 pontos. A variação vem do fluxo (aprovação), não do Saeb. Série instável (Ideb entre 3,3 e 4,2; aprovação entre 78% e 97%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 36,6 (Brasil abaixo, Alagoas abaixo); alunos por professor 19,3 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 5,2 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 82,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, laboratório de ciências, internet. Não declara: quadra de esportes, rampa, banheiro acessível, esgoto da rede pública. Atende 14 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado. **Declara não ter rampa nem banheiro acessível** (dado declarado ao Censo; não verificado em campo, e uma escola térrea pode não precisar de rampa).
 
@@ -884,12 +867,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,4 | 100,0% | 262,0 | 268,0 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,4, acima da meta (3,81). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,2 → 4,4); aprovação 98,9% → 100,0%; Matemática +0,1 pontos; Português +8,1 pontos. Série instável (Ideb entre 2,8 e 4,5; aprovação entre 69% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 26,5 (Brasil na faixa, Alagoas acima); alunos por professor 12,5 (Brasil na faixa, Alagoas acima); técnicos de apoio (por escola) 15,1 (Brasil acima, Alagoas acima); nota de infraestrutura 92,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, internet. Não declara: banheiro acessível, esgoto da rede pública. Atende 11 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -912,13 +894,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 99,4% | 260,7 | 264,8 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,3, abaixo da meta (4,35). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,6 → 4,3); aprovação 96,8% → 99,4%; Matemática +15,9 pontos; Português +27,0 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 32,4 (Brasil na faixa, Alagoas na faixa); alunos por professor 20,6 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 8,4 (Brasil acima, Alagoas acima); nota de infraestrutura 68,0 (Brasil abaixo, Alagoas na faixa). Tem: rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências. Atende 6 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -973,13 +953,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | sem resultado (ND) | 99,9% | | |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: sem Ideb divulgado em 2025.
 
 **Leitura.** Ensino médio: entre 2019 e 2023, o Ideb ficou estável (4,0 → 4,2); aprovação 98,9% → 100,0%; Matemática +9,2 pontos; Português −1,0 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND), ensino médio 2025 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND), ensino médio 2025 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 42,7 (Brasil abaixo, Alagoas abaixo); alunos por professor 36,2 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 2,9 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 90,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: quadra de esportes. Atende 44 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1009,13 +987,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,0 | 99,7% | 262,1 | 242,4 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,0, abaixo da meta (4,61). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa.
 
 **Leitura.** Anos finais: só há um resultado de Ideb; sem tendência. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,1 → 4,0); aprovação 100,0% → 99,7%; Matemática +7,0 pontos; Português −13,4 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 34,6 (Brasil abaixo, Alagoas na faixa); alunos por professor 22,0 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 5,2 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 100,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: nenhum item faltante entre os listados. Atende 36 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1039,8 +1016,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,9 | 99,8% | 254,2 | 244,0 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,9, abaixo da meta (4,58). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; aprovação: Brasil acima, Brasil de mesmo INSE (nível 2) acima, Alagoas acima.
   - Ideb: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
@@ -1048,7 +1023,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb caiu (4,2 → 3,9); aprovação 100,0% → 99,8%; Matemática −3,6 pontos; Português −13,3 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 35,1 (Brasil na faixa, Alagoas na faixa); alunos por professor 28,1 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 4,3 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 43,0 (Brasil abaixo, Alagoas abaixo). Tem: rampa, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, banheiro acessível, esgoto da rede pública. Atende 12 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1107,13 +1082,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,1 | 97,2% | 259,9 | 257,5 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,1, acima da meta (4,03). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,7 → 4,1); aprovação 94,1% → 97,2%; Matemática +7,5 pontos; Português +13,2 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 31,9 (Brasil na faixa, Alagoas na faixa); alunos por professor 19,1 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 8,0 (Brasil acima, Alagoas na faixa); nota de infraestrutura 86,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, rampa, banheiro acessível, internet. Não declara: laboratório de ciências, esgoto da rede pública. Atende 5 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1138,13 +1112,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,9 | 89,1% | 262,6 | 269,9 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,9, abaixo da meta (4,62). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,6 → 3,9); aprovação 84,3% → 89,1%; Matemática +2,4 pontos; Português +9,9 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 37,1 (Brasil abaixo, Alagoas na faixa); alunos por professor 30,6 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 2,0 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 94,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 71 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1200,15 +1172,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,1 | 100,0% | 256,6 | 251,6 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,1, abaixo da meta (4,91). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima.
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,1 → 4,1); aprovação 100,0% → 100,0%; Matemática −2,5 pontos; Português +1,6 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 39,2 (Brasil abaixo, Alagoas abaixo); alunos por professor 29,1 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 2,2 (Brasil abaixo, Alagoas abaixo); nota de infraestrutura 72,0 (Brasil abaixo, Alagoas na faixa). Tem: biblioteca, laboratório de informática, rampa, banheiro acessível, internet. Não declara: quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 32 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1234,12 +1204,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,5 | 100,0% | 264,9 | 271,4 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,5, acima da meta (4,04). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,2 → 4,5); aprovação 99,5% → 100,0%; Matemática +6,1 pontos; Português +10,1 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 35,6 (Brasil abaixo, Alagoas abaixo); alunos por professor 13,8 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 11,2 (Brasil acima, Alagoas acima); nota de infraestrutura 96,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 7 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1263,13 +1232,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,2 | 98,3% | 264,4 | 258,6 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,2, acima da meta (3,88). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,4 → 4,2); aprovação 89,8% → 98,3%; Matemática +16,5 pontos; Português +14,2 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 33,3 (Brasil abaixo, Alagoas na faixa); alunos por professor 20,3 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 3,8 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 57,0 (Brasil abaixo, Alagoas abaixo). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 8 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1298,13 +1266,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 98,6% | 258,0 | 271,7 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,3, abaixo da meta (4,76). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 2) acima, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa.
 
 **Leitura.** Anos finais: só há um resultado de Ideb; sem tendência. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,0 → 4,3); aprovação 93,8% → 98,6%; Matemática −0,1 pontos; Português +9,2 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 34,2 (Brasil na faixa, Alagoas na faixa); alunos por professor 17,1 (Brasil na faixa, Alagoas acima); técnicos de apoio (por escola) 5,5 (Brasil acima, Alagoas acima); nota de infraestrutura 60,0 (Brasil abaixo, Alagoas abaixo). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 21 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1317,9 +1284,8 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede estadual). Posição na rede: sem Ideb divulgado em 2025.
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Tem: nenhum dos itens listados. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não registra matrículas de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -1344,14 +1310,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,2 | 99,2% | 260,6 | 257,2 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,2, abaixo da meta (4,38). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,7 → 4,2); aprovação 91,1% → 99,2%; Matemática +11,3 pontos; Português +1,3 pontos. A variação vem do fluxo (aprovação), não do Saeb.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 29,3 (Brasil na faixa, Alagoas acima); alunos por professor 14,6 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 8,7 (Brasil acima, Alagoas acima); nota de infraestrutura 78,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: quadra de esportes, esgoto da rede pública. Atende 14 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1375,12 +1339,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,1 | 94,0% | 262,4 | 263,6 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,1, abaixo da meta (4,39). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,2 → 4,1); aprovação 93,4% → 94,0%; Matemática −9,2 pontos; Português −6,3 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 37,6 (Brasil abaixo, Alagoas na faixa); alunos por professor 28,6 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 3,3 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 54,0 (Brasil abaixo, Alagoas abaixo). Tem: rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 26 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1404,13 +1367,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,2 | 99,0% | 266,9 | 256,6 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,2, abaixo da meta (4,63). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,9 → 4,2); aprovação 98,4% → 99,0%; Matemática +11,8 pontos; Português +10,1 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 44,1 (Brasil abaixo, Alagoas abaixo); alunos por professor 37,6 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 0,8 (Brasil abaixo, Alagoas abaixo); nota de infraestrutura 74,0 (Brasil abaixo, Alagoas abaixo). Tem: biblioteca, laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: quadra de esportes, laboratório de ciências. Atende 45 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1433,12 +1395,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,5 | 97,5% | 269,5 | 275,6 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,5, acima da meta (4,07). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (4,1 → 4,5); aprovação 98,5% → 97,5%; Matemática +17,7 pontos; Português +12,6 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Série instável (Ideb entre 3,1 e 4,5; aprovação entre 81% e 98%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 30,4 (Brasil na faixa, Alagoas na faixa); alunos por professor 14,3 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 5,8 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 72,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: quadra de esportes, laboratório de ciências. Atende 12 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1477,12 +1438,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,6 | 97,2% | 272,2 | 282,6 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,6, abaixo da meta (4,76). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,4 → 4,6); aprovação 99,3% → 97,2%; Matemática +10,2 pontos; Português +13,1 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 29,1 (Brasil na faixa, Alagoas acima); alunos por professor 9,7 (Brasil acima, Alagoas acima); técnicos de apoio (por escola) 6,6 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 96,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: nenhum item faltante entre os listados. Atende 11 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1607,13 +1567,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,7 | 97,5% | 274,7 | 283,8 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,7, abaixo da meta (5,30). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Anos finais: entre 2017 e 2019, o Ideb subiu (4,3 → 5,6); aprovação 81,8% → 94,8%; Matemática +20,9 pontos; Português +15,6 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,5 → 4,7); aprovação 100,0% → 97,5%; Matemática +7,3 pontos; Português +13,2 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 37,7 (Brasil abaixo, Alagoas na faixa); alunos por professor 24,2 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 4,4 (Brasil acima, Alagoas na faixa); nota de infraestrutura 81,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: laboratório de ciências. Atende 30 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1638,14 +1597,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,0 | 97,1% | 250,5 | 260,4 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,0, acima da meta (3,32). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,8 → 4,0); aprovação 94,3% → 97,1%; Matemática −0,6 pontos; Português +5,1 pontos. Série instável (Ideb entre 2,4 e 4,1; aprovação entre 65% e 99%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 37,0 (Brasil abaixo, Alagoas na faixa); alunos por professor 31,3 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 3,1 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 68,0 (Brasil abaixo, Alagoas na faixa). Tem: laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências. Atende 51 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1671,13 +1629,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,9 | 99,6% | 280,4 | 287,4 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,9, acima da meta (4,81). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (5,0 → 4,9); aprovação 99,0% → 99,6%; Matemática +2,0 pontos; Português −6,7 pontos. Série instável (Ideb entre 3,8 e 5,1; aprovação entre 84% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 33,1 (Brasil abaixo, Alagoas na faixa); alunos por professor 11,5 (Brasil acima, Alagoas acima); técnicos de apoio (por escola) 10,2 (Brasil acima, Alagoas acima); nota de infraestrutura 88,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: quadra de esportes. Atende 9 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1821,7 +1777,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,8 | 99,8% | 245,5 | 247,5 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,8, abaixo da meta (4,44). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; aprovação: Brasil acima, Brasil de mesmo INSE (nível 2) acima, Alagoas acima.
   - Ideb: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
@@ -1830,7 +1785,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Anos finais: entre 2015 e 2017, o Ideb subiu (3,2 → 4,4); aprovação 86,4% → 100,0%; Matemática +14,2 pontos; Português +24,7 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,7 → 3,8); aprovação 98,8% → 99,8%; Matemática −3,1 pontos; Português +12,2 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 36,7 (Brasil abaixo, Alagoas na faixa); alunos por professor 18,8 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 4,6 (Brasil acima, Alagoas na faixa); nota de infraestrutura 72,0 (Brasil abaixo, Alagoas na faixa). Tem: biblioteca, laboratório de informática, rampa, internet. Não declara: quadra de esportes, laboratório de ciências, banheiro acessível, esgoto da rede pública. Atende 13 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1843,10 +1798,8 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede estadual). Posição na rede: sem Ideb divulgado em 2025.
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Tem: nenhum dos itens listados. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não registra matrículas de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -1885,15 +1838,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,0 | 97,2% | 249,9 | 260,9 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,0, acima da meta (3,91). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,9 → 4,0); aprovação 93,0% → 97,2%; Matemática −7,3 pontos; Português +2,9 pontos. Série instável (Ideb entre 2,9 e 4,0; aprovação entre 73% e 97%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 42,2 (Brasil abaixo, Alagoas abaixo); alunos por professor 28,1 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 2,4 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 86,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: quadra de esportes, esgoto da rede pública. Atende 19 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -1998,15 +1949,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,9 | 98,1% | 257,3 | 244,0 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,9, abaixo da meta (4,13). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,0 → 3,9); aprovação 98,9% → 98,1%; Matemática +1,2 pontos; Português −10,4 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 34,1 (Brasil abaixo, Alagoas na faixa); alunos por professor 13,6 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 6,4 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 96,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, banheiro acessível, internet. Não declara: rampa, esgoto da rede pública. Atende 8 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2037,13 +1986,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,5 | 100,0% | 264,8 | 271,9 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,5, abaixo da meta (5,07). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 2) acima, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 2) acima, Alagoas na faixa.
 
 **Leitura.** Anos finais: entre 2015 e 2017, o Ideb subiu (3,7 → 4,8); aprovação 78,0% → 100,0%; Matemática +5,7 pontos; Português −0,2 pontos. A variação vem do fluxo (aprovação), não do Saeb. Ensino médio: entre 2023 e 2025, o Ideb subiu (4,0 → 4,5); aprovação 97,9% → 100,0%; Matemática +7,8 pontos; Português +16,3 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 43,0 (Brasil abaixo, Alagoas abaixo); alunos por professor 24,2 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 4,7 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 76,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, rampa, banheiro acessível, internet. Não declara: quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 18 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2056,9 +2004,8 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede estadual). Posição na rede: sem Ideb divulgado em 2025.
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Tem: nenhum dos itens listados. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não registra matrículas de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -2082,8 +2029,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,7 | 99,3% | 243,1 | 243,7 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,7, abaixo da meta (4,12). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; aprovação: Brasil acima, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
@@ -2091,7 +2036,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb caiu (6,6 → 3,7); aprovação 98,7% → 99,3%; Matemática −147,7 pontos; Português −58,6 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Em relação ao pico de 2023 (6,6), o Ideb de 2025 está 2,9 pontos abaixo. Série instável (Ideb entre 3,1 e 6,6; aprovação entre 83% e 99%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 37,8 (Brasil abaixo, Alagoas na faixa); alunos por professor 29,2 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 3,4 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 68,0 (Brasil abaixo, Alagoas na faixa). Tem: laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências. Atende 9 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2152,14 +2097,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,2 | 99,8% | 262,4 | 252,8 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,2, abaixo da meta (4,97). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,1 → 4,2); aprovação 98,3% → 99,8%; Matemática +5,5 pontos; Português −3,0 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 34,9 (Brasil na faixa, Alagoas na faixa); alunos por professor 22,4 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 3,9 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 74,0 (Brasil abaixo, Alagoas na faixa). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 10 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2282,14 +2225,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,0 | 99,8% | 256,2 | 245,5 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,0, abaixo da meta (4,97). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; aprovação: Brasil acima, Brasil de mesmo INSE (nível 2) acima, Alagoas acima.
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,2 → 4,0); aprovação 100,0% → 99,8%; Matemática −3,6 pontos; Português −12,1 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 43,6 (Brasil abaixo, Alagoas abaixo); alunos por professor 30,3 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 2,4 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 64,0 (Brasil abaixo, Alagoas abaixo). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 24 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2321,7 +2263,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,6 | 100,0% | 266,1 | 279,8 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 4,8, abaixo da meta (5,36). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
@@ -2329,7 +2270,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Anos finais: entre 2019 e 2025, o Ideb ficou estável (4,9 → 4,8); aprovação 94,1% → 100,0%; Matemática −15,7 pontos; Português −7,3 pontos. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,6 → 4,6); aprovação 99,5% → 100,0%; Matemática −10,6 pontos; Português +7,5 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 28,7 (Brasil abaixo, Alagoas na faixa); alunos por professor 8,4 (Brasil acima, Alagoas acima); técnicos de apoio (por escola) 9,4 (Brasil acima, Alagoas acima); nota de infraestrutura 69,0 (Brasil abaixo, Alagoas abaixo). Tem: quadra de esportes, laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, laboratório de ciências, esgoto da rede pública. Atende 16 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2410,7 +2351,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,5 | 94,2% | 247,7 | 235,8 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,5, abaixo da meta (4,37). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) abaixo, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
@@ -2418,7 +2358,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Anos finais: entre 2017 e 2019, o Ideb ficou estável (4,5 → 4,6); aprovação 88,3% → 92,4%; Matemática −6,9 pontos; Português +1,1 pontos. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,5 → 3,5); aprovação 95,4% → 94,2%; Matemática +1,8 pontos; Português −1,2 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 34,4 (Brasil abaixo, Alagoas na faixa); alunos por professor 22,2 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 4,2 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 43,0 (Brasil abaixo, Alagoas abaixo). Tem: rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 29 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2478,14 +2418,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,2 | 100,0% | 258,9 | 259,9 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,2, acima da meta (3,71). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,0 → 4,2); aprovação 99,1% → 100,0%; Matemática +4,1 pontos; Português +6,8 pontos. Série instável (Ideb entre 2,8 e 4,2; aprovação entre 82% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 30,2 (Brasil na faixa, Alagoas acima); alunos por professor 22,7 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 5,0 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 59,0 (Brasil abaixo, Alagoas abaixo). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 9 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2509,12 +2447,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,1 | 92,6% | 265,2 | 270,6 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,1, abaixo da meta (4,43). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,3 → 4,1); aprovação 97,8% → 92,6%; Matemática +1,4 pontos; Português +5,3 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 34,2 (Brasil abaixo, Alagoas na faixa); alunos por professor 21,1 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 6,2 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 58,0 (Brasil abaixo, Alagoas abaixo). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 7 alunos de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -2729,13 +2666,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,1 | 97,6% | 259,1 | 256,3 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,1, abaixo da meta (4,51). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,2 → 4,1); aprovação 96,3% → 97,6%; Matemática −6,6 pontos; Português −9,9 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 28,9 (Brasil na faixa, Alagoas acima); alunos por professor 22,4 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 8,9 (Brasil acima, Alagoas acima); nota de infraestrutura 82,0 (Brasil na faixa, Alagoas na faixa). Tem: laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, esgoto da rede pública. Atende 1 alunos de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -2786,13 +2722,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,4 | 94,8% | 273,5 | 274,1 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,4, abaixo da meta (4,47). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (4,1 → 4,4); aprovação 92,5% → 94,8%; Matemática +8,0 pontos; Português +7,0 pontos. Série instável (Ideb entre 3,5 e 4,4; aprovação entre 78% e 95%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 32,4 (Brasil na faixa, Alagoas acima); alunos por professor 26,6 (Brasil na faixa, Alagoas acima); técnicos de apoio (por escola) 3,1 (Brasil na faixa, Alagoas acima); nota de infraestrutura 80,0 (Brasil na faixa, Alagoas na faixa). Tem: laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, esgoto da rede pública. Atende 77 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2817,7 +2751,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,9 | 98,6% | 250,4 | 253,3 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,9, abaixo da meta (4,31). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
@@ -2825,7 +2758,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,1 → 3,9); aprovação 94,4% → 98,6%; Matemática −13,3 pontos; Português −9,5 pontos. Série instável (Ideb entre 3,1 e 4,1; aprovação entre 80% e 99%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 37,8 (Brasil abaixo, Alagoas na faixa); alunos por professor 37,8 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 3,2 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 80,0 (Brasil na faixa, Alagoas na faixa). Tem: quadra de esportes, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: biblioteca, laboratório de informática, esgoto da rede pública. Atende 37 alunos de educação especial; tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -2850,14 +2783,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,9 | 96,2% | 250,7 | 256,4 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,9, acima da meta (3,74). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,6 → 3,9); aprovação 89,4% → 96,2%; Matemática −2,2 pontos; Português +3,2 pontos. Série instável (Ideb entre 2,8 e 3,9; aprovação entre 72% e 96%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 35,7 (Brasil na faixa, Alagoas na faixa); alunos por professor 27,2 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 2,9 (Brasil na faixa, Alagoas acima); nota de infraestrutura 96,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 55 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2882,13 +2814,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,5 | 100,0% | 261,0 | 274,9 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,5, abaixo da meta (5,09). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (4,1 → 4,5); aprovação 100,0% → 100,0%; Matemática +5,4 pontos; Português +19,9 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 31,8 (Brasil na faixa, Alagoas na faixa); alunos por professor 14,6 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 6,6 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 64,0 (Brasil abaixo, Alagoas abaixo). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 14 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -2915,12 +2845,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,2 | 100,0% | 258,9 | 261,4 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,2, abaixo da meta (4,83). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,5 → 4,2); aprovação 100,0% → 100,0%; Matemática +14,6 pontos; Português +32,6 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 33,2 (Brasil abaixo, Alagoas abaixo); alunos por professor 10,2 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 14,3 (Brasil acima, Alagoas na faixa); nota de infraestrutura 52,0 (Brasil na faixa, Alagoas abaixo). Tem: rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 2 alunos de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -2944,14 +2873,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,9 | 100,0% | 247,9 | 251,2 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,9, abaixo da meta (4,68). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,7 → 3,9); aprovação 100,0% → 100,0%; Matemática −1,7 pontos; Português +14,1 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 28,5 (Brasil na faixa, Alagoas acima); alunos por professor 20,4 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 6,3 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 47,0 (Brasil abaixo, Alagoas abaixo). Tem: rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 16 alunos de educação especial; tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -2975,12 +2902,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,4 | 100,0% | 266,6 | 266,1 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,4, abaixo da meta (4,73). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,3 → 4,4); aprovação 100,0% → 100,0%; Matemática +9,0 pontos; Português +2,5 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 24,1 (Brasil na faixa, Alagoas acima); alunos por professor 16,1 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 6,7 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 70,0 (Brasil na faixa, Alagoas abaixo). Tem: laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências. Atende 4 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -3005,13 +2931,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,0 | 93,9% | 259,6 | 261,7 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,0, acima da meta (3,46). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,5 → 4,0); aprovação 89,1% → 93,9%; Matemática +5,4 pontos; Português +19,6 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 43,5 (Brasil abaixo, Alagoas abaixo); alunos por professor 41,9 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 3,3 (Brasil acima, Alagoas acima); nota de infraestrutura 61,0 (Brasil abaixo, Alagoas abaixo). Tem: laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências. Atende 22 alunos de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -3035,15 +2960,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,1 | 98,6% | 256,1 | 259,9 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,1, abaixo da meta (4,54). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,5 → 4,1); aprovação 88,4% → 98,6%; Matemática +2,0 pontos; Português +13,9 pontos. A variação vem do fluxo (aprovação), não do Saeb.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 38,2 (Brasil abaixo, Alagoas abaixo); alunos por professor 16,8 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 7,4 (Brasil acima, Alagoas na faixa); nota de infraestrutura 66,0 (Brasil abaixo, Alagoas na faixa). Tem: laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências. Atende 14 alunos de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -3067,12 +2990,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 94,8% | 269,3 | 271,3 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,3, abaixo da meta (4,55). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,8 → 4,3); aprovação 88,8% → 94,8%; Matemática +10,7 pontos; Português +6,5 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 38,5 (Brasil abaixo, Alagoas na faixa); alunos por professor 32,7 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 2,4 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 80,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: quadra de esportes, laboratório de ciências. Atende 58 alunos de educação especial; tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -3097,13 +3019,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,8 | 88,0% | 261,9 | 265,4 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,8, abaixo da meta (4,26). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 4) abaixo, Alagoas abaixo.
   - Ideb: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 4) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,8 → 3,8); aprovação 83,3% → 88,0%; Matemática −4,5 pontos; Português −7,0 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 26,8 (Brasil acima, Alagoas acima); alunos por professor 20,4 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 3,1 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 90,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 29 alunos de educação especial; tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -3161,14 +3082,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,0 | 98,6% | 253,1 | 252,8 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,0, abaixo da meta (4,78). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,0 → 4,0); aprovação 97,6% → 98,6%; Matemática −2,2 pontos; Português −4,5 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 35,6 (Brasil abaixo, Alagoas abaixo); alunos por professor 17,2 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 7,2 (Brasil acima, Alagoas na faixa); nota de infraestrutura 68,0 (Brasil abaixo, Alagoas na faixa). Tem: rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências. Atende 10 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -3200,14 +3120,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,7 | 100,0% | 249,0 | 237,2 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,7, abaixo da meta (4,63). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Anos finais: entre 2021 e 2023, o Ideb caiu (5,2 → 4,2); aprovação 100,0% → 100,0%; Matemática −30,3 pontos; Português −28,7 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Em relação ao pico de 2021 (5,2), o Ideb de 2023 está 1,0 pontos abaixo. Série instável (Ideb entre 2,8 e 5,2; aprovação entre 68% e 100%): não ler a variação entre duas edições como tendência. Ensino médio: entre 2023 e 2025, o Ideb caiu (4,4 → 3,7); aprovação 100,0% → 100,0%; Matemática −13,9 pontos; Português −29,8 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 35,5 (Brasil na faixa, Alagoas na faixa); alunos por professor 27,8 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 3,4 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 68,0 (Brasil abaixo, Alagoas na faixa). Tem: biblioteca, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: quadra de esportes, laboratório de informática, laboratório de ciências. Atende 36 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -3231,12 +3150,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 100,0% | 257,7 | 264,3 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,3, acima da meta (4,31). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 2) acima, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,1 → 4,3); aprovação 100,0% → 100,0%; Matemática +5,8 pontos; Português +4,3 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 34,0 (Brasil abaixo, Alagoas abaixo); alunos por professor 11,3 (Brasil na faixa, Alagoas abaixo); técnicos de apoio (por escola) 12,9 (Brasil acima, Alagoas na faixa); nota de infraestrutura 73,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, rampa, banheiro acessível, internet. Não declara: quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 16 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -3272,7 +3190,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,6 | 93,7% | 244,8 | 246,7 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 4,6, acima da meta (4,46). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
@@ -3281,7 +3198,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb caiu (4,9 → 4,6); aprovação 97,6% → 98,4%; Matemática −16,1 pontos; Português −2,9 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,6 → 3,6); aprovação 96,7% → 93,7%; Matemática −3,6 pontos; Português +6,6 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: anos finais 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: anos finais 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 31,4 (Brasil abaixo, Alagoas na faixa); alunos por professor 22,8 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 3,6 (Brasil abaixo, Alagoas abaixo); nota de infraestrutura 75,0 (Brasil abaixo, Alagoas abaixo). Tem: biblioteca, laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: quadra de esportes, laboratório de ciências. Atende 9 alunos de educação especial; tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -3308,14 +3225,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,0 | 95,8% | 256,4 | 260,7 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,0, acima da meta (3,65). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo.
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,3 → 4,0); aprovação 89,9% → 95,8%; Matemática +12,3 pontos; Português +26,4 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 37,6 (Brasil abaixo, Alagoas na faixa); alunos por professor 18,8 (Brasil na faixa, Alagoas acima); técnicos de apoio (por escola) 5,3 (Brasil acima, Alagoas acima); nota de infraestrutura 96,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 13 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -3383,14 +3299,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,9 | 97,4% | 251,8 | 254,1 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,9, abaixo da meta (4,37). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,1 → 3,9); aprovação 100,0% → 97,4%; Matemática −0,7 pontos; Português −4,8 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 32,5 (Brasil na faixa, Alagoas acima); alunos por professor 27,1 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 1,2 (Brasil abaixo, Alagoas abaixo); nota de infraestrutura 90,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: quadra de esportes. Atende 35 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -3415,13 +3330,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,6 | 100,0% | 267,5 | 278,6 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,6, acima da meta (4,58). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,8 → 4,6); aprovação 100,0% → 100,0%; Matemática +21,8 pontos; Português +31,7 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 28,7 (Brasil na faixa, Alagoas acima); alunos por professor 15,1 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 7,0 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 64,0 (Brasil abaixo, Alagoas abaixo). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 7 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -3450,7 +3363,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,8 | 97,8% | 247,5 | 247,3 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,8, abaixo da meta (3,92). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
@@ -3459,7 +3371,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Anos finais: só há um resultado de Ideb; sem tendência. Ensino médio: entre 2023 e 2025, o Ideb subiu (3,1 → 3,8); aprovação 83,9% → 97,8%; Matemática +7,9 pontos; Português +6,2 pontos. A variação vem do fluxo (aprovação), não do Saeb. Série instável (Ideb entre 3,0 e 3,9; aprovação entre 77% e 98%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 24,6 (Brasil na faixa, Alagoas acima); alunos por professor 17,2 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 3,8 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 66,0 (Brasil abaixo, Alagoas na faixa). Tem: biblioteca, laboratório de informática, rampa, internet. Não declara: quadra de esportes, laboratório de ciências, banheiro acessível, esgoto da rede pública. Atende 19 alunos de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -3513,14 +3425,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,9 | 99,7% | 249,3 | 248,7 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,9, abaixo da meta (4,60). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima.
   - Ideb: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,8 → 3,9); aprovação 100,0% → 99,7%; Matemática +1,4 pontos; Português +5,8 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 35,5 (Brasil na faixa, Alagoas na faixa); alunos por professor 27,2 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 3,1 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 86,0 (Brasil na faixa, Alagoas na faixa). Tem: quadra de esportes, laboratório de informática, rampa, esgoto da rede pública, internet. Não declara: biblioteca, laboratório de ciências, banheiro acessível. Atende 19 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -3544,13 +3455,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,0 | 95,3% | 261,6 | 256,8 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,0, abaixo da meta (4,32). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,3 → 4,0); aprovação 94,4% → 95,3%; Matemática +26,5 pontos; Português +19,6 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 36,6 (Brasil abaixo, Alagoas na faixa); alunos por professor 25,0 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 2,5 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 74,0 (Brasil abaixo, Alagoas na faixa). Tem: biblioteca, laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: quadra de esportes, laboratório de ciências. Atende 7 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -3658,13 +3568,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 100,0% | 262,4 | 261,0 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,3, abaixo da meta (5,09). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,9 → 4,3); aprovação 100,0% → 100,0%; Matemática +14,0 pontos; Português +11,6 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 35,8 (Brasil abaixo, Alagoas abaixo); alunos por professor 30,3 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 4,8 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 70,0 (Brasil na faixa, Alagoas na faixa). Tem: laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências. Atende 13 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -3687,12 +3596,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,4 | 99,1% | 269,3 | 267,6 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,4, abaixo da meta (4,95). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,5 → 4,4); aprovação 97,8% → 99,1%; Matemática −12,6 pontos; Português +6,6 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 28,7 (Brasil na faixa, Alagoas acima); alunos por professor 19,1 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 4,7 (Brasil acima, Alagoas na faixa); nota de infraestrutura 62,0 (Brasil abaixo, Alagoas abaixo). Tem: rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 12 alunos de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -3715,8 +3623,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,9 | 98,4% | 251,5 | 248,3 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,9, abaixo da meta (4,05). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
@@ -3724,7 +3630,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,6 → 3,9); aprovação 93,5% → 98,4%; Matemática +7,2 pontos; Português −0,2 pontos. Série instável (Ideb entre 3,1 e 3,9; aprovação entre 81% e 98%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 38,1 (Brasil abaixo, Alagoas na faixa); alunos por professor 21,4 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 0,0 (Brasil abaixo, Alagoas abaixo); nota de infraestrutura 72,0 (Brasil abaixo, Alagoas na faixa). Tem: biblioteca, laboratório de informática, rampa, banheiro acessível, internet. Não declara: quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 17 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -3748,14 +3654,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,2 | 98,2% | 262,5 | 261,4 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,2, abaixo da meta (4,56). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,3 → 4,2); aprovação 97,2% → 98,2%; Matemática −3,6 pontos; Português −2,3 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 35,9 (Brasil abaixo, Alagoas na faixa); alunos por professor 18,5 (Brasil na faixa, Alagoas acima); técnicos de apoio (por escola) 5,0 (Brasil acima, Alagoas acima); nota de infraestrutura 96,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 34 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -3779,14 +3683,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,7 | 93,3% | 254,7 | 245,1 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,7, acima da meta (3,55). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,7 → 3,7); aprovação 98,8% → 93,3%; Matemática +12,1 pontos; Português +3,1 pontos. Série instável (Ideb entre 2,6 e 3,7; aprovação entre 77% e 99%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 33,3 (Brasil abaixo, Alagoas na faixa); alunos por professor 20,0 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 6,7 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 86,0 (Brasil na faixa, Alagoas na faixa). Tem: quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca. Atende 19 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -3831,13 +3733,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 99,5% | 264,3 | 263,0 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,3, abaixo da meta (4,63). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Anos finais: entre 2017 e 2019, o Ideb subiu (4,0 → 5,0); aprovação 85,3% → 100,0%; Matemática +6,2 pontos; Português +14,6 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,0 → 4,3); aprovação 95,0% → 99,5%; Matemática +2,3 pontos; Português +3,5 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 29,2 (Brasil abaixo, Alagoas na faixa); alunos por professor 8,8 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 13,1 (Brasil acima, Alagoas na faixa); nota de infraestrutura 73,0 (Brasil na faixa, Alagoas na faixa). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 4 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -3989,7 +3890,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,0 | 96,7% | 253,2 | 257,7 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,0, abaixo da meta (4,81). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil na faixa; Brasil de mesmo INSE (nível 3) na faixa).
@@ -3998,7 +3898,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Anos finais: entre 2019 e 2023, o Ideb caiu (4,8 → 4,0); aprovação 100,0% → 95,8%; Matemática −15,3 pontos; Português −19,8 pontos. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,8 → 4,0); aprovação 99,2% → 96,7%; Matemática +2,4 pontos; Português +15,5 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 25,2 (Brasil na faixa, Alagoas na faixa); alunos por professor 7,8 (Brasil na faixa, Alagoas acima); técnicos de apoio (por escola) 16,8 (Brasil acima, Alagoas acima); nota de infraestrutura 80,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, laboratório de ciências, banheiro acessível, internet. Não declara: quadra de esportes, rampa, esgoto da rede pública. Atende 7 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -4032,13 +3932,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,7 | 100,0% | 272,3 | 281,1 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 6,1, acima da meta (5,09). Ideb: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Matemática: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Português: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa.
 - Ensino médio: Ideb 4,7. Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa.
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb ficou estável (6,0 → 6,1); aprovação 100,0% → 100,0%; Matemática −0,1 pontos; Português +4,6 pontos. Série instável (Ideb entre 3,5 e 6,1; aprovação entre 73% e 100%): não ler a variação entre duas edições como tendência. Ensino médio: só há um resultado de Ideb; sem tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 21,0 (Brasil abaixo, Alagoas acima); alunos por professor 7,0 (Brasil na faixa, Alagoas acima); técnicos de apoio (por escola) 15,9 (Brasil acima, Alagoas acima); nota de infraestrutura 80,0 (Brasil na faixa, Alagoas na faixa). Tem: laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências. Atende 7 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -4064,12 +3963,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 5,0 | 100,0% | 286,7 | 289,4 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 5,0, acima da meta (4,67). Ideb: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Matemática: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; aprovação: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,7 → 5,0); aprovação 99,5% → 100,0%; Matemática +18,4 pontos; Português +7,5 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 34,4 (Brasil abaixo, Alagoas na faixa); alunos por professor 12,6 (Brasil na faixa, Alagoas acima); técnicos de apoio (por escola) 10,8 (Brasil acima, Alagoas acima); nota de infraestrutura 86,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: quadra de esportes, esgoto da rede pública. Atende 11 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -4298,7 +4196,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 100,0% | 267,8 | 258,3 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 4,5, abaixo da meta (5,07). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
@@ -4308,7 +4205,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb ficou estável (4,3 → 4,5); aprovação 100,0% → 100,0%; Matemática +5,3 pontos; Português +7,2 pontos. Série instável (Ideb entre 3,2 e 4,5; aprovação entre 76% e 100%): não ler a variação entre duas edições como tendência. Ensino médio: entre 2023 e 2025, o Ideb subiu (3,6 → 4,3); aprovação 99,4% → 100,0%; Matemática +23,2 pontos; Português +22,8 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Em relação ao ponto mais baixo (2021, 3,3), o Ideb de 2025 está 1,0 pontos acima. Série instável (Ideb entre 3,3 e 4,4; aprovação entre 79% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 24,9 (Brasil na faixa, Alagoas acima); alunos por professor 11,5 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 14,1 (Brasil acima, Alagoas acima); nota de infraestrutura 86,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, rampa, banheiro acessível, internet. Não declara: laboratório de ciências, esgoto da rede pública. Atende 17 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -4346,14 +4243,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,0 | 98,2% | 248,5 | 257,6 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 5,4, acima da meta (5,19). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima.
 - Ensino médio: Ideb 4,0, abaixo da meta (4,39). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb subiu (5,1 → 5,4); aprovação 100,0% → 100,0%; Matemática +7,0 pontos; Português +8,9 pontos. Em relação ao ponto mais baixo (2019, 4,3), o Ideb de 2025 está 1,1 pontos acima. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,9 → 4,0); aprovação 98,7% → 98,2%; Matemática +2,1 pontos; Português +3,8 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: anos finais 2015 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: anos finais 2015 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 31,3 (Brasil na faixa, Alagoas acima); alunos por professor 22,7 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 5,0 (Brasil acima, Alagoas na faixa); nota de infraestrutura 96,0 (Brasil acima, Alagoas acima). Tem: quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: biblioteca, esgoto da rede pública. Atende 44 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -4390,7 +4286,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 100,0% | 260,4 | 264,1 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 4,6, abaixo da meta (5,49). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
@@ -4399,7 +4294,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb ficou estável (4,5 → 4,6); aprovação 100,0% → 100,0%; Matemática −1,2 pontos; Português +8,1 pontos. Série instável (Ideb entre 3,8 e 4,8; aprovação entre 84% e 100%): não ler a variação entre duas edições como tendência. Ensino médio: entre 2023 e 2025, o Ideb subiu (3,9 → 4,3); aprovação 100,0% → 100,0%; Matemática +12,8 pontos; Português +17,0 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 31,3 (Brasil abaixo, Alagoas na faixa); alunos por professor 11,1 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 13,3 (Brasil acima, Alagoas acima); nota de infraestrutura 72,0 (Brasil na faixa, Alagoas abaixo). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 9 alunos de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -4534,7 +4429,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,7 | 91,5% | 252,6 | 251,1 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,7, abaixo da meta (3,75). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 2) abaixo, Alagoas abaixo.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
@@ -4542,7 +4436,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,5 → 3,7); aprovação 95,4% → 91,5%; Matemática +5,7 pontos; Português +16,6 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND), ensino médio 2019 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND), ensino médio 2019 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 32,4 (Brasil na faixa, Alagoas na faixa); alunos por professor 18,1 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 3,5 (Brasil abaixo, Alagoas abaixo); nota de infraestrutura 84,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, rampa, banheiro acessível, internet. Não declara: laboratório de ciências, esgoto da rede pública. Atende 18 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -4567,13 +4461,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,4 | 94,8% | 248,9 | 226,4 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,4, abaixo da meta (3,79). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 2) abaixo, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) abaixo, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo.
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,5 → 3,4); aprovação 95,0% → 94,8%; Matemática +3,6 pontos; Português −13,3 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2019 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2019 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 28,8 (Brasil na faixa, Alagoas acima); alunos por professor 17,6 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 5,4 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 63,0 (Brasil abaixo, Alagoas abaixo). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 18 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -4597,13 +4490,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,4 | 100,0% | 266,0 | 262,5 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,4, abaixo da meta (4,46). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,5 → 4,4); aprovação 98,1% → 100,0%; Matemática −3,4 pontos; Português −9,2 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 32,5 (Brasil na faixa, Alagoas na faixa); alunos por professor 27,1 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 2,9 (Brasil abaixo, Alagoas abaixo); nota de infraestrutura 96,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 23 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -4789,14 +4680,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,1 | 99,9% | 258,5 | 253,0 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,1, abaixo da meta (4,51). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Anos finais: só há um resultado de Ideb; sem tendência. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,8 → 4,1); aprovação 97,9% → 99,9%; Matemática +12,5 pontos; Português +4,6 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: anos finais 2017 (ND), ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: anos finais 2017 (ND), ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 26,3 (Brasil acima, Alagoas acima); alunos por professor 23,4 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 3,4 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 66,0 (Brasil abaixo, Alagoas na faixa). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 23 alunos de educação especial; tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -4819,15 +4709,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,7 | 98,6% | 250,4 | 239,1 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,7, abaixo da meta (4,38). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,5 → 3,7); aprovação 97,7% → 98,6%; Matemática +10,6 pontos; Português +6,5 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 36,8 (Brasil abaixo, Alagoas na faixa); alunos por professor 30,1 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 3,6 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 56,0 (Brasil abaixo, Alagoas abaixo). Tem: rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 14 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -4851,14 +4739,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,2 | 100,0% | 264,0 | 257,0 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,2, abaixo da meta (4,55). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 2) acima, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,1 → 4,2); aprovação 99,6% → 100,0%; Matemática +3,2 pontos; Português +3,9 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 24,8 (Brasil na faixa, Alagoas acima); alunos por professor 13,5 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 9,0 (Brasil acima, Alagoas acima); nota de infraestrutura 88,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 21 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5123,13 +5009,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,9 | 96,2% | 283,4 | 294,5 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,9, acima da meta (4,68). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Português: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo.
 
 **Leitura.** Anos finais: entre 2015 e 2017, o Ideb subiu (2,7 → 4,6); aprovação 76,5% → 91,1%; Matemática +32,7 pontos; Português +56,8 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo. Ensino médio: entre 2023 e 2025, o Ideb subiu (4,0 → 4,9); aprovação 93,4% → 96,2%; Matemática +25,9 pontos; Português +31,0 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 28,7 (Brasil abaixo, Alagoas na faixa); alunos por professor 10,3 (Brasil acima, Alagoas acima); técnicos de apoio (por escola) 13,2 (Brasil acima, Alagoas acima); nota de infraestrutura 94,0 (Brasil acima, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 10 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5159,7 +5044,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,8 | 96,3% | 250,6 | 251,9 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,8, acima da meta (3,74). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
@@ -5168,7 +5052,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Anos finais: entre 2015 e 2017, o Ideb subiu (2,5 → 4,1); aprovação 60,6% → 83,2%; Matemática +18,7 pontos; Português +28,8 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,5 → 3,8); aprovação 89,7% → 96,3%; Matemática +3,8 pontos; Português +4,1 pontos. Série instável (Ideb entre 2,8 e 3,8; aprovação entre 76% e 96%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 37,9 (Brasil abaixo, Alagoas na faixa); alunos por professor 27,4 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 3,4 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 74,0 (Brasil abaixo, Alagoas na faixa). Tem: biblioteca, laboratório de informática, banheiro acessível, internet. Não declara: quadra de esportes, laboratório de ciências, rampa, esgoto da rede pública. Atende 24 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5205,12 +5089,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,6 | 98,8% | 265,1 | 280,6 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,6, abaixo da meta (4,65). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (4,1 → 4,6); aprovação 96,6% → 98,8%; Matemática +3,8 pontos; Português +21,5 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 33,0 (Brasil abaixo, Alagoas na faixa); alunos por professor 15,0 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 6,1 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 76,0 (Brasil na faixa, Alagoas na faixa). Tem: quadra de esportes, laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, laboratório de ciências. Atende 10 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5235,12 +5118,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,4 | 100,0% | 267,3 | 265,5 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,4, acima da meta (4,07). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (4,1 → 4,4); aprovação 98,2% → 100,0%; Matemática +14,1 pontos; Português +0,3 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 35,1 (Brasil na faixa, Alagoas na faixa); alunos por professor 21,6 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 5,0 (Brasil acima, Alagoas acima); nota de infraestrutura 53,0 (Brasil abaixo, Alagoas abaixo). Tem: rampa, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, banheiro acessível. Atende 31 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5263,7 +5145,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,9 | 95,4% | 250,1 | 257,4 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,9, abaixo da meta (3,96). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
@@ -5271,7 +5152,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,5 → 3,9); aprovação 96,4% → 95,4%; Matemática +10,7 pontos; Português +20,1 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 35,9 (Brasil na faixa, Alagoas na faixa); alunos por professor 19,3 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 4,2 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 66,0 (Brasil abaixo, Alagoas na faixa). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 19 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5340,13 +5221,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 99,7% | 258,6 | 267,8 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 5,7, acima da meta (5,54). Ideb: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Português: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; aprovação: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima.
 - Ensino médio: Ideb 4,3, acima da meta (3,66). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas acima; aprovação: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima.
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb subiu (5,0 → 5,7); aprovação 97,2% → 100,0%; Matemática +11,0 pontos; Português +22,5 pontos. Série instável (Ideb entre 3,2 e 5,7; aprovação entre 68% e 100%): não ler a variação entre duas edições como tendência. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,4 → 4,3); aprovação 96,1% → 99,7%; Matemática −10,8 pontos; Português −5,4 pontos. Série instável (Ideb entre 2,7 e 4,6; aprovação entre 66% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 33,3 (Brasil abaixo, Alagoas na faixa); alunos por professor 15,2 (Brasil acima, Alagoas acima); técnicos de apoio (por escola) 5,2 (Brasil acima, Alagoas acima); nota de infraestrutura 100,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: nenhum item faltante entre os listados. Atende 24 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5381,7 +5261,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,5 | 99,5% | 271,3 | 265,5 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 4,6, abaixo da meta (5,57). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
@@ -5390,7 +5269,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb caiu (5,0 → 4,6); aprovação 100,0% → 98,4%; Matemática −8,4 pontos; Português −6,8 pontos. Em relação ao ponto mais baixo (2017, 3,1), o Ideb de 2025 está 1,5 pontos acima. Série instável (Ideb entre 3,1 e 5,4; aprovação entre 68% e 100%): não ler a variação entre duas edições como tendência. Ensino médio: entre 2023 e 2025, o Ideb subiu (4,0 → 4,5); aprovação 100,0% → 99,5%; Matemática +17,6 pontos; Português +18,2 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. As etapas andam em sentidos opostos na mesma escola.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 27,9 (Brasil abaixo, Alagoas na faixa); alunos por professor 11,5 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 5,4 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 86,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, rampa, esgoto da rede pública, internet. Não declara: laboratório de ciências, banheiro acessível. Atende 21 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5413,7 +5292,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,9 | 100,0% | 249,3 | 245,4 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,9, abaixo da meta (4,37). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; aprovação: Brasil acima, Brasil de mesmo INSE (nível 2) acima, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
@@ -5421,7 +5299,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,6 → 3,9); aprovação 93,9% → 100,0%; Matemática −1,0 pontos; Português +2,3 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 32,8 (Brasil na faixa, Alagoas na faixa); alunos por professor 19,1 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 4,6 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 90,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 21 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5455,13 +5333,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 98,3% | 264,3 | 268,1 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,3, abaixo da meta (4,42). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 2) acima, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa.
 
 **Leitura.** Anos finais: entre 2017 e 2019, o Ideb ficou estável (4,6 → 4,5); aprovação 91,1% → 96,5%; Matemática −16,0 pontos; Português −5,8 pontos. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,2 → 4,3); aprovação 100,0% → 98,3%; Matemática +0,5 pontos; Português +12,1 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: anos finais 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: anos finais 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 30,8 (Brasil abaixo, Alagoas na faixa); alunos por professor 10,3 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 11,7 (Brasil acima, Alagoas na faixa); nota de infraestrutura 76,0 (Brasil na faixa, Alagoas na faixa). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 7 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5485,14 +5362,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,1 | 100,0% | 251,4 | 260,8 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,1, acima da meta (3,83). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 2) acima, Alagoas na faixa.
   - Matemática: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,7 → 4,1); aprovação 90,0% → 100,0%; Matemática −3,0 pontos; Português +2,3 pontos. A variação vem do fluxo (aprovação), não do Saeb. Série instável (Ideb entre 2,9 e 4,1; aprovação entre 73% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 39,7 (Brasil abaixo, Alagoas abaixo); alunos por professor 26,4 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 3,6 (Brasil abaixo, Alagoas abaixo); nota de infraestrutura 70,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, rampa, banheiro acessível, internet. Não declara: quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 30 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5517,14 +5393,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,9 | 99,0% | 244,5 | 257,6 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,9, acima da meta (3,41). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,9 → 3,9); aprovação 99,0% → 99,0%; Matemática −3,5 pontos; Português +4,2 pontos. Série instável (Ideb entre 2,5 e 3,9; aprovação entre 78% e 99%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 28,4 (Brasil na faixa, Alagoas acima); alunos por professor 14,7 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 9,1 (Brasil acima, Alagoas acima); nota de infraestrutura 88,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 10 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5547,13 +5422,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 100,0% | 260,9 | 261,8 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,3, acima da meta (4,09). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,6 → 4,3); aprovação 100,0% → 100,0%; Matemática +19,9 pontos; Português +25,8 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 38,6 (Brasil abaixo, Alagoas abaixo); alunos por professor 26,9 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 3,1 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 62,0 (Brasil abaixo, Alagoas abaixo). Tem: quadra de esportes, rampa, banheiro acessível, internet. Não declara: biblioteca, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 17 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5577,8 +5451,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,8 | 93,7% | 255,5 | 254,8 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,8, abaixo da meta (4,13). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
@@ -5586,7 +5458,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,9 → 3,8); aprovação 97,6% → 93,7%; Matemática +1,3 pontos; Português +7,4 pontos. Série instável (Ideb entre 3,2 e 3,9; aprovação entre 78% e 98%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 33,8 (Brasil abaixo, Alagoas na faixa); alunos por professor 31,2 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 4,7 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 67,0 (Brasil abaixo, Alagoas na faixa). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 10 alunos de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -5658,14 +5530,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,0 | 93,6% | 260,4 | 259,4 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,0, abaixo da meta (4,94). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Anos finais: entre 2017 e 2019, o Ideb subiu (4,6 → 5,1); aprovação 96,2% → 99,0%; Matemática +12,8 pontos; Português +9,2 pontos. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,1 → 4,0); aprovação 98,4% → 93,6%; Matemática +0,6 pontos; Português +3,4 pontos. Série instável (Ideb entre 3,5 e 4,2; aprovação entre 82% e 98%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 34,4 (Brasil abaixo, Alagoas na faixa); alunos por professor 10,9 (Brasil acima, Alagoas acima); técnicos de apoio (por escola) 4,8 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 92,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 9 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5741,13 +5612,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,1 | 99,7% | 258,5 | 256,6 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,1, abaixo da meta (4,88). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 2) acima, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb caiu (4,6 → 4,1); aprovação 99,5% → 99,7%; Matemática −18,0 pontos; Português −11,6 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 36,2 (Brasil abaixo, Alagoas abaixo); alunos por professor 17,4 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 7,0 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 96,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 14 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5910,13 +5780,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,2 | 98,9% | 260,6 | 261,6 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,2, acima da meta (3,92). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Anos finais: entre 2021 e 2023, o Ideb caiu (4,2 → 3,8); aprovação 99,6% → 94,5%; Matemática −8,8 pontos; Português −3,8 pontos. A variação vem do fluxo (aprovação), não do Saeb. Ensino médio: entre 2023 e 2025, o Ideb subiu (3,7 → 4,2); aprovação 96,1% → 98,9%; Matemática +9,8 pontos; Português +21,2 pontos. As etapas andam em sentidos opostos na mesma escola.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 29,0 (Brasil abaixo, Alagoas na faixa); alunos por professor 12,4 (Brasil na faixa, Alagoas abaixo); técnicos de apoio (por escola) 6,9 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 76,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, rampa, banheiro acessível, internet. Não declara: quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 14 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -5950,13 +5819,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 97,7% | 256,9 | 275,2 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,3, abaixo da meta (4,48). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas acima.
 
 **Leitura.** Anos finais: entre 2019 e 2023, o Ideb ficou estável (4,6 → 4,6); aprovação 89,7% → 98,4%; Matemática −19,8 pontos; Português −2,9 pontos. Série instável (Ideb entre 2,5 e 4,6; aprovação entre 57% e 98%): não ler a variação entre duas edições como tendência. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,1 → 4,3); aprovação 96,1% → 97,7%; Matemática −1,6 pontos; Português +9,5 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: anos finais 2021 (ND), ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: anos finais 2021 (ND), ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 31,7 (Brasil na faixa, Alagoas acima); alunos por professor 33,0 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 1,3 (Brasil abaixo, Alagoas abaixo); nota de infraestrutura 86,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, banheiro acessível, esgoto da rede pública, internet. Não declara: laboratório de ciências, rampa. Atende 54 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -6042,7 +5910,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | sem resultado (ND) | 97,1% | | |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 4,0, abaixo da meta (5,68). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 4) abaixo, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 4) abaixo, Alagoas abaixo.
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 4) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 4) na faixa).
@@ -6050,7 +5917,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb caiu (5,1 → 4,0); aprovação 95,5% → 86,0%; Matemática −20,9 pontos; Português −16,8 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo. Em relação ao pico de 2023 (5,1), o Ideb de 2025 está 1,1 pontos abaixo. Série instável (Ideb entre 2,7 e 5,1; aprovação entre 59% e 96%): não ler a variação entre duas edições como tendência. Ensino médio: entre 2021 e 2023, o Ideb subiu (3,6 → 4,3); aprovação 81,0% → 97,4%; Matemática +11,1 pontos; Português −9,6 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo. As etapas andam em sentidos opostos na mesma escola.
 
-**Ressalvas.** Edições sem resultado divulgado: anos finais 2017 (ND), ensino médio 2017 (ND), ensino médio 2025 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: anos finais 2017 (ND), ensino médio 2017 (ND), ensino médio 2025 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 29,6 (Brasil abaixo, Alagoas na faixa); alunos por professor 12,5 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 5,8 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 96,0 (Brasil acima, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, banheiro acessível, internet. Não declara: rampa, esgoto da rede pública. Atende 25 alunos de educação especial; tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -6086,13 +5953,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,9 | 100,0% | 276,3 | 288,8 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,9, acima da meta (4,77). Ideb: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; aprovação: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima.
 
 **Leitura.** Anos finais: entre 2019 e 2021, o Ideb ficou estável (5,5 → 5,2); aprovação 95,8% → 97,4%; Matemática −16,4 pontos; Português −9,2 pontos. Ensino médio: entre 2023 e 2025, o Ideb subiu (4,1 → 4,9); aprovação 93,5% → 100,0%; Matemática +15,1 pontos; Português +19,4 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 31,9 (Brasil na faixa, Alagoas acima); alunos por professor 24,1 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 2,7 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 88,0 (Brasil na faixa, Alagoas na faixa). Tem: quadra de esportes, laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, laboratório de ciências. Atende 31 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -6124,13 +5990,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,4 | 100,0% | 265,0 | 263,2 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,4, abaixo da meta (4,85). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas na faixa.
 
 **Leitura.** Anos finais: entre 2017 e 2019, o Ideb subiu (3,8 → 4,9); aprovação 84,7% → 97,4%; Matemática +19,1 pontos; Português +18,7 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo. Ensino médio: entre 2023 e 2025, o Ideb subiu (3,7 → 4,4); aprovação 94,3% → 100,0%; Matemática +18,0 pontos; Português +8,8 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 32,2 (Brasil na faixa, Alagoas na faixa); alunos por professor 18,1 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 5,9 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 56,0 (Brasil abaixo, Alagoas abaixo). Tem: quadra de esportes, banheiro acessível, internet. Não declara: biblioteca, laboratório de informática, laboratório de ciências, rampa, esgoto da rede pública. Atende 25 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -6157,12 +6022,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,5 | 99,6% | 267,2 | 274,5 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,5, acima da meta (3,67). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,4 → 4,5); aprovação 99,6% → 99,6%; Matemática +3,9 pontos; Português +4,3 pontos. Série instável (Ideb entre 2,7 e 4,5; aprovação entre 75% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 26,5 (Brasil na faixa, Alagoas acima); alunos por professor 10,8 (Brasil acima, Alagoas acima); técnicos de apoio (por escola) 7,2 (Brasil acima, Alagoas na faixa); nota de infraestrutura 96,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 13 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -6194,14 +6058,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,2 | 99,3% | 263,9 | 258,5 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,2, abaixo da meta (4,31). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Anos finais: entre 2019 e 2023, o Ideb caiu (4,8 → 4,0); aprovação 97,5% → 91,7%; Matemática −13,4 pontos; Português −16,5 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo. Ensino médio: entre 2023 e 2025, o Ideb subiu (3,3 → 4,2); aprovação 94,5% → 99,3%; Matemática +25,3 pontos; Português +28,5 pontos. As etapas andam em sentidos opostos na mesma escola.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2019 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2019 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 32,0 (Brasil na faixa, Alagoas na faixa); alunos por professor 16,9 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 6,6 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 80,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, rampa, banheiro acessível, internet. Não declara: laboratório de ciências, esgoto da rede pública. Atende 8 alunos de educação especial; tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -6287,14 +6150,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,0 | 97,6% | 246,8 | 260,8 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,0, acima da meta (3,70). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Anos finais: entre 2021 e 2023, o Ideb ficou estável (3,6 → 3,7); aprovação 91,6% → 82,1%; Matemática +9,9 pontos; Português +27,0 pontos. Ensino médio: entre 2023 e 2025, o Ideb subiu (3,6 → 4,0); aprovação 88,3% → 97,6%; Matemática −10,4 pontos; Português +9,7 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo.
 
-**Ressalvas.** Edições sem resultado divulgado: anos finais 2017 (ND), anos finais 2019 (ND), ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: anos finais 2017 (ND), anos finais 2019 (ND), ensino médio 2017 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 29,4 (Brasil na faixa, Alagoas acima); alunos por professor 10,9 (Brasil acima, Alagoas acima); técnicos de apoio (por escola) 7,8 (Brasil acima, Alagoas na faixa); nota de infraestrutura 64,0 (Brasil abaixo, Alagoas abaixo). Tem: rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 18 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -6540,13 +6402,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,5 | 100,0% | 276,4 | 263,5 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,5, abaixo da meta (4,86). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) acima, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 2) acima, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 2) acima, Alagoas acima.
 
 **Leitura.** Anos finais: entre 2015 e 2017, o Ideb subiu (3,3 → 5,5); aprovação 63,6% → 100,0%; Matemática +9,4 pontos; Português +12,7 pontos. A variação vem da aprovação e do Saeb ao mesmo tempo. Ensino médio: entre 2023 e 2025, o Ideb subiu (4,1 → 4,5); aprovação 99,6% → 100,0%; Matemática +18,8 pontos; Português +7,5 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 36,8 (Brasil abaixo, Alagoas na faixa); alunos por professor 30,1 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 4,8 (Brasil acima, Alagoas acima); nota de infraestrutura 96,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 36 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -6569,12 +6430,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,0 | 93,2% | 263,4 | 263,1 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,0, acima da meta (3,72). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,9 → 4,0); aprovação 96,2% → 93,2%; Matemática +13,2 pontos; Português +4,7 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 28,0 (Brasil na faixa, Alagoas acima); alunos por professor 20,2 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 3,0 (Brasil abaixo, Alagoas abaixo); nota de infraestrutura 86,0 (Brasil na faixa, Alagoas na faixa). Tem: laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes. Atende 6 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -6643,12 +6503,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 5,9 | 98,7% | 343,8 | 297,3 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 5,9, acima da meta (5,09). Ideb: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Matemática: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Português: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (4,3 → 5,9); aprovação 100,0% → 98,7%; Matemática +72,6 pontos; Português +41,2 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Em relação ao ponto mais baixo (2019, 3,1), o Ideb de 2025 está 2,8 pontos acima. Série instável (Ideb entre 3,1 e 5,9; aprovação entre 81% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 31,4 (Brasil na faixa, Alagoas na faixa); alunos por professor 10,1 (Brasil acima, Alagoas acima); técnicos de apoio (por escola) 7,8 (Brasil acima, Alagoas na faixa); nota de infraestrutura 100,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: nenhum item faltante entre os listados. Atende 11 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -6707,14 +6566,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,1 | 98,3% | 258,3 | 259,4 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,1, abaixo da meta (4,15). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
 
 **Leitura.** Anos finais: só há um resultado de Ideb; sem tendência. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,0 → 4,1); aprovação 96,0% → 98,3%; Matemática +1,9 pontos; Português +1,5 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2019 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2019 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 36,9 (Brasil abaixo, Alagoas abaixo); alunos por professor 27,7 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 3,8 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 64,0 (Brasil abaixo, Alagoas abaixo). Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 24 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -6738,12 +6596,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,5 | 99,9% | 265,8 | 270,4 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,5, acima da meta (4,36). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,2 → 4,5); aprovação 95,9% → 99,9%; Matemática +7,0 pontos; Português +3,0 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2019 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2019 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 33,8 (Brasil na faixa, Alagoas acima); alunos por professor 15,1 (Brasil acima, Alagoas acima); técnicos de apoio (por escola) 4,1 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 92,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 16 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -6767,13 +6624,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,7 | 99,6% | 245,8 | 239,3 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,7, abaixo da meta (3,92). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) abaixo, Alagoas abaixo; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,5 → 3,7); aprovação 92,2% → 99,6%; Matemática −2,9 pontos; Português −3,6 pontos. Série instável (Ideb entre 2,9 e 3,7; aprovação entre 79% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 37,5 (Brasil abaixo, Alagoas na faixa); alunos por professor 31,6 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 3,3 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 84,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: quadra de esportes, esgoto da rede pública. Atende 15 alunos de educação especial; tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -6797,7 +6653,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,9 | 96,1% | 254,1 | 251,9 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,9, abaixo da meta (4,21). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
@@ -6805,7 +6660,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,7 → 3,9); aprovação 99,4% → 96,1%; Matemática +12,2 pontos; Português +11,9 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 44,6 (Brasil abaixo, Alagoas abaixo); alunos por professor 36,8 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 2,4 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 54,0 (Brasil abaixo, Alagoas abaixo). Tem: rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 38 alunos de educação especial; tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -6831,12 +6686,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,4 | 96,3% | 265,6 | 278,0 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,4, acima da meta (4,37). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,9 → 4,4); aprovação 88,0% → 96,3%; Matemática +0,9 pontos; Português +8,2 pontos. A variação vem do fluxo (aprovação), não do Saeb. Série instável (Ideb entre 3,4 e 4,4; aprovação entre 75% e 96%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 40,4 (Brasil abaixo, Alagoas na faixa); alunos por professor 26,9 (Brasil na faixa, Alagoas acima); técnicos de apoio (por escola) 2,5 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 100,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: nenhum item faltante entre os listados. Atende 33 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -6922,13 +6776,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,1 | 96,6% | 258,7 | 259,6 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,1, abaixo da meta (4,26). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 4) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,6 → 4,1); aprovação 96,5% → 96,6%; Matemática +11,0 pontos; Português +24,4 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 35,3 (Brasil abaixo, Alagoas abaixo); alunos por professor 32,6 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 4,0 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 50,0 (Brasil abaixo, Alagoas abaixo). Tem: rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 3 alunos de educação especial; não tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -6986,14 +6839,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,1 | 98,7% | 252,0 | 259,7 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,1, acima da meta (3,80). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,1 → 4,1); aprovação 96,5% → 98,7%; Matemática −7,7 pontos; Português −0,6 pontos. Série instável (Ideb entre 2,8 e 4,1; aprovação entre 76% e 99%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 40,0 (Brasil abaixo, Alagoas abaixo); alunos por professor 28,2 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 2,3 (Brasil abaixo, Alagoas abaixo); nota de infraestrutura 54,0 (Brasil abaixo, Alagoas abaixo). Tem: rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 28 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -7061,7 +6913,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,0 | 96,6% | 256,0 | 254,9 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,0, abaixo da meta (4,53). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa.
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
@@ -7069,7 +6920,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Anos finais: só há um resultado de Ideb; sem tendência. Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,1 → 4,0); aprovação 95,2% → 96,6%; Matemática −4,5 pontos; Português −10,0 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 42,8 (Brasil abaixo, Alagoas abaixo); alunos por professor 28,5 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 2,9 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 58,0 (Brasil abaixo, Alagoas abaixo). Tem: rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências. Atende 21 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -7094,7 +6945,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 3,9 | 96,2% | 252,4 | 257,0 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 3,9, abaixo da meta (4,27). Ideb: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa.
   - Ideb: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
@@ -7102,7 +6952,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (3,9 → 3,9); aprovação 95,9% → 96,2%; Matemática +2,9 pontos; Português +1,5 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2019 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2019 (ND), ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 41,1 (Brasil abaixo, Alagoas abaixo); alunos por professor 24,0 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 4,9 (Brasil acima, Alagoas acima); nota de infraestrutura 92,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 22 alunos de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -7128,15 +6978,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,2 | 100,0% | 255,7 | 260,7 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,2, abaixo da meta (4,25). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa.
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (3,7 → 4,2); aprovação 99,6% → 100,0%; Matemática +11,9 pontos; Português +22,6 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 31,5 (Brasil na faixa, Alagoas na faixa); alunos por professor 21,7 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 7,5 (Brasil acima, Alagoas na faixa); nota de infraestrutura 50,0 (Brasil abaixo, Alagoas abaixo). Tem: rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 20 alunos de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -7175,12 +7023,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,4 | 99,5% | 262,3 | 270,6 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,4, acima da meta (4,22). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas acima; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (4,1 → 4,4); aprovação 97,6% → 99,5%; Matemática +6,3 pontos; Português +6,6 pontos.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 41,2 (Brasil abaixo, Alagoas abaixo); alunos por professor 21,9 (Brasil na faixa, Alagoas na faixa); técnicos de apoio (por escola) 2,6 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 64,0 (Brasil abaixo, Alagoas abaixo). Tem: rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, esgoto da rede pública. Atende 27 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -7251,10 +7098,8 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede estadual). Posição na rede: sem Ideb divulgado em 2025.
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Tem: nenhum dos itens listados. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não registra matrículas de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -7323,15 +7168,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,0 | 100,0% | 253,6 | 251,1 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,0, abaixo da meta (4,49). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 3) na faixa, Alagoas abaixo; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima.
   - Matemática: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
   - Português: o veredito muda conforme o grupo (Alagoas abaixo; Brasil abaixo; Brasil de mesmo INSE (nível 3) na faixa).
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb ficou estável (4,0 → 4,0); aprovação 99,6% → 100,0%; Matemática +2,4 pontos; Português −1,4 pontos.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2017 (ND). ND = participantes insuficientes no Saeb. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 35,5 (Brasil na faixa, Alagoas na faixa); alunos por professor 29,9 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 3,1 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 91,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: esgoto da rede pública. Atende 14 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -7405,7 +7248,6 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,1 | 100,0% | 251,0 | 258,2 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 5,1, abaixo da meta (5,91). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 5) na faixa, Alagoas acima; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 5) na faixa, Alagoas na faixa; Português: Brasil na faixa, Brasil de mesmo INSE (nível 5) abaixo, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 5) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil na faixa; Brasil de mesmo INSE (nível 5) abaixo).
 - Ensino médio: Ideb 4,1. Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 5) abaixo, Alagoas na faixa; Matemática: Brasil abaixo, Brasil de mesmo INSE (nível 5) abaixo, Alagoas abaixo; Português: Brasil abaixo, Brasil de mesmo INSE (nível 5) abaixo, Alagoas na faixa; aprovação: Brasil acima, Brasil de mesmo INSE (nível 5) acima, Alagoas na faixa.
@@ -7414,7 +7256,7 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb caiu (5,8 → 5,1); aprovação 100,0% → 100,0%; Matemática −16,2 pontos; Português −20,8 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Ensino médio: só há um resultado de Ideb; sem tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 40,9 (Brasil abaixo, Alagoas abaixo); alunos por professor 21,5 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 3,9 (Brasil abaixo, Alagoas abaixo); nota de infraestrutura 78,0 (Brasil na faixa, Alagoas na faixa). Tem: quadra de esportes, laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, laboratório de ciências. Atende 32 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -7447,13 +7289,12 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2017 | 4,1 | 100,0% | 254,7 | 252,8 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: Ideb 7,0, acima da meta (4,65). Ideb: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Matemática: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; Português: Brasil acima, Brasil de mesmo INSE (nível 4) acima, Alagoas acima; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 4) na faixa, Alagoas na faixa.
 - Ensino médio: sem Ideb divulgado em 2025.
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb ficou estável (6,8 → 7,0); aprovação 100,0% → 100,0%; Matemática +10,9 pontos; Português −0,5 pontos. Série instável (Ideb entre 3,7 e 7,0; aprovação entre 92% e 100%): não ler a variação entre duas edições como tendência. Ensino médio: só há um resultado de Ideb; sem tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais nem de ensino médio no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** A escola não registra matrículas de ensino médio no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 28,6 (Brasil abaixo, Alagoas na faixa); alunos por professor 8,9 (Brasil na faixa, Alagoas acima); técnicos de apoio (por escola) 13,3 (Brasil acima, Alagoas acima); nota de infraestrutura 88,0 (Brasil acima, Alagoas acima). Tem: biblioteca, quadra de esportes, laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: laboratório de ciências. Atende 9 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -7484,12 +7325,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 7,5 | 99,3% | 396,0 | 355,0 |
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 7,5, acima da meta (4,47). Ideb: Brasil acima, Brasil de mesmo INSE (nível 2) acima, Alagoas acima; Matemática: Brasil acima, Brasil de mesmo INSE (nível 2) acima, Alagoas acima; Português: Brasil acima, Brasil de mesmo INSE (nível 2) acima, Alagoas acima; aprovação: Brasil acima, Brasil de mesmo INSE (nível 2) acima, Alagoas acima.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (5,2 → 7,5); aprovação 95,7% → 99,3%; Matemática +75,7 pontos; Português +74,1 pontos. Em relação ao ponto mais baixo (2019, 3,3), o Ideb de 2025 está 4,2 pontos acima. Série instável (Ideb entre 3,3 e 7,5; aprovação entre 85% e 99%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 45,3 (Brasil abaixo, Alagoas abaixo); alunos por professor 40,1 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 1,5 (Brasil abaixo, Alagoas abaixo); nota de infraestrutura 96,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: nenhum item faltante entre os listados. Atende 72 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -7517,12 +7357,11 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 6,3 | 99,8% | 343,9 | 317,0 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 6,3, acima da meta (5,42). Ideb: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Matemática: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; Português: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas acima; aprovação: Brasil acima, Brasil de mesmo INSE (nível 3) acima, Alagoas na faixa.
 
 **Leitura.** Ensino médio: entre 2023 e 2025, o Ideb subiu (4,3 → 6,3); aprovação 97,6% → 99,8%; Matemática +86,1 pontos; Português +42,0 pontos. Em relação ao ponto mais baixo (2021, 4,2), o Ideb de 2025 está 2,1 pontos acima. Série instável (Ideb entre 4,2 e 6,3; aprovação entre 92% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 38,6 (Brasil abaixo, Alagoas abaixo); alunos por professor 28,9 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 5,2 (Brasil na faixa, Alagoas na faixa); nota de infraestrutura 75,0 (Brasil na faixa, Alagoas na faixa). Tem: laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências. Atende 20 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -7536,9 +7375,8 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 - (•) Escola com perfil de educação profissional: 162 matrículas profissionais (100% do total).
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 
-**Ressalvas.** A escola não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Sem grupo de comparação (cálculo próprio sobre o Censo): alunos por turma 27,0. Tem: laboratório de informática, rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de ciências, esgoto da rede pública. Atende 2 alunos de educação especial; tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -7551,9 +7389,8 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede estadual). Posição na rede: sem Ideb divulgado em 2025.
 
 **Posição em 2025.**
-- Anos finais: sem Ideb divulgado em 2025.
 
-**Ressalvas.** A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Tem: nenhum dos itens listados. Não declara: biblioteca, quadra de esportes, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, esgoto da rede pública, internet. Não registra matrículas de educação especial; não tem sala de atendimento especial; não declara atendimento educacional especializado.
 
@@ -7622,14 +7459,13 @@ Uso: conversar com a gestão da Secretaria de Estado da Educação de Alagoas (S
 | 2025 | 4,3 | 99,4% | 264,8 | 261,4 |
 
 **Posição em 2025.**
-- Anos iniciais: sem Ideb divulgado em 2025.
 - Anos finais: sem Ideb divulgado em 2025.
 - Ensino médio: Ideb 4,3, acima da meta (4,02). Ideb: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Matemática: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; Português: Brasil abaixo, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa; aprovação: Brasil na faixa, Brasil de mesmo INSE (nível 2) na faixa, Alagoas na faixa.
   - Português: o veredito muda conforme o grupo (Alagoas na faixa; Brasil abaixo; Brasil de mesmo INSE (nível 2) na faixa).
 
 **Leitura.** Anos finais: só há um resultado de Ideb; sem tendência. Ensino médio: entre 2023 e 2025, o Ideb subiu (3,9 → 4,3); aprovação 97,9% → 99,4%; Matemática +8,2 pontos; Português +18,1 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Série instável (Ideb entre 3,0 e 4,3; aprovação entre 83% e 99%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
+**Ressalvas.** Edições sem resultado divulgado: ensino médio 2021 (ND). ND = participantes insuficientes no Saeb. A escola não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapas e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 30,4 (Brasil na faixa, Alagoas na faixa); alunos por professor 11,7 (Brasil na faixa, Alagoas acima); técnicos de apoio (por escola) 8,2 (Brasil acima, Alagoas acima); nota de infraestrutura 84,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, laboratório de informática, laboratório de ciências, rampa, banheiro acessível, internet. Não declara: quadra de esportes, esgoto da rede pública. Atende 15 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
