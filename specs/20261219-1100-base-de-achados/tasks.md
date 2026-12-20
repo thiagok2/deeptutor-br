@@ -1,0 +1,67 @@
+# Tarefas: base de achados e destaques
+
+Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmação.
+
+## Fase 1: descoberta (feita para Maceió)
+- [x] Rodadas 01 a 20 (Alagoas, Maceió, escolas, estadual e federal, participação do Saeb, demanda e gasto)
+- [x] Conferência independente dos achados principais de Maceió (rodada 19)
+- [ ] Equidade (raça/cor, deficiência) em Maceió
+- [ ] Emprego público na RAIS/CAGED (depende do acesso ao NEES)
+- [ ] Conferir nomes dos CBOs de apoio e a meta de creche do PNE
+
+## Fase 2: consolidar
+- [ ] Aprovar `design.md` (você)
+- [ ] Criar `regras.py` com as regras de `regras-candidatas.md` e os princípios do desenho
+- [ ] Criar a tabela `observatorio.achado_destaque` (migração local)
+- [ ] `calcular.py --uf AL` e rodar duas vezes, comparando (deve dar o mesmo)
+- [ ] Contar achados por regra nos 102 municípios; ajustar limiar de regra acima de 40%
+- [ ] Conferir 3 achados por regra à mão
+- [ ] Revisão de tom com você (amostra por município pequeno, médio e Maceió)
+
+## Fase 3: escrever
+- [ ] `escrever.py`: LEIA-ME, Maceió (geral + escola por escola), 10 municípios maiores, demais, estado, federal
+- [ ] Testar o tamanho dos trechos e a repetição do cabeçalho
+- [ ] Gerar na pasta `conhecimento/gestor/`
+- [ ] Você envia manualmente à base de conhecimento; testar 10 perguntas de gestor contra o agente
+- [ ] Commit (mensagem curta, só com sua confirmação)
+
+## Metas do PME e PNE (acréscimo de 19/12)
+- [x] Rodada 24: novo PNE (objetivos 8 a 13 ainda sem leitura literal).
+- [x] Rodada 25: PME de Maceió (slides; falta texto completo e lei).
+- [x] Rodada 26: primeiro placar das metas do PME de Maceió.
+- [ ] Obter texto completo do PME de Maceió (278 estratégias) e lei de aprovação.
+- [ ] Ler objetivos 8 a 13 do PNE 2026.
+- [ ] Definir tabela `meta_plano` e regra `situacao_meta`.
+- [ ] Ler PMEs dos maiores municípios de AL e de Ibateguara.
+- [ ] Mapa meta antiga → meta PNE 2026 para Maceió.
+
+- [x] Rodada 25 reescrita com o texto integral do PME Maceió (agosto 2015, preliminar, sem lei de aprovação no documento); rodada 26 com placar por estratégia.
+- [ ] Confirmar lei de aprovação/prorrogação do PME Maceió.
+- [ ] Amostra de 4 a 6 PMEs (não exaustiva): matriz meta × plano, saída `brasil/pme-repertorio-de-metas.md`.
+- [ ] Corrigir "meta creche 50%" nos textos que citam o PNE: o PNE 2026 pede 60%.
+- [x] Rodada 27: PME de Palmeira dos Índios lido (cópia do PNE, Lei 2.038/2015); Campo Alegre (404) e Arapiraca (texto não achado) sem leitura.
+- [ ] Mais 1–2 PMEs com alvos locais e 1 capital de outra região; depois montar `brasil/pme-repertorio-de-metas.md`.
+- [x] Rodada 28: placar do PME de Palmeira dos Índios (20 metas: 0 plenas, 4 parciais, 6 não alcançadas, 10 sem dado).
+- [ ] Conferir definição do denominador de `atendimento_creche/pre_escola_matriculas_percentual` e do indicador de alfabetização (2º ano) antes de publicar.
+- [x] Rodada 29: amostra ampliada (Goiânia, Fortaleza por amostragem, Sobral extrato) e repertório inicial de metas.
+- [x] Fortaleza e Sobral lidos por inteiro (rodada 31); repertório atualizado.
+- [x] Rodada 30: placar de Goiânia e Sobral e comparação lado a lado com Maceió e Palmeira dos Índios.
+- [x] Denominador de atendimento_* e alfabetizacao_alunos_percentual confirmado no dicionário (rodadas 28 e 30).
+- [ ] Conferir a etapa da distorção de 17,4% de Maceió.
+- [x] Primeira versão de `conhecimento/gestor/brasil/pme-repertorio-de-metas.md` (amostra de 5 planos; pendente: ler Fortaleza/Sobral por inteiro e revisar com você).
+- [x] Rodada 32: placar de Fortaleza; Ideb 2025 incorporado nas rodadas 28, 30 e no repertório (antes usava 2023).
+- [ ] Revisar com você o repertório e a tabela de comparação antes de publicar.
+- Decisão de 20/12: **não investigar casos pontuais de outros municípios** (ex.: creche e formação docente de Fortaleza). Os demais PMEs servem só para aprender a avaliar e construir metas de Maceió.
+- [x] `conhecimento/gestor/municipios/AL/2704302-maceio-metas-pme.md` (um arquivo só; sem arquivos extras). Pendente: confirmar lei do PME, salto da creche 2023→2024 (Maceió), contagens de escolas sem biblioteca/laboratório (usadas na tabela do PNE 2026), revisão com você.
+- [x] `conhecimento/gestor/municipios/AL/2704302-maceio-escolas-municipais.md`: 158 blocos (97 com Ideb, 61 sem), gerados por `scripts/escrever_escolas_maceio.py` (só leitura no banco local). Pendente: revisão de tom com você em amostra; decidir se inclui posição dentro da rede municipal.
+
+## 20/12 — Perguntas de gestor e rankings da rede (Maceió)
+- Diretriz: os arquivos são a fonte principal de vários papéis (agente respondendo perguntas diversas, gestor escrevendo o próximo PME, gestor analisando resultados). Rankings/altas/quedas/bairros não podem depender de agregar 158 blocos.
+- Feito: blocos das escolas com "Destaques" e bairro; novo `2704302-maceio-rede-rankings.md` (ranking completo, altas e quedas, por bairro, zona, metas, estrutura, acessibilidade, integral, CMEI). Gerado por `scripts/escrever_escolas_maceio.py SAIDA1 SAIDA2`.
+- Limite: Censo traz bairro, não região administrativa; precisa tabela bairro→região da prefeitura.
+- Pendente: bateria de perguntas-teste por perfil (agente, gestor de PME, gestor de resultados) contra o DeepTutor; Ideb por rede/etapa de Maceió em série histórica no mesmo arquivo de rankings.
+- 20/12: criado `2704302-maceio-serie-historica-e-sintese.md` (gerado por `scripts/serie_maceio.py`) com síntese de 10 pontos e séries 2019–2025 e Ideb 2009–2025 por rede. Corrigido no arquivo de metas: distorção do fundamental é 17,2% (todas as redes) e 21,0% (municipal). Criado `perguntas-teste-maceio.md` (30 perguntas, 3 perfis). Pendente: subir os 5 arquivos ao DeepTutor e rodar o teste; confirmar causa do salto da creche 2023→2024 com a Secretaria.
+- 20/12: salto da creche 2023→2024 explicado: 9 unidades municipais novas com creche (2.983 matrículas) e as 50 antigas estáveis; Prefeitura atribui ao programa Gigantinhos (lançado em março/2024; fontes: comunicados reproduzidos pela imprensa, sem verificação independente). Pendente: lista oficial de unidades Gigantinhos para cruzar com INEP; confirmar se unidades da "rede parceira" entram no Censo como municipais.
+- 20/12: revisão dos blocos "sem destaque" (49): agora mostram posição na rede com números (rank, mediana, variação) e, nos CMEIs, turma/docente/porte; autoteste das 30 perguntas corrigiu bairro com acento diferente, plural, aviso de zona rural (1 escola) e nota sobre escala da infraestrutura. Indícios Gigantinhos: unidades novas em Antares, Santos Dumont e Chá da Jaqueira.
+- 20/12: criado `brasil/pme-roteiro-novo-plano.md` (lei x boa prática, 9 etapas com cronograma sugerido até o mês 15, ficha de meta, monitoramento, erros, conduta do agente, lacunas de Maceió). Pendente: confirmar data de início do prazo do art. 34 e ler objetivos 8–13 do PNE.
+- 20/12: rankings ganhou trajetória 2015–2025 por escola (classes por regra fixa: alta consistente/com recuo/estável/oscilante/queda; 2021 pandêmico); criado `pedido-de-dados-semed-maceio.md` (10 itens). Itens 3, 4 e 5 da lista concluídos.
