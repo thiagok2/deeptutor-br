@@ -90,3 +90,8 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 - Scripts novos: `rankings_estado.py`, `serie_estado.py`.
 - Decisão tomada: **sem blocos escola a escola** para as 334 escolas estaduais (tabelas completas nos rankings). Oferecer blocos se o usuário quiser.
 - Pendências: quadro de metas do Ideb da meta 7 do PEE (não saiu do PDF); confirmar se o novo PEE foi enviado; atribuições (CF art. 211 e LDB art. 10) escritas em resumo, sem reler o texto vigente; salto da educação profissional estadual (13.837 → 41.507, 2023–2025); regionais da Seduc; blocos por escola, se pedidos.
+
+## Escolas da rede estadual de Alagoas (escola a escola)
+- [x] `scripts/escolas_estado.py SAIDA_MACEIO SAIDA_INTERIOR`: 334 blocos (106 de Maceió, 228 do interior), três etapas (anos iniciais, finais, ensino médio), destaques relativos à rede estadual, posição vs. pares, leitura, ressalvas, estrutura.
+- [x] Saídas: `conhecimento/gestor/estados/AL-seduc-escolas-maceio.md` e `AL-seduc-escolas-interior.md` (~157 mil palavras no total).
+- Ressalva: 19 unidades sem matrículas de escolarização no Censo 2025 (apoio/atendimento especializado ou sem preenchimento) — confirmar com a Seduc.
