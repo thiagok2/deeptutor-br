@@ -119,12 +119,14 @@ Contexto: Maceió, todas as redes. População do Censo 2022 e matrículas do Ce
 
 | Faixa | População 2022 | Matrículas 2019 | Matrículas 2025 | Variação | Matrículas ÷ população 2025 |
 |---|---|---|---|---|---|
-| Creche (0 a 3 anos) | 49.562 | 8.290 | 11.043 | 33,2% | 22% |
-| Pré-escola (4 a 5 anos) | 25.962 | 16.407 | 17.229 | 5,0% | 66% |
+| Creche (0 a 3 anos; matrículas de crianças dessa idade) | 49.562 | 7.498 | 9.908 | 32,1% | 20% |
+| Pré-escola (4 a 5 anos; matrículas de crianças dessa idade) | 25.962 | 14.392 | 15.457 | 7,4% | 60% |
 | Fundamental (6 a 14 anos; anos iniciais + finais) | 117.939 | 115.540 | 108.563 | −6,0% | 92% |
 | Ensino médio (15 a 17 anos) | 41.142 | 32.032 | 31.325 | −2,2% | 76% |
 
-**Vagas para as metas do PNE 2026–2036.** Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, o que exigiria cerca de 13.738 matrículas) faltam cerca de 18.694 matrículas de creche em todas as redes (hoje 11.043, 22% da população). Para a pré-escola, a meta de universalizar exige cerca de 8.733 matrículas a mais (hoje 17.229, 66%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
+Criança é contada pela idade (até 3 anos na creche, 4 e 5 anos na pré-escola), a mesma base do indicador de atendimento do Observatório; as matrículas por etapa (creche e pré-escola) incluem alunos de outras idades e dão taxas maiores.
+
+**Vagas para as metas do PNE 2026–2036.** Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, o que exigiria cerca de 14.873 matrículas) faltam cerca de 19.829 matrículas de creche em todas as redes (hoje 9.908, 20% da população). Para a pré-escola, a meta de universalizar exige cerca de 10.505 matrículas a mais (hoje 15.457, 60%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
 
 **Uso das salas (escolas da rede, Censo 2025).** Alunos por sala utilizada: mediana 33,9; 10% das escolas acima de 56,5; 49 escolas com 40 alunos por sala ou mais (matrículas ÷ salas, que não distingue turnos) e 14 com menos de 15 (possível folga ou escola pequena). A razão não considera turnos duplos: uma sala usada em dois turnos aparece com o dobro de alunos.
 

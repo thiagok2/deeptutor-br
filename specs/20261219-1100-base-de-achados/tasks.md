@@ -137,3 +137,7 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 
 ## Revisão das sínteses integradas (20/12/2026)
 Números conferidos contra os arquivos de detalhe. Correções: Maceió (título do achado 6, que sugeria "aprende menos" sem base causal); Murici (tabela do aviso: distorção 2025 = 5,1% e educação profissional 2023 = 1.396, antes com valores de 2024 na coluna errada); Palmeira (achado 5: ganho acima de Alagoas em 3 de 4 coortes, não em todas); Seduc (achado 8: persistência de quartis do ensino médio estava com números de outro recorte, agora 76 de 196, 49% e 43%).
+
+## Padronização de creche e pré-escola (20/12/2026)
+- Causa da diferença: o indicador do Observatório usa matrículas **por idade** (`matriculas_creche_ate_3_anos`, `matriculas_pre_escola_4_a_5_anos`) sobre a população do Censo 2022; o cálculo próprio usava matrículas **por etapa** (`*_total`), que incluem alunos de outras idades (Maceió: creche 11.043 contra 9.908).
+- `analises_rede2.py` agora usa a base por idade; coortes-equidade-demanda de Maceió, Murici e Palmeira regenerados e as três sínteses integradas ajustadas (Maceió 20,0% e 59,5%; Murici 50% e 85%; Palmeira 46% e 90%). A síntese cita a alternativa por etapa com a ressalva.

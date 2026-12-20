@@ -303,8 +303,8 @@ if modo == "mun":
           "| Faixa | População 2022 | Matrículas 2019 | Matrículas 2025 | Variação | Matrículas ÷ população 2025 |", "|---|---|---|---|---|---|"]
     def mt(k, a):
         return CT.get(k, {}).get(a)
-    linhas = [("Creche (0 a 3 anos)", pop["populacao_faixa_0_a_3_anos"], lambda a: mt("matriculas_creche_total", a)),
-              ("Pré-escola (4 a 5 anos)", pop["populacao_faixa_4_a_5_anos"], lambda a: mt("matriculas_pre_escola_total", a)),
+    linhas = [("Creche (0 a 3 anos; matrículas de crianças dessa idade)", pop["populacao_faixa_0_a_3_anos"], lambda a: mt("matriculas_creche_ate_3_anos", a)),
+              ("Pré-escola (4 a 5 anos; matrículas de crianças dessa idade)", pop["populacao_faixa_4_a_5_anos"], lambda a: mt("matriculas_pre_escola_4_a_5_anos", a)),
               ("Fundamental (6 a 14 anos; anos iniciais + finais)", pop["populacao_faixa_6_a_14_anos"], lambda a: (mt("matriculas_anos_iniciais_total", a) or 0) + (mt("matriculas_anos_finais_total", a) or 0) if mt("matriculas_anos_iniciais_total", a) else None),
               ("Ensino médio (15 a 17 anos)", pop["populacao_faixa_15_a_17_anos"], lambda a: mt("matriculas_medio_total", a))]
     cob = {}
@@ -313,8 +313,9 @@ if modo == "mun":
         cob[nm] = (a25 / p_) if p_ and a25 else None
         L.append(f"| {nm} | {mil(p_)} | {mil(a19)} | {mil(a25)} | {pc((a25 / a19 - 1) if a19 and a25 else None, 1)} | {pc(cob[nm], 0)} |")
     L.append("")
+    L += ["Criança é contada pela idade (até 3 anos na creche, 4 e 5 anos na pré-escola), a mesma base do indicador de atendimento do Observatório; as matrículas por etapa (creche e pré-escola) incluem alunos de outras idades e dão taxas maiores.", ""]
     cr, pr = pop["populacao_faixa_0_a_3_anos"], pop["populacao_faixa_4_a_5_anos"]
-    m_cr, m_pr = mt("matriculas_creche_total", 2025), mt("matriculas_pre_escola_total", 2025)
+    m_cr, m_pr = mt("matriculas_creche_ate_3_anos", 2025), mt("matriculas_pre_escola_4_a_5_anos", 2025)
     if cr and m_cr is not None:
         L += [f"**Vagas para as metas do PNE 2026–2036.** Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, {'já atingido' if 0.5 * cr <= m_cr else 'o que exigiria cerca de ' + mil(0.5 * cr - m_cr) + ' matrículas'}) faltam cerca de {mil(max(0, 0.6 * cr - m_cr))} matrículas de creche em todas as redes (hoje {mil(m_cr)}, {pc(m_cr / cr)} da população). Para a pré-escola, a meta de universalizar exige cerca de {mil(max(0, pr - m_pr))} matrículas a mais (hoje {mil(m_pr)}, {pc(m_pr / pr)}). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.", ""]
     # salas

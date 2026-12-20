@@ -100,12 +100,14 @@ Contexto: Murici, todas as redes. População do Censo 2022 e matrículas do Cen
 
 | Faixa | População 2022 | Matrículas 2019 | Matrículas 2025 | Variação | Matrículas ÷ população 2025 |
 |---|---|---|---|---|---|
-| Creche (0 a 3 anos) | 1.688 | 523 | 900 | 72,1% | 53% |
-| Pré-escola (4 a 5 anos) | 929 | 932 | 889 | −4,6% | 96% |
+| Creche (0 a 3 anos; matrículas de crianças dessa idade) | 1.688 | 446 | 840 | 88,3% | 50% |
+| Pré-escola (4 a 5 anos; matrículas de crianças dessa idade) | 929 | 851 | 791 | −7,1% | 85% |
 | Fundamental (6 a 14 anos; anos iniciais + finais) | 4.138 | 4.522 | 4.126 | −8,8% | 100% |
 | Ensino médio (15 a 17 anos) | 1.402 | 1.254 | 1.421 | 13,3% | 101% |
 
-**Vagas para as metas do PNE 2026–2036.** Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, já atingido) faltam cerca de 113 matrículas de creche em todas as redes (hoje 900, 53% da população). Para a pré-escola, a meta de universalizar exige cerca de 40 matrículas a mais (hoje 889, 96%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
+Criança é contada pela idade (até 3 anos na creche, 4 e 5 anos na pré-escola), a mesma base do indicador de atendimento do Observatório; as matrículas por etapa (creche e pré-escola) incluem alunos de outras idades e dão taxas maiores.
+
+**Vagas para as metas do PNE 2026–2036.** Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, o que exigiria cerca de 4 matrículas) faltam cerca de 173 matrículas de creche em todas as redes (hoje 840, 50% da população). Para a pré-escola, a meta de universalizar exige cerca de 138 matrículas a mais (hoje 791, 85%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
 
 **Uso das salas (escolas da rede, Censo 2025).** Alunos por sala utilizada: mediana 21,2; 10% das escolas acima de 36,0; 2 escolas com 40 alunos por sala ou mais (matrículas ÷ salas, que não distingue turnos) e 7 com menos de 15 (possível folga ou escola pequena). A razão não considera turnos duplos: uma sala usada em dois turnos aparece com o dobro de alunos.
 
