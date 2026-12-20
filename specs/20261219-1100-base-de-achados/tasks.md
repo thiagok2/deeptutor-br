@@ -114,3 +114,6 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 - [x] `conhecimento/gestor/AL-indice-por-papel.md`: mapa dos arquivos e roteiro de perguntas por papel (gestor passado, gestor futuro, pesquisador) e regras de conduta.
 - [x] Sínteses integradas: Maceió, Murici (com aviso principal de rupturas), Palmeira, Estado.
 - [x] `pedido-de-dados-semed-maceio.md` atualizado (prioridades ★, itens 11–12, perguntas de contexto); `mensagens-semed-maceio.md` (WhatsApp e e-mail).
+
+## Perguntas-teste das outras redes
+- [x] `perguntas-teste-murici-palmeira-estado.md`: 55 perguntas (Murici, Palmeira, Estado e transversais), com resposta esperada e marcação de armadilhas.
