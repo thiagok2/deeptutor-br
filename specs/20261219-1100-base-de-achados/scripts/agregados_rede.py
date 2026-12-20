@@ -36,11 +36,11 @@ def f(x):
 
 
 def n1(x):
-    return "—" if x is None else f"{x:.1f}".replace(".", ",")
+    return "—" if x is None else f"{x:.1f}".replace(".", ",").replace("-", "−")
 
 
 def n2(x):
-    return "—" if x is None else f"{x:.2f}".replace(".", ",")
+    return "—" if x is None else f"{x:.2f}".replace(".", ",").replace("-", "−")
 
 
 def pc(x):

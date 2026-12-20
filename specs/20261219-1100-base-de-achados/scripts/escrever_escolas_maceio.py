@@ -21,11 +21,11 @@ def f(x):
 
 
 def n1(x):
-    return "—" if x is None else f"{x:.1f}".replace(".", ",")
+    return "—" if x is None else f"{x:.1f}".replace(".", ",").replace("-", "−")
 
 
 def n2(x):
-    return "—" if x is None else f"{x:.2f}".replace(".", ",")
+    return "—" if x is None else f"{x:.2f}".replace(".", ",").replace("-", "−")
 
 
 def pct(x):
@@ -372,7 +372,7 @@ def bloco(e):
         if mat[k] > 0:
             etapas.append((rot, mat[k]))
     inf_so = mat["matriculas_anos_iniciais"] == 0 and mat["matriculas_anos_finais"] == 0 and mat["matriculas_eja"] == 0
-    tipo = "Unidade municipal de educação infantil" if (inf_so and "cmei" in e["nome"].lower()) else "Escola municipal"
+    tipo = "Unidade municipal de educação infantil" if (inf_so and ("cmei" in e["nome"].lower() or "infantil" in e["nome"].lower())) else "Escola municipal"
     loc = "urbana" if e["localizacao"].upper().startswith("URB") else "rural"
     cab = f"## {nome} — Maceió/AL (INEP {cod})" + (" — " + ", ".join(r for r, _ in etapas) if etapas else "")
     L = [cab, ""]
@@ -435,6 +435,10 @@ def bloco(e):
             LEG = {"ND": "participantes insuficientes no Saeb", "ND*": "solicitação de não divulgação", "ND**": "situação adversa na aplicação", "ND***": "20% ou mais do material extraviado"}
             cods_f = sorted({x[x.rfind("(")+1:-1] for x in faltas})
             res.append("Edições sem resultado divulgado: " + ", ".join(faltas) + ". " + "; ".join(f"{c} = {LEG.get(c, c)}" for c in cods_f) + ".")
+        _mk = {"ANOS_INICIAIS": "matriculas_anos_iniciais", "ANOS_FINAIS": "matriculas_anos_finais"}
+        hist = [rot for et, rot in et_rot if serie(cod, et) and mat[_mk[et]] == 0]
+        if hist:
+            res.append("A unidade não registra matrículas de " + " nem de ".join(hist) + " no Censo 2025; os resultados dessa etapa são históricos.")
         res.append("Os dados não dizem o que mudou na escola.")
         L += ["**Ressalvas.** " + " ".join(alertas + res), ""]
     else:

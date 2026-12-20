@@ -21,11 +21,11 @@ def f(x):
 
 
 def n1(x):
-    return "—" if x is None else f"{x:.1f}".replace(".", ",")
+    return "—" if x is None else f"{x:.1f}".replace(".", ",").replace("-", "−")
 
 
 def n2(x):
-    return "—" if x is None else f"{x:.2f}".replace(".", ",")
+    return "—" if x is None else f"{x:.2f}".replace(".", ",").replace("-", "−")
 
 
 def pct(x):
@@ -58,6 +58,8 @@ def titulo(s):
 
 V = {"ACIMA": "acima", "NA_FAIXA": "na faixa", "ABAIXO": "abaixo"}
 ETR = {"ANOS_INICIAIS": "anos iniciais", "ANOS_FINAIS": "anos finais", "ENSINO_MEDIO": "ensino médio"}
+NO = {"anos iniciais": "nos", "anos finais": "nos", "ensino médio": "no"}
+DO = {"anos iniciais": "dos", "anos finais": "dos", "ensino médio": "do"}
 
 escolas = q("""
 select i.codigo_inep, i.nome, i.localizacao, m.nome as municipio, m.codigo_ibge, c.*
@@ -262,34 +264,34 @@ def destaques(cod):
         v = I25[et][cod]
         med = n1(statistics.median(I25[et].values()))
         if rk <= dec(n):
-            out.append((0, f"(+) Ideb do {rot} de {n1(v)}: {rk}º entre as {n} escolas estaduais com Ideb nessa etapa em 2025 (mediana da rede estadual {med})."))
+            out.append((0, f"(+) Ideb {DO[rot]} {rot} de {n1(v)}: {rk}º entre as {n} escolas estaduais com Ideb nessa etapa em 2025 (mediana da rede estadual {med})."))
         elif rk > n - dec(n):
-            out.append((1, f"(−) Ideb do {rot} de {n1(v)}: {rk}º entre as {n} escolas estaduais com Ideb nessa etapa em 2025, entre os 10% mais baixos (mediana da rede estadual {med})."))
+            out.append((1, f"(−) Ideb {DO[rot]} {rot} de {n1(v)}: {rk}º entre as {n} escolas estaduais com Ideb nessa etapa em 2025, entre os 10% mais baixos (mediana da rede estadual {med})."))
         if cod in D[et]:
             m = len(D[et])
             dv = D[et][cod]
             rk2 = rank_desc(D[et], cod)
             if rk2 <= dec(m) and dv >= 0.5:
-                out.append((0, f"(+) Uma das maiores altas da rede estadual no {rot} entre 2023 e 2025: Ideb +{n1(dv)} ({rk2}º de {m} escolas)."))
+                out.append((0, f"(+) Uma das maiores altas da rede estadual {NO[rot]} {rot} entre 2023 e 2025: Ideb +{n1(dv)} ({rk2}º de {m} escolas)."))
             elif rk2 > m - dec(m) and dv <= -0.5:
-                out.append((1, f"(−) Uma das maiores quedas da rede estadual no {rot} entre 2023 e 2025: Ideb −{n1(abs(dv))} ({m - rk2 + 1}ª maior queda entre {m} escolas)."))
+                out.append((1, f"(−) Uma das maiores quedas da rede estadual {NO[rot]} {rot} entre 2023 e 2025: Ideb −{n1(abs(dv))} ({m - rk2 + 1}ª maior queda entre {m} escolas)."))
         r = comp[cod].get(("ideb", et))
         if r:
             vs = [x for x in (r["posicao_uf"], r["posicao_br"], r["posicao_br_inse"]) if x]
             if vs and all(x == "ABAIXO" for x in vs):
-                out.append((1, f"(−) No {rot}, o Ideb está abaixo dos pares em todos os grupos de comparação (Alagoas, Brasil" + (", Brasil de mesmo INSE" if r["posicao_br_inse"] else "") + ")."))
+                out.append((1, f"(−) {NO[rot].capitalize()} {rot}, o Ideb está abaixo dos pares em todos os grupos de comparação (Alagoas, Brasil" + (", Brasil de mesmo INSE" if r["posicao_br_inse"] else "") + ")."))
             elif vs and "ABAIXO" not in vs and sum(x == "ACIMA" for x in vs) >= 2:
-                out.append((0, f"(+) No {rot}, o Ideb está acima dos pares em pelo menos dois grupos e em nenhum abaixo."))
+                out.append((0, f"(+) {NO[rot].capitalize()} {rot}, o Ideb está acima dos pares em pelo menos dois grupos e em nenhum abaixo."))
             meta = f(r["meta"])
             if meta is not None and f(r["valor"]) is not None:
                 gap = f(r["valor"]) - meta
                 if gap <= -0.8:
-                    out.append((1, f"(−) No {rot}, o Ideb está {n1(-gap)} pontos abaixo da meta do Inep ({n2(meta)})."))
+                    out.append((1, f"(−) {NO[rot].capitalize()} {rot}, o Ideb está {n1(-gap)} pontos abaixo da meta do Inep ({n2(meta)})."))
                 elif gap >= 0.8:
-                    out.append((0, f"(+) No {rot}, o Ideb está {n1(gap)} pontos acima da meta do Inep ({n2(meta)})."))
+                    out.append((0, f"(+) {NO[rot].capitalize()} {rot}, o Ideb está {n1(gap)} pontos acima da meta do Inep ({n2(meta)})."))
         s_ = serie(cod, et)
         if 2025 in s_ and f(s_[2025]["rendimento"]) is not None and f(s_[2025]["rendimento"]) < 0.90 and f(s_[2025]["ideb"]) is not None:
-            out.append((1, f"(−) Aprovação de {pct(f(s_[2025]['rendimento']))} no {rot}: abaixo de 90%."))
+            out.append((1, f"(−) Aprovação de {pct(f(s_[2025]['rendimento']))} {NO[rot]} {rot}: abaixo de 90%."))
     if cod in APT and APT[cod] >= T90:
         out.append((1, f"(−) Turmas grandes: {n1(APT[cod])} alunos por turma (matrículas ÷ turmas do Censo), entre os 10% mais altos da rede estadual (mediana {n1(statistics.median(APT.values()))})."))
     if cod in INF:
@@ -323,7 +325,7 @@ def posicao_rede(cod):
     for et, rot in ETR.items():
         if cod in I25[et]:
             n = len(I25[et]); r = rank_desc(I25[et], cod)
-            txt = f"Ideb do {rot} {n1(I25[et][cod])}, {r}º entre {n} escolas da rede estadual (mediana {n1(statistics.median(I25[et].values()))})"
+            txt = f"Ideb {DO[rot]} {rot} {n1(I25[et][cod])}, {r}º entre {n} escolas da rede estadual (mediana {n1(statistics.median(I25[et].values()))})"
             if cod in D[et]:
                 md = statistics.median(D[et].values())
                 txt += f"; variação 2023→2025 {'+' if D[et][cod] >= 0 else '−'}{n1(abs(D[et][cod]))} (mediana da rede {'+' if md >= 0 else '−'}{n1(abs(md))})"
@@ -412,6 +414,10 @@ def bloco(e):
         if faltas:
             cf = sorted({x[x.rfind("(") + 1:-1] for x in faltas})
             res.append("Edições sem resultado divulgado: " + ", ".join(faltas) + ". " + "; ".join(f"{c} = {LEG.get(c, c)}" for c in cf) + ".")
+        _mk = {"ANOS_INICIAIS": "matriculas_anos_iniciais", "ANOS_FINAIS": "matriculas_anos_finais", "ENSINO_MEDIO": "matriculas_ensino_medio"}
+        hist = [rot for et, rot in et_rot if serie(cod, et) and mat[_mk[et]] == 0]
+        if hist:
+            res.append("A escola não registra matrículas de " + " nem de ".join(hist) + " no Censo 2025; os resultados dessa etapa são históricos.")
         res.append("Os dados não dizem o que mudou na escola.")
         L += ["**Ressalvas.** " + " ".join(alertas + res), ""]
     else:

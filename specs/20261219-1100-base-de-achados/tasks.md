@@ -117,3 +117,8 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 
 ## Perguntas-teste das outras redes
 - [x] `perguntas-teste-murici-palmeira-estado.md`: 55 perguntas (Murici, Palmeira, Estado e transversais), com resposta esperada e marcação de armadilhas.
+
+## Revisão por amostra dos blocos de escola (20/12/2026)
+- Varredura automática dos 566 blocos: sem títulos duplicados, sem contradições (+/−), sem valores impossíveis, sem verbos trocados.
+- Leitura manual de ~16 blocos levou a 3 ajustes nos geradores: (1) ressalva "não registra matrículas da etapa no Censo 2025; resultados históricos" quando há Ideb de etapa sem matrícula atual; (2) "Centro de Educação Infantil" agora rotulado como unidade de educação infantil; (3) gramática "Nos anos finais/Do ensino médio" e sinal de menos tipográfico (−) em deltas.
+- Arquivos de escolas regenerados (Maceió, Murici, Palmeira, Seduc Maceió e interior); rankings e séries inalterados. Alerta de salas (Padre Brandão Lima, 78 salas) já presente.

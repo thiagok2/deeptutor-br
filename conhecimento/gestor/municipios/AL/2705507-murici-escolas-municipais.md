@@ -50,7 +50,7 @@ Contexto: Murici, rede municipal, panorama. Escolas com Ideb divulgado em 2025 e
 
 ## Centro de Educacao Infantil Professor Loureiro — Murici/AL (INEP 27053784) — creche, pré-escola
 
-**Identificação.** Escola municipal urbana de Murici. Matrículas: creche 79; pré-escola 54 (total 133). 7 turmas, 11 docentes, 7 salas utilizadas (7 climatizadas). Censo 2025. Matrículas em tempo integral: 133 (100% do total).
+**Identificação.** Unidade municipal de educação infantil urbana de Murici. Matrículas: creche 79; pré-escola 54 (total 133). 7 turmas, 11 docentes, 7 salas utilizadas (7 climatizadas). Censo 2025. Matrículas em tempo integral: 133 (100% do total).
 
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede). Posição na rede: alunos por turma 19,0, 5º maior entre 9 unidades de educação infantil (mediana 19,0); alunos por docente 12,1 (mediana 14,5); 133 matrículas, 7º maior entre 12 unidades infantis (mediana 135); sem Ideb nem Saeb, não há dado de aprendizagem.
 
@@ -62,7 +62,7 @@ Contexto: Murici, rede municipal, panorama. Escolas com Ideb divulgado em 2025 e
 
 ## Centro de Educacao Infantil Professora Maria Salete da Silva Almeida — Murici/AL (INEP 27052680) — creche, pré-escola
 
-**Identificação.** Escola municipal urbana de Murici. Matrículas: creche 71; pré-escola 61 (total 132). 8 turmas, 15 docentes, 8 salas utilizadas (8 climatizadas). Censo 2025. Matrículas em tempo integral: 132 (100% do total).
+**Identificação.** Unidade municipal de educação infantil urbana de Murici. Matrículas: creche 71; pré-escola 61 (total 132). 8 turmas, 15 docentes, 8 salas utilizadas (8 climatizadas). Censo 2025. Matrículas em tempo integral: 132 (100% do total).
 
 **Destaques (relativos à rede municipal de Murici e aos pares).**
 - (+) Turmas pequenas para a educação infantil: 16,5 alunos por turma, entre os 10% mais baixos das unidades (mediana 19,0).
@@ -75,7 +75,7 @@ Contexto: Murici, rede municipal, panorama. Escolas com Ideb divulgado em 2025 e
 
 ## Centro de Educacao Infantil Professora Osineide Cavalcante da Silva — Murici/AL (INEP 27054977) — creche, pré-escola
 
-**Identificação.** Escola municipal urbana de Murici. Matrículas: creche 82; pré-escola 67 (total 149). 6 turmas, 9 docentes, 6 salas utilizadas (6 climatizadas). Censo 2025. Matrículas em tempo integral: 149 (100% do total).
+**Identificação.** Unidade municipal de educação infantil urbana de Murici. Matrículas: creche 82; pré-escola 67 (total 149). 6 turmas, 9 docentes, 6 salas utilizadas (6 climatizadas). Censo 2025. Matrículas em tempo integral: 149 (100% do total).
 
 **Destaques (relativos à rede municipal de Murici e aos pares).**
 - (−) Turmas grandes para a educação infantil: 24,8 alunos por turma, entre os 10% mais altos das 12 unidades de educação infantil da rede (mediana 19,0).
@@ -88,7 +88,7 @@ Contexto: Murici, rede municipal, panorama. Escolas com Ideb divulgado em 2025 e
 
 ## Centro de Educacao Infantil Terezinha Maciel Marques Luz — Murici/AL (INEP 27055027) — creche, pré-escola
 
-**Identificação.** Escola municipal urbana de Murici. Matrículas: creche 103; pré-escola 34 (total 137). 7 turmas, 10 docentes, 6 salas utilizadas (6 climatizadas). Censo 2025. Matrículas em tempo integral: 137 (100% do total).
+**Identificação.** Unidade municipal de educação infantil urbana de Murici. Matrículas: creche 103; pré-escola 34 (total 137). 7 turmas, 10 docentes, 6 salas utilizadas (6 climatizadas). Censo 2025. Matrículas em tempo integral: 137 (100% do total).
 
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede). Posição na rede: alunos por turma 19,6, 3º maior entre 9 unidades de educação infantil (mediana 19,0); alunos por docente 13,7 (mediana 14,5); 137 matrículas, 5º maior entre 12 unidades infantis (mediana 135); sem Ideb nem Saeb, não há dado de aprendizagem.
 
@@ -100,7 +100,7 @@ Contexto: Murici, rede municipal, panorama. Escolas com Ideb divulgado em 2025 e
 
 ## Centro de Educacao Municipal Infantil Odilon Vieira Maciel — Murici/AL (INEP 27055035) — creche, pré-escola
 
-**Identificação.** Escola municipal urbana de Murici. Matrículas: creche 110; pré-escola 27 (total 137). 8 turmas, 9 docentes, 8 salas utilizadas (8 climatizadas). Censo 2025. Matrículas em tempo integral: 137 (100% do total).
+**Identificação.** Unidade municipal de educação infantil urbana de Murici. Matrículas: creche 110; pré-escola 27 (total 137). 8 turmas, 9 docentes, 8 salas utilizadas (8 climatizadas). Censo 2025. Matrículas em tempo integral: 137 (100% do total).
 
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede). Posição na rede: alunos por turma 17,1, 6º maior entre 9 unidades de educação infantil (mediana 19,0); alunos por docente 15,2 (mediana 14,5); 137 matrículas, 5º maior entre 12 unidades infantis (mediana 135); sem Ideb nem Saeb, não há dado de aprendizagem.
 
@@ -207,7 +207,7 @@ Contexto: Murici, rede municipal, panorama. Escolas com Ideb divulgado em 2025 e
 
 **Leitura.** Anos iniciais: entre 2023 e 2025, o Ideb subiu (5,5 → 9,2); aprovação 100,0% → 100,0%; Matemática +76,4 pontos; Português +124,1 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Série instável (Ideb entre 4,6 e 9,2; aprovação entre 100% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Os dados não dizem o que mudou na escola.
+**Ressalvas.** A unidade não registra matrículas de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 25,8 (Brasil abaixo, Alagoas abaixo); alunos por professor 23,1 (Brasil abaixo, Alagoas na faixa); técnicos de apoio (por escola) 6,8 (Brasil acima, Alagoas na faixa); nota de infraestrutura 76,0 (Brasil na faixa, Alagoas acima). Tem: biblioteca, quadra de esportes, rampa, esgoto da rede pública, internet. Não declara: laboratório de informática, parque infantil, banheiro acessível. Atende 52 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -215,7 +215,7 @@ Contexto: Murici, rede municipal, panorama. Escolas com Ideb divulgado em 2025 e
 
 ## Escola Municipal de Educacao Infantil Prof Cicero Calheiros de Mello — Murici/AL (INEP 27214281) — creche, pré-escola
 
-**Identificação.** Escola municipal urbana de Murici. Matrículas: creche 27; pré-escola 139 (total 166). 10 turmas, 10 docentes, 11 salas utilizadas (11 climatizadas). Censo 2025. Matrículas em tempo integral: 166 (100% do total).
+**Identificação.** Unidade municipal de educação infantil urbana de Murici. Matrículas: creche 27; pré-escola 139 (total 166). 10 turmas, 10 docentes, 11 salas utilizadas (11 climatizadas). Censo 2025. Matrículas em tempo integral: 166 (100% do total).
 
 **Destaques (relativos à rede municipal de Murici e aos pares).**
 - (−) 16,6 alunos por docente, entre os 10% mais altos das unidades de educação infantil (mediana 14,5).
@@ -268,7 +268,7 @@ Contexto: Murici, rede municipal, panorama. Escolas com Ideb divulgado em 2025 e
 
 **Leitura.** Anos finais: entre 2023 e 2025, o Ideb subiu (5,4 → 8,2); aprovação 100,0% → 100,0%; Matemática +92,5 pontos; Português +76,1 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Série instável (Ideb entre 3,7 e 8,2; aprovação entre 83% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Os dados não dizem o que mudou na escola.
+**Ressalvas.** A unidade não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 36,5 (Brasil abaixo, Alagoas abaixo); alunos por professor 32,4 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 3,7 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 75,0 (Brasil na faixa, Alagoas na faixa). Tem: biblioteca, quadra de esportes, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: laboratório de informática, parque infantil. Atende 67 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 

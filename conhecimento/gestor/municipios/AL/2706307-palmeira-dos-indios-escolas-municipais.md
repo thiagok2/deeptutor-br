@@ -76,7 +76,7 @@ Contexto: Palmeira dos Índios, rede municipal, panorama. Escolas com Ideb divul
 
 ## Centro de Educacao Infantil Benedito Jose Soares — Palmeira dos Índios/AL (INEP 27050076) — creche, pré-escola
 
-**Identificação.** Escola municipal rural de Palmeira dos Índios. Matrículas: creche 119; pré-escola 76 (total 195). 9 turmas, 9 docentes, 10 salas utilizadas (8 climatizadas). Censo 2025. Matrículas em tempo integral: 195 (100% do total).
+**Identificação.** Unidade municipal de educação infantil rural de Palmeira dos Índios. Matrículas: creche 119; pré-escola 76 (total 195). 9 turmas, 9 docentes, 10 salas utilizadas (8 climatizadas). Censo 2025. Matrículas em tempo integral: 195 (100% do total).
 
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede). Posição na rede: alunos por turma 21,7, 5º maior entre 12 unidades de educação infantil (mediana 19,5); alunos por docente 21,7 (mediana 19,4); 195 matrículas, 5º maior entre 12 unidades infantis (mediana 163); sem Ideb nem Saeb, não há dado de aprendizagem.
 
@@ -88,7 +88,7 @@ Contexto: Palmeira dos Índios, rede municipal, panorama. Escolas com Ideb divul
 
 ## Centro de Educacao Infantil Felisbela Gomes Leite — Palmeira dos Índios/AL (INEP 27056686) — creche, pré-escola
 
-**Identificação.** Escola municipal rural de Palmeira dos Índios. Matrículas: creche 62; pré-escola 68 (total 130). 8 turmas, 8 docentes, 8 salas utilizadas (0 climatizadas). Censo 2025. Matrículas em tempo integral: 130 (100% do total).
+**Identificação.** Unidade municipal de educação infantil rural de Palmeira dos Índios. Matrículas: creche 62; pré-escola 68 (total 130). 8 turmas, 8 docentes, 8 salas utilizadas (0 climatizadas). Censo 2025. Matrículas em tempo integral: 130 (100% do total).
 
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede). Posição na rede: alunos por turma 16,2, 10º maior entre 12 unidades de educação infantil (mediana 19,5); alunos por docente 16,2 (mediana 19,4); 130 matrículas, 10º maior entre 12 unidades infantis (mediana 163); sem Ideb nem Saeb, não há dado de aprendizagem.
 
@@ -100,7 +100,7 @@ Contexto: Palmeira dos Índios, rede municipal, panorama. Escolas com Ideb divul
 
 ## Centro de Educacao Infantil Irene Cavalcante Farias — Palmeira dos Índios/AL (INEP 27053822) — creche, pré-escola
 
-**Identificação.** Escola municipal rural de Palmeira dos Índios. Matrículas: creche 69; pré-escola 70 (total 139). 5 turmas, 5 docentes, 5 salas utilizadas (5 climatizadas). Censo 2025. Matrículas em tempo integral: 139 (100% do total).
+**Identificação.** Unidade municipal de educação infantil rural de Palmeira dos Índios. Matrículas: creche 69; pré-escola 70 (total 139). 5 turmas, 5 docentes, 5 salas utilizadas (5 climatizadas). Censo 2025. Matrículas em tempo integral: 139 (100% do total).
 
 **Destaques (relativos à rede municipal de Palmeira dos Índios e aos pares).**
 - (−) Turmas grandes para a educação infantil: 27,8 alunos por turma, entre os 10% mais altos das 12 unidades de educação infantil da rede (mediana 19,5).
@@ -114,7 +114,7 @@ Contexto: Palmeira dos Índios, rede municipal, panorama. Escolas com Ideb divul
 
 ## Centro de Educacao Infantil Marcella Sonnemans — Palmeira dos Índios/AL (INEP 27013936) — creche, pré-escola
 
-**Identificação.** Escola municipal urbana de Palmeira dos Índios, bairro Centro. Matrículas: creche 73; pré-escola 57 (total 130). 10 turmas, 11 docentes, 11 salas utilizadas (0 climatizadas). Censo 2025. Matrículas em tempo integral: 130 (100% do total).
+**Identificação.** Unidade municipal de educação infantil urbana de Palmeira dos Índios, bairro Centro. Matrículas: creche 73; pré-escola 57 (total 130). 10 turmas, 11 docentes, 11 salas utilizadas (0 climatizadas). Censo 2025. Matrículas em tempo integral: 130 (100% do total).
 
 **Destaques (relativos à rede municipal de Palmeira dos Índios e aos pares).**
 - (+) Turmas pequenas para a educação infantil: 13,0 alunos por turma, entre os 10% mais baixos das unidades (mediana 19,5).
@@ -131,7 +131,7 @@ Contexto: Palmeira dos Índios, rede municipal, panorama. Escolas com Ideb divul
 
 **Leitura.** Anos iniciais: entre 2017 e 2019, o Ideb caiu (5,7 → 4,2); aprovação 96,3% → 100,0%; Matemática −45,4 pontos; Português −49,2 pontos.
 
-**Ressalvas.** Os dados não dizem o que mudou na escola.
+**Ressalvas.** A unidade não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Sem grupo de comparação (cálculo próprio sobre o Censo): alunos por turma 13,0; alunos por docente 11,8. Tem: parque infantil, rampa, esgoto da rede pública, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, banheiro acessível. Atende 9 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -139,7 +139,7 @@ Contexto: Palmeira dos Índios, rede municipal, panorama. Escolas com Ideb divul
 
 ## Centro de Educacao Infantil Profª Mary Sampaio Caparica — Palmeira dos Índios/AL (INEP 27014517) — creche, pré-escola
 
-**Identificação.** Escola municipal rural de Palmeira dos Índios. Matrículas: creche 94; pré-escola 58 (total 152). 10 turmas, 10 docentes, 10 salas utilizadas (0 climatizadas). Censo 2025. Matrículas em tempo integral: 45 (30% do total).
+**Identificação.** Unidade municipal de educação infantil rural de Palmeira dos Índios. Matrículas: creche 94; pré-escola 58 (total 152). 10 turmas, 10 docentes, 10 salas utilizadas (0 climatizadas). Censo 2025. Matrículas em tempo integral: 45 (30% do total).
 
 **Destaques (relativos à rede municipal de Palmeira dos Índios e aos pares).**
 - (+) Turmas pequenas para a educação infantil: 15,2 alunos por turma, entre os 10% mais baixos das unidades (mediana 19,5).
@@ -170,7 +170,7 @@ Contexto: Palmeira dos Índios, rede municipal, panorama. Escolas com Ideb divul
 
 **Leitura.** Anos iniciais: entre 2021 e 2023, o Ideb ficou estável (5,2 → 5,5); aprovação 100,0% → 100,0%; Matemática +1,9 pontos; Português +18,8 pontos. Série instável (Ideb entre 3,7 e 5,5; aprovação entre 78% e 100%): não ler a variação entre duas edições como tendência. Anos finais: entre 2021 e 2023, o Ideb caiu (4,9 → 4,6); aprovação 100,0% → 100,0%; Matemática −13,1 pontos; Português −4,4 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Em relação ao pico de 2019 (5,7), o Ideb de 2023 está 1,1 pontos abaixo. Série instável (Ideb entre 4,0 e 5,7; aprovação entre 84% e 100%): não ler a variação entre duas edições como tendência.
 
-**Ressalvas.** Os dados não dizem o que mudou na escola.
+**Ressalvas.** A unidade não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Sem grupo de comparação (cálculo próprio sobre o Censo): alunos por turma 15,2; alunos por docente 15,2. Tem: parque infantil, rampa, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, banheiro acessível, esgoto da rede pública. Atende 1 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -178,7 +178,7 @@ Contexto: Palmeira dos Índios, rede municipal, panorama. Escolas com Ideb divul
 
 ## Centro de Educacao Infantil Professor Manuel Azarias de Oliveira — Palmeira dos Índios/AL (INEP 27055230) — creche, pré-escola
 
-**Identificação.** Escola municipal rural de Palmeira dos Índios, bairro Area Rural. Matrículas: creche 78; pré-escola 71 (total 149). 8 turmas, 8 docentes, 9 salas utilizadas (6 climatizadas). Censo 2025. Matrículas em tempo integral: 149 (100% do total).
+**Identificação.** Unidade municipal de educação infantil rural de Palmeira dos Índios, bairro Area Rural. Matrículas: creche 78; pré-escola 71 (total 149). 8 turmas, 8 docentes, 9 salas utilizadas (6 climatizadas). Censo 2025. Matrículas em tempo integral: 149 (100% do total).
 
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede). Posição na rede: alunos por turma 18,6, 7º maior entre 12 unidades de educação infantil (mediana 19,5); alunos por docente 18,6 (mediana 19,4); 149 matrículas, 8º maior entre 12 unidades infantis (mediana 163); sem Ideb nem Saeb, não há dado de aprendizagem.
 
@@ -190,7 +190,7 @@ Contexto: Palmeira dos Índios, rede municipal, panorama. Escolas com Ideb divul
 
 ## Centro de Educacao Infantil Professora Jane Sampaio Calado Monteiro — Palmeira dos Índios/AL (INEP 27050130) — creche, pré-escola
 
-**Identificação.** Escola municipal urbana de Palmeira dos Índios, bairro Palmeira de Fora. Matrículas: creche 106; pré-escola 134 (total 240). 11 turmas, 11 docentes, 11 salas utilizadas (0 climatizadas). Censo 2025. Matrículas em tempo integral: 240 (100% do total).
+**Identificação.** Unidade municipal de educação infantil urbana de Palmeira dos Índios, bairro Palmeira de Fora. Matrículas: creche 106; pré-escola 134 (total 240). 11 turmas, 11 docentes, 11 salas utilizadas (0 climatizadas). Censo 2025. Matrículas em tempo integral: 240 (100% do total).
 
 **Destaques (relativos à rede municipal de Palmeira dos Índios e aos pares).**
 - (−) 21,8 alunos por docente, entre os 10% mais altos das unidades de educação infantil (mediana 19,4).
@@ -204,7 +204,7 @@ Contexto: Palmeira dos Índios, rede municipal, panorama. Escolas com Ideb divul
 
 ## Centro de Educacao Infantil Professora Maria das Gracas Barros — Palmeira dos Índios/AL (INEP 27056678) — creche, pré-escola
 
-**Identificação.** Escola municipal urbana de Palmeira dos Índios, bairro Centro. Matrículas: creche 138; pré-escola 97 (total 235). 10 turmas, 10 docentes, 10 salas utilizadas (10 climatizadas). Censo 2025. Matrículas em tempo integral: 235 (100% do total).
+**Identificação.** Unidade municipal de educação infantil urbana de Palmeira dos Índios, bairro Centro. Matrículas: creche 138; pré-escola 97 (total 235). 10 turmas, 10 docentes, 10 salas utilizadas (10 climatizadas). Censo 2025. Matrículas em tempo integral: 235 (100% do total).
 
 **Destaques (relativos à rede municipal de Palmeira dos Índios e aos pares).**
 - (−) Turmas grandes para a educação infantil: 23,5 alunos por turma, entre os 10% mais altos das 12 unidades de educação infantil da rede (mediana 19,5).
@@ -219,7 +219,7 @@ Contexto: Palmeira dos Índios, rede municipal, panorama. Escolas com Ideb divul
 
 ## Centro de Educacao Infantil Santa Terezinha — Palmeira dos Índios/AL (INEP 27014665) — creche, pré-escola
 
-**Identificação.** Escola municipal rural de Palmeira dos Índios. Matrículas: creche 41; pré-escola 41 (total 82). 5 turmas, 5 docentes, 5 salas utilizadas (1 climatizadas). Censo 2025. Matrículas em tempo integral: 82 (100% do total).
+**Identificação.** Unidade municipal de educação infantil rural de Palmeira dos Índios. Matrículas: creche 41; pré-escola 41 (total 82). 5 turmas, 5 docentes, 5 salas utilizadas (1 climatizadas). Censo 2025. Matrículas em tempo integral: 82 (100% do total).
 
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede). Posição na rede: alunos por turma 16,4, 9º maior entre 12 unidades de educação infantil (mediana 19,5); alunos por docente 16,4 (mediana 19,4); 82 matrículas, 12º maior entre 12 unidades infantis (mediana 163); sem Ideb nem Saeb, não há dado de aprendizagem.
 
@@ -245,7 +245,7 @@ Contexto: Palmeira dos Índios, rede municipal, panorama. Escolas com Ideb divul
 
 **Leitura.** Anos iniciais: entre 2017 e 2019, o Ideb subiu (4,8 → 5,7); aprovação 97,5% → 100,0%; Matemática +25,9 pontos; Português +15,2 pontos. Anos finais: entre 2017 e 2019, o Ideb subiu (3,9 → 4,2); aprovação 93,0% → 96,0%; Matemática +16,9 pontos; Português −3,1 pontos.
 
-**Ressalvas.** Os dados não dizem o que mudou na escola.
+**Ressalvas.** A unidade não registra matrículas de anos iniciais nem de anos finais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Sem grupo de comparação (cálculo próprio sobre o Censo): alunos por turma 16,4; alunos por docente 16,4. Tem: rampa, banheiro acessível, internet. Não declara: biblioteca, quadra de esportes, laboratório de informática, parque infantil, esgoto da rede pública. Atende 3 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
@@ -465,7 +465,7 @@ Contexto: Palmeira dos Índios, rede municipal, panorama. Escolas com Ideb divul
 
 **Destaques (relativos à rede municipal de Palmeira dos Índios e aos pares).**
 - (−) Ideb dos anos iniciais de 5,0: 20º entre as 22 escolas municipais com Ideb nessa etapa em 2025, entre os 10% mais baixos (mediana da rede 5,7).
-- (−) Uma das maiores quedas da rede nos anos iniciais entre 2023 e 2025: Ideb -0,6 (1ª maior queda entre 20 escolas).
+- (−) Uma das maiores quedas da rede nos anos iniciais entre 2023 e 2025: Ideb −0,6 (1ª maior queda entre 20 escolas).
 
 **Resultado — anos iniciais.**
 
@@ -528,7 +528,7 @@ Contexto: Palmeira dos Índios, rede municipal, panorama. Escolas com Ideb divul
 
 **Leitura.** Anos iniciais: entre 2021 e 2023, o Ideb subiu (5,6 → 6,4); aprovação 100,0% → 100,0%; Matemática +22,7 pontos; Português +22,6 pontos. A variação vem do Saeb, não do fluxo: a aprovação quase não mudou. Anos finais: entre 2023 e 2025, o Ideb ficou estável (5,2 → 5,2); aprovação 100,0% → 99,0%; Matemática +1,6 pontos; Português −1,1 pontos. Em relação ao ponto mais baixo (2017, 3,9), o Ideb de 2025 está 1,3 pontos acima.
 
-**Ressalvas.** Os dados não dizem o que mudou na escola.
+**Ressalvas.** A unidade não registra matrículas de anos iniciais no Censo 2025; os resultados dessa etapa são históricos. Os dados não dizem o que mudou na escola.
 
 **Estrutura e pessoal.** Comparação com pares (mesma rede, etapa e porte; "abaixo" é pior: turmas maiores, menos técnicos ou menor nota): alunos por turma 31,1 (Brasil na faixa, Alagoas na faixa); alunos por professor 28,3 (Brasil abaixo, Alagoas abaixo); técnicos de apoio (por escola) 4,3 (Brasil na faixa, Alagoas abaixo); nota de infraestrutura 100,0 (Brasil acima, Alagoas acima). Tem: quadra de esportes, laboratório de informática, rampa, banheiro acessível, esgoto da rede pública, internet. Não declara: biblioteca, parque infantil. Atende 55 alunos de educação especial; tem sala de atendimento especial; oferece atendimento educacional especializado.
 
