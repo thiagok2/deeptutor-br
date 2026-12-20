@@ -38,7 +38,7 @@ Contexto: Murici, rede municipal, panorama. Escolas com Ideb divulgado em 2025 e
 
 ## Centro de Atendimento Educacional Especializado — Murici/AL (INEP 27053792)
 
-**Identificação.** Escola municipal urbana de Murici. Matrículas: 0. — turmas, — docentes, 2 salas utilizadas (1 climatizadas). Censo 2025.
+**Identificação.** Escola municipal urbana de Murici. **Sem matrículas registradas no Censo 2025** (provável unidade inativa, de apoio ou sem preenchimento; confirmar com a Secretaria antes de tratar como escola em funcionamento). — turmas, — docentes, 2 salas utilizadas (1 climatizadas). Censo 2025.
 
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede). Posição na rede: 0 matrículas, 10º maior entre 12 unidades infantis (mediana 135); sem Ideb nem Saeb, não há dado de aprendizagem.
 
@@ -518,7 +518,7 @@ Contexto: Murici, rede municipal, panorama. Escolas com Ideb divulgado em 2025 e
 
 ## Grupo Escolar Municipal de Ens Fund Coronel Pedro Cansancao — Murici/AL (INEP 27030717)
 
-**Identificação.** Escola municipal rural de Murici. Matrículas: 0. — turmas, — docentes, — salas utilizadas (— climatizadas). Censo 2025.
+**Identificação.** Escola municipal rural de Murici. **Sem matrículas registradas no Censo 2025** (provável unidade inativa, de apoio ou sem preenchimento; confirmar com a Secretaria antes de tratar como escola em funcionamento). — turmas, — docentes, — salas utilizadas (— climatizadas). Censo 2025.
 
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede). Posição na rede: 0 matrículas, 10º maior entre 12 unidades infantis (mediana 135); sem Ideb nem Saeb, não há dado de aprendizagem.
 
@@ -542,7 +542,7 @@ Contexto: Murici, rede municipal, panorama. Escolas com Ideb divulgado em 2025 e
 
 ## Servico de Convivencia e Fortalecimento de Vinculos Para Criancas e Adolescentes — Murici/AL (INEP 27048837)
 
-**Identificação.** Escola municipal urbana de Murici. Matrículas: 0. — turmas, — docentes, 5 salas utilizadas (2 climatizadas). Censo 2025.
+**Identificação.** Escola municipal urbana de Murici. **Sem matrículas registradas no Censo 2025** (provável unidade inativa, de apoio ou sem preenchimento; confirmar com a Secretaria antes de tratar como escola em funcionamento). — turmas, — docentes, 5 salas utilizadas (2 climatizadas). Censo 2025.
 
 **Destaques.** Sem destaque extremo em 2025 (nem entre os 10% mais altos nem entre os 10% mais baixos da rede). Posição na rede: 0 matrículas, 10º maior entre 12 unidades infantis (mediana 135); sem Ideb nem Saeb, não há dado de aprendizagem.
 
