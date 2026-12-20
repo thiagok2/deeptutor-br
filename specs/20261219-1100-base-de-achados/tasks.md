@@ -73,3 +73,9 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 
 ## 20/12 — Novo escopo (decisão do usuário)
 - Trabalho similar ao de Maceió em **Murici** (2705507), **Palmeira dos Índios** (2706307) e para o **Estado de Alagoas**, este com foco nas atribuições da Secretaria de Estado da Educação (Seduc). Revoga em parte a decisão de foco só em Maceió: agora são quatro frentes.
+
+## 20/12 — Palmeira dos Índios (2706307): arquivos gerados
+- Novo `scripts/gerar_municipio.py IBGE "Nome" PREFIXO [SINTESE.md]`: confere código/nome no banco e reaproveita os scripts de Maceió (escolas, rankings, série). A síntese é escrita à mão em `sinteses/<município>.md`.
+- Gerados em `conhecimento/gestor/municipios/AL/`: `2706307-palmeira-dos-indios-escolas-municipais.md` (37 blocos), `-rede-rankings.md`, `-serie-historica-e-sintese.md`, `-metas-pme.md` (placar: A1, P6, N3, S10). Placar corrigido substitui a rodada 28 (dados de Rio Largo).
+- Correção no gerador: listas de "maiores quedas" mostram só quedas reais; singular/plural. Arquivos de Maceió não mudaram com isso.
+- Para conferir com a Secretaria: queda do tempo integral nos anos iniciais em 2024 (32,8% → 4,5%), queda de 23% nas matrículas municipais, Ideb 8,3 da Escola Vera Lucia Gama Moura (Saeb +24,5 em matemática de 2023 para 2025).

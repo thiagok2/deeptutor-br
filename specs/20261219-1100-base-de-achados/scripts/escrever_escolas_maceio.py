@@ -498,7 +498,9 @@ def lista(et, ordem_desc, k=5):
 
 
 def listad(et, desc, k=5):
-    ks = sorted(D[et], key=lambda c: D[et][c], reverse=desc)[:k]
+    ks = [c for c in sorted(D[et], key=lambda c: D[et][c], reverse=desc) if (D[et][c] >= 0.05 if desc else D[et][c] <= -0.05)][:k]
+    if not ks:
+        return "nenhuma escola" + (" subiu" if desc else " caiu") + " 0,1 ou mais"
     return "; ".join(f"{NOME[c]} (INEP {c}) {'+' if D[et][c]>=0 else '−'}{n1(abs(D[et][c]))}" for c in ks)
 
 
@@ -526,7 +528,7 @@ for et, rot in ETR.items():
             f"- Escolas abaixo dos pares em todos os grupos: {len(pb)} de {n}" + (": " + "; ".join(f"{NOME[c]} (INEP {c})" for c in pb[:12]) + ("; e outras." if len(pb) > 12 else ".") if pb else ".")]
 semacess = [c for c in NOME if ESPEC[c] > 0 and ESC[c]["tem_rampa"] != "t" and ESC[c]["tem_banheiro_acessivel"] != "t"]
 top_sem = sorted(semacess, key=lambda c: -ESPEC[c])[:5]
-pan += ["", f"**Inclusão e acessibilidade.** {len(semacess)} escolas atendem educação especial e declaram não ter rampa nem banheiro acessível, somando {sum(ESPEC[c] for c in semacess)} matrículas de educação especial. Maiores casos: " + "; ".join(f"{NOME[c]} (INEP {c}) {ESPEC[c]}" for c in top_sem) + ".",
+pan += ["", f"**Inclusão e acessibilidade.** {len(semacess)} {'escola atende' if len(semacess)==1 else 'escolas atendem'} educação especial e {'declara' if len(semacess)==1 else 'declaram'} não ter rampa nem banheiro acessível, somando {sum(ESPEC[c] for c in semacess)} matrículas de educação especial. Maiores casos: " + "; ".join(f"{NOME[c]} (INEP {c}) {ESPEC[c]}" for c in top_sem) + ".",
         "", f"**Turmas.** Alunos por turma: mediana {n1(statistics.median(APT.values()))}; as cinco maiores: " + "; ".join(f"{NOME[c]} (INEP {c}) {n1(APT[c])}" for c in sorted(APT, key=lambda c: -APT[c])[:5]) + ".",
         "", f"**Infraestrutura.** Nota mediana {n1(statistics.median(INF.values()))}; as cinco menores: " + "; ".join(f"{NOME[c]} (INEP {c}) {n1(INF[c])}" for c in sorted(INF, key=lambda c: INF[c])[:5]) + ".", ""]
 cab = cab + "\n".join(pan) + "\n\n"
@@ -573,7 +575,7 @@ def tabela_var(et, rot):
         s_ = serie(c, et)
         out.append(f"| {NOME[c]} ({c}) | {nb(c)} | {n1(f(s_[2023]['ideb']))} | {n1(f(s_[2025]['ideb']))} | {('+' if D[et][c] >= 0 else '−') + n1(abs(D[et][c]))} |")
     subiu = sum(1 for v in D[et].values() if v > 0.04); caiu = sum(1 for v in D[et].values() if v < -0.04)
-    out += ["", f"Resumo: {subiu} escolas subiram, {caiu} caíram e {len(ks) - subiu - caiu} ficaram estáveis (±0,0).", ""]
+    out += ["", f"Resumo: {subiu} {'escola subiu' if subiu==1 else 'escolas subiram'}, {caiu} {'caiu' if caiu==1 else 'caíram'} e {len(ks) - subiu - caiu} {'ficou estável' if len(ks)-subiu-caiu==1 else 'ficaram estáveis'} (±0,0).", ""]
     return out
 
 
