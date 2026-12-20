@@ -100,3 +100,8 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 - [x] `scripts/agregados_rede.py` (mun IBGE Nome | estado AL): médias/medianas por etapa, quartis do Ideb 2025 com perfil de cada quarto, correlações (Spearman), quem mais subiu/caiu, bairro (município; no Estado, município e bairros de Maceió), zona urbana/rural, e seção "Por setor" via `--setores setores.csv` (codigo_inep,setor).
 - [x] Saídas: `*-agregados-quartis-bairros.md` (Maceió, Murici, Palmeira), `estados/AL-seduc-agregados-quartis-municipios.md`; CSVs por escola em `dados/`.
 - Limites: Murici só 3 escolas com Ideb e bairro em 3 de 29; Maceió anos finais só 17 escolas.
+
+## Desvios do INSE, pós-pandemia, projeção e metodologia
+- [x] `scripts/analises_rede.py`: por rede (Maceió, Murici, Palmeira, Estado) gera `*-desvios-recuperacao-projecao.md` com (1) Ideb vs esperado para o INSE (reta nacional), (2) painel 2019→2025 e escolas que recuperaram ou não, (3) projeção linear contra referências do PNE 2014 e metas Inep de alfabetização.
+- [x] `estados/AL-metodologia-fontes-e-limites.md`: fontes, definições, rupturas/anomalias, limites e pendências.
+- Achado: em AL a correlação INSE×Ideb 2025 é ~0 (BR ~0,45); em Murici o painel 2019→2025 tem salto incompatível (possível ruptura).
