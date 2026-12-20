@@ -105,3 +105,7 @@ Marcar como feito só depois de rodar. Nada vai a produção sem sua confirmaç�
 - [x] `scripts/analises_rede.py`: por rede (Maceió, Murici, Palmeira, Estado) gera `*-desvios-recuperacao-projecao.md` com (1) Ideb vs esperado para o INSE (reta nacional), (2) painel 2019→2025 e escolas que recuperaram ou não, (3) projeção linear contra referências do PNE 2014 e metas Inep de alfabetização.
 - [x] `estados/AL-metodologia-fontes-e-limites.md`: fontes, definições, rupturas/anomalias, limites e pendências.
 - Achado: em AL a correlação INSE×Ideb 2025 é ~0 (BR ~0,45); em Murici o painel 2019→2025 tem salto incompatível (possível ruptura).
+
+## Coortes, persistência, fluxo × aprendizagem, equidade e demanda × oferta
+- [x] `scripts/analises_rede2.py` (mun | estado): gera `*-coortes-equidade-demanda.md` para Maceió, Murici, Palmeira e Estado.
+- Limites: sem população por bairro (só município), então demanda por bairro = só ocupação das salas; cor/raça com % de não declarado; coorte é da rede, não de turma nominal; Murici com poucas escolas e possível ruptura de série.
