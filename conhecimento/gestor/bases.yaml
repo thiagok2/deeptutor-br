@@ -1,0 +1,24 @@
+# Manifesto das bases de conhecimento do gestor (20/12/2026, rascunho).
+# A organização por pasta é do repositório. Na publicação para o DeepTutor a base é plana:
+# o script de publicação copia os arquivos de cada base com o nome já único (código IBGE ou prefixo AL- no nome).
+# Cada parceiro recebe a sua base mais "comum". Arquivos gerados na raiz de conhecimento/ (dicionario.md e catalogo.md)
+# também entram em "comum" na publicação.
+bases:
+  comum:
+    pasta: comum
+    extras: [../dicionario.md, ../catalogo.md]
+  maceio:
+    pasta: maceio
+  murici:
+    pasta: murici
+  palmeira:
+    pasta: palmeira
+  alagoas:
+    pasta: alagoas
+    # o parceiro geral compara redes: leva também a síntese integrada de cada município
+    extras: [../maceio/2704302-maceio-sintese-integrada.md, ../murici/2705507-murici-sintese-integrada.md, ../palmeira/2706307-palmeira-dos-indios-sintese-integrada.md]
+parceiros:
+  maceio:   {bases: [comum, maceio],   escopo_banco: {municipios: [2704302]}}
+  murici:   {bases: [comum, murici],   escopo_banco: {municipios: [2705507]}}
+  palmeira: {bases: [comum, palmeira], escopo_banco: {municipios: [2706307]}}
+  alagoas:  {bases: [comum, alagoas],  escopo_banco: {uf: 27, municipios: todos}}

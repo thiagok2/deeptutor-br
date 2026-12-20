@@ -5,7 +5,7 @@ Uso: ponto de partida para quem precisa entender a rede municipal de Palmeira do
 ## Como usar esta síntese
 
 - Cada ponto traz número e o arquivo onde está o detalhe. **Antes de citar, conferir no arquivo indicado.**
-- Os dados mostram o que aconteceu, não por quê. Limites e anomalias: `estados/AL-metodologia-fontes-e-limites.md`.
+- Os dados mostram o que aconteceu, não por quê. Limites e anomalias: `AL-metodologia-fontes-e-limites.md`.
 - Fontes: Inep (Ideb, Saeb, Censo Escolar), Censo Demográfico 2022, Observatório.
 
 ## Os dez achados principais

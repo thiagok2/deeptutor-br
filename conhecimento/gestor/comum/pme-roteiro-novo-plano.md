@@ -1,6 +1,6 @@
 # Roteiro para elaborar o novo Plano Municipal de Educação (PME 2026–2036)
 
-Contexto: gestor municipal elaborando o novo PME, alinhado ao PNE 2026–2036 (Lei 15.388/2026). Este roteiro separa o que a lei manda do que é boa prática observada em outros planos. Para as metas e números, ver `brasil/pme-repertorio-de-metas.md` e, para Maceió, `municipios/AL/2704302-maceio-metas-pme.md`.
+Contexto: gestor municipal elaborando o novo PME, alinhado ao PNE 2026–2036 (Lei 15.388/2026). Este roteiro separa o que a lei manda do que é boa prática observada em outros planos. Para as metas e números, ver `pme-repertorio-de-metas.md` e, para Maceió, `2704302-maceio-metas-pme.md`.
 
 ## 1. O que a lei exige e o que não exige
 Contexto: novo PME, exigências do PNE 2026 (Lei 15.388/2026).

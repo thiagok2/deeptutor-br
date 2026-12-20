@@ -6,7 +6,7 @@ Uso: ponto de partida para quem precisa entender a rede municipal de Maceió num
 
 - Cada ponto traz número e o arquivo onde está o detalhe. **Antes de citar, conferir no arquivo indicado.**
 - Os dados mostram o que aconteceu, não por quê. Onde há hipótese, ela está marcada como hipótese.
-- Fontes: Inep (Ideb, Saeb, Censo Escolar), Censo Demográfico 2022, Observatório. Limites e anomalias: arquivo de metodologia (`estados/AL-metodologia-fontes-e-limites.md`).
+- Fontes: Inep (Ideb, Saeb, Censo Escolar), Censo Demográfico 2022, Observatório. Limites e anomalias: arquivo de metodologia (`AL-metodologia-fontes-e-limites.md`).
 
 ## Os dez achados principais
 

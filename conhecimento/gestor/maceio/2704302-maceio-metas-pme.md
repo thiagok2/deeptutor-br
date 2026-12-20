@@ -96,7 +96,7 @@ Contexto: Maceió, novo PME, ponto de partida por meta do PNE 2026. O PNE 2026 d
 | Internet: 50%, 75% e 100% | Escola com internet: 97%. "Para alunos" e "para aprendizagem": não consultado | |
 | Financiamento: 7,5% do PIB no 7º ano e 10% ao fim; CAQ | MDE 25,17% (2024) | Meta nacional |
 
-Como escrever as metas do novo plano (a partir do que funcionou e do que falhou em outros planos, ver `brasil/pme-repertorio-de-metas.md`):
+Como escrever as metas do novo plano (a partir do que funcionou e do que falhou em outros planos, ver `pme-repertorio-de-metas.md`):
 1. Cada meta com texto, indicador oficial, fonte, valor-base com ano, alvo, prazo, responsável e periodicidade de monitoramento.
 2. Separar o que o município controla (matrículas, tempo integral, formação) do que depende de várias redes (Ideb, alfabetização).
 3. Dizer de antemão o que o município não consegue medir e qual dado faltaria: demanda manifesta de creche, tipo de contratação, renda por quintil, resultados por cor.

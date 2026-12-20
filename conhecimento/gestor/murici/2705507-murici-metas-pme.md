@@ -77,7 +77,7 @@ Contexto: Murici, novo PME, ponto de partida por meta do PNE 2026. O PNE 2026 d�
 | Infraestrutura mínima em todas as escolas até o 3º ano | 4 escolas sem rampa nem banheiro acessível com alunos de educação especial; nota mediana de infraestrutura 32 | Faltam critérios oficiais para "mínima" |
 | Financiamento: 7,5% do PIB no 7º ano e 10% ao fim | Aplicação em manutenção e desenvolvimento do ensino: 27,84% (2024) | Meta nacional |
 
-Como escrever as metas do novo plano (ver `brasil/pme-repertorio-de-metas.md` e `brasil/pme-roteiro-novo-plano.md`):
+Como escrever as metas do novo plano (ver `pme-repertorio-de-metas.md` e `pme-roteiro-novo-plano.md`):
 1. Dar a cada meta valor-base, ano-base, alvo local, prazo e responsável.
 2. **Só fixar alvo a partir dos valores de 2023 a 2025 depois de confirmá-los**, dada a magnitude das mudanças.
 3. Separar metas que o município controla (matrículas, tempo integral, formação) das de resultado (Ideb, alfabetização).

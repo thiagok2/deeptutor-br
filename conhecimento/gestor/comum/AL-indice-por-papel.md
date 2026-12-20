@@ -9,7 +9,7 @@ Uso: dizer ao agente (e a quem consulta) qual arquivo responde a qual pergunta, 
 3. **Murici:** resultados de 2025 (Ideb, alfabetização, distorção, educação profissional, despesa) estão em confirmação. Não usar como exemplo de sucesso.
 4. **Escolas pequenas oscilam.** Ressalvar variações de uma escola isolada.
 5. **Comparar com pares, não com ranking absoluto.** Usar quartis da rede, pares de mesmo INSE e referências do PNE com rótulo de referência.
-6. **Limites e anomalias** estão em `estados/AL-metodologia-fontes-e-limites.md`.
+6. **Limites e anomalias** estão em `AL-metodologia-fontes-e-limites.md`.
 
 ## Mapa dos arquivos
 
@@ -17,16 +17,16 @@ Para cada rede (Maceió, Murici, Palmeira, Estado), os arquivos são os mesmos:
 
 | Tipo de arquivo | Maceió | Murici | Palmeira dos Índios | Estado (Seduc) |
 |---|---|---|---|---|
-| **Síntese integrada** (comece por aqui) | `municipios/AL/2704302-maceio-sintese-integrada.md` | `municipios/AL/2705507-murici-sintese-integrada.md` | `municipios/AL/2706307-palmeira-dos-indios-sintese-integrada.md` | `estados/AL-seduc-sintese-integrada.md` |
-| Escolas uma a uma | `…-maceio-escolas-municipais.md` | `…-murici-escolas-municipais.md` | `…-palmeira-dos-indios-escolas-municipais.md` | `estados/AL-seduc-escolas-maceio.md`, `estados/AL-seduc-escolas-interior.md` |
-| Rankings da rede | `…-maceio-rede-rankings.md` | `…-murici-rede-rankings.md` | `…-palmeira-dos-indios-rede-rankings.md` | `estados/AL-seduc-rede-estadual-rankings.md` |
-| Série histórica e síntese | `…-maceio-serie-historica-e-sintese.md` | `…-murici-serie-historica-e-sintese.md` | `…-palmeira-dos-indios-serie-historica-e-sintese.md` | `estados/AL-seduc-serie-historica-e-sintese.md` |
-| Metas do plano (PME ou PEE) | `…-maceio-metas-pme.md` | `…-murici-metas-pme.md` | `…-palmeira-dos-indios-metas-pme.md` | `estados/AL-seduc-metas-pee.md` |
-| Agregações, quartis, bairros | `…-maceio-agregados-quartis-bairros.md` | `…-murici-agregados-quartis-bairros.md` | `…-palmeira-dos-indios-agregados-quartis-bairros.md` | `estados/AL-seduc-agregados-quartis-municipios.md` |
-| Desvios do INSE, pós-pandemia, projeção | `…-maceio-desvios-recuperacao-projecao.md` | `…-murici-desvios-recuperacao-projecao.md` | `…-palmeira-dos-indios-desvios-recuperacao-projecao.md` | `estados/AL-seduc-desvios-recuperacao-projecao.md` |
-| Coortes, equidade, demanda × oferta | `…-maceio-coortes-equidade-demanda.md` | `…-murici-coortes-equidade-demanda.md` | `…-palmeira-dos-indios-coortes-equidade-demanda.md` | `estados/AL-seduc-coortes-equidade-demanda.md` |
+| **Síntese integrada** (comece por aqui) | `2704302-maceio-sintese-integrada.md` | `2705507-murici-sintese-integrada.md` | `2706307-palmeira-dos-indios-sintese-integrada.md` | `AL-seduc-sintese-integrada.md` |
+| Escolas uma a uma | `…-maceio-escolas-municipais.md` | `…-murici-escolas-municipais.md` | `…-palmeira-dos-indios-escolas-municipais.md` | `AL-seduc-escolas-maceio.md`, `AL-seduc-escolas-interior.md` |
+| Rankings da rede | `…-maceio-rede-rankings.md` | `…-murici-rede-rankings.md` | `…-palmeira-dos-indios-rede-rankings.md` | `AL-seduc-rede-estadual-rankings.md` |
+| Série histórica e síntese | `…-maceio-serie-historica-e-sintese.md` | `…-murici-serie-historica-e-sintese.md` | `…-palmeira-dos-indios-serie-historica-e-sintese.md` | `AL-seduc-serie-historica-e-sintese.md` |
+| Metas do plano (PME ou PEE) | `…-maceio-metas-pme.md` | `…-murici-metas-pme.md` | `…-palmeira-dos-indios-metas-pme.md` | `AL-seduc-metas-pee.md` |
+| Agregações, quartis, bairros | `…-maceio-agregados-quartis-bairros.md` | `…-murici-agregados-quartis-bairros.md` | `…-palmeira-dos-indios-agregados-quartis-bairros.md` | `AL-seduc-agregados-quartis-municipios.md` |
+| Desvios do INSE, pós-pandemia, projeção | `…-maceio-desvios-recuperacao-projecao.md` | `…-murici-desvios-recuperacao-projecao.md` | `…-palmeira-dos-indios-desvios-recuperacao-projecao.md` | `AL-seduc-desvios-recuperacao-projecao.md` |
+| Coortes, equidade, demanda × oferta | `…-maceio-coortes-equidade-demanda.md` | `…-murici-coortes-equidade-demanda.md` | `…-palmeira-dos-indios-coortes-equidade-demanda.md` | `AL-seduc-coortes-equidade-demanda.md` |
 
-Os arquivos municipais ficam em `municipios/AL/` (o prefixo do nome é o código IBGE: Maceió 2704302, Murici 2705507, Palmeira dos Índios 2706307). Arquivos gerais: `brasil/pme-repertorio-de-metas.md` (como outros PMEs fixam metas), `brasil/pme-roteiro-novo-plano.md` (roteiro para elaborar um novo plano) e `estados/AL-metodologia-fontes-e-limites.md`.
+Os arquivos municipais têm o código IBGE como prefixo do nome (Maceió 2704302, Murici 2705507, Palmeira dos Índios 2706307). Arquivos gerais: `pme-repertorio-de-metas.md` (como outros PMEs fixam metas), `pme-roteiro-novo-plano.md` (roteiro para elaborar um novo plano) e `AL-metodologia-fontes-e-limites.md`.
 
 ## Gestor analisando o passado
 
@@ -48,8 +48,8 @@ Os arquivos municipais ficam em `municipios/AL/` (o prefixo do nome é o código
 
 | Pergunta | Onde |
 |---|---|
-| Como escrever o novo plano, passo a passo? | `brasil/pme-roteiro-novo-plano.md` |
-| Como outras redes fixaram metas, e que metas cabem aqui? | `brasil/pme-repertorio-de-metas.md` e metas do plano |
+| Como escrever o novo plano, passo a passo? | `pme-roteiro-novo-plano.md` |
+| Como outras redes fixaram metas, e que metas cabem aqui? | `pme-repertorio-de-metas.md` e metas do plano |
 | O plano atual foi cumprido? | metas do plano (placar) |
 | Para onde apontam as tendências até 2035/2036? | desvios, recuperação e projeção (seção 3) |
 | Quantas vagas de creche e pré-escola faltam? | coortes, equidade e demanda (seção 5) |
@@ -61,7 +61,7 @@ Os arquivos municipais ficam em `municipios/AL/` (o prefixo do nome é o código
 
 | Pergunta | Onde |
 |---|---|
-| Como cada indicador foi calculado e de onde vem? | `estados/AL-metodologia-fontes-e-limites.md` |
+| Como cada indicador foi calculado e de onde vem? | `AL-metodologia-fontes-e-limites.md` |
 | Há quebras de série ou anomalias? | metodologia (seção 2); síntese integrada de Murici |
 | O INSE explica o Ideb em Alagoas? | desvios, recuperação e projeção (seção 1) |
 | Como reproduzir? | metodologia (seção 5): scripts e CSVs |

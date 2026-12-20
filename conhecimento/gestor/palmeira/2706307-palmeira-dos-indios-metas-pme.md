@@ -74,7 +74,7 @@ Contexto: Palmeira dos Índios, novo PME, ponto de partida por meta do PNE 2026.
 | Infraestrutura mínima em todas as escolas até o 3º ano | 1 escola municipal com alunos de educação especial declara não ter rampa nem banheiro acessível | Faltam critérios oficiais para "mínima" |
 | Financiamento: 7,5% do PIB no 7º ano e 10% ao fim | Aplicação em manutenção e desenvolvimento do ensino: 28,65% (2024) | Meta nacional |
 
-Como escrever as metas do novo plano (ver `brasil/pme-repertorio-de-metas.md` e `brasil/pme-roteiro-novo-plano.md`):
+Como escrever as metas do novo plano (ver `pme-repertorio-de-metas.md` e `pme-roteiro-novo-plano.md`):
 1. Não copiar o PNE: dar a cada meta valor-base, ano-base, alvo local, prazo e responsável.
 2. Separar metas que o município controla (matrículas, tempo integral, formação) das de resultado (Ideb, alfabetização).
 3. Registrar o que o município não consegue medir e o dado que faltaria.

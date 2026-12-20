@@ -67,7 +67,7 @@ Contexto: Alagoas, novo PEE, ponto de partida por meta do PNE 2026 para a Seduc.
 | Razão ≥ 90% entre grupos (raça/cor, sexo, nível socioeconômico, localização) | Alfabetização 15+: preta/branca 0,89; parda/branca 0,96 (Censo 2022). Sem Saeb por cor | Preta/branca abaixo de 0,90 |
 | Financiamento: 7,5% do PIB no 7º ano e 10% ao fim | Meta nacional | — |
 
-Como escrever o novo PEE (ver `brasil/pme-roteiro-novo-plano.md`, que vale também para Estados com os prazos do art. 34):
+Como escrever o novo PEE (ver `pme-roteiro-novo-plano.md`, que vale também para Estados com os prazos do art. 34):
 1. Separar metas estaduais (rede estadual) de metas do Estado como um todo, com responsável em cada caso.
 2. Dar a cada meta valor-base, ano-base, alvo, prazo, responsável e indicador oficial.
 3. Registrar o que não é mensurável (taxa líquida do ensino médio, vínculo docente, proficiência por nível).
