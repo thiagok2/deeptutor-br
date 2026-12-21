@@ -7,7 +7,8 @@ Contexto: Palmeira dos Índios/AL (IBGE 2706307). População por bairro do Cens
 - Contexto: Palmeira dos Índios/AL (IBGE 2706307). **Bairro** é o do IBGE (Censo 2022); a escola é ligada ao bairro pelo nome que a própria escola informa ao Censo Escolar. 41 de 69 escolas em funcionamento foram ligadas a um bairro do IBGE (0 por correspondência de nome, **a confirmar**); 28 ficaram sem bairro e aparecem à parte.
 - **ATENÇÃO, ligação fraca:** 28 de 69 escolas em funcionamento (41%) não informam bairro (ou informam "área rural") e ficam fora dos números de bairro; entre elas há escolas de educação infantil urbanas. **Os números por bairro abaixo estão subestimados e razões como 199% no Centro são efeito disso.** Use o município inteiro e as faixas de idade; para localizar a oferta falta o endereço (CEP e número) cruzado com os endereços do Censo 2022 (CNEFE).
 - O IBGE publica a população em **grupos de cinco anos** por bairro. As faixas de creche (0 a 3 anos) e pré-escola (4 e 5 anos) aqui são **estimativas**: aplicam-se ao bairro as proporções de idade simples do município inteiro (0 a 3 = 78,6% de 0 a 4 anos; 4 anos = 21,4% de 0 a 4; 5 anos = 18,2% de 5 a 9). Em bairro pequeno a estimativa oscila.
-- **Matrículas na creche e na pré-escola** são as da etapa (incluem alunos de outras idades) e de todas as redes, públicas e privadas; a rede municipal aparece à parte. Por isso a razão matrículas ÷ crianças da faixa **não é a cobertura oficial**: o indicador por idade do Observatório conta só matrículas de crianças na idade da faixa e dá valores menores.
+- **Matrículas na creche e na pré-escola** são todas as da etapa, de todas as redes, inclusive alunos de outras idades; a rede municipal aparece à parte. **A cobertura e o "Faltam" contam só crianças na idade certa** (até 3 anos na creche, 4 e 5 na pré-escola), como o indicador do município, por isso não são a divisão direta das colunas.
+- No município inteiro a cobertura é de **46,1% na creche e 89,6% na pré-escola**. Os bairros são ajustados para somar esse total: na creche, crianças de até 3 anos de cada escola × 0,998; na pré-escola, matrículas × 0,918 (o Censo por escola não separa a idade só da pré-escola, então ali a cobertura do bairro é aproximada).
 - **A criança pode estudar em outro bairro.** Razão acima de 100% quer dizer que a escola atende também outros bairros; razão baixa não prova falta de vaga naquele bairro. Para decidir onde abrir vagas, ler pela **região** (quando houver) e pelos bairros vizinhos.
 - O Censo 2022 retrata o momento da contagem. Áreas esvaziadas depois ou antes (por exemplo, bairros afetados pelo afundamento do solo em Maceió) têm população diferente da de hoje.
 - Dado protegido pelo IBGE aparece como "—". Bairro sem escola em funcionamento aparece com zero escolas, não com falta de dado.
@@ -16,28 +17,28 @@ Contexto: Palmeira dos Índios/AL (IBGE 2706307). População por bairro do Cens
 
 Contexto: Palmeira dos Índios/AL (IBGE 2706307). Ordem alfabética (não é ranking de desempenho). Crianças estimadas como explicado em "Como ler"; "Faltam" = quantas matrículas a mais seriam necessárias para 60% de cobertura na creche (meta do PNE 2026–2036) e 100% na pré-escola, **se todas as crianças estudassem no próprio bairro**.
 
-| Bairro | Região | População | Hab./km² | 0 a 3 (est.) | 4 e 5 (est.) | Escolas | Matr. creche (rede municipal) | Matr. pré (rede municipal) | Creche ÷ crianças | Pré ÷ crianças | Faltam p/ 60% na creche | Faltam p/ pré universal |
+| Bairro | Região | População | Hab./km² | 0 a 3 (est.) | 4 e 5 (est.) | Escolas | Matr. creche (rede municipal) | Matr. pré (rede municipal) | Cobertura creche | Cobertura pré | Faltam p/ 60% na creche | Faltam p/ pré universal |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Alto do Cruzeiro | — | 2.454 | 7.948 | 138 | 74 | 1 | 61 (0) | 72 (0) | 44% | 98% | 22 | 2 |
-| Centro | — | 3.069 | 4.999 | 129 | 68 | 7 | 256 (247) | 235 (187) | 199% | 345% | 0 | 0 |
+| Alto do Cruzeiro | — | 2.454 | 7.948 | 138 | 74 | 1 | 61 (0) | 72 (0) | 40% | 90% | 28 | 8 |
+| Centro | — | 3.069 | 4.999 | 129 | 68 | 7 | 256 (247) | 235 (187) | 187% | 316% | 0 | 0 |
 | Goiti | — | 385 | 2.304 | 19 | 10 | 0 | 0 (0) | 0 (0) | 0% | 0% | 11 | 10 |
-| Jardim Brasil | — | 2.550 | 7.401 | 104 | 59 | 3 | 0 (0) | 19 (19) | 0% | 32% | 62 | 40 |
+| Jardim Brasil | — | 2.550 | 7.401 | 104 | 59 | 3 | 0 (0) | 19 (19) | 0% | 30% | 62 | 42 |
 | José Maia Costa | — | 1.658 | 1.202 | 95 | 45 | 1 | 0 (0) | 0 (0) | 0% | 0% | 57 | 45 |
-| Juca Sampaio | — | 5.176 | 1.535 | 313 | 160 | 1 | 0 (0) | 45 (45) | 0% | 28% | 188 | 115 |
-| Palmeira de Fora | — | 5.495 | 702 | 333 | 171 | 4 | 106 (106) | 134 (134) | 32% | 78% | 94 | 37 |
-| Paraíso | — | 1.606 | 4.190 | 65 | 36 | 4 | 96 (96) | 117 (117) | 147% | 324% | 0 | 0 |
-| Ribeira | — | 2.704 | 4.199 | 151 | 75 | 1 | 48 (48) | 49 (49) | 32% | 66% | 43 | 26 |
-| São Cristóvão | — | 4.704 | 4.883 | 182 | 99 | 9 | 164 (0) | 233 (0) | 90% | 235% | 0 | 0 |
-| São Francisco | — | 2.262 | 6.669 | 103 | 53 | 3 | 113 (113) | 91 (91) | 110% | 171% | 0 | 0 |
+| Juca Sampaio | — | 5.176 | 1.535 | 313 | 160 | 1 | 0 (0) | 45 (45) | 0% | 26% | 188 | 119 |
+| Palmeira de Fora | — | 5.495 | 702 | 333 | 171 | 4 | 106 (106) | 134 (134) | 29% | 72% | 103 | 48 |
+| Paraíso | — | 1.606 | 4.190 | 65 | 36 | 4 | 96 (96) | 117 (117) | 133% | 297% | 0 | 0 |
+| Ribeira | — | 2.704 | 4.199 | 151 | 75 | 1 | 48 (48) | 49 (49) | 30% | 60% | 45 | 30 |
+| São Cristóvão | — | 4.704 | 4.883 | 182 | 99 | 9 | 164 (0) | 233 (0) | 84% | 215% | 0 | 0 |
+| São Francisco | — | 2.262 | 6.669 | 103 | 53 | 3 | 113 (113) | 91 (91) | 103% | 157% | 0 | 0 |
 | São Luiz | — | 960 | 3.577 | 50 | 23 | 1 | 0 (0) | 0 (0) | 0% | 0% | 30 | 23 |
-| Sonho Verde | — | 5.520 | 1.547 | 304 | 165 | 1 | 261 (261) | 0 (0) | 86% | 0% | 0 | 165 |
+| Sonho Verde | — | 5.520 | 1.547 | 304 | 165 | 1 | 261 (261) | 0 (0) | 80% | 0% | 0 | 165 |
 | Tenório Cavalcanti | — | 792 | 5.693 | 37 | 18 | 0 | 0 (0) | 0 (0) | 0% | 0% | 22 | 18 |
-| Vila Maria | — | 7.095 | 5.685 | 432 | 207 | 4 | 120 (0) | 309 (200) | 28% | 149% | 139 | 0 |
+| Vila Maria | — | 7.095 | 5.685 | 432 | 207 | 4 | 120 (0) | 309 (200) | 21% | 137% | 169 | 0 |
 | Xucurus | — | 2.055 | 821 | 121 | 59 | 1 | 0 (0) | 0 (0) | 0% | 0% | 73 | 59 |
 
 ## Leitura crítica
 
-- Soma dos bairros do IBGE (só a parte do município com bairros definidos; zona rural e povoados ficam fora, e dado protegido não entra): 48.485 moradores, cerca de 2.575 crianças de 0 a 3 anos (estimativa) e 1.958 matrículas em creche (todas as redes, incluindo escolas sem bairro ligado).
+- Soma dos bairros do IBGE (só a parte do município com bairros definidos; zona rural e povoados ficam fora, e dado protegido não entra): 48.485 moradores, cerca de 2.575 crianças de 0 a 3 anos (estimativa) e 1.958 matrículas em creche, das quais 1.788 de crianças de até 3 anos (todas as redes, incluindo escolas sem bairro ligado).
 - Com a ligação fraca entre escola e bairro, **não se lista déficit por bairro neste município**; ver o aviso no início.
 - Esta análise **não usa a localização exata da escola nem da criança**. Com os endereços das escolas cruzados com o CNEFE e os setores censitários do IBGE seria possível medir a distância; hoje o arquivo só liga escola a bairro pelo nome informado ao Censo Escolar.
 

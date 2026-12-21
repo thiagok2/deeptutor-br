@@ -25,8 +25,8 @@ Contexto: Maceió, PME 2015–2025, placar por meta. Cada linha traz o compromis
 
 ### Educação infantil (meta 1)
 - **Pré-escola universal (4 e 5 anos): não alcançada.** Atendimento de 59,5% em 2025 (55,4% em 2019), o menor entre as 26 capitais. Matrículas de pré-escola: 15.756 (2014, no plano) → 17.229 (2025): rede municipal 9.217, privada 7.656, estadual 316, federal 40.
-- **Creche para 50% das crianças de até 3 anos: não alcançada.** Atendimento de 20,0% em 2025 (15,1% em 2019). Matrículas: 5.881 (2014) → 9.908 (2025). A rede municipal passou de 1.698 para 6.379; a privada, de 4.183 para 4.433. **Quase todo o crescimento da creche veio da rede municipal.**
-- Ressalva: o indicador é matrículas sobre a população da faixa no Censo 2022 (denominador fixo; pode passar de 100% em outros municípios e não é cobertura exata). Há um salto de 7.598 (2023) para 10.432 (2024) nas matrículas de creche ainda sem explicação; a matrícula de 2025 (9.908) está abaixo do pico de 2024.
+- **Creche para 50% das crianças de até 3 anos: não alcançada.** Atendimento de 20,0% em 2025 (15,1% em 2019). Matrículas na etapa, todas as idades: 5.881 (2014, no plano) → 11.043 (2025), das quais 9.908 de crianças de até 3 anos, que são as que entram na cobertura. Também na etapa, a rede municipal passou de 1.698 para 6.379; a privada, de 4.183 para 4.433. **Quase todo o crescimento da creche veio da rede municipal.**
+- Ressalva: o indicador é matrículas sobre a população da faixa no Censo 2022 (denominador fixo; pode passar de 100% em outros municípios e não é cobertura exata). Há um salto de 7.598 (2023) para 10.432 (2024) nas matrículas de crianças de até 3 anos ainda sem explicação; a matrícula de 2025 (9.908) está abaixo do pico de 2024.
 
 ### Ensino fundamental, médio e inclusão (metas 2, 3, 4)
 - **Fundamental universal e 95% de conclusão na idade (meta 2): parcial.** Escolarização de 6 a 14 anos: 97,1% sem deficiência e **87,8% com deficiência** (Censo 2022). Distorção idade-série no fundamental: 17,2% em todas as redes e 21,0% na rede municipal (2025), aproximação da conclusão no tempo certo.
@@ -57,7 +57,7 @@ Contexto: Maceió, PME 2015–2025, estratégias com alvo numérico.
 | Estratégia | Alvo do plano | Hoje | Leitura |
 |---|---|---|---|
 | 1.1 vagas de pré-escola | 14.818 | 17.229 matrículas | Superado em número; a cobertura segue a pior entre capitais. O plano usava 30.574 crianças de 4 a 5 anos (2010); o Censo 2022 tem 25.962. |
-| 1.1 vagas de creche | 25.405 | 9.908 matrículas | 39% do alvo. |
+| 1.1 vagas de creche | 25.405 | 11.043 matrículas na etapa | 43% do alvo (39% se contar só as 9.908 crianças de até 3 anos). |
 | 1.4 unidades novas | 421 creches e 124 pré-escolas | Sem coluna comparável | Sem dado. A rede municipal inteira tem 158 escolas. |
 | 1.6 professores de creche | 2.541 | 837 (460 na rede municipal) | 33% do alvo. |
 | 1.6 professores de pré-escola | 741 | 1.005 (453 municipais) | Superado em número. |

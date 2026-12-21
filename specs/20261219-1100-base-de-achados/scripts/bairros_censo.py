@@ -78,12 +78,20 @@ def main(ibge, nome, pasta, saida):
     if not B:
         sys.exit(f"{nome}: o IBGE não define bairros para este município; usar distrito ou localização (urbana/rural).")
     F = fatores(ibge)
+    POP = [float(q(f"select valor from observatorio.contexto_municipio where codigo_ibge={int(ibge)} and ano_referencia=2022 and indicador='populacao_faixa_{k}_anos'")[0]["valor"]) for k in ("0_a_3", "4_a_5")]
     por_nome = {norm(b["nome"]): cod for cod, b in B.items()}
     ed = int(q("select max(edicao) m from observatorio.censo_da_instituicao")[0]["m"])
-    E = q(f"""select c.codigo_inep, u.no_entidade nome, u.tp_dependencia dep, u.no_bairro bairro, coalesce(c.matriculas_creche,0) cr, coalesce(c.matriculas_pre_escola,0) pre,
+    E = q(f"""select c.codigo_inep, u.no_entidade nome, u.tp_dependencia dep, u.no_bairro bairro, coalesce(c.matriculas_creche,0) cr, coalesce(c.matriculas_pre_escola,0) pre, coalesce(c.matriculas_idade_0_3,0) i03,
               coalesce(c.matriculas_anos_iniciais,0) ini, coalesce(c.matriculas_anos_finais,0) fin, coalesce(c.matriculas_ensino_medio,0) med, coalesce(c.matriculas_total,0) tot
               from observatorio.censo_da_instituicao c join staging.tb_unidade_ensino_censo_inep u on u.co_entidade = c.codigo_inep::bigint and u.nu_ano_censo = c.edicao
               where c.edicao={ed} and u.co_municipio={int(ibge)} and u.tp_situacao_funcionamento=1""")
+    # A cobertura conta criança pela idade, como o indicador do município (Sinopse do Inep). Por escola, o Censo dá as crianças de até 3 anos, com pequena
+    # diferença no total; e não dá a idade só da pré-escola. As duas são ajustadas para a soma das escolas bater com o total oficial por idade.
+    of = {r["indicador"]: float(r["valor"]) for r in q(f"select indicador, valor from observatorio.contexto_municipio where codigo_ibge={int(ibge)} and ano_referencia={ed} and indicador in ('matriculas_creche_ate_3_anos','matriculas_pre_escola_4_a_5_anos')")}
+    of_cr, of_pre = of["matriculas_creche_ate_3_anos"], of["matriculas_pre_escola_4_a_5_anos"]
+    f_i, f_p = of_cr / sum(float(e["i03"]) for e in E), of_pre / sum(float(e["pre"]) for e in E)
+    for e in E:
+        e["cr_id"], e["pre_id"] = float(e["i03"]) * f_i, float(e["pre"]) * f_p
     corr = {norm(k): norm(v) for k, v in CORRESP.get(ibge, {}).items()}
     ag = defaultdict(lambda: defaultdict(float))
     sem, via_corr = [], 0
@@ -97,7 +105,7 @@ def main(ibge, nome, pasta, saida):
             continue
         a = ag[cod]
         a["escolas"] += 1
-        for k in ("cr", "pre", "ini", "fin", "med", "tot"):
+        for k in ("cr", "pre", "cr_id", "pre_id", "ini", "fin", "med", "tot"):
             a[k] += float(e[k])
         if e["dep"] == "3":
             a["cr_mun"] += float(e["cr"])
@@ -119,7 +127,8 @@ def main(ibge, nome, pasta, saida):
          f"- Contexto: {ctx}. **Bairro** é o do IBGE (Censo 2022); a escola é ligada ao bairro pelo nome que a própria escola informa ao Censo Escolar. {len(E) - len(sem)} de {len(E)} escolas em funcionamento foram ligadas a um bairro do IBGE ({via_corr} por correspondência de nome, **a confirmar**); {len(sem)} ficaram sem bairro e aparecem à parte.",
          ] + ([f"- **ATENÇÃO, ligação fraca:** {len(sem)} de {len(E)} escolas em funcionamento ({fmt(100 * len(sem) / len(E), 0, p=True)}) não informam bairro (ou informam \"área rural\") e ficam fora dos números de bairro; entre elas há escolas de educação infantil urbanas. **Os números por bairro abaixo estão subestimados e razões como 199% no Centro são efeito disso.** Use o município inteiro e as faixas de idade; para localizar a oferta falta o endereço (CEP e número) cruzado com os endereços do Censo 2022 (CNEFE)."] if fraca else []) + [
          "- O IBGE publica a população em **grupos de cinco anos** por bairro. As faixas de creche (0 a 3 anos) e pré-escola (4 e 5 anos) aqui são **estimativas**: aplicam-se ao bairro as proporções de idade simples do município inteiro (0 a 3 = {}% de 0 a 4 anos; 4 anos = {}% de 0 a 4; 5 anos = {}% de 5 a 9). Em bairro pequeno a estimativa oscila.".format(fmt(100 * F["c03"], 1), fmt(100 * F["a4"], 1), fmt(100 * F["a5"], 1)),
-         "- **Matrículas na creche e na pré-escola** são as da etapa (incluem alunos de outras idades) e de todas as redes, públicas e privadas; a rede municipal aparece à parte. Por isso a razão matrículas ÷ crianças da faixa **não é a cobertura oficial**: o indicador por idade do Observatório conta só matrículas de crianças na idade da faixa e dá valores menores.",
+         "- **Matrículas na creche e na pré-escola** são todas as da etapa, de todas as redes, inclusive alunos de outras idades; a rede municipal aparece à parte. **A cobertura e o \"Faltam\" contam só crianças na idade certa** (até 3 anos na creche, 4 e 5 na pré-escola), como o indicador do município, por isso não são a divisão direta das colunas.",
+         f"- No município inteiro a cobertura é de **{fmt(100 * of_cr / POP[0], 1, p=True)} na creche e {fmt(100 * of_pre / POP[1], 1, p=True)} na pré-escola**. Os bairros são ajustados para somar esse total: na creche, crianças de até 3 anos de cada escola × {fmt(f_i, 3)}; na pré-escola, matrículas × {fmt(f_p, 3)} (o Censo por escola não separa a idade só da pré-escola, então ali a cobertura do bairro é aproximada).",
          "- **A criança pode estudar em outro bairro.** Razão acima de 100% quer dizer que a escola atende também outros bairros; razão baixa não prova falta de vaga naquele bairro. Para decidir onde abrir vagas, ler pela **região** (quando houver) e pelos bairros vizinhos.",
          "- O Censo 2022 retrata o momento da contagem. Áreas esvaziadas depois ou antes (por exemplo, bairros afetados pelo afundamento do solo em Maceió) têm população diferente da de hoje.",
          "- Dado protegido pelo IBGE aparece como \"—\". Bairro sem escola em funcionamento aparece com zero escolas, não com falta de dado.", ""]
@@ -127,28 +136,29 @@ def main(ibge, nome, pasta, saida):
     if regs:
         R += ["## Por região (subdistrito do IBGE)", "",
               f"Contexto: {ctx}. Em Maceió o subdistrito do IBGE coincide com as oito regiões administrativas (Primeira a Oitava). Agrega bairros sem precisar de lista da Prefeitura.", "",
-              "| Região | Bairros | População | 0 a 3 (est.) | 4 e 5 (est.) | Escolas | Matr. creche | Matr. pré-escola | Creche ÷ crianças | Pré ÷ crianças | Faltam p/ 60% na creche | Faltam p/ pré universal |", "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+              "| Região | Bairros | População | 0 a 3 (est.) | 4 e 5 (est.) | Escolas | Matr. creche | Matr. pré-escola | Cobertura creche | Cobertura pré | Faltam p/ 60% na creche | Faltam p/ pré universal |", "|---|---|---|---|---|---|---|---|---|---|---|---|"]
         for rg in regs:
             cods = [c for c, b in B.items() if b["regiao"] == rg]
             pop = sum(B[c]["pop"] or 0 for c in cods)
             c03 = sum((est(B[c])[0] or 0) for c in cods)
             p45 = sum((est(B[c])[1] or 0) for c in cods)
             cr, pre = sum(ag[c]["cr"] for c in cods), sum(ag[c]["pre"] for c in cods)
-            R.append(f"| {rg} | {len(cods)} | {fmt(pop)} | {fmt(c03)} | {fmt(p45)} | {fmt(sum(ag[c]['escolas'] for c in cods))} | {fmt(cr)} | {fmt(pre)} | {fmt(100 * cr / c03 if c03 else None, 0, p=True)} | {fmt(100 * pre / p45 if p45 else None, 0, p=True)} | {fmt(max(0.6 * c03 - cr, 0))} | {fmt(max(p45 - pre, 0))} |")
+            ci, pi = sum(ag[c]["cr_id"] for c in cods), sum(ag[c]["pre_id"] for c in cods)
+            R.append(f"| {rg} | {len(cods)} | {fmt(pop)} | {fmt(c03)} | {fmt(p45)} | {fmt(sum(ag[c]['escolas'] for c in cods))} | {fmt(cr)} | {fmt(pre)} | {fmt(100 * ci / c03 if c03 else None, 0, p=True)} | {fmt(100 * pi / p45 if p45 else None, 0, p=True)} | {fmt(max(0.6 * c03 - ci, 0))} | {fmt(max(p45 - pi, 0))} |")
         R += [""]
     # Bairros
     R += ["## Por bairro", "",
           f"Contexto: {ctx}. Ordem alfabética (não é ranking de desempenho). Crianças estimadas como explicado em \"Como ler\"; \"Faltam\" = quantas matrículas a mais seriam necessárias para 60% de cobertura na creche (meta do PNE 2026–2036) e 100% na pré-escola, **se todas as crianças estudassem no próprio bairro**.", "",
-          "| Bairro | Região | População | Hab./km² | 0 a 3 (est.) | 4 e 5 (est.) | Escolas | Matr. creche (rede municipal) | Matr. pré (rede municipal) | Creche ÷ crianças | Pré ÷ crianças | Faltam p/ 60% na creche | Faltam p/ pré universal |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+          "| Bairro | Região | População | Hab./km² | 0 a 3 (est.) | 4 e 5 (est.) | Escolas | Matr. creche (rede municipal) | Matr. pré (rede municipal) | Cobertura creche | Cobertura pré | Faltam p/ 60% na creche | Faltam p/ pré universal |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     linhas = []
     for cod in sorted(B, key=lambda c: norm(B[c]["nome"])):
         b, a = B[cod], ag[cod]
         c03, p45 = est(b)
         dens = (b["pop"] / float(b["area"].replace(",", "."))) if b["pop"] and b["area"] not in ("", ".") else None
-        r_cr = 100 * a["cr"] / c03 if c03 else None
-        r_pre = 100 * a["pre"] / p45 if p45 else None
-        f_cr = max(0.6 * c03 - a["cr"], 0) if c03 is not None else None
-        f_pre = max(p45 - a["pre"], 0) if p45 is not None else None
+        r_cr = 100 * a["cr_id"] / c03 if c03 else None
+        r_pre = 100 * a["pre_id"] / p45 if p45 else None
+        f_cr = max(0.6 * c03 - a["cr_id"], 0) if c03 is not None else None
+        f_pre = max(p45 - a["pre_id"], 0) if p45 is not None else None
         linhas.append((b["nome"], f_cr, f_pre))
         R.append(f"| {b['nome']} | {b['regiao'] or '—'} | {fmt(b['pop'])} | {fmt(dens)} | {fmt(c03)} | {fmt(p45)} | {fmt(a['escolas'])} | {fmt(a['cr'])} ({fmt(a['cr_mun'])}) | {fmt(a['pre'])} ({fmt(a['pre_mun'])}) | {fmt(r_cr, 0, p=True)} | {fmt(r_pre, 0, p=True)} | {fmt(f_cr)} | {fmt(f_pre)} |")
     R += [""]
@@ -157,7 +167,7 @@ def main(ibge, nome, pasta, saida):
     tot_c03 = sum((est(b)[0] or 0) for b in B.values())
     tot_cr = sum(a["cr"] for a in ag.values()) + n_mat(sem, "cr")
     R += ["## Leitura crítica", ""]
-    R.append(f"- Soma dos bairros do IBGE (só a parte do município com bairros definidos; zona rural e povoados ficam fora, e dado protegido não entra): {fmt(tot_pop)} moradores, cerca de {fmt(tot_c03)} crianças de 0 a 3 anos (estimativa) e {fmt(tot_cr)} matrículas em creche (todas as redes, incluindo escolas sem bairro ligado).")
+    R.append(f"- Soma dos bairros do IBGE (só a parte do município com bairros definidos; zona rural e povoados ficam fora, e dado protegido não entra): {fmt(tot_pop)} moradores, cerca de {fmt(tot_c03)} crianças de 0 a 3 anos (estimativa) e {fmt(tot_cr)} matrículas em creche, das quais {fmt(of_cr)} de crianças de até 3 anos (todas as redes, incluindo escolas sem bairro ligado).")
     if fraca:
         R.append("- Com a ligação fraca entre escola e bairro, **não se lista déficit por bairro neste município**; ver o aviso no início.")
     else:

@@ -50,9 +50,16 @@ Entre 12 escolas com nota nos dois anos, 7 subiram, 5 caíram e 0 ficaram iguais
 - Em Maceió, a diferença entre escolas do mesmo bairro é bem maior que a diferença entre bairros (arquivo de agregados por bairro).
 - **Regiões administrativas:** as escolas estão identificadas por bairro, não por região administrativa da prefeitura. Não dá para dizer qual região administrativa tem as melhores escolas sem uma tabela da prefeitura que ligue cada bairro à sua região.
 
+## Qual é a cobertura de creche e de pré-escola em Maceió (2025)
+
+- **Creche: 20,0%** (9.908 matrículas de crianças de até 3 anos para 49.562 crianças de 0 a 3 no Censo 2022).
+- **Pré-escola: 59,5%** (15.457 matrículas de crianças de 4 e 5 anos para 25.962 crianças dessa idade).
+- Valem para todas as redes juntas e contam só crianças na idade certa. Um número maior aparece quando se dividem todas as matrículas da etapa, com crianças de outra idade; esse não serve para comparar com a meta.
+- A matrícula é de 2025 e a população é de 2022: é uma aproximação, não a taxa exata.
+
 ## Quantas vagas de creche e de pré-escola faltam em Maceió, no município inteiro
 
-Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, o que exigiria cerca de 14.873 matrículas) faltam cerca de 19.829 matrículas de creche em todas as redes (hoje 9.908, 20% da população). Para a pré-escola, a meta de universalizar exige cerca de 10.505 matrículas a mais (hoje 15.457, 60%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
+Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, para isso faltariam cerca de 14.873 matrículas) faltam cerca de 19.829 matrículas de creche em todas as redes (hoje 9.908, 20% da população). Para a pré-escola, a meta de universalizar exige cerca de 10.505 matrículas a mais (hoje 15.457, 60%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
 
 A conta por bairro ou por região, quando existe, é parcial e não deve ser somada nem apresentada como o total da cidade.
 

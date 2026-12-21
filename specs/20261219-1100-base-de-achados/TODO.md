@@ -55,7 +55,7 @@ Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ent
 - [ ] Revisão por amostra mais ampla dos blocos de escola (municipais e estaduais).
 - [ ] Incorporar os dados que chegarem (Semed, Inep, buscas acima) e atualizar as sínteses.
 - [ ] Ler a parte final do PNE 2026 quando houver o texto ou a fonte indicada.
-- [ ] Esclarecer por que o cálculo próprio de creche e pré-escola (matrículas ÷ população do Censo 2022) difere do indicador do Observatório (Maceió: 22% e 66% contra 20,0% e 59,5%) e padronizar nos arquivos.
+- [x] (21/12/2026) Resolvido: a conta maior usava todas as matrículas da etapa; a certa conta só crianças na idade. A base usa a segunda em toda cobertura, inclusive por bairro. Era: esclarecer por que o cálculo próprio de creche e pré-escola (matrículas ÷ população do Censo 2022) difere do indicador do Observatório (Maceió: 22% e 66% contra 20,0% e 59,5%) e padronizar nos arquivos.
 - [ ] Confirmar a data-limite exata do art. 34 do PNE 2026 (hoje calculada: cerca de abril e julho de 2027).
 
 ## Estado do repositório

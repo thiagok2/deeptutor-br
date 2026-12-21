@@ -25,7 +25,7 @@ Contexto: Murici, PME 2015–2025, situação de cada meta com o dado mais recen
 
 | Meta | Texto resumido | Dado mais recente | Situação |
 |---|---|---|---|
-| 1 | Pré-escola universal até 2016 e creche para 50% até o fim do plano | Creche 49,8% (2025), 26,4% em 2019. Pré-escola 85,2% (2025), pico de 99,5% em 2023 | **P**. A creche está a 0,2 ponto da meta; a pré-escola não é universal e recuou desde 2023 |
+| 1 | Pré-escola universal até 2016 e creche para 50% até o fim do plano | Creche 49,8% (2025), 26,4% em 2019. Pré-escola 85,1% (2025), pico de 99,5% em 2023 | **P**. A creche está a 0,2 ponto da meta; a pré-escola não é universal e recuou desde 2023 |
 | 2 | Fundamental universal (6 a 14) e 95% concluem na idade | Escolarização 6 a 14 anos: 99,1% sem deficiência e 100% com (Censo 2022). Distorção no fundamental: 5,1% municipal e 4,8% em todas as redes (2025) | **A**, por aproximação (cerca de 95% na idade certa). A distorção caiu de 13,3% para 4,8% em um ano (2023 a 2024); confirmar |
 | 3 | Atendimento universal de 15 a 17 anos e taxa líquida de 85% no ensino médio | Escolarização de 15 a 17 anos: 87,1% sem deficiência e 92,0% com (2022). Distorção no médio: 11,2% (2025) | **N** quanto à universalização; sem taxa líquida do médio |
 | 4 | Universalizar o atendimento de 4 a 17 anos com deficiência | 100% (6 a 14) e 92,0% (15 a 17) de escolarização. Matrículas de educação especial em classes comuns: 114 (2019) → 449 (2025) | **P** |
@@ -57,7 +57,7 @@ Contexto: Murici, PME 2015–2025, estratégias com número local e o que os dad
 Contexto: Murici, PME 2015–2025, o que olhar com cuidado.
 1. **Quebras de série entre 2023 e 2025.** Ideb de 6,9 e 5,2 (2023) para 9,2 e 8,0 (2025); alfabetização de 53,1% para 91,0%; distorção do fundamental de 13,3% para 4,8%; educação profissional municipal de 1.923 para zero; despesa liquidada de R$ 70 milhões para R$ 141 milhões e depois R$ 80 milhões. Os dados do Observatório não explicam. Antes de usar como meta-base do novo plano, confirmar com a Secretaria e com o Inep.
 2. **Tempo integral por critério frouxo.** "Escolas com alguma matrícula integral" chegou a 100% por esse critério; a jornada real não consta.
-3. **Pré-escola em queda** (99,5% em 2023, 85,2% em 2025): os dados não separam menos demanda de menos oferta.
+3. **Pré-escola em queda** (99,5% em 2023, 85,1% em 2025): os dados não separam menos demanda de menos oferta.
 4. **Educação de jovens e adultos instável:** 494 matrículas municipais em 2019, 2.392 em 2022, 929 em 2025.
 5. **Infraestrutura:** nota mediana 32, com duas escolas com nota 12.
 6. **Plano:** erros de texto nas metas 1 e 17 e metas de ensino superior ausentes; no novo plano, copiar o texto do PNE com atenção.
@@ -68,7 +68,7 @@ Contexto: Murici, novo PME, ponto de partida por meta do PNE 2026. O PNE 2026 d�
 | Meta do PNE 2026 | Murici hoje | Distância |
 |---|---|---|
 | Creche: pelo menos 60% das crianças de até 3 anos e 100% da demanda manifesta | 49,8% (2025); sem dado de demanda manifesta | 10,2 pontos percentuais |
-| Pré-escola universal até o 2º ano do plano | 85,2% | 14,8 pontos percentuais |
+| Pré-escola universal até o 2º ano do plano | 85,1% | 14,9 pontos percentuais |
 | Alfabetização: 80% ao fim do 2º ano | 91,0% (rede municipal, 2025; valor a confirmar) | Já acima da meta |
 | Tempo integral: 50% das escolas públicas e 35% dos alunos até o 5º ano | 100% das escolas (critério frouxo); 54,6% dos alunos da rede pública | Já acima; confirmar a jornada |
 | Conclusão na idade: 95% no 9º ano e 90% no médio | Distorção no fundamental de 4,8% e no médio de 11,2% → cerca de 95% e 89% (aproximação) | Cerca de 1 ponto no médio |

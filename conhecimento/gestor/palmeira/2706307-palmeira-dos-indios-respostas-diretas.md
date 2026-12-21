@@ -47,9 +47,16 @@ Entre 12 escolas com nota nos dois anos, 8 subiram, 1 caíram e 3 ficaram iguais
 Quase nenhum bairro tem três ou mais escolas com Ideb (1 de 11). **A nota do bairro é, na prática, a nota de uma ou duas escolas, e não dá para apontar o melhor nem o pior bairro.**
 - O bairro é o informado pela escola ao Censo.
 
+## Qual é a cobertura de creche e de pré-escola em Palmeira dos Índios (2025)
+
+- **Creche: 46,1%** (1.788 matrículas de crianças de até 3 anos para 3.878 crianças de 0 a 3 no Censo 2022).
+- **Pré-escola: 89,6%** (1.784 matrículas de crianças de 4 e 5 anos para 1.992 crianças dessa idade).
+- Valem para todas as redes juntas e contam só crianças na idade certa. Um número maior aparece quando se dividem todas as matrículas da etapa, com crianças de outra idade; esse não serve para comparar com a meta.
+- A matrícula é de 2025 e a população é de 2022: é uma aproximação, não a taxa exata.
+
 ## Quantas vagas de creche e de pré-escola faltam em Palmeira dos Índios, no município inteiro
 
-Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, o que exigiria cerca de 151 matrículas) faltam cerca de 539 matrículas de creche em todas as redes (hoje 1.788, 46% da população). Para a pré-escola, a meta de universalizar exige cerca de 208 matrículas a mais (hoje 1.784, 90%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
+Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, para isso faltariam cerca de 151 matrículas) faltam cerca de 539 matrículas de creche em todas as redes (hoje 1.788, 46% da população). Para a pré-escola, a meta de universalizar exige cerca de 208 matrículas a mais (hoje 1.784, 90%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
 
 A conta por bairro ou por região, quando existe, é parcial e não deve ser somada nem apresentada como o total da cidade.
 

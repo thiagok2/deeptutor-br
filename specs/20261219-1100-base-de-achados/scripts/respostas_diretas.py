@@ -171,6 +171,19 @@ def main():
         elif murici:
             R += ["## Bairros de Murici: não há análise possível", "", "Só 3 das 29 escolas informam o bairro ao Censo. **Não dá para comparar bairros nem dizer qual tem o melhor desempenho.**", ""]
         v = re.search(r"\*\*Vagas para as metas do PNE 2026–2036\.\*\* (.+)", co)
+        ct = (G / pasta / f"{pre}-contexto-demografia-financas.md").read_text(encoding="utf-8")
+        cb = {}
+        for rot in ("Creche, 0 a 3 anos", "Pré-escola, 4 e 5 anos"):
+            ls = [[c.strip() for c in ln.strip("|").split("|")] for ln in ct.split("\n") if ln.startswith(f"| {rot} |")]
+            if len(ls) != 1:
+                raise SystemExit(f"{pre}: esperava 1 linha de {rot!r}, achei {len(ls)}")
+            cb[rot[:3]] = ls[0]
+        c, p = cb["Cre"], cb["Pré"]
+        R += [f"## Qual é a cobertura de creche e de pré-escola em {nome} (2025)", "",
+              f"- **Creche: {c[3]}** ({c[2]} matrículas de crianças de até 3 anos para {c[1]} crianças de 0 a 3 no Censo 2022).",
+              f"- **Pré-escola: {p[3]}** ({p[2]} matrículas de crianças de 4 e 5 anos para {p[1]} crianças dessa idade).",
+              "- Valem para todas as redes juntas e contam só crianças na idade certa. Um número maior aparece quando se dividem todas as matrículas da etapa, com crianças de outra idade; esse não serve para comparar com a meta.",
+              "- A matrícula é de 2025 e a população é de 2022: é uma aproximação, não a taxa exata.", ""]
         R += [f"## Quantas vagas de creche e de pré-escola faltam em {nome}, no município inteiro", "", v[1], "",
               "A conta por bairro ou por região, quando existe, é parcial e não deve ser somada nem apresentada como o total da cidade.", ""]
         d = {c[0]: c for c in secoes(se, r"^### Distorção idade-série na rede municipal")}

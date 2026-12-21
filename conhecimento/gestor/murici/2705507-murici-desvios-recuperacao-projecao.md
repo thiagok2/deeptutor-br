@@ -107,7 +107,7 @@ Contexto: Murici, rede municipal. Ritmo = inclinação da reta nos últimos até
 | Indicador | Último valor | Referência | Ritmo anual (últimos anos) | Projeção 2030 | Projeção 2036 | Ritmo necessário até 2036 |
 |---|---|---|---|---|---|---|
 | Atendimento de creche (matrículas ÷ população, todas as redes) | 49,8% (2025) | 60,0% | +4,6 p.p./ano | 72,4% | 99,9% | +0,9 p.p./ano |
-| Atendimento de pré-escola (matrículas ÷ população, todas as redes) | 85,2% (2025) | 100,0% | +1,1 p.p./ano | 96,1% | 100,0% | +1,3 p.p./ano |
+| Atendimento de pré-escola (matrículas ÷ população, todas as redes) | 85,1% (2025) | 100,0% | +1,1 p.p./ano | 96,1% | 100,0% | +1,3 p.p./ano |
 | Alfabetização no 2º ano (rede pública do município) | 91,0% (2025) | 80,0% em 2030 | +18,9 p.p./ano | 100,0% | 100,0% | −2,2 p.p./ano |
 | Distorção idade-série, anos iniciais (rede municipal) | 4,2% (2025) | — | −3,9 p.p./ano | 0,0% | 0,0% | — |
 | Distorção idade-série, anos finais (rede municipal) | 6,3% (2025) | — | −4,3 p.p./ano | 0,0% | 0,0% | — |
