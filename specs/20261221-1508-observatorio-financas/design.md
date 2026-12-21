@@ -173,4 +173,13 @@ A página continua só de leitura e aberta.
 - **O dado é declarado.** "Fora do limite" pode ser erro de preenchimento. A tela diz "pelo declarado" e que não é parecer do Tribunal de Contas.
 - **2019 e 2020** usam outro formulário no Siope e outra regra do Fundeb (60%). A tela avisa.
 - **Ensino abaixo de 25% em 2020 e 2021** não gera punição (Emenda 119/2022). O botão (i) explica.
-- **Os dois indicadores que já existem** têm só 2024 no resto do país. A carga troca apenas Alagoas.
+- **Os dois indicadores que já existem** só têm dados de Alagoas (2024). A carga nova os troca pela série de 2019 a 2025.
+
+## Revisão de 21/12/2026
+
+Muda duas decisões anteriores, a pedido do Thiago:
+
+- **Comparação:** o município passa a ser comparado com o valor do meio (mediana) dos municípios do estado, porque temos os 102. Vale só para percentual e valor por aluno. Total em reais continua sem comparação. Valor "a conferir" fica fora da mediana.
+- **Menos é mais:** as seções antigas foram revistas junto com as novas. O que saiu da tela continua no banco; a lista e o motivo estão em `SO_NA_BASE`, em `contexto_abas.py`.
+
+Cuidado na carga do FNDE: `staging.fnde_repasse` tem Alagoas duas vezes (arquivos "AL" e "BR"). Somar sem filtrar `escopo = 'BR'` dobra o valor.
