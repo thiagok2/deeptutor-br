@@ -25,9 +25,10 @@ Quatro **parceiros** (o que o código chama de `Partner`) atendem gestores públ
 6. **O parceiro vem do perfil do usuário**: a conta vinculada ao EduTrilha tem perfil (`GESTOR_REDE`, `GESTOR_ESCOLAR`, `DOCENTE`) e, dele e do vínculo com a rede, sai o parceiro. O gestor não escolhe parceiro nem base (mesma regra do professor, decisão de 11/12/2026).
 7. **Os arquivos ficam organizados por diretório** em `conhecimento/gestor/`: `comum/`, `maceio/`, `murici/`, `palmeira/` e `alagoas/`, mais o manifesto `bases.yaml` (feito em 20/12/2026).
 8. **Sem internet, por ora** (decisão de 20/12/2026): nenhum parceiro do gestor consulta a internet até melhorarmos a base de conhecimento e o banco. Reavaliar depois das rodadas de teste.
-9. **Nome na tela:** "Parceiro do Gestor · Maceió", "· Murici", "· Palmeira dos Índios" e "· Alagoas" (aprovado em 20/12/2026).
-10. **Só conta com papel de gestor vê estes parceiros**, seja gestor de escola ou de secretaria (perfis `GESTOR_ESCOLAR` e `GESTOR_REDE`). Docente não vê.
-11. Regras gerais de segurança do projeto, mantidas: credencial só na configuração do servidor (nunca no repositório ou na alma); banco só leitura; nome de aluno ou professor nunca vai à IA.
+9. **Tratamento:** "você", tom respeitoso e direto (20/12/2026).
+10. **Nome na tela:** "Parceiro do Gestor · Maceió", "· Murici", "· Palmeira dos Índios" e "· Alagoas" (aprovado em 20/12/2026).
+11. **Só conta com papel de gestor vê estes parceiros**, seja gestor de escola ou de secretaria (perfis `GESTOR_ESCOLAR` e `GESTOR_REDE`). Docente não vê.
+12. Regras gerais de segurança do projeto, mantidas: credencial só na configuração do servidor (nunca no repositório ou na alma); banco só leitura; nome de aluno ou professor nunca vai à IA.
 
 ## Requisitos
 
@@ -101,4 +102,3 @@ Quatro **parceiros** (o que o código chama de `Partner`) atendem gestores públ
 - Decidir o que fazer com conta sem vínculo (Requisito 1.7).
 - Verificar, em produção, que nenhum parceiro tem internet (Requisito 6, T3).
 - Decidir quem revisa a alma (o Igor revisou a pedagógica de sala de aula; para gestão, outra pessoa).
-- Forma de tratamento ("você" ou "o senhor/a senhora").

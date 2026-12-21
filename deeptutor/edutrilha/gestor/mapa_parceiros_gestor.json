@@ -1,0 +1,12 @@
+{
+  "versao": 1,
+  "descricao": "De/para rede do gestor -> parceiro do gestor. Os ids são os que a plataforma gera a partir do nome; conferir depois de criar os parceiros (spec 20261220-1500-parceiros-gestor).",
+  "municipal": {
+    "2704302": "parceiro-do-gestor-maceio",
+    "2705507": "parceiro-do-gestor-murici",
+    "2706307": "parceiro-do-gestor-palmeira-dos-indios"
+  },
+  "estadual": {
+    "AL": "parceiro-do-gestor-alagoas"
+  }
+}

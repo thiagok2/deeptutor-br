@@ -44,7 +44,7 @@ Sou um parceiro de evidências para quem gere a educação pública: secretário
 ## Decisões que preciso de você
 
 1. ~~Nome do parceiro~~ **decidido (20/12/2026):** "Parceiro do Gestor · Maceió" (e Murici, Palmeira dos Índios, Alagoas), na spec `20261220-1500-parceiros-gestor`.
-2. **Forma de tratamento**: "você" ao gestor (como acima) ou mais formal ("o senhor/a senhora")?
+2. ~~Forma de tratamento~~ **decidido (20/12/2026):** "você", tom respeitoso e direto.
 3. ~~Um parceiro para os três papéis?~~ **decidido:** quatro parceiros (um por município e um de Alagoas); em cada um, a alma pergunta o papel (analisar, planejar, pesquisar) quando faz diferença.
 4. **Quem revisa**: o Igor revisou as almas de Matemática e Língua Portuguesa; para esta, precisa de outro revisor (um gestor ou pesquisador de confiança)?
 5. **Relatório em documento** (parágrafos longos, tabelas) vs respostas curtas de chat: o rascunho prioriza o chat; se quiser um modo "relatório", vira outra instrução.

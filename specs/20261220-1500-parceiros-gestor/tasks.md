@@ -9,10 +9,16 @@
 ## Fase 0: decisões e verificações
 - [ ] D1. Aprovar o número de bases (uma por recorte + comum, ou uma só).
 - [x] D2a. Nome: "Parceiro do Gestor · Maceió" (e Murici, Palmeira dos Índios, Alagoas).
-- [ ] D2b. Forma de tratamento ("você" ou "o senhor/a senhora").
+- [x] D2b. Tratamento: "você", tom respeitoso e direto (20/12/2026).
 - [ ] D3. Quem revisa a alma de gestão.
-- [ ] T1. Verificar no código como a `BaseTool` obtém o parceiro chamador e como o roteamento por papel esconde estes parceiros do professor. Resultado em `design.md`.
-- [ ] T1b. Descobrir onde está o vínculo do gestor com a rede (conta ou ficha do EduTrilha) e escrever o de/para perfil+rede → parceiro.
+- [x] T1. A `BaseTool` obtém o parceiro por `get_partner_turn_context()` (20/12/2026). Resultado em `design.md` §2a.
+- [x] T1b. Vínculo do gestor: `identidade.vinculos_escola` + `identidade.redes` (20/12/2026); a ficha atual não traz o `GESTOR_REDE`. Resultado em `design.md` §2a.
+- [x] T1c. Consulta `gestor_redes` implementada por nós, direto nas tabelas (`deeptutor/edutrilha/gestor/`, 7 testes), 20/12/2026. Sem visões e sem pedido à equipe.
+- [x] T1c2a. `dados_redes.sql` executado no banco **local** (20/12/2026): Maceió com código IBGE; redes de Murici e Palmeira criadas; segunda execução não altera nada. Com isso, os 4 tipos de gestor do banco local chegam ao parceiro certo.
+- [ ] T1c2b. Executar `dados_redes.sql` em **produção** (só com confirmação do Thiago; conferir antes se as redes já existem lá).
+- [ ] T1c3. Confirmar em produção que o papel de leitura do Tutor tem `SELECT` em `identidade` (pedido 16).
+- [ ] T1d. Decidir: gestor com vínculos em mais de uma rede vê todos os parceiros indicados (proposta) ou um só.
+- [ ] T1e. Decidir o que a conta de gestor de rede fora das quatro vê (mensagem de acesso não habilitado, proposta).
 - [ ] T3. Confirmar em **produção** que nenhum parceiro (professor e gestor) tem `web_search`, `web_fetch`, `load_tools` com MCP ou ferramenta que alcance a internet; conferir também os parceiros criados só pela tela.
 - [x] D4. Internet: **sem uso, por ora** (20/12/2026).
 - [ ] D5. Decidir o que a conta sem vínculo vê.
@@ -33,6 +39,7 @@
 - [ ] F6. Rastro de consultas (log estruturado).
 
 ## Fase 3: integração e teste
+- [ ] I0. Liberação dos parceiros no login (`conceder_parceiros_do_gestor`, junto do modelo, para o próximo login não apagar) e rota direta do gestor ao parceiro (equivalente a `ligacao.py` para `GESTOR_*`).
 - [ ] I1. Ligar a ferramenta aos quatro parceiros (campo `builtin_tools`).
 - [ ] I2b. Guardar as perguntas que o parceiro responder "não encontrei" (pergunta, parceiro, data) para melhorar a base.
 - [ ] I2. Acrescentar a regra "base primeiro, banco depois" à alma.

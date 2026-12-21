@@ -83,6 +83,26 @@ Toda consulta devolve: valores, **unidade, ano, rede, fonte, definição, númer
 
 **Definições e avisos.** `definicoes.py` carrega o dicionário já gerado; para indicadores que têm duas bases (creche e pré-escola por idade × por etapa) devolve a base usada. `avisos.py` lista rupturas conhecidas (Murici 2025: Ideb, alfabetização, distorção, educação profissional, despesa) e é a mesma fonte da síntese integrada.
 
+## 2a. Resultado da verificação T1 e T1b (20/12/2026, leitura do código e do banco local)
+
+**T1. Como a ferramenta sabe qual parceiro a chamou: resolvido.**
+O upstream guarda, por turno, um contexto do parceiro numa variável de contexto segura para turnos simultâneos (`get_partner_turn_context()` em `deeptutor/services/partners/interaction.py`). Ele traz `partner_id`, `partner_name` e `actor` (a conta que está conversando, de onde se tira o `edutrilha_id` e o perfil). Outras ferramentas já usam o mesmo caminho (`question_bank`, `partner_memory`). A ferramenta `observatorio` lê o `partner_id` dali e **nega a consulta se o contexto vier vazio** (falha fechada, como previsto).
+
+**T1b. Onde está o vínculo do gestor com a rede: existe, mas a leitura atual não o traz.**
+- No banco do EduTrilha, `identidade.vinculos_escola` guarda o vínculo de cada pessoa por função: `GESTOR_REDE` tem `rede_id` e nenhuma escola (um vínculo ativo por pessoa); `GESTOR_ESCOLAR` tem escola e rede. `identidade.redes` diz se a rede é `ESTADUAL` ou `MUNICIPAL`, a UF, o município e o `codigo_ibge`.
+- A consulta atual da ficha (`professor_escolas`, em `ficha/consultas.py`) junta o vínculo à escola com `JOIN`, então **o `GESTOR_REDE` (sem escola) não aparece**. É preciso uma consulta nova, ao lado das três atuais, no mesmo padrão (visões `tutor_leitura.*` mantidas pela equipe do EduTrilha, ou o modo "cru" em desenvolvimento).
+- Os dados locais mostram o que falta: só existem as redes Estadual de Alagoas e Municipal de Maceió, e **`codigo_ibge` está vazio** nas duas. Murici e Palmeira não têm rede cadastrada. O mapa perfil+rede → parceiro precisa do `codigo_ibge` preenchido (ou, no pior caso, do par UF + nome do município, conferido contra `observatorio.municipios` pelo nome, nunca por código de memória).
+
+**Consequências para o desenho**
+1. **Consulta nova, feita por nós e direto nas tabelas** (decisão de 20/12/2026: é uma consulta simples, está ao nosso alcance e **sem visões**): `gestor_redes` lê `identidade.vinculos_escola` e `identidade.redes` (pessoa, função, rede, esfera, UF, município, `codigo_ibge`, escola). **Implementada** em `deeptutor/edutrilha/gestor/` (`consultas.py`, `rede.py`, `mapa_parceiros_gestor.json`) e testada (7 testes; a consulta rodou no banco local e devolveu os 16 vínculos de gestor). Os dados que faltam (código IBGE de Maceió; redes de Murici e Palmeira) estão em `dados_redes.sql`, **não executado**.
+2. **Regra do parceiro** (de/para novo, irmão de `mapa_parceiros.json`): rede `MUNICIPAL` com `codigo_ibge` 2704302 → Maceió, 2705507 → Murici, 2706307 → Palmeira; rede `ESTADUAL` da UF AL → Alagoas. Rede fora das quatro → sem parceiro (ver pendência abaixo).
+3. **Quem tem mais de um vínculo.** `GESTOR_REDE` tem um só. `GESTOR_ESCOLAR` pode ter escolas em redes diferentes (por exemplo, municipal e estadual). Proposta: ver **todos** os parceiros que o vínculo indicar, sem escolher na tela da lista geral. Decisão a tomar.
+4. **Acesso dado no login, sem apagar o que já existe.** Hoje, a cada login, `politica_docente.conceder_modelo` regrava o "grant" da conta com `save_grant`, que **substitui o arquivo inteiro**. Se um parceiro fosse liberado à mão para o gestor, **o próximo login o apagaria**. A liberação do parceiro do gestor tem de sair da mesma chamada (uma função irmã, `conceder_parceiros_do_gestor`, que monta modelo e parceiros juntos).
+5. **A ligação ao chat.** O docente chega ao parceiro por `contexto/ligacao.py` e pelo roteamento da spec `20261212-1400-roteamento-parceiro` (`PERFIS_COM_CONTEXTO = {"DOCENTE"}`: "o gestor ganha o seu depois"). Para o gestor é preciso um ponto equivalente que leve direto ao parceiro (rota direta), sem passar pelo chat principal. É a maior parte do trabalho de código desta spec e não é só configuração; entra como tarefa própria.
+6. **Perfil e política.** `POLITICA_POR_PERFIL` já tem as linhas `GESTOR_REDE` e `GESTOR_ESCOLAR`, hoje iguais à do docente (sem busca na web e sem ferramentas no chat principal). Podem continuar assim: o gestor usa o parceiro, não o chat principal.
+
+> **Nota (acesso de leitura):** a leitura direta exige que o papel de leitura do Tutor (`tutor_app`) tenha `SELECT` em `identidade` (pedido 16 em `specs/docs/pedido-ao-edutrilha-acesso-do-tutor.md`). Confirmar em produção se já vale; sem ele, `redes_do_gestor` devolve lista vazia (nega) e ninguém recebe parceiro. A mesma regra vale para a ferramenta `observatorio`, que também lê as tabelas `observatorio.*` direto.
+
 ## 2b. Internet: sem uso, por ora (decisão de 20/12/2026)
 
 **Situação verificada em 20/12/2026 (arquivos locais; confirmar em produção):**
