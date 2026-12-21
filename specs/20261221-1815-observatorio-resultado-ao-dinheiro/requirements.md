@@ -12,7 +12,14 @@ O repasse é o VAAR, a parte do Fundeb que a União paga a quem cumpre cinco con
 | 2. Estado | Quem melhorou a aprendizagem recebeu quanto por aluno? | página do estado |
 | 3. Município | Quanto entrou em cada ano, por que motivo, e quanto está em jogo? | página do município, aba Financiamento |
 
-A rede estadual tem a visão 3 na página do estado.
+A rede estadual tem a visão 3 na aba Financiamento do estado.
+
+**A barra empilhada em cada rede** (pedido do Thiago em 21/12/2026): a barra é dividida pelas escolas da rede, em subiram, ficaram parecidas e caíram.
+
+- **Município:** uma barra da rede municipal por período do Saeb.
+- **Estado, dois modos:** a rede estadual resumida em uma barra por período, ou uma barra por município, com o que cada um recebeu ao lado.
+- **Período:** as mesmas edições do Saeb que o Inep comparou: 2019 e 2023 para 2025 e 2026; 2023 e 2025 para 2027.
+- **Subiu ou caiu:** a média de Português e Matemática mudou mais de 0,1 ponto. É a leitura das escolas; o dinheiro depende da conta do Inep para a rede toda, e a tela diz isso.
 
 ## Regras
 
