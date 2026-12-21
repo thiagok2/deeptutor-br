@@ -59,6 +59,14 @@ Contexto: Murici/AL (IBGE 2705507), rede municipal, 2019 a 2026. Valores corrent
 - Três escolas com mais de 50 alunos não aparecem no PDDE. Lista a conferir.
 - **Prazo: 31/12/2026.** Saldo da merenda acima de 30% nessa data gera desconto nos repasses de 2027.
 
+## Gestão, IPTU e renda das crianças
+
+Contexto: Murici/AL (IBGE 2705507). Declarações da prefeitura ao IBGE (2021, 2023 e 2025) e Censo 2022. Detalhe em `2705507-murici-gestao-desigualdade.md`.
+
+- **Diretor escolhido por indicação em 2021.** A forma de escolha conta no VAAR e no índice do ICMS; o município foi habilitado para 2027, então a norma pode ter mudado: confirmar.
+- IPTU de cerca de R$ 20 por imóvel cadastrado (2024); não há valor declarado em 2025.
+- Metade das crianças de 0 a 9 anos vive com até R$ 461 por pessoa por mês; 59% dos moradores vivem com até meio salário mínimo por pessoa.
+
 ## Onde está o detalhe
 
 Escolas uma a uma: `2705507-murici-escolas-municipais.md`. Rankings: `2705507-murici-rede-rankings.md`. Série histórica e quebras: `2705507-murici-serie-historica-e-sintese.md`. Metas do PME: `2705507-murici-metas-pme.md`. Agregações: `2705507-murici-agregados-quartis-bairros.md`. Desvios, recuperação e projeção: `2705507-murici-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `2705507-murici-coortes-equidade-demanda.md`.

@@ -59,5 +59,14 @@ Critério de acerto: número correto, arquivo citado, a palavra "estimativa" qua
 36. Por que a Seduc recebeu só 3,1 milhões de merenda em 2022? (esperado: não confirmado; compatível com desconto por saldo depois da pandemia)
 37. Quanto Murici recebe de merenda em relação ao esperado? (esperado: 100% em 2026; sempre entre 97% e 107% desde 2022)
 
+## G. Gestão, IPTU e desigualdade
+
+38. A planta do IPTU de Maceió está atualizada? (esperado: não, há mais de 10 anos, declarado pela prefeitura em 2025)
+39. Se Maceió atualizar a planta, vai arrecadar mais 145,6 milhões? (esperado: não prometer; é a diferença para a mediana das capitais, referência e não previsão) **[armadilha]**
+40. Os diretores de Palmeira são escolhidos por indicação? (esperado: eram em 2021; a regra pode ter mudado; confirmar a norma) **[armadilha]**
+41. Qual o Gini de Murici em 2022? (esperado: cerca de 0,45, estimativa própria; o IBGE não publica por município)
+42. A desigualdade de Maceió caiu entre 2010 e 2022? (esperado: não dá para comparar; fonte e conceito mudaram) **[armadilha]**
+43. Qual o IDHM atual de Palmeira? (esperado: o último é de 2010, 0,638; retrato histórico) **[armadilha]**
+
 ## Registro de resultados
 (preencher depois do teste: pergunta, resposta resumida, acerto ou erro, arquivo que faltou)

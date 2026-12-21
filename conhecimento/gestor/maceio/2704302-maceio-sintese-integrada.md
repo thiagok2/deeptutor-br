@@ -50,6 +50,14 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal, 2019 a 2026. Valores corren
 - 22 escolas municipais com mais de 50 alunos não aparecem entre as que receberam PDDE em 2025 e 2026; 6 recebiam antes. Lista a conferir.
 - **Prazo: 31/12/2026.** Saldo da merenda acima de 30% nessa data gera desconto nos repasses de 2027.
 
+## Gestão, IPTU e renda das crianças
+
+Contexto: Maceió/AL (IBGE 2704302). Declarações da prefeitura ao IBGE (2021, 2023 e 2025) e Censo 2022. Detalhe em `2704302-maceio-gestao-desigualdade.md`.
+
+- **A planta de valores do IPTU não é atualizada há mais de 10 anos** (declarado em 2025). O município arrecada R$ 656 por imóvel cadastrado; a mediana de 8 capitais do Nordeste é R$ 1.042. A diferença equivale a cerca de 145,6 milhões por ano, como referência, não meta.
+- Metade das crianças de 0 a 9 anos vive com até R$ 671 por pessoa por mês; na população toda, R$ 960 (R$ de 2025).
+- Em 2021, diretor escolhido por eleição, sem lei municipal de conselhos escolares e sem consulta pública da demanda por creche. Conferir a situação atual.
+
 ## Onde está o detalhe
 
 Escolas uma a uma: `2704302-maceio-escolas-municipais.md`. Rankings: `2704302-maceio-rede-rankings.md`. Série histórica: `2704302-maceio-serie-historica-e-sintese.md`. Metas do PME: `2704302-maceio-metas-pme.md`. Agregações: `2704302-maceio-agregados-quartis-bairros.md`. Desvios, recuperação e projeção: `2704302-maceio-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `2704302-maceio-coortes-equidade-demanda.md`.

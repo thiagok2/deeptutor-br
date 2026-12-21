@@ -20,17 +20,19 @@ Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ent
 - [ ] Ler `AL-receitas-por-desempenho-regras.md` e os 4 arquivos `receita-por-desempenho`: são o argumento de venda.
 - [ ] Decidir como apresentar a **queda provável do VAAR de Murici** (4,7 milhões em 2026 para 1,3 a 2,1 em 2027).
 - [ ] Ler os 4 arquivos `repasses-fnde` e conferir com a Semed a lista de 22 escolas de Maceió sem PDDE encontrado.
-- [ ] Aprovar o commit dos repasses do FNDE e a nova carga nos parceiros do DeepTutor.
+- [ ] Pedir às três prefeituras a norma atual de escolha de diretores (Murici e Palmeira declararam indicação em 2021; conta no VAAR e no ICMS).
+- [ ] Aprovar o commit de gestão e desigualdade e a nova carga nos parceiros do DeepTutor.
 
 ### Do Claude, nesta ordem
 - [x] Receita realizada (Siconfi), 2019 a 2025, e arquivos de potencial de receita.
 - [x] Receitas ligadas ao desempenho: IQEAL, VAAR e matrícula do Fundeb, por município e Estado, com simulação.
 - [x] Percentual de alunos no nível adequado (corte do VAAR), conferido contra as decisões do FNDE.
-- [x] Regras, metodologia, índice por papel e 37 perguntas-teste (`perguntas-teste-receita-desempenho.md`).
+- [x] Regras, metodologia, índice por papel e 43 perguntas-teste (`perguntas-teste-receita-desempenho.md`).
 - [ ] Rodar as perguntas-teste nos parceiros depois da nova carga.
 - [ ] Refazer as simulações quando sair a portaria do Fundeb de 2027 ou se o Projeto de Lei 2.247/2026 virar lei.
 - [x] Repasses do FNDE: merenda esperada e recebida, salário-educação, transporte, PDDE e valor da vaga somando tudo.
-- [ ] MUNIC, IDHM e Gini; participação no Saeb de 2025.
+- [x] MUNIC, IDHM, Gini, renda das crianças e IPTU por imóvel.
+- [ ] Participação no Saeb de 2025.
 
 ## Outros (podem esperar)
 
@@ -57,7 +59,7 @@ Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ent
 - [ ] Projeções do Inep por município (art. 28, prazo de 180 dias): "Inep projeções metas PNE 2026 por município".
 - [ ] Tabela de Ideb da meta 7 do PEE de Alagoas: "Lei 7.795/2016 anexo meta 7 Ideb Alagoas"; "PEE Alagoas metas Ideb 2015 2021".
 - [ ] Novo PEE de Alagoas: "projeto de lei PEE Alagoas 2026 Assembleia Legislativa"; "plano estadual de educação Alagoas 2026".
-- [ ] Lei do PME de Maceió: "Lei municipal Maceió Plano Municipal de Educação 2015 número"; "PME Maceió sancionado".
+- [ ] Lei do PME de Maceió: a prefeitura declarou ao IBGE a **Lei 6.493/2015**; falta conferir no Diário Oficial. Busca: "Lei municipal Maceió Plano Municipal de Educação 2015 número"; "PME Maceió sancionado".
 - [ ] Lista do Gigantinhos: "Gigantinhos Maceió unidades lista CMEI inauguração 2024".
 
 ### Perguntas a outras secretarias e ao Inep
@@ -81,4 +83,4 @@ Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ent
 
 ## Estado do repositório
 
-- Branch `develop`. Receita, Saeb por nível, profissionais e bairros commitados em 20/12/2026 (`4ce9ada76`). **Repasses do FNDE ainda não commitados**, à espera do seu ok.
+- Branch `develop`. Receita, Saeb por nível, profissionais e bairros commitados em 20/12/2026 (`4ce9ada76`). Repasses do FNDE commitados em 21/12/2026 (`fbc05aaf7`). **Gestão, IPTU e desigualdade ainda não commitados**, à espera do seu ok.

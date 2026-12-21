@@ -49,6 +49,15 @@ Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal, 2019 a 2026. V
 - Duas escolas com mais de 50 alunos não aparecem no PDDE. Lista a conferir.
 - **Prazo: 31/12/2026.** Saldo da merenda acima de 30% nessa data gera desconto nos repasses de 2027.
 
+## Gestão, IPTU e renda das crianças
+
+Contexto: Palmeira dos Índios/AL (IBGE 2706307). Declarações da prefeitura ao IBGE (2021, 2023 e 2025) e Censo 2022. Detalhe em `2706307-palmeira-dos-indios-gestao-desigualdade.md`.
+
+- **A planta de valores do IPTU não é atualizada há mais de 10 anos** (declarado em 2025). O município arrecada cerca de R$ 59 por imóvel, acima da mediana de Alagoas (R$ 22).
+- **Diretor escolhido por indicação em 2021.** Conta no VAAR e no índice do ICMS; confirmar a norma atual.
+- O conselho da merenda se reuniu 3 vezes em 12 meses (2021).
+- Metade das crianças de 0 a 9 anos vive com até R$ 462 por pessoa por mês; na população toda, R$ 695.
+
 ## Onde está o detalhe
 
 Escolas uma a uma: `2706307-palmeira-dos-indios-escolas-municipais.md`. Rankings: `2706307-palmeira-dos-indios-rede-rankings.md`. Série histórica: `2706307-palmeira-dos-indios-serie-historica-e-sintese.md`. Metas do PME: `2706307-palmeira-dos-indios-metas-pme.md`. Agregações: `2706307-palmeira-dos-indios-agregados-quartis-bairros.md`. Desvios, recuperação e projeção: `2706307-palmeira-dos-indios-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `2706307-palmeira-dos-indios-coortes-equidade-demanda.md`.

@@ -30,6 +30,7 @@ Para cada rede (Maceió, Murici, Palmeira, Estado), os arquivos são os mesmos:
 | **Receita, Fundeb e potencial de ganho de receita** | `…-maceio-financiamento-potencial-receita.md` | `…-murici-financiamento-potencial-receita.md` | `…-palmeira-dos-indios-financiamento-potencial-receita.md` | `AL-financiamento-potencial-receita.md` (102 municípios) |
 | **Repasses do FNDE** (merenda, salário-educação, transporte, PDDE, tempo integral) | `…-maceio-repasses-fnde.md` | `…-murici-repasses-fnde.md` | `…-palmeira-dos-indios-repasses-fnde.md` | `AL-repasses-fnde.md` (Seduc e 102 municípios) |
 | Demografia, faixas etárias e finanças do território | `…-maceio-contexto-demografia-financas.md` | `…-murici-contexto-demografia-financas.md` | `…-palmeira-dos-indios-contexto-demografia-financas.md` | `AL-contexto-demografia-financas.md` |
+| **Gestão declarada (MUNIC), IPTU por imóvel, renda das crianças, Gini e IDHM** | `…-maceio-gestao-desigualdade.md` | `…-murici-gestao-desigualdade.md` | `…-palmeira-dos-indios-gestao-desigualdade.md` | `AL-gestao-desigualdade.md` (102 municípios) |
 | Saeb por nível de proficiência | `…-maceio-saeb-niveis.md` | `…-murici-saeb-niveis.md` | `…-palmeira-dos-indios-saeb-niveis.md` | `AL-saeb-niveis.md` |
 | Profissionais da educação (vínculos, efetivos e temporários) | `…-maceio-profissionais-educacao.md` | `…-murici-profissionais-educacao.md` | `…-palmeira-dos-indios-profissionais-educacao.md` | `AL-profissionais-educacao.md` |
 | Vagas e déficit por bairro (Censo 2022 × Censo Escolar) | `…-maceio-censo-bairros-vagas.md` | não há bairros do IBGE | `…-palmeira-dos-indios-censo-bairros-vagas.md` (leitura fraca: escolas sem bairro) | — |
@@ -56,6 +57,8 @@ Os arquivos municipais têm o código IBGE como prefixo do nome (Maceió 2704302
 | De onde vem o dinheiro da prefeitura e quanto depende de transferências? | financiamento e potencial de receita (receita total e composição) |
 | O Fundeb dá retorno ao município? Quanto sobra por aluno? | financiamento e potencial de receita (Fundeb e complementação por modalidade) |
 | Quanto o município poderia arrecadar a mais de IPTU, ISS e ITBI? | financiamento e potencial de receita (potencial); sempre dizer que é referência de pares, não meta |
+| A planta de valores do IPTU está atualizada? Quanto se arrecada por imóvel? | gestão e desigualdade (IPTU); dado declarado em 2025 |
+| Como os diretores são escolhidos? Isso afeta receita? | gestão e desigualdade (2021, confirmar a norma atual); regras (VAAR, condicionalidade I) |
 | Quanto de VAAR deixou de entrar e o município está habilitado para 2027? | financiamento e potencial de receita (VAAR); estimativa, o motivo vem da decisão do FNDE |
 | Como Maceió se compara a outras capitais do Nordeste? | `AL-financiamento-potencial-receita.md` |
 | Quais municípios de AL não recebem VAAR e quanto isso soma? | `AL-financiamento-potencial-receita.md` (VAAR) |
@@ -74,6 +77,7 @@ Os arquivos municipais têm o código IBGE como prefixo do nome (Maceió 2704302
 | Os alunos aprendem mais ao longo do ensino fundamental? | coortes, equidade e demanda (seção 1) |
 | As escolas mantêm a posição ao longo do tempo? | coortes, equidade e demanda (seção 2) |
 | Há diferença entre bairros, zona urbana e rural, municípios? | agregações, quartis e bairros |
+| As crianças são mais pobres que o resto da população? Qual o Gini e o IDHM? | gestão e desigualdade; Gini municipal de 2022 é estimativa própria e o IDHM é de 2010 |
 | Quem está sendo deixado para trás (cor/raça, educação especial, escolas mais baixas)? | coortes, equidade e demanda (seção 4) |
 
 ## Gestor planejando o futuro (novo PME ou PEE)

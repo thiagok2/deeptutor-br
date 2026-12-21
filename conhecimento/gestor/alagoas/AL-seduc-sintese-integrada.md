@@ -47,6 +47,14 @@ Contexto: Alagoas, rede estadual (Seduc) e 102 municípios, 2019 a 2026. Valores
 - O PDDE chegou a 269 conselhos da rede estadual em 2026, para 312 escolas com mais de 50 alunos.
 - **Prazo: 31/12/2026.** Saldo da merenda acima de 30% nessa data gera desconto nos repasses de 2027.
 
+## Gestão, IPTU e renda das crianças
+
+Contexto: Alagoas, 102 municípios. Declarações da prefeitura ao IBGE (2021, 2023 e 2025) e Censo 2022. Detalhe em `AL-gestao-desigualdade.md`.
+
+- **Em 2021, 64 municípios escolhiam diretor só por indicação.** Isso conta no VAAR e no índice do ICMS; a regra pode ter mudado.
+- Sete municípios declararam não cobrar IPTU, 37 não têm planta de valores e 33 não a atualizam há mais de 10 anos (2025).
+- Metade das crianças de 0 a 9 anos vive com até R$ 463 por pessoa por mês, contra R$ 716 no Brasil. Gini de 0,538 (2022).
+
 ## Onde está o detalhe
 
 Escolas uma a uma: `AL-seduc-escolas-maceio.md` e `AL-seduc-escolas-interior.md`. Rankings: `AL-seduc-rede-estadual-rankings.md`. Série histórica e atribuições: `AL-seduc-serie-historica-e-sintese.md`. Metas do PEE: `AL-seduc-metas-pee.md`. Agregações: `AL-seduc-agregados-quartis-municipios.md`. Desvios, recuperação e projeção: `AL-seduc-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `AL-seduc-coortes-equidade-demanda.md`. Metodologia e limites: `AL-metodologia-fontes-e-limites.md`.
