@@ -1,0 +1,56 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Protótipo: quadrantes</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;color:#0f172a;background:#f1f5f9;margin:0;padding:24px}main{max-width:1000px;margin:auto}
+section{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:20px;margin:0 0 20px}h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:0}
+p{margin:4px 0}.s{color:#475569;font-size:13px}.f{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button{font:inherit;font-size:13px;border:1px solid #cbd5e1;background:#fff;border-radius:99px;padding:5px 12px;cursor:pointer;color:#0f172a}button[aria-pressed=true]{background:#1d4ed8;border-color:#1d4ed8;color:#fff}
+svg{width:100%;height:auto;display:block}svg text{fill:#334155;font-size:12px}.q{font-weight:600;font-size:13px}.dica{position:fixed;pointer-events:none;background:#0f172a;color:#fff;border-radius:8px;padding:8px 10px;font-size:12px;max-width:260px;display:none;z-index:9}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-top:12px}.g div{border-left:4px solid;padding:2px 10px;font-size:13px}.n{background:#fffbeb;border-left:4px solid #d97706;padding:8px 12px;font-size:13px;margin-top:10px}
+table{border-collapse:collapse;font-size:13px;width:100%}td,th{padding:3px 8px;text-align:right;border-top:1px solid #f1f5f9}td:first-child,th:first-child{text-align:left}summary{cursor:pointer;color:#1d4ed8;font-size:13px;margin-top:10px}
+</style><main><h1>Quadrantes: onde está cada escola e cada estado</h1><p class="s">Protótipo com dados reais do Ideb 2025. Passe o mouse em um ponto para ver o nome e os números.</p><br>
+<section><h2>Escolas do município</h2><p class="s" id="e-sub"></p><div class="f" id="e-mun"></div><div class="f" id="e-etapa"></div><div class="f" id="e-visao"></div><div id="e-graf"></div></section>
+<section><h2>Estados na página inicial</h2><p class="s" id="u-sub"></p><div class="f" id="u-etapa"></div><div class="f" id="u-visao"></div><div id="u-graf"></div></section></main><div class="dica" id="dica"></div>
+<script>/*DADOS*/
+const num=(v,c=1)=>v==null?'—':Number(v).toLocaleString('pt-BR',{minimumFractionDigits:c,maximumFractionDigits:c});
+const ETAPAS={ANOS_INICIAIS:'Anos iniciais',ANOS_FINAIS:'Anos finais'};
+// q: nomes dos quadrantes [alto-direita, alto-esquerda, baixo-direita, baixo-esquerda]
+const VISOES={
+ evol:{r:'Aprendizado e evolução',x:'evol',y:'nota',xt:'Quanto a nota mudou desde 2023',yt:'Aprendizado: nota de Português e Matemática (0 a 10)',cx:2,cy:1,corteX:()=>0,q:['Nota alta e subindo','Nota alta, mas caindo','Nota baixa, mas subindo','Nota baixa e caindo'],o:['Aprender com elas','Entender a queda','Manter o que está dando certo','Olhar primeiro']},
+ aprov:{r:'Aprendizado e aprovação',x:'aprov',y:'nota',xt:'Aprovação (%)',yt:'Aprendizado: nota de Português e Matemática (0 a 10)',cx:1,cy:1,corteX:r=>r.aprov,q:['Aprende e aprova','Aprende, mas reprova mais','Aprova, mas aprende menos','Aprende menos e reprova mais'],o:['Aprender com elas','Rever reprovação e abandono','Reforçar a aprendizagem','Olhar primeiro']},
+ disc:{r:'Português e Matemática',x:'lp',y:'mt',xt:'Português (escala Saeb)',yt:'Matemática (escala Saeb)',cx:0,cy:0,corteX:r=>r.lp,q:['Bem nas duas','Melhor em Matemática','Melhor em Português','Abaixo nas duas'],o:['Aprender com elas','Reforçar Português','Reforçar Matemática','Olhar primeiro']}};
+const COR=['#1d4ed8','#7c3aed','#0f766e','#b45309'],FUNDO=['#eff6ff','#f5f3ff','#f0fdfa','#fffbeb'];
+const raioDe=(l)=>{const m=Math.max(...l.map(d=>d.alunos||0),1);return d=>4+ (l.length>60?11:20)*Math.sqrt((d.alunos||0)/m)};
+function grafico(alvo,l,ref,v,rotulo,refNome){
+ const V=VISOES[v],W=940,H=520,m={l:56,r:16,t:14,b:48},pts=l.filter(d=>d[V.x]!=null&&d[V.y]!=null),X0=V.corteX(ref),Y0=ref[V.y];
+ const lim=(k,c)=>{const a=pts.map(d=>d[k]).concat(c),lo=Math.min(...a),hi=Math.max(...a),f=(hi-lo||1)*.08;return[lo-f,hi+f]};
+ const[x0,x1]=lim(V.x,X0),[y0,y1]=lim(V.y,Y0),x=a=>m.l+(a-x0)/(x1-x0)*(W-m.l-m.r),y=a=>H-m.b-(a-y0)/(y1-y0)*(H-m.t-m.b);
+ const quad=d=>(d[V.y]>=Y0?0:2)+(d[V.x]>=X0?0:1),n=[0,0,0,0];pts.forEach(d=>n[quad(d)]++);const raio=raioDe(pts);
+ const ax=x(X0),ay=y(Y0),R=[[ax,m.t,W-m.r-ax,ay-m.t],[m.l,m.t,ax-m.l,ay-m.t],[ax,ay,W-m.r-ax,H-m.b-ay],[m.l,ay,ax-m.l,H-m.b-ay]];
+ const marc=(a,b)=>Array.from({length:5},(_,i)=>a+(b-a)*(i+.5)/5);
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${V.r}">`;
+ R.forEach((r,i)=>s+=`<rect x="${r[0]}" y="${r[1]}" width="${Math.max(0,r[2])}" height="${Math.max(0,r[3])}" fill="${FUNDO[i]}"/>`);
+ s+=`<path d="M${ax} ${m.t}V${H-m.b}M${m.l} ${ay}H${W-m.r}" stroke="#64748b" stroke-dasharray="5 4"/>`;
+ marc(x0,x1).forEach(a=>s+=`<text x="${x(a)}" y="${H-m.b+16}" text-anchor="middle">${V.x=='evol'&&a>0?'+':''}${num(a,V.cx?1:0)}</text>`);marc(y0,y1).forEach(a=>s+=`<text x="${m.l-8}" y="${y(a)+4}" text-anchor="end">${num(a,V.cy)}</text>`);
+ s+=`<text x="${(W+m.l)/2}" y="${H-8}" text-anchor="middle">${V.xt}</text><text transform="translate(14 ${H/2-10}) rotate(-90)" text-anchor="middle">${V.yt}</text>`;
+ [...pts].sort((a,b)=>(b.alunos||0)-(a.alunos||0)).forEach(d=>{const i=quad(d);s+=`<g data-i="${l.indexOf(d)}"><circle cx="${x(d[V.x])}" cy="${y(d[V.y])}" r="${raio(d)}" fill="${COR[i]}" fill-opacity=".72" stroke="#fff" stroke-width="1.5"/>${d.s?`<text x="${x(d[V.x])}" y="${y(d[V.y])+4}" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#0f172a;paint-order:stroke;stroke:#fff;stroke-width:3px">${d.s}</text>`:''}</g>`});
+ [[W-m.r-8,m.t+18,'end'],[m.l+8,m.t+18,'start'],[W-m.r-8,H-m.b-10,'end'],[m.l+8,H-m.b-10,'start']].forEach((p,i)=>s+=`<text class="q" x="${p[0]}" y="${p[1]}" text-anchor="${p[2]}" style="fill:${COR[i]};paint-order:stroke;stroke:${FUNDO[i]};stroke-width:4px">${V.q[i]}</text>`);
+ s+='</svg>';
+ const sem=l.length-pts.length;
+ s+=`<p class="s">Tamanho: alunos na etapa. Linhas tracejadas: ${refNome}${V.x=='evol'?' (nota) e zero (mudança)':''}.${sem?` ${sem} sem nota em 2023, fora do gráfico.`:''}</p><div class="g">${V.q.map((q,i)=>`<div style="border-color:${COR[i]}"><b>${n[i]}</b> ${q.toLowerCase()}<br><span class="s">${V.o[i]}</span></div>`).join('')}</div>`;
+ if(v=='aprov'&&pts.filter(d=>d.aprov>=99.5).length>pts.length*.6)s+=`<p class="n">Aqui ${pts.filter(d=>d.aprov>=99.5).length} de ${pts.length} têm aprovação de 99,5% ou mais. Os pontos se amontoam à direita, e o quadrante quase não separa.</p>`;
+ if(v=='disc')s+=`<p class="n">Só ${n[1]+n[2]} de ${pts.length} ficam fora da diagonal: quem vai bem em uma vai bem na outra.</p>`;
+ if(pts.length<8)s+=`<p class="n">Com ${pts.length} ${rotulo}, quadrante não mostra padrão. Uma lista simples serve melhor.</p>`;
+ s+=`<details><summary>Ver como tabela</summary><table><tr><th>Nome<th>Nota<th>Mudança<th>Aprovação<th>Ideb<th>Alunos</tr>${[...l].sort((a,b)=>a.nome.localeCompare(b.nome)).map(d=>`<tr><td>${d.nome}<td>${num(d.nota,2)}<td>${num(d.evol,2)}<td>${num(d.aprov)}%<td>${num(d.ideb)}<td>${num(d.alunos,0)}</tr>`).join('')}</table></details>`;
+ const el=document.getElementById(alvo);el.innerHTML=s;const dica=document.getElementById('dica');
+ el.querySelectorAll('g[data-i]').forEach(g=>{const d=l[g.dataset.i];g.onmousemove=e=>{dica.style.display='block';dica.style.left=Math.min(e.clientX+14,innerWidth-270)+'px';dica.style.top=e.clientY+14+'px';dica.innerHTML=`<b>${d.nome}</b><br>Nota ${num(d.nota,2)} · Português ${num(d.lp,0)} · Matemática ${num(d.mt,0)}<br>Mudança desde 2023: ${d.evol>0?'+':''}${num(d.evol,2)}<br>Aprovação ${num(d.aprov)}% · Ideb ${num(d.ideb)}<br>${num(d.alunos,0)} alunos`};g.onmouseleave=()=>dica.style.display='none'});
+}
+const E={mun:2704302,etapa:'ANOS_INICIAIS',visao:'evol'},U={etapa:'ANOS_FINAIS',visao:'aprov'};
+function botoes(id,ops,obj,k){document.getElementById(id).innerHTML=ops.map(([v,r])=>`<button aria-pressed="${obj[k]==v}" data-v="${v}">${r}</button>`).join('');document.querySelectorAll(`#${id} button`).forEach(b=>b.onclick=()=>{obj[k]=k=='mun'?+b.dataset.v:b.dataset.v;tudo()})}
+function tudo(){
+ botoes('e-mun',[[2704302,'Maceió'],[2700300,'Arapiraca'],[2706307,'Palmeira dos Índios'],[2705507,'Murici']],E,'mun');botoes('e-etapa',Object.entries(ETAPAS),E,'etapa');botoes('e-visao',Object.entries(VISOES).map(([k,v])=>[k,v.r]),E,'visao');
+ botoes('u-etapa',Object.entries(ETAPAS),U,'etapa');botoes('u-visao',Object.entries(VISOES).map(([k,v])=>[k,v.r]),U,'visao');
+ const r=D.redes.find(d=>d.c==E.mun&&d.e==E.etapa),l=D.escolas.filter(d=>d.c==E.mun&&d.e==E.etapa);
+ document.getElementById('e-sub').textContent=`${r.nome}, rede municipal, ${ETAPAS[E.etapa].toLowerCase()}, Ideb 2025. ${l.length} escolas com nota.`;grafico('e-graf',l,r,E.visao,'escolas',`resultado da rede municipal de ${r.nome}`);
+ document.getElementById('u-sub').textContent=`Rede pública, ${ETAPAS[U.etapa].toLowerCase()}, Ideb 2025.`;grafico('u-graf',D.estados.filter(d=>d.s!='BR'&&d.e==U.etapa),D.estados.find(d=>d.s=='BR'&&d.e==U.etapa),U.visao,'estados','resultado do Brasil');
+}
+tudo();</script></html>
