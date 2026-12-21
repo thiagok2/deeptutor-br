@@ -9,7 +9,7 @@ Quem decide a compra é o prefeito e os secretários: o argumento é **quanto a 
 ### Só o Thiago pode fazer (em ordem; cada item destrava o trabalho do Claude)
 1. **URGENTE, até cerca de 30/12/2026: contestação do índice do ICMS de 2027.** Avisar as Secretarias de Maceió, Palmeira e Murici que a Portaria Sefaz 2.099/2026 (Diário Oficial de 30/11/2026) abriu 30 dias corridos. Maceió é o 99º de 102. Confirmar a data final com a Sefaz.
 2. **Pedir à Seplag ou à Seduc a memória de cálculo do IQEAL por componente** (IQA, IQF, IQAP, IG, FSE e P) dos três municípios. Só o índice final é público. Destrava: dizer onde cada município perde dinheiro, e não só quanto.
-3. **Pedir às Secretarias a tela de resultados do VAAR no Simec**: parcelas ganhas e valor dos indicadores de atendimento, aprendizagem e equidade. Destrava: trocar a estimativa de 2027 por uma conta mais próxima da oficial.
+3. **Pedir às Secretarias, no Simec, a participação no Saeb de 2025 por série** (5º, 9º e ensino médio) e por escola. O resto da tela não é mais necessário: os indicadores oficiais são públicos e já estão na base. Destrava: dizer a folga real até os 80% em cada série.
 4. **URGENTE, até 31/12/2026: saldo da conta da merenda.** Avisar Maceió, Murici, Palmeira e Seduc: saldo acima de 30% nessa data gera desconto em 2027. Pedir junto o extrato de 31/12 de 2021 e 2022 a Maceió (cerca de 6,5 milhões que não entraram em 2022 e 2023) e à Seduc (cerca de 20 milhões em 2022). Destrava: trocar a hipótese por causa confirmada.
 5. **Confirmar as 7 correspondências de bairro** listadas em `conhecimento/gestor/maceio/2704302-maceio-censo-bairros-vagas.md` (ex.: "Tabuleiro" → Tabuleiro do Martins).
 6. **Corte de "adequado" das metas do PNE 2026:** confirmar se é o mesmo do VAAR. Menos urgente: o corte do VAAR já está na base.
@@ -18,21 +18,22 @@ Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ent
 
 ### Revisão do Thiago (depois das rodadas)
 - [ ] Ler `AL-receitas-por-desempenho-regras.md` e os 4 arquivos `receita-por-desempenho`: são o argumento de venda.
-- [ ] Decidir como apresentar a **queda provável do VAAR de Murici** (4,7 milhões em 2026 para 1,3 a 2,1 em 2027).
+- [ ] Decidir como apresentar a **queda provável do VAAR de Murici** (4,7 milhões em 2026 para 2,0 a 2,6 em 2027).
 - [ ] Ler os 4 arquivos `repasses-fnde` e conferir com a Semed a lista de 22 escolas de Maceió sem PDDE encontrado.
 - [ ] Pedir às três prefeituras a norma atual de escolha de diretores (Murici e Palmeira declararam indicação em 2021; conta no VAAR e no ICMS).
-- [ ] Aprovar o commit de gestão e desigualdade e a nova carga nos parceiros do DeepTutor.
+- [ ] Ler os 4 arquivos `participacao-saeb-vaar`: explicam **por que** Maceió e Palmeira ficaram sem VAAR e quanto Maceió deixou de receber em 2026. É o argumento mais forte da base.
+- [x] Aprovar o commit da participação no Saeb.
 
 ### Do Claude, nesta ordem
 - [x] Receita realizada (Siconfi), 2019 a 2025, e arquivos de potencial de receita.
 - [x] Receitas ligadas ao desempenho: IQEAL, VAAR e matrícula do Fundeb, por município e Estado, com simulação.
 - [x] Percentual de alunos no nível adequado (corte do VAAR), conferido contra as decisões do FNDE.
-- [x] Regras, metodologia, índice por papel e 43 perguntas-teste (`perguntas-teste-receita-desempenho.md`).
+- [x] Regras, metodologia, índice por papel e 52 perguntas-teste (`perguntas-teste-receita-desempenho.md`).
 - [ ] Rodar as perguntas-teste nos parceiros depois da nova carga.
 - [ ] Refazer as simulações quando sair a portaria do Fundeb de 2027 ou se o Projeto de Lei 2.247/2026 virar lei.
 - [x] Repasses do FNDE: merenda esperada e recebida, salário-educação, transporte, PDDE e valor da vaga somando tudo.
 - [x] MUNIC, IDHM, Gini, renda das crianças e IPTU por imóvel.
-- [ ] Participação no Saeb de 2025.
+- [x] Participação no Saeb de 2025 e indicadores oficiais do VAAR (Inep), com a estimativa de 2027 refeita pela fórmula oficial.
 
 ## Outros (podem esperar)
 
@@ -83,4 +84,4 @@ Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ent
 
 ## Estado do repositório
 
-- Branch `develop`. Receita, Saeb por nível, profissionais e bairros commitados em 20/12/2026 (`4ce9ada76`). Repasses do FNDE commitados em 21/12/2026 (`fbc05aaf7`). **Gestão, IPTU e desigualdade ainda não commitados**, à espera do seu ok.
+- Branch `develop`. Receita, Saeb por nível, profissionais e bairros commitados em 20/12/2026 (`4ce9ada76`). Repasses do FNDE commitados em 21/12/2026 (`fbc05aaf7`). Gestão, IPTU e desigualdade commitados em 21/12/2026 (`480ed3a13`). Participação no Saeb e VAAR oficial commitados em 21/12/2026.

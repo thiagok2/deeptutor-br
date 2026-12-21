@@ -45,9 +45,9 @@ Os dados do Censo Escolar (matrículas, turmas, estrutura) e a série longa são
 
 Contexto: Murici/AL (IBGE 2705507), rede municipal. **Estimativas, não promessa nem previsão**; IQEAL e VAAR dividem um total fixo com outras redes. Conta e fontes em `2705507-murici-receita-por-desempenho.md`; regras em `AL-receitas-por-desempenho-regras.md`.
 
-- **O VAAR deve cair**, mesmo com o município habilitado: 4,7 milhões previstos em 2026 e estimativa de 1,3 a 2,1 milhões para 2027, porque muito mais redes dividem o mesmo total.
+- **O VAAR deve cair**, mesmo com o município habilitado: 4,7 milhões previstos em 2026 e estimativa de 2,0 a 2,6 milhões para 2027, porque muito mais redes dividem o mesmo total. Conta pela fórmula oficial em `2705507-murici-participacao-saeb-vaar.md`.
 - O índice de educação do ICMS subiu (0,7163 para 0,7361, 10º de 102) e vale cerca de 5,2 milhões por ano, mas a parte do município na divisão caiu.
-- Os alunos no nível adequado passaram de 46,5% para 95,6% entre 2023 e 2025. **O salto não está confirmado e agora gera receita:** se for revisto, ou se o Saeb de 2027 voltar ao nível anterior, o repasse pode cair.
+- Os alunos no nível adequado passaram de 45,3% para 95,6% entre 2023 e 2025. **O salto não está confirmado e agora gera receita:** se for revisto, ou se o Saeb de 2027 voltar ao nível anterior, o repasse pode cair. A participação foi de 100% em 2025 e de 99,0% em 2023: o salto não se explica por alunos ausentes no dia da prova.
 
 ## Repasses do FNDE, além do Fundeb
 

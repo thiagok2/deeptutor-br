@@ -27,6 +27,7 @@ Para cada rede (Maceió, Murici, Palmeira, Estado), os arquivos são os mesmos:
 | Desvios do INSE, pós-pandemia, projeção | `…-maceio-desvios-recuperacao-projecao.md` | `…-murici-desvios-recuperacao-projecao.md` | `…-palmeira-dos-indios-desvios-recuperacao-projecao.md` | `AL-seduc-desvios-recuperacao-projecao.md` |
 | Coortes, equidade, demanda × oferta | `…-maceio-coortes-equidade-demanda.md` | `…-murici-coortes-equidade-demanda.md` | `…-palmeira-dos-indios-coortes-equidade-demanda.md` | `AL-seduc-coortes-equidade-demanda.md` |
 | **Receitas que crescem com o desempenho** (ICMS educacional, VAAR, matrícula do Fundeb) | `…-maceio-receita-por-desempenho.md` | `…-murici-receita-por-desempenho.md` | `…-palmeira-dos-indios-receita-por-desempenho.md` | `AL-receita-por-desempenho.md` (102 municípios) |
+| **Participação no Saeb e VAAR, dados oficiais** (por que recebeu ou não, 2027, alavancas em reais) | `…-maceio-participacao-saeb-vaar.md` | `…-murici-participacao-saeb-vaar.md` | `…-palmeira-dos-indios-participacao-saeb-vaar.md` | `AL-participacao-saeb-vaar.md` (Seduc e 102 municípios) |
 | **Receita, Fundeb e potencial de ganho de receita** | `…-maceio-financiamento-potencial-receita.md` | `…-murici-financiamento-potencial-receita.md` | `…-palmeira-dos-indios-financiamento-potencial-receita.md` | `AL-financiamento-potencial-receita.md` (102 municípios) |
 | **Repasses do FNDE** (merenda, salário-educação, transporte, PDDE, tempo integral) | `…-maceio-repasses-fnde.md` | `…-murici-repasses-fnde.md` | `…-palmeira-dos-indios-repasses-fnde.md` | `AL-repasses-fnde.md` (Seduc e 102 municípios) |
 | Demografia, faixas etárias e finanças do território | `…-maceio-contexto-demografia-financas.md` | `…-murici-contexto-demografia-financas.md` | `…-palmeira-dos-indios-contexto-demografia-financas.md` | `AL-contexto-demografia-financas.md` |
@@ -43,7 +44,10 @@ Os arquivos municipais têm o código IBGE como prefixo do nome (Maceió 2704302
 |---|---|
 | **Quanto a prefeitura pode ganhar se a educação melhorar?** | receita por desempenho (resumo); sempre como estimativa |
 | Quanto vale alfabetizar melhor, subir o Ideb ou melhorar a gestão? | receita por desempenho (alavancas do índice) |
-| Quanto o município deve receber de VAAR em 2027, e por que muda tanto? | receita por desempenho (VAAR); regras (por que o valor por aluno cai) |
+| Quanto o município deve receber de VAAR em 2027, e por que muda tanto? | participação no Saeb e VAAR (por parcela, fórmula oficial); regras (por que o valor por aluno cai) |
+| **Por que o município não recebeu VAAR em 2025 ou 2026?** | participação no Saeb e VAAR (ano a ano) |
+| Qual foi a participação no Saeb de 2025? Estamos perto dos 80%? | participação no Saeb e VAAR; a taxa de 2025 por série só está no Simec |
+| O que o Saeb de 2027 precisa manter para não perder receita? | participação no Saeb e VAAR (linha de base e alavancas) |
 | Quantos alunos estão no nível adequado e quantos faltam? | receita por desempenho (nível adequado); detalhe por nível em Saeb por nível |
 | Quanto falta para a próxima faixa de creche, pré-escola ou tempo integral? | receita por desempenho (degraus de acesso) |
 | O que fazer primeiro, e até quando? | receita por desempenho (o que fazer e quando) |
@@ -59,7 +63,7 @@ Os arquivos municipais têm o código IBGE como prefixo do nome (Maceió 2704302
 | Quanto o município poderia arrecadar a mais de IPTU, ISS e ITBI? | financiamento e potencial de receita (potencial); sempre dizer que é referência de pares, não meta |
 | A planta de valores do IPTU está atualizada? Quanto se arrecada por imóvel? | gestão e desigualdade (IPTU); dado declarado em 2025 |
 | Como os diretores são escolhidos? Isso afeta receita? | gestão e desigualdade (2021, confirmar a norma atual); regras (VAAR, condicionalidade I) |
-| Quanto de VAAR deixou de entrar e o município está habilitado para 2027? | financiamento e potencial de receita (VAAR); estimativa, o motivo vem da decisão do FNDE |
+| Quanto de VAAR deixou de entrar e o município está habilitado para 2027? | financiamento e potencial de receita (VAAR), por comparação; o motivo e o valor de 2026 pela fórmula oficial estão em participação no Saeb e VAAR |
 | Como Maceió se compara a outras capitais do Nordeste? | `AL-financiamento-potencial-receita.md` |
 | Quais municípios de AL não recebem VAAR e quanto isso soma? | `AL-financiamento-potencial-receita.md` (VAAR) |
 

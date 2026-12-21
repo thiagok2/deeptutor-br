@@ -6,7 +6,7 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal. Três receitas da prefeitur
 
 | Receita | Situação hoje | Quanto pode mudar por ano (estimativa) | O que move |
 |---|---|---|---|
-| VAAR (Fundeb) | não recebe em 2026 | 2027: de 11,9 a 19,8 milhões, por já estar habilitado (**receita nova** em relação a 2026) | não deixar cair a permanência e o percentual de alunos no nível adequado do Saeb; cumprir as 5 condicionalidades |
+| VAAR (Fundeb) | não recebe em 2026 | 2027: de 13,5 a 17,7 milhões, por já estar habilitado (**receita nova** em relação a 2026) | não deixar cair a permanência e o percentual de alunos no nível adequado do Saeb; cumprir as 5 condicionalidades |
 | Matrícula do Fundeb | 59.315 matrículas na rede (creche ao 9º ano e EJA) | +23,2 milhões com creche integral para mais 5% das crianças de 0 a 3 anos; +11,8 milhões passando 10% das matrículas parciais para tempo integral | abrir vaga de creche, ampliar tempo integral, registrar certo no Censo Escolar |
 | ICMS educacional (IQEAL) | cerca de 2,6 milhões, 99º índice entre 102 | +4,0 milhões se chegasse ao maior índice do Estado; +1,5 ao 3º quartil | alfabetização no 2º ano (40% do índice), Ideb (20%), acesso (15%), gestão (15%) |
 
@@ -80,13 +80,13 @@ Contexto: Maceió/AL (IBGE 2704302). O VAAR tem duas parcelas de 50%: **atendime
 
 - **2026:** não recebe nenhuma das parcelas.
 - **2027:** habilitado. Decisão do FNDE: Habilitado. Cumpriu as cinco condicionalidades e apresentou evolução nos indicadores de atendimento e de aprendizagem com redução das desigualdades.
-- **Estimativa para 2027: 11,9 a 19,8 milhões.** Conta: total nacional de 2026 (7,6 bilhões) mantido, metade por parcela, dividido pelas matrículas das redes habilitadas em 2027, com margem de 25% porque a fórmula paga até o dobro por aluno a quem tem indicador maior.
+- **Estimativa para 2027: 13,5 a 17,7 milhões.** Conta: fórmula do Inep com os indicadores oficiais de todas as redes; total entre o de 2026 (7,6 bilhões) e os 8,1 bilhões estimados pelo FNDE, com margem de 10%. Aplicada a 2026, a mesma conta acerta 97% dos municípios do país com menos de 10% de erro. Detalhe por parcela em `…-participacao-saeb-vaar.md`.
 - **O valor por aluno deve cair no país:** 4.695 redes estão habilitadas em 2027, contra 3.038 que recebem em 2026, e entram redes estaduais grandes que não recebiam (São Paulo, Minas Gerais, Bahia, Rio Grande do Sul). Cada parcela passa a ser dividida por mais que o dobro de matrículas. Não projetar 2027 com o valor por aluno de 2026.
 - **Abandono na rede municipal** (média das escolas ponderada por matrícula): anos iniciais 0,78% em 2024 e 0,65% em 2025; anos finais 4,27% e 1,90%. A parcela de atendimento compara um ano com o outro, inclui a pré-escola e desconta aluno sem situação final informada: **lançar a situação de todos os alunos na segunda etapa do Censo protege a receita**.
 
 ### Alunos no nível adequado: o que move a parcela de aprendizagem
 
-Contexto: Maceió/AL (IBGE 2704302), rede municipal, Saeb. Percentual de alunos acima do corte que o Inep usa no VAAR (Nota Técnica 2/2026). Cálculo próprio com a distribuição por nível do Saeb; conferido no país: o percentual subiu em 85% das redes que ganharam as duas parcelas e em só 8% das que não ganharam a de aprendizagem.
+Contexto: Maceió/AL (IBGE 2704302), rede municipal, Saeb. Percentual de alunos acima do corte que o Inep usa no VAAR (Nota Técnica 2/2026). Por série e componente, cálculo próprio com a distribuição por nível do Saeb; o conjunto da rede, abaixo da tabela, é o número oficial do Inep.
 
 | Série e componente | Corte | 2019 | 2021 | 2023 | 2025 | Variação 2023 a 2025 (p.p.) |
 |---|---|---|---|---|---|---|
@@ -95,8 +95,8 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal, Saeb. Percentual de alunos 
 | 9º ano, Língua Portuguesa | acima de 275 | 33,5% | 28,7% | 29,3% | 26,5% | -2,8 |
 | 9º ano, Matemática | acima de 300 | 14,7% | 9,3% | 9,5% | 9,1% | -0,3 |
 
-- **Conjunto das quatro medidas** (ponderado pelo tamanho da etapa): 36,5% em 2023 e **41,3% em 2025**; mediana dos 102 municípios de Alagoas: 32,0% e 39,3%.
-- **Indicador que o Inep calcula** (adequado × aprovação, de 0 a 10; aqui aproximado, sem equidade nem participação): 3,40 para 3,92. O avanço pesa 70% e o nível, 30%.
+- **Conjunto da rede (oficial do Inep, 5º e 9º ano, as duas disciplinas):** 38,0% em 2023 e **42,8% em 2025**; mediana dos 102 municípios de Alagoas: 31,0% e 40,3%.
+- **Nível de desempenho oficial** (adequado × aprovação, de 0 a 10; depois multiplicado pela participação e pela equidade): 3,33 para 3,86. O avanço pesa 70% e o nível, 30%. Participação, equidade e o valor de cada alavanca estão em `…-participacao-saeb-vaar.md`.
 - **Tamanho do esforço:** cerca de 8.112 alunos por ano no 5º e no 9º ano; **cada ponto percentual a mais são uns 81 alunos** passando do corte nas duas disciplinas.
 - **Onde está o espaço:** o menor percentual é o do 9º ano em Matemática (9,1%). **Caiu de 2023 para 2025:** 9º ano em Língua Portuguesa e 9º ano em Matemática.
 - **Próxima medição:** o Saeb de 2027 será comparado com o de 2025 (inferência pela regra atual, que compara as duas edições mais recentes). O aluno que fará a prova do 5º ano em 2027 está no 4º ano em 2026; o do 9º, no 8º.

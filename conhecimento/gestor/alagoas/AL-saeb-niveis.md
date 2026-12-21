@@ -10,7 +10,7 @@ Contexto: Alagoas (UF 27), 102 municípios, Saeb 2019 a 2025. Distribuição das
 - **"Adequado" aqui é o corte que o Inep usa no VAAR** (Nota Técnica 2/2026): Língua Portuguesa acima de 200 (5º ano), 275 (9º) e 300 (médio); Matemática acima de 225, 300 e 350. O próprio Inep o chama de provisório, até publicar a interpretação oficial da escala. **Não está confirmado que o PNE 2026–2036 usará o mesmo corte** nas metas (anos iniciais 70% em 2030 e 90% no fim; finais 60% e 85%; médio 50% e 80%, Lei 15.388/2026): comparar com a meta só com essa ressalva.
 - "Níveis 0 a 2" são os três mais baixos, por posição; não é o "abaixo do básico" oficial.
 - A média é a média da escala; a variação entre anos só é comparável na mesma série e componente. 2021 foi ano de pandemia; a participação de cada rede pode ter sido diferente.
-- Município pequeno tem poucos alunos avaliados: variações de vários pontos podem ser ruído. Nesta tabela não há o número de alunos avaliados nem a participação; **conferir a participação no Saeb antes de concluir** (arquivos de participação por escola na base).
+- Município pequeno tem poucos alunos avaliados: variações de vários pontos podem ser ruído. Nesta tabela não há o número de alunos avaliados nem a participação; **conferir a participação antes de concluir**: a taxa oficial de 2019, 2023 e 2025 de cada rede está em `…-participacao-saeb-vaar.md`.
 - Percentuais por nível somam cerca de 100% (arredondamento do Inep); nível sem alunos aparece como 0,0%. "—" é sem dado, nunca zero.
 
 ## Médias das redes municipais: o conjunto dos municípios

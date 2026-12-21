@@ -35,7 +35,9 @@ Em bairros como Santa Lúcia (45,3 alunos por sala utilizada), Petrópolis (45,0
 
 Contexto: Maceió/AL (IBGE 2704302), rede municipal. **Estimativas, não promessa nem previsão**; IQEAL e VAAR dividem um total fixo com outras redes. Conta e fontes em `2704302-maceio-receita-por-desempenho.md`; regras em `AL-receitas-por-desempenho-regras.md`.
 
-- O município **não recebe VAAR em 2025 e 2026**, mas está habilitado para 2027: estimativa de 11,9 a 19,8 milhões por ano.
+- O município **não recebe VAAR em 2025 e 2026** porque não cumpriu a condicionalidade III: entre 2019 e 2023, o adequado caiu entre os alunos mais pobres (43,4% para 35,2%) e entre pretos, pardos e indígenas (45,5% para 37,9%). O atendimento tinha melhorado; só essa parcela valeria cerca de 18,7 a 22,9 milhões em 2026.
+- **Para 2027 está habilitado nas duas parcelas:** estimativa de 13,5 a 17,7 milhões, pela fórmula oficial.
+- **Participação no Saeb de 2025: 94,0%**, abaixo da mediana de Alagoas (98,7%). O mínimo é 80% por série, mas, com o resto igual, menos de cerca de 89% em 2027 já tiraria a parcela de aprendizagem. Detalhe em `2704302-maceio-participacao-saeb-vaar.md`.
 - Mais creche em tempo integral (5% das crianças de 0 a 3 anos) acrescentaria cerca de 23,2 milhões por ano ao Fundeb; 10% das matrículas parciais em tempo integral, cerca de 11,8 milhões. As duas têm custo, que esta base não calcula.
 - O índice de educação do ICMS caiu de 0,3744 para 0,3695 e Maceió é o 99º dos 102 municípios em 2027; vale cerca de 2,6 milhões por ano. O prazo de contestação vai até por volta de 30/12/2026.
 - O ponto fraco para manter o VAAR é o 9º ano: 26,5% dos alunos no nível adequado em Língua Portuguesa (29,3% em 2023) e 9,1% em Matemática.

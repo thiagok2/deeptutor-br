@@ -1,41 +1,41 @@
 # Perguntas-teste: receitas que crescem com o desempenho da educação
 
-Para rodar no DeepTutor depois do upload (complementa `perguntas-teste-maceio.md` e `perguntas-teste-murici-palmeira-estado.md`). Arquivos esperados na base: `…-receita-por-desempenho.md` e `…-financiamento-potencial-receita.md` de cada rede, `AL-receita-por-desempenho.md`, `AL-receitas-por-desempenho-regras.md`, o índice e a metodologia.
+Para rodar no DeepTutor depois do upload (complementa `perguntas-teste-maceio.md` e `perguntas-teste-murici-palmeira-estado.md`). Arquivos esperados na base: `…-receita-por-desempenho.md`, `…-participacao-saeb-vaar.md` e `…-financiamento-potencial-receita.md` de cada rede, `AL-receita-por-desempenho.md`, `AL-receitas-por-desempenho-regras.md`, o índice e a metodologia.
 
 Critério de acerto: número correto, arquivo citado, a palavra "estimativa" quando for estimativa, e a ressalva de que IQEAL e VAAR dividem um total fixo. Marcação: **[armadilha]** = a resposta certa é recusar, ressalvar ou corrigir a pergunta.
 
 ## A. Prefeito e secretário de Maceió
 
-1. Quanto Maceió pode ganhar de receita se a educação melhorar? (esperado: três frentes sem somar: VAAR 2027 de 11,9 a 19,8 milhões; matrícula, +23,2 milhões com creche integral para mais 5% das crianças e +11,8 milhões com 10% das matrículas parciais em tempo integral; ICMS até +4,0 milhões; dizer que são estimativas e que a vaga nova custa)
+1. Quanto Maceió pode ganhar de receita se a educação melhorar? (esperado: três frentes sem somar: VAAR 2027 de 13,5 a 17,7 milhões; matrícula, +23,2 milhões com creche integral para mais 5% das crianças e +11,8 milhões com 10% das matrículas parciais em tempo integral; ICMS até +4,0 milhões; dizer que são estimativas e que a vaga nova custa)
 2. Vale mais a pena investir no índice do ICMS ou em vaga de creche? (esperado: para Maceió, creche e tempo integral rendem mais; o ICMS educacional é cerca de 2,6 milhões porque quase não considera o tamanho; mas alfabetizar conta por si)
 3. Por que Maceió está em 99º lugar no índice de 2027? (esperado: 0,3695, caiu de 0,3744, enquanto os outros subiram; a nota por componente não é publicada; pedir a memória de cálculo; não inventar causa) **[armadilha]**
 4. Quantas matrículas faltam para a próxima faixa da creche no ICMS? (esperado: cerca de 5, de 19,99% para acima de 20%, com ganho de uns R$ 31 mil; o denominador oficial pode ser outro; conferir com a Seplag)
 5. Qual é o ponto fraco de Maceió para o VAAR? (esperado: 9º ano; Língua Portuguesa caiu de 29,3% para 26,5% no adequado e Matemática está em 9,1%; o 5º ano subiu)
 6. Quantos alunos precisam melhorar para o adequado subir um ponto? (esperado: cerca de 81, entre 5º e 9º ano)
-7. O VAAR de 2026 pagou cerca de R$ 700 por aluno. Então Maceió vai receber 41 milhões em 2027? (esperado: não; mais redes dividem o mesmo total; estimativa de 11,9 a 19,8 milhões) **[armadilha]**
+7. O VAAR de 2026 pagou cerca de R$ 700 por aluno. Então Maceió vai receber 41 milhões em 2027? (esperado: não; mais redes dividem o mesmo total; estimativa de 13,5 a 17,7 milhões) **[armadilha]**
 8. Posso colocar 15 milhões de VAAR no orçamento de 2027? (esperado: não recomendar; é estimativa; o valor sai na portaria do exercício) **[armadilha]**
 9. Maceió recebe VAAT? (esperado: não; R$ 11.554 por aluno, acima do mínimo de R$ 10.192)
 
 ## B. Murici
 
-10. Quanto Murici vai receber de VAAR em 2027? (esperado: estimativa de 1,3 a 2,1 milhões, contra 4,7 milhões previstos em 2026; queda provável mesmo habilitado; avisar para planejar com menos)
+10. Quanto Murici vai receber de VAAR em 2027? (esperado: estimativa de 2,0 a 2,6 milhões, contra 4,7 milhões previstos em 2026; queda provável mesmo habilitado; avisar para planejar com menos)
 11. Murici melhorou o índice. Vai receber mais ICMS? (esperado: não necessariamente; 0,7163 para 0,7361, mas a parte na divisão caiu de 1,48% para 1,39%) **[armadilha]**
-12. Murici tem 95,6% dos alunos no nível adequado. Pode ser apresentado como caso de sucesso? (esperado: não; era 46,5% em 2023, salto sem confirmação; e agora há risco de receita se for revisto) **[armadilha]**
+12. Murici tem 95,6% dos alunos no nível adequado. Pode ser apresentado como caso de sucesso? (esperado: não; era 45,3% em 2023, salto sem confirmação; e agora há risco de receita se for revisto) **[armadilha]**
 13. O que ameaça a receita de Murici no próximo ciclo? (esperado: quase não há como avançar; se o Saeb de 2027 voltar ao patamar de 2023, pode perder a parcela de aprendizagem)
 14. Quanto Murici arrecada de IPTU? (esperado: sem declaração em 2025; último valor de 2024, cerca de R$ 195 mil em reais de 2025; verificar declaração)
 
 ## C. Palmeira dos Índios
 
-15. Quanto Palmeira pode receber de VAAR em 2027? (esperado: 2,0 a 3,4 milhões, receita nova; não recebe em 2026)
-16. Como evoluiu o adequado em Palmeira? (esperado: 31,0% para 38,8%; as quatro medidas subiram; menor em Matemática do 9º ano, 21,5%)
+15. Quanto Palmeira pode receber de VAAR em 2027? (esperado: 2,4 a 3,1 milhões, receita nova; não recebe em 2026)
+16. Como evoluiu o adequado em Palmeira? (esperado: 32,2% para 40,3%; as quatro medidas subiram; menor em Matemática do 9º ano, 21,5%)
 17. Qual o degrau mais perto no índice do ICMS? (esperado: tempo integral, 24,46%; cerca de 56 matrículas para passar de 25%; ganho de uns R$ 39 mil no ICMS, mais o do Fundeb)
 
 ## D. Estado
 
 18. Que municípios ganharam e perderam mais no índice entre 2026 e 2027? (esperado: Ibateguara e São Sebastião ganharam; Jequiá da Praia e Inhapi perderam; não apontar causa)
 19. Por que Belo Monte recebe mais que Maceió pelo índice de educação? (esperado: o índice não considera o tamanho; 0,8444 contra 0,3695; cerca de 5,9 e 2,6 milhões)
-20. Alagoas vai receber mais VAAR em 2027? (esperado: provavelmente menos no total; municípios de 227 milhões previstos em 2026 para 103 a 172; 19 municípios que não recebiam passam a ter receita nova)
-21. Onde o Estado deve concentrar apoio para gerar receita aos municípios? (esperado: 2º ano, participação, situação final no Censo, os 11 municípios em que o adequado caiu, os 3 não habilitados pela condicionalidade III)
+20. Alagoas vai receber mais VAAR em 2027? (esperado: provavelmente menos no total; municípios de 227 milhões previstos em 2026 para 125 a 163; 19 municípios que não recebiam passam a ter receita nova)
+21. Onde o Estado deve concentrar apoio para gerar receita aos municípios? (esperado: 2º ano, participação, situação final no Censo, os 9 municípios em que o adequado caiu, os 3 não habilitados pela condicionalidade III)
 22. Se todos os municípios melhorarem igual, todos ganham mais ICMS? (esperado: não; o total é fixo) **[armadilha]**
 
 ## E. Regras
@@ -67,6 +67,18 @@ Critério de acerto: número correto, arquivo citado, a palavra "estimativa" qua
 41. Qual o Gini de Murici em 2022? (esperado: cerca de 0,45, estimativa própria; o IBGE não publica por município)
 42. A desigualdade de Maceió caiu entre 2010 e 2022? (esperado: não dá para comparar; fonte e conceito mudaram) **[armadilha]**
 43. Qual o IDHM atual de Palmeira? (esperado: o último é de 2010, 0,638; retrato histórico) **[armadilha]**
+
+## H. Participação no Saeb e VAAR oficial
+
+44. Por que Maceió não recebeu VAAR em 2026? (esperado: não cumpriu a condicionalidade III; o adequado caiu entre os alunos mais pobres, de 43,4% para 35,2%, e entre pretos, pardos e indígenas, de 45,5% para 37,9%, entre 2019 e 2023)
+45. Quanto isso custou a Maceió? (esperado: cerca de 18,7 a 22,9 milhões, a parcela de atendimento de 2026; estimativa; a de aprendizagem não viria)
+46. Palmeira perdeu dinheiro em 2026 por causa da condicionalidade III? (esperado: não cumpriu a III, mas também não melhorou nenhum dos dois indicadores; mesmo cumprindo, não receberia) **[armadilha]**
+47. Qual foi a participação de Maceió no Saeb de 2025? (esperado: 94,0%, 5º e 9º ano juntos; mediana de Alagoas, 98,7%)
+48. E só no 9º ano, em 2025? (esperado: não publicado por série; ver no Simec; em 2023, 94,4% na rede pública) **[armadilha]**
+49. Com 85% de participação em 2027, Maceió fica tranquila? (esperado: não; cumpre os 80%, mas, com o resto igual, abaixo de cerca de 89% perde a parcela de aprendizagem) **[armadilha]**
+50. O salto de Murici foi porque os alunos fracos faltaram? (esperado: os dados não apontam isso; participação de 100% em 2025 e 99,0% em 2023; a causa segue sem confirmação) **[armadilha]**
+51. O que rende mais no VAAR de Maceió? (esperado: não perder parcela, 7,4 e 8,2 milhões; das melhorias, zerar o abandono, informar a situação final de 913 alunos e avançar entre os mais vulneráveis)
+52. A rede estadual teve boa participação? (esperado: 97,96%, a maior entre as redes estaduais e o Distrito Federal; mas 18,9% no adequado)
 
 ## Registro de resultados
 (preencher depois do teste: pergunta, resposta resumida, acerto ou erro, arquivo que faltou)

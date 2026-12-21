@@ -24,8 +24,10 @@ Uso: para pesquisadores, auditores e gestores que precisam citar, reproduzir ou 
 - **ICMS pelo índice, em reais:** cota do ICMS dos 102 municípios em 2025 (2.063 milhões) × 18% × índice do município ÷ soma dos índices. É cálculo próprio, bruto, antes dos 20% do Fundeb; não é o repasse da Sefaz.
 - **Ganho simulado no IQEAL:** muda um componente por vez, com os outros municípios parados. O ganho real será menor se os outros também melhorarem.
 - **VAAF, VAAT e VAAR de 2026:** Portaria Interministerial MEC/MF 11/2026. Valores previstos. Alagoas completo e conferido com o total da portaria; a extração do VAAF **está incompleta em outros estados** e não deve ser usada fora de Alagoas.
-- **Estimativa do VAAR de 2027:** total nacional de 2026 mantido, metade para cada parcela, dividido pelas matrículas das redes habilitadas em cada uma, com margem de 25% para cima e para baixo. O peso de 1 a 2 de cada rede não é conhecido. O valor oficial sai na portaria do exercício.
-- **Percentual no nível adequado:** soma dos níveis do Saeb acima do corte do Inep para o VAAR (Língua Portuguesa 200, 275 e 300; Matemática 225, 300 e 350). A base não traz o limite de cada nível: ele foi deduzido reconstruindo a média pela distribuição em cerca de 147 mil resultados (município, rede, série, componente e ano) (erro mediano de até 3 pontos) e os cortes caem em divisas de nível. Conferência com as decisões do FNDE para 2027: o percentual subiu em 85% das redes com as duas parcelas e em 8% das que ficaram só com a de atendimento.
+- **Indicadores oficiais do VAAR:** planilhas do Inep por ente, exercícios de 2025, 2026 e 2027 (condicionalidade III, atendimento e aprendizagem). As decisões de 2027 são as mesmas do FNDE: 4.695 redes recebem.
+- **Estimativa do VAAR de 2027:** fórmula da Nota Técnica 3/2026 do Inep com os indicadores oficiais de todas as redes: metade do total por parcela, matrículas de 2025 × peso de 1 a 2. Conferência: aplicada a 2026, aponta exatamente as 3.038 redes que recebem e erra menos de 10% em 97% dos municípios (80 de 83 em Alagoas). Faixa: do total de 2026 (7,6 bilhões) aos 8,1 bilhões estimados pelo FNDE, com margem de 10%. Na rede estadual de Alagoas a conta de 2026 ficou 16% abaixo do valor real; por isso a margem para cima é de 25%. O valor oficial sai na portaria do exercício.
+- **Participação no Saeb:** o indicador oficial (IPSaeb) é um só por rede e soma as séries avaliadas; traz 2019, 2023 e 2025. Por série só há 2019 a 2023, com as redes municipal e estadual juntas.
+- **Percentual no nível adequado:** o conjunto da rede é o número oficial do Inep; por série e componente é cálculo próprio, a soma dos níveis do Saeb acima do corte do Inep para o VAAR (Língua Portuguesa 200, 275 e 300; Matemática 225, 300 e 350). A base não traz o limite de cada nível: ele foi deduzido reconstruindo a média pela distribuição em cerca de 147 mil resultados (município, rede, série, componente e ano) (erro mediano de até 3 pontos) e os cortes caem em divisas de nível. Conferência com as decisões do FNDE para 2027: o percentual subiu em 85% das redes com as duas parcelas e em 8% das que ficaram só com a de atendimento.
 - **Repasses do FNDE:** consulta Liberação de Recursos do FNDE (prefeituras, fundos municipais e Seduc, janeiro de 2019 a dezembro de 2026) e Portal da Transparência (PDDE, até novembro de 2026). Conferências: na merenda, a razão mediana entre as duas fontes é 1,00 em todos os anos; no salário-educação, o Portal está **incompleto em 2025 e 2026** (cerca de 92% e 84%) e não é usado.
 - **Merenda esperada:** matrículas municipais do Censo do ano anterior × valor por dia × 200 dias; aluno integral pelo valor de creche. A mediana dos 102 municípios fica entre 97% e 100% de 2022 a 2026, e em 110% em 2020 e 2021. Diferença grande é sinal para verificar; o pagamento não informa o motivo.
 - **Escolas sem PDDE:** comparação do nome do conselho escolar com o da escola, só para escolas municipais com mais de 50 alunos. Pode errar por nome diferente ou conselho compartilhado.
@@ -47,7 +49,7 @@ Uso: para pesquisadores, auditores e gestores que precisam citar, reproduzir ou 
 
 - **Siconfi, 2022:** o plano de contas mudou. IPTU, ISS, ITBI, FPM, ICMS e Fundeb só aparecem separados de 2022 em diante; totais valem desde 2019.
 - **Murici, IPTU:** sem valor declarado em 2025 (havia de 2022 a 2024). Pode ser erro de declaração.
-- **Murici, alunos no nível adequado:** de 46,5% em 2023 para 95,6% em 2025 (conjunto do 5º e do 9º ano). O mesmo salto do Ideb, sem confirmação, agora com efeito em receita (VAAR e IQEAL).
+- **Murici, alunos no nível adequado:** de 45,3% em 2023 para 95,6% em 2025 (número oficial do Inep, 5º e 9º ano). O mesmo salto do Ideb, sem confirmação, agora com efeito em receita (VAAR e IQEAL). A participação foi de 99,0% e 100%: o salto não se explica por alunos ausentes no dia da prova.
 - **ICMS educacional, percentual:** 15% até 2025 (Lei 8.744/2022) e 18% com a Lei 9.763/2025. Textos com 15% estão desatualizados.
 
 ## 3. Limites de interpretação
@@ -61,7 +63,7 @@ Uso: para pesquisadores, auditores e gestores que precisam citar, reproduzir ou 
 
 - **Receita por desempenho não é promessa:** IQEAL e VAAR dividem totais fixos; o resultado do município depende do dos outros. Usar para ordem de grandeza e prioridade, nunca no orçamento.
 - **O índice é relativo:** um município pode melhorar e receber menos, como Murici e Palmeira dos Índios entre 2026 e 2027.
-- **Indicador de aprendizagem do VAAR nesta base é aproximado:** sem equidade, sem a participação de 2025 e sem o desconto por aluno sem informação.
+- **Participação de 2025 por série não é pública:** a base traz o conjunto da rede. A condicionalidade II exige 80% em cada série; a Secretaria vê a taxa no Simec.
 
 ## 4. Pendências e hipóteses não testadas
 

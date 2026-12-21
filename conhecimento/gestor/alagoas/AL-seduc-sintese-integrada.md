@@ -34,8 +34,10 @@ Uso: ponto de partida para quem precisa entender a rede estadual de Alagoas numa
 Contexto: Alagoas, rede estadual e 102 municípios. **Estimativas, não promessa nem previsão**; IQEAL e VAAR dividem um total fixo com outras redes. Conta e fontes em `AL-receita-por-desempenho.md`; regras em `AL-receitas-por-desempenho-regras.md`.
 
 - O índice de educação divide 18% da cota do ICMS dos municípios, cerca de 371 milhões por ano, quase sem relação com o tamanho: pesa muito no município pequeno.
-- **O VAAR deve cair em 2027:** nos municípios, de 227 milhões previstos em 2026 para uma estimativa de 103 a 172 milhões; na rede estadual, de 59,9 para 27 a 45 milhões. Dezenove municípios que não recebiam passam a ter receita nova.
-- O percentual de alunos no nível adequado caiu em 11 municípios entre 2023 e 2025: são os que mais correm risco no próximo ciclo e onde o apoio técnico do Estado mais protege receita.
+- **O VAAR deve cair em 2027:** nos municípios, de 227 milhões previstos em 2026 para uma estimativa de 125 a 163 milhões; na rede estadual, de 59,9 para 34 a 51 milhões. Dezenove municípios que não recebiam passam a ter receita nova.
+- O percentual de alunos no nível adequado caiu em 9 municípios entre 2023 e 2025: são os que mais correm risco no próximo ciclo e onde o apoio técnico do Estado mais protege receita.
+- **Participação no Saeb de 2025: 97,96% na rede estadual**, a maior entre as redes estaduais e o Distrito Federal; mediana de 98,7% nas redes municipais. Cinco municípios ficaram abaixo de 90%: Campestre, Teotônio Vilela, Ouro Branco, Jacaré dos Homens e Roteiro.
+- **Dezessete dos 19 municípios sem VAAR em 2026 falharam na condicionalidade III** (desigualdade de aprendizagem). Situação de cada rede em `AL-participacao-saeb-vaar.md`.
 
 ## Repasses do FNDE, além do Fundeb
 

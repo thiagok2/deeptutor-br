@@ -13,7 +13,7 @@
 
 ## A fazer
 - [ ] R2. Confirmar com Maceió, Seduc e FNDE o motivo das parcelas de merenda que não vieram (Thiago).
-- [ ] R5. Participação no Saeb por município e rede em 2025.
+- [x] R5. Participação no Saeb por rede em 2025 e indicadores oficiais do VAAR (planilhas do Inep, 2025 a 2027); por série, só até 2023.
 - [ ] R4. Confirmar as 7 correspondências de bairro (Thiago).
 - [ ] R6. Indicadores no dicionário e no catálogo do Observatório, se o aplicativo for mostrá-los.
 - [ ] Refazer simulações com a portaria do Fundeb de 2027 ou se o Projeto de Lei 2.247/2026 virar lei.

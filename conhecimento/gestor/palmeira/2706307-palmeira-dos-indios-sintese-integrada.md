@@ -35,9 +35,11 @@ No ritmo de 2019 a 2025, os anos iniciais chegam a 7,4 e os finais a 7,1 em 2035
 
 Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal. **Estimativas, não promessa nem previsão**; IQEAL e VAAR dividem um total fixo com outras redes. Conta e fontes em `2706307-palmeira-dos-indios-receita-por-desempenho.md`; regras em `AL-receitas-por-desempenho-regras.md`.
 
-- O município **não recebe VAAR em 2025 e 2026**, mas está habilitado para 2027: estimativa de 2,0 a 3,4 milhões por ano.
+- O município **não recebe VAAR em 2025 e 2026** porque não cumpriu a condicionalidade III: entre 2019 e 2023, o adequado caiu entre os alunos mais pobres (28,0% para 22,8%).
+- **Para 2027 está habilitado nas duas parcelas:** estimativa de 2,4 a 3,1 milhões, receita nova.
+- **Participação no Saeb de 2025: 98,3%** (96,7% em 2023). Faltou informar a situação final de 102 alunos no Censo, o que desconta das duas parcelas. Detalhe em `2706307-palmeira-dos-indios-participacao-saeb-vaar.md`.
 - O índice de educação do ICMS subiu (0,3996 para 0,4122), mas a posição caiu de 75º para 80º porque os outros subiram mais; vale cerca de 2,9 milhões por ano, e chegar ao 3º quartil do Estado renderia mais 1,2 milhão.
-- Os alunos no nível adequado subiram de 31,0% para 38,8% entre 2023 e 2025, nas quatro medidas; o menor é Matemática do 9º ano (21,5%).
+- Os alunos no nível adequado subiram de 32,2% para 40,3% entre 2023 e 2025, nas quatro medidas; o menor é Matemática do 9º ano (21,5%).
 
 ## Repasses do FNDE, além do Fundeb
 

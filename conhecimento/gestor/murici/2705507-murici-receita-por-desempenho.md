@@ -6,7 +6,7 @@ Contexto: Murici/AL (IBGE 2705507), rede municipal. Três receitas da prefeitura
 
 | Receita | Situação hoje | Quanto pode mudar por ano (estimativa) | O que move |
 |---|---|---|---|
-| VAAR (Fundeb) | recebe 4,7 milhões previstos em 2026 | 2027: de 1,3 a 2,1 milhões, por já estar habilitado (**queda provável de 2,6 a 3,5 milhões**: mais redes dividem o mesmo total) | não deixar cair a permanência e o percentual de alunos no nível adequado do Saeb; cumprir as 5 condicionalidades |
+| VAAR (Fundeb) | recebe 4,7 milhões previstos em 2026 | 2027: de 2,0 a 2,6 milhões, por já estar habilitado (**queda provável de 2,2 a 2,8 milhões**: mais redes dividem o mesmo total) | não deixar cair a permanência e o percentual de alunos no nível adequado do Saeb; cumprir as 5 condicionalidades |
 | Matrícula do Fundeb | 6.443 matrículas na rede (creche ao 9º ano e EJA) | +0,8 milhão com creche integral para mais 5% das crianças de 0 a 3 anos; +0,5 milhão passando 10% das matrículas parciais para tempo integral | abrir vaga de creche, ampliar tempo integral, registrar certo no Censo Escolar |
 | ICMS educacional (IQEAL) | cerca de 5,2 milhões, 10º índice entre 102 | +1,4 milhão se chegasse ao maior índice do Estado; já está no quartil de cima | alfabetização no 2º ano (40% do índice), Ideb (20%), acesso (15%), gestão (15%) |
 
@@ -80,13 +80,13 @@ Contexto: Murici/AL (IBGE 2705507). O VAAR tem duas parcelas de 50%: **atendimen
 
 - **2026:** pelo valor por aluno, o município recebe **as duas parcelas** (inferência: no país os valores formam dois grupos, perto de R$ 380 e de R$ 700 por aluno).
 - **2027:** habilitado. Decisão do FNDE: Habilitado. Cumpriu as cinco condicionalidades e apresentou evolução nos indicadores de atendimento e de aprendizagem com redução das desigualdades.
-- **Estimativa para 2027: 1,3 a 2,1 milhões.** Conta: total nacional de 2026 (7,6 bilhões) mantido, metade por parcela, dividido pelas matrículas das redes habilitadas em 2027, com margem de 25% porque a fórmula paga até o dobro por aluno a quem tem indicador maior.
+- **Estimativa para 2027: 2,0 a 2,6 milhões.** Conta: fórmula do Inep com os indicadores oficiais de todas as redes; total entre o de 2026 (7,6 bilhões) e os 8,1 bilhões estimados pelo FNDE, com margem de 10%. Aplicada a 2026, a mesma conta acerta 97% dos municípios do país com menos de 10% de erro. Detalhe por parcela em `…-participacao-saeb-vaar.md`.
 - **O valor por aluno deve cair no país:** 4.695 redes estão habilitadas em 2027, contra 3.038 que recebem em 2026, e entram redes estaduais grandes que não recebiam (São Paulo, Minas Gerais, Bahia, Rio Grande do Sul). Cada parcela passa a ser dividida por mais que o dobro de matrículas. Não projetar 2027 com o valor por aluno de 2026.
 - **Abandono na rede municipal** (média das escolas ponderada por matrícula): anos iniciais 0,00% em 2024 e 0,00% em 2025; anos finais 0,00% e 0,00%. A parcela de atendimento compara um ano com o outro, inclui a pré-escola e desconta aluno sem situação final informada: **lançar a situação de todos os alunos na segunda etapa do Censo protege a receita**. Com abandono já em zero, não há como melhorar, mas a regra paga também a quem fica estável.
 
 ### Alunos no nível adequado: o que move a parcela de aprendizagem
 
-Contexto: Murici/AL (IBGE 2705507), rede municipal, Saeb. Percentual de alunos acima do corte que o Inep usa no VAAR (Nota Técnica 2/2026). Cálculo próprio com a distribuição por nível do Saeb; conferido no país: o percentual subiu em 85% das redes que ganharam as duas parcelas e em só 8% das que não ganharam a de aprendizagem.
+Contexto: Murici/AL (IBGE 2705507), rede municipal, Saeb. Percentual de alunos acima do corte que o Inep usa no VAAR (Nota Técnica 2/2026). Por série e componente, cálculo próprio com a distribuição por nível do Saeb; o conjunto da rede, abaixo da tabela, é o número oficial do Inep.
 
 | Série e componente | Corte | 2019 | 2021 | 2023 | 2025 | Variação 2023 a 2025 (p.p.) |
 |---|---|---|---|---|---|---|
@@ -95,8 +95,8 @@ Contexto: Murici/AL (IBGE 2705507), rede municipal, Saeb. Percentual de alunos a
 | 9º ano, Língua Portuguesa | acima de 275 | 16,9% | 24,8% | 33,2% | 91,1% | +57,9 |
 | 9º ano, Matemática | acima de 300 | 9,2% | 8,4% | 18,2% | 92,9% | +74,7 |
 
-- **Conjunto das quatro medidas** (ponderado pelo tamanho da etapa): 46,5% em 2023 e **95,6% em 2025**; mediana dos 102 municípios de Alagoas: 32,0% e 39,3%.
-- **Indicador que o Inep calcula** (adequado × aprovação, de 0 a 10; aqui aproximado, sem equidade nem participação): 4,65 para 9,56. O avanço pesa 70% e o nível, 30%.
+- **Conjunto da rede (oficial do Inep, 5º e 9º ano, as duas disciplinas):** 45,3% em 2023 e **95,6% em 2025**; mediana dos 102 municípios de Alagoas: 31,0% e 40,3%.
+- **Nível de desempenho oficial** (adequado × aprovação, de 0 a 10; depois multiplicado pela participação e pela equidade): 4,33 para 9,56. O avanço pesa 70% e o nível, 30%. Participação, equidade e o valor de cada alavanca estão em `…-participacao-saeb-vaar.md`.
 - **Tamanho do esforço:** cerca de 858 alunos por ano no 5º e no 9º ano; **cada ponto percentual a mais são uns 9 alunos** passando do corte nas duas disciplinas.
 - **Atenção ao próximo ciclo:** com o adequado perto do teto, quase não há como avançar, e o avanço é o que mais pesa. Se o Saeb de 2027 voltar ao patamar de 2023, a rede pode perder a parcela de aprendizagem. Na condicionalidade III, a partir de 90% de adequado entre os alunos vulneráveis a queda não desabilita, mas esse teto não aparece na regra da parcela.
 - **Salto grande (75 pontos em uma das medidas):** só 17 dos 102 municípios têm variação acima de 25 pontos em alguma medida. Conferir participação e aplicação com o Inep antes de usar como resultado.

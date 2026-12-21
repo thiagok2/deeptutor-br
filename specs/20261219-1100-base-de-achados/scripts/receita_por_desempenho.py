@@ -8,7 +8,8 @@ import math, statistics as st, sys
 from collections import defaultdict
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from financiamento_potencial import q, fmt, mi, hab_curta, milhao
-from adequado_vaar import CORTE, carregar_adequado, indicador
+from adequado_vaar import CORTE, carregar_adequado
+from vaar_oficial import TOTAL27, carregar_vaar, estimativa27, validar
 
 PESO_ICMS = 0.18
 # Portaria MEC/MF 11/2026, anexo I, Alagoas: R$ por matrícula no ano (VAAF com a complementação)
@@ -43,12 +44,11 @@ def carregar():
                sum(r.abandono_anos_finais*c.matriculas_anos_finais)/nullif(sum(c.matriculas_anos_finais) filter (where r.abandono_anos_finais is not null),0) af
         from observatorio.rendimento_da_instituicao r join observatorio.instituicoes i on i.codigo_inep=r.codigo_inep join observatorio.municipios m on m.id=i.municipio_id
         join observatorio.censo_da_instituicao c on c.codigo_inep=r.codigo_inep and c.edicao=r.ano where m.uf='AL' and i.rede='MUNICIPAL' and r.ano in (2024,2025) group by 1,2""")}
-    D["uf"] = {r["l"]: float(r["v"]) for r in q("select local l, sum(valor) v from observatorio.contexto_uf where ano_referencia=2025 and indicador in ('matriculas_anos_iniciais_estadual','matriculas_anos_finais_estadual','matriculas_medio_estadual') group by 1")}
     simular_vaar(D)
     D["adeq"] = carregar_adequado()
     A = D["adeq"][0]
     D["saltos"] = sum(1 for c in D["nome"] if any(abs(A[(c, 2025)][k] - A[(c, 2023)][k]) > 25 for k in A.get((c, 2025), {}) if k in A.get((c, 2023), {}) and k[0] in (5, 9)))
-    D["adeq_med"] = {a: st.median(x[0] for x in (indicador(*D["adeq"], c, a) for c in D["nome"]) if x) for a in (2023, 2025)}
+    D["adeq_med"] = {a: st.median(x[0] for x in (oficial(D, c, a) for c in D["nome"]) if x) for a in (2023, 2025)}
     return D
 
 
@@ -57,33 +57,21 @@ def mat(D, c):
     return None if b is None else b - D["m"][c].get(("matriculas_medio_municipal", 2025), 0)
 
 
-UFS = dict(zip((11, 12, 13, 14, 15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 35, 41, 42, 43, 50, 51, 52, 53),
-               "RO AC AM RR PA AP TO MA PI CE RN PB PE AL SE BA MG ES RJ SP PR SC RS MS MT GO DF".split()))
-
-
 def simular_vaar(D):
-    """2027: mesmo total nacional de 2026, metade por parcela, dividido pelas matrículas das redes habilitadas em cada parcela (peso médio igual para todas)."""
-    total = sum(v["vaar"] or 0 for v in D["fb"].values())
-    at = ap = m26 = 0
-    for c, dec in D["dec"].items():
-        n = D["uf"].get(UFS.get(c, ""), 0) if c < 100 else (mat(D, c) or 0)
-        if dec.startswith("Habilitado"):
-            at += n if "atendimento" in dec else 0
-            ap += n if "aprendizagem" in dec else 0
-    for c, v in D["fb"].items():
-        if v["vaar"]:
-            m26 += D["uf"].get(UFS.get(c, ""), 0) if c < 100 else (mat(D, c) or 0)
-    D["sim"] = {"total": total, "at": total / 2 / at, "ap": total / 2 / ap, "media26": total / m26, "n26": sum(1 for v in D["fb"].values() if v["vaar"]),
-                "n27": sum(1 for d in D["dec"].values() if d.startswith("Habilitado")), "m26": m26, "mat_at": at, "mat_ap": ap}
+    """2027 pela fórmula do Inep com os indicadores oficiais de todas as redes (ver vaar_oficial.py, que testa a conta contra os valores de 2026)."""
+    W = D["ofic"] = carregar_vaar()
+    D["e27"] = estimativa27(W); D["val26"] = validar(W, False)
+    D["sim"] = {"total": W["total26"], "n26": len(W["pago"]), "n27": len(D["e27"])}
 
 
 def vaar27(D, c):
-    d = D["dec"].get(c, "")
-    n = mat(D, c)
-    if not d.startswith("Habilitado") or not n:
-        return None
-    pa = (D["sim"]["at"] if "atendimento" in d else 0) + (D["sim"]["ap"] if "aprendizagem" in d else 0)
-    return n * pa * 0.75, n * pa * 1.25
+    return D["e27"].get(c, (None,))[:2] if c in D["e27"] else None
+
+
+def oficial(D, c, a):
+    """(% no adequado, aprovação %, nível 0 a 10) do Inep para o VAAR de 2027; None se a rede não foi avaliada."""
+    x = D["ofic"]["V"].get((c, 2027)); k = "ini" if a == 2023 else "fim"
+    return None if not x or x["adeq_" + k] is None else (100 * x["adeq_" + k], 100 * x["tap_" + k], x["ind_" + k])
 
 
 def parcelas26(D, c):
@@ -95,9 +83,9 @@ def parcelas26(D, c):
 
 def aprendizagem(D, c, nome, ctx):
     """Seção: percentual de alunos no nível adequado (cortes do Inep) e o que ele significa para a parcela de aprendizagem."""
-    ad, _ = D["adeq"]; a23, a25 = indicador(*D["adeq"], c, 2023), indicador(*D["adeq"], c, 2025)
+    ad, _ = D["adeq"]; a23, a25 = oficial(D, c, 2023), oficial(D, c, 2025)
     R = ["### Alunos no nível adequado: o que move a parcela de aprendizagem", "",
-         f"Contexto: {ctx}, rede municipal, Saeb. Percentual de alunos acima do corte que o Inep usa no VAAR (Nota Técnica 2/2026). Cálculo próprio com a distribuição por nível do Saeb; conferido no país: o percentual subiu em 85% das redes que ganharam as duas parcelas e em só 8% das que não ganharam a de aprendizagem.", "",
+         f"Contexto: {ctx}, rede municipal, Saeb. Percentual de alunos acima do corte que o Inep usa no VAAR (Nota Técnica 2/2026). Por série e componente, cálculo próprio com a distribuição por nível do Saeb; o conjunto da rede, abaixo da tabela, é o número oficial do Inep.", "",
          "| Série e componente | Corte | 2019 | 2021 | 2023 | 2025 | Variação 2023 a 2025 (p.p.) |", "|---|---|---|---|---|---|---|"]
     for s, k, r in ((5, "LP", "5º ano, Língua Portuguesa"), (5, "MT", "5º ano, Matemática"), (9, "LP", "9º ano, Língua Portuguesa"), (9, "MT", "9º ano, Matemática")):
         v = {a: ad.get((c, a), {}).get((s, k)) for a in (2019, 2021, 2023, 2025)}
@@ -105,8 +93,8 @@ def aprendizagem(D, c, nome, ctx):
         R.append(f"| {r} | acima de {CORTE[(s, k)]} | " + " | ".join(fmt(x, 1, p=True) for x in v.values()) + f" | {fmt(d, 1, sinal=True)} |")
     if a23 and a25:
         m = D["m"][c]; al = (m.get(("matriculas_anos_iniciais_municipal", 2025)) or 0) / 5 + (m.get(("matriculas_anos_finais_municipal", 2025)) or 0) / 4
-        R += ["", f"- **Conjunto das quatro medidas** (ponderado pelo tamanho da etapa): {fmt(a23[0], 1, p=True)} em 2023 e **{fmt(a25[0], 1, p=True)} em 2025**; mediana dos 102 municípios de Alagoas: {fmt(D['adeq_med'][2023], 1, p=True)} e {fmt(D['adeq_med'][2025], 1, p=True)}.",
-              f"- **Indicador que o Inep calcula** (adequado × aprovação, de 0 a 10; aqui aproximado, sem equidade nem participação): {fmt(a23[2], 2)} para {fmt(a25[2], 2)}. O avanço pesa 70% e o nível, 30%.",
+        R += ["", f"- **Conjunto da rede (oficial do Inep, 5º e 9º ano, as duas disciplinas):** {fmt(a23[0], 1, p=True)} em 2023 e **{fmt(a25[0], 1, p=True)} em 2025**; mediana dos 102 municípios de Alagoas: {fmt(D['adeq_med'][2023], 1, p=True)} e {fmt(D['adeq_med'][2025], 1, p=True)}.",
+              f"- **Nível de desempenho oficial** (adequado × aprovação, de 0 a 10; depois multiplicado pela participação e pela equidade): {fmt(a23[2], 2)} para {fmt(a25[2], 2)}. O avanço pesa 70% e o nível, 30%. Participação, equidade e o valor de cada alavanca estão em `…-participacao-saeb-vaar.md`.",
               f"- **Tamanho do esforço:** cerca de {fmt(al)} alunos por ano no 5º e no 9º ano; **cada ponto percentual a mais são uns {fmt(max(al / 100, 1))} alunos** passando do corte nas duas disciplinas."]
         if a25[0] >= 90:
             R.append("- **Atenção ao próximo ciclo:** com o adequado perto do teto, quase não há como avançar, e o avanço é o que mais pesa. Se o Saeb de 2027 voltar ao patamar de 2023, a rede pode perder a parcela de aprendizagem. Na condicionalidade III, a partir de 90% de adequado entre os alunos vulneráveis a queda não desabilita, mas esse teto não aparece na regra da parcela.")
@@ -247,7 +235,7 @@ def municipio(ibge, nome, saida):
     R += ["", ("- **2026:** não recebe nenhuma das parcelas." if not v26 else f"- **2026:** pelo valor por aluno, o município recebe **{'as duas parcelas' if parcelas26(D, c) == 'as duas' else 'uma das parcelas'}** (inferência: no país os valores formam dois grupos, perto de R$ 380 e de R$ 700 por aluno)."),
           f"- **2027:** {hab_curta(dec)}. Decisão do FNDE: {dec.replace(' .', '. ')}."]
     if e27:
-        R += [f"- **Estimativa para 2027: {fmt(mi(e27[0]), 1)} a {fmt(mi(e27[1]), 1)} milhões.** Conta: total nacional de 2026 ({fmt(S['total'] / 1e9, 1)} bilhões) mantido, metade por parcela, dividido pelas matrículas das redes habilitadas em 2027, com margem de 25% porque a fórmula paga até o dobro por aluno a quem tem indicador maior.",
+        R += [f"- **Estimativa para 2027: {fmt(mi(e27[0]), 1)} a {fmt(mi(e27[1]), 1)} milhões.** Conta: fórmula do Inep com os indicadores oficiais de todas as redes; total entre o de 2026 ({fmt(S['total'] / 1e9, 1)} bilhões) e os {fmt(TOTAL27 / 1e9, 1)} bilhões estimados pelo FNDE, com margem de 10%. Aplicada a 2026, a mesma conta acerta {fmt(D['val26']['d10'], 0, p=True)} dos municípios do país com menos de 10% de erro. Detalhe por parcela em `…-participacao-saeb-vaar.md`.",
               f"- **O valor por aluno deve cair no país:** {fmt(S['n27'])} redes estão habilitadas em 2027, contra {fmt(S['n26'])} que recebem em 2026, e entram redes estaduais grandes que não recebiam (São Paulo, Minas Gerais, Bahia, Rio Grande do Sul). Cada parcela passa a ser dividida por mais que o dobro de matrículas. Não projetar 2027 com o valor por aluno de 2026."]
     ab = [D["aba"].get((c, a), (None, None)) for a in (2024, 2025)]
     R += [f"- **Abandono na rede municipal** (média das escolas ponderada por matrícula): anos iniciais {fmt(ab[0][0], 2, p=True)} em 2024 e {fmt(ab[1][0], 2, p=True)} em 2025; anos finais {fmt(ab[0][1], 2, p=True)} e {fmt(ab[1][1], 2, p=True)}. A parcela de atendimento compara um ano com o outro, inclui a pré-escola e desconta aluno sem situação final informada: **lançar a situação de todos os alunos na segunda etapa do Censo protege a receita**." + (" Com abandono já em zero, não há como melhorar, mas a regra paga também a quem fica estável." if not any(ab[1]) else ""), ""]
@@ -301,9 +289,9 @@ def estado(saida):
     sem26 = [c for c in N if not D["fb"][c]["vaar"]]
     novos = [c for c in sem26 if vaar27(D, c)]
     est = D["fb"].get(27, {})
-    est27 = D["uf"]["AL"] * (S["at"] + S["ap"])  # rede estadual habilitada nas duas parcelas
+    est27 = D["e27"][27]
     tv26 = sum(D["fb"][c]["vaar"] or 0 for c in N); tv27 = [sum(vaar27(D, c)[i] for c in N if vaar27(D, c)) for i in (0, 1)]
-    ade = {c: (indicador(*D["adeq"], c, 2023), indicador(*D["adeq"], c, 2025)) for c in N}
+    ade = {c: (oficial(D, c, 2023), oficial(D, c, 2025)) for c in N}
     caiu = sorted(N[c] for c, (x, y) in ade.items() if x and y and y[0] < x[0])
     R = ["# Alagoas: receitas dos municípios que crescem com o desempenho da educação", "",
          "Contexto: Alagoas (UF 27), 102 redes municipais e rede estadual. Três receitas dependem do que acontece na escola: a cota do ICMS dividida pelo índice de educação (IQEAL), o VAAR e a matrícula do Fundeb. Mostra quem ganha, quem perde e onde o apoio técnico vira receita. Regras em `AL-receitas-por-desempenho-regras.md`. Estimativas, não promessa nem previsão.", "",
@@ -313,7 +301,7 @@ def estado(saida):
          f"- **A alfabetização acompanha o índice:** a correlação entre o percentual de alunos alfabetizados (Inep) e o IQEAL de 2027 é {fmt(c25[0], 2)} com 2025 e {fmt(c24[0], 2)} com 2024 ({c25[1]} municípios); com o Ideb 2023 dos anos iniciais, {fmt(id23[0], 2)}. É esperado, porque a alfabetização pesa 40% na fórmula.",
          f"- **VAAR:** {len(sem26)} municípios não recebem em 2026; {'todos' if len(novos) == len(sem26) else f'{len(novos)} deles'} estão habilitados para 2027, com estimativa somada de {fmt(mi(sum(vaar27(D, c)[0] for c in novos)), 0)} a {fmt(mi(sum(vaar27(D, c)[1] for c in novos)), 0)} milhões de **receita nova**. Mas o valor por aluno deve cair: {fmt(S['n27'])} redes habilitadas no país contra {fmt(S['n26'])} em 2026. **Somados, os 102 municípios têm {fmt(mi(tv26), 0)} milhões previstos em 2026 e a estimativa para 2027 é de {fmt(mi(tv27[0]), 0)} a {fmt(mi(tv27[1]), 0)} milhões:** quem já recebe deve planejar 2027 com menos.",
          f"- **Alunos no nível adequado (corte do VAAR):** a mediana dos municípios foi de {fmt(D['adeq_med'][2023], 1, p=True)} em 2023 para {fmt(D['adeq_med'][2025], 1, p=True)} em 2025; caiu em {len(caiu)}: {', '.join(caiu)}. São eles que mais correm risco na parcela de aprendizagem, se o percentual não reagir no Saeb de 2027.",
-         f"- **Rede estadual:** o Estado tem VAAR previsto de {fmt(mi(est.get('vaar')), 1)} milhões em 2026. Decisão para 2027: {(D['dec'].get(27) or 'sem registro nesta base').replace(' .', '. ')}. Pela mesma conta dos municípios, a estimativa para 2027 é de {fmt(mi(0.75 * est27), 0)} a {fmt(mi(1.25 * est27), 0)} milhões: **também deve cair**.", "",
+         f"- **Rede estadual:** o Estado tem VAAR previsto de {fmt(mi(est.get('vaar')), 1)} milhões em 2026. Decisão para 2027: {(D['dec'].get(27) or 'sem registro nesta base').replace(' .', '. ')}. Pela mesma conta dos municípios, a estimativa para 2027 é de {fmt(mi(est27[0]), 0)} a {fmt(mi(est27[1]), 0)} milhões: **também deve cair**.", "",
          "## O peso do ICMS educacional por porte", "", "Contexto: Alagoas, IQEAL de aplicação em 2027 e bolo do ICMS de 2025. População do Censo 2022.", "", "| Porte (habitantes) | Municípios | IQEAL mediano | Receita estimada por município, mediana (milhões/ano) | Por aluno da rede, mediana |", "|---|---|---|---|---|"]
     for r, lo, hi in (("até 10 mil", 0, 1e4), ("10 a 20 mil", 1e4, 2e4), ("20 a 50 mil", 2e4, 5e4), ("50 a 100 mil", 5e4, 1e5), ("100 mil ou mais", 1e5, 1e9)):
         cs = [c for c in N if lo <= (D["m"][c].get(("populacao", 2022)) or 0) < hi]
@@ -326,14 +314,14 @@ def estado(saida):
     R += ["", "Leitura crítica:", "- **É jogo de soma zero:** o bolo não cresce com o índice. Se todos melhorarem igual, ninguém ganha ICMS (ganham os alunos). O VAAR também tem total fixo no país. Só a matrícula do Fundeb acompanha diretamente o número de alunos.",
           "- O índice é sensível ao Saveal do 2º ano, uma prova anual: há variações grandes de um ano para outro. Planejar com a média de alguns anos.",
           "- Para Alagoas como um todo, **dinheiro novo vem das matrículas** (a União completa o valor mínimo por aluno). O VAAR traz receita nova só para os municípios que hoje não recebem; somado, deve cair. O ICMS só muda de mãos.", "",
-          "## Os 102 municípios", "", "Contexto: Alagoas, ordem alfabética, não é ranking. IQEAL pelo ano de aplicação. \"ICMS pelo índice\" = estimativa bruta anual. VAAR 2027 = estimativa só para habilitados. Matrículas municipais de 2025 (sem ensino médio). \"Adequado\" = percentual de alunos do 5º e do 9º ano acima do corte do Inep para o VAAR, média de Língua Portuguesa e Matemática; saltos muito grandes pedem conferência.", "",
+          "## Os 102 municípios", "", "Contexto: Alagoas, ordem alfabética, não é ranking. IQEAL pelo ano de aplicação. \"ICMS pelo índice\" = estimativa bruta anual. VAAR 2027 = estimativa só para habilitados. Matrículas municipais de 2025 (sem ensino médio). \"Adequado\" = percentual de alunos do 5º e do 9º ano acima do corte do Inep para o VAAR, número oficial do Inep; saltos muito grandes pedem conferência.", "",
           "| Município | Matrículas | IQEAL 2025 | IQEAL 2026 | IQEAL 2027 | Posição 2027 | ICMS pelo índice (milhões) | VAAF 2026 (milhões) | VAAT 2026 (milhões) | VAAR 2026 (milhões) | VAAR 2027, estimativa (milhões) | Adequado 2023 | Adequado 2025 |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     ordem = sorted(I[2027].values(), reverse=True)
     for c in sorted(N, key=lambda c: N[c]):
         f = D["fb"][c]; e = vaar27(D, c)
         R.append(f"| {N[c]} | {fmt(mat(D, c))} | {fmt(I[2025][c], 3)} | {fmt(I[2026][c], 3)} | {fmt(I[2027][c], 3)} | {ordem.index(I[2027][c]) + 1}º | {fmt(mi(cota(D, I[2027][c], soma[2027])), 1)} | {fmt(mi(f['vaaf']), 1)} | {fmt(mi(f['vaat']), 1) if f['vaat'] else 'não recebe'} | {fmt(mi(f['vaar']), 1) if f['vaar'] else 'não recebe'} | {fmt(mi(e[0]), 1) + ' a ' + fmt(mi(e[1]), 1) if e else 'não habilitado'} | {fmt(ade[c][0][0] if ade[c][0] else None, 0, p=True)} | {fmt(ade[c][1][0] if ade[c][1] else None, 0, p=True)} |")
     R += ["", "## Limites", "", f"- ICMS: conta índice × bolo de 2025 ({fmt(mi(D['bolo']), 0)} milhões declarados pelos 102 municípios no Siconfi); o valor oficial é o repasse da Sefaz.",
-          f"- VAAR 2027: total nacional de 2026 ({fmt(S['total'] / 1e9, 1)} bilhões) mantido e dividido pelas matrículas das redes habilitadas (cerca de {fmt(S['at'], 0, rs=True)} por aluno em atendimento e {fmt(S['ap'], 0, rs=True)} em aprendizagem), margem de 25%.",
+          f"- VAAR 2027: fórmula do Inep com os indicadores oficiais; total entre {fmt(S['total'] / 1e9, 1)} e {fmt(TOTAL27 / 1e9, 1)} bilhões, margem de 10% (rede estadual, até 25% para cima, porque a conta de 2026 ficou abaixo do valor real). Teste e indicadores em `AL-participacao-saeb-vaar.md`.",
           "- A nota de cada componente do IQEAL por município não é publicada.", "", "## Fontes", "",
           "- Diário Oficial de Alagoas (Lei 9.763/2025; Portarias Conjuntas Seplag/Seduc do IQEAL; Instrução Normativa Conjunta 01/2026; Portaria Sefaz 2.099/2026); Portaria Interministerial MEC/MF 11/2026; FNDE; Inep, Notas Técnicas 2 e 3/2026; Siconfi; Censo Escolar.", ""]
     open(saida, "w", encoding="utf-8").write(milhao("\n".join(R))); print(saida, len(R), "linhas")
