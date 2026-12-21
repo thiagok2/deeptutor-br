@@ -1,6 +1,6 @@
 # Requisitos: quadrantes de escolas e estados no Observatório
 
-Pedido do Thiago em 21/12/2026. Protótipo com dados reais: `prototipo.html` (gerado por `gerar_prototipo.py`). **Aguardando aprovação.**
+Pedido do Thiago em 21/12/2026. Protótipo com dados reais: `prototipo.html` (gerado por `gerar_prototipo.py`). Aprovado pelo Thiago em 21/12/2026.
 
 ## O que a pessoa vê
 
