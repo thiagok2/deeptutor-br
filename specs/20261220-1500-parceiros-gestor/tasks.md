@@ -28,6 +28,7 @@
 - [x] A1. Almas dos quatro parceiros montadas (núcleo + escopo) em `almas/` (20/12/2026). Falta a revisão (D3).
 - [x] A2. `publicar_bases.py` monta `build/gestor/<parceiro>/` (pasta plana, índice por parceiro, extras do manifesto, erro se nome repetir com conteúdo diferente). Rodado em 20/12/2026: Maceió 15 arquivos, Murici 15, Palmeira 15, Alagoas 19.
 - [x] A3. `criar_parceiros.py` (plano por padrão; `--executar` cria base, espera indexar e cria o parceiro; pula o que existe; sem internet; token só por variável de ambiente). Testado contra servidor simulado; falta rodar num servidor real. Caminho manual no cabeçalho do script.
+- [ ] A3b. **Repetir em produção** (decisão de 20/12/2026): a criação dos parceiros no ambiente local não vale para o servidor de produção. Lá, rodar `criar_parceiros.py --executar --url <produção>` com o token do administrador de produção (só com confirmação explícita), depois T1c2b (códigos IBGE das redes), T1c3 (leitura de `identidade` pelo `tutor_app`) e T3 (conferir que nenhum parceiro tem internet).
 - [ ] A4. Indicar o parceiro de destino em cada uma das 85 perguntas-teste e rodar no DeepTutor (rodada 1, só base).
 
 ## Fase 2: ferramenta `observatorio`
