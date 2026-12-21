@@ -23,8 +23,8 @@ Em 21/12/2026 o Thiago aprovou as visões 1, 2 e 3 e pediu para explicar melhor 
 
 ## Para não pesar a tela
 
-- A visão 3 vira um botão no quadro dos quadrantes, em vez de um quadro novo.
-- As visões 1, 2 e 4 ficam na aba Resultados, uma por vez, em um quadro só com botões.
+- As visões 1 a 4 ficam na aba Resultados, uma por vez, em um quadro só com botões (o caminho saiu do quadro dos quadrantes, porque o estado não tem esse quadro).
+- Na página inicial, as visões 1 e 2 dos estados são botões no quadro "Onde está cada estado".
 - Na página inicial, a visão 5 divide o quadro das bolhas: "Hoje" e "De 2019 a 2025".
 
 ## Limites dos dados
