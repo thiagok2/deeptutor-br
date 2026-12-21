@@ -62,6 +62,7 @@ Contexto: Censo Escolar de 2025, escolas municipais de Maceió, Murici e Palmeir
 | Alagoas, estadual | 316 | 2 (779 alunos) | Escola Estadual Noel Nutels (Maceió, Jacintinho, 489 alunos), sem água potável; Escola Estadual Manuel Baltazar Pereira Diegues Junior (Maceió, Cidade Universitária, 290), sem esgoto |
 
 - O dado é **declarado pela escola**. "Sem água potável" quer dizer que a escola não declarou fornecer água própria para beber; nenhuma das sete declarou falta total de água. Pode ser erro de preenchimento: conferir no local e, se for erro, corrigir no próximo Censo.
+- A lista completa do que falta em cada rede, com as escolas a atender primeiro, está em `…-infraestrutura-acessibilidade.md`.
 - "Nenhuma" quer dizer que não há declaração dessas quatro faltas. Não quer dizer que não há problema de telhado, calor, espaço ou acessibilidade.
 
 ## A meta de 60% de creche vale para cada município?
@@ -85,7 +86,7 @@ Contexto: metas da educação básica com prazo definido, Anexos I e IV da lei. 
 | Ano 10 | abril de 2036 | todas as crianças alfabetizadas no 2º ano; no adequado, 90% nos anos iniciais, 85% nos finais e 80% no ensino médio; tempo integral em 65% das escolas e para 50% dos alunos; internet em todas; creche: 60% no país e 100% de quem pede vaga; diferença entre grupos sociais: resultado do grupo com menor nota igual a pelo menos 90% do outro |
 
 - **O PNE não usa o Ideb como meta.** Usa o percentual de alunos nos níveis básico e adequado.
-- **Dinheiro para o tempo integral:** a Emenda Constitucional 143, de 11/12/2026, obriga a usar no mínimo 8% do Fundeb da rede para criar matrículas em tempo integral a partir de 2027 (eram 4% em 2026), até alcançar as metas do PNE. Regras em `fundeb-regras.md`, na base de financiamento.
+- **Dinheiro para o tempo integral:** a Emenda Constitucional 143, de 11/12/2026, obriga a usar no mínimo 8% do Fundeb da rede para criar matrículas em tempo integral a partir de 2027 (eram 4% em 2026), até alcançar as metas do PNE. Regras em `BR-fundeb-regras.md`, na base de financiamento.
 - **O corte oficial de "adequado" para essas metas ainda não foi definido.** A Consultoria do Senado diz que o cumprimento das metas depende de o Inep e o MEC fixarem esse corte. Nossos números usam o corte do VAAR, que o Inep chama de provisório.
 
 ## O que o PNE promete em dinheiro para a educação

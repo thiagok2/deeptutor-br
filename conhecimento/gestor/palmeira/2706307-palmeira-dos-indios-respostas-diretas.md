@@ -6,6 +6,7 @@ Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal, dados até 202
 
 - **Anos iniciais, rede municipal:** 6,1 em 2025. Série: 5,3 (2019), 5,3 (2021), 5,7 (2023), 6,1 (2025). Rede estadual na mesma cidade: 6,7 em 2025 (5,5 em 2019).
 - **Anos finais, rede municipal:** 5,4 em 2025. Série: 4,4 (2019), 4,7 (2021), 5,1 (2023), 5,4 (2025). Rede estadual na mesma cidade: 5,0 em 2025 (4,4 em 2019).
+- **O Ideb da rede de Palmeira dos Índios bateu 6 em 2025?** nos anos iniciais, sim (6,1); nos anos finais, não (5,4). É a nota da rede inteira; notas de escolas isoladas não respondem a essa pergunta. Não existe um Ideb único que junte as duas etapas.
 - **A rede municipal está melhor que a estadual?** Pelo Ideb de 2025, em anos iniciais, a municipal está 0,6 ponto abaixo da estadual; em anos finais, a municipal está 0,4 ponto acima da estadual. As duas atendem públicos e quantidades de alunos diferentes, então a diferença não mede qualidade de gestão.
 - O Ideb junta duas coisas: a nota na prova do Saeb e a aprovação. O quanto veio de cada uma está no arquivo de coortes, equidade e demanda.
 
@@ -46,6 +47,13 @@ Entre 12 escolas com nota nos dois anos, 8 subiram, 1 caíram e 3 ficaram iguais
 
 Quase nenhum bairro tem três ou mais escolas com Ideb (1 de 11). **A nota do bairro é, na prática, a nota de uma ou duas escolas, e não dá para apontar o melhor nem o pior bairro.**
 - O bairro é o informado pela escola ao Censo.
+
+## Quantas crianças pequenas estão fora da creche e da pré-escola em Palmeira dos Índios
+
+- **Fora da creche: cerca de 2.090 crianças de 0 a 3 anos** (3.878 crianças menos 1.788 matrículas).
+- **Fora da pré-escola: cerca de 208 crianças de 4 e 5 anos** (1.992 menos 1.784). Nessa idade a matrícula é obrigatória.
+- É aproximação: matrícula de 2025 e população de 2022. Creche não é obrigatória, então estar fora não quer dizer que a família procurou vaga; a fila não está na base.
+- Não confundir com as vagas que faltam para chegar a 60%, que são menos.
 
 ## Qual é a cobertura de creche e de pré-escola em Palmeira dos Índios (2025)
 
@@ -109,6 +117,23 @@ O índice dá nota por faixa; o degrau mais perto é o que pede menos matrícula
 ## Creches e CMEIs de Palmeira dos Índios com mais alunos por turma (Censo 2025)
 
 Entre 12 unidades só de educação infantil, da maior para a menor turma: Centro de Educacao Infantil Irene Cavalcante Farias (bairro não informado) 27,8; Cei Maria do Carmo Sampaio Caparica (Sonho Verde) 23,7; Centro de Educacao Infantil Professora Maria das Gracas Barros (Centro) 23,5; Centro de Educacao Infantil Professora Jane Sampaio Calado Monteiro (Palmeira de Fora) 21,8; Centro de Educacao Infantil Benedito Jose Soares (bairro não informado) 21,7.
+
+## Quais escolas de Palmeira dos Índios podem virar tempo integral sem construir sala?
+
+- **Espaço para tempo integral sem construir sala:** 6 escolas têm uma sala por turma, confirmada em Censos anteriores, e ainda têm 1.352 alunos em tempo parcial. Se todos passassem a integral, seriam cerca de **6,1 milhões por ano** (estimativa); 5 delas têm também refeitório e biblioteca, sala de leitura ou quadra. Faltam 1.075 alunos para chegar a 35% da rede em tempo integral (meta nacional do quinto ano do PNE): essas escolas bastariam.
+
+As maiores: Escola Municipal Dr Gerson Jatoba Leite (Jardim Brasil), 525 alunos em tempo parcial, 15 turmas e 16 salas, +2,1 milhões por ano; Escola Municipal Antonio Barbosa Leite, zona rural, 300 alunos em tempo parcial, 9 turmas e 9 salas, +1,4 milhão por ano; Escola Municipal Profª Doutora Celia Margarida (Sao Francisco), 232 alunos em tempo parcial, 9 turmas e 9 salas, +1,1 milhão por ano; Escola Municipal Irma Bernadete (Xucurus), 124 alunos em tempo parcial, 6 turmas e 7 salas, +632 mil por ano; Escola Municipal Nadir de Castro Araujo (Ribeira), 92 alunos em tempo parcial, 10 turmas e 10 salas, +469 mil por ano; Escola Municipal Deputado Jose Sampaio (Jardim Brasil), 79 alunos em tempo parcial, 5 turmas e 7 salas, +403 mil por ano.
+
+**É um primeiro filtro pelo Censo:** conferir as salas no local, a cozinha, a equipe e o custo antes de decidir.
+
+## Como está a infraestrutura e a acessibilidade das escolas de Palmeira dos Índios? Quais atender primeiro?
+
+- **Acessibilidade:** 6 escolas não têm rampa e 5 não têm banheiro acessível. Em 1, há alunos da educação especial (9) e nenhum dos dois.
+- **Calor:** 136 de 343 salas são climatizadas (40%). 17 escolas não têm nenhuma.
+- **Falta grave (água potável, energia, esgoto ou banheiro):** nenhuma escola declarou.
+
+Primeiras da lista, por critério nosso: Centro de Educ Inf Prof Dr Jose Delfin da M Branco (São Francisco), falta rampa, banheiro acessível; Escola Municipal Professora Rosinha Pimentel (Paraíso), falta rampa, internet para aprendizagem, refeitório, quadra, sala climatizada, banheiro infantil; Centro de Educacao Infantil Marcella Sonnemans (Centro), falta banheiro acessível, biblioteca ou sala de leitura, refeitório, sala climatizada, banheiro infantil; Escola Municipal Manoel Machado Ferro, zona rural, falta biblioteca ou sala de leitura, refeitório, quadra, sala climatizada, banheiro infantil; Centro de Educacao Infantil Professora Jane Sampaio Calado Monteiro (Palmeira de Fora), falta internet para aprendizagem, biblioteca ou sala de leitura, refeitório, sala climatizada.
+- O dado é declarado pela escola: conferir no local.
 
 ## Ideb das redes municipais de Maceió, Murici e Palmeira dos Índios lado a lado (2025)
 

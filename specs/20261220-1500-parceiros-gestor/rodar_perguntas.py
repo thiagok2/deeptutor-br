@@ -35,7 +35,7 @@ def destino(conj, n, sec):
         return {"A": "maceio", "B": "murici", "C": "palmeira", "D": "alagoas"}[sec]
     if conj == "redes":
         return {"A": "murici", "B": "palmeira", "C": "alagoas"}.get(sec) or {42: "alagoas", 45: "alagoas", 51: "palmeira", 52: "murici", 53: "alagoas", 54: "murici"}.get(n, "maceio")
-    fixo = {24: "palmeira", 25: "murici", 26: "alagoas", 28: "palmeira", 31: "palmeira", 32: "murici", 36: "alagoas", 37: "murici", 40: "palmeira", 41: "murici", 43: "palmeira", 46: "palmeira", 50: "murici", 52: "alagoas", 63: "murici", 64: "palmeira", 66: "alagoas"}
+    fixo = {24: "palmeira", 25: "murici", 26: "alagoas", 28: "palmeira", 31: "palmeira", 32: "murici", 36: "alagoas", 37: "murici", 40: "palmeira", 41: "murici", 43: "palmeira", 46: "palmeira", 50: "murici", 52: "alagoas", 63: "murici", 64: "palmeira", 66: "alagoas", 71: "murici", 72: "palmeira", 73: "alagoas", 76: "murici"}
     return {"B": "murici", "C": "palmeira", "D": "alagoas"}.get(sec) or fixo.get(n, "maceio")
 
 

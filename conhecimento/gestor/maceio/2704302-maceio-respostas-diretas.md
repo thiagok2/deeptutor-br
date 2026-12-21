@@ -6,6 +6,7 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal, dados até 2025. Cada seç�
 
 - **Anos iniciais, rede municipal:** 5,6 em 2025. Série: 5,4 (2019), 4,8 (2021), 5,3 (2023), 5,6 (2025). Rede estadual na mesma cidade: 5,7 em 2025 (5,2 em 2019).
 - **Anos finais, rede municipal:** 4,3 em 2025. Série: 4,3 (2019), 4,4 (2021), 4,1 (2023), 4,3 (2025). Rede estadual na mesma cidade: 4,5 em 2025 (4,2 em 2019).
+- **O Ideb da rede de Maceió bateu 6 em 2025?** nos anos iniciais, não (5,6); nos anos finais, não (4,3). É a nota da rede inteira; notas de escolas isoladas não respondem a essa pergunta. Não existe um Ideb único que junte as duas etapas.
 - **A rede municipal está melhor que a estadual?** Pelo Ideb de 2025, em anos iniciais, a municipal está 0,1 ponto abaixo da estadual; em anos finais, a municipal está 0,2 ponto abaixo da estadual. As duas atendem públicos e quantidades de alunos diferentes, então a diferença não mede qualidade de gestão.
 - O Ideb junta duas coisas: a nota na prova do Saeb e a aprovação. O quanto veio de cada uma está no arquivo de coortes, equidade e demanda.
 
@@ -49,6 +50,13 @@ Entre 12 escolas com nota nos dois anos, 7 subiram, 5 caíram e 0 ficaram iguais
 - Nos bairros com uma ou duas escolas, a nota vai de 5,0 (Trapiche da Barra) a 6,3 (Santos Dumont): leia como situação da escola, não do bairro.
 - Em Maceió, a diferença entre escolas do mesmo bairro é bem maior que a diferença entre bairros (arquivo de agregados por bairro).
 - **Regiões administrativas:** as escolas estão identificadas por bairro, não por região administrativa da prefeitura. Não dá para dizer qual região administrativa tem as melhores escolas sem uma tabela da prefeitura que ligue cada bairro à sua região.
+
+## Quantas crianças pequenas estão fora da creche e da pré-escola em Maceió
+
+- **Fora da creche: cerca de 39.654 crianças de 0 a 3 anos** (49.562 crianças menos 9.908 matrículas).
+- **Fora da pré-escola: cerca de 10.505 crianças de 4 e 5 anos** (25.962 menos 15.457). Nessa idade a matrícula é obrigatória.
+- É aproximação: matrícula de 2025 e população de 2022. Creche não é obrigatória, então estar fora não quer dizer que a família procurou vaga; a fila não está na base.
+- Não confundir com as vagas que faltam para chegar a 60%, que são menos.
 
 ## Qual é a cobertura de creche e de pré-escola em Maceió (2025)
 
@@ -113,6 +121,23 @@ O índice dá nota por faixa; o degrau mais perto é o que pede menos matrícula
 ## Creches e CMEIs de Maceió com mais alunos por turma (Censo 2025)
 
 Entre 67 unidades só de educação infantil, da maior para a menor turma: CMEI Professora Zaira Nascimento de Oliveira (Cha da Jaqueira) 36,4; CMEI Professora Simone Ferreira Simao (Tabuleiro do Martins) 26,1; CMEI Professora Anne Cleide Pimentel Bezerra (Antares) 24,8; CMEI Professora Maria Elisabete dos Santos Vasconcelos (Santos Dumont) 24,6; CMEI Estudante Joao Pedro da Silva Bernardino (Ouro Preto) 20,8.
+
+## Quais escolas de Maceió podem virar tempo integral sem construir sala?
+
+- **Espaço para tempo integral sem construir sala:** 16 escolas têm uma sala por turma, confirmada em Censos anteriores, e ainda têm 5.440 alunos em tempo parcial. Se todos passassem a integral, seriam cerca de **17,1 milhões por ano** (estimativa); 6 delas têm também refeitório e biblioteca, sala de leitura ou quadra. Faltam 10.076 alunos para chegar a 35% da rede em tempo integral (meta nacional do quinto ano do PNE): essas escolas cobririam 54%.
+
+As maiores: Escola Municipal Professor Corintho da Paz (Cidade Universitaria), 677 alunos em tempo parcial, 26 turmas e 26 salas, +2,2 milhões por ano; Escola Municipal Professora Natalina Costa Cavalcante (Tabuleiro do Martins), 677 alunos em tempo parcial, 37 turmas e 44 salas, +2,2 milhões por ano; Escola Municipal Octavio Brandao (Tabuleiro), 502 alunos em tempo parcial, 32 turmas e 42 salas, +1,6 milhão por ano; Escola Municipal Professor Lenilto Alves Santos (Jacintinho), 473 alunos em tempo parcial, 22 turmas e 22 salas, +1,5 milhão por ano; Escola Municipal Professora Eulina Ribeiro Alencar (Jacintinho), 468 alunos em tempo parcial, 20 turmas e 20 salas, +1,5 milhão por ano; Escola Municipal Antonio Semeao Lamenha Lins (Jacintinho), 400 alunos em tempo parcial, 16 turmas e 18 salas, +1,3 milhão por ano.
+
+**É um primeiro filtro pelo Censo:** conferir as salas no local, a cozinha, a equipe e o custo antes de decidir.
+
+## Como está a infraestrutura e a acessibilidade das escolas de Maceió? Quais atender primeiro?
+
+- **Acessibilidade:** 85 escolas não têm rampa e 78 não têm banheiro acessível. Em 55, há alunos da educação especial (1.419) e nenhum dos dois.
+- **Calor:** 717 de 1.965 salas são climatizadas (36%). 68 escolas não têm nenhuma.
+- **Falta grave (água potável, energia, esgoto ou banheiro):** 6 escolas, com 2.123 alunos. São candidatas à prioridade do novo programa federal, se o dado for confirmado.
+
+Primeiras da lista, por critério nosso: Escola de Ensino Fundamental Luiz Pedro da Silva II (Clima Bom), falta água potável, rampa, banheiro acessível, sala de atendimento especializado, internet para aprendizagem, biblioteca ou sala de leitura, refeitório, quadra, sala climatizada; CMEI Professor Edvaldo Albuquerque dos Santos (Cidade Universitaria), falta água potável, rampa, banheiro acessível, refeitório, sala climatizada; CMEI Professor Silvanio Barbosa dos Santos (Jacarecica), falta água potável, sala de atendimento especializado, internet para aprendizagem, biblioteca ou sala de leitura, sala climatizada; CMEI Professora Dulcinete Barros Alves (Antares), falta água potável, banheiro acessível, internet para aprendizagem, biblioteca ou sala de leitura; CMEI Professora Lucineide Gomes Flor (Bebedouro), falta água potável, sala de atendimento especializado, internet para aprendizagem, biblioteca ou sala de leitura.
+- O dado é declarado pela escola: conferir no local.
 
 ## Ideb das redes municipais de Maceió, Murici e Palmeira dos Índios lado a lado (2025)
 

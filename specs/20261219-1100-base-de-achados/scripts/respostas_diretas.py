@@ -97,6 +97,20 @@ def copia(pasta, arq, padrao, obrigatorio=True):
     return re.sub(r"^(\d+\.|-) ", "- ", achados[0]) if achados else None
 
 
+def infra(pasta, pre, nome):
+    """Escolas com sala livre para tempo integral, acessibilidade e falta grave, tirado do arquivo de infraestrutura."""
+    arq = f"{pre}-infraestrutura-acessibilidade.md"; txt = (G / pasta / arq).read_text(encoding="utf-8")
+    R = [f"## Quais escolas de {nome} podem virar tempo integral sem construir sala?", "", copia(pasta, arq, r"^- \*\*(Espaço para tempo integral|Tempo integral:)"), ""]
+    t = [c for c in secoes(txt, r"^## Quais escolas já têm salas") if c[0] != "Escola" and len(c) == 8]
+    if t:
+        R += ["As maiores: " + "; ".join(f"{c[0]}, {c[1]} alunos em tempo parcial, {c[2]} turmas e {c[3]} salas, +{c[7]} por ano" for c in t[:6]) + ".", "",
+              "**É um primeiro filtro pelo Censo:** conferir as salas no local, a cozinha, a equipe e o custo antes de decidir.", ""]
+    R += [f"## Como está a infraestrutura e a acessibilidade das escolas de {nome}? Quais atender primeiro?", "", *[copia(pasta, arq, p) for p in (r"^- \*\*Acessibilidade:", r"^- \*\*Calor:", r"^- \*\*Falta grave")], ""]
+    p = [c for c in secoes(txt, r"^## Quais escolas atender primeiro") if c[0] != "Escola" and len(c) == 4]
+    R += ["Primeiras da lista, por critério nosso: " + "; ".join(f"{c[0]}, falta {c[3].replace(';', ',')}" for c in p[:5]) + ".", "- O dado é declarado pela escola: conferir no local.", ""]
+    return R
+
+
 def dinheiro(pasta, pre, nome, rk):
     """Perguntas de receita e estrutura em que a frase certa existia na base, mas a busca não a trazia (rodada 2)."""
     R, v, rec = [], f"{pre}-participacao-saeb-vaar.md", f"{pre}-receita-por-desempenho.md"
@@ -145,6 +159,8 @@ def main():
             t = serie(se, e); m, es = t["Municipal"], t.get("Estadual", {})
             R.append(f"- **{e.capitalize()}, rede municipal:** {m['2025']} em 2025. Série: {m['2019']} (2019), {m['2021']} (2021), {m['2023']} (2023), {m['2025']} (2025)."
                      + (f" Rede estadual na mesma cidade: {es['2025']} em 2025 ({es['2019']} em 2019)." if es.get("2025", "—") != "—" else ""))
+        n6 = {e: f(serie(se, e)["Municipal"]["2025"]) for e in ("anos iniciais", "anos finais")}
+        R.append(f"- **O Ideb da rede de {nome} bateu 6 em 2025?** " + "; ".join(f"nos {e}, {'sim' if x >= 6 else 'não'} ({br(x)})" for e, x in n6.items()) + ". É a nota da rede inteira; notas de escolas isoladas não respondem a essa pergunta. Não existe um Ideb único que junte as duas etapas.")
         if murici:
             R.append(f"- {CONF}")
         fr = []
@@ -182,6 +198,13 @@ def main():
                 raise SystemExit(f"{pre}: esperava 1 linha de {rot!r}, achei {len(ls)}")
             cb[rot[:3]] = ls[0]
         c, p = cb["Cre"], cb["Pré"]
+        n = lambda s: int(s.replace(".", ""))
+        fora = [f"{n(x[1]) - n(x[2]):,}".replace(",", ".") for x in (c, p)]
+        R += [f"## Quantas crianças pequenas estão fora da creche e da pré-escola em {nome}", "",
+              f"- **Fora da creche: cerca de {fora[0]} crianças de 0 a 3 anos** ({c[1]} crianças menos {c[2]} matrículas).",
+              f"- **Fora da pré-escola: cerca de {fora[1]} crianças de 4 e 5 anos** ({p[1]} menos {p[2]}). Nessa idade a matrícula é obrigatória.",
+              "- É aproximação: matrícula de 2025 e população de 2022. Creche não é obrigatória, então estar fora não quer dizer que a família procurou vaga; a fila não está na base.",
+              "- Não confundir com as vagas que faltam para chegar a 60%, que são menos.", ""]
         R += [f"## Qual é a cobertura de creche e de pré-escola em {nome} (2025)", "",
               f"- **Creche: {c[3]}** ({c[2]} matrículas de crianças de até 3 anos para {c[1]} crianças de 0 a 3 no Censo 2022).",
               f"- **Pré-escola: {p[3]}** ({p[2]} matrículas de crianças de 4 e 5 anos para {p[1]} crianças dessa idade).",
@@ -193,7 +216,7 @@ def main():
         R += [f"## Atraso escolar (distorção idade-série) na rede municipal de {nome}", "",
               f"Percentual de alunos dois anos ou mais atrasados, **só na rede municipal**, em 2025: ensino fundamental {d['Ensino fundamental'][3]}; anos iniciais {d['Anos iniciais'][3]}; anos finais {d['Anos finais'][3]}. Em 2023: {d['Ensino fundamental'][1]}, {d['Anos iniciais'][1]} e {d['Anos finais'][1]}."
               + (" O valor de 17,2% que aparece em outros lugares é de **todas as redes da cidade juntas** (municipal, estadual, federal e privada); o da rede municipal é 21,0%." if nome == "Maceió" else "") + (f" {CONF}" if murici else ""), ""]
-        R += dinheiro(pasta, pre, nome, rk)
+        R += dinheiro(pasta, pre, nome, rk) + infra(pasta, pre, nome)
         R += tres
         (G / pasta / f"{pre}-respostas-diretas.md").write_text("\n".join(R).rstrip() + "\n", encoding="utf-8")
 
@@ -220,6 +243,7 @@ def main():
           "## Alagoas vai receber mais ou menos VAAR em 2027?", "", "**A estimativa é de menos no total, mesmo com mais municípios recebendo.**", "", copia("alagoas", "AL-participacao-saeb-vaar.md", r"^- \*\*VAAR de 2027:"),
           copia("alagoas", "AL-receita-por-desempenho.md", r"^- \*\*VAAR:\*\* 19 municípios"), ""]
     R += tres
+    R += [""] + [x.replace("de rede estadual", "da rede estadual") if x else x for x in infra("alagoas", "AL-seduc", "rede estadual de Alagoas")]
     (G / "alagoas" / "AL-seduc-respostas-diretas.md").write_text("\n".join(R).rstrip() + "\n", encoding="utf-8")
 
 

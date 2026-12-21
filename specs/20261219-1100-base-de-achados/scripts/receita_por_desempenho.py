@@ -171,7 +171,7 @@ def municipio(ibge, nome, saida):
     p0, p3 = m.get(("populacao_faixa_0_a_3_anos", 2022)), g("matriculas_creche_ate_3_anos")
     cr5 = 0.05 * p0 * VAL["creche integral"]
     R = [f"# {nome} (AL): receitas que crescem com o desempenho da educação", "",
-         f"Contexto: {ctx}, rede municipal. Três receitas da prefeitura dependem do que acontece na escola: a **cota do ICMS distribuída pelo índice de educação (IQEAL)**, o **VAAR do Fundeb** e o **valor por matrícula do Fundeb**. Este arquivo diz quanto o município recebe, quanto pode ganhar e o que move cada uma. As regras estão na base de regras de financiamento (`icms-educacional-regras.md`, `vaar-regras.md` e `fundeb-regras.md`). Valores em reais por ano; os potenciais são **estimativas, não promessa nem previsão**.", "",
+         f"Contexto: {ctx}, rede municipal. Três receitas da prefeitura dependem do que acontece na escola: a **cota do ICMS distribuída pelo índice de educação (IQEAL)**, o **VAAR do Fundeb** e o **valor por matrícula do Fundeb**. Este arquivo diz quanto o município recebe, quanto pode ganhar e o que move cada uma. As regras estão na base de regras de financiamento (`AL-icms-educacional-regras.md`, `BR-vaar-regras.md` e `BR-fundeb-regras.md`). Valores em reais por ano; os potenciais são **estimativas, não promessa nem previsão**.", "",
          "## Resumo para o prefeito e o secretário", "",
          "| Receita | Situação hoje | Quanto pode mudar por ano (estimativa) | O que move |", "|---|---|---|---|"]
     vv = D["vaar"][c]
@@ -294,7 +294,7 @@ def estado(saida):
     ade = {c: (oficial(D, c, 2023), oficial(D, c, 2025)) for c in N}
     caiu = sorted(N[c] for c, (x, y) in ade.items() if x and y and y[0] < x[0])
     R = ["# Alagoas: receitas dos municípios que crescem com o desempenho da educação", "",
-         "Contexto: Alagoas (UF 27), 102 redes municipais e rede estadual. Três receitas dependem do que acontece na escola: a cota do ICMS dividida pelo índice de educação (IQEAL), o VAAR e a matrícula do Fundeb. Mostra quem ganha, quem perde e onde o apoio técnico vira receita. Regras na base de regras de financiamento (`icms-educacional-regras.md`, `vaar-regras.md` e `fundeb-regras.md`). Estimativas, não promessa nem previsão.", "",
+         "Contexto: Alagoas (UF 27), 102 redes municipais e rede estadual. Três receitas dependem do que acontece na escola: a cota do ICMS dividida pelo índice de educação (IQEAL), o VAAR e a matrícula do Fundeb. Mostra quem ganha, quem perde e onde o apoio técnico vira receita. Regras na base de regras de financiamento (`AL-icms-educacional-regras.md`, `BR-vaar-regras.md` e `BR-fundeb-regras.md`). Estimativas, não promessa nem previsão.", "",
          "## Resumo", "",
          f"- **ICMS educacional:** 18% da cota dos municípios, cerca de **{fmt(mi(bolo_ed), 0)} milhões por ano** (base 2025), dividida pelo IQEAL e **quase sem relação com o tamanho**: a correlação entre população e índice é {fmt(pops[0], 2)}. O maior índice de 2027 é {N[max(I[2027], key=I[2027].get)]} ({fmt(max(I[2027].values()), 4)}) e o menor {N[min(I[2027], key=I[2027].get)]} ({fmt(min(I[2027].values()), 4)}).",
          f"- **Para município pequeno é muito dinheiro; para Maceió é pouco.** Belo Monte, com {fmt(D['m'][2700904].get(('populacao', 2022)))} habitantes, recebe pelo índice cerca de {fmt(mi(cota(D, I[2027][2700904], soma[2027])), 1)} milhões; Maceió, cerca de {fmt(mi(cota(D, I[2027][2704302], soma[2027])), 1)} milhões.",

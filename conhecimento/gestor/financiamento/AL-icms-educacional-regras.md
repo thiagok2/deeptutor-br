@@ -105,7 +105,7 @@ Contexto: Brasil, Emenda Constitucional 132/2023 e Lei Complementar 227/2026. O 
 - **Não prometer valor.** Dizer sempre "estimativa", o ano-base e que depende dos outros municípios.
 - **Aprovar sem aprender não resolve:** a aprovação vale 5% do índice.
 - **Excluir aluno da prova é irregular e custa dinheiro:** a participação multiplica a nota de alfabetização.
-- **Conta de cada município:** índice do município ÷ soma dos 102 índices × 18% da cota total. O passo a passo está em `como-calcular-retrospectiva-e-perspectiva.md`.
+- **Conta de cada município:** índice do município ÷ soma dos 102 índices × 18% da cota total. O passo a passo está em `AL-como-calcular-retrospectiva-e-perspectiva.md`.
 
 ## Fontes do ICMS educacional
 

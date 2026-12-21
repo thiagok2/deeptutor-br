@@ -1,98 +1,107 @@
-# TODO: demandas do Thiago (base de achados, Alagoas)
+# TODO da base do gestor (Alagoas)
 
-Data: 2026-12-20
+Atualizado em 21/12/2026. Reúne o que falta na base de conhecimento do gestor e nos quatro parceiros (Maceió, Murici, Palmeira dos Índios e Estado).
 
-## Retomar daqui (21/12/2026)
+**Ficam em outros lugares:**
+- **Finanças públicas:** `TODO_FINANCAS.md`, nesta pasta, para ser delegado (itens F1 a F25).
+- **Passo a passo de produção e ferramenta do Observatório:** `specs/20261220-1500-parceiros-gestor/tasks.md`.
+- **Outras frentes do EduTrilha** (login, cota de uso, ficha do professor, telas do Observatório): no `tasks.md` de cada spec. Esta lista não as cobre.
 
-Base de financiamento pronta, enviada ao GitHub (`819d983f6`) e indexada no ambiente local. Primeiro teste: 18 de 22 respostas certas; três correções feitas na base depois disso.
+**Prioridade:** receita ligada a desempenho vem primeiro. É um MVP só com dados públicos.
 
-- [ ] Conferir o segundo teste em `build/gestor-testes/fin2.json` (sobretudo receita:8, 62 e 64). Se não existir, rodar `rodar_perguntas.py rodar --so "receita:8,62,64" --saida fin2`.
-- [ ] Commit do que mudou depois do envio: README_DEV_BR (enviar a pasta completa), três correções, 12 perguntas-teste (57 a 68), checklist e metodologia. Usar `[skip ci]` para não reiniciar a produção.
-- [ ] Depois: cruzamento de infraestrutura e acessibilidade com o novo programa federal, por rede (Censo 2025).
+## 1. Decisões e leitura do Thiago
 
-## Prioridade 1: receita e potencial de ganho de receita (decisão de 20/12/2026)
-
-Quem decide a compra é o prefeito e os secretários: o argumento é **quanto a rede pode ganhar de receita**. Toda atividade dessa linha vem antes das outras, para o Claude e para o Thiago. Os pedidos ao Thiago ficam no topo.
-
-### Só o Thiago pode fazer (sem depender das Secretarias)
-1. **Confirmar as 7 correspondências de bairro** listadas em `conhecimento/gestor/maceio/2704302-maceio-censo-bairros-vagas.md` (ex.: "Tabuleiro" → Tabuleiro do Martins).
-
-Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ente (Portaria MEC/MF 11/2026 carregada); cortes do Saeb para o VAAR (Nota Técnica 2/2026 do Inep); "setor" = Região Administrativa do IBGE; CNEFE fica para depois.
-
-### Revisão do Thiago (depois das rodadas)
-- [x] Escolher o modelo dos parceiros do gestor: gpt-4.1-mini (21/12/2026), aplicado no ambiente local. Repetir em produção (checklist).
-- [ ] Ler `conhecimento/gestor/financiamento/guia-geral-do-dinheiro-da-educacao.md`, os 4 arquivos `financiamento-retrospectiva-perspectivas` e os 4 arquivos `receita-por-desempenho`: são o argumento de venda.
+- [ ] Ler os textos que formam o argumento de venda: `financiamento/AL-guia-geral-do-dinheiro-da-educacao.md` e, de cada rede, `financiamento-retrospectiva-perspectivas`, `receita-por-desempenho` e `participacao-saeb-vaar`.
+- [ ] Ler as quatro sínteses integradas (sobretudo a de Maceió), os `repasses-fnde` e os `infraestrutura-acessibilidade`.
 - [ ] Decidir como apresentar a **queda provável do VAAR de Murici** (4,7 milhões em 2026 para 2,0 a 2,6 em 2027).
-- [ ] Ler os 4 arquivos `repasses-fnde`.
-- [ ] Ler os 4 arquivos `participacao-saeb-vaar`: explicam **por que** Maceió e Palmeira ficaram sem VAAR e quanto Maceió deixou de receber em 2026. É o argumento mais forte da base.
-- [x] Aprovar o commit da participação no Saeb.
+- [ ] Confirmar as 7 correspondências de bairro em `maceio/2704302-maceio-censo-bairros-vagas.md` (ex.: "Tabuleiro" → Tabuleiro do Martins).
+- [ ] Aprovar ou pedir mudanças em `design.md`. Sem isso não se cria a tabela de achados (item 2).
+- [ ] Decidir se o repositório `deeptutor-br` continua público.
+- [ ] Decidir onde versionar `observatorio/` e `mcp/`, hoje fora do Git. Sugestão: um repositório privado.
+- [ ] Decidir quem revisa a alma dos parceiros e o que vê cada conta: gestor com mais de uma rede, gestor de fora das quatro e conta sem vínculo (D3, D5, T1d e T1e).
+- [ ] Dizer o que era "superset" (ponto em aberto desde o início).
 
-### Do Claude, nesta ordem
-- [x] Receita realizada (Siconfi), 2019 a 2025, e arquivos de potencial de receita.
-- [x] Receitas ligadas ao desempenho: IQEAL, VAAR e matrícula do Fundeb, por município e Estado, com simulação.
-- [x] Percentual de alunos no nível adequado (corte do VAAR), conferido contra as decisões do FNDE.
-- [x] Regras, metodologia, índice por papel e 52 perguntas-teste (`perguntas-teste-receita-desempenho.md`).
-- [x] Rodar as perguntas-teste nos parceiros do ambiente local (21/12/2026). Resultado em `specs/20261220-1500-parceiros-gestor/resultados-perguntas-teste.md`.
-- [ ] **Levar para produção**, com o ok do Thiago: bases indexadas e quatro parceiros. O que está no ambiente local não vai sozinho. Checklist em `specs/20261220-1500-parceiros-gestor/tasks.md`.
-- [ ] A partir de janeiro de 2027: tirar da base e das respostas diretas os avisos de prazo já vencidos (contestação do ICMS em 30/12 e saldo da merenda em 31/12/2026), para o MVP não mostrar prazo velho.
-- [ ] Refazer as simulações quando sair a portaria do Fundeb de 2027 ou se o Projeto de Lei 2.247/2026 virar lei.
-- [x] Repasses do FNDE: merenda esperada e recebida, salário-educação, transporte, PDDE e valor da vaga somando tudo.
-- [x] MUNIC, IDHM, Gini, renda das crianças e IPTU por imóvel.
-- [x] Participação no Saeb de 2025 e indicadores oficiais do VAAR (Inep), com a estimativa de 2027 refeita pela fórmula oficial.
+## 2. Técnicas
 
-## Para fazer
+**Próximos passos do Claude, nesta ordem** (fontes já localizadas; detalhes em `TODO_FINANCAS.md`):
 
-### Buscas na web (palavras-chave)
-- [x] Percentual de alunos por nível do Saeb, por município e rede: já está na base.
-- [x] PNE 2026 lido por inteiro (21/12/2026): `conhecimento/gestor/comum/pne-2026-2036-lei-e-prazos.md`. O corte de "adequado" do PNE ainda não foi definido pelo Inep; nada a confirmar por ora.
-- [ ] Projeções do Inep por município (prazo vencido em 12/10/2026) e regras do Programa Nacional de Infraestrutura Escolar: não encontradas em 21/12/2026. O Claude refaz a busca em fevereiro de 2027.
-- [ ] Tabela de Ideb da meta 7 do PEE de Alagoas: "Lei 7.795/2016 anexo meta 7 Ideb Alagoas"; "PEE Alagoas metas Ideb 2015 2021".
-- [ ] Novo PEE de Alagoas: "projeto de lei PEE Alagoas 2026 Assembleia Legislativa"; "plano estadual de educação Alagoas 2026".
-- [ ] Lei do PME de Maceió: a prefeitura declarou ao IBGE a **Lei 6.493/2015**; falta conferir no Diário Oficial. Busca: "Lei municipal Maceió Plano Municipal de Educação 2015 número"; "PME Maceió sancionado".
-- [ ] Lista do Gigantinhos: "Gigantinhos Maceió unidades lista CMEI inauguração 2024".
+1. [ ] Carregar o Siope de 2019 a 2025 e pôr na base: 25%, 70%, 15% do VAAT em capital e gasto por aluno (F2).
+2. [ ] Fundeb da rede estadual de 2020 a 2025, na retrospectiva do Estado (F3).
+3. [ ] Precatórios do Fundef, com a explicação provável do pico de gasto de Murici em 2024 (F16 e F18).
+4. [ ] Primeira resposta para "a vaga se paga?": receita contra gasto por criança em Murici e Palmeira, com as ressalvas; em Maceió, dizer que o dado não permite (F1).
 
-### Decisões
-- [x] "Setor" = Região Administrativa do IBGE, por ora. Se houver mapa escola → setor, passar o CSV `codigo_inep,setor`.
-- [ ] Revisar e aprovar (ou pedir mudanças em) `design.md`; sem isso não se cria a tabela `observatorio.achado_destaque` nem os scripts finais.
-- [ ] Confirmar o significado de "superset" (ponto em aberto desde o início).
-- [ ] Ler as quatro sínteses integradas e conferir os números antes de levar para produção (sobretudo a de Maceió).
+**Demais:**
 
-## Pendências do lado do Claude (para acompanhar)
+- [ ] **Em janeiro de 2027:** tirar da base os avisos de prazo vencido (contestação do ICMS em 30/12 e saldo da merenda em 31/12/2026).
+- [ ] Uma vez por semestre, ou antes de uma apresentação: conferir normas novas e refazer as simulações (F4 a F10 do TODO de finanças).
+- [ ] Ferramenta de consulta ao banco do Observatório para os parceiros (F1 a F6 e I1 a I4 do `tasks.md` dos parceiros; não confundir com os F do TODO de finanças).
+- [ ] Guardar as perguntas que o parceiro não souber responder, para melhorar a base (I2b).
+- [ ] Tabela `observatorio.achado_destaque`, `regras.py` e `calcular.py`, depois de aprovado o `design.md`.
+- [ ] Indicadores novos no dicionário e no catálogo do Observatório, se o aplicativo for mostrá-los.
+- [ ] Revisar uma amostra maior dos blocos de escola, municipais e estaduais.
+- [ ] Testar o roteiro "Novo desenvolvedor" (`README_DEV_BR.md`) em um computador limpo.
 
-- [ ] Revisão por amostra mais ampla dos blocos de escola (municipais e estaduais).
-- [ ] Incorporar os dados que chegarem (Semed, Inep, buscas acima) e atualizar as sínteses.
-- [x] (21/12/2026) Resolvido: a conta maior usava todas as matrículas da etapa; a certa conta só crianças na idade. A base usa a segunda em toda cobertura, inclusive por bairro. Era: esclarecer por que o cálculo próprio de creche e pré-escola (matrículas ÷ população do Censo 2022) difere do indicador do Observatório (Maceió: 22% e 66% contra 20,0% e 59,5%) e padronizar nos arquivos.
-- [x] Prazos do art. 34 calculados pela publicação (15/04/2026): cerca de 15/04/2027 para o Estado e 15/07/2027 para municípios.
+## 3. Perguntas de negócio sobre educação
 
-## Estado do repositório
-
-- Branch `develop`. Receita, Saeb por nível, profissionais e bairros commitados em 20/12/2026 (`4ce9ada76`). Repasses do FNDE commitados em 21/12/2026 (`fbc05aaf7`). Gestão, IPTU e desigualdade commitados em 21/12/2026 (`480ed3a13`). Participação no Saeb e VAAR oficial commitados em 21/12/2026.
-
-## Quando houver acesso às Secretarias (não fazer agora)
-
-Decisão do Thiago em 21/12/2026: isto é um MVP, a ser apresentado no futuro. Hoje não há contato próximo com as Secretarias, então contestações e pedidos de dados a elas são inviáveis. Nada aqui é urgente, e a base segue só com dados públicos. Os prazos de dezembro de 2026 vão passar; no próximo ciclo, valem as datas novas.
-
-- [ ] **Contestação do índice do ICMS de 2027.** Avisar as Secretarias de Maceió, Palmeira e Murici que a Portaria Sefaz 2.099/2026 (Diário Oficial de 30/11/2026) abriu 30 dias corridos. Maceió é o 99º de 102. Confirmar a data final com a Sefaz.
-- [ ] **Pedir à Seplag ou à Seduc a memória de cálculo do IQEAL por componente** (IQA, IQF, IQAP, IG, FSE e P) dos três municípios. Só o índice final é público. Destrava: dizer onde cada município perde dinheiro, e não só quanto.
-- [ ] **Pedir às Secretarias, no Simec, a participação no Saeb de 2025 por série** (5º, 9º e ensino médio) e por escola. O resto da tela não é mais necessário: os indicadores oficiais são públicos e já estão na base. Destrava: dizer a folga real até os 80% em cada série.
-- [ ] **Saldo da conta da merenda.** Avisar Maceió, Murici, Palmeira e Seduc: saldo acima de 30% em 31 de dezembro gera desconto em 2027. Pedir junto o extrato de 31/12 de 2021 e 2022 a Maceió (cerca de 6,5 milhões que não entraram em 2022 e 2023) e à Seduc (cerca de 20 milhões em 2022). Destrava: trocar a hipótese por causa confirmada.
-- [ ] Pedir às três prefeituras a norma atual de escolha de diretores (Murici e Palmeira declararam indicação em 2021; conta no VAAR e no ICMS).
-- [ ] Conferir com a Semed a lista de 22 escolas de Maceió sem PDDE encontrado.
+Só a Secretaria ou o Inep respondem. Decisão de 21/12/2026: hoje não há contato próximo, então **nada aqui é urgente nem trava o MVP**. A base trata estes pontos como "em confirmação".
 
 ### Semed de Maceió
-- [ ] Ler `mensagens-semed-maceio.md`, preencher os campos entre colchetes (nome, cargo, instituição, prazo, contato) e decidir se mantém os quatro números do Ideb no e-mail.
-- [ ] Enviar o WhatsApp à diretora e o e-mail formal com `pedido-de-dados-semed-maceio.md` em anexo.
+- [ ] As 6 escolas "a conferir" têm mesmo as salas declaradas no Censo? Decide se cabem no plano de tempo integral.
+- [ ] Lista das unidades do Gigantinhos, para medir o efeito na creche.
+- [ ] Mapa de escola por setor ou regional. Por ora usamos a Região Administrativa do IBGE.
+- [ ] Participação no Saeb de 2025 por série e escola (tela do Simec).
+- [ ] Mensagens já redigidas, a completar e enviar quando houver contato: `mensagens-semed-maceio.md` e `pedido-de-dados-semed-maceio.md`.
 
-### Murici
-- [ ] Perguntar à Secretaria e ao Inep o que mudou entre 2023 e 2025 (Ideb, alfabetização, distorção, educação profissional, despesa e regra de participação no Saeb). Perguntas em `conhecimento/gestor/murici/2705507-murici-sintese-integrada.md`.
+### Secretaria de Murici
+- [ ] O que mudou entre 2023 e 2025 no Ideb, na alfabetização, na distorção, na educação profissional e na participação no Saeb? Perguntas prontas em `murici/2705507-murici-sintese-integrada.md`.
+- [ ] As 4 escolas "a conferir" têm mesmo as salas declaradas?
+- [ ] Como os diretores são escolhidos hoje? Em 2021 o município declarou indicação; conta no VAAR e no ICMS.
 
-### Perguntas a outras secretarias e ao Inep
-- [ ] **Seduc-AL:** (a) o que são as 19 unidades estaduais sem matrículas de escolarização no Censo 2025 (apoio, atendimento especializado ou falta de preenchimento); (b) qual a definição de educação profissional no Censo para a alta de 5.552 para 41.507 matrículas; (c) por que as matrículas dos anos finais estaduais caíram 30% (transferência para municípios?).
-- [ ] **Palmeira dos Índios (Secretaria ou Inep):** (a) por que o tempo integral dos anos iniciais caiu de 32,8% (2023) para 4,5% (2024); (b) conferir o Ideb 8,3 da Escola Municipal Professora Vera Lúcia Gama Moura (a segunda maior nota é 6,7).
+### Secretaria de Palmeira dos Índios
+- [ ] Por que o tempo integral dos anos iniciais caiu de 32,8% (2023) para 4,5% (2024)?
+- [ ] Conferir o Ideb 8,3 da Escola Municipal Professora Vera Lúcia Gama Moura (a segunda maior nota é 6,7).
+- [ ] Como os diretores são escolhidos hoje? Também declarou indicação em 2021.
 
-## No final do desenvolvimento (não é urgente)
+### Seduc de Alagoas
+- [ ] O que são as 19 unidades sem matrícula no Censo de 2025?
+- [ ] O que explica a alta da educação profissional, de 5.552 para 41.507 matrículas?
+- [ ] Por que as matrículas dos anos finais caíram 30%? Foram para os municípios?
+- [ ] As 4 escolas "a conferir" têm mesmo as salas declaradas?
 
-Decisão do Thiago em 21/12/2026: os testes da base no DeepTutor saem das tarefas dele durante o desenvolvimento. O Claude os roda sozinho no ambiente local a cada mudança da base (`specs/20261220-1500-parceiros-gestor/rodar_perguntas.py`).
+## 4. Buscar na internet
 
-- [ ] Thiago conversa com os quatro parceiros e confere as respostas, uma vez, antes de levar para produção.
-- [ ] Rodar uma amostra das perguntas-teste em produção (passo P7 do checklist).
+- [ ] Resultado do Saveal por município.
+- [ ] Demanda por creche: lista de espera ou levantamento publicado pelas redes.
+- [ ] Projeções do Inep por município e corte oficial de "adequado" do PNE. Não encontrados em 21/12/2026; buscar de novo em fevereiro de 2027.
+- [ ] Lei do PME de Maceió: a prefeitura declarou ao IBGE a **Lei 6.493/2015**; falta conferir no Diário Oficial e obter o texto completo.
+- [ ] Tabela de Ideb da meta 7 do PEE de Alagoas (anexo da Lei 7.795/2016).
+- [ ] Novo PEE de Alagoas: ver se já há projeto na Assembleia.
+- [ ] Lista do Gigantinhos, se houver publicação da prefeitura.
+- [ ] Planos municipais de outras capitais, para ampliar `comum/pme-repertorio-de-metas.md` (opcional).
+
+## 5. Testes no DeepTutor rodando
+
+O Claude roda no ambiente local a cada mudança da base (`specs/20261220-1500-parceiros-gestor/rodar_perguntas.py`).
+
+- [ ] Erro conhecido: ao listar receita nova de Palmeira em 2027, o parceiro inclui vagas abertas em 2027, que só rendem em 2028.
+- [x] Corrigidos e testados em 21/12/2026: 100 vagas de creche, crianças fora da creche em Murici, Ideb de Palmeira e ações que rendem em mais de uma receita.
+- [ ] Depois de cada mudança na base, repetir as perguntas do assunto alterado.
+- [ ] **No final do desenvolvimento:** Thiago conversa com os quatro parceiros e confere as respostas, uma vez, antes da produção.
+
+## 6. Produção
+
+Nada foi feito lá. Cada passo só com o ok do Thiago; ordem e comandos na seção "Checklist de produção" do `tasks.md` dos parceiros.
+
+- [ ] Publicar código e `.md`, indexar as cinco bases e criar os quatro parceiros (P1 a P5).
+- [ ] Definir o modelo gpt-4.1-mini nos parceiros: essa configuração não vai pelo Git.
+- [ ] Códigos IBGE das redes e permissões de leitura no banco (P6, T1c2b, T1c3 e T2).
+- [ ] Confirmar que nenhum parceiro alcança a internet (T3).
+- [ ] Rodar uma amostra das perguntas-teste (P7).
+
+## Feito (resumo)
+
+- Receita realizada de 2019 a 2025, receita por desempenho, repasses do FNDE, participação no Saeb e VAAR oficial.
+- Retrospectiva e perspectivas de financiamento por rede; base separada de regras de financiamento, com `BR-` e `AL-` no nome.
+- Gestão, IPTU e desigualdade; PNE 2026–2036; cobertura de creche e pré-escola pela idade.
+- Infraestrutura, acessibilidade e espaço para tempo integral.
+- 76 perguntas-teste e quatro parceiros no ambiente local, com gpt-4.1-mini.

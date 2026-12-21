@@ -1,6 +1,6 @@
 # Alagoas: receitas dos municípios que crescem com o desempenho da educação
 
-Contexto: Alagoas (UF 27), 102 redes municipais e rede estadual. Três receitas dependem do que acontece na escola: a cota do ICMS dividida pelo índice de educação (IQEAL), o VAAR e a matrícula do Fundeb. Mostra quem ganha, quem perde e onde o apoio técnico vira receita. Regras na base de regras de financiamento (`icms-educacional-regras.md`, `vaar-regras.md` e `fundeb-regras.md`). Estimativas, não promessa nem previsão.
+Contexto: Alagoas (UF 27), 102 redes municipais e rede estadual. Três receitas dependem do que acontece na escola: a cota do ICMS dividida pelo índice de educação (IQEAL), o VAAR e a matrícula do Fundeb. Mostra quem ganha, quem perde e onde o apoio técnico vira receita. Regras na base de regras de financiamento (`AL-icms-educacional-regras.md`, `BR-vaar-regras.md` e `BR-fundeb-regras.md`). Estimativas, não promessa nem previsão.
 
 ## Resumo
 

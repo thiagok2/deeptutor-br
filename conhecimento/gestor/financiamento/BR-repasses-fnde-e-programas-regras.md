@@ -1,4 +1,4 @@
-# Repasses do FNDE e programas federais: regras da merenda, salário-educação, transporte, PDDE, tempo integral e infraestrutura
+# Repasses do FNDE e programas federais no Brasil: regras da merenda, salário-educação, transporte, PDDE, tempo integral e infraestrutura
 
 Contexto: Brasil, regras vigentes em dezembro de 2026. É o dinheiro federal que vem **além do Fundeb**. Quanto cada rede recebeu está nos arquivos de repasses do FNDE da rede.
 

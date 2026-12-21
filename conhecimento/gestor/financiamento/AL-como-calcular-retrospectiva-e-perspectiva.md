@@ -1,4 +1,4 @@
-# Como calcular o que a rede ganhou, perdeu e pode aumentar
+# Como calcular o que a rede de Alagoas ganhou, perdeu e pode aumentar
 
 Contexto: método usado nos arquivos locais de financiamento, para o gestor ou a equipe técnica repetir a conta em qualquer rede. Exemplos com números redondos, **que não são de nenhum município**.
 

@@ -1,4 +1,4 @@
-# Fundeb: como o dinheiro é formado, dividido e gasto
+# Fundeb no Brasil: como o dinheiro é formado, dividido e gasto
 
 Contexto: Brasil, regras vigentes em dezembro de 2026, com os valores de Alagoas em 2026. O Fundeb é a principal fonte da educação básica pública. Os valores de cada rede estão nos arquivos locais de financiamento.
 
@@ -24,7 +24,7 @@ Contexto: Brasil, Lei 14.113/2020, arts. 3º e 5º. Há um fundo por Estado.
 | VAAT (Valor Aluno Ano Total) | 10,5 pontos | cada rede cuja receita total por aluno fica abaixo de R$ 10.192,38 (2026) | não; exige dados fiscais no prazo |
 | VAAR (Valor Aluno Ano por Resultados) | 2,5 pontos | redes que cumprem 5 condições e melhoram | **sim** |
 
-## Quanto vale cada matrícula no Fundeb
+## Quanto vale cada matrícula no Fundeb em Alagoas
 
 Contexto: Alagoas, valor por matrícula no ano de 2026, já com o VAAF (Portaria Interministerial MEC/MF 11/2026). Pesos da Resolução CIF 5/2024, **mantidos para 2027** pela Resolução CIF 26/2026, segundo a imprensa.
 

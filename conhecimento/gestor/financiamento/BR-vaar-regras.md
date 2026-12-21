@@ -1,4 +1,4 @@
-# VAAR do Fundeb: regras do dinheiro federal que depende de resultado
+# VAAR do Fundeb no Brasil: regras do dinheiro federal que depende de resultado
 
 Contexto: Brasil, regras do exercício de 2027, lidas em dezembro de 2026. VAAR é o Valor Aluno Ano por Resultados: a parte do Fundeb paga pela União a quem cumpre condições e melhora indicadores. Por que cada rede recebeu ou não está nos arquivos de participação no Saeb e VAAR da rede.
 

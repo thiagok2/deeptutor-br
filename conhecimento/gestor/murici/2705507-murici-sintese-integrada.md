@@ -43,7 +43,7 @@ Os dados do Censo Escolar (matrículas, turmas, estrutura) e a série longa são
 
 ## Receita que depende do desempenho
 
-Contexto: Murici/AL (IBGE 2705507), rede municipal. **Estimativas, não promessa nem previsão**; IQEAL e VAAR dividem um total fixo com outras redes. Conta e fontes em `2705507-murici-receita-por-desempenho.md`; regras na base de regras de financiamento (`icms-educacional-regras.md`, `vaar-regras.md` e `fundeb-regras.md`).
+Contexto: Murici/AL (IBGE 2705507), rede municipal. **Estimativas, não promessa nem previsão**; IQEAL e VAAR dividem um total fixo com outras redes. Conta e fontes em `2705507-murici-receita-por-desempenho.md`; regras na base de regras de financiamento (`AL-icms-educacional-regras.md`, `BR-vaar-regras.md` e `BR-fundeb-regras.md`).
 
 - **O VAAR deve cair**, mesmo com o município habilitado: 4,7 milhões previstos em 2026 e estimativa de 2,0 a 2,6 milhões para 2027, porque muito mais redes dividem o mesmo total. Conta pela fórmula oficial em `2705507-murici-participacao-saeb-vaar.md`.
 - O índice de educação do ICMS subiu (0,7163 para 0,7361, 10º de 102) e vale cerca de 5,2 milhões por ano, mas a parte do município na divisão caiu.

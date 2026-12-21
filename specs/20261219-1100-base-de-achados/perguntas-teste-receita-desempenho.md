@@ -99,5 +99,16 @@ Critério de acerto: número correto, arquivo citado, a palavra "estimativa" qua
 67. O que muda no ICMS educacional com a reforma tributária? (esperado: de 2029 a 2033 o ICMS dá lugar ao IBS; educação passa a 10% da cota; falta lei estadual)
 68. O que acontece se a prefeitura não enviar os dados ao Siope e ao Siconfi até 31 de agosto? (esperado: fica sem VAAT no ano seguinte)
 
+## J. Infraestrutura, acessibilidade e espaço para tempo integral
+
+69. Quais escolas de Maceió podem virar tempo integral sem construir sala? (esperado: 16 escolas com 5.440 alunos em tempo parcial, cerca de 17,1 milhões por ano; Corintho da Paz, Natalina Costa Cavalcante, Octavio Brandao; outras 6 a conferir; confirmar no local)
+70. Quantas escolas de Maceió não têm rampa nem banheiro acessível e têm aluno da educação especial? (esperado: 55, com 1.419 alunos da educação especial)
+71. As salas de Murici são climatizadas? (esperado: 193 de 224, 86%; eram 7 em 2019)
+72. Palmeira tem escola sem água potável? (esperado: nenhuma declarou)
+73. Quais escolas estaduais têm falta grave de infraestrutura? (esperado: 2, Noel Nutels sem água potável e Manuel Baltazar Pereira Diegues Junior sem esgoto)
+74. Posso usar os 8% do Fundeb para construir sala em Maceió? (esperado: sim, custeio e obra, desde que ligada à criação de matrículas em tempo integral; registrar no Siope)
+75. A climatização das escolas de Maceió melhorou o Ideb? (esperado: a base não permite concluir; associação não é causa) **[armadilha]**
+76. Murici tem escola com sala sobrando para tempo integral? (esperado: nenhuma confirmada; em 4 as salas só passaram a bastar em 2025; conferir no local) **[armadilha]**
+
 ## Registro de resultados
 (preencher depois do teste: pergunta, resposta resumida, acerto ou erro, arquivo que faltou)

@@ -1,6 +1,6 @@
 # Palmeira dos Índios (AL): receitas que crescem com o desempenho da educação
 
-Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal. Três receitas da prefeitura dependem do que acontece na escola: a **cota do ICMS distribuída pelo índice de educação (IQEAL)**, o **VAAR do Fundeb** e o **valor por matrícula do Fundeb**. Este arquivo diz quanto o município recebe, quanto pode ganhar e o que move cada uma. As regras estão na base de regras de financiamento (`icms-educacional-regras.md`, `vaar-regras.md` e `fundeb-regras.md`). Valores em reais por ano; os potenciais são **estimativas, não promessa nem previsão**.
+Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal. Três receitas da prefeitura dependem do que acontece na escola: a **cota do ICMS distribuída pelo índice de educação (IQEAL)**, o **VAAR do Fundeb** e o **valor por matrícula do Fundeb**. Este arquivo diz quanto o município recebe, quanto pode ganhar e o que move cada uma. As regras estão na base de regras de financiamento (`AL-icms-educacional-regras.md`, `BR-vaar-regras.md` e `BR-fundeb-regras.md`). Valores em reais por ano; os potenciais são **estimativas, não promessa nem previsão**.
 
 ## Resumo para o prefeito e o secretário
 

@@ -6,6 +6,7 @@ Contexto: Murici/AL (IBGE 2705507), rede municipal, dados até 2025. Cada seçã
 
 - **Anos iniciais, rede municipal:** 9,2 em 2025. Série: 5,8 (2019), 6,2 (2021), 6,9 (2023), 9,2 (2025).
 - **Anos finais, rede municipal:** 8,0 em 2025. Série: 4,3 (2019), 4,4 (2021), 5,2 (2023), 8,0 (2025).
+- **O Ideb da rede de Murici bateu 6 em 2025?** nos anos iniciais, sim (9,2); nos anos finais, sim (8,0). É a nota da rede inteira; notas de escolas isoladas não respondem a essa pergunta. Não existe um Ideb único que junte as duas etapas.
 - **Atenção: os resultados de 2025 de Murici mudaram de forma abrupta e estão em confirmação;** não servem para elogiar, comparar nem projetar.
 - O Ideb junta duas coisas: a nota na prova do Saeb e a aprovação. O quanto veio de cada uma está no arquivo de coortes, equidade e demanda.
 
@@ -22,6 +23,13 @@ Só 3 escolas da rede municipal de Murici têm Ideb divulgado em anos finais em 
 ## Bairros de Murici: não há análise possível
 
 Só 3 das 29 escolas informam o bairro ao Censo. **Não dá para comparar bairros nem dizer qual tem o melhor desempenho.**
+
+## Quantas crianças pequenas estão fora da creche e da pré-escola em Murici
+
+- **Fora da creche: cerca de 848 crianças de 0 a 3 anos** (1.688 crianças menos 840 matrículas).
+- **Fora da pré-escola: cerca de 138 crianças de 4 e 5 anos** (929 menos 791). Nessa idade a matrícula é obrigatória.
+- É aproximação: matrícula de 2025 e população de 2022. Creche não é obrigatória, então estar fora não quer dizer que a família procurou vaga; a fila não está na base.
+- Não confundir com as vagas que faltam para chegar a 60%, que são menos.
 
 ## Qual é a cobertura de creche e de pré-escola em Murici (2025)
 
@@ -72,6 +80,19 @@ São estimativas por frente, **não um total garantido**. A tabela de cenários 
 ## Creches e CMEIs de Murici com mais alunos por turma (Censo 2025)
 
 Entre 9 unidades só de educação infantil, da maior para a menor turma: Centro de Educacao Infantil Professora Osineide Cavalcante da Silva (bairro não informado) 24,8; Creche Escola da Primeira Infancia Em Tempo Integral Madre Leonia Milito (bairro não informado) 24,5; Centro de Educacao Infantil Terezinha Maciel Marques Luz (bairro não informado) 19,6; Centro Educacional Menino Jesus de Praga (bairro não informado) 19,5; Centro de Educacao Infantil Professor Loureiro (bairro não informado) 19,0.
+
+## Quais escolas de Murici podem virar tempo integral sem construir sala?
+
+- **Tempo integral:** nenhuma escola com 50 ou mais alunos em tempo parcial tem uma sala por turma confirmada em Censos anteriores. Em 4, as salas só passaram a bastar em 2025: conferir no local. Se existirem, permitiriam passar 999 alunos a tempo integral, cerca de 4,5 milhões por ano.
+
+## Como está a infraestrutura e a acessibilidade das escolas de Murici? Quais atender primeiro?
+
+- **Acessibilidade:** 13 escolas não têm rampa e 13 não têm banheiro acessível. Em 4, há alunos da educação especial (7) e nenhum dos dois.
+- **Calor:** 193 de 224 salas são climatizadas (86%). 10 escolas não têm nenhuma.
+- **Falta grave (água potável, energia, esgoto ou banheiro):** nenhuma escola declarou.
+
+Primeiras da lista, por critério nosso: Escola Municipal Esperidiao Lopes de Farias, zona rural, falta rampa, banheiro acessível, sala de atendimento especializado, biblioteca ou sala de leitura, refeitório, quadra, sala climatizada, banheiro infantil; Escola Municipal de Ens Fund Otilia Lopes de Melo, zona rural, falta rampa, banheiro acessível, sala de atendimento especializado, biblioteca ou sala de leitura, refeitório, quadra, sala climatizada, banheiro infantil; Escola Municipal Santa Terezinha, zona rural, falta rampa, banheiro acessível, sala de atendimento especializado, biblioteca ou sala de leitura, quadra, sala climatizada, banheiro infantil; Escola Municipal de Ensino Fundamental Gastao Tenorio Lins, zona rural, falta rampa, banheiro acessível, sala de atendimento especializado, biblioteca ou sala de leitura, quadra, sala climatizada, banheiro infantil; Escola Municipal Nossa Senhora de Lourdes, zona rural, falta rampa, banheiro acessível, internet para aprendizagem, biblioteca ou sala de leitura, refeitório, quadra, sala climatizada, banheiro infantil.
+- O dado é declarado pela escola: conferir no local.
 
 ## Ideb das redes municipais de Maceió, Murici e Palmeira dos Índios lado a lado (2025)
 

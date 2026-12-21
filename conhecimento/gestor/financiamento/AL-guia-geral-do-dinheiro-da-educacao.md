@@ -1,6 +1,6 @@
-# Guia geral do financiamento da educação: de onde vem o dinheiro e o que o faz crescer
+# Guia geral do financiamento da educação em Alagoas: de onde vem o dinheiro e o que o faz crescer
 
-Contexto: visão geral para prefeito, governador e secretário. Brasil e Alagoas, regras vigentes em 21/12/2026. Este é o ponto de partida da base de financiamento. Os números de cada rede estão nos arquivos locais de financiamento.
+Contexto: visão geral para prefeito, governador e secretário de Alagoas, regras vigentes em 21/12/2026. Fundeb, VAAR e repasses do FNDE seguem regra do Brasil inteiro; o ICMS educacional (IQEAL) é regra só de Alagoas. Este é o ponto de partida da base de financiamento. Os números de cada rede estão nos arquivos locais de financiamento.
 
 ## O dinheiro da educação em uma tabela
 
@@ -27,6 +27,9 @@ Contexto: visão geral para prefeito, governador e secretário. Brasil e Alagoas
 
 ## Que ações rendem em mais de uma receita
 
+- **Rendem no VAAR e no ICMS educacional ao mesmo tempo, seis ações:** mais alunos no adequado no 5º e no 9º ano; avanço dos alunos mais pobres e dos pretos, pardos e indígenas; menos abandono, com a situação final de todos registrada; presença nas provas; diretor escolhido por critério técnico; e, com efeito mais tarde no VAAR, alfabetizar no 2º ano.
+- **Rende no Fundeb e no ICMS educacional:** abrir creche e ampliar o tempo integral.
+
 | Ação | ICMS educacional | VAAR | Fundeb por matrícula |
 |---|---|---|---|
 | Alfabetizar no 2º ano, começando por quem está abaixo do básico | sim (40% do índice) | depois, quando o aluno chega ao 5º ano | não |
@@ -35,7 +38,9 @@ Contexto: visão geral para prefeito, governador e secretário. Brasil e Alagoas
 | Reduzir o abandono e registrar a situação de todos os alunos | sim (aprovação) | sim (as duas parcelas) | mantém a matrícula |
 | Garantir presença no Saeb e no Saveal | sim | sim, e evita perder tudo (condicionalidade II) | não |
 | Escolher diretor por critério técnico | sim (gestão) | sim (condicionalidade I) | não |
-| Abrir creche e ampliar o tempo integral | sim (acesso) | não | **sim, é o maior ganho** |
+| Abrir creche e ampliar o tempo integral | sim (acesso) | não melhora nenhum indicador do VAAR | **sim, é o maior ganho** |
+
+- **Creche e tempo integral aumentam o Fundeb e a nota do ICMS educacional. Não são caminho para o VAAR:** ele mede abandono e aprendizagem, não vaga nova.
 
 ## O que mudou nas regras em 2026
 
@@ -107,7 +112,8 @@ Contexto: regras atuais, que podem mudar. As datas seguintes a 2027 são leitura
 
 ## Onde está o detalhe de cada regra
 
-- Fundeb, VAAF, VAAT, pesos, gastos e tempo integral: `fundeb-regras.md`.
-- VAAR: `vaar-regras.md`. ICMS educacional e reforma tributária: `icms-educacional-regras.md`.
-- Merenda, salário-educação, transporte, PDDE e programas: `repasses-fnde-e-programas-regras.md`.
-- Como fazer as contas de uma rede: `como-calcular-retrospectiva-e-perspectiva.md`.
+- `BR-` no nome do arquivo é regra do Brasil inteiro; `AL-` é regra ou exemplo de Alagoas.
+- Fundeb, VAAF, VAAT, pesos, gastos e tempo integral: `BR-fundeb-regras.md`.
+- VAAR: `BR-vaar-regras.md`. ICMS educacional e reforma tributária: `AL-icms-educacional-regras.md`.
+- Merenda, salário-educação, transporte, PDDE e programas: `BR-repasses-fnde-e-programas-regras.md`.
+- Como fazer as contas de uma rede: `AL-como-calcular-retrospectiva-e-perspectiva.md`.

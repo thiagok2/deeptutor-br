@@ -82,3 +82,21 @@ Média simples do Ideb das escolas estaduais, só nos 22 municípios com três o
 - **Anos finais:** Maceió 4,3 (era 4,1 em 2023); Murici 8,0 (era 5,2 em 2023); Palmeira dos Índios 5,4 (era 5,1 em 2023).
 - **Atenção: os resultados de 2025 de Murici mudaram de forma abrupta e estão em confirmação;** não servem para elogiar, comparar nem projetar. Entre as três, a maior nota sem pendência de confirmação é a de Palmeira dos Índios.
 - São notas das redes municipais inteiras, não de uma escola nem da média simples das escolas.
+
+
+## Quais escolas da rede estadual de Alagoas podem virar tempo integral sem construir sala?
+
+- **Espaço para tempo integral sem construir sala:** 16 escolas têm uma sala por turma, confirmada em Censos anteriores, e ainda têm 8.108 alunos em tempo parcial. Se todos passassem a integral, seriam cerca de **18,1 milhões por ano** (estimativa); 13 delas têm também refeitório e biblioteca, sala de leitura ou quadra. Faltam 20.515 alunos para chegar a 35% da rede em tempo integral (meta nacional do quinto ano do PNE): essas escolas cobririam 40%.
+
+As maiores: Escola Estadual Professora Margarez Maria Santos Lacet (Maceió), 1.391 alunos em tempo parcial, 40 turmas e 40 salas, +3,1 milhões por ano; Escola Estadual Onelia Campelo (Maceió), 1.203 alunos em tempo parcial, 30 turmas e 30 salas, +2,6 milhões por ano; Escola Estadual Professora Judith Nascimento da Silva (Messias), 967 alunos em tempo parcial, 28 turmas e 30 salas, +1,8 milhão por ano; Escola Estadual Pastor Jose Tavares de Souza (Maceió), 834 alunos em tempo parcial, 24 turmas e 24 salas, +2,2 milhões por ano; Escola Estadual Profª Maria Lucia Lins de Freitas (Maceió), 825 alunos em tempo parcial, 20 turmas e 20 salas, +2,2 milhões por ano; Escola Estadual Professora Rosalva Pereira Viana (Maceió), 688 alunos em tempo parcial, 24 turmas e 28 salas, +1,8 milhão por ano.
+
+**É um primeiro filtro pelo Censo:** conferir as salas no local, a cozinha, a equipe e o custo antes de decidir.
+
+## Como está a infraestrutura e a acessibilidade das escolas da rede estadual de Alagoas? Quais atender primeiro?
+
+- **Acessibilidade:** 47 escolas não têm rampa e 48 não têm banheiro acessível. Em 16, há alunos da educação especial (427) e nenhum dos dois.
+- **Calor:** 2.253 de 3.145 salas são climatizadas (72%). 52 escolas não têm nenhuma.
+- **Falta grave (água potável, energia, esgoto ou banheiro):** 2 escolas, com 779 alunos. São candidatas à prioridade do novo programa federal, se o dado for confirmado.
+
+Primeiras da lista, por critério nosso: Escola Estadual Noel Nutels (Maceió), falta água potável, sala de atendimento especializado, refeitório, quadra; Escola Estadual Manuel Baltazar Pereira Diegues Junior (Maceió), falta rampa, biblioteca ou sala de leitura, refeitório, quadra; Escola Indigena Estadual Jose Maximo de Oliveira (Joaquim Gomes), zona rural, falta rampa, banheiro acessível, sala de atendimento especializado, internet para aprendizagem, biblioteca ou sala de leitura, refeitório, banheiro infantil; Escola Indigena Itapo (São Sebastião), zona rural, falta rampa, banheiro acessível, sala de atendimento especializado, internet para aprendizagem, biblioteca ou sala de leitura, quadra, banheiro infantil; Escola Indigena Estadual Jose Manoel de Souza (Joaquim Gomes), zona rural, falta rampa, banheiro acessível, sala de atendimento especializado, internet para aprendizagem, biblioteca ou sala de leitura, refeitório, quadra.
+- O dado é declarado pela escola: conferir no local.
