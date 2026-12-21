@@ -39,7 +39,7 @@
 - [ ] F6. Rastro de consultas (log estruturado).
 
 ## Fase 3: integração e teste
-- [ ] I0. Liberação dos parceiros no login (`conceder_parceiros_do_gestor`, junto do modelo, para o próximo login não apagar) e rota direta do gestor ao parceiro (equivalente a `ligacao.py` para `GESTOR_*`).
+- [x] I0. Liberação dos parceiros no login (`conceder_parceiros_do_gestor`, junto do modelo, para o próximo login não apagar) e rota direta do gestor ao parceiro (equivalente a `ligacao.py` para `GESTOR_*`).
 - [ ] I1. Ligar a ferramenta aos quatro parceiros (campo `builtin_tools`).
 - [ ] I2b. Guardar as perguntas que o parceiro responder "não encontrei" (pergunta, parceiro, data) para melhorar a base.
 - [ ] I2. Acrescentar a regra "base primeiro, banco depois" à alma.

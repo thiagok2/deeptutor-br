@@ -42,8 +42,10 @@ def e_docente() -> bool:
 def aplicar(policy: dict[str, Any] | None, payload: dict[str, Any]) -> dict[str, Any]:
     limpo = {k: v for k, v in payload.items() if k not in CHAVES_PROIBIDAS}
     try:
-        if not (policy and policy.get("guiada")) or not e_docente():
+        if not (policy and policy.get("guiada")):
             return limpo
+        if not e_docente():
+            return _rota_do_gestor(limpo)
         bruto = (payload.get("config") or {}).get("edutrilha_contexto")
         selecao = Selecao.de_dict(bruto)
         # O parceiro vem do de/para pela turma, nunca do navegador: o valor do cliente é descartado.
@@ -56,6 +58,18 @@ def aplicar(policy: dict[str, Any] | None, payload: dict[str, Any]) -> dict[str,
     except Exception:
         logger.warning("contexto: erro inesperado ao ler a seleção; turno segue sem contexto", exc_info=True)
         return limpo
+
+
+def _rota_do_gestor(limpo: dict[str, Any]) -> dict[str, Any]:
+    """Gestor: a conversa vai direto ao parceiro da sua rede (concedido no login); sem parceiro, segue como está."""
+    from deeptutor.edutrilha.gestor.acesso import parceiro_do_turno
+    from deeptutor.multi_user.context import get_current_user
+
+    user = get_current_user()
+    pid = None if user.is_admin else parceiro_do_turno(user.id)
+    if not pid:
+        return limpo
+    return {**limpo, "consult_partner_id": pid, "partner_discussion_group_id": None}
 
 
 def _parceiro_da_turma(selecao: Selecao) -> str | None:

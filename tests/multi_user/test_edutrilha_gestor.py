@@ -53,3 +53,87 @@ def test_a_consulta_le_as_tabelas_direto_sem_dado_pessoal():
     for proibido in ("cpf", "email", "telefone", "password", "nome_exibicao", "u.nome"):
         assert proibido not in sql
     assert "= any(%s)" in sql
+
+
+# --- I0: liberação no login e rota direta -----------------------------------------------------------------------
+from types import SimpleNamespace  # noqa: E402
+
+import pytest  # noqa: E402
+from tests.multi_user.test_edutrilha_login import _ok, _sign_in, tutor  # noqa: E402,F401
+from tests.multi_user.test_edutrilha_politica_docente import catalogo  # noqa: E402,F401
+
+from deeptutor.edutrilha.contexto import ligacao  # noqa: E402
+from deeptutor.edutrilha.gestor import acesso  # noqa: E402
+from deeptutor.multi_user.grants import load_grant  # noqa: E402
+
+MACEIO = [_rede(funcao="GESTOR_REDE", ibge="2704302")]
+
+
+def _partners(user_id):
+    return [p["partner_id"] for p in load_grant(user_id)["partners"]]
+
+
+def test_gestor_recebe_o_parceiro_da_rede_no_login(tutor, catalogo, monkeypatch):  # noqa: F811
+    monkeypatch.setattr(acesso, "redes_do_gestor", lambda pessoa: MACEIO)
+    client, connect = tutor
+    connect(_ok(["GESTOR_REDE"]))
+    uid = _sign_in(client).json()["user_id"]
+    assert _partners(uid) == ["parceiro-do-gestor-maceio"]
+    assert acesso.parceiro_do_turno(uid) == "parceiro-do-gestor-maceio"
+
+
+def test_o_proximo_login_refaz_a_concessao_sem_apagar(tutor, catalogo, monkeypatch):  # noqa: F811
+    monkeypatch.setattr(acesso, "redes_do_gestor", lambda pessoa: MACEIO)
+    client, connect = tutor
+    connect(_ok(["GESTOR_ESCOLAR"], sub="2e8f6a52-6f6b-4f0e-9c3a-0d6e3f1b2a11"))
+    uid = _sign_in(client).json()["user_id"]
+    _sign_in(client)
+    assert _partners(uid) == ["parceiro-do-gestor-maceio"]
+
+
+def test_docente_nunca_recebe_parceiro_do_gestor(tutor, catalogo, monkeypatch):  # noqa: F811
+    monkeypatch.setattr(acesso, "redes_do_gestor", lambda pessoa: MACEIO)  # mesmo com vínculo de rede
+    client, connect = tutor
+    connect(_ok(["DOCENTE"]))
+    uid = _sign_in(client).json()["user_id"]
+    assert _partners(uid) == []
+    assert acesso.parceiro_do_turno(uid) is None
+
+
+def test_gestor_sem_rede_ou_com_banco_fora_fica_sem_parceiro_e_o_login_segue(tutor, catalogo, monkeypatch):  # noqa: F811
+    client, connect = tutor
+    monkeypatch.setattr(acesso, "redes_do_gestor", lambda pessoa: [])
+    connect(_ok(["GESTOR_REDE"]))
+    uid = _sign_in(client).json()["user_id"]
+    assert _partners(uid) == [] and acesso.parceiro_do_turno(uid) is None
+
+    def quebra(pessoa):
+        raise RuntimeError("banco fora")
+
+    monkeypatch.setattr(acesso, "redes_do_gestor", quebra)
+    connect(_ok(["GESTOR_REDE"]))
+    assert _sign_in(client).status_code == 200
+
+
+def test_a_conversa_do_gestor_vai_ao_parceiro_e_so_a_dele(tutor, catalogo, monkeypatch):  # noqa: F811
+    monkeypatch.setattr(acesso, "redes_do_gestor", lambda pessoa: MACEIO)
+    client, connect = tutor
+    connect(_ok(["GESTOR_REDE"]))
+    uid = _sign_in(client).json()["user_id"]
+    monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: SimpleNamespace(id=uid, is_admin=False))
+    guiada = {"guiada": True, "allowed_capabilities": ["chat"]}
+    # o parceiro vem do servidor: o valor do navegador é descartado
+    out = ligacao.aplicar(guiada, {"content": "oi", "consult_partner_id": "parceiro-do-gestor-alagoas"})
+    assert out["consult_partner_id"] == "parceiro-do-gestor-maceio"
+    assert out["partner_discussion_group_id"] is None
+    assert ligacao.CHAVE not in out  # sem seleção de turma: isso é do docente
+
+
+def test_conta_sem_parceiro_ou_administrador_segue_sem_rota(monkeypatch):
+    monkeypatch.setattr(acesso, "parceiro_do_turno", lambda uid: "parceiro-do-gestor-maceio")
+    monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: SimpleNamespace(id="a", is_admin=True))
+    payload = {"content": "oi"}
+    assert ligacao.aplicar({"guiada": True}, payload) == payload
+    monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: SimpleNamespace(id="u", is_admin=False))
+    monkeypatch.setattr(acesso, "parceiro_do_turno", lambda uid: None)
+    assert ligacao.aplicar({"guiada": True}, payload) == payload

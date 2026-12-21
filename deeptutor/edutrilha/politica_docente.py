@@ -109,10 +109,14 @@ def conceder_modelo(user_id: str) -> bool:
     if not profile_id or not model_id:
         logger.warning("Sem modelo ativo do Administrador: o professor ficará sem modelo")
         return False
+    from deeptutor.edutrilha.gestor.acesso import parceiros_da_conta
+
     save_grant(
         user_id,
         {
             "models": {"llm": [{"profile_id": profile_id, "model_ids": [model_id]}]},
+            # O gestor recebe o(s) parceiro(s) da sua rede; refeito a cada login, como o modelo. Docente: nenhum.
+            "partners": [{"partner_id": pid} for pid in parceiros_da_conta(user_id)],
             "enabled_tools": [],
             "mcp_tools": [],
             "cli_apps": [],
