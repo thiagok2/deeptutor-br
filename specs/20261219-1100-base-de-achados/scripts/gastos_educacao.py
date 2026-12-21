@@ -17,6 +17,16 @@ FONTES = ["## Fontes dos gastos", "", "- FNDE, Siope, dados abertos (serviço DA
           "- Regras: `BR-fundeb-regras.md`, na base de financiamento."]
 
 
+# Folha e administração por tipo de despesa: Siope, recurso Despesas_Siope, 2024 (último com detalhe), valor liquidado, consulta em 21/12/2026.
+# Escrito à mão só para Maceió; carregar no banco para os outros municípios está em specs/20261221-1508-observatorio-financas (etapa 2).
+DETALHE = {2704302: ["## Em que conta Maceió lança o salário dos professores", "", "Contexto: Maceió/AL (IBGE 2704302), rede municipal, 2024, o último ano com detalhe por tipo de despesa no Siope. Folha com encargos, em milhões de reais.", "",
+    "| Onde a folha foi lançada | Milhões |", "|---|---|", "| Ensino fundamental | 335,2 |", "| Administração geral | 72,4 |", "| Creche e pré-escola | 7,5 |", "| EJA | 6,0 |", "",
+    "- **A maior parte da folha (80%) está em ensino fundamental, não em administração.** A folha inclui professores e outros funcionários.",
+    "- **Creche e pré-escola:** 7,5 milhões de folha para 15.423 crianças dão R$ 486 por criança no ano, o que não paga uma equipe. O mais provável é que os professores da educação infantil estejam lançados no fundamental (leitura nossa, a confirmar com a Secretaria). Por isso a creche parece barata, e o fundamental deve parecer mais caro do que é.",
+    "- **O que há em administração geral (245,7 milhões em 2024):** empresas contratadas, 93,5; salários e encargos, 72,4; mão de obra terceirizada, 33,9; pagamento de dívida, 19,9; serviços de pessoas físicas, 7,9; outros, 18,1.",
+    "- **O que não se sabe:** 39,7 milhões da folha da administração são contratos temporários pagos com recursos próprios. Podem incluir professores; o dado não mostra a função. Também não diz quais contratos atendem as escolas.", ""]}
+
+
 def ler():
     F = defaultdict(dict)
     for r in q("select codigo_ibge c, ano a, indicador i, valor v from staging.v_financas_educacao"):
@@ -91,14 +101,14 @@ def municipio(c, nome, saida, base=None):
          f"Contexto: {ctx}, 2019 a 2025. Gasto declarado pela prefeitura ao Siope (FNDE) e ao Siconfi (Tesouro), **em valores da época, sem corrigir a inflação**. Quanto entra está no arquivo de financiamento, retrospectiva e perspectivas.", "",
          "## Resumo: gasto com educação", "",
          f"- **Mínimos legais em 2025:** {fmt(g(2025, 'ensino_pct'), 1, p=True)} dos impostos em ensino (mínimo de 25%) e {fmt(g(2025, 'fundeb_pessoal_pct'), 1, p=True)} do Fundeb em salários da educação (mínimo de 70%)." + (f" Fora do limite, pelo declarado: {'; '.join(fora)}." if fora else ""),
-         (f"- **Creche:** a rede gastou em média {fmt(media, rs=True)} por criança ao ano, de 2023 a 2025. {juizo}" if bom else f"- **Creche: não dá para saber quanto custa a vaga pelo que a prefeitura declarou.** {ruim}"),
+         (f"- **Creche:** a rede gastou em média {fmt(media, rs=True)} por criança ao ano, de 2023 a 2025. {juizo}" if bom else f"- **Creche: não dá para saber quanto custa a vaga pelo que a prefeitura declarou. Por isso, não se sabe se ela se paga ou não.** {ruim}"),
          f"- **Precatório do Fundef:** " + (f"entraram {'; '.join(f'{m(v)} em {a}' for a, v in rec)}, dinheiro que não se repete." if rec else "não aparece entrada de 2019 a 2025" + (f", mas a prefeitura declarou ter gasto {m(gp)} dessa fonte em 2019 e 2020." if gp else ".")) + (f" Coincide com o pico de gasto de {pico[0][0]}." if pico else ""), ""]
     O += ftab
     lin = [["Gasto com creche, milhões", *[fmt((g(a, "gasto_creche") or 0) / 1e6, 1) if g(a, "gasto_creche") else "—" for a in ANOS]], ["Crianças na creche municipal", *[fmt(g(a, "matriculas_creche_municipal")) for a in ANOS]], ["**Gasto por criança na creche**", *[fmt(cr[a], rs=True) for a in ANOS]],
            ["Gasto por criança na pré-escola", *[fmt(pa(c, a, "pre_escola"), rs=True) for a in ANOS]], ["Gasto por aluno do fundamental", *[fmt(pa(c, a, "fundamental"), rs=True) for a in ANOS]]]
     O += [f"## Quanto {nome} gasta por criança na creche, na pré-escola e no fundamental", "", f"Contexto: {ctx}. Cálculo próprio: gasto liquidado de cada etapa no Siope ÷ matrículas municipais do Censo do mesmo ano. **Não inclui** administração geral, merenda e transporte, declarados à parte.", "", tab(["Item"] + [str(a) for a in ANOS], lin), "",
           "- Em 2019 e 2020 o formulário era outro e separava parte do gasto por fonte: comparar só de 2021 em diante.",
-          f"- **Administração geral** concentra {fmt(100 * adm[2025], 0, p=True)} do gasto declarado em 2025" + (". É muito: parte do gasto das escolas pode estar lançada aí, e isso faz a etapa parecer mais barata do que é (hipótese)." if adm[2025] > .15 else "."),
+          f"- **Administração geral** concentra {fmt(100 * adm[2025], 0, p=True)} do gasto declarado em 2025" + (". O que há nessa conta está na seção sobre o salário dos professores, abaixo." if c in DETALHE else ". É muito: parte do gasto das escolas pode estar lançada aí, e isso faz a etapa parecer mais barata do que é (hipótese)." if adm[2025] > .15 else "."),
           f"- **Referência em Alagoas, creche em 2025:** metade dos municípios com dado aproveitável ({len(outros)}) gasta entre {fmt(qs[0], rs=True)} e {fmt(qs[2], rs=True)} por criança; a do meio, {fmt(med, rs=True)}.",
           "- O FNDE publica um valor por aluno um pouco diferente, porque divide pelas matrículas do ano anterior.", ""]
     O += [f"## A vaga de creche se paga em {nome}?", "", f"Contexto: {ctx}. Gasto médio declarado de 2023 a 2025 contra a receita de uma vaga nova pelos valores de 2026. **É uma primeira aproximação, não um orçamento.**", ""]
@@ -109,10 +119,11 @@ def municipio(c, nome, saida, base=None):
         ls += [["Receita de vaga parcial" + (", conta conservadora" if vaat else ""), fmt(rp_[0], rs=True)]]
         O += [tab(cab, ls), "", f"- **Leitura:** {juizo}", f"- **O gasto médio mistura jornadas:** em 2025, {fmt(100 * integ, 0, p=True)} das crianças da creche municipal estavam em tempo integral."]
     else:
-        O += ["- **Não dá para responder com o dado público.** " + ruim + (f" Foram {m(g(2025, 'gasto_creche'))} para {fmt(g(2025, 'matriculas_creche_municipal'))} crianças. Isso não paga nem a equipe; o mais provável é que o gasto esteja lançado em outra conta (hipótese)." if cr[2025] and cr[2025] < PISO else ""),
+        O += [f"- **Resposta: não se sabe.** O dado público não permite dizer que a vaga se paga nem que não se paga em {nome}. " + ruim + (f" Foram {m(g(2025, 'gasto_creche'))} para {fmt(g(2025, 'matriculas_creche_municipal'))} crianças. Isso não paga nem a equipe; " + ("o mais provável é que a folha dos professores da creche esteja lançada no ensino fundamental (hipótese; ver a seção seguinte)." if c in DETALHE else "o mais provável é que o gasto esteja lançado em outra conta (hipótese).") if cr[2025] and cr[2025] < PISO else ""),
               f"- **O que se sabe é a receita:** a vaga integral rende {fmt(ri[0], rs=True)} por ano" + (f" pela conta conservadora e até {fmt(ri[1], rs=True)} pelo VAAT" if vaat else "") + f". **Não comparar essa receita com o gasto declarado da rede:** ele está incompleto. Como referência de custo, metade dos municípios de Alagoas gasta entre {fmt(qs[0], rs=True)} e {fmt(qs[2], rs=True)} por criança.",
               "- **O que pedir à Secretaria:** folha de pagamento e contratos das creches, por unidade, para calcular o custo de verdade."]
     O += ["- **Fica fora da conta:** construir ou reformar, administração, transporte e, em parte das redes, a merenda.", "- **Vaga nova em sala que já existe custa menos** que a média; vaga que exige prédio novo custa mais.", "- O dinheiro da vaga entra no ano seguinte ao Censo; o gasto começa no primeiro dia.", ""]
+    O += DETALHE.get(c, [])
     tx = []
     for a, v in pico:
         tx.append(f"- **Explicação provável para o pico de {a}:** o gasto declarado com educação foi de {m(tot(a - 1))} em {a - 1} para {m(tot(a))} em {a}" + (f" e {m(tot(a + 1))} em {a + 1}" if a < 2025 else "") + f". O precatório de {m(v)} entrou nesse ano. Falta confirmar na execução do orçamento que foi gasto ali.")

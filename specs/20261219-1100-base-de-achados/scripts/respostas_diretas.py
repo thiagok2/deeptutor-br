@@ -117,6 +117,8 @@ def gastos(pasta, pre, nome):
     R = [f"## A {nome if pasta == 'alagoas' else 'rede de ' + nome} cumpre os 25% de ensino e os 70% do Fundeb em salários?", "", c(r"^- \*\*Mínimos legais em 2025"), "- É o que a administração declarou ao Siope, não um parecer do Tribunal de Contas.", ""]
     if pasta != "alagoas":
         R += [f"## Quanto custa uma vaga de creche em {nome}? Ela se paga?", "", c(r"^- \*\*Creche(:|: não dá)"), *[x for x in (c(p, False) for p in (r"^- \*\*O gasto médio mistura", r"^- \*\*O que se sabe é a receita", r"^- \*\*Fica fora da conta")) if x], ""]
+    if pasta == "maceio":
+        R += ["## Maceió lança o salário dos professores em administração?", "", "**A maior parte, não:** em 2024, 335,2 milhões da folha estavam em ensino fundamental e 72,4 milhões em administração geral.", "", c(r"^- \*\*Creche e pré-escola:"), c(r"^- \*\*O que não se sabe:\*\* 39,7"), ""]
     return R + [f"## {nome[0].upper() + nome[1:]} recebeu precatório do Fundef?", "", c(r"^- \*\*Precatório do Fundef"), *[x for x in [c(r"^- \*\*Explicação provável para o pico", False)] if x], ""]
 
 

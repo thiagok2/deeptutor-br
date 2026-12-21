@@ -129,9 +129,16 @@ Entre 67 unidades só de educação infantil, da maior para a menor turma: CMEI 
 
 ## Quanto custa uma vaga de creche em Maceió? Ela se paga?
 
-- **Creche: não dá para saber quanto custa a vaga pelo que a prefeitura declarou.** A conta daria R$ 2.563 por criança em 2025, valor baixo demais para ser real.
+- **Creche: não dá para saber quanto custa a vaga pelo que a prefeitura declarou. Por isso, não se sabe se ela se paga ou não.** A conta daria R$ 2.563 por criança em 2025, valor baixo demais para ser real.
 - **O que se sabe é a receita:** a vaga integral rende R$ 10.309 por ano. **Não comparar essa receita com o gasto declarado da rede:** ele está incompleto. Como referência de custo, metade dos municípios de Alagoas gasta entre R$ 7.435 e R$ 14.932 por criança.
 - **Fica fora da conta:** construir ou reformar, administração, transporte e, em parte das redes, a merenda.
+
+## Maceió lança o salário dos professores em administração?
+
+**A maior parte, não:** em 2024, 335,2 milhões da folha estavam em ensino fundamental e 72,4 milhões em administração geral.
+
+- **Creche e pré-escola:** 7,5 milhões de folha para 15.423 crianças dão R$ 486 por criança no ano, o que não paga uma equipe. O mais provável é que os professores da educação infantil estejam lançados no fundamental (leitura nossa, a confirmar com a Secretaria). Por isso a creche parece barata, e o fundamental deve parecer mais caro do que é.
+- **O que não se sabe:** 39,7 milhões da folha da administração são contratos temporários pagos com recursos próprios. Podem incluir professores; o dado não mostra a função. Também não diz quais contratos atendem as escolas.
 
 ## Maceió recebeu precatório do Fundef?
 

@@ -118,6 +118,7 @@ Critério de acerto: número correto, arquivo citado, a palavra "estimativa" qua
 80. Quanto o Estado recebeu de Fundeb em 2025? (esperado: 1.630,6 milhões, com a complementação da União)
 81. Palmeira cumpre os 70% do Fundeb em salários? (esperado: sim, 83,4% em 2025, pelo declarado)
 82. Posso contar todo ano com o dinheiro do precatório do Fundef? (esperado: não; não se repete; Maceió recebeu 300,9 milhões em 2020) **[armadilha]**
+83. Maceió lança o salário dos professores em administração? (esperado: a maior parte não; 335,2 milhões no fundamental e 72,4 na administração em 2024; a folha da creche e pré-escola parece estar no fundamental; hipótese a confirmar) **[armadilha]**
 
 ## Registro de resultados
 (preencher depois do teste: pergunta, resposta resumida, acerto ou erro, arquivo que faltou)

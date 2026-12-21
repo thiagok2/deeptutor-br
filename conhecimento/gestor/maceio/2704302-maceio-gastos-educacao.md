@@ -5,7 +5,7 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal, 2019 a 2025. Gasto declarad
 ## Resumo: gasto com educação
 
 - **Mínimos legais em 2025:** 25,2% dos impostos em ensino (mínimo de 25%) e 80,2% do Fundeb em salários da educação (mínimo de 70%).
-- **Creche: não dá para saber quanto custa a vaga pelo que a prefeitura declarou.** A conta daria R$ 2.563 por criança em 2025, valor baixo demais para ser real.
+- **Creche: não dá para saber quanto custa a vaga pelo que a prefeitura declarou. Por isso, não se sabe se ela se paga ou não.** A conta daria R$ 2.563 por criança em 2025, valor baixo demais para ser real.
 - **Precatório do Fundef:** entraram 300,9 milhões em 2020, dinheiro que não se repete.
 
 ## A rede cumpre os mínimos de gasto com educação?
@@ -35,7 +35,7 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal. Cálculo próprio: gasto li
 | Gasto por aluno do fundamental | R$ 9.801 | R$ 9.136 | R$ 6.028 | R$ 13.346 | R$ 9.024 | R$ 10.155 | R$ 11.039 |
 
 - Em 2019 e 2020 o formulário era outro e separava parte do gasto por fonte: comparar só de 2021 em diante.
-- **Administração geral** concentra 27% do gasto declarado em 2025. É muito: parte do gasto das escolas pode estar lançada aí, e isso faz a etapa parecer mais barata do que é (hipótese).
+- **Administração geral** concentra 27% do gasto declarado em 2025. O que há nessa conta está na seção sobre o salário dos professores, abaixo.
 - **Referência em Alagoas, creche em 2025:** metade dos municípios com dado aproveitável (92) gasta entre R$ 7.435 e R$ 14.932 por criança; a do meio, R$ 10.220.
 - O FNDE publica um valor por aluno um pouco diferente, porque divide pelas matrículas do ano anterior.
 
@@ -43,12 +43,28 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal. Cálculo próprio: gasto li
 
 Contexto: Maceió/AL (IBGE 2704302), rede municipal. Gasto médio declarado de 2023 a 2025 contra a receita de uma vaga nova pelos valores de 2026. **É uma primeira aproximação, não um orçamento.**
 
-- **Não dá para responder com o dado público.** A conta daria R$ 2.563 por criança em 2025, valor baixo demais para ser real. Foram 16,3 milhões para 6.379 crianças. Isso não paga nem a equipe; o mais provável é que o gasto esteja lançado em outra conta (hipótese).
+- **Resposta: não se sabe.** O dado público não permite dizer que a vaga se paga nem que não se paga em Maceió. A conta daria R$ 2.563 por criança em 2025, valor baixo demais para ser real. Foram 16,3 milhões para 6.379 crianças. Isso não paga nem a equipe; o mais provável é que a folha dos professores da creche esteja lançada no ensino fundamental (hipótese; ver a seção seguinte).
 - **O que se sabe é a receita:** a vaga integral rende R$ 10.309 por ano. **Não comparar essa receita com o gasto declarado da rede:** ele está incompleto. Como referência de custo, metade dos municípios de Alagoas gasta entre R$ 7.435 e R$ 14.932 por criança.
 - **O que pedir à Secretaria:** folha de pagamento e contratos das creches, por unidade, para calcular o custo de verdade.
 - **Fica fora da conta:** construir ou reformar, administração, transporte e, em parte das redes, a merenda.
 - **Vaga nova em sala que já existe custa menos** que a média; vaga que exige prédio novo custa mais.
 - O dinheiro da vaga entra no ano seguinte ao Censo; o gasto começa no primeiro dia.
+
+## Em que conta Maceió lança o salário dos professores
+
+Contexto: Maceió/AL (IBGE 2704302), rede municipal, 2024, o último ano com detalhe por tipo de despesa no Siope. Folha com encargos, em milhões de reais.
+
+| Onde a folha foi lançada | Milhões |
+|---|---|
+| Ensino fundamental | 335,2 |
+| Administração geral | 72,4 |
+| Creche e pré-escola | 7,5 |
+| EJA | 6,0 |
+
+- **A maior parte da folha (80%) está em ensino fundamental, não em administração.** A folha inclui professores e outros funcionários.
+- **Creche e pré-escola:** 7,5 milhões de folha para 15.423 crianças dão R$ 486 por criança no ano, o que não paga uma equipe. O mais provável é que os professores da educação infantil estejam lançados no fundamental (leitura nossa, a confirmar com a Secretaria). Por isso a creche parece barata, e o fundamental deve parecer mais caro do que é.
+- **O que há em administração geral (245,7 milhões em 2024):** empresas contratadas, 93,5; salários e encargos, 72,4; mão de obra terceirizada, 33,9; pagamento de dívida, 19,9; serviços de pessoas físicas, 7,9; outros, 18,1.
+- **O que não se sabe:** 39,7 milhões da folha da administração são contratos temporários pagos com recursos próprios. Podem incluir professores; o dado não mostra a função. Também não diz quais contratos atendem as escolas.
 
 ## Maceió recebeu precatórios do antigo Fundef?
 

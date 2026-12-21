@@ -28,6 +28,7 @@ Atualizado em 21/12/2026. Reúne o que falta na base de conhecimento do gestor e
 1. [x] Siope de 2019 a 2025, Fundeb da rede estadual, precatórios do Fundef e primeira resposta para "a vaga se paga?" (21/12/2026): arquivos `…-gastos-educacao.md`.
 2. [x] Geradores de finanças para qualquer município de Alagoas (21/12/2026): `scripts/gerar_financas.py`, testado nos 102. Para outros Estados, ver "O que muda em outro Estado" em `TODO_FINANCAS.md`.
 3. [ ] Levar as cargas de finanças para o banco de produção, se o aplicativo ou os parceiros forem consultá-lo. Hoje estão só no banco local.
+   - Finanças no Observatório, para conferir os dados na tela: aprovado em 21/12/2026; andamento em `specs/20261221-1508-observatorio-financas/tasks.md`.
 
 **Demais:**
 
