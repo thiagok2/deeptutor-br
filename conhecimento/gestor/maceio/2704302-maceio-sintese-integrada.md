@@ -31,6 +31,15 @@ Em bairros como Santa Lúcia (45,3 alunos por sala utilizada), Petrópolis (45,0
 - **Não se sabe:** por que os anos finais perderam aprendizagem; se o Gigantinhos explica todo o salto da creche; o que mudou nas escolas que caíram ou subiram muito; vínculo dos professores; fila de creche; acessibilidade verificada em campo. O pedido de dados à Semed trata desses pontos.
 - **Cautelas:** escolas pequenas oscilam; as projeções são extrapolação linear; a classificação por quartil depende da edição.
 
+## Receita que depende do desempenho
+
+Contexto: Maceió/AL (IBGE 2704302), rede municipal. **Estimativas, não promessa nem previsão**; IQEAL e VAAR dividem um total fixo com outras redes. Conta e fontes em `2704302-maceio-receita-por-desempenho.md`; regras em `AL-receitas-por-desempenho-regras.md`.
+
+- O município **não recebe VAAR em 2025 e 2026**, mas está habilitado para 2027: estimativa de 11,9 a 19,8 milhões por ano.
+- Mais creche em tempo integral (5% das crianças de 0 a 3 anos) acrescentaria cerca de 23,2 milhões por ano ao Fundeb; 10% das matrículas parciais em tempo integral, cerca de 11,8 milhões. As duas têm custo, que esta base não calcula.
+- O índice de educação do ICMS caiu de 0,3744 para 0,3695 e Maceió é o 99º dos 102 municípios em 2027; vale cerca de 2,6 milhões por ano. O prazo de contestação vai até por volta de 30/12/2026.
+- O ponto fraco para manter o VAAR é o 9º ano: 26,5% dos alunos no nível adequado em Língua Portuguesa (29,3% em 2023) e 9,1% em Matemática.
+
 ## Onde está o detalhe
 
 Escolas uma a uma: `2704302-maceio-escolas-municipais.md`. Rankings: `2704302-maceio-rede-rankings.md`. Série histórica: `2704302-maceio-serie-historica-e-sintese.md`. Metas do PME: `2704302-maceio-metas-pme.md`. Agregações: `2704302-maceio-agregados-quartis-bairros.md`. Desvios, recuperação e projeção: `2704302-maceio-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `2704302-maceio-coortes-equidade-demanda.md`.

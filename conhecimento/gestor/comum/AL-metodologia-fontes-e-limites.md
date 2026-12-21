@@ -17,6 +17,17 @@ Uso: para pesquisadores, auditores e gestores que precisam citar, reproduzir ou 
 - **Desvio do INSE:** reta ajustada por mínimos quadrados entre INSE médio e Ideb 2025 em todas as escolas municipais e estaduais do Brasil, por etapa. Desvio = Ideb observado − esperado.
 - **Projeção:** extrapolação linear de ritmos passados (Ideb por edição; indicadores anuais pelos últimos até 5 anos). Não é previsão.
 
+### Receita e desempenho (incluído em dezembro de 2026)
+
+- **Receita realizada:** Siconfi, Declaração de Contas Anuais (anexo I-C), 2019 a 2025, 102 municípios de Alagoas e capitais do Nordeste, corrigida pelo IPCA para R$ de 2025. Declarada pela prefeitura. Potencial de arrecadação = diferença para o quartil ou a mediana dos pares × população; é referência, não previsão.
+- **IQEAL (índice de educação do ICMS):** portarias conjuntas Seplag/Seduc no Diário Oficial de Alagoas, aplicação em 2025, 2026 e 2027. Conferência: a soma extraída de 2027 (52,9423) é igual ao total oficial e a parte do ICMS soma 18,0 em 2026 e 2027. O ano de aplicação 2024 ficou de fora (só 36 nomes legíveis no PDF).
+- **ICMS pelo índice, em reais:** cota do ICMS dos 102 municípios em 2025 (2.063 milhões) × 18% × índice do município ÷ soma dos índices. É cálculo próprio, bruto, antes dos 20% do Fundeb; não é o repasse da Sefaz.
+- **Ganho simulado no IQEAL:** muda um componente por vez, com os outros municípios parados. O ganho real será menor se os outros também melhorarem.
+- **VAAF, VAAT e VAAR de 2026:** Portaria Interministerial MEC/MF 11/2026. Valores previstos. Alagoas completo e conferido com o total da portaria; a extração do VAAF **está incompleta em outros estados** e não deve ser usada fora de Alagoas.
+- **Estimativa do VAAR de 2027:** total nacional de 2026 mantido, metade para cada parcela, dividido pelas matrículas das redes habilitadas em cada uma, com margem de 25% para cima e para baixo. O peso de 1 a 2 de cada rede não é conhecido. O valor oficial sai na portaria do exercício.
+- **Percentual no nível adequado:** soma dos níveis do Saeb acima do corte do Inep para o VAAR (Língua Portuguesa 200, 275 e 300; Matemática 225, 300 e 350). A base não traz o limite de cada nível: ele foi deduzido reconstruindo a média pela distribuição em cerca de 147 mil resultados (município, rede, série, componente e ano) (erro mediano de até 3 pontos) e os cortes caem em divisas de nível. Conferência com as decisões do FNDE para 2027: o percentual subiu em 85% das redes com as duas parcelas e em 8% das que ficaram só com a de atendimento.
+- **Profissionais da educação:** RAIS; vínculos em 31 de dezembro, não pessoas. Um professor com dois vínculos conta duas vezes.
+
 ## 2. Rupturas de série e anomalias registradas
 
 - **Murici, 2023→2025:** Ideb da rede foi de 6,9 e 5,2 (anos iniciais e finais) para 9,2 e 8,0; alfabetização de 53,1% para 91,0%; distorção idade-série de 13,3% para 4,8%; educação profissional municipal de 1.923 para 0 matrículas; despesa liquidada de R$ 70 milhões para R$ 141 milhões e depois R$ 80 milhões. Variações dessa magnitude não são compatíveis com mudança real de aprendizagem em dois anos. **Causa não confirmada**; tratar como possível ruptura de série ou mudança de registro até o Inep ou a Secretaria esclarecerem. Em Murici só 3 escolas têm Ideb divulgado e bairro está informado em 3 de 29 escolas.
@@ -27,6 +38,11 @@ Uso: para pesquisadores, auditores e gestores que precisam citar, reproduzir ou 
 - **Censo, salas utilizadas:** há casos de valor improvável (salas muito acima das turmas e do Censo anterior); marcados como erro provável nos blocos de escola e não usados.
 - **Ideb sem metas recentes:** o banco não traz metas oficiais do Ideb para 2023 e 2025; as referências de Ideb nas projeções são as médias nacionais da meta 7 do PNE 2014 para 2021 (6,0 anos iniciais, 5,5 anos finais, 5,2 ensino médio; conferidas no texto da Lei 13.005/2014). **O PNE 2026–2036 não usa o Ideb como meta**: usa o percentual de alunos nos níveis básico e adequado do Saeb (meta 5), dado que não está na base.
 
+- **Siconfi, 2022:** o plano de contas mudou. IPTU, ISS, ITBI, FPM, ICMS e Fundeb só aparecem separados de 2022 em diante; totais valem desde 2019.
+- **Murici, IPTU:** sem valor declarado em 2025 (havia de 2022 a 2024). Pode ser erro de declaração.
+- **Murici, alunos no nível adequado:** de 46,5% em 2023 para 95,6% em 2025 (conjunto do 5º e do 9º ano). O mesmo salto do Ideb, sem confirmação, agora com efeito em receita (VAAR e IQEAL).
+- **ICMS educacional, percentual:** 15% até 2025 (Lei 8.744/2022) e 18% com a Lei 9.763/2025. Textos com 15% estão desatualizados.
+
 ## 3. Limites de interpretação
 
 - Os dados descrevem **o que aconteceu, não por quê**. Nenhum arquivo identifica causa de alta ou queda de escola.
@@ -36,16 +52,26 @@ Uso: para pesquisadores, auditores e gestores que precisam citar, reproduzir ou 
 - **Código IBGE conferido por nome no banco:** Maceió 2704302, Murici 2705507, Palmeira dos Índios 2706307, Alagoas 27.
 - **Planos:** o PME de Maceió disponível é texto preliminar de agosto de 2015 (a lei de aprovação não consta do documento e não deve ser citada); Murici: Lei Municipal 513/2015; Palmeira dos Índios: Lei 2.038-GP de 2015; PEE-AL: Lei Estadual 7.795/2016. PNE 2026–2036: Lei 15.388, de 14 de abril de 2026 (publicada no DOU de 15 de abril de 2026; vigência na publicação; art. 34: 12 meses para estados e Distrito Federal e 15 meses para municípios publicarem seus planos, contados da publicação, ou seja, cerca de abril e julho de 2027). Metas conferidas no texto: creche 100% da demanda manifesta e pelo menos 60% das crianças de até 3 anos ao final do plano; pré-escola universal no 2º ano; tempo integral (jornada de 7 horas ou 35 horas semanais) em 50% das escolas e 35% dos alunos até o 5º ano e 65% e 50% ao final; alfabetização de pelo menos 80% ao fim do 2º ano até o 5º ano; no máximo 30% dos docentes sem cargo efetivo até o 5º ano; razão mínima de 90% entre grupos sociais nas metas 3.c, 5.c e 5.e.
 
+- **Receita por desempenho não é promessa:** IQEAL e VAAR dividem totais fixos; o resultado do município depende do dos outros. Usar para ordem de grandeza e prioridade, nunca no orçamento.
+- **O índice é relativo:** um município pode melhorar e receber menos, como Murici e Palmeira dos Índios entre 2026 e 2027.
+- **Indicador de aprendizagem do VAAR nesta base é aproximado:** sem equidade, sem a participação de 2025 e sem o desconto por aluno sem informação.
+
 ## 4. Pendências e hipóteses não testadas
 
 - Confirmar com as Secretarias e o Inep as rupturas de Murici (item 2).
 - Obter a lista das unidades do Gigantinhos para medir o efeito na creche de Maceió.
-- Ler a parte final do PNE 2026–2036 (estratégias 19.4 em diante e anexos III e IV, não lidas) e extrair a tabela de Ideb da meta 7 do PEE-AL. Obter do Inep o percentual de alunos por nível de proficiência do Saeb por rede.
+- Ler a parte final do PNE 2026–2036 (estratégias 19.4 em diante e anexos III e IV, não lidas) e extrair a tabela de Ideb da meta 7 do PEE-AL. Confirmar se as metas de aprendizagem do PNE 2026 usam o mesmo corte de "adequado" do VAAR.
 - Verificar se há novo PEE enviado à Assembleia.
 - Mapa escola → setor/regional para agregação territorial (os scripts já aceitam o CSV).
 - Pedido de dados à Semed de Maceió (10 itens) ainda não enviado.
 - Teste das 30 perguntas no DeepTutor ainda não realizado.
 
+- Obter da Seplag ou da Seduc a nota de cada componente do IQEAL por município e do Simec os indicadores do VAAR de cada rede.
+- Acompanhar o Projeto de Lei 2.247/2026 (método do IQEAL a partir de 2028) e a portaria do VAAR de 2027; refazer as simulações quando saírem.
+- Repasses de PNAE, PNATE e PDDE por município (FNDE).
+
 ## 5. Reprodução
 
 Todos os arquivos foram gerados por scripts em `specs/20261219-1100-base-de-achados/scripts/` sobre o banco do Observatório (esquema `observatorio`, leitura apenas): `escrever_escolas_maceio.py` e `gerar_municipio.py` (escolas municipais e rankings), `rankings_estado.py`, `serie_estado.py`, `escolas_estado.py` (rede estadual), `agregados_rede.py` (quartis, bairros) e `analises_rede.py` (desvios do INSE, pós-pandemia, projeção). Os dados por escola usados nas agregações estão em CSV na pasta `dados/` da spec.
+
+Receita e desempenho: `financiamento_potencial.py`, `receita_por_desempenho.py`, `adequado_vaar.py` (percentual no adequado; `validar` refaz a conferência com o FNDE) e `saeb_niveis.py` geram os arquivos; `siconfi_receitas.py` e `receita_desempenho_carga.py` extraem as fontes. Tabelas de origem: `staging.tesouro_receita_dca`, `staging.seplag_iqeal`, `staging.sefaz_ipm`, `staging.fnde_fundeb_complementacao`, `staging.fnde_vaar` e `staging.fnde_vaar_valor`. Profissionais e bairros: `profissionais.py` e `bairros_censo.py`.

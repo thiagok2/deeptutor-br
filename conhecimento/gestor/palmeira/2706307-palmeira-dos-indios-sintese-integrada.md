@@ -31,6 +31,14 @@ No ritmo de 2019 a 2025, os anos iniciais chegam a 7,4 e os finais a 7,1 em 2035
 - **Não se sabe:** o que explica a alta; por que o tempo integral dos anos iniciais caiu; se o Ideb de 8,3 de uma escola é correto; o desempenho da zona rural nos anos finais por escola e a oferta de transporte; vínculo e salário dos professores.
 - **Cautelas:** poucas escolas por etapa; grupos pequenos; informação de bairro disponível, mas poucos bairros com mais de 3 escolas.
 
+## Receita que depende do desempenho
+
+Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal. **Estimativas, não promessa nem previsão**; IQEAL e VAAR dividem um total fixo com outras redes. Conta e fontes em `2706307-palmeira-dos-indios-receita-por-desempenho.md`; regras em `AL-receitas-por-desempenho-regras.md`.
+
+- O município **não recebe VAAR em 2025 e 2026**, mas está habilitado para 2027: estimativa de 2,0 a 3,4 milhões por ano.
+- O índice de educação do ICMS subiu (0,3996 para 0,4122), mas a posição caiu de 75º para 80º porque os outros subiram mais; vale cerca de 2,9 milhões por ano, e chegar ao 3º quartil do Estado renderia mais 1,2 milhão.
+- Os alunos no nível adequado subiram de 31,0% para 38,8% entre 2023 e 2025, nas quatro medidas; o menor é Matemática do 9º ano (21,5%).
+
 ## Onde está o detalhe
 
 Escolas uma a uma: `2706307-palmeira-dos-indios-escolas-municipais.md`. Rankings: `2706307-palmeira-dos-indios-rede-rankings.md`. Série histórica: `2706307-palmeira-dos-indios-serie-historica-e-sintese.md`. Metas do PME: `2706307-palmeira-dos-indios-metas-pme.md`. Agregações: `2706307-palmeira-dos-indios-agregados-quartis-bairros.md`. Desvios, recuperação e projeção: `2706307-palmeira-dos-indios-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `2706307-palmeira-dos-indios-coortes-equidade-demanda.md`.

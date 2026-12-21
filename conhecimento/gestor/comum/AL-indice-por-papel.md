@@ -1,6 +1,6 @@
 # Alagoas (Maceió, Murici, Palmeira dos Índios e rede estadual): índice dos arquivos e roteiro por pergunta
 
-Uso: dizer ao agente (e a quem consulta) qual arquivo responde a qual pergunta, por papel. Contexto: base de conhecimento para gestores públicos de educação em Alagoas, com quatro recortes: rede municipal de Maceió, rede municipal de Murici, rede municipal de Palmeira dos Índios e rede estadual (Seduc). Dados de 2015 a 2025.
+Uso: dizer ao agente (e a quem consulta) qual arquivo responde a qual pergunta, por papel. Contexto: base de conhecimento para gestores públicos de educação em Alagoas, com quatro recortes: rede municipal de Maceió, rede municipal de Murici, rede municipal de Palmeira dos Índios e rede estadual (Seduc). Dados de 2015 a 2025; receitas com previsão para 2026 e estimativa para 2027.
 
 ## Regras de conduta ao responder
 
@@ -9,7 +9,8 @@ Uso: dizer ao agente (e a quem consulta) qual arquivo responde a qual pergunta, 
 3. **Murici:** resultados de 2025 (Ideb, alfabetização, distorção, educação profissional, despesa) estão em confirmação. Não usar como exemplo de sucesso.
 4. **Escolas pequenas oscilam.** Ressalvar variações de uma escola isolada.
 5. **Comparar com pares, não com ranking absoluto.** Usar quartis da rede, pares de mesmo INSE e referências do PNE com rótulo de referência.
-6. **Limites e anomalias** estão em `AL-metodologia-fontes-e-limites.md`.
+6. **Receita futura é sempre estimativa.** Dizer o ano-base, que o total é dividido com os outros municípios e que não serve para o orçamento. Não projetar 2027 com o VAAR por aluno de 2026. Nunca sugerir excluir aluno da prova nem aprovar sem aprendizagem para subir índice.
+7. **Limites e anomalias** estão em `AL-metodologia-fontes-e-limites.md`.
 
 ## Mapa dos arquivos
 
@@ -25,8 +26,33 @@ Para cada rede (Maceió, Murici, Palmeira, Estado), os arquivos são os mesmos:
 | Agregações, quartis, bairros | `…-maceio-agregados-quartis-bairros.md` | `…-murici-agregados-quartis-bairros.md` | `…-palmeira-dos-indios-agregados-quartis-bairros.md` | `AL-seduc-agregados-quartis-municipios.md` |
 | Desvios do INSE, pós-pandemia, projeção | `…-maceio-desvios-recuperacao-projecao.md` | `…-murici-desvios-recuperacao-projecao.md` | `…-palmeira-dos-indios-desvios-recuperacao-projecao.md` | `AL-seduc-desvios-recuperacao-projecao.md` |
 | Coortes, equidade, demanda × oferta | `…-maceio-coortes-equidade-demanda.md` | `…-murici-coortes-equidade-demanda.md` | `…-palmeira-dos-indios-coortes-equidade-demanda.md` | `AL-seduc-coortes-equidade-demanda.md` |
+| **Receitas que crescem com o desempenho** (ICMS educacional, VAAR, matrícula do Fundeb) | `…-maceio-receita-por-desempenho.md` | `…-murici-receita-por-desempenho.md` | `…-palmeira-dos-indios-receita-por-desempenho.md` | `AL-receita-por-desempenho.md` (102 municípios) |
+| **Receita, Fundeb e potencial de ganho de receita** | `…-maceio-financiamento-potencial-receita.md` | `…-murici-financiamento-potencial-receita.md` | `…-palmeira-dos-indios-financiamento-potencial-receita.md` | `AL-financiamento-potencial-receita.md` (102 municípios) |
+| Demografia, faixas etárias e finanças do território | `…-maceio-contexto-demografia-financas.md` | `…-murici-contexto-demografia-financas.md` | `…-palmeira-dos-indios-contexto-demografia-financas.md` | `AL-contexto-demografia-financas.md` |
+| Saeb por nível de proficiência | `…-maceio-saeb-niveis.md` | `…-murici-saeb-niveis.md` | `…-palmeira-dos-indios-saeb-niveis.md` | `AL-saeb-niveis.md` |
+| Profissionais da educação (vínculos, efetivos e temporários) | `…-maceio-profissionais-educacao.md` | `…-murici-profissionais-educacao.md` | `…-palmeira-dos-indios-profissionais-educacao.md` | `AL-profissionais-educacao.md` |
+| Vagas e déficit por bairro (Censo 2022 × Censo Escolar) | `…-maceio-censo-bairros-vagas.md` | não há bairros do IBGE | `…-palmeira-dos-indios-censo-bairros-vagas.md` (leitura fraca: escolas sem bairro) | — |
 
-Os arquivos municipais têm o código IBGE como prefixo do nome (Maceió 2704302, Murici 2705507, Palmeira dos Índios 2706307). Arquivos gerais: `pme-repertorio-de-metas.md` (como outros PMEs fixam metas), `pme-roteiro-novo-plano.md` (roteiro para elaborar um novo plano) e `AL-metodologia-fontes-e-limites.md`.
+Os arquivos municipais têm o código IBGE como prefixo do nome (Maceió 2704302, Murici 2705507, Palmeira dos Índios 2706307). Arquivos gerais: `pme-repertorio-de-metas.md` (como outros PMEs fixam metas), `pme-roteiro-novo-plano.md` (roteiro para elaborar um novo plano) `AL-receitas-por-desempenho-regras.md` (regras do IQEAL, do VAAR e do Fundeb) e `AL-metodologia-fontes-e-limites.md`.
+
+## Receita e potencial de ganho (prioridade do prefeito e do secretário)
+
+| Pergunta | Onde |
+|---|---|
+| **Quanto a prefeitura pode ganhar se a educação melhorar?** | receita por desempenho (resumo); sempre como estimativa |
+| Quanto vale alfabetizar melhor, subir o Ideb ou melhorar a gestão? | receita por desempenho (alavancas do índice) |
+| Quanto o município deve receber de VAAR em 2027, e por que muda tanto? | receita por desempenho (VAAR); regras (por que o valor por aluno cai) |
+| Quantos alunos estão no nível adequado e quantos faltam? | receita por desempenho (nível adequado); detalhe por nível em Saeb por nível |
+| Quanto falta para a próxima faixa de creche, pré-escola ou tempo integral? | receita por desempenho (degraus de acesso) |
+| O que fazer primeiro, e até quando? | receita por desempenho (o que fazer e quando) |
+| Como funcionam o IQEAL e o VAAR? Que ação rende nas duas? | `AL-receitas-por-desempenho-regras.md` |
+| Que municípios de Alagoas ganham ou perdem com o índice? | `AL-receita-por-desempenho.md` |
+| De onde vem o dinheiro da prefeitura e quanto depende de transferências? | financiamento e potencial de receita (receita total e composição) |
+| O Fundeb dá retorno ao município? Quanto sobra por aluno? | financiamento e potencial de receita (Fundeb e complementação por modalidade) |
+| Quanto o município poderia arrecadar a mais de IPTU, ISS e ITBI? | financiamento e potencial de receita (potencial); sempre dizer que é referência de pares, não meta |
+| Quanto de VAAR deixou de entrar e o município está habilitado para 2027? | financiamento e potencial de receita (VAAR); estimativa, o motivo vem da decisão do FNDE |
+| Como Maceió se compara a outras capitais do Nordeste? | `AL-financiamento-potencial-receita.md` |
+| Quais municípios de AL não recebem VAAR e quanto isso soma? | `AL-financiamento-potencial-receita.md` (VAAR) |
 
 ## Gestor analisando o passado
 

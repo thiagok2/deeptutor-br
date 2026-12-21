@@ -29,6 +29,14 @@ Uso: ponto de partida para quem precisa entender a rede estadual de Alagoas numa
 - **Não se sabe:** a causa da queda dos anos finais estaduais; a definição exata de educação profissional no Censo; por que o INSE quase não acompanha o Ideb em Alagoas; o efeito dos colégios militares e de tempo integral no resultado; regionais, transporte, alimentação, obras, contratos, carreira.
 - **Cautelas:** escolas pequenas oscilam; as projeções são extrapolação linear; razões de alunos por sala não distinguem turnos (valores acima de 100 sugerem erro de preenchimento).
 
+## Receita que depende do desempenho
+
+Contexto: Alagoas, rede estadual e 102 municípios. **Estimativas, não promessa nem previsão**; IQEAL e VAAR dividem um total fixo com outras redes. Conta e fontes em `AL-receita-por-desempenho.md`; regras em `AL-receitas-por-desempenho-regras.md`.
+
+- O índice de educação divide 18% da cota do ICMS dos municípios, cerca de 371 milhões por ano, quase sem relação com o tamanho: pesa muito no município pequeno.
+- **O VAAR deve cair em 2027:** nos municípios, de 227 milhões previstos em 2026 para uma estimativa de 103 a 172 milhões; na rede estadual, de 59,9 para 27 a 45 milhões. Dezenove municípios que não recebiam passam a ter receita nova.
+- O percentual de alunos no nível adequado caiu em 11 municípios entre 2023 e 2025: são os que mais correm risco no próximo ciclo e onde o apoio técnico do Estado mais protege receita.
+
 ## Onde está o detalhe
 
 Escolas uma a uma: `AL-seduc-escolas-maceio.md` e `AL-seduc-escolas-interior.md`. Rankings: `AL-seduc-rede-estadual-rankings.md`. Série histórica e atribuições: `AL-seduc-serie-historica-e-sintese.md`. Metas do PEE: `AL-seduc-metas-pee.md`. Agregações: `AL-seduc-agregados-quartis-municipios.md`. Desvios, recuperação e projeção: `AL-seduc-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `AL-seduc-coortes-equidade-demanda.md`. Metodologia e limites: `AL-metodologia-fontes-e-limites.md`.
