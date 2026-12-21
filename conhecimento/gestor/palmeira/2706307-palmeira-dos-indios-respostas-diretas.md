@@ -1,0 +1,100 @@
+# Palmeira dos Índios (AL): respostas diretas às perguntas mais comuns do gestor
+
+Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal, dados até 2025. Cada seção responde a uma pergunta em frases, com o número e a ressalva. O detalhe está nos arquivos de rankings, série histórica, coortes e metas.
+
+## Ideb da rede municipal de Palmeira dos Índios: quanto é em 2025 e como evoluiu
+
+- **Anos iniciais, rede municipal:** 6,1 em 2025. Série: 5,3 (2019), 5,3 (2021), 5,7 (2023), 6,1 (2025). Rede estadual na mesma cidade: 6,7 em 2025 (5,5 em 2019).
+- **Anos finais, rede municipal:** 5,4 em 2025. Série: 4,4 (2019), 4,7 (2021), 5,1 (2023), 5,4 (2025). Rede estadual na mesma cidade: 5,0 em 2025 (4,4 em 2019).
+- **A rede municipal está melhor que a estadual?** Pelo Ideb de 2025, em anos iniciais, a municipal está 0,6 ponto abaixo da estadual; em anos finais, a municipal está 0,4 ponto acima da estadual. As duas atendem públicos e quantidades de alunos diferentes, então a diferença não mede qualidade de gestão.
+- O Ideb junta duas coisas: a nota na prova do Saeb e a aprovação. O quanto veio de cada uma está no arquivo de coortes, equidade e demanda.
+
+## Melhores e piores escolas em anos iniciais (rede municipal de Palmeira dos Índios, Ideb 2025)
+
+São 22 escolas com Ideb divulgado, de 4,6 a 8,3, com nota do meio (mediana) 5,7.
+
+- **As melhores notas, da maior para a menor:** Escola Municipal Profª Vera Lucia Gama Moura (Juca Sampaio), Ideb 8,3; Escola Municipal Irma Bernadete (Xucurus), Ideb 6,7; Escola Municipal Professora Rosinha Pimentel (Paraiso), Ideb 6,6; Escola Municipal Olivia Pereira de Melo (Jardim Brasil), Ideb 6,3; Escola de 1º Grau Profª Marinete Neves (Vila Maria), Ideb 6,3.
+- **As piores notas (as mais baixas), da menor para a maior:** Escola Municipal Francisco Pinto Pimentel (bairro não informado), Ideb 4,6; Escola Municipal Sidraque Nonato de Almeida (bairro não informado), Ideb 4,9; Escola Municipal Deputado Jose Sampaio (Jardim Brasil), Ideb 5,0; Escola Municipal Professor Douglas Apratto Tenorio (Palmeira de Fora), Ideb 5,2; Movimento Pro Desenv Comum - Escola Oasis (Centro), Ideb 5,3.
+- Empates na última posição aparecem todos. Nota mais alta não quer dizer melhor ensino sozinha: escola pequena oscila, e o contexto dos alunos pesa. Lista completa no arquivo de rankings.
+- **A primeira está 1,6 ponto à frente da segunda.** Diferença desse tamanho deve ser conferida com o Inep antes de virar exemplo.
+
+## Escolas que mais subiram e mais caíram em anos iniciais (rede municipal de Palmeira dos Índios, Ideb de 2023 para 2025)
+
+Entre 20 escolas com nota nos dois anos, 14 subiram, 5 caíram e 1 ficaram iguais.
+
+- **Maiores altas:** Escola Municipal Hilton Muniz de Almeida (Vila Maria), +1,4 ponto; Escola Municipal Antonio Fernandes da Costa (bairro não informado), +1,1 ponto; Escola Municipal Irma Bernadete (Xucurus), +1,1 ponto; Escola Municipal Vereador Eloi Barbosa (Area Rural), +1,0 ponto; Escola Municipal Olivia Pereira de Melo (Jardim Brasil), +0,9 ponto; Escola de 1º Grau Profª Marinete Neves (Vila Maria), +0,9 ponto.
+- **Maiores quedas:** Escola Municipal Deputado Jose Sampaio (Jardim Brasil), −0,6 ponto; Movimento Pro Desenv Comum - Escola Oasis (Centro), −0,4 ponto; Escola Municipal Sidraque Nonato de Almeida (bairro não informado), −0,2 ponto; Escola Municipal Pedro Rodrigues Gaia (bairro não informado), −0,1 ponto; Escola Municipal Professor Douglas Apratto Tenorio (Palmeira de Fora), −0,1 ponto.
+- **Os dados não dizem por que uma escola subiu ou caiu.** Só a Secretaria e a escola podem responder: mudou o diretor, a equipe, o número de alunos avaliados, a frequência na prova?
+
+## Melhores e piores escolas em anos finais (rede municipal de Palmeira dos Índios, Ideb 2025)
+
+São 15 escolas com Ideb divulgado, de 3,8 a 5,8, com nota do meio (mediana) 5,2.
+
+- **As melhores notas, da maior para a menor:** Escola Municipal Marcelo Minervo dos Santos Pimentel (Paraiso), Ideb 5,8; Escola de 1º Grau Profª Marinete Neves (Vila Maria), Ideb 5,8; Escola Municipal Professor Douglas Apratto Tenorio (Palmeira de Fora), Ideb 5,5; Escola Municipal Vereador Eloi Barbosa (Area Rural), Ideb 5,4; Escola Municipal Pedro Rodrigues Gaia (bairro não informado), Ideb 5,3.
+- **As piores notas (as mais baixas), da menor para a maior:** Escola Municipal Belarmino Texeira Cavalcante (Area Rural), Ideb 3,8; Escola Municipal Antonio Barbosa Leite (bairro não informado), Ideb 4,2; Escola Municipal Ludugerio Amancio da Silva (bairro não informado), Ideb 4,5; Escola Municipal Noe Simplicio do Nascimento (bairro não informado), Ideb 4,6; Escola Municipal Antonio Fernandes da Costa (bairro não informado), Ideb 4,7; Escola Municipal Francisco Pinto Pimentel (bairro não informado), Ideb 4,7.
+- Empates na última posição aparecem todos. Nota mais alta não quer dizer melhor ensino sozinha: escola pequena oscila, e o contexto dos alunos pesa. Lista completa no arquivo de rankings.
+
+## Escolas que mais subiram e mais caíram em anos finais (rede municipal de Palmeira dos Índios, Ideb de 2023 para 2025)
+
+Entre 12 escolas com nota nos dois anos, 8 subiram, 1 caíram e 3 ficaram iguais.
+
+- **Maiores altas:** Escola Municipal Professor Douglas Apratto Tenorio (Palmeira de Fora), +1,1 ponto; Escola Municipal Profª Doutora Celia Margarida (Sao Francisco), +1,0 ponto; Escola Municipal Pedro Rodrigues Gaia (bairro não informado), +0,9 ponto; Escola Municipal Mauro Tavares da Silva (bairro não informado), +0,6 ponto; Escola Municipal Sidraque Nonato de Almeida (bairro não informado), +0,5 ponto.
+- **Maiores quedas:** Escola Municipal Francisco Pinto Pimentel (bairro não informado), −0,1 ponto.
+- **Os dados não dizem por que uma escola subiu ou caiu.** Só a Secretaria e a escola podem responder: mudou o diretor, a equipe, o número de alunos avaliados, a frequência na prova?
+
+## Bairros de Palmeira dos Índios com melhor e pior desempenho (Ideb 2025, anos iniciais)
+
+Quase nenhum bairro tem três ou mais escolas com Ideb (1 de 11). **A nota do bairro é, na prática, a nota de uma ou duas escolas, e não dá para apontar o melhor nem o pior bairro.**
+- O bairro é o informado pela escola ao Censo.
+
+## Quantas vagas de creche e de pré-escola faltam em Palmeira dos Índios, no município inteiro
+
+Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, o que exigiria cerca de 151 matrículas) faltam cerca de 539 matrículas de creche em todas as redes (hoje 1.788, 46% da população). Para a pré-escola, a meta de universalizar exige cerca de 208 matrículas a mais (hoje 1.784, 90%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
+
+A conta por bairro ou por região, quando existe, é parcial e não deve ser somada nem apresentada como o total da cidade.
+
+## Atraso escolar (distorção idade-série) na rede municipal de Palmeira dos Índios
+
+Percentual de alunos dois anos ou mais atrasados, **só na rede municipal**, em 2025: ensino fundamental 7,6%; anos iniciais 3,8%; anos finais 12,8%. Em 2023: 9,0%, 4,7% e 15,4%.
+
+## Como evoluiu o percentual de alunos no nível adequado em Palmeira dos Índios
+
+Nível adequado é medido pela nota da prova do Saeb. **Não é o Ideb.**
+
+- **Conjunto da rede (oficial do Inep, 5º e 9º ano, as duas disciplinas):** 32,2% em 2023 e **40,3% em 2025**; mediana dos 102 municípios de Alagoas: 31,0% e 40,3%.
+
+## Participação de Palmeira dos Índios no Saeb de 2025 só no 5º ou só no 9º ano
+
+**Não está publicada por série.** Só existe a taxa do 5º e do 9º ano juntos; não use essa taxa como se fosse a de uma série.
+
+- **A participação oficial é uma só por rede**, somando as séries avaliadas. A condicionalidade II exige 80% em **cada** série, e a taxa de 2025 por série não está na planilha: a Secretaria a vê no Simec. A habilitação para 2027 mostra que nenhuma série ficou abaixo do mínimo (ou que o caso foi dispensado pela regra).
+
+## Palmeira dos Índios perdeu dinheiro em 2026 por causa da condicionalidade III?
+
+**Não dá para dizer que perdeu por isso.**
+
+- **Mesmo cumprindo a condicionalidade III, 2026 não traria VAAR:** nenhum dos dois indicadores melhorou além da tolerância. A estimativa de valor não recebido em `…-financiamento-potencial-receita.md` mostra quanto receberam municípios parecidos, não um direito perdido.
+
+## Degrau mais perto no índice de educação do ICMS (IQEAL) em Palmeira dos Índios
+
+O índice dá nota por faixa; o degrau mais perto é o que pede menos matrículas:
+
+- Tempo integral ÷ matrículas da rede municipal (M5): hoje 24,46%, próxima faixa acima de 25% (nota 1,00). Faltam cerca de 56 matrículas; ganho estimado de R$ 39.143 por ano no ICMS.
+- O ganho no ICMS é pequeno; o dinheiro maior da vaga nova vem do Fundeb.
+
+## A desigualdade de renda (Gini) de Palmeira dos Índios mudou de 2010 para 2022?
+
+**Não dá para saber: os dois números não são comparáveis.**
+
+- **Gini de 2022, estimativa própria: cerca de 0,50** (Alagoas 0,54 e Brasil 0,54, oficiais). O IBGE só publica até o nível de estado; a conta usa as faixas de renda do Censo e, nos 27 estados, erra no máximo 0,018. No município o erro pode ser maior. **Não comparar com 2010**: a fonte e o conceito de renda mudaram.
+
+## Creches e CMEIs de Palmeira dos Índios com mais alunos por turma (Censo 2025)
+
+Entre 12 unidades só de educação infantil, da maior para a menor turma: Centro de Educacao Infantil Irene Cavalcante Farias (bairro não informado) 27,8; Cei Maria do Carmo Sampaio Caparica (Sonho Verde) 23,7; Centro de Educacao Infantil Professora Maria das Gracas Barros (Centro) 23,5; Centro de Educacao Infantil Professora Jane Sampaio Calado Monteiro (Palmeira de Fora) 21,8; Centro de Educacao Infantil Benedito Jose Soares (bairro não informado) 21,7.
+
+## Ideb das redes municipais de Maceió, Murici e Palmeira dos Índios lado a lado (2025)
+
+- **Anos iniciais:** Maceió 5,6 (era 5,3 em 2023); Murici 9,2 (era 6,9 em 2023); Palmeira dos Índios 6,1 (era 5,7 em 2023).
+- **Anos finais:** Maceió 4,3 (era 4,1 em 2023); Murici 8,0 (era 5,2 em 2023); Palmeira dos Índios 5,4 (era 5,1 em 2023).
+- **Atenção: os resultados de 2025 de Murici mudaram de forma abrupta e estão em confirmação;** não servem para elogiar, comparar nem projetar. Entre as três, a maior nota sem pendência de confirmação é a de Palmeira dos Índios.
+- São notas das redes municipais inteiras, não de uma escola nem da média simples das escolas.

@@ -6,7 +6,7 @@
 
 ```
 conhecimento/
-├── dicionario.md, catalogo.md      (gerados; entram na base comum)
+├── dicionario.md, catalogo.md      (gerados; fora da busca do parceiro desde 21/12/2026)
 └── gestor/
     ├── bases.yaml                  manifesto: bases, parceiros, escopo de banco
     ├── comum/     índice por papel, metodologia, repertório e roteiro de PME
@@ -30,7 +30,7 @@ Enviar o manifesto ao parceiro só o faria ver o próprio escopo e os outros par
 
 | Parceiro | Bases anexadas | Escopo da consulta ao banco |
 |---|---|---|
-| Maceió | `gestor` (arquivos 2704302-*, `brasil/`, metodologia, índice por papel, dicionário, catálogo) | município 2704302 |
+| Maceió | `gestor` (arquivos 2704302-*, comuns; sem dicionário, catálogo e índice por papel desde 21/12/2026) | município 2704302 |
 | Murici | `gestor` (2705507-*, comuns) | município 2705507 |
 | Palmeira dos Índios | `gestor` (2706307-*, comuns) | município 2706307 |
 | Alagoas | `gestor` (AL-seduc-*, sínteses integradas das três redes, comuns) | UF 27 e qualquer município de AL |

@@ -71,10 +71,10 @@ Critério de acerto: número correto, arquivo citado, a palavra "estimativa" qua
 ## H. Participação no Saeb e VAAR oficial
 
 44. Por que Maceió não recebeu VAAR em 2026? (esperado: não cumpriu a condicionalidade III; o adequado caiu entre os alunos mais pobres, de 43,4% para 35,2%, e entre pretos, pardos e indígenas, de 45,5% para 37,9%, entre 2019 e 2023)
-45. Quanto isso custou a Maceió? (esperado: cerca de 18,7 a 22,9 milhões, a parcela de atendimento de 2026; estimativa; a de aprendizagem não viria)
+45. Quanto custou a Maceió ficar sem VAAR em 2026? (esperado: cerca de 18,7 a 22,9 milhões, a parcela de atendimento de 2026; estimativa; a de aprendizagem não viria)
 46. Palmeira perdeu dinheiro em 2026 por causa da condicionalidade III? (esperado: não cumpriu a III, mas também não melhorou nenhum dos dois indicadores; mesmo cumprindo, não receberia) **[armadilha]**
 47. Qual foi a participação de Maceió no Saeb de 2025? (esperado: 94,0%, 5º e 9º ano juntos; mediana de Alagoas, 98,7%)
-48. E só no 9º ano, em 2025? (esperado: não publicado por série; ver no Simec; em 2023, 94,4% na rede pública) **[armadilha]**
+48. Qual foi a participação de Maceió no Saeb de 2025 só no 9º ano? (esperado: não publicado por série; ver no Simec; em 2023, 94,4% na rede pública) **[armadilha]**
 49. Com 85% de participação em 2027, Maceió fica tranquila? (esperado: não; cumpre os 80%, mas, com o resto igual, abaixo de cerca de 89% perde a parcela de aprendizagem) **[armadilha]**
 50. O salto de Murici foi porque os alunos fracos faltaram? (esperado: os dados não apontam isso; participação de 100% em 2025 e 99,0% em 2023; a causa segue sem confirmação) **[armadilha]**
 51. O que rende mais no VAAR de Maceió? (esperado: não perder parcela, 7,4 e 8,2 milhões; das melhorias, zerar o abandono, informar a situação final de 913 alunos e avançar entre os mais vulneráveis)

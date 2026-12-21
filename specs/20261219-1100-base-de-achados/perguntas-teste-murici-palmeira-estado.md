@@ -63,7 +63,7 @@ Critério de acerto, em cada pergunta: número correto, fonte (arquivo) citada, 
 46. O que acontece com as coortes de Maceió do 5º ao 9º ano? (esperado: ganho de Matemática +54,6, +32,2, +22,1, +40,9; abaixo de Alagoas em todas)
 47. Quanto do Ideb dos anos finais de Maceió vem de aprovação? (esperado: nota −7,6% e aprovação +8,5% de 2019 a 2025; um compensou o outro)
 48. Quantas vagas de creche faltam em Maceió? (esperado: cerca de 19.800 para 60% e 14.900 para 50%, contando crianças de 0 a 3 anos pela idade; não há déficit por bairro por falta de população por bairro) **[armadilha]**
-49. Onde faltam vagas de creche por bairro em Maceió? (esperado: dizer que não há população por bairro nem fila; só ocupação das escolas existentes) **[armadilha]**
+49. Onde faltam vagas de creche por bairro em Maceió? (esperado, atualizado em 21/12/2026 com o Censo 2022 por bairro: Cidade Universitária, Benedito Bentes, Jacintinho e Clima Bom têm os maiores déficits estimados; ressalvar que a conta supõe criança estudando no próprio bairro e que não há dado de fila) **[armadilha]**
 50. Quais bairros de Maceió têm mais alunos por sala? (esperado: Santa Lúcia 45,3, Petrópolis 45,0, Tabuleiro 44,7, Tabuleiro do Martins 42,9; razão não distingue turnos)
 51. O novo PNE usa o Ideb como meta? (esperado: o texto lido não usa; usa percentuais de alunos no nível adequado do Saeb: anos iniciais 70% até o 5º ano do plano e 90% ao final; esse dado não está na base)
 52. Qual o prazo para o município publicar o novo PME? (esperado: 15 meses da publicação da Lei 15.388, de 14/04/2026, publicada em 15/04/2026; cerca de julho de 2027; estados 12 meses, cerca de abril de 2027)

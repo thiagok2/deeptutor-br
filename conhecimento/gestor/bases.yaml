@@ -2,11 +2,13 @@
 # A organização por pasta é do repositório. Na publicação para o DeepTutor a base é plana:
 # o script de publicação copia os arquivos de cada base com o nome já único (código IBGE ou prefixo AL- no nome).
 # Cada parceiro recebe a sua base mais "comum". Arquivos gerados na raiz de conhecimento/ (dicionario.md e catalogo.md)
-# também entram em "comum" na publicação.
+# NÃO entram na busca do parceiro (decisão de 21/12/2026, rodada 1 das perguntas-teste): descrevem o banco, somam 40% das
+# palavras, repetem o mesmo aviso dezenas de vezes e tomavam a vaga dos trechos com a resposta. O índice por papel também sai:
+# o modelo não abre o arquivo indicado; o mapa de temas ficou na alma de cada parceiro. Fontes e limites: AL-metodologia.
+fora_da_busca: [AL-indice-por-papel.md]
 bases:
   comum:
     pasta: comum
-    extras: [../dicionario.md, ../catalogo.md]   # caminhos relativos a conhecimento/gestor/
   maceio:
     pasta: maceio
   murici:

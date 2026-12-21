@@ -38,7 +38,7 @@ Quatro **parceiros** (o que o código chama de `Partner`) atendem gestores públ
 
 1. THE projeto SHALL ter quatro parceiros: Maceió, Murici, Palmeira dos Índios e Alagoas.
 2. THE alma SHALL ter um núcleo comum aos quatro e um parágrafo específico de cada um (escopo, redes, avisos próprios; no de Murici, o aviso de rupturas de 2025).
-3. EACH parceiro municipal SHALL receber só as bases do seu município, mais as bases comuns (`brasil/`, metodologia, índice por papel, dicionário).
+3. EACH parceiro municipal SHALL receber só as bases do seu município, mais as bases comuns (metodologia, regras das receitas, repertório e roteiro de PME). Mudança de 21/12/2026, a revisar pelo Thiago: dicionário, catálogo e índice por papel saíram da busca, porque tomavam o lugar dos trechos com a resposta (`resultados-perguntas-teste.md`).
 4. O parceiro de Alagoas SHALL receber os arquivos da Seduc e as três sínteses integradas municipais, para comparar redes.
 5. WHEN a pergunta fugir do escopo do parceiro, THEN ele SHALL dizer isso e indicar o parceiro certo, sem responder com números de outra rede.
 6. THE parceiro SHALL ser escolhido pelo **perfil do usuário** (e pelo vínculo dele com a rede), e não pelo usuário. Gestor de escola ou de secretaria da rede municipal de Maceió → parceiro de Maceió; de Murici → Murici; de Palmeira → Palmeira; gestor da Seduc ou de escola estadual (de qualquer município) → Alagoas.

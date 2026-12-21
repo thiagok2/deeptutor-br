@@ -1,0 +1,157 @@
+#!/usr/bin/env python3
+"""Cria os parceiros do gestor no ambiente LOCAL (sem servidor e sem token) e roda as perguntas-teste neles.
+
+Uso (da raiz):
+  .venv/bin/python specs/20261220-1500-parceiros-gestor/rodar_perguntas.py criar
+  .venv/bin/python specs/20261220-1500-parceiros-gestor/rodar_perguntas.py atualizar [--chaves murici,maceio] [--so-alma]
+  .venv/bin/python specs/20261220-1500-parceiros-gestor/rodar_perguntas.py rodar [--so receita:44,45] [--paralelo 6] [--saida NOME] [--modelo perfil:modelo | nome-do-modelo]
+`atualizar` serve para toda mudança em conhecimento/gestor/ ou nas almas: monta os arquivos, refaz a base, troca a cópia que cada
+parceiro guarda (sem isso ele segue respondendo com a base velha) e grava a alma. As conversas do parceiro não são tocadas. Roda na
+máquina onde o DeepTutor guarda os dados (no servidor, dentro do contêiner). --modelo vale só para a rodada, não grava no parceiro.
+Não rode duas vezes ao mesmo tempo com o mesmo parceiro: as duas gravam o mesmo config.yaml.
+As bases gestor-<chave> precisam existir (deeptutor kb create gestor-<chave> --docs-dir build/gestor/<chave>).
+`criar` usa a mesma função da tela (rota de parceiros) e pula o que existe. `rodar` faz cada pergunta em conversa nova e não grava histórico no parceiro.
+Resultado em build/gestor-testes/<saida>.json: pergunta, esperado, resposta, ferramentas usadas e tempo. O custo é de chamadas ao modelo do parceiro.
+"""
+import argparse, asyncio, json, re, shutil, subprocess, sys, time, uuid
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+RAIZ = AQUI.parents[1]
+sys.path[:0] = [str(RAIZ), str(AQUI)]
+from criar_parceiros import BUILTIN, ENABLED, _plano  # noqa: E402
+
+P = RAIZ / "specs" / "20261219-1100-base-de-achados"
+ARQ = {"maceio": P / "perguntas-teste-maceio.md", "redes": P / "perguntas-teste-murici-palmeira-estado.md", "receita": P / "perguntas-teste-receita-desempenho.md", "outras": P / "perguntas-teste-reformuladas.md"}
+
+
+def destino(conj, n, sec):
+    if conj == "maceio":
+        return "maceio"
+    if conj == "outras":
+        return {"A": "maceio", "B": "murici", "C": "palmeira", "D": "alagoas"}[sec]
+    if conj == "redes":
+        return {"A": "murici", "B": "palmeira", "C": "alagoas"}.get(sec) or {42: "alagoas", 45: "alagoas", 51: "palmeira", 52: "murici", 53: "alagoas", 54: "murici"}.get(n, "maceio")
+    fixo = {24: "palmeira", 25: "murici", 26: "alagoas", 28: "palmeira", 31: "palmeira", 32: "murici", 36: "alagoas", 37: "murici", 40: "palmeira", 41: "murici", 43: "palmeira", 46: "palmeira", 50: "murici", 52: "alagoas"}
+    return {"B": "murici", "C": "palmeira", "D": "alagoas"}.get(sec) or fixo.get(n, "maceio")
+
+
+def perguntas():
+    out = []
+    for conj, arq in ARQ.items():
+        sec = ""
+        for ln in arq.read_text(encoding="utf-8").split("\n"):
+            if ln.startswith("## "):
+                sec = ln[3]
+            m = re.match(r"(\d+)\. (.+)", ln)
+            if m:
+                n, t = int(m[1]), m[2]
+                arm = "[armadilha]" in t
+                t = t.replace("**[armadilha]**", "").strip()
+                k = t.rfind("?") if "?" in t.split(" (")[0] + "?" and "?" in t else -1
+                corte = t.find(" (", t.find("?") if 0 <= t.find("?") < (t.find("(esperado") if "(esperado" in t else len(t)) else 0)
+                q, esp = (t[:corte], t[corte + 1:]) if corte > 0 else (t, "")
+                out.append({"id": f"{conj}:{n}", "parceiro": destino(conj, n, sec), "pergunta": q.strip(), "esperado": esp.strip(), "armadilha": arm})
+    return out
+
+
+async def criar():
+    from deeptutor.api.routers.partners import CreatePartnerRequest, _create_partner
+    from deeptutor.services.partners import get_partner_manager
+    m = get_partner_manager()
+    for chave, p in _plano().items():
+        if m.partner_exists(p["id"]):
+            print(p["id"], "já existe: pulado"); continue
+        r = await _create_partner(CreatePartnerRequest(partner_id=p["id"], name=p["nome"], description=p["descricao"], language="pt", soul={"source": "custom", "content": (AQUI / "almas" / f"{chave}.md").read_text(encoding="utf-8")},
+                                                       builtin_tools=BUILTIN, enabled_tools=ENABLED, mcp_tools=[], assets={"knowledge_bases": [f"gestor-{chave}"]}, start=False))
+        print(p["id"], r.get("provisioning"))
+
+
+def atualizar(a):
+    from criar_parceiros import _publicar
+    from deeptutor.services.partners.workspace import ensure_partner_workspace, provision_assets, write_soul
+    plano = _plano(); chaves = a.chaves.split(",") if a.chaves else list(plano)
+    saida = RAIZ / "build" / "gestor"; cli = str(Path(sys.executable).with_name("deeptutor"))
+    if not a.so_alma:
+        _publicar(saida)
+    for ch in chaves:
+        pid, base = plano[ch]["id"], f"gestor-{ch}"
+        write_soul(pid, (AQUI / "almas" / f"{ch}.md").read_text(encoding="utf-8"))
+        if a.so_alma:
+            print(pid, "alma gravada"); continue
+        if (RAIZ / "data" / "knowledge_bases" / base).is_dir():
+            subprocess.run([cli, "kb", "delete", base, "--force"], check=True, cwd=RAIZ, stdout=subprocess.DEVNULL)
+        subprocess.run([cli, "kb", "create", base, "--docs-dir", str(saida / ch)], check=True, cwd=RAIZ, stdout=subprocess.DEVNULL)
+        copia = ensure_partner_workspace(pid) / "knowledge_bases" / base
+        if copia.is_dir():  # só depois de a base nova existir: se a indexação falhar, o parceiro segue com a antiga
+            shutil.rmtree(copia)
+        r = provision_assets(pid, knowledge_bases=[base])
+        if r["errors"]:
+            raise SystemExit(f"{pid}: {r['errors']}")
+        print(pid, "base, cópia e alma atualizadas", flush=True)
+
+
+async def rodar(a):
+    from deeptutor.partners.bus.events import InboundMessage
+    from deeptutor.services.partners import PartnerTurnOptions, get_partner_manager
+    m = get_partner_manager(); plano = _plano()
+    qs = perguntas(); usados = set()
+    from deeptutor.services.model_selection import runtime as sel
+    resolver = sel.resolve_llm_runtime_config
+    def com_modelo(*x, **k):
+        r = resolver(*x, **k)
+        if a.modelo and ":" not in a.modelo:
+            r = r.model_copy(update={"model": a.modelo}) if hasattr(r, "model_copy") else __import__("dataclasses").replace(r, model=a.modelo)
+        usados.add(r.model)
+        return r
+    sel.resolve_llm_runtime_config = com_modelo  # só neste processo
+    if a.so:
+        pedidos = {f"{b.split(':')[0]}:{n}" for b in a.so.split(";") for n in b.split(":")[1].split(",")}
+        qs = [q for q in qs if q["id"] in pedidos]
+    # ligar e desligar o parceiro regrava o config.yaml; guardo e devolvo para o modelo do teste não ficar nele
+    cfgs = {f: f.read_bytes() for ch in {q["parceiro"] for q in qs} for f in [RAIZ / "data" / "partners" / plano[ch]["id"] / "config.yaml"]}
+    for ch in {q["parceiro"] for q in qs}:
+        await m.start_partner(plano[ch]["id"])
+        if a.modelo:
+            cfg = m._partners[plano[ch]["id"]].config
+            if ":" in a.modelo:
+                perfil, _, mid = a.modelo.partition(":")
+                cfg.llm_selection = {"profile_id": perfil, "model_id": mid}
+            else:  # nome solto: provedor e chave do padrão, outro modelo; o campo config.model do parceiro é ignorado pelo DeepTutor
+                cat = json.loads((RAIZ / "data" / "user" / "settings" / "model_catalog.json").read_text(encoding="utf-8"))["services"]["llm"]
+                cfg.llm_selection = {"profile_id": cat["active_profile_id"], "model_id": cat["active_model_id"]}
+    sem = asyncio.Semaphore(a.paralelo); saida = RAIZ / "build" / "gestor-testes" / f"{a.saida}.json"; saida.parent.mkdir(parents=True, exist_ok=True)
+
+    async def uma(q):
+        async with sem:
+            t = time.time(); ferr = []
+            async def ev(e):
+                tipo = str(getattr(getattr(e, "type", ""), "value", getattr(e, "type", "")))
+                if tipo in ("tool_call", "tool_result", "sources", "error"):
+                    ferr.append({"tipo": tipo, "texto": str(getattr(e, "content", ""))[:12000], "dados": str(getattr(e, "metadata", None) or {})[:4000]})
+            pid = plano[q["parceiro"]]["id"]; s = uuid.uuid4().hex[:10]
+            try:
+                q["resposta"] = await asyncio.wait_for(m._partners[pid].runner.process_message(InboundMessage(channel="web", sender_id="web", chat_id=s, content=q["pergunta"], session_key_override=f"teste-{s}"), on_event=ev, options=PartnerTurnOptions(persist=False, allow_commands=False)), 240)
+            except Exception as e:  # noqa: BLE001
+                q["resposta"] = ""; q["erro"] = f"{type(e).__name__}: {e}"[:300]
+            if q["resposta"].startswith("Sorry, the turn failed"):  # o DeepTutor devolve a falha como texto
+                q["erro"], q["resposta"] = q["resposta"][:300], ""
+            q["ferramentas"] = ferr; q["segundos"] = round(time.time() - t, 1)
+            print(q["id"], q["parceiro"], q["segundos"], "ERRO " + q["erro"] if q.get("erro") else len(q["resposta"]), flush=True)
+    await asyncio.gather(*(uma(q) for q in qs))
+    saida.write_text(json.dumps(qs, ensure_ascii=False, indent=1, default=str), encoding="utf-8"); print(saida, "| modelo:", ", ".join(sorted(usados)) or "padrão do administrador")
+    for ch in {q["parceiro"] for q in qs}:
+        await m.stop_partner(plano[ch]["id"], preserve_auto_start=True)
+    for f, b in cfgs.items():
+        f.write_bytes(b)
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(); ap.add_argument("acao", choices=["listar", "criar", "atualizar", "rodar"]); ap.add_argument("--so"); ap.add_argument("--paralelo", type=int, default=6); ap.add_argument("--saida", default="rodada"); ap.add_argument("--modelo"); ap.add_argument("--chaves"); ap.add_argument("--so-alma", action="store_true")
+    a = ap.parse_args()
+    if a.acao == "listar":
+        [print(q["id"], q["parceiro"], "|", q["pergunta"], "|", q["esperado"][:60]) for q in perguntas()]
+    elif a.acao == "atualizar":
+        atualizar(a)
+    else:
+        asyncio.run(criar() if a.acao == "criar" else rodar(a))

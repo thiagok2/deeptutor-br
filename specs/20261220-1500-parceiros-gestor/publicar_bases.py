@@ -4,7 +4,8 @@
 Uso (da raiz do repositório):  .venv/bin/python specs/20261220-1500-parceiros-gestor/publicar_bases.py [SAIDA]
 Saída (padrão build/gestor/): uma pasta por parceiro, plana (a base do DeepTutor não tem subpastas), com
   os arquivos da base comum + os da base do parceiro + os extras do manifesto;
-  o índice por papel refeito só com os arquivos que o parceiro tem.
+  sem os arquivos de `fora_da_busca` do manifesto (se o índice por papel voltar, sai só com os arquivos do parceiro);
+  cada arquivo preparado para a busca (preparar_busca.py): todo pedaço leva arquivo, seção e cabeçalho da tabela.
 Não envia nada ao servidor: você sobe a pasta de cada parceiro na base dele (ou usa o script de criação, A3).
 Para com erro se existir nome repetido com conteúdo diferente (a base é plana e troca por nome).
 """
@@ -16,6 +17,9 @@ import sys
 from pathlib import Path
 
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from preparar_busca import preparar  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parents[2]
 GESTOR = RAIZ / "conhecimento" / "gestor"
@@ -67,6 +71,7 @@ def main() -> int:
     bases, parceiros = manifesto["bases"], manifesto["parceiros"]
     if saida.exists():
         shutil.rmtree(saida)
+    fora = set(manifesto.get("fora_da_busca", []))
     problemas = 0
     for pid, cfg in parceiros.items():
         destino = saida / pid
@@ -83,11 +88,12 @@ def main() -> int:
                     problemas += 1
                     continue
                 vistos[arq.name] = arq
+        vistos = {n: a for n, a in vistos.items() if n not in fora}
         for nome, arq in vistos.items():
             texto = arq.read_text(encoding="utf-8")
             if nome == INDICE:
                 texto = indice_do_parceiro(texto, pid)
-            (destino / nome).write_text(texto, encoding="utf-8")
+            (destino / nome).write_text(preparar(texto, nome), encoding="utf-8")
         palavras = sum(len(p.read_text(encoding="utf-8").split()) for p in destino.glob("*.md"))
         print(f"{pid}: {len(vistos)} arquivos, {palavras:,} palavras → {destino.relative_to(RAIZ)}".replace(",", "."))
     return 1 if problemas else 0

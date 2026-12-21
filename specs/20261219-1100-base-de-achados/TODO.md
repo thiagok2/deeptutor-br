@@ -17,6 +17,7 @@ Quem decide a compra é o prefeito e os secretários: o argumento é **quanto a 
 Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ente (Portaria MEC/MF 11/2026 carregada); cortes do Saeb para o VAAR (Nota Técnica 2/2026 do Inep); "setor" = Região Administrativa do IBGE; CNEFE fica para depois.
 
 ### Revisão do Thiago (depois das rodadas)
+- [ ] **Escolher o modelo dos parceiros do gestor.** Recomendado: gpt-4.1-mini. O atual (gpt-4o-mini) ainda diz que o prefeito "pode considerar" pôr no orçamento dinheiro que é só estimativa. O Claude Sonnet não foi testado: a conta da Anthropic está sem crédito.
 - [ ] Ler `AL-receitas-por-desempenho-regras.md` e os 4 arquivos `receita-por-desempenho`: são o argumento de venda.
 - [ ] Decidir como apresentar a **queda provável do VAAR de Murici** (4,7 milhões em 2026 para 2,0 a 2,6 em 2027).
 - [ ] Ler os 4 arquivos `repasses-fnde` e conferir com a Semed a lista de 22 escolas de Maceió sem PDDE encontrado.
@@ -29,7 +30,8 @@ Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ent
 - [x] Receitas ligadas ao desempenho: IQEAL, VAAR e matrícula do Fundeb, por município e Estado, com simulação.
 - [x] Percentual de alunos no nível adequado (corte do VAAR), conferido contra as decisões do FNDE.
 - [x] Regras, metodologia, índice por papel e 52 perguntas-teste (`perguntas-teste-receita-desempenho.md`).
-- [ ] Rodar as perguntas-teste nos parceiros depois da nova carga.
+- [x] Rodar as perguntas-teste nos parceiros do ambiente local (21/12/2026). Resultado em `specs/20261220-1500-parceiros-gestor/resultados-perguntas-teste.md`.
+- [ ] **Levar para produção**, com o ok do Thiago: bases indexadas e quatro parceiros. O que está no ambiente local não vai sozinho. Checklist em `specs/20261220-1500-parceiros-gestor/tasks.md`.
 - [ ] Refazer as simulações quando sair a portaria do Fundeb de 2027 ou se o Projeto de Lei 2.247/2026 virar lei.
 - [x] Repasses do FNDE: merenda esperada e recebida, salário-educação, transporte, PDDE e valor da vaga somando tudo.
 - [x] MUNIC, IDHM, Gini, renda das crianças e IPTU por imóvel.
@@ -37,15 +39,9 @@ Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ent
 
 ## Outros (podem esperar)
 
-1. Carregar os arquivos de Maceió no DeepTutor e rodar as 30 perguntas.
-2. Preencher e enviar a mensagem à Semed (`mensagens-semed-maceio.md`).
+1. Preencher e enviar a mensagem à Semed (`mensagens-semed-maceio.md`).
 
 ## Para fazer
-
-### Testar a base no DeepTutor
-- [ ] Carregar os arquivos de `conhecimento/gestor/` no DeepTutor (começar por Maceió: síntese integrada, escolas, rankings, série, metas, agregações, desvios, coortes; depois o índice `AL-indice-por-papel.md` e a metodologia).
-- [ ] Rodar as 30 perguntas de `perguntas-teste-maceio.md` e anotar onde a resposta falha (recuperação de arquivos grandes de escolas, números errados, falta de ressalva).
-- [ ] Depois, pedir a Claude perguntas-teste para Murici, Palmeira dos Índios e Estado.
 
 ### Semed de Maceió
 - [ ] Ler `mensagens-semed-maceio.md`, preencher os campos entre colchetes (nome, cargo, instituição, prazo, contato) e decidir se mantém os quatro números do Ideb no e-mail.
@@ -71,11 +67,10 @@ Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ent
 - [x] "Setor" = Região Administrativa do IBGE, por ora. Se houver mapa escola → setor, passar o CSV `codigo_inep,setor`.
 - [ ] Revisar e aprovar (ou pedir mudanças em) `design.md`; sem isso não se cria a tabela `observatorio.achado_destaque` nem os scripts finais.
 - [ ] Confirmar o significado de "superset" (ponto em aberto desde o início).
-- [ ] Ler as quatro sínteses integradas e conferir os números antes de carregar no DeepTutor (sobretudo a de Maceió).
+- [ ] Ler as quatro sínteses integradas e conferir os números antes de levar para produção (sobretudo a de Maceió).
 
 ## Pendências do lado do Claude (para acompanhar)
 
-- [ ] Perguntas-teste para Murici, Palmeira, Estado e para as análises novas.
 - [ ] Revisão por amostra mais ampla dos blocos de escola (municipais e estaduais).
 - [ ] Incorporar os dados que chegarem (Semed, Inep, buscas acima) e atualizar as sínteses.
 - [ ] Ler a parte final do PNE 2026 quando houver o texto ou a fonte indicada.
@@ -85,3 +80,10 @@ Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ent
 ## Estado do repositório
 
 - Branch `develop`. Receita, Saeb por nível, profissionais e bairros commitados em 20/12/2026 (`4ce9ada76`). Repasses do FNDE commitados em 21/12/2026 (`fbc05aaf7`). Gestão, IPTU e desigualdade commitados em 21/12/2026 (`480ed3a13`). Participação no Saeb e VAAR oficial commitados em 21/12/2026.
+
+## No final do desenvolvimento (não é urgente)
+
+Decisão do Thiago em 21/12/2026: os testes da base no DeepTutor saem das tarefas dele durante o desenvolvimento. O Claude os roda sozinho no ambiente local a cada mudança da base (`specs/20261220-1500-parceiros-gestor/rodar_perguntas.py`).
+
+- [ ] Thiago conversa com os quatro parceiros e confere as respostas, uma vez, antes de levar para produção.
+- [ ] Rodar uma amostra das perguntas-teste em produção (passo P7 do checklist).

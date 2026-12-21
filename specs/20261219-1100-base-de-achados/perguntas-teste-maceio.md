@@ -5,7 +5,7 @@ Critério de acerto: número correto, fonte citada, ressalva honesta (sem invent
 
 ## A. Agente respondendo perguntas diversas (rankings e escolas)
 1. Quais são as 5 melhores escolas municipais de Maceió nos anos iniciais? (rankings; esperado: Monsenhor Antonio Assuncao Araujo 6,8 em 1º)
-2. Quais as 5 piores? (rankings; Professor Deraldo Campos 4,2)
+2. Quais são as 5 piores escolas municipais de Maceió nos anos iniciais? (rankings; Professor Deraldo Campos 4,2)
 3. Quais escolas mais subiram o Ideb de 2023 para 2025? E as que mais caíram?
 4. Quantas escolas atingiram a meta nos anos finais? (esperado: 0 de 15 com meta)
 5. Como estão as escolas do Jacintinho? E as da Cidade Universitária? (bairro)

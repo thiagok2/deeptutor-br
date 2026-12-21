@@ -29,7 +29,8 @@
 - [x] A2. `publicar_bases.py` monta `build/gestor/<parceiro>/` (pasta plana, índice por parceiro, extras do manifesto, erro se nome repetir com conteúdo diferente). Rodado em 20/12/2026: Maceió 15 arquivos, Murici 15, Palmeira 15, Alagoas 19.
 - [x] A3. `criar_parceiros.py` (plano por padrão; `--executar` cria base, espera indexar e cria o parceiro; pula o que existe; sem internet; token só por variável de ambiente). Testado contra servidor simulado; falta rodar num servidor real. Caminho manual no cabeçalho do script.
 - [ ] A3b. **Repetir em produção** (decisão de 20/12/2026): a criação dos parceiros no ambiente local não vale para o servidor de produção. Lá, rodar `criar_parceiros.py --executar --url <produção>` com o token do administrador de produção (só com confirmação explícita), depois T1c2b (códigos IBGE das redes), T1c3 (leitura de `identidade` pelo `tutor_app`) e T3 (conferir que nenhum parceiro tem internet).
-- [ ] A4. Indicar o parceiro de destino em cada uma das 85 perguntas-teste e rodar no DeepTutor (rodada 1, só base).
+- [x] A4. Perguntas-teste rodadas no DeepTutor local, só base (21/12/2026): 137 da lista e 16 de controle, três rodadas, com `rodar_perguntas.py`. Resultado em `resultados-perguntas-teste.md`.
+- [ ] A5. **Decisão do Thiago:** modelo dos quatro parceiros do gestor (recomendado: gpt-4.1-mini no lugar do gpt-4o-mini).
 
 ## Fase 2: ferramenta `observatorio`
 - [ ] F1. `escopo.py` e testes (falha fechada).
@@ -46,6 +47,29 @@
 - [ ] I2. Acrescentar a regra "base primeiro, banco depois" à alma.
 - [ ] I3. Perguntas novas: fora da base (exercitam o banco) e de escopo errado (exercitam a recusa).
 - [ ] I4. Rodada 2 das perguntas-teste e registrar erros por tipo (base, banco, alma).
+
+## Checklist de produção (nada disto foi feito lá ainda)
+
+O que é feito no computador do Thiago fica em `data/` e `build/`, que não vão para o Git nem para o servidor. Em produção, repetir nesta ordem, cada passo só com a confirmação do Thiago:
+
+- [ ] P1. Publicar o código e os `.md` (push e deploy da branch).
+- [ ] P2. Rodar `publicar_bases.py`: monta `build/gestor/<parceiro>/` com a versão atual dos arquivos.
+- [ ] P3. Conferir no servidor o modelo de embedding e o modelo de resposta. Se forem outros, o resultado das perguntas-teste locais pode não valer.
+- [ ] P4. `criar_parceiros.py --executar --url <produção>` com o token do administrador: envia os arquivos, **indexa as quatro bases** e cria os quatro parceiros.
+- [ ] P5. Repetir em produção todo ajuste feito depois dos testes locais (alma, trechos recuperados, ferramentas). Registrar cada ajuste aqui.
+- [ ] P6. Códigos IBGE das redes (T1c2b), leitura de `identidade` (T1c3) e conferência de que nenhum parceiro tem internet (T3).
+- [ ] P7. Rodar uma amostra das perguntas-teste em cada parceiro de produção.
+- [ ] P8. **A cada mudança nos `.md`, reindexar a base em produção.** `criar_parceiros.py` pula base que já existe. Para atualizar, rodar `rodar_perguntas.py atualizar` no servidor, onde ficam os dados do DeepTutor: ele publica, refaz a base, troca a cópia do parceiro e regrava a alma. Testado só no ambiente local.
+
+Ajustes feitos depois dos testes locais (21/12/2026) e como chegam à produção:
+
+| Ajuste | Onde está | O que fazer em produção |
+|---|---|---|
+| Cada trecho da base diz de que arquivo, escola e seção veio | `preparar_busca.py`, chamado por `publicar_bases.py` | nada além de P2 e P4 |
+| Dicionário, catálogo e índice por papel fora da busca | `conhecimento/gestor/bases.yaml` | nada além de P2 e P4 |
+| Arquivo `respostas-diretas` por rede | `conhecimento/gestor/` (gerado por `respostas_diretas.py`) | nada além de P1, P2 e P4; gerar de novo quando os outros `.md` mudarem |
+| Almas novas (de quem é o número, orçamento, siglas do Fundeb) | `almas/` | vão no P4; se o parceiro já existir, `rodar_perguntas.py atualizar --so-alma` |
+| Modelo dos parceiros do gestor | **não está no repositório nem aplicado no local** | escolher na configuração de cada parceiro, depois da decisão A5 |
 
 ## Fase 4: operação
 - [ ] O1. Procedimento de atualização: quando a base é regenerada, republicar; quando o banco muda de indicador, atualizar `definicoes.py`.

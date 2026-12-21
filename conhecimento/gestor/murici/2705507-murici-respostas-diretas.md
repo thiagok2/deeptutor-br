@@ -1,0 +1,63 @@
+# Murici (AL): respostas diretas às perguntas mais comuns do gestor
+
+Contexto: Murici/AL (IBGE 2705507), rede municipal, dados até 2025. Cada seção responde a uma pergunta em frases, com o número e a ressalva. O detalhe está nos arquivos de rankings, série histórica, coortes e metas.
+
+## Ideb da rede municipal de Murici: quanto é em 2025 e como evoluiu
+
+- **Anos iniciais, rede municipal:** 9,2 em 2025. Série: 5,8 (2019), 6,2 (2021), 6,9 (2023), 9,2 (2025).
+- **Anos finais, rede municipal:** 8,0 em 2025. Série: 4,3 (2019), 4,4 (2021), 5,2 (2023), 8,0 (2025).
+- **Atenção: os resultados de 2025 de Murici mudaram de forma abrupta e estão em confirmação;** não servem para elogiar, comparar nem projetar.
+- O Ideb junta duas coisas: a nota na prova do Saeb e a aprovação. O quanto veio de cada uma está no arquivo de coortes, equidade e demanda.
+
+## Melhores e piores escolas em anos iniciais (rede municipal de Murici, Ideb 2025)
+
+Só 5 escolas da rede municipal de Murici têm Ideb divulgado em anos iniciais em 2025. **Com tão poucas, não há ranking confiável.** Em ordem de nota: Escola Municipal de Ensino Fundamental Professor Aurino Maciel (bairro não informado), Ideb 9,5; Escola Municipal de Educacao Basica Astolfo Lopes (bairro não informado), Ideb 9,3; Escola Municipal Governador Lamenha Filho (bairro não informado), Ideb 9,2; Escola Municipal de Educacao Basica Nossa Senhora das Gracas (bairro não informado), Ideb 9,2; Escola Municipal de Ensino Fundamental Juvenal Lopes Ferreira de Omena (bairro não informado), Ideb 9,1.
+- **Atenção: os resultados de 2025 de Murici mudaram de forma abrupta e estão em confirmação;** não servem para elogiar, comparar nem projetar.
+
+## Melhores e piores escolas em anos finais (rede municipal de Murici, Ideb 2025)
+
+Só 3 escolas da rede municipal de Murici têm Ideb divulgado em anos finais em 2025. **Com tão poucas, não há ranking confiável.** Em ordem de nota: Escola Municipal de Ens Fund Pedro Tenorio Raposo (Campo Grande), Ideb 8,2; Escola Municipal de Ensino Fundamental Professor Aurino Maciel (bairro não informado), Ideb 8,0; Escola Municipal de Ensino Fundamental Juvenal Lopes Ferreira de Omena (bairro não informado), Ideb 7,9.
+- **Atenção: os resultados de 2025 de Murici mudaram de forma abrupta e estão em confirmação;** não servem para elogiar, comparar nem projetar.
+
+## Bairros de Murici: não há análise possível
+
+Só 3 das 29 escolas informam o bairro ao Censo. **Não dá para comparar bairros nem dizer qual tem o melhor desempenho.**
+
+## Quantas vagas de creche e de pré-escola faltam em Murici, no município inteiro
+
+Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, o que exigiria cerca de 4 matrículas) faltam cerca de 173 matrículas de creche em todas as redes (hoje 840, 50% da população). Para a pré-escola, a meta de universalizar exige cerca de 138 matrículas a mais (hoje 791, 85%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
+
+A conta por bairro ou por região, quando existe, é parcial e não deve ser somada nem apresentada como o total da cidade.
+
+## Atraso escolar (distorção idade-série) na rede municipal de Murici
+
+Percentual de alunos dois anos ou mais atrasados, **só na rede municipal**, em 2025: ensino fundamental 5,1%; anos iniciais 4,2%; anos finais 6,3%. Em 2023: 13,3%, 12,0% e 15,0%. **Atenção: os resultados de 2025 de Murici mudaram de forma abrupta e estão em confirmação;** não servem para elogiar, comparar nem projetar.
+
+## Como evoluiu o percentual de alunos no nível adequado em Murici
+
+Nível adequado é medido pela nota da prova do Saeb. **Não é o Ideb.**
+
+- **Conjunto da rede (oficial do Inep, 5º e 9º ano, as duas disciplinas):** 45,3% em 2023 e **95,6% em 2025**; mediana dos 102 municípios de Alagoas: 31,0% e 40,3%.
+
+## Participação de Murici no Saeb de 2025 só no 5º ou só no 9º ano
+
+**Não está publicada por série.** Só existe a taxa do 5º e do 9º ano juntos; não use essa taxa como se fosse a de uma série.
+
+- **A participação oficial é uma só por rede**, somando as séries avaliadas. A condicionalidade II exige 80% em **cada** série, e a taxa de 2025 por série não está na planilha: a Secretaria a vê no Simec. A habilitação para 2027 mostra que nenhuma série ficou abaixo do mínimo (ou que o caso foi dispensado pela regra).
+
+## A desigualdade de renda (Gini) de Murici mudou de 2010 para 2022?
+
+**Não dá para saber: os dois números não são comparáveis.**
+
+- **Gini de 2022, estimativa própria: cerca de 0,45** (Alagoas 0,54 e Brasil 0,54, oficiais). O IBGE só publica até o nível de estado; a conta usa as faixas de renda do Censo e, nos 27 estados, erra no máximo 0,018. No município o erro pode ser maior. **Não comparar com 2010**: a fonte e o conceito de renda mudaram.
+
+## Creches e CMEIs de Murici com mais alunos por turma (Censo 2025)
+
+Entre 9 unidades só de educação infantil, da maior para a menor turma: Centro de Educacao Infantil Professora Osineide Cavalcante da Silva (bairro não informado) 24,8; Creche Escola da Primeira Infancia Em Tempo Integral Madre Leonia Milito (bairro não informado) 24,5; Centro de Educacao Infantil Terezinha Maciel Marques Luz (bairro não informado) 19,6; Centro Educacional Menino Jesus de Praga (bairro não informado) 19,5; Centro de Educacao Infantil Professor Loureiro (bairro não informado) 19,0.
+
+## Ideb das redes municipais de Maceió, Murici e Palmeira dos Índios lado a lado (2025)
+
+- **Anos iniciais:** Maceió 5,6 (era 5,3 em 2023); Murici 9,2 (era 6,9 em 2023); Palmeira dos Índios 6,1 (era 5,7 em 2023).
+- **Anos finais:** Maceió 4,3 (era 4,1 em 2023); Murici 8,0 (era 5,2 em 2023); Palmeira dos Índios 5,4 (era 5,1 em 2023).
+- **Atenção: os resultados de 2025 de Murici mudaram de forma abrupta e estão em confirmação;** não servem para elogiar, comparar nem projetar. Entre as três, a maior nota sem pendência de confirmação é a de Palmeira dos Índios.
+- São notas das redes municipais inteiras, não de uma escola nem da média simples das escolas.
