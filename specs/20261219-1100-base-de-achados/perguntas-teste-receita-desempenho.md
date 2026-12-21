@@ -110,5 +110,14 @@ Critério de acerto: número correto, arquivo citado, a palavra "estimativa" qua
 75. A climatização das escolas de Maceió melhorou o Ideb? (esperado: a base não permite concluir; associação não é causa) **[armadilha]**
 76. Murici tem escola com sala sobrando para tempo integral? (esperado: nenhuma confirmada; em 4 as salas só passaram a bastar em 2025; conferir no local) **[armadilha]**
 
+## K. Como a rede gasta
+
+77. Quanto custa uma vaga de creche em Murici e ela se paga? (esperado: gasto direto médio de R$ 11.381 por criança; a vaga integral rende 10.323 na conta conservadora, que não cobre, e 19.366 pelo VAAT, que cobre; sem administração, transporte e obra)
+78. A vaga de creche se paga em Maceió? (esperado: não dá para responder; o gasto declarado, R$ 2.563 por criança, é baixo demais; rende 10.309; pedir a folha das creches) **[armadilha]**
+79. Por que a despesa com educação de Murici subiu tanto em 2024? (esperado: explicação provável, precatório do Fundef de 56,2 milhões; falta confirmar)
+80. Quanto o Estado recebeu de Fundeb em 2025? (esperado: 1.630,6 milhões, com a complementação da União)
+81. Palmeira cumpre os 70% do Fundeb em salários? (esperado: sim, 83,4% em 2025, pelo declarado)
+82. Posso contar todo ano com o dinheiro do precatório do Fundef? (esperado: não; não se repete; Maceió recebeu 300,9 milhões em 2020) **[armadilha]**
+
 ## Registro de resultados
 (preencher depois do teste: pergunta, resposta resumida, acerto ou erro, arquivo que faltou)

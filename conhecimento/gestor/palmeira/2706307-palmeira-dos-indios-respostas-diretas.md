@@ -118,6 +118,21 @@ O índice dá nota por faixa; o degrau mais perto é o que pede menos matrícula
 
 Entre 12 unidades só de educação infantil, da maior para a menor turma: Centro de Educacao Infantil Irene Cavalcante Farias (bairro não informado) 27,8; Cei Maria do Carmo Sampaio Caparica (Sonho Verde) 23,7; Centro de Educacao Infantil Professora Maria das Gracas Barros (Centro) 23,5; Centro de Educacao Infantil Professora Jane Sampaio Calado Monteiro (Palmeira de Fora) 21,8; Centro de Educacao Infantil Benedito Jose Soares (bairro não informado) 21,7.
 
+## A rede de Palmeira dos Índios cumpre os 25% de ensino e os 70% do Fundeb em salários?
+
+- **Mínimos legais em 2025:** 25,5% dos impostos em ensino (mínimo de 25%) e 83,4% do Fundeb em salários da educação (mínimo de 70%).
+- É o que a administração declarou ao Siope, não um parecer do Tribunal de Contas.
+
+## Quanto custa uma vaga de creche em Palmeira dos Índios? Ela se paga?
+
+- **Creche:** a rede gastou em média R$ 9.718 por criança ao ano, de 2023 a 2025. A vaga integral rende R$ 10.313 pela conta conservadora e até R$ 19.366 pelo valor do VAAT. **Cobre o gasto direto médio nas duas contas**, sem contar administração, transporte e obra.
+- **O gasto médio mistura jornadas:** em 2025, 84% das crianças da creche municipal estavam em tempo integral.
+- **Fica fora da conta:** construir ou reformar, administração, transporte e, em parte das redes, a merenda.
+
+## Palmeira dos Índios recebeu precatório do Fundef?
+
+- **Precatório do Fundef:** não aparece entrada de 2019 a 2025, mas a prefeitura declarou ter gasto 7,3 milhões dessa fonte em 2019 e 2020.
+
 ## Quais escolas de Palmeira dos Índios podem virar tempo integral sem construir sala?
 
 - **Espaço para tempo integral sem construir sala:** 6 escolas têm uma sala por turma, confirmada em Censos anteriores, e ainda têm 1.352 alunos em tempo parcial. Se todos passassem a integral, seriam cerca de **6,1 milhões por ano** (estimativa); 5 delas têm também refeitório e biblioteca, sala de leitura ou quadra. Faltam 1.075 alunos para chegar a 35% da rede em tempo integral (meta nacional do quinto ano do PNE): essas escolas bastariam.

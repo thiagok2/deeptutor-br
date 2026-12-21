@@ -85,7 +85,7 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal. Mudança por ano em relaç�
 | Matrículas em geral | igual | trazer de volta quem abandonou | -22,7 milhões, se perder 5% dos alunos (2.966) |
 
 - **Creche e tempo integral** com Fundeb, salário-educação (só na vaga nova) e merenda.
-- **É receita, não sobra:** vaga e jornada maior custam equipe, comida e espaço, e esta base não tem o custo.
+- **É receita, não sobra:** vaga e jornada maior custam equipe, comida e espaço. O que se sabe do custo está no arquivo de gastos com educação.
 - **O maior valor da tabela não é sempre o melhor primeiro passo.** Presença na prova, situação final dos alunos e condicionalidades custam pouco e protegem toda a parcela do VAAR.
 
 ### Quanto rende cada vaga em Maceió

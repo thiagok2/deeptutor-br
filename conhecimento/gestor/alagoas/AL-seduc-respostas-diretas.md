@@ -84,6 +84,15 @@ Média simples do Ideb das escolas estaduais, só nos 22 municípios com três o
 - São notas das redes municipais inteiras, não de uma escola nem da média simples das escolas.
 
 
+## A rede estadual de Alagoas cumpre os 25% de ensino e os 70% do Fundeb em salários?
+
+- **Mínimos legais em 2025:** 25,1% dos impostos em ensino (mínimo de 25%) e 80,2% do Fundeb em salários da educação (mínimo de 70%).
+- É o que a administração declarou ao Siope, não um parecer do Tribunal de Contas.
+
+## Rede estadual de Alagoas recebeu precatório do Fundef?
+
+- **Precatório do Fundef:** entraram 356,6 milhões em 2024; 439,7 milhões em 2025, dinheiro que não se repete.
+
 ## Quais escolas da rede estadual de Alagoas podem virar tempo integral sem construir sala?
 
 - **Espaço para tempo integral sem construir sala:** 16 escolas têm uma sala por turma, confirmada em Censos anteriores, e ainda têm 8.108 alunos em tempo parcial. Se todos passassem a integral, seriam cerca de **18,1 milhões por ano** (estimativa); 13 delas têm também refeitório e biblioteca, sala de leitura ou quadra. Faltam 20.515 alunos para chegar a 35% da rede em tempo integral (meta nacional do quinto ano do PNE): essas escolas cobririam 40%.

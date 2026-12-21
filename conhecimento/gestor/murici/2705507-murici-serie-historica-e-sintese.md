@@ -18,8 +18,8 @@ Contexto: Murici/AL (IBGE 2705507), rede municipal, síntese de 2019 a 2025 (Ide
    - **Alfabetização no 2º ano:** 53,1% (2023) → 84,0% (2024) → 91,0% (2025), contra meta anual do Inep de 61,9% em 2025.
    - **Distorção idade-série no fundamental municipal:** 13,3% (2023) → 4,8% (2024).
    - **Educação profissional municipal:** 1.197 matrículas (2022), 1.396, 1.923 (2024) e **zero em 2025**.
-   - **Despesa liquidada em educação** (corrigida pelo IPCA): R$ 70 milhões (2023) → R$ 141 milhões (2024) → R$ 80 milhões (2025).
-   Os dados do Observatório não explicam essas mudanças (podem ser política, mudança de registro, de avaliação ou de metodologia). Usar como "valor divulgado pelo Inep/Censo, em confirmação".
+   - **Despesa liquidada em educação** (corrigida pelo IPCA): R$ 70 milhões (2023) → R$ 141 milhões (2024) → R$ 80 milhões (2025). Explicação provável do pico: 56,2 milhões de precatório do Fundef recebidos em 2024.
+   Os dados do Observatório não explicam as outras mudanças (podem ser política, mudança de registro, de avaliação ou de metodologia). Usar como "valor divulgado pelo Inep/Censo, em confirmação".
 5. **Aprovação é de 100%.** Nos dois ciclos, em todas as edições recentes; com a aprovação saturada, o Ideb passa a depender só da nota do Saeb.
 6. **Formação docente ainda tem lacunas.** Formação adequada em 2025: educação infantil 73,5%, anos iniciais 68,6%, anos finais 50,1%. A parcela sem curso superior caiu (anos iniciais 27,9% → 20,8%; anos finais 18,6% → 11,5%, 2023 a 2025).
 7. **Educação especial cresceu.** Matrículas em classes comuns: 114 (2019) → 449 (2025); rede municipal 99 → 393. Não há classes exclusivas. Quatro escolas com alunos de educação especial declaram não ter rampa nem banheiro acessível (7 matrículas).

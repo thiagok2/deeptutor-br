@@ -23,12 +23,11 @@ Atualizado em 21/12/2026. Reúne o que falta na base de conhecimento do gestor e
 
 ## 2. Técnicas
 
-**Próximos passos do Claude, nesta ordem** (fontes já localizadas; detalhes em `TODO_FINANCAS.md`):
+**Próximos passos do Claude, nesta ordem:**
 
-1. [ ] Carregar o Siope de 2019 a 2025 e pôr na base: 25%, 70%, 15% do VAAT em capital e gasto por aluno (F2).
-2. [ ] Fundeb da rede estadual de 2020 a 2025, na retrospectiva do Estado (F3).
-3. [ ] Precatórios do Fundef, com a explicação provável do pico de gasto de Murici em 2024 (F16 e F18).
-4. [ ] Primeira resposta para "a vaga se paga?": receita contra gasto por criança em Murici e Palmeira, com as ressalvas; em Maceió, dizer que o dado não permite (F1).
+1. [x] Siope de 2019 a 2025, Fundeb da rede estadual, precatórios do Fundef e primeira resposta para "a vaga se paga?" (21/12/2026): arquivos `…-gastos-educacao.md`.
+2. [x] Geradores de finanças para qualquer município de Alagoas (21/12/2026): `scripts/gerar_financas.py`, testado nos 102. Para outros Estados, ver "O que muda em outro Estado" em `TODO_FINANCAS.md`.
+3. [ ] Levar as cargas de finanças para o banco de produção, se o aplicativo ou os parceiros forem consultá-lo. Hoje estão só no banco local.
 
 **Demais:**
 
@@ -104,4 +103,5 @@ Nada foi feito lá. Cada passo só com o ok do Thiago; ordem e comandos na seç�
 - Retrospectiva e perspectivas de financiamento por rede; base separada de regras de financiamento, com `BR-` e `AL-` no nome.
 - Gestão, IPTU e desigualdade; PNE 2026–2036; cobertura de creche e pré-escola pela idade.
 - Infraestrutura, acessibilidade e espaço para tempo integral.
-- 76 perguntas-teste e quatro parceiros no ambiente local, com gpt-4.1-mini.
+- Como a rede gasta (Siope), Fundeb do Estado e precatórios, com base estruturada no banco.
+- 82 perguntas-teste e quatro parceiros no ambiente local, com gpt-4.1-mini.

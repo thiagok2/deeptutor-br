@@ -111,6 +111,15 @@ def infra(pasta, pre, nome):
     return R
 
 
+def gastos(pasta, pre, nome):
+    """Mínimos legais, custo da creche e precatórios, tirado do arquivo de gastos."""
+    arq = f"{pre}-gastos-educacao.md"; c = lambda p, ob=True: copia(pasta, arq, p, ob)
+    R = [f"## A {nome if pasta == 'alagoas' else 'rede de ' + nome} cumpre os 25% de ensino e os 70% do Fundeb em salários?", "", c(r"^- \*\*Mínimos legais em 2025"), "- É o que a administração declarou ao Siope, não um parecer do Tribunal de Contas.", ""]
+    if pasta != "alagoas":
+        R += [f"## Quanto custa uma vaga de creche em {nome}? Ela se paga?", "", c(r"^- \*\*Creche(:|: não dá)"), *[x for x in (c(p, False) for p in (r"^- \*\*O gasto médio mistura", r"^- \*\*O que se sabe é a receita", r"^- \*\*Fica fora da conta")) if x], ""]
+    return R + [f"## {nome[0].upper() + nome[1:]} recebeu precatório do Fundef?", "", c(r"^- \*\*Precatório do Fundef"), *[x for x in [c(r"^- \*\*Explicação provável para o pico", False)] if x], ""]
+
+
 def dinheiro(pasta, pre, nome, rk):
     """Perguntas de receita e estrutura em que a frase certa existia na base, mas a busca não a trazia (rodada 2)."""
     R, v, rec = [], f"{pre}-participacao-saeb-vaar.md", f"{pre}-receita-por-desempenho.md"
@@ -216,7 +225,7 @@ def main():
         R += [f"## Atraso escolar (distorção idade-série) na rede municipal de {nome}", "",
               f"Percentual de alunos dois anos ou mais atrasados, **só na rede municipal**, em 2025: ensino fundamental {d['Ensino fundamental'][3]}; anos iniciais {d['Anos iniciais'][3]}; anos finais {d['Anos finais'][3]}. Em 2023: {d['Ensino fundamental'][1]}, {d['Anos iniciais'][1]} e {d['Anos finais'][1]}."
               + (" O valor de 17,2% que aparece em outros lugares é de **todas as redes da cidade juntas** (municipal, estadual, federal e privada); o da rede municipal é 21,0%." if nome == "Maceió" else "") + (f" {CONF}" if murici else ""), ""]
-        R += dinheiro(pasta, pre, nome, rk) + infra(pasta, pre, nome)
+        R += dinheiro(pasta, pre, nome, rk) + gastos(pasta, pre, nome) + infra(pasta, pre, nome)
         R += tres
         (G / pasta / f"{pre}-respostas-diretas.md").write_text("\n".join(R).rstrip() + "\n", encoding="utf-8")
 
@@ -243,7 +252,7 @@ def main():
           "## Alagoas vai receber mais ou menos VAAR em 2027?", "", "**A estimativa é de menos no total, mesmo com mais municípios recebendo.**", "", copia("alagoas", "AL-participacao-saeb-vaar.md", r"^- \*\*VAAR de 2027:"),
           copia("alagoas", "AL-receita-por-desempenho.md", r"^- \*\*VAAR:\*\* 19 municípios"), ""]
     R += tres
-    R += [""] + [x.replace("de rede estadual", "da rede estadual") if x else x for x in infra("alagoas", "AL-seduc", "rede estadual de Alagoas")]
+    R += [""] + [x.replace("de rede estadual", "da rede estadual") if x else x for x in gastos("alagoas", "AL-seduc", "rede estadual de Alagoas") + infra("alagoas", "AL-seduc", "rede estadual de Alagoas")]
     (G / "alagoas" / "AL-seduc-respostas-diretas.md").write_text("\n".join(R).rstrip() + "\n", encoding="utf-8")
 
 

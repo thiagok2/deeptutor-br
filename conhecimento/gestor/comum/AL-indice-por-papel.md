@@ -30,6 +30,7 @@ Para cada rede (Maceió, Murici, Palmeira, Estado), os arquivos são os mesmos:
 | **Participação no Saeb e VAAR, dados oficiais** (por que recebeu ou não, 2027, alavancas em reais) | `…-maceio-participacao-saeb-vaar.md` | `…-murici-participacao-saeb-vaar.md` | `…-palmeira-dos-indios-participacao-saeb-vaar.md` | `AL-participacao-saeb-vaar.md` (Seduc e 102 municípios) |
 | **Receita, Fundeb e potencial de ganho de receita** | `…-maceio-financiamento-potencial-receita.md` | `…-murici-financiamento-potencial-receita.md` | `…-palmeira-dos-indios-financiamento-potencial-receita.md` | `AL-financiamento-potencial-receita.md` (102 municípios) |
 | **Repasses do FNDE** (merenda, salário-educação, transporte, PDDE, tempo integral) | `…-maceio-repasses-fnde.md` | `…-murici-repasses-fnde.md` | `…-palmeira-dos-indios-repasses-fnde.md` | `AL-repasses-fnde.md` (Seduc e 102 municípios) |
+| **Como a rede gasta** (mínimos legais, gasto por criança, se a vaga se paga, precatórios) | `…-maceio-gastos-educacao.md` | `…-murici-gastos-educacao.md` | `…-palmeira-dos-indios-gastos-educacao.md` | `AL-seduc-gastos-educacao.md` |
 | Demografia, faixas etárias e finanças do território | `…-maceio-contexto-demografia-financas.md` | `…-murici-contexto-demografia-financas.md` | `…-palmeira-dos-indios-contexto-demografia-financas.md` | `AL-contexto-demografia-financas.md` |
 | **Gestão declarada (MUNIC), IPTU por imóvel, renda das crianças, Gini e IDHM** | `…-maceio-gestao-desigualdade.md` | `…-murici-gestao-desigualdade.md` | `…-palmeira-dos-indios-gestao-desigualdade.md` | `AL-gestao-desigualdade.md` (102 municípios) |
 | Saeb por nível de proficiência | `…-maceio-saeb-niveis.md` | `…-murici-saeb-niveis.md` | `…-palmeira-dos-indios-saeb-niveis.md` | `AL-saeb-niveis.md` |
@@ -53,6 +54,8 @@ Os arquivos municipais têm o código IBGE como prefixo do nome (Maceió 2704302
 | O que fazer primeiro, e até quando? | receita por desempenho (o que fazer e quando) |
 | Como funcionam o IQEAL e o VAAR? Que ação rende nas duas? | `AL-guia-geral-do-dinheiro-da-educacao.md` |
 | Quanto uma vaga nova traz, somando Fundeb, salário-educação e merenda? | repasses do FNDE (quanto vale cada matrícula) |
+| **A vaga de creche se paga? Quanto custa?** | gastos com educação (a vaga de creche se paga) |
+| A rede cumpre os 25% e os 70%? Recebeu precatório do Fundef? | gastos com educação |
 | O FNDE pagou a merenda como deveria? Quanto faltou? | repasses do FNDE (merenda); o motivo é hipótese até ver o extrato |
 | Por que o salário-educação subiu tanto? | repasses do FNDE (salário-educação) |
 | Que escolas não estão recebendo o PDDE? | repasses do FNDE (PDDE); é lista a conferir |

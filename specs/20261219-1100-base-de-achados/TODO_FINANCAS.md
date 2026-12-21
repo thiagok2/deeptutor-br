@@ -14,6 +14,43 @@ Data: 21/12/2026. Lista separada para ser delegada. As demais pendências estão
 2. Os outros cinco arquivos da mesma pasta. `BR-` no nome é regra do Brasil; `AL-` é regra ou exemplo de Alagoas.
 3. Em cada rede (`maceio/`, `murici/`, `palmeira/`, `alagoas/`): `financiamento-retrospectiva-perspectivas`, `receita-por-desempenho` e `repasses-fnde`.
 
+**Onde os dados ficam.** Finanças têm base estruturada no banco `edutrilha` (PostgreSQL), e os `.md` são gerados a partir dela:
+
+| Camada | O que é |
+|---|---|
+| Tabelas `staging.fnde_siope_*`, `staging.tesouro_receita_dca`, `staging.fnde_*` | dado bruto, como a fonte publica |
+| Visão `staging.v_financas_educacao` | uma linha por rede, ano e indicador: Fundeb, complementação, precatório, mínimos legais, gasto por etapa e matrículas. Cobre os 102 municípios de Alagoas e o Estado, 2019 a 2025 |
+| `scripts/financas_carga.py UF PASTA` | carrega o Siope de todos os municípios e do Estado, e o balanço do Estado. Aceita qualquer UF |
+| `scripts/siconfi_receitas.py` | baixa o balanço dos municípios para um CSV |
+| `scripts/gerar_financas.py PASTA IBGE… \| todos` | gera os sete `.md` de finanças de qualquer município de Alagoas. Com `--conferir`, compara com os publicados |
+
+Dado novo que se repete por ano e por município deve entrar primeiro no banco, não direto no `.md`.
+
+**Os sete geradores de finanças** (em `scripts/`)
+
+| Gerador | Arquivo que produz | Responde |
+|---|---|---|
+| `financiamento_potencial.py` | `…-financiamento-potencial-receita` | De onde vem o dinheiro da prefeitura e quanto o Fundeb devolve |
+| `receita_por_desempenho.py` | `…-receita-por-desempenho` | Quanto rende melhorar o resultado (ICMS educacional e VAAR) |
+| `vaar_oficial.py` | `…-participacao-saeb-vaar` | Por que a rede recebeu ou não o VAAR |
+| `fnde_repasses.py` | `…-repasses-fnde` | Merenda, salário-educação, transporte e PDDE: esperado e recebido |
+| `financiamento_retro_perspectiva.py` | `…-financiamento-retrospectiva-perspectivas` | O que ganhou, o que perdeu e o que pode ganhar |
+| `gastos_educacao.py` | `…-gastos-educacao` | Quanto declarou gastar, mínimos legais e custo por criança |
+| `gestao_desigualdade.py` | `…-gestao-desigualdade` | Estrutura da prefeitura, IPTU e desigualdade |
+
+Testados nos 102 municípios de Alagoas em 21/12/2026. Só os das nossas redes estão publicados: gerar não substitui a leitura de uma pessoa antes de publicar um município novo.
+
+**O que muda em outro Estado**
+
+| Peça | Situação |
+|---|---|
+| Matrículas, Saeb, complementação do Fundeb e VAAR | já no banco para o país |
+| Siope (`financas_carga.py UF PASTA`) | o programa aceita qualquer UF; falta carregar |
+| Balanço das prefeituras (`siconfi_receitas.py`) | só Alagoas e capitais do Nordeste; falta baixar |
+| Valor do Fundeb por matrícula | muda por Estado; hoje está escrito no programa só para Alagoas |
+| ICMS educacional | cada Estado tem lei e índice próprios: exige estudar a regra e refazer esse cálculo. É a parte mais trabalhosa |
+| Textos | citam a lei, a Secretaria e as comparações de Alagoas; precisam ser separados por Estado |
+
 **Regras do trabalho**
 
 - Só dado público. Não há contato com as Secretarias por enquanto.
@@ -26,22 +63,22 @@ Data: 21/12/2026. Lista separada para ser delegada. As demais pendências estão
 
 ## 1. Começar por aqui
 
-Pistas conferidas em 21/12/2026. Os itens marcados com **(Claude)** têm fonte aberta que um programa lê sozinho: não precisam ser delegados.
+Pistas conferidas em 21/12/2026. Os itens marcados como feitos ficam aqui para mostrar a fonte e o caminho.
 
 - [ ] **F1. Quanto custa uma vaga** de creche e de tempo integral. A base só diz quanto ela **rende**. Dá para saber, por aproximação, de três jeitos:
-  1. **Gasto declarado ÷ matrículas (Claude).** O Siope separa creche e pré-escola. Primeira conta, creche municipal, 2024: Murici cerca de R$ 11,8 mil por criança (10,2 milhões ÷ 868); Palmeira cerca de R$ 8,4 mil (13,2 milhões ÷ 1.578). Em Maceió a declaração não serve: daria R$ 1,1 mil, sinal de que o gasto foi lançado em outra conta. A conta junta creche parcial e integral e deixa de fora a administração, o transporte e talvez a merenda.
+  1. **Gasto declarado ÷ matrículas (feito).** Creche municipal, média de 2023 a 2025: Murici R$ 11.381 por criança; Palmeira R$ 9.718. Em Maceió a declaração não serve: daria R$ 2.563 em 2025, sinal de que o gasto foi lançado em outra conta. A conta junta creche parcial e integral e deixa de fora a administração, o transporte e talvez a merenda.
   2. **Custo de referência (delegar).** Quanto custaria uma vaga com qualidade. Fonte: SimCAQ (simcaq.ufg.br) e nota técnica da Fineduca sobre o CAQi. Palavras-chave: "SimCAQ creche tempo integral", "CAQi 2025 nota técnica Fineduca", "custo-aluno qualidade 2026".
   3. **Preço pago de verdade (delegar).** Quanto as prefeituras pagam por vaga em creche conveniada. Palavras-chave: "termo de colaboração creche valor per capita Maceió", "chamamento público organização da sociedade civil educação infantil valor por criança", "edital credenciamento creche Alagoas". Buscar no Diário Oficial de Maceió, da AMA (municípios de Alagoas) e no portal de transparência.
   - Para o tempo integral: comparar a folha de escolas parciais e integrais, ou usar a diferença entre as duas jornadas no SimCAQ. Palavras-chave: "custo adicional tempo integral por aluno", "guia Resolução CIF 23/2026 tempo integral".
   - Separar sempre o custo de **manter** a vaga (todo ano) do custo de **construir** (uma vez). Para construir: "Proinfância tipo 1 valor da obra", "Novo PAC creche valor por unidade".
   - Pronto quando: houver faixa anual por vaga, com fonte, comparável com a receita do Fundeb de 2026.
-- [ ] **F2. Siope: 25% em ensino, 70% do Fundeb em pessoal, 15% do VAAT em capital (Claude).** O FNDE publica em dados abertos; 2024 já está no nosso banco (tabelas `staging.fnde_siope_indicador` e `staging.fnde_siope_subfuncao`), e a consulta de 2019, 2021, 2022, 2023 e 2025 respondeu para os três municípios (2020 não foi testado).
+- [x] **F2. Siope: 25% em ensino, 70% do Fundeb em pessoal, 15% do VAAT em capital.** Carregado em 21/12/2026, de 2019 a 2025, para os 102 municípios e o Estado. Está nos arquivos `…-gastos-educacao.md`.
   - Serviço: `DADOS_ABERTOS_SIOPE`, recursos `Indicadores_Siope` e `Despesas_Funcao_Educacao_Siope`, UF AL, período 6 (ano fechado).
   - Conferência manual: site do Siope, em "Relatórios Municipais", ou o Anexo 8 do RREO (demonstrativo de despesas com ensino). Palavras-chave: "RREO Anexo 8 MDE Murici 2025", "demonstrativo aplicação Fundeb 70%".
   - Nos indicadores do Siope, zero pode significar "não informado".
   - Falta, para delegar: gasto declarado com tempo integral (Siope ou Plano de Expansão), que esses dois recursos não trazem.
-- [ ] **F3. Fundeb da rede estadual (Claude).** Achado no Siconfi (balanço anual, DCA, Anexo I-C, ente 27). Soma da cota do fundo e da complementação da União, em milhões: 707,7 (2020); 976,0 (2021); 1.097,1 (2022); 1.203,6 (2023); 1.333,9 (2024); 1.630,6 (2025). O total de 2024 bate com o RREO. Em 2019, a conta da complementação não apareceu na busca (só 724,8 da cota).
-- [ ] **F16. Precatórios do antigo Fundef: as redes receberam (Claude carrega; delegar o uso).** No Siconfi: Estado, 356,6 milhões em 2024 e 439,7 em 2025; Maceió, 300,9 milhões em 2020; Murici, 56,2 milhões em 2024. Palmeira não aparece no que temos. É dinheiro que não se repete.
+- [x] **F3. Fundeb da rede estadual.** Carregado em 21/12/2026 e incluído na retrospectiva do Estado. Fonte: Siconfi (balanço anual, DCA, Anexo I-C, ente 27). Soma da cota do fundo e da complementação da União, em milhões: 707,7 (2020); 976,0 (2021); 1.097,1 (2022); 1.203,6 (2023); 1.333,9 (2024); 1.630,6 (2025). O total de 2024 bate com o RREO. Em 2019, a conta da complementação não apareceu na busca (só 724,8 da cota).
+- [ ] **F16. Precatórios do antigo Fundef: já na base; falta saber o uso (delegar).** No Siconfi: Estado, 356,6 milhões em 2024 e 439,7 em 2025; Maceió, 300,9 milhões em 2020; Murici, 56,2 milhões em 2024. Palmeira não declarou entrada de 2019 a 2025, mas declarou ter gasto 7,3 milhões dessa fonte em 2019 e 2020. Ao todo, 49 municípios de Alagoas declararam entrada. É dinheiro que não se repete.
   - Delegar: há parcelas a receber? Como foi gasto (60% vai aos profissionais do magistério, conferir a regra)? Palavras-chave: "precatório Fundef Murici rateio 2024", "precatórios Fundef Alagoas parcela 2026 professores", "precatório Fundef Palmeira dos Índios".
 
 ## 2. Normas a acompanhar (sem pressa)

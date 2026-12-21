@@ -20,7 +20,6 @@ ETAPAS = [("creche", "Creche"), ("pre", "Pré-escola"), ("ef", "Ensino fundament
 PROG = [("merenda", "Merenda (PNAE)", "ALIMENTA"), ("se", "Salário-educação (quota)", "QUOTA"), ("pnate", "Transporte escolar (PNATE)", "PNATE"),
         ("eti", "Escola em Tempo Integral", "ESCOLA EM TEMPO"), ("novas", "Educação infantil, novas turmas e unidades", "EDUCAÇÃO INFANTIL"),
         ("obras", "Obras, ônibus e equipamentos (Proinfância, quadras, PAR)", ("PROINF", "QUADRAS", "PAR -"))]
-MAIUSC = {2704302: "MACEIO", 2705507: "MURICI", 2706307: "PALMEIRA DOS INDIOS"}
 FONTE_LIB = "FNDE, consulta Liberação de Recursos"
 
 
@@ -112,7 +111,8 @@ def parecido(a, b):
 
 
 def pdde(c, anos=(2025, 2026)):
-    mu = MAIUSC[c]
+    # o Portal da Transparência escreve o município em maiúsculas e sem acento
+    mu = unicodedata.normalize("NFKD", q(f"select nome from observatorio.municipios where codigo_ibge={c}")[0]["nome"]).encode("ascii", "ignore").decode().upper().replace("'", "''")
     # linha com município preenchido = rede municipal; sem município = rede estadual
     U = {r["f"]: r["n"] for r in q(f"select favorecido f, max(nome_favorecido) n from staging.fnde_repasse where escopo='AL' and acao='0515' and municipio='{mu}' and ano in {anos} and tipo_favorecido like 'Entid%' and nome_favorecido !~* 'pestalozzi|estadual|funcae|amigos' group by 1")}
     S = {r["k"]: (r["n"], num(r["m"])) for r in q(f"select i.codigo_inep k, i.nome n, coalesce(c.matriculas_total,0) m from observatorio.instituicoes i join observatorio.municipios u on u.id=i.municipio_id join observatorio.censo_da_instituicao c on c.codigo_inep=i.codigo_inep and c.edicao=2025 where u.codigo_ibge={c} and i.rede='MUNICIPAL'")}
@@ -185,7 +185,7 @@ def municipio(c, nome, saida):
          "## Resumo para o prefeito e o secretário\n"]
     tot = {a: sum(V[c, a, k] for k, *_ in PROG) for a in ANOS}
     vaga, L = valor_vaga(D, c, se)
-    o.append(f"- **O FNDE pagou {mm(tot[2026])} à prefeitura em 2026**, contra {mm(tot[2023])} em 2023. A maior parte da alta é o **salário-educação**: de {mm(V[c,2023,'se'])} para {mm(V[c,2026,'se'])}, porque desde 2024 o país divide esse dinheiro só pelo número de matrículas.")
+    o.append(f"- **O FNDE pagou {mm(tot[2026])} à prefeitura em 2026**, contra {mm(tot[2023])} em 2023. {"A maior parte da alta é o" if V[c,2026,'se'] - V[c,2023,'se'] > .5 * (tot[2026] - tot[2023]) > 0 else "O que mais mudou de regra foi o"} **salário-educação**: de {mm(V[c,2023,'se'])} para {mm(V[c,2026,'se'])}, porque desde 2024 o país divide esse dinheiro só pelo número de matrículas.")
     if perda:
         o.append(f"- **Merenda que não entrou:** pela regra, faltaram cerca de **{mm(sum(perda.values()))}** em " + ", ".join(f"{a} ({fmt(100*R[a][2])}% do esperado)" for a in perda) + ". O motivo não está nos dados; a hipótese principal é saldo parado na conta (ver abaixo).")
     else:

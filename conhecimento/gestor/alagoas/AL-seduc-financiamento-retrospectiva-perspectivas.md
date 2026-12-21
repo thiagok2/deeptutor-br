@@ -8,19 +8,25 @@ Contexto: Alagoas, rede estadual (Seduc). Aplica as regras de financiamento aos 
 - **VAAR:** recebe 59,9 milhões em 2026; estimativa de 34,2 a 50,6 milhões em 2027, menor porque mais redes dividem o total.
 - **Permanência é a maior alavanca própria:** foram 1.817 abandonos em 2025, o equivalente a cerca de 15,1 milhões por ano. Cada aluno do ensino médio que fica vale cerca de R$ 8.307 por ano (Fundeb, salário-educação e merenda), se for contado no Censo seguinte.
 - **ICMS educacional não é receita da Seduc:** é da parte dos municípios. O Estado ganha com aluno que chega mais bem preparado.
-- **Obrigação nova:** 8% do Fundeb da rede para criar matrícula em tempo integral a partir de 2027. É gasto obrigatório do dinheiro que já entra, não receita nova.
+- **O Fundeb da rede estadual cresceu:** de 1.097,1 milhões em 2022 para 1.630,6 milhões em 2025 (+49%), com inflação de 15% (IPCA) e menos alunos. É aumento de valor por aluno, não de matrícula.
+- **Obrigação nova:** 8% do Fundeb da rede para criar matrícula em tempo integral a partir de 2027, cerca de **130,4 milhões por ano** pela receita de 2025. É gasto obrigatório do dinheiro que já entra, não receita nova.
 
 ## Quanto entrou na rede estadual, ano a ano
 
-Contexto: Alagoas, rede estadual (Seduc). Milhões de reais, valores da época. O Fundeb total recebido pelo Estado não está nesta base.
+Contexto: Alagoas, rede estadual (Seduc). Milhões de reais, valores da época. Fundeb: balanço anual do Estado (Siconfi). O VAAR já está dentro da complementação; não somar as duas linhas.
 
 | Receita | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|
+| Fundeb recebido, sem a complementação da União | 892,9 | 1.003,8 | 1.116,5 | 1.257,9 | — |
+| Complementação da União ao Fundeb (inclui o VAAR) | 204,2 | 199,8 | 217,4 | 372,7 | 392,2 (previsto) |
+| **Fundeb total** | 1.097,1 | 1.203,6 | 1.333,9 | 1.630,6 | — |
 | VAAR | não existia | 20,6 | 36,5 | 82,0 | 59,9 (previsto) |
 | VAAF | — | — | — | — | 332,4 (previsto) |
 | Salário-educação | 16,7 | 20,1 | 80,6 | 99,9 | 105,4 |
 | Merenda (PNAE) | 3,1 | 25,2 | 25,2 | 26,4 | 25,5 |
 
+- **Antes de 2022:** Fundeb total de 707,7 milhões em 2020 e 976,0 milhões em 2021.
+- **O Estado põe no Fundeb mais do que recebe:** parte do dinheiro vai para os municípios, que têm mais alunos. O que está na tabela é o que volta para a rede estadual.
 - **Salário-educação:** o salto de 2024 vem da decisão do Supremo que mandou dividir só por matrícula. Não é resultado de gestão.
 - **VAAR de 2025:** recebe as duas parcelas.
 - **VAAR de 2026:** recebe só a de aprendizagem; não melhorou o indicador de atendimento.
@@ -63,7 +69,7 @@ Contexto: Alagoas, rede estadual (Seduc). Mudança por ano em relação a hoje, 
 | Matrículas | igual | +8,3 milhões para cada 1.000 alunos do ensino médio que ficam ou voltam | -65,3 milhões, se perder 5% dos alunos (8.041), sem contar a merenda |
 
 - **O integral do ensino médio rende pouco por aluno no Fundeb** (R$ 1.828 por ano, com a merenda). O motivo para ampliar é a permanência e a aprendizagem, não a receita.
-- **É receita, não sobra:** a jornada maior tem custo, que esta base não tem.
+- **É receita, não sobra:** a jornada maior tem custo, que esta base não tem por jornada.
 
 ### O que mais move o VAAR da rede estadual
 

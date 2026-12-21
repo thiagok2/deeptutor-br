@@ -84,7 +84,7 @@ Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal. Mudança por a
 | Matrículas em geral | igual | trazer de volta quem abandonou | -6,6 milhões, se perder 5% dos alunos (510) |
 
 - **Creche e tempo integral pelo valor do VAAT**, que já inclui salário-educação e merenda. O dinheiro não aparece todo no primeiro ano, porque o VAAT usa receitas de anos anteriores.
-- **É receita, não sobra:** vaga e jornada maior custam equipe, comida e espaço, e esta base não tem o custo.
+- **É receita, não sobra:** vaga e jornada maior custam equipe, comida e espaço. O que se sabe do custo está no arquivo de gastos com educação.
 - **O maior valor da tabela não é sempre o melhor primeiro passo.** Presença na prova, situação final dos alunos e condicionalidades custam pouco e protegem toda a parcela do VAAR.
 
 ### Quanto rende cada vaga em Palmeira dos Índios

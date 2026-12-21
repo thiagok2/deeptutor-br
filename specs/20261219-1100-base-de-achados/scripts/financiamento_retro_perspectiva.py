@@ -8,7 +8,7 @@ import statistics as st, sys
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 import financiamento_potencial as fp, fnde_repasses as fn, receita_por_desempenho as rd
 from financiamento_potencial import fmt, milhao, q
-from vaar_oficial import alavancas, motivo, sim, simular
+from vaar_oficial import alavancas, causa, motivo, sim, simular
 
 VMIN = rd.VAAT_MIN
 VALM = {**rd.VAL, "médio integral": 9166.27, "médio parcial": 7538.05}
@@ -29,6 +29,8 @@ def m(v, sinal=False):
 
 def fx(a, b):
     """Faixa: de 2,0 a 2,6 milhões."""
+    if abs(b) < 0.95e6:
+        return f"de {fmt(a / 1e3)} a {m(b)}"
     return f"de {fmt(a / 1e6, 1)} a {m(b)}"
 
 
@@ -92,6 +94,15 @@ VEM = ["## Quando cada melhora vira dinheiro", "", "Contexto: regras atuais; de 
 VEM_M = [["Alfabetização no 2º ano", "Saveal de 2027", "ICMS de 2029"], ["Ideb de 2025, já conhecido", "apuração de 2027", "ICMS de 2028"], ["Ideb de 2027", "apuração de 2029", "ICMS de 2030"]]
 
 
+def licao(c, D, vaat, parte, va, hab):
+    """Leitura automática para rede sem texto próprio: só o que os números mostram."""
+    f = ["a rede recebe VAAT, então cada matrícula vale mais e perder aluno pesa mais" if vaat else "a rede não recebe VAAT, então o Fundeb segue o valor comum por matrícula de Alagoas"]
+    d = parte[2027] / parte[2026] - 1
+    f.append("no ICMS, a parte do município " + (f"{'sobe' if d > 0 else 'cai'} {fmt(100 * abs(d), 0, p=True)} em 2027, porque o índice mudou em relação ao dos outros" if abs(d) >= .01 else "fica estável em 2027"))
+    f.append("no VAAR, " + ("recebeu em 2026: o ganho maior é não perder a parcela" if va[2026] and hab else "recebeu em 2026 e não está habilitada para 2027: voltar a cumprir todas as condições é o primeiro passo" if va[2026] else "ficou sem receber em 2026: cumprir todas as condições é o primeiro passo"))
+    return "; ".join(f) + "."
+
+
 def municipio(c, nome, saida):
     F, N, D = fp.carregar(), fn.carregar(), rd.carregar()
     assert D["nome"][c] == nome, f"{c} é {D['nome'][c]}, não {nome}"
@@ -104,7 +115,7 @@ def municipio(c, nome, saida):
     B = D["bolo"]; ic = {2025: .15 * B * parte[2025], 2026: .18 * B * parte[2026], 2027: .18 * B * parte[2027]}
     regra, mov = (.18 - .15) * B * parte[2025], .18 * B * (parte[2026] - parte[2025])
     # ---- VAAR
-    V = D["ofic"]["V"]; e27 = D["e27"][c]; lev, s0, _ = alavancas(D["ofic"], c)
+    V = D["ofic"]["V"]; e27 = D["e27"].get(c); lev, s0, _ = alavancas(D["ofic"], c)
     va = {a: D["vaar"].get(c, {}).get(a) for a in (2023, 2024, 2025)}; va[2026] = fb.get("vaar") or None
     ces, P, T, alu, jor = cesta(M, vaat, ctx)
     p25 = P[2025]
@@ -118,7 +129,7 @@ def municipio(c, nome, saida):
     meno = .05 * (valor(p25, vaat) + (0 if vaat else T[2025] * se + sum(fn.esperado(N, c, 2026).values())))
     share = integral(p25) / T[2025]; falta = max(0, .35 * T[2025] - integral(p25))
     pi, pf = p25["anos iniciais parcial"], p25["anos finais parcial"]
-    med = (pi * U["Aluno dos anos iniciais que passa a integral"][i] + pf * U["Aluno dos anos finais que passa a integral"][i]) / (pi + pf)
+    med = (pi * U["Aluno dos anos iniciais que passa a integral"][i] + pf * U["Aluno dos anos finais que passa a integral"][i]) / (pi + pf) if pi + pf else 0
     n_int = round(falta) if falta else round(.1 * (pi + pf)); gi = n_int * med
     int_rot = f"de {fmt(100 * share, 0, p=True)} para 35% dos alunos ({fmt(n_int)} a mais)" if falta else f"já tem {fmt(100 * share, 0, p=True)}; mais {fmt(n_int)} alunos (10% dos parciais do fundamental)"
     ult = max(a for a in range(2022, 2026) if nom("fundeb", a)); rec = nom("fundeb", ult) + (nom("compl", ult) or 0)
@@ -128,7 +139,7 @@ def municipio(c, nome, saida):
          f"Contexto: {ctx}. Aplica as regras de financiamento aos números da rede: o que ganhou, o que perdeu, por quê, e quanto cada melhora pode render. As regras estão na base de financiamento (guia geral, Fundeb, VAAR, ICMS educacional e repasses do FNDE). Perspectivas são **estimativas, não promessa nem previsão**.", "",
          "## Resumo: de onde veio e de onde pode vir mais dinheiro", "",
          f"- **Maior efeito recente das matrículas:** de 2023 a 2025, a mudança no número de alunos vale {m(alu, True)} por ano, e a mudança no tempo integral, {m(jor, True)}. É o efeito calculado a preços de 2026; o Fundeb recebido subiu no período porque o valor por aluno também subiu.",
-         (f"- **VAAR:** recebe {m(va[2026])} em 2026; a estimativa para 2027 é {fx(e27[0], e27[1])}, **menor mesmo sem piorar**, porque mais redes dividem o total." if recebia else f"- **VAAR:** não recebe em 2026. Está habilitado para 2027, com estimativa {fx(e27[0], e27[1])} de **receita nova**."),
+         (f"- **VAAR:** recebe {m(va[2026])} em 2026; a estimativa para 2027 é {fx(e27[0], e27[1])}, " + ("**menor mesmo sem piorar**, porque mais redes dividem o total." if e27[1] < va[2026] else "com o total dividido por mais redes.") if recebia and e27 else f"- **VAAR:** não recebe em 2026. Está habilitado para 2027, com estimativa {fx(e27[0], e27[1])} de **receita nova**." if e27 else f"- **VAAR:** {'recebe ' + m(va[2026]) if recebia else 'não recebe'} em 2026 e **não está habilitado para 2027**: {causa(V[(c, 2027)])}."),
          f"- **ICMS educacional:** cerca de {m(ic[2027])} por ano pelo índice de 2027. {'Subir' if hoje < q3 else 'Mais 0,05 no índice'}{' ao quarto de cima do Estado' if hoje < q3 else ''} renderia {m(ic_up, True)} por ano.",
          f"- **Maior perspectiva ligada a vaga:** {fmt(vagas)} vagas novas de creche integral (5% das crianças de 0 a 3 anos) renderiam cerca de {m(cr, True)} por ano; o tempo integral, {m(gi, True)}: {int_rot}.",
          f"- **Obrigação nova:** 8% do Fundeb para criar matrícula em tempo integral a partir de 2027, cerca de **{m(.08 * rec)} por ano** pela receita de {ult}. É gasto obrigatório do dinheiro que já entra, **não receita nova**.",
@@ -144,7 +155,8 @@ def municipio(c, nome, saida):
                ["Salário-educação"] + [mm(N["V"][c, a, "se"]) for a in anos],
                ["Merenda (PNAE)"] + [mm(N["V"][c, a, "merenda"]) for a in anos]]), ""]
     r0, r1 = nom("fundeb", 2022), nom("fundeb", ult); c0, c1 = nom("compl", 2022), nom("compl", ult); inf = F["defl"][2022] / F["defl"][ult] - 1
-    O += [f"- **Fundeb, de 2022 a {ult}:** {fmt(100 * (r1 / r0 - 1), 0, p=True, sinal=True)} sem a complementação e {fmt(100 * (c1 / c0 - 1), 0, p=True, sinal=True)} na complementação, com inflação de {fmt(100 * inf, 0, p=True)} no período (IPCA).",
+    var = lambda a, b: fmt(100 * (b / a - 1), 0, p=True, sinal=True) if a and b else "sem dado para comparar"
+    O += [f"- **Fundeb, de 2022 a {ult}:** {var(r0, r1)} sem a complementação e {var(c0, c1)} na complementação, com inflação de {fmt(100 * inf, 0, p=True)} no período (IPCA).",
           "- Os repasses de 2026 do FNDE vão até a data da consulta, em dezembro.", ""]
     O += ces
     # ---- retrospectiva por regra
@@ -158,7 +170,7 @@ def municipio(c, nome, saida):
     for a in (2025, 2026, 2027):
         x = V.get((c, a)); v = va.get(a)
         if x:
-            L.append([f"VAAR de {a}", motivo(x), "resultado da rede pelas regras do Inep", (m(v) if v else "R$ 0") if a < 2027 else f"{fx(e27[0], e27[1])} (estimativa)"])
+            L.append([f"VAAR de {a}", motivo(x), "resultado da rede pelas regras do Inep", (m(v) if v else "R$ 0") if a < 2027 else f"{fx(e27[0], e27[1])} (estimativa)" if e27 else "R$ 0"])
     difs = [(a, *fn.razao(N, c, a)[:2]) for a in (2022, 2023, 2024, 2025, 2026)]
     ruins = [(a, e, r) for a, e, r in difs if e and r / e < .9]
     if ruins:
@@ -171,35 +183,35 @@ def municipio(c, nome, saida):
         perdeu = "- **VAAR de 2026:** mesmo cumprindo a condicionalidade III, não receberia, porque não melhorou nenhum dos dois indicadores."
     O += [tab(["Receita", "O que aconteceu", "Regra ou motivo", "Efeito em reais"], L), "",
           f"- ICMS: conta com o total de {2025} dos 102 municípios (2.063 milhões), valor bruto, para separar o efeito do índice.", *([perdeu] if perdeu else []),
-          "- **O que se aprende:** " + {2704302: "a rede ganhou muito com regra nova (salário-educação) e com mais tempo integral. No ICMS, o índice é baixo e caiu um pouco em 2027. No VAAR, 2025 e 2026 mostram que falhar em uma só condição zera a receita.",
+          "- **O que se aprende:** " + ({2704302: "a rede ganhou muito com regra nova (salário-educação) e com mais tempo integral. No ICMS, o índice é baixo e caiu um pouco em 2027. No VAAR, 2025 e 2026 mostram que falhar em uma só condição zera a receita.",
                                         2705507: "os resultados altos de 2025, **ainda em confirmação**, já entram no VAAR de 2027 e devem entrar no ICMS de 2028. Se forem revistos, a receita pode cair. O outro risco é perder matrículas, que pesa mais por causa do VAAT.",
-                                        2706307: "a rede depende muito do VAAT e ficou sem VAAR até 2026. A habilitação para 2027 abre uma receita que nunca entrou. No ICMS, o índice está parado enquanto os outros sobem."}[c], ""]
+                                        2706307: "a rede depende muito do VAAT e ficou sem VAAR até 2026. A habilitação para 2027 abre uma receita que nunca entrou. No ICMS, o índice está parado enquanto os outros sobem."}.get(c) or licao(c, D, vaat, parte, va, bool(e27))), ""]
     # ---- 2027
     O += [f"## O que já está decidido para 2027 em {nome}", "", f"Contexto: {ctx}, em 21/12/2026. A portaria do Fundeb de 2027 ainda não saiu (prazo: 31/12/2026).", "",
-          f"- **VAAR:** habilitado, na lista final de 18/12/2026. Estimativa {fx(e27[0], e27[1])}." + (f" Em 2026 são {m(va[2026])}." if recebia else " Em 2026 não recebe."),
+          (f"- **VAAR:** habilitado, na lista final de 18/12/2026. Estimativa {fx(e27[0], e27[1])}." if e27 else "- **VAAR:** não habilitado na lista final de 18/12/2026: não entra VAAR em 2027.") + (f" Em 2026 são {m(va[2026])}." if recebia else " Em 2026 não recebe."),
           f"- **ICMS educacional:** índice preliminar de {fmt(hoje, 4)}; {m(ic[2027] - ic[2026], True)} por ano em relação a 2026, com o mesmo total de ICMS.",
           f"- **Tempo integral:** mínimo de 8% do Fundeb, cerca de {m(.08 * rec)} (em 2026, 4%: {m(.04 * rec)}). " + (f"A rede tem {fmt(100 * share, 0, p=True)} dos alunos em integral, acima dos 35% da meta nacional do quinto ano do PNE: perguntar ao MEC como cumprir a regra." if share > .35 else f"A rede tem {fmt(100 * share, 0, p=True)} dos alunos em integral; a meta nacional é 35% no quinto ano do PNE e 50% no fim."),
           "- **Fundeb por matrícula:** depende do Censo de 2026, que ainda não está nesta base.",
-          (f"- **VAAT:** recebe {m(fb['vaat'])} em 2026. O valor de 2027 depende da portaria; continua exigindo dados fiscais no prazo." if vaat else "- **VAAT:** não recebe, porque a receita por aluno está acima do mínimo nacional."), ""]
+          (f"- **VAAT:** recebe {m(fb['vaat'])} em 2026. O valor de 2027 depende da portaria; continua exigindo dados fiscais no prazo." if vaat else "- **VAAT:** não recebe, porque a receita por aluno está acima do mínimo nacional." if (fb.get("vaat_antes") or 0) > VMIN else "- **VAAT:** não recebe em 2026. A causa não está nesta base: conferir a habilitação com o FNDE."), ""]
     # ---- cenários
     aprend = s0[1]
     O += [f"## Perspectivas de {nome}: manter, melhorar ou piorar", "", f"Contexto: {ctx}. Mudança por ano em relação a hoje, uma receita por vez, com os outros municípios parados. **Não somar como total garantido**: prazos e riscos são diferentes.", "",
           tab(["Receita", "Se mantiver", "Se melhorar", "Se piorar"],
-              [["VAAR", f"{fx(e27[0], e27[1])} em 2027", (f"{m(lv5, True)}, com mais 5 pontos de alunos no adequado em todos os grupos" if lv5 else "quase sem espaço: o adequado já passa de 90%; o ganho é continuar recebendo"), f"perder a parcela de aprendizagem: {m(-aprend)}; falhar em uma condicionalidade: perde tudo"],
+              [["VAAR", "não habilitado em 2027: zero", "cumprir as cinco condicionalidades", "já está sem a receita"] if not e27 else ["VAAR", f"{fx(e27[0], e27[1])} em 2027", (f"{m(lv5, True)}, com mais 5 pontos de alunos no adequado em todos os grupos" if lv5 else "quase sem espaço: o adequado já passa de 90%; o ganho é continuar recebendo"), f"perder a parcela de aprendizagem: {m(-aprend)}; falhar em uma condicionalidade: perde tudo"],
                ["ICMS educacional", f"{m(ic[2027])}", f"{m(ic_up, True)}, com {rot}", f"{m(ic_dn, True)}, se cair 0,05 no índice"],
                ["Creche", "igual", f"{m(cr, True)}, com {fmt(vagas)} vagas em tempo integral (5% das crianças de 0 a 3 anos)", "ver matrículas"],
                ["Tempo integral no fundamental", "igual", f"{m(gi, True)}: {int_rot}", "ver matrículas"],
                ["Matrículas em geral", "igual", "trazer de volta quem abandonou", f"{m(-meno, True)}, se perder 5% dos alunos ({fmt(.05 * T[2025])})"]]), "",
           ("- **Creche e tempo integral pelo valor do VAAT**, que já inclui salário-educação e merenda. O dinheiro não aparece todo no primeiro ano, porque o VAAT usa receitas de anos anteriores." if vaat else "- **Creche e tempo integral** com Fundeb, salário-educação (só na vaga nova) e merenda."),
-          "- **É receita, não sobra:** vaga e jornada maior custam equipe, comida e espaço, e esta base não tem o custo.",
+          "- **É receita, não sobra:** vaga e jornada maior custam equipe, comida e espaço. O que se sabe do custo está no arquivo de gastos com educação.",
           f"- **O maior valor da tabela não é sempre o melhor primeiro passo.** Presença na prova, situação final dos alunos e condicionalidades custam pouco e protegem toda a parcela do VAAR.", "",
           f"### Quanto rende cada vaga em {nome}", "", f"Contexto: {ctx}, por aluno e ano, valores de 2026" + (". Rede que recebe VAAT: valor total, sem somar outras receitas." if vaat else ". Soma Fundeb, salário-educação e merenda."), "",
           tab(["Mudança", "Valor por aluno e ano", "Para 100 alunos"], [[k, fmt(v[i], rs=True), m(100 * v[i])] for k, v in U.items()]), ""]
     if vaat:
         O += ["- **Conta conservadora**, só com Fundeb sem VAAT, salário-educação e merenda: vaga de creche integral, " + fmt(U["Vaga nova de creche integral"][0], rs=True) + "; de creche parcial, " + fmt(U["Vaga nova de creche parcial"][0], rs=True) + ". Em orçamento, usar este valor até o FNDE confirmar o efeito no VAAT.", ""]
     O += (f"### O que mais move o VAAR de {nome}", "", f"Contexto: {ctx}. Valor de cada mudança na estimativa de 2027, por ano, com as outras redes paradas. Mostra o peso de cada alavanca para os próximos ciclos.", "",
-          *([tab(["Mudança", "Efeito por ano"], [[r, m(v, True)] for r, v in lev])] if lev else ["Quase não há espaço para subir: participação, aprovação, adequado e permanência já estão perto do máximo. O que está em jogo é **não cair**."]), "",
-          f"- **O VAAR paga sobretudo por cumprir as condições e melhorar um pouco.** Ir além muda pouco o valor; ficar de fora custa a parcela inteira ({m(sum(s0))} na estimativa central).", "")
+          *([tab(["Mudança", "Efeito por ano"], [[r, m(v, True) if abs(v) >= 500 else "menos de 1 mil"] for r, v in lev])] if lev else ["Quase não há espaço para subir: participação, aprovação, adequado e permanência já estão perto do máximo. O que está em jogo é **não cair**."]), "",
+          f"- **O VAAR paga sobretudo por cumprir as condições e melhorar um pouco.** Ir além muda pouco o valor; ficar de fora custa a parcela inteira ({m(sum(s0))} na estimativa central).", "") if e27 else ("### VAAR: o primeiro passo", "", f"{nome} não está habilitado para 2027 ({causa(V[(c, 2027)])}). Antes de melhorar indicador, é preciso cumprir todas as condicionalidades.", "")
     v2 = list(VEM); v2[4] = tab(["O que melhorar", "Quando é medido", "Quando aparece no dinheiro"], [["Matrícula e tempo integral", "Censo de maio de 2027", "Fundeb de 2028"], ["Abandono e situação final", "ano letivo de 2027", "VAAR de 2029"], ["Alunos no nível adequado", "Saeb de 2027", "VAAR de 2029 e 2030"]] + VEM_M)
     O += v2 + LIM + [""]
     gravar(saida, O)
@@ -221,6 +233,8 @@ def gravar(saida, O):
 
 def estado(saida):
     N, D = fn.carregar(), rd.carregar(); W = D["ofic"]; V = W["V"]
+    FB = {(int(r["a"]), r["i"]): float(r["v"]) for r in q("select ano a, indicador i, valor v from staging.v_financas_educacao where codigo_ibge=27 and indicador in ('fundeb_cota','fundeb_complementacao')")}
+    fbt = {a: FB[a, "fundeb_cota"] + FB[a, "fundeb_complementacao"] for a in range(2020, 2026)}; defl = {int(r["ano"]): float(r["deflator"]) for r in q("select ano, deflator from staging.ibge_ipca")}; inf = defl[2022] / defl[2025] - 1
     ctx = "Alagoas, rede estadual (Seduc)"
     E = {(r["i"][11:-9], int(r["a"])): float(r["v"]) for r in q("select indicador i, ano_referencia a, valor v from observatorio.contexto_uf where local='AL' and ano_referencia>=2022 and indicador like 'matriculas%estadual'")}
     M = lambda k, a: E.get((k, a), 0)
@@ -241,10 +255,13 @@ def estado(saida):
          f"- **VAAR:** recebe {m(va[2026])} em 2026; estimativa {fx(e27[0], e27[1])} em 2027, menor porque mais redes dividem o total.",
          f"- **Permanência é a maior alavanca própria:** foram {fmt(ab)} abandonos em 2025, o equivalente a cerca de {m(ab * rm)} por ano. Cada aluno do ensino médio que fica vale cerca de {fmt(rm, rs=True)} por ano (Fundeb, salário-educação e merenda), se for contado no Censo seguinte.",
          f"- **ICMS educacional não é receita da Seduc:** é da parte dos municípios. O Estado ganha com aluno que chega mais bem preparado.",
-         "- **Obrigação nova:** 8% do Fundeb da rede para criar matrícula em tempo integral a partir de 2027. É gasto obrigatório do dinheiro que já entra, não receita nova.", "",
-         "## Quanto entrou na rede estadual, ano a ano", "", f"Contexto: {ctx}. Milhões de reais, valores da época. O Fundeb total recebido pelo Estado não está nesta base.", "",
-         tab(["Receita"] + [str(a) for a in anos], [["VAAR", "não existia"] + [mm(va[a]) for a in (2023, 2024, 2025)] + [mm(va[2026]) + " (previsto)"], ["VAAF", "—", "—", "—", "—", mm(vaaf) + " (previsto)"],
+         f"- **O Fundeb da rede estadual cresceu:** de {m(fbt[2022])} em 2022 para {m(fbt[2025])} em 2025 ({fmt(100 * (fbt[2025] / fbt[2022] - 1), 0, p=True, sinal=True)}), com inflação de {fmt(100 * inf, 0, p=True)} (IPCA) e menos alunos. É aumento de valor por aluno, não de matrícula.",
+         f"- **Obrigação nova:** 8% do Fundeb da rede para criar matrícula em tempo integral a partir de 2027, cerca de **{m(.08 * fbt[2025])} por ano** pela receita de 2025. É gasto obrigatório do dinheiro que já entra, não receita nova.", "",
+         "## Quanto entrou na rede estadual, ano a ano", "", f"Contexto: {ctx}. Milhões de reais, valores da época. Fundeb: balanço anual do Estado (Siconfi). O VAAR já está dentro da complementação; não somar as duas linhas.", "",
+         tab(["Receita"] + [str(a) for a in anos], [["Fundeb recebido, sem a complementação da União"] + [mm(FB.get((a, "fundeb_cota"))) for a in anos], ["Complementação da União ao Fundeb (inclui o VAAR)"] + [mm(FB.get((a, "fundeb_complementacao"))) if a < 2026 else mm(vaaf + va[2026]) + " (previsto)" for a in anos], ["**Fundeb total**"] + [mm(fbt.get(a)) for a in anos], ["VAAR", "não existia"] + [mm(va[a]) for a in (2023, 2024, 2025)] + [mm(va[2026]) + " (previsto)"], ["VAAF", "—", "—", "—", "—", mm(vaaf) + " (previsto)"],
               ["Salário-educação"] + [mm(L.get((a, "se"))) for a in anos], ["Merenda (PNAE)"] + [mm(L.get((a, "me"))) for a in anos]]), "",
+         f"- **Antes de 2022:** Fundeb total de {m(fbt[2020])} em 2020 e {m(fbt[2021])} em 2021.",
+         "- **O Estado põe no Fundeb mais do que recebe:** parte do dinheiro vai para os municípios, que têm mais alunos. O que está na tabela é o que volta para a rede estadual.",
          "- **Salário-educação:** o salto de 2024 vem da decisão do Supremo que mandou dividir só por matrícula. Não é resultado de gestão."] + [
          f"- **VAAR de {a}:** {motivo(V[(27, a)])}." for a in (2025, 2026, 2027) if (27, a) in V] + [""] + ces + [
          "## O que já está decidido para 2027 na rede estadual", "", f"Contexto: {ctx}, em 21/12/2026. A portaria do Fundeb de 2027 ainda não saiu (prazo: 31/12/2026).", "",
@@ -258,7 +275,7 @@ def estado(saida):
               ["Anos finais em integral", "igual", f"{m(f10 * df, True)}, com {fmt(f10)} alunos a mais em integral (10% dos parciais)", "—"],
               ["Matrículas", "igual", f"{m(1000 * rm, True)} para cada 1.000 alunos do ensino médio que ficam ou voltam", f"{m(-.05 * (valor(p, False) + T[2025] * se), True)}, se perder 5% dos alunos ({fmt(.05 * T[2025])}), sem contar a merenda"]]), "",
          "- **O integral do ensino médio rende pouco por aluno no Fundeb** (" + fmt(d, rs=True) + " por ano, com a merenda). O motivo para ampliar é a permanência e a aprendizagem, não a receita.",
-         "- **É receita, não sobra:** a jornada maior tem custo, que esta base não tem.", "",
+         "- **É receita, não sobra:** a jornada maior tem custo, que esta base não tem por jornada.", "",
          "### O que mais move o VAAR da rede estadual", "", f"Contexto: {ctx}. Valor de cada mudança na estimativa de 2027, por ano, com as outras redes paradas.", "", tab(["Mudança", "Efeito por ano"], [[r, m(v, True)] for r, v in lev]), "", f"- **O VAAR paga sobretudo por cumprir as condições e melhorar um pouco.** Ir além muda pouco o valor; ficar de fora custa a parcela inteira ({m(sum(s0))} na estimativa central).", ""] + VEM + LIM + [""]
     gravar(saida, O)
 

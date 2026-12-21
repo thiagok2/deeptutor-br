@@ -96,6 +96,11 @@ def tolerancia(alunos):
     return next(t for lim, t in FLUT if alunos > lim)
 
 
+def causa(x):
+    """O motivo sem repetir 'não recebe', para uso no meio da frase."""
+    return motivo(x).removeprefix("não recebe: ")
+
+
 def motivo(x):
     if sim(x["recebe_atend"]) or sim(x["recebe_aprend"]):
         ps = [n for n, k in (("atendimento", "recebe_atend"), ("aprendizagem", "recebe_aprend")) if sim(x[k])]
@@ -106,9 +111,16 @@ def motivo(x):
     return "não recebe: não melhorou nenhum dos dois indicadores"
 
 
+def foi(a, b, sobe="subiu", cai="caiu", igual="ficou igual"):
+    """Verbo pelo dado, para o texto não supor a direção."""
+    return "não tem comparação" if a is None or b is None else sobe if b - a > .0005 else cai if a - b > .0005 else igual
+
+
 def alavancas(D, c):
     """Valor de cada mudança no indicador oficial de 2025 (centro da estimativa de 2027, demais entes parados)."""
     x = D["V"][(c, 2027)]; t = (D["total26"] + TOTAL27) / 2
+    if c not in simular(D, 2027, t):  # não habilitado: não há parcela a variar
+        return [], (0.0, 0.0), t
     b = sum(simular(D, 2027, t)[c])
     def ap(**k):
         y = {**x, **k}; f, i = y["adeq_fim"] * y["tap_fim"] * 10, x["ind_ini"]
@@ -175,7 +187,11 @@ def municipio(ibge, nome, saida):
          f"- **Participação no Saeb de 2025: {pc(x['part_fim'])}** dos alunos do 5º e do 9º ano ({pc(x['part_ini'])} em 2023). O mínimo é 80% em cada série; abaixo disso em uma só série, o município perde o VAAR inteiro.",
          f"- **VAAR de 2027: {motivo(x)}.** Estimativa de **{M(e[0])} a {M(e[1])} milhões**" + (f", contra {M(pago)} milhões previstos em 2026." if pago else ", receita nova: não recebe em 2026.") if e else f"- **VAAR de 2027:** {motivo(x)}."]
     if not sim(X[2026]["hab5"]):
-        R.append(f"- **Por que não recebeu em 2025 e 2026:** {'não cumpriu a condicionalidade III nos dois anos' if not sim(X[2025]['cond3']) and not sim(X[2026]['cond3']) else motivo(X[2026])}. Os dois exercícios compararam o Saeb de 2019 com o de 2023, quando o percentual de adequado dos alunos vulneráveis caiu além da tolerância. No Saeb de 2025 esse percentual subiu.")
+        dois = not sim(X[2025]["cond3"]) and not sim(X[2026]["cond3"]); vul = [foi(x[k + "_ini"], x[k + "_fim"]) for k in ("nse", "ppi")]
+        if dois or not (sim(X[2025]["recebe_atend"]) or sim(X[2025]["recebe_aprend"])):
+            R.append(f"- **Por que não recebeu em 2025 e 2026:** {'não cumpriu a condicionalidade III nos dois anos' if dois else 'em 2025, ' + causa(X[2025]) + '; em 2026, ' + causa(X[2026])}." + (" Os dois exercícios compararam o Saeb de 2019 com o de 2023, quando o percentual de adequado dos alunos vulneráveis caiu além da tolerância." if not sim(X[2026]["cond3"]) else "") + (" No Saeb de 2025 esse percentual subiu." if vul == ["subiu"] * 2 else ""))
+        else:
+            R.append(f"- **Por que não recebe em 2026:** {causa(X[2026])}. Em 2025, {motivo(X[2025])}.")
     R += [f"- **O que está em jogo no Saeb de 2027:** a mesma prova decide a condicionalidade II (participação), a III (desigualdade) e a parcela de aprendizagem. O município terá de se comparar com o próprio resultado de 2025.", "",
           "## Participação no Saeb", "", f"Contexto: {ctx}, 5º e 9º ano juntos, alunos presentes ÷ previstos. Indicador oficial usado no VAAR (IPSaeb), Inep.", "",
           "| Rede | 2019 | 2023 | 2025 |", "|---|---|---|---|",
@@ -199,14 +215,16 @@ def municipio(ibge, nome, saida):
     R.append("")
     if not sim(X[2026]["hab5"]):
         y = X[2026]
-        R.append(f"- **Exercícios de 2025 e 2026:** entre 2019 e 2023, o adequado caiu entre alunos de menor nível socioeconômico, de {pc(y['nse_ini'])} para {pc(y['nse_fim'])}, e entre pretos, pardos e indígenas, de {pc(y['ppi_ini'])} para {pc(y['ppi_fim'])}. Motivo registrado pelo Inep em 2026: \"{y['cond3_motivo'].rstrip('.')}\".")
-        if sim(y["melhorou_atend"]):
+        R.append(f"- **Exercícios de 2025 e 2026:** entre 2019 e 2023, o adequado {foi(y['nse_ini'], y['nse_fim'])} entre alunos de menor nível socioeconômico, de {pc(y['nse_ini'])} para {pc(y['nse_fim'])}, e {(lambda a, b: '' if a == b else b + ' ')(foi(y['nse_ini'], y['nse_fim']), foi(y['ppi_ini'], y['ppi_fim']))}entre pretos, pardos e indígenas, de {pc(y['ppi_ini'])} para {pc(y['ppi_fim'])}. Motivo registrado pelo Inep em 2026: \"{(y['cond3_motivo'] or 'não informado').rstrip('.')}\".")
+        if sim(y["cond3"]):
+            R.append(f"- **O que falhou em 2026 não foi a condicionalidade III:** {causa(y)}. O Simec mostra à Secretaria qual foi.")
+        elif sim(y["melhorou_atend"]):
             v = simular(D, 2026, D["total26"], {c: {"recebe_atend": "Sim"}})[c][0]
-            R.append(f"- **O que isso custou em 2026:** o indicador de atendimento tinha melhorado. Se a condicionalidade III tivesse sido cumprida (e as demais também), a parcela de atendimento valeria cerca de **{M(0.9 * v)} a {M(1.1 * v)} milhões** (estimativa pela fórmula oficial). A de aprendizagem não viria: o indicador caiu.")
+            R.append(f"- **O que isso custou em 2026:** o indicador de atendimento tinha melhorado. Se a condicionalidade III tivesse sido cumprida (e as demais também), a parcela de atendimento valeria cerca de **{M(0.9 * v)} a {M(1.1 * v)} milhões** (estimativa pela fórmula oficial). " + ("A de aprendizagem não viria: o indicador caiu." if not sim(y["melhorou_aprend"]) else "A de aprendizagem também poderia vir, porque o indicador melhorou."))
         else:
             R.append("- **Mesmo cumprindo a condicionalidade III, 2026 não traria VAAR:** nenhum dos dois indicadores melhorou além da tolerância. A estimativa de valor não recebido em `…-financiamento-potencial-receita.md` mostra quanto receberam municípios parecidos, não um direito perdido.")
-        R.append("- **Lição:** o resultado de uma prova vale para dois exercícios. O Saeb de 2023 custou 2025 e 2026; o de 2025 abriu 2027 e deve valer também para 2028 (inferência pelo que ocorreu com 2023, se a regra não mudar).")
-    R += [f"- **Exercício de 2027:** o adequado subiu entre alunos de menor nível socioeconômico, de {pc(x['nse_ini'])} para {pc(x['nse_fim'])}, e entre pretos, pardos e indígenas, de {pc(x['ppi_ini'])} para {pc(x['ppi_fim'])}.", "",
+        R.append("- **Lição:** o resultado de uma prova vale para dois exercícios. O Saeb de 2023 " + ("custou 2025 e 2026" if not sim(X[2025]["hab5"]) else "pesou em 2025 e 2026") + "; o de 2025 " + ("abriu 2027" if e else "não abriu 2027") + " e deve valer também para 2028 (inferência pelo que ocorreu com 2023, se a regra não mudar).")
+    R += [f"- **Exercício de 2027:** o adequado {foi(x['nse_ini'], x['nse_fim'])} entre alunos de menor nível socioeconômico, de {pc(x['nse_ini'])} para {pc(x['nse_fim'])}, e {(lambda a, b: '' if a == b else b + ' ')(foi(x['nse_ini'], x['nse_fim']), foi(x['ppi_ini'], x['ppi_fim']))}entre pretos, pardos e indígenas, de {pc(x['ppi_ini'])} para {pc(x['ppi_fim'])}.", "",
           "## Componentes oficiais do cálculo de 2027", "", f"Contexto: {ctx}. Aprendizagem compara 2023 e 2025; atendimento, 2024 e 2025. Fonte: Inep.", "",
           "| Componente | Antes | Depois | Mediana de Alagoas, depois |", "|---|---|---|---|"]
     for n, a, b, k in (("Alunos no nível adequado, 5º e 9º ano", "adeq_ini", "adeq_fim", 1), ("Aprovação, com desconto por aluno sem situação informada", "tap_ini", "tap_fim", 1), ("Participação no Saeb", "part_ini", "part_fim", 1),
@@ -236,17 +254,22 @@ def municipio(ibge, nome, saida):
     if pmin > 0.8:
         R.append(f"- **A participação sozinha pode derrubar a parcela:** com todo o resto igual ao de 2025, uma participação abaixo de cerca de {pc(pmin, 0)} já levaria a queda para fora da tolerância. O risco começa **antes** dos 80%.")
     if x["adeq_fim"] > 0.9:
-        R.append(f"- **Risco de teto:** com {pc(x['adeq_fim'], 0)} no adequado, quase não há como avançar. Se o resultado voltasse ao de 2023, a parcela de aprendizagem ({M(D['s27'][0][c][1])} a {M(D['s27'][1][c][1])} milhões na estimativa de 2027) seria perdida.")
+        R.append(f"- **Risco de teto:** com {pc(x['adeq_fim'], 0)} no adequado, quase não há como avançar. Se o resultado voltasse ao de 2023, a parcela de aprendizagem" + (f" ({M(D['s27'][0][c][1])} a {M(D['s27'][1][c][1])} milhões na estimativa de 2027)" if e else "") + " seria perdida.")
     else:
         R.append(f"- **O adequado também:** com o resto igual, uma queda de cerca de {fmt(100 * tol / (10 * x['tap_fim'] * x['part_fim'] * x['eq_fim']), 1)} pontos na média, sem mudar os mais vulneráveis, já esgota a tolerância. Se os mais vulneráveis caírem junto, basta menos.")
     R += [f"- **Quem fará a prova:** o 5º ano de 2027 está no 3º ano em 2025 e no 4º em 2026; o 9º, no 7º e no 8º.", "",
-          "### Quanto vale cada alavanca, em reais", "", f"Contexto: {ctx}. Efeito de uma mudança por vez no cálculo de 2027, com as outras redes paradas e o total no meio da faixa. Serve para comparar alavancas; **o ciclo de 2027 já está fechado**.", "",
-          "| Mudança | Diferença por ano |", "|---|---|"]
-    for r, v in lev:
-        R.append(f"| {r} | {'menos de R$ 10 mil' if abs(v) < 1e4 else '+' + fmt(round(v, -4), 0, rs=True)} |")
-    R += [f"| **Perder a parcela de aprendizagem** | **-{fmt(round(s0[1], -4), 0, rs=True)}** |", f"| **Perder a parcela de atendimento** | **-{fmt(round(s0[0], -4), 0, rs=True)}** |", f"| **Ficar abaixo de 80% de participação em uma série** | **-{fmt(round(sum(s0), -4), 0, rs=True)}** (tudo) |", "",
+          ]
+    if e:
+        R += ["### Quanto vale cada alavanca, em reais", "", f"Contexto: {ctx}. Efeito de uma mudança por vez no cálculo de 2027, com as outras redes paradas e o total no meio da faixa. Serve para comparar alavancas; **o ciclo de 2027 já está fechado**.", "",
+              "| Mudança | Diferença por ano |", "|---|---|"]
+        for r, v in lev:
+            R.append(f"| {r} | {'menos de R$ 10 mil' if abs(v) < 1e4 else '+' + fmt(round(v, -4), 0, rs=True)} |")
+        R += [f"| **Perder a parcela de aprendizagem** | **-{fmt(round(s0[1], -4), 0, rs=True)}** |", f"| **Perder a parcela de atendimento** | **-{fmt(round(s0[0], -4), 0, rs=True)}** |", f"| **Ficar abaixo de 80% de participação em uma série** | **-{fmt(round(sum(s0), -4), 0, rs=True)}** (tudo) |", "",
           "- **O dinheiro grande está em não perder a parcela.** Melhorar o indicador acrescenta pouco por aluno; deixar de cumprir uma regra zera.",
-          "- **Entre as melhorias, a que chega aos mais vulneráveis rende mais**, porque a equidade multiplica o resultado inteiro." if x["adeq_fim"] < 0.94 else "- Com o indicador perto do máximo, o trabalho é de manutenção e de confirmação do resultado.", "",
+          "- **Entre as melhorias, a que chega aos mais vulneráveis rende mais**, porque a equidade multiplica o resultado inteiro." if x["adeq_fim"] < 0.94 else "- Com o indicador perto do máximo, o trabalho é de manutenção e de confirmação do resultado.", ""]
+    else:
+        R += [f"- **Sem estimativa em reais:** o município não está habilitado para 2027 ({causa(x)}). O primeiro ganho é cumprir as cinco condicionalidades.", ""]
+    R += [
           "## O que fazer e o que perguntar", "",
           "- **Antes da prova de 2027:** conferir com o Censo a lista de alunos previstos. Aluno que saiu da rede e continua na lista pode contar como falta: confirmar o procedimento com o Inep.",
           "- **Na semana da prova:** busca ativa por escola e turma, transporte e merenda garantidos, atenção às escolas com frequência mais baixa.",

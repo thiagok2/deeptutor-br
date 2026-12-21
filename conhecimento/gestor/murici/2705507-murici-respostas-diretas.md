@@ -81,6 +81,22 @@ São estimativas por frente, **não um total garantido**. A tabela de cenários 
 
 Entre 9 unidades só de educação infantil, da maior para a menor turma: Centro de Educacao Infantil Professora Osineide Cavalcante da Silva (bairro não informado) 24,8; Creche Escola da Primeira Infancia Em Tempo Integral Madre Leonia Milito (bairro não informado) 24,5; Centro de Educacao Infantil Terezinha Maciel Marques Luz (bairro não informado) 19,6; Centro Educacional Menino Jesus de Praga (bairro não informado) 19,5; Centro de Educacao Infantil Professor Loureiro (bairro não informado) 19,0.
 
+## A rede de Murici cumpre os 25% de ensino e os 70% do Fundeb em salários?
+
+- **Mínimos legais em 2025:** 26,8% dos impostos em ensino (mínimo de 25%) e 81,7% do Fundeb em salários da educação (mínimo de 70%). Fora do limite, pelo declarado: ensino em 2021 (18,9%, limite de 25%); sobra do Fundeb em 2021 (10,1%, limite de 10%); VAAT em obras e equipamentos em 2021 (14,3%, limite de 15%); VAAT na educação infantil em 2021 (50,1%, limite de 51,1%); VAAT na educação infantil em 2023 (50,5%, limite de 51,3%).
+- É o que a administração declarou ao Siope, não um parecer do Tribunal de Contas.
+
+## Quanto custa uma vaga de creche em Murici? Ela se paga?
+
+- **Creche:** a rede gastou em média R$ 11.381 por criança ao ano, de 2023 a 2025. A vaga integral rende R$ 10.323 pela conta conservadora e até R$ 19.366 pelo valor do VAAT. **Pela conta conservadora, não cobre o gasto direto médio; pelo VAAT, cobre**, sem contar administração, transporte e obra.
+- **O gasto médio mistura jornadas:** em 2025, 100% das crianças da creche municipal estavam em tempo integral.
+- **Fica fora da conta:** construir ou reformar, administração, transporte e, em parte das redes, a merenda.
+
+## Murici recebeu precatório do Fundef?
+
+- **Precatório do Fundef:** entraram 56,2 milhões em 2024, dinheiro que não se repete. Coincide com o pico de gasto de 2024.
+- **Explicação provável para o pico de 2024:** o gasto declarado com educação foi de 72,5 milhões em 2023 para 133,9 milhões em 2024 e 95,6 milhões em 2025. O precatório de 56,2 milhões entrou nesse ano. Falta confirmar na execução do orçamento que foi gasto ali.
+
 ## Quais escolas de Murici podem virar tempo integral sem construir sala?
 
 - **Tempo integral:** nenhuma escola com 50 ou mais alunos em tempo parcial tem uma sala por turma confirmada em Censos anteriores. Em 4, as salas só passaram a bastar em 2025: conferir no local. Se existirem, permitiriam passar 999 alunos a tempo integral, cerca de 4,5 milhões por ano.

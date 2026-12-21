@@ -122,6 +122,21 @@ O índice dá nota por faixa; o degrau mais perto é o que pede menos matrícula
 
 Entre 67 unidades só de educação infantil, da maior para a menor turma: CMEI Professora Zaira Nascimento de Oliveira (Cha da Jaqueira) 36,4; CMEI Professora Simone Ferreira Simao (Tabuleiro do Martins) 26,1; CMEI Professora Anne Cleide Pimentel Bezerra (Antares) 24,8; CMEI Professora Maria Elisabete dos Santos Vasconcelos (Santos Dumont) 24,6; CMEI Estudante Joao Pedro da Silva Bernardino (Ouro Preto) 20,8.
 
+## A rede de Maceió cumpre os 25% de ensino e os 70% do Fundeb em salários?
+
+- **Mínimos legais em 2025:** 25,2% dos impostos em ensino (mínimo de 25%) e 80,2% do Fundeb em salários da educação (mínimo de 70%).
+- É o que a administração declarou ao Siope, não um parecer do Tribunal de Contas.
+
+## Quanto custa uma vaga de creche em Maceió? Ela se paga?
+
+- **Creche: não dá para saber quanto custa a vaga pelo que a prefeitura declarou.** A conta daria R$ 2.563 por criança em 2025, valor baixo demais para ser real.
+- **O que se sabe é a receita:** a vaga integral rende R$ 10.309 por ano. **Não comparar essa receita com o gasto declarado da rede:** ele está incompleto. Como referência de custo, metade dos municípios de Alagoas gasta entre R$ 7.435 e R$ 14.932 por criança.
+- **Fica fora da conta:** construir ou reformar, administração, transporte e, em parte das redes, a merenda.
+
+## Maceió recebeu precatório do Fundef?
+
+- **Precatório do Fundef:** entraram 300,9 milhões em 2020, dinheiro que não se repete.
+
 ## Quais escolas de Maceió podem virar tempo integral sem construir sala?
 
 - **Espaço para tempo integral sem construir sala:** 16 escolas têm uma sala por turma, confirmada em Censos anteriores, e ainda têm 5.440 alunos em tempo parcial. Se todos passassem a integral, seriam cerca de **17,1 milhões por ano** (estimativa); 6 delas têm também refeitório e biblioteca, sala de leitura ou quadra. Faltam 10.076 alunos para chegar a 35% da rede em tempo integral (meta nacional do quinto ano do PNE): essas escolas cobririam 54%.

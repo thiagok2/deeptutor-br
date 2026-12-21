@@ -39,7 +39,7 @@ Os dados do Censo Escolar (matrículas, turmas, estrutura) e a série longa são
 1. O que mudou entre 2023 e 2025 que explique a variação do Ideb, da alfabetização e da distorção (política, avaliação, participação, registro)?
 2. Houve mudança na regra de participação do Saeb ou no conjunto de escolas avaliadas em 2025?
 3. Por que as matrículas de educação profissional municipal foram a zero em 2025?
-4. O que explica a despesa de R$ 141 milhões em 2024, quase o dobro de 2023 e 2025?
+4. O pico de despesa de R$ 141 milhões em 2024 veio do precatório do Fundef? Entraram 56,2 milhões nesse ano (explicação provável, em `2705507-murici-gastos-educacao.md`); falta confirmar em que foi gasto.
 
 ## Receita que depende do desempenho
 
