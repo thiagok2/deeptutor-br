@@ -7,7 +7,7 @@ Contexto: Alagoas (UF 27), rede estadual e 102 redes municipais. Traz o que o In
 - **Rede estadual: 97,96% de participação no Saeb de 2025**, a maior entre as redes estaduais e o Distrito Federal (em seguida vem Tocantins, com 97,33%). Era 97,4% em 2023 e 90,0% em 2019. Reúne 5º e 9º ano e ensino médio.
 - **Redes municipais: mediana de 98,7% em 2025** (97,4% em 2023; mediana dos municípios do Brasil, 97,2%). Nenhuma ficou abaixo de 80% no conjunto das séries; 5 ficaram abaixo de 90%: Campestre (86,7%), Teotônio Vilela (87,0%), Ouro Branco (88,4%), Jacaré dos Homens (88,4%), Roteiro (89,4%).
 - **Condicionalidade II:** nenhuma rede de Alagoas foi desabilitada por participação para 2027. As 3 fora do VAAR (Olivença, Porto Real do Colégio, Teotônio Vilela) não cumpriram a III.
-- **VAAR de 2027:** nos municípios, estimativa de 125 a 163 milhões, contra 227 milhões previstos em 2026; na rede estadual, de 34 a 51 milhões, contra 59,9. **Queda provável nos dois casos**, porque 4.695 redes dividem o total, contra 3.038.
+- **VAAR de 2027:** nos municípios, estimativa de 125 a 163 milhões, contra 227 milhões previstos em 2026; na rede estadual, de 34 a 51 milhões, contra 59,9. **Queda provável nos dois casos**, porque cerca de 4.700 redes dividem o total, contra 3.038.
 - **Por que 19 municípios não recebem em 2026:** 17 não cumpriram a condicionalidade III, que comparou o Saeb de 2019 com o de 2023. Em 16 dos 19 o atendimento tinha melhorado: com as cinco condicionalidades cumpridas, essa parcela somaria cerca de 53 a 64 milhões.
 
 ## Rede estadual: componentes oficiais

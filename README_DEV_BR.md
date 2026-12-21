@@ -15,8 +15,97 @@ source .venv/bin/activate
 deeptutor start --dev
 ```
 
+**Novo na equipe?** Comece por
+[Novo desenvolvedor](#novo-desenvolvedor-montar-o-ambiente-completo-edutrilha-deeptutor-e-observatório).
+
 **Checkout novo / máquina nova (sem `.venv/` ou sem `data/`)?** Siga a sequência completa em
 [Setup inicial](#setup-inicial-checkout-novo--máquina-nova) antes de rodar o comando acima.
+
+## Novo desenvolvedor: montar o ambiente completo (EduTrilha, DeepTutor e Observatório)
+
+Roteiro montado a partir da máquina do Thiago; ainda não testado em uma máquina limpa. Corrija aqui o que encontrar.
+
+### O que pedir ao Thiago
+
+| Item | Para quê | Como chega |
+|---|---|---|
+| Acesso no GitHub a `deeptutor-br`, `sis2tea`, `sis2tea-backend` e `sis2tea-frontend` | código | convite |
+| `edutrilha.dump` | banco com EduTrilha de demonstração, Censo, Saeb e finanças | arquivo |
+| Pastas `observatorio/` e `mcp/` | Observatório local e leitura do banco (não estão no Git) | arquivo |
+| Pasta `data/` do DeepTutor (opcional) | parceiros, bases e configurações. **Contém chaves de API, contas e conversas** | canal seguro |
+| Chave da OpenAI própria, com limite de gasto | respostas e indexação | canal seguro |
+| Convite no Coolify | só para quem publica ou lê logs do servidor | conta própria |
+
+Não compartilhe o `.env` do Thiago: ele tem senhas de administrador e do banco remoto. Este repositório é **público**: nada de dump, `.env` ou `data/` no Git.
+
+### Programas
+
+Git, Docker, Node.js 22, [`uv`](https://docs.astral.sh/uv/) e PostgreSQL 16 ou mais novo.
+
+### Pastas
+
+```bash
+mkdir deeptutor-br && cd deeptutor-br            # pasta de trabalho, não é repositório
+git clone -b develop https://github.com/thiagok2/deeptutor-br.git
+mkdir edutrilha-web && git clone https://github.com/thiagok2/sis2tea.git edutrilha-web/sis2tea
+cd edutrilha-web/sis2tea/repos
+# o Docker procura edutrilha-*; o Observatório procura sis2tea-*
+git clone https://github.com/thiagok2/sis2tea-backend.git edutrilha-backend
+git clone https://github.com/thiagok2/sis2tea-frontend.git edutrilha-frontend
+ln -s edutrilha-backend sis2tea-backend && ln -s edutrilha-frontend sis2tea-frontend
+```
+
+Copie `observatorio/` e `mcp/` para a pasta de trabalho, ao lado de `deeptutor-br/` e `edutrilha-web/`.
+
+### Banco
+
+Quem envia (cerca de 10 GB no banco; o arquivo sai compactado):
+
+```bash
+pg_dump -Fc --no-owner --no-privileges edutrilha -f edutrilha.dump
+```
+
+Quem recebe, no PostgreSQL da própria máquina:
+
+```bash
+createdb edutrilha
+pg_restore --no-owner --no-privileges -j 4 -d edutrilha edutrilha.dump
+```
+
+### Rodar cada sistema
+
+| Sistema | Comando | Endereço |
+|---|---|---|
+| DeepTutor | [Setup inicial](#setup-inicial-checkout-novo--máquina-nova) e `deeptutor start --dev` | `localhost:3782`, API na 8001 |
+| EduTrilha | em `edutrilha-web/sis2tea`: `cp .env.example .env`, preencher e `docker compose up -d` | `localhost:8000`, API na 8001 |
+| Observatório | na pasta de trabalho: `PORTA_API=8002 ./observatorio/rodar_local.sh` | `localhost:5173/observatorio` |
+
+- **Portas em conflito:** DeepTutor e EduTrilha usam a 8001, e o Compose do EduTrilha publica um Postgres na 5432, a mesma do Postgres local. Rode um de cada vez ou mude as portas.
+- O Compose tem banco próprio; os dados de demonstração dele são criados pelo passo descrito no README do `sis2tea`. O dump é para o Postgres local.
+
+### Parceiros do gestor no DeepTutor
+
+Com a chave da OpenAI (modelo e embedding) configurada, a partir da raiz deste repositório:
+
+```bash
+# sem data/ copiada: cria as bases e os quatro parceiros
+P=specs/20261220-1500-parceiros-gestor
+.venv/bin/python $P/publicar_bases.py
+for b in financiamento maceio murici palmeira alagoas; do
+  .venv/bin/deeptutor kb create gestor-$b --docs-dir build/gestor/$b
+done
+.venv/bin/python $P/rodar_perguntas.py criar
+.venv/bin/python $P/rodar_perguntas.py modelo --modelo gpt-4.1-mini
+
+# com data/ copiada: refaz os índices, que guardam caminhos da máquina de origem
+.venv/bin/python $P/rodar_perguntas.py atualizar
+```
+
+As outras bases copiadas (professores) também precisam ser reindexadas: veja `data/README_RESTORE.md`.
+
+### Cuidado com o push
+
+**Um push na `develop` gera a imagem e pode reiniciar a produção no Coolify** (`.github/workflows/docker-fork.yml`). Trabalhe em outra branch. Para enviar à `develop` sem publicar, ponha `[skip ci]` na mensagem do último commit.
 
 ## Setup inicial (checkout novo / máquina nova)
 

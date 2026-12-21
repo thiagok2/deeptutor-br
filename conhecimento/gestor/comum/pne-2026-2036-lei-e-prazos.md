@@ -85,6 +85,7 @@ Contexto: metas da educação básica com prazo definido, Anexos I e IV da lei. 
 | Ano 10 | abril de 2036 | todas as crianças alfabetizadas no 2º ano; no adequado, 90% nos anos iniciais, 85% nos finais e 80% no ensino médio; tempo integral em 65% das escolas e para 50% dos alunos; internet em todas; creche: 60% no país e 100% de quem pede vaga; diferença entre grupos sociais: resultado do grupo com menor nota igual a pelo menos 90% do outro |
 
 - **O PNE não usa o Ideb como meta.** Usa o percentual de alunos nos níveis básico e adequado.
+- **Dinheiro para o tempo integral:** a Emenda Constitucional 143, de 11/12/2026, obriga a usar no mínimo 8% do Fundeb da rede para criar matrículas em tempo integral a partir de 2027 (eram 4% em 2026), até alcançar as metas do PNE. Regras em `fundeb-regras.md`, na base de financiamento.
 - **O corte oficial de "adequado" para essas metas ainda não foi definido.** A Consultoria do Senado diz que o cumprimento das metas depende de o Inep e o MEC fixarem esse corte. Nossos números usam o corte do VAAR, que o Inep chama de provisório.
 
 ## O que o PNE promete em dinheiro para a educação

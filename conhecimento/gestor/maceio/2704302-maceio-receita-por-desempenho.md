@@ -1,6 +1,6 @@
 # Maceió (AL): receitas que crescem com o desempenho da educação
 
-Contexto: Maceió/AL (IBGE 2704302), rede municipal. Três receitas da prefeitura dependem do que acontece na escola: a **cota do ICMS distribuída pelo índice de educação (IQEAL)**, o **VAAR do Fundeb** e o **valor por matrícula do Fundeb**. Este arquivo diz quanto o município recebe, quanto pode ganhar e o que move cada uma. As regras estão em `AL-receitas-por-desempenho-regras.md`. Valores em reais por ano; os potenciais são **estimativas, não promessa nem previsão**.
+Contexto: Maceió/AL (IBGE 2704302), rede municipal. Três receitas da prefeitura dependem do que acontece na escola: a **cota do ICMS distribuída pelo índice de educação (IQEAL)**, o **VAAR do Fundeb** e o **valor por matrícula do Fundeb**. Este arquivo diz quanto o município recebe, quanto pode ganhar e o que move cada uma. As regras estão na base de regras de financiamento (`icms-educacional-regras.md`, `vaar-regras.md` e `fundeb-regras.md`). Valores em reais por ano; os potenciais são **estimativas, não promessa nem previsão**.
 
 ## Resumo para o prefeito e o secretário
 
@@ -65,7 +65,7 @@ Contexto: Maceió/AL (IBGE 2704302), Censo Escolar 2025 e população do Censo 2
 
 ### O que o Ideb 2025 pode mudar
 
-- O componente do Ideb (IQF) calculado com o Ideb 2025 da rede municipal é **0,448**, ou 0,0896 do índice. A portaria do índice de 2027 é de junho de 2026 e usa resultados homologados até maio; o Ideb 2025 deve entrar na apuração de 2027 (repasse de 2028), **se a regra não mudar** (o Projeto de Lei 2.247/2026, em tramitação na Assembleia, altera o método a partir de 2028).
+- O componente do Ideb (IQF) calculado com o Ideb 2025 da rede municipal é **0,448**, ou 0,0896 do índice. A portaria do índice de 2027 é de junho de 2026 e usa resultados homologados até maio; o Ideb 2025 deve entrar na apuração de 2027 (repasse de 2028), **se a regra não mudar** (o Projeto de Lei 2.247/2026, aprovado em 2º turno na Assembleia em 16/12/2026 e à espera de sanção, altera o método a partir de 2028).
 
 ## VAAR: receita por resultado
 
@@ -81,7 +81,7 @@ Contexto: Maceió/AL (IBGE 2704302). O VAAR tem duas parcelas de 50%: **atendime
 - **2026:** não recebe nenhuma das parcelas.
 - **2027:** habilitado. Decisão do FNDE: Habilitado. Cumpriu as cinco condicionalidades e apresentou evolução nos indicadores de atendimento e de aprendizagem com redução das desigualdades.
 - **Estimativa para 2027: 13,5 a 17,7 milhões.** Conta: fórmula do Inep com os indicadores oficiais de todas as redes; total entre o de 2026 (7,6 bilhões) e os 8,1 bilhões estimados pelo FNDE, com margem de 10%. Aplicada a 2026, a mesma conta acerta 97% dos municípios do país com menos de 10% de erro. Detalhe por parcela em `…-participacao-saeb-vaar.md`.
-- **O valor por aluno deve cair no país:** 4.695 redes estão habilitadas em 2027, contra 3.038 que recebem em 2026, e entram redes estaduais grandes que não recebiam (São Paulo, Minas Gerais, Bahia, Rio Grande do Sul). Cada parcela passa a ser dividida por mais que o dobro de matrículas. Não projetar 2027 com o valor por aluno de 2026.
+- **O valor por aluno deve cair no país:** cerca de 4.700 redes estão habilitadas em 2027, contra 3.038 que recebem em 2026, e entram redes estaduais grandes que não recebiam (São Paulo, Minas Gerais, Bahia, Rio Grande do Sul). Cada parcela passa a ser dividida por mais que o dobro de matrículas. Não projetar 2027 com o valor por aluno de 2026.
 - **Abandono na rede municipal** (média das escolas ponderada por matrícula): anos iniciais 0,78% em 2024 e 0,65% em 2025; anos finais 4,27% e 1,90%. A parcela de atendimento compara um ano com o outro, inclui a pré-escola e desconta aluno sem situação final informada: **lançar a situação de todos os alunos na segunda etapa do Censo protege a receita**.
 
 ### Alunos no nível adequado: o que move a parcela de aprendizagem

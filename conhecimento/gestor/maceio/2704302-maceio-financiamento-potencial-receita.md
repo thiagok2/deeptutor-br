@@ -122,7 +122,7 @@ Contexto: Maceió/AL (IBGE 2704302). Complementação VAAR do Fundeb (FNDE): só
 
 - **Habilitação para o ciclo de 2027:** habilitado. Decisão do FNDE: Habilitado .Cumpriu as cinco condicionalidades e apresentou evolução nos indicadores de atendimento e de aprendizagem com redução das desigualdades
 - **Em 2025 e 2026 somados**, o município deixou de receber aproximadamente **34,9 a 69,4 milhões de reais** (estimativa pelo valor por aluno de quem recebeu; a conta real depende do cálculo do FNDE, e o VAAR é distribuído entre todos os habilitados).
-- **Não projetar 2027 com o valor por aluno de 2026:** o total nacional é fixo e há muito mais redes habilitadas em 2027 (4.695, contra 3.038 que recebem em 2026). A estimativa para 2027 e o que move cada parcela estão em `2704302-maceio-receita-por-desempenho.md`.
+- **Não projetar 2027 com o valor por aluno de 2026:** o total nacional é fixo e há muito mais redes habilitadas em 2027 (cerca de 4.700, contra 3.038 que recebem em 2026). A estimativa para 2027 e o que move cada parcela estão em `2704302-maceio-receita-por-desempenho.md`.
 - O VAAR exige cinco condicionalidades (Lei 14.113/2020, art. 14): I, diretor escolhido por critério técnico ou consulta; II, participação de pelo menos 80% no Saeb em cada série avaliada; III, redução das desigualdades raciais e socioeconômicas de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. **Por que** o município recebeu ou não em cada ano, pelos dados oficiais do Inep, está em `2704302-maceio-participacao-saeb-vaar.md`; lá está também o valor de 2026 pela fórmula oficial, que é mais exato que a comparação com outros municípios usada aqui.
 
 ## O que esta base não mostra (e como obter)

@@ -80,7 +80,7 @@ Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal. Fórmula do In
 | **Total** | **2,7 milhões** | **2,9 milhões** |
 
 - **Faixa a usar: 2,4 a 3,1 milhões**, com margem de 10% para cada lado. São R$ 263 a R$ 280 por aluno da rede.
-- **Por que o valor por aluno cai no país:** 4.695 redes recebem em 2027, contra 3.038 em 2026, e o total quase não cresce.
+- **Por que o valor por aluno cai no país:** cerca de 4.700 redes recebem em 2027, contra 3.038 em 2026, e o total quase não cresce.
 - Não colocar no orçamento antes da portaria do exercício.
 
 ## O que o Saeb de 2027 precisa manter

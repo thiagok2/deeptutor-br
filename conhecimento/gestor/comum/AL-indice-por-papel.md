@@ -36,7 +36,7 @@ Para cada rede (Maceió, Murici, Palmeira, Estado), os arquivos são os mesmos:
 | Profissionais da educação (vínculos, efetivos e temporários) | `…-maceio-profissionais-educacao.md` | `…-murici-profissionais-educacao.md` | `…-palmeira-dos-indios-profissionais-educacao.md` | `AL-profissionais-educacao.md` |
 | Vagas e déficit por bairro (Censo 2022 × Censo Escolar) | `…-maceio-censo-bairros-vagas.md` | não há bairros do IBGE | `…-palmeira-dos-indios-censo-bairros-vagas.md` (leitura fraca: escolas sem bairro) | — |
 
-Os arquivos municipais têm o código IBGE como prefixo do nome (Maceió 2704302, Murici 2705507, Palmeira dos Índios 2706307). Arquivos gerais: `pme-repertorio-de-metas.md` (como outros PMEs fixam metas), `pme-roteiro-novo-plano.md` (roteiro para elaborar um novo plano) `AL-receitas-por-desempenho-regras.md` (regras do IQEAL, do VAAR e do Fundeb) e `AL-metodologia-fontes-e-limites.md`.
+Os arquivos municipais têm o código IBGE como prefixo do nome (Maceió 2704302, Murici 2705507, Palmeira dos Índios 2706307). Arquivos gerais: `pme-repertorio-de-metas.md` (como outros PMEs fixam metas), `pme-roteiro-novo-plano.md` (roteiro para elaborar um novo plano) `guia-geral-do-dinheiro-da-educacao.md` (regras do IQEAL, do VAAR e do Fundeb) e `AL-metodologia-fontes-e-limites.md`.
 
 ## Receita e potencial de ganho (prioridade do prefeito e do secretário)
 
@@ -51,7 +51,7 @@ Os arquivos municipais têm o código IBGE como prefixo do nome (Maceió 2704302
 | Quantos alunos estão no nível adequado e quantos faltam? | receita por desempenho (nível adequado); detalhe por nível em Saeb por nível |
 | Quanto falta para a próxima faixa de creche, pré-escola ou tempo integral? | receita por desempenho (degraus de acesso) |
 | O que fazer primeiro, e até quando? | receita por desempenho (o que fazer e quando) |
-| Como funcionam o IQEAL e o VAAR? Que ação rende nas duas? | `AL-receitas-por-desempenho-regras.md` |
+| Como funcionam o IQEAL e o VAAR? Que ação rende nas duas? | `guia-geral-do-dinheiro-da-educacao.md` |
 | Quanto uma vaga nova traz, somando Fundeb, salário-educação e merenda? | repasses do FNDE (quanto vale cada matrícula) |
 | O FNDE pagou a merenda como deveria? Quanto faltou? | repasses do FNDE (merenda); o motivo é hipótese até ver o extrato |
 | Por que o salário-educação subiu tanto? | repasses do FNDE (salário-educação) |

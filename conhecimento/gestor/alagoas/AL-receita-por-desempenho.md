@@ -1,13 +1,13 @@
 # Alagoas: receitas dos municípios que crescem com o desempenho da educação
 
-Contexto: Alagoas (UF 27), 102 redes municipais e rede estadual. Três receitas dependem do que acontece na escola: a cota do ICMS dividida pelo índice de educação (IQEAL), o VAAR e a matrícula do Fundeb. Mostra quem ganha, quem perde e onde o apoio técnico vira receita. Regras em `AL-receitas-por-desempenho-regras.md`. Estimativas, não promessa nem previsão.
+Contexto: Alagoas (UF 27), 102 redes municipais e rede estadual. Três receitas dependem do que acontece na escola: a cota do ICMS dividida pelo índice de educação (IQEAL), o VAAR e a matrícula do Fundeb. Mostra quem ganha, quem perde e onde o apoio técnico vira receita. Regras na base de regras de financiamento (`icms-educacional-regras.md`, `vaar-regras.md` e `fundeb-regras.md`). Estimativas, não promessa nem previsão.
 
 ## Resumo
 
 - **ICMS educacional:** 18% da cota dos municípios, cerca de **371 milhões por ano** (base 2025), dividida pelo IQEAL e **quase sem relação com o tamanho**: a correlação entre população e índice é -0,11. O maior índice de 2027 é Santana do Mundaú (0,9431) e o menor Porto de Pedras (0,3366).
 - **Para município pequeno é muito dinheiro; para Maceió é pouco.** Belo Monte, com 5.936 habitantes, recebe pelo índice cerca de 5,9 milhões; Maceió, cerca de 2,6 milhões.
 - **A alfabetização acompanha o índice:** a correlação entre o percentual de alunos alfabetizados (Inep) e o IQEAL de 2027 é 0,87 com 2025 e 0,78 com 2024 (102 municípios); com o Ideb 2023 dos anos iniciais, 0,74. É esperado, porque a alfabetização pesa 40% na fórmula.
-- **VAAR:** 19 municípios não recebem em 2026; todos estão habilitados para 2027, com estimativa somada de 43 a 57 milhões de **receita nova**. Mas o valor por aluno deve cair: 4.695 redes habilitadas no país contra 3.038 em 2026. **Somados, os 102 municípios têm 227 milhões previstos em 2026 e a estimativa para 2027 é de 125 a 163 milhões:** quem já recebe deve planejar 2027 com menos.
+- **VAAR:** 19 municípios não recebem em 2026; todos estão habilitados para 2027, com estimativa somada de 43 a 57 milhões de **receita nova**. Mas o valor por aluno deve cair: cerca de 4.700 redes habilitadas no país contra 3.038 em 2026. **Somados, os 102 municípios têm 227 milhões previstos em 2026 e a estimativa para 2027 é de 125 a 163 milhões:** quem já recebe deve planejar 2027 com menos.
 - **Alunos no nível adequado (corte do VAAR):** a mediana dos municípios foi de 31,0% em 2023 para 40,3% em 2025; caiu em 9: Capela, Japaratinga, Limoeiro de Anadia, Messias, Olho d'Água Grande, Porto Real do Colégio, Roteiro, Santana do Mundaú, Teotônio Vilela. São eles que mais correm risco na parcela de aprendizagem, se o percentual não reagir no Saeb de 2027.
 - **Rede estadual:** o Estado tem VAAR previsto de 59,9 milhões em 2026. Decisão para 2027: Habilitado. Cumpriu as cinco condicionalidades e apresentou evolução nos indicadores de atendimento e de aprendizagem com redução das desigualdades. Pela mesma conta dos municípios, a estimativa para 2027 é de 34 a 51 milhões: **também deve cair**.
 

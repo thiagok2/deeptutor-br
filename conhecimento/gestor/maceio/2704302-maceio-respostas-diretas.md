@@ -79,6 +79,16 @@ Nível adequado é medido pela nota da prova do Saeb. **Não é o Ideb.**
 
 - **A participação oficial é uma só por rede**, somando as séries avaliadas. A condicionalidade II exige 80% em **cada** série, e a taxa de 2025 por série não está na planilha: a Secretaria a vê no Simec. A habilitação para 2027 mostra que nenhuma série ficou abaixo do mínimo (ou que o caso foi dispensado pela regra).
 
+## Quanto Maceió pode aumentar de receita para a educação? O que ganhou e perdeu?
+
+São estimativas por frente, **não um total garantido**. A tabela de cenários (manter, melhorar, piorar) está no arquivo de financiamento, retrospectiva e perspectivas.
+
+- **Maior efeito recente das matrículas:** de 2023 a 2025, a mudança no número de alunos vale +40,0 milhões por ano, e a mudança no tempo integral, +12,3 milhões. É o efeito calculado a preços de 2026; o Fundeb recebido subiu no período porque o valor por aluno também subiu.
+- **VAAR:** não recebe em 2026. Está habilitado para 2027, com estimativa de 13,5 a 17,7 milhões de **receita nova**.
+- **ICMS educacional:** cerca de 2,6 milhões por ano pelo índice de 2027. Subir ao quarto de cima do Estado renderia +1,5 milhão por ano.
+- **Maior perspectiva ligada a vaga:** 2.478 vagas novas de creche integral (5% das crianças de 0 a 3 anos) renderiam cerca de +25,5 milhões por ano; o tempo integral, +31,2 milhões: de 18% para 35% dos alunos (10.076 a mais).
+- **Obrigação nova:** 8% do Fundeb para criar matrícula em tempo integral a partir de 2027, cerca de **35,6 milhões por ano** pela receita de 2025.
+
 ## Quanto Maceió deixou de receber de merenda (FNDE)
 
 - **Merenda que não entrou:** pela regra, faltaram cerca de **6,5 milhões** em 2022 (31% do esperado), 2023 (46% do esperado). O motivo não está nos dados; a hipótese principal é saldo parado na conta (ver abaixo).

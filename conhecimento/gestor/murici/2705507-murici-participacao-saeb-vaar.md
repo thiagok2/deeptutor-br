@@ -74,7 +74,7 @@ Contexto: Murici/AL (IBGE 2705507), rede municipal. Fórmula do Inep com os indi
 | **Total** | **2,2 milhões** | **2,3 milhões** |
 
 - **Faixa a usar: 2,0 a 2,6 milhões**, com margem de 10% para cada lado. São R$ 339 a R$ 361 por aluno da rede.
-- **Por que o valor por aluno cai no país:** 4.695 redes recebem em 2027, contra 3.038 em 2026, e o total quase não cresce. Em Murici, a queda provável é de 2,2 a 2,8 milhões.
+- **Por que o valor por aluno cai no país:** cerca de 4.700 redes recebem em 2027, contra 3.038 em 2026, e o total quase não cresce. Em Murici, a queda provável é de 2,2 a 2,8 milhões.
 - Não colocar no orçamento antes da portaria do exercício.
 
 ## O que o Saeb de 2027 precisa manter

@@ -2,7 +2,7 @@
 """Monta, a partir de conhecimento/gestor/bases.yaml, os arquivos de cada base para subir no DeepTutor.
 
 Uso (da raiz do repositório):  .venv/bin/python specs/20261220-1500-parceiros-gestor/publicar_bases.py [SAIDA]
-Saída (padrão build/gestor/): uma pasta por parceiro, plana (a base do DeepTutor não tem subpastas), com
+Saída (padrão build/gestor/): uma pasta por parceiro (e uma por base `compartilhada`), plana (a base do DeepTutor não tem subpastas), com
   os arquivos da base comum + os da base do parceiro + os extras do manifesto;
   sem os arquivos de `fora_da_busca` do manifesto (se o índice por papel voltar, sai só com os arquivos do parceiro);
   cada arquivo preparado para a busca (preparar_busca.py): todo pedaço leva arquivo, seção e cabeçalho da tabela.
@@ -73,11 +73,17 @@ def main() -> int:
         shutil.rmtree(saida)
     fora = set(manifesto.get("fora_da_busca", []))
     problemas = 0
-    for pid, cfg in parceiros.items():
+    # base compartilhada: pasta própria, publicada uma vez; o parceiro a recebe como segunda base
+    unidades = {n: {"bases": [n]} for n in bases if bases[n].get("compartilhada")}
+    if set(unidades) & set(parceiros):
+        raise SystemExit(f"base compartilhada com nome de parceiro: {set(unidades) & set(parceiros)}")
+    for pid, cfg in {**unidades, **parceiros}.items():
         destino = saida / pid
         destino.mkdir(parents=True)
         vistos: dict[str, Path] = {}
         for nome_base in cfg["bases"]:
+            if bases[nome_base].get("compartilhada") and pid not in unidades:
+                continue
             for arq in arquivos_da_base(bases[nome_base]):
                 if not arq.exists():
                     print(f"ERRO {pid}: arquivo não existe: {arq}")

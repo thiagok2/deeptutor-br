@@ -73,8 +73,8 @@ Média simples do Ideb das escolas estaduais, só nos 22 municípios com três o
 
 **A estimativa é de menos no total, mesmo com mais municípios recebendo.**
 
-- **VAAR de 2027:** nos municípios, estimativa de 125 a 163 milhões, contra 227 milhões previstos em 2026; na rede estadual, de 34 a 51 milhões, contra 59,9. **Queda provável nos dois casos**, porque 4.695 redes dividem o total, contra 3.038.
-- **VAAR:** 19 municípios não recebem em 2026; todos estão habilitados para 2027, com estimativa somada de 43 a 57 milhões de **receita nova**. Mas o valor por aluno deve cair: 4.695 redes habilitadas no país contra 3.038 em 2026. **Somados, os 102 municípios têm 227 milhões previstos em 2026 e a estimativa para 2027 é de 125 a 163 milhões:** quem já recebe deve planejar 2027 com menos.
+- **VAAR de 2027:** nos municípios, estimativa de 125 a 163 milhões, contra 227 milhões previstos em 2026; na rede estadual, de 34 a 51 milhões, contra 59,9. **Queda provável nos dois casos**, porque cerca de 4.700 redes dividem o total, contra 3.038.
+- **VAAR:** 19 municípios não recebem em 2026; todos estão habilitados para 2027, com estimativa somada de 43 a 57 milhões de **receita nova**. Mas o valor por aluno deve cair: cerca de 4.700 redes habilitadas no país contra 3.038 em 2026. **Somados, os 102 municípios têm 227 milhões previstos em 2026 e a estimativa para 2027 é de 125 a 163 milhões:** quem já recebe deve planejar 2027 com menos.
 
 ## Ideb das redes municipais de Maceió, Murici e Palmeira dos Índios lado a lado (2025)
 

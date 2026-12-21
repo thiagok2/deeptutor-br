@@ -24,7 +24,7 @@ Uso: para pesquisadores, auditores e gestores que precisam citar, reproduzir ou 
 - **ICMS pelo índice, em reais:** cota do ICMS dos 102 municípios em 2025 (2.063 milhões) × 18% × índice do município ÷ soma dos índices. É cálculo próprio, bruto, antes dos 20% do Fundeb; não é o repasse da Sefaz.
 - **Ganho simulado no IQEAL:** muda um componente por vez, com os outros municípios parados. O ganho real será menor se os outros também melhorarem.
 - **VAAF, VAAT e VAAR de 2026:** Portaria Interministerial MEC/MF 11/2026. Valores previstos. Alagoas completo e conferido com o total da portaria; a extração do VAAF **está incompleta em outros estados** e não deve ser usada fora de Alagoas.
-- **Indicadores oficiais do VAAR:** planilhas do Inep por ente, exercícios de 2025, 2026 e 2027 (condicionalidade III, atendimento e aprendizagem). As decisões de 2027 são as mesmas do FNDE: 4.695 redes recebem.
+- **Indicadores oficiais do VAAR:** planilhas do Inep por ente, exercícios de 2025, 2026 e 2027 (condicionalidade III, atendimento e aprendizagem). As decisões de 2027 são as da lista de novembro do FNDE (4.695 redes). A lista final (Portaria FNDE 1.132, de 18/12/2026) incluiu mais 4 redes pequenas, nenhuma de Alagoas; o efeito na estimativa é desprezível.
 - **Estimativa do VAAR de 2027:** fórmula da Nota Técnica 3/2026 do Inep com os indicadores oficiais de todas as redes: metade do total por parcela, matrículas de 2025 × peso de 1 a 2. Conferência: aplicada a 2026, aponta exatamente as 3.038 redes que recebem e erra menos de 10% em 97% dos municípios (80 de 83 em Alagoas). Faixa: do total de 2026 (7,6 bilhões) aos 8,1 bilhões estimados pelo FNDE, com margem de 10%. Na rede estadual de Alagoas a conta de 2026 ficou 16% abaixo do valor real; por isso a margem para cima é de 25%. O valor oficial sai na portaria do exercício.
 - **Participação no Saeb:** o indicador oficial (IPSaeb) é um só por rede e soma as séries avaliadas; traz 2019, 2023 e 2025. Por série só há 2019 a 2023, com as redes municipal e estadual juntas.
 - **Percentual no nível adequado:** o conjunto da rede é o número oficial do Inep; por série e componente é cálculo próprio, a soma dos níveis do Saeb acima do corte do Inep para o VAAR (Língua Portuguesa 200, 275 e 300; Matemática 225, 300 e 350). A base não traz o limite de cada nível: ele foi deduzido reconstruindo a média pela distribuição em cerca de 147 mil resultados (município, rede, série, componente e ano) (erro mediano de até 3 pontos) e os cortes caem em divisas de nível. Conferência com as decisões do FNDE para 2027: o percentual subiu em 85% das redes com as duas parcelas e em 8% das que ficaram só com a de atendimento.
@@ -77,7 +77,7 @@ Uso: para pesquisadores, auditores e gestores que precisam citar, reproduzir ou 
 - Teste das 30 perguntas no DeepTutor ainda não realizado.
 
 - Obter da Seplag ou da Seduc a nota de cada componente do IQEAL por município e do Simec os indicadores do VAAR de cada rede.
-- Acompanhar o Projeto de Lei 2.247/2026 (método do IQEAL a partir de 2028) e a portaria do VAAR de 2027; refazer as simulações quando saírem.
+- Acompanhar a sanção do Projeto de Lei 2.247/2026, aprovado em 2º turno em 16/12/2026 (método do IQEAL a partir de 2028), e a portaria do VAAR de 2027; refazer as simulações quando saírem.
 - Confirmar com a Semed de Maceió, a Seduc e o FNDE por que parcelas da merenda não vieram em 2022 e 2023 (saldo de 31/12 de cada ano).
 
 ## 5. Reprodução

@@ -76,6 +76,16 @@ Nível adequado é medido pela nota da prova do Saeb. **Não é o Ideb.**
 
 - **A participação oficial é uma só por rede**, somando as séries avaliadas. A condicionalidade II exige 80% em **cada** série, e a taxa de 2025 por série não está na planilha: a Secretaria a vê no Simec. A habilitação para 2027 mostra que nenhuma série ficou abaixo do mínimo (ou que o caso foi dispensado pela regra).
 
+## Quanto Palmeira dos Índios pode aumentar de receita para a educação? O que ganhou e perdeu?
+
+São estimativas por frente, **não um total garantido**. A tabela de cenários (manter, melhorar, piorar) está no arquivo de financiamento, retrospectiva e perspectivas.
+
+- **Maior efeito recente das matrículas:** de 2023 a 2025, a mudança no número de alunos vale -5,0 milhões por ano, e a mudança no tempo integral, -4,7 milhões. É o efeito calculado a preços de 2026; o Fundeb recebido subiu no período porque o valor por aluno também subiu.
+- **VAAR:** não recebe em 2026. Está habilitado para 2027, com estimativa de 2,4 a 3,1 milhões de **receita nova**.
+- **ICMS educacional:** cerca de 2,9 milhões por ano pelo índice de 2027. Subir ao quarto de cima do Estado renderia +1,2 milhão por ano.
+- **Maior perspectiva ligada a vaga:** 194 vagas novas de creche integral (5% das crianças de 0 a 3 anos) renderiam cerca de +3,8 milhões por ano; o tempo integral, +5,0 milhões: de 24% para 35% dos alunos (1.075 a mais).
+- **Obrigação nova:** 8% do Fundeb para criar matrícula em tempo integral a partir de 2027, cerca de **8,9 milhões por ano** pela receita de 2025.
+
 ## Palmeira dos Índios perdeu dinheiro em 2026 por causa da condicionalidade III?
 
 **Não dá para dizer que perdeu por isso.**

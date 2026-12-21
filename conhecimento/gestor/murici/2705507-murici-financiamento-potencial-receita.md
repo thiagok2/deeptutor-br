@@ -120,7 +120,7 @@ Contexto: Murici/AL (IBGE 2705507). Complementação VAAR do Fundeb (FNDE): só 
 | 2026 (previsto) | R$ 4.707.350 | R$ 731 | R$ 674 (R$ 323 a R$ 726; 83 municípios) | — |
 
 - **Habilitação para o ciclo de 2027:** habilitado. Decisão do FNDE: Habilitado .Cumpriu as cinco condicionalidades e apresentou evolução nos indicadores de atendimento e de aprendizagem com redução das desigualdades
-- **Não projetar 2027 com o valor por aluno de 2026:** o total nacional é fixo e há muito mais redes habilitadas em 2027 (4.695, contra 3.038 que recebem em 2026). A estimativa para 2027 e o que move cada parcela estão em `2705507-murici-receita-por-desempenho.md`.
+- **Não projetar 2027 com o valor por aluno de 2026:** o total nacional é fixo e há muito mais redes habilitadas em 2027 (cerca de 4.700, contra 3.038 que recebem em 2026). A estimativa para 2027 e o que move cada parcela estão em `2705507-murici-receita-por-desempenho.md`.
 - O VAAR exige cinco condicionalidades (Lei 14.113/2020, art. 14): I, diretor escolhido por critério técnico ou consulta; II, participação de pelo menos 80% no Saeb em cada série avaliada; III, redução das desigualdades raciais e socioeconômicas de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. **Por que** o município recebeu ou não em cada ano, pelos dados oficiais do Inep, está em `2705507-murici-participacao-saeb-vaar.md`; lá está também o valor de 2026 pela fórmula oficial, que é mais exato que a comparação com outros municípios usada aqui.
 
 ## O que esta base não mostra (e como obter)

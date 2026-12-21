@@ -33,7 +33,7 @@ Em bairros como Santa Lúcia (45,3 alunos por sala utilizada), Petrópolis (45,0
 
 ## Receita que depende do desempenho
 
-Contexto: Maceió/AL (IBGE 2704302), rede municipal. **Estimativas, não promessa nem previsão**; IQEAL e VAAR dividem um total fixo com outras redes. Conta e fontes em `2704302-maceio-receita-por-desempenho.md`; regras em `AL-receitas-por-desempenho-regras.md`.
+Contexto: Maceió/AL (IBGE 2704302), rede municipal. **Estimativas, não promessa nem previsão**; IQEAL e VAAR dividem um total fixo com outras redes. Conta e fontes em `2704302-maceio-receita-por-desempenho.md`; regras na base de regras de financiamento (`icms-educacional-regras.md`, `vaar-regras.md` e `fundeb-regras.md`).
 
 - O município **não recebe VAAR em 2025 e 2026** porque não cumpriu a condicionalidade III: entre 2019 e 2023, o adequado caiu entre os alunos mais pobres (43,4% para 35,2%) e entre pretos, pardos e indígenas (45,5% para 37,9%). O atendimento tinha melhorado; só essa parcela valeria cerca de 18,7 a 22,9 milhões em 2026.
 - **Para 2027 está habilitado nas duas parcelas:** estimativa de 13,5 a 17,7 milhões, pela fórmula oficial.

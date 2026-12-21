@@ -2,6 +2,19 @@
 
 Data: 2026-12-20
 
+## Retomar daqui (parada em 21/12/2026, nada commitado)
+
+Pedido em curso: base só com as regras de financiamento, e as bases locais aplicando as regras (retrospectiva e perspectivas).
+
+- [x] 6 arquivos de regras em `conhecimento/gestor/financiamento/`; o antigo `AL-receitas-por-desempenho-regras.md` foi dividido neles e removido.
+- [x] 4 arquivos locais `…-financiamento-retrospectiva-perspectivas.md`, gerados por `scripts/financiamento_retro_perspectiva.py`; respostas diretas atualizadas.
+- [x] Base separada `gestor-financiamento` no manifesto, em `publicar_bases.py`, `criar_parceiros.py`, `rodar_perguntas.py` e nas almas. Só o plano e a montagem dos arquivos foram testados.
+- [ ] Indexar no ambiente local: `.venv/bin/python specs/20261220-1500-parceiros-gestor/rodar_perguntas.py atualizar` (o novo `atualizar` ainda não foi executado).
+- [ ] Criar perguntas-teste de financiamento e rodar com uma amostra das antigas.
+- [ ] Atualizar o checklist de produção (`tasks.md`: agora são cinco bases), `design.md` e as fontes em `AL-metodologia-fontes-e-limites.md`.
+- [ ] Commit, com o ok do Thiago.
+- [ ] Depois: cruzamento de infraestrutura e acessibilidade com o novo programa federal, por rede (Censo 2025).
+
 ## Prioridade 1: receita e potencial de ganho de receita (decisão de 20/12/2026)
 
 Quem decide a compra é o prefeito e os secretários: o argumento é **quanto a rede pode ganhar de receita**. Toda atividade dessa linha vem antes das outras, para o Claude e para o Thiago. Os pedidos ao Thiago ficam no topo.
@@ -13,7 +26,7 @@ Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ent
 
 ### Revisão do Thiago (depois das rodadas)
 - [x] Escolher o modelo dos parceiros do gestor: gpt-4.1-mini (21/12/2026), aplicado no ambiente local. Repetir em produção (checklist).
-- [ ] Ler `AL-receitas-por-desempenho-regras.md` e os 4 arquivos `receita-por-desempenho`: são o argumento de venda.
+- [ ] Ler `conhecimento/gestor/financiamento/guia-geral-do-dinheiro-da-educacao.md`, os 4 arquivos `financiamento-retrospectiva-perspectivas` e os 4 arquivos `receita-por-desempenho`: são o argumento de venda.
 - [ ] Decidir como apresentar a **queda provável do VAAR de Murici** (4,7 milhões em 2026 para 2,0 a 2,6 em 2027).
 - [ ] Ler os 4 arquivos `repasses-fnde`.
 - [ ] Ler os 4 arquivos `participacao-saeb-vaar`: explicam **por que** Maceió e Palmeira ficaram sem VAAR e quanto Maceió deixou de receber em 2026. É o argumento mais forte da base.

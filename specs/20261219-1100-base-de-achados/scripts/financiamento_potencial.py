@@ -164,7 +164,7 @@ def secao_vaar(D, c, nome):
     out += ["", f"- **Habilitação para o ciclo de 2027:** {hab_curta(dec)}. Decisão do FNDE: {dec or 'sem registro'}"]
     if tot_hi:
         out.append(f"- **Em 2025 e 2026 somados**, o município deixou de receber aproximadamente **{fmt(mi(tot_lo), 1)} a {fmt(mi(tot_hi), 1)} milhões de reais** (estimativa pelo valor por aluno de quem recebeu; a conta real depende do cálculo do FNDE, e o VAAR é distribuído entre todos os habilitados).")
-    out += ["- **Não projetar 2027 com o valor por aluno de 2026:** o total nacional é fixo e há muito mais redes habilitadas em 2027 (4.695, contra 3.038 que recebem em 2026). A estimativa para 2027 e o que move cada parcela estão em `" + arq + "`.",
+    out += ["- **Não projetar 2027 com o valor por aluno de 2026:** o total nacional é fixo e há muito mais redes habilitadas em 2027 (cerca de 4.700, contra 3.038 que recebem em 2026). A estimativa para 2027 e o que move cada parcela estão em `" + arq + "`.",
             "- O VAAR exige cinco condicionalidades (Lei 14.113/2020, art. 14): I, diretor escolhido por critério técnico ou consulta; II, participação de pelo menos 80% no Saeb em cada série avaliada; III, redução das desigualdades raciais e socioeconômicas de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. **Por que** o município recebeu ou não em cada ano, pelos dados oficiais do Inep, está em `" + arq.replace("receita-por-desempenho", "participacao-saeb-vaar") + "`; lá está também o valor de 2026 pela fórmula oficial, que é mais exato que a comparação com outros municípios usada aqui.", ""]
     return out, (tot_lo, tot_hi)
 

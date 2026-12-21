@@ -33,7 +33,7 @@ No ritmo de 2019 a 2025, os anos iniciais chegam a 7,4 e os finais a 7,1 em 2035
 
 ## Receita que depende do desempenho
 
-Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal. **Estimativas, não promessa nem previsão**; IQEAL e VAAR dividem um total fixo com outras redes. Conta e fontes em `2706307-palmeira-dos-indios-receita-por-desempenho.md`; regras em `AL-receitas-por-desempenho-regras.md`.
+Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal. **Estimativas, não promessa nem previsão**; IQEAL e VAAR dividem um total fixo com outras redes. Conta e fontes em `2706307-palmeira-dos-indios-receita-por-desempenho.md`; regras na base de regras de financiamento (`icms-educacional-regras.md`, `vaar-regras.md` e `fundeb-regras.md`).
 
 - O município **não recebe VAAR em 2025 e 2026** porque não cumpriu a condicionalidade III: entre 2019 e 2023, o adequado caiu entre os alunos mais pobres (28,0% para 22,8%).
 - **Para 2027 está habilitado nas duas parcelas:** estimativa de 2,4 a 3,1 milhões, receita nova.

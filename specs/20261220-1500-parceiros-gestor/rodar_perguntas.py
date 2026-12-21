@@ -11,7 +11,8 @@ parceiro guarda (sem isso ele segue respondendo com a base velha) e grava a alma
 máquina onde o DeepTutor guarda os dados (no servidor, dentro do contêiner). Em `rodar`, --modelo vale só para a
 rodada; em `modelo`, fica gravado no parceiro.
 Não rode duas vezes ao mesmo tempo com o mesmo parceiro: as duas gravam o mesmo config.yaml.
-As bases gestor-<chave> precisam existir (deeptutor kb create gestor-<chave> --docs-dir build/gestor/<chave>).
+As bases gestor-<chave> e gestor-financiamento precisam existir (deeptutor kb create gestor-<chave> --docs-dir build/gestor/<chave>).
+`atualizar --chaves financiamento` refaz só as regras de financiamento e troca a cópia nos quatro parceiros.
 `criar` usa a mesma função da tela (rota de parceiros) e pula o que existe. `rodar` faz cada pergunta em conversa nova e não grava histórico no parceiro.
 Resultado em build/gestor-testes/<saida>.json: pergunta, esperado, resposta, ferramentas usadas e tempo. O custo é de chamadas ao modelo do parceiro.
 """
@@ -21,7 +22,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parents[1]
 sys.path[:0] = [str(RAIZ), str(AQUI)]
-from criar_parceiros import BUILTIN, ENABLED, _plano  # noqa: E402
+from criar_parceiros import BUILTIN, ENABLED, _plano, compartilhadas  # noqa: E402
 
 P = RAIZ / "specs" / "20261219-1100-base-de-achados"
 ARQ = {"maceio": P / "perguntas-teste-maceio.md", "redes": P / "perguntas-teste-murici-palmeira-estado.md", "receita": P / "perguntas-teste-receita-desempenho.md", "outras": P / "perguntas-teste-reformuladas.md"}
@@ -65,7 +66,7 @@ async def criar():
         if m.partner_exists(p["id"]):
             print(p["id"], "já existe: pulado"); continue
         r = await _create_partner(CreatePartnerRequest(partner_id=p["id"], name=p["nome"], description=p["descricao"], language="pt", soul={"source": "custom", "content": (AQUI / "almas" / f"{chave}.md").read_text(encoding="utf-8")},
-                                                       builtin_tools=BUILTIN, enabled_tools=ENABLED, mcp_tools=[], assets={"knowledge_bases": [f"gestor-{chave}"]}, start=False))
+                                                       builtin_tools=BUILTIN, enabled_tools=ENABLED, mcp_tools=[], assets={"knowledge_bases": [f"gestor-{b}" for b in [chave, *compartilhadas(p)]]}, start=False))
         print(p["id"], r.get("provisioning"))
 
 
@@ -76,21 +77,33 @@ def atualizar(a):
     saida = RAIZ / "build" / "gestor"; cli = str(Path(sys.executable).with_name("deeptutor"))
     if not a.so_alma:
         _publicar(saida)
-    for ch in chaves:
-        pid, base = plano[ch]["id"], f"gestor-{ch}"
-        write_soul(pid, (AQUI / "almas" / f"{ch}.md").read_text(encoding="utf-8"))
-        if a.so_alma:
-            print(pid, "alma gravada"); continue
+
+    def refazer(ch):
+        base = f"gestor-{ch}"
         if (RAIZ / "data" / "knowledge_bases" / base).is_dir():
             subprocess.run([cli, "kb", "delete", base, "--force"], check=True, cwd=RAIZ, stdout=subprocess.DEVNULL)
         subprocess.run([cli, "kb", "create", base, "--docs-dir", str(saida / ch)], check=True, cwd=RAIZ, stdout=subprocess.DEVNULL)
-        copia = ensure_partner_workspace(pid) / "knowledge_bases" / base
-        if copia.is_dir():  # só depois de a base nova existir: se a indexação falhar, o parceiro segue com a antiga
-            shutil.rmtree(copia)
-        r = provision_assets(pid, knowledge_bases=[base])
+        print(base, "indexada", flush=True)
+    comuns = sorted({b for ch in plano for b in compartilhadas(plano[ch])}); so_comum = set(chaves) <= set(comuns)
+    if not a.so_alma:  # `--chaves financiamento` refaz só a base compartilhada e troca a cópia nos quatro parceiros
+        for b in comuns:
+            if not a.chaves or b in chaves or not (RAIZ / "data" / "knowledge_bases" / f"gestor-{b}").is_dir():
+                refazer(b)
+    for ch in plano if so_comum else [c for c in chaves if c not in comuns]:
+        pid = plano[ch]["id"]; bases = [f"gestor-{b}" for b in ([] if so_comum else [ch]) + compartilhadas(plano[ch])]
+        write_soul(pid, (AQUI / "almas" / f"{ch}.md").read_text(encoding="utf-8"))
+        if a.so_alma:
+            print(pid, "alma gravada"); continue
+        if not so_comum:
+            refazer(ch)
+        for base in bases:
+            copia = ensure_partner_workspace(pid) / "knowledge_bases" / base
+            if copia.is_dir():  # só depois de a base nova existir: se a indexação falhar, o parceiro segue com a antiga
+                shutil.rmtree(copia)
+        r = provision_assets(pid, knowledge_bases=bases)
         if r["errors"]:
             raise SystemExit(f"{pid}: {r['errors']}")
-        print(pid, "base, cópia e alma atualizadas", flush=True)
+        print(pid, "bases", ", ".join(bases), "e alma atualizadas", flush=True)
 
 
 def trocar_modelo(a):

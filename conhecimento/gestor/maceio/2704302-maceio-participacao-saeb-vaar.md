@@ -80,7 +80,7 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal. Fórmula do Inep com os ind
 | **Total** | **15,1 milhões** | **16,0 milhões** |
 
 - **Faixa a usar: 13,5 a 17,7 milhões**, com margem de 10% para cada lado. São R$ 254 a R$ 271 por aluno da rede.
-- **Por que o valor por aluno cai no país:** 4.695 redes recebem em 2027, contra 3.038 em 2026, e o total quase não cresce.
+- **Por que o valor por aluno cai no país:** cerca de 4.700 redes recebem em 2027, contra 3.038 em 2026, e o total quase não cresce.
 - Não colocar no orçamento antes da portaria do exercício.
 
 ## O que o Saeb de 2027 precisa manter

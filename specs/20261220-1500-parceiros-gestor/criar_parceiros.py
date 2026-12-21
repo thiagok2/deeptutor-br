@@ -3,7 +3,8 @@
 
 Por padrão NÃO faz nada no servidor: mostra o plano e confere arquivos, almas e ids.
 Com --executar, para cada parceiro de conhecimento/gestor/bases.yaml:
-  1. monta a pasta da base (publicar_bases.py) e cria a base de conhecimento "gestor-<chave>" (POST /api/knowledge-bases);
+  1. monta a pasta da base (publicar_bases.py) e cria a base de conhecimento "gestor-<chave>" (POST /api/knowledge-bases),
+     mais as bases compartilhadas do manifesto (gestor-financiamento), uma vez só;
   2. espera a indexação terminar (GET /api/knowledge-bases/<base>/progress);
   3. cria o parceiro com a alma (almas/<chave>.md), a base copiada e as ferramentas sem internet (POST /api/partners).
 Parceiro ou base que já existe é pulado (nunca sobrescreve); --atualizar-alma troca só a alma do parceiro existente.
@@ -70,6 +71,12 @@ def _plano() -> dict[str, dict]:
     return parceiros
 
 
+def compartilhadas(p: dict) -> list[str]:
+    """Chaves das bases separadas (regras de financiamento) ligadas ao parceiro."""
+    bases = yaml.safe_load(MANIFESTO.read_text(encoding="utf-8"))["bases"]
+    return [b for b in p["bases"] if bases[b].get("compartilhada")]
+
+
 def _cliente(url: str) -> httpx.Client:
     token = os.environ.get("DEEPTUTOR_TOKEN", "").strip()
     if not token:
@@ -104,7 +111,7 @@ def _criar_base(c: httpx.Client, nome: str, pasta: Path) -> None:
     raise SystemExit(f"Indexação da base {nome} passou de {PRAZO_INDEXACAO // 60} min; confira na tela e rode de novo.")
 
 
-def _criar_parceiro(c: httpx.Client, p: dict, base: str, alma: str, modelo: dict | None) -> None:
+def _criar_parceiro(c: httpx.Client, p: dict, bases: list[str], alma: str, modelo: dict | None) -> None:
     corpo = {
         "partner_id": p["id"],
         "name": p["nome"],
@@ -114,7 +121,7 @@ def _criar_parceiro(c: httpx.Client, p: dict, base: str, alma: str, modelo: dict
         "builtin_tools": BUILTIN,
         "enabled_tools": ENABLED,
         "mcp_tools": [],
-        "assets": {"knowledge_bases": [base]},
+        "assets": {"knowledge_bases": bases},
         "start": True,
     }
     if modelo:
@@ -125,7 +132,7 @@ def _criar_parceiro(c: httpx.Client, p: dict, base: str, alma: str, modelo: dict
     erros = (resp.get("provisioning") or {}).get("errors") or []
     if erros:
         raise SystemExit(f"Parceiro {p['id']} criado, mas a base não foi copiada: {erros}")
-    print(f"  parceiro {p['id']} criado com a base {base}")
+    print(f"  parceiro {p['id']} criado com as bases {', '.join(bases)}")
 
 
 def main() -> int:
@@ -153,7 +160,7 @@ def main() -> int:
     print("\nPlano:")
     for chave, p in plano.items():
         n = len(list((saida / chave).glob("*.md")))
-        print(f"- {p['nome']} ({p['id']}): base gestor-{chave} com {n} arquivos; ferramentas {BUILTIN}; sem internet")
+        print(f"- {p['nome']} ({p['id']}): base gestor-{chave} com {n} arquivos, mais {', '.join('gestor-' + b for b in compartilhadas(p))}; ferramentas {BUILTIN}; sem internet")
     if not args.executar:
         print(f"\nNada foi enviado. Para criar: DEEPTUTOR_TOKEN=... {programa} --executar --url <servidor>")
         return 0
@@ -163,10 +170,11 @@ def main() -> int:
             base = f"gestor-{chave}"
             alma = (AQUI / "almas" / f"{chave}.md").read_text(encoding="utf-8")
             print(f"\n{p['nome']}")
-            if _existe(c, f"/api/knowledge-bases/{base}"):
-                print(f"  base {base} já existe: pulada")
-            else:
-                _criar_base(c, base, saida / chave)
+            for ch in [chave, *compartilhadas(p)]:
+                if _existe(c, f"/api/knowledge-bases/gestor-{ch}"):
+                    print(f"  base gestor-{ch} já existe: pulada")
+                else:
+                    _criar_base(c, f"gestor-{ch}", saida / ch)
             if _existe(c, f"/api/partners/{p['id']}"):
                 if args.atualizar_alma:
                     c.put(f"/api/partners/{p['id']}/soul", json={"content": alma}).raise_for_status()
@@ -174,7 +182,7 @@ def main() -> int:
                 else:
                     print(f"  parceiro {p['id']} já existe: pulado")
             else:
-                _criar_parceiro(c, p, base, alma, modelo)
+                _criar_parceiro(c, p, [base, *(f'gestor-{b}' for b in compartilhadas(p))], alma, modelo)
     print("\nPronto. Confira na tela e rode a primeira pergunta de cada parceiro.")
     return 0
 

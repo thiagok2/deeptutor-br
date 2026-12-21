@@ -1,6 +1,6 @@
 # Murici (AL): receitas que crescem com o desempenho da educação
 
-Contexto: Murici/AL (IBGE 2705507), rede municipal. Três receitas da prefeitura dependem do que acontece na escola: a **cota do ICMS distribuída pelo índice de educação (IQEAL)**, o **VAAR do Fundeb** e o **valor por matrícula do Fundeb**. Este arquivo diz quanto o município recebe, quanto pode ganhar e o que move cada uma. As regras estão em `AL-receitas-por-desempenho-regras.md`. Valores em reais por ano; os potenciais são **estimativas, não promessa nem previsão**.
+Contexto: Murici/AL (IBGE 2705507), rede municipal. Três receitas da prefeitura dependem do que acontece na escola: a **cota do ICMS distribuída pelo índice de educação (IQEAL)**, o **VAAR do Fundeb** e o **valor por matrícula do Fundeb**. Este arquivo diz quanto o município recebe, quanto pode ganhar e o que move cada uma. As regras estão na base de regras de financiamento (`icms-educacional-regras.md`, `vaar-regras.md` e `fundeb-regras.md`). Valores em reais por ano; os potenciais são **estimativas, não promessa nem previsão**.
 
 ## Resumo para o prefeito e o secretário
 
@@ -63,7 +63,7 @@ Contexto: Murici/AL (IBGE 2705507), Censo Escolar 2025 e população do Censo 20
 
 ### O que o Ideb 2025 pode mudar
 
-- O componente do Ideb (IQF) calculado com o Ideb 2025 da rede municipal é **0,799**, ou 0,1599 do índice. A portaria do índice de 2027 é de junho de 2026 e usa resultados homologados até maio; o Ideb 2025 deve entrar na apuração de 2027 (repasse de 2028), **se a regra não mudar** (o Projeto de Lei 2.247/2026, em tramitação na Assembleia, altera o método a partir de 2028).
+- O componente do Ideb (IQF) calculado com o Ideb 2025 da rede municipal é **0,799**, ou 0,1599 do índice. A portaria do índice de 2027 é de junho de 2026 e usa resultados homologados até maio; o Ideb 2025 deve entrar na apuração de 2027 (repasse de 2028), **se a regra não mudar** (o Projeto de Lei 2.247/2026, aprovado em 2º turno na Assembleia em 16/12/2026 e à espera de sanção, altera o método a partir de 2028).
 
 - **Atenção em Murici:** o Ideb foi de 6,9 e 5,2 (2023) para 9,2 e 8,0 (2025), salto ainda sem confirmação. Como o Ideb e o Saeb agora geram receita, um dado revisto pode **reduzir** repasse: confirmar antes de contar com ele.
 
@@ -81,7 +81,7 @@ Contexto: Murici/AL (IBGE 2705507). O VAAR tem duas parcelas de 50%: **atendimen
 - **2026:** pelo valor por aluno, o município recebe **as duas parcelas** (inferência: no país os valores formam dois grupos, perto de R$ 380 e de R$ 700 por aluno).
 - **2027:** habilitado. Decisão do FNDE: Habilitado. Cumpriu as cinco condicionalidades e apresentou evolução nos indicadores de atendimento e de aprendizagem com redução das desigualdades.
 - **Estimativa para 2027: 2,0 a 2,6 milhões.** Conta: fórmula do Inep com os indicadores oficiais de todas as redes; total entre o de 2026 (7,6 bilhões) e os 8,1 bilhões estimados pelo FNDE, com margem de 10%. Aplicada a 2026, a mesma conta acerta 97% dos municípios do país com menos de 10% de erro. Detalhe por parcela em `…-participacao-saeb-vaar.md`.
-- **O valor por aluno deve cair no país:** 4.695 redes estão habilitadas em 2027, contra 3.038 que recebem em 2026, e entram redes estaduais grandes que não recebiam (São Paulo, Minas Gerais, Bahia, Rio Grande do Sul). Cada parcela passa a ser dividida por mais que o dobro de matrículas. Não projetar 2027 com o valor por aluno de 2026.
+- **O valor por aluno deve cair no país:** cerca de 4.700 redes estão habilitadas em 2027, contra 3.038 que recebem em 2026, e entram redes estaduais grandes que não recebiam (São Paulo, Minas Gerais, Bahia, Rio Grande do Sul). Cada parcela passa a ser dividida por mais que o dobro de matrículas. Não projetar 2027 com o valor por aluno de 2026.
 - **Abandono na rede municipal** (média das escolas ponderada por matrícula): anos iniciais 0,00% em 2024 e 0,00% em 2025; anos finais 0,00% e 0,00%. A parcela de atendimento compara um ano com o outro, inclui a pré-escola e desconta aluno sem situação final informada: **lançar a situação de todos os alunos na segunda etapa do Censo protege a receita**. Com abandono já em zero, não há como melhorar, mas a regra paga também a quem fica estável.
 
 ### Alunos no nível adequado: o que move a parcela de aprendizagem
