@@ -8,7 +8,8 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal. Aplica as regras de financi
 - **VAAR:** não recebe em 2026. Está habilitado para 2027, com estimativa de 13,5 a 17,7 milhões de **receita nova**.
 - **ICMS educacional:** cerca de 2,6 milhões por ano pelo índice de 2027. Subir ao quarto de cima do Estado renderia +1,5 milhão por ano.
 - **Maior perspectiva ligada a vaga:** 2.478 vagas novas de creche integral (5% das crianças de 0 a 3 anos) renderiam cerca de +25,5 milhões por ano; o tempo integral, +31,2 milhões: de 18% para 35% dos alunos (10.076 a mais).
-- **Obrigação nova:** 8% do Fundeb para criar matrícula em tempo integral a partir de 2027, cerca de **35,6 milhões por ano** pela receita de 2025.
+- **Obrigação nova:** 8% do Fundeb para criar matrícula em tempo integral a partir de 2027, cerca de **35,6 milhões por ano** pela receita de 2025. É gasto obrigatório do dinheiro que já entra, **não receita nova**.
+- **Risco se perder alunos:** com 5% de alunos a menos (2.966), a rede perderia cerca de 22,7 milhões por ano.
 
 ## Quanto entrou, ano a ano
 

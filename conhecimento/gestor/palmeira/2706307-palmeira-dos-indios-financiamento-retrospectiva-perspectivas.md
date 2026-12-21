@@ -8,7 +8,8 @@ Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal. Aplica as regr
 - **VAAR:** não recebe em 2026. Está habilitado para 2027, com estimativa de 2,4 a 3,1 milhões de **receita nova**.
 - **ICMS educacional:** cerca de 2,9 milhões por ano pelo índice de 2027. Subir ao quarto de cima do Estado renderia +1,2 milhão por ano.
 - **Maior perspectiva ligada a vaga:** 194 vagas novas de creche integral (5% das crianças de 0 a 3 anos) renderiam cerca de +3,8 milhões por ano; o tempo integral, +5,0 milhões: de 24% para 35% dos alunos (1.075 a mais).
-- **Obrigação nova:** 8% do Fundeb para criar matrícula em tempo integral a partir de 2027, cerca de **8,9 milhões por ano** pela receita de 2025.
+- **Obrigação nova:** 8% do Fundeb para criar matrícula em tempo integral a partir de 2027, cerca de **8,9 milhões por ano** pela receita de 2025. É gasto obrigatório do dinheiro que já entra, **não receita nova**.
+- **Risco se perder alunos:** com 5% de alunos a menos (510), a rede perderia cerca de 6,6 milhões por ano.
 
 ## Quanto entrou, ano a ano
 

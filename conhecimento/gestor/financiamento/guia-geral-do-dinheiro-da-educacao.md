@@ -63,7 +63,9 @@ Contexto: regras atuais, que podem mudar. As datas seguintes a 2027 são leitura
 | Saeb de 2027 | VAAR de 2029 e 2030 |
 | Ideb de 2027 | ICMS educacional de 2030 |
 
-- **O orçamento de 2027 já está quase definido:** depende do Censo de 2026, do Saeb de 2025 e do índice já publicado. O trabalho de 2027 aparece de 2028 em diante.
+- **O ano no nome é o ano do pagamento:** o VAAR de 2027 é pago em 2027, com o resultado do Saeb de 2025. O ICMS de 2027 também é pago em 2027.
+- **A receita de 2027 depende do que já aconteceu:** Censo de 2026, Saeb de 2025 e índice já publicado. O que a rede fizer em 2027 aparece no dinheiro de 2028 em diante.
+- **Orçamento:** só incluir o VAAR depois da portaria que traz o valor.
 
 ## Calendário do dinheiro da educação no ano
 

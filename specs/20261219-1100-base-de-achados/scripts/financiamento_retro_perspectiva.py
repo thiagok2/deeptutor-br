@@ -131,7 +131,8 @@ def municipio(c, nome, saida):
          (f"- **VAAR:** recebe {m(va[2026])} em 2026; a estimativa para 2027 é {fx(e27[0], e27[1])}, **menor mesmo sem piorar**, porque mais redes dividem o total." if recebia else f"- **VAAR:** não recebe em 2026. Está habilitado para 2027, com estimativa {fx(e27[0], e27[1])} de **receita nova**."),
          f"- **ICMS educacional:** cerca de {m(ic[2027])} por ano pelo índice de 2027. {'Subir' if hoje < q3 else 'Mais 0,05 no índice'}{' ao quarto de cima do Estado' if hoje < q3 else ''} renderia {m(ic_up, True)} por ano.",
          f"- **Maior perspectiva ligada a vaga:** {fmt(vagas)} vagas novas de creche integral (5% das crianças de 0 a 3 anos) renderiam cerca de {m(cr, True)} por ano; o tempo integral, {m(gi, True)}: {int_rot}.",
-         f"- **Obrigação nova:** 8% do Fundeb para criar matrícula em tempo integral a partir de 2027, cerca de **{m(.08 * rec)} por ano** pela receita de {ult}.", "",
+         f"- **Obrigação nova:** 8% do Fundeb para criar matrícula em tempo integral a partir de 2027, cerca de **{m(.08 * rec)} por ano** pela receita de {ult}. É gasto obrigatório do dinheiro que já entra, **não receita nova**.",
+         f"- **Risco se perder alunos:** com 5% de alunos a menos ({fmt(.05 * T[2025])}), a rede perderia cerca de {m(meno)} por ano.", "",
          "## Quanto entrou, ano a ano", "",
          f"Contexto: {ctx}. Milhões de reais, **valores da época, sem corrigir a inflação**. Fontes: Siconfi (Fundeb, complementação e ICMS), FNDE (repasses). ICMS é a cota inteira da prefeitura, não só a parte da educação. \"—\" = sem dado ou sem repasse.", ""]
     anos = (2022, 2023, 2024, 2025, 2026); mm = lambda v: fmt(v / 1e6, 1) if v else "—"
@@ -240,7 +241,7 @@ def estado(saida):
          f"- **VAAR:** recebe {m(va[2026])} em 2026; estimativa {fx(e27[0], e27[1])} em 2027, menor porque mais redes dividem o total.",
          f"- **Permanência é a maior alavanca própria:** foram {fmt(ab)} abandonos em 2025, o equivalente a cerca de {m(ab * rm)} por ano. Cada aluno do ensino médio que fica vale cerca de {fmt(rm, rs=True)} por ano (Fundeb, salário-educação e merenda), se for contado no Censo seguinte.",
          f"- **ICMS educacional não é receita da Seduc:** é da parte dos municípios. O Estado ganha com aluno que chega mais bem preparado.",
-         "- **Obrigação nova:** 8% do Fundeb da rede para criar matrícula em tempo integral a partir de 2027.", "",
+         "- **Obrigação nova:** 8% do Fundeb da rede para criar matrícula em tempo integral a partir de 2027. É gasto obrigatório do dinheiro que já entra, não receita nova.", "",
          "## Quanto entrou na rede estadual, ano a ano", "", f"Contexto: {ctx}. Milhões de reais, valores da época. O Fundeb total recebido pelo Estado não está nesta base.", "",
          tab(["Receita"] + [str(a) for a in anos], [["VAAR", "não existia"] + [mm(va[a]) for a in (2023, 2024, 2025)] + [mm(va[2026]) + " (previsto)"], ["VAAF", "—", "—", "—", "—", mm(vaaf) + " (previsto)"],
               ["Salário-educação"] + [mm(L.get((a, "se"))) for a in anos], ["Merenda (PNAE)"] + [mm(L.get((a, "me"))) for a in anos]]), "",

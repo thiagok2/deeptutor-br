@@ -55,7 +55,7 @@ O que é feito no computador do Thiago fica em `data/` e `build/`, que não vão
 - [ ] P1. Publicar o código e os `.md` (push e deploy da branch).
 - [ ] P2. Rodar `publicar_bases.py`: monta `build/gestor/<parceiro>/` com a versão atual dos arquivos.
 - [ ] P3. Conferir no servidor o modelo de embedding e o modelo de resposta. Se forem outros, o resultado das perguntas-teste locais pode não valer.
-- [ ] P4. `criar_parceiros.py --executar --url <produção>` com o token do administrador: envia os arquivos, **indexa as quatro bases** e cria os quatro parceiros.
+- [ ] P4. `criar_parceiros.py --executar --url <produção>` com o token do administrador: envia os arquivos, **indexa as cinco bases** (uma por parceiro e `gestor-financiamento`, ligada aos quatro) e cria os quatro parceiros.
 - [ ] P5. Repetir em produção todo ajuste feito depois dos testes locais (alma, trechos recuperados, ferramentas). Registrar cada ajuste aqui.
 - [ ] P6. Códigos IBGE das redes (T1c2b), leitura de `identidade` (T1c3) e conferência de que nenhum parceiro tem internet (T3).
 - [ ] P7. Rodar uma amostra das perguntas-teste em cada parceiro de produção.
@@ -69,6 +69,7 @@ Ajustes feitos depois dos testes locais (21/12/2026) e como chegam à produção
 | Dicionário, catálogo e índice por papel fora da busca | `conhecimento/gestor/bases.yaml` | nada além de P2 e P4 |
 | Arquivo `respostas-diretas` por rede | `conhecimento/gestor/` (gerado por `respostas_diretas.py`) | nada além de P1, P2 e P4; gerar de novo quando os outros `.md` mudarem |
 | Almas novas (de quem é o número, orçamento, siglas do Fundeb) | `almas/` | vão no P4; se o parceiro já existir, `rodar_perguntas.py atualizar --so-alma` |
+| Base separada só com regras de financiamento, ligada aos quatro parceiros | `conhecimento/gestor/financiamento/` e `bases.yaml` | vai no P4; parceiro que já existir só recebe com `rodar_perguntas.py atualizar`; mudança só nas regras: `atualizar --chaves financiamento` |
 | Modelo dos parceiros do gestor: gpt-4.1-mini | configuração de cada parceiro, em `data/` (**não vai pelo Git**) | depois do P4, rodar `rodar_perguntas.py modelo --modelo gpt-4.1-mini` no servidor; cadastra o modelo no perfil ativo, que precisa ser o da OpenAI |
 
 ## Fase 4: operação

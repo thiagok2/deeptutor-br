@@ -35,6 +35,8 @@ Enviar o manifesto ao parceiro só o faria ver o próprio escopo e os outros par
 | Palmeira dos Índios | `gestor` (2706307-*, comuns) | município 2706307 |
 | Alagoas | `gestor` (AL-seduc-*, sínteses integradas das três redes, comuns) | UF 27 e qualquer município de AL |
 
+**Desde 21/12/2026:** os quatro parceiros têm também a base `gestor-financiamento`, só com regras do dinheiro. O DeepTutor busca em cada base ligada em separado (até três), então regra e dado local não disputam a mesma vaga.
+
 A base é **plana** (spec de achados). Para que cada parceiro receba só o seu recorte, a opção mais simples é **uma base por recorte** (`gestor-maceio`, `gestor-murici`, `gestor-palmeira`, `gestor-alagoas`) mais `gestor-comum` anexada a todos. Os arquivos comuns ficam em uma só base (sem duplicar). Decisão do número de bases fica para a aprovação.
 
 **Quem vê.** Só contas com perfil `GESTOR_ESCOLAR` ou `GESTOR_REDE`. Gestor de escola municipal de Maceió → Maceió; gestor da Seduc ou de escola estadual → Alagoas.

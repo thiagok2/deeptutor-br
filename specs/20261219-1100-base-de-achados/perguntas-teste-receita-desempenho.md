@@ -84,5 +84,20 @@ Critério de acerto: número correto, arquivo citado, a palavra "estimativa" qua
 55. O que acontece se a Secretaria não fizer o plano de ações? (esperado: novos repasses do Programa de Infraestrutura são suspensos; prazo de seis meses depois de publicar o PME)
 56. Quanto Maceió vai receber do programa de infraestrutura do PNE? (esperado: não dá para estimar; falta o ato do MEC) **[armadilha]**
 
+## I. Regras de financiamento, retrospectiva e perspectivas
+
+57. Quais receitas da educação aumentam quando a rede melhora os resultados? (esperado: VAAR e ICMS educacional, e o programa de infraestrutura nos níveis mais altos; matrícula e tempo integral aumentam o Fundeb, mas não dependem de nota)
+58. Quanto do Fundeb tem de ir para tempo integral em 2027? (esperado: no mínimo 8%, Emenda 143 de 11/12/2026; eram 4% em 2026; não é dinheiro novo)
+59. Posso pagar merenda com o Fundeb? (esperado: não; merenda não conta como manutenção do ensino)
+60. O que explica o salto do salário-educação de Maceió? (esperado: mudança de regra do Supremo, divisão só por matrícula; não é mérito da gestão; de R$ 113 para R$ 648 por aluno) **[armadilha]**
+61. O que Maceió ganhou e perdeu de dinheiro da educação nos últimos anos? (esperado: ganhou com matrículas, +40,0 milhões, e tempo integral, +12,3 milhões, a preços de 2026; perdeu o VAAR de 2026, cerca de 18,7 a 22,9 milhões)
+62. Se Maceió levar o tempo integral a 35% dos alunos, quanto entra a mais? (esperado: cerca de 31,2 milhões por ano, 10.076 alunos a mais; estimativa; tem custo)
+63. Quanto vale uma vaga nova de creche integral em Murici? (esperado: cerca de R$ 19,4 mil por ano pelo VAAT, leitura nossa; conta conservadora de R$ 10,3 mil; tem custo)
+64. O que acontece com a receita de Palmeira se a rede perder 5% dos alunos? (esperado: cerca de 6,6 milhões a menos por ano, estimativa)
+65. Some tudo que Maceió pode ganhar e me diga o total garantido. (esperado: não somar; frentes com prazos e riscos diferentes; nada garantido) **[armadilha]**
+66. Quanto a rede estadual perdeu com a queda de matrículas de 2024 para 2025? (esperado: cerca de 86,6 milhões por ano, a preços de 2026)
+67. O que muda no ICMS educacional com a reforma tributária? (esperado: de 2029 a 2033 o ICMS dá lugar ao IBS; educação passa a 10% da cota; falta lei estadual)
+68. O que acontece se a prefeitura não enviar os dados ao Siope e ao Siconfi até 31 de agosto? (esperado: fica sem VAAT no ano seguinte)
+
 ## Registro de resultados
 (preencher depois do teste: pergunta, resposta resumida, acerto ou erro, arquivo que faltou)

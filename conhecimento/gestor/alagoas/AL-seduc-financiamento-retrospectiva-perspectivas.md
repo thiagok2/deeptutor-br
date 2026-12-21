@@ -8,7 +8,7 @@ Contexto: Alagoas, rede estadual (Seduc). Aplica as regras de financiamento aos 
 - **VAAR:** recebe 59,9 milhões em 2026; estimativa de 34,2 a 50,6 milhões em 2027, menor porque mais redes dividem o total.
 - **Permanência é a maior alavanca própria:** foram 1.817 abandonos em 2025, o equivalente a cerca de 15,1 milhões por ano. Cada aluno do ensino médio que fica vale cerca de R$ 8.307 por ano (Fundeb, salário-educação e merenda), se for contado no Censo seguinte.
 - **ICMS educacional não é receita da Seduc:** é da parte dos municípios. O Estado ganha com aluno que chega mais bem preparado.
-- **Obrigação nova:** 8% do Fundeb da rede para criar matrícula em tempo integral a partir de 2027.
+- **Obrigação nova:** 8% do Fundeb da rede para criar matrícula em tempo integral a partir de 2027. É gasto obrigatório do dinheiro que já entra, não receita nova.
 
 ## Quanto entrou na rede estadual, ano a ano
 

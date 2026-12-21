@@ -31,7 +31,7 @@ Roteiro montado a partir da máquina do Thiago; ainda não testado em uma máqui
 |---|---|---|
 | Acesso no GitHub a `deeptutor-br`, `sis2tea`, `sis2tea-backend` e `sis2tea-frontend` | código | convite |
 | `edutrilha.dump` | banco com EduTrilha de demonstração, Censo, Saeb e finanças | arquivo |
-| Pastas `observatorio/` e `mcp/` | Observatório local e leitura do banco (não estão no Git) | arquivo |
+| Pasta de trabalho completa (`edutrilha-workspace.tar.gz`) | repositórios, `observatorio/`, `mcp/` e planilhas do Ideb | arquivo |
 | Pasta `data/` do DeepTutor (opcional) | parceiros, bases e configurações. **Contém chaves de API, contas e conversas** | canal seguro |
 | Chave da OpenAI própria, com limite de gasto | respostas e indexação | canal seguro |
 | Convite no Coolify | só para quem publica ou lê logs do servidor | conta própria |
@@ -43,6 +43,40 @@ Não compartilhe o `.env` do Thiago: ele tem senhas de administrador e do banco 
 Git, Docker, Node.js 22, [`uv`](https://docs.astral.sh/uv/) e PostgreSQL 16 ou mais novo.
 
 ### Pastas
+
+**Caminho recomendado: receber a pasta de trabalho completa.** Ela traz os repositórios, `observatorio/`, `mcp/`, os dados baixados e a estrutura certa. `observatorio/` e `mcp/` não estão no Git: só chegam assim.
+
+Quem envia, na pasta que **contém** a pasta de trabalho:
+
+```bash
+tar -czf edutrilha-workspace.tar.gz \
+  --exclude='.env' --exclude='.venv' --exclude='node_modules' --exclude='.next' \
+  --exclude='__pycache__' --exclude='*.dump' --exclude='deeptutor-br/deeptutor-br/data' --exclude='data-backup*' --exclude='data-clean-backup*' \
+  --exclude='deeptutor-br/deeptutor-br/build' --exclude='settings.local.json' --exclude='app.log' \
+  --exclude='deeptutor-br/drive' --exclude='deeptutor-br/fontes' --exclude='pacote-observatorio.zip' \
+  deeptutor-br
+# conferir: não pode listar nada
+tar -tzf edutrilha-workspace.tar.gz | grep -E '/\.env$|deeptutor-br/deeptutor-br/data/|data-(clean-)?backup|deeptutor-br/(drive|fontes)/'
+```
+
+- **Fica de fora de propósito:** `.env` (senhas), `data/` e seus backups (chaves de API, contas e conversas), `drive/` (planilhas de simulado **com nomes de estudantes**) e `.venv`/`node_modules` (não funcionam em outra máquina e são recriados).
+- `fontes/` (11 GB) também fica de fora: tem microdados oficiais, que já estão no banco, e um backup de produção.
+- `data/`, se for enviada, vai em arquivo separado, por canal seguro. O dump do banco também vai separado.
+
+Quem recebe:
+
+```bash
+tar -xzf edutrilha-workspace.tar.gz && cd deeptutor-br
+# o Docker do EduTrilha procura edutrilha-*; o Observatório procura sis2tea-*
+cd edutrilha-web/sis2tea/repos
+mv sis2tea-backend edutrilha-backend && ln -s edutrilha-backend sis2tea-backend
+mv sis2tea-frontend edutrilha-frontend && ln -s edutrilha-frontend sis2tea-frontend
+```
+
+Depois, `git pull` em cada repositório. Crie um `.env` próprio na pasta de trabalho só se for usar o banco remoto; o modo local não precisa.
+
+<details>
+<summary><b>Alternativa: clonar tudo do GitHub</b> (ainda precisa receber <code>observatorio/</code> e <code>mcp/</code>)</summary>
 
 ```bash
 mkdir deeptutor-br && cd deeptutor-br            # pasta de trabalho, não é repositório
@@ -56,6 +90,8 @@ ln -s edutrilha-backend sis2tea-backend && ln -s edutrilha-frontend sis2tea-fron
 ```
 
 Copie `observatorio/` e `mcp/` para a pasta de trabalho, ao lado de `deeptutor-br/` e `edutrilha-web/`.
+
+</details>
 
 ### Banco
 

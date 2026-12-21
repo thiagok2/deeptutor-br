@@ -8,7 +8,8 @@ Contexto: Murici/AL (IBGE 2705507), rede municipal. Aplica as regras de financia
 - **VAAR:** recebe 4,7 milhões em 2026; a estimativa para 2027 é de 2,0 a 2,6 milhões, **menor mesmo sem piorar**, porque mais redes dividem o total.
 - **ICMS educacional:** cerca de 5,2 milhões por ano pelo índice de 2027. Mais 0,05 no índice renderia +345 mil por ano.
 - **Maior perspectiva ligada a vaga:** 84 vagas novas de creche integral (5% das crianças de 0 a 3 anos) renderiam cerca de +1,6 milhão por ano; o tempo integral, +796 mil: já tem 59%; mais 171 alunos (10% dos parciais do fundamental).
-- **Obrigação nova:** 8% do Fundeb para criar matrícula em tempo integral a partir de 2027, cerca de **6,4 milhões por ano** pela receita de 2025.
+- **Obrigação nova:** 8% do Fundeb para criar matrícula em tempo integral a partir de 2027, cerca de **6,4 milhões por ano** pela receita de 2025. É gasto obrigatório do dinheiro que já entra, **não receita nova**.
+- **Risco se perder alunos:** com 5% de alunos a menos (322), a rede perderia cerca de 4,6 milhões por ano.
 
 ## Quanto entrou, ano a ano
 

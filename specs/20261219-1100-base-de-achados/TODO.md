@@ -2,17 +2,12 @@
 
 Data: 2026-12-20
 
-## Retomar daqui (parada em 21/12/2026, nada commitado)
+## Retomar daqui (21/12/2026)
 
-Pedido em curso: base só com as regras de financiamento, e as bases locais aplicando as regras (retrospectiva e perspectivas).
+Base de financiamento pronta, enviada ao GitHub (`819d983f6`) e indexada no ambiente local. Primeiro teste: 18 de 22 respostas certas; três correções feitas na base depois disso.
 
-- [x] 6 arquivos de regras em `conhecimento/gestor/financiamento/`; o antigo `AL-receitas-por-desempenho-regras.md` foi dividido neles e removido.
-- [x] 4 arquivos locais `…-financiamento-retrospectiva-perspectivas.md`, gerados por `scripts/financiamento_retro_perspectiva.py`; respostas diretas atualizadas.
-- [x] Base separada `gestor-financiamento` no manifesto, em `publicar_bases.py`, `criar_parceiros.py`, `rodar_perguntas.py` e nas almas. Só o plano e a montagem dos arquivos foram testados.
-- [ ] Indexar no ambiente local: `.venv/bin/python specs/20261220-1500-parceiros-gestor/rodar_perguntas.py atualizar` (o novo `atualizar` ainda não foi executado).
-- [ ] Criar perguntas-teste de financiamento e rodar com uma amostra das antigas.
-- [ ] Atualizar o checklist de produção (`tasks.md`: agora são cinco bases), `design.md` e as fontes em `AL-metodologia-fontes-e-limites.md`.
-- [ ] Commit, com o ok do Thiago.
+- [ ] Conferir o segundo teste em `build/gestor-testes/fin2.json` (sobretudo receita:8, 62 e 64). Se não existir, rodar `rodar_perguntas.py rodar --so "receita:8,62,64" --saida fin2`.
+- [ ] Commit do que mudou depois do envio: README_DEV_BR (enviar a pasta completa), três correções, 12 perguntas-teste (57 a 68), checklist e metodologia. Usar `[skip ci]` para não reiniciar a produção.
 - [ ] Depois: cruzamento de infraestrutura e acessibilidade com o novo programa federal, por rede (Censo 2025).
 
 ## Prioridade 1: receita e potencial de ganho de receita (decisão de 20/12/2026)

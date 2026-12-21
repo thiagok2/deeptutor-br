@@ -103,8 +103,8 @@ def dinheiro(pasta, pre, nome, rk):
     R += [f"## Como evoluiu o percentual de alunos no nível adequado em {nome}", "", "Nível adequado é medido pela nota da prova do Saeb. **Não é o Ideb.**", "", copia(pasta, rec, r"Conjunto da rede \(oficial do Inep"), ""]
     R += [f"## Participação de {nome} no Saeb de 2025 só no 5º ou só no 9º ano", "", "**Não está publicada por série.** Só existe a taxa do 5º e do 9º ano juntos; não use essa taxa como se fosse a de uma série.", "", copia(pasta, v, r"\*\*A participação oficial é uma só por rede"), ""]
     f = f"{pre}-financiamento-retrospectiva-perspectivas.md"
-    R += [f"## Quanto {nome} pode aumentar de receita para a educação? O que ganhou e perdeu?", "", "São estimativas por frente, **não um total garantido**. A tabela de cenários (manter, melhorar, piorar) está no arquivo de financiamento, retrospectiva e perspectivas.", "",
-          *[copia(pasta, f, p) for p in (r"^- \*\*Maior efeito recente", r"^- \*\*VAAR:\*\* .*(estimativa para 2027|receita nova)", r"^- \*\*ICMS educacional:\*\* cerca de", r"^- \*\*Maior perspectiva", r"^- \*\*Obrigação nova")], ""]
+    R += [f"## Quanto {nome} pode aumentar de receita para a educação? O que ganhou e perdeu? E se perder alunos?", "", "São estimativas por frente, **não um total garantido**. A tabela de cenários (manter, melhorar, piorar) está no arquivo de financiamento, retrospectiva e perspectivas.", "",
+          *[copia(pasta, f, p) for p in (r"^- \*\*Maior efeito recente", r"^- \*\*VAAR:\*\* .*(estimativa para 2027|receita nova)", r"^- \*\*ICMS educacional:\*\* cerca de", r"^- \*\*Maior perspectiva", r"^- \*\*Obrigação nova", r"^- \*\*Risco se perder alunos")], ""]
     m = copia(pasta, v, r"Mesmo cumprindo a condicionalidade III", False)
     if m:
         R += [f"## {nome} perdeu dinheiro em 2026 por causa da condicionalidade III?", "", "**Não dá para dizer que perdeu por isso.**", "", m, ""]
