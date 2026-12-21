@@ -7,7 +7,7 @@
 - [x] 20/12: arquivos organizados por diretório (`comum`, `maceio`, `murici`, `palmeira`, `alagoas`) com `bases.yaml`; referências de caminho atualizadas.
 
 ## Fase 0: decisões e verificações
-- [ ] D1. Aprovar o número de bases (uma por recorte + comum, ou uma só).
+- [x] D1. Bases: uma por recorte + comum (recomendação aprovada, 20/12/2026; `bases.yaml`).
 - [x] D2a. Nome: "Parceiro do Gestor · Maceió" (e Murici, Palmeira dos Índios, Alagoas).
 - [x] D2b. Tratamento: "você", tom respeitoso e direto (20/12/2026).
 - [ ] D3. Quem revisa a alma de gestão.
@@ -25,8 +25,8 @@
 - [ ] T2. Pedir ao responsável pelo banco o usuário só leitura, só `observatorio`, e testar a conexão do servidor do Tutor (sem registrar credencial no repositório).
 
 ## Fase 1: alma e parceiros (sem banco)
-- [ ] A1. Fechar a alma: núcleo comum + parágrafo por parceiro (`alma-tutor-gestor.md`).
-- [ ] A2. Montar as bases por recorte (script de publicação que achata nomes).
+- [x] A1. Almas dos quatro parceiros montadas (núcleo + escopo) em `almas/` (20/12/2026). Falta a revisão (D3).
+- [x] A2. `publicar_bases.py` monta `build/gestor/<parceiro>/` (pasta plana, índice por parceiro, extras do manifesto, erro se nome repetir com conteúdo diferente). Rodado em 20/12/2026: Maceió 15 arquivos, Murici 15, Palmeira 15, Alagoas 19.
 - [ ] A3. Criar os quatro parceiros por script (mesmas rotas da tela) e documentar o caminho manual.
 - [ ] A4. Indicar o parceiro de destino em cada uma das 85 perguntas-teste e rodar no DeepTutor (rodada 1, só base).
 

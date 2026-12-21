@@ -6,7 +6,7 @@
 bases:
   comum:
     pasta: comum
-    extras: [../dicionario.md, ../catalogo.md]
+    extras: [../dicionario.md, ../catalogo.md]   # caminhos relativos a conhecimento/gestor/
   maceio:
     pasta: maceio
   murici:
@@ -16,7 +16,7 @@ bases:
   alagoas:
     pasta: alagoas
     # o parceiro geral compara redes: leva também a síntese integrada de cada município
-    extras: [../maceio/2704302-maceio-sintese-integrada.md, ../murici/2705507-murici-sintese-integrada.md, ../palmeira/2706307-palmeira-dos-indios-sintese-integrada.md]
+    extras: [maceio/2704302-maceio-sintese-integrada.md, murici/2705507-murici-sintese-integrada.md, palmeira/2706307-palmeira-dos-indios-sintese-integrada.md]
 parceiros:
   maceio:   {bases: [comum, maceio],   escopo_banco: {municipios: [2704302]}}
   murici:   {bases: [comum, murici],   escopo_banco: {municipios: [2705507]}}
