@@ -10,25 +10,27 @@ Quem decide a compra é o prefeito e os secretários: o argumento é **quanto a 
 1. **URGENTE, até cerca de 30/12/2026: contestação do índice do ICMS de 2027.** Avisar as Secretarias de Maceió, Palmeira e Murici que a Portaria Sefaz 2.099/2026 (Diário Oficial de 30/11/2026) abriu 30 dias corridos. Maceió é o 99º de 102. Confirmar a data final com a Sefaz.
 2. **Pedir à Seplag ou à Seduc a memória de cálculo do IQEAL por componente** (IQA, IQF, IQAP, IG, FSE e P) dos três municípios. Só o índice final é público. Destrava: dizer onde cada município perde dinheiro, e não só quanto.
 3. **Pedir às Secretarias a tela de resultados do VAAR no Simec**: parcelas ganhas e valor dos indicadores de atendimento, aprendizagem e equidade. Destrava: trocar a estimativa de 2027 por uma conta mais próxima da oficial.
-4. **FNDE: repasses de PNAE, PNATE e PDDE por município e ano.** Ver se há CSV por município no dados.gov.br ou no SIGPC. Se não, é pedido por LAI (o Claude redige).
+4. **URGENTE, até 31/12/2026: saldo da conta da merenda.** Avisar Maceió, Murici, Palmeira e Seduc: saldo acima de 30% nessa data gera desconto em 2027. Pedir junto o extrato de 31/12 de 2021 e 2022 a Maceió (cerca de 6,5 milhões que não entraram em 2022 e 2023) e à Seduc (cerca de 20 milhões em 2022). Destrava: trocar a hipótese por causa confirmada.
 5. **Confirmar as 7 correspondências de bairro** listadas em `conhecimento/gestor/maceio/2704302-maceio-censo-bairros-vagas.md` (ex.: "Tabuleiro" → Tabuleiro do Martins).
 6. **Corte de "adequado" das metas do PNE 2026:** confirmar se é o mesmo do VAAR. Menos urgente: o corte do VAAR já está na base.
 
-Resolvidos: Fundeb por ente (Portaria MEC/MF 11/2026 carregada); cortes do Saeb para o VAAR (Nota Técnica 2/2026 do Inep); "setor" = Região Administrativa do IBGE; CNEFE fica para depois.
+Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ente (Portaria MEC/MF 11/2026 carregada); cortes do Saeb para o VAAR (Nota Técnica 2/2026 do Inep); "setor" = Região Administrativa do IBGE; CNEFE fica para depois.
 
 ### Revisão do Thiago (depois das rodadas)
 - [ ] Ler `AL-receitas-por-desempenho-regras.md` e os 4 arquivos `receita-por-desempenho`: são o argumento de venda.
 - [ ] Decidir como apresentar a **queda provável do VAAR de Murici** (4,7 milhões em 2026 para 1,3 a 2,1 em 2027).
-- [ ] Aprovar o commit (nada foi commitado) e a nova carga nos parceiros do DeepTutor.
+- [ ] Ler os 4 arquivos `repasses-fnde` e conferir com a Semed a lista de 22 escolas de Maceió sem PDDE encontrado.
+- [ ] Aprovar o commit dos repasses do FNDE e a nova carga nos parceiros do DeepTutor.
 
 ### Do Claude, nesta ordem
 - [x] Receita realizada (Siconfi), 2019 a 2025, e arquivos de potencial de receita.
 - [x] Receitas ligadas ao desempenho: IQEAL, VAAR e matrícula do Fundeb, por município e Estado, com simulação.
 - [x] Percentual de alunos no nível adequado (corte do VAAR), conferido contra as decisões do FNDE.
-- [x] Regras, metodologia, índice por papel e 28 perguntas-teste (`perguntas-teste-receita-desempenho.md`).
+- [x] Regras, metodologia, índice por papel e 37 perguntas-teste (`perguntas-teste-receita-desempenho.md`).
 - [ ] Rodar as perguntas-teste nos parceiros depois da nova carga.
 - [ ] Refazer as simulações quando sair a portaria do Fundeb de 2027 ou se o Projeto de Lei 2.247/2026 virar lei.
-- [ ] Repasses do FNDE, MUNIC, IDHM e Gini.
+- [x] Repasses do FNDE: merenda esperada e recebida, salário-educação, transporte, PDDE e valor da vaga somando tudo.
+- [ ] MUNIC, IDHM e Gini; participação no Saeb de 2025.
 
 ## Outros (podem esperar)
 
@@ -79,4 +81,4 @@ Resolvidos: Fundeb por ente (Portaria MEC/MF 11/2026 carregada); cortes do Saeb 
 
 ## Estado do repositório
 
-- Branch `develop`. **Trabalho de 20/12/2026 sobre receita, Saeb por nível, profissionais e bairros ainda não commitado**, à espera do seu ok.
+- Branch `develop`. Receita, Saeb por nível, profissionais e bairros commitados em 20/12/2026 (`4ce9ada76`). **Repasses do FNDE ainda não commitados**, à espera do seu ok.

@@ -140,6 +140,20 @@ Contexto: Alagoas, valor anual por matrícula em 2026, com a complementação VA
 - Escola do campo: 15% a mais. Indígena e quilombola: 40% a mais.
 - **VAAT:** vai para redes com receita total por aluno abaixo de R$ 10.192 em 2026; parte tem de ir para a educação infantil. Não depende de desempenho, mas exige dados fiscais entregues no prazo.
 
+### O que a matrícula traz além do Fundeb
+
+Contexto: Alagoas, repasses do FNDE em 2026. Somam-se ao valor do Fundeb. Detalhe por rede nos arquivos `…-repasses-fnde.md` e `AL-repasses-fnde.md`.
+
+| Repasse | Quanto por aluno e ano | Observação |
+|---|---|---|
+| Salário-educação | cerca de R$ 650 | igual em qualquer etapa; não pode pagar pessoal |
+| Merenda, creche ou tempo integral | R$ 314 | R$ 1,57 × 200 dias |
+| Merenda, pré-escola parcial | R$ 164 | R$ 0,82 × 200 dias |
+| Merenda, fundamental e EJA parciais | R$ 114 | R$ 0,57 × 200 dias |
+
+- Passar um aluno do fundamental de parcial a integral acrescenta R$ 200 por ano de merenda, além da diferença do Fundeb.
+- **Saldo parado reduz repasse:** com mais de 30% na conta da merenda em 31 de dezembro, o FNDE desconta o excesso no ano seguinte, começando pelo ensino fundamental.
+
 ## 4. Ações que rendem em mais de uma receita
 
 Contexto: Alagoas, cruzamento das regras acima. "Sim" quer dizer que a ação entra na conta daquela receita.

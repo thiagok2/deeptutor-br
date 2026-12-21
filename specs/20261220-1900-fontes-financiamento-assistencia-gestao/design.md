@@ -37,6 +37,8 @@ Os scripts ficam em `specs/20261219-1100-base-de-achados/scripts/`.
 - Nota por componente do IQEAL e indicadores do VAAR por rede não são públicos.
 - O Projeto de Lei 2.247/2026 pode mudar o método do IQEAL a partir de 2028.
 
-## Pedido por LAI ao FNDE (rascunho, se não houver CSV)
+## Repasses do FNDE (R2)
 
-"Solicito, em formato aberto (CSV ou planilha), os valores repassados por município de Alagoas e por ano, de 2019 a 2026, nos programas PNAE, PNATE e PDDE (com suas ações integradas), com código IBGE, rede de ensino, valor repassado e número de alunos considerados no cálculo."
+- Fontes abertas: consulta Liberação de Recursos (prefeituras e Seduc) e Portal da Transparência (PDDE). O pedido por LAI não foi necessário.
+- Merenda: mediana do recebido ÷ esperado nos 102 municípios entre 97% e 100% de 2022 a 2026.
+- Na consulta do FNDE, a Seduc aparece dentro de Maceió (tipo 10): excluída para não somar duas vezes. No Portal, PDDE sem município é da rede estadual.

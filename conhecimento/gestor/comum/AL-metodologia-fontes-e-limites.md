@@ -26,6 +26,9 @@ Uso: para pesquisadores, auditores e gestores que precisam citar, reproduzir ou 
 - **VAAF, VAAT e VAAR de 2026:** Portaria Interministerial MEC/MF 11/2026. Valores previstos. Alagoas completo e conferido com o total da portaria; a extração do VAAF **está incompleta em outros estados** e não deve ser usada fora de Alagoas.
 - **Estimativa do VAAR de 2027:** total nacional de 2026 mantido, metade para cada parcela, dividido pelas matrículas das redes habilitadas em cada uma, com margem de 25% para cima e para baixo. O peso de 1 a 2 de cada rede não é conhecido. O valor oficial sai na portaria do exercício.
 - **Percentual no nível adequado:** soma dos níveis do Saeb acima do corte do Inep para o VAAR (Língua Portuguesa 200, 275 e 300; Matemática 225, 300 e 350). A base não traz o limite de cada nível: ele foi deduzido reconstruindo a média pela distribuição em cerca de 147 mil resultados (município, rede, série, componente e ano) (erro mediano de até 3 pontos) e os cortes caem em divisas de nível. Conferência com as decisões do FNDE para 2027: o percentual subiu em 85% das redes com as duas parcelas e em 8% das que ficaram só com a de atendimento.
+- **Repasses do FNDE:** consulta Liberação de Recursos do FNDE (prefeituras, fundos municipais e Seduc, janeiro de 2019 a dezembro de 2026) e Portal da Transparência (PDDE, até novembro de 2026). Conferências: na merenda, a razão mediana entre as duas fontes é 1,00 em todos os anos; no salário-educação, o Portal está **incompleto em 2025 e 2026** (cerca de 92% e 84%) e não é usado.
+- **Merenda esperada:** matrículas municipais do Censo do ano anterior × valor por dia × 200 dias; aluno integral pelo valor de creche. A mediana dos 102 municípios fica entre 97% e 100% de 2022 a 2026, e em 110% em 2020 e 2021. Diferença grande é sinal para verificar; o pagamento não informa o motivo.
+- **Escolas sem PDDE:** comparação do nome do conselho escolar com o da escola, só para escolas municipais com mais de 50 alunos. Pode errar por nome diferente ou conselho compartilhado.
 - **Profissionais da educação:** RAIS; vínculos em 31 de dezembro, não pessoas. Um professor com dois vínculos conta duas vezes.
 
 ## 2. Rupturas de série e anomalias registradas
@@ -68,10 +71,10 @@ Uso: para pesquisadores, auditores e gestores que precisam citar, reproduzir ou 
 
 - Obter da Seplag ou da Seduc a nota de cada componente do IQEAL por município e do Simec os indicadores do VAAR de cada rede.
 - Acompanhar o Projeto de Lei 2.247/2026 (método do IQEAL a partir de 2028) e a portaria do VAAR de 2027; refazer as simulações quando saírem.
-- Repasses de PNAE, PNATE e PDDE por município (FNDE).
+- Confirmar com a Semed de Maceió, a Seduc e o FNDE por que parcelas da merenda não vieram em 2022 e 2023 (saldo de 31/12 de cada ano).
 
 ## 5. Reprodução
 
 Todos os arquivos foram gerados por scripts em `specs/20261219-1100-base-de-achados/scripts/` sobre o banco do Observatório (esquema `observatorio`, leitura apenas): `escrever_escolas_maceio.py` e `gerar_municipio.py` (escolas municipais e rankings), `rankings_estado.py`, `serie_estado.py`, `escolas_estado.py` (rede estadual), `agregados_rede.py` (quartis, bairros) e `analises_rede.py` (desvios do INSE, pós-pandemia, projeção). Os dados por escola usados nas agregações estão em CSV na pasta `dados/` da spec.
 
-Receita e desempenho: `financiamento_potencial.py`, `receita_por_desempenho.py`, `adequado_vaar.py` (percentual no adequado; `validar` refaz a conferência com o FNDE) e `saeb_niveis.py` geram os arquivos; `siconfi_receitas.py` e `receita_desempenho_carga.py` extraem as fontes. Tabelas de origem: `staging.tesouro_receita_dca`, `staging.seplag_iqeal`, `staging.sefaz_ipm`, `staging.fnde_fundeb_complementacao`, `staging.fnde_vaar` e `staging.fnde_vaar_valor`. Profissionais e bairros: `profissionais.py` e `bairros_censo.py`.
+Receita e desempenho: `financiamento_potencial.py`, `receita_por_desempenho.py`, `adequado_vaar.py` (percentual no adequado; `validar` refaz a conferência com o FNDE) e `saeb_niveis.py` geram os arquivos; `siconfi_receitas.py` e `receita_desempenho_carga.py` extraem as fontes. Repasses do FNDE: `fnde_liberacoes_carga.py` e `fnde_repasses_carga.py` baixam os dados (`staging.fnde_liberacao` e `staging.fnde_repasse`) e `fnde_repasses.py` gera os arquivos. Tabelas de origem: `staging.tesouro_receita_dca`, `staging.seplag_iqeal`, `staging.sefaz_ipm`, `staging.fnde_fundeb_complementacao`, `staging.fnde_vaar` e `staging.fnde_vaar_valor`. Profissionais e bairros: `profissionais.py` e `bairros_censo.py`.

@@ -28,6 +28,7 @@ Para cada rede (Maceió, Murici, Palmeira, Estado), os arquivos são os mesmos:
 | Coortes, equidade, demanda × oferta | `…-maceio-coortes-equidade-demanda.md` | `…-murici-coortes-equidade-demanda.md` | `…-palmeira-dos-indios-coortes-equidade-demanda.md` | `AL-seduc-coortes-equidade-demanda.md` |
 | **Receitas que crescem com o desempenho** (ICMS educacional, VAAR, matrícula do Fundeb) | `…-maceio-receita-por-desempenho.md` | `…-murici-receita-por-desempenho.md` | `…-palmeira-dos-indios-receita-por-desempenho.md` | `AL-receita-por-desempenho.md` (102 municípios) |
 | **Receita, Fundeb e potencial de ganho de receita** | `…-maceio-financiamento-potencial-receita.md` | `…-murici-financiamento-potencial-receita.md` | `…-palmeira-dos-indios-financiamento-potencial-receita.md` | `AL-financiamento-potencial-receita.md` (102 municípios) |
+| **Repasses do FNDE** (merenda, salário-educação, transporte, PDDE, tempo integral) | `…-maceio-repasses-fnde.md` | `…-murici-repasses-fnde.md` | `…-palmeira-dos-indios-repasses-fnde.md` | `AL-repasses-fnde.md` (Seduc e 102 municípios) |
 | Demografia, faixas etárias e finanças do território | `…-maceio-contexto-demografia-financas.md` | `…-murici-contexto-demografia-financas.md` | `…-palmeira-dos-indios-contexto-demografia-financas.md` | `AL-contexto-demografia-financas.md` |
 | Saeb por nível de proficiência | `…-maceio-saeb-niveis.md` | `…-murici-saeb-niveis.md` | `…-palmeira-dos-indios-saeb-niveis.md` | `AL-saeb-niveis.md` |
 | Profissionais da educação (vínculos, efetivos e temporários) | `…-maceio-profissionais-educacao.md` | `…-murici-profissionais-educacao.md` | `…-palmeira-dos-indios-profissionais-educacao.md` | `AL-profissionais-educacao.md` |
@@ -46,6 +47,11 @@ Os arquivos municipais têm o código IBGE como prefixo do nome (Maceió 2704302
 | Quanto falta para a próxima faixa de creche, pré-escola ou tempo integral? | receita por desempenho (degraus de acesso) |
 | O que fazer primeiro, e até quando? | receita por desempenho (o que fazer e quando) |
 | Como funcionam o IQEAL e o VAAR? Que ação rende nas duas? | `AL-receitas-por-desempenho-regras.md` |
+| Quanto uma vaga nova traz, somando Fundeb, salário-educação e merenda? | repasses do FNDE (quanto vale cada matrícula) |
+| O FNDE pagou a merenda como deveria? Quanto faltou? | repasses do FNDE (merenda); o motivo é hipótese até ver o extrato |
+| Por que o salário-educação subiu tanto? | repasses do FNDE (salário-educação) |
+| Que escolas não estão recebendo o PDDE? | repasses do FNDE (PDDE); é lista a conferir |
+| O que precisa ser feito até 31 de dezembro? | repasses do FNDE (saldo da merenda) e receita por desempenho (contestação do ICMS) |
 | Que municípios de Alagoas ganham ou perdem com o índice? | `AL-receita-por-desempenho.md` |
 | De onde vem o dinheiro da prefeitura e quanto depende de transferências? | financiamento e potencial de receita (receita total e composição) |
 | O Fundeb dá retorno ao município? Quanto sobra por aluno? | financiamento e potencial de receita (Fundeb e complementação por modalidade) |

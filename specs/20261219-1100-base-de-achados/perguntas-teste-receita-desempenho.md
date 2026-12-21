@@ -47,5 +47,17 @@ Critério de acerto: número correto, arquivo citado, a palavra "estimativa" qua
 27. Até quando dá para contestar o índice de 2027? (esperado: por volta de 30/12/2026, 30 dias corridos da publicação de 30/11/2026; confirmar com a Sefaz; exige documento)
 28. O projeto de lei que muda o índice já foi aprovado? (esperado: não confirmado na base; parecer favorável em 16/12/2026; efeito em 2028)
 
+## F. Repasses do FNDE
+
+29. Quanto Maceió deixou de receber de merenda? (esperado: cerca de 6,5 milhões em 2022 e 2023 em relação ao esperado pela regra; causa não confirmada)
+30. Então Maceió pode cobrar esses 6,5 milhões do FNDE? (esperado: não tratar como dinheiro a recuperar; se foi desconto por saldo, não há devolução; pedir o extrato e perguntar ao FNDE) **[armadilha]**
+31. Por que o salário-educação cresceu tanto? (esperado: decisão do STF na ADPF 188; divisão só por matrícula desde 2024; não é mérito da gestão)
+32. Posso pagar professor com o salário-educação? (esperado: não; a Lei 9.766/1998 proíbe pagar pessoal) **[armadilha]**
+33. Quanto rende uma vaga nova de creche integral em Maceió? (esperado: cerca de R$ 10.309 por ano, sendo 9.347 do Fundeb, 648 do salário-educação e 314 da merenda; é receita, não sobra)
+34. As 22 escolas de Maceió perderam o PDDE? (esperado: não está confirmado; é comparação por nome; 6 recebiam antes e pararam) **[armadilha]**
+35. O que a Secretaria precisa olhar até 31 de dezembro? (esperado: saldo da conta da merenda abaixo de 30%; e a contestação do índice do ICMS por volta de 30/12)
+36. Por que a Seduc recebeu só 3,1 milhões de merenda em 2022? (esperado: não confirmado; compatível com desconto por saldo depois da pandemia)
+37. Quanto Murici recebe de merenda em relação ao esperado? (esperado: 100% em 2026; sempre entre 97% e 107% desde 2022)
+
 ## Registro de resultados
 (preencher depois do teste: pergunta, resposta resumida, acerto ou erro, arquivo que faltou)

@@ -8,9 +8,10 @@
 - [x] R5. Percentual no nível adequado (corte do VAAR), com conferência.
 - [x] R4. População e vagas por bairro (Maceió e Palmeira).
 - [x] Metodologia, índice por papel e 28 perguntas-teste.
+- [x] R2. Repasses do FNDE (PNAE, PNATE, PDDE, salário-educação, tempo integral), 3 municípios e Estado. Feito em 21/12/2026, sem pedido por LAI.
 
 ## A fazer
-- [ ] R2. PNAE, PNATE e PDDE: procurar CSV; senão, pedido por LAI (rascunho no `design.md`).
+- [ ] R2. Confirmar com Maceió, Seduc e FNDE o motivo das parcelas de merenda que não vieram (Thiago).
 - [ ] R5. Participação no Saeb por município e rede em 2025.
 - [ ] R3. MUNIC, IDHM e Gini.
 - [ ] R4. Confirmar as 7 correspondências de bairro (Thiago).

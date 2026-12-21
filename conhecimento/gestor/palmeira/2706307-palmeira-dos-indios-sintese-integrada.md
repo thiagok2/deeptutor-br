@@ -39,6 +39,16 @@ Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal. **Estimativas,
 - O índice de educação do ICMS subiu (0,3996 para 0,4122), mas a posição caiu de 75º para 80º porque os outros subiram mais; vale cerca de 2,9 milhões por ano, e chegar ao 3º quartil do Estado renderia mais 1,2 milhão.
 - Os alunos no nível adequado subiram de 31,0% para 38,8% entre 2023 e 2025, nas quatro medidas; o menor é Matemática do 9º ano (21,5%).
 
+## Repasses do FNDE, além do Fundeb
+
+Contexto: Palmeira dos Índios/AL (IBGE 2706307), rede municipal, 2019 a 2026. Valores correntes. Detalhe em `2706307-palmeira-dos-indios-repasses-fnde.md`.
+
+- **O salário-educação foi de 1,3 milhão (2023) para 6,6 milhões (2026)**, cerca de R$ 652 por aluno.
+- A merenda ficou em 91% do esperado em 2022 e 94% em 2023, e em 100% desde 2024.
+- A primeira parcela do transporte escolar de 2025 veio cerca de R$ 294 mil menor que a segunda: perguntar à Secretaria.
+- Duas escolas com mais de 50 alunos não aparecem no PDDE. Lista a conferir.
+- **Prazo: 31/12/2026.** Saldo da merenda acima de 30% nessa data gera desconto nos repasses de 2027.
+
 ## Onde está o detalhe
 
 Escolas uma a uma: `2706307-palmeira-dos-indios-escolas-municipais.md`. Rankings: `2706307-palmeira-dos-indios-rede-rankings.md`. Série histórica: `2706307-palmeira-dos-indios-serie-historica-e-sintese.md`. Metas do PME: `2706307-palmeira-dos-indios-metas-pme.md`. Agregações: `2706307-palmeira-dos-indios-agregados-quartis-bairros.md`. Desvios, recuperação e projeção: `2706307-palmeira-dos-indios-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `2706307-palmeira-dos-indios-coortes-equidade-demanda.md`.

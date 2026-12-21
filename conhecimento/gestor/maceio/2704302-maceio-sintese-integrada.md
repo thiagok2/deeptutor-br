@@ -40,6 +40,16 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal. **Estimativas, não promess
 - O índice de educação do ICMS caiu de 0,3744 para 0,3695 e Maceió é o 99º dos 102 municípios em 2027; vale cerca de 2,6 milhões por ano. O prazo de contestação vai até por volta de 30/12/2026.
 - O ponto fraco para manter o VAAR é o 9º ano: 26,5% dos alunos no nível adequado em Língua Portuguesa (29,3% em 2023) e 9,1% em Matemática.
 
+## Repasses do FNDE, além do Fundeb
+
+Contexto: Maceió/AL (IBGE 2704302), rede municipal, 2019 a 2026. Valores correntes. Detalhe em `2704302-maceio-repasses-fnde.md`.
+
+- **O salário-educação foi de 6,2 milhões (2023) para 38,4 milhões (2026)**, porque desde 2024 a divisão nacional é só por matrícula: cerca de R$ 648 por aluno.
+- **Faltaram cerca de 6,5 milhões de merenda em 2022 e 2023** em relação ao esperado pela regra (31% e 46%). Em 2022 não houve parcela para o ensino fundamental. Desconto por saldo parado é hipótese; causa não confirmada. Desde 2025 o recebido é igual ao esperado.
+- Uma vaga nova de creche integral traz cerca de R$ 10.309 por ano, somando Fundeb, salário-educação e merenda (estimativa).
+- 22 escolas municipais com mais de 50 alunos não aparecem entre as que receberam PDDE em 2025 e 2026; 6 recebiam antes. Lista a conferir.
+- **Prazo: 31/12/2026.** Saldo da merenda acima de 30% nessa data gera desconto nos repasses de 2027.
+
 ## Onde está o detalhe
 
 Escolas uma a uma: `2704302-maceio-escolas-municipais.md`. Rankings: `2704302-maceio-rede-rankings.md`. Série histórica: `2704302-maceio-serie-historica-e-sintese.md`. Metas do PME: `2704302-maceio-metas-pme.md`. Agregações: `2704302-maceio-agregados-quartis-bairros.md`. Desvios, recuperação e projeção: `2704302-maceio-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `2704302-maceio-coortes-equidade-demanda.md`.

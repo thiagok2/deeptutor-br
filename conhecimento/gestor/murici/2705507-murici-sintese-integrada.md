@@ -49,6 +49,16 @@ Contexto: Murici/AL (IBGE 2705507), rede municipal. **Estimativas, não promessa
 - O índice de educação do ICMS subiu (0,7163 para 0,7361, 10º de 102) e vale cerca de 5,2 milhões por ano, mas a parte do município na divisão caiu.
 - Os alunos no nível adequado passaram de 46,5% para 95,6% entre 2023 e 2025. **O salto não está confirmado e agora gera receita:** se for revisto, ou se o Saeb de 2027 voltar ao nível anterior, o repasse pode cair.
 
+## Repasses do FNDE, além do Fundeb
+
+Contexto: Murici/AL (IBGE 2705507), rede municipal, 2019 a 2026. Valores correntes. Detalhe em `2705507-murici-repasses-fnde.md`.
+
+- **O salário-educação foi de 0,86 milhão (2023) para 4,3 milhões (2026)**, cerca de R$ 662 por aluno. Caiu um pouco em relação a 2025 porque a rede perdeu matrículas.
+- A merenda entrou como esperado pela regra de 2022 a 2026 (de 97% a 107%).
+- O transporte escolar caiu de R$ 69.693 (2022) para R$ 7.664 (2023) e só voltou em parte: causa não confirmada.
+- Três escolas com mais de 50 alunos não aparecem no PDDE. Lista a conferir.
+- **Prazo: 31/12/2026.** Saldo da merenda acima de 30% nessa data gera desconto nos repasses de 2027.
+
 ## Onde está o detalhe
 
 Escolas uma a uma: `2705507-murici-escolas-municipais.md`. Rankings: `2705507-murici-rede-rankings.md`. Série histórica e quebras: `2705507-murici-serie-historica-e-sintese.md`. Metas do PME: `2705507-murici-metas-pme.md`. Agregações: `2705507-murici-agregados-quartis-bairros.md`. Desvios, recuperação e projeção: `2705507-murici-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `2705507-murici-coortes-equidade-demanda.md`.

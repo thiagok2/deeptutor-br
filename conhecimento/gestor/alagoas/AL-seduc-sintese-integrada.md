@@ -37,6 +37,16 @@ Contexto: Alagoas, rede estadual e 102 municípios. **Estimativas, não promessa
 - **O VAAR deve cair em 2027:** nos municípios, de 227 milhões previstos em 2026 para uma estimativa de 103 a 172 milhões; na rede estadual, de 59,9 para 27 a 45 milhões. Dezenove municípios que não recebiam passam a ter receita nova.
 - O percentual de alunos no nível adequado caiu em 11 municípios entre 2023 e 2025: são os que mais correm risco no próximo ciclo e onde o apoio técnico do Estado mais protege receita.
 
+## Repasses do FNDE, além do Fundeb
+
+Contexto: Alagoas, rede estadual (Seduc) e 102 municípios, 2019 a 2026. Valores correntes. Detalhe em `AL-repasses-fnde.md`.
+
+- **Salário-educação da Seduc: de 20,1 milhões (2023) para 105,4 milhões (2026).** Os municípios somados foram de 64,2 para 349,8 milhões.
+- **A merenda da Seduc caiu para 3,1 milhões em 2022**, contra 22,5 em 2021 e 25,2 em 2023. Desconto por saldo parado é hipótese; causa não confirmada.
+- Seis municípios receberam menos de 80% da merenda esperada em 2026. Sinal para verificar, não prova de falha.
+- O PDDE chegou a 269 conselhos da rede estadual em 2026, para 312 escolas com mais de 50 alunos.
+- **Prazo: 31/12/2026.** Saldo da merenda acima de 30% nessa data gera desconto nos repasses de 2027.
+
 ## Onde está o detalhe
 
 Escolas uma a uma: `AL-seduc-escolas-maceio.md` e `AL-seduc-escolas-interior.md`. Rankings: `AL-seduc-rede-estadual-rankings.md`. Série histórica e atribuições: `AL-seduc-serie-historica-e-sintese.md`. Metas do PEE: `AL-seduc-metas-pee.md`. Agregações: `AL-seduc-agregados-quartis-municipios.md`. Desvios, recuperação e projeção: `AL-seduc-desvios-recuperacao-projecao.md`. Coortes, equidade e demanda: `AL-seduc-coortes-equidade-demanda.md`. Metodologia e limites: `AL-metodologia-fontes-e-limites.md`.
