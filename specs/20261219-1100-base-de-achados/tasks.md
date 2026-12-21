@@ -141,3 +141,8 @@ Números conferidos contra os arquivos de detalhe. Correções: Maceió (título
 ## Padronização de creche e pré-escola (20/12/2026)
 - Causa da diferença: o indicador do Observatório usa matrículas **por idade** (`matriculas_creche_ate_3_anos`, `matriculas_pre_escola_4_a_5_anos`) sobre a população do Censo 2022; o cálculo próprio usava matrículas **por etapa** (`*_total`), que incluem alunos de outras idades (Maceió: creche 11.043 contra 9.908).
 - `analises_rede2.py` agora usa a base por idade; coortes-equidade-demanda de Maceió, Murici e Palmeira regenerados e as três sínteses integradas ajustadas (Maceió 20,0% e 59,5%; Murici 50% e 85%; Palmeira 46% e 90%). A síntese cita a alternativa por etapa com a ressalva.
+
+## Contexto do território: demografia e finanças (20/12/2026)
+- `scripts/contexto_territorio.py` gera `*-contexto-demografia-financas.md` (Alagoas, Maceió, Murici, Palmeira) a partir de `observatorio.contexto_municipio` e `contexto_uf`, só leitura.
+- Conferido contra o banco: população, soma de Alagoas, posição (22º de Murici), renda e cobertura de creche; sem None/nan nos textos.
+- Correção: "mediana dos municípios" usava o elemento do meio (errado para 102 municípios, que é par); passou a usar a mediana de verdade (por exemplo, renda R$ 608, e não R$ 611). Arquivos regenerados.
