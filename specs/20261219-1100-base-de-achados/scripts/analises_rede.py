@@ -237,7 +237,7 @@ L += ["", "Leitura: compare o ritmo necessário com o ritmo recente e com o pré
 
 # indicadores anuais
 if modo == "mun":
-    IND = [("atendimento_creche_matriculas_percentual", "Atendimento de creche (matrículas ÷ população, todas as redes)", 60.0, "PNE 2026–2036, meta 1.a: pelo menos 60% das crianças de até 3 anos ao final do plano (o PNE 2014 pedia 50%); a meta também exige atender 100% da demanda manifesta, que não está na base"),
+    IND = [("atendimento_creche_matriculas_percentual", "Atendimento de creche (matrículas ÷ população, todas as redes)", 60.0, "PNE 2026–2036, meta 1.a: pelo menos 60% das crianças de até 3 anos no país ao final do plano, aqui só como referência (o PNE 2014 pedia 50%); a meta também exige atender 100% da demanda manifesta, que não está na base"),
            ("atendimento_pre_escola_matriculas_percentual", "Atendimento de pré-escola (matrículas ÷ população, todas as redes)", 100.0, "PNE 2026–2036, meta 1.c: universalizar a pré-escola (4 a 5 anos) até o 2º ano do plano"),
            ("alfabetizacao_alunos_percentual", "Alfabetização no 2º ano (rede pública do município)", None, "meta anual do Inep (Compromisso Criança Alfabetizada), até 2030"),
            ("distorcao_idade_serie_anos_iniciais_municipal_percentual", "Distorção idade-série, anos iniciais (rede municipal)", None, "sem referência fixa: tendência"),

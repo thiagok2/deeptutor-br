@@ -67,7 +67,7 @@ Contexto: Murici, novo PME, ponto de partida por meta do PNE 2026. O PNE 2026 d�
 
 | Meta do PNE 2026 | Murici hoje | Distância |
 |---|---|---|
-| Creche: pelo menos 60% das crianças de até 3 anos e 100% da demanda manifesta | 49,8% (2025); sem dado de demanda manifesta | 10,2 pontos percentuais |
+| Creche: 100% da demanda manifesta e, no país, pelo menos 60% das crianças de até 3 anos (referência, não alvo de cada município) | 49,8% (2025); sem dado de demanda manifesta | 10,2 pontos percentuais |
 | Pré-escola universal até o 2º ano do plano | 85,1% | 14,9 pontos percentuais |
 | Alfabetização: 80% ao fim do 2º ano | 91,0% (rede municipal, 2025; valor a confirmar) | Já acima da meta |
 | Tempo integral: 50% das escolas públicas e 35% dos alunos até o 5º ano | 100% das escolas (critério frouxo); 54,6% dos alunos da rede pública | Já acima; confirmar a jornada |

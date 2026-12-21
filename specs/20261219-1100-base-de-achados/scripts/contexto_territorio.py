@@ -357,7 +357,7 @@ def sec_dentro_fora(nome, M, AL, BR):
     if cr is not None:
         n60 = 0.6 * soma(A, 0, 3) - g("matriculas_creche_ate_3_anos")
         n50 = 0.5 * soma(A, 0, 3) - g("matriculas_creche_ate_3_anos")
-        out.append(f"- **Creche:** cobertura de {fmt(cr, 1, p=True)}. Chegar a 60% (meta do PNE 2026–2036) pede cerca de {fmt(max(n60, 0))} matrículas a mais; a referência de 50% do PNE 2014 pedia cerca de {fmt(max(n50, 0))}. Pela frequência declarada ({fmt(M.get('frequencia_escolar_0_a_3_anos', {}).get(2022), 1, p=True)}) o quadro é parecido.")
+        out.append(f"- **Creche:** cobertura de {fmt(cr, 1, p=True)}. Chegar a 60% (meta do PNE 2026–2036 para o país, aqui só referência) pede cerca de {fmt(max(n60, 0))} matrículas a mais; a referência de 50% do PNE 2014 pedia cerca de {fmt(max(n50, 0))}. Pela frequência declarada ({fmt(M.get('frequencia_escolar_0_a_3_anos', {}).get(2022), 1, p=True)}) o quadro é parecido.")
     if pr is not None:
         out.append(f"- **Pré-escola:** cobertura de {fmt(pr, 1, p=True)}; a universalização (100% dos 4 e 5 anos, em vigor desde 2016) pede cerca de {fmt(max(soma(A, 4, 5) - g('matriculas_pre_escola_4_a_5_anos'), 0))} matrículas a mais. A frequência declarada em 2022 ({fmt(M.get('frequencia_escolar_4_a_5_anos', {}).get(2022), 1, p=True)}) é maior que a cobertura de matrículas: parte das crianças de 5 anos já está no 1º ano do fundamental (conta como frequência, não como pré-escola), e as fontes e os anos são diferentes. Ler a cobertura como piso e a frequência como teto.")
     fr1517 = M.get("frequencia_escolar_15_a_17_anos", {}).get(2022)

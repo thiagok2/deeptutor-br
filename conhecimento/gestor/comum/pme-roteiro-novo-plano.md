@@ -7,8 +7,9 @@ Contexto: novo PME, exigências do PNE 2026 (Lei 15.388/2026).
 - **Prazo:** municípios publicam planos em lei **em até 15 meses** (art. 34). A contagem é da publicação da lei: a Lei 15.388 é de 14 de abril de 2026, com publicação no DOU de 15 de abril de 2026 e vigência na data da publicação. Estados e Distrito Federal têm 12 meses (cerca de abril de 2027) e municípios 15 meses (cerca de **julho de 2027**; datas calculadas a partir da publicação, confirmar a data-limite exata). O plano deve ser aprovado por lei específica de duração decenal (art. 6).
 - **Monitoramento:** o município deve ter atos de monitoramento próprios (art. 8). O Inep publica a cada dois anos, até 31 de março, os índices de alcance por unidade da Federação (art. 11) e definirá indicadores e projeções por ente federativo (art. 28). Fontes oficiais: Saeb, Censos, Pnad Contínua, Censo Demográfico e Rais (art. 12). As metas são revistas em cinco anos.
 - **Desagregação:** as metas pedem dados por raça/cor, sexo, nível socioeconômico, região e localização, e por renda, deficiência, indígenas, quilombolas e surdos em casos específicos.
-- **O que o texto lido não diz:** não localizamos no texto lido a obrigação de adequar planos existentes (o art. 34 fala em publicar planos). O novo PNE **não usa o Ideb como meta**: as metas de aprendizagem são percentuais de alunos nos níveis básico e adequado do Saeb (meta 5: anos iniciais 100% no básico, 70% no adequado até o 5º ano do plano e 90% ao final; anos finais 60% e 85%; ensino médio 50% e 80%). Parte final do texto (estratégias 19.4 em diante e anexos III e IV) não foi lida.
-- **Projeções do Inep por município:** o prazo de 180 dias do art. 28 já corre; verificar se foram publicadas e usá-las como referência.
+- **O que o texto lido não diz:** não localizamos no texto lido a obrigação de adequar planos existentes (o art. 34 fala em publicar planos). O novo PNE **não usa o Ideb como meta**: as metas de aprendizagem são percentuais de alunos nos níveis básico e adequado do Saeb (meta 5: anos iniciais 100% no básico, 70% no adequado até o 5º ano do plano e 90% ao final; anos finais 60% e 85%; ensino médio 50% e 80%). O texto foi lido por inteiro em 21/12/2026: prazos, plano de ações e dinheiro novo estão em `pne-2026-2036-lei-e-prazos.md`.
+- **Projeções do Inep por município:** o prazo de 180 dias (art. 28) venceu em 12/10/2026 e não encontramos a publicação até 21/12/2026. A lei manda o plano municipal seguir essas projeções (art. 6º, § 2º): verificar antes de fechar as metas.
+- **Plano de ações (arts. 13 e 33):** até seis meses depois de publicar o PME, o município faz um plano de ações de dois anos, com o dinheiro previsto para cada meta. Sem ele, novos repasses do Programa Nacional de Infraestrutura Escolar são suspensos (art. 26).
 
 ## 2. Etapas, na ordem
 Contexto: novo PME, passo a passo para a Secretaria de Educação.
@@ -29,7 +30,7 @@ Contexto: novo PME, redação de metas e estratégias.
 - **Separar:** metas que o município controla (matrículas na própria rede, tempo integral, formação, infraestrutura) de metas de resultado que dependem de várias redes e de famílias (Ideb, alfabetização, fluxo).
 - **Atenção a denominadores:** o atendimento de creche e pré-escola dos painéis divide as matrículas pela população do Censo 2022 (denominador fixo): não é taxa de frequência (Pnad). Escolher o indicador e escrevê-lo no plano.
 - **Prazo em anos de vigência do plano municipal**, não "do PNE" nem "desta Lei" copiada.
-- **Meta de aprendizagem:** o novo PNE fixa metas por nível de proficiência do Saeb (percentual de alunos no nível adequado), não por Ideb. Se o plano municipal quiser usar o Ideb, usar a série própria e justificar; o dado de percentual de alunos por nível precisa ser obtido do Inep (não está na base).
+- **Meta de aprendizagem:** o novo PNE fixa metas por nível de proficiência do Saeb (percentual de alunos no nível adequado), não por Ideb. Se o plano municipal quiser usar o Ideb, usar a série própria e justificar; o percentual de alunos por nível está nos arquivos `…-saeb-niveis.md`, com o corte do VAAR, porque o do PNE ainda não foi definido.
 - **Dizer o que não é mensurável hoje** e o dado que faltaria (demanda manifesta de creche, tipo de vínculo docente, renda por quintil, resultados por raça/cor).
 - **Último ano do plano reservado para avaliação global**, como fez Fortaleza em 2015.
 
@@ -61,7 +62,7 @@ Contexto: assistente de apoio a gestores sobre o novo PME.
 
 ## 7. Maceió: ponto de partida e lacunas
 Contexto: Maceió/AL, novo PME, o que já existe e o que falta.
-- **Já temos:** placar do PME 2015–2025 (19 metas, nenhuma alcançada por inteiro com os dados disponíveis), distância até as metas do PNE 2026 (creche 20,0% contra 60%; pré-escola 59,5% contra universal; alfabetização 50,0% contra 80%; alunos em tempo integral 18,9% contra 35% até o 5º ano), série histórica 2019–2025, Ideb e rankings por escola e por bairro.
+- **Já temos:** placar do PME 2015–2025 (19 metas, nenhuma alcançada por inteiro com os dados disponíveis), distância até as metas do PNE 2026 (creche 20,0% contra 60%, que é meta do país; pré-escola 59,5% contra universal; alfabetização 50,0% contra 80%; alunos em tempo integral 18,9% contra 35% até o 5º ano), série histórica 2019–2025, Ideb e rankings por escola e por bairro.
 - **Já sabemos:** a creche cresceu com unidades novas em 2024 (9 unidades, 2.983 matrículas); a Prefeitura atribui ao programa Gigantinhos. O novo PME deve dizer como sustentar e ampliar essa oferta.
 - **Faltam (precisam da Secretaria ou de bases fora do Observatório):**
   1. Lei que aprovou o PME 2015 e eventual prorrogação.
@@ -70,4 +71,4 @@ Contexto: Maceió/AL, novo PME, o que já existe e o que falta.
   4. Rendimento do magistério.
   5. Tabela bairro→região administrativa e lista das unidades Gigantinhos com código INEP.
   6. Resultados por raça/cor e nível socioeconômico, para as metas de razão ≥ 90%.
-  7. Percentual de alunos por nível de proficiência do Saeb (para as metas de aprendizagem) e matrículas em educação especial com atendimento educacional especializado (meta 10.b do PNE 2026; 55 escolas declaram atender alunos de educação especial sem rampa nem banheiro acessível).
+  7. Matrículas em educação especial com atendimento educacional especializado (meta 10.b do PNE 2026; 55 escolas declaram atender alunos de educação especial sem rampa nem banheiro acessível).

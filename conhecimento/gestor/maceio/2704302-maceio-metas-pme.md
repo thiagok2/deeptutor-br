@@ -84,7 +84,7 @@ Contexto: Maceió, novo PME, ponto de partida por meta do PNE 2026. O PNE 2026 d
 
 | Meta do PNE 2026 | Maceió hoje | Distância |
 |---|---|---|
-| Creche: pelo menos 60% das crianças de até 3 anos e 100% da demanda manifesta | 20,0% (2025) | 40 pontos percentuais; sem dado de demanda manifesta |
+| Creche: 100% da demanda manifesta e, no país, pelo menos 60% das crianças de até 3 anos (referência, não alvo de cada município) | 20,0% (2025) | 40 pontos percentuais; sem dado de demanda manifesta |
 | Pré-escola universal até o 2º ano do plano | 59,5% | 40,5 pontos percentuais |
 | Diferença de no máximo 10 p.p. entre o quinto de renda mais alto e o mais baixo | Sem dado municipal | Lacuna de dado |
 | Alfabetização: 80% ao fim do 2º ano | 50,0% (rede municipal, 2025) | 30 pontos percentuais |

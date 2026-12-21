@@ -8,7 +8,6 @@ Quem decide a compra é o prefeito e os secretários: o argumento é **quanto a 
 
 ### Só o Thiago pode fazer (sem depender das Secretarias)
 1. **Confirmar as 7 correspondências de bairro** listadas em `conhecimento/gestor/maceio/2704302-maceio-censo-bairros-vagas.md` (ex.: "Tabuleiro" → Tabuleiro do Martins).
-2. **Corte de "adequado" das metas do PNE 2026:** confirmar se é o mesmo do VAAR. Menos urgente: o corte do VAAR já está na base.
 
 Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ente (Portaria MEC/MF 11/2026 carregada); cortes do Saeb para o VAAR (Nota Técnica 2/2026 do Inep); "setor" = Região Administrativa do IBGE; CNEFE fica para depois.
 
@@ -37,8 +36,8 @@ Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ent
 
 ### Buscas na web (palavras-chave)
 - [x] Percentual de alunos por nível do Saeb, por município e rede: já está na base.
-- [ ] Parte final do PNE 2026 (estratégias 19.4 em diante, anexos III e IV): "Lei 15.388 anexo III indicadores"; "PNE 2026 anexo IV".
-- [ ] Projeções do Inep por município (art. 28, prazo de 180 dias): "Inep projeções metas PNE 2026 por município".
+- [x] PNE 2026 lido por inteiro (21/12/2026): `conhecimento/gestor/comum/pne-2026-2036-lei-e-prazos.md`. O corte de "adequado" do PNE ainda não foi definido pelo Inep; nada a confirmar por ora.
+- [ ] Projeções do Inep por município (prazo vencido em 12/10/2026) e regras do Programa Nacional de Infraestrutura Escolar: não encontradas em 21/12/2026. O Claude refaz a busca em fevereiro de 2027.
 - [ ] Tabela de Ideb da meta 7 do PEE de Alagoas: "Lei 7.795/2016 anexo meta 7 Ideb Alagoas"; "PEE Alagoas metas Ideb 2015 2021".
 - [ ] Novo PEE de Alagoas: "projeto de lei PEE Alagoas 2026 Assembleia Legislativa"; "plano estadual de educação Alagoas 2026".
 - [ ] Lei do PME de Maceió: a prefeitura declarou ao IBGE a **Lei 6.493/2015**; falta conferir no Diário Oficial. Busca: "Lei municipal Maceió Plano Municipal de Educação 2015 número"; "PME Maceió sancionado".
@@ -54,9 +53,8 @@ Resolvidos: repasses do FNDE (dados abertos, sem pedido por LAI); Fundeb por ent
 
 - [ ] Revisão por amostra mais ampla dos blocos de escola (municipais e estaduais).
 - [ ] Incorporar os dados que chegarem (Semed, Inep, buscas acima) e atualizar as sínteses.
-- [ ] Ler a parte final do PNE 2026 quando houver o texto ou a fonte indicada.
 - [x] (21/12/2026) Resolvido: a conta maior usava todas as matrículas da etapa; a certa conta só crianças na idade. A base usa a segunda em toda cobertura, inclusive por bairro. Era: esclarecer por que o cálculo próprio de creche e pré-escola (matrículas ÷ população do Censo 2022) difere do indicador do Observatório (Maceió: 22% e 66% contra 20,0% e 59,5%) e padronizar nos arquivos.
-- [ ] Confirmar a data-limite exata do art. 34 do PNE 2026 (hoje calculada: cerca de abril e julho de 2027).
+- [x] Prazos do art. 34 calculados pela publicação (15/04/2026): cerca de 15/04/2027 para o Estado e 15/07/2027 para municípios.
 
 ## Estado do repositório
 

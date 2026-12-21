@@ -125,7 +125,7 @@ Contexto: Maceió/AL. **Duas medidas diferentes, que não se misturam**: (1) mat
 | 15 a 17 anos | 41.142 | — | — | 84,0% | 6.591 |
 
 Leitura crítica:
-- **Creche:** cobertura de 20,0%. Chegar a 60% (meta do PNE 2026–2036) pede cerca de 19.829 matrículas a mais; a referência de 50% do PNE 2014 pedia cerca de 14.873. Pela frequência declarada (23,6%) o quadro é parecido.
+- **Creche:** cobertura de 20,0%. Chegar a 60% (meta do PNE 2026–2036 para o país, aqui só referência) pede cerca de 19.829 matrículas a mais; a referência de 50% do PNE 2014 pedia cerca de 14.873. Pela frequência declarada (23,6%) o quadro é parecido.
 - **Pré-escola:** cobertura de 59,5%; a universalização (100% dos 4 e 5 anos, em vigor desde 2016) pede cerca de 10.505 matrículas a mais. A frequência declarada em 2022 (81,0%) é maior que a cobertura de matrículas: parte das crianças de 5 anos já está no 1º ano do fundamental (conta como frequência, não como pré-escola), e as fontes e os anos são diferentes. Ler a cobertura como piso e a frequência como teto.
 - **15 a 17 anos:** cerca de 6.591 adolescentes fora da escola em 2022 (16,0%). É a etapa em que o Estado é o principal responsável; só 60,4% estão no médio regular, o resto está atrasado no fundamental, na EJA ou fora.
 - **6 a 14 anos:** a frequência é alta (96,8%), mas ainda deixa cerca de 3.750 crianças fora; perto da universalização, cada ponto percentual restante é busca ativa, não vaga nova.

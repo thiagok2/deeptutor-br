@@ -16,7 +16,7 @@ Cada bloco abaixo vale por si. Contexto: PME 2015–2025, repertório de metas.
 
 ## 2. Metas que quase todos os planos têm
 Contexto: PME 2015–2025, metas comuns.
-- Educação infantil: creche para 50% das crianças de até 3 anos e pré-escola universal (4 e 5 anos). O PNE 2026 sobe a creche para 60% das crianças e 100% da demanda manifesta.
+- Educação infantil: creche para 50% das crianças de até 3 anos e pré-escola universal (4 e 5 anos). O PNE 2026 pede 60% das crianças no país e 100% da demanda manifesta em cada rede.
 - Fundamental universal e 95% de conclusão na idade.
 - Ensino médio: 15–17 anos na escola e taxa líquida de 85%.
 - Educação especial: universalizar o acesso de 4–17 anos com deficiência.
@@ -91,4 +91,4 @@ Contexto: PME novo, alinhado ao PNE 2026–2036.
 - Quantos municípios do país copiaram o PNE: a amostra é de 5 (um copiou; quatro têm graus diferentes de autoria local).
 - Se Fortaleza e Sobral publicaram relatório de monitoramento.
 - Se há plano novo ou prorrogação em cada município (o texto de Maceió é preliminar e não traz a lei).
-- O novo PNE tem 19 objetivos; os objetivos 8 a 13 foram lidos (sustentabilidade; educação indígena, do campo e quilombola; educação especial inclusiva e bilíngue de surdos; EJA; educação profissional e tecnológica). Parte final do texto (estratégias 19.4 em diante e anexos III e IV) não foi lida.
+- O novo PNE tem 19 objetivos; os objetivos 8 a 13 foram lidos (sustentabilidade; educação indígena, do campo e quilombola; educação especial inclusiva e bilíngue de surdos; EJA; educação profissional e tecnológica). O texto inteiro foi lido em 21/12/2026: ver `pne-2026-2036-lei-e-prazos.md`.

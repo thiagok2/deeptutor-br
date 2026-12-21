@@ -180,7 +180,7 @@ Contexto: Palmeira dos Índios, rede municipal. Ritmo = inclinação da reta nos
 | Tempo integral, anos finais (rede municipal) | 0,2% (2025) | 50,0% | +0,0 p.p./ano | 0,4% | 0,6% | +4,5 p.p./ano |
 
 Referências:
-- Atendimento de creche (matrículas ÷ população, todas as redes): PNE 2026–2036, meta 1.a: pelo menos 60% das crianças de até 3 anos ao final do plano (o PNE 2014 pedia 50%); a meta também exige atender 100% da demanda manifesta, que não está na base.
+- Atendimento de creche (matrículas ÷ população, todas as redes): PNE 2026–2036, meta 1.a: pelo menos 60% das crianças de até 3 anos no país ao final do plano, aqui só como referência (o PNE 2014 pedia 50%); a meta também exige atender 100% da demanda manifesta, que não está na base.
 - Atendimento de pré-escola (matrículas ÷ população, todas as redes): PNE 2026–2036, meta 1.c: universalizar a pré-escola (4 a 5 anos) até o 2º ano do plano.
 - Alfabetização no 2º ano (rede pública do município): meta anual do Inep (Compromisso Criança Alfabetizada), até 2030.
 - Distorção idade-série, anos iniciais (rede municipal): sem referência fixa: tendência.

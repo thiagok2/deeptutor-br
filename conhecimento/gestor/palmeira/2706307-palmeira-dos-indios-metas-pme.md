@@ -64,7 +64,7 @@ Contexto: Palmeira dos Índios, novo PME, ponto de partida por meta do PNE 2026.
 
 | Meta do PNE 2026 | Palmeira dos Índios hoje | Distância |
 |---|---|---|
-| Creche: pelo menos 60% das crianças de até 3 anos e 100% da demanda manifesta | 46,1% (2025); sem dado de demanda manifesta | 13,9 pontos percentuais |
+| Creche: 100% da demanda manifesta e, no país, pelo menos 60% das crianças de até 3 anos (referência, não alvo de cada município) | 46,1% (2025); sem dado de demanda manifesta | 13,9 pontos percentuais |
 | Pré-escola universal até o 2º ano do plano | 89,6% | 10,4 pontos percentuais |
 | Alfabetização: 80% ao fim do 2º ano | 52,0% (rede municipal, 2025) | 28 pontos percentuais |
 | Tempo integral: 50% das escolas públicas e 35% dos alunos até o 5º ano | 56% das escolas (critério frouxo); 31,1% dos alunos da rede pública | 3,9 pontos percentuais nos alunos; a rede municipal do fundamental está em 6,2% nos anos iniciais |

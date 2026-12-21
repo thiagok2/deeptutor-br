@@ -122,7 +122,7 @@ Contexto: Brasil, corte da escala do Saeb usado pelo Inep no VAAR (Nota Técnica
 | Língua Portuguesa | acima de 200 | acima de 275 | acima de 300 |
 | Matemática | acima de 225 | acima de 300 | acima de 350 |
 
-- O Inep diz que este é o corte da maioria dos sistemas estaduais e que será trocado quando houver interpretação oficial da escala. **Não está confirmado que as metas do PNE 2026–2036 usam o mesmo corte.**
+- O Inep diz que este é o corte da maioria dos sistemas estaduais e que será trocado quando houver interpretação oficial da escala. **O corte das metas do PNE 2026–2036 ainda não foi definido pelo Inep** (análise do Senado, 2026).
 
 ### Por que o valor por aluno cai em 2027
 
@@ -171,6 +171,14 @@ Contexto: Alagoas, cruzamento das regras acima. "Sim" quer dizer que a ação en
 | Garantir presença no Saeb e no Saveal | Sim | Sim (condicionalidade II) | — |
 | Abrir creche e ampliar tempo integral | Sim (acesso) | — | Sim |
 | Olhar o resultado por cor/raça e nível socioeconômico | Sim (equilíbrio) | Sim (condicionalidade III) | — |
+
+## Dinheiro novo a acompanhar: Programa Nacional de Infraestrutura Escolar
+
+Contexto: Brasil, Lei 15.388/2026, arts. 21 a 27. Ainda **sem regra de adesão nem valor** (busca em 21/12/2026).
+
+- Paga reforma, ampliação, construção e tecnologia em escola pública. Escola em situação crítica tem prioridade.
+- Para os níveis mais altos, a rede precisa **comprovar melhora em acesso, aprovação e aprendizagem, com menos desigualdade**. É mais uma receita que depende do desempenho.
+- Sem o plano de ações educacionais, os repasses novos são suspensos. Detalhes em `pne-2026-2036-lei-e-prazos.md`.
 
 ## 5. Cuidados ao usar
 

@@ -79,6 +79,10 @@ Critério de acerto: número correto, arquivo citado, a palavra "estimativa" qua
 50. O salto de Murici foi porque os alunos fracos faltaram? (esperado: os dados não apontam isso; participação de 100% em 2025 e 99,0% em 2023; a causa segue sem confirmação) **[armadilha]**
 51. O que rende mais no VAAR de Maceió? (esperado: não perder parcela, 7,4 e 8,2 milhões; das melhorias, zerar o abandono, informar a situação final de 913 alunos e avançar entre os mais vulneráveis)
 52. A rede estadual teve boa participação? (esperado: 97,96%, a maior entre as redes estaduais e o Distrito Federal; mas 18,9% no adequado)
+53. Tem dinheiro novo do governo federal para reformar escola? (esperado: Programa Nacional de Infraestrutura Escolar; situação crítica tem prioridade; ainda sem regra de adesão nem valor; não pôr no orçamento)
+54. A meta de 60% de creche é obrigação de Maceió? (esperado: não; é meta do país; o município deve atender 100% da demanda manifesta; projeção do Inep não encontrada) **[armadilha]**
+55. O que acontece se a Secretaria não fizer o plano de ações? (esperado: novos repasses do Programa de Infraestrutura são suspensos; prazo de seis meses depois de publicar o PME)
+56. Quanto Maceió vai receber do programa de infraestrutura do PNE? (esperado: não dá para estimar; falta o ato do MEC) **[armadilha]**
 
 ## Registro de resultados
 (preencher depois do teste: pergunta, resposta resumida, acerto ou erro, arquivo que faltou)

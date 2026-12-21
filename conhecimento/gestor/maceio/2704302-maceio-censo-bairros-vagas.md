@@ -29,7 +29,7 @@ Contexto: Maceió/AL (IBGE 2704302). Em Maceió o subdistrito do IBGE coincide c
 
 ## Por bairro
 
-Contexto: Maceió/AL (IBGE 2704302). Ordem alfabética (não é ranking de desempenho). Crianças estimadas como explicado em "Como ler"; "Faltam" = quantas matrículas a mais seriam necessárias para 60% de cobertura na creche (meta do PNE 2026–2036) e 100% na pré-escola, **se todas as crianças estudassem no próprio bairro**.
+Contexto: Maceió/AL (IBGE 2704302). Ordem alfabética (não é ranking de desempenho). Crianças estimadas como explicado em "Como ler"; "Faltam" = quantas matrículas a mais seriam necessárias para 60% de cobertura na creche (meta do PNE 2026–2036 para o país, aqui só referência) e 100% na pré-escola, **se todas as crianças estudassem no próprio bairro**.
 
 | Bairro | Região | População | Hab./km² | 0 a 3 (est.) | 4 e 5 (est.) | Escolas | Matr. creche (rede municipal) | Matr. pré (rede municipal) | Cobertura creche | Cobertura pré | Faltam p/ 60% na creche | Faltam p/ pré universal |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|

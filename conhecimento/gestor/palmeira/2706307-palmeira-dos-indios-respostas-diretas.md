@@ -56,7 +56,7 @@ Quase nenhum bairro tem três ou mais escolas com Ideb (1 de 11). **A nota do ba
 
 ## Quantas vagas de creche e de pré-escola faltam em Palmeira dos Índios, no município inteiro
 
-Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, para isso faltariam cerca de 151 matrículas) faltam cerca de 539 matrículas de creche em todas as redes (hoje 1.788, 46% da população). Para a pré-escola, a meta de universalizar exige cerca de 208 matrículas a mais (hoje 1.784, 90%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
+Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, que vale para o país ao final do plano e aqui é só referência; o PNE 2014 pedia 50%, para isso faltariam cerca de 151 matrículas) faltam cerca de 539 matrículas de creche em todas as redes (hoje 1.788, 46% da população). Para a pré-escola, a meta de universalizar exige cerca de 208 matrículas a mais (hoje 1.784, 90%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
 
 A conta por bairro ou por região, quando existe, é parcial e não deve ser somada nem apresentada como o total da cidade.
 

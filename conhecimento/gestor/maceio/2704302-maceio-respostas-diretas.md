@@ -59,7 +59,7 @@ Entre 12 escolas com nota nos dois anos, 7 subiram, 5 caíram e 0 ficaram iguais
 
 ## Quantas vagas de creche e de pré-escola faltam em Maceió, no município inteiro
 
-Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, para isso faltariam cerca de 14.873 matrículas) faltam cerca de 19.829 matrículas de creche em todas as redes (hoje 9.908, 20% da população). Para a pré-escola, a meta de universalizar exige cerca de 10.505 matrículas a mais (hoje 15.457, 60%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
+Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, que vale para o país ao final do plano e aqui é só referência; o PNE 2014 pedia 50%, para isso faltariam cerca de 14.873 matrículas) faltam cerca de 19.829 matrículas de creche em todas as redes (hoje 9.908, 20% da população). Para a pré-escola, a meta de universalizar exige cerca de 10.505 matrículas a mais (hoje 15.457, 60%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
 
 A conta por bairro ou por região, quando existe, é parcial e não deve ser somada nem apresentada como o total da cidade.
 

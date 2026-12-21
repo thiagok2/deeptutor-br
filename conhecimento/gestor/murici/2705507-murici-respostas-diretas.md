@@ -32,7 +32,7 @@ Só 3 das 29 escolas informam o bairro ao Censo. **Não dá para comparar bairro
 
 ## Quantas vagas de creche e de pré-escola faltam em Murici, no município inteiro
 
-Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, ao final do plano; o PNE 2014 pedia 50%, para isso faltariam cerca de 4 matrículas) faltam cerca de 173 matrículas de creche em todas as redes (hoje 840, 50% da população). Para a pré-escola, a meta de universalizar exige cerca de 138 matrículas a mais (hoje 791, 85%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
+Para chegar a 60% da população de 0 a 3 anos em creche (meta 1.a, que vale para o país ao final do plano e aqui é só referência; o PNE 2014 pedia 50%, para isso faltariam cerca de 4 matrículas) faltam cerca de 173 matrículas de creche em todas as redes (hoje 840, 50% da população). Para a pré-escola, a meta de universalizar exige cerca de 138 matrículas a mais (hoje 791, 85%). A meta de creche também pede atender 100% da demanda manifesta (fila), que não está na base. Essas contas não consideram mudança da população desde 2022 nem a demanda real das famílias.
 
 A conta por bairro ou por região, quando existe, é parcial e não deve ser somada nem apresentada como o total da cidade.
 
