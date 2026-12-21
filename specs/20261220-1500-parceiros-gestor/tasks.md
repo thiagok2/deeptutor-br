@@ -30,7 +30,7 @@
 - [x] A3. `criar_parceiros.py` (plano por padrão; `--executar` cria base, espera indexar e cria o parceiro; pula o que existe; sem internet; token só por variável de ambiente). Testado contra servidor simulado; falta rodar num servidor real. Caminho manual no cabeçalho do script.
 - [ ] A3b. **Repetir em produção** (decisão de 20/12/2026): a criação dos parceiros no ambiente local não vale para o servidor de produção. Lá, rodar `criar_parceiros.py --executar --url <produção>` com o token do administrador de produção (só com confirmação explícita), depois T1c2b (códigos IBGE das redes), T1c3 (leitura de `identidade` pelo `tutor_app`) e T3 (conferir que nenhum parceiro tem internet).
 - [x] A4. Perguntas-teste rodadas no DeepTutor local, só base (21/12/2026): 137 da lista e 16 de controle, três rodadas, com `rodar_perguntas.py`. Resultado em `resultados-perguntas-teste.md`.
-- [ ] A5. **Decisão do Thiago:** modelo dos quatro parceiros do gestor (recomendado: gpt-4.1-mini no lugar do gpt-4o-mini).
+- [x] A5. Modelo dos quatro parceiros do gestor: **gpt-4.1-mini** (decisão do Thiago, 21/12/2026). Aplicado no ambiente local; o padrão do administrador e os parceiros de professor seguem no gpt-4o-mini.
 
 ## Fase 2: ferramenta `observatorio`
 - [ ] F1. `escopo.py` e testes (falha fechada).
@@ -69,7 +69,7 @@ Ajustes feitos depois dos testes locais (21/12/2026) e como chegam à produção
 | Dicionário, catálogo e índice por papel fora da busca | `conhecimento/gestor/bases.yaml` | nada além de P2 e P4 |
 | Arquivo `respostas-diretas` por rede | `conhecimento/gestor/` (gerado por `respostas_diretas.py`) | nada além de P1, P2 e P4; gerar de novo quando os outros `.md` mudarem |
 | Almas novas (de quem é o número, orçamento, siglas do Fundeb) | `almas/` | vão no P4; se o parceiro já existir, `rodar_perguntas.py atualizar --so-alma` |
-| Modelo dos parceiros do gestor | **não está no repositório nem aplicado no local** | escolher na configuração de cada parceiro, depois da decisão A5 |
+| Modelo dos parceiros do gestor: gpt-4.1-mini | configuração de cada parceiro, em `data/` (**não vai pelo Git**) | depois do P4, rodar `rodar_perguntas.py modelo --modelo gpt-4.1-mini` no servidor; cadastra o modelo no perfil ativo, que precisa ser o da OpenAI |
 
 ## Fase 4: operação
 - [ ] O1. Procedimento de atualização: quando a base é regenerada, republicar; quando o banco muda de indicador, atualizar `definicoes.py`.

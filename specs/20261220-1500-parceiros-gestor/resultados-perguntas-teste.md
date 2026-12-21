@@ -5,7 +5,7 @@ Data: 21/12/2026. Ambiente: **só o local**. Nada foi feito em produção.
 ## Resumo
 
 - As respostas melhoraram bastante depois dos ajustes na base e nas almas. Antes, cerca de 33 das 137 perguntas da lista saíam erradas; na segunda rodada, com o gpt-4.1-mini, cerca de 9. Essas 9 foram corrigidas na terceira.
-- O modelo atual dos parceiros (gpt-4o-mini) ainda erra em perguntas de dinheiro. **Recomendação: gpt-4.1-mini.** A troca não foi feita; depende do Thiago.
+- O gpt-4o-mini, usado até aqui, ainda erra em perguntas de dinheiro. **Decisão do Thiago em 21/12/2026: os quatro parceiros passam ao gpt-4.1-mini.** Já aplicado no ambiente local; falta produção.
 
 ## Medidas automáticas
 

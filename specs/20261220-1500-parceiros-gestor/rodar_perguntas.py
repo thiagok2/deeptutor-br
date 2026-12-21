@@ -4,10 +4,12 @@
 Uso (da raiz):
   .venv/bin/python specs/20261220-1500-parceiros-gestor/rodar_perguntas.py criar
   .venv/bin/python specs/20261220-1500-parceiros-gestor/rodar_perguntas.py atualizar [--chaves murici,maceio] [--so-alma]
+  .venv/bin/python specs/20261220-1500-parceiros-gestor/rodar_perguntas.py modelo --modelo gpt-4.1-mini [--chaves murici,maceio]
   .venv/bin/python specs/20261220-1500-parceiros-gestor/rodar_perguntas.py rodar [--so receita:44,45] [--paralelo 6] [--saida NOME] [--modelo perfil:modelo | nome-do-modelo]
 `atualizar` serve para toda mudança em conhecimento/gestor/ ou nas almas: monta os arquivos, refaz a base, troca a cópia que cada
 parceiro guarda (sem isso ele segue respondendo com a base velha) e grava a alma. As conversas do parceiro não são tocadas. Roda na
-máquina onde o DeepTutor guarda os dados (no servidor, dentro do contêiner). --modelo vale só para a rodada, não grava no parceiro.
+máquina onde o DeepTutor guarda os dados (no servidor, dentro do contêiner). Em `rodar`, --modelo vale só para a
+rodada; em `modelo`, fica gravado no parceiro.
 Não rode duas vezes ao mesmo tempo com o mesmo parceiro: as duas gravam o mesmo config.yaml.
 As bases gestor-<chave> precisam existir (deeptutor kb create gestor-<chave> --docs-dir build/gestor/<chave>).
 `criar` usa a mesma função da tela (rota de parceiros) e pula o que existe. `rodar` faz cada pergunta em conversa nova e não grava histórico no parceiro.
@@ -91,6 +93,31 @@ def atualizar(a):
         print(pid, "base, cópia e alma atualizadas", flush=True)
 
 
+def trocar_modelo(a):
+    """Grava o modelo nos quatro parceiros do gestor. Se ele não está no catálogo, cadastra no mesmo perfil (provedor e chave) do padrão. O padrão do administrador não muda."""
+    from deeptutor.services.config.model_catalog import ModelCatalogService
+    from deeptutor.services.partners import get_partner_manager
+    if not a.modelo or ":" in a.modelo:
+        raise SystemExit("use: modelo --modelo gpt-4.1-mini")
+    mid = "llm-model-" + re.sub(r"[^a-z0-9]+", "-", a.modelo.lower()).strip("-"); ref = {}
+
+    def cadastrar(cat):
+        llm = cat["services"]["llm"]
+        perfil = next(p for p in llm["profiles"] if p["id"] == llm["active_profile_id"])
+        m = next((m for m in perfil["models"] if m["model"] == a.modelo), None)
+        if m is None:
+            m = {"id": mid, "name": a.modelo, "model": a.modelo}; perfil["models"].append(m)
+        ref.update(profile_id=perfil["id"], model_id=m["id"])
+    ModelCatalogService.get_instance().update(cadastrar)
+    m = get_partner_manager(); plano = _plano()
+    for ch in a.chaves.split(",") if a.chaves else list(plano):
+        pid = plano[ch]["id"]; cfg = m.load_config(pid)
+        if cfg is None:
+            raise SystemExit(f"{pid}: parceiro não existe")
+        cfg.llm_selection = dict(ref); m.save_config(pid, cfg)
+        print(pid, a.modelo, ref)
+
+
 async def rodar(a):
     from deeptutor.partners.bus.events import InboundMessage
     from deeptutor.services.partners import PartnerTurnOptions, get_partner_manager
@@ -147,11 +174,13 @@ async def rodar(a):
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("acao", choices=["listar", "criar", "atualizar", "rodar"]); ap.add_argument("--so"); ap.add_argument("--paralelo", type=int, default=6); ap.add_argument("--saida", default="rodada"); ap.add_argument("--modelo"); ap.add_argument("--chaves"); ap.add_argument("--so-alma", action="store_true")
+    ap = argparse.ArgumentParser(); ap.add_argument("acao", choices=["listar", "criar", "atualizar", "modelo", "rodar"]); ap.add_argument("--so"); ap.add_argument("--paralelo", type=int, default=6); ap.add_argument("--saida", default="rodada"); ap.add_argument("--modelo"); ap.add_argument("--chaves"); ap.add_argument("--so-alma", action="store_true")
     a = ap.parse_args()
     if a.acao == "listar":
         [print(q["id"], q["parceiro"], "|", q["pergunta"], "|", q["esperado"][:60]) for q in perguntas()]
     elif a.acao == "atualizar":
         atualizar(a)
+    elif a.acao == "modelo":
+        trocar_modelo(a)
     else:
         asyncio.run(criar() if a.acao == "criar" else rodar(a))
