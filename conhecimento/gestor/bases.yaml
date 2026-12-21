@@ -18,7 +18,28 @@ bases:
     # o parceiro geral compara redes: leva também a síntese integrada de cada município
     extras: [maceio/2704302-maceio-sintese-integrada.md, murici/2705507-murici-sintese-integrada.md, palmeira/2706307-palmeira-dos-indios-sintese-integrada.md]
 parceiros:
-  maceio:   {bases: [comum, maceio],   escopo_banco: {municipios: [2704302]}}
-  murici:   {bases: [comum, murici],   escopo_banco: {municipios: [2705507]}}
-  palmeira: {bases: [comum, palmeira], escopo_banco: {municipios: [2706307]}}
-  alagoas:  {bases: [comum, alagoas],  escopo_banco: {uf: 27, municipios: todos}}
+  # id: o mesmo de deeptutor/edutrilha/gestor/mapa_parceiros_gestor.json (o criar_parceiros.py confere).
+  maceio:
+    id: parceiro-do-gestor-maceio
+    nome: "Parceiro do Gestor · Maceió"
+    descricao: "Evidências da rede municipal de Maceió para quem gere a educação: o que os dados mostram, o que é hipótese e o que não se sabe."
+    bases: [comum, maceio]
+    escopo_banco: {municipios: [2704302]}
+  murici:
+    id: parceiro-do-gestor-murici
+    nome: "Parceiro do Gestor · Murici"
+    descricao: "Evidências da rede municipal de Murici, com atenção às rupturas de série de 2025 ainda em confirmação."
+    bases: [comum, murici]
+    escopo_banco: {municipios: [2705507]}
+  palmeira:
+    id: parceiro-do-gestor-palmeira-dos-indios
+    nome: "Parceiro do Gestor · Palmeira dos Índios"
+    descricao: "Evidências da rede municipal de Palmeira dos Índios para análise do passado e planejamento do PME."
+    bases: [comum, palmeira]
+    escopo_banco: {municipios: [2706307]}
+  alagoas:
+    id: parceiro-do-gestor-alagoas
+    nome: "Parceiro do Gestor · Alagoas"
+    descricao: "Evidências da rede estadual de Alagoas (Seduc) e comparação entre redes para o PEE."
+    bases: [comum, alagoas]
+    escopo_banco: {uf: 27, municipios: todos}
