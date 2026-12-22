@@ -146,3 +146,10 @@ plano_da_escola(codigo_inep bigint, rede int, etapa text, disciplina text, grupo
 - Escolas: legenda por ícone, dispersão LP × MT por etapa e tabela por grupo (ícone, escola com município e link, etapa, alunos, Ideb 2025, LP e MT com barra até a meta). Sem fala por escola na tela.
 - Aba do estado só com a rede estadual; aba "Redes municipais (teste)" com as somas, aviso de que são contas isoladas, e o ranking por perda por aluno com alunos, total e % do Fundeb de um ano.
 
+
+## 10. O que a rede já ganhou e a medida dos valores (Thiago, 22/12/2026)
+
+- Cartão "O que a rede já ganhou com o resultado": VAAR que entrou de 2023 a 2026 (FNDE; 2026 é o previsto), o de 2025 e 2026, por aluno, e o Ideb da própria rede de 2019 a 2025, com a variação.
+- "Para dar a medida": gasto com educação liquidado do ano mais recente (Tesouro, Siconfi, todos os municípios e estados) e, nos municípios de Alagoas, o Fundeb do ano (cota mais complementação). Perda e ganho também em % do gasto de um ano. A arrecadação da rede não está na base.
+- Aba das redes municipais: quadro do que entrou em 2025 e 2026, e o cartão "Redes que já ganham: referência para as outras", com o VAAR por aluno, o total, % do gasto, as metades recebidas em 2026 e o Ideb dos anos iniciais de 2019 a 2025, como o Inep publica.
+- Cuidado: alguns Ideb municipais de Alagoas em 2025 são muito altos (Santana do Mundaú 10,0; Ibateguara 9,8; Branquinha 9,7; Murici 9,2). A tela mostra o número do Inep com o de 2019 ao lado; a prova do ganho é o dinheiro que entrou.
