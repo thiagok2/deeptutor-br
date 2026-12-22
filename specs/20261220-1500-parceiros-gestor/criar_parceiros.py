@@ -4,7 +4,7 @@
 Por padrão NÃO faz nada no servidor: mostra o plano e confere arquivos, almas e ids.
 Com --executar, para cada parceiro de conhecimento/gestor/bases.yaml:
   1. monta a pasta da base (publicar_bases.py) e cria a base de conhecimento "gestor-<chave>" (POST /api/knowledge-bases),
-     mais as bases compartilhadas do manifesto (gestor-financiamento), uma vez só;
+     mais as bases compartilhadas do manifesto (gestor-comum e gestor-municipios-al), uma vez só;
   2. espera a indexação terminar (GET /api/knowledge-bases/<base>/progress);
   3. cria o parceiro com a alma (almas/<chave>.md), a base copiada e as ferramentas sem internet (POST /api/partners).
 Parceiro ou base que já existe é pulado (nunca sobrescreve); --atualizar-alma troca só a alma do parceiro existente.
@@ -72,7 +72,7 @@ def _plano() -> dict[str, dict]:
 
 
 def compartilhadas(p: dict) -> list[str]:
-    """Chaves das bases separadas (regras de financiamento) ligadas ao parceiro."""
+    """Chaves das bases compartilhadas (comum e municípios de Alagoas) ligadas ao parceiro."""
     bases = yaml.safe_load(MANIFESTO.read_text(encoding="utf-8"))["bases"]
     return [b for b in p["bases"] if bases[b].get("compartilhada")]
 

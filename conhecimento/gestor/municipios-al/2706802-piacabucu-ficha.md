@@ -1,0 +1,318 @@
+# Piaçabuçu (AL): ficha da rede municipal
+Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
+
+## Piaçabuçu: como está a rede, em poucas linhas
+- **Piaçabuçu, em uma frase:** Ideb dos anos iniciais entre os mais baixos do estado (5,6); subiu desde 2019; VAAR por aluno acima da mediana. A maior oportunidade de dinheiro estimada é Fundeb: alunos em tempo integral (R$ 1,3 mi a R$ 1,7 mi por ano).
+- **Piaçabuçu, rede:** 3.377 matrículas na rede municipal (Censo Escolar 2025); 2.793 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 15.908 habitantes (Censo 2022).
+- **Onde Piaçabuçu se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); distorção idade-série no fundamental, 6,0% (21º de 102).
+- **Onde Piaçabuçu mais precisa avançar:** tempo integral nos anos iniciais (101º de 102); aprendizado adequado no 9º ano (92º de 102); Ideb anos finais (82º de 101). Lista completa em 'deficiências'.
+
+## Piaçabuçu: deficiências: onde a rede está atrás
+- **Piaçabuçu, aplicado em educação, % dos impostos fora da lei (2025):** 5,6%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição.
+- **Piaçabuçu, Fundeb pago aos profissionais fora da lei (2025):** 48,5%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb.
+- **Piaçabuçu, Fundeb que sobrou no ano fora da lei (2025):** 36,6%; a lei permite deixar até 10% para o ano seguinte.
+- **Piaçabuçu, pré-escola, que é obrigatória:** 94% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
+- **Piaçabuçu, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Tempo integral nos anos iniciais: 5%, 101º de 102; mediana 35%.
+  - Aprendizado adequado no 9º ano: 15%, 92º de 102; mediana 24%.
+  - Ideb anos finais: 4,5, 82º de 101; mediana 5,0.
+  - Ideb anos iniciais: 5,6, 82º de 102; mediana 6,2.
+  - Crianças de 0 a 3 anos na creche: 33%, 81º de 102; mediana 46%.
+  - Mudança do Ideb anos iniciais, 2019 a 2025: +0,7, 75º de 101; mediana +1,1.
+  - Aprendizado adequado no 5º ano: 53%, 55º de 102; mediana 54%.
+
+## Piaçabuçu: o que a rede já ganhou com o resultado
+- **Piaçabuçu, recebeu do VAAR de 2023 a 2026:** R$ 4,0 mi (valores do FNDE; 2026 é o previsto).
+- **Piaçabuçu, recebeu em 2025 e 2026:** R$ 4,0 mi; por aluno, R$ 1.444.
+- **Piaçabuçu, por ano, isso é 5,6% do gasto com educação de 2025.**
+- **Piaçabuçu, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
+
+## Piaçabuçu: o VAAR ano a ano
+- **Piaçabuçu, VAAR em 2025:** entrou R$ 1,8 mi (FNDE).
+- **Piaçabuçu, VAAR em 2026:** entrou R$ 2,3 mi (previsto pelo FNDE).
+- **Piaçabuçu, VAAR em 2027:** deve entrar R$ 803 mil a R$ 1,0 mi (estimativa).
+
+## Piaçabuçu: o que aconteceu de 2019 a 2025
+- **Piaçabuçu, Ideb dos anos iniciais:** 2019: 4,9 · 2021: 5,0 · 2023: 5,1 · 2025: 5,6. De 2019 a 2025, +0,7 ponto; a mediana das redes do estado mudou +1,1.
+- **Piaçabuçu, Ideb dos anos finais:** 2019: 3,8 · 2021: 4,2 · 2023: 4,4 · 2025: 4,5. De 2019 a 2025, +0,7 ponto; a mediana das redes do estado mudou +0,7.
+- **Piaçabuçu, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 35% / 27% · 2021: 32% / 26% · 2023: 39% / 37% · 2025: 58% / 48%.
+- **Piaçabuçu, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 15% / 7% · 2021: 17% / 6% · 2023: 24% / 12% · 2025: 20% / 9%.
+- **Piaçabuçu, VAAR recebido (FNDE; 2026 é o previsto):** 2025: R$ 1,8 mi · 2026: R$ 2,3 mi.
+- **Piaçabuçu, gasto com educação por aluno, em reais de 2025:** R$ 10.824 em 2019 e R$ 10.609 em 2025 (−2% acima da inflação). Fonte: Tesouro/Siconfi.
+- **Piaçabuçu, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 5.507 em 2019 e R$ 6.997 em 2025 (+27%). Fonte: Siconfi.
+
+## Piaçabuçu: a rede ano a ano, 2019 a 2025
+Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
+- **Piaçabuçu, matrículas na rede municipal:** 2019: 3.251 · 2020: 3.156 · 2021: 3.198 · 2022: 3.596 · 2023: 4.068 · 2024: 3.504 · 2025: 3.377.
+- **Piaçabuçu, matrículas nos anos iniciais (rede municipal):** 2019: 1.347 · 2020: 1.299 · 2021: 1.290 · 2022: 1.233 · 2023: 1.252 · 2024: 1.289 · 2025: 1.292.
+- **Piaçabuçu, matrículas nos anos finais (rede municipal):** 2019: 1.149 · 2020: 1.157 · 2021: 1.193 · 2022: 1.127 · 2023: 1.042 · 2024: 1.026 · 2025: 943.
+- **Piaçabuçu, matrículas de creche na rede municipal:** 2019: 107 · 2020: 108 · 2021: 90 · 2022: 167 · 2023: 356 · 2024: 345 · 2025: 342.
+- **Piaçabuçu, matrículas de pré-escola na rede municipal:** 2019: 472 · 2020: 476 · 2021: 508 · 2022: 481 · 2023: 518 · 2024: 519 · 2025: 521.
+- **Piaçabuçu, alunos da educação especial em classe comum:** 2019: 100 · 2020: 94 · 2021: 92 · 2022: 106 · 2023: 145 · 2024: 143 · 2025: 161.
+- **Piaçabuçu, crianças de 0 a 3 anos na creche (todas as redes):** 2019: 14% · 2020: 14% · 2021: 10% · 2022: 19% · 2023: 35% · 2024: 34% · 2025: 33%.
+- **Piaçabuçu, crianças de 4 e 5 anos na pré-escola (todas as redes):** 2019: 91% · 2020: 93% · 2021: 91% · 2022: 92% · 2023: 98% · 2024: 97% · 2025: 94%.
+- **Piaçabuçu, tempo integral, anos iniciais:** 2019: 7% · 2020: 6% · 2021: 0% · 2022: 5% · 2023: 2% · 2024: 0% · 2025: 5%.
+- **Piaçabuçu, tempo integral, anos finais:** 2019: 0% · 2020: 0% · 2021: 0% · 2022: 5% · 2023: 0% · 2024: 0% · 2025: 0%.
+- **Piaçabuçu, distorção idade-série no fundamental:** 2023: 7,6% · 2024: 9,7% · 2025: 6,0%.
+- **Piaçabuçu, alunos alfabetizados no 2º ano:** 2023: 32% · 2024: 42% · 2025: 71%.
+- **Piaçabuçu, professores da rede municipal:** 2019: 174 · 2020: 171 · 2021: 165 · 2022: 183 · 2023: 199 · 2024: 188 · 2025: 172.
+- **Piaçabuçu, escolas da rede municipal:** 2019: 14 · 2020: 14 · 2021: 14 · 2022: 14 · 2023: 15 · 2024: 15 · 2025: 15.
+- **Piaçabuçu, turmas da rede municipal:** 2019: 145 · 2020: 141 · 2021: 139 · 2022: 162 · 2023: 193 · 2024: 166 · 2025: 160.
+
+## Piaçabuçu: dinheiro da educação
+- **Piaçabuçu, gasto com educação por aluno (2025):** R$ 10.609 (total R$ 35,8 mi); mediana do estado R$ 13.677.
+- **Piaçabuçu, Fundeb por aluno (2025):** R$ 12.534 (total R$ 42,3 mi); mediana do estado R$ 11.716.
+- **Piaçabuçu, receita corrente por habitante (2025):** R$ 6.997 (total R$ 111,3 mi); mediana do estado R$ 8.447.
+- **Piaçabuçu, VAAR por aluno, 2025 e 2026:** R$ 1.444; mediana do estado R$ 1.394.
+- **Piaçabuçu, Fundeb como parte da receita corrente da prefeitura (2025):** 38%. É quanto a educação pesa no caixa do município.
+- **Piaçabuçu, repasses do FNDE por aluno (2025):** R$ 729 (merenda, transporte, salário-educação).
+- **Piaçabuçu, aplicado em educação, % dos impostos (2025):** 5,6%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: **não cumpre**. Fonte: Siope.
+- **Piaçabuçu, Fundeb pago aos profissionais (2025):** 48,5%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: **não cumpre**. Fonte: Siope.
+- **Piaçabuçu, Fundeb que sobrou no ano (2025):** 36,6%; a lei permite deixar até 10% para o ano seguinte: **não cumpre**. Fonte: Siope.
+
+## Piaçabuçu: oportunidades: o que faz entrar mais dinheiro
+- **Piaçabuçu, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 800 mil e R$ 1,0 milhão do VAAR em 2027. É estimativa, não promessa. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
+- **Piaçabuçu, VAAR: aprendizado dos alunos mais vulneráveis (R$ 10 mil a R$ 11 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram cerca de R$ 10 mil por ano: a regra do VAAR paga mais quando quem está atrás avança. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
+- **Piaçabuçu, VAAR: mais alunos no aprendizado adequado (R$ 15 mil a R$ 16 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 20 mil por ano: cerca de R$ 705 por aluno que chega lá. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
+- **Piaçabuçu, VAAR: informar a situação final de cada aluno no Censo (R$ 20 mil a R$ 21 mil por ano).** 38 alunos ficaram sem situação final (aprovado, reprovado ou abandono) informada no Censo de 2025. Cada aluno registrado vale cerca de R$ 545 por ano no VAAR; registrar todos vale cerca de R$ 20 mil. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Gestão Escolar.
+- **Piaçabuçu, ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 277 mil por ano).** No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
+- **Piaçabuçu, ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 69 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
+- **Piaçabuçu, ICMS educacional: creche (R$ 25 mil a R$ 31 mil por ano).** Faltam 69 matrículas de creche para o próximo degrau do ICMS educacional, o que vale entre R$ 20 mil e R$ 30 mil por ano. É estimativa, não promessa. O dinheiro maior da vaga nova vem do Fundeb.
+- **Piaçabuçu, ICMS educacional: tempo integral (R$ 31 mil a R$ 39 mil por ano).** Faltam 222 matrículas de tempo integral para o próximo degrau do ICMS educacional, o que vale entre R$ 30 mil e R$ 40 mil por ano. É estimativa, não promessa. O dinheiro maior da vaga nova vem do Fundeb.
+- **Piaçabuçu, Fundeb: vagas de creche (R$ 1,3 mi a R$ 1,6 mi por ano).** Para atender metade das crianças de 0 a 3 anos, faltam cerca de 170 vagas (população do Censo 2022). Cada vaga traz de R$ 7.538 (parcial) a R$ 9.347 (integral) por ano do Fundeb: entre R$ 1,3 milhão e R$ 1,6 milhão por ano. É receita, não sobra: a vaga também tem custo. É estimativa, não promessa.
+- **Piaçabuçu, Fundeb: vagas de pré-escola (R$ 201 mil a R$ 262 mil por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 29 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 200 mil e R$ 260 mil por ano. É receita, não sobra: a vaga também tem custo. É estimativa, não promessa.
+- **Piaçabuçu, Fundeb: alunos em tempo integral (R$ 1,3 mi a R$ 1,7 mi por ano).** Hoje 8% dos alunos da rede estão em tempo integral. Para chegar a 25%, faltam cerca de 559 alunos. Cada aluno que passa para o integral traz de R$ 2.412 a R$ 3.015 a mais por ano do Fundeb: entre R$ 1,3 milhão e R$ 1,7 milhão por ano. É receita, não sobra: o turno a mais também tem custo. É estimativa, não promessa.
+
+## Piaçabuçu: onde o esforço rende mais (reais por ano para cada aluno alcançado)
+1. **Piaçabuçu, VAAR: mais alunos no aprendizado adequado:** R$ 705 por ano para cada aluno que chega ao adequado; 22 alunos a alcançar; todos: R$ 15 mil a R$ 16 mil por ano.
+2. **Piaçabuçu, VAAR: informar a situação final de cada aluno no Censo:** R$ 545 por ano para cada aluno com a situação final informada; 38 alunos a alcançar; todos: R$ 20 mil a R$ 21 mil por ano.
+3. **Piaçabuçu, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 480 por ano para cada aluno vulnerável que chega ao adequado; 22 alunos a alcançar; todos: R$ 10 mil a R$ 11 mil por ano.
+
+## Piaçabuçu: escolas da rede: por onde começar
+- **Piaçabuçu, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 5 de 8 (62%). Subiram desde 2023: 5 de 7.
+- **Piaçabuçu, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 3 (0%). Subiram desde 2023: 1 de 3.
+
+Escolas de Piaçabuçu pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
+- **Piaçabuçu, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal Deputado Joao Beltrao Siqueira (9º ano matemática, faltam 0,6); Grupo Escolar Municipal Jose Goncalves (9º ano matemática, faltam 2,9).
+- **Piaçabuçu, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal Deputado Joao Beltrao Siqueira (5º ano matemática, faltam 10,6; 9º ano português, faltam 17,1); Grupo Escolar Municipal Dr Moacir Lopes Andrade (5º ano matemática, faltam 12,4); Escola Municipal Profª Enecila Acioli Gama (5º ano matemática, faltam 14,6); Escola Municipal Professor Uilson Ferreira Costa (5º ano matemática, faltam 16,7).
+- **Piaçabuçu, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal Padre Luis Barbosa Leite (9º ano português, faltam 38,4; 9º ano matemática, faltam 56,1); Grupo Escolar Municipal Jose Goncalves (9º ano português, faltam 38,4).
+- **Piaçabuçu, já no adequado** (média no adequado ou acima): 8 escolas. Escola Municipal Deputado Joao Beltrao Siqueira (5º ano português); Escola Municipal Deraldo Campos (5º ano português; 5º ano matemática); Escola Municipal Professor Uilson Ferreira Costa (5º ano português); Escola Municipal Profª Enecila Acioli Gama (5º ano português); Escola Municipal Santa Cruz (5º ano português; 5º ano matemática); Grupo Escolar Municipal Dr Genildo Capitulino Lessa Santos (5º ano português; 5º ano matemática); Grupo Escolar Municipal Dr Moacir Lopes Andrade (5º ano português); Grupo Escolar Municipal Serapiao Walter dos Santos (5º ano português; 5º ano matemática).
+
+O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
+
+## Piaçabuçu: com quem aprender (perfil parecido, resultado melhor)
+Redes de Alagoas com renda e número de alunos parecidos com Piaçabuçu que estão à frente de Piaçabuçu em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
+
+- **Piaçabuçu, com quem aprender em tempo integral nos anos iniciais** (Piaçabuçu: 5%): Major Isidoro está à frente, com 100% (2.521 alunos no VAAR, renda R$ 744); Maravilha está à frente, com 100% (1.724 alunos no VAAR, renda R$ 713).
+- **Piaçabuçu, com quem aprender em aprendizado adequado no 9º ano** (Piaçabuçu: 15%): Campo Grande está à frente, com 75% (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com 68% (1.156 alunos no VAAR, renda R$ 553).
+- **Piaçabuçu, com quem aprender em Ideb anos finais** (Piaçabuçu: 4,5): Campo Grande está à frente, com 6,7 (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com 6,6 (1.156 alunos no VAAR, renda R$ 553).
+- **Piaçabuçu, com quem aprender em Ideb anos iniciais** (Piaçabuçu: 5,6): Belo Monte está à frente, com 7,9 (1.156 alunos no VAAR, renda R$ 553); Anadia está à frente, com 7,2 (2.188 alunos no VAAR, renda R$ 686).
+
+## Piaçabuçu: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+Redes de Alagoas com população parecida com a de Piaçabuçu, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Piaçabuçu, ver 'com quem aprender'.
+
+- **Colônia Leopoldina (resultado a conferir), comparada com Piaçabuçu** (2.502 alunos contados no VAAR; Piaçabuçu tem 2.793): Ideb anos iniciais 9,4 (Piaçabuçu: 5,6); Ideb anos finais 5,9 (Piaçabuçu: 4,5); aprendizado adequado no 5º ano 99% (Piaçabuçu: 53%); alunos alfabetizados no 2º ano 99% (Piaçabuçu: 71%); gasto com educação por aluno R$ 14.928 (Piaçabuçu: R$ 10.609); VAAR por aluno, 2025 e 2026 R$ 2.032 (Piaçabuçu: R$ 1.444); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Piaçabuçu: R$ 0).
+- **Cajueiro, comparada com Piaçabuçu** (3.167 alunos contados no VAAR; Piaçabuçu tem 2.793): Ideb anos iniciais 5,6 (Piaçabuçu: 5,6); Ideb anos finais 5,0 (Piaçabuçu: 4,5); aprendizado adequado no 5º ano 43% (Piaçabuçu: 53%); alunos alfabetizados no 2º ano 64% (Piaçabuçu: 71%); gasto com educação por aluno R$ 12.178 (Piaçabuçu: R$ 10.609); VAAR por aluno, 2025 e 2026 R$ 1.432 (Piaçabuçu: R$ 1.444); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Piaçabuçu: R$ 0).
+- **Canapi, comparada com Piaçabuçu** (3.237 alunos contados no VAAR; Piaçabuçu tem 2.793): Ideb anos iniciais 6,6 (Piaçabuçu: 5,6); Ideb anos finais 5,4 (Piaçabuçu: 4,5); aprendizado adequado no 5º ano 54% (Piaçabuçu: 53%); alunos alfabetizados no 2º ano 79% (Piaçabuçu: 71%); gasto com educação por aluno R$ 12.991 (Piaçabuçu: R$ 10.609); VAAR por aluno, 2025 e 2026 R$ 2.227 (Piaçabuçu: R$ 1.444); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Piaçabuçu: R$ 0).
+- **Mediana das redes municipais do estado, para comparar com Piaçabuçu:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
+
+## Piaçabuçu: posição entre as redes municipais de Alagoas
+- **Piaçabuçu, Ideb anos iniciais (2025):** 5,6; 82º de 102; mediana 6,2. Fonte: Inep.
+- **Piaçabuçu, mudança do Ideb anos iniciais, 2019 a 2025:** +0,7; 75º de 101; mediana +1,1. Fonte: Inep.
+- **Piaçabuçu, Ideb anos finais (2025):** 4,5; 82º de 101; mediana 5,0. Fonte: Inep.
+- **Piaçabuçu, mudança do Ideb anos finais, 2019 a 2025:** +0,7; 45º de 100; mediana +0,7. Fonte: Inep.
+- **Piaçabuçu, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 53%; 55º de 102; mediana 54%. Fonte: Saeb/Inep.
+- **Piaçabuçu, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 15%; 92º de 102; mediana 24%. Fonte: Saeb/Inep.
+- **Piaçabuçu, alunos alfabetizados no 2º ano:** 71%; 48º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
+- **Piaçabuçu, distorção idade-série no fundamental:** 6,0%; 21º de 102; mediana 8,6%. Fonte: Inep.
+- **Piaçabuçu, crianças de 0 a 3 anos na creche:** 33%; 81º de 102; mediana 46%. Fonte: Censo Escolar e IBGE.
+- **Piaçabuçu, crianças de 4 e 5 anos na pré-escola:** 94%; 39º de 102; mediana 91%. Fonte: Censo Escolar e IBGE.
+- **Piaçabuçu, tempo integral nos anos iniciais (rede municipal):** 5%; 101º de 102; mediana 35%. Fonte: Censo Escolar.
+- **Piaçabuçu, aulas com formação adequada, anos iniciais:** 74%; 47º de 102; mediana 72%. Fonte: Inep.
+- **Piaçabuçu, aulas com formação adequada, anos finais:** 55%; 35º de 102; mediana 50%. Fonte: Inep.
+- **Piaçabuçu, VAAR por aluno, 2025 e 2026:** R$ 1.444; 45º de 102; mediana R$ 1.394. Fonte: FNDE.
+- **Piaçabuçu, VAAR que deixou de entrar por aluno, 2025 e 2026:** R$ 0; 1º de 102; mediana R$ 0. Fonte: estimativa EduTrilha pela regra do VAAR.
+- **Piaçabuçu, gasto com educação por aluno (2025):** R$ 10.609; 99º de 102, do maior para o menor; mediana R$ 13.677. Fonte: Tesouro/Siconfi.
+- **Piaçabuçu, Fundeb por aluno (2025):** R$ 12.534; 27º de 102, do maior para o menor; mediana R$ 11.716. Fonte: Tesouro Nacional.
+- **Piaçabuçu, receita corrente por habitante (2025):** R$ 6.997; 84º de 102, do maior para o menor; mediana R$ 8.447. Fonte: Siconfi.
+- **Piaçabuçu, alunos por turma:** 21,1; 55º de 102, do maior para o menor; mediana 21,5. Fonte: Censo Escolar.
+- **Piaçabuçu, renda por habitante, por mês (2022):** R$ 690; 56º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
+- **Piaçabuçu, pessoas no CadÚnico:** 91%; 12º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
+
+## Piaçabuçu: quem oferece a educação no município
+- **Piaçabuçu, matrículas (2025):** 4.408 no município; rede municipal 77%, estadual 18%, federal 0%, privada 5%.
+- **Piaçabuçu, escolas (2025):** 18 no município; rede municipal 83%, estadual 6%, federal 0%, privada 11%.
+- **Piaçabuçu, professores (2025):** 221 no município; rede municipal 78%, estadual 13%, federal 0%, privada 9%.
+
+## Piaçabuçu: outros indicadores (professores, trajetória dos alunos, o município)
+- **Piaçabuçu, dinheiro**
+  - Gasto por aluno na creche (2025): R$ 4.751; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: Siope.
+  - Gasto por aluno na pré-escola (2025): R$ 7.511; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: Siope.
+  - Gasto por aluno no fundamental (2025): R$ 12.000; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: Siope.
+  - Gasto com educação, % do PIB do município (2023): 6,4%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
+- **Piaçabuçu, professores**
+  - Salário médio de professor, 40 horas (2025): R$ 4.295; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Formação adequada, educação infantil (2025): 85,9%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
+  - Professores sem curso superior, anos iniciais (2025): 13,2%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
+- **Piaçabuçu, trajetória dos alunos**
+  - Distorção idade-série, anos iniciais (2025): 3,3%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Distorção idade-série, anos finais (2025): 9,7%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Participação na avaliação da alfabetização (2025): 98,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
+  - Crianças de 6 a 14 anos na escola (2022): 99,5%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos na escola (2022): 87,9%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos no ensino médio (2022): 65,2%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
+- **Piaçabuçu, o município**
+  - Renda por pessoa, mediana (2022): R$ 462; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
+  - PIB por habitante (2023): R$ 30.204; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
+  - Adultos com curso superior (2022): 6,5%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Adultos sem o fundamental completo (2022): 58,0%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Domicílios com internet (2022): 76,1%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Frequência escolar acompanhada no Bolsa Família (2026): 86,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
+  - População rural (2022): 16,8%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
+
+## Piaçabuçu: perguntas que o gestor faz
+**Quanto Piaçabuçu recebeu do VAAR?**
+R$ 4,0 mi de 2023 a 2026 (2025: R$ 1,8 mi · 2026: R$ 2,3 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.444 por aluno: 45º lugar entre as 102 redes do estado (mediana R$ 1.394).
+
+**Piaçabuçu deixou de receber dinheiro do VAAR?**
+Pela estimativa da regra, não: a rede recebeu o que a regra permitia em 2025 e 2026.
+
+**Quanto Piaçabuçu deve receber do VAAR em 2027?**
+Pela estimativa, a rede deve receber entre R$ 800 mil e R$ 1,0 milhão do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
+
+**O que Piaçabuçu pode fazer para ganhar mais dinheiro para a educação?**
+As alavancas de maior valor: Fundeb: alunos em tempo integral (R$ 1,3 mi a R$ 1,7 mi por ano); Fundeb: vagas de creche (R$ 1,3 mi a R$ 1,6 mi por ano); ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 277 mil por ano). São estimativas, não promessa. Vaga nova e tempo integral também têm custo.
+
+**Piaçabuçu gasta muito ou pouco por aluno?**
+R$ 10.609 por aluno em 2025: 99º lugar entre 102 redes do estado, do maior gasto para o menor (mediana R$ 13.677). Gastar mais não é, sozinho, melhor nem pior: o que importa é o que o gasto compra.
+
+**Como está o Ideb de Piaçabuçu?**
+Ideb de 2025: anos iniciais 5,6; anos finais 4,5. Nos anos iniciais, +0,7 desde 2019 (mediana do estado +1,1).
+
+**Com quem Piaçabuçu pode aprender?**
+Com redes de Alagoas de renda e número de alunos parecidos que estão à frente de Piaçabuçu, indicador por indicador: em tempo integral nos anos iniciais, Major Isidoro (100%) e Maravilha (100%), contra 5% de Piaçabuçu; em aprendizado adequado no 9º ano, Campo Grande (75%) e Belo Monte (68%), contra 15% de Piaçabuçu; em Ideb anos finais, Campo Grande (6,7) e Belo Monte (6,6), contra 4,5 de Piaçabuçu; em Ideb anos iniciais, Belo Monte (7,9) e Anadia (7,2), contra 5,6 de Piaçabuçu. Cada rede está à frente só no indicador citado. As redes de população parecida (seção 'com quem comparar') não estão necessariamente à frente de Piaçabuçu.
+
+**Com quais municípios comparar Piaçabuçu?**
+Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Colônia Leopoldina, Cajueiro, Canapi. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Piaçabuçu, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
+
+
+## Piaçabuçu: o que não se sabe
+- Todos os indicadores desta ficha têm dado.
+
+## Piaçabuçu: cada escola da rede
+15 escolas da rede municipal de Piaçabuçu no Censo recente, em ordem de nome.
+
+### Creche Escola Vicentina de Castro Silva (Piaçabuçu, Inep 27045714)
+- **Perfil (Censo 2025):** urbana; 79 alunos; 4 turmas (19,8 alunos por turma); 9 professores; matrículas por etapa: creche 79; 79 alunos em tempo integral.
+- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
+- **Professores e trajetória:** regularidade dos professores 3,6 de 5.
+- **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
+
+### Creche Municipal Dalvinha de Castro (Piaçabuçu, Inep 27055000)
+- **Perfil (Censo 2025):** rural; 92 alunos; 5 turmas (18,4 alunos por turma); 9 professores; matrículas por etapa: creche 92; 92 alunos em tempo integral.
+- **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
+- **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
+
+### Escola Municipal Coronel Pedro de Goes (Piaçabuçu, Inep 27045935)
+- **Perfil (Censo 2025):** anos iniciais; rural; 51 alunos; 3 turmas (17,0 alunos por turma); 3 professores; matrículas por etapa: creche 7, pré-escola 14, anos iniciais 30.
+- **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
+- **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 3,3%.
+- **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
+
+### Escola Municipal Deputado Joao Beltrao Siqueira (Piaçabuçu, Inep 27053768)
+- **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 419 alunos; 22 turmas (19,0 alunos por turma); 20 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 70, anos iniciais 186, anos finais 116, EJA 47; 3 alunos em tempo integral.
+- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** internet para os alunos, sala de atendimento especializado.
+- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; nos anos finais 67%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 3,8%; nos anos finais 11,2%.
+- **Ideb dos anos iniciais:** 2021: 4,7 · 2023: 6,2 · 2025: 6,1.
+- **Ideb dos anos finais:** 2021: 4,9 · 2023: 5,1 · 2025: 5,1.
+- **Saeb 2025, 9º ano, português:** média 258; no caminho; faltam 17,1 pontos para o adequado; aprovação 100%; Ideb 5,1; 116 matrículas na etapa. A Escola Municipal Deputado Joao Beltrao Siqueira está a 17,1 pontos do adequado em Língua Portuguesa no 9º ano.
+- **Saeb 2025, 9º ano, matemática:** média 249; por pouco do próximo nível; faltam 0,6 pontos para o nível 3; aprovação 100%; Ideb 5,1; 116 matrículas na etapa. A Escola Municipal Deputado Joao Beltrao Siqueira ficou a 0,6 ponto do nível 3 do Saeb em Matemática no 9º ano; o adequado está a 50,6 pontos.
+- **Saeb 2025, 5º ano, português:** média 220; já no adequado; aprovação 100%; Ideb 6,1; 186 matrículas na etapa. A Escola Municipal Deputado Joao Beltrao Siqueira já está no adequado em Língua Portuguesa no 5º ano (média 220,3). O próximo passo é manter e aprofundar.
+- **Saeb 2025, 5º ano, matemática:** média 214; no caminho; faltam 10,6 pontos para o adequado; aprovação 100%; Ideb 6,1; 186 matrículas na etapa. A Escola Municipal Deputado Joao Beltrao Siqueira está a 10,6 pontos do adequado em Matemática no 5º ano.
+
+### Escola Municipal Deraldo Campos (Piaçabuçu, Inep 27045749)
+- **Perfil (Censo 2025):** anos iniciais; rural; 243 alunos; 10 turmas (24,3 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 22, pré-escola 49, anos iniciais 154, EJA 18; 30 alunos em tempo integral.
+- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 8,0. **Falta:** rampa.
+- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 3,2%.
+- **Ideb dos anos iniciais:** 2019: 4,7 · 2021: 4,9 · 2023: 4,8 · 2025: 6,8.
+- **Saeb 2025, 5º ano, português:** média 229; já no adequado; aprovação 100%; Ideb 6,8; 154 matrículas na etapa. A Escola Municipal Deraldo Campos já está no adequado em Língua Portuguesa no 5º ano (média 229,1). O próximo passo é manter e aprofundar.
+- **Saeb 2025, 5º ano, matemática:** média 243; já no adequado; aprovação 100%; Ideb 6,8; 154 matrículas na etapa. A Escola Municipal Deraldo Campos já está no adequado em Matemática no 5º ano (média 243,2). O próximo passo é manter e aprofundar.
+
+### Escola Municipal Padre Luis Barbosa Leite (Piaçabuçu, Inep 27221610)
+- **Perfil (Censo 2025):** anos finais; urbana; 540 alunos; 16 turmas (33,8 alunos por turma); 25 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 516, EJA 24.
+- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
+- **Professores e trajetória:** aulas com formação adequada nos anos finais 49%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos finais 6,4%.
+- **Ideb dos anos finais:** 2019: 3,9 · 2021: 4,5 · 2023: 4,3 · 2025: 4,7.
+- **Saeb 2025, 9º ano, português:** média 237; muito atrás, com muito espaço para subir; faltam 38,4 pontos para o adequado; aprovação 100%; Ideb 4,7; 516 matrículas na etapa. A Escola Municipal Padre Luis Barbosa Leite está 38,4 pontos abaixo do adequado em Língua Portuguesa no 9º ano: tem muito espaço para subir.
+- **Saeb 2025, 9º ano, matemática:** média 244; muito atrás, com muito espaço para subir; faltam 56,1 pontos para o adequado; aprovação 100%; Ideb 4,7; 516 matrículas na etapa. A Escola Municipal Padre Luis Barbosa Leite está 56,1 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
+
+### Escola Municipal Professor Uilson Ferreira Costa (Piaçabuçu, Inep 27226450)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 261 alunos; 12 turmas (21,8 alunos por turma); 14 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 261.
+- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
+- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 6,1%.
+- **Ideb dos anos iniciais:** 2019: 5,3 · 2021: 5,2 · 2023: 5,2 · 2025: 5,6.
+- **Saeb 2025, 5º ano, português:** média 201; já no adequado; aprovação 100%; Ideb 5,6; 261 matrículas na etapa. A Escola Municipal Professor Uilson Ferreira Costa já está no adequado em Língua Portuguesa no 5º ano (média 200,9). O próximo passo é manter e aprofundar.
+- **Saeb 2025, 5º ano, matemática:** média 208; no caminho; faltam 16,7 pontos para o adequado; aprovação 100%; Ideb 5,6; 261 matrículas na etapa. A Escola Municipal Professor Uilson Ferreira Costa está a 16,7 pontos do adequado em Matemática no 5º ano.
+
+### Escola Municipal Profª Enecila Acioli Gama (Piaçabuçu, Inep 27223930)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 183 alunos; 11 turmas (16,6 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 31, pré-escola 61, anos iniciais 91.
+- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
+- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 6,6%.
+- **Ideb dos anos iniciais:** 2019: 4,8 · 2021: 4,7 · 2023: 4,7 · 2025: 6,0.
+- **Saeb 2025, 5º ano, português:** média 220; já no adequado; aprovação 100%; Ideb 6,0; 91 matrículas na etapa. A ESCOLA MUNICIPAL PROFª ENECILA ACIOLI GAMA já está no adequado em Língua Portuguesa no 5º ano (média 220,4). O próximo passo é manter e aprofundar.
+- **Saeb 2025, 5º ano, matemática:** média 210; no caminho; faltam 14,6 pontos para o adequado; aprovação 100%; Ideb 6,0; 91 matrículas na etapa. A ESCOLA MUNICIPAL PROFª ENECILA ACIOLI GAMA está a 14,6 pontos do adequado em Matemática no 5º ano.
+
+### Escola Municipal Santa Cruz (Piaçabuçu, Inep 27045870)
+- **Perfil (Censo 2025):** anos iniciais; rural; 153 alunos; 11 turmas (13,9 alunos por turma); 10 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 17, pré-escola 29, anos iniciais 81, EJA 26; 64 alunos em tempo integral.
+- **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, banheiro acessível.
+- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 68%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 3,7%.
+- **Ideb dos anos iniciais:** 2019: 5,2 · 2021: 4,6 · 2023: 6,7 · 2025: 6,7.
+- **Saeb 2025, 5º ano, português:** média 225; já no adequado; aprovação 100%; Ideb 6,7; 81 matrículas na etapa. A Escola Municipal Santa Cruz já está no adequado em Língua Portuguesa no 5º ano (média 225,3). O próximo passo é manter e aprofundar.
+- **Saeb 2025, 5º ano, matemática:** média 245; já no adequado; aprovação 100%; Ideb 6,7; 81 matrículas na etapa. A Escola Municipal Santa Cruz já está no adequado em Matemática no 5º ano (média 245,3). O próximo passo é manter e aprofundar.
+
+### Grupo Escolar Municipal Dr Genildo Capitulino Lessa Santos (Piaçabuçu, Inep 27045943)
+- **Perfil (Censo 2025):** anos iniciais; rural; 134 alunos; 9 turmas (14,9 alunos por turma); 9 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 13, pré-escola 32, anos iniciais 70, EJA 19; 17 alunos em tempo integral.
+- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** quadra de esportes, banheiro acessível, sala de atendimento especializado.
+- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 0,0%.
+- **Ideb dos anos iniciais:** 2019: 5,6 · 2021: 4,6 · 2023: 4,9 · 2025: 6,3.
+- **Saeb 2025, 5º ano, português:** média 214; já no adequado; aprovação 100%; Ideb 6,3; 70 matrículas na etapa. A Grupo Escolar Municipal Dr Genildo Capitulino Lessa Santos já está no adequado em Língua Portuguesa no 5º ano (média 213,8). O próximo passo é manter e aprofundar.
+- **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 100%; Ideb 6,3; 70 matrículas na etapa. A Grupo Escolar Municipal Dr Genildo Capitulino Lessa Santos já está no adequado em Matemática no 5º ano (média 234,0). O próximo passo é manter e aprofundar.
+
+### Grupo Escolar Municipal Dr Moacir Lopes Andrade (Piaçabuçu, Inep 27045889)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 254 alunos; 12 turmas (21,2 alunos por turma); 13 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 42, anos iniciais 169, EJA 43.
+- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
+- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 91%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 1,2%.
+- **Ideb dos anos iniciais:** 2019: 4,3 · 2021: 4,2 · 2023: 5,4 · 2025: 5,7.
+- **Saeb 2025, 5º ano, português:** média 200; já no adequado; aprovação 100%; Ideb 5,7; 169 matrículas na etapa. A Grupo Escolar Municipal Dr Moacir Lopes Andrade já está no adequado em Língua Portuguesa no 5º ano (média 200,3). O próximo passo é manter e aprofundar.
+- **Saeb 2025, 5º ano, matemática:** média 213; no caminho; faltam 12,4 pontos para o adequado; aprovação 100%; Ideb 5,7; 169 matrículas na etapa. A Grupo Escolar Municipal Dr Moacir Lopes Andrade está a 12,4 pontos do adequado em Matemática no 5º ano.
+
+### Grupo Escolar Municipal Faustino Victor de Araujo (Piaçabuçu, Inep 27045919)
+- **Perfil (Censo 2025):** urbana; 259 alunos; 14 turmas (18,5 alunos por turma); 17 professores; matrículas por etapa: creche 69, pré-escola 190.
+- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
+- **Professores e trajetória:** regularidade dos professores 3,2 de 5.
+- **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
+
+### Grupo Escolar Municipal Jose Goncalves (Piaçabuçu, Inep 27045951)
+- **Perfil (Censo 2025):** anos finais; urbana; 396 alunos; 14 turmas (28,3 alunos por turma); 24 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 311, EJA 85.
+- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
+- **Professores e trajetória:** aulas com formação adequada nos anos finais 64%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos finais 14,5%.
+- **Ideb dos anos finais:** 2019: 3,8 · 2021: 3,9 · 2023: 4,6 · 2025: 4,3.
+- **Saeb 2025, 9º ano, português:** média 237; muito atrás, com muito espaço para subir; faltam 38,4 pontos para o adequado; aprovação 100%; Ideb 4,3; 311 matrículas na etapa. A Grupo Escolar Municipal Jose Goncalves está 38,4 pontos abaixo do adequado em Língua Portuguesa no 9º ano: tem muito espaço para subir.
+- **Saeb 2025, 9º ano, matemática:** média 222; por pouco do próximo nível; faltam 2,9 pontos para o nível 2; aprovação 100%; Ideb 4,3; 311 matrículas na etapa. A Grupo Escolar Municipal Jose Goncalves ficou a 2,9 pontos do nível 2 do Saeb em Matemática no 9º ano; o adequado está a 77,9 pontos.
+
+### Grupo Escolar Municipal Messias Calumby (Piaçabuçu, Inep 27045927)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 178 alunos; 8 turmas (22,3 alunos por turma); 9 professores; matrículas por etapa: anos iniciais 178.
+- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
+- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 61%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 1,7%.
+- **Ideb dos anos iniciais:** 2019: 5,0 · 2021: 5,2. Só histórico: a escola não tem Ideb dos anos iniciais desde 2021.
+- Sem resultado do Saeb de 2025 por disciplina no banco.
+
+### Grupo Escolar Municipal Serapiao Walter dos Santos (Piaçabuçu, Inep 27045846)
+- **Perfil (Censo 2025):** anos iniciais; rural; 135 alunos; 9 turmas (15,0 alunos por turma); 6 professores; matrículas por etapa: creche 12, pré-escola 34, anos iniciais 72, EJA 17.
+- **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
+- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 0,0%.
+- **Ideb dos anos iniciais:** 2019: 5,4 · 2021: 5,7 · 2025: 5,9.
+- **Saeb 2025, 5º ano, português:** média 202; já no adequado; aprovação 100%; Ideb 5,9; 72 matrículas na etapa. A Grupo Escolar Municipal Serapiao Walter dos Santos já está no adequado em Língua Portuguesa no 5º ano (média 201,9). O próximo passo é manter e aprofundar.
+- **Saeb 2025, 5º ano, matemática:** média 225; já no adequado; aprovação 100%; Ideb 5,9; 72 matrículas na etapa. A Grupo Escolar Municipal Serapiao Walter dos Santos já está no adequado em Matemática no 5º ano (média 225,3). O próximo passo é manter e aprofundar.
+
+Escolas que já foram da rede municipal de Piaçabuçu e não aparecem no Censo de 2024 nem no de 2025 (fecharam, mudaram de rede ou pararam de informar): Escola Municipal 21 de Abril, Grupo Escolar Mul Prof Douglas Apratto Tenorio.

@@ -30,26 +30,25 @@ Se faltar alguma conta, ela entra no backend, com teste, e não no gerador.
 
 ## Formato da ficha
 
-Markdown curto (meta de até 6 KB), com títulos fixos para a busca achar o trecho certo. Cada título leva o nome do município, porque o trecho chega sozinho ao modelo.
+Pensada para a busca do DeepTutor: pedaços de 512 tokens (sobreposição 50), busca por sentido e por palavra juntas, 5 pedaços por base, até 3 bases por parceiro. O pedaço chega sozinho ao modelo, então:
 
-```
-# Murici (AL): ficha da rede municipal
-Dados de 22/12/2026. Fonte de cada número entre parênteses. Gerado; não editar à mão.
+- **O nome do município vai em cada título e no começo de cada linha** ("- **Murici, ...:**"). As escolas levam "(Murici, Inep X)" no título.
+- **Sem tabela.** Tabela cortada perde o cabeçalho; tudo é linha com rótulo.
+- **Palavras de quem pergunta** nos títulos e linhas: "perderam VAAR", "MDE (manutenção e desenvolvimento do ensino)", "por pouco do adequado".
+- **Uma ficha por município, com todas as escolas dentro** (nada de um arquivo por escola). Tamanho de 24 KB (Pindoba) a 200 KB (Maceió); a base inteira tem 5 MB.
 
-## Murici: quem é
-## Murici: resultado (Ideb, Saeb, alfabetização)
-   > A conferir: Ideb 9,2 nos anos iniciais e 8,0 nos anos finais em 2025...
-## Murici: dinheiro da educação (por aluno, VAAR, perda, 2027)
-## Murici: oportunidades do plano de ganho
-## Murici: posição entre as 102 redes municipais de Alagoas
-## Murici: com quem comparar
-## Murici: o que não se sabe
-```
+Seções, nesta ordem: como está a rede; deficiências; o que já ganhou; VAAR ano a ano; o que aconteceu de 2019 a 2025; a rede ano a ano; dinheiro da educação (com mínimos legais); oportunidades; onde o esforço rende mais; escolas por grupo do Saeb; com quem aprender; com quem comparar; posição entre as 102; quem oferece a educação; outros indicadores; perguntas que o gestor faz; o que não se sabe; cada escola da rede.
 
-- **Números:** formato brasileiro, com faixa quando for estimativa. O total em reais aparece entre parênteses, ao lado do valor relativo.
-- **Posição:** "7ª de 102 em VAAR por aluno (2025 e 2026)". Rede sem dado não entra na conta, e a ficha diz isso.
-- **Com quem comparar:** uma tabela pequena com a rede e 3 parecidos, só em valores relativos.
-- **O que não se sabe:** a lista de indicadores sem dado, para o parceiro dizer "não há dado" em vez de supor zero.
+### Dados ausentes e dados velhos
+
+- **Não se aplica ≠ não se sabe.** Etapa sem matrícula na rede é "não se aplica"; indicador sem dado é "não se sabe". Nunca vira zero.
+- **Escola sem Ideb nem Saeb** recebe o motivo que o Censo mostra: só educação infantil; só EJA; sem turma de 5º nem de 9º ano; menos de 10 alunos no 5º e no 9º ano. Sem motivo no Censo: "não se sabe o motivo".
+- **Ideb antigo não vale como atual.** Se a escola deixou de oferecer a etapa, ou o último Ideb é anterior a 2023, a linha diz "só histórico".
+- **Escola que sumiu do Censo** (nem 2024 nem 2025) aparece só numa lista de nomes.
+- **Duas contagens de alunos, cada uma com seu nome:** matrículas do Censo e alunos contados no VAAR (base do "por aluno").
+- **Percentual acima de 100%** (creche, pré-escola, CadÚnico) vem com a explicação: a conta usa a população de 2022.
+- **Resultado a conferir** (Ideb 2025 ≥ 8 nos anos iniciais ou ≥ 7 nos finais) leva o aviso na rede, nas listas do estado e nas médias de escola muito altas.
+- **Empates** no ranking aparecem juntos ("Empatadas, 19 redes, todas com R$ 0"), sem ordem inventada.
 
 ## Atualizar
 
@@ -64,15 +63,11 @@ PYTHONPATH=<backend> python3 base_ampla.py --uf AL      # refaz as fichas e os a
 
 ## Testes
 
-- Um teste do gerador com Murici e Maceió:
-  - os títulos esperados estão na ficha;
-  - os números batem com a resposta da API;
-  - Murici tem o aviso "a conferir" e Maceió não;
-  - nenhum valor ausente aparece como 0.
-- Um teste de que rodar duas vezes seguidas não muda nenhum arquivo.
+- `test_base_ampla.py` (7 testes): rede sem dado nenhum não quebra; etapa não oferecida vira "não se aplica"; Ideb antigo vira histórico; escola fechada vai para a lista; números de Murici batem com a API; Maceió sem aviso; nenhuma tabela, None ou nan; rodar duas vezes não muda nada.
+- Perguntas por papel (secretária, prefeito, técnico financeiro, coordenadora, diretora, Seduc), com a busca por palavra do próprio DeepTutor nas bases de cada parceiro: 13 de 13 trazem o trecho da resposta entre os 5 primeiros.
 
 ## Riscos
 
 - **A busca traz o município errado.** Por isso o nome do município vai em cada título e cada ficha fica curta. Conferir com perguntas-teste antes de publicar.
-- **Tamanho.** 102 fichas de cerca de 6 KB somam uns 600 KB, menos que a base atual (3,4 MB).
+- **Tamanho.** A base municipios-al tem 5 MB (cerca de 4.000 pedaços). Indexar leva alguns minutos; perguntar não fica mais lento.
 - **Repositório público.** As fichas só têm dado público, agregado por rede, sem nome de aluno ou professor.

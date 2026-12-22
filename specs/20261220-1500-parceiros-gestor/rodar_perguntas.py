@@ -25,12 +25,15 @@ sys.path[:0] = [str(RAIZ), str(AQUI)]
 from criar_parceiros import BUILTIN, ENABLED, _plano, compartilhadas  # noqa: E402
 
 P = RAIZ / "specs" / "20261219-1100-base-de-achados"
-ARQ = {"maceio": P / "perguntas-teste-maceio.md", "redes": P / "perguntas-teste-murici-palmeira-estado.md", "receita": P / "perguntas-teste-receita-desempenho.md", "outras": P / "perguntas-teste-reformuladas.md"}
+ARQ = {"maceio": P / "perguntas-teste-maceio.md", "redes": P / "perguntas-teste-murici-palmeira-estado.md", "receita": P / "perguntas-teste-receita-desempenho.md", "outras": P / "perguntas-teste-reformuladas.md",
+       "ampla": RAIZ / "specs" / "20261222-1313-base-ampla-municipios" / "perguntas-teste-base-ampla.md"}
 
 
 def destino(conj, n, sec):
     if conj == "maceio":
         return "maceio"
+    if conj == "ampla":
+        return {"A": "murici", "B": "maceio", "C": "palmeira", "D": "alagoas"}[sec]
     if conj == "outras":
         return {"A": "maceio", "B": "murici", "C": "palmeira", "D": "alagoas"}[sec]
     if conj == "redes":
@@ -103,6 +106,17 @@ def atualizar(a):
         r = provision_assets(pid, knowledge_bases=bases)
         if r["errors"]:
             raise SystemExit(f"{pid}: {r['errors']}")
+        # base do gestor que saiu do manifesto (por exemplo gestor-financiamento, desde 22/12/2026): o parceiro busca em TODAS
+        # as bases da pasta dele, e só em até 3; a cópia velha tomaria a vaga de uma base nova
+        pasta_kb = ensure_partner_workspace(pid) / "knowledge_bases"
+        manter = {f"gestor-{b}" for b in [ch, *compartilhadas(plano[ch])]}  # todas as do manifesto, mesmo as que não foram refeitas agora
+        for velha in [d for d in pasta_kb.glob("gestor-*") if d.is_dir() and d.name not in manter]:
+            shutil.rmtree(velha)
+            cfg_kb = pasta_kb / "kb_config.json"
+            if cfg_kb.exists():
+                d = json.loads(cfg_kb.read_text(encoding="utf-8")); d.get("knowledge_bases", {}).pop(velha.name, None)
+                cfg_kb.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
+            print(pid, "tirou a base antiga", velha.name, flush=True)
         print(pid, "bases", ", ".join(bases), "e alma atualizadas", flush=True)
 
 

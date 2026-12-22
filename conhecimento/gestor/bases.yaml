@@ -1,19 +1,26 @@
 # Manifesto das bases de conhecimento do gestor (20/12/2026, rascunho).
 # A organização por pasta é do repositório. Na publicação para o DeepTutor a base é plana:
 # o script de publicação copia os arquivos de cada base com o nome já único (código IBGE ou prefixo AL- no nome).
-# Cada parceiro recebe a sua base mais "comum" em uma só base do DeepTutor; a base "compartilhada" fica separada e é ligada a todos. Arquivos gerados na raiz de conhecimento/ (dicionario.md e catalogo.md)
+# Desde 22/12/2026 (spec 20261222-1313-base-ampla-municipios): cada parceiro tem três bases do DeepTutor, cada uma com a sua vaga na busca:
+# a comum (regras de financiamento, PNE/PME, metodologia e panorama do estado), a da sua rede e a dos municípios de Alagoas (102 fichas geradas
+# por base_ampla.py). Comum e municípios são "compartilhadas": publicadas uma vez e ligadas a todos. O DeepTutor junta no máximo 3 bases. Arquivos gerados na raiz de conhecimento/ (dicionario.md e catalogo.md)
 # NÃO entram na busca do parceiro (decisão de 21/12/2026, rodada 1 das perguntas-teste): descrevem o banco, somam 40% das
 # palavras, repetem o mesmo aviso dezenas de vezes e tomavam a vaga dos trechos com a resposta. O índice por papel também sai:
 # o modelo não abre o arquivo indicado; o mapa de temas ficou na alma de cada parceiro. Fontes e limites: AL-metodologia.
 fora_da_busca: [AL-indice-por-papel.md]
 bases:
   comum:
-    pasta: comum
-  financiamento:
-    # só regras de financiamento, sem dado de rede. Vira UMA base própria (gestor-financiamento), ligada aos quatro parceiros:
-    # o DeepTutor busca em cada base ligada em separado (até 3), então regra e dado local não disputam a mesma vaga.
-    pasta: financiamento
+    # regras de financiamento (o especialista de finanças, que é geral, usa esta base) + PNE/PME, metodologia e panorama de AL
+    pastas: [comum, financiamento]
     compartilhada: true
+  municipios-al:
+    # gerada: python3 specs/20261219-1100-base-de-achados/scripts/base_ampla.py --uf AL (não editar à mão)
+    pasta: municipios-al
+    compartilhada: true
+  financiamento:
+    # só regras de financiamento, sem dado de rede. Desde 22/12/2026 entra na comum (pastas acima) e não é ligada a nenhum
+    # parceiro; a entrada fica para quem quiser uma base só de regras (por exemplo, o futuro especialista de finanças)
+    pasta: financiamento
   maceio:
     pasta: maceio
   murici:
@@ -30,23 +37,23 @@ parceiros:
     id: parceiro-do-gestor-maceio
     nome: "Parceiro do Gestor · Maceió"
     descricao: "Evidências da rede municipal de Maceió para quem gere a educação: o que os dados mostram, o que é hipótese e o que não se sabe."
-    bases: [comum, maceio, financiamento]
+    bases: [comum, maceio, municipios-al]
     escopo_banco: {municipios: [2704302]}
   murici:
     id: parceiro-do-gestor-murici
     nome: "Parceiro do Gestor · Murici"
     descricao: "Evidências da rede municipal de Murici, com atenção às rupturas de série de 2025 ainda em confirmação."
-    bases: [comum, murici, financiamento]
+    bases: [comum, murici, municipios-al]
     escopo_banco: {municipios: [2705507]}
   palmeira:
     id: parceiro-do-gestor-palmeira-dos-indios
     nome: "Parceiro do Gestor · Palmeira dos Índios"
     descricao: "Evidências da rede municipal de Palmeira dos Índios para análise do passado e planejamento do PME."
-    bases: [comum, palmeira, financiamento]
+    bases: [comum, palmeira, municipios-al]
     escopo_banco: {municipios: [2706307]}
   alagoas:
     id: parceiro-do-gestor-alagoas
     nome: "Parceiro do Gestor · Alagoas"
     descricao: "Evidências da rede estadual de Alagoas (Seduc) e comparação entre redes para o PEE."
-    bases: [comum, alagoas, financiamento]
+    bases: [comum, alagoas, municipios-al]
     escopo_banco: {uf: 27, municipios: todos}

@@ -29,8 +29,8 @@ NOME = {"maceio": "Maceió", "murici": "Murici", "palmeira": "Palmeira dos Índi
 
 
 def arquivos_da_base(base: dict) -> list[Path]:
-    pasta = GESTOR / base["pasta"]
-    achados = sorted(pasta.glob("*.md"))
+    pastas = base.get("pastas") or [base["pasta"]]
+    achados = sorted(a for p in pastas for a in (GESTOR / p).glob("*.md"))
     achados += [(GESTOR / e).resolve() for e in base.get("extras", [])]
     return achados
 
