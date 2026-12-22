@@ -9,6 +9,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## Chã Preta: deficiências: onde a rede está atrás
 - **Chã Preta, VAAR que deixou de entrar em 2025 e 2026:** R$ 443 mil a R$ 541 mil (R$ 432 por aluno; a 34ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 440 mil e R$ 540 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Chã Preta, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Chã Preta, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Chã Preta, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Aulas com formação adequada, anos iniciais: 60%, 78º de 102; mediana 72%.
@@ -78,6 +79,7 @@ Escolas de Chã Preta pelo Saeb de 2025, em grupos pela distância do aprendizad
 - **Chã Preta, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Professora Amelia Vasconcelos (9º ano português, faltam 15,0).
 - **Chã Preta, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Professora Amelia Vasconcelos (9º ano matemática, faltam 33,8).
 - **Chã Preta, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal Deputado Jose Medeiros (5º ano português; 5º ano matemática); Unidade Escolar Professor Pedro Texeira de Vasconcelos (5º ano português; 5º ano matemática).
+- **Chã Preta, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -90,7 +92,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Chã Preta que est�
 - **Chã Preta, com quem aprender em VAAR que deixou de entrar por aluno, 2025 e 2026** (Chã Preta: R$ 432): Belo Monte está à frente, com R$ 0 (1.156 alunos no VAAR, renda R$ 553); Dois Riachos está à frente, com R$ 0 (1.501 alunos no VAAR, renda R$ 615).
 
 ## Chã Preta: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Chã Preta, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Chã Preta, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Chã Preta, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Chã Preta, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Belo Monte, comparada com Chã Preta** (1.156 alunos contados no VAAR; Chã Preta tem 1.138): Ideb anos iniciais 7,9 (Chã Preta: 6,8); Ideb anos finais 6,6 (Chã Preta: 5,4); aprendizado adequado no 5º ano 85% (Chã Preta: 65%); alunos alfabetizados no 2º ano 100% (Chã Preta: 79%); gasto com educação por aluno R$ 17.821 (Chã Preta: R$ 13.193); VAAR por aluno, 2025 e 2026 R$ 2.156 (Chã Preta: R$ 983); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Chã Preta: R$ 432).
 - **Tanque d'Arca, comparada com Chã Preta** (881 alunos contados no VAAR; Chã Preta tem 1.138): Ideb anos iniciais 6,3 (Chã Preta: 6,8); Ideb anos finais 4,9 (Chã Preta: 5,4); aprendizado adequado no 5º ano 69% (Chã Preta: 65%); alunos alfabetizados no 2º ano 68% (Chã Preta: 79%); gasto com educação por aluno R$ 18.393 (Chã Preta: R$ 13.193); VAAR por aluno, 2025 e 2026 R$ 1.902 (Chã Preta: R$ 983); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Chã Preta: R$ 432).

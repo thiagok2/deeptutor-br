@@ -75,6 +75,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 Escolas de Belo Monte pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Belo Monte, já no adequado** (média no adequado ou acima): 7 escolas. Escola de 1º Grau Raimunda Souto Feitosa (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Aprigio Machado Feitosa (5º ano português; 5º ano matemática); Escola Municipal Coronel Joaquim Freitas Melro (9º ano português; 9º ano matemática); Escola Municipal Joao Jose de Melo (5º ano português; 5º ano matemática); Escola Municipal Nossa Senhora dos Prazeres (5º ano português; 5º ano matemática); Escola Municipal Santo Antonio (5º ano português; 5º ano matemática); Escola Municipal Sao Jose (5º ano português; 5º ano matemática).
+- **Belo Monte, o que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -87,7 +88,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Belo Monte que est�
 - **Belo Monte, com quem aprender em Ideb anos finais** (Belo Monte: 6,6): Campo Grande está à frente, com 6,7 (1.244 alunos no VAAR, renda R$ 550).
 
 ## Belo Monte: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Belo Monte, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Belo Monte, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Belo Monte, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Belo Monte, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Chã Preta, comparada com Belo Monte** (1.138 alunos contados no VAAR; Belo Monte tem 1.156): Ideb anos iniciais 6,8 (Belo Monte: 7,9); Ideb anos finais 5,4 (Belo Monte: 6,6); aprendizado adequado no 5º ano 65% (Belo Monte: 85%); alunos alfabetizados no 2º ano 79% (Belo Monte: 100%); gasto com educação por aluno R$ 13.193 (Belo Monte: R$ 17.821); VAAR por aluno, 2025 e 2026 R$ 983 (Belo Monte: R$ 2.156); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 432 (Belo Monte: R$ 0).
 - **Tanque d'Arca, comparada com Belo Monte** (881 alunos contados no VAAR; Belo Monte tem 1.156): Ideb anos iniciais 6,3 (Belo Monte: 7,9); Ideb anos finais 4,9 (Belo Monte: 6,6); aprendizado adequado no 5º ano 69% (Belo Monte: 85%); alunos alfabetizados no 2º ano 68% (Belo Monte: 100%); gasto com educação por aluno R$ 18.393 (Belo Monte: R$ 17.821); VAAR por aluno, 2025 e 2026 R$ 1.902 (Belo Monte: R$ 2.156); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Belo Monte: R$ 0).

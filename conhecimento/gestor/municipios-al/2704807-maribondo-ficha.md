@@ -9,6 +9,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## Maribondo: deficiências: onde a rede está atrás
 - **Maribondo, VAAR que deixou de entrar em 2025 e 2026:** R$ 673 mil a R$ 823 mil (R$ 500 por aluno; a 30ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 670 mil e R$ 820 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Maribondo, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Maribondo, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Maribondo, pré-escola, que é obrigatória:** 82% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Maribondo, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -90,6 +91,7 @@ Escolas de Maribondo pelo Saeb de 2025, em grupos pela distância do aprendizado
 - **Maribondo, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal de Educacao Basica Antonio Bonfim (5º ano matemática, faltam 10,4); Escola Municipal de Educacao Basica D Pedro I (5º ano matemática, faltam 12,4); Escola Municipal de Educacao Basica Nossa Senhora do Perpetuo Socorro (9º ano português, faltam 17,4).
 - **Maribondo, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Educacao Basica Profª Eurides Costa (9º ano português, faltam 39,7; 9º ano matemática, faltam 58,9); Escola Municipal de Educacao Basica Nossa Senhora do Perpetuo Socorro (9º ano matemática, faltam 43,4).
 - **Maribondo, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal de Educacao Basica D Pedro I (5º ano português).
+- **Maribondo, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -102,7 +104,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Maribondo que estã
 - **Maribondo, com quem aprender em Ideb anos iniciais** (Maribondo: 5,7): Belém está à frente, com 7,6 (735 alunos no VAAR, renda R$ 785); Anadia está à frente, com 7,2 (2.188 alunos no VAAR, renda R$ 686).
 
 ## Maribondo: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Maribondo, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Maribondo, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Maribondo, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Maribondo, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Ibateguara (resultado a conferir), comparada com Maribondo** (2.307 alunos contados no VAAR; Maribondo tem 1.495): Ideb anos iniciais 9,8 (Maribondo: 5,7); Ideb anos finais 7,5 (Maribondo: 5,2); aprendizado adequado no 5º ano 100% (Maribondo: 45%); alunos alfabetizados no 2º ano 100% (Maribondo: 69%); gasto com educação por aluno R$ 13.743 (Maribondo: R$ 14.428); VAAR por aluno, 2025 e 2026 R$ 2.172 (Maribondo: R$ 1.106); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Maribondo: R$ 500).
 - **Passo de Camaragibe, comparada com Maribondo** (2.563 alunos contados no VAAR; Maribondo tem 1.495): Ideb anos iniciais 5,6 (Maribondo: 5,7); Ideb anos finais 4,3 (Maribondo: 5,2); aprendizado adequado no 5º ano 40% (Maribondo: 45%); alunos alfabetizados no 2º ano 55% (Maribondo: 69%); gasto com educação por aluno R$ 12.344 (Maribondo: R$ 14.428); VAAR por aluno, 2025 e 2026 R$ 1.438 (Maribondo: R$ 1.106); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Maribondo: R$ 500).

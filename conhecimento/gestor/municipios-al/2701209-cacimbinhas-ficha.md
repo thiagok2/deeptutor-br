@@ -9,6 +9,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## Cacimbinhas: deficiências: onde a rede está atrás
 - **Cacimbinhas, VAAR que deixou de entrar em 2025 e 2026:** R$ 514 mil a R$ 696 mil (R$ 342 por aluno; a 41ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 510 mil e R$ 700 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Cacimbinhas, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Cacimbinhas, pré-escola, que é obrigatória:** 88% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Cacimbinhas, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Mudança do Ideb anos finais, 2019 a 2025: +0,1, 86º de 100; mediana +0,7.
@@ -92,6 +93,7 @@ Escolas de Cacimbinhas pelo Saeb de 2025, em grupos pela distância do aprendiza
 - **Cacimbinhas, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Educacao Basica Liceu Cacimbinhense (9º ano matemática, faltam 4,6).
 - **Cacimbinhas, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Educacao Basica Liceu Cacimbinhense (9º ano português, faltam 39,0); Escola Municipal de Ensino Fundamental Jose Calado Cavalcante (9º ano português, faltam 43,9; 9º ano matemática, faltam 63,6).
 - **Cacimbinhas, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Ensino Fundamental Coronel Dezinho Duarte (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Jose Calado Cavalcante (5º ano português; 5º ano matemática).
+- **Cacimbinhas, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -104,7 +106,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Cacimbinhas que est
 - **Cacimbinhas, com quem aprender em tempo integral nos anos iniciais** (Cacimbinhas: 23%): Belém está à frente, com 100% (735 alunos no VAAR, renda R$ 785); Feliz Deserto está à frente, com 100% (815 alunos no VAAR, renda R$ 731).
 
 ## Cacimbinhas: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Cacimbinhas, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Cacimbinhas, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Cacimbinhas, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Cacimbinhas, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Pariconha, comparada com Cacimbinhas** (1.594 alunos contados no VAAR; Cacimbinhas tem 1.772): Ideb anos iniciais 5,7 (Cacimbinhas: 6,4); Ideb anos finais 4,9 (Cacimbinhas: 4,7); aprendizado adequado no 5º ano 40% (Cacimbinhas: 59%); alunos alfabetizados no 2º ano 73% (Cacimbinhas: 86%); gasto com educação por aluno R$ 20.529 (Cacimbinhas: R$ 12.788); VAAR por aluno, 2025 e 2026 R$ 1.122 (Cacimbinhas: R$ 1.399); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 270 (Cacimbinhas: R$ 342).
 - **Coité do Nóia (resultado a conferir), comparada com Cacimbinhas** (1.791 alunos contados no VAAR; Cacimbinhas tem 1.772): Ideb anos iniciais 8,7 (Cacimbinhas: 6,4); Ideb anos finais 6,8 (Cacimbinhas: 4,7); aprendizado adequado no 5º ano 88% (Cacimbinhas: 59%); alunos alfabetizados no 2º ano 97% (Cacimbinhas: 86%); gasto com educação por aluno R$ 16.612 (Cacimbinhas: R$ 12.788); VAAR por aluno, 2025 e 2026 R$ 0 (Cacimbinhas: R$ 1.399); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.628 (Cacimbinhas: R$ 342).

@@ -87,6 +87,7 @@ Escolas de Paulo Jacinto pelo Saeb de 2025, em grupos pela distância do aprendi
 - **Paulo Jacinto, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola de 1º e 2º G Mul Souza Barbosa (9º ano português, faltam 22,4).
 - **Paulo Jacinto, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola de 1º e 2º G Mul Souza Barbosa (9º ano matemática, faltam 46,1).
 - **Paulo Jacinto, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal 2 de Dezembro (5º ano português; 5º ano matemática).
+- **Paulo Jacinto, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -99,7 +100,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Paulo Jacinto que e
 - **Paulo Jacinto, com quem aprender em alunos alfabetizados no 2º ano** (Paulo Jacinto: 52%): Belo Monte está à frente, com 100% (1.156 alunos no VAAR, renda R$ 553); Maravilha está à frente, com 99% (1.724 alunos no VAAR, renda R$ 713).
 
 ## Paulo Jacinto: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Paulo Jacinto, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Paulo Jacinto, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Paulo Jacinto, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Paulo Jacinto, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **São Brás, comparada com Paulo Jacinto** (1.077 alunos contados no VAAR; Paulo Jacinto tem 1.060): Ideb anos iniciais 6,0 (Paulo Jacinto: 6,2); Ideb anos finais 5,5 (Paulo Jacinto: 5,0); aprendizado adequado no 5º ano 63% (Paulo Jacinto: 54%); alunos alfabetizados no 2º ano 77% (Paulo Jacinto: 52%); gasto com educação por aluno R$ 13.994 (Paulo Jacinto: R$ 11.048); VAAR por aluno, 2025 e 2026 R$ 1.113 (Paulo Jacinto: R$ 1.301); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 443 (Paulo Jacinto: R$ 0).
 - **Campestre, comparada com Paulo Jacinto** (1.138 alunos contados no VAAR; Paulo Jacinto tem 1.060): Ideb anos iniciais 6,4 (Paulo Jacinto: 6,2); Ideb anos finais 5,8 (Paulo Jacinto: 5,0); aprendizado adequado no 5º ano 58% (Paulo Jacinto: 54%); alunos alfabetizados no 2º ano 89% (Paulo Jacinto: 52%); gasto com educação por aluno R$ 18.980 (Paulo Jacinto: R$ 11.048); VAAR por aluno, 2025 e 2026 R$ 1.303 (Paulo Jacinto: R$ 1.301); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 549 (Paulo Jacinto: R$ 0).

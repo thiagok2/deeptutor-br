@@ -89,6 +89,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 Escolas de Olho d'Água Grande pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Olho d'Água Grande, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Esc Mun de Ensino Fundamental Dr Euclides Boia (9º ano português, faltam 11,0).
 - **Olho d'Água Grande, já no adequado** (média no adequado ou acima): 4 escolas. Esc Mun Andre Lima (5º ano português; 5º ano matemática); Esc Mun de Ensino Fundamental Dr Euclides Boia (9º ano matemática); Esc Mun Eunice Dolores Brito (5º ano português; 5º ano matemática); Esc Mun Francisco Bezerra de Araujo (5º ano português; 5º ano matemática).
+- **Olho d'Água Grande, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -101,7 +102,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Olho d'Água Grande
 - **Olho d'Água Grande, com quem aprender em crianças de 0 a 3 anos na creche** (Olho d'Água Grande: 22%): Belo Monte está à frente, com 111% (1.156 alunos no VAAR, renda R$ 553); Olivença está à frente, com 60% (2.064 alunos no VAAR, renda R$ 521). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Olho d'Água Grande: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Olho d'Água Grande, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Olho d'Água Grande, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Olho d'Água Grande, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Olho d'Água Grande, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Palestina, comparada com Olho d'Água Grande** (870 alunos contados no VAAR; Olho d'Água Grande tem 901): Ideb anos iniciais 6,9 (Olho d'Água Grande: 7,5); Ideb anos finais 5,0 (Olho d'Água Grande: 5,5); aprendizado adequado no 5º ano 65% (Olho d'Água Grande: 82%); alunos alfabetizados no 2º ano 77% (Olho d'Água Grande: 88%); gasto com educação por aluno R$ 15.847 (Olho d'Água Grande: R$ 15.852); VAAR por aluno, 2025 e 2026 R$ 1.249 (Olho d'Água Grande: R$ 2.180); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 320 (Olho d'Água Grande: R$ 0).
 - **Jundiá, comparada com Olho d'Água Grande** (755 alunos contados no VAAR; Olho d'Água Grande tem 901): Ideb anos iniciais 6,0 (Olho d'Água Grande: 7,5); Ideb anos finais 5,3 (Olho d'Água Grande: 5,5); aprendizado adequado no 5º ano 51% (Olho d'Água Grande: 82%); alunos alfabetizados no 2º ano 72% (Olho d'Água Grande: 88%); gasto com educação por aluno R$ 18.525 (Olho d'Água Grande: R$ 15.852); VAAR por aluno, 2025 e 2026 R$ 2.368 (Olho d'Água Grande: R$ 2.180); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Olho d'Água Grande: R$ 0).

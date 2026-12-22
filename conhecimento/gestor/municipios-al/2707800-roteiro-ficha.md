@@ -92,6 +92,7 @@ Escolas de Roteiro pelo Saeb de 2025, em grupos pela distância do aprendizado a
 - **Roteiro, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Grupo Escolar Dr Pedro Duarte (5º ano matemática, faltam 10,2); Escola Municipal Francisco Sebastiao Soares Palmeira (5º ano matemática, faltam 17,0).
 - **Roteiro, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Francisco Sebastiao Soares Palmeira (9º ano português, faltam 43,7; 9º ano matemática, faltam 64,4).
 - **Roteiro, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Ensino Fundamental Professora Carmelinda de Miranda Cesar (5º ano português; 5º ano matemática); Grupo Escolar Dr Pedro Duarte (5º ano português).
+- **Roteiro, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -104,7 +105,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Roteiro que estão 
 - **Roteiro, com quem aprender em Ideb anos finais** (Roteiro: 4,3): Campo Grande está à frente, com 6,7 (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com 6,6 (1.156 alunos no VAAR, renda R$ 553).
 
 ## Roteiro: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Roteiro, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Roteiro, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Roteiro, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Roteiro, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **São Brás, comparada com Roteiro** (1.077 alunos contados no VAAR; Roteiro tem 1.317): Ideb anos iniciais 6,0 (Roteiro: 5,7); Ideb anos finais 5,5 (Roteiro: 4,3); aprendizado adequado no 5º ano 63% (Roteiro: 48%); alunos alfabetizados no 2º ano 77% (Roteiro: 49%); gasto com educação por aluno R$ 13.994 (Roteiro: R$ 18.245); VAAR por aluno, 2025 e 2026 R$ 1.113 (Roteiro: R$ 1.471); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 443 (Roteiro: R$ 0).
 - **Paulo Jacinto, comparada com Roteiro** (1.060 alunos contados no VAAR; Roteiro tem 1.317): Ideb anos iniciais 6,2 (Roteiro: 5,7); Ideb anos finais 5,0 (Roteiro: 4,3); aprendizado adequado no 5º ano 54% (Roteiro: 48%); alunos alfabetizados no 2º ano 52% (Roteiro: 49%); gasto com educação por aluno R$ 11.048 (Roteiro: R$ 18.245); VAAR por aluno, 2025 e 2026 R$ 1.301 (Roteiro: R$ 1.471); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Roteiro: R$ 0).

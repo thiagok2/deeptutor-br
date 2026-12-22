@@ -9,6 +9,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## São Brás: deficiências: onde a rede está atrás
 - **São Brás, VAAR que deixou de entrar em 2025 e 2026:** R$ 429 mil a R$ 524 mil (R$ 443 por aluno; a 32ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 430 mil e R$ 520 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **São Brás, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **São Brás, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **São Brás, pré-escola, que é obrigatória:** 86% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **São Brás, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -85,6 +86,7 @@ Escolas de São Brás pelo Saeb de 2025, em grupos pela distância do aprendizad
 - **São Brás, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Ensino Fundamental Deputado Jose Medeiros (5º ano matemática, faltam 1,8; 9º ano português, faltam 2,7).
 - **São Brás, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal Elpidio Cardoso (5º ano matemática, faltam 5,7); Escola Municipal de Ensino Fundamental Deputado Jose Medeiros (9º ano matemática, faltam 13,8); Escola Municipal Manoel Jatoba Filho (9º ano português, faltam 14,6).
 - **São Brás, já no adequado** (média no adequado ou acima): 6 escolas. Escola Municipal de Ensino Fundamental Deputado Jose Medeiros (5º ano português); Escola Municipal de Ensino Fundamental Jose Araujo de Carvalho (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Elpidio Cardoso (5º ano português); Escola Municipal Jose Querino Santos (5º ano português; 5º ano matemática); Escola Municipal Manoel Jatoba Filho (9º ano matemática); Escola Municipal Manoel Quirino Nunes (5º ano português; 5º ano matemática).
+- **São Brás, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -97,7 +99,7 @@ Redes de Alagoas com renda e número de alunos parecidos com São Brás que est�
 - **São Brás, com quem aprender em VAAR por aluno, 2025 e 2026** (São Brás: R$ 1.113): Dois Riachos está à frente, com R$ 2.657 (1.501 alunos no VAAR, renda R$ 615); Olho d'Água Grande está à frente, com R$ 2.180 (901 alunos no VAAR, renda R$ 437).
 
 ## São Brás: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de São Brás, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de São Brás, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de São Brás, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de São Brás, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Paulo Jacinto, comparada com São Brás** (1.060 alunos contados no VAAR; São Brás tem 1.077): Ideb anos iniciais 6,2 (São Brás: 6,0); Ideb anos finais 5,0 (São Brás: 5,5); aprendizado adequado no 5º ano 54% (São Brás: 63%); alunos alfabetizados no 2º ano 52% (São Brás: 77%); gasto com educação por aluno R$ 11.048 (São Brás: R$ 13.994); VAAR por aluno, 2025 e 2026 R$ 1.301 (São Brás: R$ 1.113); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São Brás: R$ 443).
 - **Roteiro, comparada com São Brás** (1.317 alunos contados no VAAR; São Brás tem 1.077): Ideb anos iniciais 5,7 (São Brás: 6,0); Ideb anos finais 4,3 (São Brás: 5,5); aprendizado adequado no 5º ano 48% (São Brás: 63%); alunos alfabetizados no 2º ano 49% (São Brás: 77%); gasto com educação por aluno R$ 18.245 (São Brás: R$ 13.994); VAAR por aluno, 2025 e 2026 R$ 1.471 (São Brás: R$ 1.113); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São Brás: R$ 443).

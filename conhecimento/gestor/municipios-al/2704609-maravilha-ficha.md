@@ -8,6 +8,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## Maravilha: deficiências: onde a rede está atrás
 - **Maravilha, VAAR que deixou de entrar em 2025 e 2026:** R$ 634 mil a R$ 858 mil (R$ 433 por aluno; a 33ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 630 mil e R$ 860 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Maravilha, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Maravilha, pré-escola, que é obrigatória:** 92% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Maravilha, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Mudança do Ideb anos iniciais, 2019 a 2025: +0,7, 69º de 101; mediana +1,1.
@@ -84,6 +85,7 @@ Escolas de Maravilha pelo Saeb de 2025, em grupos pela distância do aprendizado
 - **Maravilha, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Ensino Fundamental Joao Lemos Ribeiro (5º ano português, faltam 8,7; 9º ano português, faltam 14,9); Escola Municipal de Educacao Basica Sagrada Familia (9º ano português, faltam 21,7).
 - **Maravilha, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal de Ensino Fundamental Joao Lemos Ribeiro (9º ano matemática, faltam 31,9).
 - **Maravilha, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Sagrada Familia (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Joao Lemos Ribeiro (5º ano matemática).
+- **Maravilha, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -96,7 +98,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Maravilha que estã
 - **Maravilha, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Maravilha: 92%): Belém está à frente, com 112% (735 alunos no VAAR, renda R$ 785); Flexeiras está à frente, com 108% (1.898 alunos no VAAR, renda R$ 656). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Maravilha: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Maravilha, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Maravilha, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Maravilha, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Maravilha, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Jequiá da Praia (resultado a conferir), comparada com Maravilha** (1.787 alunos contados no VAAR; Maravilha tem 1.724): Ideb anos iniciais 9,1 (Maravilha: 6,4); Ideb anos finais 7,3 (Maravilha: 5,4); aprendizado adequado no 5º ano 98% (Maravilha: 60%); alunos alfabetizados no 2º ano 92% (Maravilha: 99%); gasto com educação por aluno R$ 12.590 (Maravilha: R$ 12.911); VAAR por aluno, 2025 e 2026 R$ 0 (Maravilha: R$ 1.724); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.650 (Maravilha: R$ 433).
 - **Branquinha (resultado a conferir), comparada com Maravilha** (2.002 alunos contados no VAAR; Maravilha tem 1.724): Ideb anos iniciais 9,7 (Maravilha: 6,4); Ideb anos finais 8,6 (Maravilha: 5,4); aprendizado adequado no 5º ano 99% (Maravilha: 60%); alunos alfabetizados no 2º ano 91% (Maravilha: 99%); gasto com educação por aluno R$ 13.939 (Maravilha: R$ 12.911); VAAR por aluno, 2025 e 2026 R$ 2.258 (Maravilha: R$ 1.724); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Maravilha: R$ 433).

@@ -81,6 +81,7 @@ Escolas de Jacuípe pelo Saeb de 2025, em grupos pela distância do aprendizado 
 - **Jacuípe, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola de 1º Grau Mario Acioly Wanderley (9º ano português, faltam 22,2).
 - **Jacuípe, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola de 1º Grau Mario Acioly Wanderley (9º ano matemática, faltam 47,7).
 - **Jacuípe, já no adequado** (média no adequado ou acima): 2 escolas. Grupo Municipal Doutor Julio Uchoa (5º ano português; 5º ano matemática); Grupo Municipal Dr Edson Gama Peixoto (5º ano português; 5º ano matemática).
+- **Jacuípe, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -93,7 +94,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Jacuípe que estão
 - **Jacuípe, com quem aprender em Ideb anos iniciais** (Jacuípe: 5,9): Belo Monte está à frente, com 7,9 (1.156 alunos no VAAR, renda R$ 553); Belém está à frente, com 7,6 (735 alunos no VAAR, renda R$ 785).
 
 ## Jacuípe: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Jacuípe, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jacuípe, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Jacuípe, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jacuípe, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Coqueiro Seco, comparada com Jacuípe** (942 alunos contados no VAAR; Jacuípe tem 997): Ideb anos iniciais 6,7 (Jacuípe: 5,9); Ideb anos finais 4,3 (Jacuípe: 5,1); aprendizado adequado no 5º ano 64% (Jacuípe: 56%); alunos alfabetizados no 2º ano 47% (Jacuípe: 93%); gasto com educação por aluno R$ 16.791 (Jacuípe: R$ 13.019); VAAR por aluno, 2025 e 2026 R$ 1.189 (Jacuípe: R$ 1.709); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 311 (Jacuípe: R$ 0).
 - **Jacaré dos Homens, comparada com Jacuípe** (1.004 alunos contados no VAAR; Jacuípe tem 997): Ideb anos iniciais 6,7 (Jacuípe: 5,9); Ideb anos finais 5,4 (Jacuípe: 5,1); aprendizado adequado no 5º ano 72% (Jacuípe: 56%); alunos alfabetizados no 2º ano 80% (Jacuípe: 93%); gasto com educação por aluno R$ 19.061 (Jacuípe: R$ 13.019); VAAR por aluno, 2025 e 2026 R$ 2.258 (Jacuípe: R$ 1.709); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jacuípe: R$ 0).

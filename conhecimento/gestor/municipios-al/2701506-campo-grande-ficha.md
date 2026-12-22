@@ -9,6 +9,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## Campo Grande: deficiências: onde a rede está atrás
 - **Campo Grande, VAAR que deixou de entrar em 2025 e 2026:** R$ 829 mil a R$ 1,0 mi (R$ 740 por aluno; a 24ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 830 mil e R$ 1,0 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Campo Grande, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Campo Grande, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Campo Grande, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Crianças de 0 a 3 anos na creche: 14%, 102º de 102; mediana 46%.
@@ -90,6 +91,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 Escolas de Campo Grande pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Campo Grande, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola de Ensino Fundamental Evanio Higino da Silva (9º ano matemática, faltam 3,7).
 - **Campo Grande, já no adequado** (média no adequado ou acima): 4 escolas. Escola de Ens Fund e Medio Prof Douglas Apratto Tenorio (9º ano português; 9º ano matemática); Escola de Ensino Fund Manoel Isidoro da Silva (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Evanio Higino da Silva (9º ano português; 5º ano português; 5º ano matemática); Escola Municipal Luis Belarmino dos Santos (5º ano português; 5º ano matemática).
+- **Campo Grande, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -102,7 +104,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Campo Grande que es
 - **Campo Grande, com quem aprender em aulas com formação adequada, anos iniciais** (Campo Grande: 60%): Flexeiras está à frente, com 100% (1.898 alunos no VAAR, renda R$ 656); Roteiro está à frente, com 100% (1.317 alunos no VAAR, renda R$ 665).
 
 ## Campo Grande: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Campo Grande, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Campo Grande, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Campo Grande, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Campo Grande, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Barra de São Miguel, comparada com Campo Grande** (1.490 alunos contados no VAAR; Campo Grande tem 1.244): Ideb anos iniciais 6,2 (Campo Grande: 6,4); Ideb anos finais 4,7 (Campo Grande: 6,7); aprendizado adequado no 5º ano 53% (Campo Grande: 72%); alunos alfabetizados no 2º ano 61% (Campo Grande: 72%); gasto com educação por aluno R$ 12.464 (Campo Grande: R$ 10.606); VAAR por aluno, 2025 e 2026 R$ 1.551 (Campo Grande: R$ 1.769); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campo Grande: R$ 740).
 - **Olho d'Água do Casado, comparada com Campo Grande** (1.703 alunos contados no VAAR; Campo Grande tem 1.244): Ideb anos iniciais 5,0 (Campo Grande: 6,4); Ideb anos finais 4,5 (Campo Grande: 6,7); aprendizado adequado no 5º ano 34% (Campo Grande: 72%); alunos alfabetizados no 2º ano 51% (Campo Grande: 72%); gasto com educação por aluno R$ 14.713 (Campo Grande: R$ 10.606); VAAR por aluno, 2025 e 2026 R$ 939 (Campo Grande: R$ 1.769); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 421 (Campo Grande: R$ 740).

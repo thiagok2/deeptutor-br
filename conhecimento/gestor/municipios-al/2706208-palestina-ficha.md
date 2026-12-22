@@ -9,6 +9,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## Palestina: deficiências: onde a rede está atrás
 - **Palestina, VAAR que deixou de entrar em 2025 e 2026:** R$ 237 mil a R$ 320 mil (R$ 320 por aluno; a 44ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 240 mil e R$ 320 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Palestina, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Palestina, pré-escola, que é obrigatória:** 83% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Palestina, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Mudança do Ideb anos finais, 2019 a 2025: ±0,0, 93º de 100; mediana +0,7.
@@ -84,6 +85,7 @@ Escolas de Palestina pelo Saeb de 2025, em grupos pela distância do aprendizado
 - **Palestina, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Pedro Nogueira (9º ano português, faltam 9,8).
 - **Palestina, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Pedro Felix de Melo (9º ano matemática, faltam 48,9).
 - **Palestina, já no adequado** (média no adequado ou acima): 3 escolas. Escola Municipal Manoel Januario Carvalho (5º ano português; 5º ano matemática); Escola Municipal Pedro Felix de Melo (5º ano português; 5º ano matemática); Escola Municipal Pedro Nogueira (5º ano português).
+- **Palestina, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -96,7 +98,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Palestina que estã
 - **Palestina, com quem aprender em VAAR por aluno, 2025 e 2026** (Palestina: R$ 1.249): Novo Lino está à frente, com R$ 2.713 (1.701 alunos no VAAR, renda R$ 706); Dois Riachos está à frente, com R$ 2.657 (1.501 alunos no VAAR, renda R$ 615).
 
 ## Palestina: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Palestina, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Palestina, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Palestina, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Palestina, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Olho d'Água Grande, comparada com Palestina** (901 alunos contados no VAAR; Palestina tem 870): Ideb anos iniciais 7,5 (Palestina: 6,9); Ideb anos finais 5,5 (Palestina: 5,0); aprendizado adequado no 5º ano 82% (Palestina: 65%); alunos alfabetizados no 2º ano 88% (Palestina: 77%); gasto com educação por aluno R$ 15.852 (Palestina: R$ 15.847); VAAR por aluno, 2025 e 2026 R$ 2.180 (Palestina: R$ 1.249); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Palestina: R$ 320).
 - **Jundiá, comparada com Palestina** (755 alunos contados no VAAR; Palestina tem 870): Ideb anos iniciais 6,0 (Palestina: 6,9); Ideb anos finais 5,3 (Palestina: 5,0); aprendizado adequado no 5º ano 51% (Palestina: 65%); alunos alfabetizados no 2º ano 72% (Palestina: 77%); gasto com educação por aluno R$ 18.525 (Palestina: R$ 15.847); VAAR por aluno, 2025 e 2026 R$ 2.368 (Palestina: R$ 1.249); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Palestina: R$ 320).

@@ -9,6 +9,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## Porto de Pedras: deficiências: onde a rede está atrás
 - **Porto de Pedras, VAAR que deixou de entrar em 2025 e 2026:** R$ 424 mil a R$ 574 mil (R$ 271 por aluno; a 49ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 420 mil e R$ 570 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Porto de Pedras, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Porto de Pedras, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Porto de Pedras, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Ideb anos finais: 4,2, 97º de 101; mediana 5,0.
@@ -102,6 +103,7 @@ Escolas de Porto de Pedras pelo Saeb de 2025, em grupos pela distância do apren
 - **Porto de Pedras, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Grupo Escolar Pe Alipio (5º ano matemática, faltam 17,6); Grupo Escolar Carlos Procopio (5º ano matemática, faltam 24,0).
 - **Porto de Pedras, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Grupo Escolar Joao Antonio da Costa (5º ano matemática, faltam 30,6); Grupo Escolar Pe Alipio (9º ano português, faltam 38,4; 9º ano matemática, faltam 69,4); Grupo Escolar Luiz Cunha (5º ano matemática, faltam 42,0).
 - **Porto de Pedras, já no adequado** (média no adequado ou acima): 3 escolas. Grupo Escolar Assis Lima (5º ano português; 5º ano matemática); Grupo Escolar Joao Antonio da Costa (5º ano português); Grupo Escolar Leonila da Gloria Pinto Cunha (5º ano português; 5º ano matemática).
+- **Porto de Pedras, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -114,7 +116,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Porto de Pedras que
 - **Porto de Pedras, com quem aprender em aprendizado adequado no 9º ano** (Porto de Pedras: 15%): Campo Grande está à frente, com 75% (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com 68% (1.156 alunos no VAAR, renda R$ 553).
 
 ## Porto de Pedras: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Porto de Pedras, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Porto de Pedras, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Porto de Pedras, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Porto de Pedras, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Japaratinga, comparada com Porto de Pedras** (1.722 alunos contados no VAAR; Porto de Pedras tem 1.838): Ideb anos iniciais 5,0 (Porto de Pedras: 5,9); Ideb anos finais 3,8 (Porto de Pedras: 4,2); aprendizado adequado no 5º ano 25% (Porto de Pedras: 37%); alunos alfabetizados no 2º ano 46% (Porto de Pedras: 53%); gasto com educação por aluno R$ 13.407 (Porto de Pedras: R$ 13.251); VAAR por aluno, 2025 e 2026 R$ 987 (Porto de Pedras: R$ 1.036); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 427 (Porto de Pedras: R$ 271).
 - **Jequiá da Praia (resultado a conferir), comparada com Porto de Pedras** (1.787 alunos contados no VAAR; Porto de Pedras tem 1.838): Ideb anos iniciais 9,1 (Porto de Pedras: 5,9); Ideb anos finais 7,3 (Porto de Pedras: 4,2); aprendizado adequado no 5º ano 98% (Porto de Pedras: 37%); alunos alfabetizados no 2º ano 92% (Porto de Pedras: 53%); gasto com educação por aluno R$ 12.590 (Porto de Pedras: R$ 13.251); VAAR por aluno, 2025 e 2026 R$ 0 (Porto de Pedras: R$ 1.036); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.650 (Porto de Pedras: R$ 271).

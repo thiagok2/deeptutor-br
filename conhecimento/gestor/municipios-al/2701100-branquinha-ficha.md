@@ -76,6 +76,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 Escolas de Branquinha pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Branquinha, já no adequado** (média no adequado ou acima): 4 escolas. Escola Municipal Democrito Jose (9º ano português; 9º ano matemática); Escola Municipal Diogenes Batista (5º ano português; 5º ano matemática); Escola Municipal Joselio Efigenio de Vasconcelos (5º ano português; 5º ano matemática); Escola Municipal Santo Antonio da Boa Vista (9º ano português; 9º ano matemática).
+- **Branquinha, o que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -88,7 +89,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Branquinha que est�
 - **Branquinha, com quem aprender em crianças de 0 a 3 anos na creche** (Branquinha: 66%): Jacaré dos Homens está à frente, com 124% (1.004 alunos no VAAR, renda R$ 725); Belo Monte está à frente, com 111% (1.156 alunos no VAAR, renda R$ 553). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Branquinha: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Branquinha, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Branquinha, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Branquinha, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Branquinha, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Flexeiras, comparada com Branquinha** (1.898 alunos contados no VAAR; Branquinha tem 2.002): Ideb anos iniciais 6,4 (Branquinha: 9,7); Ideb anos finais 4,7 (Branquinha: 8,6); aprendizado adequado no 5º ano 57% (Branquinha: 99%); alunos alfabetizados no 2º ano 60% (Branquinha: 91%); gasto com educação por aluno R$ 11.126 (Branquinha: R$ 13.939); VAAR por aluno, 2025 e 2026 R$ 1.215 (Branquinha: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Branquinha: R$ 0).
 - **Maravilha, comparada com Branquinha** (1.724 alunos contados no VAAR; Branquinha tem 2.002): Ideb anos iniciais 6,4 (Branquinha: 9,7); Ideb anos finais 5,4 (Branquinha: 8,6); aprendizado adequado no 5º ano 60% (Branquinha: 99%); alunos alfabetizados no 2º ano 99% (Branquinha: 91%); gasto com educação por aluno R$ 12.911 (Branquinha: R$ 13.939); VAAR por aluno, 2025 e 2026 R$ 1.724 (Branquinha: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 433 (Branquinha: R$ 0).

@@ -9,6 +9,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## Coqueiro Seco: deficiências: onde a rede está atrás
 - **Coqueiro Seco, VAAR que deixou de entrar em 2025 e 2026:** R$ 249 mil a R$ 336 mil (R$ 311 por aluno; a 45ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 250 mil e R$ 340 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Coqueiro Seco, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Coqueiro Seco, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Alunos alfabetizados no 2º ano: 47%, 101º de 102; mediana 70%.
   - Aprendizado adequado no 9º ano: 13%, 98º de 102; mediana 24%.
@@ -86,6 +87,7 @@ Escolas de Coqueiro Seco pelo Saeb de 2025, em grupos pela distância do aprendi
 - **Coqueiro Seco, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Emeb Profª Celina Pedrosa Navarro (5º ano matemática, faltam 3,2).
 - **Coqueiro Seco, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Emeb Paulo Soares de Albuquerque (9º ano português, faltam 45,1; 9º ano matemática, faltam 64,8).
 - **Coqueiro Seco, já no adequado** (média no adequado ou acima): 4 escolas. Emeb Maria Antonia dos Reis (5º ano português; 5º ano matemática); Emeb Prof Pedro de Carvalho Pedrosa (5º ano português; 5º ano matemática); Emeb Profª Celina Pedrosa Navarro (5º ano português); Emeb Profª Mercia Silvana de Lima Almeida (5º ano português; 5º ano matemática).
+- **Coqueiro Seco, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -98,7 +100,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Coqueiro Seco que e
 - **Coqueiro Seco, com quem aprender em distorção idade-série no fundamental** (Coqueiro Seco: 15,5%): Jacaré dos Homens está à frente, com 0,1% (1.004 alunos no VAAR, renda R$ 725); Palestina está à frente, com 2,7% (870 alunos no VAAR, renda R$ 726).
 
 ## Coqueiro Seco: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Coqueiro Seco, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Coqueiro Seco, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Coqueiro Seco, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Coqueiro Seco, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Tanque d'Arca, comparada com Coqueiro Seco** (881 alunos contados no VAAR; Coqueiro Seco tem 942): Ideb anos iniciais 6,3 (Coqueiro Seco: 6,7); Ideb anos finais 4,9 (Coqueiro Seco: 4,3); aprendizado adequado no 5º ano 69% (Coqueiro Seco: 64%); alunos alfabetizados no 2º ano 68% (Coqueiro Seco: 47%); gasto com educação por aluno R$ 18.393 (Coqueiro Seco: R$ 16.791); VAAR por aluno, 2025 e 2026 R$ 1.902 (Coqueiro Seco: R$ 1.189); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Coqueiro Seco: R$ 311).
 - **Jacuípe, comparada com Coqueiro Seco** (997 alunos contados no VAAR; Coqueiro Seco tem 942): Ideb anos iniciais 5,9 (Coqueiro Seco: 6,7); Ideb anos finais 5,1 (Coqueiro Seco: 4,3); aprendizado adequado no 5º ano 56% (Coqueiro Seco: 64%); alunos alfabetizados no 2º ano 93% (Coqueiro Seco: 47%); gasto com educação por aluno R$ 13.019 (Coqueiro Seco: R$ 16.791); VAAR por aluno, 2025 e 2026 R$ 1.709 (Coqueiro Seco: R$ 1.189); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Coqueiro Seco: R$ 311).

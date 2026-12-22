@@ -76,6 +76,7 @@ Escolas de Jacaré dos Homens pelo Saeb de 2025, em grupos pela distância do ap
 - **Jacaré dos Homens, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Pedro Abilio Madeiro (9º ano português, faltam 20,6).
 - **Jacaré dos Homens, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Pedro Abilio Madeiro (9º ano matemática, faltam 31,9).
 - **Jacaré dos Homens, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal Ernani de Figueiredo Magalhaes (5º ano português; 5º ano matemática).
+- **Jacaré dos Homens, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -88,7 +89,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Jacaré dos Homens 
 - **Jacaré dos Homens, com quem aprender em Ideb anos finais** (Jacaré dos Homens: 5,4): Campo Grande está à frente, com 6,7 (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com 6,6 (1.156 alunos no VAAR, renda R$ 553).
 
 ## Jacaré dos Homens: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Jacaré dos Homens, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jacaré dos Homens, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Jacaré dos Homens, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jacaré dos Homens, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Jaramataia, comparada com Jacaré dos Homens** (1.004 alunos contados no VAAR; Jacaré dos Homens tem 1.004): Ideb anos iniciais 6,1 (Jacaré dos Homens: 6,7); Ideb anos finais 4,8 (Jacaré dos Homens: 5,4); aprendizado adequado no 5º ano 46% (Jacaré dos Homens: 72%); alunos alfabetizados no 2º ano 71% (Jacaré dos Homens: 80%); gasto com educação por aluno R$ 17.295 (Jacaré dos Homens: R$ 19.061); VAAR por aluno, 2025 e 2026 R$ 1.382 (Jacaré dos Homens: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jacaré dos Homens: R$ 0).
 - **Minador do Negrão, comparada com Jacaré dos Homens** (917 alunos contados no VAAR; Jacaré dos Homens tem 1.004): Ideb anos iniciais 5,6 (Jacaré dos Homens: 6,7); Ideb anos finais 4,8 (Jacaré dos Homens: 5,4); aprendizado adequado no 5º ano 48% (Jacaré dos Homens: 72%); alunos alfabetizados no 2º ano 48% (Jacaré dos Homens: 80%); gasto com educação por aluno R$ 16.653 (Jacaré dos Homens: R$ 19.061); VAAR por aluno, 2025 e 2026 R$ 0 (Jacaré dos Homens: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.485 (Jacaré dos Homens: R$ 0).

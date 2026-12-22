@@ -9,6 +9,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## Feliz Deserto: deficiências: onde a rede está atrás
 - **Feliz Deserto, VAAR que deixou de entrar em 2025 e 2026:** R$ 315 mil a R$ 385 mil (R$ 430 por aluno; a 36ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 320 mil e R$ 390 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Feliz Deserto, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Feliz Deserto, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Feliz Deserto, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Aulas com formação adequada, anos finais: 34%, 86º de 102; mediana 50%.
@@ -82,6 +83,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 Escolas de Feliz Deserto pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Feliz Deserto, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Hevyton Alves Possidonio (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Joao Manuel Muniz Simoes (5º ano português; 5º ano matemática).
+- **Feliz Deserto, o que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -94,7 +96,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Feliz Deserto que e
 - **Feliz Deserto, com quem aprender em crianças de 0 a 3 anos na creche** (Feliz Deserto: 37%): Jacaré dos Homens está à frente, com 124% (1.004 alunos no VAAR, renda R$ 725); Belo Monte está à frente, com 111% (1.156 alunos no VAAR, renda R$ 553). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Feliz Deserto: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Feliz Deserto, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Feliz Deserto, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Feliz Deserto, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Feliz Deserto, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Jundiá, comparada com Feliz Deserto** (755 alunos contados no VAAR; Feliz Deserto tem 815): Ideb anos iniciais 6,0 (Feliz Deserto: 7,1); Ideb anos finais 5,3 (Feliz Deserto: 6,5); aprendizado adequado no 5º ano 51% (Feliz Deserto: 83%); alunos alfabetizados no 2º ano 72% (Feliz Deserto: 82%); gasto com educação por aluno R$ 18.525 (Feliz Deserto: R$ 14.238); VAAR por aluno, 2025 e 2026 R$ 2.368 (Feliz Deserto: R$ 1.119); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Feliz Deserto: R$ 430).
 - **Palestina, comparada com Feliz Deserto** (870 alunos contados no VAAR; Feliz Deserto tem 815): Ideb anos iniciais 6,9 (Feliz Deserto: 7,1); Ideb anos finais 5,0 (Feliz Deserto: 6,5); aprendizado adequado no 5º ano 65% (Feliz Deserto: 83%); alunos alfabetizados no 2º ano 77% (Feliz Deserto: 82%); gasto com educação por aluno R$ 15.847 (Feliz Deserto: R$ 14.238); VAAR por aluno, 2025 e 2026 R$ 1.249 (Feliz Deserto: R$ 1.119); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 320 (Feliz Deserto: R$ 430).

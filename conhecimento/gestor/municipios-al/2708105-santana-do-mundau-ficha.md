@@ -73,6 +73,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 Escolas de Santana do Mundaú pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Santana do Mundaú, já no adequado** (média no adequado ou acima): 3 escolas. Esc de Ens Fund e Medio Mons Clovis Duarte de Barros (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Absolon Correia de Melo (9º ano português; 9º ano matemática); Escola Municipal de Ensino Fundamental Pequeno Principe (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática).
+- **Santana do Mundaú, o que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -85,7 +86,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Santana do Mundaú 
 - **Santana do Mundaú, com quem aprender em distorção idade-série no fundamental** (Santana do Mundaú: 5,7%): Jacaré dos Homens está à frente, com 0,1% (1.004 alunos no VAAR, renda R$ 725); Belo Monte está à frente, com 2,3% (1.156 alunos no VAAR, renda R$ 553).
 
 ## Santana do Mundaú: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Santana do Mundaú, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Santana do Mundaú, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Santana do Mundaú, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Santana do Mundaú, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Ouro Branco, comparada com Santana do Mundaú** (2.045 alunos contados no VAAR; Santana do Mundaú tem 1.884): Ideb anos iniciais 6,4 (Santana do Mundaú: 10,0); Ideb anos finais 5,3 (Santana do Mundaú: 9,2); aprendizado adequado no 5º ano 61% (Santana do Mundaú: 100%); alunos alfabetizados no 2º ano 90% (Santana do Mundaú: 100%); gasto com educação por aluno R$ 12.552 (Santana do Mundaú: R$ 14.903); VAAR por aluno, 2025 e 2026 R$ 1.731 (Santana do Mundaú: R$ 2.869); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Santana do Mundaú: R$ 0).
 - **Quebrangulo, comparada com Santana do Mundaú** (2.157 alunos contados no VAAR; Santana do Mundaú tem 1.884): Ideb anos iniciais 6,8 (Santana do Mundaú: 10,0); Ideb anos finais sem dado (Santana do Mundaú: 9,2); aprendizado adequado no 5º ano 63% (Santana do Mundaú: 100%); alunos alfabetizados no 2º ano 76% (Santana do Mundaú: 100%); gasto com educação por aluno R$ 11.856 (Santana do Mundaú: R$ 14.903); VAAR por aluno, 2025 e 2026 R$ 0 (Santana do Mundaú: R$ 2.869); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.742 (Santana do Mundaú: R$ 0).

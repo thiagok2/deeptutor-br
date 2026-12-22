@@ -9,6 +9,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## Belém: deficiências: onde a rede está atrás
 - **Belém, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,2 mi a R$ 1,5 mi (R$ 1.835 por aluno; a 3ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 670 mil e R$ 910 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 320 mil e R$ 430 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 350 mil e R$ 470 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 500 mil e R$ 620 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Belém, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Belém, partes do VAAR não recebidas em 2026:** aprendizagem. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Belém, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - VAAR por aluno, 2025 e 2026: R$ 774, 82º de 102; mediana R$ 1.394.
@@ -76,6 +77,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 Escolas de Belém pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Belém, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Educacao Basica Arizio de Vasconcelos (9º ano matemática, faltam 19,4); Escola Municipal de Educacao Basica Jose Cardoso da Silva (5º ano matemática, faltam 22,7).
 - **Belém, já no adequado** (média no adequado ou acima): 3 escolas. Escola Municipal de Educacao Basica Arizio de Vasconcelos (9º ano português; 5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose Cardoso da Silva (5º ano português); Escola Municipal de Educacao Basica Pedro Cicero da Silva (5º ano português; 5º ano matemática).
+- **Belém, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -88,7 +90,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Belém que estão �
 - **Belém, com quem aprender em crianças de 0 a 3 anos na creche** (Belém: 55%): Jacaré dos Homens está à frente, com 124% (1.004 alunos no VAAR, renda R$ 725); Minador do Negrão está à frente, com 97% (917 alunos no VAAR, renda R$ 647). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Belém: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Belém, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Belém, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Belém, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Belém, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Minador do Negrão, comparada com Belém** (917 alunos contados no VAAR; Belém tem 735): Ideb anos iniciais 5,6 (Belém: 7,6); Ideb anos finais 4,8 (Belém: 5,9); aprendizado adequado no 5º ano 48% (Belém: 71%); alunos alfabetizados no 2º ano 48% (Belém: 74%); gasto com educação por aluno R$ 16.653 (Belém: R$ 17.912); VAAR por aluno, 2025 e 2026 R$ 0 (Belém: R$ 774); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.485 (Belém: R$ 1.835).
 - **Jaramataia, comparada com Belém** (1.004 alunos contados no VAAR; Belém tem 735): Ideb anos iniciais 6,1 (Belém: 7,6); Ideb anos finais 4,8 (Belém: 5,9); aprendizado adequado no 5º ano 46% (Belém: 71%); alunos alfabetizados no 2º ano 71% (Belém: 74%); gasto com educação por aluno R$ 17.295 (Belém: R$ 17.912); VAAR por aluno, 2025 e 2026 R$ 1.382 (Belém: R$ 774); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Belém: R$ 1.835).

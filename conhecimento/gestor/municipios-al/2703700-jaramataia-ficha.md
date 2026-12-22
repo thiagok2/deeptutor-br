@@ -87,6 +87,7 @@ Escolas de Jaramataia pelo Saeb de 2025, em grupos pela distância do aprendizad
 - **Jaramataia, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Mun de Educ Basica Senador Rui Palmeira (5º ano matemática, faltam 8,4); Escola Mun de Educ Basica Celina Barbosa Tavares (5º ano português, faltam 13,9).
 - **Jaramataia, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Mun de Ensino Fund Eulina Barbosa Lima (9º ano português, faltam 34,3; 9º ano matemática, faltam 55,5).
 - **Jaramataia, já no adequado** (média no adequado ou acima): 3 escolas. Escola Mun de Educ Basica Joao Barbosa de Farias (5º ano português; 5º ano matemática); Escola Mun de Educ Basica Prefeito Olavo Barbosa (5º ano português; 5º ano matemática); Escola Mun de Educ Basica Senador Rui Palmeira (5º ano português).
+- **Jaramataia, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -99,7 +100,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Jaramataia que est�
 - **Jaramataia, com quem aprender em mudança do Ideb anos finais, 2019 a 2025** (Jaramataia: +0,3): Campo Grande está à frente, com +2,5 (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com +2,4 (1.156 alunos no VAAR, renda R$ 553).
 
 ## Jaramataia: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Jaramataia, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jaramataia, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Jaramataia, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jaramataia, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Jacaré dos Homens, comparada com Jaramataia** (1.004 alunos contados no VAAR; Jaramataia tem 1.004): Ideb anos iniciais 6,7 (Jaramataia: 6,1); Ideb anos finais 5,4 (Jaramataia: 4,8); aprendizado adequado no 5º ano 72% (Jaramataia: 46%); alunos alfabetizados no 2º ano 80% (Jaramataia: 71%); gasto com educação por aluno R$ 19.061 (Jaramataia: R$ 17.295); VAAR por aluno, 2025 e 2026 R$ 2.258 (Jaramataia: R$ 1.382); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jaramataia: R$ 0).
 - **Minador do Negrão, comparada com Jaramataia** (917 alunos contados no VAAR; Jaramataia tem 1.004): Ideb anos iniciais 5,6 (Jaramataia: 6,1); Ideb anos finais 4,8 (Jaramataia: 4,8); aprendizado adequado no 5º ano 48% (Jaramataia: 46%); alunos alfabetizados no 2º ano 48% (Jaramataia: 71%); gasto com educação por aluno R$ 16.653 (Jaramataia: R$ 17.295); VAAR por aluno, 2025 e 2026 R$ 0 (Jaramataia: R$ 1.382); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.485 (Jaramataia: R$ 0).

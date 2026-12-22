@@ -11,6 +11,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 ## Murici: deficiências: onde a rede está atrás
 - **Murici, resultado a conferir:** Ideb 9,2 nos anos iniciais e 8,0 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 - **Murici, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,3 mi a R$ 1,8 mi (R$ 333 por aluno; a 43ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Murici, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Murici, pré-escola, que é obrigatória:** 85% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Murici, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Crianças de 4 e 5 anos na pré-escola: 85%, 81º de 102; mediana 91%.
@@ -82,6 +83,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 Escolas de Murici pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Murici, já no adequado** (média no adequado ou acima): 6 escolas. Escola Municipal de Educacao Basica Astolfo Lopes (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Nossa Senhora das Gracas (5º ano português; 5º ano matemática); Escola Municipal de Ens Fund Pedro Tenorio Raposo (9º ano português; 9º ano matemática); Escola Municipal de Ensino Fundamental Juvenal Lopes Ferreira de Omena (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Professor Aurino Maciel (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Governador Lamenha Filho (5º ano português; 5º ano matemática).
+- **Murici, o que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -94,7 +96,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Murici que estão �
 - **Murici, com quem aprender em aulas com formação adequada, anos finais** (Murici: 50%): Quebrangulo está à frente, com 84% (2.157 alunos no VAAR, renda R$ 699); São Miguel dos Campos está à frente, com 78% (7.002 alunos no VAAR, renda R$ 913).
 
 ## Murici: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Murici, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Murici, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Murici, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Murici, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Craíbas, comparada com Murici** (4.286 alunos contados no VAAR; Murici tem 4.569): Ideb anos iniciais 5,9 (Murici: 9,2); Ideb anos finais 4,8 (Murici: 8,0); aprendizado adequado no 5º ano 49% (Murici: 99%); alunos alfabetizados no 2º ano 64% (Murici: 91%); gasto com educação por aluno R$ 12.262 (Murici: R$ 12.384); VAAR por aluno, 2025 e 2026 R$ 877 (Murici: R$ 1.459); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.024 (Murici: R$ 333).
 - **Limoeiro de Anadia, comparada com Murici** (4.646 alunos contados no VAAR; Murici tem 4.569): Ideb anos iniciais 5,4 (Murici: 9,2); Ideb anos finais 5,0 (Murici: 8,0); aprendizado adequado no 5º ano 57% (Murici: 99%); alunos alfabetizados no 2º ano 59% (Murici: 91%); gasto com educação por aluno R$ 14.122 (Murici: R$ 12.384); VAAR por aluno, 2025 e 2026 R$ 1.348 (Murici: R$ 1.459); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 599 (Murici: R$ 333).

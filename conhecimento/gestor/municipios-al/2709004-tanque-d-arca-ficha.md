@@ -77,6 +77,7 @@ Escolas de Tanque d'Arca pelo Saeb de 2025, em grupos pela distância do aprendi
 - **Tanque d'Arca, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Nossa Senhora Mae do Povo (5º ano matemática, faltam 1,8).
 - **Tanque d'Arca, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Educacao Basica Nossa Senhora Mae do Povo (9º ano matemática, faltam 0,4; 9º ano português, faltam 4,1).
 - **Tanque d'Arca, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Nossa Senhora Mae do Povo (5º ano português); Escola Municipal de Educacao Basica Rui Barbosa (5º ano português; 5º ano matemática).
+- **Tanque d'Arca, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -89,7 +90,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Tanque d'Arca que e
 - **Tanque d'Arca, com quem aprender em aulas com formação adequada, anos finais** (Tanque d'Arca: 49%): Quebrangulo está à frente, com 84% (2.157 alunos no VAAR, renda R$ 699); Olivença está à frente, com 76% (2.064 alunos no VAAR, renda R$ 521).
 
 ## Tanque d'Arca: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Tanque d'Arca, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Tanque d'Arca, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Tanque d'Arca, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Tanque d'Arca, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Chã Preta, comparada com Tanque d'Arca** (1.138 alunos contados no VAAR; Tanque d'Arca tem 881): Ideb anos iniciais 6,8 (Tanque d'Arca: 6,3); Ideb anos finais 5,4 (Tanque d'Arca: 4,9); aprendizado adequado no 5º ano 65% (Tanque d'Arca: 69%); alunos alfabetizados no 2º ano 79% (Tanque d'Arca: 68%); gasto com educação por aluno R$ 13.193 (Tanque d'Arca: R$ 18.393); VAAR por aluno, 2025 e 2026 R$ 983 (Tanque d'Arca: R$ 1.902); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 432 (Tanque d'Arca: R$ 0).
 - **Belo Monte, comparada com Tanque d'Arca** (1.156 alunos contados no VAAR; Tanque d'Arca tem 881): Ideb anos iniciais 7,9 (Tanque d'Arca: 6,3); Ideb anos finais 6,6 (Tanque d'Arca: 4,9); aprendizado adequado no 5º ano 85% (Tanque d'Arca: 69%); alunos alfabetizados no 2º ano 100% (Tanque d'Arca: 68%); gasto com educação por aluno R$ 17.821 (Tanque d'Arca: R$ 18.393); VAAR por aluno, 2025 e 2026 R$ 2.156 (Tanque d'Arca: R$ 1.902); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Tanque d'Arca: R$ 0).

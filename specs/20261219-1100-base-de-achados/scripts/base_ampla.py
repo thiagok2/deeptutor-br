@@ -303,6 +303,12 @@ POR_ALUNO = {"abandono": "para cada aluno que deixa de abandonar a escola", "sit
              "adequado_media": "para cada aluno que chega ao adequado, fora dos mais vulneráveis"}
 
 
+RECURSO = {
+    "permanencia": "Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência)",
+    "aprendizagem": "Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás)",
+}
+
+
 def deficiencias(r: dict, c: dict, p: dict, est: Estado) -> list[str]:
     """Tudo o que põe a rede atrás: indicador na metade de baixo do estado, mínimo legal, VAAR que não entrou, condição de 2027."""
     nome, m, it, out = r["nome"], r["m"], r["item"] or {}, []
@@ -312,6 +318,11 @@ def deficiencias(r: dict, c: dict, p: dict, est: Estado) -> list[str]:
         out.append(f"- **VAAR que deixou de entrar em 2025 e 2026:** {faixa(it['perda_min'], it['perda_max'])} ({reais(m['perda_aluno'])} por aluno; "
                    f"a {sum(1 for x in est.valores('perda_aluno') if x > m['perda_aluno']) + 1}ª maior perda por aluno entre as {sum(1 for x in est.valores('perda_aluno') if x > 0)} redes do estado que perderam). "
                    + " ".join(a["fala"] for a in p.get("alavancas", []) if a["alavanca"] in ("perda_2025", "perda_2026")))
+        falas = " ".join(a["fala"] for a in p.get("alavancas", []) if a["alavanca"] in ("perda_2025", "perda_2026"))
+        recs = ([RECURSO["permanencia"]] if "permanência" in falas else []) + ([RECURSO["aprendizagem"]] if "aprendizagem" in falas else [])
+        if recs:
+            out.append(f"- **O que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: {' e '.join(recs)}. "
+                       "No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.")
     partes = [n for n, k in (("aprendizagem", "aprendizagem_2026"), ("permanência", "permanencia_2026")) if it.get(k) is False]
     if it and partes:
         out.append(f"- **Partes do VAAR não recebidas em 2026:** {' e '.join(partes)}. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.")
@@ -646,6 +657,15 @@ def escolas_txt(p: dict, linhas_c: dict) -> list[str]:
             itens = [f"{nome_escola(n)} ({'; '.join(v)})" for n, v in list(por_escola.items())[:corte]]
             mais = f"; e mais {len(por_escola) - corte}" if len(por_escola) > corte else ""
             out.append(f"- **{titulo}** ({expl}): {len(nomes)} {'escola' if len(nomes) == 1 else 'escolas'}. " + "; ".join(itens) + mais + ".")
+        abaixo = {x["grupo"] for x in esc} - {"adequado"}
+        if abaixo:
+            comeco = ("começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade"
+                      if "pouco_corte" in abaixo else "levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade")
+            out.append(f"- **O que fazer com essas escolas:** {comeco}. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) "
+                       "e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.")
+        else:
+            out.append("- **O que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado "
+                       "quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.")
         out += ["", "O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha."]
     return out
 
@@ -860,7 +880,7 @@ def ficha(r: dict, c: dict, p: dict, o: dict | None, est: Estado, data: str, uf_
     cmp_l = comparacao(r, r["parecidos"], est)
     sec(f"com quem comparar (população parecida em {uf_nome}; não quer dizer resultado melhor)",
         [f"Redes de {uf_nome} com população parecida com a de {nome}, lado a lado. Parecida em tamanho não quer dizer melhor: "
-         f"para saber quem está à frente de {nome}, ver 'com quem aprender'.", ""] + cmp_l if cmp_l else [])
+         f"para saber quem está à frente de {nome}, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.", ""] + cmp_l if cmp_l else [])
     pos = []
     for k, rot, _f, d, fonte in INDICADORES:
         v = r["m"][k]

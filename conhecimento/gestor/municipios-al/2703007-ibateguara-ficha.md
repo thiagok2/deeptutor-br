@@ -84,6 +84,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 Escolas de Ibateguara pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Ibateguara, já no adequado** (média no adequado ou acima): 5 escolas. Escola de Ensino Fund e Medio Marly Farias Lessa (5º ano português; 5º ano matemática); Escola Mul de Ens Fund Joao Francisco de Araujo (5º ano português; 5º ano matemática); Escola Mun de Ensino Fund Gov Afranio Lages (9º ano português; 9º ano matemática); Escola Municipal de Ensino Fund Pedro Veloso (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Elisa Caldas (5º ano português; 5º ano matemática).
+- **Ibateguara, o que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -96,7 +97,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Ibateguara que est�
 - **Ibateguara, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Ibateguara: 97%): Poço das Trincheiras está à frente, com 108% (2.493 alunos no VAAR, renda R$ 510); Flexeiras está à frente, com 108% (1.898 alunos no VAAR, renda R$ 656). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Ibateguara: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Ibateguara, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Ibateguara, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Ibateguara, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Ibateguara, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Maribondo, comparada com Ibateguara** (1.495 alunos contados no VAAR; Ibateguara tem 2.307): Ideb anos iniciais 5,7 (Ibateguara: 9,8); Ideb anos finais 5,2 (Ibateguara: 7,5); aprendizado adequado no 5º ano 45% (Ibateguara: 100%); alunos alfabetizados no 2º ano 69% (Ibateguara: 100%); gasto com educação por aluno R$ 14.428 (Ibateguara: R$ 13.743); VAAR por aluno, 2025 e 2026 R$ 1.106 (Ibateguara: R$ 2.172); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 500 (Ibateguara: R$ 0).
 - **Passo de Camaragibe, comparada com Ibateguara** (2.563 alunos contados no VAAR; Ibateguara tem 2.307): Ideb anos iniciais 5,6 (Ibateguara: 9,8); Ideb anos finais 4,3 (Ibateguara: 7,5); aprendizado adequado no 5º ano 40% (Ibateguara: 100%); alunos alfabetizados no 2º ano 55% (Ibateguara: 100%); gasto com educação por aluno R$ 12.344 (Ibateguara: R$ 13.743); VAAR por aluno, 2025 e 2026 R$ 1.438 (Ibateguara: R$ 2.172); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Ibateguara: R$ 0).

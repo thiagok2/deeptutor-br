@@ -9,6 +9,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## Pindoba: deficiências: onde a rede está atrás
 - **Pindoba, VAAR que deixou de entrar em 2025 e 2026:** R$ 337 mil a R$ 437 mil (R$ 1.093 por aluno; a 21ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 200 mil e R$ 260 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 100 mil e R$ 130 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 100 mil e R$ 130 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 140 mil e R$ 170 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Pindoba, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Pindoba, partes do VAAR não recebidas em 2026:** aprendizagem. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Pindoba, pré-escola, que é obrigatória:** 87% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Pindoba, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -82,6 +83,7 @@ Escolas de Pindoba pelo Saeb de 2025, em grupos pela distância do aprendizado a
 - **Pindoba, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal de Ensino Fundamental Santa Clara (9º ano português, faltam 23,7).
 - **Pindoba, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal de Ensino Fundamental Santa Clara (9º ano matemática, faltam 46,5).
 - **Pindoba, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal de Ensino Fundamental Santa Clara (5º ano português; 5º ano matemática).
+- **Pindoba, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -94,7 +96,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Pindoba que estão 
 - **Pindoba, com quem aprender em mudança do Ideb anos finais, 2019 a 2025** (Pindoba: +0,3): Feliz Deserto está à frente, com +1,3 (815 alunos no VAAR, renda R$ 731); Jundiá está à frente, com +1,2 (755 alunos no VAAR, renda R$ 714).
 
 ## Pindoba: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Pindoba, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Pindoba, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Pindoba, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Pindoba, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Mar Vermelho, comparada com Pindoba** (514 alunos contados no VAAR; Pindoba tem 354): Ideb anos iniciais 5,9 (Pindoba: 6,4); Ideb anos finais 5,5 (Pindoba: 5,1); aprendizado adequado no 5º ano 49% (Pindoba: 61%); alunos alfabetizados no 2º ano 79% (Pindoba: 76%); gasto com educação por aluno R$ 20.806 (Pindoba: R$ 16.717); VAAR por aluno, 2025 e 2026 R$ 1.604 (Pindoba: R$ 470); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Pindoba: R$ 1.093).
 - **Feliz Deserto, comparada com Pindoba** (815 alunos contados no VAAR; Pindoba tem 354): Ideb anos iniciais 7,1 (Pindoba: 6,4); Ideb anos finais 6,5 (Pindoba: 5,1); aprendizado adequado no 5º ano 83% (Pindoba: 61%); alunos alfabetizados no 2º ano 82% (Pindoba: 76%); gasto com educação por aluno R$ 14.238 (Pindoba: R$ 16.717); VAAR por aluno, 2025 e 2026 R$ 1.119 (Pindoba: R$ 470); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 430 (Pindoba: R$ 1.093).

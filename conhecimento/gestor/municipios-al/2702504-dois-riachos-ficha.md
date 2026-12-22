@@ -94,6 +94,7 @@ Escolas de Dois Riachos pelo Saeb de 2025, em grupos pela distância do aprendiz
 - **Dois Riachos, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Sao Sebastiao (9º ano português, faltam 11,3).
 - **Dois Riachos, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Sao Sebastiao (9º ano matemática, faltam 39,4).
 - **Dois Riachos, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal Capitao Domingos Vieira Melo (5º ano português); Escola Municipal Miguel Vieira de Novais (5º ano português; 5º ano matemática).
+- **Dois Riachos, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -106,7 +107,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Dois Riachos que es
 - **Dois Riachos, com quem aprender em tempo integral nos anos iniciais** (Dois Riachos: 18%): Feliz Deserto está à frente, com 100% (815 alunos no VAAR, renda R$ 731); Jacaré dos Homens está à frente, com 100% (1.004 alunos no VAAR, renda R$ 725).
 
 ## Dois Riachos: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Dois Riachos, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Dois Riachos, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Dois Riachos, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Dois Riachos, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Flexeiras, comparada com Dois Riachos** (1.898 alunos contados no VAAR; Dois Riachos tem 1.501): Ideb anos iniciais 6,4 (Dois Riachos: 7,2); Ideb anos finais 4,7 (Dois Riachos: 5,3); aprendizado adequado no 5º ano 57% (Dois Riachos: 76%); alunos alfabetizados no 2º ano 60% (Dois Riachos: 67%); gasto com educação por aluno R$ 11.126 (Dois Riachos: R$ 13.973); VAAR por aluno, 2025 e 2026 R$ 1.215 (Dois Riachos: R$ 2.657); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Dois Riachos: R$ 0).
 - **Branquinha (resultado a conferir), comparada com Dois Riachos** (2.002 alunos contados no VAAR; Dois Riachos tem 1.501): Ideb anos iniciais 9,7 (Dois Riachos: 7,2); Ideb anos finais 8,6 (Dois Riachos: 5,3); aprendizado adequado no 5º ano 99% (Dois Riachos: 76%); alunos alfabetizados no 2º ano 91% (Dois Riachos: 67%); gasto com educação por aluno R$ 13.939 (Dois Riachos: R$ 13.973); VAAR por aluno, 2025 e 2026 R$ 2.258 (Dois Riachos: R$ 2.657); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Dois Riachos: R$ 0).

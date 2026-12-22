@@ -9,6 +9,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## Flexeiras: deficiências: onde a rede está atrás
 - **Flexeiras, VAAR que deixou de entrar em 2025 e 2026:** R$ 499 mil a R$ 675 mil (R$ 309 por aluno; a 46ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 500 mil e R$ 670 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Flexeiras, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Flexeiras, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Crianças de 0 a 3 anos na creche: 35%, 77º de 102; mediana 46%.
   - Distorção idade-série no fundamental: 11,7%, 77º de 102; mediana 8,6%.
@@ -93,6 +94,7 @@ Escolas de Flexeiras pelo Saeb de 2025, em grupos pela distância do aprendizado
 - **Flexeiras, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Ensino Fundamental Flora Cavalcante (5º ano português, faltam 6,1; 5º ano matemática, faltam 16,4); Escola Municipal de Ensino Fundamental Nossa Senhora da Conceicao (5º ano português, faltam 10,7).
 - **Flexeiras, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Ensino Fundamental Nossa Senhora da Conceicao (5º ano matemática, faltam 30,6); Escola Municipal de Ensino Fundamental Guilherme Calheiros (9º ano matemática, faltam 62,1).
 - **Flexeiras, já no adequado** (média no adequado ou acima): 3 escolas. Escola Municipal de Ensino Fundamental Delcio Vercosa de Amorim (5º ano matemática); Escola Municipal de Ensino Fundamental Dr Jarbas Maya de Omena (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Senador Benedito de Lira (5º ano português; 5º ano matemática).
+- **Flexeiras, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -105,7 +107,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Flexeiras que estã
 - **Flexeiras, com quem aprender em alunos alfabetizados no 2º ano** (Flexeiras: 60%): Belo Monte está à frente, com 100% (1.156 alunos no VAAR, renda R$ 553); Maravilha está à frente, com 99% (1.724 alunos no VAAR, renda R$ 713).
 
 ## Flexeiras: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Flexeiras, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Flexeiras, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Flexeiras, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Flexeiras, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Branquinha (resultado a conferir), comparada com Flexeiras** (2.002 alunos contados no VAAR; Flexeiras tem 1.898): Ideb anos iniciais 9,7 (Flexeiras: 6,4); Ideb anos finais 8,6 (Flexeiras: 4,7); aprendizado adequado no 5º ano 99% (Flexeiras: 57%); alunos alfabetizados no 2º ano 91% (Flexeiras: 60%); gasto com educação por aluno R$ 13.939 (Flexeiras: R$ 11.126); VAAR por aluno, 2025 e 2026 R$ 2.258 (Flexeiras: R$ 1.215); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Flexeiras: R$ 309).
 - **Maravilha, comparada com Flexeiras** (1.724 alunos contados no VAAR; Flexeiras tem 1.898): Ideb anos iniciais 6,4 (Flexeiras: 6,4); Ideb anos finais 5,4 (Flexeiras: 4,7); aprendizado adequado no 5º ano 60% (Flexeiras: 57%); alunos alfabetizados no 2º ano 99% (Flexeiras: 60%); gasto com educação por aluno R$ 12.911 (Flexeiras: R$ 11.126); VAAR por aluno, 2025 e 2026 R$ 1.724 (Flexeiras: R$ 1.215); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 433 (Flexeiras: R$ 309).

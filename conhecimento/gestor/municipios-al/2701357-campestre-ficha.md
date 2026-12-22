@@ -9,6 +9,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## Campestre: deficiências: onde a rede está atrás
 - **Campestre, VAAR que deixou de entrar em 2025 e 2026:** R$ 563 mil a R$ 688 mil (R$ 549 por aluno; a 29ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 560 mil e R$ 690 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Campestre, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Campestre, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Campestre, pré-escola, que é obrigatória:** 91% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Campestre, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -85,6 +86,7 @@ Escolas de Campestre pelo Saeb de 2025, em grupos pela distância do aprendizado
 - **Campestre, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Francisca Barreto da Silva (9º ano português, faltam 4,1).
 - **Campestre, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Francisca Barreto da Silva (9º ano matemática, faltam 22,4).
 - **Campestre, já no adequado** (média no adequado ou acima): 1 escola. Escola de Ensino Fundamental Professor Lenildo Ferreira da Silva (5º ano português; 5º ano matemática).
+- **Campestre, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -97,7 +99,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Campestre que estã
 - **Campestre, com quem aprender em VAAR que deixou de entrar por aluno, 2025 e 2026** (Campestre: R$ 549): Belo Monte está à frente, com R$ 0 (1.156 alunos no VAAR, renda R$ 553); Dois Riachos está à frente, com R$ 0 (1.501 alunos no VAAR, renda R$ 615).
 
 ## Campestre: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Campestre, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Campestre, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Campestre, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Campestre, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Paulo Jacinto, comparada com Campestre** (1.060 alunos contados no VAAR; Campestre tem 1.138): Ideb anos iniciais 6,2 (Campestre: 6,4); Ideb anos finais 5,0 (Campestre: 5,8); aprendizado adequado no 5º ano 54% (Campestre: 58%); alunos alfabetizados no 2º ano 52% (Campestre: 89%); gasto com educação por aluno R$ 11.048 (Campestre: R$ 18.980); VAAR por aluno, 2025 e 2026 R$ 1.301 (Campestre: R$ 1.303); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campestre: R$ 549).
 - **São Brás, comparada com Campestre** (1.077 alunos contados no VAAR; Campestre tem 1.138): Ideb anos iniciais 6,0 (Campestre: 6,4); Ideb anos finais 5,5 (Campestre: 5,8); aprendizado adequado no 5º ano 63% (Campestre: 58%); alunos alfabetizados no 2º ano 77% (Campestre: 89%); gasto com educação por aluno R$ 13.994 (Campestre: R$ 18.980); VAAR por aluno, 2025 e 2026 R$ 1.113 (Campestre: R$ 1.303); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 443 (Campestre: R$ 549).

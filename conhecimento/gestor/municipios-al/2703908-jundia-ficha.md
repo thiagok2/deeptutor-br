@@ -77,6 +77,7 @@ Escolas de Jundiá pelo Saeb de 2025, em grupos pela distância do aprendizado a
 - **Jundiá, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. E e F Pedro Suruagy (9º ano português, faltam 24,2).
 - **Jundiá, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. E e F Pedro Suruagy (9º ano matemática, faltam 32,9).
 - **Jundiá, já no adequado** (média no adequado ou acima): 1 escola. E e F Pedro Suruagy (5º ano matemática).
+- **Jundiá, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -89,7 +90,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Jundiá que estão 
 - **Jundiá, com quem aprender em aprendizado adequado no 9º ano** (Jundiá: 25%): Campo Grande está à frente, com 75% (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com 68% (1.156 alunos no VAAR, renda R$ 553).
 
 ## Jundiá: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Jundiá, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jundiá, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Jundiá, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jundiá, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Feliz Deserto, comparada com Jundiá** (815 alunos contados no VAAR; Jundiá tem 755): Ideb anos iniciais 7,1 (Jundiá: 6,0); Ideb anos finais 6,5 (Jundiá: 5,3); aprendizado adequado no 5º ano 83% (Jundiá: 51%); alunos alfabetizados no 2º ano 82% (Jundiá: 72%); gasto com educação por aluno R$ 14.238 (Jundiá: R$ 18.525); VAAR por aluno, 2025 e 2026 R$ 1.119 (Jundiá: R$ 2.368); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 430 (Jundiá: R$ 0).
 - **Palestina, comparada com Jundiá** (870 alunos contados no VAAR; Jundiá tem 755): Ideb anos iniciais 6,9 (Jundiá: 6,0); Ideb anos finais 5,0 (Jundiá: 5,3); aprendizado adequado no 5º ano 65% (Jundiá: 51%); alunos alfabetizados no 2º ano 77% (Jundiá: 72%); gasto com educação por aluno R$ 15.847 (Jundiá: R$ 18.525); VAAR por aluno, 2025 e 2026 R$ 1.249 (Jundiá: R$ 2.368); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 320 (Jundiá: R$ 0).

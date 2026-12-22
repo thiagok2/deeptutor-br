@@ -9,6 +9,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## Pariconha: deficiências: onde a rede está atrás
 - **Pariconha, VAAR que deixou de entrar em 2025 e 2026:** R$ 366 mil a R$ 495 mil (R$ 270 por aluno; a 50ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 370 mil e R$ 500 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Pariconha, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Pariconha, pré-escola, que é obrigatória:** 96% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Pariconha, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Aulas com formação adequada, anos finais: 24%, 98º de 102; mediana 50%.
@@ -91,6 +92,7 @@ Escolas de Pariconha pelo Saeb de 2025, em grupos pela distância do aprendizado
 - **Pariconha, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal de Educacao Basica Conego Nicodemos (5º ano português, faltam 3,1); Escola Municipal de Educacao Basica Sabino Romariz (9º ano matemática, faltam 4,1; 9º ano português, faltam 4,5).
 - **Pariconha, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Ensino Fundamental Padre Epifanio Moura (5º ano matemática, faltam 8,4); Escola Municipal de Educacao Basica Sabino Romariz (5º ano matemática, faltam 18,0).
 - **Pariconha, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Ensino Fundamental Padre Epifanio Moura (9º ano português, faltam 30,8; 9º ano matemática, faltam 48,9); Escola Municipal de Educacao Basica Conego Nicodemos (9º ano português, faltam 37,4; 5º ano matemática, faltam 44,1; 9º ano matemática, faltam 63,1).
+- **Pariconha, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -103,7 +105,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Pariconha que estã
 - **Pariconha, com quem aprender em mudança do Ideb anos finais, 2019 a 2025** (Pariconha: +0,1): Campo Grande está à frente, com +2,5 (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com +2,4 (1.156 alunos no VAAR, renda R$ 553).
 
 ## Pariconha: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Pariconha, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Pariconha, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Pariconha, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Pariconha, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Cacimbinhas, comparada com Pariconha** (1.772 alunos contados no VAAR; Pariconha tem 1.594): Ideb anos iniciais 6,4 (Pariconha: 5,7); Ideb anos finais 4,7 (Pariconha: 4,9); aprendizado adequado no 5º ano 59% (Pariconha: 40%); alunos alfabetizados no 2º ano 86% (Pariconha: 73%); gasto com educação por aluno R$ 12.788 (Pariconha: R$ 20.529); VAAR por aluno, 2025 e 2026 R$ 1.399 (Pariconha: R$ 1.122); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 342 (Pariconha: R$ 270).
 - **Coité do Nóia (resultado a conferir), comparada com Pariconha** (1.791 alunos contados no VAAR; Pariconha tem 1.594): Ideb anos iniciais 8,7 (Pariconha: 5,7); Ideb anos finais 6,8 (Pariconha: 4,9); aprendizado adequado no 5º ano 88% (Pariconha: 40%); alunos alfabetizados no 2º ano 97% (Pariconha: 73%); gasto com educação por aluno R$ 16.612 (Pariconha: R$ 20.529); VAAR por aluno, 2025 e 2026 R$ 0 (Pariconha: R$ 1.122); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.628 (Pariconha: R$ 270).

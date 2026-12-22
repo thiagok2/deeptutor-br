@@ -9,6 +9,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 
 ## Satuba: deficiências: onde a rede está atrás
 - **Satuba, VAAR que deixou de entrar em 2025 e 2026:** R$ 945 mil a R$ 1,3 mi (R$ 309 por aluno; a 47ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 950 mil e R$ 1,3 milhão do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+- **Satuba, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Satuba, pré-escola, que é obrigatória:** 61% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Satuba, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Crianças de 0 a 3 anos na creche: 17%, 101º de 102; mediana 46%.
@@ -95,6 +96,7 @@ Escolas de Satuba pelo Saeb de 2025, em grupos pela distância do aprendizado ad
 - **Satuba, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de 1º Grau Josefa Silva Costa (9º ano matemática, faltam 2,3).
 - **Satuba, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal Heckel Tavares (9º ano matemática, faltam 15,5); Escola Municipal Professor Helio Borges de Aquino Neto (9º ano matemática, faltam 17,1); Escola Municipal de 1º Grau Josefa Silva Costa (9º ano português, faltam 19,1).
 - **Satuba, já no adequado** (média no adequado ou acima): 6 escolas. Escola Municipal Cicera Ariana Galdencio de Sauza (5º ano português; 5º ano matemática); Escola Municipal Heckel Tavares (9º ano português); Escola Municipal Higia Ramalho de C Vasconcelos (5º ano português; 5º ano matemática); Escola Municipal Professor Helio Borges de Aquino Neto (9º ano português); Escola Municipal Professora Eunice Paes de Lima (5º ano português; 5º ano matemática); Grupo Escolar Deputado Rubens Canuto (5º ano português; 5º ano matemática).
+- **Satuba, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -107,7 +109,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Satuba que estão �
 - **Satuba, com quem aprender em distorção idade-série no fundamental** (Satuba: 10,5%): Pão de Açúcar está à frente, com 2,7% (3.743 alunos no VAAR, renda R$ 738); Boca da Mata está à frente, com 5,3% (3.011 alunos no VAAR, renda R$ 747).
 
 ## Satuba: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Satuba, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Satuba, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Satuba, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Satuba, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Viçosa, comparada com Satuba** (3.387 alunos contados no VAAR; Satuba tem 3.600): Ideb anos iniciais 6,0 (Satuba: 6,7); Ideb anos finais 5,5 (Satuba: 5,6); aprendizado adequado no 5º ano 51% (Satuba: 68%); alunos alfabetizados no 2º ano 64% (Satuba: 74%); gasto com educação por aluno R$ 12.652 (Satuba: R$ 13.177); VAAR por aluno, 2025 e 2026 R$ 1.170 (Satuba: R$ 1.081); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 288 (Satuba: R$ 309).
 - **Porto Calvo, comparada com Satuba** (3.820 alunos contados no VAAR; Satuba tem 3.600): Ideb anos iniciais 5,9 (Satuba: 6,7); Ideb anos finais 4,8 (Satuba: 5,6); aprendizado adequado no 5º ano 48% (Satuba: 68%); alunos alfabetizados no 2º ano 55% (Satuba: 74%); gasto com educação por aluno R$ 13.838 (Satuba: R$ 13.177); VAAR por aluno, 2025 e 2026 R$ 1.968 (Satuba: R$ 1.081); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Satuba: R$ 309).

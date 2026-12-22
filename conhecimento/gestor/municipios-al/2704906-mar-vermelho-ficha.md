@@ -76,6 +76,7 @@ Escolas de Mar Vermelho pelo Saeb de 2025, em grupos pela distância do aprendiz
 - **Mar Vermelho, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Profº Orlando Lins (5º ano matemática, faltam 6,1; 9º ano português, faltam 12,0).
 - **Mar Vermelho, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Profº Orlando Lins (9º ano matemática, faltam 34,1).
 - **Mar Vermelho, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal Jose Bernardo Vieira (5º ano português); Escola Municipal Profº Orlando Lins (5º ano português).
+- **Mar Vermelho, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -88,7 +89,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Mar Vermelho que es
 - **Mar Vermelho, com quem aprender em aulas com formação adequada, anos iniciais** (Mar Vermelho: 69%): Coqueiro Seco está à frente, com 96% (942 alunos no VAAR, renda R$ 846); Jacaré dos Homens está à frente, com 84% (1.004 alunos no VAAR, renda R$ 725).
 
 ## Mar Vermelho: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Mar Vermelho, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Mar Vermelho, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Mar Vermelho, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Mar Vermelho, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Pindoba, comparada com Mar Vermelho** (354 alunos contados no VAAR; Mar Vermelho tem 514): Ideb anos iniciais 6,4 (Mar Vermelho: 5,9); Ideb anos finais 5,1 (Mar Vermelho: 5,5); aprendizado adequado no 5º ano 61% (Mar Vermelho: 49%); alunos alfabetizados no 2º ano 76% (Mar Vermelho: 79%); gasto com educação por aluno R$ 16.717 (Mar Vermelho: R$ 20.806); VAAR por aluno, 2025 e 2026 R$ 470 (Mar Vermelho: R$ 1.604); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.093 (Mar Vermelho: R$ 0).
 - **Feliz Deserto, comparada com Mar Vermelho** (815 alunos contados no VAAR; Mar Vermelho tem 514): Ideb anos iniciais 7,1 (Mar Vermelho: 5,9); Ideb anos finais 6,5 (Mar Vermelho: 5,5); aprendizado adequado no 5º ano 83% (Mar Vermelho: 49%); alunos alfabetizados no 2º ano 82% (Mar Vermelho: 79%); gasto com educação por aluno R$ 14.238 (Mar Vermelho: R$ 20.806); VAAR por aluno, 2025 e 2026 R$ 1.119 (Mar Vermelho: R$ 1.604); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 430 (Mar Vermelho: R$ 0).

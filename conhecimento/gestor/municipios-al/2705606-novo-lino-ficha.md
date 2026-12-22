@@ -90,6 +90,7 @@ Escolas de Novo Lino pelo Saeb de 2025, em grupos pela distância do aprendizado
 - **Novo Lino, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal de Educacao Basica Maria Angelica Dias (5º ano matemática, faltam 7,9); Escola Municipal de Educacao Basica Coronel Jose Pessoa de Queiroz (5º ano português, faltam 20,3); Escola Municipal de Educacao Basica Mario Gomes de Barros (9º ano português, faltam 22,1).
 - **Novo Lino, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Educacao Basica Coronel Jose Pessoa de Queiroz (5º ano matemática, faltam 36,3); Escola Municipal de Educacao Basica Mario Gomes de Barros (9º ano matemática, faltam 41,6).
 - **Novo Lino, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal de Educacao Basica Maria Angelica Dias (5º ano português).
+- **Novo Lino, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -102,7 +103,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Novo Lino que estã
 - **Novo Lino, com quem aprender em aprendizado adequado no 5º ano** (Novo Lino: 48%): Belo Monte está à frente, com 85% (1.156 alunos no VAAR, renda R$ 553); Feliz Deserto está à frente, com 83% (815 alunos no VAAR, renda R$ 731).
 
 ## Novo Lino: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Novo Lino, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Novo Lino, ver 'com quem aprender'.
+Redes de Alagoas com população parecida com a de Novo Lino, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Novo Lino, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
 
 - **Dois Riachos, comparada com Novo Lino** (1.501 alunos contados no VAAR; Novo Lino tem 1.701): Ideb anos iniciais 7,2 (Novo Lino: 5,9); Ideb anos finais 5,3 (Novo Lino: 5,2); aprendizado adequado no 5º ano 76% (Novo Lino: 48%); alunos alfabetizados no 2º ano 67% (Novo Lino: 68%); gasto com educação por aluno R$ 13.973 (Novo Lino: R$ 14.065); VAAR por aluno, 2025 e 2026 R$ 2.657 (Novo Lino: R$ 2.713); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Novo Lino: R$ 0).
 - **Flexeiras, comparada com Novo Lino** (1.898 alunos contados no VAAR; Novo Lino tem 1.701): Ideb anos iniciais 6,4 (Novo Lino: 5,9); Ideb anos finais 4,7 (Novo Lino: 5,2); aprendizado adequado no 5º ano 57% (Novo Lino: 48%); alunos alfabetizados no 2º ano 60% (Novo Lino: 68%); gasto com educação por aluno R$ 11.126 (Novo Lino: R$ 14.065); VAAR por aluno, 2025 e 2026 R$ 1.215 (Novo Lino: R$ 2.713); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Novo Lino: R$ 0).
