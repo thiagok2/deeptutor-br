@@ -135,3 +135,14 @@ plano_da_escola(codigo_inep bigint, rede int, etapa text, disciplina text, grupo
 - **Revisão dos números:** alavancas abaixo de R$ 10 mil por ano saem (eram 5.467 falas com "menos de R$ 1 mil"). As 901 redes fora do VAAR de 2027 têm fala pelo motivo (condição III, outra condição, ou não melhorou) e o valor em jogo com a condição cumprida.
 - **Esforço:** coluna `alunos` em `plano_da_rede`, alunos que a rede precisa alcançar (abandono e situação final de 2025; faltosos do Saeb; 5% dos avaliados para o adequado; não aprovados; matrículas que faltam nos degraus do ICMS). Retorno por aluno = meio da faixa ÷ alunos.
 - **Tela:** três indicadores no topo (deixou de entrar, 2027, maior retorno por aluno); "O VAAR ano a ano" (entrou, deixou de entrar, 2027); "Onde o esforço rende mais" (ranking das alavancas por R$ por aluno). No estado, "Redes municipais": somas com a ressalva de que cada rede foi calculada sozinha, o ano a ano somado e o ranking das redes por perda por aluno em 2025 e 2026 (ranking pedido pelo Thiago).
+
+## 9. Clareza (Thiago, 22/12/2026)
+
+- O texto do EduTrilha aparece uma vez, em "Como o EduTrilha ajuda"; falas de alavanca e de escola não o repetem.
+- Rótulos simples ("Reduzir o abandono", "Informar a situação final de cada aluno"); o widget diz "R$ X por ano para cada aluno que deixa de abandonar a escola".
+- Perda com uma parcela só não repete o valor.
+- Infos estruturadas (títulos, itens, conta, tabela): o que é o VAAR, como se calcula a perda, por que 2027 é diferente, permanência (melhora parcial rende em parte, conta proporcional), aluno adequado e ações, esforço e retorno, Fundeb por matrícula.
+- "O que aumenta a receita" por fonte, cada uma com a própria escala: VAAR, ICMS educacional e Fundeb por matrícula (creche até 50% de 0 a 3 anos, pré-escola até 100%, integral até 25%).
+- Escolas: legenda por ícone, dispersão LP × MT por etapa e tabela por grupo (ícone, escola com município e link, etapa, alunos, Ideb 2025, LP e MT com barra até a meta). Sem fala por escola na tela.
+- Aba do estado só com a rede estadual; aba "Redes municipais (teste)" com as somas, aviso de que são contas isoladas, e o ranking por perda por aluno com alunos, total e % do Fundeb de um ano.
+

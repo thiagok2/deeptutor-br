@@ -5,138 +5,109 @@ Contexto: Palmeira dos Índios (AL), rede municipal. Receita ligada ao resultado
 ## Resumo para decisão
 
 - **O que deixou de entrar:** entre R$ 10,6 milhões e R$ 13,5 milhões do VAAR em 2025 e 2026. O motivo de cada ano está na tabela abaixo.
-- **A alavanca de maior valor no VAAR:** situação final informada. 102 alunos ficaram sem situação final informada no Censo de 2025. Vale cerca de R$ 60 mil por ano.
+- **A alavanca de maior valor no VAAR:** informar a situação final de cada aluno. 102 alunos ficaram sem situação final (aprovado, reprovado ou abandono) informada no Censo de 2025. Vale cerca de R$ 60 mil por ano.
 - **Subir a nota de quem está atrás vale mais:** +5 pontos no adequado só entre os mais vulneráveis vale cerca de R$ 30 mil; só na média, cerca de R$ 10 mil.
 - **Escolas:** 4 a até 5 pontos do adequado, 7 a até 5 pontos do próximo nível, 12 mais de 25 pontos abaixo do adequado (pelo menos uma disciplina e etapa).
+
+## Como ler
+
+- **VAAR:** a parte do Fundeb que a União paga a quem cumpre cinco condições e melhora. São dois resultados, julgados em separado: aprendizagem (Saeb, aprovação, participação e desigualdade) e permanência (abandono e situação final). O total do país é fixo e é dividido pelo peso de cada rede: alunos × um fator de 1 a 2 pelo indicador.
+- **Aluno adequado:** quem passou do corte do Inep no Saeb (Língua Portuguesa 200 no 5º ano, 275 no 9º e 300 no médio; Matemática 225, 300 e 350). O próprio Inep chama o corte de provisório.
+- **Alunos a alcançar:** quantos alunos a rede precisa mudar de situação para a alavanca acontecer (aproximado). **Por aluno alcançado:** o meio da faixa dividido por eles; é a medida de esforço e retorno. A conta é proporcional: fazer metade rende cerca de metade.
+
+## Como o EduTrilha ajuda
+
+- **Avaliação de todos os alunos:** mostra quem está em cada nível e em qual habilidade, inclusive quem está a poucos pontos do adequado.
+- **Grupos na turma:** do que mais precisa ao que já domina tudo.
+- **Tutor para todos os grupos:** orienta o professor com atividades para cada grupo, inclusive para aprofundar quem já está no adequado.
+- **Gestão Escolar:** ajuda a melhorar a frequência e o acompanhamento de cada aluno, o que pesa no abandono, na situação final e na participação no Saeb.
 
 ## Alavancas da rede e a fala do parceiro
 
 Contexto: Palmeira dos Índios (AL), rede municipal. Cada valor supõe as outras redes paradas; o total nacional do VAAR é fixo.
 
-Alunos a alcançar: quantos alunos a rede precisa mudar de situação para a alavanca acontecer (aproximado). Por aluno: o valor do meio da faixa dividido por eles; é a medida de esforço e retorno.
-
-| Fonte | Alavanca | Valor por ano | Alunos a alcançar | Por aluno alcançado | Fala do parceiro |
-|---|---|---|---|---|---|
-| VAAR | Perda em 2025 e 2026 | entre R$ 10,6 milhões e R$ 13,5 milhões | — | — | Nos últimos dois anos, a rede deixou de receber entre R$ 10,6 milhões e R$ 13,5 milhões do VAAR, a parte do Fundeb que depende de resultado. É estimativa, não promessa. |
-| VAAR | Perda em 2025 | entre R$ 4,2 milhões e R$ 5,6 milhões | — | — | Em 2025, deixaram de entrar entre R$ 4,2 milhões e R$ 5,6 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III): entre R$ 2,0 milhões e R$ 2,7 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado: entre R$ 2,1 milhões e R$ 2,9 milhões. É estimativa, não promessa. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| VAAR | Perda em 2026 | entre R$ 6,4 milhões e R$ 7,8 milhões | — | — | Em 2026, deixaram de entrar entre R$ 6,4 milhões e R$ 7,8 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado: entre R$ 3,3 milhões e R$ 4,0 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado: entre R$ 3,1 milhões e R$ 3,8 milhões. É estimativa, não promessa. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. O EduTrilha Gestão Escolar ajuda a melhorar a frequência e o acompanhamento de cada aluno. |
-| VAAR | Estimativa de 2027 | entre R$ 2,4 milhões e R$ 3,1 milhões | — | — | Pela estimativa, a rede deve receber entre R$ 2,4 milhões e R$ 3,1 milhões do VAAR em 2027. É estimativa, não promessa. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos. |
-| VAAR | +5 pontos no adequado, só na média | R$ 10 mil | 64 | R$ 192 | Se os 5 pontos vierem só da média, sem chegar aos mais vulneráveis, valem cerca de R$ 10 mil por ano, bem menos. É estimativa, não promessa. |
-| VAAR | +5 pontos no adequado, entre os mais vulneráveis | R$ 30 mil | 64 | R$ 498 | Os mesmos 5 pontos só entre os alunos mais vulneráveis valem cerca de R$ 30 mil por ano: a regra do VAAR paga mais quando quem está atrás avança. É estimativa, não promessa. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| VAAR | +5 pontos no adequado, para todos | entre R$ 40 mil e R$ 50 mil | 64 | R$ 717 | Mais 5 pontos percentuais de alunos no adequado, em todos os grupos, vale entre R$ 40 mil e R$ 50 mil por ano no VAAR. É estimativa, não promessa. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| VAAR | Situação final informada | R$ 60 mil | 102 | R$ 583 | 102 alunos ficaram sem situação final informada no Censo de 2025. Informar todos vale cerca de R$ 60 mil por ano no VAAR. É estimativa, não promessa. O EduTrilha Gestão Escolar ajuda a melhorar a frequência e o acompanhamento de cada aluno, e isso deixa o registro de cada um em dia. |
-| Escolas | Escolas por pouco | — | — | — | 4 escolas ficaram a até 5 pontos do adequado em pelo menos uma disciplina. São as que mais rápido mudam o indicador do VAAR. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| Escolas | Escolas muito atrás | — | — | — | 12 escolas estão mais de 25 pontos abaixo do adequado em pelo menos uma disciplina: um nível inteiro. Têm muito espaço para subir, e é nelas que o VAAR mede a desigualdade. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ICMS educacional | Alfabetização (IQA) | entre R$ 220 mil e R$ 280 mil | — | — | No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano. É estimativa, não promessa. O professor do 2º ano usa a avaliação do EduTrilha para ver quem ainda não lê, e o Tutor orienta atividades por grupo. |
-| ICMS educacional | Ideb (IQF) | entre R$ 60 mil e R$ 70 mil | — | — | No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano. É estimativa, não promessa. |
-| ICMS educacional | Tempo integral | entre R$ 30 mil e R$ 40 mil | 56 | R$ 629 | Faltam 56 matrículas de tempo integral para o próximo degrau do ICMS educacional, o que vale entre R$ 30 mil e R$ 40 mil por ano. É estimativa, não promessa. O dinheiro maior da vaga nova vem do Fundeb. |
+| Fonte | Alavanca | Valor por ano | Alunos a alcançar | Por aluno alcançado | Recurso do EduTrilha | Fala do parceiro |
+|---|---|---|---|---|---|---|
+| VAAR | Perda em 2025 e 2026 | entre R$ 10,6 milhões e R$ 13,5 milhões | — | — | — | Nos últimos dois anos, a rede deixou de receber entre R$ 10,6 milhões e R$ 13,5 milhões do VAAR, a parte do Fundeb que depende de resultado. É estimativa, não promessa. |
+| VAAR | Perda em 2025 | entre R$ 4,2 milhões e R$ 5,6 milhões | — | — | Avaliação e Tutor | Em 2025, deixaram de entrar entre R$ 4,2 milhões e R$ 5,6 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,0 milhões e R$ 2,7 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 2,1 milhões e R$ 2,9 milhões. É estimativa, não promessa. |
+| VAAR | Perda em 2026 | entre R$ 6,4 milhões e R$ 7,8 milhões | — | — | Avaliação e Tutor | Em 2026, deixaram de entrar entre R$ 6,4 milhões e R$ 7,8 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 3,3 milhões e R$ 4,0 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 3,1 milhões e R$ 3,8 milhões. É estimativa, não promessa. |
+| VAAR | Estimativa de 2027 | entre R$ 2,4 milhões e R$ 3,1 milhões | — | — | — | Pela estimativa, a rede deve receber entre R$ 2,4 milhões e R$ 3,1 milhões do VAAR em 2027. É estimativa, não promessa. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos. |
+| VAAR | 5 em cada 100 alunos a mais no adequado, sem chegar aos mais vulneráveis | R$ 10 mil | 64 | R$ 192 | Avaliação e Tutor | Se vierem só de quem não é dos mais vulneráveis, entram cerca de R$ 10 mil por ano, bem menos. É estimativa, não promessa. |
+| VAAR | 5 em cada 100 alunos a mais no adequado, entre os mais vulneráveis | R$ 30 mil | 64 | R$ 498 | Avaliação e Tutor | Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram cerca de R$ 30 mil por ano: a regra do VAAR paga mais quando quem está atrás avança. É estimativa, não promessa. |
+| VAAR | 5 em cada 100 alunos a mais no adequado, em todos os grupos | entre R$ 40 mil e R$ 50 mil | 64 | R$ 717 | Avaliação e Tutor | Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram entre R$ 40 mil e R$ 50 mil por ano: cerca de R$ 717 por aluno que chega lá. É estimativa, não promessa. |
+| VAAR | Informar a situação final de cada aluno | R$ 60 mil | 102 | R$ 583 | Gestão Escolar | 102 alunos ficaram sem situação final (aprovado, reprovado ou abandono) informada no Censo de 2025. Cada aluno registrado vale cerca de R$ 583 por ano no VAAR; registrar todos vale cerca de R$ 60 mil. É estimativa, não promessa. |
+| ICMS educacional | Alfabetização (IQA) | entre R$ 220 mil e R$ 280 mil | — | — | Avaliação e Tutor | No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano. É estimativa, não promessa. |
+| ICMS educacional | Ideb (IQF) | entre R$ 60 mil e R$ 70 mil | — | — | Avaliação e Tutor | No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano. É estimativa, não promessa. |
+| ICMS educacional | Tempo integral: próximo degrau | entre R$ 30 mil e R$ 40 mil | — | — | — | Faltam 56 matrículas de tempo integral para o próximo degrau do ICMS educacional, o que vale entre R$ 30 mil e R$ 40 mil por ano. É estimativa, não promessa. O dinheiro maior da vaga nova vem do Fundeb. |
+| Fundeb por matrícula | Vagas de creche | entre R$ 1,1 milhão e R$ 1,4 milhão | — | — | — | Para atender metade das crianças de 0 a 3 anos, faltam cerca de 151 vagas (população do Censo 2022). Cada vaga traz de R$ 7.538 (parcial) a R$ 9.347 (integral) por ano do Fundeb: entre R$ 1,1 milhão e R$ 1,4 milhão por ano. É receita, não sobra: a vaga também tem custo. É estimativa, não promessa. |
+| Fundeb por matrícula | Vagas de pré-escola | entre R$ 1,4 milhão e R$ 1,9 milhão | — | — | — | Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 208 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 1,4 milhão e R$ 1,9 milhão por ano. É receita, não sobra: a vaga também tem custo. É estimativa, não promessa. |
+| Fundeb por matrícula | Alunos em tempo integral | entre R$ 140 mil e R$ 170 mil | — | — | — | Hoje 24% dos alunos da rede estão em tempo integral. Para chegar a 25%, faltam cerca de 56 alunos. Cada aluno que passa para o integral traz de R$ 2.412 a R$ 3.015 a mais por ano do Fundeb: entre R$ 140 mil e R$ 170 mil por ano. É receita, não sobra: o turno a mais também tem custo. É estimativa, não promessa. |
 
 ## Escolas por grupo
 
-Contexto: Palmeira dos Índios (AL), rede municipal, Saeb de 2025, média da escola por etapa e disciplina. Corte de adequado do VAAR: Língua Portuguesa 200 (5º ano), 275 (9º) e 300 (médio); Matemática 225, 300 e 350. Níveis de 25 pontos. Escolas em ordem de nome, sem ranking.
+Contexto: Palmeira dos Índios (AL), rede municipal, Saeb de 2025, média da escola por etapa. Uma linha por escola e etapa, com as duas disciplinas. O grupo da linha é o da disciplina mais perto do próximo passo. Escolas em ordem de nome, sem ranking.
 
-### Por pouco do adequado (4 casos de escola, etapa e disciplina)
+### Por pouco do adequado (4 escolas e etapas)
 
-| Escola | Etapa | Disciplina | Média | Faltam | Fala do parceiro |
+| Escola | Etapa | Alunos | Ideb 2025 | Língua Portuguesa (até o adequado) | Matemática (até o adequado) |
 |---|---|---|---|---|---|
-| ESCOLA MUNICIPAL ANTONIO BARBOSA LEITE | 5º ano | Língua Portuguesa | 198,0 | 2,0 até o adequado | A Escola Municipal Antonio Barbosa Leite ficou a 2,0 pontos do adequado em Língua Portuguesa no 5º ano. Com a avaliação do EduTrilha, o professor vê quais alunos estão abaixo do corte e em qual habilidade, e o Tutor sugere atividades para esse grupo, sem deixar de lado quem já domina. |
-| ESCOLA MUNICIPAL ANTONIO FERNANDES DA COSTA | 5º ano | Língua Portuguesa | 195,2 | 4,8 até o adequado | A Escola Municipal Antonio Fernandes da Costa ficou a 4,8 pontos do adequado em Língua Portuguesa no 5º ano. Com a avaliação do EduTrilha, o professor vê quais alunos estão abaixo do corte e em qual habilidade, e o Tutor sugere atividades para esse grupo, sem deixar de lado quem já domina. |
-| ESCOLA MUNICIPAL MARCELO MINERVO DOS SANTOS PIMENTEL | 5º ano | Língua Portuguesa | 196,6 | 3,4 até o adequado | A Escola Municipal Marcelo Minervo dos Santos Pimentel ficou a 3,4 pontos do adequado em Língua Portuguesa no 5º ano. Com a avaliação do EduTrilha, o professor vê quais alunos estão abaixo do corte e em qual habilidade, e o Tutor sugere atividades para esse grupo, sem deixar de lado quem já domina. |
-| ESCOLA MUNICIPAL VEREADOR ELOI BARBOSA | 5º ano | Matemática | 224,1 | 0,9 até o adequado | A Escola Municipal Vereador Eloi Barbosa ficou a 0,9 ponto do adequado em Matemática no 5º ano. Com a avaliação do EduTrilha, o professor vê quais alunos estão abaixo do corte e em qual habilidade, e o Tutor sugere atividades para esse grupo, sem deixar de lado quem já domina. |
+| ESCOLA MUNICIPAL ANTONIO BARBOSA LEITE | 5º ano | 153 | 5,6 | 198,0 (faltam 2,0) | 209,5 (faltam 15,5) |
+| ESCOLA MUNICIPAL ANTONIO FERNANDES DA COSTA | 5º ano | 145 | 5,4 | 195,2 (faltam 4,8) | 205,8 (faltam 19,2) |
+| ESCOLA MUNICIPAL MARCELO MINERVO DOS SANTOS PIMENTEL | 5º ano | 152 | 5,6 | 196,6 (faltam 3,4) | 212,5 (faltam 12,5) |
+| ESCOLA MUNICIPAL VEREADOR ELOI BARBOSA | 5º ano | 138 | 6,2 | 215,5 (adequado) | 224,1 (faltam 0,9) |
 
-### Por pouco do próximo nível (7 casos de escola, etapa e disciplina)
+### Por pouco do próximo nível (7 escolas e etapas)
 
-| Escola | Etapa | Disciplina | Média | Faltam | Fala do parceiro |
+| Escola | Etapa | Alunos | Ideb 2025 | Língua Portuguesa (até o adequado) | Matemática (até o adequado) |
 |---|---|---|---|---|---|
-| ESCOLA DE 1º GRAU PROFª MARINETE NEVES | 9º ano | Matemática | 270,2 | 4,8 até o nível 4 | A ESCOLA DE 1º GRAU PROFª MARINETE NEVES ficou a 4,8 pontos do nível 4 do Saeb em Matemática no 9º ano. Subir de nível aproxima a escola do adequado (29,8 pontos de distância). A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL ANTONIO FERNANDES DA COSTA | 9º ano | Língua Portuguesa | 245,3 | 4,7 até o nível 3 | A Escola Municipal Antonio Fernandes da Costa ficou a 4,7 pontos do nível 3 do Saeb em Língua Portuguesa no 9º ano. Subir de nível aproxima a escola do adequado (29,7 pontos de distância). A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL BELARMINO TEXEIRA CAVALCANTE | 9º ano | Língua Portuguesa | 224,2 | 0,8 até o nível 2 | A Escola Municipal Belarmino Texeira Cavalcante ficou a 0,8 ponto do nível 2 do Saeb em Língua Portuguesa no 9º ano. Subir de nível aproxima a escola do adequado (50,8 pontos de distância). A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. A aprovação desta etapa está em 89%, e isso puxa o Ideb para baixo: o EduTrilha Gestão Escolar ajuda a melhorar a frequência e o acompanhamento de cada aluno. |
-| ESCOLA MUNICIPAL DEPUTADO JOSE SAMPAIO | 5º ano | Matemática | 199,7 | 0,3 até o nível 4 | A Escola Municipal Deputado Jose Sampaio ficou a 0,3 ponto do nível 4 do Saeb em Matemática no 5º ano. Subir de nível aproxima a escola do adequado (25,3 pontos de distância). A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL FRANCISCO PINTO PIMENTEL | 9º ano | Língua Portuguesa | 245,3 | 4,7 até o nível 3 | A Escola Municipal Francisco Pinto Pimentel ficou a 4,7 pontos do nível 3 do Saeb em Língua Portuguesa no 9º ano. Subir de nível aproxima a escola do adequado (29,7 pontos de distância). A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL LUDUGERIO AMANCIO DA SILVA | 5º ano | Matemática | 196,7 | 3,3 até o nível 4 | A Escola Municipal Ludugerio Amancio da Silva ficou a 3,3 pontos do nível 4 do Saeb em Matemática no 5º ano. Subir de nível aproxima a escola do adequado (28,3 pontos de distância). A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL PROFESSOR DOUGLAS APRATTO TENORIO | 5º ano | Matemática | 195,1 | 4,9 até o nível 4 | A Escola Municipal Professor Douglas Apratto Tenorio ficou a 4,9 pontos do nível 4 do Saeb em Matemática no 5º ano. Subir de nível aproxima a escola do adequado (29,9 pontos de distância). A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
+| ESCOLA DE 1º GRAU PROFª MARINETE NEVES | 9º ano | 440 | 5,8 | 276,3 (adequado) | 270,2 (faltam 4,8 até o nível 4) |
+| ESCOLA MUNICIPAL ANTONIO FERNANDES DA COSTA | 9º ano | 115 | 4,7 | 245,3 (faltam 4,7 até o nível 3) | 234,7 (faltam 65,3) |
+| ESCOLA MUNICIPAL BELARMINO TEXEIRA CAVALCANTE | 9º ano | 81 | 3,8 | 224,2 (faltam 0,8 até o nível 2) | 229,5 (faltam 70,5) |
+| ESCOLA MUNICIPAL DEPUTADO JOSE SAMPAIO | 5º ano | 79 | 5,0 | 178,8 (faltam 21,2) | 199,7 (faltam 0,3 até o nível 4) |
+| ESCOLA MUNICIPAL FRANCISCO PINTO PIMENTEL | 9º ano | 126 | 4,7 | 245,3 (faltam 4,7 até o nível 3) | 258,7 (faltam 41,3) |
+| ESCOLA MUNICIPAL LUDUGERIO AMANCIO DA SILVA | 5º ano | 161 | 5,4 | 204,0 (adequado) | 196,7 (faltam 3,3 até o nível 4) |
+| ESCOLA MUNICIPAL PROFESSOR DOUGLAS APRATTO TENORIO | 5º ano | 264 | 5,2 | 191,8 (faltam 8,2) | 195,1 (faltam 4,9 até o nível 4) |
 
-### Muito atrás, com muito espaço para subir (18 casos de escola, etapa e disciplina)
+### Muito atrás, com muito espaço para subir (11 escolas e etapas)
 
-| Escola | Etapa | Disciplina | Média | Faltam | Fala do parceiro |
+| Escola | Etapa | Alunos | Ideb 2025 | Língua Portuguesa (até o adequado) | Matemática (até o adequado) |
 |---|---|---|---|---|---|
-| ESCOLA MUNICIPAL ANTONIO BARBOSA LEITE | 9º ano | Língua Portuguesa | 226,7 | 48,3 até o adequado | A Escola Municipal Antonio Barbosa Leite está 48,3 pontos abaixo do adequado em Língua Portuguesa no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL ANTONIO BARBOSA LEITE | 9º ano | Matemática | 231,4 | 68,6 até o adequado | A Escola Municipal Antonio Barbosa Leite está 68,6 pontos abaixo do adequado em Matemática no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL ANTONIO FERNANDES DA COSTA | 9º ano | Matemática | 234,7 | 65,3 até o adequado | A Escola Municipal Antonio Fernandes da Costa está 65,3 pontos abaixo do adequado em Matemática no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL BELARMINO TEXEIRA CAVALCANTE | 9º ano | Matemática | 229,5 | 70,5 até o adequado | A Escola Municipal Belarmino Texeira Cavalcante está 70,5 pontos abaixo do adequado em Matemática no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. A aprovação desta etapa está em 89%, e isso puxa o Ideb para baixo: o EduTrilha Gestão Escolar ajuda a melhorar a frequência e o acompanhamento de cada aluno. |
-| ESCOLA MUNICIPAL DR GERSON JATOBA LEITE | 9º ano | Matemática | 257,3 | 42,7 até o adequado | A Escola Municipal Dr Gerson Jatoba Leite está 42,7 pontos abaixo do adequado em Matemática no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL FRANCISCO PINTO PIMENTEL | 9º ano | Matemática | 258,7 | 41,3 até o adequado | A Escola Municipal Francisco Pinto Pimentel está 41,3 pontos abaixo do adequado em Matemática no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL FRANCISCO PINTO PIMENTEL | 5º ano | Matemática | 181,5 | 43,5 até o adequado | A Escola Municipal Francisco Pinto Pimentel está 43,5 pontos abaixo do adequado em Matemática no 5º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL LUDUGERIO AMANCIO DA SILVA | 9º ano | Língua Portuguesa | 238,6 | 36,4 até o adequado | A Escola Municipal Ludugerio Amancio da Silva está 36,4 pontos abaixo do adequado em Língua Portuguesa no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL LUDUGERIO AMANCIO DA SILVA | 9º ano | Matemática | 241,3 | 58,7 até o adequado | A Escola Municipal Ludugerio Amancio da Silva está 58,7 pontos abaixo do adequado em Matemática no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL MAURO TAVARES DA SILVA | 9º ano | Matemática | 255,0 | 45,0 até o adequado | A Escola Municipal Mauro Tavares da Silva está 45,0 pontos abaixo do adequado em Matemática no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL NOE SIMPLICIO DO NASCIMENTO | 9º ano | Língua Portuguesa | 237,7 | 37,3 até o adequado | A Escola Municipal Noe Simplicio do Nascimento está 37,3 pontos abaixo do adequado em Língua Portuguesa no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL NOE SIMPLICIO DO NASCIMENTO | 9º ano | Matemática | 240,4 | 59,6 até o adequado | A Escola Municipal Noe Simplicio do Nascimento está 59,6 pontos abaixo do adequado em Matemática no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL PROFESSOR DOUGLAS APRATTO TENORIO | 9º ano | Matemática | 261,5 | 38,5 até o adequado | A Escola Municipal Professor Douglas Apratto Tenorio está 38,5 pontos abaixo do adequado em Matemática no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL PROFª DOUTORA CELIA MARGARIDA | 9º ano | Matemática | 252,7 | 47,3 até o adequado | A ESCOLA MUNICIPAL PROFª DOUTORA CELIA MARGARIDA está 47,3 pontos abaixo do adequado em Matemática no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL SIDRAQUE NONATO DE ALMEIDA | 9º ano | Língua Portuguesa | 239,3 | 35,7 até o adequado | A Escola Municipal Sidraque Nonato de Almeida está 35,7 pontos abaixo do adequado em Língua Portuguesa no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL SIDRAQUE NONATO DE ALMEIDA | 9º ano | Matemática | 256,0 | 44,0 até o adequado | A Escola Municipal Sidraque Nonato de Almeida está 44,0 pontos abaixo do adequado em Matemática no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL SIDRAQUE NONATO DE ALMEIDA | 5º ano | Matemática | 193,1 | 31,9 até o adequado | A Escola Municipal Sidraque Nonato de Almeida está 31,9 pontos abaixo do adequado em Matemática no 5º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
-| ESCOLA MUNICIPAL VEREADOR ELOI BARBOSA | 9º ano | Matemática | 268,1 | 31,9 até o adequado | A Escola Municipal Vereador Eloi Barbosa está 31,9 pontos abaixo do adequado em Matemática no 9º ano: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo. |
+| ESCOLA MUNICIPAL ANTONIO BARBOSA LEITE | 9º ano | 147 | 4,2 | 226,7 (faltam 48,3) | 231,4 (faltam 68,6) |
+| ESCOLA MUNICIPAL DR GERSON JATOBA LEITE | 9º ano | 525 | 5,2 | 255,6 (faltam 19,4) | 257,3 (faltam 42,7) |
+| ESCOLA MUNICIPAL FRANCISCO PINTO PIMENTEL | 5º ano | 138 | 4,6 | 176,4 (faltam 23,6) | 181,5 (faltam 43,5) |
+| ESCOLA MUNICIPAL LUDUGERIO AMANCIO DA SILVA | 9º ano | 148 | 4,5 | 238,6 (faltam 36,4) | 241,3 (faltam 58,7) |
+| ESCOLA MUNICIPAL MAURO TAVARES DA SILVA | 9º ano | 90 | 5,2 | 255,8 (faltam 19,2) | 255,0 (faltam 45,0) |
+| ESCOLA MUNICIPAL NOE SIMPLICIO DO NASCIMENTO | 9º ano | 166 | 4,6 | 237,7 (faltam 37,3) | 240,4 (faltam 59,6) |
+| ESCOLA MUNICIPAL PROFESSOR DOUGLAS APRATTO TENORIO | 9º ano | 144 | 5,5 | 265,7 (faltam 9,3) | 261,5 (faltam 38,5) |
+| ESCOLA MUNICIPAL PROFª DOUTORA CELIA MARGARIDA | 9º ano | 86 | 5,2 | 269,7 (faltam 5,3) | 252,7 (faltam 47,3) |
+| ESCOLA MUNICIPAL SIDRAQUE NONATO DE ALMEIDA | 9º ano | 63 | 4,9 | 239,3 (faltam 35,7) | 256,0 (faltam 44,0) |
+| ESCOLA MUNICIPAL SIDRAQUE NONATO DE ALMEIDA | 5º ano | 58 | 4,9 | 176,3 (faltam 23,7) | 193,1 (faltam 31,9) |
+| ESCOLA MUNICIPAL VEREADOR ELOI BARBOSA | 9º ano | 101 | 5,4 | 254,9 (faltam 20,1) | 268,1 (faltam 31,9) |
 
-### No caminho (24 casos de escola, etapa e disciplina)
+### No caminho (8 escolas e etapas)
 
-| Escola | Etapa | Disciplina | Média | Pontos até o adequado |
-|---|---|---|---|---|
-| ESCOLA MUNICIPAL ANTONIO BARBOSA LEITE | 5º ano | Matemática | 209,5 | 15,5 |
-| ESCOLA MUNICIPAL ANTONIO FERNANDES DA COSTA | 5º ano | Matemática | 205,8 | 19,2 |
-| ESCOLA MUNICIPAL BELARMINO TEXEIRA CAVALCANTE | 5º ano | Matemática | 206,0 | 19,0 |
-| ESCOLA MUNICIPAL DEPUTADO JOSE SAMPAIO | 5º ano | Língua Portuguesa | 178,8 | 21,2 |
-| ESCOLA MUNICIPAL DR GERSON JATOBA LEITE | 9º ano | Língua Portuguesa | 255,6 | 19,4 |
-| ESCOLA MUNICIPAL FRANCISCO PINTO PIMENTEL | 5º ano | Língua Portuguesa | 176,4 | 23,6 |
-| ESCOLA MUNICIPAL MARCELO MINERVO DOS SANTOS PIMENTEL | 9º ano | Língua Portuguesa | 257,4 | 17,6 |
-| ESCOLA MUNICIPAL MARCELO MINERVO DOS SANTOS PIMENTEL | 9º ano | Matemática | 291,4 | 8,6 |
-| ESCOLA MUNICIPAL MARCELO MINERVO DOS SANTOS PIMENTEL | 5º ano | Matemática | 212,5 | 12,5 |
-| ESCOLA MUNICIPAL MAURO TAVARES DA SILVA | 9º ano | Língua Portuguesa | 255,8 | 19,2 |
-| ESCOLA MUNICIPAL MAURO TAVARES DA SILVA | 5º ano | Matemática | 212,2 | 12,8 |
-| ESCOLA MUNICIPAL NADIR DE CASTRO ARAUJO | 5º ano | Matemática | 214,9 | 10,1 |
-| ESCOLA MUNICIPAL NOE SIMPLICIO DO NASCIMENTO | 5º ano | Matemática | 216,1 | 8,9 |
-| ESCOLA MUNICIPAL PEDRO RODRIGUES GAIA | 9º ano | Língua Portuguesa | 258,1 | 16,9 |
-| ESCOLA MUNICIPAL PEDRO RODRIGUES GAIA | 9º ano | Matemática | 275,6 | 24,4 |
-| ESCOLA MUNICIPAL PEDRO RODRIGUES GAIA | 5º ano | Língua Portuguesa | 194,0 | 6,0 |
-| ESCOLA MUNICIPAL PEDRO RODRIGUES GAIA | 5º ano | Matemática | 210,3 | 14,7 |
-| ESCOLA MUNICIPAL PROFESSOR DOUGLAS APRATTO TENORIO | 9º ano | Língua Portuguesa | 265,7 | 9,3 |
-| ESCOLA MUNICIPAL PROFESSOR DOUGLAS APRATTO TENORIO | 5º ano | Língua Portuguesa | 191,8 | 8,2 |
-| ESCOLA MUNICIPAL PROFª DOUTORA CELIA MARGARIDA | 9º ano | Língua Portuguesa | 269,7 | 5,3 |
-| ESCOLA MUNICIPAL SIDRAQUE NONATO DE ALMEIDA | 5º ano | Língua Portuguesa | 176,3 | 23,7 |
-| ESCOLA MUNICIPAL VEREADOR ELOI BARBOSA | 9º ano | Língua Portuguesa | 254,9 | 20,1 |
-| MOVIMENTO PRO DESENV COMUM - ESCOLA OASIS | 5º ano | Língua Portuguesa | 188,4 | 11,6 |
-| MOVIMENTO PRO DESENV COMUM - ESCOLA OASIS | 5º ano | Matemática | 204,0 | 21,0 |
+| Escola | Etapa | Alunos | Ideb 2025 | Língua Portuguesa (até o adequado) | Matemática (até o adequado) |
+|---|---|---|---|---|---|
+| ESCOLA MUNICIPAL BELARMINO TEXEIRA CAVALCANTE | 5º ano | 41 | 5,5 | 214,4 (adequado) | 206,0 (faltam 19,0) |
+| ESCOLA MUNICIPAL MARCELO MINERVO DOS SANTOS PIMENTEL | 9º ano | 296 | 5,8 | 257,4 (faltam 17,6) | 291,4 (faltam 8,6) |
+| ESCOLA MUNICIPAL MAURO TAVARES DA SILVA | 5º ano | 135 | 5,8 | 209,0 (adequado) | 212,2 (faltam 12,8) |
+| ESCOLA MUNICIPAL NADIR DE CASTRO ARAUJO | 5º ano | 92 | 5,7 | 206,3 (adequado) | 214,9 (faltam 10,1) |
+| ESCOLA MUNICIPAL NOE SIMPLICIO DO NASCIMENTO | 5º ano | 166 | 5,8 | 205,4 (adequado) | 216,1 (faltam 8,9) |
+| ESCOLA MUNICIPAL PEDRO RODRIGUES GAIA | 9º ano | 124 | 5,3 | 258,1 (faltam 16,9) | 275,6 (faltam 24,4) |
+| ESCOLA MUNICIPAL PEDRO RODRIGUES GAIA | 5º ano | 157 | 5,5 | 194,0 (faltam 6,0) | 210,3 (faltam 14,7) |
+| MOVIMENTO PRO DESENV COMUM - ESCOLA OASIS | 5º ano | 65 | 5,3 | 188,4 (faltam 11,6) | 204,0 (faltam 21,0) |
 
-Fala do parceiro, para todas deste grupo: A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo.
+### Já no adequado (7 escolas e etapas)
 
-### Já no adequado (21 casos de escola, etapa e disciplina)
-
-| Escola | Etapa | Disciplina | Média | Pontos até o adequado |
-|---|---|---|---|---|
-| ESCOLA DE 1º GRAU PROFª MARINETE NEVES | 9º ano | Língua Portuguesa | 276,3 | — |
-| ESCOLA DE 1º GRAU PROFª MARINETE NEVES | 5º ano | Língua Portuguesa | 213,1 | — |
-| ESCOLA DE 1º GRAU PROFª MARINETE NEVES | 5º ano | Matemática | 231,4 | — |
-| ESCOLA MUNICIPAL BELARMINO TEXEIRA CAVALCANTE | 5º ano | Língua Portuguesa | 214,4 | — |
-| ESCOLA MUNICIPAL HILTON MUNIZ DE ALMEIDA | 5º ano | Língua Portuguesa | 213,9 | — |
-| ESCOLA MUNICIPAL HILTON MUNIZ DE ALMEIDA | 5º ano | Matemática | 228,9 | — |
-| ESCOLA MUNICIPAL IRMA BERNADETE | 5º ano | Língua Portuguesa | 222,9 | — |
-| ESCOLA MUNICIPAL IRMA BERNADETE | 5º ano | Matemática | 247,8 | — |
-| ESCOLA MUNICIPAL LUDUGERIO AMANCIO DA SILVA | 5º ano | Língua Portuguesa | 204,0 | — |
-| ESCOLA MUNICIPAL MAURO TAVARES DA SILVA | 5º ano | Língua Portuguesa | 209,0 | — |
-| ESCOLA MUNICIPAL NADIR DE CASTRO ARAUJO | 5º ano | Língua Portuguesa | 206,3 | — |
-| ESCOLA MUNICIPAL NOE SIMPLICIO DO NASCIMENTO | 5º ano | Língua Portuguesa | 205,4 | — |
-| ESCOLA MUNICIPAL OLIVIA PEREIRA DE MELO | 5º ano | Língua Portuguesa | 217,1 | — |
-| ESCOLA MUNICIPAL OLIVIA PEREIRA DE MELO | 5º ano | Matemática | 230,4 | — |
-| ESCOLA MUNICIPAL PROFESSORA ROSINHA PIMENTEL | 5º ano | Língua Portuguesa | 223,7 | — |
-| ESCOLA MUNICIPAL PROFESSORA ROSINHA PIMENTEL | 5º ano | Matemática | 238,8 | — |
-| ESCOLA MUNICIPAL PROFª DOUTORA CELIA MARGARIDA | 5º ano | Língua Portuguesa | 206,6 | — |
-| ESCOLA MUNICIPAL PROFª DOUTORA CELIA MARGARIDA | 5º ano | Matemática | 231,7 | — |
-| ESCOLA MUNICIPAL PROFª VERA LUCIA GAMA MOURA | 5º ano | Língua Portuguesa | 258,0 | — |
-| ESCOLA MUNICIPAL PROFª VERA LUCIA GAMA MOURA | 5º ano | Matemática | 294,5 | — |
-| ESCOLA MUNICIPAL VEREADOR ELOI BARBOSA | 5º ano | Língua Portuguesa | 215,5 | — |
-
-Fala do parceiro, para todas deste grupo: o grupo que já domina também tem atividade no Tutor, e o adequado continua contando no VAAR.
+| Escola | Etapa | Alunos | Ideb 2025 | Língua Portuguesa (até o adequado) | Matemática (até o adequado) |
+|---|---|---|---|---|---|
+| ESCOLA DE 1º GRAU PROFª MARINETE NEVES | 5º ano | 646 | 6,3 | 213,1 (adequado) | 231,4 (adequado) |
+| ESCOLA MUNICIPAL HILTON MUNIZ DE ALMEIDA | 5º ano | 118 | 6,2 | 213,9 (adequado) | 228,9 (adequado) |
+| ESCOLA MUNICIPAL IRMA BERNADETE | 5º ano | 124 | 6,7 | 222,9 (adequado) | 247,8 (adequado) |
+| ESCOLA MUNICIPAL OLIVIA PEREIRA DE MELO | 5º ano | 239 | 6,3 | 217,1 (adequado) | 230,4 (adequado) |
+| ESCOLA MUNICIPAL PROFESSORA ROSINHA PIMENTEL | 5º ano | 159 | 6,6 | 223,7 (adequado) | 238,8 (adequado) |
+| ESCOLA MUNICIPAL PROFª DOUTORA CELIA MARGARIDA | 5º ano | 146 | 6,1 | 206,6 (adequado) | 231,7 (adequado) |
+| ESCOLA MUNICIPAL PROFª VERA LUCIA GAMA MOURA | 5º ano | 170 | 8,3 | 258,0 (adequado) | 294,5 (adequado) |
 
 ## Limites
 

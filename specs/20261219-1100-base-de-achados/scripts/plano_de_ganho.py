@@ -29,11 +29,17 @@ DISC = {"LP": "Língua Portuguesa", "MT": "Matemática"}
 POUCO, LONGE = 5, 25
 GRUPOS = [("pouco_corte", "Por pouco do adequado"), ("pouco_nivel", "Por pouco do próximo nível"), ("muito_atras", "Muito atrás, com muito espaço para subir"),
           ("caminho", "No caminho"), ("adequado", "Já no adequado")]
-ROTULO = {"estimativa_2027": "Estimativa de 2027", "participacao": "Participação no Saeb", "aprovacao": "Aprovação", "adequado_media": "+5 pontos no adequado, só na média",
-          "adequado_vulneraveis": "+5 pontos no adequado, entre os mais vulneráveis", "adequado_todos": "+5 pontos no adequado, para todos", "abandono": "Abandono zero",
-          "situacao_final": "Situação final informada", "manter": "Manter", "por_pouco": "Escolas por pouco", "muito_atras": "Escolas muito atrás",
-          "icms_alfabetizacao": "Alfabetização (IQA)", "perda_2_anos": "Perda em 2025 e 2026", "perda_2025": "Perda em 2025", "perda_2026": "Perda em 2026", "icms_ideb": "Ideb (IQF)", "icms_creche": "Creche", "icms_pre_escola": "Pré-escola", "icms_integral": "Tempo integral"}
+ROTULO = {"estimativa_2027": "Estimativa de 2027", "participacao": "Levar todos os alunos ao Saeb", "aprovacao": "Aprovar mais, com aprendizagem",
+          "adequado_media": "5 em cada 100 alunos a mais no adequado, sem chegar aos mais vulneráveis", "adequado_vulneraveis": "5 em cada 100 alunos a mais no adequado, entre os mais vulneráveis",
+          "adequado_todos": "5 em cada 100 alunos a mais no adequado, em todos os grupos", "abandono": "Reduzir o abandono", "situacao_final": "Informar a situação final de cada aluno",
+          "manter": "Manter", "perda_2_anos": "Perda em 2025 e 2026", "perda_2025": "Perda em 2025", "perda_2026": "Perda em 2026",
+          "icms_alfabetizacao": "Alfabetização (IQA)", "icms_ideb": "Ideb (IQF)", "icms_creche": "Creche: próximo degrau", "icms_pre_escola": "Pré-escola: próximo degrau", "icms_integral": "Tempo integral: próximo degrau",
+          "fundeb_creche": "Vagas de creche", "fundeb_pre_escola": "Vagas de pré-escola", "fundeb_integral": "Alunos em tempo integral"}
 AVISO = "É estimativa, não promessa."
+COMO_AJUDA = ["- **Avaliação de todos os alunos:** mostra quem está em cada nível e em qual habilidade, inclusive quem está a poucos pontos do adequado.",
+              "- **Grupos na turma:** do que mais precisa ao que já domina tudo.",
+              "- **Tutor para todos os grupos:** orienta o professor com atividades para cada grupo, inclusive para aprofundar quem já está no adequado.",
+              "- **Gestão Escolar:** ajuda a melhorar a frequência e o acompanhamento de cada aluno, o que pesa no abandono, na situação final e na participação no Saeb."]
 FLUXO = "A avaliação do EduTrilha avalia todos os alunos e separa a turma em grupos; o Tutor orienta o professor para cada grupo, do que mais precisa ao que já domina tudo."
 GESTAO = "O EduTrilha Gestão Escolar ajuda a melhorar a frequência e o acompanhamento de cada aluno"
 
@@ -144,19 +150,18 @@ def perdas(D, D25, c):
             soma += v
             if vo.sim(x[mel]):
                 cond = "não reduzir a desigualdade de aprendizagem (condição III)" if not vo.sim(x["cond3"]) else "outra condição do VAAR (I, II, IV ou V)"
-                frases.append(f"a parte de {nome}, que a rede ganhou ao melhorar e perdeu por {cond}: {cerca(v * (1 - folga), v * (1 + folga))}")
+                frases.append((f"a parte de {nome}, que a rede ganhou ao melhorar e perdeu por {cond}", v))
                 aprender = aprender or not vo.sim(x["cond3"])
             else:
-                frases.append(f"a parte de {nome}, porque a rede não melhorou esse resultado: {cerca(v * (1 - folga), v * (1 + folga))}")
+                frases.append((f"a parte de {nome}, porque a rede não melhorou esse resultado", v))
                 aprender, permanecer = aprender or nome == "aprendizagem", permanecer or nome == "permanência"
         if not soma:
             continue
         lo, hi = soma * (1 - folga), soma * (1 + folga)
-        fala = f"Em {ano}, deixaram de entrar {cerca(lo, hi)} do VAAR: " + "; ".join(frases) + f". {AVISO}"
-        if aprender:
-            fala += f" {FLUXO}"
-        if permanecer:
-            fala += f" {GESTAO}."
+        if len(frases) == 1:
+            fala = f"Em {ano}, deixaram de entrar {cerca(lo, hi)} do VAAR: {frases[0][0]}. {AVISO}"
+        else:
+            fala = f"Em {ano}, deixaram de entrar {cerca(lo, hi)} do VAAR: " + "; ".join(f"{t}, {cerca(v * (1 - folga), v * (1 + folga))}" for t, v in frases) + f". {AVISO}"
         out.append(dict(fonte="VAAR", alavanca=f"perda_{ano}", situacao="perdeu", valor_min=lo, valor_max=hi, fala=fala, recurso="Avaliação e Tutor" if aprender else "Gestão Escolar"))
     return out
 
@@ -201,13 +206,13 @@ def fora_de_2027(D, c):
     lo, hi = min(va, vb), max(va, vb)
     if not habil and not vo.sim(x["cond3"]):
         motivo = "por não reduzir a desigualdade de aprendizagem (condição III)"
-        acao = f"Cumprir essa condição vem antes de qualquer nota, porque é ela que libera o resto. {FLUXO}"
+        acao = "Cumprir essa condição vem antes de qualquer nota, porque é ela que libera o resto."
     elif not habil:
         motivo = "por falhar em outra condição do VAAR (I, II, IV ou V)"
         acao = "Cumprir essa condição vem antes de qualquer nota, porque é ela que libera o resto."
     else:
         motivo = "porque cumpriu as condições, mas não melhorou nenhum dos dois resultados"
-        acao = FLUXO
+        acao = "O caminho é melhorar a aprendizagem ou a permanência até a próxima apuração."
     if hi > 0:
         quanto = f"Com a condição cumprida, entrariam {cerca(lo, hi)}" if melhorou and not habil else f"Se tivesse cumprido e melhorado, entrariam {cerca(lo, hi)}"
         fala = f"Em 2027, a rede ficou sem VAAR {motivo}. {quanto}: é o que está em jogo no próximo ciclo. {AVISO} {acao}"
@@ -216,27 +221,66 @@ def fora_de_2027(D, c):
     return dict(fonte="VAAR", alavanca="estimativa_2027", situacao="sem_vaar", valor_min=lo if hi > 0 else None, valor_max=hi if hi > 0 else None, fala=fala, recurso="")
 
 
-def fala_vaar(rot, x, va, vb):
+def chave_vaar(rot):
+    for k, t in (("abandono", "Abandono"), ("situacao_final", "Situação final"), ("participacao", "Participação"), ("aprovacao", "Aprovação")):
+        if rot.startswith(t):
+            return k
+    return "adequado_media" if "só na média" in rot else "adequado_todos" if "para todos" in rot else "adequado_vulneraveis" if "vulneráveis" in rot else None
+
+
+def fala_vaar(rot, k, n, va, vb):
+    """Fala da alavanca: o fato, o valor por aluno e o total. Sem texto do EduTrilha (fica na coluna recurso e num quadro só)."""
     v = cerca(va, vb)
-    if rot.startswith("Abandono"):
-        n = rot.split("foram ")[1].split(" alunos")[0]
-        return ("abandono", f"Em 2025, {n} alunos abandonaram a rede. Pela regra do VAAR, levar esse número a zero vale {v} por ano. {AVISO} {GESTAO}, para a escola agir antes de o aluno sair.", "Gestão Escolar")
-    if rot.startswith("Situação final"):
-        n = rot.split("faltou para ")[1].split(" alunos")[0]
-        return ("situacao_final", f"{n} alunos ficaram sem situação final informada no Censo de 2025. Informar todos vale {v} por ano no VAAR. {AVISO} {GESTAO}, e isso deixa o registro de cada um em dia.", "Gestão Escolar")
-    if rot.startswith("Participação"):
-        p = rot.split("de ")[1].split(" para")[0]
-        return ("participacao", f"{p} dos alunos fizeram o Saeb de 2025. Chegar a 100% vale {v} por ano no VAAR. {AVISO} {GESTAO}: a escola sabe quem anda faltando e chama antes da prova.", "Gestão Escolar")
-    if rot.startswith("Aprovação"):
-        p = rot.split("de ")[1].split(" para")[0]
-        return ("aprovacao", f"A aprovação com situação informada usada pelo VAAR foi de {p}. Chegar a 100% vale {v} por ano. {AVISO} Aprovar sem aprender não é o caminho: o que se faz é recuperar quem está para trás. {FLUXO}", "Avaliação e Tutor")
-    if "só na média" in rot:
-        return ("adequado_media", f"Se os 5 pontos vierem só da média, sem chegar aos mais vulneráveis, valem {v} por ano, bem menos. {AVISO}", "Avaliação e Tutor")
-    if "para todos" in rot:
-        return ("adequado_todos", f"Mais 5 pontos percentuais de alunos no adequado, em todos os grupos, vale {v} por ano no VAAR. {AVISO} {FLUXO}", "Avaliação e Tutor")
-    if "vulneráveis" in rot:
-        return ("adequado_vulneraveis", f"Os mesmos 5 pontos só entre os alunos mais vulneráveis valem {v} por ano: a regra do VAAR paga mais quando quem está atrás avança. {AVISO} {FLUXO}", "Avaliação e Tutor")
+    pa = f"R$ {fmt((va + vb) / 2 / n, 0)}" if n else None
+    if k == "abandono":
+        q_ = rot.split("foram ")[1].split(" alunos")[0]
+        return f"Em 2025, {q_} alunos abandonaram a rede. Cada aluno que deixa de abandonar vale cerca de {pa} por ano no VAAR; levar o abandono a zero vale {v}. Reduzir em parte já rende em parte: a conta é proporcional. {AVISO}", "Gestão Escolar"
+    if k == "situacao_final":
+        q_ = rot.split("faltou para ")[1].split(" alunos")[0]
+        return f"{q_} alunos ficaram sem situação final (aprovado, reprovado ou abandono) informada no Censo de 2025. Cada aluno registrado vale cerca de {pa} por ano no VAAR; registrar todos vale {v}. {AVISO}", "Gestão Escolar"
+    if k == "participacao":
+        p_ = rot.split("de ")[1].split(" para")[0]
+        return f"{p_} dos alunos fizeram o Saeb de 2025. Cada aluno a mais na prova vale cerca de {pa} por ano; chegar a 100% vale {v}. {AVISO}", "Gestão Escolar"
+    if k == "aprovacao":
+        p_ = rot.split("de ")[1].split(" para")[0]
+        return f"A aprovação usada pelo VAAR foi de {p_}. Chegar a 100% vale {v} por ano. Aprovar sem aprender não é o caminho: o que conta é recuperar quem está para trás. {AVISO}", "Avaliação e Tutor"
+    if k == "adequado_todos":
+        return f"Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram {v} por ano: cerca de {pa} por aluno que chega lá. {AVISO}", "Avaliação e Tutor"
+    if k == "adequado_vulneraveis":
+        return f"Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram {v} por ano: a regra do VAAR paga mais quando quem está atrás avança. {AVISO}", "Avaliação e Tutor"
+    if k == "adequado_media":
+        return f"Se vierem só de quem não é dos mais vulneráveis, entram {v} por ano, bem menos. {AVISO}", "Avaliação e Tutor"
     raise ValueError("alavanca sem modelo de fala: " + rot)
+
+
+VAGA = {"creche": ("creche parcial", "creche integral"), "pré-escola": ("pré-escola parcial", "pré-escola integral")}
+
+
+def fundeb_matricula(R, c):
+    """Fundeb por matrícula (Portaria MEC/MF 11/2026, valores de Alagoas): vagas que faltam e alunos em tempo integral. Receita, não sobra."""
+    m = R["m"][c]; g = lambda k: m.get((k, 2025))
+    out = []
+    for chave, nome, mat, pop, alvo, texto in (
+            ("fundeb_creche", "creche", g("matriculas_creche_ate_3_anos"), m.get(("populacao_faixa_0_a_3_anos", 2022)), 0.5, "atender metade das crianças de 0 a 3 anos"),
+            ("fundeb_pre_escola", "pré-escola", g("matriculas_pre_escola_4_a_5_anos"), m.get(("populacao_faixa_4_a_5_anos", 2022)), 1.0, "atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória)")):
+        if mat is None or not pop:
+            continue
+        falta = round(alvo * pop - mat)
+        if falta < 10:
+            continue
+        lo, hi = falta * rp.VAL[VAGA[nome][0]], falta * rp.VAL[VAGA[nome][1]]
+        out.append(dict(fonte="Fundeb por matrícula", alavanca=chave, situacao="ganho", valor_min=lo, valor_max=hi, recurso="",
+                        fala=f"Para {texto}, faltam cerca de {fmt(falta)} vagas (população do Censo 2022). Cada vaga traz de R$ {fmt(rp.VAL[VAGA[nome][0]])} (parcial) a R$ {fmt(rp.VAL[VAGA[nome][1]])} (integral) por ano do Fundeb: {cerca(lo, hi)} por ano. É receita, não sobra: a vaga também tem custo. {AVISO}"))
+    base = g("matriculas_basica_municipal")
+    integral = sum(g(f"matriculas_tempo_integral_{e}_municipal") or 0 for e in ("creche", "pre_escola", "anos_iniciais", "anos_finais"))
+    if base:
+        falta = round(0.25 * base - integral)
+        d1 = rp.VAL["anos finais integral"] - rp.VAL["anos finais parcial"]; d2 = rp.VAL["anos iniciais integral"] - rp.VAL["anos iniciais parcial"]
+        if falta >= 10:
+            lo, hi = falta * min(d1, d2), falta * max(d1, d2)
+            out.append(dict(fonte="Fundeb por matrícula", alavanca="fundeb_integral", situacao="ganho", valor_min=lo, valor_max=hi, recurso="",
+                            fala=f"Hoje {fmt(100 * integral / base, 0)}% dos alunos da rede estão em tempo integral. Para chegar a 25%, faltam cerca de {fmt(falta)} alunos. Cada aluno que passa para o integral traz de R$ {fmt(min(d1, d2))} a R$ {fmt(max(d1, d2))} a mais por ano do Fundeb: {cerca(lo, hi)} por ano. É receita, não sobra: o turno a mais também tem custo. {AVISO}"))
+    return [x for x in out if x["valor_max"] >= MINIMO]
 
 
 def achados_rede(D, D25, R, c, nome, esc):
@@ -257,27 +301,18 @@ def achados_rede(D, D25, R, c, nome, esc):
     for rot, va, vb in alv:
         if max(va, vb) < MINIMO:
             continue
-        k, f, rec = fala_vaar(rot, None, va, vb)
-        out.append(dict(fonte="VAAR", alavanca=k, situacao="ganho", valor_min=min(va, vb), valor_max=max(va, vb), fala=f, recurso=rec, alunos=esforco(k, x27)))
+        k = chave_vaar(rot); n = esforco(k, x27)
+        f, rec = fala_vaar(rot, k, n, va, vb)
+        out.append(dict(fonte="VAAR", alavanca=k, situacao="ganho", valor_min=min(va, vb), valor_max=max(va, vb), fala=f, recurso=rec, alunos=n))
     if c in E and not alv:
         out.append(dict(fonte="VAAR", alavanca="manter", situacao="manter", valor_min=None, valor_max=None,
                         fala=f"{nome} já está no topo das alavancas do VAAR que dá para medir: participação, aprovação, adequado e abandono. O ganho agora é manter." + (" O salto do Saeb de 2025 nos anos finais ainda está em conferência." if c == 2705507 else ""), recurso="Avaliação e Tutor"))
-    # escolas: o resumo que liga a rede à lista
-    n = Counter(g["grupo"] for g in esc)
-    pc = len({g["codigo_inep"] for g in esc if g["grupo"] == "pouco_corte"})
-    if pc:
-        out.append(dict(fonte="Escolas", alavanca="por_pouco", situacao="ganho", valor_min=None, valor_max=None,
-                        fala=f"{pc} escolas ficaram a até {POUCO} pontos do adequado em pelo menos uma disciplina. São as que mais rápido mudam o indicador do VAAR. {FLUXO}", recurso="Avaliação e Tutor"))
-    ma = len({g["codigo_inep"] for g in esc if g["grupo"] == "muito_atras"})
-    if ma:
-        out.append(dict(fonte="Escolas", alavanca="muito_atras", situacao="ganho", valor_min=None, valor_max=None,
-                        fala=f"{ma} escolas estão mais de {LONGE} pontos abaixo do adequado em pelo menos uma disciplina: um nível inteiro. Têm muito espaço para subir, e é nelas que o VAAR mede a desigualdade. {FLUXO}", recurso="Avaliação e Tutor"))
     if c > 100 and c // 100000 == 27:
         iq = R["iq"][2027].get(c)
         if iq is not None:
             for k, rot, d, rec, fala in (
                 ("icms_alfabetizacao", "+0,10 no IQA (alfabetização, Saveal do 2º ano)", 0.04, "Avaliação e Tutor",
-                 "No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale {v} por ano. {a} O professor do 2º ano usa a avaliação do EduTrilha para ver quem ainda não lê, e o Tutor orienta atividades por grupo."),
+                 "No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale {v} por ano. {a}"),
                 ("icms_ideb", "+0,5 no Ideb das duas etapas", 0.01, "Avaliação e Tutor",
                  "No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale {v} por ano. {a}")):
                 g = rp.ganho(R, c, iq + d)
@@ -291,8 +326,10 @@ def achados_rede(D, D25, R, c, nome, esc):
                 chave = {"creche": "icms_creche", "pré-escola": "icms_pre_escola", "tempo integral": "icms_integral"}[nomeind]
                 if gg < MINIMO:
                     continue
-                out.append(dict(fonte="ICMS educacional", alavanca=chave, situacao="ganho", valor_min=0.8 * gg, valor_max=gg, alunos=fa,
+                out.append(dict(fonte="ICMS educacional", alavanca=chave, situacao="ganho", valor_min=0.8 * gg, valor_max=gg,
                                 fala=f"Faltam {fmt(fa)} matrículas de {nomeind} para o próximo degrau do ICMS educacional, o que vale {cerca(0.8 * gg, gg)} por ano. {AVISO} O dinheiro maior da vaga nova vem do Fundeb.", recurso=""))
+    if c > 100 and c // 100000 == 27:
+        out += fundeb_matricula(R, c)
     for i, x in enumerate(out, 1):
         x.update(rede=c, ordem=i, ano_ref=2027)
     return out
@@ -303,8 +340,10 @@ def achados_rede(D, D25, R, c, nome, esc):
 def escolas(c, rede):
     onde = f"m.codigo_ibge={c}" if c > 100 else "m.uf='AL'"
     et = "('ANOS_INICIAIS','ANOS_FINAIS')" if c > 100 else "('ANOS_INICIAIS','ANOS_FINAIS','ENSINO_MEDIO')"
-    rows = q(f"""select i.codigo_inep, i.nome, m.nome municipio, b.etapa, b.proficiencia_lp lp, b.proficiencia_mt mt, b.rendimento
+    rows = q(f"""select i.codigo_inep, i.nome, m.nome municipio, b.etapa, b.proficiencia_lp lp, b.proficiencia_mt mt, b.rendimento, b.ideb,
+          case b.etapa when 'ANOS_INICIAIS' then c.matriculas_anos_iniciais when 'ANOS_FINAIS' then c.matriculas_anos_finais else c.matriculas_ensino_medio end alunos
         from observatorio.ideb_da_instituicao b join observatorio.instituicoes i using(codigo_inep) join observatorio.municipios m on m.id=i.municipio_id
+        left join observatorio.censo_da_instituicao c on c.codigo_inep=b.codigo_inep and c.edicao=2025
         where {onde} and i.rede='{rede}' and b.edicao=2025 and b.etapa in {et} and (b.proficiencia_lp is not null or b.proficiencia_mt is not null)""")
     out = []
     for r in rows:
@@ -327,7 +366,8 @@ def escolas(c, rede):
                 g, falta, alvo = "caminho", corte - p, "adequado"
             rend = float(r["rendimento"]) if r["rendimento"] else None
             x = dict(codigo_inep=r["codigo_inep"], nome=r["nome"], municipio=r["municipio"], rede=c, etapa=r["etapa"], disciplina=d, grupo=g,
-                     media=round(p, 1), falta=round(falta, 1), corte=corte, nivel=nivel, alvo=alvo, rendimento=rend)
+                     media=round(p, 1), falta=round(falta, 1), corte=corte, nivel=nivel, alvo=alvo, rendimento=rend,
+                     ideb=float(r["ideb"]) if r["ideb"] else None, alunos=int(float(r["alunos"])) if r["alunos"] else None)
             x["fala"], x["recurso"] = fala_escola(x, nome_et), "Avaliação e Tutor"
             out.append(x)
     return sorted(out, key=lambda x: (x["nome"], x["etapa"], x["disciplina"]))
@@ -349,26 +389,35 @@ def nome_bonito(n):
 
 
 def fala_escola(x, nome_et):
+    """Fala curta da escola: o fato e o próximo passo. O EduTrilha fica num quadro só."""
     e, d, f = nome_bonito(x["nome"]), DISC[x["disciplina"]], x["falta"]
     g = x["grupo"]
-    if g == "adequado":
-        t = f"A {e} já está no adequado em {d} no {nome_et} (média {fmt(x['media'], 1)}). O ganho é manter e aprofundar: o grupo que já domina também tem atividade no Tutor, e o adequado continua contando no VAAR."
-    elif g == "pouco_corte":
-        t = f"A {e} ficou a {pts(f)} do adequado em {d} no {nome_et}. Com a avaliação do EduTrilha, o professor vê quais alunos estão abaixo do corte e em qual habilidade, e o Tutor sugere atividades para esse grupo, sem deixar de lado quem já domina."
-    elif g == "pouco_nivel":
-        t = f"A {e} ficou a {pts(f)} do {x['alvo']} do Saeb em {d} no {nome_et}. Subir de nível aproxima a escola do adequado ({pts(x['corte'] - x['media'])} de distância). {FLUXO}"
-    elif g == "muito_atras":
-        t = f"A {e} está {pts(f)} abaixo do adequado em {d} no {nome_et}: há muito espaço para subir. O primeiro passo é saber quem está em cada nível. {FLUXO}"
-    else:
-        t = f"A {e} está a {pts(f)} do adequado em {d} no {nome_et}. {FLUXO}"
+    t = {"adequado": f"A {e} já está no adequado em {d} no {nome_et} (média {fmt(x['media'], 1)}). O próximo passo é manter e aprofundar.",
+         "pouco_corte": f"A {e} ficou a {pts(f)} do adequado em {d} no {nome_et}: está entre as que mais rápido podem virar.",
+         "pouco_nivel": f"A {e} ficou a {pts(f)} do {x['alvo']} do Saeb em {d} no {nome_et}; o adequado está a {pts(x['corte'] - x['media'])}.",
+         "muito_atras": f"A {e} está {pts(f)} abaixo do adequado em {d} no {nome_et}: tem muito espaço para subir.",
+         "caminho": f"A {e} está a {pts(f)} do adequado em {d} no {nome_et}."}[g]
     if x["media"] > FORA[x["etapa"]]:
         t += " Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar."
     if x["rendimento"] is not None and x["rendimento"] < 0.9:
-        t += f" A aprovação desta etapa está em {fmt(100 * x['rendimento'], 0)}%, e isso puxa o Ideb para baixo: {GESTAO[0].lower() + GESTAO[1:]}."
+        t += f" A aprovação desta etapa está em {fmt(100 * x['rendimento'], 0)}%, e isso puxa o Ideb para baixo."
     return t
 
 
 # ---------- saídas ----------
+
+ORDEM_GRUPO = ["pouco_corte", "pouco_nivel", "muito_atras", "caminho", "adequado"]
+
+
+def linhas_de_escola(esc):
+    """Uma linha por escola e etapa, com as duas disciplinas. Grupo: o mais perto do próximo passo (a mesma regra da tela)."""
+    L = {}
+    for x in esc:
+        l = L.setdefault((x["codigo_inep"], x["etapa"]), dict(nome=x["nome"], municipio=x["municipio"], etapa=x["etapa"], alunos=x["alunos"], ideb=x["ideb"], grupos=[]))
+        l[x["disciplina"]] = x; l["grupos"].append(x["grupo"])
+    for l in L.values():
+        l["grupo"] = min(l["grupos"], key=ORDEM_GRUPO.index)
+    return sorted(L.values(), key=lambda l: (l["nome"], l["etapa"]))
 
 def md(c, nome, ach, esc):
     E = "rede municipal" if c > 100 else "rede estadual"
@@ -393,30 +442,31 @@ def md(c, nome, ach, esc):
     for x in esc:
         n[x["grupo"]].add(x["codigo_inep"])
     R.append(f"- **Escolas:** {len(n['pouco_corte'])} a até {POUCO} pontos do adequado, {len(n['pouco_nivel'])} a até {POUCO} pontos do próximo nível, {len(n['muito_atras'])} mais de {LONGE} pontos abaixo do adequado (pelo menos uma disciplina e etapa).")
-    R += ["", "## Alavancas da rede e a fala do parceiro", "", f"Contexto: {ctx}. Cada valor supõe as outras redes paradas; o total nacional do VAAR é fixo.", "",
-          "Alunos a alcançar: quantos alunos a rede precisa mudar de situação para a alavanca acontecer (aproximado). Por aluno: o valor do meio da faixa dividido por eles; é a medida de esforço e retorno.", "",
-          "| Fonte | Alavanca | Valor por ano | Alunos a alcançar | Por aluno alcançado | Fala do parceiro |", "|---|---|---|---|---|---|"]
+    R += ["", "## Como ler", "",
+          "- **VAAR:** a parte do Fundeb que a União paga a quem cumpre cinco condições e melhora. São dois resultados, julgados em separado: aprendizagem (Saeb, aprovação, participação e desigualdade) e permanência (abandono e situação final). O total do país é fixo e é dividido pelo peso de cada rede: alunos × um fator de 1 a 2 pelo indicador.",
+          "- **Aluno adequado:** quem passou do corte do Inep no Saeb (Língua Portuguesa 200 no 5º ano, 275 no 9º e 300 no médio; Matemática 225, 300 e 350). O próprio Inep chama o corte de provisório.",
+          "- **Alunos a alcançar:** quantos alunos a rede precisa mudar de situação para a alavanca acontecer (aproximado). **Por aluno alcançado:** o meio da faixa dividido por eles; é a medida de esforço e retorno. A conta é proporcional: fazer metade rende cerca de metade.",
+          "", "## Como o EduTrilha ajuda", "", *COMO_AJUDA,
+          "", "## Alavancas da rede e a fala do parceiro", "", f"Contexto: {ctx}. Cada valor supõe as outras redes paradas; o total nacional do VAAR é fixo.", "",
+          "| Fonte | Alavanca | Valor por ano | Alunos a alcançar | Por aluno alcançado | Recurso do EduTrilha | Fala do parceiro |", "|---|---|---|---|---|---|---|"]
     for a in ach:
         v = faixa(a["valor_min"], a["valor_max"]) if a["valor_max"] else "—"
         n = a.get("alunos")
         pa = reais_inteiros((a["valor_min"] + a["valor_max"]) / 2 / n) if n and a["valor_max"] and not a["alavanca"].startswith(("perda", "estimativa")) else "—"
-        R.append(f"| {a['fonte']} | {ROTULO[a['alavanca']]} | {v} | {fmt(n) if n else '—'} | {pa} | {a['fala']} |")
+        R.append(f"| {a['fonte']} | {ROTULO[a['alavanca']]} | {v} | {fmt(n) if n else '—'} | {pa} | {a.get('recurso') or '—'} | {a['fala']} |")
     R += ["", "## Escolas por grupo", "",
-          f"Contexto: {ctx}, Saeb de 2025, média da escola por etapa e disciplina. Corte de adequado do VAAR: Língua Portuguesa 200 (5º ano), 275 (9º) e 300 (médio); Matemática 225, 300 e 350. Níveis de 25 pontos. Escolas em ordem de nome, sem ranking.", ""]
+          f"Contexto: {ctx}, Saeb de 2025, média da escola por etapa. Uma linha por escola e etapa, com as duas disciplinas. O grupo da linha é o da disciplina mais perto do próximo passo. Escolas em ordem de nome, sem ranking.", ""]
+    linhas = linhas_de_escola(esc)
     for g, rot in GRUPOS:
-        xs = [x for x in esc if x["grupo"] == g]
+        xs = [l for l in linhas if l["grupo"] == g]
         if not xs:
             continue
-        R += [f"### {rot} ({len(xs)} casos de escola, etapa e disciplina)", ""]
-        if g in ("caminho", "adequado"):
-            R += ["| Escola | " + ("Município | " if c < 100 else "") + "Etapa | Disciplina | Média | Pontos até o adequado |", "|---|" + ("---|" if c < 100 else "") + "---|---|---|---|"]
-            for x in xs:
-                R.append(f"| {x['nome']} | " + (f"{x['municipio']} | " if c < 100 else "") + f"{ETAPAS[x['etapa']][2]} | {DISC[x['disciplina']]} | {fmt(x['media'], 1)} | {fmt(x['falta'], 1) if x['falta'] else '—'} |")
-            R += ["", f"Fala do parceiro, para todas deste grupo: {xs[0]['fala'].split(': ', 1)[-1] if g == 'adequado' else FLUXO}", ""]
-            continue
-        R += ["| Escola | " + ("Município | " if c < 100 else "") + "Etapa | Disciplina | Média | Faltam | Fala do parceiro |", "|---|" + ("---|" if c < 100 else "") + "---|---|---|---|---|"]
-        for x in xs:
-            R.append(f"| {x['nome']} | " + (f"{x['municipio']} | " if c < 100 else "") + f"{ETAPAS[x['etapa']][2]} | {DISC[x['disciplina']]} | {fmt(x['media'], 1)} | {fmt(x['falta'], 1)} até o {x['alvo']} | {x['fala']} |")
+        R += [f"### {rot} ({len(xs)} escolas e etapas)", "",
+              "| Escola | " + ("Município | " if c < 100 else "") + "Etapa | Alunos | Ideb 2025 | Língua Portuguesa (até o adequado) | Matemática (até o adequado) |",
+              "|---|" + ("---|" if c < 100 else "") + "---|---|---|---|---|"]
+        for l in xs:
+            nota = lambda d: "—" if d not in l else f"{fmt(l[d]['media'], 1)} ({'adequado' if not l[d]['falta'] else 'faltam ' + fmt(l[d]['falta'], 1) + (' até o ' + l[d]['alvo'] if l[d]['alvo'] != 'adequado' else '')})"
+            R.append(f"| {l['nome']} | " + (f"{l['municipio']} | " if c < 100 else "") + f"{ETAPAS[l['etapa']][2]} | {fmt(l['alunos']) if l['alunos'] else '—'} | {fmt(l['ideb'], 1) if l['ideb'] else '—'} | {nota('LP')} | {nota('MT')} |")
         R.append("")
     R += ["## Limites", "",
           "- A média da escola não é o indicador do VAAR: o Inep usa a distribuição dos alunos e a desigualdade na rede. A lista mostra onde agir; o dinheiro é sempre da rede.",
@@ -494,7 +544,7 @@ def conferir(tudo):
 
 
 COLS_R = ["rede", "ordem", "fonte", "alavanca", "situacao", "valor_min", "valor_max", "alunos", "ano_ref", "fala", "recurso"]
-COLS_E = ["codigo_inep", "rede", "etapa", "disciplina", "grupo", "media", "falta", "alvo", "rendimento", "fala", "recurso"]
+COLS_E = ["codigo_inep", "rede", "etapa", "disciplina", "grupo", "media", "falta", "alvo", "rendimento", "ideb", "alunos", "fala", "recurso"]
 
 
 def banco(tudo):
@@ -510,7 +560,7 @@ drop table if exists observatorio.plano_da_rede, observatorio.plano_da_escola;
 create table observatorio.plano_da_rede(rede int not null, ordem int not null, fonte text not null, alavanca text not null, situacao text not null,
   valor_min numeric, valor_max numeric, alunos int, ano_ref int not null, fala text not null, recurso text, primary key (rede, ordem));
 create table observatorio.plano_da_escola(codigo_inep char(8) not null, rede int not null, etapa text not null, disciplina text not null, grupo text not null,
-  media numeric not null, falta numeric not null, alvo text not null, rendimento numeric, fala text not null, recurso text not null,
+  media numeric not null, falta numeric not null, alvo text not null, rendimento numeric, ideb numeric, alunos int, fala text not null, recurso text not null,
   primary key (codigo_inep, etapa, disciplina));
 comment on table observatorio.plano_da_rede is 'Plano de ganho: alavancas de receita ligadas ao resultado e fala do parceiro (gerado por plano_de_ganho.py).';
 comment on column observatorio.plano_da_rede.alunos is 'Esforço: alunos que a rede precisa alcançar para a alavanca acontecer (aproximado, pelos números do indicador do Inep).';

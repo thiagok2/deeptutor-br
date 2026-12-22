@@ -7,46 +7,48 @@ Contexto: Murici (AL), rede municipal. Receita ligada ao resultado (VAAR do Fund
 - **O que deixou de entrar:** entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR em 2025. O motivo de cada ano está na tabela abaixo.
 - **Escolas:** 0 a até 5 pontos do adequado, 0 a até 5 pontos do próximo nível, 0 mais de 25 pontos abaixo do adequado (pelo menos uma disciplina e etapa).
 
+## Como ler
+
+- **VAAR:** a parte do Fundeb que a União paga a quem cumpre cinco condições e melhora. São dois resultados, julgados em separado: aprendizagem (Saeb, aprovação, participação e desigualdade) e permanência (abandono e situação final). O total do país é fixo e é dividido pelo peso de cada rede: alunos × um fator de 1 a 2 pelo indicador.
+- **Aluno adequado:** quem passou do corte do Inep no Saeb (Língua Portuguesa 200 no 5º ano, 275 no 9º e 300 no médio; Matemática 225, 300 e 350). O próprio Inep chama o corte de provisório.
+- **Alunos a alcançar:** quantos alunos a rede precisa mudar de situação para a alavanca acontecer (aproximado). **Por aluno alcançado:** o meio da faixa dividido por eles; é a medida de esforço e retorno. A conta é proporcional: fazer metade rende cerca de metade.
+
+## Como o EduTrilha ajuda
+
+- **Avaliação de todos os alunos:** mostra quem está em cada nível e em qual habilidade, inclusive quem está a poucos pontos do adequado.
+- **Grupos na turma:** do que mais precisa ao que já domina tudo.
+- **Tutor para todos os grupos:** orienta o professor com atividades para cada grupo, inclusive para aprofundar quem já está no adequado.
+- **Gestão Escolar:** ajuda a melhorar a frequência e o acompanhamento de cada aluno, o que pesa no abandono, na situação final e na participação no Saeb.
+
 ## Alavancas da rede e a fala do parceiro
 
 Contexto: Murici (AL), rede municipal. Cada valor supõe as outras redes paradas; o total nacional do VAAR é fixo.
 
-Alunos a alcançar: quantos alunos a rede precisa mudar de situação para a alavanca acontecer (aproximado). Por aluno: o valor do meio da faixa dividido por eles; é a medida de esforço e retorno.
-
-| Fonte | Alavanca | Valor por ano | Alunos a alcançar | Por aluno alcançado | Fala do parceiro |
-|---|---|---|---|---|---|
-| VAAR | Perda em 2025 | entre R$ 1,3 milhão e R$ 1,8 milhão | — | — | Em 2025, deixaram de entrar entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado: entre R$ 1,3 milhão e R$ 1,8 milhão. É estimativa, não promessa. O EduTrilha Gestão Escolar ajuda a melhorar a frequência e o acompanhamento de cada aluno. |
-| VAAR | Estimativa de 2027 | entre R$ 2,0 milhões e R$ 2,6 milhões | — | — | Pela estimativa, a rede deve receber entre R$ 2,0 milhões e R$ 2,6 milhões do VAAR em 2027. É estimativa, não promessa. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos. |
-| VAAR | Manter | — | — | — | Murici já está no topo das alavancas do VAAR que dá para medir: participação, aprovação, adequado e abandono. O ganho agora é manter. O salto do Saeb de 2025 nos anos finais ainda está em conferência. |
-| ICMS educacional | Alfabetização (IQA) | entre R$ 220 mil e R$ 280 mil | — | — | No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano. É estimativa, não promessa. O professor do 2º ano usa a avaliação do EduTrilha para ver quem ainda não lê, e o Tutor orienta atividades por grupo. |
-| ICMS educacional | Ideb (IQF) | entre R$ 60 mil e R$ 70 mil | — | — | No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano. É estimativa, não promessa. |
+| Fonte | Alavanca | Valor por ano | Alunos a alcançar | Por aluno alcançado | Recurso do EduTrilha | Fala do parceiro |
+|---|---|---|---|---|---|---|
+| VAAR | Perda em 2025 | entre R$ 1,3 milhão e R$ 1,8 milhão | — | — | Gestão Escolar | Em 2025, deixaram de entrar entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. |
+| VAAR | Estimativa de 2027 | entre R$ 2,0 milhões e R$ 2,6 milhões | — | — | — | Pela estimativa, a rede deve receber entre R$ 2,0 milhões e R$ 2,6 milhões do VAAR em 2027. É estimativa, não promessa. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos. |
+| VAAR | Manter | — | — | — | Avaliação e Tutor | Murici já está no topo das alavancas do VAAR que dá para medir: participação, aprovação, adequado e abandono. O ganho agora é manter. O salto do Saeb de 2025 nos anos finais ainda está em conferência. |
+| ICMS educacional | Alfabetização (IQA) | entre R$ 220 mil e R$ 280 mil | — | — | Avaliação e Tutor | No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano. É estimativa, não promessa. |
+| ICMS educacional | Ideb (IQF) | entre R$ 60 mil e R$ 70 mil | — | — | Avaliação e Tutor | No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano. É estimativa, não promessa. |
+| Fundeb por matrícula | Vagas de pré-escola | entre R$ 960 mil e R$ 1,2 milhão | — | — | — | Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 138 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 960 mil e R$ 1,2 milhão por ano. É receita, não sobra: a vaga também tem custo. É estimativa, não promessa. |
 
 ## Escolas por grupo
 
-Contexto: Murici (AL), rede municipal, Saeb de 2025, média da escola por etapa e disciplina. Corte de adequado do VAAR: Língua Portuguesa 200 (5º ano), 275 (9º) e 300 (médio); Matemática 225, 300 e 350. Níveis de 25 pontos. Escolas em ordem de nome, sem ranking.
+Contexto: Murici (AL), rede municipal, Saeb de 2025, média da escola por etapa. Uma linha por escola e etapa, com as duas disciplinas. O grupo da linha é o da disciplina mais perto do próximo passo. Escolas em ordem de nome, sem ranking.
 
-### Já no adequado (16 casos de escola, etapa e disciplina)
+### Já no adequado (8 escolas e etapas)
 
-| Escola | Etapa | Disciplina | Média | Pontos até o adequado |
-|---|---|---|---|---|
-| ESCOLA MUNICIPAL DE EDUCACAO BASICA ASTOLFO LOPES | 5º ano | Língua Portuguesa | 297,9 | — |
-| ESCOLA MUNICIPAL DE EDUCACAO BASICA ASTOLFO LOPES | 5º ano | Matemática | 307,9 | — |
-| ESCOLA MUNICIPAL DE EDUCACAO BASICA NOSSA SENHORA DAS GRACAS | 5º ano | Língua Portuguesa | 295,0 | — |
-| ESCOLA MUNICIPAL DE EDUCACAO BASICA NOSSA SENHORA DAS GRACAS | 5º ano | Matemática | 308,8 | — |
-| ESCOLA MUNICIPAL DE ENS FUND PEDRO TENORIO RAPOSO | 9º ano | Língua Portuguesa | 337,1 | — |
-| ESCOLA MUNICIPAL DE ENS FUND PEDRO TENORIO RAPOSO | 9º ano | Matemática | 353,0 | — |
-| ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL JUVENAL LOPES FERREIRA DE OMENA | 9º ano | Língua Portuguesa | 327,0 | — |
-| ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL JUVENAL LOPES FERREIRA DE OMENA | 9º ano | Matemática | 344,4 | — |
-| ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL JUVENAL LOPES FERREIRA DE OMENA | 5º ano | Língua Portuguesa | 292,5 | — |
-| ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL JUVENAL LOPES FERREIRA DE OMENA | 5º ano | Matemática | 306,7 | — |
-| ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL PROFESSOR AURINO MACIEL | 9º ano | Língua Portuguesa | 338,2 | — |
-| ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL PROFESSOR AURINO MACIEL | 9º ano | Matemática | 342,3 | — |
-| ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL PROFESSOR AURINO MACIEL | 5º ano | Língua Portuguesa | 307,5 | — |
-| ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL PROFESSOR AURINO MACIEL | 5º ano | Matemática | 312,4 | — |
-| ESCOLA MUNICIPAL GOVERNADOR LAMENHA FILHO | 5º ano | Língua Portuguesa | 303,3 | — |
-| ESCOLA MUNICIPAL GOVERNADOR LAMENHA FILHO | 5º ano | Matemática | 301,7 | — |
-
-Fala do parceiro, para todas deste grupo: o grupo que já domina também tem atividade no Tutor, e o adequado continua contando no VAAR. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
+| Escola | Etapa | Alunos | Ideb 2025 | Língua Portuguesa (até o adequado) | Matemática (até o adequado) |
+|---|---|---|---|---|---|
+| ESCOLA MUNICIPAL DE EDUCACAO BASICA ASTOLFO LOPES | 5º ano | 322 | 9,3 | 297,9 (adequado) | 307,9 (adequado) |
+| ESCOLA MUNICIPAL DE EDUCACAO BASICA NOSSA SENHORA DAS GRACAS | 5º ano | 438 | 9,2 | 295,0 (adequado) | 308,8 (adequado) |
+| ESCOLA MUNICIPAL DE ENS FUND PEDRO TENORIO RAPOSO | 9º ano | 905 | 8,2 | 337,1 (adequado) | 353,0 (adequado) |
+| ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL JUVENAL LOPES FERREIRA DE OMENA | 9º ano | 424 | 7,9 | 327,0 (adequado) | 344,4 (adequado) |
+| ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL JUVENAL LOPES FERREIRA DE OMENA | 5º ano | 472 | 9,1 | 292,5 (adequado) | 306,7 (adequado) |
+| ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL PROFESSOR AURINO MACIEL | 9º ano | 353 | 8,0 | 338,2 (adequado) | 342,3 (adequado) |
+| ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL PROFESSOR AURINO MACIEL | 5º ano | 256 | 9,5 | 307,5 (adequado) | 312,4 (adequado) |
+| ESCOLA MUNICIPAL GOVERNADOR LAMENHA FILHO | 5º ano | 580 | 9,2 | 303,3 (adequado) | 301,7 (adequado) |
 
 ## Limites
 

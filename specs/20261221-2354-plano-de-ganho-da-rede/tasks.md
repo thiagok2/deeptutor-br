@@ -9,4 +9,5 @@
 - [x] 7. Frontend: aba "Plano de ganho (teste)", testes, `tsc -b`, montagem, fotos de tela
 - [x] 7b. Ampliação: todas as redes do VAAR, escolas de Alagoas inteira e perda de 2025 e 2026
 - [x] 7c. Revisão dos números, esforço e retorno, VAAR ano a ano e redes municipais no estado
+- [x] 7d. Clareza (Thiago, 22/12): infos estruturadas, Fundeb por matrícula, escolas em tabela com dispersão, aba própria das redes municipais
 - [ ] 8. Produção (com ok): tabelas no banco e versão para o Carlos publicar
