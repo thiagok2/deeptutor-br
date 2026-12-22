@@ -116,9 +116,9 @@ def foi(a, b, sobe="subiu", cai="caiu", igual="ficou igual"):
     return "não tem comparação" if a is None or b is None else sobe if b - a > .0005 else cai if a - b > .0005 else igual
 
 
-def alavancas(D, c):
-    """Valor de cada mudança no indicador oficial de 2025 (centro da estimativa de 2027, demais entes parados)."""
-    x = D["V"][(c, 2027)]; t = (D["total26"] + TOTAL27) / 2
+def alavancas(D, c, t=None):
+    """Valor de cada mudança no indicador oficial de 2025 (centro da estimativa de 2027, demais entes parados; `t` troca o total)."""
+    x = D["V"][(c, 2027)]; t = t or (D["total26"] + TOTAL27) / 2
     if c not in simular(D, 2027, t):  # não habilitado: não há parcela a variar
         return [], (0.0, 0.0), t
     b = sum(simular(D, 2027, t)[c])
