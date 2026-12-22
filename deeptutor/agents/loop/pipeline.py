@@ -2158,6 +2158,10 @@ class AgenticLoopPipeline:
             text, kb_sources = result
             sections.append(f"## {kb}\n{text}")
             sources.extend(kb_sources)
+        # Fork EduTrilha: fixed text the caller adds to the passages (summary of other networks named in the question).
+        extra = str(seed.get("extra") or "").strip()
+        if extra:
+            sections.append(extra)
         if not sections:
             return ""
         if sources:

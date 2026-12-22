@@ -791,13 +791,18 @@ class PartnerRunner:
         persona_context = read_soul(self.partner_id).strip()
         # Fork EduTrilha: parceiro do gestor busca com o nome da rede e mais texto por base.
         try:
-            from deeptutor.edutrilha.gestor.busca import ajuste_da_busca, consulta_da_busca
+            from deeptutor.edutrilha.gestor.busca import (
+                ajuste_da_busca,
+                consulta_da_busca,
+                resumo_das_outras_redes,
+            )
 
             ajuste = ajuste_da_busca(self.partner_id)
             if ajuste and not options.shared_context:
                 metadata["kb_seed"] = {
                     "query": consulta_da_busca(msg.content or "", ajuste),
                     "chars_per_kb": ajuste["caracteres_por_base"],
+                    "extra": resumo_das_outras_redes(msg.content or "", ajuste),
                 }
         except Exception:  # noqa: BLE001 - sem ajuste, a busca segue como no DeepTutor
             logger.warning("Ajuste da busca do parceiro %s falhou", self.partner_id, exc_info=True)

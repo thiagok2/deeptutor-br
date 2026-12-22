@@ -41,3 +41,25 @@ def test_estado_usa_rede_estadual():
     aj = ajuste_da_busca("parceiro-do-gestor-alagoas")
     assert consulta_da_busca("Qual o Ideb do ensino médio?", aj) == "rede estadual de Alagoas: Qual o Ideb do ensino médio?"
     assert consulta_da_busca("Como está Coruripe?", aj) == "Como está Coruripe?"
+
+
+def test_outra_rede_citada_vem_com_o_resumo_da_ficha_dela():
+    from deeptutor.edutrilha.gestor.busca import outras_redes_citadas, resumo_das_outras_redes
+
+    aj = ajuste_da_busca("parceiro-do-gestor-palmeira-dos-indios")
+    pergunta = "Como Craíbas está em relação a Palmeira dos Índios no Ideb?"
+    assert outras_redes_citadas(pergunta, aj) == ["Craíbas"]
+    resumo = resumo_das_outras_redes(pergunta, aj)
+    assert resumo.startswith("## Craíbas (outra rede citada na pergunta)")
+    assert "Craíbas, Ideb anos iniciais (2025):** 5,9" in resumo
+    assert "Palmeira dos Índios:" not in resumo
+
+
+def test_sem_outra_rede_nao_ha_resumo():
+    from deeptutor.edutrilha.gestor.busca import outras_redes_citadas, resumo_das_outras_redes
+
+    aj = ajuste_da_busca("parceiro-do-gestor-maceio")
+    assert resumo_das_outras_redes("Quanto Maceió gasta por aluno?", aj) == ""
+    assert outras_redes_citadas("Qual o roteiro do novo plano?", aj) == []
+    assert outras_redes_citadas("Compare Arapiraca, Penedo, Coruripe e Pilar", aj) == ["Arapiraca", "Penedo", "Coruripe"]
+    assert resumo_das_outras_redes("Compare com Arapiraca", None) == ""

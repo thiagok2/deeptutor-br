@@ -388,6 +388,23 @@ async def test_run_uses_caller_pinned_seed_query_and_budget(monkeypatch: pytest.
     assert "x" * big in seed_block
     assert len(seed_block) < big + 400 + 300
 
+
+@pytest.mark.asyncio
+async def test_seed_block_carries_caller_extra_text(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Fork EduTrilha: metadata["kb_seed"]["extra"] goes into the seed block after the passages."""
+    registry = _SeedRegistry(metadata={"content": "trecho da base"})
+    client = _ScriptedChatClient([[_llm_chunk(content="Done.")]])
+    pipeline = _make_pipeline(monkeypatch, registry, client)
+    context = UnifiedContext(
+        session_id="s1",
+        user_message="Como Craíbas está?",
+        knowledge_bases=["gestor-comum"],
+        language="pt",
+        metadata={"turn_id": "t1", "kb_seed": {"extra": "## Craíbas (outra rede citada na pergunta)\nIdeb 5,9"}},
+    )
+    seed = await pipeline._retrieve_kb_seed_block(context, StreamBus())
+    assert seed.index("trecho da base") < seed.index("## Craíbas (outra rede citada na pergunta)\nIdeb 5,9")
+
 class _SeedPolicyCapability:
     """A loop capability that only has an opinion on the KB seed."""
 

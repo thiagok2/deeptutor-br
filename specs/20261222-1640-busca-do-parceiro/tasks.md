@@ -11,5 +11,17 @@
   - v4 (base `ficha-<rede>`: ficha da rede + 3 arquivos do estado): 18 de 22 certas, igual à v2 com as 102 fichas, sem número errado;
     1,8 MB por parceiro contra 97 MB; reindexa em minutos. O Estado segue com as 102 fichas. Manifesto local já na v4.
   - Variação entre rodadas nas perguntas de regra (balanço com placar, causa): mesmo modelo, respostas diferentes.
-- [ ] 7b. Testar modelo maior nas perguntas de regra (plano 5, 6, 7 e ampla 9), só com ok do Thiago (custo)
+- [x] 7b. Modelo maior nas perguntas de regra (ampla 9, plano 5, 6, 7), duas rodadas cada (build/gestor-testes/m41-*.json e mini-*.json) — 22/12
+  - gpt-4.1: placar no balanço 2 de 2; minuta sem "Garantir", com todas as redes e 60% como referência nacional 2 de 2;
+    "por que não cumpriu" separa o que não se sabe, mas ainda aponta causa em 1 de 2; VAAR de Maceió dá só a parcela de 2026.
+  - gpt-4.1-mini: 0 de 8 nessas regras. gpt-4.1 também respondeu mais rápido (5–8 s contra 7–16 s).
+- [x] 7c. Modelo dos parceiros do gestor: gpt-4.1 no MVP (quem decide precisa de resposta melhor), decisão do Thiago — 22/12
+  - Alma: VAAR perdido traz o total com o motivo; "por que não cumpriu" sem ligar lacuna do plano ao resultado.
+  - 32 perguntas (build/gestor-testes/v5-gpt41-32.json): 26 certas, 4 parciais, 2 com número inventado de outra rede
+    (Craíbas com o Ideb de Satuba; Major Isidoro inventado). O dado da outra rede não veio na busca e o gpt-4.1 completou.
+- [x] 7d. Outra rede citada na pergunta vem com o resumo da ficha dela — 22/12
+  - resumos_municipios.py gera deeptutor/edutrilha/gestor/resumos_municipios_al.json (102 resumos: como está a rede,
+    link do Observatório, posição entre as redes); rodar de novo quando as fichas mudarem.
+  - busca.py: outras_redes_citadas / resumo_das_outras_redes (até 3 redes); runtime põe em kb_seed["extra"]; pipeline junta aos trechos.
+  - Alma: número de outra rede só se veio num trecho com o nome dela; se não veio, diz que não está aqui e manda a tela Comparar.
 - [ ] 8. Produção, só com ok do Thiago
