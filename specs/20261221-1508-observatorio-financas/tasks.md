@@ -29,4 +29,4 @@ Tudo no banco local. Produção só com autorização do Thiago.
 ## Produção (só com autorização)
 
 - [x] 10a. Banco (21/12/2026): backup, 326.649 linhas novas, `contexto_aviso` e colunas do dicionário; conferido igual ao local. Backup e `desfazer.sql` em `../backups/20261221-observatorio/`, fora do Git.
-- [ ] 10b. Aplicativo: publicar a imagem `v2026.12.21.1`, trocar `APP_IMAGE` no Coolify do EduTrilha e reiniciar.
+- [x] 10b. (no ar em 21/12/2026) Aplicativo: publicar a imagem `v2026.12.21.1`, trocar `APP_IMAGE` no Coolify do EduTrilha e reiniciar.
