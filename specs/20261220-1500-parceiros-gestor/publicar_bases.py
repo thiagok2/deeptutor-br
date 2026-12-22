@@ -30,7 +30,7 @@ NOME = {"maceio": "Maceió", "murici": "Murici", "palmeira": "Palmeira dos Índi
 
 def arquivos_da_base(base: dict) -> list[Path]:
     pastas = base.get("pastas") or [base["pasta"]]
-    achados = sorted(a for p in pastas for a in (GESTOR / p).glob("*.md"))
+    achados = sorted(a for p in pastas for a in (GESTOR / p).glob(base.get("padrao", "*.md")))  # padrao: só parte da pasta
     achados += [(GESTOR / e).resolve() for e in base.get("extras", [])]
     return achados
 

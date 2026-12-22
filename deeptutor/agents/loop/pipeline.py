@@ -2134,13 +2134,22 @@ class AgenticLoopPipeline:
         # KBs are read with their tools inside the reasoning loop.
         kbs = self._coexisting_rag_kbs(context)
         query = (context.user_message or "").strip()
+        # Fork EduTrilha: the caller may pin the seed query and per-KB budget
+        # (partner do gestor: network name in the query, larger budget).
+        seed = context.metadata.get("kb_seed") if isinstance(context.metadata, dict) else None
+        seed = seed if isinstance(seed, dict) else {}
+        chars_per_kb = int(seed.get("chars_per_kb") or KB_SEED_CHARS_PER_KB)
+        if query and str(seed.get("query") or "").strip():
+            query = str(seed["query"]).strip()
         if not kbs or not query:
             return ""
         if self._capability_skips_kb_seed(context):
             return ""
         if len(kbs) > KB_SEED_MAX_KBS:
             kbs = kbs[:KB_SEED_MAX_KBS]
-        results = await asyncio.gather(*(self._seed_search_one_kb(kb, query, stream) for kb in kbs))
+        results = await asyncio.gather(
+            *(self._seed_search_one_kb(kb, query, stream, chars_per_kb=chars_per_kb) for kb in kbs)
+        )
         sections: list[str] = []
         sources: list[dict[str, Any]] = []
         for kb, result in zip(kbs, results, strict=False):
@@ -2172,6 +2181,7 @@ class AgenticLoopPipeline:
         kb_name: str,
         query: str,
         stream: StreamBus,
+        chars_per_kb: int = KB_SEED_CHARS_PER_KB,
     ) -> tuple[str, list[dict[str, Any]]] | None:
         call_id = new_call_id(f"{self.event_source}-kb-seed")
         retrieve_meta = build_trace_metadata(
@@ -2216,8 +2226,8 @@ class AgenticLoopPipeline:
         text = str(metadata.get("content") or metadata.get("answer") or "").strip()
         if not text:
             return None
-        if len(text) > KB_SEED_CHARS_PER_KB:
-            text = text[:KB_SEED_CHARS_PER_KB].rstrip() + "\n...[truncated]"
+        if len(text) > chars_per_kb:
+            text = text[:chars_per_kb].rstrip() + "\n...[truncated]"
         return text, list(result.get("sources") or [])
 
     # ---- emissions / context guard --------------------------------------

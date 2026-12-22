@@ -363,6 +363,31 @@ async def test_run_clips_oversized_seed_passages(monkeypatch: pytest.MonkeyPatch
     assert len(seed_block) < KB_SEED_CHARS_PER_KB + 400 + 300
 
 
+
+@pytest.mark.asyncio
+async def test_run_uses_caller_pinned_seed_query_and_budget(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Fork EduTrilha: metadata["kb_seed"] pins the seed query and the per-KB budget."""
+    from deeptutor.agents.chat.agentic_pipeline import KB_SEED_CHARS_PER_KB
+
+    big = KB_SEED_CHARS_PER_KB * 2
+    registry = _SeedRegistry(metadata={"content": "x" * (big + 500)})
+    client = _ScriptedChatClient([[_llm_chunk(content="Done.")]])
+    pipeline = _make_pipeline(monkeypatch, registry, client)
+
+    context = UnifiedContext(
+        session_id="s1",
+        user_message="Por onde começar?",
+        knowledge_bases=["gestor-comum"],
+        language="pt",
+        metadata={"turn_id": "t1", "kb_seed": {"query": "Murici: Por onde começar?", "chars_per_kb": big}},
+    )
+    await _run(pipeline, context)
+
+    assert registry.executed[0]["kwargs"]["query"] == "Murici: Por onde começar?"
+    seed_block = client.calls[0]["messages"][-1]["content"].split("[Knowledge Base Context]", 1)[1]
+    assert "x" * big in seed_block
+    assert len(seed_block) < big + 400 + 300
+
 class _SeedPolicyCapability:
     """A loop capability that only has an opinion on the KB seed."""
 

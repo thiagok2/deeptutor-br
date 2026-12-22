@@ -112,12 +112,12 @@ Contexto: Murici/AL (IBGE 2705507). Portaria Interministerial MEC/MF 11/2026 (28
 
 Contexto: Murici/AL (IBGE 2705507). Complementação VAAR do Fundeb (FNDE): só recebe quem cumpre as condicionalidades do ciclo. Valores em R$ de 2025; 2026 é previsão. O valor por aluno usa as matrículas da rede municipal (Censo Escolar, 2025 para 2025 e 2026).
 
-| Ano | VAAR recebido | Por aluno | Por aluno, mediana dos que receberam em AL (P10 a P90) | Estimativa do que deixou de receber (de P10 a mediana) |
-|---|---|---|---|---|
-| 2023 | R$ 1.024.663 | R$ 128 | R$ 125 (R$ 48 a R$ 152; 36 municípios) | — |
-| 2024 | R$ 1.662.552 | R$ 224 | R$ 129 (R$ 95 a R$ 268; 59 municípios) | — |
-| 2025 | R$ 1.960.438 | R$ 304 | R$ 496 (R$ 266 a R$ 592; 80 municípios) | — |
-| 2026 (previsto) | R$ 4.707.350 | R$ 731 | R$ 674 (R$ 323 a R$ 726; 83 municípios) | — |
+| Ano | VAAR recebido | Por aluno | Por aluno, mediana dos que receberam em AL (P10 a P90) |
+|---|---|---|---|
+| 2023 | R$ 1.024.663 | R$ 128 | R$ 125 (R$ 48 a R$ 152; 36 municípios) |
+| 2024 | R$ 1.662.552 | R$ 224 | R$ 129 (R$ 95 a R$ 268; 59 municípios) |
+| 2025 | R$ 1.960.438 | R$ 304 | R$ 496 (R$ 266 a R$ 592; 80 municípios) |
+| 2026 (previsto) | R$ 4.707.350 | R$ 731 | R$ 674 (R$ 323 a R$ 726; 83 municípios) |
 
 - **Habilitação para o ciclo de 2027:** habilitado. Decisão do FNDE: Habilitado .Cumpriu as cinco condicionalidades e apresentou evolução nos indicadores de atendimento e de aprendizagem com redução das desigualdades
 - **Não projetar 2027 com o valor por aluno de 2026:** o total nacional é fixo e há muito mais redes habilitadas em 2027 (cerca de 4.700, contra 3.038 que recebem em 2026). A estimativa para 2027 e o que move cada parcela estão em `2705507-murici-receita-por-desempenho.md`.

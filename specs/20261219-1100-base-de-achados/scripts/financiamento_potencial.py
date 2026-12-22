@@ -140,11 +140,14 @@ def vaar_ref(D, a):
     return {"p10": qs[0], "med": st.median(xs), "p90": qs[8], "n": len(xs)}
 
 
+SEM = "O quanto deixou de entrar tem uma conta só, a do FNDE refeita pelo Observatório EduTrilha: está no plano de ganho e na ficha da rede"
+
+
 def secao_vaar(D, c, nome):
     arq = f"{c}-{ARQ[c]}-receita-por-desempenho.md" if c in ARQ else "AL-receita-por-desempenho.md"
     out = ["## VAAR: receita que o município recebe ou deixa de receber", "",
            f"Contexto: {nome}/AL (IBGE {c}). Complementação VAAR do Fundeb (FNDE): só recebe quem cumpre as condicionalidades do ciclo. Valores em R$ de 2025; 2026 é previsão. O valor por aluno usa as matrículas da rede municipal (Censo Escolar, 2025 para 2025 e 2026).", "",
-           f"| Ano | VAAR recebido | Por aluno | Por aluno, mediana dos que receberam em AL (P10 a P90) | Estimativa do que deixou de receber (de P10 a mediana) |", "|---|---|---|---|---|"]
+           f"| Ano | VAAR recebido | Por aluno | Por aluno, mediana dos que receberam em AL (P10 a P90) |", "|---|---|---|---|"]
     tot_lo = tot_hi = 0
     for a in (2023, 2024, 2025, 2026):
         v = D["vaar"].get(c, {}).get(a)
@@ -152,18 +155,15 @@ def secao_vaar(D, c, nome):
         ref = vaar_ref(D, a)
         refs = f"{fmt(ref['med'], 0, rs=True)} ({fmt(ref['p10'], 0, rs=True)} a {fmt(ref['p90'], 0, rs=True)}; {ref['n']} municípios)" if ref else "—"
         if v:
-            out.append(f"| {a}{' (previsto)' if v[1] else ''} | {fmt(v[0], 0, rs=True)} | {fmt(v[0] / m, 0, rs=True) if m else '—'} | {refs} | — |")
-        elif ref and m:
-            lo, hi = ref["p10"] * m, ref["med"] * m
-            if a >= 2025:
-                tot_lo, tot_hi = tot_lo + lo, tot_hi + hi
-            out.append(f"| {a} | **não recebeu** | — | {refs} | {fmt(lo, 0, rs=True)} a {fmt(hi, 0, rs=True)} |")
-        else:
-            out.append(f"| {a} | não recebeu | — | {refs} | — |")
+            out.append(f"| {a}{' (previsto)' if v[1] else ''} | {fmt(v[0], 0, rs=True)} | {fmt(v[0] / m, 0, rs=True) if m else '—'} | {refs} |")
+        else:  # o que deixou de entrar não se estima aqui: uma conta só, a de plano_de_ganho.perdas (a do Observatório e da ficha)
+            if a >= 2025 and ref and m:
+                tot_hi = 1
+            out.append(f"| {a} | **não recebeu** | — | {refs} |")
     dec = D["hab"].get(c)
     out += ["", f"- **Habilitação para o ciclo de 2027:** {hab_curta(dec)}. Decisão do FNDE: {dec or 'sem registro'}"]
     if tot_hi:
-        out.append(f"- **Em 2025 e 2026 somados**, o município deixou de receber aproximadamente **{fmt(mi(tot_lo), 1)} a {fmt(mi(tot_hi), 1)} milhões de reais** (estimativa pelo valor por aluno de quem recebeu; a conta real depende do cálculo do FNDE, e o VAAR é distribuído entre todos os habilitados).")
+        out.append(f"- **Quanto {nome} deixou de receber:** {SEM[0].lower() + SEM[1:]}. Esta seção não estima esse valor.")
     out += ["- **Não projetar 2027 com o valor por aluno de 2026:** o total nacional é fixo e há muito mais redes habilitadas em 2027 (cerca de 4.700, contra 3.038 que recebem em 2026). A estimativa para 2027 e o que move cada parcela estão em `" + arq + "`.",
             "- O VAAR exige cinco condicionalidades (Lei 14.113/2020, art. 14): I, diretor escolhido por critério técnico ou consulta; II, participação de pelo menos 80% no Saeb em cada série avaliada; III, redução das desigualdades raciais e socioeconômicas de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. **Por que** o município recebeu ou não em cada ano, pelos dados oficiais do Inep, está em `" + arq.replace("receita-por-desempenho", "participacao-saeb-vaar") + "`; lá está também o valor de 2026 pela fórmula oficial, que é mais exato que a comparação com outros municípios usada aqui.", ""]
     return out, (tot_lo, tot_hi)
@@ -200,7 +200,7 @@ def municipio(ibge, nome, saida):
     if pot:
         R.append(f"- **IPTU:** {fmt(pc(D, c, ANO, 'iptu'), 0, rs=True)} por habitante, contra mediana de {fmt(peers_iptu['med'], 0, rs=True)} em {desc}. {"Já está acima do primeiro quartil dos pares; " if pot[0][1] == 0 else "Chegar ao primeiro quartil dos pares valeria cerca de **" + fmt(mi(pot[0][1]), 1) + " milhões por ano**; "}chegar à mediana, **{fmt(mi(pot[1][1]), 1)} milhões por ano** (referência de pares, não meta; ver limites).")
     if v_hi:
-        R.append(f"- **VAAR:** sem receita em 2025 e 2026; estimativa de **{fmt(mi(v_lo), 1)} a {fmt(mi(v_hi), 1)} milhões** não recebidos nos dois anos. Habilitação para 2027: {hab_curta(D['hab'].get(c))}.")
+        R.append(f"- **VAAR:** sem receita em {' e '.join(str(a) for a in (2025, 2026) if not D['vaar'].get(c, {}).get(a))}. {SEM}. Habilitação para 2027: {hab_curta(D['hab'].get(c))}.")
     R.append("- Por lei, **no mínimo 25% da receita de impostos e transferências vai para a educação**: cada real de arrecadação própria a mais reforça a rede de ensino (ver cálculo abaixo).")
     R += ["", "## Como ler", "",
           f"- Contexto: {ctx}. Fonte da receita: Tesouro Nacional, Siconfi, Declaração de Contas Anuais (DCA, anexo I-C), receita bruta realizada, 2019 a 2025; Fundeb: FNDE. Declarado pelo município.",
@@ -329,8 +329,8 @@ def estado(saida):
           "Leitura crítica:", "- O ganho vem da conta simples (diferença para a mediana do porte × população). Município sem IPTU declarado e capital (porte \"100 mil ou mais\" tem só dois municípios, sem pares suficientes) ficam de fora ou com leitura fraca; Maceió é analisado contra as capitais.",
           "- Cadastro imobiliário e planta de valores são ações do município; o Estado pode apoiar com assistência técnica, convênios de georreferenciamento e capacitação. É o tipo de assistência que o Estado presta e que **vira receita** nas prefeituras.", ""]
     # VAAR
-    R += ["## VAAR: quem deixou de receber", "", f"Contexto: {ctx}. Municípios de Alagoas sem VAAR previsto em 2026 e estimativa do que deixaram de receber (valor por aluno de quem recebeu em 2026, do 10º percentil à mediana, × matrículas da rede municipal). **Estimativa**; o FNDE distribui o VAAR entre todos os habilitados. Habilitação para 2027 entre parênteses.", "",
-          "| Município | Matrículas da rede municipal | VAAR 2025 | VAAR 2026 (previsto) | Estimativa não recebida em 2026 (milhões, de P10 a mediana) | Habilitação 2027 |", "|---|---|---|---|---|---|"]
+    R += ["## VAAR: quem deixou de receber", "", f"Contexto: {ctx}. Municípios de Alagoas sem VAAR previsto em 2026. {SEM} de cada município e em `AL-municipios-perdas-e-2027.md`; esta tabela não estima valores. Habilitação para 2027 na última coluna.", "",
+          "| Município | Matrículas da rede municipal | VAAR 2025 | VAAR 2026 (previsto) | Habilitação 2027 |", "|---|---|---|---|---|"]
     ref = vaar_ref(D, 2026)
     tlo = thi = 0
     sem = [c for c in nomes if D["vaar"].get(c, {}).get(2026) is None and D["mat"].get((c, 2025))]
@@ -341,9 +341,9 @@ def estado(saida):
         v25 = D["vaar"].get(c, {}).get(2025)
         h = D["hab"].get(c, "—")
         h = "habilitado" if h.startswith("Habilitado") else ("**não habilitado**" if h.startswith("Não") else h)
-        R.append(f"| {nomes[c]} | {fmt(m)} | {fmt(v25[0], 0, rs=True) if v25 else 'não recebeu'} | não previsto | {fmt(mi(lo), 1)} a {fmt(mi(hi), 1)} | {h} |")
-    R += [f"| **Total** ({len(sem)} municípios) | | | | **{fmt(mi(tlo), 1)} a {fmt(mi(thi), 1)}** | |", "",
-          f"Leitura crítica:", f"- Em 2026 recebem VAAR {len([c for c in nomes if D['vaar'].get(c, {}).get(2026)])} municípios de Alagoas; os {len(sem)} da tabela não, e entre eles estão os dois maiores. A estimativa pressupõe que receberiam o mesmo valor por aluno dos que receberam.",
+        R.append(f"| {nomes[c]} | {fmt(m)} | {fmt(v25[0], 0, rs=True) if v25 else 'não recebeu'} | não previsto | {h} |")
+    R += [f"| **Total** | {len(sem)} municípios | | | |", "",
+          f"Leitura crítica:", f"- Em 2026 recebem VAAR {len([c for c in nomes if D['vaar'].get(c, {}).get(2026)])} municípios de Alagoas; os {len(sem)} da tabela não, e entre eles estão os dois maiores.",
           "- Os três municípios não habilitados para 2027 (Olivença, Porto Real do Colégio e Teotônio Vilela) não cumpriram a condicionalidade III, segundo a decisão do FNDE; os demais estão habilitados, o que **abre a possibilidade de o VAAR voltar em 2027**. O valor por aluno de 2027, porém, deve ser bem menor que o de 2026, porque muito mais redes dividem o mesmo total: ver `AL-receita-por-desempenho.md`.",
           "- O que o Estado pode fazer: apoiar as condições (gestão escolar por critério técnico, participação no Saeb, currículo alinhado à BNCC, regime de colaboração) é assistência que vira receita.", ""]
     # tabela dos 102

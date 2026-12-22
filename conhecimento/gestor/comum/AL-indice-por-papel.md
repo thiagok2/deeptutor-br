@@ -1,4 +1,4 @@
-# Alagoas (Maceió, Murici, Palmeira dos Índios e rede estadual): índice dos arquivos e roteiro por pergunta
+# Alagoas: índice dos arquivos da base do gestor e roteiro por pergunta
 
 Uso: dizer ao agente (e a quem consulta) qual arquivo responde a qual pergunta, por papel. Contexto: base de conhecimento para gestores públicos de educação em Alagoas, com quatro recortes: rede municipal de Maceió, rede municipal de Murici, rede municipal de Palmeira dos Índios e rede estadual (Seduc). Dados de 2015 a 2025; receitas com previsão para 2026 e estimativa para 2027.
 

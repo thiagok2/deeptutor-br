@@ -17,6 +17,24 @@ bases:
     # gerada: python3 specs/20261219-1100-base-de-achados/scripts/base_ampla.py --uf AL (não editar à mão)
     pasta: municipios-al
     compartilhada: true
+  # Parceiros municipais (22/12/2026, spec 20261222-1640-busca-do-parceiro, teste v4): a terceira base é a ficha da própria rede
+  # mais os arquivos do estado da base dos municípios (ranking, uma linha por rede, perdas, a conferir), sem as outras 101 fichas.
+  # "compartilhada" aqui só quer dizer base própria do DeepTutor (pasta própria na publicação), ligada a um parceiro.
+  ficha-maceio:
+    pasta: municipios-al
+    padrao: "AL-*.md"
+    extras: [municipios-al/2704302-maceio-ficha.md]
+    compartilhada: true
+  ficha-murici:
+    pasta: municipios-al
+    padrao: "AL-*.md"
+    extras: [municipios-al/2705507-murici-ficha.md]
+    compartilhada: true
+  ficha-palmeira:
+    pasta: municipios-al
+    padrao: "AL-*.md"
+    extras: [municipios-al/2706307-palmeira-dos-indios-ficha.md]
+    compartilhada: true
   financiamento:
     # só regras de financiamento, sem dado de rede. Desde 22/12/2026 entra na comum (pastas acima) e não é ligada a nenhum
     # parceiro; a entrada fica para quem quiser uma base só de regras (por exemplo, o futuro especialista de finanças)
@@ -37,19 +55,19 @@ parceiros:
     id: parceiro-do-gestor-maceio
     nome: "Parceiro do Gestor · Maceió"
     descricao: "Evidências da rede municipal de Maceió para quem gere a educação: o que os dados mostram, o que é hipótese e o que não se sabe."
-    bases: [comum, maceio, municipios-al]
+    bases: [comum, maceio, ficha-maceio]
     escopo_banco: {municipios: [2704302]}
   murici:
     id: parceiro-do-gestor-murici
     nome: "Parceiro do Gestor · Murici"
     descricao: "Evidências da rede municipal de Murici, com atenção às rupturas de série de 2025 ainda em confirmação."
-    bases: [comum, murici, municipios-al]
+    bases: [comum, murici, ficha-murici]
     escopo_banco: {municipios: [2705507]}
   palmeira:
     id: parceiro-do-gestor-palmeira-dos-indios
     nome: "Parceiro do Gestor · Palmeira dos Índios"
     descricao: "Evidências da rede municipal de Palmeira dos Índios para análise do passado e planejamento do PME."
-    bases: [comum, palmeira, municipios-al]
+    bases: [comum, palmeira, ficha-palmeira]
     escopo_banco: {municipios: [2706307]}
   alagoas:
     id: parceiro-do-gestor-alagoas

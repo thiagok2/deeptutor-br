@@ -23,6 +23,7 @@ AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parents[1]
 sys.path[:0] = [str(RAIZ), str(AQUI)]
 from criar_parceiros import BUILTIN, ENABLED, _plano, compartilhadas  # noqa: E402
+from numeros_da_rede import alma_completa  # noqa: E402
 
 P = RAIZ / "specs" / "20261219-1100-base-de-achados"
 ARQ = {"maceio": P / "perguntas-teste-maceio.md", "redes": P / "perguntas-teste-murici-palmeira-estado.md", "receita": P / "perguntas-teste-receita-desempenho.md", "outras": P / "perguntas-teste-reformuladas.md",
@@ -69,7 +70,7 @@ async def criar():
     for chave, p in _plano().items():
         if m.partner_exists(p["id"]):
             print(p["id"], "já existe: pulado"); continue
-        r = await _create_partner(CreatePartnerRequest(partner_id=p["id"], name=p["nome"], description=p["descricao"], language="pt", soul={"source": "custom", "content": (AQUI / "almas" / f"{chave}.md").read_text(encoding="utf-8")},
+        r = await _create_partner(CreatePartnerRequest(partner_id=p["id"], name=p["nome"], description=p["descricao"], language="pt", soul={"source": "custom", "content": alma_completa(chave)},
                                                        builtin_tools=BUILTIN, enabled_tools=ENABLED, mcp_tools=[], assets={"knowledge_bases": [f"gestor-{b}" for b in [chave, *compartilhadas(p)]]}, start=False))
         print(p["id"], r.get("provisioning"))
 
@@ -95,7 +96,7 @@ def atualizar(a):
                 refazer(b)
     for ch in plano if so_comum else [c for c in chaves if c not in comuns]:
         pid = plano[ch]["id"]; bases = [f"gestor-{b}" for b in ([] if so_comum else [ch]) + compartilhadas(plano[ch])]
-        write_soul(pid, (AQUI / "almas" / f"{ch}.md").read_text(encoding="utf-8"))
+        write_soul(pid, alma_completa(ch))  # alma + números fixos da rede (numeros_da_rede.py)
         if a.so_alma:
             print(pid, "alma gravada"); continue
         if not so_comum:
@@ -183,7 +184,11 @@ async def rodar(a):
             async def ev(e):
                 tipo = str(getattr(getattr(e, "type", ""), "value", getattr(e, "type", "")))
                 if tipo in ("tool_call", "tool_result", "sources", "error"):
-                    ferr.append({"tipo": tipo, "texto": str(getattr(e, "content", ""))[:12000], "dados": str(getattr(e, "metadata", None) or {})[:4000]})
+                    md = getattr(e, "metadata", None) or {}
+                    item = {"tipo": tipo, "texto": str(getattr(e, "content", ""))[:12000], "dados": str(md)[:4000]}
+                    if tipo == "sources":  # a lista inteira de trechos, sem cortar: base e arquivo de cada um
+                        item["trechos"] = [f"{x.get('kb_name', '')}:{x.get('title', '')}" for x in (md.get("sources") or []) if isinstance(x, dict)]
+                    ferr.append(item)
             pid = plano[q["parceiro"]]["id"]; s = uuid.uuid4().hex[:10]
             try:
                 q["resposta"] = await asyncio.wait_for(m._partners[pid].runner.process_message(InboundMessage(channel="web", sender_id="web", chat_id=s, content=q["pergunta"], session_key_override=f"teste-{s}"), on_event=ev, options=PartnerTurnOptions(persist=False, allow_commands=False)), 240)

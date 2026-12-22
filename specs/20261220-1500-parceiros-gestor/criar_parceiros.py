@@ -23,6 +23,7 @@ import argparse
 import importlib.util
 import json
 import os
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -31,6 +32,8 @@ import httpx
 import yaml
 
 AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI))
+from numeros_da_rede import alma_completa  # noqa: E402
 RAIZ = AQUI.parents[1]
 MANIFESTO = RAIZ / "conhecimento" / "gestor" / "bases.yaml"
 MAPA = RAIZ / "deeptutor" / "edutrilha" / "gestor" / "mapa_parceiros_gestor.json"
@@ -41,6 +44,10 @@ PRAZO_INDEXACAO = 60 * 40
 
 
 def _publicar(saida: Path) -> None:
+    # uma conta só para cada número: divergência entre a ficha e os arquivos da rede barra a publicação
+    conf = RAIZ / "specs" / "20261219-1100-base-de-achados" / "scripts" / "conferir_numeros.py"
+    if subprocess.run([sys.executable, str(conf)]).returncode != 0:
+        raise SystemExit("conferir_numeros.py achou números divergentes; corrija antes de publicar")
     spec = importlib.util.spec_from_file_location("publicar_bases", AQUI / "publicar_bases.py")
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
@@ -168,7 +175,7 @@ def main() -> int:
     with _cliente(args.url) as c:
         for chave, p in plano.items():
             base = f"gestor-{chave}"
-            alma = (AQUI / "almas" / f"{chave}.md").read_text(encoding="utf-8")
+            alma = alma_completa(chave)  # alma + números fixos da rede (numeros_da_rede.py)
             print(f"\n{p['nome']}")
             for ch in [chave, *compartilhadas(p)]:
                 if _existe(c, f"/api/knowledge-bases/gestor-{ch}"):

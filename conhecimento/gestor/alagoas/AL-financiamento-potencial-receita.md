@@ -52,33 +52,33 @@ Leitura crítica:
 
 ## VAAR: quem deixou de receber
 
-Contexto: Alagoas (UF 27). Municípios de Alagoas sem VAAR previsto em 2026 e estimativa do que deixaram de receber (valor por aluno de quem recebeu em 2026, do 10º percentil à mediana, × matrículas da rede municipal). **Estimativa**; o FNDE distribui o VAAR entre todos os habilitados. Habilitação para 2027 entre parênteses.
+Contexto: Alagoas (UF 27). Municípios de Alagoas sem VAAR previsto em 2026. O quanto deixou de entrar tem uma conta só, a do FNDE refeita pelo Observatório EduTrilha: está no plano de ganho e na ficha da rede de cada município e em `AL-municipios-perdas-e-2027.md`; esta tabela não estima valores. Habilitação para 2027 na última coluna.
 
-| Município | Matrículas da rede municipal | VAAR 2025 | VAAR 2026 (previsto) | Estimativa não recebida em 2026 (milhões, de P10 a mediana) | Habilitação 2027 |
-|---|---|---|---|---|---|
-| Maceió | 59.315 | não recebeu | não previsto | 19,1 a 40,0 | habilitado |
-| Arapiraca | 32.435 | não recebeu | não previsto | 10,5 a 21,9 | habilitado |
-| Campo Alegre | 12.517 | não recebeu | não previsto | 4,0 a 8,4 | habilitado |
-| Marechal Deodoro | 12.094 | não recebeu | não previsto | 3,9 a 8,2 | habilitado |
-| Palmeira dos Índios | 10.194 | não recebeu | não previsto | 3,3 a 6,9 | habilitado |
-| Delmiro Gouveia | 8.924 | não recebeu | não previsto | 2,9 a 6,0 | habilitado |
-| São José da Tapera | 6.715 | não recebeu | não previsto | 2,2 a 4,5 | habilitado |
-| Igreja Nova | 4.894 | não recebeu | não previsto | 1,6 a 3,3 | habilitado |
-| Matriz de Camaragibe | 4.866 | não recebeu | não previsto | 1,6 a 3,3 | habilitado |
-| Junqueiro | 4.524 | não recebeu | não previsto | 1,5 a 3,0 | habilitado |
-| Batalha | 3.761 | não recebeu | não previsto | 1,2 a 2,5 | habilitado |
-| Messias | 3.443 | não recebeu | não previsto | 1,1 a 2,3 | habilitado |
-| Anadia | 3.084 | não recebeu | não previsto | 1,0 a 2,1 | habilitado |
-| Quebrangulo | 3.026 | não recebeu | não previsto | 1,0 a 2,0 | habilitado |
-| Paripueira | 2.899 | não recebeu | não previsto | 0,9 a 2,0 | habilitado |
-| Coité do Nóia | 2.433 | não recebeu | não previsto | 0,8 a 1,6 | habilitado |
-| Carneiros | 2.350 | não recebeu | não previsto | 0,8 a 1,6 | habilitado |
-| Jequiá da Praia | 2.198 | não recebeu | não previsto | 0,7 a 1,5 | habilitado |
-| Minador do Negrão | 1.197 | não recebeu | não previsto | 0,4 a 0,8 | habilitado |
-| **Total** (19 municípios) | | | | **58,4 a 121,9** | |
+| Município | Matrículas da rede municipal | VAAR 2025 | VAAR 2026 (previsto) | Habilitação 2027 |
+|---|---|---|---|---|
+| Maceió | 59.315 | não recebeu | não previsto | habilitado |
+| Arapiraca | 32.435 | não recebeu | não previsto | habilitado |
+| Campo Alegre | 12.517 | não recebeu | não previsto | habilitado |
+| Marechal Deodoro | 12.094 | não recebeu | não previsto | habilitado |
+| Palmeira dos Índios | 10.194 | não recebeu | não previsto | habilitado |
+| Delmiro Gouveia | 8.924 | não recebeu | não previsto | habilitado |
+| São José da Tapera | 6.715 | não recebeu | não previsto | habilitado |
+| Igreja Nova | 4.894 | não recebeu | não previsto | habilitado |
+| Matriz de Camaragibe | 4.866 | não recebeu | não previsto | habilitado |
+| Junqueiro | 4.524 | não recebeu | não previsto | habilitado |
+| Batalha | 3.761 | não recebeu | não previsto | habilitado |
+| Messias | 3.443 | não recebeu | não previsto | habilitado |
+| Anadia | 3.084 | não recebeu | não previsto | habilitado |
+| Quebrangulo | 3.026 | não recebeu | não previsto | habilitado |
+| Paripueira | 2.899 | não recebeu | não previsto | habilitado |
+| Coité do Nóia | 2.433 | não recebeu | não previsto | habilitado |
+| Carneiros | 2.350 | não recebeu | não previsto | habilitado |
+| Jequiá da Praia | 2.198 | não recebeu | não previsto | habilitado |
+| Minador do Negrão | 1.197 | não recebeu | não previsto | habilitado |
+| **Total** | 19 municípios | | | |
 
 Leitura crítica:
-- Em 2026 recebem VAAR 83 municípios de Alagoas; os 19 da tabela não, e entre eles estão os dois maiores. A estimativa pressupõe que receberiam o mesmo valor por aluno dos que receberam.
+- Em 2026 recebem VAAR 83 municípios de Alagoas; os 19 da tabela não, e entre eles estão os dois maiores.
 - Os três municípios não habilitados para 2027 (Olivença, Porto Real do Colégio e Teotônio Vilela) não cumpriram a condicionalidade III, segundo a decisão do FNDE; os demais estão habilitados, o que **abre a possibilidade de o VAAR voltar em 2027**. O valor por aluno de 2027, porém, deve ser bem menor que o de 2026, porque muito mais redes dividem o mesmo total: ver `AL-receita-por-desempenho.md`.
 - O que o Estado pode fazer: apoiar as condições (gestão escolar por critério técnico, participação no Saeb, currículo alinhado à BNCC, regime de colaboração) é assistência que vira receita.
 

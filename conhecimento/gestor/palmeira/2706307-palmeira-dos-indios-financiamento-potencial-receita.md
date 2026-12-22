@@ -7,7 +7,7 @@ Contexto: Palmeira dos Índios/AL (IBGE 2706307). De onde vem o dinheiro da pref
 - **Receita realizada de 2025:** 421,6 milhões (R$ 6.152 por habitante). 86% da receita corrente vem de transferências; impostos próprios (IPTU, ISS, ITBI e IR retido) são 5%.
 - **Fundeb:** o município contribuiu com 22,9 milhões, recebeu 68,7 milhões e a União complementou 42,0 milhões: **saldo líquido de 87,9 milhões**, ou R$ 8.621 por aluno da rede municipal. Para cada R$ 1 posto no Fundeb voltam R$ 4,85.
 - **IPTU:** R$ 25 por habitante, contra mediana de R$ 45 em outros municípios de Alagoas com população de 50 a 100 mil habitantes. Chegar ao primeiro quartil dos pares valeria cerca de **0,1 milhão por ano**; chegar à mediana, **1,4 milhão por ano** (referência de pares, não meta; ver limites).
-- **VAAR:** sem receita em 2025 e 2026; estimativa de **6,0 a 11,9 milhões** não recebidos nos dois anos. Habilitação para 2027: habilitado.
+- **VAAR:** sem receita em 2025 e 2026. O quanto deixou de entrar tem uma conta só, a do FNDE refeita pelo Observatório EduTrilha: está no plano de ganho e na ficha da rede. Habilitação para 2027: habilitado.
 - Por lei, **no mínimo 25% da receita de impostos e transferências vai para a educação**: cada real de arrecadação própria a mais reforça a rede de ensino (ver cálculo abaixo).
 
 ## Como ler
@@ -113,15 +113,15 @@ Contexto: Palmeira dos Índios/AL (IBGE 2706307). Portaria Interministerial MEC/
 
 Contexto: Palmeira dos Índios/AL (IBGE 2706307). Complementação VAAR do Fundeb (FNDE): só recebe quem cumpre as condicionalidades do ciclo. Valores em R$ de 2025; 2026 é previsão. O valor por aluno usa as matrículas da rede municipal (Censo Escolar, 2025 para 2025 e 2026).
 
-| Ano | VAAR recebido | Por aluno | Por aluno, mediana dos que receberam em AL (P10 a P90) | Estimativa do que deixou de receber (de P10 a mediana) |
-|---|---|---|---|---|
-| 2023 | **não recebeu** | — | R$ 125 (R$ 48 a R$ 152; 36 municípios) | R$ 511.379 a R$ 1.332.573 |
-| 2024 | **não recebeu** | — | R$ 129 (R$ 95 a R$ 268; 59 municípios) | R$ 1.001.865 a R$ 1.353.377 |
-| 2025 | **não recebeu** | — | R$ 496 (R$ 266 a R$ 592; 80 municípios) | R$ 2.709.886 a R$ 5.053.253 |
-| 2026 | **não recebeu** | — | R$ 674 (R$ 323 a R$ 726; 83 municípios) | R$ 3.291.015 a R$ 6.872.222 |
+| Ano | VAAR recebido | Por aluno | Por aluno, mediana dos que receberam em AL (P10 a P90) |
+|---|---|---|---|
+| 2023 | **não recebeu** | — | R$ 125 (R$ 48 a R$ 152; 36 municípios) |
+| 2024 | **não recebeu** | — | R$ 129 (R$ 95 a R$ 268; 59 municípios) |
+| 2025 | **não recebeu** | — | R$ 496 (R$ 266 a R$ 592; 80 municípios) |
+| 2026 | **não recebeu** | — | R$ 674 (R$ 323 a R$ 726; 83 municípios) |
 
 - **Habilitação para o ciclo de 2027:** habilitado. Decisão do FNDE: Habilitado .Cumpriu as cinco condicionalidades e apresentou evolução nos indicadores de atendimento e de aprendizagem com redução das desigualdades
-- **Em 2025 e 2026 somados**, o município deixou de receber aproximadamente **6,0 a 11,9 milhões de reais** (estimativa pelo valor por aluno de quem recebeu; a conta real depende do cálculo do FNDE, e o VAAR é distribuído entre todos os habilitados).
+- **Quanto Palmeira dos Índios deixou de receber:** o quanto deixou de entrar tem uma conta só, a do FNDE refeita pelo Observatório EduTrilha: está no plano de ganho e na ficha da rede. Esta seção não estima esse valor.
 - **Não projetar 2027 com o valor por aluno de 2026:** o total nacional é fixo e há muito mais redes habilitadas em 2027 (cerca de 4.700, contra 3.038 que recebem em 2026). A estimativa para 2027 e o que move cada parcela estão em `2706307-palmeira-dos-indios-receita-por-desempenho.md`.
 - O VAAR exige cinco condicionalidades (Lei 14.113/2020, art. 14): I, diretor escolhido por critério técnico ou consulta; II, participação de pelo menos 80% no Saeb em cada série avaliada; III, redução das desigualdades raciais e socioeconômicas de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. **Por que** o município recebeu ou não em cada ano, pelos dados oficiais do Inep, está em `2706307-palmeira-dos-indios-participacao-saeb-vaar.md`; lá está também o valor de 2026 pela fórmula oficial, que é mais exato que a comparação com outros municípios usada aqui.
 
