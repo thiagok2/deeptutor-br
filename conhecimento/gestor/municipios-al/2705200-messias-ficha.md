@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Messias se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos finais, 60% (22º de 102).
 - **Onde Messias mais precisa avançar:** mudança do Ideb anos iniciais, 2019 a 2025 (101º de 101); mudança do Ideb anos finais, 2019 a 2025 (98º de 100); aprendizado adequado no 9º ano (96º de 102). Lista completa em 'deficiências'.
 
+## Messias: onde ver no Observatório EduTrilha
+- **Telas de Messias no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705200), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705200/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705200/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705200/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Messias: deficiências: onde a rede está atrás
-- **Messias, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,5 mi a R$ 4,5 mi (R$ 1.436 por aluno; a 14ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 670 mil e R$ 910 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 710 mil e R$ 960 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,6 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,1 milhão e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,3 milhão. É estimativa, não promessa.
-- **Messias, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Messias, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,5 mi a R$ 4,5 mi (R$ 1.436 por aluno; a 14ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 670 mil e R$ 910 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 710 mil e R$ 960 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,6 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,1 milhão e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,3 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Messias, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Messias, pré-escola, que é obrigatória:** 93% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Messias, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -93,12 +95,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Messias, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
 Escolas de Messias pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Messias, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Dinah Fonseca Duarte (5º ano matemática, faltam 1,8).
+- **Messias, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Dinah Fonseca Duarte (5º ano matemática, faltam 1,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano) mostra as escolas por grupo.
 - **Messias, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Unidade Escolar de Ensino Fundamental Idelfonso Prado de Ome (5º ano matemática, faltam 1,7).
 - **Messias, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal Professora Maria Marluce Raimundo da Silva (5º ano matemática, faltam 13,7); Escola Municipal de Educacao Basica Emilio de Maia (5º ano matemática, faltam 16,7); Unidade Escolar de Ensino Fundamental Idelfonso Prado de Ome (5º ano português, faltam 17,4); Escola Sandra Lucia de Oliveira (5º ano português, faltam 20,2).
 - **Messias, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Sandra Lucia de Oliveira (5º ano matemática, faltam 38,5); Centro Educacional Municipal Luiz de Amorim Leao e Extensoes (9º ano português, faltam 40,5; 9º ano matemática, faltam 69,0).
 - **Messias, já no adequado** (média no adequado ou acima): 3 escolas. Escola Municipal de Educacao Basica Dinah Fonseca Duarte (5º ano português); Escola Municipal de Educacao Basica Emilio de Maia (5º ano português); Escola Municipal Professora Maria Marluce Raimundo da Silva (5º ano português).
-- **Messias, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Messias, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -111,11 +113,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Messias que estão 
 - **Messias, com quem aprender em Ideb anos finais** (Messias: 4,3): Campo Grande está à frente, com 6,7 (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com 6,6 (1.156 alunos no VAAR, renda R$ 553).
 
 ## Messias: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Messias, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Messias, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Messias, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Messias, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2705200/2702553) põe as redes lado a lado.
 
-- **Estrela de Alagoas, comparada com Messias** (2.131 alunos contados no VAAR; Messias tem 2.784): Ideb anos iniciais 5,6 (Messias: 5,6); Ideb anos finais 4,5 (Messias: 4,3); aprendizado adequado no 5º ano 40% (Messias: 41%); alunos alfabetizados no 2º ano 60% (Messias: 52%); gasto com educação por aluno R$ 11.316 (Messias: R$ 11.323); VAAR por aluno, 2025 e 2026 R$ 1.834 (Messias: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Messias: R$ 1.436).
-- **Canapi, comparada com Messias** (3.237 alunos contados no VAAR; Messias tem 2.784): Ideb anos iniciais 6,6 (Messias: 5,6); Ideb anos finais 5,4 (Messias: 4,3); aprendizado adequado no 5º ano 54% (Messias: 41%); alunos alfabetizados no 2º ano 79% (Messias: 52%); gasto com educação por aluno R$ 12.991 (Messias: R$ 11.323); VAAR por aluno, 2025 e 2026 R$ 2.227 (Messias: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Messias: R$ 1.436).
-- **Inhapi, comparada com Messias** (3.276 alunos contados no VAAR; Messias tem 2.784): Ideb anos iniciais 6,6 (Messias: 5,6); Ideb anos finais 4,6 (Messias: 4,3); aprendizado adequado no 5º ano 64% (Messias: 41%); alunos alfabetizados no 2º ano 74% (Messias: 52%); gasto com educação por aluno R$ 15.893 (Messias: R$ 11.323); VAAR por aluno, 2025 e 2026 R$ 982 (Messias: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 706 (Messias: R$ 1.436).
+- **Estrela de Alagoas, comparada com Messias** (2.131 alunos contados no VAAR; Messias tem 2.784): Ideb anos iniciais 5,6 (Messias: 5,6); Ideb anos finais 4,5 (Messias: 4,3); aprendizado adequado no 5º ano 40% (Messias: 41%); alunos alfabetizados no 2º ano 60% (Messias: 52%); gasto com educação por aluno R$ 11.316 (Messias: R$ 11.323); VAAR por aluno, 2025 e 2026 R$ 1.834 (Messias: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Messias: R$ 1.436). Lado a lado no Observatório: [Messias e Estrela de Alagoas](https://edutrilha.com.br/observatorio/comparar/2705200/2702553).
+- **Canapi, comparada com Messias** (3.237 alunos contados no VAAR; Messias tem 2.784): Ideb anos iniciais 6,6 (Messias: 5,6); Ideb anos finais 5,4 (Messias: 4,3); aprendizado adequado no 5º ano 54% (Messias: 41%); alunos alfabetizados no 2º ano 79% (Messias: 52%); gasto com educação por aluno R$ 12.991 (Messias: R$ 11.323); VAAR por aluno, 2025 e 2026 R$ 2.227 (Messias: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Messias: R$ 1.436). Lado a lado no Observatório: [Messias e Canapi](https://edutrilha.com.br/observatorio/comparar/2705200/2701605).
+- **Inhapi, comparada com Messias** (3.276 alunos contados no VAAR; Messias tem 2.784): Ideb anos iniciais 6,6 (Messias: 5,6); Ideb anos finais 4,6 (Messias: 4,3); aprendizado adequado no 5º ano 64% (Messias: 41%); alunos alfabetizados no 2º ano 74% (Messias: 52%); gasto com educação por aluno R$ 15.893 (Messias: R$ 11.323); VAAR por aluno, 2025 e 2026 R$ 982 (Messias: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 706 (Messias: R$ 1.436). Lado a lado no Observatório: [Messias e Inhapi](https://edutrilha.com.br/observatorio/comparar/2705200/2703304).
 - **Mediana das redes municipais do estado, para comparar com Messias:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Messias: posição entre as redes municipais de Alagoas
@@ -177,7 +179,7 @@ Redes de Alagoas com população parecida com a de Messias, lado a lado. Parecid
 R$ 328 mil de 2023 a 2026 (2024: R$ 328 mil · 2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
 
 **Messias deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 3,5 mi a R$ 4,5 mi em 2025 e 2026, R$ 1.436 por aluno. Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 670 mil e R$ 910 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 710 mil e R$ 960 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,6 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,1 milhão e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,3 milhão. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 3,5 mi a R$ 4,5 mi em 2025 e 2026, R$ 1.436 por aluno. Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 670 mil e R$ 910 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 710 mil e R$ 960 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,6 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,1 milhão e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,3 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Messias deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 780 mil e R$ 1,0 milhão do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -197,6 +199,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Messias?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estrela de Alagoas, Canapi, Inhapi. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Messias, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Messias no Observatório EduTrilha?**
+Nas telas de Messias: [Resultados](https://edutrilha.com.br/observatorio/municipio/2705200), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705200/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705200/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705200/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano).
+
 
 ## Messias: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -205,11 +210,13 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 12 escolas da rede municipal de Messias no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Luiz Jose Carvalho Camelo (Messias, Inep 27056660)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056660).
 - **Perfil (Censo 2025):** urbana; 158 alunos; 9 turmas (17,6 alunos por turma); 5 professores; matrículas por etapa: creche 100, pré-escola 58; 5 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional Municipal Luiz de Amorim Leao e Extensoes (Messias, Inep 27029930)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27029930).
 - **Perfil (Censo 2025):** anos finais; urbana; 1.025 alunos; 34 turmas (30,1 alunos por turma); 51 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 823, EJA 202; 164 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 59%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos finais 13,6%.
@@ -218,24 +225,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - **Saeb 2025, 9º ano, matemática:** média 231; muito atrás, com muito espaço para subir; faltam 69,0 pontos para o adequado; aprovação 97%; Ideb 4,3; 823 matrículas na etapa. A Centro Educacional Municipal Luiz de Amorim Leao e Extensoes está 69,0 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Creche Arlindo Eusebio da Silva (Messias, Inep 27052010)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052010).
 - **Perfil (Censo 2025):** urbana; 94 alunos; 5 turmas (18,8 alunos por turma); 5 professores; matrículas por etapa: creche 94; 94 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Joao Batista de Farias (Messias, Inep 27051820)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051820).
 - **Perfil (Censo 2025):** rural; 43 alunos; 3 turmas (14,3 alunos por turma); 3 professores; matrículas por etapa: creche 43; 43 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 1,3, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Margarida Maia de Omena e Extensao (Messias, Inep 27029956)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27029956).
 - **Perfil (Censo 2025):** urbana; 83 alunos; 5 turmas (16,6 alunos por turma); 5 professores; matrículas por etapa: creche 83; 83 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Dinah Fonseca Duarte (Messias, Inep 27238008)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27238008).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 288 alunos; 11 turmas (26,2 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 288; 80 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 3,5%.
@@ -244,6 +255,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - **Saeb 2025, 5º ano, matemática:** média 223; por pouco do adequado; faltam 1,8 pontos para o adequado; aprovação 100%; Ideb 6,2; 288 matrículas na etapa. A Escola Municipal de Educacao Basica Dinah Fonseca Duarte ficou a 1,8 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Emilio de Maia (Messias, Inep 27313018)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27313018).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 354 alunos; 16 turmas (22,1 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 88, anos iniciais 266; 70 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 53%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 2,6%.
@@ -252,6 +264,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - **Saeb 2025, 5º ano, matemática:** média 208; no caminho; faltam 16,7 pontos para o adequado; aprovação 100%; Ideb 5,6; 266 matrículas na etapa. A Escola Municipal de Educacao Basica Emilio de Maia está a 16,7 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Maria Tereza Calheiros (Messias, Inep 27052273)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052273).
 - **Perfil (Censo 2025):** urbana; 106 alunos; 6 turmas (17,7 alunos por turma); 6 professores; matrículas por etapa: creche 106; 106 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,4 de 5.
@@ -259,6 +272,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Professora Maria Marluce Raimundo da Silva (Messias, Inep 27224325)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224325).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 529 alunos; 25 turmas (21,2 alunos por turma); 26 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 139, anos iniciais 390; 67 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 61%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 2,1%.
@@ -267,6 +281,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - **Saeb 2025, 5º ano, matemática:** média 211; no caminho; faltam 13,7 pontos para o adequado; aprovação 100%; Ideb 5,7; 390 matrículas na etapa. A Escola Municipal Professora Maria Marluce Raimundo da Silva está a 13,7 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Sandra Lucia de Oliveira (Messias, Inep 27053687)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053687).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 454 alunos; 16 turmas (28,4 alunos por turma); 20 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 242, anos finais 212; 224 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 40%; nos anos finais 65%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 3,3%; nos anos finais 10,4%.
@@ -275,6 +290,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - **Saeb 2025, 5º ano, matemática:** média 186; muito atrás, com muito espaço para subir; faltam 38,5 pontos para o adequado; aprovação 100%; Ideb 4,8; 242 matrículas na etapa. A Escola Sandra Lucia de Oliveira está 38,5 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Unidade Escolar de Ensino Fundamental Idelfonso Prado de Ome (Messias, Inep 27030113)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030113).
 - **Perfil (Censo 2025):** anos iniciais; rural; 153 alunos; 8 turmas (19,1 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 39, anos iniciais 91, EJA 23; 27 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 4,0, acessibilidade 6,0. **Falta:** internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 38%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 5,5%.
@@ -283,6 +299,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - **Saeb 2025, 5º ano, matemática:** média 198; por pouco do próximo nível; faltam 1,7 pontos para o nível 4; aprovação 100%; Ideb 5,1; 91 matrículas na etapa. A Unidade Escolar de Ensino Fundamental Idelfonso Prado de Ome ficou a 1,7 ponto do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 26,7 pontos.
 
 ### Unidade Escolar Manoel Serapiao Calheiros (Messias, Inep 27030075)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030075).
 - **Perfil (Censo 2025):** urbana; 156 alunos; 10 turmas (15,6 alunos por turma); 7 professores; matrículas por etapa: pré-escola 156; 8 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.

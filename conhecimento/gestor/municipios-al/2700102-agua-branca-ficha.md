@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Água Branca se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102).
 - **Onde Água Branca mais precisa avançar:** tempo integral nos anos iniciais (94º de 102); distorção idade-série no fundamental (93º de 102). Lista completa em 'deficiências'.
 
+## Água Branca: onde ver no Observatório EduTrilha
+- **Telas de Água Branca no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2700102), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700102/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700102/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700102/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700102/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Água Branca: deficiências: onde a rede está atrás
 - **Água Branca, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Água Branca, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -95,12 +98,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Água Branca, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 4 (25%). Subiram desde 2023: 3 de 4.
 
 Escolas de Água Branca pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Água Branca, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Manoel Freire da Silva (5º ano matemática, faltam 1,5); Escola Municipal de Educacao Basica Maria Jose Gomes (5º ano português, faltam 3,2).
+- **Água Branca, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Manoel Freire da Silva (5º ano matemática, faltam 1,5); Escola Municipal de Educacao Basica Maria Jose Gomes (5º ano português, faltam 3,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700102/plano) mostra as escolas por grupo.
 - **Água Branca, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal de Educacao Basica Misseno de Siqueira Torres (9º ano português, faltam 1,2); Escola Municipal de Educacao Basica Santa Ana (9º ano português, faltam 2,2; 5º ano matemática, faltam 2,5).
 - **Água Branca, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal de Educacao Basica Manoel Raimundo Gomes (5º ano matemática, faltam 7,1); Escola Municipal de Ensino Fundamental Jose Gomes Lima (9º ano português, faltam 19,2); Escola Municipal de Educacao Basica Misseno de Siqueira Torres (5º ano matemática, faltam 20,2); Escola Municipal de Educacao Basica Santa Ana (5º ano português, faltam 20,5).
 - **Água Branca, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Escola Municipal de Ensino Fundamental Jose Gomes Lima (9º ano matemática, faltam 44,6); Escola Municipal de Educacao Basica Misseno de Siqueira Torres (9º ano matemática, faltam 58,0); Escola Municipal de Educacao Basica Santa Ana (9º ano matemática, faltam 66,4).
 - **Água Branca, já no adequado** (média no adequado ou acima): 7 escolas. Escola Municipal de Educacao Basica Alice Oliveira Santos (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica America Fernandes Torres (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Francisco Pereira Leite (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Manoel Freire da Silva (5º ano português); Escola Municipal de Educacao Basica Manoel Raimundo Gomes (5º ano português); Escola Municipal de Educacao Basica Maria Jose Gomes (5º ano matemática); Escola Municipal de Educacao Basica Misseno de Siqueira Torres (5º ano português).
-- **Água Branca, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Água Branca, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700102/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -113,11 +116,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Água Branca que es
 - **Água Branca, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Água Branca: 89%): Poço das Trincheiras está à frente, com 108% (2.493 alunos no VAAR, renda R$ 510); Flexeiras está à frente, com 108% (1.898 alunos no VAAR, renda R$ 656). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Água Branca: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Água Branca, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Água Branca, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Água Branca, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Água Branca, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2700102/2709103) põe as redes lado a lado.
 
-- **Taquarana, comparada com Água Branca** (3.486 alunos contados no VAAR; Água Branca tem 3.665): Ideb anos iniciais 6,0 (Água Branca: 6,2); Ideb anos finais 5,1 (Água Branca: 4,8); aprendizado adequado no 5º ano 55% (Água Branca: 52%); alunos alfabetizados no 2º ano 61% (Água Branca: 68%); gasto com educação por aluno R$ 14.998 (Água Branca: R$ 14.889); VAAR por aluno, 2025 e 2026 R$ 1.758 (Água Branca: R$ 1.623); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Água Branca: R$ 0).
-- **Lagoa da Canoa, comparada com Água Branca** (2.774 alunos contados no VAAR; Água Branca tem 3.665): Ideb anos iniciais 6,7 (Água Branca: 6,2); Ideb anos finais 4,7 (Água Branca: 4,8); aprendizado adequado no 5º ano 58% (Água Branca: 52%); alunos alfabetizados no 2º ano 52% (Água Branca: 68%); gasto com educação por aluno R$ 14.560 (Água Branca: R$ 14.889); VAAR por aluno, 2025 e 2026 R$ 2.162 (Água Branca: R$ 1.623); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Água Branca: R$ 0).
-- **Porto Real do Colégio, comparada com Água Branca** (2.455 alunos contados no VAAR; Água Branca tem 3.665): Ideb anos iniciais 7,1 (Água Branca: 6,2); Ideb anos finais 3,8 (Água Branca: 4,8); aprendizado adequado no 5º ano 80% (Água Branca: 52%); alunos alfabetizados no 2º ano 76% (Água Branca: 68%); gasto com educação por aluno R$ 19.565 (Água Branca: R$ 14.889); VAAR por aluno, 2025 e 2026 R$ 1.543 (Água Branca: R$ 1.623); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Água Branca: R$ 0).
+- **Taquarana, comparada com Água Branca** (3.486 alunos contados no VAAR; Água Branca tem 3.665): Ideb anos iniciais 6,0 (Água Branca: 6,2); Ideb anos finais 5,1 (Água Branca: 4,8); aprendizado adequado no 5º ano 55% (Água Branca: 52%); alunos alfabetizados no 2º ano 61% (Água Branca: 68%); gasto com educação por aluno R$ 14.998 (Água Branca: R$ 14.889); VAAR por aluno, 2025 e 2026 R$ 1.758 (Água Branca: R$ 1.623); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Água Branca: R$ 0). Lado a lado no Observatório: [Água Branca e Taquarana](https://edutrilha.com.br/observatorio/comparar/2700102/2709103).
+- **Lagoa da Canoa, comparada com Água Branca** (2.774 alunos contados no VAAR; Água Branca tem 3.665): Ideb anos iniciais 6,7 (Água Branca: 6,2); Ideb anos finais 4,7 (Água Branca: 4,8); aprendizado adequado no 5º ano 58% (Água Branca: 52%); alunos alfabetizados no 2º ano 52% (Água Branca: 68%); gasto com educação por aluno R$ 14.560 (Água Branca: R$ 14.889); VAAR por aluno, 2025 e 2026 R$ 2.162 (Água Branca: R$ 1.623); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Água Branca: R$ 0). Lado a lado no Observatório: [Água Branca e Lagoa da Canoa](https://edutrilha.com.br/observatorio/comparar/2700102/2704104).
+- **Porto Real do Colégio, comparada com Água Branca** (2.455 alunos contados no VAAR; Água Branca tem 3.665): Ideb anos iniciais 7,1 (Água Branca: 6,2); Ideb anos finais 3,8 (Água Branca: 4,8); aprendizado adequado no 5º ano 80% (Água Branca: 52%); alunos alfabetizados no 2º ano 76% (Água Branca: 68%); gasto com educação por aluno R$ 19.565 (Água Branca: R$ 14.889); VAAR por aluno, 2025 e 2026 R$ 1.543 (Água Branca: R$ 1.623); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Água Branca: R$ 0). Lado a lado no Observatório: [Água Branca e Porto Real do Colégio](https://edutrilha.com.br/observatorio/comparar/2700102/2707503).
 - **Mediana das redes municipais do estado, para comparar com Água Branca:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Água Branca: posição entre as redes municipais de Alagoas
@@ -199,6 +202,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Água Branca?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Taquarana, Lagoa da Canoa, Porto Real do Colégio. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Água Branca, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Água Branca no Observatório EduTrilha?**
+Nas telas de Água Branca: [Resultados](https://edutrilha.com.br/observatorio/municipio/2700102), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700102/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700102/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700102/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700102/plano).
+
 
 ## Água Branca: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -207,16 +213,19 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Taqua
 11 escolas da rede municipal de Água Branca no Censo recente, em ordem de nome.
 
 ### Creche Municipal Professora Maria das Gracas da Silva (Água Branca, Inep 27055256)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055256).
 - **Perfil (Censo 2025):** rural; 145 alunos; 8 turmas (18,1 alunos por turma); 8 professores; matrículas por etapa: creche 145; 74 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Profª Luciana Feitoza do Nascimento (Água Branca, Inep 27054799)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054799).
 - **Perfil (Censo 2025):** urbana; 246 alunos; 9 turmas (27,3 alunos por turma); 9 professores; matrículas por etapa: creche 246; 198 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Alice Oliveira Santos (Água Branca, Inep 27046435)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046435).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 474 alunos; 23 turmas (20,6 alunos por turma); 26 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 44, pré-escola 67, anos iniciais 165, anos finais 171, EJA 27; 61 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** água potável, biblioteca ou sala de leitura, quadra de esportes, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 48%; nos anos finais 41%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 9,7%; nos anos finais 26,9%.
@@ -228,6 +237,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Taqua
 - **Saeb 2025, 5º ano, matemática:** média 304; já no adequado; aprovação 100%; Ideb 8,5; 165 matrículas na etapa. A Escola Municipal de Educacao Basica Alice Oliveira Santos já está no adequado em Matemática no 5º ano (média 303,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica America Fernandes Torres (Água Branca, Inep 27000281)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000281).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 314 alunos; 14 turmas (22,4 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 72, anos iniciais 242; 29 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 81%; regularidade dos professores 4,5 de 5; distorção idade-série nos anos iniciais 1,7%.
@@ -236,6 +246,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Taqua
 - **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 100%; Ideb 6,4; 242 matrículas na etapa. A Escola Municipal de Educacao Basica America Fernandes Torres já está no adequado em Matemática no 5º ano (média 228,1). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Francisco Pereira Leite (Água Branca, Inep 27049574)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049574).
 - **Perfil (Censo 2025):** anos iniciais; rural; 659 alunos; 32 turmas (20,6 alunos por turma); 31 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 111, pré-escola 104, anos iniciais 267, EJA 177; 20 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 79%; nos anos finais 0%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 4,5%.
@@ -244,6 +255,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Taqua
 - **Saeb 2025, 5º ano, matemática:** média 270; já no adequado; aprovação 100%; Ideb 7,5; 267 matrículas na etapa. A Escola Municipal de Educacao Basica Francisco Pereira Leite já está no adequado em Matemática no 5º ano (média 270,5). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Manoel Freire da Silva (Água Branca, Inep 27000400)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000400).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 290 alunos; 13 turmas (22,3 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 60, anos iniciais 197, EJA 33; 62 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 1,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 57%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 4,6%.
@@ -252,6 +264,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Taqua
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 1,5 pontos para o adequado; aprovação 100%; Ideb 6,1; 197 matrículas na etapa. A Escola Municipal de Educacao Basica Manoel Freire da Silva ficou a 1,5 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Manoel Raimundo Gomes (Água Branca, Inep 27217183)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217183).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 358 alunos; 19 turmas (18,8 alunos por turma); 19 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 29, pré-escola 70, anos iniciais 182, EJA 77; 52 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; nos anos finais 0%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 5,5%.
@@ -260,6 +273,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Taqua
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 7,1 pontos para o adequado; aprovação 100%; Ideb 6,1; 182 matrículas na etapa. A Escola Municipal de Educacao Basica Manoel Raimundo Gomes está a 7,1 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Maria Jose Gomes (Água Branca, Inep 27046427)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046427).
 - **Perfil (Censo 2025):** anos iniciais; rural; 387 alunos; 21 turmas (18,4 alunos por turma); 21 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 42, pré-escola 57, anos iniciais 148, EJA 140.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; nos anos finais 0%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 2,0%.
@@ -268,6 +282,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Taqua
 - **Saeb 2025, 5º ano, matemática:** média 226; já no adequado; aprovação 100%; Ideb 5,9; 148 matrículas na etapa. A Escola Municipal de Educacao Basica Maria Jose Gomes já está no adequado em Matemática no 5º ano (média 226,1). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Misseno de Siqueira Torres (Água Branca, Inep 27000435)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000435).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 648 alunos; 25 turmas (25,9 alunos por turma); 29 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 51, anos iniciais 154, anos finais 310, EJA 133; 32 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 88%; nos anos finais 36%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 7,8%; nos anos finais 26,1%.
@@ -279,6 +294,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Taqua
 - **Saeb 2025, 5º ano, matemática:** média 205; no caminho; faltam 20,2 pontos para o adequado; aprovação 100%; Ideb 5,7; 154 matrículas na etapa. A Escola Municipal de Educacao Basica Misseno de Siqueira Torres está a 20,2 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Santa Ana (Água Branca, Inep 27000613)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000613).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 537 alunos; 24 turmas (22,4 alunos por turma); 28 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 55, anos iniciais 188, anos finais 200, EJA 94; 16 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; nos anos finais 40%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 9,0%; nos anos finais 43,5%.
@@ -290,6 +306,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Taqua
 - **Saeb 2025, 5º ano, matemática:** média 172; por pouco do próximo nível; faltam 2,5 pontos para o nível 3; aprovação 95%; Ideb 4,3; 188 matrículas na etapa. A Escola Municipal de Educacao Basica Santa Ana ficou a 2,5 pontos do nível 3 do Saeb em Matemática no 5º ano; o adequado está a 52,5 pontos.
 
 ### Escola Municipal de Ensino Fundamental Jose Gomes Lima (Água Branca, Inep 27000478)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000478).
 - **Perfil (Censo 2025):** anos finais; urbana; 709 alunos; 22 turmas (32,2 alunos por turma); 33 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 601, EJA 108; 82 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 66%; regularidade dos professores 4,3 de 5; distorção idade-série nos anos finais 22,5%.

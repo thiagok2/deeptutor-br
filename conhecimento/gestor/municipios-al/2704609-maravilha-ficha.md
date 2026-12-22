@@ -6,9 +6,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Maravilha, rede:** 3.127 matrículas na rede municipal (Censo Escolar 2025); 1.724 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 9.534 habitantes (Censo 2022).
 - **Onde Maravilha se destaca entre as 102 redes municipais do estado:** tempo integral nos anos iniciais, 100% (1º de 102); alunos alfabetizados no 2º ano, 99% (5º de 102); distorção idade-série no fundamental, 4,2% (8º de 102); aulas com formação adequada, anos finais, 65% (14º de 102).
 
+## Maravilha: onde ver no Observatório EduTrilha
+- **Telas de Maravilha no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2704609), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704609/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704609/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704609/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704609/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Maravilha: deficiências: onde a rede está atrás
-- **Maravilha, VAAR que deixou de entrar em 2025 e 2026:** R$ 634 mil a R$ 858 mil (R$ 433 por aluno; a 33ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 630 mil e R$ 860 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Maravilha, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Maravilha, VAAR que deixou de entrar em 2025 e 2026:** R$ 634 mil a R$ 858 mil (R$ 433 por aluno; a 33ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 630 mil e R$ 860 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704609/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Maravilha, pré-escola, que é obrigatória:** 92% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Maravilha, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Mudança do Ideb anos iniciais, 2019 a 2025: +0,7, 69º de 101; mediana +1,1.
@@ -85,7 +87,7 @@ Escolas de Maravilha pelo Saeb de 2025, em grupos pela distância do aprendizado
 - **Maravilha, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Ensino Fundamental Joao Lemos Ribeiro (5º ano português, faltam 8,7; 9º ano português, faltam 14,9); Escola Municipal de Educacao Basica Sagrada Familia (9º ano português, faltam 21,7).
 - **Maravilha, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal de Ensino Fundamental Joao Lemos Ribeiro (9º ano matemática, faltam 31,9).
 - **Maravilha, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Sagrada Familia (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Joao Lemos Ribeiro (5º ano matemática).
-- **Maravilha, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Maravilha, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704609/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -98,11 +100,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Maravilha que estã
 - **Maravilha, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Maravilha: 92%): Belém está à frente, com 112% (735 alunos no VAAR, renda R$ 785); Flexeiras está à frente, com 108% (1.898 alunos no VAAR, renda R$ 656). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Maravilha: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Maravilha, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Maravilha, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Maravilha, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Maravilha, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2704609/2703759) põe as redes lado a lado.
 
-- **Jequiá da Praia (resultado a conferir), comparada com Maravilha** (1.787 alunos contados no VAAR; Maravilha tem 1.724): Ideb anos iniciais 9,1 (Maravilha: 6,4); Ideb anos finais 7,3 (Maravilha: 5,4); aprendizado adequado no 5º ano 98% (Maravilha: 60%); alunos alfabetizados no 2º ano 92% (Maravilha: 99%); gasto com educação por aluno R$ 12.590 (Maravilha: R$ 12.911); VAAR por aluno, 2025 e 2026 R$ 0 (Maravilha: R$ 1.724); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.650 (Maravilha: R$ 433).
-- **Branquinha (resultado a conferir), comparada com Maravilha** (2.002 alunos contados no VAAR; Maravilha tem 1.724): Ideb anos iniciais 9,7 (Maravilha: 6,4); Ideb anos finais 8,6 (Maravilha: 5,4); aprendizado adequado no 5º ano 99% (Maravilha: 60%); alunos alfabetizados no 2º ano 91% (Maravilha: 99%); gasto com educação por aluno R$ 13.939 (Maravilha: R$ 12.911); VAAR por aluno, 2025 e 2026 R$ 2.258 (Maravilha: R$ 1.724); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Maravilha: R$ 433).
-- **Flexeiras, comparada com Maravilha** (1.898 alunos contados no VAAR; Maravilha tem 1.724): Ideb anos iniciais 6,4 (Maravilha: 6,4); Ideb anos finais 4,7 (Maravilha: 5,4); aprendizado adequado no 5º ano 57% (Maravilha: 60%); alunos alfabetizados no 2º ano 60% (Maravilha: 99%); gasto com educação por aluno R$ 11.126 (Maravilha: R$ 12.911); VAAR por aluno, 2025 e 2026 R$ 1.215 (Maravilha: R$ 1.724); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Maravilha: R$ 433).
+- **Jequiá da Praia (resultado a conferir), comparada com Maravilha** (1.787 alunos contados no VAAR; Maravilha tem 1.724): Ideb anos iniciais 9,1 (Maravilha: 6,4); Ideb anos finais 7,3 (Maravilha: 5,4); aprendizado adequado no 5º ano 98% (Maravilha: 60%); alunos alfabetizados no 2º ano 92% (Maravilha: 99%); gasto com educação por aluno R$ 12.590 (Maravilha: R$ 12.911); VAAR por aluno, 2025 e 2026 R$ 0 (Maravilha: R$ 1.724); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.650 (Maravilha: R$ 433). Lado a lado no Observatório: [Maravilha e Jequiá da Praia](https://edutrilha.com.br/observatorio/comparar/2704609/2703759).
+- **Branquinha (resultado a conferir), comparada com Maravilha** (2.002 alunos contados no VAAR; Maravilha tem 1.724): Ideb anos iniciais 9,7 (Maravilha: 6,4); Ideb anos finais 8,6 (Maravilha: 5,4); aprendizado adequado no 5º ano 99% (Maravilha: 60%); alunos alfabetizados no 2º ano 91% (Maravilha: 99%); gasto com educação por aluno R$ 13.939 (Maravilha: R$ 12.911); VAAR por aluno, 2025 e 2026 R$ 2.258 (Maravilha: R$ 1.724); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Maravilha: R$ 433). Lado a lado no Observatório: [Maravilha e Branquinha](https://edutrilha.com.br/observatorio/comparar/2704609/2701100).
+- **Flexeiras, comparada com Maravilha** (1.898 alunos contados no VAAR; Maravilha tem 1.724): Ideb anos iniciais 6,4 (Maravilha: 6,4); Ideb anos finais 4,7 (Maravilha: 5,4); aprendizado adequado no 5º ano 57% (Maravilha: 60%); alunos alfabetizados no 2º ano 60% (Maravilha: 99%); gasto com educação por aluno R$ 11.126 (Maravilha: R$ 12.911); VAAR por aluno, 2025 e 2026 R$ 1.215 (Maravilha: R$ 1.724); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Maravilha: R$ 433). Lado a lado no Observatório: [Maravilha e Flexeiras](https://edutrilha.com.br/observatorio/comparar/2704609/2702801).
 - **Mediana das redes municipais do estado, para comparar com Maravilha:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Maravilha: posição entre as redes municipais de Alagoas
@@ -164,7 +166,7 @@ Redes de Alagoas com população parecida com a de Maravilha, lado a lado. Parec
 R$ 3,0 mi de 2023 a 2026 (2025: R$ 794 mil · 2026: R$ 2,2 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.724 por aluno: 28º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Maravilha deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 634 mil a R$ 858 mil em 2025 e 2026, R$ 433 por aluno. Em 2025, deixaram de entrar entre R$ 630 mil e R$ 860 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 634 mil a R$ 858 mil em 2025 e 2026, R$ 433 por aluno. Em 2025, deixaram de entrar entre R$ 630 mil e R$ 860 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704609/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Maravilha deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 760 mil e R$ 990 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -184,6 +186,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Maravilha?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jequiá da Praia, Branquinha, Flexeiras. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Maravilha, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Maravilha no Observatório EduTrilha?**
+Nas telas de Maravilha: [Resultados](https://edutrilha.com.br/observatorio/municipio/2704609), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704609/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704609/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704609/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704609/plano).
+
 
 ## Maravilha: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -192,18 +197,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jequi
 8 escolas da rede municipal de Maravilha no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Celia Rodrigues Lemos (Maravilha, Inep 27223876)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223876).
 - **Perfil (Censo 2025):** rural; 148 alunos; 9 turmas (16,4 alunos por turma); 13 professores; matrículas por etapa: creche 78, pré-escola 70; 148 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Deyna Marcia Rocha Silva (Maravilha, Inep 27223884)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223884).
 - **Perfil (Censo 2025):** urbana; 486 alunos; 27 turmas (18,0 alunos por turma); 27 professores; matrículas por etapa: creche 291, pré-escola 195; 486 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Joaquim Marques (Maravilha, Inep 27005305)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005305).
 - **Perfil (Censo 2024):** anos iniciais; rural; 161 alunos; 12 turmas (13,4 alunos por turma); 14 professores; matrículas por etapa: pré-escola 11, anos iniciais 44, EJA 106; 55 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 12%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -211,6 +219,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jequi
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Manoel Serafim Barbosa (Maravilha, Inep 27005194)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005194).
 - **Perfil (Censo 2025):** anos iniciais; rural; 187 alunos; 8 turmas (23,4 alunos por turma); 12 professores; matrículas por etapa: creche 29, pré-escola 39, anos iniciais 59, EJA 60; 127 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 88%; nos anos finais 10%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 3,4%.
@@ -218,6 +227,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jequi
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Sagrada Familia (Maravilha, Inep 27005070)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005070).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 1.402 alunos; 41 turmas (34,2 alunos por turma); 60 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 214, anos finais 473, EJA 715; 687 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 8,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 74%; nos anos finais 74%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 2,3%; nos anos finais 7,2%.
@@ -229,12 +239,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jequi
 - **Saeb 2025, 5º ano, matemática:** média 239; já no adequado; aprovação 99%; Ideb 6,4; 214 matrículas na etapa. A Escola Municipal de Educacao Basica Sagrada Familia já está no adequado em Matemática no 5º ano (média 239,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Ensino Fundamental Elesbao Barbosa de Carvalho (Maravilha, Inep 27005127)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005127).
 - **Perfil (Censo 2025):** rural; 108 alunos; 2 turmas (54,0 alunos por turma); 2 professores; matrículas por etapa: EJA 108.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,7 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Joao Lemos Ribeiro (Maravilha, Inep 27005143)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005143).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 492 alunos; 16 turmas (30,8 alunos por turma); 27 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 164, anos finais 129, EJA 199; 293 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 44%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 1,8%; nos anos finais 7,8%.
@@ -246,6 +258,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jequi
 - **Saeb 2025, 5º ano, matemática:** média 238; já no adequado; aprovação 100%; Ideb 6,0; 164 matrículas na etapa. A Escola Municipal de Ensino Fundamental Joao Lemos Ribeiro já está no adequado em Matemática no 5º ano (média 237,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Ensino Fundamental Jose Rodrigues Limeira (Maravilha, Inep 27005186)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005186).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 304 alunos; 14 turmas (21,7 alunos por turma); 20 professores; matrículas por etapa: anos iniciais 304; 304 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 1,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 0,7%.

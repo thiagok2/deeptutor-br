@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Joaquim Gomes se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos iniciais, 87% (18º de 102).
 - **Onde Joaquim Gomes mais precisa avançar:** aprendizado adequado no 5º ano (98º de 102); aprendizado adequado no 9º ano (93º de 102); Ideb anos iniciais (93º de 102). Lista completa em 'deficiências'.
 
+## Joaquim Gomes: onde ver no Observatório EduTrilha
+- **Telas de Joaquim Gomes no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703809), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703809/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703809/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703809/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703809/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Joaquim Gomes: deficiências: onde a rede está atrás
-- **Joaquim Gomes, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,2 mi a R$ 1,4 mi (R$ 427 por aluno; a 39ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 1,2 milhão e R$ 1,4 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Joaquim Gomes, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Joaquim Gomes, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,2 mi a R$ 1,4 mi (R$ 427 por aluno; a 39ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 1,2 milhão e R$ 1,4 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703809/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Joaquim Gomes, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Joaquim Gomes, pré-escola, que é obrigatória:** 95% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Joaquim Gomes, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -101,7 +103,7 @@ Escolas de Joaquim Gomes pelo Saeb de 2025, em grupos pela distância do aprendi
 - **Joaquim Gomes, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Educacao Basica Sao Jose (9º ano matemática, faltam 0,4).
 - **Joaquim Gomes, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal de Educacao Basica Profª Maria do Carmo de Oliveira Melo (5º ano português, faltam 6,7; 5º ano matemática, faltam 13,8); Emeb Cecilia Meireles (5º ano português, faltam 7,9; 5º ano matemática, faltam 20,5); Escola Municipal de Educacao Basica Nossa Senhora Rainha da Paz (5º ano português, faltam 8,1); Escola Municipal de Educacao Basico Profª Cicera Santos Marinho (5º ano português, faltam 15,1; 5º ano matemática, faltam 20,9).
 - **Joaquim Gomes, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Educacao Basica Nossa Senhora Rainha da Paz (5º ano matemática, faltam 30,4); Escola Municipal de Educacao Basica Sao Jose (9º ano português, faltam 34,4); Escola Municipal de Educacao Basico Profª Cicera Santos Marinho (9º ano português, faltam 43,7; 9º ano matemática, faltam 62,3); Escola Municipal de Educacao Basica Profª Maria do Carmo de Oliveira Melo (9º ano português, faltam 50,0; 9º ano matemática, faltam 64,4).
-- **Joaquim Gomes, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Joaquim Gomes, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703809/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -114,11 +116,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Joaquim Gomes que e
 - **Joaquim Gomes, com quem aprender em crianças de 0 a 3 anos na creche** (Joaquim Gomes: 27%): Traipu está à frente, com 74% (3.626 alunos no VAAR, renda R$ 600); Canapi está à frente, com 68% (3.237 alunos no VAAR, renda R$ 628).
 
 ## Joaquim Gomes: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Joaquim Gomes, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Joaquim Gomes, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Joaquim Gomes, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Joaquim Gomes, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2703809/2704401) põe as redes lado a lado.
 
-- **Major Isidoro, comparada com Joaquim Gomes** (2.521 alunos contados no VAAR; Joaquim Gomes tem 2.999): Ideb anos iniciais 6,4 (Joaquim Gomes: 5,3); Ideb anos finais 5,3 (Joaquim Gomes: 4,5); aprendizado adequado no 5º ano 64% (Joaquim Gomes: 33%); alunos alfabetizados no 2º ano 65% (Joaquim Gomes: 58%); gasto com educação por aluno R$ 17.572 (Joaquim Gomes: R$ 11.726); VAAR por aluno, 2025 e 2026 R$ 1.996 (Joaquim Gomes: R$ 870); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Joaquim Gomes: R$ 427).
-- **Batalha, comparada com Joaquim Gomes** (2.382 alunos contados no VAAR; Joaquim Gomes tem 2.999): Ideb anos iniciais 6,3 (Joaquim Gomes: 5,3); Ideb anos finais 4,9 (Joaquim Gomes: 4,5); aprendizado adequado no 5º ano 57% (Joaquim Gomes: 33%); alunos alfabetizados no 2º ano 58% (Joaquim Gomes: 58%); gasto com educação por aluno R$ 12.587 (Joaquim Gomes: R$ 11.726); VAAR por aluno, 2025 e 2026 R$ 0 (Joaquim Gomes: R$ 870); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.896 (Joaquim Gomes: R$ 427).
-- **Barra de Santo Antônio, comparada com Joaquim Gomes** (2.614 alunos contados no VAAR; Joaquim Gomes tem 2.999): Ideb anos iniciais 5,2 (Joaquim Gomes: 5,3); Ideb anos finais 4,0 (Joaquim Gomes: 4,5); aprendizado adequado no 5º ano 33% (Joaquim Gomes: 33%); alunos alfabetizados no 2º ano 50% (Joaquim Gomes: 58%); gasto com educação por aluno R$ 14.025 (Joaquim Gomes: R$ 11.726); VAAR por aluno, 2025 e 2026 R$ 1.037 (Joaquim Gomes: R$ 870); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 429 (Joaquim Gomes: R$ 427).
+- **Major Isidoro, comparada com Joaquim Gomes** (2.521 alunos contados no VAAR; Joaquim Gomes tem 2.999): Ideb anos iniciais 6,4 (Joaquim Gomes: 5,3); Ideb anos finais 5,3 (Joaquim Gomes: 4,5); aprendizado adequado no 5º ano 64% (Joaquim Gomes: 33%); alunos alfabetizados no 2º ano 65% (Joaquim Gomes: 58%); gasto com educação por aluno R$ 17.572 (Joaquim Gomes: R$ 11.726); VAAR por aluno, 2025 e 2026 R$ 1.996 (Joaquim Gomes: R$ 870); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Joaquim Gomes: R$ 427). Lado a lado no Observatório: [Joaquim Gomes e Major Isidoro](https://edutrilha.com.br/observatorio/comparar/2703809/2704401).
+- **Batalha, comparada com Joaquim Gomes** (2.382 alunos contados no VAAR; Joaquim Gomes tem 2.999): Ideb anos iniciais 6,3 (Joaquim Gomes: 5,3); Ideb anos finais 4,9 (Joaquim Gomes: 4,5); aprendizado adequado no 5º ano 57% (Joaquim Gomes: 33%); alunos alfabetizados no 2º ano 58% (Joaquim Gomes: 58%); gasto com educação por aluno R$ 12.587 (Joaquim Gomes: R$ 11.726); VAAR por aluno, 2025 e 2026 R$ 0 (Joaquim Gomes: R$ 870); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.896 (Joaquim Gomes: R$ 427). Lado a lado no Observatório: [Joaquim Gomes e Batalha](https://edutrilha.com.br/observatorio/comparar/2703809/2700706).
+- **Barra de Santo Antônio, comparada com Joaquim Gomes** (2.614 alunos contados no VAAR; Joaquim Gomes tem 2.999): Ideb anos iniciais 5,2 (Joaquim Gomes: 5,3); Ideb anos finais 4,0 (Joaquim Gomes: 4,5); aprendizado adequado no 5º ano 33% (Joaquim Gomes: 33%); alunos alfabetizados no 2º ano 50% (Joaquim Gomes: 58%); gasto com educação por aluno R$ 14.025 (Joaquim Gomes: R$ 11.726); VAAR por aluno, 2025 e 2026 R$ 1.037 (Joaquim Gomes: R$ 870); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 429 (Joaquim Gomes: R$ 427). Lado a lado no Observatório: [Joaquim Gomes e Barra de Santo Antônio](https://edutrilha.com.br/observatorio/comparar/2703809/2700508).
 - **Mediana das redes municipais do estado, para comparar com Joaquim Gomes:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Joaquim Gomes: posição entre as redes municipais de Alagoas
@@ -180,7 +182,7 @@ Redes de Alagoas com população parecida com a de Joaquim Gomes, lado a lado. P
 R$ 2,6 mi de 2023 a 2026 (2025: R$ 1,5 mi · 2026: R$ 1,1 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 870 por aluno: 81º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Joaquim Gomes deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 1,2 mi a R$ 1,4 mi em 2025 e 2026, R$ 427 por aluno. Em 2026, deixaram de entrar entre R$ 1,2 milhão e R$ 1,4 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 1,2 mi a R$ 1,4 mi em 2025 e 2026, R$ 427 por aluno. Em 2026, deixaram de entrar entre R$ 1,2 milhão e R$ 1,4 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703809/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Joaquim Gomes deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 810 mil e R$ 1,1 milhão do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -200,6 +202,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Joaquim Gomes?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Major Isidoro, Batalha, Barra de Santo Antônio. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Joaquim Gomes, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Joaquim Gomes no Observatório EduTrilha?**
+Nas telas de Joaquim Gomes: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703809), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703809/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703809/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703809/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703809/plano).
+
 
 ## Joaquim Gomes: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -208,30 +213,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Major
 19 escolas da rede municipal de Joaquim Gomes no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Iran Felix do Nascimento (Joaquim Gomes, Inep 27215610)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215610).
 - **Perfil (Censo 2025):** rural; 88 alunos; 6 turmas (14,7 alunos por turma); 7 professores; matrículas por etapa: creche 42, pré-escola 46; 20 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Jose Gomes Peixoto (Joaquim Gomes, Inep 27216870)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27216870).
 - **Perfil (Censo 2025):** urbana; 164 alunos; 11 turmas (14,9 alunos por turma); 11 professores; matrículas por etapa: creche 77, pré-escola 87; 24 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Monteiro Lobato (Joaquim Gomes, Inep 27049507)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049507).
 - **Perfil (Censo 2025):** urbana; 211 alunos; 13 turmas (16,2 alunos por turma); 14 professores; matrículas por etapa: creche 91, pré-escola 120; 24 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Valquiria Marinho de Araujo (Joaquim Gomes, Inep 27216837)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27216837).
 - **Perfil (Censo 2025):** urbana; 152 alunos; 9 turmas (16,9 alunos por turma); 9 professores; matrículas por etapa: creche 74, pré-escola 78; 31 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Emeb Cecilia Meireles (Joaquim Gomes, Inep 27049493)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049493).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 421 alunos; 19 turmas (22,2 alunos por turma); 24 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 316, EJA 105.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 75%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 9,8%.
@@ -240,48 +250,56 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Major
 - **Saeb 2025, 5º ano, matemática:** média 204; no caminho; faltam 20,5 pontos para o adequado; aprovação 100%; Ideb 5,4; 316 matrículas na etapa. A Emeb Cecilia Meireles está a 20,5 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Antonio Duarte da Silva (Joaquim Gomes, Inep 27028941)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028941).
 - **Perfil (Censo 2025):** anos iniciais; rural; 14 alunos; 1 turma (14,0 alunos por turma); 1 professor; matrículas por etapa: anos iniciais 14.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 1,2 de 5; distorção idade-série nos anos iniciais 7,1%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Joao Gomes de Farias (Joaquim Gomes, Inep 27028712)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028712).
 - **Perfil (Censo 2025):** anos iniciais; rural; 21 alunos; 2 turmas (10,5 alunos por turma); 2 professores; matrículas por etapa: pré-escola 14, anos iniciais 7.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 3,3, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 1,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Jose Lourenco de Lima (Joaquim Gomes, Inep 27028739)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028739).
 - **Perfil (Censo 2025):** anos iniciais; rural; 25 alunos; 2 turmas (12,5 alunos por turma); 2 professores; matrículas por etapa: anos iniciais 25.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 7%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 4,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Jose Luis Lessa (Joaquim Gomes, Inep 27029069)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27029069).
 - **Perfil (Censo 2025):** anos iniciais; rural; 44 alunos; 3 turmas (14,7 alunos por turma); 3 professores; matrículas por etapa: pré-escola 15, anos iniciais 29.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 5,0 de 5; distorção idade-série nos anos iniciais 6,9%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (8 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Maria da Mota Albuquerque (Joaquim Gomes, Inep 27028674)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028674).
 - **Perfil (Censo 2025):** anos iniciais; rural; 7 alunos; 1 turma (7,0 alunos por turma); 1 professor; matrículas por etapa: anos iniciais 7.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 1,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Maria Janete Gomes de Barros (Joaquim Gomes, Inep 27029085)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27029085).
 - **Perfil (Censo 2025):** anos iniciais; rural; 37 alunos; 3 turmas (12,3 alunos por turma); 3 professores; matrículas por etapa: pré-escola 9, anos iniciais 28.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 3,6%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Moises Montinegro (Joaquim Gomes, Inep 27028810)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028810).
 - **Perfil (Censo 2025):** anos iniciais; rural; 7 alunos; 1 turma (7,0 alunos por turma); 1 professor; matrículas por etapa: anos iniciais 7.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 12%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 14,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Nossa Senhora Rainha da Paz (Joaquim Gomes, Inep 27029018)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27029018).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 592 alunos; 29 turmas (20,4 alunos por turma); 35 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 358, EJA 234.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 5,6, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 91%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 3,9%.
@@ -290,12 +308,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Major
 - **Saeb 2025, 5º ano, matemática:** média 195; muito atrás, com muito espaço para subir; faltam 30,4 pontos para o adequado; aprovação 100%; Ideb 5,2; 358 matrículas na etapa. A Escola Municipal de Educacao Basica Nossa Senhora Rainha da Paz está 30,4 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Prof Douglas Apratto Tenorio (Joaquim Gomes, Inep 27224341)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224341).
 - **Perfil (Censo 2025):** anos iniciais; rural; 35 alunos; 3 turmas (11,7 alunos por turma); 2 professores; matrículas por etapa: pré-escola 9, anos iniciais 26.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 1,7 de 5; distorção idade-série nos anos iniciais 3,8%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (7 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Profª Maria do Carmo de Oliveira Melo (Joaquim Gomes, Inep 27028852)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028852).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 554 alunos; 23 turmas (24,1 alunos por turma); 33 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 266, anos finais 239, EJA 49; 20 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 85%; nos anos finais 69%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 6,8%; nos anos finais 20,5%.
@@ -307,6 +327,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Major
 - **Saeb 2025, 5º ano, matemática:** média 211; no caminho; faltam 13,8 pontos para o adequado; aprovação 100%; Ideb 5,5; 266 matrículas na etapa. A ESCOLA MUNICIPAL DE EDUCACAO BASICA PROFª MARIA DO CARMO DE OLIVEIRA MELO está a 13,8 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Sao Jose (Joaquim Gomes, Inep 27252000)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27252000).
 - **Perfil (Censo 2025):** anos finais; urbana; 377 alunos; 14 turmas (26,9 alunos por turma); 21 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 377; 7 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 75%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos finais 11,4%.
@@ -315,12 +336,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Major
 - **Saeb 2025, 9º ano, matemática:** média 250; por pouco do próximo nível; faltam 0,4 pontos para o nível 3; aprovação 99%; Ideb 4,8; 377 matrículas na etapa. A Escola Municipal de Educacao Basica Sao Jose ficou a 0,4 ponto do nível 3 do Saeb em Matemática no 9º ano; o adequado está a 50,4 pontos.
 
 ### Escola Municipal de Educacao Basica Sebastiao Antonio da Costa (Joaquim Gomes, Inep 27028682)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028682).
 - **Perfil (Censo 2025):** anos iniciais; rural; 21 alunos; 2 turmas (10,5 alunos por turma); 2 professores; matrículas por etapa: creche 6, pré-escola 3, anos iniciais 12.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 3,3, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 1,5 de 5; distorção idade-série nos anos iniciais 25,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Usina Alegria (Joaquim Gomes, Inep 27028976)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028976).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 271 alunos; 12 turmas (22,6 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 114, anos finais 103, EJA 54; 78 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 67%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 7,9%; nos anos finais 25,2%.
@@ -329,6 +352,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Major
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basico Profª Cicera Santos Marinho (Joaquim Gomes, Inep 27028860)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028860).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 528 alunos; 18 turmas (29,3 alunos por turma); 27 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 83, anos finais 412, EJA 33; 184 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 6,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 66%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 1,2%; nos anos finais 20,1%.

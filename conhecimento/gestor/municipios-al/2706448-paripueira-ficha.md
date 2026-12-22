@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Paripueira se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos finais, 72% (9º de 102); crianças de 4 e 5 anos na pré-escola, 98% (24º de 102).
 - **Onde Paripueira mais precisa avançar:** aprendizado adequado no 5º ano (100º de 102); alunos alfabetizados no 2º ano (98º de 102); distorção idade-série no fundamental (98º de 102). Lista completa em 'deficiências'.
 
+## Paripueira: onde ver no Observatório EduTrilha
+- **Telas de Paripueira no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706448), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706448/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706448/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706448/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706448/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Paripueira: deficiências: onde a rede está atrás
-- **Paripueira, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,9 mi a R$ 3,7 mi (R$ 1.322 por aluno; a 19ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,2 milhão e R$ 1,6 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 570 mil e R$ 770 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 590 mil e R$ 800 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,8 milhão e R$ 2,2 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 930 mil e R$ 1,1 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 850 mil e R$ 1,0 milhão. É estimativa, não promessa.
-- **Paripueira, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Paripueira, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,9 mi a R$ 3,7 mi (R$ 1.322 por aluno; a 19ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,2 milhão e R$ 1,6 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 570 mil e R$ 770 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 590 mil e R$ 800 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,8 milhão e R$ 2,2 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 930 mil e R$ 1,1 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 850 mil e R$ 1,0 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706448/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Paripueira, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Paripueira, pré-escola, que é obrigatória:** 98% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Paripueira, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -96,7 +98,7 @@ Escolas de Paripueira pelo Saeb de 2025, em grupos pela distância do aprendizad
 - **Paripueira, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Ensino Fundamental Dom Pedro I (5º ano matemática, faltam 2,4).
 - **Paripueira, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Ensino Fundamental Dom Pedro I (5º ano português, faltam 13,6); Escola Municipal de Ensino Fundamental Alfredo Leandro Neto (5º ano português, faltam 20,8).
 - **Paripueira, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Ensino Fundamental Alfredo Leandro Neto (5º ano matemática, faltam 34,9); Escola Municipal de Ensino Fundamental Maria das Gracas Oliveira (9º ano português, faltam 41,8; 9º ano matemática, faltam 60,3).
-- **Paripueira, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Paripueira, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706448/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -109,11 +111,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Paripueira que est�
 - **Paripueira, com quem aprender em Ideb anos iniciais** (Paripueira: 5,1): Satuba está à frente, com 6,7 (3.600 alunos no VAAR, renda R$ 970); Pilar está à frente, com 6,3 (5.965 alunos no VAAR, renda R$ 820).
 
 ## Paripueira: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Paripueira, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Paripueira, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Paripueira, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Paripueira, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2706448/2706505) põe as redes lado a lado.
 
-- **Passo de Camaragibe, comparada com Paripueira** (2.563 alunos contados no VAAR; Paripueira tem 2.528): Ideb anos iniciais 5,6 (Paripueira: 5,1); Ideb anos finais 4,3 (Paripueira: 4,5); aprendizado adequado no 5º ano 40% (Paripueira: 32%); alunos alfabetizados no 2º ano 55% (Paripueira: 49%); gasto com educação por aluno R$ 12.344 (Paripueira: R$ 13.709); VAAR por aluno, 2025 e 2026 R$ 1.438 (Paripueira: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Paripueira: R$ 1.322).
-- **Ibateguara (resultado a conferir), comparada com Paripueira** (2.307 alunos contados no VAAR; Paripueira tem 2.528): Ideb anos iniciais 9,8 (Paripueira: 5,1); Ideb anos finais 7,5 (Paripueira: 4,5); aprendizado adequado no 5º ano 100% (Paripueira: 32%); alunos alfabetizados no 2º ano 100% (Paripueira: 49%); gasto com educação por aluno R$ 13.743 (Paripueira: R$ 13.709); VAAR por aluno, 2025 e 2026 R$ 2.172 (Paripueira: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Paripueira: R$ 1.322).
-- **Anadia, comparada com Paripueira** (2.188 alunos contados no VAAR; Paripueira tem 2.528): Ideb anos iniciais 7,2 (Paripueira: 5,1); Ideb anos finais 5,3 (Paripueira: 4,5); aprendizado adequado no 5º ano 81% (Paripueira: 32%); alunos alfabetizados no 2º ano 77% (Paripueira: 49%); gasto com educação por aluno R$ 13.644 (Paripueira: R$ 13.709); VAAR por aluno, 2025 e 2026 R$ 0 (Paripueira: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.783 (Paripueira: R$ 1.322).
+- **Passo de Camaragibe, comparada com Paripueira** (2.563 alunos contados no VAAR; Paripueira tem 2.528): Ideb anos iniciais 5,6 (Paripueira: 5,1); Ideb anos finais 4,3 (Paripueira: 4,5); aprendizado adequado no 5º ano 40% (Paripueira: 32%); alunos alfabetizados no 2º ano 55% (Paripueira: 49%); gasto com educação por aluno R$ 12.344 (Paripueira: R$ 13.709); VAAR por aluno, 2025 e 2026 R$ 1.438 (Paripueira: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Paripueira: R$ 1.322). Lado a lado no Observatório: [Paripueira e Passo de Camaragibe](https://edutrilha.com.br/observatorio/comparar/2706448/2706505).
+- **Ibateguara (resultado a conferir), comparada com Paripueira** (2.307 alunos contados no VAAR; Paripueira tem 2.528): Ideb anos iniciais 9,8 (Paripueira: 5,1); Ideb anos finais 7,5 (Paripueira: 4,5); aprendizado adequado no 5º ano 100% (Paripueira: 32%); alunos alfabetizados no 2º ano 100% (Paripueira: 49%); gasto com educação por aluno R$ 13.743 (Paripueira: R$ 13.709); VAAR por aluno, 2025 e 2026 R$ 2.172 (Paripueira: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Paripueira: R$ 1.322). Lado a lado no Observatório: [Paripueira e Ibateguara](https://edutrilha.com.br/observatorio/comparar/2706448/2703007).
+- **Anadia, comparada com Paripueira** (2.188 alunos contados no VAAR; Paripueira tem 2.528): Ideb anos iniciais 7,2 (Paripueira: 5,1); Ideb anos finais 5,3 (Paripueira: 4,5); aprendizado adequado no 5º ano 81% (Paripueira: 32%); alunos alfabetizados no 2º ano 77% (Paripueira: 49%); gasto com educação por aluno R$ 13.644 (Paripueira: R$ 13.709); VAAR por aluno, 2025 e 2026 R$ 0 (Paripueira: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.783 (Paripueira: R$ 1.322). Lado a lado no Observatório: [Paripueira e Anadia](https://edutrilha.com.br/observatorio/comparar/2706448/2700201).
 - **Mediana das redes municipais do estado, para comparar com Paripueira:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Paripueira: posição entre as redes municipais de Alagoas
@@ -175,7 +177,7 @@ Redes de Alagoas com população parecida com a de Paripueira, lado a lado. Pare
 R$ 1,2 mi de 2023 a 2026 (2023: R$ 419 mil · 2024: R$ 753 mil · 2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
 
 **Paripueira deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 2,9 mi a R$ 3,7 mi em 2025 e 2026, R$ 1.322 por aluno. Em 2025, deixaram de entrar entre R$ 1,2 milhão e R$ 1,6 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 570 mil e R$ 770 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 590 mil e R$ 800 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,8 milhão e R$ 2,2 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 930 mil e R$ 1,1 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 850 mil e R$ 1,0 milhão. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 2,9 mi a R$ 3,7 mi em 2025 e 2026, R$ 1.322 por aluno. Em 2025, deixaram de entrar entre R$ 1,2 milhão e R$ 1,6 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 570 mil e R$ 770 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 590 mil e R$ 800 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,8 milhão e R$ 2,2 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 930 mil e R$ 1,1 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 850 mil e R$ 1,0 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706448/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Paripueira deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 650 mil e R$ 850 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -195,6 +197,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Paripueira?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Passo de Camaragibe, Ibateguara, Anadia. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Paripueira, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Paripueira no Observatório EduTrilha?**
+Nas telas de Paripueira: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706448), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706448/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706448/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706448/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706448/plano).
+
 
 ## Paripueira: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -203,17 +208,20 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Passo
 6 escolas da rede municipal de Paripueira no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Professora Marinalva Felix do Nascimento (Paripueira, Inep 27355063)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27355063).
 - **Perfil (Censo 2025):** urbana; 593 alunos; 25 turmas (23,7 alunos por turma); 25 professores; matrículas por etapa: creche 205, pré-escola 388; 241 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal Educacional Infantil Cicera dos Santos Barros (Paripueira, Inep 27055833)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055833).
 - **Perfil (Censo 2025):** urbana; 125 alunos; 5 turmas (25,0 alunos por turma); 5 professores; matrículas por etapa: creche 125; 125 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Mul de Ens Fund Dr Pedro Adolpho Martins Reys (Paripueira, Inep 27216969)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27216969).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 411 alunos; 15 turmas (27,4 alunos por turma); 17 professores; matrículas por etapa: anos iniciais 411; 134 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 93%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 3,4%.
@@ -221,6 +229,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Passo
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Ensino Fundamental Alfredo Leandro Neto (Paripueira, Inep 27039579)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039579).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 196 alunos; 7 turmas (28,0 alunos por turma); 7 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 12, pré-escola 10, anos iniciais 174; 51 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 44%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 11,5%.
@@ -229,6 +238,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Passo
 - **Saeb 2025, 5º ano, matemática:** média 190; muito atrás, com muito espaço para subir; faltam 34,9 pontos para o adequado; aprovação 100%; Ideb 4,8; 174 matrículas na etapa. A Escola Municipal de Ensino Fundamental Alfredo Leandro Neto está 34,9 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Ensino Fundamental Dom Pedro I (Paripueira, Inep 27039587)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039587).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 493 alunos; 16 turmas (30,8 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 493; 165 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 7,1%.
@@ -237,6 +247,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Passo
 - **Saeb 2025, 5º ano, matemática:** média 198; por pouco do próximo nível; faltam 2,4 pontos para o nível 4; aprovação 100%; Ideb 5,1; 493 matrículas na etapa. A Escola Municipal de Ensino Fundamental Dom Pedro I ficou a 2,4 pontos do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 27,4 pontos.
 
 ### Escola Municipal de Ensino Fundamental Maria das Gracas Oliveira (Paripueira, Inep 27217230)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217230).
 - **Perfil (Censo 2025):** anos finais; urbana; 1.081 alunos; 29 turmas (37,3 alunos por turma); 32 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 925, EJA 156; 374 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 10,0, tecnologia 10,0, esporte 6,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 72%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos finais 28,9%.

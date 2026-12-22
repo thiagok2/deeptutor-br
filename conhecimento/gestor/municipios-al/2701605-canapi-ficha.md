@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Canapi se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); VAAR por aluno, 2025 e 2026, R$ 2.227 (8º de 102); crianças de 0 a 3 anos na creche, 68% (15º de 102); distorção idade-série no fundamental, 6,1% (22º de 102).
 - **Onde Canapi mais precisa avançar:** aulas com formação adequada, anos finais (88º de 102); tempo integral nos anos iniciais (83º de 102). Lista completa em 'deficiências'.
 
+## Canapi: onde ver no Observatório EduTrilha
+- **Telas de Canapi no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701605), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701605/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701605/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701605/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701605/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Canapi: deficiências: onde a rede está atrás
 - **Canapi, pré-escola, que é obrigatória:** 97% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Canapi, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -85,12 +88,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Canapi, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 5 (20%). Subiram desde 2023: 3 de 5.
 
 Escolas de Canapi pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Canapi, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Joao Vieira Maciel (9º ano português, faltam 0,8); Escola Municipal de Ensino Fundamental Ananete Cavalcante Gomes (5º ano matemática, faltam 2,1).
+- **Canapi, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Joao Vieira Maciel (9º ano português, faltam 0,8); Escola Municipal de Ensino Fundamental Ananete Cavalcante Gomes (5º ano matemática, faltam 2,1). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701605/plano) mostra as escolas por grupo.
 - **Canapi, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Ensino Fundamental Divina Pastora (9º ano português, faltam 1,7).
 - **Canapi, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal de Educacao Basica Joao Vieira Maciel (9º ano matemática, faltam 8,7); Escola Municipal de Ensino Fundamental Jose Fonseca Lins (5º ano português, faltam 9,0; 5º ano matemática, faltam 13,1); Escola Municipal de Educacao Basica Presidente Tancredo de Almeida Neves (9º ano português, faltam 23,0).
 - **Canapi, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Ensino Fundamental Ananete Cavalcante Gomes (9º ano português, faltam 35,2; 9º ano matemática, faltam 41,0); Escola Municipal de Ensino Fundamental Jose Fonseca Lins (9º ano matemática, faltam 38,9; 9º ano português, faltam 40,5); Escola Municipal de Educacao Basica Presidente Tancredo de Almeida Neves (9º ano matemática, faltam 42,1); Escola Municipal de Ensino Fundamental Divina Pastora (9º ano matemática, faltam 44,8).
 - **Canapi, já no adequado** (média no adequado ou acima): 3 escolas. Escola Municipal de Educacao Basica Joao Vieira Maciel (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Presidente Tancredo de Almeida Neves (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Ananete Cavalcante Gomes (5º ano português).
-- **Canapi, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Canapi, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701605/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -103,11 +106,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Canapi que estão �
 - **Canapi, com quem aprender em aprendizado adequado no 5º ano** (Canapi: 54%): Anadia está à frente, com 81% (2.188 alunos no VAAR, renda R$ 686); Porto Real do Colégio está à frente, com 80% (2.455 alunos no VAAR, renda R$ 571).
 
 ## Canapi: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Canapi, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Canapi, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Canapi, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Canapi, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2701605/2702553) põe as redes lado a lado.
 
-- **Estrela de Alagoas, comparada com Canapi** (2.131 alunos contados no VAAR; Canapi tem 3.237): Ideb anos iniciais 5,6 (Canapi: 6,6); Ideb anos finais 4,5 (Canapi: 5,4); aprendizado adequado no 5º ano 40% (Canapi: 54%); alunos alfabetizados no 2º ano 60% (Canapi: 79%); gasto com educação por aluno R$ 11.316 (Canapi: R$ 12.991); VAAR por aluno, 2025 e 2026 R$ 1.834 (Canapi: R$ 2.227); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Canapi: R$ 0).
-- **Messias, comparada com Canapi** (2.784 alunos contados no VAAR; Canapi tem 3.237): Ideb anos iniciais 5,6 (Canapi: 6,6); Ideb anos finais 4,3 (Canapi: 5,4); aprendizado adequado no 5º ano 41% (Canapi: 54%); alunos alfabetizados no 2º ano 52% (Canapi: 79%); gasto com educação por aluno R$ 11.323 (Canapi: R$ 12.991); VAAR por aluno, 2025 e 2026 R$ 0 (Canapi: R$ 2.227); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.436 (Canapi: R$ 0).
-- **Colônia Leopoldina (resultado a conferir), comparada com Canapi** (2.502 alunos contados no VAAR; Canapi tem 3.237): Ideb anos iniciais 9,4 (Canapi: 6,6); Ideb anos finais 5,9 (Canapi: 5,4); aprendizado adequado no 5º ano 99% (Canapi: 54%); alunos alfabetizados no 2º ano 99% (Canapi: 79%); gasto com educação por aluno R$ 14.928 (Canapi: R$ 12.991); VAAR por aluno, 2025 e 2026 R$ 2.032 (Canapi: R$ 2.227); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Canapi: R$ 0).
+- **Estrela de Alagoas, comparada com Canapi** (2.131 alunos contados no VAAR; Canapi tem 3.237): Ideb anos iniciais 5,6 (Canapi: 6,6); Ideb anos finais 4,5 (Canapi: 5,4); aprendizado adequado no 5º ano 40% (Canapi: 54%); alunos alfabetizados no 2º ano 60% (Canapi: 79%); gasto com educação por aluno R$ 11.316 (Canapi: R$ 12.991); VAAR por aluno, 2025 e 2026 R$ 1.834 (Canapi: R$ 2.227); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Canapi: R$ 0). Lado a lado no Observatório: [Canapi e Estrela de Alagoas](https://edutrilha.com.br/observatorio/comparar/2701605/2702553).
+- **Messias, comparada com Canapi** (2.784 alunos contados no VAAR; Canapi tem 3.237): Ideb anos iniciais 5,6 (Canapi: 6,6); Ideb anos finais 4,3 (Canapi: 5,4); aprendizado adequado no 5º ano 41% (Canapi: 54%); alunos alfabetizados no 2º ano 52% (Canapi: 79%); gasto com educação por aluno R$ 11.323 (Canapi: R$ 12.991); VAAR por aluno, 2025 e 2026 R$ 0 (Canapi: R$ 2.227); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.436 (Canapi: R$ 0). Lado a lado no Observatório: [Canapi e Messias](https://edutrilha.com.br/observatorio/comparar/2701605/2705200).
+- **Colônia Leopoldina (resultado a conferir), comparada com Canapi** (2.502 alunos contados no VAAR; Canapi tem 3.237): Ideb anos iniciais 9,4 (Canapi: 6,6); Ideb anos finais 5,9 (Canapi: 5,4); aprendizado adequado no 5º ano 99% (Canapi: 54%); alunos alfabetizados no 2º ano 99% (Canapi: 79%); gasto com educação por aluno R$ 14.928 (Canapi: R$ 12.991); VAAR por aluno, 2025 e 2026 R$ 2.032 (Canapi: R$ 2.227); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Canapi: R$ 0). Lado a lado no Observatório: [Canapi e Colônia Leopoldina](https://edutrilha.com.br/observatorio/comparar/2701605/2702108).
 - **Mediana das redes municipais do estado, para comparar com Canapi:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Canapi: posição entre as redes municipais de Alagoas
@@ -189,6 +192,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Canapi?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estrela de Alagoas, Messias, Colônia Leopoldina. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Canapi, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Canapi no Observatório EduTrilha?**
+Nas telas de Canapi: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701605), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701605/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701605/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701605/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701605/plano).
+
 
 ## Canapi: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -197,46 +203,54 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 35 escolas da rede municipal de Canapi no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Casulo Divina Pastora (Canapi, Inep 27217213)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217213).
 - **Perfil (Censo 2025):** rural; 129 alunos; 9 turmas (14,3 alunos por turma); 14 professores; matrículas por etapa: creche 72, pré-escola 57; 73 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 7,2, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 2,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Casulo Menino Jesus (Canapi, Inep 27217108)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217108).
 - **Perfil (Censo 2025):** urbana; 434 alunos; 21 turmas (20,7 alunos por turma); 25 professores; matrículas por etapa: creche 232, pré-escola 202; 284 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Tia Toinha (Canapi, Inep 27049809)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049809).
 - **Perfil (Censo 2025):** rural; 74 alunos; 5 turmas (14,8 alunos por turma); 6 professores; matrículas por etapa: creche 40, pré-escola 34.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 2,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Titia Liquinha (Canapi, Inep 27055779)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055779).
 - **Perfil (Censo 2025):** rural; 66 alunos; 5 turmas (13,2 alunos por turma); 6 professores; matrículas por etapa: creche 42, pré-escola 24; 26 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Vovo Antonio Anacleto (Canapi, Inep 27049817)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049817).
 - **Perfil (Censo 2025):** rural; 311 alunos; 22 turmas (14,1 alunos por turma); 23 professores; matrículas por etapa: creche 232, pré-escola 79; 96 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 2,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Vovo Julia (Canapi, Inep 27267008)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27267008).
 - **Perfil (Censo 2025):** rural; 138 alunos; 7 turmas (19,7 alunos por turma); 10 professores; matrículas por etapa: creche 86, pré-escola 52; 88 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 6,0, esporte 1,3, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Vovo Tereza Birotas (Canapi, Inep 27056325)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056325).
 - **Perfil (Censo 2025):** rural; 46 alunos; 5 turmas (9,2 alunos por turma); 3 professores; matrículas por etapa: creche 32, pré-escola 14.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Joao Vieira Maciel (Canapi, Inep 27048284)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048284).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 529 alunos; 21 turmas (25,2 alunos por turma); 26 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 301, anos finais 228; 66 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 83%; nos anos finais 47%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 4,0%; nos anos finais 5,7%.
@@ -248,6 +262,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 100%; Ideb 6,4; 301 matrículas na etapa. A Escola Municipal de Educacao Basica Joao Vieira Maciel já está no adequado em Matemática no 5º ano (média 233,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Presidente Tancredo de Almeida Neves (Canapi, Inep 27000770)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000770).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 836 alunos; 28 turmas (29,9 alunos por turma); 39 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 291, anos finais 545; 65 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 81%; nos anos finais 51%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 1,4%; nos anos finais 7,3%.
@@ -259,18 +274,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - **Saeb 2025, 5º ano, matemática:** média 247; já no adequado; aprovação 100%; Ideb 6,7; 291 matrículas na etapa. A Escola Municipal de Educacao Basica Presidente Tancredo de Almeida Neves já está no adequado em Matemática no 5º ano (média 247,3). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Ensino Fundamental 13 de Maio (Canapi, Inep 27000818)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000818).
 - **Perfil (Censo 2025):** rural; 27 alunos; 1 turma (27,0 alunos por turma); 1 professor; matrículas por etapa: EJA 27.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,0 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Afranio Lages (Canapi, Inep 27001148)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001148).
 - **Perfil (Censo 2025):** rural; 82 alunos; 4 turmas (20,5 alunos por turma); 4 professores; matrículas por etapa: EJA 82.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,6 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Almirante Benjamim Sodre (Canapi, Inep 27000915)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000915).
 - **Perfil (Censo 2025):** anos iniciais; rural; 103 alunos; 6 turmas (17,2 alunos por turma); 9 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 22, anos iniciais 62, EJA 19; 2 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 11%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 4,8%.
@@ -278,12 +296,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Ensino Fundamental Alto de Negras (Canapi, Inep 27000940)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000940).
 - **Perfil (Censo 2025):** anos iniciais; rural; 57 alunos; 3 turmas (19,0 alunos por turma); 5 professores; matrículas por etapa: pré-escola 4, anos iniciais 15, EJA 38.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 6,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Ananete Cavalcante Gomes (Canapi, Inep 27000931)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000931).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 877 alunos; 40 turmas (21,9 alunos por turma); 47 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 146, anos finais 166, EJA 565; 40 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; nos anos finais 56%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 4,1%; nos anos finais 16,3%.
@@ -295,12 +315,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - **Saeb 2025, 5º ano, matemática:** média 223; por pouco do adequado; faltam 2,1 pontos para o adequado; aprovação 100%; Ideb 5,9; 146 matrículas na etapa. A Escola Municipal de Ensino Fundamental Ananete Cavalcante Gomes ficou a 2,1 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Ensino Fundamental Cecilia Meireles (Canapi, Inep 27000990)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000990).
 - **Perfil (Censo 2025):** anos iniciais; rural; 98 alunos; 7 turmas (14,0 alunos por turma); 9 professores; matrículas por etapa: pré-escola 2, anos iniciais 17, EJA 79.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 5,9%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Divina Pastora (Canapi, Inep 27001164)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001164).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 324 alunos; 17 turmas (19,1 alunos por turma); 21 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 106, anos finais 96, EJA 122; 26 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 6,7, tecnologia 10,0, esporte 4,0, acessibilidade 10,0. **Falta:** rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 0%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 2,8%; nos anos finais 8,3%.
@@ -310,24 +332,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - **Saeb 2025, 9º ano, matemática:** média 255; muito atrás, com muito espaço para subir; faltam 44,8 pontos para o adequado; aprovação 100%; Ideb 5,1; 96 matrículas na etapa. A Escola Municipal de Ensino Fundamental Divina Pastora está 44,8 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Ensino Fundamental Dom Joao Xxiii (Canapi, Inep 27001059)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001059).
 - **Perfil (Censo 2025):** anos iniciais; rural; 13 alunos; 1 turma (13,0 alunos por turma); 2 professores; matrículas por etapa: anos iniciais 13.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 1,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Espaco Social Pompilio Brandao (Canapi, Inep 27001350)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001350).
 - **Perfil (Censo 2025):** urbana; 278 alunos; 18 turmas (15,4 alunos por turma); 25 professores; matrículas por etapa: EJA 278.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Jaime de Altavila (Canapi, Inep 27217787)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217787).
 - **Perfil (Censo 2025):** anos iniciais; rural; 24 alunos; 2 turmas (12,0 alunos por turma); 5 professores; matrículas por etapa: anos iniciais 11, EJA 13.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 11%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Joao Batista Figueredo (Canapi, Inep 27001180)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001180).
 - **Perfil (Censo 2025):** anos iniciais; rural; 69 alunos; 5 turmas (13,8 alunos por turma); 8 professores; matrículas por etapa: pré-escola 25, anos iniciais 26, EJA 18.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 3,8%.
@@ -335,12 +361,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Ensino Fundamental Joao Paulo II (Canapi, Inep 27001199)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001199).
 - **Perfil (Censo 2024):** rural; 15 alunos; 1 turma (15,0 alunos por turma); 1 professor; matrículas por etapa: EJA 15.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2024, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Jose Fonseca Lins (Canapi, Inep 27001210)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001210).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 363 alunos; 19 turmas (19,1 alunos por turma); 22 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 161, anos finais 113, EJA 89; 49 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 79%; nos anos finais 25%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 7,5%; nos anos finais 9,7%.
@@ -352,24 +380,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - **Saeb 2025, 5º ano, matemática:** média 212; no caminho; faltam 13,1 pontos para o adequado; aprovação 100%; Ideb 5,5; 161 matrículas na etapa. A Escola Municipal de Ensino Fundamental Jose Fonseca Lins está a 13,1 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Lamenha Filho (Canapi, Inep 27001075)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001075).
 - **Perfil (Censo 2024):** rural; 13 alunos; 1 turma (13,0 alunos por turma); 1 professor; matrículas por etapa: EJA 13.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,2 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2024, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Luiz Leoncio (Canapi, Inep 27001253)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001253).
 - **Perfil (Censo 2025):** anos iniciais; rural; 19 alunos; 1 turma (19,0 alunos por turma); 3 professores; matrículas por etapa: anos iniciais 19.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Manoel de Abreu (Canapi, Inep 27001016)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001016).
 - **Perfil (Censo 2025):** anos iniciais; rural; 724 alunos; 39 turmas (18,6 alunos por turma); 40 professores; matrículas por etapa: pré-escola 8, anos iniciais 10, EJA 706.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 11%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Manoel Rodrigues Gomes (Canapi, Inep 27001261)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001261).
 - **Perfil (Censo 2025):** anos iniciais; rural; 65 alunos; 4 turmas (16,3 alunos por turma); 7 professores; matrículas por etapa: anos iniciais 65; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 85%; nos anos finais 0%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 3,1%.
@@ -377,24 +409,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Ensino Fundamental Maria Eleusa da Costa (Canapi, Inep 27000958)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000958).
 - **Perfil (Censo 2025):** anos iniciais; rural; 38 alunos; 3 turmas (12,7 alunos por turma); 5 professores; matrículas por etapa: anos iniciais 6, EJA 32.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Padre Cicero (Canapi, Inep 27001288)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001288).
 - **Perfil (Censo 2025):** rural; 14 alunos; 1 turma (14,0 alunos por turma); 2 professores; matrículas por etapa: EJA 14.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,7 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Poco do Boi (Canapi, Inep 27001032)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001032).
 - **Perfil (Censo 2025):** rural; 54 alunos; 3 turmas (18,0 alunos por turma); 3 professores; matrículas por etapa: EJA 54.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,4 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Presidente Medici (Canapi, Inep 27001296)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001296).
 - **Perfil (Censo 2025):** anos iniciais; rural; 103 alunos; 6 turmas (17,2 alunos por turma); 8 professores; matrículas por etapa: pré-escola 27, anos iniciais 53, EJA 23.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 11%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 3,8%.
@@ -402,30 +438,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estre
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Ensino Fundamental Rui Barbosa (Canapi, Inep 27001091)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001091).
 - **Perfil (Censo 2025):** rural; 44 alunos; 2 turmas (22,0 alunos por turma); 2 professores; matrículas por etapa: EJA 44.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,2 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Santa Cruz (Canapi, Inep 27001318)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001318).
 - **Perfil (Censo 2025):** anos iniciais; rural; 40 alunos; 2 turmas (20,0 alunos por turma); 4 professores; matrículas por etapa: anos iniciais 24, EJA 16.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Sao Jose (Canapi, Inep 27001334)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001334).
 - **Perfil (Censo 2025):** anos iniciais; rural; 30 alunos; 2 turmas (15,0 alunos por turma); 4 professores; matrículas por etapa: anos iniciais 30; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 11%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 3,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Sao Judas Tadeu (Canapi, Inep 27001342)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001342).
 - **Perfil (Censo 2025):** anos iniciais; rural; 34 alunos; 2 turmas (17,0 alunos por turma); 4 professores; matrículas por etapa: anos iniciais 14, EJA 20.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 4,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 11%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 57,1%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Tome de Souza (Canapi, Inep 27000974)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000974).
 - **Perfil (Censo 2025):** anos iniciais; rural; 25 alunos; 2 turmas (12,5 alunos por turma); 4 professores; matrículas por etapa: anos iniciais 25.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 4,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 11%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 0,0%.

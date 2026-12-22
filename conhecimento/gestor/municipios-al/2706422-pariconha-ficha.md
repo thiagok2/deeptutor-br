@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Pariconha se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos iniciais, 96% (4º de 102).
 - **Onde Pariconha mais precisa avançar:** aulas com formação adequada, anos finais (98º de 102); mudança do Ideb anos iniciais, 2019 a 2025 (92º de 101); aprendizado adequado no 5º ano (90º de 102). Lista completa em 'deficiências'.
 
+## Pariconha: onde ver no Observatório EduTrilha
+- **Telas de Pariconha no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706422), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706422/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706422/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706422/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706422/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Pariconha: deficiências: onde a rede está atrás
-- **Pariconha, VAAR que deixou de entrar em 2025 e 2026:** R$ 366 mil a R$ 495 mil (R$ 270 por aluno; a 50ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 370 mil e R$ 500 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Pariconha, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Pariconha, VAAR que deixou de entrar em 2025 e 2026:** R$ 366 mil a R$ 495 mil (R$ 270 por aluno; a 50ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 370 mil e R$ 500 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706422/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Pariconha, pré-escola, que é obrigatória:** 96% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Pariconha, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Aulas com formação adequada, anos finais: 24%, 98º de 102; mediana 50%.
@@ -88,11 +90,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Pariconha, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 3 (0%). Subiram desde 2023: 2 de 3.
 
 Escolas de Pariconha pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Pariconha, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Ensino Fundamental Padre Epifanio Moura (5º ano português, faltam 1,0); Escola Municipal de Educacao Basica Sabino Romariz (5º ano português, faltam 4,6).
+- **Pariconha, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Ensino Fundamental Padre Epifanio Moura (5º ano português, faltam 1,0); Escola Municipal de Educacao Basica Sabino Romariz (5º ano português, faltam 4,6). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706422/plano) mostra as escolas por grupo.
 - **Pariconha, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal de Educacao Basica Conego Nicodemos (5º ano português, faltam 3,1); Escola Municipal de Educacao Basica Sabino Romariz (9º ano matemática, faltam 4,1; 9º ano português, faltam 4,5).
 - **Pariconha, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Ensino Fundamental Padre Epifanio Moura (5º ano matemática, faltam 8,4); Escola Municipal de Educacao Basica Sabino Romariz (5º ano matemática, faltam 18,0).
 - **Pariconha, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Ensino Fundamental Padre Epifanio Moura (9º ano português, faltam 30,8; 9º ano matemática, faltam 48,9); Escola Municipal de Educacao Basica Conego Nicodemos (9º ano português, faltam 37,4; 5º ano matemática, faltam 44,1; 9º ano matemática, faltam 63,1).
-- **Pariconha, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Pariconha, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706422/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -105,11 +107,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Pariconha que estã
 - **Pariconha, com quem aprender em mudança do Ideb anos finais, 2019 a 2025** (Pariconha: +0,1): Campo Grande está à frente, com +2,5 (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com +2,4 (1.156 alunos no VAAR, renda R$ 553).
 
 ## Pariconha: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Pariconha, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Pariconha, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Pariconha, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Pariconha, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2706422/2701209) põe as redes lado a lado.
 
-- **Cacimbinhas, comparada com Pariconha** (1.772 alunos contados no VAAR; Pariconha tem 1.594): Ideb anos iniciais 6,4 (Pariconha: 5,7); Ideb anos finais 4,7 (Pariconha: 4,9); aprendizado adequado no 5º ano 59% (Pariconha: 40%); alunos alfabetizados no 2º ano 86% (Pariconha: 73%); gasto com educação por aluno R$ 12.788 (Pariconha: R$ 20.529); VAAR por aluno, 2025 e 2026 R$ 1.399 (Pariconha: R$ 1.122); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 342 (Pariconha: R$ 270).
-- **Coité do Nóia (resultado a conferir), comparada com Pariconha** (1.791 alunos contados no VAAR; Pariconha tem 1.594): Ideb anos iniciais 8,7 (Pariconha: 5,7); Ideb anos finais 6,8 (Pariconha: 4,9); aprendizado adequado no 5º ano 88% (Pariconha: 40%); alunos alfabetizados no 2º ano 97% (Pariconha: 73%); gasto com educação por aluno R$ 16.612 (Pariconha: R$ 20.529); VAAR por aluno, 2025 e 2026 R$ 0 (Pariconha: R$ 1.122); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.628 (Pariconha: R$ 270).
-- **Olivença, comparada com Pariconha** (2.064 alunos contados no VAAR; Pariconha tem 1.594): Ideb anos iniciais 6,3 (Pariconha: 5,7); Ideb anos finais 5,0 (Pariconha: 4,9); aprendizado adequado no 5º ano 46% (Pariconha: 40%); alunos alfabetizados no 2º ano 92% (Pariconha: 73%); gasto com educação por aluno R$ 14.063 (Pariconha: R$ 20.529); VAAR por aluno, 2025 e 2026 R$ 1.921 (Pariconha: R$ 1.122); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Pariconha: R$ 270).
+- **Cacimbinhas, comparada com Pariconha** (1.772 alunos contados no VAAR; Pariconha tem 1.594): Ideb anos iniciais 6,4 (Pariconha: 5,7); Ideb anos finais 4,7 (Pariconha: 4,9); aprendizado adequado no 5º ano 59% (Pariconha: 40%); alunos alfabetizados no 2º ano 86% (Pariconha: 73%); gasto com educação por aluno R$ 12.788 (Pariconha: R$ 20.529); VAAR por aluno, 2025 e 2026 R$ 1.399 (Pariconha: R$ 1.122); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 342 (Pariconha: R$ 270). Lado a lado no Observatório: [Pariconha e Cacimbinhas](https://edutrilha.com.br/observatorio/comparar/2706422/2701209).
+- **Coité do Nóia (resultado a conferir), comparada com Pariconha** (1.791 alunos contados no VAAR; Pariconha tem 1.594): Ideb anos iniciais 8,7 (Pariconha: 5,7); Ideb anos finais 6,8 (Pariconha: 4,9); aprendizado adequado no 5º ano 88% (Pariconha: 40%); alunos alfabetizados no 2º ano 97% (Pariconha: 73%); gasto com educação por aluno R$ 16.612 (Pariconha: R$ 20.529); VAAR por aluno, 2025 e 2026 R$ 0 (Pariconha: R$ 1.122); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.628 (Pariconha: R$ 270). Lado a lado no Observatório: [Pariconha e Coité do Nóia](https://edutrilha.com.br/observatorio/comparar/2706422/2702009).
+- **Olivença, comparada com Pariconha** (2.064 alunos contados no VAAR; Pariconha tem 1.594): Ideb anos iniciais 6,3 (Pariconha: 5,7); Ideb anos finais 5,0 (Pariconha: 4,9); aprendizado adequado no 5º ano 46% (Pariconha: 40%); alunos alfabetizados no 2º ano 92% (Pariconha: 73%); gasto com educação por aluno R$ 14.063 (Pariconha: R$ 20.529); VAAR por aluno, 2025 e 2026 R$ 1.921 (Pariconha: R$ 1.122); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Pariconha: R$ 270). Lado a lado no Observatório: [Pariconha e Olivença](https://edutrilha.com.br/observatorio/comparar/2706422/2706000).
 - **Mediana das redes municipais do estado, para comparar com Pariconha:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Pariconha: posição entre as redes municipais de Alagoas
@@ -171,7 +173,7 @@ Redes de Alagoas com população parecida com a de Pariconha, lado a lado. Parec
 R$ 1,8 mi de 2023 a 2026 (2025: R$ 526 mil · 2026: R$ 1,3 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.122 por aluno: 67º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Pariconha deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 366 mil a R$ 495 mil em 2025 e 2026, R$ 270 por aluno. Em 2025, deixaram de entrar entre R$ 370 mil e R$ 500 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 366 mil a R$ 495 mil em 2025 e 2026, R$ 270 por aluno. Em 2025, deixaram de entrar entre R$ 370 mil e R$ 500 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706422/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Pariconha deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 420 mil e R$ 540 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -191,6 +193,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Pariconha?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Cacimbinhas, Coité do Nóia, Olivença. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Pariconha, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Pariconha no Observatório EduTrilha?**
+Nas telas de Pariconha: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706422), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706422/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706422/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706422/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706422/plano).
+
 
 ## Pariconha: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -199,23 +204,27 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Cacim
 15 escolas da rede municipal de Pariconha no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Isaura Angelica dos Santos (Pariconha, Inep 27048586)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048586).
 - **Perfil (Censo 2025):** urbana; 215 alunos; 14 turmas (15,4 alunos por turma); 14 professores; matrículas por etapa: creche 110, pré-escola 105; 69 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Professor Pedro Jose de Lima (Pariconha, Inep 27054764)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054764).
 - **Perfil (Censo 2025):** rural; 72 alunos; 6 turmas (12,0 alunos por turma); 6 professores; matrículas por etapa: creche 52, pré-escola 20; 43 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Alvaro Paes (Pariconha, Inep 27002969)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002969).
 - **Perfil (Censo 2025):** anos iniciais; rural; 63 alunos; 4 turmas (15,8 alunos por turma); 4 professores; matrículas por etapa: creche 4, pré-escola 13, anos iniciais 30, EJA 16.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Conego Nicodemos (Pariconha, Inep 27002977)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002977).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 229 alunos; 13 turmas (17,6 alunos por turma); 15 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 12, pré-escola 18, anos iniciais 61, anos finais 80, EJA 58; 26 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 33%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 17,5%.
@@ -227,41 +236,48 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Cacim
 - **Saeb 2025, 5º ano, matemática:** média 181; muito atrás, com muito espaço para subir; faltam 44,1 pontos para o adequado; aprovação 100%; Ideb 4,5; 61 matrículas na etapa. A Escola Municipal de Educacao Basica Conego Nicodemos está 44,1 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Euclides da Cunha (Pariconha, Inep 27002993)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002993).
 - **Perfil (Censo 2025):** anos iniciais; rural; 41 alunos; 3 turmas (13,7 alunos por turma); 3 professores; matrículas por etapa: pré-escola 15, anos iniciais 26; 10 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 7,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Joao Correia Sobrinho (Pariconha, Inep 27048616)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048616).
 - **Perfil (Censo 2025):** rural; 18 alunos; 1 turma (18,0 alunos por turma); 1 professor; matrículas por etapa: EJA 18.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Luis Sandes (Pariconha, Inep 27003000)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27003000).
 - **Perfil (Censo 2025):** rural; 16 alunos; 1 turma (16,0 alunos por turma); 1 professor; matrículas por etapa: EJA 16.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,7 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Luiz Florencio Barros (Pariconha, Inep 27003019)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27003019).
 - **Perfil (Censo 2025):** anos iniciais; rural; 31 alunos; 2 turmas (15,5 alunos por turma); 2 professores; matrículas por etapa: pré-escola 10, anos iniciais 21; 6 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 4,4 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Monsenhor Sebastiao Alves Bezerra (Pariconha, Inep 27003035)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27003035).
 - **Perfil (Censo 2025):** anos iniciais; rural; 105 alunos; 7 turmas (15,0 alunos por turma); 6 professores; matrículas por etapa: creche 16, pré-escola 25, anos iniciais 43, EJA 21; 84 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 4%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 2,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Paulo Edmilson Andrade e Silva (Pariconha, Inep 27213811)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27213811).
 - **Perfil (Censo 2025):** anos iniciais; rural; 24 alunos; 2 turmas (12,0 alunos por turma); 2 professores; matrículas por etapa: creche 12, pré-escola 4, anos iniciais 8; 5 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 4,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Sabino Romariz (Pariconha, Inep 27003043)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27003043).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 193 alunos; 10 turmas (19,3 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 72, anos finais 97, EJA 24; 77 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; nos anos finais 17%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 2,8%; nos anos finais 12,4%.
@@ -273,18 +289,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Cacim
 - **Saeb 2025, 5º ano, matemática:** média 207; no caminho; faltam 18,0 pontos para o adequado; aprovação 100%; Ideb 5,5; 72 matrículas na etapa. A Escola Municipal de Educacao Basica Sabino Romariz está a 18,0 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Santa Cruz (Pariconha, Inep 27003086)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27003086).
 - **Perfil (Censo 2025):** anos iniciais; rural; 31 alunos; 3 turmas (10,3 alunos por turma); 3 professores; matrículas por etapa: pré-escola 9, anos iniciais 22; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 4,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Sete de Setembro (Pariconha, Inep 27003078)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27003078).
 - **Perfil (Censo 2025):** anos iniciais; rural; 73 alunos; 4 turmas (18,3 alunos por turma); 3 professores; matrículas por etapa: pré-escola 19, anos iniciais 33, EJA 21; 52 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Padre Epifanio Moura (Pariconha, Inep 27003027)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27003027).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 679 alunos; 24 turmas (28,3 alunos por turma); 27 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 273, anos finais 368, EJA 38; 53 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 45%; regularidade dos professores 4,3 de 5; distorção idade-série nos anos iniciais 1,5%; nos anos finais 11,1%.
@@ -296,6 +315,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Cacim
 - **Saeb 2025, 5º ano, matemática:** média 217; no caminho; faltam 8,4 pontos para o adequado; aprovação 100%; Ideb 5,7; 273 matrículas na etapa. A Escola Municipal de Ensino Fundamental Padre Epifanio Moura está a 8,4 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Educacao Basica Sao Cristovao (Pariconha, Inep 27003051)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27003051).
 - **Perfil (Censo 2025):** anos iniciais; rural; 19 alunos; 3 turmas (6,3 alunos por turma); 2 professores; matrículas por etapa: pré-escola 1, anos iniciais 18; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,4 de 5; distorção idade-série nos anos iniciais 0,0%.

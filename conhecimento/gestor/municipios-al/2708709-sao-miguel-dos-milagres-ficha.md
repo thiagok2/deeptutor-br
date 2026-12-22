@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde São Miguel dos Milagres se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); crianças de 4 e 5 anos na pré-escola, 112% (1º de 102).
 - **Onde São Miguel dos Milagres mais precisa avançar:** mudança do Ideb anos finais, 2019 a 2025 (100º de 100); Ideb anos iniciais (99º de 102); tempo integral nos anos iniciais (98º de 102). Lista completa em 'deficiências'.
 
+## São Miguel dos Milagres: onde ver no Observatório EduTrilha
+- **Telas de São Miguel dos Milagres no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708709), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708709/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708709/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708709/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708709/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## São Miguel dos Milagres: deficiências: onde a rede está atrás
 - **São Miguel dos Milagres, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Mudança do Ideb anos finais, 2019 a 2025: −0,6, 100º de 100; mediana +0,7.
@@ -83,11 +86,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **São Miguel dos Milagres, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 3 (0%). Subiram desde 2023: 1 de 3.
 
 Escolas de São Miguel dos Milagres pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **São Miguel dos Milagres, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Unidade Escolar Prof Divaldo Suruagy (5º ano português, faltam 1,6).
+- **São Miguel dos Milagres, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Unidade Escolar Prof Divaldo Suruagy (5º ano português, faltam 1,6). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708709/plano) mostra as escolas por grupo.
 - **São Miguel dos Milagres, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Unidade Escolar Prof Divaldo Suruagy (5º ano matemática, faltam 9,6); Escola Municipal Luiz Vercosa de Albuquerque (5º ano português, faltam 10,6); Grupo Escolar Jaime de Altavila (5º ano matemática, faltam 18,2).
 - **São Miguel dos Milagres, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Unidade Escolar Prof Divaldo Suruagy (9º ano português, faltam 32,9; 9º ano matemática, faltam 68,9); Escola Municipal Luiz Vercosa de Albuquerque (5º ano matemática, faltam 35,6; 9º ano português, faltam 43,1; 9º ano matemática, faltam 71,7); Escola Municipal Afranio Salgado Lages (9º ano português, faltam 42,9; 9º ano matemática, faltam 71,7).
 - **São Miguel dos Milagres, já no adequado** (média no adequado ou acima): 1 escola. Grupo Escolar Jaime de Altavila (5º ano português).
-- **São Miguel dos Milagres, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **São Miguel dos Milagres, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708709/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -100,11 +103,11 @@ Redes de Alagoas com renda e número de alunos parecidos com São Miguel dos Mil
 - **São Miguel dos Milagres, com quem aprender em aprendizado adequado no 9º ano** (São Miguel dos Milagres: 14%): Feliz Deserto está à frente, com 56% (815 alunos no VAAR, renda R$ 731); Belém está à frente, com 47% (735 alunos no VAAR, renda R$ 785).
 
 ## São Miguel dos Milagres: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de São Miguel dos Milagres, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de São Miguel dos Milagres, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de São Miguel dos Milagres, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de São Miguel dos Milagres, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2708709/2705804) põe as redes lado a lado.
 
-- **Olho d'Água do Casado, comparada com São Miguel dos Milagres** (1.703 alunos contados no VAAR; São Miguel dos Milagres tem 1.736): Ideb anos iniciais 5,0 (São Miguel dos Milagres: 5,0); Ideb anos finais 4,5 (São Miguel dos Milagres: 4,3); aprendizado adequado no 5º ano 34% (São Miguel dos Milagres: 42%); alunos alfabetizados no 2º ano 51% (São Miguel dos Milagres: 50%); gasto com educação por aluno R$ 14.713 (São Miguel dos Milagres: R$ 15.480); VAAR por aluno, 2025 e 2026 R$ 939 (São Miguel dos Milagres: R$ 1.429); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 421 (São Miguel dos Milagres: R$ 0).
-- **Campo Grande, comparada com São Miguel dos Milagres** (1.244 alunos contados no VAAR; São Miguel dos Milagres tem 1.736): Ideb anos iniciais 6,4 (São Miguel dos Milagres: 5,0); Ideb anos finais 6,7 (São Miguel dos Milagres: 4,3); aprendizado adequado no 5º ano 72% (São Miguel dos Milagres: 42%); alunos alfabetizados no 2º ano 72% (São Miguel dos Milagres: 50%); gasto com educação por aluno R$ 10.606 (São Miguel dos Milagres: R$ 15.480); VAAR por aluno, 2025 e 2026 R$ 1.769 (São Miguel dos Milagres: R$ 1.429); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 740 (São Miguel dos Milagres: R$ 0).
-- **Carneiros, comparada com São Miguel dos Milagres** (2.050 alunos contados no VAAR; São Miguel dos Milagres tem 1.736): Ideb anos iniciais 5,7 (São Miguel dos Milagres: 5,0); Ideb anos finais 5,0 (São Miguel dos Milagres: 4,3); aprendizado adequado no 5º ano 47% (São Miguel dos Milagres: 42%); alunos alfabetizados no 2º ano 60% (São Miguel dos Milagres: 50%); gasto com educação por aluno R$ 13.156 (São Miguel dos Milagres: R$ 15.480); VAAR por aluno, 2025 e 2026 R$ 0 (São Miguel dos Milagres: R$ 1.429); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.338 (São Miguel dos Milagres: R$ 0).
+- **Olho d'Água do Casado, comparada com São Miguel dos Milagres** (1.703 alunos contados no VAAR; São Miguel dos Milagres tem 1.736): Ideb anos iniciais 5,0 (São Miguel dos Milagres: 5,0); Ideb anos finais 4,5 (São Miguel dos Milagres: 4,3); aprendizado adequado no 5º ano 34% (São Miguel dos Milagres: 42%); alunos alfabetizados no 2º ano 51% (São Miguel dos Milagres: 50%); gasto com educação por aluno R$ 14.713 (São Miguel dos Milagres: R$ 15.480); VAAR por aluno, 2025 e 2026 R$ 939 (São Miguel dos Milagres: R$ 1.429); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 421 (São Miguel dos Milagres: R$ 0). Lado a lado no Observatório: [São Miguel dos Milagres e Olho d'Água do Casado](https://edutrilha.com.br/observatorio/comparar/2708709/2705804).
+- **Campo Grande, comparada com São Miguel dos Milagres** (1.244 alunos contados no VAAR; São Miguel dos Milagres tem 1.736): Ideb anos iniciais 6,4 (São Miguel dos Milagres: 5,0); Ideb anos finais 6,7 (São Miguel dos Milagres: 4,3); aprendizado adequado no 5º ano 72% (São Miguel dos Milagres: 42%); alunos alfabetizados no 2º ano 72% (São Miguel dos Milagres: 50%); gasto com educação por aluno R$ 10.606 (São Miguel dos Milagres: R$ 15.480); VAAR por aluno, 2025 e 2026 R$ 1.769 (São Miguel dos Milagres: R$ 1.429); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 740 (São Miguel dos Milagres: R$ 0). Lado a lado no Observatório: [São Miguel dos Milagres e Campo Grande](https://edutrilha.com.br/observatorio/comparar/2708709/2701506).
+- **Carneiros, comparada com São Miguel dos Milagres** (2.050 alunos contados no VAAR; São Miguel dos Milagres tem 1.736): Ideb anos iniciais 5,7 (São Miguel dos Milagres: 5,0); Ideb anos finais 5,0 (São Miguel dos Milagres: 4,3); aprendizado adequado no 5º ano 47% (São Miguel dos Milagres: 42%); alunos alfabetizados no 2º ano 60% (São Miguel dos Milagres: 50%); gasto com educação por aluno R$ 13.156 (São Miguel dos Milagres: R$ 15.480); VAAR por aluno, 2025 e 2026 R$ 0 (São Miguel dos Milagres: R$ 1.429); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.338 (São Miguel dos Milagres: R$ 0). Lado a lado no Observatório: [São Miguel dos Milagres e Carneiros](https://edutrilha.com.br/observatorio/comparar/2708709/2701803).
 - **Mediana das redes municipais do estado, para comparar com São Miguel dos Milagres:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## São Miguel dos Milagres: posição entre as redes municipais de Alagoas
@@ -186,6 +189,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar São Miguel dos Milagres?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho d'Água do Casado, Campo Grande, Carneiros. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de São Miguel dos Milagres, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de São Miguel dos Milagres no Observatório EduTrilha?**
+Nas telas de São Miguel dos Milagres: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708709), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708709/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708709/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708709/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708709/plano).
+
 
 ## São Miguel dos Milagres: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -194,30 +200,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 11 escolas da rede municipal de São Miguel dos Milagres no Censo recente, em ordem de nome.
 
 ### Creche Joao Amadeu (São Miguel dos Milagres, Inep 27221660)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221660).
 - **Perfil (Censo 2025):** rural; 50 alunos; 4 turmas (12,5 alunos por turma); 4 professores; matrículas por etapa: creche 30, pré-escola 20; 50 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 2,0. **Falta:** quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Manoel Inacio dos Santos (São Miguel dos Milagres, Inep 27221695)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221695).
 - **Perfil (Censo 2025):** rural; 134 alunos; 8 turmas (16,8 alunos por turma); 8 professores; matrículas por etapa: creche 134; 134 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Menino Jesus de Praga (São Miguel dos Milagres, Inep 27221679)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221679).
 - **Perfil (Censo 2025):** urbana; 167 alunos; 13 turmas (12,8 alunos por turma); 14 professores; matrículas por etapa: creche 78, pré-escola 89; 80 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Nossa Senhora da Conceicao (São Miguel dos Milagres, Inep 27221768)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221768).
 - **Perfil (Censo 2025):** rural; 116 alunos; 8 turmas (14,5 alunos por turma); 8 professores; matrículas por etapa: creche 53, pré-escola 63; 53 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Afranio Salgado Lages (São Miguel dos Milagres, Inep 27033759)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033759).
 - **Perfil (Censo 2025):** anos finais; rural; 326 alunos; 14 turmas (23,3 alunos por turma); 18 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 306, EJA 20; 6 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 8,0, acessibilidade 6,0. **Falta:** banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 48%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos finais 12,7%.
@@ -226,6 +237,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 9º ano, matemática:** média 228; muito atrás, com muito espaço para subir; faltam 71,7 pontos para o adequado; aprovação 99%; Ideb 4,3; 306 matrículas na etapa. A Escola Municipal Afranio Salgado Lages está 71,7 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Luiz Vercosa de Albuquerque (São Miguel dos Milagres, Inep 27033805)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033805).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 506 alunos; 28 turmas (18,1 alunos por turma); 35 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 242, anos finais 203, EJA 61; 83 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 76%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 5,0%; nos anos finais 9,4%.
@@ -237,18 +249,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 189; muito atrás, com muito espaço para subir; faltam 35,6 pontos para o adequado; aprovação 100%; Ideb 5,0; 242 matrículas na etapa. A Escola Municipal Luiz Vercosa de Albuquerque está 35,6 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal Monsenhor Valente (São Miguel dos Milagres, Inep 27221709)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221709).
 - **Perfil (Censo 2025):** anos iniciais; rural; 67 alunos; 6 turmas (11,2 alunos por turma); 8 professores; matrículas por etapa: creche 16, pré-escola 13, anos iniciais 25, EJA 13.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 22%; nos anos finais 22%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Profª Maria Jose da Silva (São Miguel dos Milagres, Inep 27033821)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033821).
 - **Perfil (Censo 2025):** rural; 146 alunos; 10 turmas (14,6 alunos por turma); 10 professores; matrículas por etapa: pré-escola 146; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Vigario Belo (São Miguel dos Milagres, Inep 27033848)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033848).
 - **Perfil (Censo 2025):** anos iniciais; rural; 53 alunos; 5 turmas (10,6 alunos por turma); 7 professores; matrículas por etapa: anos iniciais 42, EJA 11; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; nos anos finais 11%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -256,6 +271,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Grupo Escolar Jaime de Altavila (São Miguel dos Milagres, Inep 27033899)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033899).
 - **Perfil (Censo 2025):** anos iniciais; rural; 374 alunos; 20 turmas (18,7 alunos por turma); 22 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 347, EJA 27; 6 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 72%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 4,0%.
@@ -264,6 +280,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 207; no caminho; faltam 18,2 pontos para o adequado; aprovação 100%; Ideb 5,7; 347 matrículas na etapa. A Grupo Escolar Jaime de Altavila está a 18,2 pontos do adequado em Matemática no 5º ano.
 
 ### Unidade Escolar Prof Divaldo Suruagy (São Miguel dos Milagres, Inep 27033902)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033902).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 237 alunos; 14 turmas (16,9 alunos por turma); 20 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 120, anos finais 86, EJA 31.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; nos anos finais 45%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 3,3%; nos anos finais 16,3%.

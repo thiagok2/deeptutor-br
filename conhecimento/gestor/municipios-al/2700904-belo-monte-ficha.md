@@ -6,6 +6,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Belo Monte, rede:** 1.900 matrículas na rede municipal (Censo Escolar 2025); 1.156 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 5.936 habitantes (Censo 2022).
 - **Onde Belo Monte se destaca entre as 102 redes municipais do estado:** alunos alfabetizados no 2º ano, 100% (1º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); crianças de 0 a 3 anos na creche, 111% (2º de 102); distorção idade-série no fundamental, 2,3% (2º de 102).
 
+## Belo Monte: onde ver no Observatório EduTrilha
+- **Telas de Belo Monte no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2700904), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700904/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700904/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700904/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700904/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Belo Monte: deficiências: onde a rede está atrás
 - **Belo Monte, pré-escola, que é obrigatória:** 94% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 
@@ -75,7 +78,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 Escolas de Belo Monte pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Belo Monte, já no adequado** (média no adequado ou acima): 7 escolas. Escola de 1º Grau Raimunda Souto Feitosa (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Aprigio Machado Feitosa (5º ano português; 5º ano matemática); Escola Municipal Coronel Joaquim Freitas Melro (9º ano português; 9º ano matemática); Escola Municipal Joao Jose de Melo (5º ano português; 5º ano matemática); Escola Municipal Nossa Senhora dos Prazeres (5º ano português; 5º ano matemática); Escola Municipal Santo Antonio (5º ano português; 5º ano matemática); Escola Municipal Sao Jose (5º ano português; 5º ano matemática).
-- **Belo Monte, o que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Belo Monte, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700904/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -88,11 +91,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Belo Monte que est�
 - **Belo Monte, com quem aprender em Ideb anos finais** (Belo Monte: 6,6): Campo Grande está à frente, com 6,7 (1.244 alunos no VAAR, renda R$ 550).
 
 ## Belo Monte: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Belo Monte, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Belo Monte, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Belo Monte, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Belo Monte, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2700904/2701902) põe as redes lado a lado.
 
-- **Chã Preta, comparada com Belo Monte** (1.138 alunos contados no VAAR; Belo Monte tem 1.156): Ideb anos iniciais 6,8 (Belo Monte: 7,9); Ideb anos finais 5,4 (Belo Monte: 6,6); aprendizado adequado no 5º ano 65% (Belo Monte: 85%); alunos alfabetizados no 2º ano 79% (Belo Monte: 100%); gasto com educação por aluno R$ 13.193 (Belo Monte: R$ 17.821); VAAR por aluno, 2025 e 2026 R$ 983 (Belo Monte: R$ 2.156); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 432 (Belo Monte: R$ 0).
-- **Tanque d'Arca, comparada com Belo Monte** (881 alunos contados no VAAR; Belo Monte tem 1.156): Ideb anos iniciais 6,3 (Belo Monte: 7,9); Ideb anos finais 4,9 (Belo Monte: 6,6); aprendizado adequado no 5º ano 69% (Belo Monte: 85%); alunos alfabetizados no 2º ano 68% (Belo Monte: 100%); gasto com educação por aluno R$ 18.393 (Belo Monte: R$ 17.821); VAAR por aluno, 2025 e 2026 R$ 1.902 (Belo Monte: R$ 2.156); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Belo Monte: R$ 0).
-- **Coqueiro Seco, comparada com Belo Monte** (942 alunos contados no VAAR; Belo Monte tem 1.156): Ideb anos iniciais 6,7 (Belo Monte: 7,9); Ideb anos finais 4,3 (Belo Monte: 6,6); aprendizado adequado no 5º ano 64% (Belo Monte: 85%); alunos alfabetizados no 2º ano 47% (Belo Monte: 100%); gasto com educação por aluno R$ 16.791 (Belo Monte: R$ 17.821); VAAR por aluno, 2025 e 2026 R$ 1.189 (Belo Monte: R$ 2.156); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 311 (Belo Monte: R$ 0).
+- **Chã Preta, comparada com Belo Monte** (1.138 alunos contados no VAAR; Belo Monte tem 1.156): Ideb anos iniciais 6,8 (Belo Monte: 7,9); Ideb anos finais 5,4 (Belo Monte: 6,6); aprendizado adequado no 5º ano 65% (Belo Monte: 85%); alunos alfabetizados no 2º ano 79% (Belo Monte: 100%); gasto com educação por aluno R$ 13.193 (Belo Monte: R$ 17.821); VAAR por aluno, 2025 e 2026 R$ 983 (Belo Monte: R$ 2.156); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 432 (Belo Monte: R$ 0). Lado a lado no Observatório: [Belo Monte e Chã Preta](https://edutrilha.com.br/observatorio/comparar/2700904/2701902).
+- **Tanque d'Arca, comparada com Belo Monte** (881 alunos contados no VAAR; Belo Monte tem 1.156): Ideb anos iniciais 6,3 (Belo Monte: 7,9); Ideb anos finais 4,9 (Belo Monte: 6,6); aprendizado adequado no 5º ano 69% (Belo Monte: 85%); alunos alfabetizados no 2º ano 68% (Belo Monte: 100%); gasto com educação por aluno R$ 18.393 (Belo Monte: R$ 17.821); VAAR por aluno, 2025 e 2026 R$ 1.902 (Belo Monte: R$ 2.156); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Belo Monte: R$ 0). Lado a lado no Observatório: [Belo Monte e Tanque d'Arca](https://edutrilha.com.br/observatorio/comparar/2700904/2709004).
+- **Coqueiro Seco, comparada com Belo Monte** (942 alunos contados no VAAR; Belo Monte tem 1.156): Ideb anos iniciais 6,7 (Belo Monte: 7,9); Ideb anos finais 4,3 (Belo Monte: 6,6); aprendizado adequado no 5º ano 64% (Belo Monte: 85%); alunos alfabetizados no 2º ano 47% (Belo Monte: 100%); gasto com educação por aluno R$ 16.791 (Belo Monte: R$ 17.821); VAAR por aluno, 2025 e 2026 R$ 1.189 (Belo Monte: R$ 2.156); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 311 (Belo Monte: R$ 0). Lado a lado no Observatório: [Belo Monte e Coqueiro Seco](https://edutrilha.com.br/observatorio/comparar/2700904/2702207).
 - **Mediana das redes municipais do estado, para comparar com Belo Monte:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Belo Monte: posição entre as redes municipais de Alagoas
@@ -174,6 +177,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Belo Monte?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Chã Preta, Tanque d'Arca, Coqueiro Seco. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Belo Monte, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Belo Monte no Observatório EduTrilha?**
+Nas telas de Belo Monte: [Resultados](https://edutrilha.com.br/observatorio/municipio/2700904), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700904/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700904/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700904/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700904/plano).
+
 
 ## Belo Monte: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -182,30 +188,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Chã 
 12 escolas da rede municipal de Belo Monte no Censo recente, em ordem de nome.
 
 ### Creche de Olho Dagua Novo (Belo Monte, Inep 27051188)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051188).
 - **Perfil (Censo 2025):** rural; 60 alunos; 4 turmas (15,0 alunos por turma); 4 professores; matrículas por etapa: creche 60; 60 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche de Piranhas (Belo Monte, Inep 27050793)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050793).
 - **Perfil (Censo 2025):** rural; 43 alunos; 4 turmas (10,8 alunos por turma); 4 professores; matrículas por etapa: creche 43; 43 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Dona Betinha (Belo Monte, Inep 27226255)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226255).
 - **Perfil (Censo 2025):** urbana; 209 alunos; 11 turmas (19,0 alunos por turma); 14 professores; matrículas por etapa: creche 209; 209 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Sao Jose (Belo Monte, Inep 27048136)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048136).
 - **Perfil (Censo 2025):** rural; 98 alunos; 6 turmas (16,3 alunos por turma); 7 professores; matrículas por etapa: creche 98; 98 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola de 1º Grau Raimunda Souto Feitosa (Belo Monte, Inep 27009734)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009734).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 394 alunos; 21 turmas (18,8 alunos por turma); 23 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 53, anos iniciais 107, anos finais 190, EJA 44; 335 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,2, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 68%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,9%; nos anos finais 3,2%.
@@ -217,6 +228,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Chã 
 - **Saeb 2025, 5º ano, matemática:** média 266; já no adequado; aprovação 100%; Ideb 7,9; 107 matrículas na etapa. A ESCOLA DE 1º GRAU RAIMUNDA SOUTO FEITOSA já está no adequado em Matemática no 5º ano (média 266,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Aprigio Machado Feitosa (Belo Monte, Inep 27009556)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009556).
 - **Perfil (Censo 2025):** anos iniciais; rural; 137 alunos; 8 turmas (17,1 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 36, anos iniciais 87, EJA 14; 68 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** cozinha, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 76%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -225,6 +237,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Chã 
 - **Saeb 2025, 5º ano, matemática:** média 289; já no adequado; aprovação 100%; Ideb 8,3; 87 matrículas na etapa. A Escola Municipal Aprigio Machado Feitosa já está no adequado em Matemática no 5º ano (média 289,1). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Coronel Joaquim Freitas Melro (Belo Monte, Inep 27009696)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009696).
 - **Perfil (Censo 2025):** anos finais; rural; 256 alunos; 12 turmas (21,3 alunos por turma); 12 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos finais 225, EJA 31; 46 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 43%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos finais 6,2%.
@@ -233,6 +246,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Chã 
 - **Saeb 2025, 9º ano, matemática:** média 308; já no adequado; aprovação 100%; Ideb 6,5; 225 matrículas na etapa. A Escola Municipal Coronel Joaquim Freitas Melro já está no adequado em Matemática no 9º ano (média 307,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Irma Veronica (Belo Monte, Inep 27009718)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009718).
 - **Perfil (Censo 2025):** anos iniciais; rural; 175 alunos; 9 turmas (19,4 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 18, anos iniciais 63, EJA 94; 81 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 7,2, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 0%; regularidade dos professores 4,2 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -240,6 +254,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Chã 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Joao Jose de Melo (Belo Monte, Inep 27009572)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009572).
 - **Perfil (Censo 2025):** anos iniciais; rural; 127 alunos; 10 turmas (12,7 alunos por turma); 11 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 28, anos iniciais 80, EJA 19; 55 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -248,6 +263,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Chã 
 - **Saeb 2025, 5º ano, matemática:** média 246; já no adequado; aprovação 100%; Ideb 6,8; 80 matrículas na etapa. A Escola Municipal Joao Jose de Melo já está no adequado em Matemática no 5º ano (média 246,0). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Nossa Senhora dos Prazeres (Belo Monte, Inep 27009599)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009599).
 - **Perfil (Censo 2025):** anos iniciais; rural; 70 alunos; 7 turmas (10,0 alunos por turma); 6 professores; matrículas por etapa: pré-escola 9, anos iniciais 52, EJA 9; 30 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 4,4 de 5; distorção idade-série nos anos iniciais 1,9%.
@@ -256,6 +272,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Chã 
 - **Saeb 2025, 5º ano, matemática:** média 275; já no adequado; aprovação 100%; Ideb 7,8; 52 matrículas na etapa. A Escola Municipal Nossa Senhora dos Prazeres já está no adequado em Matemática no 5º ano (média 274,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Santo Antonio (Belo Monte, Inep 27009653)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009653).
 - **Perfil (Censo 2025):** anos iniciais; rural; 209 alunos; 11 turmas (19,0 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 32, anos iniciais 82, EJA 95; 92 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -264,6 +281,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Chã 
 - **Saeb 2025, 5º ano, matemática:** média 274; já no adequado; aprovação 100%; Ideb 7,5; 82 matrículas na etapa. A Escola Municipal Santo Antonio já está no adequado em Matemática no 5º ano (média 273,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Sao Jose (Belo Monte, Inep 27009645)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009645).
 - **Perfil (Censo 2025):** anos iniciais; rural; 122 alunos; 8 turmas (15,3 alunos por turma); 8 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 21, anos iniciais 70, EJA 31; 46 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 0,0%.

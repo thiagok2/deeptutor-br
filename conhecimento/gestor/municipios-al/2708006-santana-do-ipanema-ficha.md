@@ -6,9 +6,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Santana do Ipanema, rede:** 7.309 matrículas na rede municipal (Censo Escolar 2025); 6.216 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 46.220 habitantes (Censo 2022).
 - **Onde Santana do Ipanema mais precisa avançar:** aprendizado adequado no 9º ano (99º de 102); aprendizado adequado no 5º ano (93º de 102); aulas com formação adequada, anos iniciais (89º de 102). Lista completa em 'deficiências'.
 
+## Santana do Ipanema: onde ver no Observatório EduTrilha
+- **Telas de Santana do Ipanema no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708006), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708006/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708006/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708006/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708006/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Santana do Ipanema: deficiências: onde a rede está atrás
-- **Santana do Ipanema, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,4 mi a R$ 2,9 mi (R$ 431 por aluno; a 35ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 2,4 milhões e R$ 2,9 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Santana do Ipanema, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Santana do Ipanema, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,4 mi a R$ 2,9 mi (R$ 431 por aluno; a 35ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 2,4 milhões e R$ 2,9 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708006/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Santana do Ipanema, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Santana do Ipanema, pré-escola, que é obrigatória:** 95% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Santana do Ipanema, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -97,12 +99,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Santana do Ipanema, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 12 (0%). Subiram desde 2023: 7 de 12.
 
 Escolas de Santana do Ipanema pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Santana do Ipanema, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal de Educacao Basica Durvalina Cardoso Pontes (5º ano matemática, faltam 1,3); Escola Municipal de Educacao Basica Jose Francisco de Andrade (5º ano português, faltam 3,4); Escola Municipal de Educacao Basica Ismael Fernandes de Oliveira (5º ano português, faltam 4,3).
+- **Santana do Ipanema, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal de Educacao Basica Durvalina Cardoso Pontes (5º ano matemática, faltam 1,3); Escola Municipal de Educacao Basica Jose Francisco de Andrade (5º ano português, faltam 3,4); Escola Municipal de Educacao Basica Ismael Fernandes de Oliveira (5º ano português, faltam 4,3). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708006/plano) mostra as escolas por grupo.
 - **Santana do Ipanema, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 8 escolas. Escola Municipal de Educacao Basica Santa Sofia (9º ano matemática, faltam 0,2); Escola Municipal de Educacao Basica Vereador Joao Francisco Cavalcante (5º ano matemática, faltam 0,2; 9º ano matemática, faltam 0,6; 5º ano português, faltam 4,0); Escola Municipal de Educacao Basica Iracema Salgueiro Silva (5º ano português, faltam 0,4); Escola Municipal de Educacao Basica Senhora Santana (5º ano português, faltam 0,5); Escola Municipal de Educacao Basica Jose Francisco de Andrade (5º ano matemática, faltam 1,3); Escola Municipal de Educacao Basica Antonio Rodrigues Damasceno (9º ano português, faltam 3,5); Escola Municipal de Educacao Basica Ismael Fernandes de Oliveira (9º ano português, faltam 3,8); Escola Municipal de Educacao Basica Cleodon Teodosio (9º ano matemática, faltam 4,7).
 - **Santana do Ipanema, no caminho** (entre 5 e 25 pontos abaixo do adequado): 13 escolas. Escola Municipal de Educacao Basica Santa Sofia (5º ano português, faltam 5,2; 5º ano matemática, faltam 21,4); Escola Municipal de Educacao Basica Maria Jose de Carvalho (5º ano português, faltam 5,4; 5º ano matemática, faltam 8,8); Escola Municipal de Educacao Basica Cleodon Teodosio (5º ano matemática, faltam 7,1); Escola Municipal de Educacao Basica Durvalina Cardoso Pontes (9º ano português, faltam 8,0); Escola Municipal de Educacao Basica Maria do Carmo Araujo de Oliveira (5º ano português, faltam 9,6; 5º ano matemática, faltam 16,7); Escola Municipal de Educacao Basica Benedito Melo (5º ano matemática, faltam 9,8); Escola Municipal de Educacao Basica Francisca Angelica de Assis (5º ano matemática, faltam 9,9); Escola Municipal de Educacao Basica Ulisses Silva (5º ano matemática, faltam 10,2); Escola Municipal de Educacao Basica Antonio Rodrigues Damasceno (5º ano matemática, faltam 10,5); Escola Municipal de Educacao Basica Sao Cristovao (5º ano português, faltam 10,5; 5º ano matemática, faltam 23,7); Escola Municipal de Educacao Basica Profª Sonia Pereira da Silva (5º ano matemática, faltam 17,5; 5º ano português, faltam 21,1); Escola Municipal de Educacao Basica Ismael Fernandes de Oliveira (5º ano matemática, faltam 23,6); Escola Municipal de Educacao Basica Iracema Salgueiro Silva (9º ano português, faltam 24,1).
 - **Santana do Ipanema, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 13 escolas. Escola Municipal de Educacao Basica Sao Cristovao (9º ano português, faltam 31,9; 9º ano matemática, faltam 59,9); Escola Municipal de Educacao Basica Cleodon Teodosio (9º ano português, faltam 32,4); Escola Municipal de Educacao Basica Jose Francisco de Andrade (9º ano português, faltam 33,6; 9º ano matemática, faltam 48,7); Escola Municipal de Educacao Basica Iracema Salgueiro Silva (5º ano matemática, faltam 40,8; 9º ano matemática, faltam 63,8); Escola Municipal de Educacao Basica Senhora Santana (5º ano matemática, faltam 41,2; 9º ano português, faltam 48,4; 9º ano matemática, faltam 70,4); Escola Municipal de Educacao Basica Durvalina Cardoso Pontes (9º ano matemática, faltam 45,9); Escola Municipal de Educacao Basica Senador Arnon de Melo (5º ano matemática, faltam 47,4); Escola Municipal de Educacao Basica Profª Sonia Pereira da Silva (9º ano português, faltam 47,9; 9º ano matemática, faltam 59,5); Escola Municipal de Educacao Basica Santa Sofia (9º ano português, faltam 49,5); Escola Municipal de Educacao Basica Maria Nepomuceno Marques (9º ano português, faltam 55,4; 9º ano matemática, faltam 85,2); Escola Municipal de Educacao Basica Antonio Rodrigues Damasceno (9º ano matemática, faltam 58,3); Escola Municipal de Educacao Basica Vereador Joao Francisco Cavalcante (9º ano português, faltam 61,2); Escola Municipal de Educacao Basica Ismael Fernandes de Oliveira (9º ano matemática, faltam 69,1).
 - **Santana do Ipanema, já no adequado** (média no adequado ou acima): 7 escolas. Escola Municipal de Educacao Basica Antonio Rodrigues Damasceno (5º ano português); Escola Municipal de Educacao Basica Benedito Melo (5º ano português); Escola Municipal de Educacao Basica Cleodon Teodosio (5º ano português); Escola Municipal de Educacao Basica Durvalina Cardoso Pontes (5º ano português); Escola Municipal de Educacao Basica Francisca Angelica de Assis (5º ano português); Escola Municipal de Educacao Basica Senador Arnon de Melo (5º ano português); Escola Municipal de Educacao Basica Ulisses Silva (5º ano português).
-- **Santana do Ipanema, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Santana do Ipanema, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708006/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -115,11 +117,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Santana do Ipanema 
 - **Santana do Ipanema, com quem aprender em Ideb anos iniciais** (Santana do Ipanema: 5,4): Lagoa da Canoa está à frente, com 6,7 (2.774 alunos no VAAR, renda R$ 633); Atalaia está à frente, com 6,6 (6.156 alunos no VAAR, renda R$ 712).
 
 ## Santana do Ipanema: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Santana do Ipanema, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Santana do Ipanema, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Santana do Ipanema, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Santana do Ipanema, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2708006/2702306) põe as redes lado a lado.
 
-- **Coruripe (resultado a conferir), comparada com Santana do Ipanema** (9.617 alunos contados no VAAR; Santana do Ipanema tem 6.216): Ideb anos iniciais 10,0 (Santana do Ipanema: 5,4); Ideb anos finais 8,8 (Santana do Ipanema: 4,6); aprendizado adequado no 5º ano 100% (Santana do Ipanema: 38%); alunos alfabetizados no 2º ano 99% (Santana do Ipanema: 58%); gasto com educação por aluno R$ 13.090 (Santana do Ipanema: R$ 12.019); VAAR por aluno, 2025 e 2026 R$ 2.005 (Santana do Ipanema: R$ 965); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Santana do Ipanema: R$ 431).
-- **Delmiro Gouveia, comparada com Santana do Ipanema** (8.248 alunos contados no VAAR; Santana do Ipanema tem 6.216): Ideb anos iniciais 5,3 (Santana do Ipanema: 5,4); Ideb anos finais 4,6 (Santana do Ipanema: 4,6); aprendizado adequado no 5º ano 35% (Santana do Ipanema: 38%); alunos alfabetizados no 2º ano 50% (Santana do Ipanema: 58%); gasto com educação por aluno R$ 12.621 (Santana do Ipanema: R$ 12.019); VAAR por aluno, 2025 e 2026 R$ 0 (Santana do Ipanema: R$ 965); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.246 (Santana do Ipanema: R$ 431).
-- **São Miguel dos Campos, comparada com Santana do Ipanema** (7.002 alunos contados no VAAR; Santana do Ipanema tem 6.216): Ideb anos iniciais 6,3 (Santana do Ipanema: 5,4); Ideb anos finais 5,7 (Santana do Ipanema: 4,6); aprendizado adequado no 5º ano 56% (Santana do Ipanema: 38%); alunos alfabetizados no 2º ano 75% (Santana do Ipanema: 58%); gasto com educação por aluno R$ 16.059 (Santana do Ipanema: R$ 12.019); VAAR por aluno, 2025 e 2026 R$ 1.706 (Santana do Ipanema: R$ 965); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Santana do Ipanema: R$ 431).
+- **Coruripe (resultado a conferir), comparada com Santana do Ipanema** (9.617 alunos contados no VAAR; Santana do Ipanema tem 6.216): Ideb anos iniciais 10,0 (Santana do Ipanema: 5,4); Ideb anos finais 8,8 (Santana do Ipanema: 4,6); aprendizado adequado no 5º ano 100% (Santana do Ipanema: 38%); alunos alfabetizados no 2º ano 99% (Santana do Ipanema: 58%); gasto com educação por aluno R$ 13.090 (Santana do Ipanema: R$ 12.019); VAAR por aluno, 2025 e 2026 R$ 2.005 (Santana do Ipanema: R$ 965); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Santana do Ipanema: R$ 431). Lado a lado no Observatório: [Santana do Ipanema e Coruripe](https://edutrilha.com.br/observatorio/comparar/2708006/2702306).
+- **Delmiro Gouveia, comparada com Santana do Ipanema** (8.248 alunos contados no VAAR; Santana do Ipanema tem 6.216): Ideb anos iniciais 5,3 (Santana do Ipanema: 5,4); Ideb anos finais 4,6 (Santana do Ipanema: 4,6); aprendizado adequado no 5º ano 35% (Santana do Ipanema: 38%); alunos alfabetizados no 2º ano 50% (Santana do Ipanema: 58%); gasto com educação por aluno R$ 12.621 (Santana do Ipanema: R$ 12.019); VAAR por aluno, 2025 e 2026 R$ 0 (Santana do Ipanema: R$ 965); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.246 (Santana do Ipanema: R$ 431). Lado a lado no Observatório: [Santana do Ipanema e Delmiro Gouveia](https://edutrilha.com.br/observatorio/comparar/2708006/2702405).
+- **São Miguel dos Campos, comparada com Santana do Ipanema** (7.002 alunos contados no VAAR; Santana do Ipanema tem 6.216): Ideb anos iniciais 6,3 (Santana do Ipanema: 5,4); Ideb anos finais 5,7 (Santana do Ipanema: 4,6); aprendizado adequado no 5º ano 56% (Santana do Ipanema: 38%); alunos alfabetizados no 2º ano 75% (Santana do Ipanema: 58%); gasto com educação por aluno R$ 16.059 (Santana do Ipanema: R$ 12.019); VAAR por aluno, 2025 e 2026 R$ 1.706 (Santana do Ipanema: R$ 965); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Santana do Ipanema: R$ 431). Lado a lado no Observatório: [Santana do Ipanema e São Miguel dos Campos](https://edutrilha.com.br/observatorio/comparar/2708006/2708600).
 - **Mediana das redes municipais do estado, para comparar com Santana do Ipanema:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Santana do Ipanema: posição entre as redes municipais de Alagoas
@@ -181,7 +183,7 @@ Redes de Alagoas com população parecida com a de Santana do Ipanema, lado a la
 R$ 6,0 mi de 2023 a 2026 (2025: R$ 3,7 mi · 2026: R$ 2,3 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 965 por aluno: 78º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Santana do Ipanema deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 2,4 mi a R$ 2,9 mi em 2025 e 2026, R$ 431 por aluno. Em 2026, deixaram de entrar entre R$ 2,4 milhões e R$ 2,9 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 2,4 mi a R$ 2,9 mi em 2025 e 2026, R$ 431 por aluno. Em 2026, deixaram de entrar entre R$ 2,4 milhões e R$ 2,9 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708006/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Santana do Ipanema deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 1,7 milhão e R$ 2,2 milhões do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -201,6 +203,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Santana do Ipanema?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coruripe, Delmiro Gouveia, São Miguel dos Campos. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Santana do Ipanema, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Santana do Ipanema no Observatório EduTrilha?**
+Nas telas de Santana do Ipanema: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708006), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708006/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708006/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708006/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708006/plano).
+
 
 ## Santana do Ipanema: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -209,34 +214,40 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 24 escolas da rede municipal de Santana do Ipanema no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Dr Isnaldo Bulhoes Barros (Santana do Ipanema, Inep 27054233)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054233).
 - **Perfil (Censo 2025):** rural; 156 alunos; 6 turmas (26,0 alunos por turma); 6 professores; matrículas por etapa: creche 75, pré-escola 81; 156 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Professora Maria do Socorro Batista de Oliveira (Santana do Ipanema, Inep 27054411)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054411).
 - **Perfil (Censo 2025):** urbana; 131 alunos; 6 turmas (21,8 alunos por turma); 12 professores; matrículas por etapa: creche 131; 131 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Roberval Menezes Dias (Santana do Ipanema, Inep 27051960)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051960).
 - **Perfil (Censo 2025):** urbana; 443 alunos; 16 turmas (27,7 alunos por turma); 40 professores; matrículas por etapa: creche 204, pré-escola 239; 152 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Tania Maria Vieira (Santana do Ipanema, Inep 27052540)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052540).
 - **Perfil (Censo 2025):** urbana; 496 alunos; 21 turmas (23,6 alunos por turma); 26 professores; matrículas por etapa: creche 251, pré-escola 245; 182 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Santa Quiteria (Santana do Ipanema, Inep 27221920)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221920).
 - **Perfil (Censo 2025):** urbana; 211 alunos; 9 turmas (23,4 alunos por turma); 12 professores; matrículas por etapa: creche 120, pré-escola 91; 120 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 2,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Antonio Rodrigues Damasceno (Santana do Ipanema, Inep 27007464)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27007464).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 298 alunos; 13 turmas (22,9 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 17, pré-escola 59, anos iniciais 117, anos finais 105; 34 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 90%; nos anos finais 33%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 4,3%; nos anos finais 3,8%.
@@ -248,6 +259,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 214; no caminho; faltam 10,5 pontos para o adequado; aprovação 100%; Ideb 5,8; 117 matrículas na etapa. A Escola Municipal de Educacao Basica Antonio Rodrigues Damasceno está a 10,5 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Benedito Melo (Santana do Ipanema, Inep 27007529)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27007529).
 - **Perfil (Censo 2025):** anos iniciais; rural; 105 alunos; 7 turmas (15,0 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 43, anos iniciais 62.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 28%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 1,6%.
@@ -256,6 +268,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 215; no caminho; faltam 9,8 pontos para o adequado; aprovação 100%; Ideb 5,7; 62 matrículas na etapa. A Escola Municipal de Educacao Basica Benedito Melo está a 9,8 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Cleodon Teodosio (Santana do Ipanema, Inep 27007537)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27007537).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 151 alunos; 11 turmas (13,7 alunos por turma); 14 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 7, pré-escola 27, anos iniciais 67, anos finais 50; 12 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; nos anos finais 44%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 4,0%.
@@ -267,6 +280,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 7,1 pontos para o adequado; aprovação 100%; Ideb 5,9; 67 matrículas na etapa. A Escola Municipal de Educacao Basica Cleodon Teodosio está a 7,1 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Durvalina Cardoso Pontes (Santana do Ipanema, Inep 27216683)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27216683).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 641 alunos; 23 turmas (27,9 alunos por turma); 26 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 21, anos iniciais 342, anos finais 278; 50 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 57%; nos anos finais 79%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 3,2%; nos anos finais 10,8%.
@@ -278,6 +292,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 1,3 pontos para o adequado; aprovação 100%; Ideb 6,2; 342 matrículas na etapa. A Escola Municipal de Educacao Basica Durvalina Cardoso Pontes ficou a 1,3 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Francisca Angelica de Assis (Santana do Ipanema, Inep 27007561)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27007561).
 - **Perfil (Censo 2025):** anos iniciais; rural; 136 alunos; 7 turmas (19,4 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 34, anos iniciais 102; 11 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 12%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 2,0%.
@@ -286,6 +301,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 215; no caminho; faltam 9,9 pontos para o adequado; aprovação 100%; Ideb 5,9; 102 matrículas na etapa. A Escola Municipal de Educacao Basica Francisca Angelica de Assis está a 9,9 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Iracema Salgueiro Silva (Santana do Ipanema, Inep 27353010)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27353010).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 495 alunos; 23 turmas (21,5 alunos por turma); 31 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 31, anos iniciais 191, anos finais 163, EJA 110; 43 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 47%; nos anos finais 59%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 6,8%; nos anos finais 18,4%.
@@ -297,6 +313,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 184; muito atrás, com muito espaço para subir; faltam 40,8 pontos para o adequado; aprovação 99%; Ideb 4,6; 191 matrículas na etapa. A Escola Municipal de Educacao Basica Iracema Salgueiro Silva está 40,8 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Ismael Fernandes de Oliveira (Santana do Ipanema, Inep 27007472)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27007472).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 117 alunos; 11 turmas (10,6 alunos por turma); 13 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 6, pré-escola 7, anos iniciais 48, anos finais 56; 16 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 8,7, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; nos anos finais 44%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 6,3%; nos anos finais 12,5%.
@@ -308,6 +325,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 201; no caminho; faltam 23,6 pontos para o adequado; aprovação 100%; Ideb 5,4; 48 matrículas na etapa. A Escola Municipal de Educacao Basica Ismael Fernandes de Oliveira está a 23,6 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Jose Francisco de Andrade (Santana do Ipanema, Inep 27007758)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27007758).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 533 alunos; 20 turmas (26,7 alunos por turma); 28 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 41, anos iniciais 324, anos finais 168; 72 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 32%; nos anos finais 62%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 2,8%; nos anos finais 17,3%.
@@ -319,6 +337,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 199; por pouco do próximo nível; faltam 1,3 pontos para o nível 4; aprovação 100%; Ideb 5,3; 324 matrículas na etapa. A Escola Municipal de Educacao Basica Jose Francisco de Andrade ficou a 1,3 ponto do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 26,3 pontos.
 
 ### Escola Municipal de Educacao Basica Maria do Carmo Araujo de Oliveira (Santana do Ipanema, Inep 27217973)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217973).
 - **Perfil (Censo 2025):** anos iniciais; rural; 378 alunos; 18 turmas (21,0 alunos por turma); 22 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 30, pré-escola 81, anos iniciais 267; 44 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 4,1%.
@@ -327,6 +346,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 208; no caminho; faltam 16,7 pontos para o adequado; aprovação 100%; Ideb 5,4; 267 matrículas na etapa. A Escola Municipal de Educacao Basica Maria do Carmo Araujo de Oliveira está a 16,7 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Maria Jose de Carvalho (Santana do Ipanema, Inep 27007669)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27007669).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 166 alunos; 9 turmas (18,4 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 22, anos iniciais 144; 21 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 53%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 4,2%.
@@ -335,6 +355,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 216; no caminho; faltam 8,8 pontos para o adequado; aprovação 100%; Ideb 5,6; 144 matrículas na etapa. A Escola Municipal de Educacao Basica Maria Jose de Carvalho está a 8,8 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Maria Nepomuceno Marques (Santana do Ipanema, Inep 27007936)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27007936).
 - **Perfil (Censo 2025):** anos finais; rural; 341 alunos; 12 turmas (28,4 alunos por turma); 16 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 341; 52 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 30%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos finais 13,2%.
@@ -343,6 +364,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 9º ano, matemática:** média 215; muito atrás, com muito espaço para subir; faltam 85,2 pontos para o adequado; aprovação 99%; Ideb 3,9; 341 matrículas na etapa. A Escola Municipal de Educacao Basica Maria Nepomuceno Marques está 85,2 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Profª Sonia Pereira da Silva (Santana do Ipanema, Inep 27007375)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27007375).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 245 alunos; 11 turmas (22,3 alunos por turma); 16 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 14, pré-escola 40, anos iniciais 110, anos finais 81.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 85%; nos anos finais 56%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 0,9%; nos anos finais 8,6%.
@@ -354,6 +376,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 208; no caminho; faltam 17,5 pontos para o adequado; aprovação 100%; Ideb 5,2; 110 matrículas na etapa. A ESCOLA MUNICIPAL DE EDUCACAO BASICA PROFª SONIA PEREIRA DA SILVA está a 17,5 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Santa Sofia (Santana do Ipanema, Inep 27214516)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27214516).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 736 alunos; 28 turmas (26,3 alunos por turma); 36 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 48, anos iniciais 400, anos finais 288; 59 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 72%; nos anos finais 69%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 7,0%; nos anos finais 25,0%.
@@ -365,6 +388,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 204; no caminho; faltam 21,4 pontos para o adequado; aprovação 100%; Ideb 5,4; 400 matrículas na etapa. A Escola Municipal de Educacao Basica Santa Sofia está a 21,4 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Sao Cristovao (Santana do Ipanema, Inep 27007383)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27007383).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 490 alunos; 20 turmas (24,5 alunos por turma); 27 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 39, anos iniciais 322, anos finais 129; 54 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 57%; nos anos finais 42%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 7,5%; nos anos finais 21,7%.
@@ -376,12 +400,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 201; no caminho; faltam 23,7 pontos para o adequado; aprovação 99%; Ideb 5,2; 322 matrículas na etapa. A Escola Municipal de Educacao Basica Sao Cristovao está a 23,7 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Sao Raimundo (Santana do Ipanema, Inep 27050203)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050203).
 - **Perfil (Censo 2025):** anos iniciais; rural; 39 alunos; 6 turmas (6,5 alunos por turma); 4 professores; matrículas por etapa: pré-escola 8, anos iniciais 31.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 20%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 6,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (9 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Senador Arnon de Melo (Santana do Ipanema, Inep 27214290)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27214290).
 - **Perfil (Censo 2025):** anos iniciais; rural; 97 alunos; 7 turmas (13,9 alunos por turma); 10 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 31, anos iniciais 66.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 1,5%.
@@ -390,6 +416,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 178; muito atrás, com muito espaço para subir; faltam 47,4 pontos para o adequado; aprovação 100%; Ideb 5,0; 66 matrículas na etapa. A Escola Municipal de Educacao Basica Senador Arnon de Melo está 47,4 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Senhora Santana (Santana do Ipanema, Inep 27007405)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27007405).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 380 alunos; 15 turmas (25,3 alunos por turma); 30 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 159, anos finais 221; 250 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 66%; nos anos finais 35%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 5,7%; nos anos finais 19,0%.
@@ -401,6 +428,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 184; muito atrás, com muito espaço para subir; faltam 41,2 pontos para o adequado; aprovação 100%; Ideb 4,6; 159 matrículas na etapa. A Escola Municipal de Educacao Basica Senhora Santana está 41,2 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Ulisses Silva (Santana do Ipanema, Inep 27008053)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008053).
 - **Perfil (Censo 2025):** anos iniciais; rural; 105 alunos; 8 turmas (13,1 alunos por turma); 8 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 17, pré-escola 27, anos iniciais 61.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 20%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -409,6 +437,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Corur
 - **Saeb 2025, 5º ano, matemática:** média 215; no caminho; faltam 10,2 pontos para o adequado; aprovação 100%; Ideb 5,9; 61 matrículas na etapa. A Escola Municipal de Educacao Basica Ulisses Silva está a 10,2 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Vereador Joao Francisco Cavalcante (Santana do Ipanema, Inep 27007103)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27007103).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 419 alunos; 18 turmas (23,3 alunos por turma); 23 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 179, anos finais 240; 54 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 6,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 58%; nos anos finais 78%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 1,7%; nos anos finais 18,3%.

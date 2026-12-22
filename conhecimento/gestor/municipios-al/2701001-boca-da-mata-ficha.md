@@ -6,6 +6,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Boca da Mata, rede:** 5.088 matrículas na rede municipal (Censo Escolar 2025); 3.011 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 21.187 habitantes (Censo 2022).
 - **Onde Boca da Mata se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); distorção idade-série no fundamental, 5,3% (14º de 102); VAAR por aluno, 2025 e 2026, R$ 2.098 (14º de 102); alunos alfabetizados no 2º ano, 88% (18º de 102).
 
+## Boca da Mata: onde ver no Observatório EduTrilha
+- **Telas de Boca da Mata no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701001), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701001/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701001/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701001/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701001/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Boca da Mata: deficiências: onde a rede está atrás
 - **Boca da Mata, pré-escola, que é obrigatória:** 95% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Boca da Mata, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -83,7 +86,7 @@ Escolas de Boca da Mata pelo Saeb de 2025, em grupos pela distância do aprendiz
 - **Boca da Mata, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Ensino Fundamental Jose Patricio da Costa (5º ano matemática, faltam 12,7); Escola Municipal Mj Jose Tenorio de A Lins (9º ano português, faltam 21,0).
 - **Boca da Mata, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal do Ensino Fundamental Lagoa do Peri-Peri (9º ano português, faltam 30,4; 9º ano matemática, faltam 60,5); Escola Municipal Mj Jose Tenorio de A Lins (9º ano matemática, faltam 49,9).
 - **Boca da Mata, já no adequado** (média no adequado ou acima): 3 escolas. Escola Municipal de Ensino Fundamental Jose Patricio da Costa (5º ano português); Escola Municipal do Ensino Fundamental Lagoa do Peri-Peri (5º ano português; 5º ano matemática); Escola Municipal Professora Maria Neuza de Amorim Damaso (5º ano português; 5º ano matemática).
-- **Boca da Mata, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Boca da Mata, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701001/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -96,11 +99,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Boca da Mata que es
 - **Boca da Mata, com quem aprender em mudança do Ideb anos iniciais, 2019 a 2025** (Boca da Mata: +1,1): Traipu está à frente, com +2,5 (3.626 alunos no VAAR, renda R$ 600); Porto Real do Colégio está à frente, com +2,3 (2.455 alunos no VAAR, renda R$ 571).
 
 ## Boca da Mata: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Boca da Mata, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Boca da Mata, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Boca da Mata, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Boca da Mata, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2701001/2703205) põe as redes lado a lado.
 
-- **Igreja Nova, comparada com Boca da Mata** (3.592 alunos contados no VAAR; Boca da Mata tem 3.011): Ideb anos iniciais 5,3 (Boca da Mata: 6,2); Ideb anos finais 4,9 (Boca da Mata: 5,1); aprendizado adequado no 5º ano 52% (Boca da Mata: 57%); alunos alfabetizados no 2º ano 68% (Boca da Mata: 88%); gasto com educação por aluno R$ 15.841 (Boca da Mata: R$ 11.291); VAAR por aluno, 2025 e 2026 R$ 0 (Boca da Mata: R$ 2.098); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.632 (Boca da Mata: R$ 0).
-- **São José da Laje (resultado a conferir), comparada com Boca da Mata** (3.082 alunos contados no VAAR; Boca da Mata tem 3.011): Ideb anos iniciais 9,7 (Boca da Mata: 6,2); Ideb anos finais 8,8 (Boca da Mata: 5,1); aprendizado adequado no 5º ano 99% (Boca da Mata: 57%); alunos alfabetizados no 2º ano 100% (Boca da Mata: 88%); gasto com educação por aluno R$ 16.145 (Boca da Mata: R$ 11.291); VAAR por aluno, 2025 e 2026 R$ 1.978 (Boca da Mata: R$ 2.098); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Boca da Mata: R$ 0).
-- **Olho d'Água das Flores, comparada com Boca da Mata** (3.237 alunos contados no VAAR; Boca da Mata tem 3.011): Ideb anos iniciais 6,2 (Boca da Mata: 6,2); Ideb anos finais 4,7 (Boca da Mata: 5,1); aprendizado adequado no 5º ano 51% (Boca da Mata: 57%); alunos alfabetizados no 2º ano 59% (Boca da Mata: 88%); gasto com educação por aluno R$ 13.007 (Boca da Mata: R$ 11.291); VAAR por aluno, 2025 e 2026 R$ 1.632 (Boca da Mata: R$ 2.098); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Boca da Mata: R$ 0).
+- **Igreja Nova, comparada com Boca da Mata** (3.592 alunos contados no VAAR; Boca da Mata tem 3.011): Ideb anos iniciais 5,3 (Boca da Mata: 6,2); Ideb anos finais 4,9 (Boca da Mata: 5,1); aprendizado adequado no 5º ano 52% (Boca da Mata: 57%); alunos alfabetizados no 2º ano 68% (Boca da Mata: 88%); gasto com educação por aluno R$ 15.841 (Boca da Mata: R$ 11.291); VAAR por aluno, 2025 e 2026 R$ 0 (Boca da Mata: R$ 2.098); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.632 (Boca da Mata: R$ 0). Lado a lado no Observatório: [Boca da Mata e Igreja Nova](https://edutrilha.com.br/observatorio/comparar/2701001/2703205).
+- **São José da Laje (resultado a conferir), comparada com Boca da Mata** (3.082 alunos contados no VAAR; Boca da Mata tem 3.011): Ideb anos iniciais 9,7 (Boca da Mata: 6,2); Ideb anos finais 8,8 (Boca da Mata: 5,1); aprendizado adequado no 5º ano 99% (Boca da Mata: 57%); alunos alfabetizados no 2º ano 100% (Boca da Mata: 88%); gasto com educação por aluno R$ 16.145 (Boca da Mata: R$ 11.291); VAAR por aluno, 2025 e 2026 R$ 1.978 (Boca da Mata: R$ 2.098); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Boca da Mata: R$ 0). Lado a lado no Observatório: [Boca da Mata e São José da Laje](https://edutrilha.com.br/observatorio/comparar/2701001/2708303).
+- **Olho d'Água das Flores, comparada com Boca da Mata** (3.237 alunos contados no VAAR; Boca da Mata tem 3.011): Ideb anos iniciais 6,2 (Boca da Mata: 6,2); Ideb anos finais 4,7 (Boca da Mata: 5,1); aprendizado adequado no 5º ano 51% (Boca da Mata: 57%); alunos alfabetizados no 2º ano 59% (Boca da Mata: 88%); gasto com educação por aluno R$ 13.007 (Boca da Mata: R$ 11.291); VAAR por aluno, 2025 e 2026 R$ 1.632 (Boca da Mata: R$ 2.098); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Boca da Mata: R$ 0). Lado a lado no Observatório: [Boca da Mata e Olho d'Água das Flores](https://edutrilha.com.br/observatorio/comparar/2701001/2705705).
 - **Mediana das redes municipais do estado, para comparar com Boca da Mata:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Boca da Mata: posição entre as redes municipais de Alagoas
@@ -182,6 +185,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Boca da Mata?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igreja Nova, São José da Laje, Olho d'Água das Flores. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Boca da Mata, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Boca da Mata no Observatório EduTrilha?**
+Nas telas de Boca da Mata: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701001), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701001/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701001/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701001/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701001/plano).
+
 
 ## Boca da Mata: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -190,39 +196,46 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 12 escolas da rede municipal de Boca da Mata no Censo recente, em ordem de nome.
 
 ### Centro de Educacao Infantil Professora Maria Edja Soares Leite (Boca da Mata, Inep 27355020)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27355020).
 - **Perfil (Censo 2025):** urbana; 196 alunos; 9 turmas (21,8 alunos por turma); 20 professores; matrículas por etapa: creche 42, pré-escola 154; 196 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Aristeia Rodrigues dos Santos (Boca da Mata, Inep 27322025)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27322025).
 - **Perfil (Censo 2025):** rural; 115 alunos; 5 turmas (23,0 alunos por turma); 10 professores; matrículas por etapa: pré-escola 115; 115 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Maria Nasare da Silva Costa (Boca da Mata, Inep 27055566)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055566).
 - **Perfil (Censo 2025):** urbana; 134 alunos; 6 turmas (22,3 alunos por turma); 13 professores; matrículas por etapa: creche 134; 134 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Pastor Jose Antunes da Silva (Boca da Mata, Inep 27055850)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055850).
 - **Perfil (Censo 2025):** urbana; 167 alunos; 9 turmas (18,6 alunos por turma); 22 professores; matrículas por etapa: creche 146, pré-escola 21; 167 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Vicente de Almeida Barros (Boca da Mata, Inep 27051471)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051471).
 - **Perfil (Censo 2025):** urbana; 180 alunos; 11 turmas (16,4 alunos por turma); 26 professores; matrículas por etapa: creche 180; 180 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Francisco Ferreira (Boca da Mata, Inep 27041816)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041816).
 - **Perfil (Censo 2025):** anos iniciais; rural; 136 alunos; 6 turmas (22,7 alunos por turma); 9 professores; matrículas por etapa: anos iniciais 136; 136 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 0,0. **Falta:** internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; regularidade dos professores 1,7 de 5; distorção idade-série nos anos iniciais 1,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Jose Patricio da Costa (Boca da Mata, Inep 27041689)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041689).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 844 alunos; 29 turmas (29,1 alunos por turma); 40 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 501, EJA 343.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 10,0, tecnologia 10,0, esporte 8,7, acessibilidade 6,0. **Falta:** banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 93%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 3,0%.
@@ -231,12 +244,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 - **Saeb 2025, 5º ano, matemática:** média 212; no caminho; faltam 12,7 pontos para o adequado; aprovação 100%; Ideb 5,7; 501 matrículas na etapa. A Escola Municipal de Ensino Fundamental Jose Patricio da Costa está a 12,7 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Joventino Pinto Damaso (Boca da Mata, Inep 27041824)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041824).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 340 alunos; 13 turmas (26,2 alunos por turma); 19 professores; matrículas por etapa: anos iniciais 340; 340 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 6,0, acessibilidade 6,0. **Falta:** internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 94%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 2,6%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal do Ensino Fundamental Lagoa do Peri-Peri (Boca da Mata, Inep 27041735)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041735).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 994 alunos; 35 turmas (28,4 alunos por turma); 52 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 212, anos finais 272, EJA 510; 484 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 90%; nos anos finais 55%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 6,1%; nos anos finais 9,2%.
@@ -248,6 +263,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 - **Saeb 2025, 5º ano, matemática:** média 230; já no adequado; aprovação 100%; Ideb 6,2; 212 matrículas na etapa. A Escola Municipal do Ensino Fundamental Lagoa do Peri-peri já está no adequado em Matemática no 5º ano (média 230,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Mj Jose Tenorio de A Lins (Boca da Mata, Inep 27041727)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041727).
 - **Perfil (Censo 2025):** anos finais; urbana; 1.110 alunos; 33 turmas (33,6 alunos por turma); 51 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 773, EJA 337; 166 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 10,0, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 59%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos finais 7,6%.
@@ -256,6 +272,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 - **Saeb 2025, 9º ano, matemática:** média 250; muito atrás, com muito espaço para subir; faltam 49,9 pontos para o adequado; aprovação 100%; Ideb 5,1; 773 matrículas na etapa. A Escola Municipal Mj Jose Tenorio de a Lins está 49,9 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Professora Maria Neuza de Amorim Damaso (Boca da Mata, Inep 27226824)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226824).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 612 alunos; 18 turmas (34,0 alunos por turma); 30 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 152, anos finais 69, EJA 391; 221 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 74%; nos anos finais 44%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 2,0%; nos anos finais 5,8%.
@@ -264,6 +281,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 - **Saeb 2025, 5º ano, matemática:** média 240; já no adequado; aprovação 100%; Ideb 6,7; 152 matrículas na etapa. A Escola Municipal Professora Maria Neuza de Amorim Damaso já está no adequado em Matemática no 5º ano (média 240,5). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Rita Alves Coutinho (Boca da Mata, Inep 27041719)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041719).
 - **Perfil (Censo 2025):** urbana; 260 alunos; 12 turmas (21,7 alunos por turma); 12 professores; matrículas por etapa: creche 57, pré-escola 203.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.

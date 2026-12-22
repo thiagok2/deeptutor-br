@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Igaci se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); distorção idade-série no fundamental, 5,5% (17º de 102).
 - **Onde Igaci mais precisa avançar:** tempo integral nos anos iniciais (97º de 102); mudança do Ideb anos finais, 2019 a 2025 (90º de 100); crianças de 0 a 3 anos na creche (85º de 102). Lista completa em 'deficiências'.
 
+## Igaci: onde ver no Observatório EduTrilha
+- **Telas de Igaci no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703106), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703106/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703106/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703106/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703106/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Igaci: deficiências: onde a rede está atrás
 - **Igaci, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Igaci, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -95,12 +98,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Igaci, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 10 (10%). Subiram desde 2023: 6 de 10.
 
 Escolas de Igaci pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Igaci, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal Manoel Teotonio da Silva (5º ano matemática, faltam 0,7); Escola Municipal de Ensino Fundamental Desembargador Joao de Oliveira e Silva (5º ano matemática, faltam 1,3); Escola Municipal de Educacao Basica Padre Luis Farias Torres (5º ano matemática, faltam 4,0).
+- **Igaci, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal Manoel Teotonio da Silva (5º ano matemática, faltam 0,7); Escola Municipal de Ensino Fundamental Desembargador Joao de Oliveira e Silva (5º ano matemática, faltam 1,3); Escola Municipal de Educacao Basica Padre Luis Farias Torres (5º ano matemática, faltam 4,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703106/plano) mostra as escolas por grupo.
 - **Igaci, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 7 escolas. Escola Municipal Joao Alves Pianco (9º ano matemática, faltam 1,2); Escola Municipal Cirilo Pedro da Silva (9º ano português, faltam 2,2); Escola Municipal Nossa Senhora da Saude (9º ano matemática, faltam 2,4); Escola Municipal de Ensino Fundamental Antonio Caetano de Souza (5º ano matemática, faltam 2,9); Escola Municipal de Ensino Fundamental Sao Vicente de Paula (9º ano matemática, faltam 3,4); Escola Municipal de Educacao Basica Antonio Gomes de Araujo (9º ano matemática, faltam 4,4); Escola Municipal Desembargador Benedito Barreto Accioly (9º ano matemática, faltam 4,6).
 - **Igaci, no caminho** (entre 5 e 25 pontos abaixo do adequado): 7 escolas. Escola Municipal Joao Martins da Silva (5º ano português, faltam 6,3); Escola Municipal de Educacao Basica Rui Soares Palmeira (5º ano português, faltam 7,7); Escola Municipal Joao Alves Pianco (5º ano matemática, faltam 9,1; 5º ano português, faltam 11,0; 9º ano português, faltam 23,3); Escola Municipal de Ensino Fundamental Antonio Caetano de Souza (5º ano português, faltam 11,8); Escola Municipal Desembargador Benedito Barreto Accioly (5º ano português, faltam 13,8); Escola Municipal Nossa Senhora da Saude (5º ano português, faltam 14,0; 5º ano matemática, faltam 24,0); Escola Municipal de Educacao Basica Domingos Pantaleao da Silva (5º ano português, faltam 21,2).
 - **Igaci, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 11 escolas. Escola Municipal de Educacao Basica Domingos Pantaleao da Silva (9º ano matemática, faltam 30,0; 5º ano matemática, faltam 41,4); Escola Municipal Desembargador Benedito Barreto Accioly (9º ano português, faltam 30,4; 5º ano matemática, faltam 31,9); Escola Municipal Joao Martins da Silva (5º ano matemática, faltam 30,6); Escola Municipal de Educacao Basica Rui Soares Palmeira (5º ano matemática, faltam 33,5); Escola Municipal Nossa Senhora da Saude (9º ano português, faltam 36,6); Escola Municipal Deputado Medeiros Neto (9º ano português, faltam 38,8; 9º ano matemática, faltam 64,3); Escola Municipal Cirilo Pedro da Silva (9º ano matemática, faltam 43,5); Escola Municipal de Ensino Fundamental Antonio Caetano de Souza (9º ano português, faltam 45,8; 9º ano matemática, faltam 62,6); Escola Municipal de Ensino Fundamental Desembargador Joao de Oliveira e Silva (9º ano português, faltam 45,8; 9º ano matemática, faltam 63,0); Escola Municipal de Ensino Fundamental Sao Vicente de Paula (9º ano português, faltam 47,3); Escola Municipal de Educacao Basica Antonio Gomes de Araujo (9º ano português, faltam 58,2).
 - **Igaci, já no adequado** (média no adequado ou acima): 5 escolas. Escola Municipal de Educacao Basica Antonio Gomes de Araujo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Domingos Pantaleao da Silva (9º ano português); Escola Municipal de Educacao Basica Padre Luis Farias Torres (5º ano português); Escola Municipal de Ensino Fundamental Desembargador Joao de Oliveira e Silva (5º ano português); Escola Municipal Manoel Teotonio da Silva (5º ano português).
-- **Igaci, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Igaci, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703106/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -113,11 +116,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Igaci que estão à
 - **Igaci, com quem aprender em aulas com formação adequada, anos iniciais** (Igaci: 57%): Flexeiras está à frente, com 100% (1.898 alunos no VAAR, renda R$ 656); Pariconha está à frente, com 96% (1.594 alunos no VAAR, renda R$ 607).
 
 ## Igaci: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Igaci, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Igaci, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Igaci, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Igaci, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2703106/2707305) põe as redes lado a lado.
 
-- **Porto Calvo, comparada com Igaci** (3.820 alunos contados no VAAR; Igaci tem 3.735): Ideb anos iniciais 5,9 (Igaci: 5,9); Ideb anos finais 4,8 (Igaci: 4,5); aprendizado adequado no 5º ano 48% (Igaci: 44%); alunos alfabetizados no 2º ano 55% (Igaci: 60%); gasto com educação por aluno R$ 13.838 (Igaci: R$ 12.536); VAAR por aluno, 2025 e 2026 R$ 1.968 (Igaci: R$ 1.372); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Igaci: R$ 0).
-- **Junqueiro (resultado a conferir), comparada com Igaci** (3.651 alunos contados no VAAR; Igaci tem 3.735): Ideb anos iniciais 8,5 (Igaci: 5,9); Ideb anos finais 6,4 (Igaci: 4,5); aprendizado adequado no 5º ano 93% (Igaci: 44%); alunos alfabetizados no 2º ano 72% (Igaci: 60%); gasto com educação por aluno R$ 14.103 (Igaci: R$ 12.536); VAAR por aluno, 2025 e 2026 R$ 0 (Igaci: R$ 1.372); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.646 (Igaci: R$ 0).
-- **Viçosa, comparada com Igaci** (3.387 alunos contados no VAAR; Igaci tem 3.735): Ideb anos iniciais 6,0 (Igaci: 5,9); Ideb anos finais 5,5 (Igaci: 4,5); aprendizado adequado no 5º ano 51% (Igaci: 44%); alunos alfabetizados no 2º ano 64% (Igaci: 60%); gasto com educação por aluno R$ 12.652 (Igaci: R$ 12.536); VAAR por aluno, 2025 e 2026 R$ 1.170 (Igaci: R$ 1.372); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 288 (Igaci: R$ 0).
+- **Porto Calvo, comparada com Igaci** (3.820 alunos contados no VAAR; Igaci tem 3.735): Ideb anos iniciais 5,9 (Igaci: 5,9); Ideb anos finais 4,8 (Igaci: 4,5); aprendizado adequado no 5º ano 48% (Igaci: 44%); alunos alfabetizados no 2º ano 55% (Igaci: 60%); gasto com educação por aluno R$ 13.838 (Igaci: R$ 12.536); VAAR por aluno, 2025 e 2026 R$ 1.968 (Igaci: R$ 1.372); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Igaci: R$ 0). Lado a lado no Observatório: [Igaci e Porto Calvo](https://edutrilha.com.br/observatorio/comparar/2703106/2707305).
+- **Junqueiro (resultado a conferir), comparada com Igaci** (3.651 alunos contados no VAAR; Igaci tem 3.735): Ideb anos iniciais 8,5 (Igaci: 5,9); Ideb anos finais 6,4 (Igaci: 4,5); aprendizado adequado no 5º ano 93% (Igaci: 44%); alunos alfabetizados no 2º ano 72% (Igaci: 60%); gasto com educação por aluno R$ 14.103 (Igaci: R$ 12.536); VAAR por aluno, 2025 e 2026 R$ 0 (Igaci: R$ 1.372); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.646 (Igaci: R$ 0). Lado a lado no Observatório: [Igaci e Junqueiro](https://edutrilha.com.br/observatorio/comparar/2703106/2704005).
+- **Viçosa, comparada com Igaci** (3.387 alunos contados no VAAR; Igaci tem 3.735): Ideb anos iniciais 6,0 (Igaci: 5,9); Ideb anos finais 5,5 (Igaci: 4,5); aprendizado adequado no 5º ano 51% (Igaci: 44%); alunos alfabetizados no 2º ano 64% (Igaci: 60%); gasto com educação por aluno R$ 12.652 (Igaci: R$ 12.536); VAAR por aluno, 2025 e 2026 R$ 1.170 (Igaci: R$ 1.372); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 288 (Igaci: R$ 0). Lado a lado no Observatório: [Igaci e Viçosa](https://edutrilha.com.br/observatorio/comparar/2703106/2709400).
 - **Mediana das redes municipais do estado, para comparar com Igaci:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Igaci: posição entre as redes municipais de Alagoas
@@ -199,6 +202,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Igaci?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto Calvo, Junqueiro, Viçosa. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Igaci, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Igaci no Observatório EduTrilha?**
+Nas telas de Igaci: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703106), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703106/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703106/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703106/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703106/plano).
+
 
 ## Igaci: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -207,27 +213,32 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 21 escolas da rede municipal de Igaci no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Maria Iolanda Ferreira (Igaci, Inep 27055450)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055450).
 - **Perfil (Censo 2025):** urbana; 123 alunos; 6 turmas (20,5 alunos por turma); 8 professores; matrículas por etapa: creche 66, pré-escola 57; 123 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Jaiza Calado Sampaio Toledo (Igaci, Inep 27054470)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054470).
 - **Perfil (Censo 2025):** urbana; 223 alunos; 10 turmas (22,3 alunos por turma); 17 professores; matrículas por etapa: creche 107, pré-escola 116; 223 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Joao Estevao da Silva (Igaci, Inep 27053040)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053040).
 - **Perfil (Censo 2025):** rural; 140 alunos; 6 turmas (23,3 alunos por turma); 11 professores; matrículas por etapa: creche 72, pré-escola 68; 140 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Josefa Alves da Silva (Igaci, Inep 27054608)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054608).
 - **Perfil (Censo 2025):** rural; 82 alunos; 4 turmas (20,5 alunos por turma); 3 professores; matrículas por etapa: creche 34, pré-escola 48; 82 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Cirilo Pedro da Silva (Igaci, Inep 27012697)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012697).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 121 alunos; 8 turmas (15,1 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 62, anos finais 59.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 33%; nos anos finais 48%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 11,9%.
@@ -237,6 +248,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 9º ano, matemática:** média 256; muito atrás, com muito espaço para subir; faltam 43,5 pontos para o adequado; aprovação 95%; Ideb 4,8; 59 matrículas na etapa. A Escola Municipal Cirilo Pedro da Silva está 43,5 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Antonio Gomes de Araujo (Igaci, Inep 27013057)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013057).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 269 alunos; 15 turmas (17,9 alunos por turma); 17 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 23, pré-escola 28, anos iniciais 60, anos finais 95, EJA 63.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 38%; nos anos finais 46%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 1,7%; nos anos finais 4,2%.
@@ -248,6 +260,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 235; já no adequado; aprovação 100%; Ideb 6,2; 60 matrículas na etapa. A Escola Municipal de Educacao Basica Antonio Gomes de Araujo já está no adequado em Matemática no 5º ano (média 234,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Benedito de Almeida Silva (Igaci, Inep 27218341)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218341).
 - **Perfil (Censo 2025):** anos finais; urbana; 203 alunos; 7 turmas (29,0 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 203; 6 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 71%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos finais 5,9%.
@@ -255,6 +268,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Domingos Pantaleao da Silva (Igaci, Inep 27220788)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220788).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 157 alunos; 11 turmas (14,3 alunos por turma); 14 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 12, pré-escola 22, anos iniciais 61, anos finais 62; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; nos anos finais 64%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 6,6%; nos anos finais 12,9%.
@@ -266,6 +280,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 184; muito atrás, com muito espaço para subir; faltam 41,4 pontos para o adequado; aprovação 100%; Ideb 4,7; 61 matrículas na etapa. A Escola Municipal de Educacao Basica Domingos Pantaleao da Silva está 41,4 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Manoel Correia Sampaio (Igaci, Inep 27013030)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013030).
 - **Perfil (Censo 2025):** anos iniciais; rural; 120 alunos; 8 turmas (15,0 alunos por turma); 7 professores; matrículas por etapa: creche 18, pré-escola 30, anos iniciais 49, EJA 23.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 6%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -273,6 +288,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Padre Luis Farias Torres (Igaci, Inep 27317048)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27317048).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 523 alunos; 22 turmas (23,8 alunos por turma); 23 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 478, EJA 45; 109 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 2,1%.
@@ -281,6 +297,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 221; por pouco do adequado; faltam 4,0 pontos para o adequado; aprovação 100%; Ideb 5,9; 478 matrículas na etapa. A Escola Municipal de Educacao Basica Padre Luis Farias Torres ficou a 4,0 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Rui Soares Palmeira (Igaci, Inep 27013146)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013146).
 - **Perfil (Censo 2025):** anos iniciais; rural; 183 alunos; 10 turmas (18,3 alunos por turma); 10 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 23, pré-escola 37, anos iniciais 69, EJA 54.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -289,6 +306,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 192; muito atrás, com muito espaço para subir; faltam 33,5 pontos para o adequado; aprovação 100%; Ideb 5,1; 69 matrículas na etapa. A Escola Municipal de Educacao Basica Rui Soares Palmeira está 33,5 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Ensino Fundamental Antonio Caetano de Souza (Igaci, Inep 27013049)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013049).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 187 alunos; 9 turmas (20,8 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 95, anos finais 92; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 22%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 1,1%; nos anos finais 8,7%.
@@ -300,6 +318,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 197; por pouco do próximo nível; faltam 2,9 pontos para o nível 4; aprovação 100%; Ideb 5,1; 95 matrículas na etapa. A Escola Municipal de Ensino Fundamental Antonio Caetano de Souza ficou a 2,9 pontos do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 27,9 pontos.
 
 ### Escola Municipal de Ensino Fundamental Desembargador Joao de Oliveira e Silva (Igaci, Inep 27012735)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012735).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 550 alunos; 21 turmas (26,2 alunos por turma); 25 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 40, pré-escola 47, anos iniciais 140, anos finais 273, EJA 50; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; nos anos finais 45%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 0,7%; nos anos finais 12,1%.
@@ -311,6 +330,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 1,3 pontos para o adequado; aprovação 100%; Ideb 6,0; 140 matrículas na etapa. A Escola Municipal de Ensino Fundamental Desembargador Joao de Oliveira e Silva ficou a 1,3 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Ensino Fundamental Sao Vicente de Paula (Igaci, Inep 27012859)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012859).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 123 alunos; 10 turmas (12,3 alunos por turma); 14 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 14, pré-escola 14, anos iniciais 53, anos finais 42.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 54%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 19,0%.
@@ -320,6 +340,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 9º ano, matemática:** média 222; por pouco do próximo nível; faltam 3,4 pontos para o nível 2; aprovação 95%; Ideb 3,9; 42 matrículas na etapa. A Escola Municipal de Ensino Fundamental Sao Vicente de Paula ficou a 3,4 pontos do nível 2 do Saeb em Matemática no 9º ano; o adequado está a 78,4 pontos.
 
 ### Escola Municipal Deputado Medeiros Neto (Igaci, Inep 27013073)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013073).
 - **Perfil (Censo 2025):** anos finais; urbana; 247 alunos; 9 turmas (27,4 alunos por turma); 19 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 247; 60 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 6,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 69%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos finais 12,1%.
@@ -328,6 +349,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 9º ano, matemática:** média 236; muito atrás, com muito espaço para subir; faltam 64,3 pontos para o adequado; aprovação 100%; Ideb 4,5; 247 matrículas na etapa. A Escola Municipal Deputado Medeiros Neto está 64,3 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Desembargador Benedito Barreto Accioly (Igaci, Inep 27013065)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013065).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 187 alunos; 12 turmas (15,6 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 23, anos iniciais 85, anos finais 65, EJA 14; 2 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 48%; nos anos finais 80%; regularidade dos professores 4,4 de 5; distorção idade-série nos anos iniciais 2,4%; nos anos finais 13,8%.
@@ -339,6 +361,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 193; muito atrás, com muito espaço para subir; faltam 31,9 pontos para o adequado; aprovação 100%; Ideb 5,0; 85 matrículas na etapa. A Escola Municipal Desembargador Benedito Barreto Accioly está 31,9 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal Joao Alves Pianco (Igaci, Inep 27051919)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051919).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 325 alunos; 15 turmas (21,7 alunos por turma); 21 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 32, anos iniciais 147, anos finais 146.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 45%; nos anos finais 68%; regularidade dos professores 4,2 de 5; distorção idade-série nos anos iniciais 0,7%; nos anos finais 6,8%.
@@ -350,6 +373,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 216; no caminho; faltam 9,1 pontos para o adequado; aprovação 100%; Ideb 5,5; 147 matrículas na etapa. A Escola Municipal Joao Alves Pianco está a 9,1 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Joao Martins da Silva (Igaci, Inep 27013081)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013081).
 - **Perfil (Censo 2025):** anos iniciais; rural; 111 alunos; 7 turmas (15,9 alunos por turma); 7 professores; matrículas por etapa: anos iniciais 92, EJA 19.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 40%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 1,1%.
@@ -358,6 +382,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 194; muito atrás, com muito espaço para subir; faltam 30,6 pontos para o adequado; aprovação 100%; Ideb 5,2; 92 matrículas na etapa. A Escola Municipal Joao Martins da Silva está 30,6 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal Manoel Teotonio da Silva (Igaci, Inep 27012719)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012719).
 - **Perfil (Censo 2025):** anos iniciais; rural; 169 alunos; 10 turmas (16,9 alunos por turma); 10 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 20, pré-escola 26, anos iniciais 84, EJA 39.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 22%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 1,2%.
@@ -366,6 +391,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 0,7 pontos para o adequado; aprovação 100%; Ideb 6,2; 84 matrículas na etapa. A Escola Municipal Manoel Teotonio da Silva ficou a 0,7 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal Nossa Senhora da Saude (Igaci, Inep 27013111)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013111).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 227 alunos; 13 turmas (17,5 alunos por turma); 17 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 3, pré-escola 30, anos iniciais 84, anos finais 66, EJA 44.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; nos anos finais 66%; regularidade dos professores 4,3 de 5; distorção idade-série nos anos iniciais 3,6%; nos anos finais 16,7%.
@@ -377,6 +403,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 201; no caminho; faltam 24,0 pontos para o adequado; aprovação 100%; Ideb 5,2; 84 matrículas na etapa. A Escola Municipal Nossa Senhora da Saude está a 24,0 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Presidente Medici (Igaci, Inep 27013138)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013138).
 - **Perfil (Censo 2025):** anos iniciais; rural; 188 alunos; 11 turmas (17,1 alunos por turma); 10 professores; matrículas por etapa: creche 32, pré-escola 48, anos iniciais 88, EJA 20.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 71%; nos anos finais 0%; regularidade dos professores 4,4 de 5; distorção idade-série nos anos iniciais 1,1%.

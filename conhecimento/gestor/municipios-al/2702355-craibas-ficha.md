@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Craíbas se destaca entre as 102 redes municipais do estado:** crianças de 4 e 5 anos na pré-escola, 106% (5º de 102).
 - **Onde Craíbas mais precisa avançar:** tempo integral nos anos iniciais (95º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026 (81º de 102); mudança do Ideb anos finais, 2019 a 2025 (79º de 100). Lista completa em 'deficiências'.
 
+## Craíbas: onde ver no Observatório EduTrilha
+- **Telas de Craíbas no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2702355), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702355/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702355/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702355/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702355/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Craíbas: deficiências: onde a rede está atrás
-- **Craíbas, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,9 mi a R$ 4,9 mi (R$ 1.024 por aluno; a 22ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,5 milhão e R$ 2,0 milhões do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,4 milhões e R$ 2,9 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Craíbas, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Craíbas, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,9 mi a R$ 4,9 mi (R$ 1.024 por aluno; a 22ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,5 milhão e R$ 2,0 milhões do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,4 milhões e R$ 2,9 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702355/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Craíbas, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Craíbas, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Tempo integral nos anos iniciais: 8%, 95º de 102; mediana 35%.
@@ -101,12 +103,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Craíbas, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 3 (0%). Subiram desde 2023: 1 de 3.
 
 Escolas de Craíbas pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Craíbas, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 4 escolas. Escola Municipal de Educacao Basica Pedro Ramos Francisco (5º ano matemática, faltam 0,6); Escola Municipal de Educacao Basica Odilon Francisco Lima (5º ano português, faltam 2,1); Escola Municipal de Educacao Basica Ana Carolina de Queiroz (5º ano português, faltam 2,9; 5º ano matemática, faltam 4,0); Escola Municipal de Educacao Basica Jose Aprigio da Silva (5º ano matemática, faltam 4,2).
+- **Craíbas, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 4 escolas. Escola Municipal de Educacao Basica Pedro Ramos Francisco (5º ano matemática, faltam 0,6); Escola Municipal de Educacao Basica Odilon Francisco Lima (5º ano português, faltam 2,1); Escola Municipal de Educacao Basica Ana Carolina de Queiroz (5º ano português, faltam 2,9; 5º ano matemática, faltam 4,0); Escola Municipal de Educacao Basica Jose Aprigio da Silva (5º ano matemática, faltam 4,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702355/plano) mostra as escolas por grupo.
 - **Craíbas, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Educacao Basica Francisco Paulino da Silva (5º ano matemática, faltam 3,3).
 - **Craíbas, no caminho** (entre 5 e 25 pontos abaixo do adequado): 5 escolas. Escola Municipal de Educacao Basica Jose Aprigio da Silva (5º ano português, faltam 5,1); Escola Municipal de Educacao Basica Delmiro Soares da Silva (5º ano matemática, faltam 9,3; 5º ano português, faltam 24,0); Escola Municipal de Educacao Basica Vereador Antonio Ventura de Oliveira (5º ano matemática, faltam 12,4); Escola Municipal de Educacao Basica Tenente Coronel Jose Barros Paes (9º ano português, faltam 20,1); Escola Municipal de Educacao Basica Francisco Paulino da Silva (5º ano português, faltam 21,0).
 - **Craíbas, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Educacao Basica Padre Jose Theisen (9º ano português, faltam 34,6; 9º ano matemática, faltam 58,3); Escola Municipal de Educacao Basica Dr Jose Pereira Mendes (5º ano matemática, faltam 35,8); Escola Municipal de Educacao Basica Pedro Ramos Francisco (9º ano português, faltam 40,6; 9º ano matemática, faltam 58,9); Escola Municipal de Educacao Basica Tenente Coronel Jose Barros Paes (9º ano matemática, faltam 47,5).
 - **Craíbas, já no adequado** (média no adequado ou acima): 7 escolas. Escola Municipal de Educacao Basica Antonio Jovino da Silva (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Dr Jose Pereira Mendes (5º ano português); Escola Municipal de Educacao Basica Odilon Francisco Lima (5º ano matemática); Escola Municipal de Educacao Basica Padre Jose Theisen (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Pedro Ramos Francisco (5º ano português); Escola Municipal de Educacao Basica Profa Hilda Mateus Oliveira (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Vereador Antonio Ventura de Oliveira (5º ano português).
-- **Craíbas, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Craíbas, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702355/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -119,11 +121,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Craíbas que estão
 - **Craíbas, com quem aprender em VAAR por aluno, 2025 e 2026** (Craíbas: R$ 877): Canapi está à frente, com R$ 2.227 (3.237 alunos no VAAR, renda R$ 628); Lagoa da Canoa está à frente, com R$ 2.162 (2.774 alunos no VAAR, renda R$ 633).
 
 ## Craíbas: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Craíbas, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Craíbas, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Craíbas, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Craíbas, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2702355/2705507) põe as redes lado a lado.
 
-- **Murici (resultado a conferir), comparada com Craíbas** (4.569 alunos contados no VAAR; Craíbas tem 4.286): Ideb anos iniciais 9,2 (Craíbas: 5,9); Ideb anos finais 8,0 (Craíbas: 4,8); aprendizado adequado no 5º ano 99% (Craíbas: 49%); alunos alfabetizados no 2º ano 91% (Craíbas: 64%); gasto com educação por aluno R$ 12.384 (Craíbas: R$ 12.262); VAAR por aluno, 2025 e 2026 R$ 1.459 (Craíbas: R$ 877); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 333 (Craíbas: R$ 1.024).
-- **Limoeiro de Anadia, comparada com Craíbas** (4.646 alunos contados no VAAR; Craíbas tem 4.286): Ideb anos iniciais 5,4 (Craíbas: 5,9); Ideb anos finais 5,0 (Craíbas: 4,8); aprendizado adequado no 5º ano 57% (Craíbas: 49%); alunos alfabetizados no 2º ano 59% (Craíbas: 64%); gasto com educação por aluno R$ 14.122 (Craíbas: R$ 12.262); VAAR por aluno, 2025 e 2026 R$ 1.348 (Craíbas: R$ 877); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 599 (Craíbas: R$ 1.024).
-- **Satuba, comparada com Craíbas** (3.600 alunos contados no VAAR; Craíbas tem 4.286): Ideb anos iniciais 6,7 (Craíbas: 5,9); Ideb anos finais 5,6 (Craíbas: 4,8); aprendizado adequado no 5º ano 68% (Craíbas: 49%); alunos alfabetizados no 2º ano 74% (Craíbas: 64%); gasto com educação por aluno R$ 13.177 (Craíbas: R$ 12.262); VAAR por aluno, 2025 e 2026 R$ 1.081 (Craíbas: R$ 877); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Craíbas: R$ 1.024).
+- **Murici (resultado a conferir), comparada com Craíbas** (4.569 alunos contados no VAAR; Craíbas tem 4.286): Ideb anos iniciais 9,2 (Craíbas: 5,9); Ideb anos finais 8,0 (Craíbas: 4,8); aprendizado adequado no 5º ano 99% (Craíbas: 49%); alunos alfabetizados no 2º ano 91% (Craíbas: 64%); gasto com educação por aluno R$ 12.384 (Craíbas: R$ 12.262); VAAR por aluno, 2025 e 2026 R$ 1.459 (Craíbas: R$ 877); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 333 (Craíbas: R$ 1.024). Lado a lado no Observatório: [Craíbas e Murici](https://edutrilha.com.br/observatorio/comparar/2702355/2705507).
+- **Limoeiro de Anadia, comparada com Craíbas** (4.646 alunos contados no VAAR; Craíbas tem 4.286): Ideb anos iniciais 5,4 (Craíbas: 5,9); Ideb anos finais 5,0 (Craíbas: 4,8); aprendizado adequado no 5º ano 57% (Craíbas: 49%); alunos alfabetizados no 2º ano 59% (Craíbas: 64%); gasto com educação por aluno R$ 14.122 (Craíbas: R$ 12.262); VAAR por aluno, 2025 e 2026 R$ 1.348 (Craíbas: R$ 877); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 599 (Craíbas: R$ 1.024). Lado a lado no Observatório: [Craíbas e Limoeiro de Anadia](https://edutrilha.com.br/observatorio/comparar/2702355/2704203).
+- **Satuba, comparada com Craíbas** (3.600 alunos contados no VAAR; Craíbas tem 4.286): Ideb anos iniciais 6,7 (Craíbas: 5,9); Ideb anos finais 5,6 (Craíbas: 4,8); aprendizado adequado no 5º ano 68% (Craíbas: 49%); alunos alfabetizados no 2º ano 74% (Craíbas: 64%); gasto com educação por aluno R$ 13.177 (Craíbas: R$ 12.262); VAAR por aluno, 2025 e 2026 R$ 1.081 (Craíbas: R$ 877); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Craíbas: R$ 1.024). Lado a lado no Observatório: [Craíbas e Satuba](https://edutrilha.com.br/observatorio/comparar/2702355/2708907).
 - **Mediana das redes municipais do estado, para comparar com Craíbas:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Craíbas: posição entre as redes municipais de Alagoas
@@ -185,7 +187,7 @@ Redes de Alagoas com população parecida com a de Craíbas, lado a lado. Pareci
 R$ 6,2 mi de 2023 a 2026 (2023: R$ 836 mil · 2024: R$ 1,6 mi · 2025: R$ 1,5 mi · 2026: R$ 2,3 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 877 por aluno: 80º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Craíbas deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 3,9 mi a R$ 4,9 mi em 2025 e 2026, R$ 1.024 por aluno. Em 2025, deixaram de entrar entre R$ 1,5 milhão e R$ 2,0 milhões do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,4 milhões e R$ 2,9 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 3,9 mi a R$ 4,9 mi em 2025 e 2026, R$ 1.024 por aluno. Em 2025, deixaram de entrar entre R$ 1,5 milhão e R$ 2,0 milhões do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,4 milhões e R$ 2,9 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702355/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Craíbas deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 1,7 milhão e R$ 2,2 milhões do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -205,6 +207,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Craíbas?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Murici, Limoeiro de Anadia, Satuba. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Craíbas, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Craíbas no Observatório EduTrilha?**
+Nas telas de Craíbas: [Resultados](https://edutrilha.com.br/observatorio/municipio/2702355), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702355/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702355/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702355/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702355/plano).
+
 
 ## Craíbas: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -213,29 +218,34 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 27 escolas da rede municipal de Craíbas no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Alice Maria de Souza (Craíbas, Inep 27054870)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054870).
 - **Perfil (Censo 2025):** rural; 356 alunos; 22 turmas (16,2 alunos por turma); 22 professores; matrículas por etapa: creche 183, pré-escola 173; 44 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 1,3, acessibilidade 8,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Arlene Simplicio dos Santos (Craíbas, Inep 27354016)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27354016).
 - **Perfil (Censo 2025):** urbana; 236 alunos; 14 turmas (16,9 alunos por turma); 14 professores; matrículas por etapa: pré-escola 236; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Emilia Moreira dos Santos (Craíbas, Inep 27053873)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053873).
 - **Perfil (Censo 2025):** urbana; 275 alunos; 20 turmas (13,8 alunos por turma); 20 professores; matrículas por etapa: creche 275; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Alonso de Abreu Pereira Filho (Craíbas, Inep 27017990)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017990).
 - **Perfil (Censo 2025):** anos iniciais; rural; 146 alunos; 10 turmas (14,6 alunos por turma); 10 professores; matrículas por etapa: creche 22, pré-escola 15, anos iniciais 31, EJA 78.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 1,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 0%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 9,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Ana Carolina de Queiroz (Craíbas, Inep 27224333)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224333).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 586 alunos; 28 turmas (20,9 alunos por turma); 27 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 336, EJA 250; 19 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 75%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 6,5%.
@@ -244,6 +254,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 221; por pouco do adequado; faltam 4,0 pontos para o adequado; aprovação 100%; Ideb 5,8; 336 matrículas na etapa. A Escola Municipal de Educacao Basica Ana Carolina de Queiroz ficou a 4,0 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Antonio Jovino da Silva (Craíbas, Inep 27018032)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018032).
 - **Perfil (Censo 2025):** anos iniciais; rural; 199 alunos; 12 turmas (16,6 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 15, pré-escola 43, anos iniciais 99, EJA 42.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,6, esporte 0,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 3,0%.
@@ -252,6 +263,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 252; já no adequado; aprovação 100%; Ideb 6,9; 99 matrículas na etapa. A Escola Municipal de Educacao Basica Antonio Jovino da Silva já está no adequado em Matemática no 5º ano (média 252,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Delmiro Soares da Silva (Craíbas, Inep 27018237)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018237).
 - **Perfil (Censo 2025):** anos iniciais; rural; 115 alunos; 7 turmas (16,4 alunos por turma); 7 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 15, pré-escola 9, anos iniciais 47, EJA 44.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 12,8%.
@@ -260,6 +272,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 216; no caminho; faltam 9,3 pontos para o adequado; aprovação 100%; Ideb 5,3; 47 matrículas na etapa. A Escola Municipal de Educacao Basica Delmiro Soares da Silva está a 9,3 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Dr Jose Pereira Mendes (Craíbas, Inep 27018202)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018202).
 - **Perfil (Censo 2025):** anos iniciais; rural; 63 alunos; 5 turmas (12,6 alunos por turma); 4 professores; matrículas por etapa: creche 10, pré-escola 15, anos iniciais 38.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 7,9%.
@@ -268,12 +281,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 189; muito atrás, com muito espaço para subir; faltam 35,8 pontos para o adequado; aprovação 100%; Ideb 5,2; 38 matrículas na etapa. A Escola Municipal de Educacao Basica Dr Jose Pereira Mendes está 35,8 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Edvaldo Correia Barbosa (Craíbas, Inep 27018091)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018091).
 - **Perfil (Censo 2025):** anos iniciais; rural; 103 alunos; 7 turmas (14,7 alunos por turma); 6 professores; matrículas por etapa: creche 6, pré-escola 12, anos iniciais 22, EJA 63.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 4,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Francisco Paulino da Silva (Craíbas, Inep 27018318)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018318).
 - **Perfil (Censo 2025):** anos iniciais; rural; 326 alunos; 20 turmas (16,3 alunos por turma); 19 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 29, pré-escola 22, anos iniciais 72, EJA 203.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 6,0, esporte 1,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 4,2%.
@@ -282,18 +297,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 197; por pouco do próximo nível; faltam 3,3 pontos para o nível 4; aprovação 100%; Ideb 5,0; 72 matrículas na etapa. A Escola Municipal de Educacao Basica Francisco Paulino da Silva ficou a 3,3 pontos do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 28,3 pontos.
 
 ### Escola Municipal de Educacao Basica Graciliano Ramos (Craíbas, Inep 27018121)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018121).
 - **Perfil (Censo 2025):** anos iniciais; rural; 66 alunos; 5 turmas (13,2 alunos por turma); 4 professores; matrículas por etapa: creche 11, pré-escola 7, anos iniciais 28, EJA 20.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 10,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (8 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Joao dos Santos Costa (Craíbas, Inep 27018245)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018245).
 - **Perfil (Censo 2024):** anos iniciais; rural; 68 alunos; 5 turmas (13,6 alunos por turma); 4 professores; matrículas por etapa: creche 7, pré-escola 9, anos iniciais 30, EJA 22.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 12%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2024, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Joao Francisco da Silva (Craíbas, Inep 27018199)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018199).
 - **Perfil (Censo 2025):** anos iniciais; rural; 100 alunos; 6 turmas (16,7 alunos por turma); 5 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 7, pré-escola 11, anos iniciais 37, EJA 45.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 10,8%.
@@ -301,12 +319,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Jorge de Lima (Craíbas, Inep 27018105)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018105).
 - **Perfil (Censo 2025):** anos iniciais; rural; 343 alunos; 16 turmas (21,4 alunos por turma); 16 professores; matrículas por etapa: creche 6, pré-escola 8, anos iniciais 14, EJA 315.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 7,1%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Jose Aprigio da Silva (Craíbas, Inep 27017982)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017982).
 - **Perfil (Censo 2025):** anos iniciais; rural; 210 alunos; 12 turmas (17,5 alunos por turma); 11 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 27, pré-escola 47, anos iniciais 93, EJA 43.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 4,3%.
@@ -315,12 +335,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 221; por pouco do adequado; faltam 4,2 pontos para o adequado; aprovação 100%; Ideb 5,7; 93 matrículas na etapa. A Escola Municipal de Educacao Basica Jose Aprigio da Silva ficou a 4,2 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Manoel Neres dos Santos Filho (Craíbas, Inep 27018270)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018270).
 - **Perfil (Censo 2025):** anos iniciais; rural; 357 alunos; 18 turmas (19,8 alunos por turma); 17 professores; matrículas por etapa: creche 10, pré-escola 15, anos iniciais 28, EJA 304.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Manoel Vieira da Silva (Craíbas, Inep 27018326)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018326).
 - **Perfil (Censo 2025):** anos iniciais; rural; 188 alunos; 12 turmas (15,7 alunos por turma); 10 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 13, pré-escola 33, anos iniciais 44, EJA 98.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 8%; nos anos finais 0%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -328,6 +350,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Maria Nunes da Silva (Craíbas, Inep 27018288)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018288).
 - **Perfil (Censo 2025):** anos iniciais; rural; 48 alunos; 4 turmas (12,0 alunos por turma); 4 professores; matrículas por etapa: creche 10, pré-escola 11, anos iniciais 27.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 22,2%.
@@ -335,6 +358,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Odilon Francisco Lima (Craíbas, Inep 27018334)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018334).
 - **Perfil (Censo 2025):** anos iniciais; rural; 87 alunos; 6 turmas (14,5 alunos por turma); 6 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 14, pré-escola 20, anos iniciais 53.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 33%; nos anos finais 0%; regularidade dos professores 1,7 de 5; distorção idade-série nos anos iniciais 5,7%.
@@ -343,12 +367,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 241; já no adequado; aprovação 96%; Ideb 5,9; 53 matrículas na etapa. A Escola Municipal de Educacao Basica Odilon Francisco Lima já está no adequado em Matemática no 5º ano (média 241,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Olavo Bilac (Craíbas, Inep 27018083)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018083).
 - **Perfil (Censo 2025):** anos iniciais; rural; 144 alunos; 8 turmas (18,0 alunos por turma); 7 professores; matrículas por etapa: creche 4, pré-escola 15, anos iniciais 30, EJA 95.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Padre Jose Theisen (Craíbas, Inep 27226042)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226042).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 981 alunos; 38 turmas (25,8 alunos por turma); 43 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 251, anos finais 408, EJA 322; 96 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 7,3, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 91%; nos anos finais 58%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 9,2%; nos anos finais 27,7%.
@@ -360,6 +386,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 229; já no adequado; aprovação 100%; Ideb 6,1; 251 matrículas na etapa. A Escola Municipal de Educacao Basica Padre Jose Theisen já está no adequado em Matemática no 5º ano (média 229,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Pedro Nunes Sobrinho (Craíbas, Inep 27018342)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018342).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 178 alunos; 10 turmas (17,8 alunos por turma); 10 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 17, pré-escola 22, anos iniciais 63, EJA 76.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 4,8%.
@@ -367,6 +394,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Pedro Ramos Francisco (Craíbas, Inep 27018172)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018172).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 764 alunos; 30 turmas (25,5 alunos por turma); 37 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 340, anos finais 424; 128 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; nos anos finais 68%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 5,9%; nos anos finais 16,7%.
@@ -378,6 +406,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 0,6 pontos para o adequado; aprovação 100%; Ideb 6,1; 340 matrículas na etapa. A Escola Municipal de Educacao Basica Pedro Ramos Francisco ficou a 0,6 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Profa Hilda Mateus Oliveira (Craíbas, Inep 27018059)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018059).
 - **Perfil (Censo 2025):** anos iniciais; rural; 286 alunos; 18 turmas (15,9 alunos por turma); 17 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 20, pré-escola 26, anos iniciais 62, EJA 178.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 1,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 1,6%.
@@ -386,6 +415,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 261; já no adequado; aprovação 100%; Ideb 6,9; 62 matrículas na etapa. A Escola Municipal de Educacao Basica Profa Hilda Mateus Oliveira já está no adequado em Matemática no 5º ano (média 260,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Sao Sebastiao (Craíbas, Inep 27018296)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018296).
 - **Perfil (Censo 2025):** anos iniciais; rural; 101 alunos; 8 turmas (12,6 alunos por turma); 8 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 10, pré-escola 28, anos iniciais 63.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 1,6%.
@@ -393,6 +423,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Tenente Coronel Jose Barros Paes (Craíbas, Inep 27018156)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018156).
 - **Perfil (Censo 2025):** anos finais; urbana; 898 alunos; 33 turmas (27,2 alunos por turma); 46 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 656, EJA 242; 4 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 69%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos finais 15,5%.
@@ -401,6 +432,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 9º ano, matemática:** média 252; muito atrás, com muito espaço para subir; faltam 47,5 pontos para o adequado; aprovação 96%; Ideb 4,9; 656 matrículas na etapa. A Escola Municipal de Educacao Basica Tenente Coronel Jose Barros Paes está 47,5 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Vereador Antonio Ventura de Oliveira (Craíbas, Inep 27018229)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018229).
 - **Perfil (Censo 2025):** anos iniciais; rural; 219 alunos; 11 turmas (19,9 alunos por turma); 11 professores; matrículas por etapa: creche 19, pré-escola 42, anos iniciais 109, EJA 49.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 1,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 42%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 2,8%.

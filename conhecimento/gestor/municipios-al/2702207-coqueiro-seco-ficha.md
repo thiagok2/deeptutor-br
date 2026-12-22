@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Coqueiro Seco se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos iniciais, 96% (3º de 102); aulas com formação adequada, anos finais, 64% (16º de 102); crianças de 4 e 5 anos na pré-escola, 100% (18º de 102); Ideb anos iniciais, 6,7 (24º de 102).
 - **Onde Coqueiro Seco mais precisa avançar:** alunos alfabetizados no 2º ano (101º de 102); aprendizado adequado no 9º ano (98º de 102); mudança do Ideb anos finais, 2019 a 2025 (96º de 100). Lista completa em 'deficiências'.
 
+## Coqueiro Seco: onde ver no Observatório EduTrilha
+- **Telas de Coqueiro Seco no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2702207), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702207/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702207/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702207/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702207/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Coqueiro Seco: deficiências: onde a rede está atrás
-- **Coqueiro Seco, VAAR que deixou de entrar em 2025 e 2026:** R$ 249 mil a R$ 336 mil (R$ 311 por aluno; a 45ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 250 mil e R$ 340 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Coqueiro Seco, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Coqueiro Seco, VAAR que deixou de entrar em 2025 e 2026:** R$ 249 mil a R$ 336 mil (R$ 311 por aluno; a 45ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 250 mil e R$ 340 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702207/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Coqueiro Seco, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Alunos alfabetizados no 2º ano: 47%, 101º de 102; mediana 70%.
   - Aprendizado adequado no 9º ano: 13%, 98º de 102; mediana 24%.
@@ -84,10 +86,10 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Coqueiro Seco, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 0 de 1.
 
 Escolas de Coqueiro Seco pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Coqueiro Seco, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Emeb Profª Celina Pedrosa Navarro (5º ano matemática, faltam 3,2).
+- **Coqueiro Seco, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Emeb Profª Celina Pedrosa Navarro (5º ano matemática, faltam 3,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702207/plano) mostra as escolas por grupo.
 - **Coqueiro Seco, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Emeb Paulo Soares de Albuquerque (9º ano português, faltam 45,1; 9º ano matemática, faltam 64,8).
 - **Coqueiro Seco, já no adequado** (média no adequado ou acima): 4 escolas. Emeb Maria Antonia dos Reis (5º ano português; 5º ano matemática); Emeb Prof Pedro de Carvalho Pedrosa (5º ano português; 5º ano matemática); Emeb Profª Celina Pedrosa Navarro (5º ano português); Emeb Profª Mercia Silvana de Lima Almeida (5º ano português; 5º ano matemática).
-- **Coqueiro Seco, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Coqueiro Seco, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702207/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -100,11 +102,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Coqueiro Seco que e
 - **Coqueiro Seco, com quem aprender em distorção idade-série no fundamental** (Coqueiro Seco: 15,5%): Jacaré dos Homens está à frente, com 0,1% (1.004 alunos no VAAR, renda R$ 725); Palestina está à frente, com 2,7% (870 alunos no VAAR, renda R$ 726).
 
 ## Coqueiro Seco: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Coqueiro Seco, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Coqueiro Seco, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Coqueiro Seco, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Coqueiro Seco, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2702207/2709004) põe as redes lado a lado.
 
-- **Tanque d'Arca, comparada com Coqueiro Seco** (881 alunos contados no VAAR; Coqueiro Seco tem 942): Ideb anos iniciais 6,3 (Coqueiro Seco: 6,7); Ideb anos finais 4,9 (Coqueiro Seco: 4,3); aprendizado adequado no 5º ano 69% (Coqueiro Seco: 64%); alunos alfabetizados no 2º ano 68% (Coqueiro Seco: 47%); gasto com educação por aluno R$ 18.393 (Coqueiro Seco: R$ 16.791); VAAR por aluno, 2025 e 2026 R$ 1.902 (Coqueiro Seco: R$ 1.189); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Coqueiro Seco: R$ 311).
-- **Jacuípe, comparada com Coqueiro Seco** (997 alunos contados no VAAR; Coqueiro Seco tem 942): Ideb anos iniciais 5,9 (Coqueiro Seco: 6,7); Ideb anos finais 5,1 (Coqueiro Seco: 4,3); aprendizado adequado no 5º ano 56% (Coqueiro Seco: 64%); alunos alfabetizados no 2º ano 93% (Coqueiro Seco: 47%); gasto com educação por aluno R$ 13.019 (Coqueiro Seco: R$ 16.791); VAAR por aluno, 2025 e 2026 R$ 1.709 (Coqueiro Seco: R$ 1.189); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Coqueiro Seco: R$ 311).
-- **Chã Preta, comparada com Coqueiro Seco** (1.138 alunos contados no VAAR; Coqueiro Seco tem 942): Ideb anos iniciais 6,8 (Coqueiro Seco: 6,7); Ideb anos finais 5,4 (Coqueiro Seco: 4,3); aprendizado adequado no 5º ano 65% (Coqueiro Seco: 64%); alunos alfabetizados no 2º ano 79% (Coqueiro Seco: 47%); gasto com educação por aluno R$ 13.193 (Coqueiro Seco: R$ 16.791); VAAR por aluno, 2025 e 2026 R$ 983 (Coqueiro Seco: R$ 1.189); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 432 (Coqueiro Seco: R$ 311).
+- **Tanque d'Arca, comparada com Coqueiro Seco** (881 alunos contados no VAAR; Coqueiro Seco tem 942): Ideb anos iniciais 6,3 (Coqueiro Seco: 6,7); Ideb anos finais 4,9 (Coqueiro Seco: 4,3); aprendizado adequado no 5º ano 69% (Coqueiro Seco: 64%); alunos alfabetizados no 2º ano 68% (Coqueiro Seco: 47%); gasto com educação por aluno R$ 18.393 (Coqueiro Seco: R$ 16.791); VAAR por aluno, 2025 e 2026 R$ 1.902 (Coqueiro Seco: R$ 1.189); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Coqueiro Seco: R$ 311). Lado a lado no Observatório: [Coqueiro Seco e Tanque d'Arca](https://edutrilha.com.br/observatorio/comparar/2702207/2709004).
+- **Jacuípe, comparada com Coqueiro Seco** (997 alunos contados no VAAR; Coqueiro Seco tem 942): Ideb anos iniciais 5,9 (Coqueiro Seco: 6,7); Ideb anos finais 5,1 (Coqueiro Seco: 4,3); aprendizado adequado no 5º ano 56% (Coqueiro Seco: 64%); alunos alfabetizados no 2º ano 93% (Coqueiro Seco: 47%); gasto com educação por aluno R$ 13.019 (Coqueiro Seco: R$ 16.791); VAAR por aluno, 2025 e 2026 R$ 1.709 (Coqueiro Seco: R$ 1.189); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Coqueiro Seco: R$ 311). Lado a lado no Observatório: [Coqueiro Seco e Jacuípe](https://edutrilha.com.br/observatorio/comparar/2702207/2703502).
+- **Chã Preta, comparada com Coqueiro Seco** (1.138 alunos contados no VAAR; Coqueiro Seco tem 942): Ideb anos iniciais 6,8 (Coqueiro Seco: 6,7); Ideb anos finais 5,4 (Coqueiro Seco: 4,3); aprendizado adequado no 5º ano 65% (Coqueiro Seco: 64%); alunos alfabetizados no 2º ano 79% (Coqueiro Seco: 47%); gasto com educação por aluno R$ 13.193 (Coqueiro Seco: R$ 16.791); VAAR por aluno, 2025 e 2026 R$ 983 (Coqueiro Seco: R$ 1.189); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 432 (Coqueiro Seco: R$ 311). Lado a lado no Observatório: [Coqueiro Seco e Chã Preta](https://edutrilha.com.br/observatorio/comparar/2702207/2701902).
 - **Mediana das redes municipais do estado, para comparar com Coqueiro Seco:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Coqueiro Seco: posição entre as redes municipais de Alagoas
@@ -166,7 +168,7 @@ Redes de Alagoas com população parecida com a de Coqueiro Seco, lado a lado. P
 R$ 1,4 mi de 2023 a 2026 (2024: R$ 296 mil · 2025: R$ 341 mil · 2026: R$ 779 mil; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.189 por aluno: 65º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Coqueiro Seco deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 249 mil a R$ 336 mil em 2025 e 2026, R$ 311 por aluno. Em 2025, deixaram de entrar entre R$ 250 mil e R$ 340 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 249 mil a R$ 336 mil em 2025 e 2026, R$ 311 por aluno. Em 2025, deixaram de entrar entre R$ 250 mil e R$ 340 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702207/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Coqueiro Seco deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 270 mil e R$ 350 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -186,6 +188,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Coqueiro Seco?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Tanque d'Arca, Jacuípe, Chã Preta. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Coqueiro Seco, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Coqueiro Seco no Observatório EduTrilha?**
+Nas telas de Coqueiro Seco: [Resultados](https://edutrilha.com.br/observatorio/municipio/2702207), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702207/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702207/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702207/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702207/plano).
+
 
 ## Coqueiro Seco: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -194,18 +199,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Tanqu
 8 escolas da rede municipal de Coqueiro Seco no Censo recente, em ordem de nome.
 
 ### Cei Professora Luiza de Souza Costa (Coqueiro Seco, Inep 27230309)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27230309).
 - **Perfil (Censo 2025):** urbana; 149 alunos; 9 turmas (16,6 alunos por turma); 9 professores; matrículas por etapa: creche 76, pré-escola 73; 42 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Emeb Jose de Carvalho Pedrosa Sobrinho (Coqueiro Seco, Inep 27034259)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27034259).
 - **Perfil (Censo 2025):** urbana; 60 alunos; 3 turmas (20,0 alunos por turma); 3 professores; matrículas por etapa: pré-escola 60; 19 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Emeb Maria Antonia dos Reis (Coqueiro Seco, Inep 27034178)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27034178).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 69 alunos; 5 turmas (13,8 alunos por turma); 6 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 69; 28 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 4,3%.
@@ -214,6 +222,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Tanqu
 - **Saeb 2025, 5º ano, matemática:** média 263; já no adequado; aprovação 100%; Ideb 7,0; 69 matrículas na etapa. A Emeb Maria Antonia dos Reis já está no adequado em Matemática no 5º ano (média 263,1). O próximo passo é manter e aprofundar.
 
 ### Emeb Paulo Soares de Albuquerque (Coqueiro Seco, Inep 27034186)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27034186).
 - **Perfil (Censo 2025):** anos finais; urbana; 426 alunos; 16 turmas (26,6 alunos por turma); 19 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 362, EJA 64; 20 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 67%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos finais 22,7%.
@@ -222,6 +231,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Tanqu
 - **Saeb 2025, 9º ano, matemática:** média 235; muito atrás, com muito espaço para subir; faltam 64,8 pontos para o adequado; aprovação 97%; Ideb 4,3; 362 matrículas na etapa. A Emeb Paulo Soares de Albuquerque está 64,8 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Emeb Prof Pedro de Carvalho Pedrosa (Coqueiro Seco, Inep 27034208)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27034208).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 190 alunos; 10 turmas (19,0 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 190; 108 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 91%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 4,2%.
@@ -230,6 +240,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Tanqu
 - **Saeb 2025, 5º ano, matemática:** média 249; já no adequado; aprovação 100%; Ideb 6,8; 190 matrículas na etapa. A Emeb Prof Pedro de Carvalho Pedrosa já está no adequado em Matemática no 5º ano (média 249,3). O próximo passo é manter e aprofundar.
 
 ### Emeb Profª Celina Pedrosa Navarro (Coqueiro Seco, Inep 27034224)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27034224).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 114 alunos; 5 turmas (22,8 alunos por turma); 6 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 114; 28 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 22,8%.
@@ -238,6 +249,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Tanqu
 - **Saeb 2025, 5º ano, matemática:** média 222; por pouco do adequado; faltam 3,2 pontos para o adequado; aprovação 100%; Ideb 6,3; 114 matrículas na etapa. A EMEB PROFª CELINA PEDROSA NAVARRO ficou a 3,2 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Emeb Profª Mercia Silvana de Lima Almeida (Coqueiro Seco, Inep 27034232)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27034232).
 - **Perfil (Censo 2025):** anos iniciais; rural; 85 alunos; 6 turmas (14,2 alunos por turma); 7 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 8, pré-escola 21, anos iniciais 56; 85 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 14%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 7,1%.
@@ -246,6 +258,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Tanqu
 - **Saeb 2025, 5º ano, matemática:** média 233; já no adequado; aprovação 100%; Ideb 6,1; 56 matrículas na etapa. A EMEB PROFª MERCIA SILVANA DE LIMA ALMEIDA já está no adequado em Matemática no 5º ano (média 233,4). O próximo passo é manter e aprofundar.
 
 ### Emei Professora Maria Cleonildes (Coqueiro Seco, Inep 27054080)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054080).
 - **Perfil (Censo 2025):** urbana; 67 alunos; 4 turmas (16,8 alunos por turma); 4 professores; matrículas por etapa: creche 67; 37 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.

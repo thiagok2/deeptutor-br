@@ -6,6 +6,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Tanque d'Arca, rede:** 1.259 matrículas na rede municipal (Censo Escolar 2025); 881 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 5.796 habitantes (Censo 2022).
 - **Onde Tanque d'Arca se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); crianças de 0 a 3 anos na creche, 74% (11º de 102); distorção idade-série no fundamental, 5,0% (11º de 102); crianças de 4 e 5 anos na pré-escola, 101% (17º de 102).
 
+## Tanque d'Arca: onde ver no Observatório EduTrilha
+- **Telas de Tanque d'Arca no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2709004), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709004/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709004/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709004/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709004/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Tanque d'Arca: deficiências: onde a rede está atrás
 - **Tanque d'Arca, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Mudança do Ideb anos finais, 2019 a 2025: +0,5, 64º de 100; mediana +0,7.
@@ -74,10 +77,10 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Tanque d'Arca, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
 Escolas de Tanque d'Arca pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Tanque d'Arca, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Nossa Senhora Mae do Povo (5º ano matemática, faltam 1,8).
+- **Tanque d'Arca, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Nossa Senhora Mae do Povo (5º ano matemática, faltam 1,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709004/plano) mostra as escolas por grupo.
 - **Tanque d'Arca, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Educacao Basica Nossa Senhora Mae do Povo (9º ano matemática, faltam 0,4; 9º ano português, faltam 4,1).
 - **Tanque d'Arca, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Nossa Senhora Mae do Povo (5º ano português); Escola Municipal de Educacao Basica Rui Barbosa (5º ano português; 5º ano matemática).
-- **Tanque d'Arca, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Tanque d'Arca, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709004/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -90,11 +93,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Tanque d'Arca que e
 - **Tanque d'Arca, com quem aprender em aulas com formação adequada, anos finais** (Tanque d'Arca: 49%): Quebrangulo está à frente, com 84% (2.157 alunos no VAAR, renda R$ 699); Olivença está à frente, com 76% (2.064 alunos no VAAR, renda R$ 521).
 
 ## Tanque d'Arca: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Tanque d'Arca, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Tanque d'Arca, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Tanque d'Arca, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Tanque d'Arca, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2709004/2701902) põe as redes lado a lado.
 
-- **Chã Preta, comparada com Tanque d'Arca** (1.138 alunos contados no VAAR; Tanque d'Arca tem 881): Ideb anos iniciais 6,8 (Tanque d'Arca: 6,3); Ideb anos finais 5,4 (Tanque d'Arca: 4,9); aprendizado adequado no 5º ano 65% (Tanque d'Arca: 69%); alunos alfabetizados no 2º ano 79% (Tanque d'Arca: 68%); gasto com educação por aluno R$ 13.193 (Tanque d'Arca: R$ 18.393); VAAR por aluno, 2025 e 2026 R$ 983 (Tanque d'Arca: R$ 1.902); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 432 (Tanque d'Arca: R$ 0).
-- **Belo Monte, comparada com Tanque d'Arca** (1.156 alunos contados no VAAR; Tanque d'Arca tem 881): Ideb anos iniciais 7,9 (Tanque d'Arca: 6,3); Ideb anos finais 6,6 (Tanque d'Arca: 4,9); aprendizado adequado no 5º ano 85% (Tanque d'Arca: 69%); alunos alfabetizados no 2º ano 100% (Tanque d'Arca: 68%); gasto com educação por aluno R$ 17.821 (Tanque d'Arca: R$ 18.393); VAAR por aluno, 2025 e 2026 R$ 2.156 (Tanque d'Arca: R$ 1.902); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Tanque d'Arca: R$ 0).
-- **Coqueiro Seco, comparada com Tanque d'Arca** (942 alunos contados no VAAR; Tanque d'Arca tem 881): Ideb anos iniciais 6,7 (Tanque d'Arca: 6,3); Ideb anos finais 4,3 (Tanque d'Arca: 4,9); aprendizado adequado no 5º ano 64% (Tanque d'Arca: 69%); alunos alfabetizados no 2º ano 47% (Tanque d'Arca: 68%); gasto com educação por aluno R$ 16.791 (Tanque d'Arca: R$ 18.393); VAAR por aluno, 2025 e 2026 R$ 1.189 (Tanque d'Arca: R$ 1.902); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 311 (Tanque d'Arca: R$ 0).
+- **Chã Preta, comparada com Tanque d'Arca** (1.138 alunos contados no VAAR; Tanque d'Arca tem 881): Ideb anos iniciais 6,8 (Tanque d'Arca: 6,3); Ideb anos finais 5,4 (Tanque d'Arca: 4,9); aprendizado adequado no 5º ano 65% (Tanque d'Arca: 69%); alunos alfabetizados no 2º ano 79% (Tanque d'Arca: 68%); gasto com educação por aluno R$ 13.193 (Tanque d'Arca: R$ 18.393); VAAR por aluno, 2025 e 2026 R$ 983 (Tanque d'Arca: R$ 1.902); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 432 (Tanque d'Arca: R$ 0). Lado a lado no Observatório: [Tanque d'Arca e Chã Preta](https://edutrilha.com.br/observatorio/comparar/2709004/2701902).
+- **Belo Monte, comparada com Tanque d'Arca** (1.156 alunos contados no VAAR; Tanque d'Arca tem 881): Ideb anos iniciais 7,9 (Tanque d'Arca: 6,3); Ideb anos finais 6,6 (Tanque d'Arca: 4,9); aprendizado adequado no 5º ano 85% (Tanque d'Arca: 69%); alunos alfabetizados no 2º ano 100% (Tanque d'Arca: 68%); gasto com educação por aluno R$ 17.821 (Tanque d'Arca: R$ 18.393); VAAR por aluno, 2025 e 2026 R$ 2.156 (Tanque d'Arca: R$ 1.902); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Tanque d'Arca: R$ 0). Lado a lado no Observatório: [Tanque d'Arca e Belo Monte](https://edutrilha.com.br/observatorio/comparar/2709004/2700904).
+- **Coqueiro Seco, comparada com Tanque d'Arca** (942 alunos contados no VAAR; Tanque d'Arca tem 881): Ideb anos iniciais 6,7 (Tanque d'Arca: 6,3); Ideb anos finais 4,3 (Tanque d'Arca: 4,9); aprendizado adequado no 5º ano 64% (Tanque d'Arca: 69%); alunos alfabetizados no 2º ano 47% (Tanque d'Arca: 68%); gasto com educação por aluno R$ 16.791 (Tanque d'Arca: R$ 18.393); VAAR por aluno, 2025 e 2026 R$ 1.189 (Tanque d'Arca: R$ 1.902); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 311 (Tanque d'Arca: R$ 0). Lado a lado no Observatório: [Tanque d'Arca e Coqueiro Seco](https://edutrilha.com.br/observatorio/comparar/2709004/2702207).
 - **Mediana das redes municipais do estado, para comparar com Tanque d'Arca:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Tanque d'Arca: posição entre as redes municipais de Alagoas
@@ -176,6 +179,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Tanque d'Arca?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Chã Preta, Belo Monte, Coqueiro Seco. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Tanque d'Arca, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Tanque d'Arca no Observatório EduTrilha?**
+Nas telas de Tanque d'Arca: [Resultados](https://edutrilha.com.br/observatorio/municipio/2709004), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709004/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709004/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709004/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709004/plano).
+
 
 ## Tanque d'Arca: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -184,30 +190,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Chã 
 7 escolas da rede municipal de Tanque d'Arca no Censo recente, em ordem de nome.
 
 ### Centro de Educacao Infantil Dulce Ferreira Gomes (Tanque d'Arca, Inep 27049396)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049396).
 - **Perfil (Censo 2025):** urbana; 218 alunos; 10 turmas (21,8 alunos por turma); 11 professores; matrículas por etapa: creche 123, pré-escola 95; 218 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Manoel Cicero de Oliveira (Tanque d'Arca, Inep 27051234)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051234).
 - **Perfil (Censo 2025):** rural; 94 alunos; 5 turmas (18,8 alunos por turma); 9 professores; matrículas por etapa: creche 66, pré-escola 28; 94 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Nossa Senhora Virgem dos Pobres (Tanque d'Arca, Inep 27220729)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220729).
 - **Perfil (Censo 2025):** rural; 75 alunos; 6 turmas (12,5 alunos por turma); 8 professores; matrículas por etapa: creche 45, pré-escola 30; 75 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Doutor Ulisses Vitorino Botelho (Tanque d'Arca, Inep 27015858)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27015858).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 141 alunos; 8 turmas (17,6 alunos por turma); 10 professores; matrículas por etapa: anos iniciais 131, EJA 10; 16 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 56%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Mariza Tavares Valenca Silva (Tanque d'Arca, Inep 27222098)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27222098).
 - **Perfil (Censo 2025):** anos iniciais; rural; 73 alunos; 4 turmas (18,3 alunos por turma); 6 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 73; 73 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 2,7%.
@@ -215,6 +226,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Chã 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Nossa Senhora Mae do Povo (Tanque d'Arca, Inep 27015750)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27015750).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 526 alunos; 26 turmas (20,2 alunos por turma); 35 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 104, anos finais 337, EJA 85; 313 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 49%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 3,8%; nos anos finais 8,0%.
@@ -226,6 +238,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Chã 
 - **Saeb 2025, 5º ano, matemática:** média 223; por pouco do adequado; faltam 1,8 pontos para o adequado; aprovação 100%; Ideb 6,3; 104 matrículas na etapa. A Escola Municipal de Educacao Basica Nossa Senhora Mae do Povo ficou a 1,8 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Rui Barbosa (Tanque d'Arca, Inep 27015939)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27015939).
 - **Perfil (Censo 2025):** anos iniciais; rural; 132 alunos; 10 turmas (13,2 alunos por turma); 11 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 78, EJA 54; 78 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 3,8%.

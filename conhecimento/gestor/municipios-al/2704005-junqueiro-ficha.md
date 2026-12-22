@@ -2,16 +2,18 @@
 Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## Junqueiro: como está a rede, em poucas linhas
-- **Junqueiro, em uma frase:** Ideb dos anos iniciais entre os mais altos do estado (8,5, a conferir); subiu desde 2019; VAAR por aluno entre os mais baixos; deixou de receber R$ 5,3 mi a R$ 6,7 mi do VAAR em 2025 e 2026. A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 558 mil a R$ 692 mil por ano).
+- **Junqueiro, em uma frase:** Ideb dos anos iniciais de 8,5, resultado a conferir, sem posição no estado até ser conferido; subiu desde 2019; VAAR por aluno entre os mais baixos; deixou de receber R$ 5,3 mi a R$ 6,7 mi do VAAR em 2025 e 2026. A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 558 mil a R$ 692 mil por ano).
 - **Junqueiro, rede:** 4.524 matrículas na rede municipal (Censo Escolar 2025); 3.651 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 23.907 habitantes (Censo 2022).
-- **Onde Junqueiro se destaca entre as 102 redes municipais do estado:** distorção idade-série no fundamental, 4,1% (6º de 102); aprendizado adequado no 5º ano, 93% (12º de 102, a conferir); Ideb anos iniciais, 8,5 (13º de 102, a conferir); aprendizado adequado no 9º ano, 57% (14º de 102, a conferir).
+- **Onde Junqueiro se destaca entre as 102 redes municipais do estado:** distorção idade-série no fundamental, 4,1% (6º de 102).
 - **Onde Junqueiro mais precisa avançar:** VAAR que deixou de entrar por aluno, 2025 e 2026 (96º de 102); mudança do Ideb anos finais, 2019 a 2025 (86º de 100); VAAR por aluno, 2025 e 2026 (84º de 102). Lista completa em 'deficiências'.
-- **Junqueiro, atenção:** A conferir: Ideb 8,5 nos anos iniciais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Junqueiro, atenção:** A conferir: Ideb 8,5 nos anos iniciais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+
+## Junqueiro: onde ver no Observatório EduTrilha
+- **Telas de Junqueiro no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2704005), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704005/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704005/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704005/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704005/plano). Quando indicar uma tela ao gestor, use estes links.
 
 ## Junqueiro: deficiências: onde a rede está atrás
-- **Junqueiro, resultado a conferir:** Ideb 8,5 nos anos iniciais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
-- **Junqueiro, VAAR que deixou de entrar em 2025 e 2026:** R$ 5,3 mi a R$ 6,7 mi (R$ 1.646 por aluno; a 7ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 2,1 milhões e R$ 2,8 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 910 mil e R$ 1,2 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,2 milhão e R$ 1,6 milhão. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 3,2 milhões e R$ 3,9 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 1,5 milhão e R$ 1,8 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,7 milhão e R$ 2,1 milhões. É estimativa, não promessa.
-- **Junqueiro, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Junqueiro, resultado a conferir:** Ideb 8,5 nos anos iniciais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Junqueiro, VAAR que deixou de entrar em 2025 e 2026:** R$ 5,3 mi a R$ 6,7 mi (R$ 1.646 por aluno; a 7ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 2,1 milhões e R$ 2,8 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 910 mil e R$ 1,2 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,2 milhão e R$ 1,6 milhão. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 3,2 milhões e R$ 3,9 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 1,5 milhão e R$ 1,8 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,7 milhão e R$ 2,1 milhões. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704005/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Junqueiro, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Junqueiro, pré-escola, que é obrigatória:** 94% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Junqueiro, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -96,10 +98,10 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Junqueiro, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 5 de 5 (100%). Subiram desde 2023: 3 de 5.
 
 Escolas de Junqueiro pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Junqueiro, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Monica Rosa de Jesus (9º ano matemática, faltam 3,9).
+- **Junqueiro, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Monica Rosa de Jesus (9º ano matemática, faltam 3,9). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704005/plano) mostra as escolas por grupo.
 - **Junqueiro, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal de Educacao Basica Maria das Merces Cavalcante de Almeida (9º ano português, faltam 7,0; 9º ano matemática, faltam 20,8).
 - **Junqueiro, já no adequado** (média no adequado ou acima): 15 escolas. Escola Municipal de Educacao Basica Estudante Antonio de Jesus (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Integral Agricola Sao Francisco de Assis (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Integral Professora Maria do Carmo Costa (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose Apolonio de Jesus (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose Nunes da Silva (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Maria das Merces Cavalcante de Almeida (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Monica Rosa de Jesus (9º ano português; 5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Nossa Senhora de Fatima (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Nossa Senhora Divina Pastora (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Pedro Pereira da Silva (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Sinha Barbosa (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Santo Antonio (5º ano português; 5º ano matemática); e mais 3.
-- **Junqueiro, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Junqueiro, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704005/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -112,20 +114,20 @@ Redes de Alagoas com renda e número de alunos parecidos com Junqueiro que estã
 - **Junqueiro, com quem aprender em tempo integral nos anos iniciais** (Junqueiro: 25%): Major Isidoro está à frente, com 100% (2.521 alunos no VAAR, renda R$ 744); Maravilha está à frente, com 100% (1.724 alunos no VAAR, renda R$ 713).
 
 ## Junqueiro: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Junqueiro, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Junqueiro, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Junqueiro, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Junqueiro, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2704005/2705101) põe as redes lado a lado.
 
-- **Matriz de Camaragibe, comparada com Junqueiro** (3.749 alunos contados no VAAR; Junqueiro tem 3.651): Ideb anos iniciais 5,4 (Junqueiro: 8,5); Ideb anos finais 4,4 (Junqueiro: 6,4); aprendizado adequado no 5º ano 41% (Junqueiro: 93%); alunos alfabetizados no 2º ano 55% (Junqueiro: 72%); gasto com educação por aluno R$ 12.087 (Junqueiro: R$ 14.103); VAAR por aluno, 2025 e 2026 R$ 0 (Junqueiro: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.515 (Junqueiro: R$ 1.646).
-- **Pão de Açúcar, comparada com Junqueiro** (3.743 alunos contados no VAAR; Junqueiro tem 3.651): Ideb anos iniciais 6,2 (Junqueiro: 8,5); Ideb anos finais 4,5 (Junqueiro: 6,4); aprendizado adequado no 5º ano 51% (Junqueiro: 93%); alunos alfabetizados no 2º ano 70% (Junqueiro: 72%); gasto com educação por aluno R$ 14.111 (Junqueiro: R$ 14.103); VAAR por aluno, 2025 e 2026 R$ 1.502 (Junqueiro: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Junqueiro: R$ 1.646).
-- **Igaci, comparada com Junqueiro** (3.735 alunos contados no VAAR; Junqueiro tem 3.651): Ideb anos iniciais 5,9 (Junqueiro: 8,5); Ideb anos finais 4,5 (Junqueiro: 6,4); aprendizado adequado no 5º ano 44% (Junqueiro: 93%); alunos alfabetizados no 2º ano 60% (Junqueiro: 72%); gasto com educação por aluno R$ 12.536 (Junqueiro: R$ 14.103); VAAR por aluno, 2025 e 2026 R$ 1.372 (Junqueiro: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Junqueiro: R$ 1.646).
+- **Matriz de Camaragibe, comparada com Junqueiro** (3.749 alunos contados no VAAR; Junqueiro tem 3.651): Ideb anos iniciais 5,4 (Junqueiro: 8,5); Ideb anos finais 4,4 (Junqueiro: 6,4); aprendizado adequado no 5º ano 41% (Junqueiro: 93%); alunos alfabetizados no 2º ano 55% (Junqueiro: 72%); gasto com educação por aluno R$ 12.087 (Junqueiro: R$ 14.103); VAAR por aluno, 2025 e 2026 R$ 0 (Junqueiro: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.515 (Junqueiro: R$ 1.646). Lado a lado no Observatório: [Junqueiro e Matriz de Camaragibe](https://edutrilha.com.br/observatorio/comparar/2704005/2705101).
+- **Pão de Açúcar, comparada com Junqueiro** (3.743 alunos contados no VAAR; Junqueiro tem 3.651): Ideb anos iniciais 6,2 (Junqueiro: 8,5); Ideb anos finais 4,5 (Junqueiro: 6,4); aprendizado adequado no 5º ano 51% (Junqueiro: 93%); alunos alfabetizados no 2º ano 70% (Junqueiro: 72%); gasto com educação por aluno R$ 14.111 (Junqueiro: R$ 14.103); VAAR por aluno, 2025 e 2026 R$ 1.502 (Junqueiro: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Junqueiro: R$ 1.646). Lado a lado no Observatório: [Junqueiro e Pão de Açúcar](https://edutrilha.com.br/observatorio/comparar/2704005/2706406).
+- **Igaci, comparada com Junqueiro** (3.735 alunos contados no VAAR; Junqueiro tem 3.651): Ideb anos iniciais 5,9 (Junqueiro: 8,5); Ideb anos finais 4,5 (Junqueiro: 6,4); aprendizado adequado no 5º ano 44% (Junqueiro: 93%); alunos alfabetizados no 2º ano 60% (Junqueiro: 72%); gasto com educação por aluno R$ 12.536 (Junqueiro: R$ 14.103); VAAR por aluno, 2025 e 2026 R$ 1.372 (Junqueiro: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Junqueiro: R$ 1.646). Lado a lado no Observatório: [Junqueiro e Igaci](https://edutrilha.com.br/observatorio/comparar/2704005/2703106).
 - **Mediana das redes municipais do estado, para comparar com Junqueiro:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Junqueiro: posição entre as redes municipais de Alagoas
-- **Junqueiro, Ideb anos iniciais (2025):** 8,5; 13º de 102; mediana 6,2. Fonte: Inep. Resultado a conferir.
-- **Junqueiro, mudança do Ideb anos iniciais, 2019 a 2025:** +0,9; 58º de 101; mediana +1,1. Fonte: Inep. Resultado a conferir.
-- **Junqueiro, Ideb anos finais (2025):** 6,4; 15º de 101; mediana 5,0. Fonte: Inep. Resultado a conferir.
-- **Junqueiro, mudança do Ideb anos finais, 2019 a 2025:** +0,1; 86º de 100; mediana +0,7. Fonte: Inep. Resultado a conferir.
-- **Junqueiro, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 93%; 12º de 102; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
-- **Junqueiro, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 57%; 14º de 102; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Junqueiro, Ideb anos iniciais (2025):** 8,5; sem posição no estado até ser conferido; mediana 6,2. Fonte: Inep. Resultado a conferir.
+- **Junqueiro, mudança do Ideb anos iniciais, 2019 a 2025:** +0,9; sem posição no estado até ser conferido; mediana +1,1. Fonte: Inep. Resultado a conferir.
+- **Junqueiro, Ideb anos finais (2025):** 6,4; sem posição no estado até ser conferido; mediana 5,0. Fonte: Inep. Resultado a conferir.
+- **Junqueiro, mudança do Ideb anos finais, 2019 a 2025:** +0,1; sem posição no estado até ser conferido; mediana +0,7. Fonte: Inep. Resultado a conferir.
+- **Junqueiro, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 93%; sem posição no estado até ser conferido; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Junqueiro, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 57%; sem posição no estado até ser conferido; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
 - **Junqueiro, alunos alfabetizados no 2º ano:** 72%; 43º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
 - **Junqueiro, distorção idade-série no fundamental:** 4,1%; 6º de 102; mediana 8,6%. Fonte: Inep.
 - **Junqueiro, crianças de 0 a 3 anos na creche:** 45%; 55º de 102; mediana 46%. Fonte: Censo Escolar e IBGE.
@@ -178,7 +180,7 @@ Redes de Alagoas com população parecida com a de Junqueiro, lado a lado. Parec
 R$ 797 mil de 2023 a 2026 (2023: R$ 273 mil · 2024: R$ 524 mil · 2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
 
 **Junqueiro deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 5,3 mi a R$ 6,7 mi em 2025 e 2026, R$ 1.646 por aluno. Em 2025, deixaram de entrar entre R$ 2,1 milhões e R$ 2,8 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 910 mil e R$ 1,2 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,2 milhão e R$ 1,6 milhão. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 3,2 milhões e R$ 3,9 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 1,5 milhão e R$ 1,8 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,7 milhão e R$ 2,1 milhões. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 5,3 mi a R$ 6,7 mi em 2025 e 2026, R$ 1.646 por aluno. Em 2025, deixaram de entrar entre R$ 2,1 milhões e R$ 2,8 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 910 mil e R$ 1,2 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,2 milhão e R$ 1,6 milhão. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 3,2 milhões e R$ 3,9 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 1,5 milhão e R$ 1,8 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,7 milhão e R$ 2,1 milhões. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704005/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Junqueiro deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 1,2 milhão e R$ 1,5 milhão do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -190,13 +192,16 @@ As alavancas de maior valor: Fundeb: vagas de creche (R$ 558 mil a R$ 692 mil po
 R$ 14.103 por aluno em 2025: 41º lugar entre 102 redes do estado, do maior gasto para o menor (mediana R$ 13.677). Gastar mais não é, sozinho, melhor nem pior: o que importa é o que o gasto compra.
 
 **Como está o Ideb de Junqueiro?**
-Ideb de 2025: anos iniciais 8,5; anos finais 6,4. Nos anos iniciais, +0,9 desde 2019 (mediana do estado +1,1). A conferir: Ideb 8,5 nos anos iniciais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+Ideb de 2025: anos iniciais 8,5; anos finais 6,4. Nos anos iniciais, +0,9 desde 2019 (mediana do estado +1,1). A conferir: Ideb 8,5 nos anos iniciais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 **Com quem Junqueiro pode aprender?**
 Com redes de Alagoas de renda e número de alunos parecidos que estão à frente de Junqueiro, indicador por indicador: em VAAR que deixou de entrar por aluno, 2025 e 2026, Atalaia (R$ 0) e Boca da Mata (R$ 0), contra R$ 1.646 de Junqueiro; em mudança do Ideb anos finais, 2019 a 2025, Atalaia (+1,6) e Maragogi (+1,5), contra +0,1 de Junqueiro; em VAAR por aluno, 2025 e 2026, Novo Lino (R$ 2.713) e Dois Riachos (R$ 2.657), contra R$ 0 de Junqueiro; em tempo integral nos anos iniciais, Major Isidoro (100%) e Maravilha (100%), contra 25% de Junqueiro. Cada rede está à frente só no indicador citado. As redes de população parecida (seção 'com quem comparar') não estão necessariamente à frente de Junqueiro.
 
 **Com quais municípios comparar Junqueiro?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matriz de Camaragibe, Pão de Açúcar, Igaci. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Junqueiro, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
+
+**Onde vejo os dados de Junqueiro no Observatório EduTrilha?**
+Nas telas de Junqueiro: [Resultados](https://edutrilha.com.br/observatorio/municipio/2704005), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704005/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704005/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704005/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704005/plano).
 
 
 ## Junqueiro: o que não se sabe
@@ -206,40 +211,47 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 25 escolas da rede municipal de Junqueiro no Censo recente, em ordem de nome.
 
 ### Centro Educacional de Educacao Infantil Heleno Goncalves de Lima (Junqueiro, Inep 27056333)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056333).
 - **Perfil (Censo 2025):** rural; 124 alunos; 9 turmas (13,8 alunos por turma); 12 professores; matrículas por etapa: creche 56, pré-escola 68; 124 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional Municipal de Educacao Infantil Casinha Feliz (Junqueiro, Inep 27217060)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217060).
 - **Perfil (Censo 2025):** rural; 169 alunos; 9 turmas (18,8 alunos por turma); 14 professores; matrículas por etapa: creche 104, pré-escola 65; 169 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional Municipal de Educacao Infantil Monteiro Lobato (Junqueiro, Inep 27043428)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043428).
 - **Perfil (Censo 2025):** urbana; 225 alunos; 15 turmas (15,0 alunos por turma); 15 professores; matrículas por etapa: creche 85, pré-escola 140; 10 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional Municipal de Educacao Infantil Professor Ronivon Firmino da Silva (Junqueiro, Inep 27051790)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051790).
 - **Perfil (Censo 2025):** rural; 212 alunos; 12 turmas (17,7 alunos por turma); 19 professores; matrículas por etapa: creche 138, pré-escola 74; 212 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** regularidade dos professores 3,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional Municipal de Educacao Infantil Vovo Dora (Junqueiro, Inep 27055078)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055078).
 - **Perfil (Censo 2025):** urbana; 251 alunos; 14 turmas (17,9 alunos por turma); 14 professores; matrículas por etapa: creche 251; 251 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional Municipal de Educacao Infantil Vovo Noemia (Junqueiro, Inep 27217078)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217078).
 - **Perfil (Censo 2025):** urbana; 68 alunos; 5 turmas (13,6 alunos por turma); 5 professores; matrículas por etapa: pré-escola 68; 68 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 2,0. **Falta:** quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Clementino Tavares de Medeiros (Junqueiro, Inep 27043061)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043061).
 - **Perfil (Censo 2025):** rural; 77 alunos; 4 turmas (19,3 alunos por turma); 4 professores; matrículas por etapa: creche 37, pré-escola 40; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 2,2 de 5.
@@ -247,6 +259,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Deputado Tarcisio de Jesus (Junqueiro, Inep 27043371)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043371).
 - **Perfil (Censo 2024):** anos iniciais; rural; 63 alunos; 5 turmas (12,6 alunos por turma); 10 professores; matrículas por etapa: pré-escola 11, anos iniciais 21, EJA 31.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -254,6 +267,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Estudante Antonio de Jesus (Junqueiro, Inep 27215440)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215440).
 - **Perfil (Censo 2025):** anos iniciais; rural; 126 alunos; 8 turmas (15,8 alunos por turma); 8 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 28, anos iniciais 98; 5 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 35%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 3,1%.
@@ -262,6 +276,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 290; já no adequado; aprovação 100%; Ideb 8,5; 98 matrículas na etapa. A Escola Municipal de Educacao Basica Estudante Antonio de Jesus já está no adequado em Matemática no 5º ano (média 289,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Integral Agricola Sao Francisco de Assis (Junqueiro, Inep 27042952)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27042952).
 - **Perfil (Censo 2025):** anos finais; rural; 102 alunos; 5 turmas (20,4 alunos por turma); 10 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 102; 102 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 61%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos finais 6,9%.
@@ -270,6 +285,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 9º ano, matemática:** média 381; já no adequado; aprovação 100%; Ideb 8,3; 102 matrículas na etapa. A Escola Municipal de Educacao Basica Integral Agricola Sao Francisco de Assis já está no adequado em Matemática no 9º ano (média 380,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Integral Professora Maria do Carmo Costa (Junqueiro, Inep 27215148)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215148).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 151 alunos; 10 turmas (15,1 alunos por turma); 10 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 151; 151 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; regularidade dos professores 1,8 de 5; distorção idade-série nos anos iniciais 2,0%.
@@ -279,6 +295,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 298; já no adequado; aprovação 100%; Ideb 8,6; 151 matrículas na etapa. A Escola Municipal de Educacao Basica Integral Professora Maria do Carmo Costa já está no adequado em Matemática no 5º ano (média 297,7). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Jose Apolonio de Jesus (Junqueiro, Inep 27215393)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215393).
 - **Perfil (Censo 2025):** anos iniciais; rural; 72 alunos; 5 turmas (14,4 alunos por turma); 5 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 72; 5 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -287,6 +304,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 298; já no adequado; aprovação 100%; Ideb 8,7; 72 matrículas na etapa. A Escola Municipal de Educacao Basica Jose Apolonio de Jesus já está no adequado em Matemática no 5º ano (média 297,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Jose Nunes da Silva (Junqueiro, Inep 27043134)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043134).
 - **Perfil (Censo 2025):** anos finais; rural; 102 alunos; 4 turmas (25,5 alunos por turma); 6 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 102; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 22%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos finais 3,9%.
@@ -295,6 +313,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 9º ano, matemática:** média 343; já no adequado; aprovação 100%; Ideb 7,7; 102 matrículas na etapa. A Escola Municipal de Educacao Basica Jose Nunes da Silva já está no adequado em Matemática no 9º ano (média 343,3). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Maria das Merces Cavalcante de Almeida (Junqueiro, Inep 27043177)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043177).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 214 alunos; 11 turmas (19,5 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 75, anos finais 139; 11 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; nos anos finais 42%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 4,0%; nos anos finais 7,2%.
@@ -306,6 +325,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 268; já no adequado; aprovação 99%; Ideb 7,6; 75 matrículas na etapa. A Escola Municipal de Educacao Basica Maria das Merces Cavalcante de Almeida já está no adequado em Matemática no 5º ano (média 268,0). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Monica Rosa de Jesus (Junqueiro, Inep 27043207)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043207).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 610 alunos; 27 turmas (22,6 alunos por turma); 30 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 44, anos iniciais 280, anos finais 213, EJA 73; 17 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 65%; nos anos finais 62%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 6,1%; nos anos finais 6,1%.
@@ -317,12 +337,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 258; já no adequado; aprovação 100%; Ideb 7,3; 280 matrículas na etapa. A Escola Municipal de Educacao Basica Monica Rosa de Jesus já está no adequado em Matemática no 5º ano (média 258,0). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Nossa Senhora da Paz (Junqueiro, Inep 27043223)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043223).
 - **Perfil (Censo 2024):** rural; 93 alunos; 7 turmas (13,3 alunos por turma); 7 professores; matrículas por etapa: creche 43, pré-escola 50; 93 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Nossa Senhora de Fatima (Junqueiro, Inep 27043231)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043231).
 - **Perfil (Censo 2025):** anos iniciais; rural; 91 alunos; 6 turmas (15,2 alunos por turma); 6 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 18, anos iniciais 73; 2 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -331,6 +353,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 315; já no adequado; aprovação 100%; Ideb 9,5; 73 matrículas na etapa. A Escola Municipal de Educacao Basica Nossa Senhora de Fatima já está no adequado em Matemática no 5º ano (média 315,2). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Nossa Senhora Divina Pastora (Junqueiro, Inep 27042979)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27042979).
 - **Perfil (Censo 2025):** anos finais; urbana; 866 alunos; 29 turmas (29,9 alunos por turma); 40 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 799, EJA 67; 29 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 57%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos finais 6,1%.
@@ -339,6 +362,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 9º ano, matemática:** média 300; já no adequado; aprovação 100%; Ideb 6,4; 799 matrículas na etapa. A Escola Municipal de Educacao Basica Nossa Senhora Divina Pastora já está no adequado em Matemática no 9º ano (média 300,1). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Pedro Pereira da Silva (Junqueiro, Inep 27043029)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043029).
 - **Perfil (Censo 2025):** anos iniciais; rural; 110 alunos; 7 turmas (15,7 alunos por turma); 7 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 27, anos iniciais 83; 83 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 8,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 3,6%.
@@ -347,6 +371,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 293; já no adequado; aprovação 100%; Ideb 8,7; 83 matrículas na etapa. A Escola Municipal de Educacao Basica Pedro Pereira da Silva já está no adequado em Matemática no 5º ano (média 292,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Professor Geraldo Temoteo dos Santos (Junqueiro, Inep 27043290)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043290).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 65 alunos; 5 turmas (13,0 alunos por turma); 5 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 15, anos iniciais 50; 50 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 2,0. **Falta:** quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -354,6 +379,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Professora Sinha Barbosa (Junqueiro, Inep 27043355)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043355).
 - **Perfil (Censo 2025):** anos iniciais; rural; 111 alunos; 6 turmas (18,5 alunos por turma); 6 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 111; 6 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 0,9%.
@@ -362,6 +388,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 272; já no adequado; aprovação 100%; Ideb 7,9; 111 matrículas na etapa. A Escola Municipal de Educacao Basica Professora Sinha Barbosa já está no adequado em Matemática no 5º ano (média 271,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Santo Antonio (Junqueiro, Inep 27215504)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215504).
 - **Perfil (Censo 2025):** anos iniciais; rural; 182 alunos; 11 turmas (16,5 alunos por turma); 16 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 131, EJA 51; 8 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 79%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 0,8%.
@@ -370,6 +397,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 311; já no adequado; aprovação 100%; Ideb 9,0; 131 matrículas na etapa. A Escola Municipal de Educacao Basica Santo Antonio já está no adequado em Matemática no 5º ano (média 311,1). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Sao Benedito (Junqueiro, Inep 27043312)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043312).
 - **Perfil (Censo 2025):** anos iniciais; rural; 92 alunos; 6 turmas (15,3 alunos por turma); 6 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 71, EJA 21; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; regularidade dos professores 1,9 de 5; distorção idade-série nos anos iniciais 1,4%.
@@ -378,6 +406,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 298; já no adequado; aprovação 100%; Ideb 8,2; 71 matrículas na etapa. A Escola Municipal de Educacao Basica Sao Benedito já está no adequado em Matemática no 5º ano (média 297,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Semeao Nunes da Silva (Junqueiro, Inep 27043347)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043347).
 - **Perfil (Censo 2025):** anos iniciais; rural; 159 alunos; 9 turmas (17,7 alunos por turma); 14 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 29, anos iniciais 86, EJA 44; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 40%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 1,2%.
@@ -386,6 +415,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 340; já no adequado; aprovação 100%; Ideb 9,5; 86 matrículas na etapa. A Escola Municipal de Educacao Basica Semeao Nunes da Silva já está no adequado em Matemática no 5º ano (média 340,4). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Ensino Fundamental Divina Luz (Junqueiro, Inep 27365018)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27365018).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 345 alunos; 19 turmas (18,2 alunos por turma); 17 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 345; 72 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 1,4%.

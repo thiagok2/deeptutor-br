@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Olho d'Água das Flores se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); aulas com formação adequada, anos finais, 58% (26º de 102).
 - **Onde Olho d'Água das Flores mais precisa avançar:** aprendizado adequado no 9º ano (84º de 102); distorção idade-série no fundamental (81º de 102); tempo integral nos anos iniciais (79º de 102). Lista completa em 'deficiências'.
 
+## Olho d'Água das Flores: onde ver no Observatório EduTrilha
+- **Telas de Olho d'Água das Flores no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705705), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705705/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705705/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705705/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705705/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Olho d'Água das Flores: deficiências: onde a rede está atrás
 - **Olho d'Água das Flores, pré-escola, que é obrigatória:** 94% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Olho d'Água das Flores, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -93,12 +96,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Olho d'Água das Flores, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 3 (0%). Subiram desde 2023: 0 de 1.
 
 Escolas de Olho d'Água das Flores pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Olho d'Água das Flores, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Luiz Jose Gregorio (5º ano matemática, faltam 3,7).
+- **Olho d'Água das Flores, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Luiz Jose Gregorio (5º ano matemática, faltam 3,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705705/plano) mostra as escolas por grupo.
 - **Olho d'Água das Flores, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal de Educacao Basica Ponciano Machado Vilar (9º ano matemática, faltam 2,6); Escola Municipal de Educacao Basica Manoel Florencio dos Santos (5º ano matemática, faltam 4,3).
 - **Olho d'Água das Flores, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Educacao Basica Manoel Melo de Abreu (5º ano matemática, faltam 9,2); Escola Municipal de Educacao Basica Manoel Florencio dos Santos (5º ano português, faltam 17,1).
 - **Olho d'Água das Flores, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Escola Municipal de Educacao Basica Manoel Florencio dos Santos (9º ano português, faltam 32,0; 9º ano matemática, faltam 48,0); Escola Municipal de Educacao Basica Maria Augusta Silva Melo (9º ano português, faltam 32,9; 9º ano matemática, faltam 57,3); Escola Municipal de Educacao Basica Ponciano Machado Vilar (9º ano português, faltam 38,9).
 - **Olho d'Água das Flores, já no adequado** (média no adequado ou acima): 5 escolas. Escola Municipal de Educacao Basica Luiz Jose Gregorio (5º ano português); Escola Municipal de Educacao Basica Manoel Melo de Abreu (5º ano português); Escola Municipal de Educacao Basica Ponciano Machado Vilar (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Vereador Izidro Pereira Filho (5º ano português; 5º ano matemática); Escola Municipal Elisa Abreu (5º ano português; 5º ano matemática).
-- **Olho d'Água das Flores, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Olho d'Água das Flores, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705705/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -111,11 +114,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Olho d'Água das Fl
 - **Olho d'Água das Flores, com quem aprender em aulas com formação adequada, anos iniciais** (Olho d'Água das Flores: 62%): Flexeiras está à frente, com 100% (1.898 alunos no VAAR, renda R$ 656); Roteiro está à frente, com 100% (1.317 alunos no VAAR, renda R$ 665).
 
 ## Olho d'Água das Flores: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Olho d'Água das Flores, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Olho d'Água das Flores, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Olho d'Água das Flores, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Olho d'Água das Flores, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2705705/2708303) põe as redes lado a lado.
 
-- **São José da Laje (resultado a conferir), comparada com Olho d'Água das Flores** (3.082 alunos contados no VAAR; Olho d'Água das Flores tem 3.237): Ideb anos iniciais 9,7 (Olho d'Água das Flores: 6,2); Ideb anos finais 8,8 (Olho d'Água das Flores: 4,7); aprendizado adequado no 5º ano 99% (Olho d'Água das Flores: 51%); alunos alfabetizados no 2º ano 100% (Olho d'Água das Flores: 59%); gasto com educação por aluno R$ 16.145 (Olho d'Água das Flores: R$ 13.007); VAAR por aluno, 2025 e 2026 R$ 1.978 (Olho d'Água das Flores: R$ 1.632); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Olho d'Água das Flores: R$ 0).
-- **Boca da Mata, comparada com Olho d'Água das Flores** (3.011 alunos contados no VAAR; Olho d'Água das Flores tem 3.237): Ideb anos iniciais 6,2 (Olho d'Água das Flores: 6,2); Ideb anos finais 5,1 (Olho d'Água das Flores: 4,7); aprendizado adequado no 5º ano 57% (Olho d'Água das Flores: 51%); alunos alfabetizados no 2º ano 88% (Olho d'Água das Flores: 59%); gasto com educação por aluno R$ 11.291 (Olho d'Água das Flores: R$ 13.007); VAAR por aluno, 2025 e 2026 R$ 2.098 (Olho d'Água das Flores: R$ 1.632); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Olho d'Água das Flores: R$ 0).
-- **Porto Real do Colégio, comparada com Olho d'Água das Flores** (2.455 alunos contados no VAAR; Olho d'Água das Flores tem 3.237): Ideb anos iniciais 7,1 (Olho d'Água das Flores: 6,2); Ideb anos finais 3,8 (Olho d'Água das Flores: 4,7); aprendizado adequado no 5º ano 80% (Olho d'Água das Flores: 51%); alunos alfabetizados no 2º ano 76% (Olho d'Água das Flores: 59%); gasto com educação por aluno R$ 19.565 (Olho d'Água das Flores: R$ 13.007); VAAR por aluno, 2025 e 2026 R$ 1.543 (Olho d'Água das Flores: R$ 1.632); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Olho d'Água das Flores: R$ 0).
+- **São José da Laje (resultado a conferir), comparada com Olho d'Água das Flores** (3.082 alunos contados no VAAR; Olho d'Água das Flores tem 3.237): Ideb anos iniciais 9,7 (Olho d'Água das Flores: 6,2); Ideb anos finais 8,8 (Olho d'Água das Flores: 4,7); aprendizado adequado no 5º ano 99% (Olho d'Água das Flores: 51%); alunos alfabetizados no 2º ano 100% (Olho d'Água das Flores: 59%); gasto com educação por aluno R$ 16.145 (Olho d'Água das Flores: R$ 13.007); VAAR por aluno, 2025 e 2026 R$ 1.978 (Olho d'Água das Flores: R$ 1.632); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Olho d'Água das Flores: R$ 0). Lado a lado no Observatório: [Olho d'Água das Flores e São José da Laje](https://edutrilha.com.br/observatorio/comparar/2705705/2708303).
+- **Boca da Mata, comparada com Olho d'Água das Flores** (3.011 alunos contados no VAAR; Olho d'Água das Flores tem 3.237): Ideb anos iniciais 6,2 (Olho d'Água das Flores: 6,2); Ideb anos finais 5,1 (Olho d'Água das Flores: 4,7); aprendizado adequado no 5º ano 57% (Olho d'Água das Flores: 51%); alunos alfabetizados no 2º ano 88% (Olho d'Água das Flores: 59%); gasto com educação por aluno R$ 11.291 (Olho d'Água das Flores: R$ 13.007); VAAR por aluno, 2025 e 2026 R$ 2.098 (Olho d'Água das Flores: R$ 1.632); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Olho d'Água das Flores: R$ 0). Lado a lado no Observatório: [Olho d'Água das Flores e Boca da Mata](https://edutrilha.com.br/observatorio/comparar/2705705/2701001).
+- **Porto Real do Colégio, comparada com Olho d'Água das Flores** (2.455 alunos contados no VAAR; Olho d'Água das Flores tem 3.237): Ideb anos iniciais 7,1 (Olho d'Água das Flores: 6,2); Ideb anos finais 3,8 (Olho d'Água das Flores: 4,7); aprendizado adequado no 5º ano 80% (Olho d'Água das Flores: 51%); alunos alfabetizados no 2º ano 76% (Olho d'Água das Flores: 59%); gasto com educação por aluno R$ 19.565 (Olho d'Água das Flores: R$ 13.007); VAAR por aluno, 2025 e 2026 R$ 1.543 (Olho d'Água das Flores: R$ 1.632); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Olho d'Água das Flores: R$ 0). Lado a lado no Observatório: [Olho d'Água das Flores e Porto Real do Colégio](https://edutrilha.com.br/observatorio/comparar/2705705/2707503).
 - **Mediana das redes municipais do estado, para comparar com Olho d'Água das Flores:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Olho d'Água das Flores: posição entre as redes municipais de Alagoas
@@ -197,6 +200,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Olho d'Água das Flores?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São José da Laje, Boca da Mata, Porto Real do Colégio. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Olho d'Água das Flores, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Olho d'Água das Flores no Observatório EduTrilha?**
+Nas telas de Olho d'Água das Flores: [Resultados](https://edutrilha.com.br/observatorio/municipio/2705705), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705705/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705705/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705705/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705705/plano).
+
 
 ## Olho d'Água das Flores: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -205,22 +211,26 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 12 escolas da rede municipal de Olho d'Água das Flores no Censo recente, em ordem de nome.
 
 ### Centro de Educacao Infantil Domicio Silva (Olho d'Água das Flores, Inep 27050882)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050882).
 - **Perfil (Censo 2025):** urbana; 305 alunos; 18 turmas (16,9 alunos por turma); 13 professores; matrículas por etapa: creche 305; 11 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional Infantil Maria Vieira de Oliveira (Olho d'Água das Flores, Inep 27055477)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055477).
 - **Perfil (Censo 2025):** rural; 150 alunos; 8 turmas (18,8 alunos por turma); 6 professores; matrículas por etapa: creche 72, pré-escola 78; 4 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Maria Ines Duarte (Olho d'Água das Flores, Inep 27054101)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054101).
 - **Perfil (Censo 2025):** urbana; 176 alunos; 10 turmas (17,6 alunos por turma); 9 professores; matrículas por etapa: creche 176.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Luiz Jose Gregorio (Olho d'Água das Flores, Inep 27011135)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011135).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 255 alunos; 12 turmas (21,3 alunos por turma); 24 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 37, anos iniciais 107, anos finais 65, EJA 46; 172 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; nos anos finais 44%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,9%; nos anos finais 12,3%.
@@ -229,6 +239,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 221; por pouco do adequado; faltam 3,7 pontos para o adequado; aprovação 100%; Ideb 6,0; 107 matrículas na etapa. A Escola Municipal de Educacao Basica Luiz Jose Gregorio ficou a 3,7 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Manoel Florencio dos Santos (Olho d'Água das Flores, Inep 27011070)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011070).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 284 alunos; 12 turmas (23,7 alunos por turma); 19 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 52, anos iniciais 129, anos finais 103; 13 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; nos anos finais 44%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 1,6%; nos anos finais 14,6%.
@@ -240,6 +251,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 196; por pouco do próximo nível; faltam 4,3 pontos para o nível 4; aprovação 100%; Ideb 5,0; 129 matrículas na etapa. A Escola Municipal de Educacao Basica Manoel Florencio dos Santos ficou a 4,3 pontos do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 29,3 pontos.
 
 ### Escola Municipal de Educacao Basica Manoel Melo de Abreu (Olho d'Água das Flores, Inep 27011143)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011143).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 480 alunos; 20 turmas (24,0 alunos por turma); 17 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 399, EJA 81; 113 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 48%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 9,0%.
@@ -248,6 +260,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 216; no caminho; faltam 9,2 pontos para o adequado; aprovação 100%; Ideb 5,8; 399 matrículas na etapa. A Escola Municipal de Educacao Basica Manoel Melo de Abreu está a 9,2 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Maria Augusta Silva Melo (Olho d'Água das Flores, Inep 27221890)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221890).
 - **Perfil (Censo 2025):** anos finais; urbana; 1.101 alunos; 30 turmas (36,7 alunos por turma); 45 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 934, EJA 167; 2 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 63%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos finais 20,8%.
@@ -256,6 +269,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 9º ano, matemática:** média 243; muito atrás, com muito espaço para subir; faltam 57,3 pontos para o adequado; aprovação 100%; Ideb 4,7; 934 matrículas na etapa. A Escola Municipal de Educacao Basica Maria Augusta Silva Melo está 57,3 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Ponciano Machado Vilar (Olho d'Água das Flores, Inep 27010902)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010902).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 627 alunos; 29 turmas (21,6 alunos por turma); 35 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 189, anos finais 160, EJA 278; 16 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 7,3, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 56%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 3,2%; nos anos finais 13,1%.
@@ -267,6 +281,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 100%; Ideb 6,0; 189 matrículas na etapa. A Escola Municipal de Educacao Basica Ponciano Machado Vilar já está no adequado em Matemática no 5º ano (média 228,0). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Vereador Izidro Pereira Filho (Olho d'Água das Flores, Inep 27011089)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011089).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 249 alunos; 11 turmas (22,6 alunos por turma); 10 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 249; 24 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 27%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 5,2%.
@@ -275,6 +290,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 240; já no adequado; aprovação 100%; Ideb 6,6; 249 matrículas na etapa. A Escola Municipal de Educacao Basica Vereador Izidro Pereira Filho já está no adequado em Matemática no 5º ano (média 239,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Elisa Abreu (Olho d'Água das Flores, Inep 27011119)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011119).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 293 alunos; 13 turmas (22,5 alunos por turma); 10 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 293.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 92%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 5,8%.
@@ -283,12 +299,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 239; já no adequado; aprovação 100%; Ideb 6,4; 293 matrículas na etapa. A Escola Municipal Elisa Abreu já está no adequado em Matemática no 5º ano (média 238,6). O próximo passo é manter e aprofundar.
 
 ### Nucleo Infantil Alvina Lavinia Abreu (Olho d'Água das Flores, Inep 27218139)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218139).
 - **Perfil (Censo 2025):** urbana; 177 alunos; 9 turmas (19,7 alunos por turma); 9 professores; matrículas por etapa: pré-escola 177; 25 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 1,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Nucleo Infantil Ednaldo Miguel da Silva Daone (Olho d'Água das Flores, Inep 27011224)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011224).
 - **Perfil (Censo 2025):** urbana; 209 alunos; 10 turmas (20,9 alunos por turma); 9 professores; matrículas por etapa: pré-escola 209.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.

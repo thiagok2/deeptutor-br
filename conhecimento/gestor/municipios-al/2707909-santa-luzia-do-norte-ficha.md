@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Santa Luzia do Norte se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); aulas com formação adequada, anos finais, 62% (21º de 102).
 - **Onde Santa Luzia do Norte mais precisa avançar:** aprendizado adequado no 5º ano (96º de 102); Ideb anos iniciais (96º de 102); Ideb anos finais (90º de 101). Lista completa em 'deficiências'.
 
+## Santa Luzia do Norte: onde ver no Observatório EduTrilha
+- **Telas de Santa Luzia do Norte no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707909), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707909/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707909/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707909/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707909/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Santa Luzia do Norte: deficiências: onde a rede está atrás
 - **Santa Luzia do Norte, pré-escola, que é obrigatória:** 88% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Santa Luzia do Norte, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -81,11 +84,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Santa Luzia do Norte, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 0 de 1.
 
 Escolas de Santa Luzia do Norte pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Santa Luzia do Norte, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Dr Jose Paulino de Brito (5º ano matemática, faltam 4,0).
+- **Santa Luzia do Norte, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Dr Jose Paulino de Brito (5º ano matemática, faltam 4,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707909/plano) mostra as escolas por grupo.
 - **Santa Luzia do Norte, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal Profª Iolanda Romeiro Lopes (5º ano português, faltam 14,1); Escola Municipal Dom Pedro I (5º ano português, faltam 16,3); Escola Municipal Professor Manoel de Barros Feitosa (5º ano português, faltam 18,9).
 - **Santa Luzia do Norte, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal Profª Iolanda Romeiro Lopes (5º ano matemática, faltam 30,2); Escola Municipal Dom Pedro I (5º ano matemática, faltam 31,4); Escola Municipal Professor Manoel de Barros Feitosa (5º ano matemática, faltam 36,5); Escola Municipal de Ensino Fundamental Santa Luzia de Siracusa (9º ano português, faltam 47,4; 9º ano matemática, faltam 63,3).
 - **Santa Luzia do Norte, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal Dr Jose Paulino de Brito (5º ano português).
-- **Santa Luzia do Norte, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Santa Luzia do Norte, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707909/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -98,11 +101,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Santa Luzia do Nort
 - **Santa Luzia do Norte, com quem aprender em aprendizado adequado no 9º ano** (Santa Luzia do Norte: 15%): Campo Grande está à frente, com 75% (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com 68% (1.156 alunos no VAAR, renda R$ 553).
 
 ## Santa Luzia do Norte: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Santa Luzia do Norte, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Santa Luzia do Norte, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Santa Luzia do Norte, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Santa Luzia do Norte, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2707909/2701357) põe as redes lado a lado.
 
-- **Campestre, comparada com Santa Luzia do Norte** (1.138 alunos contados no VAAR; Santa Luzia do Norte tem 1.144): Ideb anos iniciais 6,4 (Santa Luzia do Norte: 5,2); Ideb anos finais 5,8 (Santa Luzia do Norte: 4,3); aprendizado adequado no 5º ano 58% (Santa Luzia do Norte: 34%); alunos alfabetizados no 2º ano 89% (Santa Luzia do Norte: 65%); gasto com educação por aluno R$ 18.980 (Santa Luzia do Norte: R$ 12.814); VAAR por aluno, 2025 e 2026 R$ 1.303 (Santa Luzia do Norte: R$ 1.443); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 549 (Santa Luzia do Norte: R$ 0).
-- **Monteirópolis, comparada com Santa Luzia do Norte** (1.315 alunos contados no VAAR; Santa Luzia do Norte tem 1.144): Ideb anos iniciais 6,7 (Santa Luzia do Norte: 5,2); Ideb anos finais 5,2 (Santa Luzia do Norte: 4,3); aprendizado adequado no 5º ano 58% (Santa Luzia do Norte: 34%); alunos alfabetizados no 2º ano 89% (Santa Luzia do Norte: 65%); gasto com educação por aluno R$ 14.103 (Santa Luzia do Norte: R$ 12.814); VAAR por aluno, 2025 e 2026 R$ 1.937 (Santa Luzia do Norte: R$ 1.443); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Santa Luzia do Norte: R$ 0).
-- **Paulo Jacinto, comparada com Santa Luzia do Norte** (1.060 alunos contados no VAAR; Santa Luzia do Norte tem 1.144): Ideb anos iniciais 6,2 (Santa Luzia do Norte: 5,2); Ideb anos finais 5,0 (Santa Luzia do Norte: 4,3); aprendizado adequado no 5º ano 54% (Santa Luzia do Norte: 34%); alunos alfabetizados no 2º ano 52% (Santa Luzia do Norte: 65%); gasto com educação por aluno R$ 11.048 (Santa Luzia do Norte: R$ 12.814); VAAR por aluno, 2025 e 2026 R$ 1.301 (Santa Luzia do Norte: R$ 1.443); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Santa Luzia do Norte: R$ 0).
+- **Campestre, comparada com Santa Luzia do Norte** (1.138 alunos contados no VAAR; Santa Luzia do Norte tem 1.144): Ideb anos iniciais 6,4 (Santa Luzia do Norte: 5,2); Ideb anos finais 5,8 (Santa Luzia do Norte: 4,3); aprendizado adequado no 5º ano 58% (Santa Luzia do Norte: 34%); alunos alfabetizados no 2º ano 89% (Santa Luzia do Norte: 65%); gasto com educação por aluno R$ 18.980 (Santa Luzia do Norte: R$ 12.814); VAAR por aluno, 2025 e 2026 R$ 1.303 (Santa Luzia do Norte: R$ 1.443); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 549 (Santa Luzia do Norte: R$ 0). Lado a lado no Observatório: [Santa Luzia do Norte e Campestre](https://edutrilha.com.br/observatorio/comparar/2707909/2701357).
+- **Monteirópolis, comparada com Santa Luzia do Norte** (1.315 alunos contados no VAAR; Santa Luzia do Norte tem 1.144): Ideb anos iniciais 6,7 (Santa Luzia do Norte: 5,2); Ideb anos finais 5,2 (Santa Luzia do Norte: 4,3); aprendizado adequado no 5º ano 58% (Santa Luzia do Norte: 34%); alunos alfabetizados no 2º ano 89% (Santa Luzia do Norte: 65%); gasto com educação por aluno R$ 14.103 (Santa Luzia do Norte: R$ 12.814); VAAR por aluno, 2025 e 2026 R$ 1.937 (Santa Luzia do Norte: R$ 1.443); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Santa Luzia do Norte: R$ 0). Lado a lado no Observatório: [Santa Luzia do Norte e Monteirópolis](https://edutrilha.com.br/observatorio/comparar/2707909/2705408).
+- **Paulo Jacinto, comparada com Santa Luzia do Norte** (1.060 alunos contados no VAAR; Santa Luzia do Norte tem 1.144): Ideb anos iniciais 6,2 (Santa Luzia do Norte: 5,2); Ideb anos finais 5,0 (Santa Luzia do Norte: 4,3); aprendizado adequado no 5º ano 54% (Santa Luzia do Norte: 34%); alunos alfabetizados no 2º ano 52% (Santa Luzia do Norte: 65%); gasto com educação por aluno R$ 11.048 (Santa Luzia do Norte: R$ 12.814); VAAR por aluno, 2025 e 2026 R$ 1.301 (Santa Luzia do Norte: R$ 1.443); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Santa Luzia do Norte: R$ 0). Lado a lado no Observatório: [Santa Luzia do Norte e Paulo Jacinto](https://edutrilha.com.br/observatorio/comparar/2707909/2706604).
 - **Mediana das redes municipais do estado, para comparar com Santa Luzia do Norte:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Santa Luzia do Norte: posição entre as redes municipais de Alagoas
@@ -184,6 +187,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Santa Luzia do Norte?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campestre, Monteirópolis, Paulo Jacinto. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Santa Luzia do Norte, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Santa Luzia do Norte no Observatório EduTrilha?**
+Nas telas de Santa Luzia do Norte: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707909), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707909/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707909/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707909/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707909/plano).
+
 
 ## Santa Luzia do Norte: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -192,17 +198,20 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campe
 7 escolas da rede municipal de Santa Luzia do Norte no Censo recente, em ordem de nome.
 
 ### Centro de Educacao Infantil Maria Tereza Araujo Lima (Santa Luzia do Norte, Inep 27055221)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055221).
 - **Perfil (Censo 2025):** urbana; 163 alunos; 12 turmas (13,6 alunos por turma); 14 professores; matrículas por etapa: creche 132, pré-escola 31; 163 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Escola Menino Jesus (Santa Luzia do Norte, Inep 27221474)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221474).
 - **Perfil (Censo 2025):** urbana; 213 alunos; 14 turmas (15,2 alunos por turma); 16 professores; matrículas por etapa: creche 119, pré-escola 94; 213 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Santa Luzia de Siracusa (Santa Luzia do Norte, Inep 27040925)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040925).
 - **Perfil (Censo 2025):** anos finais; urbana; 440 alunos; 15 turmas (29,3 alunos por turma); 19 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 407, EJA 33.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 4,8, esporte 1,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 62%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos finais 15,0%.
@@ -211,6 +220,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campe
 - **Saeb 2025, 9º ano, matemática:** média 237; muito atrás, com muito espaço para subir; faltam 63,3 pontos para o adequado; aprovação 97%; Ideb 4,3; 407 matrículas na etapa. A Escola Municipal de Ensino Fundamental Santa Luzia de Siracusa está 63,3 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Dom Pedro I (Santa Luzia do Norte, Inep 27040976)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040976).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 141 alunos; 8 turmas (17,6 alunos por turma); 10 professores; matrículas por etapa: creche 14, pré-escola 21, anos iniciais 87, EJA 19; 122 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 70%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 1,1%.
@@ -219,6 +229,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campe
 - **Saeb 2025, 5º ano, matemática:** média 194; muito atrás, com muito espaço para subir; faltam 31,4 pontos para o adequado; aprovação 100%; Ideb 5,0; 87 matrículas na etapa. A Escola Municipal Dom Pedro I está 31,4 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal Dr Jose Paulino de Brito (Santa Luzia do Norte, Inep 27041000)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041000).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 198 alunos; 11 turmas (18,0 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 32, pré-escola 47, anos iniciais 101, EJA 18; 79 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 32%; regularidade dos professores 1,9 de 5; distorção idade-série nos anos iniciais 3,0%.
@@ -227,6 +238,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campe
 - **Saeb 2025, 5º ano, matemática:** média 221; por pouco do adequado; faltam 4,0 pontos para o adequado; aprovação 100%; Ideb 6,0; 101 matrículas na etapa. A Escola Municipal Dr Jose Paulino de Brito ficou a 4,0 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal Professor Manoel de Barros Feitosa (Santa Luzia do Norte, Inep 27041018)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041018).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 131 alunos; 5 turmas (26,2 alunos por turma); 8 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 131; 131 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,6, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 48%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 4,6%.
@@ -235,6 +247,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campe
 - **Saeb 2025, 5º ano, matemática:** média 188; muito atrás, com muito espaço para subir; faltam 36,5 pontos para o adequado; aprovação 100%; Ideb 4,9; 131 matrículas na etapa. A Escola Municipal Professor Manoel de Barros Feitosa está 36,5 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal Profª Iolanda Romeiro Lopes (Santa Luzia do Norte, Inep 27040968)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040968).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 209 alunos; 10 turmas (20,9 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 209.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 65%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 2,4%.

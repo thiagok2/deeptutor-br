@@ -6,6 +6,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Jacaré dos Homens, rede:** 1.814 matrículas na rede municipal (Censo Escolar 2025); 1.004 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 5.083 habitantes (Censo 2022).
 - **Onde Jacaré dos Homens se destaca entre as 102 redes municipais do estado:** crianças de 0 a 3 anos na creche, 124% (1º de 102); distorção idade-série no fundamental, 0,1% (1º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); tempo integral nos anos iniciais, 100% (1º de 102).
 
+## Jacaré dos Homens: onde ver no Observatório EduTrilha
+- **Telas de Jacaré dos Homens no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703403), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703403/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703403/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703403/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703403/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Jacaré dos Homens: deficiências: onde a rede está atrás
 - **Jacaré dos Homens, pré-escola, que é obrigatória:** 90% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Jacaré dos Homens, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -76,7 +79,7 @@ Escolas de Jacaré dos Homens pelo Saeb de 2025, em grupos pela distância do ap
 - **Jacaré dos Homens, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Pedro Abilio Madeiro (9º ano português, faltam 20,6).
 - **Jacaré dos Homens, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Pedro Abilio Madeiro (9º ano matemática, faltam 31,9).
 - **Jacaré dos Homens, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal Ernani de Figueiredo Magalhaes (5º ano português; 5º ano matemática).
-- **Jacaré dos Homens, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Jacaré dos Homens, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703403/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -89,11 +92,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Jacaré dos Homens 
 - **Jacaré dos Homens, com quem aprender em Ideb anos finais** (Jacaré dos Homens: 5,4): Campo Grande está à frente, com 6,7 (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com 6,6 (1.156 alunos no VAAR, renda R$ 553).
 
 ## Jacaré dos Homens: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Jacaré dos Homens, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jacaré dos Homens, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Jacaré dos Homens, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jacaré dos Homens, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2703403/2703700) põe as redes lado a lado.
 
-- **Jaramataia, comparada com Jacaré dos Homens** (1.004 alunos contados no VAAR; Jacaré dos Homens tem 1.004): Ideb anos iniciais 6,1 (Jacaré dos Homens: 6,7); Ideb anos finais 4,8 (Jacaré dos Homens: 5,4); aprendizado adequado no 5º ano 46% (Jacaré dos Homens: 72%); alunos alfabetizados no 2º ano 71% (Jacaré dos Homens: 80%); gasto com educação por aluno R$ 17.295 (Jacaré dos Homens: R$ 19.061); VAAR por aluno, 2025 e 2026 R$ 1.382 (Jacaré dos Homens: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jacaré dos Homens: R$ 0).
-- **Minador do Negrão, comparada com Jacaré dos Homens** (917 alunos contados no VAAR; Jacaré dos Homens tem 1.004): Ideb anos iniciais 5,6 (Jacaré dos Homens: 6,7); Ideb anos finais 4,8 (Jacaré dos Homens: 5,4); aprendizado adequado no 5º ano 48% (Jacaré dos Homens: 72%); alunos alfabetizados no 2º ano 48% (Jacaré dos Homens: 80%); gasto com educação por aluno R$ 16.653 (Jacaré dos Homens: R$ 19.061); VAAR por aluno, 2025 e 2026 R$ 0 (Jacaré dos Homens: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.485 (Jacaré dos Homens: R$ 0).
-- **Jacuípe, comparada com Jacaré dos Homens** (997 alunos contados no VAAR; Jacaré dos Homens tem 1.004): Ideb anos iniciais 5,9 (Jacaré dos Homens: 6,7); Ideb anos finais 5,1 (Jacaré dos Homens: 5,4); aprendizado adequado no 5º ano 56% (Jacaré dos Homens: 72%); alunos alfabetizados no 2º ano 93% (Jacaré dos Homens: 80%); gasto com educação por aluno R$ 13.019 (Jacaré dos Homens: R$ 19.061); VAAR por aluno, 2025 e 2026 R$ 1.709 (Jacaré dos Homens: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jacaré dos Homens: R$ 0).
+- **Jaramataia, comparada com Jacaré dos Homens** (1.004 alunos contados no VAAR; Jacaré dos Homens tem 1.004): Ideb anos iniciais 6,1 (Jacaré dos Homens: 6,7); Ideb anos finais 4,8 (Jacaré dos Homens: 5,4); aprendizado adequado no 5º ano 46% (Jacaré dos Homens: 72%); alunos alfabetizados no 2º ano 71% (Jacaré dos Homens: 80%); gasto com educação por aluno R$ 17.295 (Jacaré dos Homens: R$ 19.061); VAAR por aluno, 2025 e 2026 R$ 1.382 (Jacaré dos Homens: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jacaré dos Homens: R$ 0). Lado a lado no Observatório: [Jacaré dos Homens e Jaramataia](https://edutrilha.com.br/observatorio/comparar/2703403/2703700).
+- **Minador do Negrão, comparada com Jacaré dos Homens** (917 alunos contados no VAAR; Jacaré dos Homens tem 1.004): Ideb anos iniciais 5,6 (Jacaré dos Homens: 6,7); Ideb anos finais 4,8 (Jacaré dos Homens: 5,4); aprendizado adequado no 5º ano 48% (Jacaré dos Homens: 72%); alunos alfabetizados no 2º ano 48% (Jacaré dos Homens: 80%); gasto com educação por aluno R$ 16.653 (Jacaré dos Homens: R$ 19.061); VAAR por aluno, 2025 e 2026 R$ 0 (Jacaré dos Homens: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.485 (Jacaré dos Homens: R$ 0). Lado a lado no Observatório: [Jacaré dos Homens e Minador do Negrão](https://edutrilha.com.br/observatorio/comparar/2703403/2705309).
+- **Jacuípe, comparada com Jacaré dos Homens** (997 alunos contados no VAAR; Jacaré dos Homens tem 1.004): Ideb anos iniciais 5,9 (Jacaré dos Homens: 6,7); Ideb anos finais 5,1 (Jacaré dos Homens: 5,4); aprendizado adequado no 5º ano 56% (Jacaré dos Homens: 72%); alunos alfabetizados no 2º ano 93% (Jacaré dos Homens: 80%); gasto com educação por aluno R$ 13.019 (Jacaré dos Homens: R$ 19.061); VAAR por aluno, 2025 e 2026 R$ 1.709 (Jacaré dos Homens: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jacaré dos Homens: R$ 0). Lado a lado no Observatório: [Jacaré dos Homens e Jacuípe](https://edutrilha.com.br/observatorio/comparar/2703403/2703502).
 - **Mediana das redes municipais do estado, para comparar com Jacaré dos Homens:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Jacaré dos Homens: posição entre as redes municipais de Alagoas
@@ -175,6 +178,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Jacaré dos Homens?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jaramataia, Minador do Negrão, Jacuípe. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Jacaré dos Homens, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Jacaré dos Homens no Observatório EduTrilha?**
+Nas telas de Jacaré dos Homens: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703403), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703403/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703403/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703403/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703403/plano).
+
 
 ## Jacaré dos Homens: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -183,35 +189,41 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jaram
 10 escolas da rede municipal de Jacaré dos Homens no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Maria Silva Melo (Jacaré dos Homens, Inep 27054675)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054675).
 - **Perfil (Censo 2025):** urbana; 236 alunos; 10 turmas (23,6 alunos por turma); 10 professores; matrículas por etapa: creche 236; 236 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Maria Silva Souto (Jacaré dos Homens, Inep 27052630)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052630).
 - **Perfil (Censo 2025):** urbana; 103 alunos; 6 turmas (17,2 alunos por turma); 6 professores; matrículas por etapa: pré-escola 103; 103 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 7,2, esporte 2,0, acessibilidade 8,0. **Falta:** cozinha, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 1,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Antonio de Castro Alves (Jacaré dos Homens, Inep 27009777)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009777).
 - **Perfil (Censo 2025):** rural; 41 alunos; 5 turmas (8,2 alunos por turma); 3 professores; matrículas por etapa: creche 25, pré-escola 16; 41 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 5,6, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Consuelo Rocha Souto (Jacaré dos Homens, Inep 27009807)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009807).
 - **Perfil (Censo 2025):** rural; 87 alunos; 5 turmas (17,4 alunos por turma); 8 professores; matrículas por etapa: creche 17, pré-escola 8, EJA 62; 25 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 5,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Domingos de Freitas Mourao (Jacaré dos Homens, Inep 27009815)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009815).
 - **Perfil (Censo 2025):** rural; 134 alunos; 7 turmas (19,1 alunos por turma); 9 professores; matrículas por etapa: creche 36, pré-escola 35, EJA 63; 71 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 7,2, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 2,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Ernani de Figueiredo Magalhaes (Jacaré dos Homens, Inep 27221032)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221032).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 404 alunos; 18 turmas (22,4 alunos por turma); 26 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 262, EJA 142; 262 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,4%.
@@ -220,12 +232,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jaram
 - **Saeb 2025, 5º ano, matemática:** média 244; já no adequado; aprovação 100%; Ideb 6,7; 262 matrículas na etapa. A Escola Municipal Ernani de Figueiredo Magalhaes já está no adequado em Matemática no 5º ano (média 243,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Jose de Alencar (Jacaré dos Homens, Inep 27009866)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009866).
 - **Perfil (Censo 2025):** anos iniciais; rural; 117 alunos; 7 turmas (16,7 alunos por turma); 9 professores; matrículas por etapa: creche 17, pré-escola 5, anos iniciais 44, EJA 51; 66 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 7,2, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 56%; nos anos finais 0%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 10 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Escola Municipal Marechal Deodoro da Fonseca (Jacaré dos Homens, Inep 27009874)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009874).
 - **Perfil (Censo 2025):** anos iniciais; rural; 200 alunos; 11 turmas (18,2 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 23, anos iniciais 80, EJA 97; 103 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 75%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -233,6 +247,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jaram
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Pedro Abilio Madeiro (Jacaré dos Homens, Inep 27009750)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009750).
 - **Perfil (Censo 2025):** anos finais; urbana; 362 alunos; 12 turmas (30,2 alunos por turma); 14 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 362; 362 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 6,7, tecnologia 7,2, esporte 2,0, acessibilidade 10,0. **Falta:** cozinha, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 68%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos finais 0,0%.
@@ -241,6 +256,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jaram
 - **Saeb 2025, 9º ano, matemática:** média 268; muito atrás, com muito espaço para subir; faltam 31,9 pontos para o adequado; aprovação 100%; Ideb 5,4; 362 matrículas na etapa. A Escola Municipal Pedro Abilio Madeiro está 31,9 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Professor Ezequias da Rocha (Jacaré dos Homens, Inep 27009831)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009831).
 - **Perfil (Censo 2025):** anos iniciais; rural; 130 alunos; 9 turmas (14,4 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 37, pré-escola 19, anos iniciais 74; 130 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,2, esporte 3,3, acessibilidade 8,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 69%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 0,0%.

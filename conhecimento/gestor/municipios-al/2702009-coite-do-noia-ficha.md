@@ -2,16 +2,18 @@
 Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## Coité do Nóia: como está a rede, em poucas linhas
-- **Coité do Nóia, em uma frase:** Ideb dos anos iniciais entre os mais altos do estado (8,7, a conferir); subiu desde 2019; VAAR por aluno entre os mais baixos; deixou de receber R$ 2,6 mi a R$ 3,3 mi do VAAR em 2025 e 2026. A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 1,0 mi a R$ 1,3 mi por ano).
+- **Coité do Nóia, em uma frase:** Ideb dos anos iniciais de 8,7, resultado a conferir, sem posição no estado até ser conferido; subiu desde 2019; VAAR por aluno entre os mais baixos; deixou de receber R$ 2,6 mi a R$ 3,3 mi do VAAR em 2025 e 2026. A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 1,0 mi a R$ 1,3 mi por ano).
 - **Coité do Nóia, rede:** 2.433 matrículas na rede municipal (Censo Escolar 2025); 1.791 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 10.810 habitantes (Censo 2022).
-- **Onde Coité do Nóia se destaca entre as 102 redes municipais do estado:** mudança do Ideb anos iniciais, 2019 a 2025, +3,1 (8º de 101, a conferir); alunos alfabetizados no 2º ano, 97% (9º de 102); Ideb anos iniciais, 8,7 (11º de 102, a conferir); Ideb anos finais, 6,8 (11º de 101, a conferir).
+- **Onde Coité do Nóia se destaca entre as 102 redes municipais do estado:** alunos alfabetizados no 2º ano, 97% (9º de 102); tempo integral nos anos iniciais, 64% (19º de 102); distorção idade-série no fundamental, 6,3% (25º de 102).
 - **Onde Coité do Nóia mais precisa avançar:** aulas com formação adequada, anos iniciais (102º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026 (94º de 102); crianças de 0 a 3 anos na creche (89º de 102). Lista completa em 'deficiências'.
-- **Coité do Nóia, atenção:** A conferir: Ideb 8,7 nos anos iniciais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Coité do Nóia, atenção:** A conferir: Ideb 8,7 nos anos iniciais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+
+## Coité do Nóia: onde ver no Observatório EduTrilha
+- **Telas de Coité do Nóia no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2702009), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702009/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702009/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702009/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702009/plano). Quando indicar uma tela ao gestor, use estes links.
 
 ## Coité do Nóia: deficiências: onde a rede está atrás
-- **Coité do Nóia, resultado a conferir:** Ideb 8,7 nos anos iniciais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
-- **Coité do Nóia, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,6 mi a R$ 3,3 mi (R$ 1.628 por aluno; a 9ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,0 milhão e R$ 1,4 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 490 mil e R$ 670 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 520 mil e R$ 700 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,6 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 810 mil e R$ 990 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 750 mil e R$ 910 mil. É estimativa, não promessa.
-- **Coité do Nóia, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Coité do Nóia, resultado a conferir:** Ideb 8,7 nos anos iniciais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Coité do Nóia, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,6 mi a R$ 3,3 mi (R$ 1.628 por aluno; a 9ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,0 milhão e R$ 1,4 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 490 mil e R$ 670 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 520 mil e R$ 700 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,6 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 810 mil e R$ 990 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 750 mil e R$ 910 mil. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702009/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Coité do Nóia, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Coité do Nóia, pré-escola, que é obrigatória:** 95% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Coité do Nóia, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -90,7 +92,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 Escolas de Coité do Nóia pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Coité do Nóia, já no adequado** (média no adequado ou acima): 5 escolas. Escola de Ensino Fund Dep Oceano Carleal (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose de Sena Filho (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Prefeito Bueno Higino da Silva (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Prefeito Jose Custodio da Silva (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Presidente Castelo Branco (5º ano português; 5º ano matemática).
-- **Coité do Nóia, o que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Coité do Nóia, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702009/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -103,20 +105,20 @@ Redes de Alagoas com renda e número de alunos parecidos com Coité do Nóia que
 - **Coité do Nóia, com quem aprender em aulas com formação adequada, anos finais** (Coité do Nóia: 35%): Quebrangulo está à frente, com 84% (2.157 alunos no VAAR, renda R$ 699); Olivença está à frente, com 76% (2.064 alunos no VAAR, renda R$ 521).
 
 ## Coité do Nóia: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Coité do Nóia, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Coité do Nóia, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Coité do Nóia, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Coité do Nóia, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2702009/2706000) põe as redes lado a lado.
 
-- **Olivença, comparada com Coité do Nóia** (2.064 alunos contados no VAAR; Coité do Nóia tem 1.791): Ideb anos iniciais 6,3 (Coité do Nóia: 8,7); Ideb anos finais 5,0 (Coité do Nóia: 6,8); aprendizado adequado no 5º ano 46% (Coité do Nóia: 88%); alunos alfabetizados no 2º ano 92% (Coité do Nóia: 97%); gasto com educação por aluno R$ 14.063 (Coité do Nóia: R$ 16.612); VAAR por aluno, 2025 e 2026 R$ 1.921 (Coité do Nóia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Coité do Nóia: R$ 1.628).
-- **Pariconha, comparada com Coité do Nóia** (1.594 alunos contados no VAAR; Coité do Nóia tem 1.791): Ideb anos iniciais 5,7 (Coité do Nóia: 8,7); Ideb anos finais 4,9 (Coité do Nóia: 6,8); aprendizado adequado no 5º ano 40% (Coité do Nóia: 88%); alunos alfabetizados no 2º ano 73% (Coité do Nóia: 97%); gasto com educação por aluno R$ 20.529 (Coité do Nóia: R$ 16.612); VAAR por aluno, 2025 e 2026 R$ 1.122 (Coité do Nóia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 270 (Coité do Nóia: R$ 1.628).
-- **Quebrangulo, comparada com Coité do Nóia** (2.157 alunos contados no VAAR; Coité do Nóia tem 1.791): Ideb anos iniciais 6,8 (Coité do Nóia: 8,7); Ideb anos finais sem dado (Coité do Nóia: 6,8); aprendizado adequado no 5º ano 63% (Coité do Nóia: 88%); alunos alfabetizados no 2º ano 76% (Coité do Nóia: 97%); gasto com educação por aluno R$ 11.856 (Coité do Nóia: R$ 16.612); VAAR por aluno, 2025 e 2026 R$ 0 (Coité do Nóia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.742 (Coité do Nóia: R$ 1.628).
+- **Olivença, comparada com Coité do Nóia** (2.064 alunos contados no VAAR; Coité do Nóia tem 1.791): Ideb anos iniciais 6,3 (Coité do Nóia: 8,7); Ideb anos finais 5,0 (Coité do Nóia: 6,8); aprendizado adequado no 5º ano 46% (Coité do Nóia: 88%); alunos alfabetizados no 2º ano 92% (Coité do Nóia: 97%); gasto com educação por aluno R$ 14.063 (Coité do Nóia: R$ 16.612); VAAR por aluno, 2025 e 2026 R$ 1.921 (Coité do Nóia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Coité do Nóia: R$ 1.628). Lado a lado no Observatório: [Coité do Nóia e Olivença](https://edutrilha.com.br/observatorio/comparar/2702009/2706000).
+- **Pariconha, comparada com Coité do Nóia** (1.594 alunos contados no VAAR; Coité do Nóia tem 1.791): Ideb anos iniciais 5,7 (Coité do Nóia: 8,7); Ideb anos finais 4,9 (Coité do Nóia: 6,8); aprendizado adequado no 5º ano 40% (Coité do Nóia: 88%); alunos alfabetizados no 2º ano 73% (Coité do Nóia: 97%); gasto com educação por aluno R$ 20.529 (Coité do Nóia: R$ 16.612); VAAR por aluno, 2025 e 2026 R$ 1.122 (Coité do Nóia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 270 (Coité do Nóia: R$ 1.628). Lado a lado no Observatório: [Coité do Nóia e Pariconha](https://edutrilha.com.br/observatorio/comparar/2702009/2706422).
+- **Quebrangulo, comparada com Coité do Nóia** (2.157 alunos contados no VAAR; Coité do Nóia tem 1.791): Ideb anos iniciais 6,8 (Coité do Nóia: 8,7); Ideb anos finais sem dado (Coité do Nóia: 6,8); aprendizado adequado no 5º ano 63% (Coité do Nóia: 88%); alunos alfabetizados no 2º ano 76% (Coité do Nóia: 97%); gasto com educação por aluno R$ 11.856 (Coité do Nóia: R$ 16.612); VAAR por aluno, 2025 e 2026 R$ 0 (Coité do Nóia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.742 (Coité do Nóia: R$ 1.628). Lado a lado no Observatório: [Coité do Nóia e Quebrangulo](https://edutrilha.com.br/observatorio/comparar/2702009/2707602).
 - **Mediana das redes municipais do estado, para comparar com Coité do Nóia:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Coité do Nóia: posição entre as redes municipais de Alagoas
-- **Coité do Nóia, Ideb anos iniciais (2025):** 8,7; 11º de 102; mediana 6,2. Fonte: Inep. Resultado a conferir.
-- **Coité do Nóia, mudança do Ideb anos iniciais, 2019 a 2025:** +3,1; 8º de 101; mediana +1,1. Fonte: Inep. Resultado a conferir.
-- **Coité do Nóia, Ideb anos finais (2025):** 6,8; 11º de 101; mediana 5,0. Fonte: Inep. Resultado a conferir.
-- **Coité do Nóia, mudança do Ideb anos finais, 2019 a 2025:** +1,2; 18º de 100; mediana +0,7. Fonte: Inep. Resultado a conferir.
-- **Coité do Nóia, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 88%; 13º de 102; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
-- **Coité do Nóia, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 67%; 13º de 102; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Coité do Nóia, Ideb anos iniciais (2025):** 8,7; sem posição no estado até ser conferido; mediana 6,2. Fonte: Inep. Resultado a conferir.
+- **Coité do Nóia, mudança do Ideb anos iniciais, 2019 a 2025:** +3,1; sem posição no estado até ser conferido; mediana +1,1. Fonte: Inep. Resultado a conferir.
+- **Coité do Nóia, Ideb anos finais (2025):** 6,8; sem posição no estado até ser conferido; mediana 5,0. Fonte: Inep. Resultado a conferir.
+- **Coité do Nóia, mudança do Ideb anos finais, 2019 a 2025:** +1,2; sem posição no estado até ser conferido; mediana +0,7. Fonte: Inep. Resultado a conferir.
+- **Coité do Nóia, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 88%; sem posição no estado até ser conferido; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Coité do Nóia, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 67%; sem posição no estado até ser conferido; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
 - **Coité do Nóia, alunos alfabetizados no 2º ano:** 97%; 9º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
 - **Coité do Nóia, distorção idade-série no fundamental:** 6,3%; 25º de 102; mediana 8,6%. Fonte: Inep.
 - **Coité do Nóia, crianças de 0 a 3 anos na creche:** 29%; 89º de 102; mediana 46%. Fonte: Censo Escolar e IBGE.
@@ -169,7 +171,7 @@ Redes de Alagoas com população parecida com a de Coité do Nóia, lado a lado.
 R$ 241 mil de 2023 a 2026 (2024: R$ 241 mil · 2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
 
 **Coité do Nóia deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 2,6 mi a R$ 3,3 mi em 2025 e 2026, R$ 1.628 por aluno. Em 2025, deixaram de entrar entre R$ 1,0 milhão e R$ 1,4 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 490 mil e R$ 670 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 520 mil e R$ 700 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,6 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 810 mil e R$ 990 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 750 mil e R$ 910 mil. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 2,6 mi a R$ 3,3 mi em 2025 e 2026, R$ 1.628 por aluno. Em 2025, deixaram de entrar entre R$ 1,0 milhão e R$ 1,4 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 490 mil e R$ 670 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 520 mil e R$ 700 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,6 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 810 mil e R$ 990 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 750 mil e R$ 910 mil. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702009/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Coité do Nóia deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 670 mil e R$ 870 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -181,13 +183,16 @@ As alavancas de maior valor: Fundeb: vagas de creche (R$ 1,0 mi a R$ 1,3 mi por 
 R$ 16.612 por aluno em 2025: 17º lugar entre 102 redes do estado, do maior gasto para o menor (mediana R$ 13.677). Gastar mais não é, sozinho, melhor nem pior: o que importa é o que o gasto compra.
 
 **Como está o Ideb de Coité do Nóia?**
-Ideb de 2025: anos iniciais 8,7; anos finais 6,8. Nos anos iniciais, +3,1 desde 2019 (mediana do estado +1,1). A conferir: Ideb 8,7 nos anos iniciais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+Ideb de 2025: anos iniciais 8,7; anos finais 6,8. Nos anos iniciais, +3,1 desde 2019 (mediana do estado +1,1). A conferir: Ideb 8,7 nos anos iniciais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 **Com quem Coité do Nóia pode aprender?**
 Com redes de Alagoas de renda e número de alunos parecidos que estão à frente de Coité do Nóia, indicador por indicador: em aulas com formação adequada, anos iniciais, Flexeiras (100%) e Roteiro (100%), contra 33% de Coité do Nóia; em VAAR que deixou de entrar por aluno, 2025 e 2026, Belo Monte (R$ 0) e Boca da Mata (R$ 0), contra R$ 1.628 de Coité do Nóia; em crianças de 0 a 3 anos na creche, Jacaré dos Homens (124%) e Belo Monte (111%), contra 29% de Coité do Nóia; em aulas com formação adequada, anos finais, Quebrangulo (84%) e Olivença (76%), contra 35% de Coité do Nóia. Cada rede está à frente só no indicador citado. As redes de população parecida (seção 'com quem comparar') não estão necessariamente à frente de Coité do Nóia.
 
 **Com quais municípios comparar Coité do Nóia?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olivença, Pariconha, Quebrangulo. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Coité do Nóia, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
+
+**Onde vejo os dados de Coité do Nóia no Observatório EduTrilha?**
+Nas telas de Coité do Nóia: [Resultados](https://edutrilha.com.br/observatorio/municipio/2702009), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702009/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702009/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702009/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702009/plano).
 
 
 ## Coité do Nóia: o que não se sabe
@@ -197,24 +202,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olive
 20 escolas da rede municipal de Coité do Nóia no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacaco Infantil Maria Ana da Silva (Coité do Nóia, Inep 27048667)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048667).
 - **Perfil (Censo 2025):** urbana; 154 alunos; 8 turmas (19,3 alunos por turma); 8 professores; matrículas por etapa: pré-escola 154; 4 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Mae Rainha (Coité do Nóia, Inep 27227146)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27227146).
 - **Perfil (Censo 2025):** urbana; 139 alunos; 8 turmas (17,4 alunos por turma); 8 professores; matrículas por etapa: creche 139; 139 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola de Ensino Fund Dep Antonio Ferreira (Coité do Nóia, Inep 27017761)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017761).
 - **Perfil (Censo 2025):** rural; 39 alunos; 2 turmas (19,5 alunos por turma); 2 professores; matrículas por etapa: EJA 39.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,1 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola de Ensino Fund Dep Oceano Carleal (Coité do Nóia, Inep 27017940)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017940).
 - **Perfil (Censo 2025):** anos iniciais; rural; 67 alunos; 5 turmas (13,4 alunos por turma); 6 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 48, EJA 19; 48 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 59%; nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -223,18 +232,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olive
 - **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 100%; Ideb 6,2; 48 matrículas na etapa. A Escola de Ensino Fund Dep Oceano Carleal já está no adequado em Matemática no 5º ano (média 233,8). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fund Gov Guilherme Palmeira (Coité do Nóia, Inep 27017818)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017818).
 - **Perfil (Censo 2025):** rural; 50 alunos; 3 turmas (16,7 alunos por turma); 5 professores; matrículas por etapa: pré-escola 28, EJA 22; 28 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Antonio Rodrigues (Coité do Nóia, Inep 27017745)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017745).
 - **Perfil (Censo 2025):** rural; 19 alunos; 1 turma (19,0 alunos por turma); 1 professor; matrículas por etapa: EJA 19.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Dep Tarcisio de Jesus (Coité do Nóia, Inep 27017770)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017770).
 - **Perfil (Censo 2025):** rural; 44 alunos; 3 turmas (14,7 alunos por turma); 3 professores; matrículas por etapa: creche 11, pré-escola 33; 44 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,4 de 5.
@@ -242,12 +254,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olive
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Deputado Jose Thomaz Nono (Coité do Nóia, Inep 27017788)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017788).
 - **Perfil (Censo 2025):** anos iniciais; rural; 84 alunos; 5 turmas (16,8 alunos por turma); 9 professores; matrículas por etapa: creche 23, pré-escola 11, anos iniciais 30, EJA 20; 64 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 3,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (9 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Francisco Praxedes da Silva (Coité do Nóia, Inep 27017800)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017800).
 - **Perfil (Censo 2025):** anos iniciais; rural; 82 alunos; 6 turmas (13,7 alunos por turma); 7 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 5, pré-escola 15, anos iniciais 55, EJA 7; 75 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -255,6 +269,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olive
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Jose de Sena Filho (Coité do Nóia, Inep 27220311)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220311).
 - **Perfil (Censo 2025):** anos finais; urbana; 875 alunos; 28 turmas (31,3 alunos por turma); 34 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 780, EJA 95; 184 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 2,0. **Falta:** banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 54%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos finais 11,5%.
@@ -263,6 +278,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olive
 - **Saeb 2025, 9º ano, matemática:** média 318; já no adequado; aprovação 100%; Ideb 6,8; 780 matrículas na etapa. A Escola Municipal de Educacao Basica Jose de Sena Filho já está no adequado em Matemática no 9º ano (média 318,0). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Manoel M de Oliveira (Coité do Nóia, Inep 27017869)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017869).
 - **Perfil (Censo 2025):** anos iniciais; rural; 71 alunos; 4 turmas (17,8 alunos por turma); 4 professores; matrículas por etapa: creche 21, pré-escola 22, anos iniciais 13, EJA 15; 56 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 1,7 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -270,18 +286,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olive
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Pedro Custodio (Coité do Nóia, Inep 27017885)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017885).
 - **Perfil (Censo 2025):** rural; 31 alunos; 2 turmas (15,5 alunos por turma); 2 professores; matrículas por etapa: creche 2, pré-escola 10, EJA 19.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Pedro Ribeiro (Coité do Nóia, Inep 27017893)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017893).
 - **Perfil (Censo 2025):** anos iniciais; rural; 10 alunos; 1 turma (10,0 alunos por turma); 2 professores; matrículas por etapa: anos iniciais 10.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 1,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Prefeito Bueno Higino da Silva (Coité do Nóia, Inep 27054810)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054810).
 - **Perfil (Censo 2025):** anos iniciais; rural; 110 alunos; 6 turmas (18,3 alunos por turma); 8 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 89, EJA 21; 89 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 57%; distorção idade-série nos anos iniciais 2,2%.
@@ -290,6 +309,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olive
 - **Saeb 2025, 5º ano, matemática:** média 270; já no adequado; aprovação 100%; Ideb 7,7; 89 matrículas na etapa. A Escola Municipal de Educacao Basica Prefeito Bueno Higino da Silva já está no adequado em Matemática no 5º ano (média 270,5). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Prefeito Jose Custodio da Silva (Coité do Nóia, Inep 27220320)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220320).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 373 alunos; 17 turmas (21,9 alunos por turma); 17 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 373; 159 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 27%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 0,8%.
@@ -298,6 +318,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olive
 - **Saeb 2025, 5º ano, matemática:** média 300; já no adequado; aprovação 100%; Ideb 8,7; 373 matrículas na etapa. A Escola Municipal de Educacao Basica Prefeito Jose Custodio da Silva já está no adequado em Matemática no 5º ano (média 299,7). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Presidente Castelo Branco (Coité do Nóia, Inep 27017907)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017907).
 - **Perfil (Censo 2025):** anos iniciais; rural; 94 alunos; 6 turmas (15,7 alunos por turma); 8 professores; matrículas por etapa: pré-escola 14, anos iniciais 35, EJA 45; 49 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 0%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -306,24 +327,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olive
 - **Saeb 2025, 5º ano, matemática:** média 247; já no adequado; aprovação 100%; Ideb 6,3; 35 matrículas na etapa. A Escola Municipal de Educacao Basica Presidente Castelo Branco já está no adequado em Matemática no 5º ano (média 247,1). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Prof Jose Medeiros (Coité do Nóia, Inep 27017915)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017915).
 - **Perfil (Censo 2025):** anos iniciais; rural; 101 alunos; 6 turmas (16,8 alunos por turma); 7 professores; matrículas por etapa: creche 15, pré-escola 14, anos iniciais 54, EJA 18; 44 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 6%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 1,9%.
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 18 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Escola Municipal de Educacao Basica Professor Murilo Mendes (Coité do Nóia, Inep 27017923)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017923).
 - **Perfil (Censo 2025):** anos iniciais; rural; 20 alunos; 2 turmas (10,0 alunos por turma); 3 professores; matrículas por etapa: creche 2, pré-escola 7, anos iniciais 11; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Vereador Joao Pereira (Coité do Nóia, Inep 27017834)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017834).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 43 alunos; 3 turmas (14,3 alunos por turma); 4 professores; matrículas por etapa: anos iniciais 25, EJA 18.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Senador Rui Palmeira (Coité do Nóia, Inep 27017931)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017931).
 - **Perfil (Censo 2025):** anos iniciais; rural; 27 alunos; 2 turmas (13,5 alunos por turma); 3 professores; matrículas por etapa: creche 6, pré-escola 10, anos iniciais 11; 11 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 0,0%.

@@ -6,9 +6,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Igreja Nova, rede:** 4.894 matrículas na rede municipal (Censo Escolar 2025); 3.592 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 21.372 habitantes (Censo 2022).
 - **Onde Igreja Nova mais precisa avançar:** mudança do Ideb anos iniciais, 2019 a 2025 (98º de 101); VAAR que deixou de entrar por aluno, 2025 e 2026 (95º de 102); Ideb anos iniciais (93º de 102). Lista completa em 'deficiências'.
 
+## Igreja Nova: onde ver no Observatório EduTrilha
+- **Telas de Igreja Nova no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703205), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703205/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703205/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703205/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703205/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Igreja Nova: deficiências: onde a rede está atrás
-- **Igreja Nova, VAAR que deixou de entrar em 2025 e 2026:** R$ 5,2 mi a R$ 6,6 mi (R$ 1.632 por aluno; a 8ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 2,0 milhões e R$ 2,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 980 mil e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,4 milhão. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 3,1 milhões e R$ 3,8 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,6 milhão e R$ 2,0 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,5 milhão e R$ 1,8 milhão. É estimativa, não promessa.
-- **Igreja Nova, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Igreja Nova, VAAR que deixou de entrar em 2025 e 2026:** R$ 5,2 mi a R$ 6,6 mi (R$ 1.632 por aluno; a 8ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 2,0 milhões e R$ 2,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 980 mil e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,4 milhão. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 3,1 milhões e R$ 3,8 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,6 milhão e R$ 2,0 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,5 milhão e R$ 1,8 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703205/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Igreja Nova, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Igreja Nova, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Igreja Nova, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -98,12 +100,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Igreja Nova, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 3 (0%). Subiram desde 2023: 2 de 3.
 
 Escolas de Igreja Nova pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Igreja Nova, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Jose Miguel dos Santos (5º ano matemática, faltam 0,8); Escola Municipal de Educacao Basica Manoel Pinheiro Falconeri (5º ano português, faltam 2,6).
+- **Igreja Nova, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Jose Miguel dos Santos (5º ano matemática, faltam 0,8); Escola Municipal de Educacao Basica Manoel Pinheiro Falconeri (5º ano português, faltam 2,6). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703205/plano) mostra as escolas por grupo.
 - **Igreja Nova, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Ensino Fundamental Doutor Carlos Benigno Pereira de Lyra (9º ano português, faltam 3,3).
 - **Igreja Nova, no caminho** (entre 5 e 25 pontos abaixo do adequado): 7 escolas. Escola Municipal de Educacao Basica Agricola Guerra (5º ano português, faltam 5,6; 5º ano matemática, faltam 11,7); Escola Municipal de Educacao Basica 31 de Marco (5º ano matemática, faltam 6,2); Escola Municipal de Educacao Basica Frei Henrique de Coimbra (5º ano matemática, faltam 6,5); Escola Municipal de Ensino Fundamental Doutor Carlos Benigno Pereira de Lyra (5º ano português, faltam 9,4; 5º ano matemática, faltam 14,5); Escola Municipal de Educacao Basica Professora Aurita Rocha (5º ano matemática, faltam 11,5; 9º ano português, faltam 24,7); Escola Municipal de Educacao Basica Manoel Pinheiro Falconeri (5º ano matemática, faltam 15,3); Escola Municipal de Educacao Basica General Artur da Costa e Silva (5º ano matemática, faltam 22,1).
 - **Igreja Nova, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Educacao Basica Julio Leite (5º ano português, faltam 30,2; 5º ano matemática, faltam 40,9); Escola Municipal de Ensino Fundamental Frei Arnaldo Motta e Sa (9º ano português, faltam 31,0; 9º ano matemática, faltam 46,6); Escola Municipal de Educacao Basica Professora Aurita Rocha (9º ano matemática, faltam 43,6); Escola Municipal de Ensino Fundamental Doutor Carlos Benigno Pereira de Lyra (9º ano matemática, faltam 63,8).
 - **Igreja Nova, já no adequado** (média no adequado ou acima): 14 escolas. Escola Municipal de Educacao Basica 31 de Marco (5º ano português); Escola Municipal de Educacao Basica Dermeval Raposo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Dr Oceano Carleal (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Frei Henrique de Coimbra (5º ano português); Escola Municipal de Educacao Basica General Artur da Costa e Silva (5º ano português); Escola Municipal de Educacao Basica Governador Luiz Cavalcante (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose Ladislau da Silva (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose Miguel dos Santos (5º ano português); Escola Municipal de Educacao Basica Marechal Floriano Peixoto (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Princesa Isabel (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Aurita Rocha (5º ano português); Escola Municipal de Educacao Basica Professora Maria Nazare Franca Raposo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Profª Edelvita Gloria Luz (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Profª Elza Borges Soares (5º ano português; 5º ano matemática).
-- **Igreja Nova, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Igreja Nova, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703205/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -116,11 +118,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Igreja Nova que est
 - **Igreja Nova, com quem aprender em VAAR por aluno, 2025 e 2026** (Igreja Nova: R$ 0): Dois Riachos está à frente, com R$ 2.657 (1.501 alunos no VAAR, renda R$ 615); Canapi está à frente, com R$ 2.227 (3.237 alunos no VAAR, renda R$ 628).
 
 ## Igreja Nova: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Igreja Nova, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Igreja Nova, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Igreja Nova, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Igreja Nova, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2703205/2701001) põe as redes lado a lado.
 
-- **Boca da Mata, comparada com Igreja Nova** (3.011 alunos contados no VAAR; Igreja Nova tem 3.592): Ideb anos iniciais 6,2 (Igreja Nova: 5,3); Ideb anos finais 5,1 (Igreja Nova: 4,9); aprendizado adequado no 5º ano 57% (Igreja Nova: 52%); alunos alfabetizados no 2º ano 88% (Igreja Nova: 68%); gasto com educação por aluno R$ 11.291 (Igreja Nova: R$ 15.841); VAAR por aluno, 2025 e 2026 R$ 2.098 (Igreja Nova: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Igreja Nova: R$ 1.632).
-- **Mata Grande, comparada com Igreja Nova** (3.527 alunos contados no VAAR; Igreja Nova tem 3.592): Ideb anos iniciais 4,9 (Igreja Nova: 5,3); Ideb anos finais 4,8 (Igreja Nova: 4,9); aprendizado adequado no 5º ano 30% (Igreja Nova: 52%); alunos alfabetizados no 2º ano 78% (Igreja Nova: 68%); gasto com educação por aluno R$ 13.396 (Igreja Nova: R$ 15.841); VAAR por aluno, 2025 e 2026 R$ 1.275 (Igreja Nova: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 340 (Igreja Nova: R$ 1.632).
-- **São José da Laje (resultado a conferir), comparada com Igreja Nova** (3.082 alunos contados no VAAR; Igreja Nova tem 3.592): Ideb anos iniciais 9,7 (Igreja Nova: 5,3); Ideb anos finais 8,8 (Igreja Nova: 4,9); aprendizado adequado no 5º ano 99% (Igreja Nova: 52%); alunos alfabetizados no 2º ano 100% (Igreja Nova: 68%); gasto com educação por aluno R$ 16.145 (Igreja Nova: R$ 15.841); VAAR por aluno, 2025 e 2026 R$ 1.978 (Igreja Nova: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Igreja Nova: R$ 1.632).
+- **Boca da Mata, comparada com Igreja Nova** (3.011 alunos contados no VAAR; Igreja Nova tem 3.592): Ideb anos iniciais 6,2 (Igreja Nova: 5,3); Ideb anos finais 5,1 (Igreja Nova: 4,9); aprendizado adequado no 5º ano 57% (Igreja Nova: 52%); alunos alfabetizados no 2º ano 88% (Igreja Nova: 68%); gasto com educação por aluno R$ 11.291 (Igreja Nova: R$ 15.841); VAAR por aluno, 2025 e 2026 R$ 2.098 (Igreja Nova: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Igreja Nova: R$ 1.632). Lado a lado no Observatório: [Igreja Nova e Boca da Mata](https://edutrilha.com.br/observatorio/comparar/2703205/2701001).
+- **Mata Grande, comparada com Igreja Nova** (3.527 alunos contados no VAAR; Igreja Nova tem 3.592): Ideb anos iniciais 4,9 (Igreja Nova: 5,3); Ideb anos finais 4,8 (Igreja Nova: 4,9); aprendizado adequado no 5º ano 30% (Igreja Nova: 52%); alunos alfabetizados no 2º ano 78% (Igreja Nova: 68%); gasto com educação por aluno R$ 13.396 (Igreja Nova: R$ 15.841); VAAR por aluno, 2025 e 2026 R$ 1.275 (Igreja Nova: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 340 (Igreja Nova: R$ 1.632). Lado a lado no Observatório: [Igreja Nova e Mata Grande](https://edutrilha.com.br/observatorio/comparar/2703205/2705002).
+- **São José da Laje (resultado a conferir), comparada com Igreja Nova** (3.082 alunos contados no VAAR; Igreja Nova tem 3.592): Ideb anos iniciais 9,7 (Igreja Nova: 5,3); Ideb anos finais 8,8 (Igreja Nova: 4,9); aprendizado adequado no 5º ano 99% (Igreja Nova: 52%); alunos alfabetizados no 2º ano 100% (Igreja Nova: 68%); gasto com educação por aluno R$ 16.145 (Igreja Nova: R$ 15.841); VAAR por aluno, 2025 e 2026 R$ 1.978 (Igreja Nova: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Igreja Nova: R$ 1.632). Lado a lado no Observatório: [Igreja Nova e São José da Laje](https://edutrilha.com.br/observatorio/comparar/2703205/2708303).
 - **Mediana das redes municipais do estado, para comparar com Igreja Nova:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Igreja Nova: posição entre as redes municipais de Alagoas
@@ -182,7 +184,7 @@ Redes de Alagoas com população parecida com a de Igreja Nova, lado a lado. Par
 R$ 498 mil de 2023 a 2026 (2024: R$ 498 mil · 2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
 
 **Igreja Nova deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 5,2 mi a R$ 6,6 mi em 2025 e 2026, R$ 1.632 por aluno. Em 2025, deixaram de entrar entre R$ 2,0 milhões e R$ 2,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 980 mil e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,4 milhão. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 3,1 milhões e R$ 3,8 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,6 milhão e R$ 2,0 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,5 milhão e R$ 1,8 milhão. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 5,2 mi a R$ 6,6 mi em 2025 e 2026, R$ 1.632 por aluno. Em 2025, deixaram de entrar entre R$ 2,0 milhões e R$ 2,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 980 mil e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,4 milhão. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 3,1 milhões e R$ 3,8 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,6 milhão e R$ 2,0 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,5 milhão e R$ 1,8 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703205/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Igreja Nova deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 1,2 milhão e R$ 1,5 milhão do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -202,6 +204,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Igreja Nova?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca da Mata, Mata Grande, São José da Laje. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Igreja Nova, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Igreja Nova no Observatório EduTrilha?**
+Nas telas de Igreja Nova: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703205), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703205/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703205/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703205/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703205/plano).
+
 
 ## Igreja Nova: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -210,17 +215,20 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 23 escolas da rede municipal de Igreja Nova no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Prefeito Jose Augusto Sousa Santos (Igreja Nova, Inep 27053423)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053423).
 - **Perfil (Censo 2025):** urbana; 169 alunos; 9 turmas (18,8 alunos por turma); 10 professores; matrículas por etapa: creche 82, pré-escola 87; 82 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Vereador Edvaldo Vasconcelos (Igreja Nova, Inep 27055205)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055205).
 - **Perfil (Censo 2025):** rural; 121 alunos; 7 turmas (17,3 alunos por turma); 7 professores; matrículas por etapa: creche 60, pré-escola 61; 41 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica 31 de Marco (Igreja Nova, Inep 27045102)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045102).
 - **Perfil (Censo 2025):** anos iniciais; rural; 236 alunos; 12 turmas (19,7 alunos por turma); 12 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 26, pré-escola 54, anos iniciais 116, EJA 40; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 71%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 4,3%.
@@ -229,6 +237,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 219; no caminho; faltam 6,2 pontos para o adequado; aprovação 100%; Ideb 6,1; 116 matrículas na etapa. A Escola Municipal de Educacao Basica 31 de Marco está a 6,2 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Agricola Guerra (Igreja Nova, Inep 27215490)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215490).
 - **Perfil (Censo 2025):** anos iniciais; rural; 112 alunos; 9 turmas (12,4 alunos por turma); 9 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 15, pré-escola 23, anos iniciais 54, EJA 20; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; regularidade dos professores 4,4 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -237,6 +246,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 213; no caminho; faltam 11,7 pontos para o adequado; aprovação 100%; Ideb 5,6; 54 matrículas na etapa. A Escola Municipal de Educacao Basica Agricola Guerra está a 11,7 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Dermeval Raposo (Igreja Nova, Inep 27044947)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044947).
 - **Perfil (Censo 2025):** anos iniciais; rural; 152 alunos; 9 turmas (16,9 alunos por turma); 8 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 21, pré-escola 33, anos iniciais 78, EJA 20; 5 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -245,6 +255,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 240; já no adequado; aprovação 100%; Ideb 6,7; 78 matrículas na etapa. A Escola Municipal de Educacao Basica Dermeval Raposo já está no adequado em Matemática no 5º ano (média 239,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Dr Oceano Carleal (Igreja Nova, Inep 27044955)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044955).
 - **Perfil (Censo 2025):** anos iniciais; rural; 179 alunos; 10 turmas (17,9 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 20, pré-escola 25, anos iniciais 91, EJA 43; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 4,5 de 5; distorção idade-série nos anos iniciais 2,2%.
@@ -253,6 +264,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 250; já no adequado; aprovação 100%; Ideb 6,7; 91 matrículas na etapa. A Escola Municipal de Educacao Basica Dr Oceano Carleal já está no adequado em Matemática no 5º ano (média 250,3). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Frei Henrique de Coimbra (Igreja Nova, Inep 27044980)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044980).
 - **Perfil (Censo 2025):** anos iniciais; rural; 111 alunos; 7 turmas (15,9 alunos por turma); 7 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 13, pré-escola 17, anos iniciais 50, EJA 31; 19 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 12%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 2,0%.
@@ -261,6 +273,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 6,5 pontos para o adequado; aprovação 100%; Ideb 5,8; 50 matrículas na etapa. A Escola Municipal de Educacao Basica Frei Henrique de Coimbra está a 6,5 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica General Artur da Costa e Silva (Igreja Nova, Inep 27044904)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044904).
 - **Perfil (Censo 2025):** anos iniciais; rural; 257 alunos; 14 turmas (18,4 alunos por turma); 16 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 32, pré-escola 49, anos iniciais 115, EJA 61; 33 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** quadra de esportes, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 69%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 1,7%.
@@ -269,6 +282,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 203; no caminho; faltam 22,1 pontos para o adequado; aprovação 100%; Ideb 5,5; 115 matrículas na etapa. A Escola Municipal de Educacao Basica General Artur da Costa e Silva está a 22,1 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Governador Luiz Cavalcante (Igreja Nova, Inep 27215539)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215539).
 - **Perfil (Censo 2025):** anos iniciais; rural; 211 alunos; 12 turmas (17,6 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 19, pré-escola 30, anos iniciais 104, EJA 58; 5 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 52%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 7,7%.
@@ -277,6 +291,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 284; já no adequado; aprovação 100%; Ideb 8,0; 104 matrículas na etapa. A Escola Municipal de Educacao Basica Governador Luiz Cavalcante já está no adequado em Matemática no 5º ano (média 284,0). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Jose Ladislau da Silva (Igreja Nova, Inep 27045005)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045005).
 - **Perfil (Censo 2025):** anos iniciais; rural; 196 alunos; 11 turmas (17,8 alunos por turma); 11 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 16, pré-escola 29, anos iniciais 77, EJA 74; 8 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -285,6 +300,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 230; já no adequado; aprovação 100%; Ideb 6,1; 77 matrículas na etapa. A Escola Municipal de Educacao Basica Jose Ladislau da Silva já está no adequado em Matemática no 5º ano (média 230,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Jose Miguel dos Santos (Igreja Nova, Inep 27045013)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045013).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 164 alunos; 7 turmas (23,4 alunos por turma); 7 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 140, EJA 24.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 71%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 5,0%.
@@ -293,6 +309,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 0,8 pontos para o adequado; aprovação 100%; Ideb 5,9; 140 matrículas na etapa. A Escola Municipal de Educacao Basica Jose Miguel dos Santos ficou a 0,8 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Julio Leite (Igreja Nova, Inep 27214460)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27214460).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 183 alunos; 10 turmas (18,3 alunos por turma); 10 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 4, pré-escola 17, anos iniciais 145, EJA 17; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 48%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 8,3%.
@@ -301,6 +318,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 184; muito atrás, com muito espaço para subir; faltam 40,9 pontos para o adequado; aprovação 100%; Ideb 4,6; 145 matrículas na etapa. A Escola Municipal de Educacao Basica Julio Leite está 40,9 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Manoel Pinheiro Falconeri (Igreja Nova, Inep 27044874)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044874).
 - **Perfil (Censo 2025):** anos iniciais; rural; 218 alunos; 14 turmas (15,6 alunos por turma); 14 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 21, pré-escola 24, anos iniciais 82, EJA 91; 18 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 1,2%.
@@ -309,6 +327,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 210; no caminho; faltam 15,3 pontos para o adequado; aprovação 100%; Ideb 5,6; 82 matrículas na etapa. A Escola Municipal de Educacao Basica Manoel Pinheiro Falconeri está a 15,3 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Marechal Floriano Peixoto (Igreja Nova, Inep 27044971)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044971).
 - **Perfil (Censo 2025):** anos iniciais; rural; 150 alunos; 10 turmas (15,0 alunos por turma); 10 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 16, pré-escola 26, anos iniciais 65, EJA 43; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 1,5%.
@@ -317,6 +336,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 240; já no adequado; aprovação 99%; Ideb 6,1; 65 matrículas na etapa. A Escola Municipal de Educacao Basica Marechal Floriano Peixoto já está no adequado em Matemática no 5º ano (média 240,5). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Pedro Vieira do Nascimento (Igreja Nova, Inep 27045048)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045048).
 - **Perfil (Censo 2025):** anos iniciais; rural; 176 alunos; 12 turmas (14,7 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 20, pré-escola 21, anos iniciais 62, EJA 73; 9 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 34%; regularidade dos professores 4,3 de 5; distorção idade-série nos anos iniciais 1,6%.
@@ -324,6 +344,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Princesa Isabel (Igreja Nova, Inep 27045056)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045056).
 - **Perfil (Censo 2025):** anos iniciais; rural; 120 alunos; 8 turmas (15,0 alunos por turma); 8 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 17, pré-escola 23, anos iniciais 62, EJA 18; 17 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 42%; nos anos finais 0%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 1,6%.
@@ -332,6 +353,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 280; já no adequado; aprovação 100%; Ideb 7,3; 62 matrículas na etapa. A Escola Municipal de Educacao Basica Princesa Isabel já está no adequado em Matemática no 5º ano (média 280,4). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Professora Aurita Rocha (Igreja Nova, Inep 27044912)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044912).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 460 alunos; 20 turmas (23,0 alunos por turma); 24 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 28, pré-escola 34, anos iniciais 105, anos finais 234, EJA 59; 20 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 58%; nos anos finais 53%; regularidade dos professores 4,3 de 5; distorção idade-série nos anos iniciais 8,6%; nos anos finais 13,7%.
@@ -343,6 +365,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 214; no caminho; faltam 11,5 pontos para o adequado; aprovação 99%; Ideb 5,6; 105 matrículas na etapa. A Escola Municipal de Educacao Basica Professora Aurita Rocha está a 11,5 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Professora Maria Nazare Franca Raposo (Igreja Nova, Inep 27214176)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27214176).
 - **Perfil (Censo 2025):** anos iniciais; rural; 68 alunos; 5 turmas (13,6 alunos por turma); 5 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 14, pré-escola 13, anos iniciais 41; 42 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 6%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -351,6 +374,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 244; já no adequado; aprovação 100%; Ideb 6,4; 41 matrículas na etapa. A Escola Municipal de Educacao Basica Professora Maria Nazare Franca Raposo já está no adequado em Matemática no 5º ano (média 243,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Profª Edelvita Gloria Luz (Igreja Nova, Inep 27215377)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215377).
 - **Perfil (Censo 2025):** anos iniciais; rural; 171 alunos; 9 turmas (19,0 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 6, pré-escola 14, anos iniciais 82, EJA 69; 73 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 4,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 30%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 4,9%.
@@ -359,6 +383,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 100%; Ideb 6,5; 82 matrículas na etapa. A ESCOLA MUNICIPAL DE EDUCACAO BASICA PROFª EDELVITA GLORIA LUZ já está no adequado em Matemática no 5º ano (média 234,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Profª Elza Borges Soares (Igreja Nova, Inep 27215300)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215300).
 - **Perfil (Censo 2025):** anos iniciais; rural; 118 alunos; 9 turmas (13,1 alunos por turma); 12 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 9, pré-escola 30, anos iniciais 59, EJA 20; 86 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -367,6 +392,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 100%; Ideb 6,3; 59 matrículas na etapa. A ESCOLA MUNICIPAL DE EDUCACAO BASICA PROFª ELZA BORGES SOARES já está no adequado em Matemática no 5º ano (média 234,1). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Ensino Fundamental Doutor Carlos Benigno Pereira de Lyra (Igreja Nova, Inep 27215202)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215202).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 548 alunos; 21 turmas (26,1 alunos por turma); 26 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 127, anos finais 352, EJA 69; 52 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; nos anos finais 64%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 0,8%; nos anos finais 12,5%.
@@ -378,6 +404,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 5º ano, matemática:** média 210; no caminho; faltam 14,5 pontos para o adequado; aprovação 100%; Ideb 5,4; 127 matrículas na etapa. A Escola Municipal de Ensino Fundamental Doutor Carlos Benigno Pereira de Lyra está a 14,5 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Frei Arnaldo Motta e Sa (Igreja Nova, Inep 27230686)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27230686).
 - **Perfil (Censo 2025):** anos finais; urbana; 691 alunos; 22 turmas (31,4 alunos por turma); 28 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 691; 108 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 59%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos finais 21,7%.
@@ -387,6 +414,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 - **Saeb 2025, 9º ano, matemática:** média 253; muito atrás, com muito espaço para subir; faltam 46,6 pontos para o adequado; aprovação 98%; Ideb 4,9; 691 matrículas na etapa. A Escola Municipal de Ensino Fundamental Frei Arnaldo Motta e Sa está 46,6 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipalde Educacao Basica Manoel dos Santos Filho (Igreja Nova, Inep 27214567)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27214567).
 - **Perfil (Censo 2025):** anos iniciais; rural; 83 alunos; 5 turmas (16,6 alunos por turma); 5 professores; matrículas por etapa: creche 16, pré-escola 21, anos iniciais 46; 83 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 19%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 6,5%.

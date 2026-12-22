@@ -2,16 +2,18 @@
 Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## Jequiá da Praia: como está a rede, em poucas linhas
-- **Jequiá da Praia, em uma frase:** Ideb dos anos iniciais entre os mais altos do estado (9,1, a conferir); subiu desde 2019; VAAR por aluno entre os mais baixos; deixou de receber R$ 2,6 mi a R$ 3,3 mi do VAAR em 2025 e 2026. A maior oportunidade de dinheiro estimada é Fundeb: alunos em tempo integral (R$ 1,1 mi a R$ 1,4 mi por ano).
+- **Jequiá da Praia, em uma frase:** Ideb dos anos iniciais de 9,1, resultado a conferir, sem posição no estado até ser conferido; subiu desde 2019; VAAR por aluno entre os mais baixos; deixou de receber R$ 2,6 mi a R$ 3,3 mi do VAAR em 2025 e 2026. A maior oportunidade de dinheiro estimada é Fundeb: alunos em tempo integral (R$ 1,1 mi a R$ 1,4 mi por ano).
 - **Jequiá da Praia, rede:** 2.198 matrículas na rede municipal (Censo Escolar 2025); 1.787 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 9.470 habitantes (Censo 2022).
-- **Onde Jequiá da Praia se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos iniciais, 96% (5º de 102); aprendizado adequado no 5º ano, 98% (9º de 102, a conferir); aprendizado adequado no 9º ano, 76% (10º de 102, a conferir); Ideb anos iniciais, 9,1 (10º de 102, a conferir).
+- **Onde Jequiá da Praia se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos iniciais, 96% (5º de 102); alunos alfabetizados no 2º ano, 92% (11º de 102); crianças de 4 e 5 anos na pré-escola, 100% (18º de 102); aulas com formação adequada, anos finais, 63% (19º de 102).
 - **Onde Jequiá da Praia mais precisa avançar:** VAAR que deixou de entrar por aluno, 2025 e 2026 (97º de 102); tempo integral nos anos iniciais (93º de 102); mudança do Ideb anos finais, 2019 a 2025 (90º de 100). Lista completa em 'deficiências'.
-- **Jequiá da Praia, atenção:** A conferir: Ideb 9,1 nos anos iniciais e 7,3 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Jequiá da Praia, atenção:** A conferir: Ideb 9,1 nos anos iniciais e 7,3 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+
+## Jequiá da Praia: onde ver no Observatório EduTrilha
+- **Telas de Jequiá da Praia no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703759), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703759/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703759/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703759/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703759/plano). Quando indicar uma tela ao gestor, use estes links.
 
 ## Jequiá da Praia: deficiências: onde a rede está atrás
-- **Jequiá da Praia, resultado a conferir:** Ideb 9,1 nos anos iniciais e 7,3 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
-- **Jequiá da Praia, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,6 mi a R$ 3,3 mi (R$ 1.650 por aluno; a 6ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,0 milhão e R$ 1,4 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 440 mil e R$ 600 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 580 mil e R$ 790 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,6 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 730 mil e R$ 890 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 840 mil e R$ 1,0 milhão. É estimativa, não promessa.
-- **Jequiá da Praia, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Jequiá da Praia, resultado a conferir:** Ideb 9,1 nos anos iniciais e 7,3 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Jequiá da Praia, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,6 mi a R$ 3,3 mi (R$ 1.650 por aluno; a 6ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,0 milhão e R$ 1,4 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 440 mil e R$ 600 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 580 mil e R$ 790 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,6 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 730 mil e R$ 890 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 840 mil e R$ 1,0 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703759/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Jequiá da Praia, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Jequiá da Praia, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Tempo integral nos anos iniciais: 9%, 93º de 102; mediana 35%.
@@ -87,9 +89,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Jequiá da Praia, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 3 de 3 (100%). Subiram desde 2023: 2 de 3.
 
 Escolas de Jequiá da Praia pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Jequiá da Praia, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Benedito Coutinho (9º ano matemática, faltam 1,7).
+- **Jequiá da Praia, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Benedito Coutinho (9º ano matemática, faltam 1,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703759/plano) mostra as escolas por grupo.
 - **Jequiá da Praia, já no adequado** (média no adequado ou acima): 8 escolas. Escola Municipal de Educacao Basica Benedito Coutinho (9º ano português; 5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Eutiquio Quintela Cavalcante (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose Bernardino (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Manoel Cotias de Jesus (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Maria Lopes Bertoldo (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Prefeito Joao Faustino (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Jose Calazans de Medeiros (5º ano português; 5º ano matemática); Escola Municipal Jose Cursino dos Santos (9º ano português; 9º ano matemática).
-- **Jequiá da Praia, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Jequiá da Praia, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703759/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -102,20 +104,20 @@ Redes de Alagoas com renda e número de alunos parecidos com Jequiá da Praia qu
 - **Jequiá da Praia, com quem aprender em VAAR por aluno, 2025 e 2026** (Jequiá da Praia: R$ 0): Novo Lino está à frente, com R$ 2.713 (1.701 alunos no VAAR, renda R$ 706); Dois Riachos está à frente, com R$ 2.657 (1.501 alunos no VAAR, renda R$ 615).
 
 ## Jequiá da Praia: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Jequiá da Praia, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jequiá da Praia, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Jequiá da Praia, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jequiá da Praia, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2703759/2704609) põe as redes lado a lado.
 
-- **Maravilha, comparada com Jequiá da Praia** (1.724 alunos contados no VAAR; Jequiá da Praia tem 1.787): Ideb anos iniciais 6,4 (Jequiá da Praia: 9,1); Ideb anos finais 5,4 (Jequiá da Praia: 7,3); aprendizado adequado no 5º ano 60% (Jequiá da Praia: 98%); alunos alfabetizados no 2º ano 99% (Jequiá da Praia: 92%); gasto com educação por aluno R$ 12.911 (Jequiá da Praia: R$ 12.590); VAAR por aluno, 2025 e 2026 R$ 1.724 (Jequiá da Praia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 433 (Jequiá da Praia: R$ 1.650).
-- **Branquinha (resultado a conferir), comparada com Jequiá da Praia** (2.002 alunos contados no VAAR; Jequiá da Praia tem 1.787): Ideb anos iniciais 9,7 (Jequiá da Praia: 9,1); Ideb anos finais 8,6 (Jequiá da Praia: 7,3); aprendizado adequado no 5º ano 99% (Jequiá da Praia: 98%); alunos alfabetizados no 2º ano 91% (Jequiá da Praia: 92%); gasto com educação por aluno R$ 13.939 (Jequiá da Praia: R$ 12.590); VAAR por aluno, 2025 e 2026 R$ 2.258 (Jequiá da Praia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jequiá da Praia: R$ 1.650).
-- **Flexeiras, comparada com Jequiá da Praia** (1.898 alunos contados no VAAR; Jequiá da Praia tem 1.787): Ideb anos iniciais 6,4 (Jequiá da Praia: 9,1); Ideb anos finais 4,7 (Jequiá da Praia: 7,3); aprendizado adequado no 5º ano 57% (Jequiá da Praia: 98%); alunos alfabetizados no 2º ano 60% (Jequiá da Praia: 92%); gasto com educação por aluno R$ 11.126 (Jequiá da Praia: R$ 12.590); VAAR por aluno, 2025 e 2026 R$ 1.215 (Jequiá da Praia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Jequiá da Praia: R$ 1.650).
+- **Maravilha, comparada com Jequiá da Praia** (1.724 alunos contados no VAAR; Jequiá da Praia tem 1.787): Ideb anos iniciais 6,4 (Jequiá da Praia: 9,1); Ideb anos finais 5,4 (Jequiá da Praia: 7,3); aprendizado adequado no 5º ano 60% (Jequiá da Praia: 98%); alunos alfabetizados no 2º ano 99% (Jequiá da Praia: 92%); gasto com educação por aluno R$ 12.911 (Jequiá da Praia: R$ 12.590); VAAR por aluno, 2025 e 2026 R$ 1.724 (Jequiá da Praia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 433 (Jequiá da Praia: R$ 1.650). Lado a lado no Observatório: [Jequiá da Praia e Maravilha](https://edutrilha.com.br/observatorio/comparar/2703759/2704609).
+- **Branquinha (resultado a conferir), comparada com Jequiá da Praia** (2.002 alunos contados no VAAR; Jequiá da Praia tem 1.787): Ideb anos iniciais 9,7 (Jequiá da Praia: 9,1); Ideb anos finais 8,6 (Jequiá da Praia: 7,3); aprendizado adequado no 5º ano 99% (Jequiá da Praia: 98%); alunos alfabetizados no 2º ano 91% (Jequiá da Praia: 92%); gasto com educação por aluno R$ 13.939 (Jequiá da Praia: R$ 12.590); VAAR por aluno, 2025 e 2026 R$ 2.258 (Jequiá da Praia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jequiá da Praia: R$ 1.650). Lado a lado no Observatório: [Jequiá da Praia e Branquinha](https://edutrilha.com.br/observatorio/comparar/2703759/2701100).
+- **Flexeiras, comparada com Jequiá da Praia** (1.898 alunos contados no VAAR; Jequiá da Praia tem 1.787): Ideb anos iniciais 6,4 (Jequiá da Praia: 9,1); Ideb anos finais 4,7 (Jequiá da Praia: 7,3); aprendizado adequado no 5º ano 57% (Jequiá da Praia: 98%); alunos alfabetizados no 2º ano 60% (Jequiá da Praia: 92%); gasto com educação por aluno R$ 11.126 (Jequiá da Praia: R$ 12.590); VAAR por aluno, 2025 e 2026 R$ 1.215 (Jequiá da Praia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Jequiá da Praia: R$ 1.650). Lado a lado no Observatório: [Jequiá da Praia e Flexeiras](https://edutrilha.com.br/observatorio/comparar/2703759/2702801).
 - **Mediana das redes municipais do estado, para comparar com Jequiá da Praia:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Jequiá da Praia: posição entre as redes municipais de Alagoas
-- **Jequiá da Praia, Ideb anos iniciais (2025):** 9,1; 10º de 102; mediana 6,2. Fonte: Inep. Resultado a conferir.
-- **Jequiá da Praia, mudança do Ideb anos iniciais, 2019 a 2025:** +1,0; 52º de 101; mediana +1,1. Fonte: Inep. Resultado a conferir.
-- **Jequiá da Praia, Ideb anos finais (2025):** 7,3; 10º de 101; mediana 5,0. Fonte: Inep. Resultado a conferir.
-- **Jequiá da Praia, mudança do Ideb anos finais, 2019 a 2025:** +0,1; 90º de 100; mediana +0,7. Fonte: Inep. Resultado a conferir.
-- **Jequiá da Praia, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 98%; 9º de 102; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
-- **Jequiá da Praia, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 76%; 10º de 102; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Jequiá da Praia, Ideb anos iniciais (2025):** 9,1; sem posição no estado até ser conferido; mediana 6,2. Fonte: Inep. Resultado a conferir.
+- **Jequiá da Praia, mudança do Ideb anos iniciais, 2019 a 2025:** +1,0; sem posição no estado até ser conferido; mediana +1,1. Fonte: Inep. Resultado a conferir.
+- **Jequiá da Praia, Ideb anos finais (2025):** 7,3; sem posição no estado até ser conferido; mediana 5,0. Fonte: Inep. Resultado a conferir.
+- **Jequiá da Praia, mudança do Ideb anos finais, 2019 a 2025:** +0,1; sem posição no estado até ser conferido; mediana +0,7. Fonte: Inep. Resultado a conferir.
+- **Jequiá da Praia, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 98%; sem posição no estado até ser conferido; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Jequiá da Praia, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 76%; sem posição no estado até ser conferido; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
 - **Jequiá da Praia, alunos alfabetizados no 2º ano:** 92%; 11º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
 - **Jequiá da Praia, distorção idade-série no fundamental:** 6,5%; 26º de 102; mediana 8,6%. Fonte: Inep.
 - **Jequiá da Praia, crianças de 0 a 3 anos na creche:** 46%; 51º de 102; mediana 46%. Fonte: Censo Escolar e IBGE.
@@ -168,7 +170,7 @@ Redes de Alagoas com população parecida com a de Jequiá da Praia, lado a lado
 R$ 0 de 2023 a 2026 (2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
 
 **Jequiá da Praia deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 2,6 mi a R$ 3,3 mi em 2025 e 2026, R$ 1.650 por aluno. Em 2025, deixaram de entrar entre R$ 1,0 milhão e R$ 1,4 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 440 mil e R$ 600 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 580 mil e R$ 790 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,6 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 730 mil e R$ 890 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 840 mil e R$ 1,0 milhão. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 2,6 mi a R$ 3,3 mi em 2025 e 2026, R$ 1.650 por aluno. Em 2025, deixaram de entrar entre R$ 1,0 milhão e R$ 1,4 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 440 mil e R$ 600 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 580 mil e R$ 790 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,6 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 730 mil e R$ 890 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 840 mil e R$ 1,0 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703759/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Jequiá da Praia deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 600 mil e R$ 780 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -180,13 +182,16 @@ As alavancas de maior valor: Fundeb: alunos em tempo integral (R$ 1,1 mi a R$ 1,
 R$ 12.590 por aluno em 2025: 74º lugar entre 102 redes do estado, do maior gasto para o menor (mediana R$ 13.677). Gastar mais não é, sozinho, melhor nem pior: o que importa é o que o gasto compra.
 
 **Como está o Ideb de Jequiá da Praia?**
-Ideb de 2025: anos iniciais 9,1; anos finais 7,3. Nos anos iniciais, +1,0 desde 2019 (mediana do estado +1,1). A conferir: Ideb 9,1 nos anos iniciais e 7,3 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+Ideb de 2025: anos iniciais 9,1; anos finais 7,3. Nos anos iniciais, +1,0 desde 2019 (mediana do estado +1,1). A conferir: Ideb 9,1 nos anos iniciais e 7,3 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 **Com quem Jequiá da Praia pode aprender?**
 Com redes de Alagoas de renda e número de alunos parecidos que estão à frente de Jequiá da Praia, indicador por indicador: em VAAR que deixou de entrar por aluno, 2025 e 2026, Boca da Mata (R$ 0) e Cajueiro (R$ 0), contra R$ 1.650 de Jequiá da Praia; em tempo integral nos anos iniciais, Belém (100%) e Feliz Deserto (100%), contra 9% de Jequiá da Praia; em mudança do Ideb anos finais, 2019 a 2025, Feliz Deserto (+1,3) e Jundiá (+1,2), contra +0,1 de Jequiá da Praia; em VAAR por aluno, 2025 e 2026, Novo Lino (R$ 2.713) e Dois Riachos (R$ 2.657), contra R$ 0 de Jequiá da Praia. Cada rede está à frente só no indicador citado. As redes de população parecida (seção 'com quem comparar') não estão necessariamente à frente de Jequiá da Praia.
 
 **Com quais municípios comparar Jequiá da Praia?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Maravilha, Branquinha, Flexeiras. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Jequiá da Praia, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
+
+**Onde vejo os dados de Jequiá da Praia no Observatório EduTrilha?**
+Nas telas de Jequiá da Praia: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703759), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703759/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703759/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703759/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703759/plano).
 
 
 ## Jequiá da Praia: o que não se sabe
@@ -196,11 +201,13 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marav
 12 escolas da rede municipal de Jequiá da Praia no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Genilza Alves de Castro (Jequiá da Praia, Inep 27055434)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055434).
 - **Perfil (Censo 2025):** urbana; 151 alunos; 9 turmas (16,8 alunos por turma); 9 professores; matrículas por etapa: creche 151.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Benedito Coutinho (Jequiá da Praia, Inep 27043649)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043649).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 203 alunos; 14 turmas (14,5 alunos por turma); 18 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 16, pré-escola 20, anos iniciais 70, anos finais 89, EJA 8.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 8,0, acessibilidade 6,0. **Falta:** banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 68%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 10,0%; nos anos finais 12,4%.
@@ -212,6 +219,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marav
 - **Saeb 2025, 5º ano, matemática:** média 297; já no adequado; aprovação 100%; Ideb 8,6; 70 matrículas na etapa. A Escola Municipal de Educacao Basica Benedito Coutinho já está no adequado em Matemática no 5º ano (média 297,1). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Dr Nelson Simoes Costa (Jequiá da Praia, Inep 27042758)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27042758).
 - **Perfil (Censo 2025):** anos iniciais; rural; 106 alunos; 8 turmas (13,3 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 23, pré-escola 26, anos iniciais 57.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 12%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 5,3%.
@@ -219,6 +227,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marav
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Eutiquio Quintela Cavalcante (Jequiá da Praia, Inep 27044149)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044149).
 - **Perfil (Censo 2025):** anos iniciais; rural; 113 alunos; 9 turmas (12,6 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 24, pré-escola 26, anos iniciais 63; 11 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -227,6 +236,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marav
 - **Saeb 2025, 5º ano, matemática:** média 324; já no adequado; aprovação 100%; Ideb 9,1; 63 matrículas na etapa. A Escola Municipal de Educacao Basica Eutiquio Quintela Cavalcante já está no adequado em Matemática no 5º ano (média 324,0). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Jose Bernardino (Jequiá da Praia, Inep 27042774)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27042774).
 - **Perfil (Censo 2025):** anos iniciais; rural; 196 alunos; 14 turmas (14,0 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 49, pré-escola 44, anos iniciais 103.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 4,8, esporte 6,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 1,0%.
@@ -235,6 +245,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marav
 - **Saeb 2025, 5º ano, matemática:** média 282; já no adequado; aprovação 100%; Ideb 8,0; 103 matrículas na etapa. A Escola Municipal de Educacao Basica Jose Bernardino já está no adequado em Matemática no 5º ano (média 281,5). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Manoel Cotias de Jesus (Jequiá da Praia, Inep 27042901)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27042901).
 - **Perfil (Censo 2025):** anos iniciais; rural; 111 alunos; 8 turmas (13,9 alunos por turma); 9 professores; matrículas por etapa: creche 20, pré-escola 31, anos iniciais 60.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 12%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -243,6 +254,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marav
 - **Saeb 2025, 5º ano, matemática:** média 288; já no adequado; aprovação 100%; Ideb 8,1; 60 matrículas na etapa. A Escola Municipal de Educacao Basica Manoel Cotias de Jesus já está no adequado em Matemática no 5º ano (média 287,8). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Maria Lopes Bertoldo (Jequiá da Praia, Inep 27042723)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27042723).
 - **Perfil (Censo 2025):** anos finais; urbana; 386 alunos; 15 turmas (25,7 alunos por turma); 26 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 317, EJA 69; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 4,8, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 67%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos finais 8,2%.
@@ -251,12 +263,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marav
 - **Saeb 2025, 9º ano, matemática:** média 347; já no adequado; aprovação 100%; Ideb 7,7; 317 matrículas na etapa. A Escola Municipal de Educacao Basica Maria Lopes Bertoldo já está no adequado em Matemática no 9º ano (média 347,3). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Messias Joao Coelho (Jequiá da Praia, Inep 27044130)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044130).
 - **Perfil (Censo 2025):** rural; 147 alunos; 8 turmas (18,4 alunos por turma); 8 professores; matrículas por etapa: pré-escola 147.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** regularidade dos professores 2,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Prefeito Joao Faustino (Jequiá da Praia, Inep 27042588)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27042588).
 - **Perfil (Censo 2025):** anos iniciais; rural; 108 alunos; 7 turmas (15,4 alunos por turma); 8 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 25, pré-escola 16, anos iniciais 67.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 12%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 1,5%.
@@ -265,12 +279,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marav
 - **Saeb 2025, 5º ano, matemática:** média 288; já no adequado; aprovação 100%; Ideb 8,7; 67 matrículas na etapa. A Escola Municipal de Educacao Basica Prefeito Joao Faustino já está no adequado em Matemática no 5º ano (média 287,6). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Presidente Garrastazu Medice (Jequiá da Praia, Inep 27044106)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044106).
 - **Perfil (Censo 2025):** anos iniciais; rural; 31 alunos; 3 turmas (10,3 alunos por turma); 4 professores; matrículas por etapa: creche 12, pré-escola 10, anos iniciais 9.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 12%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Jose Calazans de Medeiros (Jequiá da Praia, Inep 27044076)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044076).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 367 alunos; 14 turmas (26,2 alunos por turma); 20 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 367; 61 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 7,2, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 88%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 4,1%.
@@ -279,6 +295,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marav
 - **Saeb 2025, 5º ano, matemática:** média 302; já no adequado; aprovação 100%; Ideb 9,1; 367 matrículas na etapa. A Escola Municipal de Ensino Fundamental Jose Calazans de Medeiros já está no adequado em Matemática no 5º ano (média 301,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Jose Cursino dos Santos (Jequiá da Praia, Inep 27043835)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043835).
 - **Perfil (Censo 2025):** anos finais; urbana; 279 alunos; 10 turmas (27,9 alunos por turma); 20 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 279.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 74%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos finais 11,5%.

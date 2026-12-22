@@ -6,9 +6,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **São José da Tapera, rede:** 6.715 matrículas na rede municipal (Censo Escolar 2025); 5.716 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 30.604 habitantes (Censo 2022).
 - **Onde São José da Tapera mais precisa avançar:** aulas com formação adequada, anos finais (91º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026 (86º de 102); mudança do Ideb anos iniciais, 2019 a 2025 (84º de 101). Lista completa em 'deficiências'.
 
+## São José da Tapera: onde ver no Observatório EduTrilha
+- **Telas de São José da Tapera no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708402), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708402/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708402/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708402/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708402/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## São José da Tapera: deficiências: onde a rede está atrás
-- **São José da Tapera, VAAR que deixou de entrar em 2025 e 2026:** R$ 7,0 mi a R$ 8,9 mi (R$ 1.386 por aluno; a 17ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 2,7 milhões e R$ 3,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,3 milhão e R$ 1,8 milhão; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,4 milhão e R$ 1,9 milhão. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 4,2 milhões e R$ 5,2 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,2 milhões e R$ 2,7 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,0 milhões e R$ 2,5 milhões. É estimativa, não promessa.
-- **São José da Tapera, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **São José da Tapera, VAAR que deixou de entrar em 2025 e 2026:** R$ 7,0 mi a R$ 8,9 mi (R$ 1.386 por aluno; a 17ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 2,7 milhões e R$ 3,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,3 milhão e R$ 1,8 milhão; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,4 milhão e R$ 1,9 milhão. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 4,2 milhões e R$ 5,2 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,2 milhões e R$ 2,7 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,0 milhões e R$ 2,5 milhões. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708402/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **São José da Tapera, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **São José da Tapera, pré-escola, que é obrigatória:** 94% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **São José da Tapera, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -93,12 +95,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **São José da Tapera, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 2 de 13 (15%). Subiram desde 2023: 13 de 13.
 
 Escolas de São José da Tapera pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **São José da Tapera, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 4 escolas. Emeif Possidonio Gadi (9º ano português, faltam 2,1; 5º ano matemática, faltam 3,8; 5º ano português, faltam 4,7); Emeif Joao Vieira Gomes (5º ano português, faltam 3,9); Emeif Manoel Vieira Gadi (5º ano português, faltam 4,6); Emeif Elisabeth Jacoba Maria Bogers (5º ano português, faltam 4,8).
+- **São José da Tapera, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 4 escolas. Emeif Possidonio Gadi (9º ano português, faltam 2,1; 5º ano matemática, faltam 3,8; 5º ano português, faltam 4,7); Emeif Joao Vieira Gomes (5º ano português, faltam 3,9); Emeif Manoel Vieira Gadi (5º ano português, faltam 4,6); Emeif Elisabeth Jacoba Maria Bogers (5º ano português, faltam 4,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708402/plano) mostra as escolas por grupo.
 - **São José da Tapera, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 3 escolas. Emeif Bob Pierce (9º ano português, faltam 0,2); Emeif Imaculada Conceicao (9º ano matemática, faltam 0,8); Emeif Antonio Agostinho dos Anjos (9º ano português, faltam 1,8).
 - **São José da Tapera, no caminho** (entre 5 e 25 pontos abaixo do adequado): 12 escolas. Emeif Vereador Jose Domingos de Barros (5º ano português, faltam 5,8; 5º ano matemática, faltam 11,1); Emeif Audalio Maciano da Silva (5º ano matemática, faltam 6,7); Emeif Santa Helena (5º ano português, faltam 6,9; 5º ano matemática, faltam 21,6); Emeif Barao de Alagoas (9º ano português, faltam 7,9); Emeif Wellington Pinto Fontes (5º ano português, faltam 9,5; 9º ano português, faltam 12,7; 5º ano matemática, faltam 18,6); Emeif Manoel Leandro Pereira (5º ano matemática, faltam 10,8); Emeif Elisabeth Jacoba Maria Bogers (5º ano matemática, faltam 13,2; 9º ano português, faltam 18,2); Emeif Nossa Senhora de Fatima (9º ano português, faltam 17,1); Emeif Joao Vieira Gomes (5º ano matemática, faltam 18,0); Emeif Imaculada Conceicao (9º ano português, faltam 19,1); Emeif Possidonio Gadi (9º ano matemática, faltam 22,7); Emeif Manoel Vieira Gadi (5º ano matemática, faltam 23,5).
 - **São José da Tapera, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 10 escolas. Emeif Nossa Senhora de Lourdes (9º ano português, faltam 30,6; 9º ano matemática, faltam 46,8); Emeif Pedro Francisco das Chagas (9º ano português, faltam 31,9; 9º ano matemática, faltam 46,8); Emeif Antonio Agostinho dos Anjos (9º ano matemática, faltam 32,5); Emeif Nossa Senhora de Fatima (9º ano matemática, faltam 33,3); Emeif Vereador Jose Domingos de Barros (9º ano português, faltam 34,1; 9º ano matemática, faltam 63,3); Emeif Elisabeth Jacoba Maria Bogers (9º ano matemática, faltam 34,6); Emeif Bob Pierce (9º ano matemática, faltam 35,6); Emeif Wellington Pinto Fontes (9º ano matemática, faltam 36,2); Emeif Jose Alves da Silva (9º ano português, faltam 42,2; 9º ano matemática, faltam 42,8); Emeif Washington Soares Gaia (9º ano matemática, faltam 42,9; 9º ano português, faltam 44,7).
 - **São José da Tapera, já no adequado** (média no adequado ou acima): 10 escolas. Emeif Antonio Agostinho dos Anjos (5º ano português; 5º ano matemática); Emeif Audalio Maciano da Silva (5º ano português); Emeif Barao de Alagoas (9º ano matemática; 5º ano português; 5º ano matemática); Emeif Capitulino Lourenco de Araujo (5º ano português; 5º ano matemática); Emeif Frei Damiao (5º ano português; 5º ano matemática); Emeif Jose Alves da Silva (5º ano português; 5º ano matemática); Emeif Manoel Leandro Pereira (5º ano português); Emeif Nossa Senhora de Fatima (5º ano português; 5º ano matemática); Emeif Pedro Francisco das Chagas (5º ano português; 5º ano matemática); Emeif Santa Ana (5º ano português; 5º ano matemática).
-- **São José da Tapera, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **São José da Tapera, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708402/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -111,11 +113,11 @@ Redes de Alagoas com renda e número de alunos parecidos com São José da Taper
 - **São José da Tapera, com quem aprender em VAAR por aluno, 2025 e 2026** (São José da Tapera: R$ 0): Canapi está à frente, com R$ 2.227 (3.237 alunos no VAAR, renda R$ 628); Lagoa da Canoa está à frente, com R$ 2.162 (2.774 alunos no VAAR, renda R$ 633).
 
 ## São José da Tapera: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de São José da Tapera, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de São José da Tapera, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de São José da Tapera, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de São José da Tapera, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2708402/2708501) põe as redes lado a lado.
 
-- **São Luís do Quitunde, comparada com São José da Tapera** (4.644 alunos contados no VAAR; São José da Tapera tem 5.716): Ideb anos iniciais 5,9 (São José da Tapera: 5,9); Ideb anos finais 5,2 (São José da Tapera: 5,4); aprendizado adequado no 5º ano 47% (São José da Tapera: 50%); alunos alfabetizados no 2º ano 62% (São José da Tapera: 74%); gasto com educação por aluno R$ 12.599 (São José da Tapera: R$ 12.585); VAAR por aluno, 2025 e 2026 R$ 1.340 (São José da Tapera: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São José da Tapera: R$ 1.386).
-- **São Sebastião, comparada com São José da Tapera** (5.413 alunos contados no VAAR; São José da Tapera tem 5.716): Ideb anos iniciais 6,6 (São José da Tapera: 5,9); Ideb anos finais 4,8 (São José da Tapera: 5,4); aprendizado adequado no 5º ano 65% (São José da Tapera: 50%); alunos alfabetizados no 2º ano 72% (São José da Tapera: 74%); gasto com educação por aluno R$ 12.580 (São José da Tapera: R$ 12.585); VAAR por aluno, 2025 e 2026 R$ 1.450 (São José da Tapera: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São José da Tapera: R$ 1.386).
-- **Campo Alegre (resultado a conferir), comparada com São José da Tapera** (5.602 alunos contados no VAAR; São José da Tapera tem 5.716): Ideb anos iniciais 9,2 (São José da Tapera: 5,9); Ideb anos finais 8,6 (São José da Tapera: 5,4); aprendizado adequado no 5º ano 97% (São José da Tapera: 50%); alunos alfabetizados no 2º ano 84% (São José da Tapera: 74%); gasto com educação por aluno R$ 11.891 (São José da Tapera: R$ 12.585); VAAR por aluno, 2025 e 2026 R$ 0 (São José da Tapera: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 2.861 (São José da Tapera: R$ 1.386).
+- **São Luís do Quitunde, comparada com São José da Tapera** (4.644 alunos contados no VAAR; São José da Tapera tem 5.716): Ideb anos iniciais 5,9 (São José da Tapera: 5,9); Ideb anos finais 5,2 (São José da Tapera: 5,4); aprendizado adequado no 5º ano 47% (São José da Tapera: 50%); alunos alfabetizados no 2º ano 62% (São José da Tapera: 74%); gasto com educação por aluno R$ 12.599 (São José da Tapera: R$ 12.585); VAAR por aluno, 2025 e 2026 R$ 1.340 (São José da Tapera: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São José da Tapera: R$ 1.386). Lado a lado no Observatório: [São José da Tapera e São Luís do Quitunde](https://edutrilha.com.br/observatorio/comparar/2708402/2708501).
+- **São Sebastião, comparada com São José da Tapera** (5.413 alunos contados no VAAR; São José da Tapera tem 5.716): Ideb anos iniciais 6,6 (São José da Tapera: 5,9); Ideb anos finais 4,8 (São José da Tapera: 5,4); aprendizado adequado no 5º ano 65% (São José da Tapera: 50%); alunos alfabetizados no 2º ano 72% (São José da Tapera: 74%); gasto com educação por aluno R$ 12.580 (São José da Tapera: R$ 12.585); VAAR por aluno, 2025 e 2026 R$ 1.450 (São José da Tapera: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São José da Tapera: R$ 1.386). Lado a lado no Observatório: [São José da Tapera e São Sebastião](https://edutrilha.com.br/observatorio/comparar/2708402/2708808).
+- **Campo Alegre (resultado a conferir), comparada com São José da Tapera** (5.602 alunos contados no VAAR; São José da Tapera tem 5.716): Ideb anos iniciais 9,2 (São José da Tapera: 5,9); Ideb anos finais 8,6 (São José da Tapera: 5,4); aprendizado adequado no 5º ano 97% (São José da Tapera: 50%); alunos alfabetizados no 2º ano 84% (São José da Tapera: 74%); gasto com educação por aluno R$ 11.891 (São José da Tapera: R$ 12.585); VAAR por aluno, 2025 e 2026 R$ 0 (São José da Tapera: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 2.861 (São José da Tapera: R$ 1.386). Lado a lado no Observatório: [São José da Tapera e Campo Alegre](https://edutrilha.com.br/observatorio/comparar/2708402/2701407).
 - **Mediana das redes municipais do estado, para comparar com São José da Tapera:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## São José da Tapera: posição entre as redes municipais de Alagoas
@@ -177,7 +179,7 @@ Redes de Alagoas com população parecida com a de São José da Tapera, lado a 
 R$ 1,0 mi de 2023 a 2026 (2023: R$ 365 mil · 2024: R$ 656 mil · 2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
 
 **São José da Tapera deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 7,0 mi a R$ 8,9 mi em 2025 e 2026, R$ 1.386 por aluno. Em 2025, deixaram de entrar entre R$ 2,7 milhões e R$ 3,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,3 milhão e R$ 1,8 milhão; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,4 milhão e R$ 1,9 milhão. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 4,2 milhões e R$ 5,2 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,2 milhões e R$ 2,7 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,0 milhões e R$ 2,5 milhões. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 7,0 mi a R$ 8,9 mi em 2025 e 2026, R$ 1.386 por aluno. Em 2025, deixaram de entrar entre R$ 2,7 milhões e R$ 3,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,3 milhão e R$ 1,8 milhão; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,4 milhão e R$ 1,9 milhão. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 4,2 milhões e R$ 5,2 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,2 milhões e R$ 2,7 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,0 milhões e R$ 2,5 milhões. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708402/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto São José da Tapera deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 1,6 milhão e R$ 2,1 milhões do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -197,6 +199,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar São José da Tapera?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São Luís do Quitunde, São Sebastião, Campo Alegre. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de São José da Tapera, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de São José da Tapera no Observatório EduTrilha?**
+Nas telas de São José da Tapera: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708402), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708402/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708402/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708402/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708402/plano).
+
 
 ## São José da Tapera: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -205,29 +210,34 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 28 escolas da rede municipal de São José da Tapera no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil-Cei Jose Vanildo Lisboa Gomes (São José da Tapera, Inep 27054160)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054160).
 - **Perfil (Censo 2025):** rural; 160 alunos; 9 turmas (17,8 alunos por turma); 8 professores; matrículas por etapa: creche 77, pré-escola 83; 11 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 7,3, acessibilidade 6,0. **Falta:** internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Vereador Evandro Cardoso Barros (São José da Tapera, Inep 27051455)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051455).
 - **Perfil (Censo 2025):** urbana; 472 alunos; 24 turmas (19,7 alunos por turma); 34 professores; matrículas por etapa: creche 312, pré-escola 160; 49 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Cristiane (São José da Tapera, Inep 27221334)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221334).
 - **Perfil (Censo 2025):** rural; 121 alunos; 7 turmas (17,3 alunos por turma); 8 professores; matrículas por etapa: creche 62, pré-escola 59; 21 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Lenita Vilela (São José da Tapera, Inep 27221326)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221326).
 - **Perfil (Censo 2025):** urbana; 123 alunos; 6 turmas (20,5 alunos por turma); 8 professores; matrículas por etapa: creche 123; 11 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Emeif Antonio Agostinho dos Anjos (São José da Tapera, Inep 27008665)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008665).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 274 alunos; 11 turmas (24,9 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 113, anos finais 161; 103 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; nos anos finais 29%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 1,8%; nos anos finais 25,5%.
@@ -239,12 +249,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 100%; Ideb 6,5; 113 matrículas na etapa. A Emeif Antonio Agostinho dos Anjos já está no adequado em Matemática no 5º ano (média 234,4). O próximo passo é manter e aprofundar.
 
 ### Emeif Aristides Antonio da Silva (São José da Tapera, Inep 27008363)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008363).
 - **Perfil (Censo 2025):** anos iniciais; rural; 69 alunos; 5 turmas (13,8 alunos por turma); 5 professores; matrículas por etapa: creche 16, pré-escola 10, anos iniciais 43; 69 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 7,3, acessibilidade 6,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 6%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 11,6%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (8 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Emeif Audalio Maciano da Silva (São José da Tapera, Inep 27220338)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220338).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 161 alunos; 10 turmas (16,1 alunos por turma); 9 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 19, pré-escola 28, anos iniciais 89, EJA 25; 62 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 5,6%.
@@ -253,6 +265,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 6,7 pontos para o adequado; aprovação 100%; Ideb 6,0; 89 matrículas na etapa. A Emeif Audalio Maciano da Silva está a 6,7 pontos do adequado em Matemática no 5º ano.
 
 ### Emeif Barao de Alagoas (São José da Tapera, Inep 27008592)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008592).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 287 alunos; 14 turmas (20,5 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 42, pré-escola 43, anos iniciais 104, anos finais 98; 246 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 71%; nos anos finais 22%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 4,1%.
@@ -264,6 +277,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 282; já no adequado; aprovação 100%; Ideb 7,6; 104 matrículas na etapa. A Emeif Barao de Alagoas já está no adequado em Matemática no 5º ano (média 282,0). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Emeif Bob Pierce (São José da Tapera, Inep 27008312)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008312).
 - **Perfil (Censo 2025):** anos finais; rural; 111 alunos; 4 turmas (27,8 alunos por turma); 6 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 111; 80 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 33%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos finais 24,3%.
@@ -272,6 +286,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 9º ano, matemática:** média 264; muito atrás, com muito espaço para subir; faltam 35,6 pontos para o adequado; aprovação 99%; Ideb 5,2; 111 matrículas na etapa. A Emeif Bob Pierce está 35,6 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Emeif Capitulino Lourenco de Araujo (São José da Tapera, Inep 27008304)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008304).
 - **Perfil (Censo 2025):** anos iniciais; rural; 113 alunos; 6 turmas (18,8 alunos por turma); 8 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 17, pré-escola 6, anos iniciais 90; 40 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 55%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 5,6%.
@@ -280,6 +295,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 226; já no adequado; aprovação 100%; Ideb 6,2; 90 matrículas na etapa. A Emeif Capitulino Lourenco de Araujo já está no adequado em Matemática no 5º ano (média 225,5). O próximo passo é manter e aprofundar.
 
 ### Emeif Elisabeth Jacoba Maria Bogers (São José da Tapera, Inep 27241408)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27241408).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 612 alunos; 25 turmas (24,5 alunos por turma); 35 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 65, anos iniciais 221, anos finais 326; 266 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 63%; nos anos finais 30%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 10,0%; nos anos finais 29,4%.
@@ -291,6 +307,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 212; no caminho; faltam 13,2 pontos para o adequado; aprovação 100%; Ideb 5,6; 221 matrículas na etapa. A Emeif Elisabeth Jacoba Maria Bogers está a 13,2 pontos do adequado em Matemática no 5º ano.
 
 ### Emeif Frei Damiao (São José da Tapera, Inep 27221245)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221245).
 - **Perfil (Censo 2025):** anos iniciais; rural; 77 alunos; 7 turmas (11,0 alunos por turma); 6 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 9, anos iniciais 54, EJA 14; 63 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 3,3, tecnologia 10,0, esporte 7,3, acessibilidade 4,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 54%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -299,6 +316,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 230; já no adequado; aprovação 100%; Ideb 6,4; 54 matrículas na etapa. A Emeif Frei Damiao já está no adequado em Matemática no 5º ano (média 230,0). O próximo passo é manter e aprofundar.
 
 ### Emeif Imaculada Conceicao (São José da Tapera, Inep 27241203)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27241203).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 173 alunos; 11 turmas (15,7 alunos por turma); 13 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 33, anos iniciais 58, anos finais 82; 173 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 7,3, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 98%; nos anos finais 8%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 1,7%; nos anos finais 8,5%.
@@ -308,6 +326,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 9º ano, matemática:** média 249; por pouco do próximo nível; faltam 0,8 pontos para o nível 3; aprovação 100%; Ideb 5,1; 82 matrículas na etapa. A Emeif Imaculada Conceicao ficou a 0,8 ponto do nível 3 do Saeb em Matemática no 9º ano; o adequado está a 50,8 pontos.
 
 ### Emeif Joao Vieira Gomes (São José da Tapera, Inep 27008223)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008223).
 - **Perfil (Censo 2025):** anos iniciais; rural; 169 alunos; 11 turmas (15,4 alunos por turma); 11 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 44, pré-escola 29, anos iniciais 77, EJA 19; 25 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 81%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -316,6 +335,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 207; no caminho; faltam 18,0 pontos para o adequado; aprovação 100%; Ideb 5,5; 77 matrículas na etapa. A Emeif Joao Vieira Gomes está a 18,0 pontos do adequado em Matemática no 5º ano.
 
 ### Emeif Jose Alves da Silva (São José da Tapera, Inep 27008568)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008568).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 246 alunos; 13 turmas (18,9 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 37, pré-escola 34, anos iniciais 98, anos finais 77; 162 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 4,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 73%; nos anos finais 20%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 7,1%; nos anos finais 13,0%.
@@ -327,6 +347,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 230; já no adequado; aprovação 100%; Ideb 6,1; 98 matrículas na etapa. A Emeif Jose Alves da Silva já está no adequado em Matemática no 5º ano (média 229,6). O próximo passo é manter e aprofundar.
 
 ### Emeif Manoel Bezerra Linto (São José da Tapera, Inep 27008274)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008274).
 - **Perfil (Censo 2025):** anos iniciais; rural; 101 alunos; 8 turmas (12,6 alunos por turma); 10 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 15, pré-escola 23, anos iniciais 63; 36 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 98%; regularidade dos professores 4,3 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -334,6 +355,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Emeif Manoel Leandro Pereira (São José da Tapera, Inep 27008266)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008266).
 - **Perfil (Censo 2025):** anos iniciais; rural; 173 alunos; 10 turmas (17,3 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 39, pré-escola 40, anos iniciais 94; 107 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 88%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 9,6%.
@@ -342,12 +364,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 214; no caminho; faltam 10,8 pontos para o adequado; aprovação 100%; Ideb 5,8; 94 matrículas na etapa. A Emeif Manoel Leandro Pereira está a 10,8 pontos do adequado em Matemática no 5º ano.
 
 ### Emeif Manoel Pedro de Melo (São José da Tapera, Inep 27008282)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008282).
 - **Perfil (Censo 2025):** anos iniciais; rural; 58 alunos; 5 turmas (11,6 alunos por turma); 4 professores; matrículas por etapa: creche 16, pré-escola 11, anos iniciais 31; 35 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Emeif Manoel Vieira Gadi (São José da Tapera, Inep 27008720)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008720).
 - **Perfil (Censo 2025):** anos iniciais; rural; 158 alunos; 10 turmas (15,8 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 18, pré-escola 26, anos iniciais 73, EJA 41; 18 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 2,0. **Falta:** quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 83%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 5,5%.
@@ -356,6 +380,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 202; no caminho; faltam 23,5 pontos para o adequado; aprovação 100%; Ideb 5,4; 73 matrículas na etapa. A Emeif Manoel Vieira Gadi está a 23,5 pontos do adequado em Matemática no 5º ano.
 
 ### Emeif Nossa Senhora de Fatima (São José da Tapera, Inep 27008169)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008169).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 1.198 alunos; 44 turmas (27,2 alunos por turma); 57 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 178, anos iniciais 573, anos finais 447; 551 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 69%; nos anos finais 33%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 2,3%; nos anos finais 16,3%.
@@ -367,6 +392,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 100%; Ideb 6,3; 573 matrículas na etapa. A Emeif Nossa Senhora de Fatima já está no adequado em Matemática no 5º ano (média 228,5). O próximo passo é manter e aprofundar.
 
 ### Emeif Nossa Senhora de Lourdes (São José da Tapera, Inep 27008460)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008460).
 - **Perfil (Censo 2025):** anos finais; rural; 117 alunos; 6 turmas (19,5 alunos por turma); 11 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 5, pré-escola 20, anos finais 92; 92 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 8,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 45%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos finais 15,2%.
@@ -375,6 +401,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 9º ano, matemática:** média 253; muito atrás, com muito espaço para subir; faltam 46,8 pontos para o adequado; aprovação 99%; Ideb 4,9; 92 matrículas na etapa. A Emeif Nossa Senhora de Lourdes está 46,8 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Emeif Pedro Francisco das Chagas (São José da Tapera, Inep 27008657)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008657).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 337 alunos; 15 turmas (22,5 alunos por turma); 20 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 138, anos finais 183, EJA 16; 289 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; nos anos finais 39%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 7,2%; nos anos finais 8,2%.
@@ -386,6 +413,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 100%; Ideb 6,0; 138 matrículas na etapa. A Emeif Pedro Francisco das Chagas já está no adequado em Matemática no 5º ano (média 228,3). O próximo passo é manter e aprofundar.
 
 ### Emeif Possidonio Gadi (São José da Tapera, Inep 27008290)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008290).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 212 alunos; 13 turmas (16,3 alunos por turma); 14 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 16, pré-escola 33, anos iniciais 62, anos finais 80, EJA 21; 107 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 3,3, tecnologia 10,0, esporte 7,3, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 44%; nos anos finais 16%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 6,5%; nos anos finais 21,3%.
@@ -397,6 +425,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 221; por pouco do adequado; faltam 3,8 pontos para o adequado; aprovação 100%; Ideb 5,7; 62 matrículas na etapa. A Emeif Possidonio Gadi ficou a 3,8 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Emeif Santa Ana (São José da Tapera, Inep 27008185)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008185).
 - **Perfil (Censo 2025):** anos iniciais; rural; 134 alunos; 10 turmas (13,4 alunos por turma); 12 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 19, pré-escola 25, anos iniciais 70, EJA 20; 36 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 7,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 61%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -405,6 +434,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 293; já no adequado; aprovação 100%; Ideb 8,1; 70 matrículas na etapa. A Emeif Santa Ana já está no adequado em Matemática no 5º ano (média 292,8). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Emeif Santa Helena (São José da Tapera, Inep 27008347)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008347).
 - **Perfil (Censo 2025):** anos iniciais; rural; 154 alunos; 10 turmas (15,4 alunos por turma); 10 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 10, pré-escola 31, anos iniciais 91, EJA 22; 46 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 3,3, tecnologia 8,4, esporte 6,0, acessibilidade 6,0. **Falta:** banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 61%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 1,1%.
@@ -413,6 +443,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 203; no caminho; faltam 21,6 pontos para o adequado; aprovação 100%; Ideb 5,4; 91 matrículas na etapa. A Emeif Santa Helena está a 21,6 pontos do adequado em Matemática no 5º ano.
 
 ### Emeif Vereador Jose Domingos de Barros (São José da Tapera, Inep 27008410)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008410).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 157 alunos; 11 turmas (14,3 alunos por turma); 13 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 8, pré-escola 28, anos iniciais 57, anos finais 64; 29 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 3,3, tecnologia 7,6, esporte 6,0, acessibilidade 2,0. **Falta:** banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 68%; nos anos finais 22%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 18,8%.
@@ -424,6 +455,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 214; no caminho; faltam 11,1 pontos para o adequado; aprovação 100%; Ideb 5,6; 57 matrículas na etapa. A Emeif Vereador Jose Domingos de Barros está a 11,1 pontos do adequado em Matemática no 5º ano.
 
 ### Emeif Washington Soares Gaia (São José da Tapera, Inep 27008630)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008630).
 - **Perfil (Censo 2025):** anos finais; rural; 135 alunos; 5 turmas (27,0 alunos por turma); 8 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos finais 135; 47 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 36%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos finais 9,6%.
@@ -432,6 +464,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 9º ano, matemática:** média 257; muito atrás, com muito espaço para subir; faltam 42,9 pontos para o adequado; aprovação 99%; Ideb 4,8; 135 matrículas na etapa. A Emeif Washington Soares Gaia está 42,9 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Emeif Wellington Pinto Fontes (São José da Tapera, Inep 27222691)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27222691).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 613 alunos; 24 turmas (25,5 alunos por turma); 34 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 48, anos iniciais 261, anos finais 304; 187 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 58%; nos anos finais 33%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 10,0%; nos anos finais 20,4%.

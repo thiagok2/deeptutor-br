@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Jundiá se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); tempo integral nos anos iniciais, 100% (1º de 102); VAAR por aluno, 2025 e 2026, R$ 2.368 (5º de 102); aulas com formação adequada, anos finais, 76% (6º de 102).
 - **Onde Jundiá mais precisa avançar:** aulas com formação adequada, anos iniciais (91º de 102). Lista completa em 'deficiências'.
 
+## Jundiá: onde ver no Observatório EduTrilha
+- **Telas de Jundiá no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703908), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703908/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703908/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703908/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703908/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Jundiá: deficiências: onde a rede está atrás
 - **Jundiá, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Aulas com formação adequada, anos iniciais: 53%, 91º de 102; mediana 72%.
@@ -73,11 +76,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Jundiá, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
 Escolas de Jundiá pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Jundiá, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. E e F Pedro Suruagy (5º ano português, faltam 1,6).
+- **Jundiá, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. E e F Pedro Suruagy (5º ano português, faltam 1,6). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703908/plano) mostra as escolas por grupo.
 - **Jundiá, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. E e F Pedro Suruagy (9º ano português, faltam 24,2).
 - **Jundiá, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. E e F Pedro Suruagy (9º ano matemática, faltam 32,9).
 - **Jundiá, já no adequado** (média no adequado ou acima): 1 escola. E e F Pedro Suruagy (5º ano matemática).
-- **Jundiá, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Jundiá, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703908/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -90,11 +93,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Jundiá que estão 
 - **Jundiá, com quem aprender em aprendizado adequado no 9º ano** (Jundiá: 25%): Campo Grande está à frente, com 75% (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com 68% (1.156 alunos no VAAR, renda R$ 553).
 
 ## Jundiá: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Jundiá, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jundiá, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Jundiá, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jundiá, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2703908/2702702) põe as redes lado a lado.
 
-- **Feliz Deserto, comparada com Jundiá** (815 alunos contados no VAAR; Jundiá tem 755): Ideb anos iniciais 7,1 (Jundiá: 6,0); Ideb anos finais 6,5 (Jundiá: 5,3); aprendizado adequado no 5º ano 83% (Jundiá: 51%); alunos alfabetizados no 2º ano 82% (Jundiá: 72%); gasto com educação por aluno R$ 14.238 (Jundiá: R$ 18.525); VAAR por aluno, 2025 e 2026 R$ 1.119 (Jundiá: R$ 2.368); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 430 (Jundiá: R$ 0).
-- **Palestina, comparada com Jundiá** (870 alunos contados no VAAR; Jundiá tem 755): Ideb anos iniciais 6,9 (Jundiá: 6,0); Ideb anos finais 5,0 (Jundiá: 5,3); aprendizado adequado no 5º ano 65% (Jundiá: 51%); alunos alfabetizados no 2º ano 77% (Jundiá: 72%); gasto com educação por aluno R$ 15.847 (Jundiá: R$ 18.525); VAAR por aluno, 2025 e 2026 R$ 1.249 (Jundiá: R$ 2.368); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 320 (Jundiá: R$ 0).
-- **Olho d'Água Grande, comparada com Jundiá** (901 alunos contados no VAAR; Jundiá tem 755): Ideb anos iniciais 7,5 (Jundiá: 6,0); Ideb anos finais 5,5 (Jundiá: 5,3); aprendizado adequado no 5º ano 82% (Jundiá: 51%); alunos alfabetizados no 2º ano 88% (Jundiá: 72%); gasto com educação por aluno R$ 15.852 (Jundiá: R$ 18.525); VAAR por aluno, 2025 e 2026 R$ 2.180 (Jundiá: R$ 2.368); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jundiá: R$ 0).
+- **Feliz Deserto, comparada com Jundiá** (815 alunos contados no VAAR; Jundiá tem 755): Ideb anos iniciais 7,1 (Jundiá: 6,0); Ideb anos finais 6,5 (Jundiá: 5,3); aprendizado adequado no 5º ano 83% (Jundiá: 51%); alunos alfabetizados no 2º ano 82% (Jundiá: 72%); gasto com educação por aluno R$ 14.238 (Jundiá: R$ 18.525); VAAR por aluno, 2025 e 2026 R$ 1.119 (Jundiá: R$ 2.368); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 430 (Jundiá: R$ 0). Lado a lado no Observatório: [Jundiá e Feliz Deserto](https://edutrilha.com.br/observatorio/comparar/2703908/2702702).
+- **Palestina, comparada com Jundiá** (870 alunos contados no VAAR; Jundiá tem 755): Ideb anos iniciais 6,9 (Jundiá: 6,0); Ideb anos finais 5,0 (Jundiá: 5,3); aprendizado adequado no 5º ano 65% (Jundiá: 51%); alunos alfabetizados no 2º ano 77% (Jundiá: 72%); gasto com educação por aluno R$ 15.847 (Jundiá: R$ 18.525); VAAR por aluno, 2025 e 2026 R$ 1.249 (Jundiá: R$ 2.368); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 320 (Jundiá: R$ 0). Lado a lado no Observatório: [Jundiá e Palestina](https://edutrilha.com.br/observatorio/comparar/2703908/2706208).
+- **Olho d'Água Grande, comparada com Jundiá** (901 alunos contados no VAAR; Jundiá tem 755): Ideb anos iniciais 7,5 (Jundiá: 6,0); Ideb anos finais 5,5 (Jundiá: 5,3); aprendizado adequado no 5º ano 82% (Jundiá: 51%); alunos alfabetizados no 2º ano 88% (Jundiá: 72%); gasto com educação por aluno R$ 15.852 (Jundiá: R$ 18.525); VAAR por aluno, 2025 e 2026 R$ 2.180 (Jundiá: R$ 2.368); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jundiá: R$ 0). Lado a lado no Observatório: [Jundiá e Olho d'Água Grande](https://edutrilha.com.br/observatorio/comparar/2703908/2705903).
 - **Mediana das redes municipais do estado, para comparar com Jundiá:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Jundiá: posição entre as redes municipais de Alagoas
@@ -176,6 +179,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Jundiá?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Feliz Deserto, Palestina, Olho d'Água Grande. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Jundiá, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Jundiá no Observatório EduTrilha?**
+Nas telas de Jundiá: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703908), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703908/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703908/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703908/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703908/plano).
+
 
 ## Jundiá: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -184,35 +190,41 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Feliz
 9 escolas da rede municipal de Jundiá no Censo recente, em ordem de nome.
 
 ### Creche Cria Leda Porto Galvao de Araujo (Jundiá, Inep 27056317)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056317).
 - **Perfil (Censo 2025):** urbana; 195 alunos; 7 turmas (27,9 alunos por turma); 15 professores; matrículas por etapa: creche 195; 195 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Neci Bastos Silva (Jundiá, Inep 27049663)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049663).
 - **Perfil (Censo 2024):** urbana; 186 alunos; 8 turmas (23,3 alunos por turma); 12 professores; matrículas por etapa: creche 186; 186 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### E e F Deputado Antonio Ribeiro Albuquerque (Jundiá, Inep 27029344)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27029344).
 - **Perfil (Censo 2025):** anos iniciais; rural; 55 alunos; 2 turmas (27,5 alunos por turma); 4 professores; matrículas por etapa: creche 10, pré-escola 8, anos iniciais 23, EJA 14; 41 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 7,6, esporte 1,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 8,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (7 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### E e F Luiz Mendonca Uchoa (Jundiá, Inep 27029174)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27029174).
 - **Perfil (Censo 2025):** anos iniciais; rural; 58 alunos; 2 turmas (29,0 alunos por turma); 4 professores; matrículas por etapa: creche 4, pré-escola 10, anos iniciais 29, EJA 15; 43 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (7 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### E e F Maximino Buarque (Jundiá, Inep 27029263)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27029263).
 - **Perfil (Censo 2025):** anos iniciais; rural; 30 alunos; 2 turmas (15,0 alunos por turma); 4 professores; matrículas por etapa: anos iniciais 15, EJA 15; 15 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 1,6, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 1,7 de 5; distorção idade-série nos anos iniciais 46,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### E e F Pedro Suruagy (Jundiá, Inep 27029212)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27029212).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 981 alunos; 35 turmas (28,0 alunos por turma); 43 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 283, anos finais 281, EJA 417; 532 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 63%; nos anos finais 76%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 2,1%; nos anos finais 12,8%.
@@ -224,18 +236,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Feliz
 - **Saeb 2025, 5º ano, matemática:** média 230; já no adequado; aprovação 100%; Ideb 6,0; 283 matrículas na etapa. A E e F Pedro Suruagy já está no adequado em Matemática no 5º ano (média 230,5). O próximo passo é manter e aprofundar.
 
 ### E e F Senador Rui Palmeira (Jundiá, Inep 27029409)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27029409).
 - **Perfil (Censo 2025):** rural; 67 alunos; 4 turmas (16,8 alunos por turma); 5 professores; matrículas por etapa: EJA 67.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### E e F Teotonio Vilela (Jundiá, Inep 27029239)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27029239).
 - **Perfil (Censo 2025):** anos iniciais; rural; 54 alunos; 2 turmas (27,0 alunos por turma); 4 professores; matrículas por etapa: creche 8, pré-escola 9, anos iniciais 24, EJA 13; 41 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 4,2%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Pre Escola Romeu Basto Silva (Jundiá, Inep 27049655)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049655).
 - **Perfil (Censo 2025):** urbana; 115 alunos; 5 turmas (23,0 alunos por turma); 11 professores; matrículas por etapa: pré-escola 115; 115 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 8,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,2 de 5.

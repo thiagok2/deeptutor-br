@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Feira Grande se destaca entre as 102 redes municipais do estado:** mudança do Ideb anos iniciais, 2019 a 2025, +1,6 (21º de 101).
 - **Onde Feira Grande mais precisa avançar:** crianças de 0 a 3 anos na creche (100º de 102); aprendizado adequado no 5º ano (83º de 102); distorção idade-série no fundamental (83º de 102). Lista completa em 'deficiências'.
 
+## Feira Grande: onde ver no Observatório EduTrilha
+- **Telas de Feira Grande no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2702603), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702603/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702603/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702603/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702603/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Feira Grande: deficiências: onde a rede está atrás
-- **Feira Grande, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,5 mi a R$ 1,9 mi (R$ 482 por aluno; a 31ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 1,5 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Feira Grande, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Feira Grande, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,5 mi a R$ 1,9 mi (R$ 482 por aluno; a 31ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 1,5 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702603/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Feira Grande, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Feira Grande, pré-escola, que é obrigatória:** 84% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Feira Grande, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -100,12 +102,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Feira Grande, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 2 (0%). Subiram desde 2023: 1 de 2.
 
 Escolas de Feira Grande pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Feira Grande, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Ensino Fundamental Veridiano Soares da Silva (5º ano matemática, faltam 3,7).
+- **Feira Grande, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Ensino Fundamental Veridiano Soares da Silva (5º ano matemática, faltam 3,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702603/plano) mostra as escolas por grupo.
 - **Feira Grande, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Ensino Fundamental Veridiano Soares da Silva (9º ano português, faltam 0,1; 9º ano matemática, faltam 3,3).
 - **Feira Grande, no caminho** (entre 5 e 25 pontos abaixo do adequado): 7 escolas. Escola Municipal de Ensino Fundamental em Tempo Integral Manoel Honorio Bispo (5º ano matemática, faltam 5,8); Escola Municipal de Ensino Fundamental Antonio Bispo de Oliveira (5º ano português, faltam 8,1; 5º ano matemática, faltam 21,6); Escola Municipal de Ensino Fundamental Pedro Alvares Cabral (5º ano português, faltam 8,5; 5º ano matemática, faltam 9,3); Escola Municipal de Ensino Fundamental em Tempo Integral Divaldo Suruagy (5º ano matemática, faltam 8,9); Escola Municipal de Ensino Fundamental Dom Pedro I (5º ano português, faltam 9,6; 5º ano matemática, faltam 23,4); Escola Municipal de Ensino Fundamental Sete de Setembro (5º ano matemática, faltam 13,1); Escola Municipal de Ensino Fundamental Jayme Lustosa de Altavila (5º ano português, faltam 22,5).
 - **Feira Grande, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Ensino Fundamental Jayme Lustosa de Altavila (5º ano matemática, faltam 34,9); Escola Municipal de Ensino Fundamental Antonio Bispo de Oliveira (9º ano português, faltam 40,0; 9º ano matemática, faltam 61,5).
 - **Feira Grande, já no adequado** (média no adequado ou acima): 6 escolas. Escola Municipal de Ensino Fundamental 9 de Janeiro (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental em Tempo Integral Divaldo Suruagy (5º ano português); Escola Municipal de Ensino Fundamental em Tempo Integral Manoel Honorio Bispo (5º ano português); Escola Municipal de Ensino Fundamental Manoel Luiz Pereira (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Sete de Setembro (5º ano português); Escola Municipal de Ensino Fundamental Veridiano Soares da Silva (5º ano português).
-- **Feira Grande, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Feira Grande, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702603/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -118,11 +120,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Feira Grande que es
 - **Feira Grande, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Feira Grande: 84%): Poço das Trincheiras está à frente, com 108% (2.493 alunos no VAAR, renda R$ 510); Flexeiras está à frente, com 108% (1.898 alunos no VAAR, renda R$ 656). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Feira Grande: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Feira Grande, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Feira Grande, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Feira Grande, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Feira Grande, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2702603/2707107) põe as redes lado a lado.
 
-- **Piranhas, comparada com Feira Grande** (4.052 alunos contados no VAAR; Feira Grande tem 3.511): Ideb anos iniciais 5,9 (Feira Grande: 5,7); Ideb anos finais 5,1 (Feira Grande: 4,6); aprendizado adequado no 5º ano 42% (Feira Grande: 44%); alunos alfabetizados no 2º ano 51% (Feira Grande: 57%); gasto com educação por aluno R$ 12.962 (Feira Grande: R$ 16.228); VAAR por aluno, 2025 e 2026 R$ 1.388 (Feira Grande: R$ 1.089); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Feira Grande: R$ 482).
-- **Traipu, comparada com Feira Grande** (3.626 alunos contados no VAAR; Feira Grande tem 3.511): Ideb anos iniciais 6,5 (Feira Grande: 5,7); Ideb anos finais 3,9 (Feira Grande: 4,6); aprendizado adequado no 5º ano 64% (Feira Grande: 44%); alunos alfabetizados no 2º ano 58% (Feira Grande: 57%); gasto com educação por aluno R$ 15.693 (Feira Grande: R$ 16.228); VAAR por aluno, 2025 e 2026 R$ 1.629 (Feira Grande: R$ 1.089); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 754 (Feira Grande: R$ 482).
-- **Mata Grande, comparada com Feira Grande** (3.527 alunos contados no VAAR; Feira Grande tem 3.511): Ideb anos iniciais 4,9 (Feira Grande: 5,7); Ideb anos finais 4,8 (Feira Grande: 4,6); aprendizado adequado no 5º ano 30% (Feira Grande: 44%); alunos alfabetizados no 2º ano 78% (Feira Grande: 57%); gasto com educação por aluno R$ 13.396 (Feira Grande: R$ 16.228); VAAR por aluno, 2025 e 2026 R$ 1.275 (Feira Grande: R$ 1.089); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 340 (Feira Grande: R$ 482).
+- **Piranhas, comparada com Feira Grande** (4.052 alunos contados no VAAR; Feira Grande tem 3.511): Ideb anos iniciais 5,9 (Feira Grande: 5,7); Ideb anos finais 5,1 (Feira Grande: 4,6); aprendizado adequado no 5º ano 42% (Feira Grande: 44%); alunos alfabetizados no 2º ano 51% (Feira Grande: 57%); gasto com educação por aluno R$ 12.962 (Feira Grande: R$ 16.228); VAAR por aluno, 2025 e 2026 R$ 1.388 (Feira Grande: R$ 1.089); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Feira Grande: R$ 482). Lado a lado no Observatório: [Feira Grande e Piranhas](https://edutrilha.com.br/observatorio/comparar/2702603/2707107).
+- **Traipu, comparada com Feira Grande** (3.626 alunos contados no VAAR; Feira Grande tem 3.511): Ideb anos iniciais 6,5 (Feira Grande: 5,7); Ideb anos finais 3,9 (Feira Grande: 4,6); aprendizado adequado no 5º ano 64% (Feira Grande: 44%); alunos alfabetizados no 2º ano 58% (Feira Grande: 57%); gasto com educação por aluno R$ 15.693 (Feira Grande: R$ 16.228); VAAR por aluno, 2025 e 2026 R$ 1.629 (Feira Grande: R$ 1.089); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 754 (Feira Grande: R$ 482). Lado a lado no Observatório: [Feira Grande e Traipu](https://edutrilha.com.br/observatorio/comparar/2702603/2709202).
+- **Mata Grande, comparada com Feira Grande** (3.527 alunos contados no VAAR; Feira Grande tem 3.511): Ideb anos iniciais 4,9 (Feira Grande: 5,7); Ideb anos finais 4,8 (Feira Grande: 4,6); aprendizado adequado no 5º ano 30% (Feira Grande: 44%); alunos alfabetizados no 2º ano 78% (Feira Grande: 57%); gasto com educação por aluno R$ 13.396 (Feira Grande: R$ 16.228); VAAR por aluno, 2025 e 2026 R$ 1.275 (Feira Grande: R$ 1.089); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 340 (Feira Grande: R$ 482). Lado a lado no Observatório: [Feira Grande e Mata Grande](https://edutrilha.com.br/observatorio/comparar/2702603/2705002).
 - **Mediana das redes municipais do estado, para comparar com Feira Grande:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Feira Grande: posição entre as redes municipais de Alagoas
@@ -184,7 +186,7 @@ Redes de Alagoas com população parecida com a de Feira Grande, lado a lado. Pa
 R$ 3,8 mi de 2023 a 2026 (2025: R$ 2,3 mi · 2026: R$ 1,5 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.089 por aluno: 71º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Feira Grande deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 1,5 mi a R$ 1,9 mi em 2025 e 2026, R$ 482 por aluno. Em 2026, deixaram de entrar entre R$ 1,5 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 1,5 mi a R$ 1,9 mi em 2025 e 2026, R$ 482 por aluno. Em 2026, deixaram de entrar entre R$ 1,5 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702603/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Feira Grande deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 1,1 milhão e R$ 1,4 milhão do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -204,6 +206,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Feira Grande?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piranhas, Traipu, Mata Grande. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Feira Grande, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Feira Grande no Observatório EduTrilha?**
+Nas telas de Feira Grande: [Resultados](https://edutrilha.com.br/observatorio/municipio/2702603), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702603/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702603/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702603/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702603/plano).
+
 
 ## Feira Grande: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -212,12 +217,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piran
 17 escolas da rede municipal de Feira Grande no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Terezinha Rodrigues Lira (Feira Grande, Inep 27225275)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225275).
 - **Perfil (Censo 2025):** urbana; 195 alunos; 10 turmas (19,5 alunos por turma); 13 professores; matrículas por etapa: creche 80, pré-escola 115; 80 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental 9 de Janeiro (Feira Grande, Inep 27018636)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018636).
 - **Perfil (Censo 2025):** anos iniciais; rural; 149 alunos; 10 turmas (14,9 alunos por turma); 10 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 33, pré-escola 8, anos iniciais 59, EJA 49.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 3,2, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 4,2 de 5; distorção idade-série nos anos iniciais 15,3%.
@@ -226,6 +233,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piran
 - **Saeb 2025, 5º ano, matemática:** média 232; já no adequado; aprovação 100%; Ideb 6,0; 59 matrículas na etapa. A Escola Municipal de Ensino Fundamental 9 de Janeiro já está no adequado em Matemática no 5º ano (média 231,5). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Ensino Fundamental Anizio Jose de Lira (Feira Grande, Inep 27224180)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224180).
 - **Perfil (Censo 2025):** anos iniciais; rural; 135 alunos; 11 turmas (12,3 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 34, anos iniciais 60, EJA 41.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 8,3%.
@@ -233,6 +241,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piran
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Ensino Fundamental Antonio Bispo de Oliveira (Feira Grande, Inep 27018440)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018440).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 1.070 alunos; 43 turmas (24,9 alunos por turma); 54 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 68, pré-escola 100, anos iniciais 251, anos finais 399, EJA 252; 61 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 59%; nos anos finais 32%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 6,0%; nos anos finais 19,0%.
@@ -244,12 +253,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piran
 - **Saeb 2025, 5º ano, matemática:** média 203; no caminho; faltam 21,6 pontos para o adequado; aprovação 97%; Ideb 5,2; 251 matrículas na etapa. A Escola Municipal de Ensino Fundamental Antonio Bispo de Oliveira está a 21,6 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Arariboia (Feira Grande, Inep 27018644)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018644).
 - **Perfil (Censo 2025):** rural; 73 alunos; 4 turmas (18,3 alunos por turma); 4 professores; matrículas por etapa: creche 37, pré-escola 36.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Dom Pedro I (Feira Grande, Inep 27018652)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018652).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 125 alunos; 7 turmas (17,9 alunos por turma); 10 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 77, anos finais 31, EJA 17; 10 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 2,0. **Falta:** quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 92%; nos anos finais 22%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 3,9%; nos anos finais 22,6%.
@@ -258,6 +269,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piran
 - **Saeb 2025, 5º ano, matemática:** média 202; no caminho; faltam 23,4 pontos para o adequado; aprovação 100%; Ideb 5,3; 77 matrículas na etapa. A Escola Municipal de Ensino Fundamental Dom Pedro I está a 23,4 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental em Tempo Integral Divaldo Suruagy (Feira Grande, Inep 27018660)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018660).
 - **Perfil (Censo 2025):** anos iniciais; rural; 183 alunos; 11 turmas (16,6 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 160, EJA 23; 160 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 8,1%.
@@ -266,6 +278,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piran
 - **Saeb 2025, 5º ano, matemática:** média 216; no caminho; faltam 8,9 pontos para o adequado; aprovação 97%; Ideb 5,6; 160 matrículas na etapa. A Escola Municipal de Ensino Fundamental em Tempo Integral Divaldo Suruagy está a 8,9 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental em Tempo Integral Manoel Honorio Bispo (Feira Grande, Inep 27018539)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018539).
 - **Perfil (Censo 2025):** anos iniciais; rural; 382 alunos; 17 turmas (22,5 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 30, pré-escola 76, anos iniciais 182, EJA 94; 288 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 86%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 1,6%.
@@ -274,6 +287,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piran
 - **Saeb 2025, 5º ano, matemática:** média 219; no caminho; faltam 5,8 pontos para o adequado; aprovação 99%; Ideb 5,8; 182 matrículas na etapa. A Escola Municipal de Ensino Fundamental em Tempo Integral Manoel Honorio Bispo está a 5,8 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Jayme Lustosa de Altavila (Feira Grande, Inep 27018679)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018679).
 - **Perfil (Censo 2025):** anos iniciais; rural; 74 alunos; 6 turmas (12,3 alunos por turma); 7 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 15, anos iniciais 59.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 40%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 5,1%.
@@ -282,6 +296,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piran
 - **Saeb 2025, 5º ano, matemática:** média 190; muito atrás, com muito espaço para subir; faltam 34,9 pontos para o adequado; aprovação 95%; Ideb 4,6; 59 matrículas na etapa. A Escola Municipal de Ensino Fundamental Jayme Lustosa de Altavila está 34,9 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Ensino Fundamental Manoel Luiz Pereira (Feira Grande, Inep 27018504)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018504).
 - **Perfil (Censo 2025):** anos iniciais; rural; 116 alunos; 9 turmas (12,9 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 22, anos iniciais 65, EJA 29; 10 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 7,7%.
@@ -290,6 +305,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piran
 - **Saeb 2025, 5º ano, matemática:** média 236; já no adequado; aprovação 95%; Ideb 5,9; 65 matrículas na etapa. A Escola Municipal de Ensino Fundamental Manoel Luiz Pereira já está no adequado em Matemática no 5º ano (média 235,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Ensino Fundamental Maria do Carmo Bispo (Feira Grande, Inep 27018520)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018520).
 - **Perfil (Censo 2025):** anos iniciais; rural; 52 alunos; 4 turmas (13,0 alunos por turma); 5 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 4, pré-escola 17, anos iniciais 31.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; nos anos finais 0%; regularidade dos professores 4,7 de 5; distorção idade-série nos anos iniciais 6,5%.
@@ -297,12 +313,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piran
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Ensino Fundamental Mauricio Senna de Farias (Feira Grande, Inep 27018458)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018458).
 - **Perfil (Censo 2025):** anos iniciais; rural; 103 alunos; 8 turmas (12,9 alunos por turma); 8 professores; matrículas por etapa: creche 5, pré-escola 18, anos iniciais 34, EJA 46.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 5,6, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (8 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Murilo da Rocha Mendes (Feira Grande, Inep 27018709)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018709).
 - **Perfil (Censo 2025):** anos iniciais; rural; 225 alunos; 11 turmas (20,5 alunos por turma); 12 professores; matrículas por etapa: creche 30, pré-escola 38, anos iniciais 87, EJA 70.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 87%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 3,4%.
@@ -310,6 +328,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piran
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Ensino Fundamental Pedro Alvares Cabral (Feira Grande, Inep 27018407)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018407).
 - **Perfil (Censo 2025):** anos iniciais; rural; 183 alunos; 15 turmas (12,2 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 44, anos iniciais 94, EJA 45; 12 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 1,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 43%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 5,3%.
@@ -318,6 +337,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piran
 - **Saeb 2025, 5º ano, matemática:** média 216; no caminho; faltam 9,3 pontos para o adequado; aprovação 100%; Ideb 5,6; 94 matrículas na etapa. A Escola Municipal de Ensino Fundamental Pedro Alvares Cabral está a 9,3 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Sao Benedito (Feira Grande, Inep 27018512)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018512).
 - **Perfil (Censo 2025):** anos iniciais; rural; 165 alunos; 7 turmas (23,6 alunos por turma); 7 professores; matrículas por etapa: creche 20, pré-escola 20, anos iniciais 25, EJA 100.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 12,0%.
@@ -325,6 +345,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piran
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Ensino Fundamental Sete de Setembro (Feira Grande, Inep 27018601)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018601).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 311 alunos; 14 turmas (22,2 alunos por turma); 16 professores; matrículas por etapa: anos iniciais 311; 20 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 96%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 7,1%.
@@ -333,6 +354,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piran
 - **Saeb 2025, 5º ano, matemática:** média 212; no caminho; faltam 13,1 pontos para o adequado; aprovação 100%; Ideb 5,7; 311 matrículas na etapa. A Escola Municipal de Ensino Fundamental Sete de Setembro está a 13,1 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Veridiano Soares da Silva (Feira Grande, Inep 27018369)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27018369).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 1.232 alunos; 44 turmas (28,0 alunos por turma); 57 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 53, anos finais 910, EJA 269; 80 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; nos anos finais 66%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 17,0%; nos anos finais 18,5%.

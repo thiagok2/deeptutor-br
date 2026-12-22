@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Porto Real do Colégio se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); mudança do Ideb anos iniciais, 2019 a 2025, +2,3 (11º de 101); aulas com formação adequada, anos iniciais, 88% (13º de 102); aprendizado adequado no 5º ano, 80% (18º de 102).
 - **Onde Porto Real do Colégio mais precisa avançar:** Ideb anos finais (100º de 101); distorção idade-série no fundamental (98º de 102); aprendizado adequado no 9º ano (95º de 102). Lista completa em 'deficiências'.
 
+## Porto Real do Colégio: onde ver no Observatório EduTrilha
+- **Telas de Porto Real do Colégio no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707503), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707503/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707503/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707503/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707503/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Porto Real do Colégio: deficiências: onde a rede está atrás
 - **Porto Real do Colégio, fora do VAAR em 2027:** falta cumprir condição de habilitação; o valor fica em jogo até cumprir.
 - **Porto Real do Colégio, pré-escola, que é obrigatória:** 81% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -81,11 +84,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Porto Real do Colégio, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 2 (0%). Subiram desde 2023: 1 de 2.
 
 Escolas de Porto Real do Colégio pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Porto Real do Colégio, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Dep Jose de Oliveira Costa (5º ano português, faltam 4,8).
+- **Porto Real do Colégio, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Dep Jose de Oliveira Costa (5º ano português, faltam 4,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707503/plano) mostra as escolas por grupo.
 - **Porto Real do Colégio, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal de Educacao Basica Dep Jose de Oliveira Costa (5º ano matemática, faltam 5,2).
 - **Porto Real do Colégio, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Educacao Basica Professora Antonia Rosa (9º ano português, faltam 30,5; 9º ano matemática, faltam 50,0); Escola Municipal de Ensino Fundamental Prof Ernani de Figueiredo Magalhaes (9º ano português, faltam 49,8; 9º ano matemática, faltam 63,9).
 - **Porto Real do Colégio, já no adequado** (média no adequado ou acima): 9 escolas. Escola Municipal de Educacao Basica Aristides Farias dos Santos (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Dr Jaime Lustosa de Altavila (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Dr Julio Florencio Filho (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Maria Rosa de Jesus (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Pe Hildebrando Mendes Costa (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Presidente Tancredo de Almeida Neves (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Antonia Rosa (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Prof Ernani de Figueiredo Magalhaes (5º ano português; 5º ano matemática); Escola Municipalde Educacao Basica Jose Izidorio da Silva (5º ano português; 5º ano matemática).
-- **Porto Real do Colégio, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Porto Real do Colégio, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707503/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -98,11 +101,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Porto Real do Colé
 - **Porto Real do Colégio, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Porto Real do Colégio: 81%): Poço das Trincheiras está à frente, com 108% (2.493 alunos no VAAR, renda R$ 510); Flexeiras está à frente, com 108% (1.898 alunos no VAAR, renda R$ 656). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Porto Real do Colégio: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Porto Real do Colégio, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Porto Real do Colégio, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Porto Real do Colégio, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Porto Real do Colégio, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2707503/2705705) põe as redes lado a lado.
 
-- **Olho d'Água das Flores, comparada com Porto Real do Colégio** (3.237 alunos contados no VAAR; Porto Real do Colégio tem 2.455): Ideb anos iniciais 6,2 (Porto Real do Colégio: 7,1); Ideb anos finais 4,7 (Porto Real do Colégio: 3,8); aprendizado adequado no 5º ano 51% (Porto Real do Colégio: 80%); alunos alfabetizados no 2º ano 59% (Porto Real do Colégio: 76%); gasto com educação por aluno R$ 13.007 (Porto Real do Colégio: R$ 19.565); VAAR por aluno, 2025 e 2026 R$ 1.632 (Porto Real do Colégio: R$ 1.543); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Porto Real do Colégio: R$ 0).
-- **São José da Laje (resultado a conferir), comparada com Porto Real do Colégio** (3.082 alunos contados no VAAR; Porto Real do Colégio tem 2.455): Ideb anos iniciais 9,7 (Porto Real do Colégio: 7,1); Ideb anos finais 8,8 (Porto Real do Colégio: 3,8); aprendizado adequado no 5º ano 99% (Porto Real do Colégio: 80%); alunos alfabetizados no 2º ano 100% (Porto Real do Colégio: 76%); gasto com educação por aluno R$ 16.145 (Porto Real do Colégio: R$ 19.565); VAAR por aluno, 2025 e 2026 R$ 1.978 (Porto Real do Colégio: R$ 1.543); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Porto Real do Colégio: R$ 0).
-- **Boca da Mata, comparada com Porto Real do Colégio** (3.011 alunos contados no VAAR; Porto Real do Colégio tem 2.455): Ideb anos iniciais 6,2 (Porto Real do Colégio: 7,1); Ideb anos finais 5,1 (Porto Real do Colégio: 3,8); aprendizado adequado no 5º ano 57% (Porto Real do Colégio: 80%); alunos alfabetizados no 2º ano 88% (Porto Real do Colégio: 76%); gasto com educação por aluno R$ 11.291 (Porto Real do Colégio: R$ 19.565); VAAR por aluno, 2025 e 2026 R$ 2.098 (Porto Real do Colégio: R$ 1.543); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Porto Real do Colégio: R$ 0).
+- **Olho d'Água das Flores, comparada com Porto Real do Colégio** (3.237 alunos contados no VAAR; Porto Real do Colégio tem 2.455): Ideb anos iniciais 6,2 (Porto Real do Colégio: 7,1); Ideb anos finais 4,7 (Porto Real do Colégio: 3,8); aprendizado adequado no 5º ano 51% (Porto Real do Colégio: 80%); alunos alfabetizados no 2º ano 59% (Porto Real do Colégio: 76%); gasto com educação por aluno R$ 13.007 (Porto Real do Colégio: R$ 19.565); VAAR por aluno, 2025 e 2026 R$ 1.632 (Porto Real do Colégio: R$ 1.543); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Porto Real do Colégio: R$ 0). Lado a lado no Observatório: [Porto Real do Colégio e Olho d'Água das Flores](https://edutrilha.com.br/observatorio/comparar/2707503/2705705).
+- **São José da Laje (resultado a conferir), comparada com Porto Real do Colégio** (3.082 alunos contados no VAAR; Porto Real do Colégio tem 2.455): Ideb anos iniciais 9,7 (Porto Real do Colégio: 7,1); Ideb anos finais 8,8 (Porto Real do Colégio: 3,8); aprendizado adequado no 5º ano 99% (Porto Real do Colégio: 80%); alunos alfabetizados no 2º ano 100% (Porto Real do Colégio: 76%); gasto com educação por aluno R$ 16.145 (Porto Real do Colégio: R$ 19.565); VAAR por aluno, 2025 e 2026 R$ 1.978 (Porto Real do Colégio: R$ 1.543); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Porto Real do Colégio: R$ 0). Lado a lado no Observatório: [Porto Real do Colégio e São José da Laje](https://edutrilha.com.br/observatorio/comparar/2707503/2708303).
+- **Boca da Mata, comparada com Porto Real do Colégio** (3.011 alunos contados no VAAR; Porto Real do Colégio tem 2.455): Ideb anos iniciais 6,2 (Porto Real do Colégio: 7,1); Ideb anos finais 5,1 (Porto Real do Colégio: 3,8); aprendizado adequado no 5º ano 57% (Porto Real do Colégio: 80%); alunos alfabetizados no 2º ano 88% (Porto Real do Colégio: 76%); gasto com educação por aluno R$ 11.291 (Porto Real do Colégio: R$ 19.565); VAAR por aluno, 2025 e 2026 R$ 2.098 (Porto Real do Colégio: R$ 1.543); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Porto Real do Colégio: R$ 0). Lado a lado no Observatório: [Porto Real do Colégio e Boca da Mata](https://edutrilha.com.br/observatorio/comparar/2707503/2701001).
 - **Mediana das redes municipais do estado, para comparar com Porto Real do Colégio:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Porto Real do Colégio: posição entre as redes municipais de Alagoas
@@ -184,6 +187,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Porto Real do Colégio?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho d'Água das Flores, São José da Laje, Boca da Mata. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Porto Real do Colégio, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Porto Real do Colégio no Observatório EduTrilha?**
+Nas telas de Porto Real do Colégio: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707503), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707503/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707503/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707503/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707503/plano).
+
 
 ## Porto Real do Colégio: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -192,29 +198,34 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 22 escolas da rede municipal de Porto Real do Colégio no Censo recente, em ordem de nome.
 
 ### Centro de Educacao Municipal Infantil Valerio Jose Filho (Porto Real do Colégio, Inep 27056449)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056449).
 - **Perfil (Censo 2025):** rural; 127 alunos; 5 turmas (25,4 alunos por turma); 6 professores; matrículas por etapa: creche 72, pré-escola 55; 127 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ducacao Infantil Maria Pureza Calazans (Porto Real do Colégio, Inep 27047989)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27047989).
 - **Perfil (Censo 2025):** urbana; 254 alunos; 13 turmas (19,5 alunos por turma); 16 professores; matrículas por etapa: creche 254; 254 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Ademario Vieira Dantas (Porto Real do Colégio, Inep 27046028)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046028).
 - **Perfil (Censo 2025):** rural; 8 alunos; 1 turma (8,0 alunos por turma); 1 professor; matrículas por etapa: creche 8; 8 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Ananias de Assuncao Neri (Porto Real do Colégio, Inep 27046036)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046036).
 - **Perfil (Censo 2025):** anos iniciais; rural; 40 alunos; 2 turmas (20,0 alunos por turma); 2 professores; matrículas por etapa: anos iniciais 40.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 3,2, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 1,7 de 5; distorção idade-série nos anos iniciais 7,5%.
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 14 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Escola Municipal de Educacao Basica Aristides Farias dos Santos (Porto Real do Colégio, Inep 27046052)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046052).
 - **Perfil (Censo 2025):** anos iniciais; rural; 63 alunos; 5 turmas (12,6 alunos por turma); 5 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 10, pré-escola 3, anos iniciais 50; 10 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 8,0%.
@@ -223,6 +234,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 309; já no adequado; aprovação 100%; Ideb 8,8; 50 matrículas na etapa. A Escola Municipal de Educacao Basica Aristides Farias dos Santos já está no adequado em Matemática no 5º ano (média 309,3). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Dep Jose de Oliveira Costa (Porto Real do Colégio, Inep 27046079)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046079).
 - **Perfil (Censo 2025):** anos iniciais; rural; 116 alunos; 6 turmas (19,3 alunos por turma); 6 professores; matrículas por etapa: creche 18, pré-escola 13, anos iniciais 48, EJA 37; 66 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 6,3%.
@@ -231,6 +243,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 220; no caminho; faltam 5,2 pontos para o adequado; aprovação 98%; Ideb 5,6; 48 matrículas na etapa. A Escola Municipal de Educacao Basica Dep Jose de Oliveira Costa está a 5,2 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Dr Jaime Lustosa de Altavila (Porto Real do Colégio, Inep 27046087)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046087).
 - **Perfil (Censo 2025):** anos iniciais; rural; 148 alunos; 8 turmas (18,5 alunos por turma); 8 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 35, pré-escola 35, anos iniciais 78; 113 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; nos anos finais 0%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 5,1%.
@@ -239,6 +252,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 327; já no adequado; aprovação 100%; Ideb 9,3; 78 matrículas na etapa. A Escola Municipal de Educacao Basica Dr Jaime Lustosa de Altavila já está no adequado em Matemática no 5º ano (média 327,1). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Dr Julio Florencio Filho (Porto Real do Colégio, Inep 27046273)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046273).
 - **Perfil (Censo 2025):** anos iniciais; rural; 73 alunos; 4 turmas (18,3 alunos por turma); 4 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 73; 73 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 9,6%.
@@ -247,24 +261,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 238; já no adequado; aprovação 99%; Ideb 6,6; 73 matrículas na etapa. A Escola Municipal de Educacao Basica Dr Julio Florencio Filho já está no adequado em Matemática no 5º ano (média 238,0). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Manoel Alexandre Costa (Porto Real do Colégio, Inep 27046010)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046010).
 - **Perfil (Censo 2025):** anos iniciais; rural; 40 alunos; 3 turmas (13,3 alunos por turma); 2 professores; matrículas por etapa: creche 11, pré-escola 4, anos iniciais 11, EJA 14.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 18,2%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Manoel dos Santos Rocha (Porto Real do Colégio, Inep 27046257)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046257).
 - **Perfil (Censo 2024):** anos iniciais; rural; 63 alunos; 4 turmas (15,8 alunos por turma); 4 professores; matrículas por etapa: creche 17, pré-escola 30, anos iniciais 16; 17 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2024, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Manoel Luiz de Santana Gato (Porto Real do Colégio, Inep 27046222)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046222).
 - **Perfil (Censo 2025):** anos iniciais; rural; 22 alunos; 3 turmas (7,3 alunos por turma); 2 professores; matrículas por etapa: pré-escola 6, anos iniciais 16.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 5,0 de 5; distorção idade-série nos anos iniciais 12,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Maria Rosa de Jesus (Porto Real do Colégio, Inep 27219739)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219739).
 - **Perfil (Censo 2025):** anos iniciais; rural; 100 alunos; 5 turmas (20,0 alunos por turma); 5 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 78, EJA 22; 4 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -273,6 +291,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 308; já no adequado; aprovação 99%; Ideb 9,0; 78 matrículas na etapa. A Escola Municipal de Educacao Basica Maria Rosa de Jesus já está no adequado em Matemática no 5º ano (média 308,3). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Pe Hildebrando Mendes Costa (Porto Real do Colégio, Inep 27046290)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046290).
 - **Perfil (Censo 2025):** anos iniciais; rural; 111 alunos; 6 turmas (18,5 alunos por turma); 6 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 10, pré-escola 23, anos iniciais 51, EJA 27; 61 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 2,0%.
@@ -281,12 +300,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 296; já no adequado; aprovação 100%; Ideb 8,1; 51 matrículas na etapa. A Escola Municipal de Educacao Basica Pe Hildebrando Mendes Costa já está no adequado em Matemática no 5º ano (média 295,5). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Presidente Dutra (Porto Real do Colégio, Inep 27046206)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046206).
 - **Perfil (Censo 2025):** anos iniciais; rural; 69 alunos; 5 turmas (13,8 alunos por turma); 5 professores; matrículas por etapa: creche 19, pré-escola 18, anos iniciais 11, EJA 21; 30 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Presidente Tancredo de Almeida Neves (Porto Real do Colégio, Inep 27046214)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046214).
 - **Perfil (Censo 2025):** anos iniciais; rural; 119 alunos; 7 turmas (17,0 alunos por turma); 7 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 19, pré-escola 23, anos iniciais 77; 64 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 5,2%.
@@ -295,6 +316,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 280; já no adequado; aprovação 100%; Ideb 7,7; 77 matrículas na etapa. A Escola Municipal de Educacao Basica Presidente Tancredo de Almeida Neves já está no adequado em Matemática no 5º ano (média 279,5). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Professora Antonia Rosa (Porto Real do Colégio, Inep 27045994)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045994).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 365 alunos; 15 turmas (24,3 alunos por turma); 20 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 12, pré-escola 20, anos iniciais 77, anos finais 235, EJA 21; 19 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 54%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 6,5%; nos anos finais 23,8%.
@@ -306,24 +328,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 247; já no adequado; aprovação 100%; Ideb 6,8; 77 matrículas na etapa. A Escola Municipal de Educacao Basica Professora Antonia Rosa já está no adequado em Matemática no 5º ano (média 247,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Sao Sebastiao (Porto Real do Colégio, Inep 27046249)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046249).
 - **Perfil (Censo 2025):** anos iniciais; rural; 125 alunos; 7 turmas (17,9 alunos por turma); 6 professores; matrículas por etapa: creche 12, pré-escola 15, anos iniciais 47, EJA 51; 12 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 6%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 6,4%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (8 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Vereador Jose da Silva Neri (Porto Real do Colégio, Inep 27046117)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046117).
 - **Perfil (Censo 2025):** rural; 13 alunos; 1 turma (13,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 13.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Infantil Dom Pedro II (Porto Real do Colégio, Inep 27218520)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218520).
 - **Perfil (Censo 2025):** urbana; 175 alunos; 7 turmas (25,0 alunos por turma); 11 professores; matrículas por etapa: pré-escola 175; 175 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Mª da Conceicao de Barros Teles Silva (Porto Real do Colégio, Inep 27218538)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218538).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 308 alunos; 12 turmas (25,7 alunos por turma); 12 professores; matrículas por etapa: anos iniciais 220, EJA 88; 220 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 4,5%.
@@ -331,6 +357,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Ensino Fundamental Prof Ernani de Figueiredo Magalhaes (Porto Real do Colégio, Inep 27045986)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045986).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 843 alunos; 25 turmas (33,7 alunos por turma); 35 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 152, anos finais 691; 836 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 68%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 9,9%; nos anos finais 30,5%.
@@ -342,6 +369,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 260; já no adequado; aprovação 100%; Ideb 7,2; 152 matrículas na etapa. A Escola Municipal de Ensino Fundamental Prof Ernani de Figueiredo Magalhaes já está no adequado em Matemática no 5º ano (média 260,1). O próximo passo é manter e aprofundar.
 
 ### Escola Municipalde Educacao Basica Jose Izidorio da Silva (Porto Real do Colégio, Inep 27046001)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046001).
 - **Perfil (Censo 2025):** anos iniciais; rural; 57 alunos; 4 turmas (14,3 alunos por turma); 4 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 57.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 12%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 14,0%.

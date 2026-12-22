@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Jaramataia se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); tempo integral nos anos iniciais, 100% (1º de 102); crianças de 4 e 5 anos na pré-escola, 100% (18º de 102); crianças de 0 a 3 anos na creche, 64% (19º de 102).
 - **Onde Jaramataia mais precisa avançar:** distorção idade-série no fundamental (93º de 102); mudança do Ideb anos iniciais, 2019 a 2025 (88º de 101); aprendizado adequado no 9º ano (86º de 102). Lista completa em 'deficiências'.
 
+## Jaramataia: onde ver no Observatório EduTrilha
+- **Telas de Jaramataia no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703700), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703700/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703700/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703700/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703700/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Jaramataia: deficiências: onde a rede está atrás
 - **Jaramataia, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Distorção idade-série no fundamental: 15,3%, 93º de 102; mediana 8,6%.
@@ -87,7 +90,7 @@ Escolas de Jaramataia pelo Saeb de 2025, em grupos pela distância do aprendizad
 - **Jaramataia, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Mun de Educ Basica Senador Rui Palmeira (5º ano matemática, faltam 8,4); Escola Mun de Educ Basica Celina Barbosa Tavares (5º ano português, faltam 13,9).
 - **Jaramataia, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Mun de Ensino Fund Eulina Barbosa Lima (9º ano português, faltam 34,3; 9º ano matemática, faltam 55,5).
 - **Jaramataia, já no adequado** (média no adequado ou acima): 3 escolas. Escola Mun de Educ Basica Joao Barbosa de Farias (5º ano português; 5º ano matemática); Escola Mun de Educ Basica Prefeito Olavo Barbosa (5º ano português; 5º ano matemática); Escola Mun de Educ Basica Senador Rui Palmeira (5º ano português).
-- **Jaramataia, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Jaramataia, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703700/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -100,11 +103,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Jaramataia que est�
 - **Jaramataia, com quem aprender em mudança do Ideb anos finais, 2019 a 2025** (Jaramataia: +0,3): Campo Grande está à frente, com +2,5 (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com +2,4 (1.156 alunos no VAAR, renda R$ 553).
 
 ## Jaramataia: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Jaramataia, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jaramataia, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Jaramataia, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jaramataia, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2703700/2703403) põe as redes lado a lado.
 
-- **Jacaré dos Homens, comparada com Jaramataia** (1.004 alunos contados no VAAR; Jaramataia tem 1.004): Ideb anos iniciais 6,7 (Jaramataia: 6,1); Ideb anos finais 5,4 (Jaramataia: 4,8); aprendizado adequado no 5º ano 72% (Jaramataia: 46%); alunos alfabetizados no 2º ano 80% (Jaramataia: 71%); gasto com educação por aluno R$ 19.061 (Jaramataia: R$ 17.295); VAAR por aluno, 2025 e 2026 R$ 2.258 (Jaramataia: R$ 1.382); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jaramataia: R$ 0).
-- **Minador do Negrão, comparada com Jaramataia** (917 alunos contados no VAAR; Jaramataia tem 1.004): Ideb anos iniciais 5,6 (Jaramataia: 6,1); Ideb anos finais 4,8 (Jaramataia: 4,8); aprendizado adequado no 5º ano 48% (Jaramataia: 46%); alunos alfabetizados no 2º ano 48% (Jaramataia: 71%); gasto com educação por aluno R$ 16.653 (Jaramataia: R$ 17.295); VAAR por aluno, 2025 e 2026 R$ 0 (Jaramataia: R$ 1.382); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.485 (Jaramataia: R$ 0).
-- **Belém, comparada com Jaramataia** (735 alunos contados no VAAR; Jaramataia tem 1.004): Ideb anos iniciais 7,6 (Jaramataia: 6,1); Ideb anos finais 5,9 (Jaramataia: 4,8); aprendizado adequado no 5º ano 71% (Jaramataia: 46%); alunos alfabetizados no 2º ano 74% (Jaramataia: 71%); gasto com educação por aluno R$ 17.912 (Jaramataia: R$ 17.295); VAAR por aluno, 2025 e 2026 R$ 774 (Jaramataia: R$ 1.382); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.835 (Jaramataia: R$ 0).
+- **Jacaré dos Homens, comparada com Jaramataia** (1.004 alunos contados no VAAR; Jaramataia tem 1.004): Ideb anos iniciais 6,7 (Jaramataia: 6,1); Ideb anos finais 5,4 (Jaramataia: 4,8); aprendizado adequado no 5º ano 72% (Jaramataia: 46%); alunos alfabetizados no 2º ano 80% (Jaramataia: 71%); gasto com educação por aluno R$ 19.061 (Jaramataia: R$ 17.295); VAAR por aluno, 2025 e 2026 R$ 2.258 (Jaramataia: R$ 1.382); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jaramataia: R$ 0). Lado a lado no Observatório: [Jaramataia e Jacaré dos Homens](https://edutrilha.com.br/observatorio/comparar/2703700/2703403).
+- **Minador do Negrão, comparada com Jaramataia** (917 alunos contados no VAAR; Jaramataia tem 1.004): Ideb anos iniciais 5,6 (Jaramataia: 6,1); Ideb anos finais 4,8 (Jaramataia: 4,8); aprendizado adequado no 5º ano 48% (Jaramataia: 46%); alunos alfabetizados no 2º ano 48% (Jaramataia: 71%); gasto com educação por aluno R$ 16.653 (Jaramataia: R$ 17.295); VAAR por aluno, 2025 e 2026 R$ 0 (Jaramataia: R$ 1.382); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.485 (Jaramataia: R$ 0). Lado a lado no Observatório: [Jaramataia e Minador do Negrão](https://edutrilha.com.br/observatorio/comparar/2703700/2705309).
+- **Belém, comparada com Jaramataia** (735 alunos contados no VAAR; Jaramataia tem 1.004): Ideb anos iniciais 7,6 (Jaramataia: 6,1); Ideb anos finais 5,9 (Jaramataia: 4,8); aprendizado adequado no 5º ano 71% (Jaramataia: 46%); alunos alfabetizados no 2º ano 74% (Jaramataia: 71%); gasto com educação por aluno R$ 17.912 (Jaramataia: R$ 17.295); VAAR por aluno, 2025 e 2026 R$ 774 (Jaramataia: R$ 1.382); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.835 (Jaramataia: R$ 0). Lado a lado no Observatório: [Jaramataia e Belém](https://edutrilha.com.br/observatorio/comparar/2703700/2700805).
 - **Mediana das redes municipais do estado, para comparar com Jaramataia:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Jaramataia: posição entre as redes municipais de Alagoas
@@ -186,6 +189,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Jaramataia?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jacaré dos Homens, Minador do Negrão, Belém. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Jaramataia, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Jaramataia no Observatório EduTrilha?**
+Nas telas de Jaramataia: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703700), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703700/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703700/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703700/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703700/plano).
+
 
 ## Jaramataia: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -194,18 +200,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jacar
 8 escolas da rede municipal de Jaramataia no Censo recente, em ordem de nome.
 
 ### Cmei Prof Patricia Maria dos Santos (Jaramataia, Inep 27050270)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050270).
 - **Perfil (Censo 2025):** urbana; 166 alunos; 11 turmas (15,1 alunos por turma); 11 professores; matrículas por etapa: creche 125, pré-escola 41; 125 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 10,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Vovo Neguinha (Jaramataia, Inep 27221172)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221172).
 - **Perfil (Censo 2025):** rural; 89 alunos; 5 turmas (17,8 alunos por turma); 5 professores; matrículas por etapa: creche 89; 89 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Mun de Educ Basica Celina Barbosa Tavares (Jaramataia, Inep 27009963)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009963).
 - **Perfil (Censo 2025):** anos iniciais; rural; 167 alunos; 8 turmas (20,9 alunos por turma); 9 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 39, anos iniciais 102, EJA 26; 102 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 75%; nos anos finais 0%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -214,6 +223,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jacar
 - **Saeb 2025, 5º ano, matemática:** média 199; por pouco do próximo nível; faltam 1,3 pontos para o nível 4; aprovação 100%; Ideb 5,1; 102 matrículas na etapa. A Escola Mun de Educ Basica Celina Barbosa Tavares ficou a 1,3 ponto do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 26,3 pontos.
 
 ### Escola Mun de Educ Basica Joao Barbosa de Farias (Jaramataia, Inep 27009947)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009947).
 - **Perfil (Censo 2025):** anos iniciais; rural; 51 alunos; 5 turmas (10,2 alunos por turma); 6 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 11, anos iniciais 40; 51 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 1,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 75%; nos anos finais 0%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 2,5%.
@@ -222,12 +232,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jacar
 - **Saeb 2025, 5º ano, matemática:** média 229; já no adequado; aprovação 100%; Ideb 6,1; 40 matrículas na etapa. A Escola Mun de Educ Basica Joao Barbosa de Farias já está no adequado em Matemática no 5º ano (média 228,9). O próximo passo é manter e aprofundar.
 
 ### Escola Mun de Educ Basica Jose Barbosa de Farias (Jaramataia, Inep 27055345)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055345).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 140 alunos; 7 turmas (20,0 alunos por turma); 7 professores; matrículas por etapa: pré-escola 52, anos iniciais 88; 140 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 75%; distorção idade-série nos anos iniciais 1,1%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Mun de Educ Basica Prefeito Olavo Barbosa (Jaramataia, Inep 27010023)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010023).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 167 alunos; 9 turmas (18,6 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 146, EJA 21; 146 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 52%; nos anos finais 0%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 10,3%.
@@ -236,6 +248,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jacar
 - **Saeb 2025, 5º ano, matemática:** média 226; já no adequado; aprovação 100%; Ideb 6,1; 146 matrículas na etapa. A Escola Mun de Educ Basica Prefeito Olavo Barbosa já está no adequado em Matemática no 5º ano (média 226,0). O próximo passo é manter e aprofundar.
 
 ### Escola Mun de Educ Basica Senador Rui Palmeira (Jaramataia, Inep 27010031)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010031).
 - **Perfil (Censo 2025):** anos iniciais; rural; 98 alunos; 9 turmas (10,9 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 23, anos iniciais 52, EJA 23; 52 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 75%; regularidade dos professores 4,3 de 5; distorção idade-série nos anos iniciais 5,8%.
@@ -244,6 +257,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jacar
 - **Saeb 2025, 5º ano, matemática:** média 217; no caminho; faltam 8,4 pontos para o adequado; aprovação 100%; Ideb 5,8; 52 matrículas na etapa. A Escola Mun de Educ Basica Senador Rui Palmeira está a 8,4 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Mun de Ensino Fund Eulina Barbosa Lima (Jaramataia, Inep 27009920)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009920).
 - **Perfil (Censo 2025):** anos finais; urbana; 441 alunos; 17 turmas (25,9 alunos por turma); 31 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 388, EJA 53; 59 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 54%; regularidade dos professores 4,2 de 5; distorção idade-série nos anos finais 27,1%.

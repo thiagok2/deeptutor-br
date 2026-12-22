@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Penedo se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); aulas com formação adequada, anos finais, 63% (18º de 102).
 - **Onde Penedo mais precisa avançar:** mudança do Ideb anos finais, 2019 a 2025 (90º de 100); crianças de 0 a 3 anos na creche (87º de 102). Lista completa em 'deficiências'.
 
+## Penedo: onde ver no Observatório EduTrilha
+- **Telas de Penedo no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706703), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706703/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706703/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706703/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706703/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Penedo: deficiências: onde a rede está atrás
 - **Penedo, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Penedo, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -95,12 +98,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Penedo, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 10 (10%). Subiram desde 2023: 6 de 9.
 
 Escolas de Penedo pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Penedo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal de Educacao Basica Vereador Jose da Costa Mangabeira (5º ano matemática, faltam 0,2); Escola Municipal de Educacao Basica Professor Wilton Lisboa Lucena (5º ano matemática, faltam 1,0); Escola Municipal de Educacao Basica Vereador Manoel Soares de Melo (5º ano matemática, faltam 3,4).
+- **Penedo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal de Educacao Basica Vereador Jose da Costa Mangabeira (5º ano matemática, faltam 0,2); Escola Municipal de Educacao Basica Professor Wilton Lisboa Lucena (5º ano matemática, faltam 1,0); Escola Municipal de Educacao Basica Vereador Manoel Soares de Melo (5º ano matemática, faltam 3,4). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706703/plano) mostra as escolas por grupo.
 - **Penedo, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 6 escolas. Escola Municipal de Educacao Basica Rotary (5º ano matemática); Escola Municipal de Educacao Basica Santa Luzia (9º ano português, faltam 1,1); Escola Municipal de Educacao Basica Professora Maria da Gloria Pimenteira (5º ano matemática, faltam 3,4); Escola Municipal de Educacao Basica Professor Wilton Lisboa Lucena (9º ano matemática, faltam 4,0); Escola Municipal de Educacao Basica Prof Douglas Apratto Tenorio (9º ano português, faltam 4,2); Escola Municipal de Educacao Basica Conego Teotonio Ribeiro (9º ano matemática, faltam 4,3).
 - **Penedo, no caminho** (entre 5 e 25 pontos abaixo do adequado): 7 escolas. Escola Municipal de Educacao Basica Hanna Bertholet (5º ano matemática, faltam 5,6); Escola Municipal de Educacao Basica Conego Teotonio Ribeiro (5º ano matemática, faltam 7,4; 9º ano português, faltam 23,6); Escola Municipal de Educacao Basica Irma Jolenta (5º ano matemática, faltam 10,1; 9º ano português, faltam 18,1); Escola Municipal de Educacao Basica Professor Wilton Lisboa Lucena (9º ano português, faltam 15,9); Escola Municipal de Educacao Basica Professora Maria da Gloria Pimenteira (5º ano português, faltam 16,8); Escola Municipal de Educacao Basica Vereador Jose da Costa Mangabeira (9º ano português, faltam 19,8); Escola Municipal de Educacao Basica Vereador Manoel Soares de Melo (9º ano português, faltam 21,2).
 - **Muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 8 escolas. Escola Municipal de Educacao Basica Barao de Penedo (9º ano português, faltam 30,7; 9º ano matemática, faltam 48,8); Escola Municipal de Educacao Basica Paulo VI (9º ano português, faltam 32,3; 9º ano matemática, faltam 45,3); Escola Municipal de Educacao Basica Hanna Bertholet (9º ano português, faltam 37,6; 9º ano matemática, faltam 42,1); Escola Municipal de Educacao Basica Prof Douglas Apratto Tenorio (9º ano matemática, faltam 39,9); Escola Municipal de Educacao Basica Irma Jolenta (9º ano matemática, faltam 42,6); Escola Municipal de Educacao Basica Vereador Jose da Costa Mangabeira (9º ano matemática, faltam 45,0); Escola Municipal de Educacao Basica Santa Luzia (9º ano matemática, faltam 46,7); Escola Municipal de Educacao Basica Vereador Manoel Soares de Melo (9º ano matemática, faltam 60,1).
 - **Já no adequado** (média no adequado ou acima): 22 escolas. Escola Mun de Edu Basica Sao Joao Batista (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Barao de Penedo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Conego Teotonio Ribeiro (5º ano português); Escola Municipal de Educacao Basica Dom Constantino Luers (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Engenheiro Antonio Candido Toledo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Hanna Bertholet (5º ano português); Escola Municipal de Educacao Basica Irma Jolenta (5º ano português); Escola Municipal de Educacao Basica Isabel Cristina Alves Toledo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Joao Xxiii (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Josef Bergmann (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Manoel Tavares da Silva (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Paulo VI (5º ano português; 5º ano matemática); e mais 10.
-- **Penedo, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Penedo, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706703/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -113,11 +116,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Penedo que estão �
 - **Penedo, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Penedo: 89%): Cajueiro está à frente, com 101% (3.167 alunos no VAAR, renda R$ 736); Santana do Ipanema está à frente, com 95% (6.216 alunos no VAAR, renda R$ 721). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Penedo: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Penedo, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Penedo, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Penedo, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Penedo, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2706703/2709301) põe as redes lado a lado.
 
-- **União dos Palmares (resultado a conferir), comparada com Penedo** (9.276 alunos contados no VAAR; Penedo tem 7.493): Ideb anos iniciais 10,0 (Penedo: 6,2); Ideb anos finais 8,5 (Penedo: 5,1); aprendizado adequado no 5º ano 99% (Penedo: 59%); alunos alfabetizados no 2º ano 98% (Penedo: 73%); gasto com educação por aluno R$ 20.461 (Penedo: R$ 12.931); VAAR por aluno, 2025 e 2026 R$ 2.116 (Penedo: R$ 1.665); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Penedo: R$ 0).
-- **Marechal Deodoro, comparada com Penedo** (10.133 alunos contados no VAAR; Penedo tem 7.493): Ideb anos iniciais 6,5 (Penedo: 6,2); Ideb anos finais 4,7 (Penedo: 5,1); aprendizado adequado no 5º ano 62% (Penedo: 59%); alunos alfabetizados no 2º ano 67% (Penedo: 73%); gasto com educação por aluno R$ 11.825 (Penedo: R$ 12.931); VAAR por aluno, 2025 e 2026 R$ 0 (Penedo: R$ 1.665); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.418 (Penedo: R$ 0).
-- **São Miguel dos Campos, comparada com Penedo** (7.002 alunos contados no VAAR; Penedo tem 7.493): Ideb anos iniciais 6,3 (Penedo: 6,2); Ideb anos finais 5,7 (Penedo: 5,1); aprendizado adequado no 5º ano 56% (Penedo: 59%); alunos alfabetizados no 2º ano 75% (Penedo: 73%); gasto com educação por aluno R$ 16.059 (Penedo: R$ 12.931); VAAR por aluno, 2025 e 2026 R$ 1.706 (Penedo: R$ 1.665); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Penedo: R$ 0).
+- **União dos Palmares (resultado a conferir), comparada com Penedo** (9.276 alunos contados no VAAR; Penedo tem 7.493): Ideb anos iniciais 10,0 (Penedo: 6,2); Ideb anos finais 8,5 (Penedo: 5,1); aprendizado adequado no 5º ano 99% (Penedo: 59%); alunos alfabetizados no 2º ano 98% (Penedo: 73%); gasto com educação por aluno R$ 20.461 (Penedo: R$ 12.931); VAAR por aluno, 2025 e 2026 R$ 2.116 (Penedo: R$ 1.665); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Penedo: R$ 0). Lado a lado no Observatório: [Penedo e União dos Palmares](https://edutrilha.com.br/observatorio/comparar/2706703/2709301).
+- **Marechal Deodoro, comparada com Penedo** (10.133 alunos contados no VAAR; Penedo tem 7.493): Ideb anos iniciais 6,5 (Penedo: 6,2); Ideb anos finais 4,7 (Penedo: 5,1); aprendizado adequado no 5º ano 62% (Penedo: 59%); alunos alfabetizados no 2º ano 67% (Penedo: 73%); gasto com educação por aluno R$ 11.825 (Penedo: R$ 12.931); VAAR por aluno, 2025 e 2026 R$ 0 (Penedo: R$ 1.665); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.418 (Penedo: R$ 0). Lado a lado no Observatório: [Penedo e Marechal Deodoro](https://edutrilha.com.br/observatorio/comparar/2706703/2704708).
+- **São Miguel dos Campos, comparada com Penedo** (7.002 alunos contados no VAAR; Penedo tem 7.493): Ideb anos iniciais 6,3 (Penedo: 6,2); Ideb anos finais 5,7 (Penedo: 5,1); aprendizado adequado no 5º ano 56% (Penedo: 59%); alunos alfabetizados no 2º ano 75% (Penedo: 73%); gasto com educação por aluno R$ 16.059 (Penedo: R$ 12.931); VAAR por aluno, 2025 e 2026 R$ 1.706 (Penedo: R$ 1.665); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Penedo: R$ 0). Lado a lado no Observatório: [Penedo e São Miguel dos Campos](https://edutrilha.com.br/observatorio/comparar/2706703/2708600).
 - **Mediana das redes municipais do estado, para comparar com Penedo:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Penedo: posição entre as redes municipais de Alagoas
@@ -199,6 +202,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Penedo?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são União dos Palmares, Marechal Deodoro, São Miguel dos Campos. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Penedo, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Penedo no Observatório EduTrilha?**
+Nas telas de Penedo: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706703), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706703/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706703/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706703/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706703/plano).
+
 
 ## Penedo: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -207,46 +213,54 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 31 escolas da rede municipal de Penedo no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Everaldo Peixoto Gama (Penedo, Inep 27055167)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055167).
 - **Perfil (Censo 2025):** urbana; 105 alunos; 6 turmas (17,5 alunos por turma); 12 professores; matrículas por etapa: creche 105; 105 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cmei Dr Valfredo Messias dos Santos (Penedo, Inep 27056783)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056783).
 - **Perfil (Censo 2025):** urbana; 82 alunos; 5 turmas (16,4 alunos por turma); 12 professores; matrículas por etapa: creche 82; 82 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche - Escola Municipal Vovo Judith (Penedo, Inep 27224058)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224058).
 - **Perfil (Censo 2025):** urbana; 89 alunos; 4 turmas (22,3 alunos por turma); 10 professores; matrículas por etapa: creche 67, pré-escola 22; 89 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 5,6, esporte 1,3, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Escola Denilma Bulhoes (Penedo, Inep 27217280)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217280).
 - **Perfil (Censo 2025):** urbana; 99 alunos; 6 turmas (16,5 alunos por turma); 13 professores; matrículas por etapa: creche 63, pré-escola 36; 99 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Escola Municipal Menino Jesus (Penedo, Inep 27045188)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045188).
 - **Perfil (Censo 2025):** urbana; 99 alunos; 5 turmas (19,8 alunos por turma); 10 professores; matrículas por etapa: creche 63, pré-escola 36; 85 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Escola Municipal Rosete Andrade (Penedo, Inep 27218317)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218317).
 - **Perfil (Censo 2025):** urbana; 56 alunos; 4 turmas (14,0 alunos por turma); 9 professores; matrículas por etapa: creche 30, pré-escola 26; 56 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola de Educacao Infantil Professora Lucia Nogueira Moreira (Penedo, Inep 27049280)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049280).
 - **Perfil (Censo 2025):** urbana; 235 alunos; 13 turmas (18,1 alunos por turma); 22 professores; matrículas por etapa: creche 128, pré-escola 107; 128 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Mun de Edu Basica Sao Joao Batista (Penedo, Inep 27042375)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27042375).
 - **Perfil (Censo 2025):** anos iniciais; rural; 191 alunos; 12 turmas (15,9 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 28, pré-escola 36, anos iniciais 86, EJA 41; 15 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 3,5%.
@@ -255,6 +269,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 250; já no adequado; aprovação 100%; Ideb 7,3; 86 matrículas na etapa. A Escola Mun de Edu Basica Sao Joao Batista já está no adequado em Matemática no 5º ano (média 250,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Barao de Penedo (Penedo, Inep 27045609)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045609).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 856 alunos; 30 turmas (28,5 alunos por turma); 53 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 29, pré-escola 80, anos iniciais 306, anos finais 319, EJA 122; 632 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 81%; nos anos finais 83%; regularidade dos professores 1,9 de 5; distorção idade-série nos anos iniciais 4,6%; nos anos finais 16,0%.
@@ -266,6 +281,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 232; já no adequado; aprovação 100%; Ideb 6,2; 306 matrículas na etapa. A Escola Municipal de Educacao Basica Barao de Penedo já está no adequado em Matemática no 5º ano (média 232,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Conego Teotonio Ribeiro (Penedo, Inep 27045480)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045480).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 317 alunos; 15 turmas (21,1 alunos por turma); 23 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 16, pré-escola 36, anos iniciais 95, anos finais 115, EJA 55; 7 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 76%; nos anos finais 60%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 5,3%; nos anos finais 7,0%.
@@ -277,6 +293,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 7,4 pontos para o adequado; aprovação 100%; Ideb 5,8; 95 matrículas na etapa. A Escola Municipal de Educacao Basica Conego Teotonio Ribeiro está a 7,4 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Dom Constantino Luers (Penedo, Inep 27218252)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218252).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 176 alunos; 10 turmas (17,6 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 24, anos iniciais 87, EJA 65; 8 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 6,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 9,2%.
@@ -285,6 +302,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 229; já no adequado; aprovação 100%; Ideb 6,4; 87 matrículas na etapa. A Escola Municipal de Educacao Basica Dom Constantino Luers já está no adequado em Matemática no 5º ano (média 229,3). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Engenheiro Antonio Candido Toledo (Penedo, Inep 27215750)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215750).
 - **Perfil (Censo 2025):** anos iniciais; rural; 171 alunos; 11 turmas (15,5 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 22, pré-escola 23, anos iniciais 70, EJA 56.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 2,9%.
@@ -293,6 +311,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 257; já no adequado; aprovação 100%; Ideb 7,0; 70 matrículas na etapa. A Escola Municipal de Educacao Basica Engenheiro Antonio Candido Toledo já está no adequado em Matemática no 5º ano (média 257,3). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Hanna Bertholet (Penedo, Inep 27042618)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27042618).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 789 alunos; 36 turmas (21,9 alunos por turma); 44 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 28, pré-escola 58, anos iniciais 142, anos finais 161, EJA 400; 12 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 6,7, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 48%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 3,5%; nos anos finais 6,8%.
@@ -304,6 +323,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 219; no caminho; faltam 5,6 pontos para o adequado; aprovação 100%; Ideb 5,9; 142 matrículas na etapa. A Escola Municipal de Educacao Basica Hanna Bertholet está a 5,6 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Irma Jolenta (Penedo, Inep 27045706)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045706).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 603 alunos; 28 turmas (21,5 alunos por turma); 40 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 71, anos iniciais 211, anos finais 321; 41 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 86%; nos anos finais 54%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 7,1%; nos anos finais 20,2%.
@@ -315,6 +335,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 215; no caminho; faltam 10,1 pontos para o adequado; aprovação 100%; Ideb 6,1; 211 matrículas na etapa. A Escola Municipal de Educacao Basica Irma Jolenta está a 10,1 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Isabel Cristina Alves Toledo (Penedo, Inep 27230333)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27230333).
 - **Perfil (Censo 2025):** anos iniciais; rural; 167 alunos; 11 turmas (15,2 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 17, pré-escola 40, anos iniciais 81, EJA 29; 87 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 8,0, acessibilidade 6,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 45%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 2,5%.
@@ -323,6 +344,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 269; já no adequado; aprovação 100%; Ideb 7,6; 81 matrículas na etapa. A Escola Municipal de Educacao Basica Isabel Cristina Alves Toledo já está no adequado em Matemática no 5º ano (média 269,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Joao Xxiii (Penedo, Inep 27045315)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045315).
 - **Perfil (Censo 2025):** anos iniciais; rural; 174 alunos; 11 turmas (15,8 alunos por turma); 14 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 15, pré-escola 26, anos iniciais 80, EJA 53; 84 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 2,5%.
@@ -331,6 +353,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 250; já no adequado; aprovação 100%; Ideb 7,0; 80 matrículas na etapa. A Escola Municipal de Educacao Basica Joao Xxiii já está no adequado em Matemática no 5º ano (média 249,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Josef Bergmann (Penedo, Inep 27045650)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045650).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 164 alunos; 10 turmas (16,4 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 27, anos iniciais 69, EJA 68.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 2,9%.
@@ -339,6 +362,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 239; já no adequado; aprovação 100%; Ideb 6,7; 69 matrículas na etapa. A Escola Municipal de Educacao Basica Josef Bergmann já está no adequado em Matemática no 5º ano (média 239,3). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Manoel Tavares da Silva (Penedo, Inep 27217272)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217272).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 160 alunos; 11 turmas (14,5 alunos por turma); 15 professores; matrículas por etapa: creche 10, pré-escola 29, anos iniciais 69, EJA 52; 69 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** banheiro, cozinha, biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 72%; regularidade dos professores 1,9 de 5; distorção idade-série nos anos iniciais 1,4%.
@@ -347,6 +371,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 100%; Ideb 6,4; 69 matrículas na etapa. A Escola Municipal de Educacao Basica Manoel Tavares da Silva já está no adequado em Matemática no 5º ano (média 233,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Paulo VI (Penedo, Inep 27045323)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045323).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 268 alunos; 15 turmas (17,9 alunos por turma); 21 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 9, pré-escola 31, anos iniciais 80, anos finais 107, EJA 41; 8 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 81%; nos anos finais 78%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 9,3%.
@@ -358,6 +383,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 247; já no adequado; aprovação 100%; Ideb 6,8; 80 matrículas na etapa. A Escola Municipal de Educacao Basica Paulo Vi já está no adequado em Matemática no 5º ano (média 247,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Prof Arlindo Ferreira de Moraes (Penedo, Inep 27217345)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217345).
 - **Perfil (Censo 2025):** anos iniciais; rural; 210 alunos; 12 turmas (17,5 alunos por turma); 14 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 24, pré-escola 38, anos iniciais 101, EJA 47; 101 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 71%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 3,0%.
@@ -366,6 +392,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 237; já no adequado; aprovação 100%; Ideb 6,5; 101 matrículas na etapa. A Escola Municipal de Educacao Basica Prof Arlindo Ferreira de Moraes já está no adequado em Matemática no 5º ano (média 237,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Prof Douglas Apratto Tenorio (Penedo, Inep 27045226)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045226).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 445 alunos; 17 turmas (26,2 alunos por turma); 25 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 51, anos iniciais 169, anos finais 138, EJA 87; 309 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; nos anos finais 64%; regularidade dos professores 1,7 de 5; distorção idade-série nos anos iniciais 4,1%; nos anos finais 13,8%.
@@ -377,6 +404,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 251; já no adequado; aprovação 100%; Ideb 7,1; 169 matrículas na etapa. A Escola Municipal de Educacao Basica Prof Douglas Apratto Tenorio já está no adequado em Matemática no 5º ano (média 251,0). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Professor Irenio Araujo (Penedo, Inep 27215601)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215601).
 - **Perfil (Censo 2025):** anos iniciais; rural; 135 alunos; 11 turmas (12,3 alunos por turma); 11 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 21, pré-escola 22, anos iniciais 54, EJA 38.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 76%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 3,7%.
@@ -384,6 +412,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Professor Wilton Lisboa Lucena (Penedo, Inep 27053725)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053725).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 689 alunos; 25 turmas (27,6 alunos por turma); 36 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 48, anos iniciais 387, anos finais 154, EJA 100; 33 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 8,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 95%; nos anos finais 76%; regularidade dos professores 1,8 de 5; distorção idade-série nos anos iniciais 2,8%; nos anos finais 11,0%.
@@ -395,6 +424,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 1,0 pontos para o adequado; aprovação 100%; Ideb 6,0; 387 matrículas na etapa. A Escola Municipal de Educacao Basica Professor Wilton Lisboa Lucena ficou a 1,0 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Professora Maria da Gloria Pimenteira (Penedo, Inep 27045463)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045463).
 - **Perfil (Censo 2025):** anos iniciais; rural; 198 alunos; 11 turmas (18,0 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 24, pré-escola 54, anos iniciais 106, EJA 14; 6 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 42%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -403,6 +433,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 197; por pouco do próximo nível; faltam 3,4 pontos para o nível 4; aprovação 100%; Ideb 5,0; 106 matrículas na etapa. A Escola Municipal de Educacao Basica Professora Maria da Gloria Pimenteira ficou a 3,4 pontos do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 28,4 pontos.
 
 ### Escola Municipal de Educacao Basica Profª Helena Oliveira Carvalho (Penedo, Inep 27045676)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045676).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 231 alunos; 10 turmas (23,1 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 15, pré-escola 51, anos iniciais 165; 173 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 4,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 90%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 1,8%.
@@ -411,6 +442,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 250; já no adequado; aprovação 100%; Ideb 7,2; 165 matrículas na etapa. A ESCOLA MUNICIPAL DE EDUCACAO BASICA PROFª HELENA OLIVEIRA CARVALHO já está no adequado em Matemática no 5º ano (média 250,5). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Rotary (Penedo, Inep 27045366)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045366).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 200 alunos; 11 turmas (18,2 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 10, pré-escola 37, anos iniciais 98, EJA 55; 98 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 4,1%.
@@ -419,6 +451,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 200; por pouco do próximo nível; aprovação 100%; Ideb 5,6; 98 matrículas na etapa. A Escola Municipal de Educacao Basica Rotary ficou a 0,0 ponto do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 25,0 pontos.
 
 ### Escola Municipal de Educacao Basica Santa Candida (Penedo, Inep 27042626)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27042626).
 - **Perfil (Censo 2025):** anos iniciais; rural; 315 alunos; 17 turmas (18,5 alunos por turma); 19 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 41, pré-escola 65, anos iniciais 109, EJA 100; 7 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 7,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 83%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 1,8%.
@@ -427,6 +460,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 240; já no adequado; aprovação 100%; Ideb 6,3; 109 matrículas na etapa. A Escola Municipal de Educacao Basica Santa Candida já está no adequado em Matemática no 5º ano (média 240,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Santa Luzia (Penedo, Inep 27217310)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217310).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 1.190 alunos; 38 turmas (31,3 alunos por turma); 60 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 85, anos iniciais 413, anos finais 692; 111 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 77%; nos anos finais 58%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 1,7%; nos anos finais 9,2%.
@@ -438,6 +472,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 100%; Ideb 6,4; 413 matrículas na etapa. A Escola Municipal de Educacao Basica Santa Luzia já está no adequado em Matemática no 5º ano (média 233,5). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Santo Antonio (Penedo, Inep 27045374)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045374).
 - **Perfil (Censo 2025):** anos iniciais; rural; 221 alunos; 11 turmas (20,1 alunos por turma); 13 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 31, pré-escola 37, anos iniciais 110, EJA 43.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 87%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 2,7%.
@@ -446,6 +481,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 232; já no adequado; aprovação 100%; Ideb 6,1; 110 matrículas na etapa. A Escola Municipal de Educacao Basica Santo Antonio já está no adequado em Matemática no 5º ano (média 231,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Vereador Jose da Costa Mangabeira (Penedo, Inep 27045510)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045510).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 745 alunos; 28 turmas (26,6 alunos por turma); 41 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 80, anos iniciais 330, anos finais 335; 44 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 8,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 90%; nos anos finais 57%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 4,5%; nos anos finais 15,8%.
@@ -457,6 +493,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 225; por pouco do adequado; faltam 0,2 pontos para o adequado; aprovação 100%; Ideb 6,0; 330 matrículas na etapa. A Escola Municipal de Educacao Basica Vereador Jose da Costa Mangabeira ficou a 0,2 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Vereador Manoel Soares de Melo (Penedo, Inep 27215121)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215121).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 1.070 alunos; 38 turmas (28,2 alunos por turma); 57 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 19, pré-escola 94, anos iniciais 317, anos finais 384, EJA 256; 23 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 68%; nos anos finais 69%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 9,1%; nos anos finais 14,8%.

@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Viçosa se destaca entre as 102 redes municipais do estado:** Ideb anos finais, 5,5 (22º de 101).
 - **Onde Viçosa mais precisa avançar:** crianças de 4 e 5 anos na pré-escola (93º de 102); mudança do Ideb anos iniciais, 2019 a 2025 (92º de 101); crianças de 0 a 3 anos na creche (80º de 102). Lista completa em 'deficiências'.
 
+## Viçosa: onde ver no Observatório EduTrilha
+- **Telas de Viçosa no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2709400), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709400/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709400/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709400/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709400/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Viçosa: deficiências: onde a rede está atrás
-- **Viçosa, VAAR que deixou de entrar em 2025 e 2026:** R$ 829 mil a R$ 1,1 mi (R$ 288 por aluno; a 48ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 830 mil e R$ 1,1 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Viçosa, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Viçosa, VAAR que deixou de entrar em 2025 e 2026:** R$ 829 mil a R$ 1,1 mi (R$ 288 por aluno; a 48ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 830 mil e R$ 1,1 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709400/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Viçosa, pré-escola, que é obrigatória:** 79% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Viçosa, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Crianças de 4 e 5 anos na pré-escola: 79%, 93º de 102; mediana 91%.
@@ -97,11 +99,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Viçosa, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 3 (33%). Subiram desde 2023: 1 de 3.
 
 Escolas de Viçosa pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Viçosa, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal de Ensino Fundamental Elias Leite dos Passos (5º ano matemática, faltam 0,7); Escola Municipal de Ensino Fundamental Dr Jose Pimentel Amorim (5º ano matemática, faltam 1,0; 5º ano português, faltam 1,9); Escola Municipal de Ensino Fundamental Conego Severiano Jatoba (5º ano matemática, faltam 1,4).
+- **Viçosa, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal de Ensino Fundamental Elias Leite dos Passos (5º ano matemática, faltam 0,7); Escola Municipal de Ensino Fundamental Dr Jose Pimentel Amorim (5º ano matemática, faltam 1,0; 5º ano português, faltam 1,9); Escola Municipal de Ensino Fundamental Conego Severiano Jatoba (5º ano matemática, faltam 1,4). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709400/plano) mostra as escolas por grupo.
 - **Viçosa, no caminho** (entre 5 e 25 pontos abaixo do adequado): 6 escolas. Escola Municipal de Ensino Fundamental Pedro Carnauba (9º ano português, faltam 7,8); Escola Municipal de Ensino Fundamental Odilon Gato (5º ano matemática, faltam 8,1); Escola Municipal de Ensino Fundamental Elias Leite dos Passos (5º ano português, faltam 10,9); Escola Municipal de Ensino Fundamental Sao Jose (9º ano português, faltam 12,8); Escola Municipal de Ensino Fundamental Alegria e Esperanca (9º ano português, faltam 20,5); Escola Municipal de Ensino Fundamental Maria Alza Torres Barbosa (5º ano português, faltam 23,9).
 - **Viçosa, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Ensino Fundamental Maria Alza Torres Barbosa (5º ano matemática, faltam 31,5); Escola Municipal de Ensino Fundamental Pedro Carnauba (9º ano matemática, faltam 36,4); Escola Municipal de Ensino Fundamental Sao Jose (9º ano matemática, faltam 41,3); Escola Municipal de Ensino Fundamental Alegria e Esperanca (9º ano matemática, faltam 41,6).
 - **Viçosa, já no adequado** (média no adequado ou acima): 5 escolas. Escola Municipal de Ensino Fundamental Conego Severiano Jatoba (5º ano português); Escola Municipal de Ensino Fundamental Dr Manoel Firmino Teixeira de Vasconcelos (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Frei Damiao (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Odilon Gato (5º ano português); Escola Municipal Maria Nazare Batista (5º ano português; 5º ano matemática).
-- **Viçosa, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Viçosa, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709400/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -114,11 +116,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Viçosa que estão 
 - **Viçosa, com quem aprender em aulas com formação adequada, anos iniciais** (Viçosa: 63%): Flexeiras está à frente, com 100% (1.898 alunos no VAAR, renda R$ 656); Pariconha está à frente, com 96% (1.594 alunos no VAAR, renda R$ 607).
 
 ## Viçosa: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Viçosa, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Viçosa, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Viçosa, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Viçosa, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2709400/2707305) põe as redes lado a lado.
 
-- **Porto Calvo, comparada com Viçosa** (3.820 alunos contados no VAAR; Viçosa tem 3.387): Ideb anos iniciais 5,9 (Viçosa: 6,0); Ideb anos finais 4,8 (Viçosa: 5,5); aprendizado adequado no 5º ano 48% (Viçosa: 51%); alunos alfabetizados no 2º ano 55% (Viçosa: 64%); gasto com educação por aluno R$ 13.838 (Viçosa: R$ 12.652); VAAR por aluno, 2025 e 2026 R$ 1.968 (Viçosa: R$ 1.170); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Viçosa: R$ 288).
-- **Igaci, comparada com Viçosa** (3.735 alunos contados no VAAR; Viçosa tem 3.387): Ideb anos iniciais 5,9 (Viçosa: 6,0); Ideb anos finais 4,5 (Viçosa: 5,5); aprendizado adequado no 5º ano 44% (Viçosa: 51%); alunos alfabetizados no 2º ano 60% (Viçosa: 64%); gasto com educação por aluno R$ 12.536 (Viçosa: R$ 12.652); VAAR por aluno, 2025 e 2026 R$ 1.372 (Viçosa: R$ 1.170); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Viçosa: R$ 288).
-- **Satuba, comparada com Viçosa** (3.600 alunos contados no VAAR; Viçosa tem 3.387): Ideb anos iniciais 6,7 (Viçosa: 6,0); Ideb anos finais 5,6 (Viçosa: 5,5); aprendizado adequado no 5º ano 68% (Viçosa: 51%); alunos alfabetizados no 2º ano 74% (Viçosa: 64%); gasto com educação por aluno R$ 13.177 (Viçosa: R$ 12.652); VAAR por aluno, 2025 e 2026 R$ 1.081 (Viçosa: R$ 1.170); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Viçosa: R$ 288).
+- **Porto Calvo, comparada com Viçosa** (3.820 alunos contados no VAAR; Viçosa tem 3.387): Ideb anos iniciais 5,9 (Viçosa: 6,0); Ideb anos finais 4,8 (Viçosa: 5,5); aprendizado adequado no 5º ano 48% (Viçosa: 51%); alunos alfabetizados no 2º ano 55% (Viçosa: 64%); gasto com educação por aluno R$ 13.838 (Viçosa: R$ 12.652); VAAR por aluno, 2025 e 2026 R$ 1.968 (Viçosa: R$ 1.170); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Viçosa: R$ 288). Lado a lado no Observatório: [Viçosa e Porto Calvo](https://edutrilha.com.br/observatorio/comparar/2709400/2707305).
+- **Igaci, comparada com Viçosa** (3.735 alunos contados no VAAR; Viçosa tem 3.387): Ideb anos iniciais 5,9 (Viçosa: 6,0); Ideb anos finais 4,5 (Viçosa: 5,5); aprendizado adequado no 5º ano 44% (Viçosa: 51%); alunos alfabetizados no 2º ano 60% (Viçosa: 64%); gasto com educação por aluno R$ 12.536 (Viçosa: R$ 12.652); VAAR por aluno, 2025 e 2026 R$ 1.372 (Viçosa: R$ 1.170); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Viçosa: R$ 288). Lado a lado no Observatório: [Viçosa e Igaci](https://edutrilha.com.br/observatorio/comparar/2709400/2703106).
+- **Satuba, comparada com Viçosa** (3.600 alunos contados no VAAR; Viçosa tem 3.387): Ideb anos iniciais 6,7 (Viçosa: 6,0); Ideb anos finais 5,6 (Viçosa: 5,5); aprendizado adequado no 5º ano 68% (Viçosa: 51%); alunos alfabetizados no 2º ano 74% (Viçosa: 64%); gasto com educação por aluno R$ 13.177 (Viçosa: R$ 12.652); VAAR por aluno, 2025 e 2026 R$ 1.081 (Viçosa: R$ 1.170); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Viçosa: R$ 288). Lado a lado no Observatório: [Viçosa e Satuba](https://edutrilha.com.br/observatorio/comparar/2709400/2708907).
 - **Mediana das redes municipais do estado, para comparar com Viçosa:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Viçosa: posição entre as redes municipais de Alagoas
@@ -180,7 +182,7 @@ Redes de Alagoas com população parecida com a de Viçosa, lado a lado. Parecid
 R$ 4,0 mi de 2023 a 2026 (2025: R$ 1,1 mi · 2026: R$ 2,9 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.170 por aluno: 66º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Viçosa deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 829 mil a R$ 1,1 mi em 2025 e 2026, R$ 288 por aluno. Em 2025, deixaram de entrar entre R$ 830 mil e R$ 1,1 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 829 mil a R$ 1,1 mi em 2025 e 2026, R$ 288 por aluno. Em 2025, deixaram de entrar entre R$ 830 mil e R$ 1,1 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709400/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Viçosa deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 970 mil e R$ 1,3 milhão do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -200,6 +202,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Viçosa?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto Calvo, Igaci, Satuba. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Viçosa, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Viçosa no Observatório EduTrilha?**
+Nas telas de Viçosa: [Resultados](https://edutrilha.com.br/observatorio/municipio/2709400), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709400/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709400/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709400/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709400/plano).
+
 
 ## Viçosa: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -208,53 +213,62 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 24 escolas da rede municipal de Viçosa no Censo recente, em ordem de nome.
 
 ### Cei Profa Maria Salete Carnauba Acioly Vilela (Viçosa, Inep 27049426)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049426).
 - **Perfil (Censo 2025):** urbana; 218 alunos; 11 turmas (19,8 alunos por turma); 23 professores; matrículas por etapa: creche 124, pré-escola 94; 218 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Dourada (Viçosa, Inep 27225208)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225208).
 - **Perfil (Censo 2025):** rural; 71 alunos; 4 turmas (17,8 alunos por turma); 4 professores; matrículas por etapa: creche 35, pré-escola 36.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 5,6, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Manoel Leite dos Passos (Viçosa, Inep 27025578)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025578).
 - **Perfil (Censo 2025):** rural; 30 alunos; 2 turmas (15,0 alunos por turma); 2 professores; matrículas por etapa: creche 16, pré-escola 14; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Professora Maria Jose dos Santos (Viçosa, Inep 27054420)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054420).
 - **Perfil (Censo 2025):** urbana; 145 alunos; 8 turmas (18,1 alunos por turma); 8 professores; matrículas por etapa: creche 71, pré-escola 74; 76 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos, rampa.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Professora Silvia Vasconcelos Brandao de Almeida (Viçosa, Inep 27217710)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217710).
 - **Perfil (Censo 2025):** urbana; 161 alunos; 10 turmas (16,1 alunos por turma); 12 professores; matrículas por etapa: creche 82, pré-escola 79; 83 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Eleusa Maria (Viçosa, Inep 27224201)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224201).
 - **Perfil (Censo 2025):** rural; 57 alunos; 4 turmas (14,3 alunos por turma); 6 professores; matrículas por etapa: creche 29, pré-escola 28; 57 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Nossa Senhora da Salete (Viçosa, Inep 27025136)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025136).
 - **Perfil (Censo 2025):** rural; 42 alunos; 2 turmas (21,0 alunos por turma); 3 professores; matrículas por etapa: creche 24, pré-escola 18; 42 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Paulo Brandao (Viçosa, Inep 27025144)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025144).
 - **Perfil (Censo 2025):** urbana; 102 alunos; 8 turmas (12,8 alunos por turma); 12 professores; matrículas por etapa: creche 48, pré-escola 54; 102 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Alegria e Esperanca (Viçosa, Inep 27025160)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025160).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 203 alunos; 9 turmas (22,6 alunos por turma); 14 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 13, anos iniciais 52, anos finais 121, EJA 17; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 25%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 3,8%; nos anos finais 22,3%.
@@ -263,6 +277,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 9º ano, matemática:** média 258; muito atrás, com muito espaço para subir; faltam 41,6 pontos para o adequado; aprovação 100%; Ideb 5,2; 121 matrículas na etapa. A Escola Municipal de Ensino Fundamental Alegria e Esperanca está 41,6 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Ensino Fundamental Conego Severiano Jatoba (Viçosa, Inep 27025497)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025497).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 120 alunos; 5 turmas (24,0 alunos por turma); 5 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 98, EJA 22; 98 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 9,2%.
@@ -271,6 +286,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 1,4 pontos para o adequado; aprovação 100%; Ideb 6,1; 98 matrículas na etapa. A Escola Municipal de Ensino Fundamental Conego Severiano Jatoba ficou a 1,4 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Ensino Fundamental Dr Jose Pimentel Amorim (Viçosa, Inep 27025454)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025454).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 175 alunos; 11 turmas (15,9 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 32, anos iniciais 119, EJA 24; 121 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 38%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 7,6%.
@@ -279,6 +295,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 1,0 pontos para o adequado; aprovação 98%; Ideb 5,7; 119 matrículas na etapa. A Escola Municipal de Ensino Fundamental Dr Jose Pimentel Amorim ficou a 1,0 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Ensino Fundamental Dr Manoel Firmino Teixeira de Vasconcelos (Viçosa, Inep 27025489)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025489).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 402 alunos; 18 turmas (22,3 alunos por turma); 17 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 60, anos iniciais 342; 23 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 7,3, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 6,7%.
@@ -287,6 +304,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 97%; Ideb 6,1; 342 matrículas na etapa. A Escola Municipal de Ensino Fundamental Dr Manoel Firmino Teixeira de Vasconcelos já está no adequado em Matemática no 5º ano (média 233,5). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Ensino Fundamental Elias Leite dos Passos (Viçosa, Inep 27213609)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27213609).
 - **Perfil (Censo 2025):** anos iniciais; rural; 140 alunos; 6 turmas (23,3 alunos por turma); 6 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 88, EJA 52; 88 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 6%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 2,3%.
@@ -295,6 +313,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 0,7 pontos para o adequado; aprovação 99%; Ideb 5,6; 88 matrículas na etapa. A Escola Municipal de Ensino Fundamental Elias Leite dos Passos ficou a 0,7 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Ensino Fundamental Frei Damiao (Viçosa, Inep 27025438)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025438).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 184 alunos; 7 turmas (26,3 alunos por turma); 7 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 145, EJA 39; 145 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 20%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 4,1%.
@@ -303,6 +322,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 231; já no adequado; aprovação 100%; Ideb 6,1; 145 matrículas na etapa. A Escola Municipal de Ensino Fundamental Frei Damiao já está no adequado em Matemática no 5º ano (média 230,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Ensino Fundamental Maria Alza Torres Barbosa (Viçosa, Inep 27049418)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049418).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 253 alunos; 11 turmas (23,0 alunos por turma); 10 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 191, EJA 62; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 7,3, acessibilidade 6,0. **Falta:** internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 3,7%.
@@ -311,6 +331,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 194; muito atrás, com muito espaço para subir; faltam 31,5 pontos para o adequado; aprovação 100%; Ideb 4,9; 191 matrículas na etapa. A Escola Municipal de Ensino Fundamental Maria Alza Torres Barbosa está 31,5 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Ensino Fundamental Odilon Gato (Viçosa, Inep 27220370)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220370).
 - **Perfil (Censo 2025):** anos iniciais; rural; 90 alunos; 7 turmas (12,9 alunos por turma); 4 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 70, EJA 20; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 5,6, esporte 1,3, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; nos anos finais 0%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 2,9%.
@@ -319,6 +340,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 217; no caminho; faltam 8,1 pontos para o adequado; aprovação 100%; Ideb 5,9; 70 matrículas na etapa. A Escola Municipal de Ensino Fundamental Odilon Gato está a 8,1 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Pedro Carnauba (Viçosa, Inep 27224228)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224228).
 - **Perfil (Censo 2025):** anos finais; urbana; 814 alunos; 22 turmas (37,0 alunos por turma); 35 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 786, EJA 28; 100 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 66%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos finais 18,4%.
@@ -327,6 +349,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 9º ano, matemática:** média 264; muito atrás, com muito espaço para subir; faltam 36,4 pontos para o adequado; aprovação 100%; Ideb 5,5; 786 matrículas na etapa. A Escola Municipal de Ensino Fundamental Pedro Carnauba está 36,4 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Ensino Fundamental Sao Jose (Viçosa, Inep 27225216)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225216).
 - **Perfil (Censo 2025):** anos finais; urbana; 377 alunos; 11 turmas (34,3 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 329, EJA 48; 123 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 49%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos finais 10,9%.
@@ -335,18 +358,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 9º ano, matemática:** média 259; muito atrás, com muito espaço para subir; faltam 41,3 pontos para o adequado; aprovação 100%; Ideb 5,3; 329 matrículas na etapa. A Escola Municipal de Ensino Fundamental Sao Jose está 41,3 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Fazenda Santa Luzia (Viçosa, Inep 27025306)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025306).
 - **Perfil (Censo 2025):** anos iniciais; rural; 53 alunos; 4 turmas (13,3 alunos por turma); 3 professores; matrículas por etapa: creche 8, pré-escola 7, anos iniciais 21, EJA 17; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 3,3, tecnologia 3,2, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 9,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Humberto de Alencar Castelo Branco (Viçosa, Inep 27213668)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27213668).
 - **Perfil (Censo 2025):** rural; 31 alunos; 2 turmas (15,5 alunos por turma); 2 professores; matrículas por etapa: creche 16, pré-escola 15; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** regularidade dos professores 1,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Maria Nazare Batista (Viçosa, Inep 27220494)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220494).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 338 alunos; 14 turmas (24,1 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 338; 29 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 6,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 93%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 8,3%.
@@ -355,12 +381,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 235; já no adequado; aprovação 99%; Ideb 6,4; 338 matrículas na etapa. A Escola Municipal Maria Nazare Batista já está no adequado em Matemática no 5º ano (média 235,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Pedro Barreto Falcao (Viçosa, Inep 27025322)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025322).
 - **Perfil (Censo 2025):** anos iniciais; rural; 33 alunos; 3 turmas (11,0 alunos por turma); 3 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 8, pré-escola 7, anos iniciais 18; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 3,2, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 38,9%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Sitio Boa Vista (Viçosa, Inep 27025357)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025357).
 - **Perfil (Censo 2025):** anos iniciais; rural; 59 alunos; 2 turmas (29,5 alunos por turma); 2 professores; matrículas por etapa: anos iniciais 59; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 8,5%.
@@ -368,6 +396,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Tiburcio Nemesio (Viçosa, Inep 27025373)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025373).
 - **Perfil (Censo 2025):** anos iniciais; rural; 49 alunos; 4 turmas (12,3 alunos por turma); 2 professores; matrículas por etapa: creche 5, pré-escola 6, anos iniciais 38.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 4,8, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 0,0%.

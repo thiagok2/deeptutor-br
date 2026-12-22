@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Jacuípe se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); crianças de 0 a 3 anos na creche, 87% (5º de 102); alunos alfabetizados no 2º ano, 93% (10º de 102); aulas com formação adequada, anos finais, 60% (23º de 102).
 - **Onde Jacuípe mais precisa avançar:** aulas com formação adequada, anos iniciais (86º de 102); mudança do Ideb anos iniciais, 2019 a 2025 (78º de 101). Lista completa em 'deficiências'.
 
+## Jacuípe: onde ver no Observatório EduTrilha
+- **Telas de Jacuípe no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703502), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703502/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703502/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703502/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703502/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Jacuípe: deficiências: onde a rede está atrás
 - **Jacuípe, pré-escola, que é obrigatória:** 92% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Jacuípe, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -81,7 +84,7 @@ Escolas de Jacuípe pelo Saeb de 2025, em grupos pela distância do aprendizado 
 - **Jacuípe, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola de 1º Grau Mario Acioly Wanderley (9º ano português, faltam 22,2).
 - **Jacuípe, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola de 1º Grau Mario Acioly Wanderley (9º ano matemática, faltam 47,7).
 - **Jacuípe, já no adequado** (média no adequado ou acima): 2 escolas. Grupo Municipal Doutor Julio Uchoa (5º ano português; 5º ano matemática); Grupo Municipal Dr Edson Gama Peixoto (5º ano português; 5º ano matemática).
-- **Jacuípe, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Jacuípe, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703502/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -94,11 +97,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Jacuípe que estão
 - **Jacuípe, com quem aprender em Ideb anos iniciais** (Jacuípe: 5,9): Belo Monte está à frente, com 7,9 (1.156 alunos no VAAR, renda R$ 553); Belém está à frente, com 7,6 (735 alunos no VAAR, renda R$ 785).
 
 ## Jacuípe: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Jacuípe, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jacuípe, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Jacuípe, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Jacuípe, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2703502/2702207) põe as redes lado a lado.
 
-- **Coqueiro Seco, comparada com Jacuípe** (942 alunos contados no VAAR; Jacuípe tem 997): Ideb anos iniciais 6,7 (Jacuípe: 5,9); Ideb anos finais 4,3 (Jacuípe: 5,1); aprendizado adequado no 5º ano 64% (Jacuípe: 56%); alunos alfabetizados no 2º ano 47% (Jacuípe: 93%); gasto com educação por aluno R$ 16.791 (Jacuípe: R$ 13.019); VAAR por aluno, 2025 e 2026 R$ 1.189 (Jacuípe: R$ 1.709); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 311 (Jacuípe: R$ 0).
-- **Jacaré dos Homens, comparada com Jacuípe** (1.004 alunos contados no VAAR; Jacuípe tem 997): Ideb anos iniciais 6,7 (Jacuípe: 5,9); Ideb anos finais 5,4 (Jacuípe: 5,1); aprendizado adequado no 5º ano 72% (Jacuípe: 56%); alunos alfabetizados no 2º ano 80% (Jacuípe: 93%); gasto com educação por aluno R$ 19.061 (Jacuípe: R$ 13.019); VAAR por aluno, 2025 e 2026 R$ 2.258 (Jacuípe: R$ 1.709); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jacuípe: R$ 0).
-- **Jaramataia, comparada com Jacuípe** (1.004 alunos contados no VAAR; Jacuípe tem 997): Ideb anos iniciais 6,1 (Jacuípe: 5,9); Ideb anos finais 4,8 (Jacuípe: 5,1); aprendizado adequado no 5º ano 46% (Jacuípe: 56%); alunos alfabetizados no 2º ano 71% (Jacuípe: 93%); gasto com educação por aluno R$ 17.295 (Jacuípe: R$ 13.019); VAAR por aluno, 2025 e 2026 R$ 1.382 (Jacuípe: R$ 1.709); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jacuípe: R$ 0).
+- **Coqueiro Seco, comparada com Jacuípe** (942 alunos contados no VAAR; Jacuípe tem 997): Ideb anos iniciais 6,7 (Jacuípe: 5,9); Ideb anos finais 4,3 (Jacuípe: 5,1); aprendizado adequado no 5º ano 64% (Jacuípe: 56%); alunos alfabetizados no 2º ano 47% (Jacuípe: 93%); gasto com educação por aluno R$ 16.791 (Jacuípe: R$ 13.019); VAAR por aluno, 2025 e 2026 R$ 1.189 (Jacuípe: R$ 1.709); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 311 (Jacuípe: R$ 0). Lado a lado no Observatório: [Jacuípe e Coqueiro Seco](https://edutrilha.com.br/observatorio/comparar/2703502/2702207).
+- **Jacaré dos Homens, comparada com Jacuípe** (1.004 alunos contados no VAAR; Jacuípe tem 997): Ideb anos iniciais 6,7 (Jacuípe: 5,9); Ideb anos finais 5,4 (Jacuípe: 5,1); aprendizado adequado no 5º ano 72% (Jacuípe: 56%); alunos alfabetizados no 2º ano 80% (Jacuípe: 93%); gasto com educação por aluno R$ 19.061 (Jacuípe: R$ 13.019); VAAR por aluno, 2025 e 2026 R$ 2.258 (Jacuípe: R$ 1.709); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jacuípe: R$ 0). Lado a lado no Observatório: [Jacuípe e Jacaré dos Homens](https://edutrilha.com.br/observatorio/comparar/2703502/2703403).
+- **Jaramataia, comparada com Jacuípe** (1.004 alunos contados no VAAR; Jacuípe tem 997): Ideb anos iniciais 6,1 (Jacuípe: 5,9); Ideb anos finais 4,8 (Jacuípe: 5,1); aprendizado adequado no 5º ano 46% (Jacuípe: 56%); alunos alfabetizados no 2º ano 71% (Jacuípe: 93%); gasto com educação por aluno R$ 17.295 (Jacuípe: R$ 13.019); VAAR por aluno, 2025 e 2026 R$ 1.382 (Jacuípe: R$ 1.709); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Jacuípe: R$ 0). Lado a lado no Observatório: [Jacuípe e Jaramataia](https://edutrilha.com.br/observatorio/comparar/2703502/2703700).
 - **Mediana das redes municipais do estado, para comparar com Jacuípe:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Jacuípe: posição entre as redes municipais de Alagoas
@@ -180,6 +183,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Jacuípe?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coqueiro Seco, Jacaré dos Homens, Jaramataia. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Jacuípe, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Jacuípe no Observatório EduTrilha?**
+Nas telas de Jacuípe: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703502), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703502/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703502/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703502/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703502/plano).
+
 
 ## Jacuípe: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -188,12 +194,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coque
 6 escolas da rede municipal de Jacuípe no Censo recente, em ordem de nome.
 
 ### Creche Municipal de Jacuipe (Jacuípe, Inep 27221857)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221857).
 - **Perfil (Censo 2025):** urbana; 190 alunos; 15 turmas (12,7 alunos por turma); 13 professores; matrículas por etapa: creche 190.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 1,3, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola de 1º Grau Mario Acioly Wanderley (Jacuípe, Inep 27028399)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028399).
 - **Perfil (Censo 2025):** anos finais; urbana; 482 alunos; 19 turmas (25,4 alunos por turma); 30 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 375, EJA 107; 375 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 8,0, acessibilidade 6,0. **Falta:** internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 64%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos finais 9,9%.
@@ -202,12 +210,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coque
 - **Saeb 2025, 9º ano, matemática:** média 252; muito atrás, com muito espaço para subir; faltam 47,7 pontos para o adequado; aprovação 100%; Ideb 5,1; 375 matrículas na etapa. A ESCOLA DE 1º GRAU MARIO ACIOLY WANDERLEY está 47,7 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Manoel Damiao Farias (Jacuípe, Inep 27217515)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217515).
 - **Perfil (Censo 2025):** urbana; 109 alunos; 5 turmas (21,8 alunos por turma); 10 professores; matrículas por etapa: pré-escola 109; 109 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 3,2, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Grupo Municipal Doutor Julio Uchoa (Jacuípe, Inep 27028534)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028534).
 - **Perfil (Censo 2025):** anos iniciais; rural; 234 alunos; 13 turmas (18,0 alunos por turma); 17 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 58, pré-escola 38, anos iniciais 75, EJA 63; 75 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 8,7, acessibilidade 2,0. **Falta:** banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 1,3%.
@@ -216,6 +226,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coque
 - **Saeb 2025, 5º ano, matemática:** média 246; já no adequado; aprovação 100%; Ideb 6,8; 75 matrículas na etapa. A Grupo Municipal Doutor Julio Uchoa já está no adequado em Matemática no 5º ano (média 246,2). O próximo passo é manter e aprofundar.
 
 ### Grupo Municipal Dr Edson Gama Peixoto (Jacuípe, Inep 27028518)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028518).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 402 alunos; 18 turmas (22,3 alunos por turma); 21 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 340, EJA 62; 81 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 48%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 3,2%.
@@ -224,6 +235,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coque
 - **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 100%; Ideb 6,0; 340 matrículas na etapa. A Grupo Municipal Dr Edson Gama Peixoto já está no adequado em Matemática no 5º ano (média 228,3). O próximo passo é manter e aprofundar.
 
 ### Grupo Municipal Pedro Carlos da Silva Sobrinho (Jacuípe, Inep 27028437)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028437).
 - **Perfil (Censo 2025):** anos iniciais; rural; 14 alunos; 1 turma (14,0 alunos por turma); 1 professor; matrículas por etapa: anos iniciais 14.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 21,4%.

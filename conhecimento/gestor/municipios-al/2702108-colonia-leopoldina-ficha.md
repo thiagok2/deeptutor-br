@@ -2,13 +2,16 @@
 Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## Colônia Leopoldina: como está a rede, em poucas linhas
-- **Colônia Leopoldina, em uma frase:** Ideb dos anos iniciais entre os mais altos do estado (9,4, a conferir); subiu desde 2019; VAAR por aluno entre os mais altos. A maior oportunidade de dinheiro estimada é Fundeb: vagas de pré-escola (R$ 333 mil a R$ 434 mil por ano).
+- **Colônia Leopoldina, em uma frase:** Ideb dos anos iniciais de 9,4, resultado a conferir, sem posição no estado até ser conferido; subiu desde 2019; VAAR por aluno entre os mais altos. A maior oportunidade de dinheiro estimada é Fundeb: vagas de pré-escola (R$ 333 mil a R$ 434 mil por ano).
 - **Colônia Leopoldina, rede:** 3.806 matrículas na rede municipal (Censo Escolar 2025); 2.502 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 15.816 habitantes (Censo 2022).
-- **Onde Colônia Leopoldina se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); mudança do Ideb anos iniciais, 2019 a 2025, +4,9 (1º de 101, a conferir); aprendizado adequado no 5º ano, 99% (5º de 102, a conferir); alunos alfabetizados no 2º ano, 99% (5º de 102).
-- **Colônia Leopoldina, atenção:** A conferir: Ideb 9,4 nos anos iniciais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Onde Colônia Leopoldina se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); alunos alfabetizados no 2º ano, 99% (5º de 102); tempo integral nos anos iniciais, 100% (10º de 102); VAAR por aluno, 2025 e 2026, R$ 2.032 (15º de 102).
+- **Colônia Leopoldina, atenção:** A conferir: Ideb 9,4 nos anos iniciais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+
+## Colônia Leopoldina: onde ver no Observatório EduTrilha
+- **Telas de Colônia Leopoldina no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2702108), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702108/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702108/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702108/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702108/plano). Quando indicar uma tela ao gestor, use estes links.
 
 ## Colônia Leopoldina: deficiências: onde a rede está atrás
-- **Colônia Leopoldina, resultado a conferir:** Ideb 9,4 nos anos iniciais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Colônia Leopoldina, resultado a conferir:** Ideb 9,4 nos anos iniciais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 - **Colônia Leopoldina, pré-escola, que é obrigatória:** 91% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Colônia Leopoldina, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Distorção idade-série no fundamental: 10,3%, 63º de 102; mediana 8,6%.
@@ -86,7 +89,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 Escolas de Colônia Leopoldina pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Colônia Leopoldina, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola de Ensino Fundamental Antonio Lins da Rocha (9º ano matemática, faltam 8,8; 9º ano português, faltam 15,1).
 - **Colônia Leopoldina, já no adequado** (média no adequado ou acima): 5 escolas. Escola de Ens Fund Manoel Siqueira Campos (5º ano português; 5º ano matemática); Escola de Ensino Fund Profª Zora de Menezes Cleto Moreira (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Alfredo de Paula Cavalcante (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Joao Luiz da Silva (9º ano português; 9º ano matemática); Escola de Ensino Fundamental Joaquim Luiz da Silva (5º ano português; 5º ano matemática).
-- **Colônia Leopoldina, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Colônia Leopoldina, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702108/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -99,20 +102,20 @@ Redes de Alagoas com renda e número de alunos parecidos com Colônia Leopoldina
 - **Colônia Leopoldina, com quem aprender em aulas com formação adequada, anos iniciais** (Colônia Leopoldina: 72%): Flexeiras está à frente, com 100% (1.898 alunos no VAAR, renda R$ 656); Roteiro está à frente, com 100% (1.317 alunos no VAAR, renda R$ 665).
 
 ## Colônia Leopoldina: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Colônia Leopoldina, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Colônia Leopoldina, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Colônia Leopoldina, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Colônia Leopoldina, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2702108/2706802) põe as redes lado a lado.
 
-- **Piaçabuçu, comparada com Colônia Leopoldina** (2.793 alunos contados no VAAR; Colônia Leopoldina tem 2.502): Ideb anos iniciais 5,6 (Colônia Leopoldina: 9,4); Ideb anos finais 4,5 (Colônia Leopoldina: 5,9); aprendizado adequado no 5º ano 53% (Colônia Leopoldina: 99%); alunos alfabetizados no 2º ano 71% (Colônia Leopoldina: 99%); gasto com educação por aluno R$ 10.609 (Colônia Leopoldina: R$ 14.928); VAAR por aluno, 2025 e 2026 R$ 1.444 (Colônia Leopoldina: R$ 2.032); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Colônia Leopoldina: R$ 0).
-- **Cajueiro, comparada com Colônia Leopoldina** (3.167 alunos contados no VAAR; Colônia Leopoldina tem 2.502): Ideb anos iniciais 5,6 (Colônia Leopoldina: 9,4); Ideb anos finais 5,0 (Colônia Leopoldina: 5,9); aprendizado adequado no 5º ano 43% (Colônia Leopoldina: 99%); alunos alfabetizados no 2º ano 64% (Colônia Leopoldina: 99%); gasto com educação por aluno R$ 12.178 (Colônia Leopoldina: R$ 14.928); VAAR por aluno, 2025 e 2026 R$ 1.432 (Colônia Leopoldina: R$ 2.032); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Colônia Leopoldina: R$ 0).
-- **Canapi, comparada com Colônia Leopoldina** (3.237 alunos contados no VAAR; Colônia Leopoldina tem 2.502): Ideb anos iniciais 6,6 (Colônia Leopoldina: 9,4); Ideb anos finais 5,4 (Colônia Leopoldina: 5,9); aprendizado adequado no 5º ano 54% (Colônia Leopoldina: 99%); alunos alfabetizados no 2º ano 79% (Colônia Leopoldina: 99%); gasto com educação por aluno R$ 12.991 (Colônia Leopoldina: R$ 14.928); VAAR por aluno, 2025 e 2026 R$ 2.227 (Colônia Leopoldina: R$ 2.032); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Colônia Leopoldina: R$ 0).
+- **Piaçabuçu, comparada com Colônia Leopoldina** (2.793 alunos contados no VAAR; Colônia Leopoldina tem 2.502): Ideb anos iniciais 5,6 (Colônia Leopoldina: 9,4); Ideb anos finais 4,5 (Colônia Leopoldina: 5,9); aprendizado adequado no 5º ano 53% (Colônia Leopoldina: 99%); alunos alfabetizados no 2º ano 71% (Colônia Leopoldina: 99%); gasto com educação por aluno R$ 10.609 (Colônia Leopoldina: R$ 14.928); VAAR por aluno, 2025 e 2026 R$ 1.444 (Colônia Leopoldina: R$ 2.032); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Colônia Leopoldina: R$ 0). Lado a lado no Observatório: [Colônia Leopoldina e Piaçabuçu](https://edutrilha.com.br/observatorio/comparar/2702108/2706802).
+- **Cajueiro, comparada com Colônia Leopoldina** (3.167 alunos contados no VAAR; Colônia Leopoldina tem 2.502): Ideb anos iniciais 5,6 (Colônia Leopoldina: 9,4); Ideb anos finais 5,0 (Colônia Leopoldina: 5,9); aprendizado adequado no 5º ano 43% (Colônia Leopoldina: 99%); alunos alfabetizados no 2º ano 64% (Colônia Leopoldina: 99%); gasto com educação por aluno R$ 12.178 (Colônia Leopoldina: R$ 14.928); VAAR por aluno, 2025 e 2026 R$ 1.432 (Colônia Leopoldina: R$ 2.032); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Colônia Leopoldina: R$ 0). Lado a lado no Observatório: [Colônia Leopoldina e Cajueiro](https://edutrilha.com.br/observatorio/comparar/2702108/2701308).
+- **Canapi, comparada com Colônia Leopoldina** (3.237 alunos contados no VAAR; Colônia Leopoldina tem 2.502): Ideb anos iniciais 6,6 (Colônia Leopoldina: 9,4); Ideb anos finais 5,4 (Colônia Leopoldina: 5,9); aprendizado adequado no 5º ano 54% (Colônia Leopoldina: 99%); alunos alfabetizados no 2º ano 79% (Colônia Leopoldina: 99%); gasto com educação por aluno R$ 12.991 (Colônia Leopoldina: R$ 14.928); VAAR por aluno, 2025 e 2026 R$ 2.227 (Colônia Leopoldina: R$ 2.032); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Colônia Leopoldina: R$ 0). Lado a lado no Observatório: [Colônia Leopoldina e Canapi](https://edutrilha.com.br/observatorio/comparar/2702108/2701605).
 - **Mediana das redes municipais do estado, para comparar com Colônia Leopoldina:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Colônia Leopoldina: posição entre as redes municipais de Alagoas
-- **Colônia Leopoldina, Ideb anos iniciais (2025):** 9,4; 7º de 102; mediana 6,2. Fonte: Inep. Resultado a conferir.
-- **Colônia Leopoldina, mudança do Ideb anos iniciais, 2019 a 2025:** +4,9; 1º de 101; mediana +1,1. Fonte: Inep. Resultado a conferir.
-- **Colônia Leopoldina, Ideb anos finais (2025):** 5,9; 17º de 101; mediana 5,0. Fonte: Inep. Resultado a conferir.
-- **Colônia Leopoldina, mudança do Ideb anos finais, 2019 a 2025:** +1,2; 18º de 100; mediana +0,7. Fonte: Inep. Resultado a conferir.
-- **Colônia Leopoldina, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 99%; 5º de 102; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
-- **Colônia Leopoldina, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 51%; 17º de 102; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Colônia Leopoldina, Ideb anos iniciais (2025):** 9,4; sem posição no estado até ser conferido; mediana 6,2. Fonte: Inep. Resultado a conferir.
+- **Colônia Leopoldina, mudança do Ideb anos iniciais, 2019 a 2025:** +4,9; sem posição no estado até ser conferido; mediana +1,1. Fonte: Inep. Resultado a conferir.
+- **Colônia Leopoldina, Ideb anos finais (2025):** 5,9; sem posição no estado até ser conferido; mediana 5,0. Fonte: Inep. Resultado a conferir.
+- **Colônia Leopoldina, mudança do Ideb anos finais, 2019 a 2025:** +1,2; sem posição no estado até ser conferido; mediana +0,7. Fonte: Inep. Resultado a conferir.
+- **Colônia Leopoldina, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 99%; sem posição no estado até ser conferido; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Colônia Leopoldina, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 51%; sem posição no estado até ser conferido; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
 - **Colônia Leopoldina, alunos alfabetizados no 2º ano:** 99%; 5º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
 - **Colônia Leopoldina, distorção idade-série no fundamental:** 10,3%; 63º de 102; mediana 8,6%. Fonte: Inep.
 - **Colônia Leopoldina, crianças de 0 a 3 anos na creche:** 50%; 45º de 102; mediana 46%. Fonte: Censo Escolar e IBGE.
@@ -177,13 +180,16 @@ As alavancas de maior valor: Fundeb: vagas de pré-escola (R$ 333 mil a R$ 434 m
 R$ 14.928 por aluno em 2025: 30º lugar entre 102 redes do estado, do maior gasto para o menor (mediana R$ 13.677). Gastar mais não é, sozinho, melhor nem pior: o que importa é o que o gasto compra.
 
 **Como está o Ideb de Colônia Leopoldina?**
-Ideb de 2025: anos iniciais 9,4; anos finais 5,9. Nos anos iniciais, +4,9 desde 2019 (mediana do estado +1,1). A conferir: Ideb 9,4 nos anos iniciais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+Ideb de 2025: anos iniciais 9,4; anos finais 5,9. Nos anos iniciais, +4,9 desde 2019 (mediana do estado +1,1). A conferir: Ideb 9,4 nos anos iniciais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 **Com quem Colônia Leopoldina pode aprender?**
 Com redes de Alagoas de renda e número de alunos parecidos que estão à frente de Colônia Leopoldina, indicador por indicador: em distorção idade-série no fundamental, Jacaré dos Homens (0,1%) e Belo Monte (2,3%), contra 10,3% de Colônia Leopoldina; em aulas com formação adequada, anos finais, Quebrangulo (84%) e Pilar (75%), contra 49% de Colônia Leopoldina; em crianças de 4 e 5 anos na pré-escola, Flexeiras (108%) e Craíbas (106%), contra 91% de Colônia Leopoldina; em aulas com formação adequada, anos iniciais, Flexeiras (100%) e Roteiro (100%), contra 72% de Colônia Leopoldina. Cada rede está à frente só no indicador citado. As redes de população parecida (seção 'com quem comparar') não estão necessariamente à frente de Colônia Leopoldina.
 
 **Com quais municípios comparar Colônia Leopoldina?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaçabuçu, Cajueiro, Canapi. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Colônia Leopoldina, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
+
+**Onde vejo os dados de Colônia Leopoldina no Observatório EduTrilha?**
+Nas telas de Colônia Leopoldina: [Resultados](https://edutrilha.com.br/observatorio/municipio/2702108), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702108/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702108/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702108/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702108/plano).
 
 
 ## Colônia Leopoldina: o que não se sabe
@@ -193,17 +199,20 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 15 escolas da rede municipal de Colônia Leopoldina no Censo recente, em ordem de nome.
 
 ### Creche Branca de Neve (Colônia Leopoldina, Inep 27222560)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27222560).
 - **Perfil (Censo 2025):** urbana; 231 alunos; 9 turmas (25,7 alunos por turma); 17 professores; matrículas por etapa: creche 81, pré-escola 150; 231 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Maria Anita Borges Mendonca (Colônia Leopoldina, Inep 27055060)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055060).
 - **Perfil (Censo 2025):** urbana; 453 alunos; 13 turmas (34,8 alunos por turma); 13 professores; matrículas por etapa: creche 453; 453 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola de Ens Fund Manoel Siqueira Campos (Colônia Leopoldina, Inep 27027880)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027880).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 165 alunos; 15 turmas (11,0 alunos por turma); 21 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 11, pré-escola 14, anos iniciais 39, anos finais 71, EJA 30; 134 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 1,3, acessibilidade 6,0. **Falta:** quadra de esportes, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 32%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 2,6%; nos anos finais 12,7%.
@@ -213,42 +222,49 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 - **Saeb 2025, 5º ano, matemática:** média 297; já no adequado; aprovação 100%; Ideb 8,9; 39 matrículas na etapa. A Escola de Ens Fund Manoel Siqueira Campos já está no adequado em Matemática no 5º ano (média 296,7). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola de Ensino Fund Jaime Lustosa de Altavila (Colônia Leopoldina, Inep 27027929)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027929).
 - **Perfil (Censo 2025):** anos iniciais; rural; 11 alunos; 1 turma (11,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 2, anos iniciais 9; 11 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fund Joaquim Monteiro da Cruz (Colônia Leopoldina, Inep 27027732)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027732).
 - **Perfil (Censo 2025):** anos iniciais; rural; 59 alunos; 2 turmas (29,5 alunos por turma); 1 professor; matrículas por etapa: pré-escola 8, anos iniciais 16, EJA 35; 24 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fund Jose Augusto da Silva (Colônia Leopoldina, Inep 27027651)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027651).
 - **Perfil (Censo 2025):** anos iniciais; rural; 46 alunos; 3 turmas (15,3 alunos por turma); 2 professores; matrículas por etapa: pré-escola 8, anos iniciais 14, EJA 24; 22 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 12%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fund Jose Maximo de Souza Filho (Colônia Leopoldina, Inep 27027740)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027740).
 - **Perfil (Censo 2025):** anos iniciais; rural; 73 alunos; 2 turmas (36,5 alunos por turma); 1 professor; matrículas por etapa: pré-escola 6, anos iniciais 20, EJA 47; 26 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 5,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fund Jose Santana de Melo (Colônia Leopoldina, Inep 27027902)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027902).
 - **Perfil (Censo 2025):** anos iniciais; rural; 52 alunos; 3 turmas (17,3 alunos por turma); 4 professores; matrículas por etapa: pré-escola 5, anos iniciais 9, EJA 38; 14 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,4 de 5; distorção idade-série nos anos iniciais 22,2%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fund Manoel Henrique de Luna (Colônia Leopoldina, Inep 27027759)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027759).
 - **Perfil (Censo 2025):** anos iniciais; rural; 91 alunos; 4 turmas (22,8 alunos por turma); 2 professores; matrículas por etapa: pré-escola 7, anos iniciais 21, EJA 63; 28 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 7,6, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 0%; regularidade dos professores 1,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fund Profª Zora de Menezes Cleto Moreira (Colônia Leopoldina, Inep 27027619)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027619).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 547 alunos; 22 turmas (24,9 alunos por turma); 24 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 81, anos iniciais 313, EJA 153; 394 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 8,9%.
@@ -257,6 +273,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 - **Saeb 2025, 5º ano, matemática:** média 309; já no adequado; aprovação 100%; Ideb 9,2; 313 matrículas na etapa. A ESCOLA DE ENSINO FUND PROFª ZORA DE MENEZES CLETO MOREIRA já está no adequado em Matemática no 5º ano (média 309,1). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola de Ensino Fundamental Alfredo de Paula Cavalcante (Colônia Leopoldina, Inep 27027864)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027864).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 309 alunos; 14 turmas (22,1 alunos por turma); 14 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 49, anos iniciais 260; 307 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 1,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; nos anos finais 19%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 4,6%.
@@ -265,6 +282,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 - **Saeb 2025, 5º ano, matemática:** média 324; já no adequado; aprovação 100%; Ideb 9,6; 260 matrículas na etapa. A Escola de Ensino Fundamental Alfredo de Paula Cavalcante já está no adequado em Matemática no 5º ano (média 323,5). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola de Ensino Fundamental Antonio Lins da Rocha (Colônia Leopoldina, Inep 27027589)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027589).
 - **Perfil (Censo 2025):** anos finais; urbana; 1.011 alunos; 30 turmas (33,7 alunos por turma); 51 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 793, EJA 218; 791 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 1,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 62%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos finais 15,5%.
@@ -273,6 +291,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 - **Saeb 2025, 9º ano, matemática:** média 291; no caminho; faltam 8,8 pontos para o adequado; aprovação 100%; Ideb 5,9; 793 matrículas na etapa. A Escola de Ensino Fundamental Antonio Lins da Rocha está a 8,8 pontos do adequado em Matemática no 9º ano.
 
 ### Escola de Ensino Fundamental Joao Luiz da Silva (Colônia Leopoldina, Inep 27027937)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027937).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 352 alunos; 14 turmas (25,1 alunos por turma); 22 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 14, pré-escola 13, anos iniciais 40, anos finais 126, EJA 159; 190 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 1,3, acessibilidade 6,0. **Falta:** quadra de esportes, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 31%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 8,7%.
@@ -281,6 +300,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 - **Saeb 2025, 9º ano, matemática:** média 306; já no adequado; aprovação 100%; Ideb 6,4; 126 matrículas na etapa. A Escola de Ensino Fundamental Joao Luiz da Silva já está no adequado em Matemática no 9º ano (média 306,0). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Joaquim Luiz da Silva (Colônia Leopoldina, Inep 27027600)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027600).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 335 alunos; 12 turmas (27,9 alunos por turma); 14 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 56, anos iniciais 279; 334 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 91%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 7,2%.
@@ -289,6 +309,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 - **Saeb 2025, 5º ano, matemática:** média 319; já no adequado; aprovação 100%; Ideb 9,4; 279 matrículas na etapa. A Escola de Ensino Fundamental Joaquim Luiz da Silva já está no adequado em Matemática no 5º ano (média 318,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola de Ensino Fundamental Sao Manoel (Colônia Leopoldina, Inep 27027830)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027830).
 - **Perfil (Censo 2025):** anos iniciais; rural; 71 alunos; 4 turmas (17,8 alunos por turma); 4 professores; matrículas por etapa: pré-escola 5, anos iniciais 19, EJA 47; 24 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,6 de 5; distorção idade-série nos anos iniciais 5,3%.

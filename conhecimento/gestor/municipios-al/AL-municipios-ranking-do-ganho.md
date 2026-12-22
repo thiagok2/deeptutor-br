@@ -1,5 +1,5 @@
 # Alagoas: ranking das redes municipais pelo ganho com o resultado
-Dados de 22/12/2026. As 102 redes municipais de Alagoas, cada critério ordenado sozinho (sem nota única). Rede com resultado a conferir leva a marca (a conferir). Gerado do banco do Observatório.
+Dados de 22/12/2026. As 102 redes municipais de Alagoas, cada critério ordenado sozinho (sem nota única). Nos critérios do Ideb e do Saeb, rede com resultado a conferir fica fora da ordem, listada à parte, até ser conferida. Gerado do banco do Observatório. No Observatório EduTrilha: [redes municipais de Alagoas](https://edutrilha.com.br/observatorio/uf/27/plano-municipal).
 
 ## Alagoas: VAAR por aluno, 2025 e 2026, as 10 primeiras e as 5 últimas
 Mediana: R$ 1.394. Redes com dado: 102.
@@ -18,60 +18,65 @@ Mediana: R$ 1.394. Redes com dado: 102.
 84. Empatadas, 19 redes, todas com R$ 0: Anadia, Arapiraca, Batalha, Campo Alegre (a conferir), Carneiros, Coité do Nóia (a conferir), Delmiro Gouveia, Igreja Nova, Jequiá da Praia (a conferir), Junqueiro (a conferir), Maceió, Marechal Deodoro, Matriz de Camaragibe, Messias, Minador do Negrão, Palmeira dos Índios, Paripueira, Quebrangulo, São José da Tapera.
 
 ## Alagoas: mudança do Ideb anos iniciais, 2019 a 2025, as 10 primeiras e as 5 últimas
-Mediana: +1,1. Redes com dado: 101.
+Mediana: +1,1. Redes com dado: 88.
 
-1. Colônia Leopoldina (a conferir): +4,9
-2. Ibateguara (a conferir): +4,8
-3. União dos Palmares (a conferir): +4,1
-4. São José da Laje (a conferir): +3,7
-5. Branquinha (a conferir): +3,5
-6. Murici (a conferir): +3,4
-7. Olho d'Água Grande: +3,2
-8. Coité do Nóia (a conferir): +3,1
-9. Empatadas, 2 redes, todas com +2,5: Santana do Mundaú (a conferir), Traipu.
+1. Olho d'Água Grande: +3,2
+2. Traipu: +2,5
+3. Porto Real do Colégio: +2,3
+4. Belo Monte: +2,1
+5. Belém: +2,1
+6. Empatadas, 2 redes, todas com +2,0: Atalaia, Jacaré dos Homens.
+8. São Sebastião: +1,9
+9. Empatadas, 3 redes, todas com +1,8: Campo Grande, Ouro Branco, Palestina.
 …
-96. Empatadas, 2 redes, todas com +0,2: Maceió, Paripueira.
-98. Empatadas, 2 redes, todas com ±0,0: Igreja Nova, Mata Grande.
-100. Limoeiro de Anadia: −0,1
-101. Messias: −0,5
+83. Empatadas, 2 redes, todas com +0,2: Maceió, Paripueira.
+85. Empatadas, 2 redes, todas com ±0,0: Igreja Nova, Mata Grande.
+87. Limoeiro de Anadia: −0,1
+88. Messias: −0,5
+
+Fora da ordem, resultado a conferir (13 redes): Branquinha (+3,5), Campo Alegre (+2,2), Coité do Nóia (+3,1), Colônia Leopoldina (+4,9), Coruripe (+1,1), Ibateguara (+4,8), Jequiá da Praia (+1,0), Junqueiro (+0,9), Murici (+3,4), Santana do Mundaú (+2,5), São José da Laje (+3,7), Teotônio Vilela (+0,3), União dos Palmares (+4,1).
 
 ## Alagoas: mudança do Ideb anos finais, 2019 a 2025, as 10 primeiras e as 5 últimas
-Mediana: +0,7. Redes com dado: 100.
+Mediana: +0,7. Redes com dado: 87.
 
-1. São José da Laje (a conferir): +4,2
-2. União dos Palmares (a conferir): +3,8
-3. Murici (a conferir): +3,7
-4. Empatadas, 2 redes, todas com +3,7: Branquinha (a conferir), Santana do Mundaú (a conferir).
-6. Ibateguara (a conferir): +3,4
-7. Campo Alegre (a conferir): +2,9
-8. Campo Grande: +2,5
-9. Belo Monte: +2,4
-10. São Brás: +1,8
+1. Campo Grande: +2,5
+2. Belo Monte: +2,4
+3. São Brás: +1,8
+4. Atalaia: +1,6
+5. Maragogi: +1,5
+6. Olho d'Água do Casado: +1,4
+7. Pilar: +1,3
+8. Empatadas, 2 redes, todas com +1,3: Feliz Deserto, Mar Vermelho.
+10. Jundiá: +1,2
 …
-96. Empatadas, 2 redes, todas com −0,1: Coqueiro Seco, Minador do Negrão.
-98. Messias: −0,2
-99. Limoeiro de Anadia: −0,5
-100. São Miguel dos Milagres: −0,6
+83. Empatadas, 2 redes, todas com −0,1: Coqueiro Seco, Minador do Negrão.
+85. Messias: −0,2
+86. Limoeiro de Anadia: −0,5
+87. São Miguel dos Milagres: −0,6
+
+Fora da ordem, resultado a conferir (13 redes): Branquinha (+3,7), Campo Alegre (+2,9), Coité do Nóia (+1,2), Colônia Leopoldina (+1,2), Coruripe (+1,6), Ibateguara (+3,4), Jequiá da Praia (+0,1), Junqueiro (+0,1), Murici (+3,7), Santana do Mundaú (+3,7), São José da Laje (+4,2), Teotônio Vilela (+0,7), União dos Palmares (+3,8).
 
 ## Alagoas: aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT), as 10 primeiras e as 5 últimas
-Mediana: 54%. Redes com dado: 102.
+Mediana: 54%. Redes com dado: 89.
 
-1. Santana do Mundaú (a conferir): 100%
-2. Coruripe (a conferir): 100%
-3. Ibateguara (a conferir): 100%
-4. Branquinha (a conferir): 99%
-5. Colônia Leopoldina (a conferir): 99%
-6. União dos Palmares (a conferir): 99%
-7. São José da Laje (a conferir): 99%
-8. Murici (a conferir): 99%
-9. Jequiá da Praia (a conferir): 98%
-10. Campo Alegre (a conferir): 97%
+1. Belo Monte: 85%
+2. Feliz Deserto: 83%
+3. Olho d'Água Grande: 82%
+4. Anadia: 81%
+5. Porto Real do Colégio: 80%
+6. Dois Riachos: 76%
+7. Campo Grande: 72%
+8. Jacaré dos Homens: 72%
+9. Belém: 71%
+10. Tanque d'Arca: 69%
 …
-98. Joaquim Gomes: 33%
-99. Barra de Santo Antônio: 33%
-100. Paripueira: 32%
-101. Mata Grande: 30%
-102. Japaratinga: 25%
+85. Joaquim Gomes: 33%
+86. Barra de Santo Antônio: 33%
+87. Paripueira: 32%
+88. Mata Grande: 30%
+89. Japaratinga: 25%
+
+Fora da ordem, resultado a conferir (13 redes): Branquinha (99%), Campo Alegre (97%), Coité do Nóia (88%), Colônia Leopoldina (99%), Coruripe (100%), Ibateguara (100%), Jequiá da Praia (98%), Junqueiro (93%), Murici (99%), Santana do Mundaú (100%), São José da Laje (99%), Teotônio Vilela (94%), União dos Palmares (99%).
 
 ## Alagoas: alunos alfabetizados no 2º ano, as 10 primeiras e as 5 últimas
 Mediana: 70%. Redes com dado: 102.

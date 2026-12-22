@@ -6,9 +6,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Japaratinga, rede:** 2.035 matrículas na rede municipal (Censo Escolar 2025); 1.722 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 9.219 habitantes (Censo 2022).
 - **Onde Japaratinga mais precisa avançar:** aprendizado adequado no 5º ano (102º de 102); aprendizado adequado no 9º ano (102º de 102); alunos alfabetizados no 2º ano (102º de 102). Lista completa em 'deficiências'.
 
+## Japaratinga: onde ver no Observatório EduTrilha
+- **Telas de Japaratinga no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703601), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703601/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703601/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703601/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703601/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Japaratinga: deficiências: onde a rede está atrás
-- **Japaratinga, VAAR que deixou de entrar em 2025 e 2026:** R$ 662 mil a R$ 809 mil (R$ 427 por aluno; a 38ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 660 mil e R$ 810 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Japaratinga, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Japaratinga, VAAR que deixou de entrar em 2025 e 2026:** R$ 662 mil a R$ 809 mil (R$ 427 por aluno; a 38ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 660 mil e R$ 810 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703601/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Japaratinga, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Japaratinga, pré-escola, que é obrigatória:** 93% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Japaratinga, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -99,7 +101,7 @@ Escolas de Japaratinga pelo Saeb de 2025, em grupos pela distância do aprendiza
 - **Japaratinga, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 4 escolas. Colegio Municipal Napoleao Rodrigues da Silva (9º ano português, faltam 1,7); Escola Municipal Presidente Tancredo Neves (5º ano matemática, faltam 2,2); Escola Municipal Norma Vasconcelos Saldanha Cedrim (9º ano matemática, faltam 2,3); Escola Municipal de 1º Grau Antonio Buarque Bandeira (9º ano matemática, faltam 3,9).
 - **Japaratinga, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal Marechal Arthur Costa e Silva (5º ano português, faltam 8,9); Escola Municipal Estacio Buarque Bandeira (5º ano português, faltam 18,8); Escola Municipal Presidente Tancredo Neves (5º ano português, faltam 21,8).
 - **Japaratinga, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 6 escolas. Escola Municipal Marechal Arthur Costa e Silva (5º ano matemática, faltam 37,3); Escola Municipal Norma Vasconcelos Saldanha Cedrim (9º ano português, faltam 40,7); Escola de 1º Grau Padre Sizenando (5º ano português, faltam 42,4; 5º ano matemática, faltam 72,9); Escola Municipal Estacio Buarque Bandeira (5º ano matemática, faltam 46,2); Escola Municipal de 1º Grau Antonio Buarque Bandeira (9º ano português, faltam 56,4); Colegio Municipal Napoleao Rodrigues da Silva (9º ano matemática, faltam 74,6).
-- **Japaratinga, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Japaratinga, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703601/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -112,11 +114,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Japaratinga que est
 - **Japaratinga, com quem aprender em Ideb anos finais** (Japaratinga: 3,8): Feliz Deserto está à frente, com 6,5 (815 alunos no VAAR, renda R$ 731); Belém está à frente, com 5,9 (735 alunos no VAAR, renda R$ 785).
 
 ## Japaratinga: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Japaratinga, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Japaratinga, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Japaratinga, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Japaratinga, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2703601/2707404) põe as redes lado a lado.
 
-- **Porto de Pedras, comparada com Japaratinga** (1.838 alunos contados no VAAR; Japaratinga tem 1.722): Ideb anos iniciais 5,9 (Japaratinga: 5,0); Ideb anos finais 4,2 (Japaratinga: 3,8); aprendizado adequado no 5º ano 37% (Japaratinga: 25%); alunos alfabetizados no 2º ano 53% (Japaratinga: 46%); gasto com educação por aluno R$ 13.251 (Japaratinga: R$ 13.407); VAAR por aluno, 2025 e 2026 R$ 1.036 (Japaratinga: R$ 987); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 271 (Japaratinga: R$ 427).
-- **Carneiros, comparada com Japaratinga** (2.050 alunos contados no VAAR; Japaratinga tem 1.722): Ideb anos iniciais 5,7 (Japaratinga: 5,0); Ideb anos finais 5,0 (Japaratinga: 3,8); aprendizado adequado no 5º ano 47% (Japaratinga: 25%); alunos alfabetizados no 2º ano 60% (Japaratinga: 46%); gasto com educação por aluno R$ 13.156 (Japaratinga: R$ 13.407); VAAR por aluno, 2025 e 2026 R$ 0 (Japaratinga: R$ 987); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.338 (Japaratinga: R$ 427).
-- **Jequiá da Praia (resultado a conferir), comparada com Japaratinga** (1.787 alunos contados no VAAR; Japaratinga tem 1.722): Ideb anos iniciais 9,1 (Japaratinga: 5,0); Ideb anos finais 7,3 (Japaratinga: 3,8); aprendizado adequado no 5º ano 98% (Japaratinga: 25%); alunos alfabetizados no 2º ano 92% (Japaratinga: 46%); gasto com educação por aluno R$ 12.590 (Japaratinga: R$ 13.407); VAAR por aluno, 2025 e 2026 R$ 0 (Japaratinga: R$ 987); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.650 (Japaratinga: R$ 427).
+- **Porto de Pedras, comparada com Japaratinga** (1.838 alunos contados no VAAR; Japaratinga tem 1.722): Ideb anos iniciais 5,9 (Japaratinga: 5,0); Ideb anos finais 4,2 (Japaratinga: 3,8); aprendizado adequado no 5º ano 37% (Japaratinga: 25%); alunos alfabetizados no 2º ano 53% (Japaratinga: 46%); gasto com educação por aluno R$ 13.251 (Japaratinga: R$ 13.407); VAAR por aluno, 2025 e 2026 R$ 1.036 (Japaratinga: R$ 987); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 271 (Japaratinga: R$ 427). Lado a lado no Observatório: [Japaratinga e Porto de Pedras](https://edutrilha.com.br/observatorio/comparar/2703601/2707404).
+- **Carneiros, comparada com Japaratinga** (2.050 alunos contados no VAAR; Japaratinga tem 1.722): Ideb anos iniciais 5,7 (Japaratinga: 5,0); Ideb anos finais 5,0 (Japaratinga: 3,8); aprendizado adequado no 5º ano 47% (Japaratinga: 25%); alunos alfabetizados no 2º ano 60% (Japaratinga: 46%); gasto com educação por aluno R$ 13.156 (Japaratinga: R$ 13.407); VAAR por aluno, 2025 e 2026 R$ 0 (Japaratinga: R$ 987); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.338 (Japaratinga: R$ 427). Lado a lado no Observatório: [Japaratinga e Carneiros](https://edutrilha.com.br/observatorio/comparar/2703601/2701803).
+- **Jequiá da Praia (resultado a conferir), comparada com Japaratinga** (1.787 alunos contados no VAAR; Japaratinga tem 1.722): Ideb anos iniciais 9,1 (Japaratinga: 5,0); Ideb anos finais 7,3 (Japaratinga: 3,8); aprendizado adequado no 5º ano 98% (Japaratinga: 25%); alunos alfabetizados no 2º ano 92% (Japaratinga: 46%); gasto com educação por aluno R$ 12.590 (Japaratinga: R$ 13.407); VAAR por aluno, 2025 e 2026 R$ 0 (Japaratinga: R$ 987); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.650 (Japaratinga: R$ 427). Lado a lado no Observatório: [Japaratinga e Jequiá da Praia](https://edutrilha.com.br/observatorio/comparar/2703601/2703759).
 - **Mediana das redes municipais do estado, para comparar com Japaratinga:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Japaratinga: posição entre as redes municipais de Alagoas
@@ -178,7 +180,7 @@ Redes de Alagoas com população parecida com a de Japaratinga, lado a lado. Par
 R$ 2,2 mi de 2023 a 2026 (2024: R$ 476 mil · 2025: R$ 1,0 mi · 2026: R$ 657 mil; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 987 por aluno: 75º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Japaratinga deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 662 mil a R$ 809 mil em 2025 e 2026, R$ 427 por aluno. Em 2026, deixaram de entrar entre R$ 660 mil e R$ 810 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 662 mil a R$ 809 mil em 2025 e 2026, R$ 427 por aluno. Em 2026, deixaram de entrar entre R$ 660 mil e R$ 810 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703601/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Japaratinga deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 450 mil e R$ 580 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -198,6 +200,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Japaratinga?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto de Pedras, Carneiros, Jequiá da Praia. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Japaratinga, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Japaratinga no Observatório EduTrilha?**
+Nas telas de Japaratinga: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703601), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703601/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703601/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703601/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703601/plano).
+
 
 ## Japaratinga: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -206,22 +211,26 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 15 escolas da rede municipal de Japaratinga no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Profª Mª Jose M Moura (Japaratinga, Inep 27226085)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226085).
 - **Perfil (Censo 2025):** urbana; 212 alunos; 15 turmas (14,1 alunos por turma); 15 professores; matrículas por etapa: creche 48, pré-escola 164.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 3,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cmei Nicolly Sophia Buarque Ferreira (Japaratinga, Inep 27056031)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056031).
 - **Perfil (Censo 2025):** rural; 131 alunos; 5 turmas (26,2 alunos por turma); 9 professores; matrículas por etapa: creche 72, pré-escola 59; 131 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cmei Professora Josenilda Maria dos Santos (Japaratinga, Inep 27055094)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055094).
 - **Perfil (Censo 2025):** urbana; 67 alunos; 4 turmas (16,8 alunos por turma); 8 professores; matrículas por etapa: creche 67; 67 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Colegio Municipal Napoleao Rodrigues da Silva (Japaratinga, Inep 27032361)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032361).
 - **Perfil (Censo 2025):** anos finais; rural; 226 alunos; 6 turmas (37,7 alunos por turma); 11 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 226; 103 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 39%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos finais 21,7%.
@@ -230,12 +239,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 9º ano, matemática:** média 225; muito atrás, com muito espaço para subir; faltam 74,6 pontos para o adequado; aprovação 98%; Ideb 4,1; 226 matrículas na etapa. A Colegio Municipal Napoleao Rodrigues da Silva está 74,6 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola de 1º Grau Drª Erotildes R Saldanha (Japaratinga, Inep 27218430)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218430).
 - **Perfil (Censo 2025):** anos iniciais; rural; 12 alunos; 1 turma (12,0 alunos por turma); 1 professor; matrículas por etapa: creche 2, pré-escola 2, anos iniciais 8.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 1,3 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de 1º Grau Padre Sizenando (Japaratinga, Inep 27032299)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032299).
 - **Perfil (Censo 2025):** anos iniciais; rural; 105 alunos; 6 turmas (17,5 alunos por turma); 8 professores; matrículas por etapa: creche 17, pré-escola 26, anos iniciais 62.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 10%; nos anos finais 11%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 14,5%.
@@ -244,18 +255,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 152; muito atrás, com muito espaço para subir; faltam 72,9 pontos para o adequado; aprovação 100%; Ideb 3,7; 62 matrículas na etapa. A ESCOLA DE 1º GRAU PADRE SIZENANDO está 72,9 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal Antonia Benedita da Silva (Japaratinga, Inep 27032329)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032329).
 - **Perfil (Censo 2024):** rural; 23 alunos; 1 turma (23,0 alunos por turma); 1 professor; matrículas por etapa: EJA 23.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 5,0 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2024, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Carlos Gomes (Japaratinga, Inep 27032353)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032353).
 - **Perfil (Censo 2025):** anos iniciais; rural; 29 alunos; 3 turmas (9,7 alunos por turma); 4 professores; matrículas por etapa: pré-escola 9, anos iniciais 20; 10 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 19%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 10,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (8 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de 1º Grau Antonio Buarque Bandeira (Japaratinga, Inep 27032272)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032272).
 - **Perfil (Censo 2025):** anos finais; urbana; 366 alunos; 12 turmas (30,5 alunos por turma); 19 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 341, EJA 25; 145 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 40%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos finais 21,7%.
@@ -264,6 +278,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 9º ano, matemática:** média 221; por pouco do próximo nível; faltam 3,9 pontos para o nível 2; aprovação 92%; Ideb 3,7; 341 matrículas na etapa. A ESCOLA MUNICIPAL DE 1º GRAU ANTONIO BUARQUE BANDEIRA ficou a 3,9 pontos do nível 2 do Saeb em Matemática no 9º ano; o adequado está a 78,9 pontos.
 
 ### Escola Municipal Estacio Buarque Bandeira (Japaratinga, Inep 27225321)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225321).
 - **Perfil (Censo 2025):** anos iniciais; rural; 160 alunos; 8 turmas (20,0 alunos por turma); 10 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 8, pré-escola 48, anos iniciais 104; 41 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 44%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 9,6%.
@@ -272,12 +287,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 179; muito atrás, com muito espaço para subir; faltam 46,2 pontos para o adequado; aprovação 99%; Ideb 4,6; 104 matrículas na etapa. A Escola Municipal Estacio Buarque Bandeira está 46,2 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal Joao Antonio Chaves (Japaratinga, Inep 27218490)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218490).
 - **Perfil (Censo 2025):** anos iniciais; rural; 31 alunos; 2 turmas (15,5 alunos por turma); 2 professores; matrículas por etapa: anos iniciais 31.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 1,5 de 5; distorção idade-série nos anos iniciais 3,2%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Marechal Arthur Costa e Silva (Japaratinga, Inep 27032388)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032388).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 429 alunos; 19 turmas (22,6 alunos por turma); 21 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 420, EJA 9; 72 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 6,4%.
@@ -286,6 +303,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 5º ano, matemática:** média 188; muito atrás, com muito espaço para subir; faltam 37,3 pontos para o adequado; aprovação 100%; Ideb 5,0; 420 matrículas na etapa. A Escola Municipal Marechal Arthur Costa e Silva está 37,3 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal Norma Vasconcelos Saldanha Cedrim (Japaratinga, Inep 27225330)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225330).
 - **Perfil (Censo 2025):** anos finais; rural; 64 alunos; 4 turmas (16,0 alunos por turma); 7 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos finais 64; 16 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 22%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos finais 25,0%.
@@ -294,12 +312,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 - **Saeb 2025, 9º ano, matemática:** média 223; por pouco do próximo nível; faltam 2,3 pontos para o nível 2; aprovação 100%; Ideb 4,3; 64 matrículas na etapa. A Escola Municipal Norma Vasconcelos Saldanha Cedrim ficou a 2,3 pontos do nível 2 do Saeb em Matemática no 9º ano; o adequado está a 77,3 pontos.
 
 ### Escola Municipal Odilon de Souza Franco (Japaratinga, Inep 27032396)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032396).
 - **Perfil (Censo 2025):** anos iniciais; rural; 67 alunos; 4 turmas (16,8 alunos por turma); 6 professores; matrículas por etapa: creche 6, pré-escola 14, anos iniciais 47.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 11%; nos anos finais 11%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 2,1%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Presidente Tancredo Neves (Japaratinga, Inep 27032400)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032400).
 - **Perfil (Censo 2025):** anos iniciais; rural; 136 alunos; 6 turmas (22,7 alunos por turma); 8 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 136; 75 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 63%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 0,7%.

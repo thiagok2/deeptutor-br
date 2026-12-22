@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Atalaia se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); mudança do Ideb anos finais, 2019 a 2025, +1,6 (12º de 100); mudança do Ideb anos iniciais, 2019 a 2025, +2,0 (15º de 101); aulas com formação adequada, anos iniciais, 87% (16º de 102).
 - **Onde Atalaia mais precisa avançar:** crianças de 4 e 5 anos na pré-escola (87º de 102); alunos alfabetizados no 2º ano (80º de 102). Lista completa em 'deficiências'.
 
+## Atalaia: onde ver no Observatório EduTrilha
+- **Telas de Atalaia no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2700409), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700409/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700409/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700409/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700409/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Atalaia: deficiências: onde a rede está atrás
 - **Atalaia, pré-escola, que é obrigatória:** 82% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Atalaia, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -87,12 +90,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Atalaia, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 5 de 8 (62%). Subiram desde 2023: 8 de 8.
 
 Escolas de Atalaia pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Atalaia, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Dr Domingos Correia (9º ano matemática, faltam 3,1).
+- **Atalaia, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Dr Domingos Correia (9º ano matemática, faltam 3,1). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700409/plano) mostra as escolas por grupo.
 - **Atalaia, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola de Ensino Fundamental Antonio Amancio de Melo Bastos (9º ano matemática, faltam 4,2); Escola Municipal Suzana Craveiro Costa de Medeiros (9º ano matemática, faltam 4,7).
 - **Atalaia, no caminho** (entre 5 e 25 pontos abaixo do adequado): 5 escolas. Escola Municipal de Ensino Fundamental Lucio Fidelis de Moura (9º ano português, faltam 5,9); Escola de 1º Grau Antonio Vieira da Costa (9º ano matemática, faltam 6,4); Escola de Ensino Fundamental Antonio Amancio de Melo Bastos (9º ano português, faltam 6,4); Escola Municipal Jabes Francisco da Silva (5º ano matemática, faltam 6,7); Escola Municipal de Ensino Fundamental Joao Cordeiro de Souza Junior (9º ano português, faltam 9,5; 5º ano português, faltam 16,4; 9º ano matemática, faltam 17,1).
 - **Atalaia, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal Francisco de Albuquerque Pontes (9º ano português, faltam 30,2; 9º ano matemática, faltam 69,4); Escola Municipal de Ensino Fundamental Lucio Fidelis de Moura (9º ano matemática, faltam 31,7); Escola Municipal Suzana Craveiro Costa de Medeiros (9º ano português, faltam 33,3); Escola Municipal Dr Joao Carlos (9º ano português, faltam 43,1; 9º ano matemática, faltam 74,2).
 - **Atalaia, já no adequado** (média no adequado ou acima): 12 escolas. Escola de 1º Grau Antonio Vieira da Costa (9º ano português); Escola de 1º Grau Dr Emilio de Maia (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Antonio Amancio de Melo Bastos (5º ano português; 5º ano matemática); Escola Joaquim Fortunato Bitencourt Filho (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Joao Cordeiro de Souza Junior (5º ano matemática); Escola Municipal de Ensino Fundamental Lucio Fidelis de Moura (5º ano português; 5º ano matemática); Escola Municipal Dr Domingos Correia (9º ano português); Escola Municipal Francisco de Albuquerque Pontes (5º ano português; 5º ano matemática); Escola Municipal Jabes Francisco da Silva (5º ano português); Escola Municipal Jose Martins de Almeida (5º ano português; 5º ano matemática); Escola Municipal Padre Medeiros Neto (5º ano português; 5º ano matemática); Escola Municipal Suzana Craveiro Costa de Medeiros (5º ano português; 5º ano matemática).
-- **Atalaia, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Atalaia, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700409/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -105,11 +108,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Atalaia que estão 
 - **Atalaia, com quem aprender em aulas com formação adequada, anos finais** (Atalaia: 48%): Rio Largo está à frente, com 84% (15.252 alunos no VAAR, renda R$ 779); Pilar está à frente, com 75% (5.965 alunos no VAAR, renda R$ 820).
 
 ## Atalaia: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Atalaia, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Atalaia, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Atalaia, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Atalaia, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2700409/2709152) põe as redes lado a lado.
 
-- **Teotônio Vilela (resultado a conferir), comparada com Atalaia** (6.310 alunos contados no VAAR; Atalaia tem 6.156): Ideb anos iniciais 8,7 (Atalaia: 6,6); Ideb anos finais 7,4 (Atalaia: 6,0); aprendizado adequado no 5º ano 94% (Atalaia: 65%); alunos alfabetizados no 2º ano 72% (Atalaia: 56%); gasto com educação por aluno R$ 9.832 (Atalaia: R$ 11.251); VAAR por aluno, 2025 e 2026 R$ 2.407 (Atalaia: R$ 1.620); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Atalaia: R$ 0).
-- **Girau do Ponciano, comparada com Atalaia** (5.936 alunos contados no VAAR; Atalaia tem 6.156): Ideb anos iniciais 5,8 (Atalaia: 6,6); Ideb anos finais 5,5 (Atalaia: 6,0); aprendizado adequado no 5º ano 47% (Atalaia: 65%); alunos alfabetizados no 2º ano 56% (Atalaia: 56%); gasto com educação por aluno R$ 15.542 (Atalaia: R$ 11.251); VAAR por aluno, 2025 e 2026 R$ 1.589 (Atalaia: R$ 1.620); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 626 (Atalaia: R$ 0).
-- **Pilar, comparada com Atalaia** (5.965 alunos contados no VAAR; Atalaia tem 6.156): Ideb anos iniciais 6,3 (Atalaia: 6,6); Ideb anos finais 5,4 (Atalaia: 6,0); aprendizado adequado no 5º ano 54% (Atalaia: 65%); alunos alfabetizados no 2º ano 73% (Atalaia: 56%); gasto com educação por aluno R$ 12.744 (Atalaia: R$ 11.251); VAAR por aluno, 2025 e 2026 R$ 1.854 (Atalaia: R$ 1.620); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Atalaia: R$ 0).
+- **Teotônio Vilela (resultado a conferir), comparada com Atalaia** (6.310 alunos contados no VAAR; Atalaia tem 6.156): Ideb anos iniciais 8,7 (Atalaia: 6,6); Ideb anos finais 7,4 (Atalaia: 6,0); aprendizado adequado no 5º ano 94% (Atalaia: 65%); alunos alfabetizados no 2º ano 72% (Atalaia: 56%); gasto com educação por aluno R$ 9.832 (Atalaia: R$ 11.251); VAAR por aluno, 2025 e 2026 R$ 2.407 (Atalaia: R$ 1.620); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Atalaia: R$ 0). Lado a lado no Observatório: [Atalaia e Teotônio Vilela](https://edutrilha.com.br/observatorio/comparar/2700409/2709152).
+- **Girau do Ponciano, comparada com Atalaia** (5.936 alunos contados no VAAR; Atalaia tem 6.156): Ideb anos iniciais 5,8 (Atalaia: 6,6); Ideb anos finais 5,5 (Atalaia: 6,0); aprendizado adequado no 5º ano 47% (Atalaia: 65%); alunos alfabetizados no 2º ano 56% (Atalaia: 56%); gasto com educação por aluno R$ 15.542 (Atalaia: R$ 11.251); VAAR por aluno, 2025 e 2026 R$ 1.589 (Atalaia: R$ 1.620); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 626 (Atalaia: R$ 0). Lado a lado no Observatório: [Atalaia e Girau do Ponciano](https://edutrilha.com.br/observatorio/comparar/2700409/2702900).
+- **Pilar, comparada com Atalaia** (5.965 alunos contados no VAAR; Atalaia tem 6.156): Ideb anos iniciais 6,3 (Atalaia: 6,6); Ideb anos finais 5,4 (Atalaia: 6,0); aprendizado adequado no 5º ano 54% (Atalaia: 65%); alunos alfabetizados no 2º ano 73% (Atalaia: 56%); gasto com educação por aluno R$ 12.744 (Atalaia: R$ 11.251); VAAR por aluno, 2025 e 2026 R$ 1.854 (Atalaia: R$ 1.620); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Atalaia: R$ 0). Lado a lado no Observatório: [Atalaia e Pilar](https://edutrilha.com.br/observatorio/comparar/2700409/2706901).
 - **Mediana das redes municipais do estado, para comparar com Atalaia:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Atalaia: posição entre as redes municipais de Alagoas
@@ -191,6 +194,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Atalaia?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Teotônio Vilela, Girau do Ponciano, Pilar. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Atalaia, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Atalaia no Observatório EduTrilha?**
+Nas telas de Atalaia: [Resultados](https://edutrilha.com.br/observatorio/municipio/2700409), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700409/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700409/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700409/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700409/plano).
+
 
 ## Atalaia: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -199,57 +205,67 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Teot�
 30 escolas da rede municipal de Atalaia no Censo recente, em ordem de nome.
 
 ### Assoc dos Mor Miranda Cruzeiro Creche Ceci Melo (Atalaia, Inep 27227103)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27227103).
 - **Perfil (Censo 2025):** urbana; 113 alunos; 5 turmas (22,6 alunos por turma); 10 professores; matrículas por etapa: creche 113; 113 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cei Martoni Correia Barros - Creche Cria (Atalaia, Inep 27056732)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056732).
 - **Perfil (Censo 2025):** urbana; 127 alunos; 5 turmas (25,4 alunos por turma); 6 professores; matrículas por etapa: creche 78, pré-escola 49; 127 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional Infantil Prof Gelio Malheiros de Miranda Cabral (Atalaia, Inep 27047946)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27047946).
 - **Perfil (Censo 2025):** urbana; 244 alunos; 11 turmas (22,2 alunos por turma); 15 professores; matrículas por etapa: creche 138, pré-escola 106; 104 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Maria Luiza Tenorio da Silva - Dona Luizinha (Atalaia, Inep 27054225)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054225).
 - **Perfil (Censo 2025):** urbana; 218 alunos; 10 turmas (21,8 alunos por turma); 14 professores; matrículas por etapa: creche 129, pré-escola 89; 129 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Ciranda Infantil Dorcelina Folador (Atalaia, Inep 27047954)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27047954).
 - **Perfil (Censo 2025):** rural; 51 alunos; 3 turmas (17,0 alunos por turma); 3 professores; matrículas por etapa: creche 34, pré-escola 17; 51 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cmei Helena de Albuquerque Pontes Rodrigues (Atalaia, Inep 27054985)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054985).
 - **Perfil (Censo 2025):** rural; 117 alunos; 6 turmas (19,5 alunos por turma); 8 professores; matrículas por etapa: creche 68, pré-escola 49; 117 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Donilia Pereira Acioli (Atalaia, Inep 27222004)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27222004).
 - **Perfil (Censo 2025):** rural; 242 alunos; 10 turmas (24,2 alunos por turma); 11 professores; matrículas por etapa: creche 179, pré-escola 63; 179 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Sementes do Amanha (Atalaia, Inep 27025667)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025667).
 - **Perfil (Censo 2025):** urbana; 158 alunos; 7 turmas (22,6 alunos por turma); 7 professores; matrículas por etapa: creche 73, pré-escola 85; 25 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Sitio do Pica-Pau Amarelo (Atalaia, Inep 27268004)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27268004).
 - **Perfil (Censo 2025):** rural; 113 alunos; 6 turmas (18,8 alunos por turma); 6 professores; matrículas por etapa: creche 56, pré-escola 57; 56 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola de 1º Grau Antonio Vieira da Costa (Atalaia, Inep 27026060)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026060).
 - **Perfil (Censo 2025):** anos finais; urbana; 540 alunos; 17 turmas (31,8 alunos por turma); 30 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 495, EJA 45; 159 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 54%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos finais 12,5%.
@@ -258,6 +274,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Teot�
 - **Saeb 2025, 9º ano, matemática:** média 294; no caminho; faltam 6,4 pontos para o adequado; aprovação 100%; Ideb 6,2; 495 matrículas na etapa. A ESCOLA DE 1º GRAU ANTONIO VIEIRA DA COSTA está a 6,4 pontos do adequado em Matemática no 9º ano.
 
 ### Escola de 1º Grau Dr Emilio de Maia (Atalaia, Inep 27025691)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025691).
 - **Perfil (Censo 2025):** anos iniciais; rural; 308 alunos; 14 turmas (22,0 alunos por turma); 15 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 85, anos iniciais 223; 11 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 90%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 2,7%.
@@ -266,6 +283,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Teot�
 - **Saeb 2025, 5º ano, matemática:** média 289; já no adequado; aprovação 100%; Ideb 8,1; 223 matrículas na etapa. A ESCOLA DE 1º GRAU DR EMILIO DE MAIA já está no adequado em Matemática no 5º ano (média 289,4). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola de Ensino Fundamental Antonio Amancio de Melo Bastos (Atalaia, Inep 27025683)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025683).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 1.102 alunos; 32 turmas (34,4 alunos por turma); 41 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 314, anos finais 585, EJA 203; 196 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 92%; nos anos finais 50%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 4,1%; nos anos finais 13,2%.
@@ -277,6 +295,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Teot�
 - **Saeb 2025, 5º ano, matemática:** média 245; já no adequado; aprovação 100%; Ideb 6,6; 314 matrículas na etapa. A Escola de Ensino Fundamental Antonio Amancio de Melo Bastos já está no adequado em Matemática no 5º ano (média 245,3). O próximo passo é manter e aprofundar.
 
 ### Escola Joaquim Fortunato Bitencourt Filho (Atalaia, Inep 27026191)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026191).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 722 alunos; 25 turmas (28,9 alunos por turma); 30 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 54, anos iniciais 532, EJA 136; 131 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 79%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 5,1%.
@@ -285,30 +304,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Teot�
 - **Saeb 2025, 5º ano, matemática:** média 253; já no adequado; aprovação 100%; Ideb 7,0; 532 matrículas na etapa. A Escola Joaquim Fortunato Bitencourt Filho já está no adequado em Matemática no 5º ano (média 253,1). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Adilia Vieira da Costa (Atalaia, Inep 27047938)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27047938).
 - **Perfil (Censo 2025):** anos iniciais; rural; 75 alunos; 4 turmas (18,8 alunos por turma); 4 professores; matrículas por etapa: creche 5, pré-escola 13, anos iniciais 39, EJA 18.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 7,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Assentamento Boa Fe (Atalaia, Inep 27221997)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221997).
 - **Perfil (Censo 2025):** anos iniciais; rural; 73 alunos; 5 turmas (14,6 alunos por turma); 4 professores; matrículas por etapa: creche 9, pré-escola 10, anos iniciais 26, EJA 28.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 3,8%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Assentamento Brasileiro (Atalaia, Inep 27222985)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27222985).
 - **Perfil (Censo 2025):** anos iniciais; rural; 65 alunos; 3 turmas (21,7 alunos por turma); 4 professores; matrículas por etapa: creche 6, pré-escola 14, anos iniciais 18, EJA 27.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 12%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (7 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Assentamento Flor da Serra (Atalaia, Inep 27222020)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27222020).
 - **Perfil (Censo 2025):** anos iniciais; rural; 10 alunos; 1 turma (10,0 alunos por turma); 1 professor; matrículas por etapa: creche 3, pré-escola 1, anos iniciais 6.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 16,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Joao Cordeiro de Souza Junior (Atalaia, Inep 27025675)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025675).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 584 alunos; 23 turmas (25,4 alunos por turma); 27 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 46, pré-escola 55, anos iniciais 197, anos finais 186, EJA 100; 123 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 51%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 4,6%; nos anos finais 15,1%.
@@ -320,6 +344,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Teot�
 - **Saeb 2025, 5º ano, matemática:** média 226; já no adequado; aprovação 100%; Ideb 5,6; 197 matrículas na etapa. A Escola Municipal de Ensino Fundamental Joao Cordeiro de Souza Junior já está no adequado em Matemática no 5º ano (média 226,1). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Ensino Fundamental Lucio Fidelis de Moura (Atalaia, Inep 27026221)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026221).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 210 alunos; 14 turmas (15,0 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 16, pré-escola 30, anos iniciais 68, anos finais 64, EJA 32.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 38%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 2,9%; nos anos finais 20,3%.
@@ -331,6 +356,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Teot�
 - **Saeb 2025, 5º ano, matemática:** média 262; já no adequado; aprovação 100%; Ideb 7,1; 68 matrículas na etapa. A Escola Municipal de Ensino Fundamental Lucio Fidelis de Moura já está no adequado em Matemática no 5º ano (média 261,5). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Dr Domingos Correia (Atalaia, Inep 27026140)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026140).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 209 alunos; 14 turmas (14,9 alunos por turma); 20 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 18, pré-escola 31, anos iniciais 61, anos finais 62, EJA 37; 70 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 38%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 14,5%.
@@ -340,6 +366,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Teot�
 - **Saeb 2025, 9º ano, matemática:** média 297; por pouco do adequado; faltam 3,1 pontos para o adequado; aprovação 100%; Ideb 6,5; 62 matrículas na etapa. A Escola Municipal Dr Domingos Correia ficou a 3,1 pontos do adequado em Matemática no 9º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal Dr Joao Carlos (Atalaia, Inep 27224163)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224163).
 - **Perfil (Censo 2025):** anos finais; rural; 532 alunos; 18 turmas (29,6 alunos por turma); 26 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 447, EJA 85; 167 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 51%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos finais 12,1%.
@@ -348,6 +375,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Teot�
 - **Saeb 2025, 9º ano, matemática:** média 226; muito atrás, com muito espaço para subir; faltam 74,2 pontos para o adequado; aprovação 100%; Ideb 4,3; 447 matrículas na etapa. A Escola Municipal Dr Joao Carlos está 74,2 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Francisco de Albuquerque Pontes (Atalaia, Inep 27025730)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025730).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 489 alunos; 14 turmas (34,9 alunos por turma); 19 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 165, anos finais 161, EJA 163; 87 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 78%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 4,8%; nos anos finais 9,9%.
@@ -359,6 +387,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Teot�
 - **Saeb 2025, 5º ano, matemática:** média 233; já no adequado; aprovação 100%; Ideb 6,3; 165 matrículas na etapa. A Escola Municipal Francisco de Albuquerque Pontes já está no adequado em Matemática no 5º ano (média 233,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Jabes Francisco da Silva (Atalaia, Inep 27341011)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27341011).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 528 alunos; 20 turmas (26,4 alunos por turma); 24 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 19, pré-escola 91, anos iniciais 271, EJA 147; 75 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 4,8%.
@@ -367,12 +396,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Teot�
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 6,7 pontos para o adequado; aprovação 100%; Ideb 6,0; 271 matrículas na etapa. A Escola Municipal Jabes Francisco da Silva está a 6,7 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Jacinto Oliveira (Atalaia, Inep 27026280)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026280).
 - **Perfil (Censo 2025):** anos iniciais; rural; 70 alunos; 5 turmas (14,0 alunos por turma); 5 professores; matrículas por etapa: creche 16, pré-escola 13, anos iniciais 30, EJA 11.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 3,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (7 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Jose Martins de Almeida (Atalaia, Inep 27026353)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026353).
 - **Perfil (Censo 2025):** anos iniciais; rural; 560 alunos; 21 turmas (26,7 alunos por turma); 24 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 102, anos iniciais 391, EJA 67; 88 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 92%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 5,6%.
@@ -381,6 +412,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Teot�
 - **Saeb 2025, 5º ano, matemática:** média 227; já no adequado; aprovação 100%; Ideb 6,0; 391 matrículas na etapa. A Escola Municipal Jose Martins de Almeida já está no adequado em Matemática no 5º ano (média 226,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Padre Medeiros Neto (Atalaia, Inep 27026230)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026230).
 - **Perfil (Censo 2025):** anos iniciais; rural; 220 alunos; 9 turmas (24,4 alunos por turma); 13 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 105, EJA 115; 102 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 2,9%.
@@ -389,12 +421,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Teot�
 - **Saeb 2025, 5º ano, matemática:** média 252; já no adequado; aprovação 100%; Ideb 7,1; 105 matrículas na etapa. A Escola Municipal Padre Medeiros Neto já está no adequado em Matemática no 5º ano (média 251,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Pedro Francisco Moura (Atalaia, Inep 27225763)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225763).
 - **Perfil (Censo 2025):** anos iniciais; rural; 28 alunos; 2 turmas (14,0 alunos por turma); 1 professor; matrículas por etapa: creche 4, pré-escola 3, anos iniciais 8, EJA 13.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 5,0 de 5; distorção idade-série nos anos iniciais 12,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Suzana Craveiro Costa de Medeiros (Atalaia, Inep 27220125)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220125).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 628 alunos; 23 turmas (27,3 alunos por turma); 34 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 224, anos finais 292, EJA 112; 157 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 94%; nos anos finais 61%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 8,9%; nos anos finais 20,2%.
@@ -406,12 +440,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Teot�
 - **Saeb 2025, 5º ano, matemática:** média 243; já no adequado; aprovação 100%; Ideb 6,8; 224 matrículas na etapa. A Escola Municipal Suzana Craveiro Costa de Medeiros já está no adequado em Matemática no 5º ano (média 242,7). O próximo passo é manter e aprofundar.
 
 ### Escola Sao Pedro (Atalaia, Inep 27026108)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026108).
 - **Perfil (Censo 2025):** anos iniciais; rural; 32 alunos; 2 turmas (16,0 alunos por turma); 1 professor; matrículas por etapa: anos iniciais 16, EJA 16.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 1,3, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 5,0 de 5; distorção idade-série nos anos iniciais 12,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Grupo Escolar Cicero Cabral Toledo (Atalaia, Inep 27026124)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026124).
 - **Perfil (Censo 2025):** anos iniciais; rural; 163 alunos; 8 turmas (20,4 alunos por turma); 11 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 25, pré-escola 28, anos iniciais 44, EJA 66; 90 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 4,5%.

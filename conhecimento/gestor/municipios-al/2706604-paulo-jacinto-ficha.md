@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Paulo Jacinto se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102).
 - **Onde Paulo Jacinto mais precisa avançar:** crianças de 4 e 5 anos na pré-escola (98º de 102); aulas com formação adequada, anos iniciais (97º de 102); aulas com formação adequada, anos finais (94º de 102). Lista completa em 'deficiências'.
 
+## Paulo Jacinto: onde ver no Observatório EduTrilha
+- **Telas de Paulo Jacinto no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706604), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706604/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706604/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706604/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706604/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Paulo Jacinto: deficiências: onde a rede está atrás
 - **Paulo Jacinto, pré-escola, que é obrigatória:** 74% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Paulo Jacinto, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -87,7 +90,7 @@ Escolas de Paulo Jacinto pelo Saeb de 2025, em grupos pela distância do aprendi
 - **Paulo Jacinto, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola de 1º e 2º G Mul Souza Barbosa (9º ano português, faltam 22,4).
 - **Paulo Jacinto, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola de 1º e 2º G Mul Souza Barbosa (9º ano matemática, faltam 46,1).
 - **Paulo Jacinto, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal 2 de Dezembro (5º ano português; 5º ano matemática).
-- **Paulo Jacinto, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Paulo Jacinto, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706604/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -100,11 +103,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Paulo Jacinto que e
 - **Paulo Jacinto, com quem aprender em alunos alfabetizados no 2º ano** (Paulo Jacinto: 52%): Belo Monte está à frente, com 100% (1.156 alunos no VAAR, renda R$ 553); Maravilha está à frente, com 99% (1.724 alunos no VAAR, renda R$ 713).
 
 ## Paulo Jacinto: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Paulo Jacinto, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Paulo Jacinto, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Paulo Jacinto, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Paulo Jacinto, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2706604/2708204) põe as redes lado a lado.
 
-- **São Brás, comparada com Paulo Jacinto** (1.077 alunos contados no VAAR; Paulo Jacinto tem 1.060): Ideb anos iniciais 6,0 (Paulo Jacinto: 6,2); Ideb anos finais 5,5 (Paulo Jacinto: 5,0); aprendizado adequado no 5º ano 63% (Paulo Jacinto: 54%); alunos alfabetizados no 2º ano 77% (Paulo Jacinto: 52%); gasto com educação por aluno R$ 13.994 (Paulo Jacinto: R$ 11.048); VAAR por aluno, 2025 e 2026 R$ 1.113 (Paulo Jacinto: R$ 1.301); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 443 (Paulo Jacinto: R$ 0).
-- **Campestre, comparada com Paulo Jacinto** (1.138 alunos contados no VAAR; Paulo Jacinto tem 1.060): Ideb anos iniciais 6,4 (Paulo Jacinto: 6,2); Ideb anos finais 5,8 (Paulo Jacinto: 5,0); aprendizado adequado no 5º ano 58% (Paulo Jacinto: 54%); alunos alfabetizados no 2º ano 89% (Paulo Jacinto: 52%); gasto com educação por aluno R$ 18.980 (Paulo Jacinto: R$ 11.048); VAAR por aluno, 2025 e 2026 R$ 1.303 (Paulo Jacinto: R$ 1.301); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 549 (Paulo Jacinto: R$ 0).
-- **Roteiro, comparada com Paulo Jacinto** (1.317 alunos contados no VAAR; Paulo Jacinto tem 1.060): Ideb anos iniciais 5,7 (Paulo Jacinto: 6,2); Ideb anos finais 4,3 (Paulo Jacinto: 5,0); aprendizado adequado no 5º ano 48% (Paulo Jacinto: 54%); alunos alfabetizados no 2º ano 49% (Paulo Jacinto: 52%); gasto com educação por aluno R$ 18.245 (Paulo Jacinto: R$ 11.048); VAAR por aluno, 2025 e 2026 R$ 1.471 (Paulo Jacinto: R$ 1.301); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Paulo Jacinto: R$ 0).
+- **São Brás, comparada com Paulo Jacinto** (1.077 alunos contados no VAAR; Paulo Jacinto tem 1.060): Ideb anos iniciais 6,0 (Paulo Jacinto: 6,2); Ideb anos finais 5,5 (Paulo Jacinto: 5,0); aprendizado adequado no 5º ano 63% (Paulo Jacinto: 54%); alunos alfabetizados no 2º ano 77% (Paulo Jacinto: 52%); gasto com educação por aluno R$ 13.994 (Paulo Jacinto: R$ 11.048); VAAR por aluno, 2025 e 2026 R$ 1.113 (Paulo Jacinto: R$ 1.301); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 443 (Paulo Jacinto: R$ 0). Lado a lado no Observatório: [Paulo Jacinto e São Brás](https://edutrilha.com.br/observatorio/comparar/2706604/2708204).
+- **Campestre, comparada com Paulo Jacinto** (1.138 alunos contados no VAAR; Paulo Jacinto tem 1.060): Ideb anos iniciais 6,4 (Paulo Jacinto: 6,2); Ideb anos finais 5,8 (Paulo Jacinto: 5,0); aprendizado adequado no 5º ano 58% (Paulo Jacinto: 54%); alunos alfabetizados no 2º ano 89% (Paulo Jacinto: 52%); gasto com educação por aluno R$ 18.980 (Paulo Jacinto: R$ 11.048); VAAR por aluno, 2025 e 2026 R$ 1.303 (Paulo Jacinto: R$ 1.301); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 549 (Paulo Jacinto: R$ 0). Lado a lado no Observatório: [Paulo Jacinto e Campestre](https://edutrilha.com.br/observatorio/comparar/2706604/2701357).
+- **Roteiro, comparada com Paulo Jacinto** (1.317 alunos contados no VAAR; Paulo Jacinto tem 1.060): Ideb anos iniciais 5,7 (Paulo Jacinto: 6,2); Ideb anos finais 4,3 (Paulo Jacinto: 5,0); aprendizado adequado no 5º ano 48% (Paulo Jacinto: 54%); alunos alfabetizados no 2º ano 49% (Paulo Jacinto: 52%); gasto com educação por aluno R$ 18.245 (Paulo Jacinto: R$ 11.048); VAAR por aluno, 2025 e 2026 R$ 1.471 (Paulo Jacinto: R$ 1.301); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Paulo Jacinto: R$ 0). Lado a lado no Observatório: [Paulo Jacinto e Roteiro](https://edutrilha.com.br/observatorio/comparar/2706604/2707800).
 - **Mediana das redes municipais do estado, para comparar com Paulo Jacinto:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Paulo Jacinto: posição entre as redes municipais de Alagoas
@@ -186,6 +189,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Paulo Jacinto?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São Brás, Campestre, Roteiro. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Paulo Jacinto, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Paulo Jacinto no Observatório EduTrilha?**
+Nas telas de Paulo Jacinto: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706604), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706604/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706604/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706604/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706604/plano).
+
 
 ## Paulo Jacinto: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -194,12 +200,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 8 escolas da rede municipal de Paulo Jacinto no Censo recente, em ordem de nome.
 
 ### Creche Casulo Menino Jesus (Paulo Jacinto, Inep 27219836)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219836).
 - **Perfil (Censo 2025):** urbana; 64 alunos; 5 turmas (12,8 alunos por turma); 5 professores; matrículas por etapa: creche 45, pré-escola 19; 64 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola de 1º e 2º G Mul Souza Barbosa (Paulo Jacinto, Inep 27015130)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27015130).
 - **Perfil (Censo 2025):** anos finais; urbana; 436 alunos; 23 turmas (19,0 alunos por turma); 19 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 400, EJA 36; 25 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 8,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 29%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos finais 13,0%.
@@ -208,6 +216,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 9º ano, matemática:** média 254; muito atrás, com muito espaço para subir; faltam 46,1 pontos para o adequado; aprovação 99%; Ideb 5,0; 400 matrículas na etapa. A ESCOLA DE 1º E 2º G MUL SOUZA BARBOSA está 46,1 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal 2 de Dezembro (Paulo Jacinto, Inep 27015262)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27015262).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 408 alunos; 20 turmas (20,4 alunos por turma); 22 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 408; 22 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 47%; nos anos finais 11%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 3,7%.
@@ -216,30 +225,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 231; já no adequado; aprovação 100%; Ideb 6,2; 408 matrículas na etapa. A Escola Municipal 2 de Dezembro já está no adequado em Matemática no 5º ano (média 230,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Infantil Jose Correia Fontan (Paulo Jacinto, Inep 27050173)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050173).
 - **Perfil (Censo 2025):** urbana; 219 alunos; 13 turmas (16,8 alunos por turma); 20 professores; matrículas por etapa: creche 96, pré-escola 123.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Gov Divaldo Suruagy (Paulo Jacinto, Inep 27015190)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27015190).
 - **Perfil (Censo 2025):** anos iniciais; rural; 13 alunos; 1 turma (13,0 alunos por turma); 2 professores; matrículas por etapa: creche 6, pré-escola 1, anos iniciais 6; 13 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 11%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Senador Teotonio Brandao Vilela (Paulo Jacinto, Inep 27015254)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27015254).
 - **Perfil (Censo 2025):** anos iniciais; rural; 37 alunos; 2 turmas (18,5 alunos por turma); 3 professores; matrículas por etapa: creche 5, pré-escola 8, anos iniciais 24; 37 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 11%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Vicente Pininga Monteiro (Paulo Jacinto, Inep 27217620)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217620).
 - **Perfil (Censo 2025):** anos iniciais; rural; 17 alunos; 2 turmas (8,5 alunos por turma); 3 professores; matrículas por etapa: creche 2, pré-escola 3, anos iniciais 12; 17 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 11%; nos anos finais 11%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Pref Sebastiao Barbosa Calado (Paulo Jacinto, Inep 27015220)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27015220).
 - **Perfil (Censo 2025):** anos iniciais; rural; 14 alunos; 2 turmas (7,0 alunos por turma); 3 professores; matrículas por etapa: creche 2, pré-escola 5, anos iniciais 7; 14 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 11%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,0%.

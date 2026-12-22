@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Palestina se destaca entre as 102 redes municipais do estado:** distorção idade-série no fundamental, 2,7% (3º de 102); crianças de 0 a 3 anos na creche, 78% (8º de 102); mudança do Ideb anos iniciais, 2019 a 2025, +1,8 (18º de 101); Ideb anos iniciais, 6,9 (21º de 102).
 - **Onde Palestina mais precisa avançar:** mudança do Ideb anos finais, 2019 a 2025 (93º de 100); aulas com formação adequada, anos iniciais (93º de 102); crianças de 4 e 5 anos na pré-escola (85º de 102). Lista completa em 'deficiências'.
 
+## Palestina: onde ver no Observatório EduTrilha
+- **Telas de Palestina no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706208), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706208/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706208/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706208/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706208/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Palestina: deficiências: onde a rede está atrás
-- **Palestina, VAAR que deixou de entrar em 2025 e 2026:** R$ 237 mil a R$ 320 mil (R$ 320 por aluno; a 44ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 240 mil e R$ 320 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Palestina, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Palestina, VAAR que deixou de entrar em 2025 e 2026:** R$ 237 mil a R$ 320 mil (R$ 320 por aluno; a 44ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 240 mil e R$ 320 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706208/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Palestina, pré-escola, que é obrigatória:** 83% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Palestina, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Mudança do Ideb anos finais, 2019 a 2025: ±0,0, 93º de 100; mediana +0,7.
@@ -80,12 +82,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Palestina, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 2 (50%). Subiram desde 2023: 2 de 2.
 
 Escolas de Palestina pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Palestina, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Pedro Nogueira (5º ano matemática, faltam 0,1).
+- **Palestina, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Pedro Nogueira (5º ano matemática, faltam 0,1). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706208/plano) mostra as escolas por grupo.
 - **Palestina, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal Pedro Felix de Melo (9º ano português, faltam 1,5); Escola Municipal Pedro Nogueira (9º ano matemática, faltam 3,8).
 - **Palestina, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Pedro Nogueira (9º ano português, faltam 9,8).
 - **Palestina, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Pedro Felix de Melo (9º ano matemática, faltam 48,9).
 - **Palestina, já no adequado** (média no adequado ou acima): 3 escolas. Escola Municipal Manoel Januario Carvalho (5º ano português; 5º ano matemática); Escola Municipal Pedro Felix de Melo (5º ano português; 5º ano matemática); Escola Municipal Pedro Nogueira (5º ano português).
-- **Palestina, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Palestina, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706208/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -98,11 +100,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Palestina que estã
 - **Palestina, com quem aprender em VAAR por aluno, 2025 e 2026** (Palestina: R$ 1.249): Novo Lino está à frente, com R$ 2.713 (1.701 alunos no VAAR, renda R$ 706); Dois Riachos está à frente, com R$ 2.657 (1.501 alunos no VAAR, renda R$ 615).
 
 ## Palestina: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Palestina, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Palestina, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Palestina, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Palestina, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2706208/2705903) põe as redes lado a lado.
 
-- **Olho d'Água Grande, comparada com Palestina** (901 alunos contados no VAAR; Palestina tem 870): Ideb anos iniciais 7,5 (Palestina: 6,9); Ideb anos finais 5,5 (Palestina: 5,0); aprendizado adequado no 5º ano 82% (Palestina: 65%); alunos alfabetizados no 2º ano 88% (Palestina: 77%); gasto com educação por aluno R$ 15.852 (Palestina: R$ 15.847); VAAR por aluno, 2025 e 2026 R$ 2.180 (Palestina: R$ 1.249); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Palestina: R$ 320).
-- **Jundiá, comparada com Palestina** (755 alunos contados no VAAR; Palestina tem 870): Ideb anos iniciais 6,0 (Palestina: 6,9); Ideb anos finais 5,3 (Palestina: 5,0); aprendizado adequado no 5º ano 51% (Palestina: 65%); alunos alfabetizados no 2º ano 72% (Palestina: 77%); gasto com educação por aluno R$ 18.525 (Palestina: R$ 15.847); VAAR por aluno, 2025 e 2026 R$ 2.368 (Palestina: R$ 1.249); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Palestina: R$ 320).
-- **Feliz Deserto, comparada com Palestina** (815 alunos contados no VAAR; Palestina tem 870): Ideb anos iniciais 7,1 (Palestina: 6,9); Ideb anos finais 6,5 (Palestina: 5,0); aprendizado adequado no 5º ano 83% (Palestina: 65%); alunos alfabetizados no 2º ano 82% (Palestina: 77%); gasto com educação por aluno R$ 14.238 (Palestina: R$ 15.847); VAAR por aluno, 2025 e 2026 R$ 1.119 (Palestina: R$ 1.249); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 430 (Palestina: R$ 320).
+- **Olho d'Água Grande, comparada com Palestina** (901 alunos contados no VAAR; Palestina tem 870): Ideb anos iniciais 7,5 (Palestina: 6,9); Ideb anos finais 5,5 (Palestina: 5,0); aprendizado adequado no 5º ano 82% (Palestina: 65%); alunos alfabetizados no 2º ano 88% (Palestina: 77%); gasto com educação por aluno R$ 15.852 (Palestina: R$ 15.847); VAAR por aluno, 2025 e 2026 R$ 2.180 (Palestina: R$ 1.249); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Palestina: R$ 320). Lado a lado no Observatório: [Palestina e Olho d'Água Grande](https://edutrilha.com.br/observatorio/comparar/2706208/2705903).
+- **Jundiá, comparada com Palestina** (755 alunos contados no VAAR; Palestina tem 870): Ideb anos iniciais 6,0 (Palestina: 6,9); Ideb anos finais 5,3 (Palestina: 5,0); aprendizado adequado no 5º ano 51% (Palestina: 65%); alunos alfabetizados no 2º ano 72% (Palestina: 77%); gasto com educação por aluno R$ 18.525 (Palestina: R$ 15.847); VAAR por aluno, 2025 e 2026 R$ 2.368 (Palestina: R$ 1.249); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Palestina: R$ 320). Lado a lado no Observatório: [Palestina e Jundiá](https://edutrilha.com.br/observatorio/comparar/2706208/2703908).
+- **Feliz Deserto, comparada com Palestina** (815 alunos contados no VAAR; Palestina tem 870): Ideb anos iniciais 7,1 (Palestina: 6,9); Ideb anos finais 6,5 (Palestina: 5,0); aprendizado adequado no 5º ano 83% (Palestina: 65%); alunos alfabetizados no 2º ano 82% (Palestina: 77%); gasto com educação por aluno R$ 14.238 (Palestina: R$ 15.847); VAAR por aluno, 2025 e 2026 R$ 1.119 (Palestina: R$ 1.249); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 430 (Palestina: R$ 320). Lado a lado no Observatório: [Palestina e Feliz Deserto](https://edutrilha.com.br/observatorio/comparar/2706208/2702702).
 - **Mediana das redes municipais do estado, para comparar com Palestina:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Palestina: posição entre as redes municipais de Alagoas
@@ -164,7 +166,7 @@ Redes de Alagoas com população parecida com a de Palestina, lado a lado. Parec
 R$ 1,2 mi de 2023 a 2026 (2024: R$ 105 mil · 2025: R$ 302 mil · 2026: R$ 785 mil; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.249 por aluno: 63º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Palestina deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 237 mil a R$ 320 mil em 2025 e 2026, R$ 320 por aluno. Em 2025, deixaram de entrar entre R$ 240 mil e R$ 320 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 237 mil a R$ 320 mil em 2025 e 2026, R$ 320 por aluno. Em 2025, deixaram de entrar entre R$ 240 mil e R$ 320 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706208/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Palestina deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 280 mil e R$ 360 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -184,6 +186,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Palestina?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho d'Água Grande, Jundiá, Feliz Deserto. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Palestina, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Palestina no Observatório EduTrilha?**
+Nas telas de Palestina: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706208), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706208/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706208/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706208/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706208/plano).
+
 
 ## Palestina: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -192,16 +197,19 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 6 escolas da rede municipal de Palestina no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Tereza Carvalho Rodrigues (Palestina, Inep 27055361)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055361).
 - **Perfil (Censo 2025):** urbana; 153 alunos; 8 turmas (19,1 alunos por turma); 8 professores; matrículas por etapa: creche 153; 153 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 5,6, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional Municipal Prefeita Arabela Paiva (Palestina, Inep 27055558)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055558).
 - **Perfil (Censo 2025):** urbana; 142 alunos; 8 turmas (17,8 alunos por turma); 8 professores; matrículas por etapa: creche 31, pré-escola 111; 35 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 4,8, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Manoel Januario Carvalho (Palestina, Inep 27005798)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005798).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 180 alunos; 8 turmas (22,5 alunos por turma); 8 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 155, EJA 25; 112 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 5,3, acessibilidade 2,0. **Falta:** internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 43%; regularidade dos professores 1,5 de 5; distorção idade-série nos anos iniciais 0,6%.
@@ -210,6 +218,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 259; já no adequado; aprovação 100%; Ideb 7,4; 155 matrículas na etapa. A Escola Municipal Manoel Januario Carvalho já está no adequado em Matemática no 5º ano (média 259,1). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Pedro Felix de Melo (Palestina, Inep 27005771)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005771).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 426 alunos; 18 turmas (23,7 alunos por turma); 23 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 138, anos finais 259, EJA 29; 181 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 7,3, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 57%; nos anos finais 56%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 6,9%.
@@ -221,6 +230,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 240; já no adequado; aprovação 100%; Ideb 6,6; 138 matrículas na etapa. A Escola Municipal Pedro Felix de Melo já está no adequado em Matemática no 5º ano (média 240,1). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Pedro Nogueira (Palestina, Inep 27005801)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005801).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 197 alunos; 12 turmas (16,4 alunos por turma); 17 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 82, anos finais 80, EJA 35; 70 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 52%; nos anos finais 50%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 0,0%.
@@ -232,6 +242,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 225; por pouco do adequado; faltam 0,1 pontos para o adequado; aprovação 100%; Ideb 6,2; 82 matrículas na etapa. A Escola Municipal Pedro Nogueira ficou a 0,1 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal Professora Nadeje Silva (Palestina, Inep 27005860)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005860).
 - **Perfil (Censo 2025):** rural; 49 alunos; 3 turmas (16,3 alunos por turma); 3 professores; matrículas por etapa: creche 20, pré-escola 29; 49 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** banheiro, cozinha, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,8 de 5.

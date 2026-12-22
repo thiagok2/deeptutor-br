@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Feliz Deserto se destaca entre as 102 redes municipais do estado:** tempo integral nos anos iniciais, 100% (1º de 102); crianças de 4 e 5 anos na pré-escola, 105% (7º de 102); Ideb anos finais, 6,5 (14º de 101); aprendizado adequado no 5º ano, 83% (15º de 102).
 - **Onde Feliz Deserto mais precisa avançar:** aulas com formação adequada, anos finais (86º de 102); distorção idade-série no fundamental (85º de 102). Lista completa em 'deficiências'.
 
+## Feliz Deserto: onde ver no Observatório EduTrilha
+- **Telas de Feliz Deserto no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2702702), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702702/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702702/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702702/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702702/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Feliz Deserto: deficiências: onde a rede está atrás
-- **Feliz Deserto, VAAR que deixou de entrar em 2025 e 2026:** R$ 315 mil a R$ 385 mil (R$ 430 por aluno; a 36ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 320 mil e R$ 390 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Feliz Deserto, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Feliz Deserto, VAAR que deixou de entrar em 2025 e 2026:** R$ 315 mil a R$ 385 mil (R$ 430 por aluno; a 36ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 320 mil e R$ 390 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702702/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Feliz Deserto, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Feliz Deserto, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Aulas com formação adequada, anos finais: 34%, 86º de 102; mediana 50%.
@@ -83,7 +85,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 Escolas de Feliz Deserto pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Feliz Deserto, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Hevyton Alves Possidonio (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Joao Manuel Muniz Simoes (5º ano português; 5º ano matemática).
-- **Feliz Deserto, o que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Feliz Deserto, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702702/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -96,11 +98,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Feliz Deserto que e
 - **Feliz Deserto, com quem aprender em crianças de 0 a 3 anos na creche** (Feliz Deserto: 37%): Jacaré dos Homens está à frente, com 124% (1.004 alunos no VAAR, renda R$ 725); Belo Monte está à frente, com 111% (1.156 alunos no VAAR, renda R$ 553). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Feliz Deserto: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Feliz Deserto, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Feliz Deserto, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Feliz Deserto, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Feliz Deserto, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2702702/2703908) põe as redes lado a lado.
 
-- **Jundiá, comparada com Feliz Deserto** (755 alunos contados no VAAR; Feliz Deserto tem 815): Ideb anos iniciais 6,0 (Feliz Deserto: 7,1); Ideb anos finais 5,3 (Feliz Deserto: 6,5); aprendizado adequado no 5º ano 51% (Feliz Deserto: 83%); alunos alfabetizados no 2º ano 72% (Feliz Deserto: 82%); gasto com educação por aluno R$ 18.525 (Feliz Deserto: R$ 14.238); VAAR por aluno, 2025 e 2026 R$ 2.368 (Feliz Deserto: R$ 1.119); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Feliz Deserto: R$ 430).
-- **Palestina, comparada com Feliz Deserto** (870 alunos contados no VAAR; Feliz Deserto tem 815): Ideb anos iniciais 6,9 (Feliz Deserto: 7,1); Ideb anos finais 5,0 (Feliz Deserto: 6,5); aprendizado adequado no 5º ano 65% (Feliz Deserto: 83%); alunos alfabetizados no 2º ano 77% (Feliz Deserto: 82%); gasto com educação por aluno R$ 15.847 (Feliz Deserto: R$ 14.238); VAAR por aluno, 2025 e 2026 R$ 1.249 (Feliz Deserto: R$ 1.119); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 320 (Feliz Deserto: R$ 430).
-- **Olho d'Água Grande, comparada com Feliz Deserto** (901 alunos contados no VAAR; Feliz Deserto tem 815): Ideb anos iniciais 7,5 (Feliz Deserto: 7,1); Ideb anos finais 5,5 (Feliz Deserto: 6,5); aprendizado adequado no 5º ano 82% (Feliz Deserto: 83%); alunos alfabetizados no 2º ano 88% (Feliz Deserto: 82%); gasto com educação por aluno R$ 15.852 (Feliz Deserto: R$ 14.238); VAAR por aluno, 2025 e 2026 R$ 2.180 (Feliz Deserto: R$ 1.119); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Feliz Deserto: R$ 430).
+- **Jundiá, comparada com Feliz Deserto** (755 alunos contados no VAAR; Feliz Deserto tem 815): Ideb anos iniciais 6,0 (Feliz Deserto: 7,1); Ideb anos finais 5,3 (Feliz Deserto: 6,5); aprendizado adequado no 5º ano 51% (Feliz Deserto: 83%); alunos alfabetizados no 2º ano 72% (Feliz Deserto: 82%); gasto com educação por aluno R$ 18.525 (Feliz Deserto: R$ 14.238); VAAR por aluno, 2025 e 2026 R$ 2.368 (Feliz Deserto: R$ 1.119); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Feliz Deserto: R$ 430). Lado a lado no Observatório: [Feliz Deserto e Jundiá](https://edutrilha.com.br/observatorio/comparar/2702702/2703908).
+- **Palestina, comparada com Feliz Deserto** (870 alunos contados no VAAR; Feliz Deserto tem 815): Ideb anos iniciais 6,9 (Feliz Deserto: 7,1); Ideb anos finais 5,0 (Feliz Deserto: 6,5); aprendizado adequado no 5º ano 65% (Feliz Deserto: 83%); alunos alfabetizados no 2º ano 77% (Feliz Deserto: 82%); gasto com educação por aluno R$ 15.847 (Feliz Deserto: R$ 14.238); VAAR por aluno, 2025 e 2026 R$ 1.249 (Feliz Deserto: R$ 1.119); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 320 (Feliz Deserto: R$ 430). Lado a lado no Observatório: [Feliz Deserto e Palestina](https://edutrilha.com.br/observatorio/comparar/2702702/2706208).
+- **Olho d'Água Grande, comparada com Feliz Deserto** (901 alunos contados no VAAR; Feliz Deserto tem 815): Ideb anos iniciais 7,5 (Feliz Deserto: 7,1); Ideb anos finais 5,5 (Feliz Deserto: 6,5); aprendizado adequado no 5º ano 82% (Feliz Deserto: 83%); alunos alfabetizados no 2º ano 88% (Feliz Deserto: 82%); gasto com educação por aluno R$ 15.852 (Feliz Deserto: R$ 14.238); VAAR por aluno, 2025 e 2026 R$ 2.180 (Feliz Deserto: R$ 1.119); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Feliz Deserto: R$ 430). Lado a lado no Observatório: [Feliz Deserto e Olho d'Água Grande](https://edutrilha.com.br/observatorio/comparar/2702702/2705903).
 - **Mediana das redes municipais do estado, para comparar com Feliz Deserto:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Feliz Deserto: posição entre as redes municipais de Alagoas
@@ -162,7 +164,7 @@ Redes de Alagoas com população parecida com a de Feliz Deserto, lado a lado. P
 R$ 1,1 mi de 2023 a 2026 (2023: R$ 67 mil · 2024: R$ 125 mil · 2025: R$ 549 mil · 2026: R$ 363 mil; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.119 por aluno: 68º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Feliz Deserto deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 315 mil a R$ 385 mil em 2025 e 2026, R$ 430 por aluno. Em 2026, deixaram de entrar entre R$ 320 mil e R$ 390 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 315 mil a R$ 385 mil em 2025 e 2026, R$ 430 por aluno. Em 2026, deixaram de entrar entre R$ 320 mil e R$ 390 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702702/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Feliz Deserto deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 250 mil e R$ 330 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -182,6 +184,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Feliz Deserto?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jundiá, Palestina, Olho d'Água Grande. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Feliz Deserto, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Feliz Deserto no Observatório EduTrilha?**
+Nas telas de Feliz Deserto: [Resultados](https://edutrilha.com.br/observatorio/municipio/2702702), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702702/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702702/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702702/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702702/plano).
+
 
 ## Feliz Deserto: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -190,6 +195,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jundi
 4 escolas da rede municipal de Feliz Deserto no Censo recente, em ordem de nome.
 
 ### Escola Municipal de Educacao Basica Hevyton Alves Possidonio (Feliz Deserto, Inep 27044750)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044750).
 - **Perfil (Censo 2025):** anos finais; urbana; 327 alunos; 12 turmas (27,3 alunos por turma); 19 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 289, EJA 38; 28 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 38%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos finais 11,4%.
@@ -198,6 +204,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jundi
 - **Saeb 2025, 9º ano, matemática:** média 301; já no adequado; aprovação 100%; Ideb 6,5; 289 matrículas na etapa. A Escola Municipal de Educacao Basica Hevyton Alves Possidonio já está no adequado em Matemática no 9º ano (média 300,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Joao Manuel Muniz Simoes (Feliz Deserto, Inep 27222586)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27222586).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 313 alunos; 16 turmas (19,6 alunos por turma); 31 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 300, EJA 13; 300 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,2, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 63%; nos anos finais 0%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 15,7%.
@@ -206,12 +213,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jundi
 - **Saeb 2025, 5º ano, matemática:** média 258; já no adequado; aprovação 100%; Ideb 7,1; 300 matrículas na etapa. A Escola Municipal de Educacao Basica Joao Manuel Muniz Simoes já está no adequado em Matemática no 5º ano (média 257,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Vereador Antonio Caetano de Melo (Feliz Deserto, Inep 27044769)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044769).
 - **Perfil (Censo 2025):** anos iniciais; rural; 117 alunos; 8 turmas (14,6 alunos por turma); 10 professores; matrículas por etapa: creche 25, pré-escola 32, anos iniciais 40, EJA 20; 97 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 7,2, esporte 3,3, acessibilidade 8,0. **Falta:** quadra de esportes, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 54%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 5,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Infantil Vereador Luiz de Franca Nunes (Feliz Deserto, Inep 27230716)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27230716).
 - **Perfil (Censo 2025):** urbana; 208 alunos; 11 turmas (18,9 alunos por turma); 11 professores; matrículas por etapa: creche 87, pré-escola 121; 208 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,2, esporte 3,3, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,0 de 5.

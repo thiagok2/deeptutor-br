@@ -6,9 +6,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Marechal Deodoro, rede:** 12.094 matrículas na rede municipal (Censo Escolar 2025); 10.133 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 60.370 habitantes (Censo 2022).
 - **Onde Marechal Deodoro mais precisa avançar:** mudança do Ideb anos finais, 2019 a 2025 (95º de 100); VAAR que deixou de entrar por aluno, 2025 e 2026 (87º de 102); tempo integral nos anos iniciais (86º de 102). Lista completa em 'deficiências'.
 
+## Marechal Deodoro: onde ver no Observatório EduTrilha
+- **Telas de Marechal Deodoro no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2704708), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704708/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704708/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704708/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704708/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Marechal Deodoro: deficiências: onde a rede está atrás
-- **Marechal Deodoro, VAAR que deixou de entrar em 2025 e 2026:** R$ 12,6 mi a R$ 16,1 mi (R$ 1.418 por aluno; a 16ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 5,0 milhões e R$ 6,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,4 milhões e R$ 3,2 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 2,6 milhões e R$ 3,5 milhões. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 7,7 milhões e R$ 9,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 3,9 milhões e R$ 4,8 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 3,7 milhões e R$ 4,6 milhões. É estimativa, não promessa.
-- **Marechal Deodoro, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Marechal Deodoro, VAAR que deixou de entrar em 2025 e 2026:** R$ 12,6 mi a R$ 16,1 mi (R$ 1.418 por aluno; a 16ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 5,0 milhões e R$ 6,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,4 milhões e R$ 3,2 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 2,6 milhões e R$ 3,5 milhões. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 7,7 milhões e R$ 9,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 3,9 milhões e R$ 4,8 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 3,7 milhões e R$ 4,6 milhões. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704708/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Marechal Deodoro, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Marechal Deodoro, pré-escola, que é obrigatória:** 88% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Marechal Deodoro, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -97,12 +99,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Marechal Deodoro, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 8 (0%). Subiram desde 2023: 1 de 8.
 
 Escolas de Marechal Deodoro pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Marechal Deodoro, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal Jose Ronalt de Sena (5º ano matemática, faltam 1,5); Escola Municipal Joaquim Gama Filho (5º ano matemática, faltam 2,9).
+- **Marechal Deodoro, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal Jose Ronalt de Sena (5º ano matemática, faltam 1,5); Escola Municipal Joaquim Gama Filho (5º ano matemática, faltam 2,9). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704708/plano) mostra as escolas por grupo.
 - **Marechal Deodoro, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal Altina Ribeiro Toledo (9º ano matemática, faltam 2,0); Escola Municipal Prefeito Edival Lemos Santos (9º ano português, faltam 2,2).
 - **Marechal Deodoro, no caminho** (entre 5 e 25 pontos abaixo do adequado): 5 escolas. Escola Municipal D Maria de Araujo Lobo (9º ano português, faltam 7,8); Escola Municipal Dr Joviniano de Almeida Rodas (5º ano matemática, faltam 10,8); Escola Municipal Adelina de Carvalho Melo (9º ano português, faltam 13,9); Escola Municipal Manoel Messias dos Santos (9º ano português, faltam 17,6); Escola de 1º Grau Jose Bispo da Silva (9º ano português, faltam 24,7).
 - **Marechal Deodoro, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 8 escolas. Escola Municipal Altina Ribeiro Toledo (9º ano português, faltam 31,3); Escola Municipal D Maria de Araujo Lobo (9º ano matemática, faltam 33,9); Escola Municipal Dr Joviniano de Almeida Rodas (9º ano português, faltam 36,2; 9º ano matemática, faltam 62,2); Escola de 1º e 2º Graus Profª Mª Petronila de Gouveia (9º ano português, faltam 37,4; 9º ano matemática, faltam 66,2); Escola Municipal Adelina de Carvalho Melo (9º ano matemática, faltam 38,9); Escola de 1º Grau Jose Bispo da Silva (9º ano matemática, faltam 39,4); Escola Municipal Manoel Messias dos Santos (9º ano matemática, faltam 49,5); Escola Municipal Prefeito Edival Lemos Santos (9º ano matemática, faltam 73,6).
 - **Marechal Deodoro, já no adequado** (média no adequado ou acima): 14 escolas. Escola de 1º e 2º Graus Profª Mª Petronila de Gouveia (5º ano português; 5º ano matemática); Escola de 1º Grau Jose Bispo da Silva (5º ano português; 5º ano matemática); Escola Municipal Adelina de Carvalho Melo (5º ano português; 5º ano matemática); Escola Municipal Altina Ribeiro Toledo (5º ano português; 5º ano matemática); Escola Municipal Dr Claudio Roberto da Costa Santos (5º ano português; 5º ano matemática); Escola Municipal Dr Joviniano de Almeida Rodas (5º ano português); Escola Municipal Joaquim Gama Filho (5º ano português); Escola Municipal Jonas de Oliveira Pinto (5º ano português; 5º ano matemática); Escola Municipal Jose Ronalt de Sena (5º ano português); Escola Municipal Manoel Messias dos Santos (5º ano português; 5º ano matemática); Escola Municipal Maria Quino de Souza (5º ano português; 5º ano matemática); Escola Municipal Prefeito Edival Lemos Santos (5º ano português; 5º ano matemática); Escola Municipal Professora Eleuza Galvao Rodas (5º ano português; 5º ano matemática); Escola Municipal Professora Lucas (5º ano português; 5º ano matemática).
-- **Marechal Deodoro, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Marechal Deodoro, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704708/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -115,11 +117,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Marechal Deodoro qu
 - **Marechal Deodoro, com quem aprender em VAAR por aluno, 2025 e 2026** (Marechal Deodoro: R$ 0): São Miguel dos Campos está à frente, com R$ 1.706 (7.002 alunos no VAAR, renda R$ 913); Penedo está à frente, com R$ 1.665 (7.493 alunos no VAAR, renda R$ 912).
 
 ## Marechal Deodoro: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Marechal Deodoro, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Marechal Deodoro, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Marechal Deodoro, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Marechal Deodoro, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2704708/2709301) põe as redes lado a lado.
 
-- **União dos Palmares (resultado a conferir), comparada com Marechal Deodoro** (9.276 alunos contados no VAAR; Marechal Deodoro tem 10.133): Ideb anos iniciais 10,0 (Marechal Deodoro: 6,5); Ideb anos finais 8,5 (Marechal Deodoro: 4,7); aprendizado adequado no 5º ano 99% (Marechal Deodoro: 62%); alunos alfabetizados no 2º ano 98% (Marechal Deodoro: 67%); gasto com educação por aluno R$ 20.461 (Marechal Deodoro: R$ 11.825); VAAR por aluno, 2025 e 2026 R$ 2.116 (Marechal Deodoro: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Marechal Deodoro: R$ 1.418).
-- **Penedo, comparada com Marechal Deodoro** (7.493 alunos contados no VAAR; Marechal Deodoro tem 10.133): Ideb anos iniciais 6,2 (Marechal Deodoro: 6,5); Ideb anos finais 5,1 (Marechal Deodoro: 4,7); aprendizado adequado no 5º ano 59% (Marechal Deodoro: 62%); alunos alfabetizados no 2º ano 73% (Marechal Deodoro: 67%); gasto com educação por aluno R$ 12.931 (Marechal Deodoro: R$ 11.825); VAAR por aluno, 2025 e 2026 R$ 1.665 (Marechal Deodoro: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Marechal Deodoro: R$ 1.418).
-- **São Miguel dos Campos, comparada com Marechal Deodoro** (7.002 alunos contados no VAAR; Marechal Deodoro tem 10.133): Ideb anos iniciais 6,3 (Marechal Deodoro: 6,5); Ideb anos finais 5,7 (Marechal Deodoro: 4,7); aprendizado adequado no 5º ano 56% (Marechal Deodoro: 62%); alunos alfabetizados no 2º ano 75% (Marechal Deodoro: 67%); gasto com educação por aluno R$ 16.059 (Marechal Deodoro: R$ 11.825); VAAR por aluno, 2025 e 2026 R$ 1.706 (Marechal Deodoro: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Marechal Deodoro: R$ 1.418).
+- **União dos Palmares (resultado a conferir), comparada com Marechal Deodoro** (9.276 alunos contados no VAAR; Marechal Deodoro tem 10.133): Ideb anos iniciais 10,0 (Marechal Deodoro: 6,5); Ideb anos finais 8,5 (Marechal Deodoro: 4,7); aprendizado adequado no 5º ano 99% (Marechal Deodoro: 62%); alunos alfabetizados no 2º ano 98% (Marechal Deodoro: 67%); gasto com educação por aluno R$ 20.461 (Marechal Deodoro: R$ 11.825); VAAR por aluno, 2025 e 2026 R$ 2.116 (Marechal Deodoro: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Marechal Deodoro: R$ 1.418). Lado a lado no Observatório: [Marechal Deodoro e União dos Palmares](https://edutrilha.com.br/observatorio/comparar/2704708/2709301).
+- **Penedo, comparada com Marechal Deodoro** (7.493 alunos contados no VAAR; Marechal Deodoro tem 10.133): Ideb anos iniciais 6,2 (Marechal Deodoro: 6,5); Ideb anos finais 5,1 (Marechal Deodoro: 4,7); aprendizado adequado no 5º ano 59% (Marechal Deodoro: 62%); alunos alfabetizados no 2º ano 73% (Marechal Deodoro: 67%); gasto com educação por aluno R$ 12.931 (Marechal Deodoro: R$ 11.825); VAAR por aluno, 2025 e 2026 R$ 1.665 (Marechal Deodoro: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Marechal Deodoro: R$ 1.418). Lado a lado no Observatório: [Marechal Deodoro e Penedo](https://edutrilha.com.br/observatorio/comparar/2704708/2706703).
+- **São Miguel dos Campos, comparada com Marechal Deodoro** (7.002 alunos contados no VAAR; Marechal Deodoro tem 10.133): Ideb anos iniciais 6,3 (Marechal Deodoro: 6,5); Ideb anos finais 5,7 (Marechal Deodoro: 4,7); aprendizado adequado no 5º ano 56% (Marechal Deodoro: 62%); alunos alfabetizados no 2º ano 75% (Marechal Deodoro: 67%); gasto com educação por aluno R$ 16.059 (Marechal Deodoro: R$ 11.825); VAAR por aluno, 2025 e 2026 R$ 1.706 (Marechal Deodoro: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Marechal Deodoro: R$ 1.418). Lado a lado no Observatório: [Marechal Deodoro e São Miguel dos Campos](https://edutrilha.com.br/observatorio/comparar/2704708/2708600).
 - **Mediana das redes municipais do estado, para comparar com Marechal Deodoro:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Marechal Deodoro: posição entre as redes municipais de Alagoas
@@ -181,7 +183,7 @@ Redes de Alagoas com população parecida com a de Marechal Deodoro, lado a lado
 R$ 0 de 2023 a 2026 (2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
 
 **Marechal Deodoro deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 12,6 mi a R$ 16,1 mi em 2025 e 2026, R$ 1.418 por aluno. Em 2025, deixaram de entrar entre R$ 5,0 milhões e R$ 6,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,4 milhões e R$ 3,2 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 2,6 milhões e R$ 3,5 milhões. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 7,7 milhões e R$ 9,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 3,9 milhões e R$ 4,8 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 3,7 milhões e R$ 4,6 milhões. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 12,6 mi a R$ 16,1 mi em 2025 e 2026, R$ 1.418 por aluno. Em 2025, deixaram de entrar entre R$ 5,0 milhões e R$ 6,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,4 milhões e R$ 3,2 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 2,6 milhões e R$ 3,5 milhões. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 7,7 milhões e R$ 9,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 3,9 milhões e R$ 4,8 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 3,7 milhões e R$ 4,6 milhões. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704708/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Marechal Deodoro deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 2,9 milhões e R$ 3,8 milhões do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -201,6 +203,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Marechal Deodoro?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são União dos Palmares, Penedo, São Miguel dos Campos. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Marechal Deodoro, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Marechal Deodoro no Observatório EduTrilha?**
+Nas telas de Marechal Deodoro: [Resultados](https://edutrilha.com.br/observatorio/municipio/2704708), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704708/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704708/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704708/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704708/plano).
+
 
 ## Marechal Deodoro: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -209,28 +214,33 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 28 escolas da rede municipal de Marechal Deodoro no Censo recente, em ordem de nome.
 
 ### Cemei Maria Jose Rocha da Silva (Marechal Deodoro, Inep 27056201)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056201).
 - **Perfil (Censo 2025):** rural; 159 alunos; 10 turmas (15,9 alunos por turma); 7 professores; matrículas por etapa: creche 99, pré-escola 60; 159 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Manoel Pedro Neto (Marechal Deodoro, Inep 27054993)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054993).
 - **Perfil (Censo 2025):** rural; 212 alunos; 10 turmas (21,2 alunos por turma); 9 professores; matrículas por etapa: creche 99, pré-escola 113; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Maria do Socorro Alves Santos (Marechal Deodoro, Inep 27053962)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053962).
 - **Perfil (Censo 2025):** urbana; 400 alunos; 22 turmas (18,2 alunos por turma); 16 professores; matrículas por etapa: creche 165, pré-escola 235; 400 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 2,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Tania Cavalcante Placido (Marechal Deodoro, Inep 27039080)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039080).
 - **Perfil (Censo 2025):** rural; 365 alunos; 22 turmas (16,6 alunos por turma); 17 professores; matrículas por etapa: creche 175, pré-escola 190; 19 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 2,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola de 1º e 2º Graus Profª Mª Petronila de Gouveia (Marechal Deodoro, Inep 27039102)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039102).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 783 alunos; 27 turmas (29,0 alunos por turma); 36 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 118, anos finais 552, EJA 113; 33 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 96%; nos anos finais 53%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 12,7%; nos anos finais 18,8%.
@@ -242,6 +252,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 248; já no adequado; aprovação 100%; Ideb 6,8; 118 matrículas na etapa. A ESCOLA DE 1º E 2º GRAUS PROFª Mª PETRONILA DE GOUVEIA já está no adequado em Matemática no 5º ano (média 248,2). O próximo passo é manter e aprofundar.
 
 ### Escola de 1º Grau Jose Bispo da Silva (Marechal Deodoro, Inep 27039153)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039153).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 770 alunos; 26 turmas (29,6 alunos por turma); 31 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 433, anos finais 337; 40 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 58%; nos anos finais 66%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 6,7%; nos anos finais 16,3%.
@@ -253,6 +264,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 231; já no adequado; aprovação 100%; Ideb 6,4; 433 matrículas na etapa. A ESCOLA DE 1º GRAU JOSE BISPO DA SILVA já está no adequado em Matemática no 5º ano (média 230,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Adelina de Carvalho Melo (Marechal Deodoro, Inep 27039161)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039161).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 310 alunos; 16 turmas (19,4 alunos por turma); 21 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 151, anos finais 132, EJA 27; 9 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 73%; nos anos finais 36%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 4,6%; nos anos finais 18,2%.
@@ -264,6 +276,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 227; já no adequado; aprovação 99%; Ideb 6,0; 151 matrículas na etapa. A Escola Municipal Adelina de Carvalho Melo já está no adequado em Matemática no 5º ano (média 226,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Altina Ribeiro Toledo (Marechal Deodoro, Inep 27039331)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039331).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 864 alunos; 28 turmas (30,9 alunos por turma); 29 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 526, anos finais 338; 47 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 92%; nos anos finais 70%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 5,7%; nos anos finais 16,6%.
@@ -275,6 +288,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 249; já no adequado; aprovação 100%; Ideb 6,8; 526 matrículas na etapa. A Escola Municipal Altina Ribeiro Toledo já está no adequado em Matemática no 5º ano (média 249,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Carlos Avelino da Silva (Marechal Deodoro, Inep 27053695)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053695).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 299 alunos; 14 turmas (21,4 alunos por turma); 12 professores; matrículas por etapa: anos iniciais 199, EJA 100; 199 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,6, esporte 10,0, acessibilidade 6,0. **Falta:** internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 71%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 5,5%.
@@ -282,6 +296,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal D Maria de Araujo Lobo (Marechal Deodoro, Inep 27039188)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039188).
 - **Perfil (Censo 2025):** anos finais; urbana; 667 alunos; 20 turmas (33,4 alunos por turma); 24 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 667; 94 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 66%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos finais 18,4%.
@@ -290,6 +305,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 9º ano, matemática:** média 266; muito atrás, com muito espaço para subir; faltam 33,9 pontos para o adequado; aprovação 97%; Ideb 5,4; 667 matrículas na etapa. A Escola Municipal D Maria de Araujo Lobo está 33,9 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Dr Claudio Roberto da Costa Santos (Marechal Deodoro, Inep 27054039)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054039).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 797 alunos; 24 turmas (33,2 alunos por turma); 28 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 446, anos finais 351; 39 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 10,0, tecnologia 10,0, esporte 8,0, acessibilidade 10,0. **Falta:** rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 53%; nos anos finais 51%; distorção idade-série nos anos iniciais 4,3%; nos anos finais 16,2%.
@@ -299,6 +315,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 227; já no adequado; aprovação 100%; Ideb 6,3; 446 matrículas na etapa. A Escola Municipal Dr Claudio Roberto da Costa Santos já está no adequado em Matemática no 5º ano (média 226,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Dr Joviniano de Almeida Rodas (Marechal Deodoro, Inep 27225550)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225550).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 977 alunos; 34 turmas (28,7 alunos por turma); 42 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 188, anos finais 613, EJA 176; 39 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 38%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 4,8%; nos anos finais 17,3%.
@@ -310,12 +327,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 214; no caminho; faltam 10,8 pontos para o adequado; aprovação 100%; Ideb 5,7; 188 matrículas na etapa. A Escola Municipal Dr Joviniano de Almeida Rodas está a 10,8 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Everaldo Pereira Lopes (Marechal Deodoro, Inep 27055426)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055426).
 - **Perfil (Censo 2025):** anos iniciais; rural; 137 alunos; 8 turmas (17,1 alunos por turma); 6 professores; matrículas por etapa: creche 36, pré-escola 59, anos iniciais 42.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 93%; distorção idade-série nos anos iniciais 2,4%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal Governador Luiz Cavalcante (Marechal Deodoro, Inep 27039340)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039340).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 628 alunos; 27 turmas (23,3 alunos por turma); 22 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 222, anos iniciais 406; 36 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 8,0, acessibilidade 10,0. **Falta:** internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 72%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 2,5%.
@@ -323,6 +342,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Joaquim Gama Filho (Marechal Deodoro, Inep 27039285)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039285).
 - **Perfil (Censo 2025):** anos iniciais; rural; 259 alunos; 14 turmas (18,5 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 27, pré-escola 65, anos iniciais 167.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 32%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 4,2%.
@@ -332,6 +352,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 222; por pouco do adequado; faltam 2,9 pontos para o adequado; aprovação 100%; Ideb 6,0; 167 matrículas na etapa. A Escola Municipal Joaquim Gama Filho ficou a 2,9 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal Jonas de Oliveira Pinto (Marechal Deodoro, Inep 27039307)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039307).
 - **Perfil (Censo 2025):** anos iniciais; rural; 117 alunos; 7 turmas (16,7 alunos por turma); 8 professores; matrículas por etapa: creche 18, pré-escola 16, anos iniciais 54, EJA 29.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 81%; nos anos finais 13%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -340,6 +361,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 245; já no adequado; aprovação 100%; Ideb 7,1; 54 matrículas na etapa. A Escola Municipal Jonas de Oliveira Pinto já está no adequado em Matemática no 5º ano (média 245,0). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Jose Ronalt de Sena (Marechal Deodoro, Inep 27056295)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056295).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 387 alunos; 17 turmas (22,8 alunos por turma); 12 professores; matrículas por etapa: anos iniciais 387; 30 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 10,0, tecnologia 8,4, esporte 8,0, acessibilidade 6,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 41%; distorção idade-série nos anos iniciais 6,7%.
@@ -348,12 +370,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 1,5 pontos para o adequado; aprovação 100%; Ideb 6,0; 387 matrículas na etapa. A Escola Municipal Jose Ronalt de Sena ficou a 1,5 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal Lidia Rodrigues de Oliveira (Marechal Deodoro, Inep 27039501)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039501).
 - **Perfil (Censo 2025):** anos iniciais; rural; 85 alunos; 4 turmas (21,3 alunos por turma); 5 professores; matrículas por etapa: anos iniciais 85.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 22%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 2,4%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal Manoel Messias dos Santos (Marechal Deodoro, Inep 27039293)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039293).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 421 alunos; 16 turmas (26,3 alunos por turma); 21 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 28, anos iniciais 145, anos finais 248; 23 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 85%; nos anos finais 49%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 7,6%; nos anos finais 22,2%.
@@ -365,6 +389,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 251; já no adequado; aprovação 100%; Ideb 7,0; 145 matrículas na etapa. A Escola Municipal Manoel Messias dos Santos já está no adequado em Matemática no 5º ano (média 250,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Maria Quino de Souza (Marechal Deodoro, Inep 27039250)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039250).
 - **Perfil (Censo 2025):** anos iniciais; rural; 502 alunos; 18 turmas (27,9 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 502; 238 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 83%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 5,8%.
@@ -373,6 +398,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 245; já no adequado; aprovação 100%; Ideb 6,9; 502 matrículas na etapa. A Escola Municipal Maria Quino de Souza já está no adequado em Matemática no 5º ano (média 244,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Prefeito Edival Lemos Santos (Marechal Deodoro, Inep 27039404)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039404).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 770 alunos; 27 turmas (28,5 alunos por turma); 35 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 261, anos finais 509; 68 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 33%; nos anos finais 54%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 6,1%; nos anos finais 22,4%.
@@ -384,6 +410,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 235; já no adequado; aprovação 100%; Ideb 6,4; 261 matrículas na etapa. A Escola Municipal Prefeito Edival Lemos Santos já está no adequado em Matemática no 5º ano (média 234,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Professora Eleuza Galvao Rodas (Marechal Deodoro, Inep 27039480)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039480).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 311 alunos; 13 turmas (23,9 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 311; 35 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,6, esporte 8,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 73%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 6,8%.
@@ -393,6 +420,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 239; já no adequado; aprovação 100%; Ideb 6,7; 311 matrículas na etapa. A Escola Municipal Professora Eleuza Galvao Rodas já está no adequado em Matemática no 5º ano (média 238,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Professora Lucas (Marechal Deodoro, Inep 27039323)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039323).
 - **Perfil (Censo 2025):** anos iniciais; rural; 345 alunos; 16 turmas (21,6 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 315, EJA 30; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 8,6%.
@@ -401,30 +429,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Uniã
 - **Saeb 2025, 5º ano, matemática:** média 231; já no adequado; aprovação 100%; Ideb 6,2; 315 matrículas na etapa. A Escola Municipal Professora Lucas já está no adequado em Matemática no 5º ano (média 230,9). O próximo passo é manter e aprofundar.
 
 ### Nucleo de Educacao Infantil Adelia Cavalcante Costa (Marechal Deodoro, Inep 27039099)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039099).
 - **Perfil (Censo 2025):** urbana; 350 alunos; 18 turmas (19,4 alunos por turma); 16 professores; matrículas por etapa: creche 225, pré-escola 125; 4 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Nucleo de Educacao Infantil Crianca Feliz (Marechal Deodoro, Inep 27217582)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217582).
 - **Perfil (Censo 2025):** rural; 240 alunos; 16 turmas (15,0 alunos por turma); 14 professores; matrículas por etapa: creche 119, pré-escola 121; 23 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Nucleo de Educacao Infantil Maria Irene da Silva (Marechal Deodoro, Inep 27053750)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053750).
 - **Perfil (Censo 2025):** rural; 444 alunos; 22 turmas (20,2 alunos por turma); 17 professores; matrículas por etapa: creche 224, pré-escola 220; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Nucleo de Educacao Infantil Octavio Teixeira (Marechal Deodoro, Inep 27039048)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039048).
 - **Perfil (Censo 2025):** rural; 85 alunos; 4 turmas (21,3 alunos por turma); 4 professores; matrículas por etapa: creche 31, pré-escola 54; 31 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Nucleo de Educacao Infantil Sonho Feliz (Marechal Deodoro, Inep 27039510)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27039510).
 - **Perfil (Censo 2025):** urbana; 410 alunos; 22 turmas (18,6 alunos por turma); 22 professores; matrículas por etapa: creche 178, pré-escola 232; 74 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 7,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,3 de 5.

@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Estrela de Alagoas se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); VAAR por aluno, 2025 e 2026, R$ 1.834 (24º de 102).
 - **Onde Estrela de Alagoas mais precisa avançar:** aprendizado adequado no 9º ano (97º de 102); aprendizado adequado no 5º ano (91º de 102); Ideb anos finais (82º de 101). Lista completa em 'deficiências'.
 
+## Estrela de Alagoas: onde ver no Observatório EduTrilha
+- **Telas de Estrela de Alagoas no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2702553), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702553/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702553/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702553/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702553/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Estrela de Alagoas: deficiências: onde a rede está atrás
 - **Estrela de Alagoas, pré-escola, que é obrigatória:** 91% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Estrela de Alagoas, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -88,12 +91,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Estrela de Alagoas, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 5 (0%). Subiram desde 2023: 3 de 5.
 
 Escolas de Estrela de Alagoas pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Estrela de Alagoas, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal Antonio Pinto de Araujo (5º ano português, faltam 1,7); Escola Municipal Joao Paulo II (5º ano português, faltam 3,2).
+- **Estrela de Alagoas, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal Antonio Pinto de Araujo (5º ano português, faltam 1,7); Escola Municipal Joao Paulo II (5º ano português, faltam 3,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702553/plano) mostra as escolas por grupo.
 - **Estrela de Alagoas, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal Manoel Raimundo Vieira (5º ano matemática, faltam 0,5); Escola Municipal Joao Mariano Filho (9º ano matemática, faltam 4,9).
 - **Estrela de Alagoas, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal Manoel Martins dos Anjos (5º ano matemática, faltam 12,9); Escola Municipal Joao Paulo II (5º ano matemática, faltam 13,6); Escola Municipal Antonio Pinto de Araujo (5º ano matemática, faltam 14,9).
 - **Estrela de Alagoas, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 5 escolas. Escola Municipal Joao Paulo II (9º ano português, faltam 38,3; 9º ano matemática, faltam 64,1); Escola Municipal Joao Mariano Filho (9º ano português, faltam 41,0); Escola Municipal Antonio Pinto de Araujo (9º ano português, faltam 41,2; 9º ano matemática, faltam 68,4); Escola Municipal Manoel Raimundo Vieira (9º ano português, faltam 43,2; 9º ano matemática, faltam 73,8); Escola Municipal Manoel Martins dos Anjos (9º ano português, faltam 46,2; 9º ano matemática, faltam 66,7).
 - **Estrela de Alagoas, já no adequado** (média no adequado ou acima): 4 escolas. Escola Municipal Francisco de Assis (5º ano português; 5º ano matemática); Escola Municipal Joao Mariano Filho (5º ano português; 5º ano matemática); Escola Municipal Manoel Martins dos Anjos (5º ano português); Escola Municipal Manoel Raimundo Vieira (5º ano português).
-- **Estrela de Alagoas, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Estrela de Alagoas, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702553/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -106,11 +109,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Estrela de Alagoas 
 - **Estrela de Alagoas, com quem aprender em Ideb anos iniciais** (Estrela de Alagoas: 5,6): Belo Monte está à frente, com 7,9 (1.156 alunos no VAAR, renda R$ 553); Anadia está à frente, com 7,2 (2.188 alunos no VAAR, renda R$ 686).
 
 ## Estrela de Alagoas: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Estrela de Alagoas, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Estrela de Alagoas, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Estrela de Alagoas, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Estrela de Alagoas, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2702553/2705200) põe as redes lado a lado.
 
-- **Messias, comparada com Estrela de Alagoas** (2.784 alunos contados no VAAR; Estrela de Alagoas tem 2.131): Ideb anos iniciais 5,6 (Estrela de Alagoas: 5,6); Ideb anos finais 4,3 (Estrela de Alagoas: 4,5); aprendizado adequado no 5º ano 41% (Estrela de Alagoas: 40%); alunos alfabetizados no 2º ano 52% (Estrela de Alagoas: 60%); gasto com educação por aluno R$ 11.323 (Estrela de Alagoas: R$ 11.316); VAAR por aluno, 2025 e 2026 R$ 0 (Estrela de Alagoas: R$ 1.834); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.436 (Estrela de Alagoas: R$ 0).
-- **Canapi, comparada com Estrela de Alagoas** (3.237 alunos contados no VAAR; Estrela de Alagoas tem 2.131): Ideb anos iniciais 6,6 (Estrela de Alagoas: 5,6); Ideb anos finais 5,4 (Estrela de Alagoas: 4,5); aprendizado adequado no 5º ano 54% (Estrela de Alagoas: 40%); alunos alfabetizados no 2º ano 79% (Estrela de Alagoas: 60%); gasto com educação por aluno R$ 12.991 (Estrela de Alagoas: R$ 11.316); VAAR por aluno, 2025 e 2026 R$ 2.227 (Estrela de Alagoas: R$ 1.834); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Estrela de Alagoas: R$ 0).
-- **Inhapi, comparada com Estrela de Alagoas** (3.276 alunos contados no VAAR; Estrela de Alagoas tem 2.131): Ideb anos iniciais 6,6 (Estrela de Alagoas: 5,6); Ideb anos finais 4,6 (Estrela de Alagoas: 4,5); aprendizado adequado no 5º ano 64% (Estrela de Alagoas: 40%); alunos alfabetizados no 2º ano 74% (Estrela de Alagoas: 60%); gasto com educação por aluno R$ 15.893 (Estrela de Alagoas: R$ 11.316); VAAR por aluno, 2025 e 2026 R$ 982 (Estrela de Alagoas: R$ 1.834); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 706 (Estrela de Alagoas: R$ 0).
+- **Messias, comparada com Estrela de Alagoas** (2.784 alunos contados no VAAR; Estrela de Alagoas tem 2.131): Ideb anos iniciais 5,6 (Estrela de Alagoas: 5,6); Ideb anos finais 4,3 (Estrela de Alagoas: 4,5); aprendizado adequado no 5º ano 41% (Estrela de Alagoas: 40%); alunos alfabetizados no 2º ano 52% (Estrela de Alagoas: 60%); gasto com educação por aluno R$ 11.323 (Estrela de Alagoas: R$ 11.316); VAAR por aluno, 2025 e 2026 R$ 0 (Estrela de Alagoas: R$ 1.834); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.436 (Estrela de Alagoas: R$ 0). Lado a lado no Observatório: [Estrela de Alagoas e Messias](https://edutrilha.com.br/observatorio/comparar/2702553/2705200).
+- **Canapi, comparada com Estrela de Alagoas** (3.237 alunos contados no VAAR; Estrela de Alagoas tem 2.131): Ideb anos iniciais 6,6 (Estrela de Alagoas: 5,6); Ideb anos finais 5,4 (Estrela de Alagoas: 4,5); aprendizado adequado no 5º ano 54% (Estrela de Alagoas: 40%); alunos alfabetizados no 2º ano 79% (Estrela de Alagoas: 60%); gasto com educação por aluno R$ 12.991 (Estrela de Alagoas: R$ 11.316); VAAR por aluno, 2025 e 2026 R$ 2.227 (Estrela de Alagoas: R$ 1.834); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Estrela de Alagoas: R$ 0). Lado a lado no Observatório: [Estrela de Alagoas e Canapi](https://edutrilha.com.br/observatorio/comparar/2702553/2701605).
+- **Inhapi, comparada com Estrela de Alagoas** (3.276 alunos contados no VAAR; Estrela de Alagoas tem 2.131): Ideb anos iniciais 6,6 (Estrela de Alagoas: 5,6); Ideb anos finais 4,6 (Estrela de Alagoas: 4,5); aprendizado adequado no 5º ano 64% (Estrela de Alagoas: 40%); alunos alfabetizados no 2º ano 74% (Estrela de Alagoas: 60%); gasto com educação por aluno R$ 15.893 (Estrela de Alagoas: R$ 11.316); VAAR por aluno, 2025 e 2026 R$ 982 (Estrela de Alagoas: R$ 1.834); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 706 (Estrela de Alagoas: R$ 0). Lado a lado no Observatório: [Estrela de Alagoas e Inhapi](https://edutrilha.com.br/observatorio/comparar/2702553/2703304).
 - **Mediana das redes municipais do estado, para comparar com Estrela de Alagoas:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Estrela de Alagoas: posição entre as redes municipais de Alagoas
@@ -192,6 +195,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Estrela de Alagoas?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Messias, Canapi, Inhapi. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Estrela de Alagoas, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Estrela de Alagoas no Observatório EduTrilha?**
+Nas telas de Estrela de Alagoas: [Resultados](https://edutrilha.com.br/observatorio/municipio/2702553), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702553/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702553/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702553/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702553/plano).
+
 
 ## Estrela de Alagoas: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -200,17 +206,20 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Messi
 15 escolas da rede municipal de Estrela de Alagoas no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Francisco Jose Sobrinho (Estrela de Alagoas, Inep 27056643)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056643).
 - **Perfil (Censo 2025):** urbana; 169 alunos; 12 turmas (14,1 alunos por turma); 8 professores; matrículas por etapa: creche 169.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 6,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Emanuelle (Estrela de Alagoas, Inep 27012158)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012158).
 - **Perfil (Censo 2025):** urbana; 124 alunos; 6 turmas (20,7 alunos por turma); 6 professores; matrículas por etapa: pré-escola 124; 124 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Antonio Pinto de Araujo (Estrela de Alagoas, Inep 27012468)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012468).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 411 alunos; 24 turmas (17,1 alunos por turma); 26 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 26, pré-escola 33, anos iniciais 92, anos finais 187, EJA 73.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; nos anos finais 60%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 3,3%; nos anos finais 9,1%.
@@ -222,12 +231,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Messi
 - **Saeb 2025, 5º ano, matemática:** média 210; no caminho; faltam 14,9 pontos para o adequado; aprovação 100%; Ideb 5,6; 92 matrículas na etapa. A Escola Municipal Antonio Pinto de Araujo está a 14,9 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Assis Chateaubriand (Estrela de Alagoas, Inep 27012565)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012565).
 - **Perfil (Censo 2025):** anos iniciais; rural; 69 alunos; 6 turmas (11,5 alunos por turma); 6 professores; matrículas por etapa: creche 9, pré-escola 7, anos iniciais 8, EJA 45.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 1,9 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal Deputado Emilio Silva (Estrela de Alagoas, Inep 27012433)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012433).
 - **Perfil (Censo 2025):** anos iniciais; rural; 57 alunos; 4 turmas (14,3 alunos por turma); 4 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 17, pré-escola 19, anos iniciais 21.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,6, esporte 7,3, acessibilidade 6,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 14,3%.
@@ -235,6 +246,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Messi
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Francisco de Assis (Estrela de Alagoas, Inep 27012476)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012476).
 - **Perfil (Censo 2025):** anos iniciais; rural; 210 alunos; 16 turmas (13,1 alunos por turma); 16 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 21, pré-escola 30, anos iniciais 76, EJA 83; 22 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 7,6, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 5,3%.
@@ -243,18 +255,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Messi
 - **Saeb 2025, 5º ano, matemática:** média 233; já no adequado; aprovação 98%; Ideb 6,3; 76 matrículas na etapa. A Escola Municipal Francisco de Assis já está no adequado em Matemática no 5º ano (média 232,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Francisco Nicacio (Estrela de Alagoas, Inep 27012239)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012239).
 - **Perfil (Censo 2025):** anos iniciais; rural; 63 alunos; 5 turmas (12,6 alunos por turma); 5 professores; matrículas por etapa: creche 26, pré-escola 11, anos iniciais 12, EJA 14.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,6, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 1,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal Joao Fausto de Araujo (Estrela de Alagoas, Inep 27012247)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012247).
 - **Perfil (Censo 2025):** anos iniciais; rural; 141 alunos; 13 turmas (10,8 alunos por turma); 12 professores; matrículas por etapa: creche 18, pré-escola 20, anos iniciais 55, EJA 48; 2 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 6,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 3,6%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (8 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Joao Mariano Filho (Estrela de Alagoas, Inep 27012530)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012530).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 403 alunos; 20 turmas (20,2 alunos por turma); 21 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 27, pré-escola 33, anos iniciais 103, anos finais 121, EJA 119; 22 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; nos anos finais 49%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 1,9%; nos anos finais 6,6%.
@@ -266,6 +281,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Messi
 - **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 100%; Ideb 6,2; 103 matrículas na etapa. A Escola Municipal Joao Mariano Filho já está no adequado em Matemática no 5º ano (média 228,3). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Joao Paulo II (Estrela de Alagoas, Inep 27012484)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012484).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 798 alunos; 36 turmas (22,2 alunos por turma); 43 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 321, anos finais 396, EJA 81; 111 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 68%; nos anos finais 44%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 4,7%; nos anos finais 11,9%.
@@ -277,6 +293,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Messi
 - **Saeb 2025, 5º ano, matemática:** média 211; no caminho; faltam 13,6 pontos para o adequado; aprovação 100%; Ideb 5,6; 321 matrículas na etapa. A Escola Municipal Joao Paulo Ii está a 13,6 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Manoel Martins dos Anjos (Estrela de Alagoas, Inep 27012190)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012190).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 409 alunos; 24 turmas (17,0 alunos por turma); 30 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 42, pré-escola 42, anos iniciais 99, anos finais 91, EJA 135.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 64%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 1,0%; nos anos finais 16,5%.
@@ -288,6 +305,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Messi
 - **Saeb 2025, 5º ano, matemática:** média 212; no caminho; faltam 12,9 pontos para o adequado; aprovação 100%; Ideb 5,8; 99 matrículas na etapa. A Escola Municipal Manoel Martins dos Anjos está a 12,9 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Manoel Raimundo Vieira (Estrela de Alagoas, Inep 27012417)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012417).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 192 alunos; 13 turmas (14,8 alunos por turma); 16 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 17, pré-escola 19, anos iniciais 61, anos finais 71, EJA 24; 10 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 67%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 3,3%; nos anos finais 14,1%.
@@ -299,12 +317,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Messi
 - **Saeb 2025, 5º ano, matemática:** média 200; por pouco do próximo nível; faltam 0,5 pontos para o nível 4; aprovação 100%; Ideb 5,8; 61 matrículas na etapa. A Escola Municipal Manoel Raimundo Vieira ficou a 0,5 ponto do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 25,5 pontos.
 
 ### Escola Municipal Nossa Senhora do Amparo (Estrela de Alagoas, Inep 27012271)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012271).
 - **Perfil (Censo 2025):** rural; 71 alunos; 6 turmas (11,8 alunos por turma); 6 professores; matrículas por etapa: creche 21, pré-escola 9, EJA 41.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 7,6, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Santa Luzia (Estrela de Alagoas, Inep 27012360)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012360).
 - **Perfil (Censo 2025):** anos iniciais; rural; 94 alunos; 7 turmas (13,4 alunos por turma); 7 professores; matrículas por etapa: creche 24, pré-escola 18, anos iniciais 52.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 1,9%.
@@ -312,6 +332,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Messi
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Simplicio Aquino do Nascimento (Estrela de Alagoas, Inep 27012352)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012352).
 - **Perfil (Censo 2025):** anos iniciais; rural; 319 alunos; 19 turmas (16,8 alunos por turma); 20 professores; matrículas por etapa: creche 27, pré-escola 19, anos iniciais 31, EJA 242.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 0,0%.

@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Ouro Branco se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); aulas com formação adequada, anos iniciais, 93% (8º de 102); alunos alfabetizados no 2º ano, 90% (15º de 102); mudança do Ideb anos iniciais, 2019 a 2025, +1,8 (18º de 101).
 - **Onde Ouro Branco mais precisa avançar:** crianças de 4 e 5 anos na pré-escola (77º de 102). Lista completa em 'deficiências'.
 
+## Ouro Branco: onde ver no Observatório EduTrilha
+- **Telas de Ouro Branco no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706109), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706109/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706109/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706109/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706109/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Ouro Branco: deficiências: onde a rede está atrás
 - **Ouro Branco, pré-escola, que é obrigatória:** 87% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Ouro Branco, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -82,11 +85,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Ouro Branco, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
 Escolas de Ouro Branco pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Ouro Branco, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Padre Cicero (5º ano português, faltam 0,3).
+- **Ouro Branco, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Padre Cicero (5º ano português, faltam 0,3). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706109/plano) mostra as escolas por grupo.
 - **Ouro Branco, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Educacao Basica Jose de Melo Gama (5º ano português, faltam 11,5); Escola Municipal de Educacao Basica Rui Palmeira (9º ano português, faltam 21,0).
 - **Ouro Branco, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal de Educacao Basica Rui Palmeira (9º ano matemática, faltam 31,5).
 - **Ouro Branco, já no adequado** (média no adequado ou acima): 5 escolas. Escola Municipal de Educacao Basica Antonio Xavier de Carvalho (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Augusto Alves da Graca (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose de Melo Gama (5º ano matemática); Escola Municipal de Educacao Basica Padre Cicero (5º ano matemática); Escola Municipal de Educacao Basica Prof Valdomira Martins de Souza (5º ano português; 5º ano matemática).
-- **Ouro Branco, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Ouro Branco, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706109/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -99,11 +102,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Ouro Branco que est
 - **Ouro Branco, com quem aprender em distorção idade-série no fundamental** (Ouro Branco: 7,9%): Jacaré dos Homens está à frente, com 0,1% (1.004 alunos no VAAR, renda R$ 725); Palestina está à frente, com 2,7% (870 alunos no VAAR, renda R$ 726).
 
 ## Ouro Branco: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Ouro Branco, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Ouro Branco, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Ouro Branco, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Ouro Branco, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2706109/2708105) põe as redes lado a lado.
 
-- **Santana do Mundaú (resultado a conferir), comparada com Ouro Branco** (1.884 alunos contados no VAAR; Ouro Branco tem 2.045): Ideb anos iniciais 10,0 (Ouro Branco: 6,4); Ideb anos finais 9,2 (Ouro Branco: 5,3); aprendizado adequado no 5º ano 100% (Ouro Branco: 61%); alunos alfabetizados no 2º ano 100% (Ouro Branco: 90%); gasto com educação por aluno R$ 14.903 (Ouro Branco: R$ 12.552); VAAR por aluno, 2025 e 2026 R$ 2.869 (Ouro Branco: R$ 1.731); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Ouro Branco: R$ 0).
-- **Quebrangulo, comparada com Ouro Branco** (2.157 alunos contados no VAAR; Ouro Branco tem 2.045): Ideb anos iniciais 6,8 (Ouro Branco: 6,4); Ideb anos finais sem dado (Ouro Branco: 5,3); aprendizado adequado no 5º ano 63% (Ouro Branco: 61%); alunos alfabetizados no 2º ano 76% (Ouro Branco: 90%); gasto com educação por aluno R$ 11.856 (Ouro Branco: R$ 12.552); VAAR por aluno, 2025 e 2026 R$ 0 (Ouro Branco: R$ 1.731); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.742 (Ouro Branco: R$ 0).
-- **Olivença, comparada com Ouro Branco** (2.064 alunos contados no VAAR; Ouro Branco tem 2.045): Ideb anos iniciais 6,3 (Ouro Branco: 6,4); Ideb anos finais 5,0 (Ouro Branco: 5,3); aprendizado adequado no 5º ano 46% (Ouro Branco: 61%); alunos alfabetizados no 2º ano 92% (Ouro Branco: 90%); gasto com educação por aluno R$ 14.063 (Ouro Branco: R$ 12.552); VAAR por aluno, 2025 e 2026 R$ 1.921 (Ouro Branco: R$ 1.731); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Ouro Branco: R$ 0).
+- **Santana do Mundaú (resultado a conferir), comparada com Ouro Branco** (1.884 alunos contados no VAAR; Ouro Branco tem 2.045): Ideb anos iniciais 10,0 (Ouro Branco: 6,4); Ideb anos finais 9,2 (Ouro Branco: 5,3); aprendizado adequado no 5º ano 100% (Ouro Branco: 61%); alunos alfabetizados no 2º ano 100% (Ouro Branco: 90%); gasto com educação por aluno R$ 14.903 (Ouro Branco: R$ 12.552); VAAR por aluno, 2025 e 2026 R$ 2.869 (Ouro Branco: R$ 1.731); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Ouro Branco: R$ 0). Lado a lado no Observatório: [Ouro Branco e Santana do Mundaú](https://edutrilha.com.br/observatorio/comparar/2706109/2708105).
+- **Quebrangulo, comparada com Ouro Branco** (2.157 alunos contados no VAAR; Ouro Branco tem 2.045): Ideb anos iniciais 6,8 (Ouro Branco: 6,4); Ideb anos finais sem dado (Ouro Branco: 5,3); aprendizado adequado no 5º ano 63% (Ouro Branco: 61%); alunos alfabetizados no 2º ano 76% (Ouro Branco: 90%); gasto com educação por aluno R$ 11.856 (Ouro Branco: R$ 12.552); VAAR por aluno, 2025 e 2026 R$ 0 (Ouro Branco: R$ 1.731); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.742 (Ouro Branco: R$ 0). Lado a lado no Observatório: [Ouro Branco e Quebrangulo](https://edutrilha.com.br/observatorio/comparar/2706109/2707602).
+- **Olivença, comparada com Ouro Branco** (2.064 alunos contados no VAAR; Ouro Branco tem 2.045): Ideb anos iniciais 6,3 (Ouro Branco: 6,4); Ideb anos finais 5,0 (Ouro Branco: 5,3); aprendizado adequado no 5º ano 46% (Ouro Branco: 61%); alunos alfabetizados no 2º ano 92% (Ouro Branco: 90%); gasto com educação por aluno R$ 14.063 (Ouro Branco: R$ 12.552); VAAR por aluno, 2025 e 2026 R$ 1.921 (Ouro Branco: R$ 1.731); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Ouro Branco: R$ 0). Lado a lado no Observatório: [Ouro Branco e Olivença](https://edutrilha.com.br/observatorio/comparar/2706109/2706000).
 - **Mediana das redes municipais do estado, para comparar com Ouro Branco:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Ouro Branco: posição entre as redes municipais de Alagoas
@@ -185,6 +188,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Ouro Branco?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santana do Mundaú, Quebrangulo, Olivença. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Ouro Branco, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Ouro Branco no Observatório EduTrilha?**
+Nas telas de Ouro Branco: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706109), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706109/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706109/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706109/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706109/plano).
+
 
 ## Ouro Branco: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -193,17 +199,20 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 22 escolas da rede municipal de Ouro Branco no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Profª Edvania Soares Cabral (Ouro Branco, Inep 27050939)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050939).
 - **Perfil (Censo 2025):** urbana; 383 alunos; 20 turmas (19,2 alunos por turma); 19 professores; matrículas por etapa: creche 140, pré-escola 243; 24 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Cria Eliane Alves Paranhos Ferreira (Ouro Branco, Inep 27054934)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054934).
 - **Perfil (Censo 2025):** urbana; 197 alunos; 12 turmas (16,4 alunos por turma); 11 professores; matrículas por etapa: creche 197; 9 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 1,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Antonio Xavier de Carvalho (Ouro Branco, Inep 27005585)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005585).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 282 alunos; 14 turmas (20,1 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 282; 160 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 94%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 4,3%.
@@ -212,6 +221,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - **Saeb 2025, 5º ano, matemática:** média 232; já no adequado; aprovação 100%; Ideb 6,2; 282 matrículas na etapa. A Escola Municipal de Educacao Basica Antonio Xavier de Carvalho já está no adequado em Matemática no 5º ano (média 231,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Augusto Alves da Graca (Ouro Branco, Inep 27005640)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005640).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 424 alunos; 17 turmas (24,9 alunos por turma); 20 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 349, EJA 75; 180 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 92%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 3,4%.
@@ -220,27 +230,32 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - **Saeb 2025, 5º ano, matemática:** média 239; já no adequado; aprovação 100%; Ideb 6,6; 349 matrículas na etapa. A Escola Municipal de Educacao Basica Augusto Alves da Graca já está no adequado em Matemática no 5º ano (média 238,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Coronel Lucena (Ouro Branco, Inep 27005658)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005658).
 - **Perfil (Censo 2025):** anos iniciais; rural; 93 alunos; 4 turmas (23,3 alunos por turma); 6 professores; matrículas por etapa: creche 8, pré-escola 8, anos iniciais 33, EJA 44; 21 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 94%; regularidade dos professores 1,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Duque de Caxias (Ouro Branco, Inep 27005666)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005666).
 - **Perfil (Censo 2024):** rural; 7 alunos; 1 turma (7,0 alunos por turma); 1 professor; matrículas por etapa: EJA 7.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** pelo Censo 2024, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Joao Geronimo de Carvalho (Ouro Branco, Inep 27005437)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005437).
 - **Perfil (Censo 2025):** rural; 10 alunos; 1 turma (10,0 alunos por turma); 1 professor; matrículas por etapa: EJA 10.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Joaquim Francisco dos Santos (Ouro Branco, Inep 27005445)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005445).
 - **Perfil (Censo 2025):** rural; 17 alunos; 1 turma (17,0 alunos por turma); 1 professor; matrículas por etapa: EJA 17.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Jose de Melo Gama (Ouro Branco, Inep 27005755)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005755).
 - **Perfil (Censo 2025):** anos iniciais; rural; 75 alunos; 5 turmas (15,0 alunos por turma); 7 professores; matrículas por etapa: creche 13, pré-escola 18, anos iniciais 34, EJA 10; 7 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 76%; regularidade dos professores 1,2 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -249,22 +264,26 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - **Saeb 2025, 5º ano, matemática:** média 244; já no adequado; aprovação 100%; Ideb 6,0; 34 matrículas na etapa. A Escola Municipal de Educacao Basica Jose de Melo Gama já está no adequado em Matemática no 5º ano (média 243,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Jose Virginio Gomes (Ouro Branco, Inep 27054942)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054942).
 - **Perfil (Censo 2025):** rural; 17 alunos; 1 turma (17,0 alunos por turma); 1 professor; matrículas por etapa: EJA 17.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Lucio Rodrigues Limeira (Ouro Branco, Inep 27005674)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005674).
 - **Perfil (Censo 2025):** rural; 22 alunos; 1 turma (22,0 alunos por turma); 1 professor; matrículas por etapa: EJA 22.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Maria Ivo de Carvalho (Ouro Branco, Inep 27005682)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005682).
 - **Perfil (Censo 2025):** anos iniciais; rural; 69 alunos; 4 turmas (17,3 alunos por turma); 6 professores; matrículas por etapa: creche 4, pré-escola 7, anos iniciais 19, EJA 39; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Padre Cicero (Ouro Branco, Inep 27005690)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005690).
 - **Perfil (Censo 2025):** anos iniciais; rural; 96 alunos; 6 turmas (16,0 alunos por turma); 7 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 16, pré-escola 16, anos iniciais 47, EJA 17; 12 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 96%; regularidade dos professores 1,9 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -273,17 +292,20 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - **Saeb 2025, 5º ano, matemática:** média 227; já no adequado; aprovação 100%; Ideb 5,9; 47 matrículas na etapa. A Escola Municipal de Educacao Basica Padre Cicero já está no adequado em Matemática no 5º ano (média 227,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Pedro Rodrigues Carvalho (Ouro Branco, Inep 27218708)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218708).
 - **Perfil (Censo 2025):** anos iniciais; rural; 75 alunos; 5 turmas (15,0 alunos por turma); 6 professores; matrículas por etapa: creche 11, pré-escola 10, anos iniciais 37, EJA 17; 6 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Presidente Kennedy (Ouro Branco, Inep 27005550)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005550).
 - **Perfil (Censo 2025):** rural; 39 alunos; 2 turmas (19,5 alunos por turma); 2 professores; matrículas por etapa: EJA 39.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Prof Valdomira Martins de Souza (Ouro Branco, Inep 27005720)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005720).
 - **Perfil (Censo 2025):** anos iniciais; rural; 104 alunos; 6 turmas (17,3 alunos por turma); 7 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 14, pré-escola 12, anos iniciais 32, EJA 46; 4 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 94%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -292,12 +314,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - **Saeb 2025, 5º ano, matemática:** média 245; já no adequado; aprovação 100%; Ideb 6,3; 32 matrículas na etapa. A Escola Municipal de Educacao Basica Prof Valdomira Martins de Souza já está no adequado em Matemática no 5º ano (média 244,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Rui Barbosa (Ouro Branco, Inep 27005712)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005712).
 - **Perfil (Censo 2025):** anos iniciais; rural; 79 alunos; 5 turmas (15,8 alunos por turma); 6 professores; matrículas por etapa: creche 5, pré-escola 10, anos iniciais 35, EJA 29; 20 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 94%; regularidade dos professores 1,5 de 5; distorção idade-série nos anos iniciais 2,9%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Rui Palmeira (Ouro Branco, Inep 27005496)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005496).
 - **Perfil (Censo 2025):** anos finais; urbana; 990 alunos; 35 turmas (28,3 alunos por turma); 38 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 780, EJA 210; 342 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 50%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos finais 13,6%.
@@ -306,22 +330,26 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - **Saeb 2025, 9º ano, matemática:** média 268; muito atrás, com muito espaço para subir; faltam 31,5 pontos para o adequado; aprovação 99%; Ideb 5,3; 780 matrículas na etapa. A Escola Municipal de Educacao Basica Rui Palmeira está 31,5 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Santo Antonio (Ouro Branco, Inep 27005607)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005607).
 - **Perfil (Censo 2025):** rural; 32 alunos; 2 turmas (16,0 alunos por turma); 2 professores; matrículas por etapa: EJA 32.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Sao Benedito (Ouro Branco, Inep 27005500)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005500).
 - **Perfil (Censo 2025):** rural; 16 alunos; 1 turma (16,0 alunos por turma); 1 professor; matrículas por etapa: EJA 16.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 0,8 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Satiro Soares da Silva (Ouro Branco, Inep 27218562)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218562).
 - **Perfil (Censo 2025):** rural; 15 alunos; 1 turma (15,0 alunos por turma); 1 professor; matrículas por etapa: EJA 15.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Tancredo Neves (Ouro Branco, Inep 27005747)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27005747).
 - **Perfil (Censo 2025):** rural; 17 alunos; 1 turma (17,0 alunos por turma); 1 professor; matrículas por etapa: EJA 17.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.

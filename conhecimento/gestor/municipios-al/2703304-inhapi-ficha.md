@@ -6,9 +6,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Inhapi, rede:** 4.770 matrículas na rede municipal (Censo Escolar 2025); 3.276 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 15.167 habitantes (Censo 2022).
 - **Onde Inhapi mais precisa avançar:** aulas com formação adequada, anos finais (99º de 102); aulas com formação adequada, anos iniciais (82º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026 (78º de 102). Lista completa em 'deficiências'.
 
+## Inhapi: onde ver no Observatório EduTrilha
+- **Telas de Inhapi no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703304), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703304/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703304/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703304/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703304/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Inhapi: deficiências: onde a rede está atrás
-- **Inhapi, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,0 mi a R$ 2,7 mi (R$ 706 por aluno; a 25ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 2,0 milhões e R$ 2,7 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 960 mil e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,4 milhão. É estimativa, não promessa.
-- **Inhapi, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Inhapi, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,0 mi a R$ 2,7 mi (R$ 706 por aluno; a 25ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 2,0 milhões e R$ 2,7 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 960 mil e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,4 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703304/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Inhapi, pré-escola, que é obrigatória:** 97% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Inhapi, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Aulas com formação adequada, anos finais: 24%, 99º de 102; mediana 50%.
@@ -95,7 +97,7 @@ Escolas de Inhapi pelo Saeb de 2025, em grupos pela distância do aprendizado ad
 - **Inhapi, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Educacao Basica Professora Maria da Silva Brandao (9º ano português, faltam 16,5; 9º ano matemática, faltam 23,4); Escola Municipal de Educacao Basica Senador Rui Palmeira (9º ano português, faltam 24,1).
 - **Inhapi, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Escola Municipal de Educacao Basica Luiz Celso Malta Brandao (9º ano português, faltam 31,3; 9º ano matemática, faltam 39,6); Escola Municipal de Educacao Basica Nossa Senhora do Rosario (9º ano português, faltam 43,1; 9º ano matemática, faltam 62,9); Escola Municipal de Educacao Basica Urbano Malta Filho (9º ano matemática, faltam 67,2; 9º ano português, faltam 72,2).
 - **Inhapi, já no adequado** (média no adequado ou acima): 6 escolas. Escola Municipal de Educacao Basica Arnon de Melo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Luiz Celso Malta Brandao (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Nossa Senhora do Rosario (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Maria da Silva Brandao (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Senador Rui Palmeira (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Urbano Malta Filho (5º ano português; 5º ano matemática).
-- **Inhapi, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Inhapi, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703304/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -108,11 +110,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Inhapi que estão �
 - **Inhapi, com quem aprender em VAAR por aluno, 2025 e 2026** (Inhapi: R$ 982): Novo Lino está à frente, com R$ 2.713 (1.701 alunos no VAAR, renda R$ 706); Dois Riachos está à frente, com R$ 2.657 (1.501 alunos no VAAR, renda R$ 615).
 
 ## Inhapi: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Inhapi, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Inhapi, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Inhapi, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Inhapi, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2703304/2701704) põe as redes lado a lado.
 
-- **Capela, comparada com Inhapi** (2.403 alunos contados no VAAR; Inhapi tem 3.276): Ideb anos iniciais 5,8 (Inhapi: 6,6); Ideb anos finais 4,6 (Inhapi: 4,6); aprendizado adequado no 5º ano 45% (Inhapi: 64%); alunos alfabetizados no 2º ano 64% (Inhapi: 74%); gasto com educação por aluno R$ 14.519 (Inhapi: R$ 15.893); VAAR por aluno, 2025 e 2026 R$ 1.316 (Inhapi: R$ 982); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 568 (Inhapi: R$ 706).
-- **Messias, comparada com Inhapi** (2.784 alunos contados no VAAR; Inhapi tem 3.276): Ideb anos iniciais 5,6 (Inhapi: 6,6); Ideb anos finais 4,3 (Inhapi: 4,6); aprendizado adequado no 5º ano 41% (Inhapi: 64%); alunos alfabetizados no 2º ano 52% (Inhapi: 74%); gasto com educação por aluno R$ 11.323 (Inhapi: R$ 15.893); VAAR por aluno, 2025 e 2026 R$ 0 (Inhapi: R$ 982); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.436 (Inhapi: R$ 706).
-- **Estrela de Alagoas, comparada com Inhapi** (2.131 alunos contados no VAAR; Inhapi tem 3.276): Ideb anos iniciais 5,6 (Inhapi: 6,6); Ideb anos finais 4,5 (Inhapi: 4,6); aprendizado adequado no 5º ano 40% (Inhapi: 64%); alunos alfabetizados no 2º ano 60% (Inhapi: 74%); gasto com educação por aluno R$ 11.316 (Inhapi: R$ 15.893); VAAR por aluno, 2025 e 2026 R$ 1.834 (Inhapi: R$ 982); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Inhapi: R$ 706).
+- **Capela, comparada com Inhapi** (2.403 alunos contados no VAAR; Inhapi tem 3.276): Ideb anos iniciais 5,8 (Inhapi: 6,6); Ideb anos finais 4,6 (Inhapi: 4,6); aprendizado adequado no 5º ano 45% (Inhapi: 64%); alunos alfabetizados no 2º ano 64% (Inhapi: 74%); gasto com educação por aluno R$ 14.519 (Inhapi: R$ 15.893); VAAR por aluno, 2025 e 2026 R$ 1.316 (Inhapi: R$ 982); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 568 (Inhapi: R$ 706). Lado a lado no Observatório: [Inhapi e Capela](https://edutrilha.com.br/observatorio/comparar/2703304/2701704).
+- **Messias, comparada com Inhapi** (2.784 alunos contados no VAAR; Inhapi tem 3.276): Ideb anos iniciais 5,6 (Inhapi: 6,6); Ideb anos finais 4,3 (Inhapi: 4,6); aprendizado adequado no 5º ano 41% (Inhapi: 64%); alunos alfabetizados no 2º ano 52% (Inhapi: 74%); gasto com educação por aluno R$ 11.323 (Inhapi: R$ 15.893); VAAR por aluno, 2025 e 2026 R$ 0 (Inhapi: R$ 982); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.436 (Inhapi: R$ 706). Lado a lado no Observatório: [Inhapi e Messias](https://edutrilha.com.br/observatorio/comparar/2703304/2705200).
+- **Estrela de Alagoas, comparada com Inhapi** (2.131 alunos contados no VAAR; Inhapi tem 3.276): Ideb anos iniciais 5,6 (Inhapi: 6,6); Ideb anos finais 4,5 (Inhapi: 4,6); aprendizado adequado no 5º ano 40% (Inhapi: 64%); alunos alfabetizados no 2º ano 60% (Inhapi: 74%); gasto com educação por aluno R$ 11.316 (Inhapi: R$ 15.893); VAAR por aluno, 2025 e 2026 R$ 1.834 (Inhapi: R$ 982); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Inhapi: R$ 706). Lado a lado no Observatório: [Inhapi e Estrela de Alagoas](https://edutrilha.com.br/observatorio/comparar/2703304/2702553).
 - **Mediana das redes municipais do estado, para comparar com Inhapi:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Inhapi: posição entre as redes municipais de Alagoas
@@ -174,7 +176,7 @@ Redes de Alagoas com população parecida com a de Inhapi, lado a lado. Parecida
 R$ 3,2 mi de 2023 a 2026 (2025: R$ 0 · 2026: R$ 3,2 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 982 por aluno: 77º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Inhapi deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 2,0 mi a R$ 2,7 mi em 2025 e 2026, R$ 706 por aluno. Em 2025, deixaram de entrar entre R$ 2,0 milhões e R$ 2,7 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 960 mil e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,4 milhão. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 2,0 mi a R$ 2,7 mi em 2025 e 2026, R$ 706 por aluno. Em 2025, deixaram de entrar entre R$ 2,0 milhões e R$ 2,7 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 960 mil e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,4 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703304/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Inhapi deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 1,1 milhão e R$ 1,5 milhão do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -194,6 +196,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Inhapi?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Capela, Messias, Estrela de Alagoas. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Inhapi, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Inhapi no Observatório EduTrilha?**
+Nas telas de Inhapi: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703304), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703304/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703304/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703304/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703304/plano).
+
 
 ## Inhapi: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -202,27 +207,32 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Capel
 20 escolas da rede municipal de Inhapi no Censo recente, em ordem de nome.
 
 ### Centro de Educacao Infantil Paulo Roberto Malta Brandao (Inhapi, Inep 27054241)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054241).
 - **Perfil (Censo 2025):** urbana; 412 alunos; 20 turmas (20,6 alunos por turma); 20 professores; matrículas por etapa: creche 193, pré-escola 219; 203 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional de Educacao Infantil Horacio Ferreira Gomes (Inhapi, Inep 27054667)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054667).
 - **Perfil (Censo 2025):** rural; 128 alunos; 7 turmas (18,3 alunos por turma); 14 professores; matrículas por etapa: creche 70, pré-escola 58; 128 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional de Educacao Infantil Odaleia Daniel de Souza (Inhapi, Inep 27054594)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054594).
 - **Perfil (Censo 2025):** urbana; 256 alunos; 12 turmas (21,3 alunos por turma); 12 professores; matrículas por etapa: creche 140, pré-escola 116; 137 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Antonio Florencio (Inhapi, Inep 27001415)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001415).
 - **Perfil (Censo 2025):** anos iniciais; rural; 19 alunos; 2 turmas (9,5 alunos por turma); 2 professores; matrículas por etapa: anos iniciais 19; 2 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 3,2, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 10,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (7 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Antonio Vieira Barros (Inhapi, Inep 27001776)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001776).
 - **Perfil (Censo 2025):** anos iniciais; rural; 42 alunos; 3 turmas (14,0 alunos por turma); 3 professores; matrículas por etapa: pré-escola 11, anos iniciais 31; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 9,7%.
@@ -230,6 +240,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Capel
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Arnon de Melo (Inhapi, Inep 27001784)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001784).
 - **Perfil (Censo 2025):** anos iniciais; rural; 56 alunos; 3 turmas (18,7 alunos por turma); 3 professores; matrículas por etapa: anos iniciais 56; 2 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 11%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 3,6%.
@@ -238,42 +249,49 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Capel
 - **Saeb 2025, 5º ano, matemática:** média 231; já no adequado; aprovação 100%; Ideb 6,5; 56 matrículas na etapa. A Escola Municipal de Educacao Basica Arnon de Melo já está no adequado em Matemática no 5º ano (média 231,0). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Deusdedith Malta Brandao (Inhapi, Inep 27001962)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001962).
 - **Perfil (Censo 2025):** anos iniciais; rural; 30 alunos; 2 turmas (15,0 alunos por turma); 2 professores; matrículas por etapa: anos iniciais 30.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 0%; regularidade dos professores 4,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Graciliano Ramos (Inhapi, Inep 27001482)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001482).
 - **Perfil (Censo 2025):** anos iniciais; rural; 80 alunos; 4 turmas (20,0 alunos por turma); 4 professores; matrículas por etapa: pré-escola 17, anos iniciais 63.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 6%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 18 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Escola Municipal de Educacao Basica Joaquim Rosendo Evangelista (Inhapi, Inep 27001890)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001890).
 - **Perfil (Censo 2025):** anos iniciais; rural; 47 alunos; 4 turmas (11,8 alunos por turma); 4 professores; matrículas por etapa: pré-escola 14, anos iniciais 33; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 3,2, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 0%; regularidade dos professores 4,2 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 11 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Escola Municipal de Educacao Basica Joaquim Vieira Ramos (Inhapi, Inep 27001946)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001946).
 - **Perfil (Censo 2025):** anos iniciais; rural; 48 alunos; 4 turmas (12,0 alunos por turma); 4 professores; matrículas por etapa: pré-escola 13, anos iniciais 35.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 0%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (9 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Jose de Alencar (Inhapi, Inep 27001539)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001539).
 - **Perfil (Censo 2025):** anos iniciais; rural; 18 alunos; 2 turmas (9,0 alunos por turma); 2 professores; matrículas por etapa: anos iniciais 18; 2 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (7 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Jose Florentino Vilar (Inhapi, Inep 27001830)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001830).
 - **Perfil (Censo 2025):** anos iniciais; rural; 34 alunos; 2 turmas (17,0 alunos por turma); 2 professores; matrículas por etapa: anos iniciais 34; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 8,8%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Luiz Celso Malta Brandao (Inhapi, Inep 27001725)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001725).
 - **Perfil (Censo 2025):** anos iniciais; rural; 49 alunos; 3 turmas (16,3 alunos por turma); 3 professores; matrículas por etapa: pré-escola 20, anos iniciais 29; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 6,9%.
@@ -281,6 +299,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Capel
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Luiz Celso Malta Brandao (Inhapi, Inep 27220184)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220184).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 791 alunos; 28 turmas (28,3 alunos por turma); 43 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 276, anos finais 294, EJA 221; 349 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 73%; nos anos finais 31%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 4,0%; nos anos finais 9,9%.
@@ -292,6 +311,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Capel
 - **Saeb 2025, 5º ano, matemática:** média 239; já no adequado; aprovação 100%; Ideb 6,4; 276 matrículas na etapa. A Escola Municipal de Educacao Basica Luiz Celso Malta Brandao já está no adequado em Matemática no 5º ano (média 238,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Nossa Senhora do Rosario (Inhapi, Inep 27001393)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001393).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 957 alunos; 36 turmas (26,6 alunos por turma); 53 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 286, anos finais 342, EJA 329; 310 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 71%; nos anos finais 46%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 8,0%; nos anos finais 16,7%.
@@ -303,6 +323,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Capel
 - **Saeb 2025, 5º ano, matemática:** média 241; já no adequado; aprovação 100%; Ideb 6,7; 286 matrículas na etapa. A Escola Municipal de Educacao Basica Nossa Senhora do Rosario já está no adequado em Matemática no 5º ano (média 240,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Princesa Izabel (Inhapi, Inep 27001580)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001580).
 - **Perfil (Censo 2025):** anos iniciais; rural; 33 alunos; 3 turmas (11,0 alunos por turma); 3 professores; matrículas por etapa: pré-escola 20, anos iniciais 13; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -310,6 +331,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Capel
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Professora Maria da Silva Brandao (Inhapi, Inep 27052460)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052460).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 819 alunos; 38 turmas (21,6 alunos por turma); 42 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 12, pré-escola 33, anos iniciais 96, anos finais 253, EJA 425; 116 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; nos anos finais 40%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 1,0%; nos anos finais 11,1%.
@@ -321,12 +343,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Capel
 - **Saeb 2025, 5º ano, matemática:** média 246; já no adequado; aprovação 100%; Ideb 6,4; 96 matrículas na etapa. A Escola Municipal de Educacao Basica Professora Maria da Silva Brandao já está no adequado em Matemática no 5º ano (média 245,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Sao Vicente (Inhapi, Inep 27001652)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001652).
 - **Perfil (Censo 2025):** anos iniciais; rural; 76 alunos; 4 turmas (19,0 alunos por turma); 4 professores; matrículas por etapa: pré-escola 18, anos iniciais 58.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 11%; nos anos finais 0%; regularidade dos professores 4,4 de 5; distorção idade-série nos anos iniciais 1,7%.
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 11 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Escola Municipal de Educacao Basica Senador Rui Palmeira (Inhapi, Inep 27001865)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27001865).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 485 alunos; 21 turmas (23,1 alunos por turma); 30 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 116, anos finais 165, EJA 204; 148 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 51%; nos anos finais 41%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 3,4%; nos anos finais 6,7%.
@@ -338,6 +362,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Capel
 - **Saeb 2025, 5º ano, matemática:** média 231; já no adequado; aprovação 100%; Ideb 6,1; 116 matrículas na etapa. A Escola Municipal de Educacao Basica Senador Rui Palmeira já está no adequado em Matemática no 5º ano (média 230,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Urbano Malta Filho (Inhapi, Inep 27219402)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219402).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 390 alunos; 14 turmas (27,9 alunos por turma); 21 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 256, anos finais 134; 201 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 31%; nos anos finais 0%; regularidade dos professores 1,7 de 5; distorção idade-série nos anos iniciais 8,2%; nos anos finais 20,9%.

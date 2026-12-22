@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde São Brás se destaca entre as 102 redes municipais do estado:** mudança do Ideb anos finais, 2019 a 2025, +1,8 (10º de 100); aprendizado adequado no 9º ano, 52% (16º de 102); tempo integral nos anos iniciais, 68% (16º de 102); Ideb anos finais, 5,5 (22º de 101).
 - **Onde São Brás mais precisa avançar:** crianças de 0 a 3 anos na creche (82º de 102); crianças de 4 e 5 anos na pré-escola (78º de 102). Lista completa em 'deficiências'.
 
+## São Brás: onde ver no Observatório EduTrilha
+- **Telas de São Brás no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708204), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708204/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708204/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708204/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708204/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## São Brás: deficiências: onde a rede está atrás
-- **São Brás, VAAR que deixou de entrar em 2025 e 2026:** R$ 429 mil a R$ 524 mil (R$ 443 por aluno; a 32ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 430 mil e R$ 520 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **São Brás, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **São Brás, VAAR que deixou de entrar em 2025 e 2026:** R$ 429 mil a R$ 524 mil (R$ 443 por aluno; a 32ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 430 mil e R$ 520 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708204/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **São Brás, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **São Brás, pré-escola, que é obrigatória:** 86% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **São Brás, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -83,10 +85,10 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **São Brás, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 2 de 3 (67%). Subiram desde 2023: 3 de 3.
 
 Escolas de São Brás pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **São Brás, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Ensino Fundamental Deputado Jose Medeiros (5º ano matemática, faltam 1,8; 9º ano português, faltam 2,7).
+- **São Brás, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Ensino Fundamental Deputado Jose Medeiros (5º ano matemática, faltam 1,8; 9º ano português, faltam 2,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708204/plano) mostra as escolas por grupo.
 - **São Brás, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal Elpidio Cardoso (5º ano matemática, faltam 5,7); Escola Municipal de Ensino Fundamental Deputado Jose Medeiros (9º ano matemática, faltam 13,8); Escola Municipal Manoel Jatoba Filho (9º ano português, faltam 14,6).
 - **São Brás, já no adequado** (média no adequado ou acima): 6 escolas. Escola Municipal de Ensino Fundamental Deputado Jose Medeiros (5º ano português); Escola Municipal de Ensino Fundamental Jose Araujo de Carvalho (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Elpidio Cardoso (5º ano português); Escola Municipal Jose Querino Santos (5º ano português; 5º ano matemática); Escola Municipal Manoel Jatoba Filho (9º ano matemática); Escola Municipal Manoel Quirino Nunes (5º ano português; 5º ano matemática).
-- **São Brás, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **São Brás, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708204/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -99,11 +101,11 @@ Redes de Alagoas com renda e número de alunos parecidos com São Brás que est�
 - **São Brás, com quem aprender em VAAR por aluno, 2025 e 2026** (São Brás: R$ 1.113): Dois Riachos está à frente, com R$ 2.657 (1.501 alunos no VAAR, renda R$ 615); Olho d'Água Grande está à frente, com R$ 2.180 (901 alunos no VAAR, renda R$ 437).
 
 ## São Brás: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de São Brás, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de São Brás, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de São Brás, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de São Brás, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2708204/2706604) põe as redes lado a lado.
 
-- **Paulo Jacinto, comparada com São Brás** (1.060 alunos contados no VAAR; São Brás tem 1.077): Ideb anos iniciais 6,2 (São Brás: 6,0); Ideb anos finais 5,0 (São Brás: 5,5); aprendizado adequado no 5º ano 54% (São Brás: 63%); alunos alfabetizados no 2º ano 52% (São Brás: 77%); gasto com educação por aluno R$ 11.048 (São Brás: R$ 13.994); VAAR por aluno, 2025 e 2026 R$ 1.301 (São Brás: R$ 1.113); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São Brás: R$ 443).
-- **Roteiro, comparada com São Brás** (1.317 alunos contados no VAAR; São Brás tem 1.077): Ideb anos iniciais 5,7 (São Brás: 6,0); Ideb anos finais 4,3 (São Brás: 5,5); aprendizado adequado no 5º ano 48% (São Brás: 63%); alunos alfabetizados no 2º ano 49% (São Brás: 77%); gasto com educação por aluno R$ 18.245 (São Brás: R$ 13.994); VAAR por aluno, 2025 e 2026 R$ 1.471 (São Brás: R$ 1.113); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São Brás: R$ 443).
-- **Campestre, comparada com São Brás** (1.138 alunos contados no VAAR; São Brás tem 1.077): Ideb anos iniciais 6,4 (São Brás: 6,0); Ideb anos finais 5,8 (São Brás: 5,5); aprendizado adequado no 5º ano 58% (São Brás: 63%); alunos alfabetizados no 2º ano 89% (São Brás: 77%); gasto com educação por aluno R$ 18.980 (São Brás: R$ 13.994); VAAR por aluno, 2025 e 2026 R$ 1.303 (São Brás: R$ 1.113); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 549 (São Brás: R$ 443).
+- **Paulo Jacinto, comparada com São Brás** (1.060 alunos contados no VAAR; São Brás tem 1.077): Ideb anos iniciais 6,2 (São Brás: 6,0); Ideb anos finais 5,0 (São Brás: 5,5); aprendizado adequado no 5º ano 54% (São Brás: 63%); alunos alfabetizados no 2º ano 52% (São Brás: 77%); gasto com educação por aluno R$ 11.048 (São Brás: R$ 13.994); VAAR por aluno, 2025 e 2026 R$ 1.301 (São Brás: R$ 1.113); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São Brás: R$ 443). Lado a lado no Observatório: [São Brás e Paulo Jacinto](https://edutrilha.com.br/observatorio/comparar/2708204/2706604).
+- **Roteiro, comparada com São Brás** (1.317 alunos contados no VAAR; São Brás tem 1.077): Ideb anos iniciais 5,7 (São Brás: 6,0); Ideb anos finais 4,3 (São Brás: 5,5); aprendizado adequado no 5º ano 48% (São Brás: 63%); alunos alfabetizados no 2º ano 49% (São Brás: 77%); gasto com educação por aluno R$ 18.245 (São Brás: R$ 13.994); VAAR por aluno, 2025 e 2026 R$ 1.471 (São Brás: R$ 1.113); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São Brás: R$ 443). Lado a lado no Observatório: [São Brás e Roteiro](https://edutrilha.com.br/observatorio/comparar/2708204/2707800).
+- **Campestre, comparada com São Brás** (1.138 alunos contados no VAAR; São Brás tem 1.077): Ideb anos iniciais 6,4 (São Brás: 6,0); Ideb anos finais 5,8 (São Brás: 5,5); aprendizado adequado no 5º ano 58% (São Brás: 63%); alunos alfabetizados no 2º ano 89% (São Brás: 77%); gasto com educação por aluno R$ 18.980 (São Brás: R$ 13.994); VAAR por aluno, 2025 e 2026 R$ 1.303 (São Brás: R$ 1.113); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 549 (São Brás: R$ 443). Lado a lado no Observatório: [São Brás e Campestre](https://edutrilha.com.br/observatorio/comparar/2708204/2701357).
 - **Mediana das redes municipais do estado, para comparar com São Brás:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## São Brás: posição entre as redes municipais de Alagoas
@@ -165,7 +167,7 @@ Redes de Alagoas com população parecida com a de São Brás, lado a lado. Pare
 R$ 1,7 mi de 2023 a 2026 (2023: R$ 168 mil · 2024: R$ 299 mil · 2025: R$ 723 mil · 2026: R$ 475 mil; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.113 por aluno: 69º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **São Brás deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 429 mil a R$ 524 mil em 2025 e 2026, R$ 443 por aluno. Em 2026, deixaram de entrar entre R$ 430 mil e R$ 520 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 429 mil a R$ 524 mil em 2025 e 2026, R$ 443 por aluno. Em 2026, deixaram de entrar entre R$ 430 mil e R$ 520 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708204/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto São Brás deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 340 mil e R$ 440 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -185,6 +187,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar São Brás?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paulo Jacinto, Roteiro, Campestre. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de São Brás, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de São Brás no Observatório EduTrilha?**
+Nas telas de São Brás: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708204), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708204/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708204/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708204/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708204/plano).
+
 
 ## São Brás: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -193,23 +198,27 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paulo
 12 escolas da rede municipal de São Brás no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Professora Juraci Goncalves Cavalcante (São Brás, Inep 27055949)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055949).
 - **Perfil (Censo 2025):** urbana; 100 alunos; 5 turmas (20,0 alunos por turma); 10 professores; matrículas por etapa: creche 100; 100 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Aristoteles Gomes (São Brás, Inep 27021505)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021505).
 - **Perfil (Censo 2024):** anos iniciais; rural; 35 alunos; 3 turmas (11,7 alunos por turma); 3 professores; matrículas por etapa: pré-escola 13, anos iniciais 22.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 7%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 4,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2024, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Artur Santos (São Brás, Inep 27021513)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021513).
 - **Perfil (Censo 2025):** anos iniciais; rural; 51 alunos; 8 turmas (6,4 alunos por turma); 5 professores; matrículas por etapa: pré-escola 12, anos iniciais 20, EJA 19.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Deputado Jose Medeiros (São Brás, Inep 27021610)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021610).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 619 alunos; 31 turmas (20,0 alunos por turma); 36 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 75, anos iniciais 223, anos finais 257, EJA 64; 298 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,6, esporte 10,0, acessibilidade 6,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 90%; nos anos finais 62%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 6,3%; nos anos finais 13,2%.
@@ -221,6 +230,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paulo
 - **Saeb 2025, 5º ano, matemática:** média 223; por pouco do adequado; faltam 1,8 pontos para o adequado; aprovação 98%; Ideb 5,9; 223 matrículas na etapa. A Escola Municipal de Ensino Fundamental Deputado Jose Medeiros ficou a 1,8 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Ensino Fundamental Jose Araujo de Carvalho (São Brás, Inep 27021530)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021530).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 199 alunos; 12 turmas (16,6 alunos por turma); 14 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 14, pré-escola 38, anos iniciais 90, anos finais 57.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; nos anos finais 44%; regularidade dos professores 4,3 de 5; distorção idade-série nos anos iniciais 4,4%; nos anos finais 10,5%.
@@ -232,6 +242,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paulo
 - **Saeb 2025, 5º ano, matemática:** média 266; já no adequado; aprovação 98%; Ideb 7,3; 90 matrículas na etapa. A Escola Municipal de Ensino Fundamental Jose Araujo de Carvalho já está no adequado em Matemática no 5º ano (média 266,5). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Elpidio Cardoso (São Brás, Inep 27218414)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218414).
 - **Perfil (Censo 2025):** anos iniciais; rural; 81 alunos; 7 turmas (11,6 alunos por turma); 6 professores; matrículas por etapa: pré-escola 20, anos iniciais 61; 81 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,6, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,8 de 5; distorção idade-série nos anos iniciais 6,6%.
@@ -240,6 +251,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paulo
 - **Saeb 2025, 5º ano, matemática:** média 219; no caminho; faltam 5,7 pontos para o adequado; aprovação 100%; Ideb 6,2; 61 matrículas na etapa. A Escola Municipal Elpidio Cardoso está a 5,7 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Jose Querino Santos (São Brás, Inep 27021548)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021548).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 101 alunos; 9 turmas (11,2 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 9, anos iniciais 52, anos finais 40.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; nos anos finais 44%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 3,8%; nos anos finais 2,5%.
@@ -248,6 +260,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paulo
 - **Saeb 2025, 5º ano, matemática:** média 239; já no adequado; aprovação 100%; Ideb 6,6; 52 matrículas na etapa. A Escola Municipal Jose Querino Santos já está no adequado em Matemática no 5º ano (média 238,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Jose Tavares de Castro (São Brás, Inep 27021556)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021556).
 - **Perfil (Censo 2024):** anos iniciais; rural; 22 alunos; 2 turmas (11,0 alunos por turma); 2 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 12, anos iniciais 10.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -255,12 +268,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paulo
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Manoel Francelino dos Santos (São Brás, Inep 27021564)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021564).
 - **Perfil (Censo 2024):** urbana; 31 alunos; 1 turma (31,0 alunos por turma); 1 professor; matrículas por etapa: creche 31; 31 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Manoel Jatoba Filho (São Brás, Inep 27021572)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021572).
 - **Perfil (Censo 2025):** anos finais; rural; 41 alunos; 3 turmas (13,7 alunos por turma); 7 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 18, pré-escola 7, anos finais 16.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 44%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos finais 31,3%.
@@ -269,6 +284,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paulo
 - **Saeb 2025, 9º ano, matemática:** média 322; já no adequado; aprovação 100%; Ideb 6,4; 16 matrículas na etapa. A Escola Municipal Manoel Jatoba Filho já está no adequado em Matemática no 9º ano (média 321,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Manoel Quirino Nunes (São Brás, Inep 27021580)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021580).
 - **Perfil (Censo 2025):** anos iniciais; rural; 58 alunos; 4 turmas (14,5 alunos por turma); 3 professores; matrículas por etapa: pré-escola 15, anos iniciais 21, EJA 22; 36 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 4,8%.
@@ -277,6 +293,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paulo
 - **Saeb 2025, 5º ano, matemática:** média 248; já no adequado; aprovação 100%; Ideb 6,7; 21 matrículas na etapa. A Escola Municipal Manoel Quirino Nunes já está no adequado em Matemática no 5º ano (média 248,3). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Prefeito Dacio Dias (São Brás, Inep 27021602)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021602).
 - **Perfil (Censo 2025):** anos iniciais; rural; 61 alunos; 6 turmas (10,2 alunos por turma); 5 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 6, anos iniciais 37, EJA 18; 37 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 0,0%.

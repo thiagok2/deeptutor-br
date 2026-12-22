@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Campestre se destaca entre as 102 redes municipais do estado:** tempo integral nos anos iniciais, 90% (14º de 102); alunos alfabetizados no 2º ano, 89% (16º de 102); Ideb anos finais, 5,8 (19º de 101); aprendizado adequado no 9º ano, 39% (21º de 102).
 - **Onde Campestre mais precisa avançar:** aulas com formação adequada, anos iniciais (101º de 102); distorção idade-série no fundamental (90º de 102); aulas com formação adequada, anos finais (79º de 102). Lista completa em 'deficiências'.
 
+## Campestre: onde ver no Observatório EduTrilha
+- **Telas de Campestre no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701357), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701357/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701357/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701357/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701357/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Campestre: deficiências: onde a rede está atrás
-- **Campestre, VAAR que deixou de entrar em 2025 e 2026:** R$ 563 mil a R$ 688 mil (R$ 549 por aluno; a 29ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 560 mil e R$ 690 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Campestre, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Campestre, VAAR que deixou de entrar em 2025 e 2026:** R$ 563 mil a R$ 688 mil (R$ 549 por aluno; a 29ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 560 mil e R$ 690 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701357/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Campestre, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Campestre, pré-escola, que é obrigatória:** 91% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Campestre, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -83,10 +85,10 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Campestre, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 1 (100%). Subiram desde 2023: 1 de 1.
 
 Escolas de Campestre pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Campestre, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Francisca Barreto da Silva (9º ano português, faltam 4,1).
+- **Campestre, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Francisca Barreto da Silva (9º ano português, faltam 4,1). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701357/plano) mostra as escolas por grupo.
 - **Campestre, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Francisca Barreto da Silva (9º ano matemática, faltam 22,4).
 - **Campestre, já no adequado** (média no adequado ou acima): 1 escola. Escola de Ensino Fundamental Professor Lenildo Ferreira da Silva (5º ano português; 5º ano matemática).
-- **Campestre, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Campestre, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701357/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -99,11 +101,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Campestre que estã
 - **Campestre, com quem aprender em VAAR que deixou de entrar por aluno, 2025 e 2026** (Campestre: R$ 549): Belo Monte está à frente, com R$ 0 (1.156 alunos no VAAR, renda R$ 553); Dois Riachos está à frente, com R$ 0 (1.501 alunos no VAAR, renda R$ 615).
 
 ## Campestre: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Campestre, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Campestre, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Campestre, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Campestre, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2701357/2706604) põe as redes lado a lado.
 
-- **Paulo Jacinto, comparada com Campestre** (1.060 alunos contados no VAAR; Campestre tem 1.138): Ideb anos iniciais 6,2 (Campestre: 6,4); Ideb anos finais 5,0 (Campestre: 5,8); aprendizado adequado no 5º ano 54% (Campestre: 58%); alunos alfabetizados no 2º ano 52% (Campestre: 89%); gasto com educação por aluno R$ 11.048 (Campestre: R$ 18.980); VAAR por aluno, 2025 e 2026 R$ 1.301 (Campestre: R$ 1.303); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campestre: R$ 549).
-- **São Brás, comparada com Campestre** (1.077 alunos contados no VAAR; Campestre tem 1.138): Ideb anos iniciais 6,0 (Campestre: 6,4); Ideb anos finais 5,5 (Campestre: 5,8); aprendizado adequado no 5º ano 63% (Campestre: 58%); alunos alfabetizados no 2º ano 77% (Campestre: 89%); gasto com educação por aluno R$ 13.994 (Campestre: R$ 18.980); VAAR por aluno, 2025 e 2026 R$ 1.113 (Campestre: R$ 1.303); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 443 (Campestre: R$ 549).
-- **Roteiro, comparada com Campestre** (1.317 alunos contados no VAAR; Campestre tem 1.138): Ideb anos iniciais 5,7 (Campestre: 6,4); Ideb anos finais 4,3 (Campestre: 5,8); aprendizado adequado no 5º ano 48% (Campestre: 58%); alunos alfabetizados no 2º ano 49% (Campestre: 89%); gasto com educação por aluno R$ 18.245 (Campestre: R$ 18.980); VAAR por aluno, 2025 e 2026 R$ 1.471 (Campestre: R$ 1.303); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campestre: R$ 549).
+- **Paulo Jacinto, comparada com Campestre** (1.060 alunos contados no VAAR; Campestre tem 1.138): Ideb anos iniciais 6,2 (Campestre: 6,4); Ideb anos finais 5,0 (Campestre: 5,8); aprendizado adequado no 5º ano 54% (Campestre: 58%); alunos alfabetizados no 2º ano 52% (Campestre: 89%); gasto com educação por aluno R$ 11.048 (Campestre: R$ 18.980); VAAR por aluno, 2025 e 2026 R$ 1.301 (Campestre: R$ 1.303); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campestre: R$ 549). Lado a lado no Observatório: [Campestre e Paulo Jacinto](https://edutrilha.com.br/observatorio/comparar/2701357/2706604).
+- **São Brás, comparada com Campestre** (1.077 alunos contados no VAAR; Campestre tem 1.138): Ideb anos iniciais 6,0 (Campestre: 6,4); Ideb anos finais 5,5 (Campestre: 5,8); aprendizado adequado no 5º ano 63% (Campestre: 58%); alunos alfabetizados no 2º ano 77% (Campestre: 89%); gasto com educação por aluno R$ 13.994 (Campestre: R$ 18.980); VAAR por aluno, 2025 e 2026 R$ 1.113 (Campestre: R$ 1.303); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 443 (Campestre: R$ 549). Lado a lado no Observatório: [Campestre e São Brás](https://edutrilha.com.br/observatorio/comparar/2701357/2708204).
+- **Roteiro, comparada com Campestre** (1.317 alunos contados no VAAR; Campestre tem 1.138): Ideb anos iniciais 5,7 (Campestre: 6,4); Ideb anos finais 4,3 (Campestre: 5,8); aprendizado adequado no 5º ano 48% (Campestre: 58%); alunos alfabetizados no 2º ano 49% (Campestre: 89%); gasto com educação por aluno R$ 18.245 (Campestre: R$ 18.980); VAAR por aluno, 2025 e 2026 R$ 1.471 (Campestre: R$ 1.303); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campestre: R$ 549). Lado a lado no Observatório: [Campestre e Roteiro](https://edutrilha.com.br/observatorio/comparar/2701357/2707800).
 - **Mediana das redes municipais do estado, para comparar com Campestre:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Campestre: posição entre as redes municipais de Alagoas
@@ -165,7 +167,7 @@ Redes de Alagoas com população parecida com a de Campestre, lado a lado. Parec
 R$ 1,6 mi de 2023 a 2026 (2024: R$ 165 mil · 2025: R$ 903 mil · 2026: R$ 580 mil; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.303 por aluno: 60º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Campestre deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 563 mil a R$ 688 mil em 2025 e 2026, R$ 549 por aluno. Em 2026, deixaram de entrar entre R$ 560 mil e R$ 690 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 563 mil a R$ 688 mil em 2025 e 2026, R$ 549 por aluno. Em 2026, deixaram de entrar entre R$ 560 mil e R$ 690 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701357/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Campestre deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 420 mil e R$ 550 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -185,6 +187,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Campestre?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paulo Jacinto, São Brás, Roteiro. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Campestre, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Campestre no Observatório EduTrilha?**
+Nas telas de Campestre: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701357), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701357/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701357/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701357/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701357/plano).
+
 
 ## Campestre: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -193,11 +198,13 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paulo
 6 escolas da rede municipal de Campestre no Censo recente, em ordem de nome.
 
 ### Creche Municipal Maria de Lourdes Mendes Silva (Campestre, Inep 27055396)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055396).
 - **Perfil (Censo 2025):** urbana; 213 alunos; 10 turmas (21,3 alunos por turma); 11 professores; matrículas por etapa: creche 213; 213 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola de Ensino Fundamental Professor Lenildo Ferreira da Silva (Campestre, Inep 27221865)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221865).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 792 alunos; 28 turmas (28,3 alunos por turma); 44 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 457, EJA 335; 411 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 33%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 7,7%.
@@ -207,6 +214,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paulo
 - **Saeb 2025, 5º ano, matemática:** média 235; já no adequado; aprovação 100%; Ideb 6,4; 457 matrículas na etapa. A Escola de Ensino Fundamental Professor Lenildo Ferreira da Silva já está no adequado em Matemática no 5º ano (média 235,3). O próximo passo é manter e aprofundar.
 
 ### Escola Francisca Barreto da Silva (Campestre, Inep 27225267)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225267).
 - **Perfil (Censo 2025):** anos finais; urbana; 539 alunos; 17 turmas (31,7 alunos por turma); 26 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 418, EJA 121; 187 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 43%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos finais 20,1%.
@@ -216,18 +224,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paulo
 - **Saeb 2025, 9º ano, matemática:** média 278; no caminho; faltam 22,4 pontos para o adequado; aprovação 99%; Ideb 5,8; 418 matrículas na etapa. A Escola Francisca Barreto da Silva está a 22,4 pontos do adequado em Matemática no 9º ano.
 
 ### Grupo Escolar Santo Antonio (Campestre, Inep 27029360)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27029360).
 - **Perfil (Censo 2025):** anos iniciais; rural; 28 alunos; 3 turmas (9,3 alunos por turma); 2 professores; matrículas por etapa: pré-escola 4, anos iniciais 24; 24 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 20,8%.
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 10 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Maria Joaquina da Conceicao (Campestre, Inep 27230198)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27230198).
 - **Perfil (Censo 2024):** urbana; 96 alunos; 4 turmas (24,0 alunos por turma); 8 professores; matrículas por etapa: creche 96; 96 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 3,2, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Pre Escolar Julieta Odete de Barros (Campestre, Inep 27029425)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27029425).
 - **Perfil (Censo 2025):** urbana; 211 alunos; 8 turmas (26,4 alunos por turma); 8 professores; matrículas por etapa: pré-escola 211.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,5 de 5.

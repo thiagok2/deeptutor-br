@@ -2,16 +2,18 @@
 Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## Murici: como está a rede, em poucas linhas
-- **Murici, em uma frase:** Ideb dos anos iniciais entre os mais altos do estado (9,2, a conferir); subiu desde 2019; VAAR por aluno acima da mediana; deixou de receber R$ 1,3 mi a R$ 1,8 mi do VAAR em 2025 e 2026. A maior oportunidade de dinheiro estimada é Fundeb: vagas de pré-escola (R$ 957 mil a R$ 1,2 mi por ano).
+- **Murici, em uma frase:** Ideb dos anos iniciais de 9,2, resultado a conferir, sem posição no estado até ser conferido; subiu desde 2019; VAAR por aluno acima da mediana; deixou de receber R$ 1,3 mi a R$ 1,8 mi do VAAR em 2025 e 2026. A maior oportunidade de dinheiro estimada é Fundeb: vagas de pré-escola (R$ 957 mil a R$ 1,2 mi por ano).
 - **Murici, rede:** 6.443 matrículas na rede municipal (Censo Escolar 2025); 4.569 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 25.187 habitantes (Censo 2022).
-- **Onde Murici se destaca entre as 102 redes municipais do estado:** mudança do Ideb anos finais, 2019 a 2025, +3,7 (3º de 100, a conferir); aprendizado adequado no 9º ano, 92% (6º de 102, a conferir); mudança do Ideb anos iniciais, 2019 a 2025, +3,4 (6º de 101, a conferir); Ideb anos finais, 8,0 (7º de 101, a conferir).
+- **Onde Murici se destaca entre as 102 redes municipais do estado:** distorção idade-série no fundamental, 5,1% (12º de 102); alunos alfabetizados no 2º ano, 91% (13º de 102).
 - **Onde Murici mais precisa avançar:** crianças de 4 e 5 anos na pré-escola (81º de 102). Lista completa em 'deficiências'.
-- **Murici, atenção:** A conferir: Ideb 9,2 nos anos iniciais e 8,0 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Murici, atenção:** A conferir: Ideb 9,2 nos anos iniciais e 8,0 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+
+## Murici: onde ver no Observatório EduTrilha
+- **Telas de Murici no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705507), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705507/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705507/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705507/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705507/plano). Quando indicar uma tela ao gestor, use estes links.
 
 ## Murici: deficiências: onde a rede está atrás
-- **Murici, resultado a conferir:** Ideb 9,2 nos anos iniciais e 8,0 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
-- **Murici, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,3 mi a R$ 1,8 mi (R$ 333 por aluno; a 43ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Murici, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Murici, resultado a conferir:** Ideb 9,2 nos anos iniciais e 8,0 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Murici, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,3 mi a R$ 1,8 mi (R$ 333 por aluno; a 43ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705507/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Murici, pré-escola, que é obrigatória:** 85% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Murici, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Crianças de 4 e 5 anos na pré-escola: 85%, 81º de 102; mediana 91%.
@@ -83,7 +85,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 Escolas de Murici pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Murici, já no adequado** (média no adequado ou acima): 6 escolas. Escola Municipal de Educacao Basica Astolfo Lopes (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Nossa Senhora das Gracas (5º ano português; 5º ano matemática); Escola Municipal de Ens Fund Pedro Tenorio Raposo (9º ano português; 9º ano matemática); Escola Municipal de Ensino Fundamental Juvenal Lopes Ferreira de Omena (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Professor Aurino Maciel (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Governador Lamenha Filho (5º ano português; 5º ano matemática).
-- **Murici, o que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Murici, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705507/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -96,20 +98,20 @@ Redes de Alagoas com renda e número de alunos parecidos com Murici que estão �
 - **Murici, com quem aprender em aulas com formação adequada, anos finais** (Murici: 50%): Quebrangulo está à frente, com 84% (2.157 alunos no VAAR, renda R$ 699); São Miguel dos Campos está à frente, com 78% (7.002 alunos no VAAR, renda R$ 913).
 
 ## Murici: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Murici, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Murici, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Murici, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Murici, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2705507/2702355) põe as redes lado a lado.
 
-- **Craíbas, comparada com Murici** (4.286 alunos contados no VAAR; Murici tem 4.569): Ideb anos iniciais 5,9 (Murici: 9,2); Ideb anos finais 4,8 (Murici: 8,0); aprendizado adequado no 5º ano 49% (Murici: 99%); alunos alfabetizados no 2º ano 64% (Murici: 91%); gasto com educação por aluno R$ 12.262 (Murici: R$ 12.384); VAAR por aluno, 2025 e 2026 R$ 877 (Murici: R$ 1.459); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.024 (Murici: R$ 333).
-- **Limoeiro de Anadia, comparada com Murici** (4.646 alunos contados no VAAR; Murici tem 4.569): Ideb anos iniciais 5,4 (Murici: 9,2); Ideb anos finais 5,0 (Murici: 8,0); aprendizado adequado no 5º ano 57% (Murici: 99%); alunos alfabetizados no 2º ano 59% (Murici: 91%); gasto com educação por aluno R$ 14.122 (Murici: R$ 12.384); VAAR por aluno, 2025 e 2026 R$ 1.348 (Murici: R$ 1.459); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 599 (Murici: R$ 333).
-- **Satuba, comparada com Murici** (3.600 alunos contados no VAAR; Murici tem 4.569): Ideb anos iniciais 6,7 (Murici: 9,2); Ideb anos finais 5,6 (Murici: 8,0); aprendizado adequado no 5º ano 68% (Murici: 99%); alunos alfabetizados no 2º ano 74% (Murici: 91%); gasto com educação por aluno R$ 13.177 (Murici: R$ 12.384); VAAR por aluno, 2025 e 2026 R$ 1.081 (Murici: R$ 1.459); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Murici: R$ 333).
+- **Craíbas, comparada com Murici** (4.286 alunos contados no VAAR; Murici tem 4.569): Ideb anos iniciais 5,9 (Murici: 9,2); Ideb anos finais 4,8 (Murici: 8,0); aprendizado adequado no 5º ano 49% (Murici: 99%); alunos alfabetizados no 2º ano 64% (Murici: 91%); gasto com educação por aluno R$ 12.262 (Murici: R$ 12.384); VAAR por aluno, 2025 e 2026 R$ 877 (Murici: R$ 1.459); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.024 (Murici: R$ 333). Lado a lado no Observatório: [Murici e Craíbas](https://edutrilha.com.br/observatorio/comparar/2705507/2702355).
+- **Limoeiro de Anadia, comparada com Murici** (4.646 alunos contados no VAAR; Murici tem 4.569): Ideb anos iniciais 5,4 (Murici: 9,2); Ideb anos finais 5,0 (Murici: 8,0); aprendizado adequado no 5º ano 57% (Murici: 99%); alunos alfabetizados no 2º ano 59% (Murici: 91%); gasto com educação por aluno R$ 14.122 (Murici: R$ 12.384); VAAR por aluno, 2025 e 2026 R$ 1.348 (Murici: R$ 1.459); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 599 (Murici: R$ 333). Lado a lado no Observatório: [Murici e Limoeiro de Anadia](https://edutrilha.com.br/observatorio/comparar/2705507/2704203).
+- **Satuba, comparada com Murici** (3.600 alunos contados no VAAR; Murici tem 4.569): Ideb anos iniciais 6,7 (Murici: 9,2); Ideb anos finais 5,6 (Murici: 8,0); aprendizado adequado no 5º ano 68% (Murici: 99%); alunos alfabetizados no 2º ano 74% (Murici: 91%); gasto com educação por aluno R$ 13.177 (Murici: R$ 12.384); VAAR por aluno, 2025 e 2026 R$ 1.081 (Murici: R$ 1.459); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Murici: R$ 333). Lado a lado no Observatório: [Murici e Satuba](https://edutrilha.com.br/observatorio/comparar/2705507/2708907).
 - **Mediana das redes municipais do estado, para comparar com Murici:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Murici: posição entre as redes municipais de Alagoas
-- **Murici, Ideb anos iniciais (2025):** 9,2; 8º de 102; mediana 6,2. Fonte: Inep. Resultado a conferir.
-- **Murici, mudança do Ideb anos iniciais, 2019 a 2025:** +3,4; 6º de 101; mediana +1,1. Fonte: Inep. Resultado a conferir.
-- **Murici, Ideb anos finais (2025):** 8,0; 7º de 101; mediana 5,0. Fonte: Inep. Resultado a conferir.
-- **Murici, mudança do Ideb anos finais, 2019 a 2025:** +3,7; 3º de 100; mediana +0,7. Fonte: Inep. Resultado a conferir.
-- **Murici, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 99%; 8º de 102; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
-- **Murici, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 92%; 6º de 102; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Murici, Ideb anos iniciais (2025):** 9,2; sem posição no estado até ser conferido; mediana 6,2. Fonte: Inep. Resultado a conferir.
+- **Murici, mudança do Ideb anos iniciais, 2019 a 2025:** +3,4; sem posição no estado até ser conferido; mediana +1,1. Fonte: Inep. Resultado a conferir.
+- **Murici, Ideb anos finais (2025):** 8,0; sem posição no estado até ser conferido; mediana 5,0. Fonte: Inep. Resultado a conferir.
+- **Murici, mudança do Ideb anos finais, 2019 a 2025:** +3,7; sem posição no estado até ser conferido; mediana +0,7. Fonte: Inep. Resultado a conferir.
+- **Murici, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 99%; sem posição no estado até ser conferido; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Murici, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 92%; sem posição no estado até ser conferido; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
 - **Murici, alunos alfabetizados no 2º ano:** 91%; 13º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
 - **Murici, distorção idade-série no fundamental:** 5,1%; 12º de 102; mediana 8,6%. Fonte: Inep.
 - **Murici, crianças de 0 a 3 anos na creche:** 50%; 46º de 102; mediana 46%. Fonte: Censo Escolar e IBGE.
@@ -162,7 +164,7 @@ Redes de Alagoas com população parecida com a de Murici, lado a lado. Parecida
 R$ 9,2 mi de 2023 a 2026 (2023: R$ 935 mil · 2024: R$ 1,6 mi · 2025: R$ 2,0 mi · 2026: R$ 4,7 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.459 por aluno: 43º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Murici deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 1,3 mi a R$ 1,8 mi em 2025 e 2026, R$ 333 por aluno. Em 2025, deixaram de entrar entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 1,3 mi a R$ 1,8 mi em 2025 e 2026, R$ 333 por aluno. Em 2025, deixaram de entrar entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705507/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Murici deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 2,0 milhões e R$ 2,6 milhões do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -174,13 +176,16 @@ As alavancas de maior valor: Fundeb: vagas de pré-escola (R$ 957 mil a R$ 1,2 m
 R$ 12.384 por aluno em 2025: 81º lugar entre 102 redes do estado, do maior gasto para o menor (mediana R$ 13.677). Gastar mais não é, sozinho, melhor nem pior: o que importa é o que o gasto compra.
 
 **Como está o Ideb de Murici?**
-Ideb de 2025: anos iniciais 9,2; anos finais 8,0. Nos anos iniciais, +3,4 desde 2019 (mediana do estado +1,1). A conferir: Ideb 9,2 nos anos iniciais e 8,0 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+Ideb de 2025: anos iniciais 9,2; anos finais 8,0. Nos anos iniciais, +3,4 desde 2019 (mediana do estado +1,1). A conferir: Ideb 9,2 nos anos iniciais e 8,0 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 **Com quem Murici pode aprender?**
 Com redes de Alagoas de renda e número de alunos parecidos que estão à frente de Murici, indicador por indicador: em crianças de 4 e 5 anos na pré-escola, Flexeiras (108%) e Quebrangulo (101%), contra 85% de Murici; em aulas com formação adequada, anos iniciais, Flexeiras (100%) e Pilar (95%), contra 69% de Murici; em VAAR que deixou de entrar por aluno, 2025 e 2026, Atalaia (R$ 0) e Boca da Mata (R$ 0), contra R$ 333 de Murici; em aulas com formação adequada, anos finais, Quebrangulo (84%) e São Miguel dos Campos (78%), contra 50% de Murici. Cada rede está à frente só no indicador citado. As redes de população parecida (seção 'com quem comparar') não estão necessariamente à frente de Murici.
 
 **Com quais municípios comparar Murici?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Craíbas, Limoeiro de Anadia, Satuba. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Murici, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
+
+**Onde vejo os dados de Murici no Observatório EduTrilha?**
+Nas telas de Murici: [Resultados](https://edutrilha.com.br/observatorio/municipio/2705507), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705507/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705507/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705507/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705507/plano).
 
 
 ## Murici: o que não se sabe
@@ -190,50 +195,59 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Craí
 26 escolas da rede municipal de Murici no Censo recente, em ordem de nome.
 
 ### Centro de Educacao Infantil Professor Loureiro (Murici, Inep 27053784)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053784).
 - **Perfil (Censo 2025):** urbana; 133 alunos; 7 turmas (19,0 alunos por turma); 11 professores; matrículas por etapa: creche 79, pré-escola 54; 133 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Professora Maria Salete da Silva Almeida (Murici, Inep 27052680)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052680).
 - **Perfil (Censo 2025):** urbana; 132 alunos; 8 turmas (16,5 alunos por turma); 15 professores; matrículas por etapa: creche 71, pré-escola 61; 132 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Professora Osineide Cavalcante da Silva (Murici, Inep 27054977)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054977).
 - **Perfil (Censo 2025):** urbana; 149 alunos; 6 turmas (24,8 alunos por turma); 9 professores; matrículas por etapa: creche 82, pré-escola 67; 149 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Terezinha Maciel Marques Luz (Murici, Inep 27055027)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055027).
 - **Perfil (Censo 2025):** urbana; 137 alunos; 7 turmas (19,6 alunos por turma); 10 professores; matrículas por etapa: creche 103, pré-escola 34; 137 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Municipal Infantil Odilon Vieira Maciel (Murici, Inep 27055035)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055035).
 - **Perfil (Censo 2025):** urbana; 137 alunos; 8 turmas (17,1 alunos por turma); 9 professores; matrículas por etapa: creche 110, pré-escola 27; 137 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional Menino Jesus de Praga (Murici, Inep 27219801)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219801).
 - **Perfil (Censo 2025):** urbana; 195 alunos; 10 turmas (19,5 alunos por turma); 10 professores; matrículas por etapa: creche 72, pré-escola 123; 195 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Escola da Primeira Infancia em Tempo Integral Madre Leonia Milito (Murici, Inep 27049779)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049779).
 - **Perfil (Censo 2025):** urbana; 318 alunos; 13 turmas (24,5 alunos por turma); 22 professores; matrículas por etapa: creche 166, pré-escola 152; 318 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Teonas Crisostomo da Silva (Murici, Inep 27056562)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056562).
 - **Perfil (Censo 2025):** urbana; 117 alunos; 7 turmas (16,7 alunos por turma); 9 professores; matrículas por etapa: creche 93, pré-escola 24; 117 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Astolfo Lopes (Murici, Inep 27214214)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27214214).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 568 alunos; 21 turmas (27,0 alunos por turma); 24 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 62, anos iniciais 322, EJA 184; 288 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 2,0. **Falta:** internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 42%; nos anos finais 20%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 4,0%.
@@ -242,6 +256,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Craí
 - **Saeb 2025, 5º ano, matemática:** média 308; já no adequado; aprovação 100%; Ideb 9,3; 322 matrículas na etapa. A Escola Municipal de Educacao Basica Astolfo Lopes já está no adequado em Matemática no 5º ano (média 307,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Nossa Senhora das Gracas (Murici, Inep 27030474)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030474).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 438 alunos; 17 turmas (25,8 alunos por turma); 19 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 438; 227 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; nos anos finais 0%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 5,3%.
@@ -250,18 +265,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Craí
 - **Saeb 2025, 5º ano, matemática:** média 309; já no adequado; aprovação 100%; Ideb 9,2; 438 matrículas na etapa. A Escola Municipal de Educacao Basica Nossa Senhora das Gracas já está no adequado em Matemática no 5º ano (média 308,8). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Infantil Prof Cicero Calheiros de Mello (Murici, Inep 27214281)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27214281).
 - **Perfil (Censo 2025):** urbana; 166 alunos; 10 turmas (16,6 alunos por turma); 10 professores; matrículas por etapa: creche 27, pré-escola 139; 166 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ens Fund Otilia Lopes de Melo (Murici, Inep 27030369)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030369).
 - **Perfil (Censo 2025):** anos iniciais; rural; 25 alunos; 2 turmas (12,5 alunos por turma); 1 professor; matrículas por etapa: pré-escola 3, anos iniciais 3, EJA 19; 6 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 5,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ens Fund Pedro Tenorio Raposo (Murici, Inep 27030644)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030644).
 - **Perfil (Censo 2025):** anos finais; urbana; 1.167 alunos; 32 turmas (36,5 alunos por turma); 36 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 905, EJA 262; 489 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 6,7, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 64%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos finais 7,0%.
@@ -270,12 +288,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Craí
 - **Saeb 2025, 9º ano, matemática:** média 353; já no adequado; aprovação 100%; Ideb 8,2; 905 matrículas na etapa. A Escola Municipal de Ens Fund Pedro Tenorio Raposo já está no adequado em Matemática no 9º ano (média 353,0). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Ensino Fundamental Gastao Tenorio Lins (Murici, Inep 27030350)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030350).
 - **Perfil (Censo 2025):** anos iniciais; rural; 8 alunos; 1 turma (8,0 alunos por turma); 1 professor; matrículas por etapa: creche 2, pré-escola 1, anos iniciais 5; 8 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Juvenal Lopes Ferreira de Omena (Murici, Inep 27030237)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030237).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 969 alunos; 35 turmas (27,7 alunos por turma); 45 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 472, anos finais 424, EJA 73; 399 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 72%; nos anos finais 55%; regularidade dos professores 4,2 de 5; distorção idade-série nos anos iniciais 2,5%; nos anos finais 4,0%.
@@ -287,6 +307,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Craí
 - **Saeb 2025, 5º ano, matemática:** média 307; já no adequado; aprovação 100%; Ideb 9,1; 472 matrículas na etapa. A Escola Municipal de Ensino Fundamental Juvenal Lopes Ferreira de Omena já está no adequado em Matemática no 5º ano (média 306,7). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Ensino Fundamental Professor Aurino Maciel (Murici, Inep 27030229)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030229).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 708 alunos; 24 turmas (29,5 alunos por turma); 29 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 256, anos finais 353, EJA 99; 316 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 74%; nos anos finais 48%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 6,6%; nos anos finais 7,4%.
@@ -298,12 +319,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Craí
 - **Saeb 2025, 5º ano, matemática:** média 312; já no adequado; aprovação 100%; Ideb 9,5; 256 matrículas na etapa. A Escola Municipal de Ensino Fundamental Professor Aurino Maciel já está no adequado em Matemática no 5º ano (média 312,4). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Esperidiao Lopes de Farias (Murici, Inep 27224538)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224538).
 - **Perfil (Censo 2025):** anos iniciais; rural; 135 alunos; 6 turmas (22,5 alunos por turma); 6 professores; matrículas por etapa: creche 13, pré-escola 10, anos iniciais 42, EJA 70; 65 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,2 de 5; distorção idade-série nos anos iniciais 4,8%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (8 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Governador Lamenha Filho (Murici, Inep 27030253)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030253).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 746 alunos; 26 turmas (28,7 alunos por turma); 29 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 580, EJA 166; 386 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 72%; nos anos finais 4%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 4,1%.
@@ -312,48 +335,56 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Craí
 - **Saeb 2025, 5º ano, matemática:** média 302; já no adequado; aprovação 100%; Ideb 9,2; 580 matrículas na etapa. A Escola Municipal Governador Lamenha Filho já está no adequado em Matemática no 5º ano (média 301,7). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Jose Martins Pereira (Murici, Inep 27030431)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030431).
 - **Perfil (Censo 2025):** anos iniciais; rural; 3 alunos; 1 turma (3,0 alunos por turma); 1 professor; matrículas por etapa: creche 1, anos iniciais 2; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Jose Tenorio (Murici, Inep 27030440)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030440).
 - **Perfil (Censo 2025):** anos iniciais; rural; 13 alunos; 1 turma (13,0 alunos por turma); 1 professor; matrículas por etapa: creche 5, pré-escola 4, anos iniciais 4; 13 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Nossa Senhora de Lourdes (Murici, Inep 27030466)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030466).
 - **Perfil (Censo 2025):** anos iniciais; rural; 5 alunos; 1 turma (5,0 alunos por turma); 1 professor; matrículas por etapa: creche 1, anos iniciais 4; 5 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 5,0 de 5; distorção idade-série nos anos iniciais 25,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Olival Lins de Melo (Murici, Inep 27030490)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030490).
 - **Perfil (Censo 2025):** anos iniciais; rural; 58 alunos; 4 turmas (14,5 alunos por turma); 4 professores; matrículas por etapa: creche 16, pré-escola 14, anos iniciais 28; 58 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 6,0, esporte 2,0, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (9 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Rosa Calheiros (Murici, Inep 27219399)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219399).
 - **Perfil (Censo 2025):** anos iniciais; rural; 5 alunos; 1 turma (5,0 alunos por turma); 1 professor; matrículas por etapa: creche 1, pré-escola 1, anos iniciais 3; 5 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 5,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Santa Terezinha (Murici, Inep 27030555)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030555).
 - **Perfil (Censo 2025):** anos iniciais; rural; 62 alunos; 2 turmas (31,0 alunos por turma); 1 professor; matrículas por etapa: creche 13, pré-escola 2, anos iniciais 11, EJA 36; 26 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 4,3 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Valdo Maia de Omena (Murici, Inep 27263002)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27263002).
 - **Perfil (Censo 2025):** anos iniciais; rural; 36 alunos; 2 turmas (18,0 alunos por turma); 1 professor; matrículas por etapa: creche 4, pré-escola 3, anos iniciais 9, EJA 20; 16 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 4,3 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Grupo Escolar Municipal Manoel Dubeux Leao (Murici, Inep 27219364)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219364).
 - **Perfil (Censo 2025):** anos iniciais; rural; 13 alunos; 1 turma (13,0 alunos por turma); 1 professor; matrículas por etapa: creche 2, pré-escola 4, anos iniciais 7; 13 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 3,2, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 5,0 de 5; distorção idade-série nos anos iniciais 0,0%.

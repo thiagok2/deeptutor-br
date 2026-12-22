@@ -2,14 +2,17 @@
 Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## Branquinha: como está a rede, em poucas linhas
-- **Branquinha, em uma frase:** Ideb dos anos iniciais entre os mais altos do estado (9,7, a conferir); subiu desde 2019; VAAR por aluno entre os mais altos. A maior oportunidade de dinheiro estimada é ICMS educacional: alfabetização no 2º ano (R$ 221 mil a R$ 277 mil por ano).
+- **Branquinha, em uma frase:** Ideb dos anos iniciais de 9,7, resultado a conferir, sem posição no estado até ser conferido; subiu desde 2019; VAAR por aluno entre os mais altos. A maior oportunidade de dinheiro estimada é ICMS educacional: alfabetização no 2º ano (R$ 221 mil a R$ 277 mil por ano).
 - **Branquinha, rede:** 3.592 matrículas na rede municipal (Censo Escolar 2025); 2.002 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 9.603 habitantes (Censo 2022).
-- **Onde Branquinha se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); aprendizado adequado no 5º ano, 99% (4º de 102, a conferir); Ideb anos finais, 8,6 (4º de 101, a conferir); mudança do Ideb anos finais, 2019 a 2025, +3,7 (4º de 100, a conferir).
+- **Onde Branquinha se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); distorção idade-série no fundamental, 4,1% (6º de 102); VAAR por aluno, 2025 e 2026, R$ 2.258 (7º de 102); crianças de 4 e 5 anos na pré-escola, 105% (8º de 102).
 - **Onde Branquinha mais precisa avançar:** aulas com formação adequada, anos finais (87º de 102). Lista completa em 'deficiências'.
-- **Branquinha, atenção:** A conferir: Ideb 9,7 nos anos iniciais e 8,6 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Branquinha, atenção:** A conferir: Ideb 9,7 nos anos iniciais e 8,6 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+
+## Branquinha: onde ver no Observatório EduTrilha
+- **Telas de Branquinha no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701100), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701100/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701100/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701100/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701100/plano). Quando indicar uma tela ao gestor, use estes links.
 
 ## Branquinha: deficiências: onde a rede está atrás
-- **Branquinha, resultado a conferir:** Ideb 9,7 nos anos iniciais e 8,6 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Branquinha, resultado a conferir:** Ideb 9,7 nos anos iniciais e 8,6 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 - **Branquinha, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Aulas com formação adequada, anos finais: 32%, 87º de 102; mediana 50%.
   - Aulas com formação adequada, anos iniciais: 67%, 64º de 102; mediana 72%.
@@ -76,7 +79,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 Escolas de Branquinha pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Branquinha, já no adequado** (média no adequado ou acima): 4 escolas. Escola Municipal Democrito Jose (9º ano português; 9º ano matemática); Escola Municipal Diogenes Batista (5º ano português; 5º ano matemática); Escola Municipal Joselio Efigenio de Vasconcelos (5º ano português; 5º ano matemática); Escola Municipal Santo Antonio da Boa Vista (9º ano português; 9º ano matemática).
-- **Branquinha, o que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Branquinha, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701100/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -89,20 +92,20 @@ Redes de Alagoas com renda e número de alunos parecidos com Branquinha que est�
 - **Branquinha, com quem aprender em crianças de 0 a 3 anos na creche** (Branquinha: 66%): Jacaré dos Homens está à frente, com 124% (1.004 alunos no VAAR, renda R$ 725); Belo Monte está à frente, com 111% (1.156 alunos no VAAR, renda R$ 553). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Branquinha: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Branquinha, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Branquinha, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Branquinha, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Branquinha, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2701100/2702801) põe as redes lado a lado.
 
-- **Flexeiras, comparada com Branquinha** (1.898 alunos contados no VAAR; Branquinha tem 2.002): Ideb anos iniciais 6,4 (Branquinha: 9,7); Ideb anos finais 4,7 (Branquinha: 8,6); aprendizado adequado no 5º ano 57% (Branquinha: 99%); alunos alfabetizados no 2º ano 60% (Branquinha: 91%); gasto com educação por aluno R$ 11.126 (Branquinha: R$ 13.939); VAAR por aluno, 2025 e 2026 R$ 1.215 (Branquinha: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Branquinha: R$ 0).
-- **Maravilha, comparada com Branquinha** (1.724 alunos contados no VAAR; Branquinha tem 2.002): Ideb anos iniciais 6,4 (Branquinha: 9,7); Ideb anos finais 5,4 (Branquinha: 8,6); aprendizado adequado no 5º ano 60% (Branquinha: 99%); alunos alfabetizados no 2º ano 99% (Branquinha: 91%); gasto com educação por aluno R$ 12.911 (Branquinha: R$ 13.939); VAAR por aluno, 2025 e 2026 R$ 1.724 (Branquinha: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 433 (Branquinha: R$ 0).
-- **Jequiá da Praia (resultado a conferir), comparada com Branquinha** (1.787 alunos contados no VAAR; Branquinha tem 2.002): Ideb anos iniciais 9,1 (Branquinha: 9,7); Ideb anos finais 7,3 (Branquinha: 8,6); aprendizado adequado no 5º ano 98% (Branquinha: 99%); alunos alfabetizados no 2º ano 92% (Branquinha: 91%); gasto com educação por aluno R$ 12.590 (Branquinha: R$ 13.939); VAAR por aluno, 2025 e 2026 R$ 0 (Branquinha: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.650 (Branquinha: R$ 0).
+- **Flexeiras, comparada com Branquinha** (1.898 alunos contados no VAAR; Branquinha tem 2.002): Ideb anos iniciais 6,4 (Branquinha: 9,7); Ideb anos finais 4,7 (Branquinha: 8,6); aprendizado adequado no 5º ano 57% (Branquinha: 99%); alunos alfabetizados no 2º ano 60% (Branquinha: 91%); gasto com educação por aluno R$ 11.126 (Branquinha: R$ 13.939); VAAR por aluno, 2025 e 2026 R$ 1.215 (Branquinha: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Branquinha: R$ 0). Lado a lado no Observatório: [Branquinha e Flexeiras](https://edutrilha.com.br/observatorio/comparar/2701100/2702801).
+- **Maravilha, comparada com Branquinha** (1.724 alunos contados no VAAR; Branquinha tem 2.002): Ideb anos iniciais 6,4 (Branquinha: 9,7); Ideb anos finais 5,4 (Branquinha: 8,6); aprendizado adequado no 5º ano 60% (Branquinha: 99%); alunos alfabetizados no 2º ano 99% (Branquinha: 91%); gasto com educação por aluno R$ 12.911 (Branquinha: R$ 13.939); VAAR por aluno, 2025 e 2026 R$ 1.724 (Branquinha: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 433 (Branquinha: R$ 0). Lado a lado no Observatório: [Branquinha e Maravilha](https://edutrilha.com.br/observatorio/comparar/2701100/2704609).
+- **Jequiá da Praia (resultado a conferir), comparada com Branquinha** (1.787 alunos contados no VAAR; Branquinha tem 2.002): Ideb anos iniciais 9,1 (Branquinha: 9,7); Ideb anos finais 7,3 (Branquinha: 8,6); aprendizado adequado no 5º ano 98% (Branquinha: 99%); alunos alfabetizados no 2º ano 92% (Branquinha: 91%); gasto com educação por aluno R$ 12.590 (Branquinha: R$ 13.939); VAAR por aluno, 2025 e 2026 R$ 0 (Branquinha: R$ 2.258); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.650 (Branquinha: R$ 0). Lado a lado no Observatório: [Branquinha e Jequiá da Praia](https://edutrilha.com.br/observatorio/comparar/2701100/2703759).
 - **Mediana das redes municipais do estado, para comparar com Branquinha:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Branquinha: posição entre as redes municipais de Alagoas
-- **Branquinha, Ideb anos iniciais (2025):** 9,7; 5º de 102; mediana 6,2. Fonte: Inep. Resultado a conferir.
-- **Branquinha, mudança do Ideb anos iniciais, 2019 a 2025:** +3,5; 5º de 101; mediana +1,1. Fonte: Inep. Resultado a conferir.
-- **Branquinha, Ideb anos finais (2025):** 8,6; 4º de 101; mediana 5,0. Fonte: Inep. Resultado a conferir.
-- **Branquinha, mudança do Ideb anos finais, 2019 a 2025:** +3,7; 4º de 100; mediana +0,7. Fonte: Inep. Resultado a conferir.
-- **Branquinha, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 99%; 4º de 102; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
-- **Branquinha, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 96%; 5º de 102; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Branquinha, Ideb anos iniciais (2025):** 9,7; sem posição no estado até ser conferido; mediana 6,2. Fonte: Inep. Resultado a conferir.
+- **Branquinha, mudança do Ideb anos iniciais, 2019 a 2025:** +3,5; sem posição no estado até ser conferido; mediana +1,1. Fonte: Inep. Resultado a conferir.
+- **Branquinha, Ideb anos finais (2025):** 8,6; sem posição no estado até ser conferido; mediana 5,0. Fonte: Inep. Resultado a conferir.
+- **Branquinha, mudança do Ideb anos finais, 2019 a 2025:** +3,7; sem posição no estado até ser conferido; mediana +0,7. Fonte: Inep. Resultado a conferir.
+- **Branquinha, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 99%; sem posição no estado até ser conferido; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Branquinha, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 96%; sem posição no estado até ser conferido; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
 - **Branquinha, alunos alfabetizados no 2º ano:** 91%; 13º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
 - **Branquinha, distorção idade-série no fundamental:** 4,1%; 6º de 102; mediana 8,6%. Fonte: Inep.
 - **Branquinha, crianças de 0 a 3 anos na creche:** 66%; 17º de 102; mediana 46%. Fonte: Censo Escolar e IBGE.
@@ -167,13 +170,16 @@ As alavancas de maior valor: ICMS educacional: alfabetização no 2º ano (R$ 22
 R$ 13.939 por aluno em 2025: 47º lugar entre 102 redes do estado, do maior gasto para o menor (mediana R$ 13.677). Gastar mais não é, sozinho, melhor nem pior: o que importa é o que o gasto compra.
 
 **Como está o Ideb de Branquinha?**
-Ideb de 2025: anos iniciais 9,7; anos finais 8,6. Nos anos iniciais, +3,5 desde 2019 (mediana do estado +1,1). A conferir: Ideb 9,7 nos anos iniciais e 8,6 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+Ideb de 2025: anos iniciais 9,7; anos finais 8,6. Nos anos iniciais, +3,5 desde 2019 (mediana do estado +1,1). A conferir: Ideb 9,7 nos anos iniciais e 8,6 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 **Com quem Branquinha pode aprender?**
 Com redes de Alagoas de renda e número de alunos parecidos que estão à frente de Branquinha, indicador por indicador: em aulas com formação adequada, anos finais, Quebrangulo (84%) e Olivença (76%), contra 32% de Branquinha; em aulas com formação adequada, anos iniciais, Flexeiras (100%) e Roteiro (100%), contra 67% de Branquinha; em tempo integral nos anos iniciais, Feliz Deserto (100%) e Jacaré dos Homens (100%), contra 58% de Branquinha; em crianças de 0 a 3 anos na creche, Jacaré dos Homens (124%) e Belo Monte (111%), contra 66% de Branquinha. Cada rede está à frente só no indicador citado. As redes de população parecida (seção 'com quem comparar') não estão necessariamente à frente de Branquinha.
 
 **Com quais municípios comparar Branquinha?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexeiras, Maravilha, Jequiá da Praia. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Branquinha, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
+
+**Onde vejo os dados de Branquinha no Observatório EduTrilha?**
+Nas telas de Branquinha: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701100), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701100/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701100/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701100/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701100/plano).
 
 
 ## Branquinha: o que não se sabe
@@ -183,23 +189,27 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexe
 18 escolas da rede municipal de Branquinha no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Jandira Damara de Freitas Lopes (Branquinha, Inep 27055469)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055469).
 - **Perfil (Censo 2025):** urbana; 261 alunos; 11 turmas (23,7 alunos por turma); 11 professores; matrículas por etapa: creche 163, pré-escola 98; 261 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Emei Nilza de Almeida Cabral (Branquinha, Inep 27049736)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049736).
 - **Perfil (Censo 2025):** urbana; 368 alunos; 18 turmas (20,4 alunos por turma); 19 professores; matrículas por etapa: creche 211, pré-escola 157; 368 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Benedito Lopes (Branquinha, Inep 27026396)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026396).
 - **Perfil (Censo 2025):** anos iniciais; rural; 97 alunos; 5 turmas (19,4 alunos por turma); 5 professores; matrículas por etapa: creche 3, pré-escola 5, anos iniciais 7, EJA 41; 15 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal Democrito Jose (Branquinha, Inep 27026507)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026507).
 - **Perfil (Censo 2025):** anos finais; urbana; 903 alunos; 27 turmas (33,4 alunos por turma); 28 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 577, EJA 163; 247 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 54%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos finais 6,1%.
@@ -209,6 +219,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexe
 - **Saeb 2025, 9º ano, matemática:** média 378; já no adequado; aprovação 100%; Ideb 8,6; 577 matrículas na etapa. A Escola Municipal Democrito Jose já está no adequado em Matemática no 9º ano (média 378,4). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Diogenes Batista (Branquinha, Inep 27026558)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026558).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 499 alunos; 21 turmas (23,8 alunos por turma); 20 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 202, anos finais 65, EJA 116; 75 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 6,0, acessibilidade 10,0. **Falta:** internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 64%; nos anos finais 18%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 3,0%; nos anos finais 4,6%.
@@ -217,42 +228,49 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexe
 - **Saeb 2025, 5º ano, matemática:** média 334; já no adequado; aprovação 100%; Ideb 9,7; 202 matrículas na etapa. A Escola Municipal Diogenes Batista já está no adequado em Matemática no 5º ano (média 333,5). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Estevao Severiano (Branquinha, Inep 27221113)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221113).
 - **Perfil (Censo 2025):** anos iniciais; rural; 19 alunos; 2 turmas (9,5 alunos por turma); 2 professores; matrículas por etapa: creche 1, pré-escola 2, anos iniciais 3, EJA 13; 6 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal Eugenio Bezerra de Melo (Branquinha, Inep 27026515)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026515).
 - **Perfil (Censo 2025):** anos iniciais; rural; 78 alunos; 5 turmas (15,6 alunos por turma); 3 professores; matrículas por etapa: creche 4, pré-escola 6, anos iniciais 8, EJA 60; 18 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 12,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Flor do Mundau (Branquinha, Inep 27219712)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219712).
 - **Perfil (Censo 2025):** anos iniciais; rural; 75 alunos; 5 turmas (15,0 alunos por turma); 5 professores; matrículas por etapa: creche 6, pré-escola 13, anos iniciais 22, EJA 22; 41 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal Humberto Lucena Sarmento (Branquinha, Inep 27230520)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27230520).
 - **Perfil (Censo 2025):** anos iniciais; rural; 14 alunos; 1 turma (14,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 3, anos iniciais 11; 14 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Jose Gomes de Freitas (Branquinha, Inep 27026540)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026540).
 - **Perfil (Censo 2025):** anos iniciais; rural; 36 alunos; 3 turmas (12,0 alunos por turma); 2 professores; matrículas por etapa: creche 4, pré-escola 1, anos iniciais 8, EJA 23; 13 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Jose Lopes Ferreira (Branquinha, Inep 27048705)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048705).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 257 alunos; 11 turmas (23,4 alunos por turma); 13 professores; matrículas por etapa: anos iniciais 257; 144 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 77%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 2,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal Joselio Efigenio de Vasconcelos (Branquinha, Inep 27224082)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224082).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 216 alunos; 9 turmas (24,0 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 216; 116 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 58%; nos anos finais 0%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 3,7%.
@@ -261,24 +279,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexe
 - **Saeb 2025, 5º ano, matemática:** média 330; já no adequado; aprovação 100%; Ideb 9,7; 216 matrículas na etapa. A Escola Municipal Joselio Efigenio de Vasconcelos já está no adequado em Matemática no 5º ano (média 330,1). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Manoel Cachate (Branquinha, Inep 27026426)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026426).
 - **Perfil (Censo 2025):** anos iniciais; rural; 61 alunos; 4 turmas (15,3 alunos por turma); 3 professores; matrículas por etapa: creche 5, pré-escola 3, anos iniciais 9, EJA 44; 17 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Manoel Eugenio de Lima (Branquinha, Inep 27026442)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026442).
 - **Perfil (Censo 2025):** anos iniciais; rural; 66 alunos; 4 turmas (16,5 alunos por turma); 4 professores; matrículas por etapa: creche 2, pré-escola 9, anos iniciais 14, EJA 41; 25 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Nossa Senhora de Fatima (Branquinha, Inep 27026469)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026469).
 - **Perfil (Censo 2025):** anos iniciais; rural; 161 alunos; 7 turmas (23,0 alunos por turma); 6 professores; matrículas por etapa: creche 3, pré-escola 18, anos iniciais 26, EJA 57; 47 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 10 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Escola Municipal Santo Antonio da Boa Vista (Branquinha, Inep 27026477)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026477).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 302 alunos; 16 turmas (18,9 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 17, pré-escola 20, anos iniciais 53, anos finais 74, EJA 69; 81 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 25%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 1,9%; nos anos finais 6,8%.
@@ -287,12 +309,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexe
 - **Saeb 2025, 9º ano, matemática:** média 359; já no adequado; aprovação 100%; Ideb 8,0; 74 matrículas na etapa. A Escola Municipal Santo Antonio da Boa Vista já está no adequado em Matemática no 9º ano (média 359,1). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Sao Sebastiao (Branquinha, Inep 27026493)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026493).
 - **Perfil (Censo 2025):** rural; 26 alunos; 2 turmas (13,0 alunos por turma); 2 professores; matrículas por etapa: creche 16, pré-escola 10; 26 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Zumbi dos Palmares (Branquinha, Inep 27026574)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026574).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 153 alunos; 9 turmas (17,0 alunos por turma); 12 professores; matrículas por etapa: creche 9, pré-escola 11, anos iniciais 32, anos finais 45, EJA 28; 78 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 26%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 4,4%.

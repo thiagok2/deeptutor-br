@@ -2,13 +2,16 @@
 Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## Santana do Mundaú: como está a rede, em poucas linhas
-- **Santana do Mundaú, em uma frase:** Ideb dos anos iniciais entre os mais altos do estado (10,0, a conferir); subiu desde 2019; VAAR por aluno entre os mais altos. A maior oportunidade de dinheiro estimada é ICMS educacional: alfabetização no 2º ano (R$ 220 mil a R$ 275 mil por ano).
+- **Santana do Mundaú, em uma frase:** Ideb dos anos iniciais de 10,0, resultado a conferir, sem posição no estado até ser conferido; subiu desde 2019; VAAR por aluno entre os mais altos. A maior oportunidade de dinheiro estimada é ICMS educacional: alfabetização no 2º ano (R$ 220 mil a R$ 275 mil por ano).
 - **Santana do Mundaú, rede:** 3.847 matrículas na rede municipal (Censo Escolar 2025); 1.884 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 11.323 habitantes (Censo 2022).
-- **Onde Santana do Mundaú se destaca entre as 102 redes municipais do estado:** aprendizado adequado no 5º ano, 100% (1º de 102, a conferir); alunos alfabetizados no 2º ano, 100% (1º de 102); Ideb anos iniciais, 10,0 (1º de 102, a conferir); VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102).
-- **Santana do Mundaú, atenção:** A conferir: Ideb 10,0 nos anos iniciais e 9,2 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Onde Santana do Mundaú se destaca entre as 102 redes municipais do estado:** alunos alfabetizados no 2º ano, 100% (1º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); VAAR por aluno, 2025 e 2026, R$ 2.869 (1º de 102); crianças de 0 a 3 anos na creche, 96% (4º de 102).
+- **Santana do Mundaú, atenção:** A conferir: Ideb 10,0 nos anos iniciais e 9,2 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+
+## Santana do Mundaú: onde ver no Observatório EduTrilha
+- **Telas de Santana do Mundaú no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708105), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708105/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708105/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708105/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708105/plano). Quando indicar uma tela ao gestor, use estes links.
 
 ## Santana do Mundaú: deficiências: onde a rede está atrás
-- **Santana do Mundaú, resultado a conferir:** Ideb 10,0 nos anos iniciais e 9,2 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Santana do Mundaú, resultado a conferir:** Ideb 10,0 nos anos iniciais e 9,2 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 ## Santana do Mundaú: o que a rede já ganhou com o resultado
 - **Santana do Mundaú, recebeu do VAAR de 2023 a 2026:** R$ 6,7 mi (valores do FNDE; 2026 é o previsto).
@@ -73,7 +76,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 Escolas de Santana do Mundaú pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Santana do Mundaú, já no adequado** (média no adequado ou acima): 3 escolas. Esc de Ens Fund e Medio Mons Clovis Duarte de Barros (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Absolon Correia de Melo (9º ano português; 9º ano matemática); Escola Municipal de Ensino Fundamental Pequeno Principe (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática).
-- **Santana do Mundaú, o que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Santana do Mundaú, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708105/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -86,20 +89,20 @@ Redes de Alagoas com renda e número de alunos parecidos com Santana do Mundaú 
 - **Santana do Mundaú, com quem aprender em distorção idade-série no fundamental** (Santana do Mundaú: 5,7%): Jacaré dos Homens está à frente, com 0,1% (1.004 alunos no VAAR, renda R$ 725); Belo Monte está à frente, com 2,3% (1.156 alunos no VAAR, renda R$ 553).
 
 ## Santana do Mundaú: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Santana do Mundaú, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Santana do Mundaú, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Santana do Mundaú, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Santana do Mundaú, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2708105/2706109) põe as redes lado a lado.
 
-- **Ouro Branco, comparada com Santana do Mundaú** (2.045 alunos contados no VAAR; Santana do Mundaú tem 1.884): Ideb anos iniciais 6,4 (Santana do Mundaú: 10,0); Ideb anos finais 5,3 (Santana do Mundaú: 9,2); aprendizado adequado no 5º ano 61% (Santana do Mundaú: 100%); alunos alfabetizados no 2º ano 90% (Santana do Mundaú: 100%); gasto com educação por aluno R$ 12.552 (Santana do Mundaú: R$ 14.903); VAAR por aluno, 2025 e 2026 R$ 1.731 (Santana do Mundaú: R$ 2.869); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Santana do Mundaú: R$ 0).
-- **Quebrangulo, comparada com Santana do Mundaú** (2.157 alunos contados no VAAR; Santana do Mundaú tem 1.884): Ideb anos iniciais 6,8 (Santana do Mundaú: 10,0); Ideb anos finais sem dado (Santana do Mundaú: 9,2); aprendizado adequado no 5º ano 63% (Santana do Mundaú: 100%); alunos alfabetizados no 2º ano 76% (Santana do Mundaú: 100%); gasto com educação por aluno R$ 11.856 (Santana do Mundaú: R$ 14.903); VAAR por aluno, 2025 e 2026 R$ 0 (Santana do Mundaú: R$ 2.869); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.742 (Santana do Mundaú: R$ 0).
-- **Olivença, comparada com Santana do Mundaú** (2.064 alunos contados no VAAR; Santana do Mundaú tem 1.884): Ideb anos iniciais 6,3 (Santana do Mundaú: 10,0); Ideb anos finais 5,0 (Santana do Mundaú: 9,2); aprendizado adequado no 5º ano 46% (Santana do Mundaú: 100%); alunos alfabetizados no 2º ano 92% (Santana do Mundaú: 100%); gasto com educação por aluno R$ 14.063 (Santana do Mundaú: R$ 14.903); VAAR por aluno, 2025 e 2026 R$ 1.921 (Santana do Mundaú: R$ 2.869); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Santana do Mundaú: R$ 0).
+- **Ouro Branco, comparada com Santana do Mundaú** (2.045 alunos contados no VAAR; Santana do Mundaú tem 1.884): Ideb anos iniciais 6,4 (Santana do Mundaú: 10,0); Ideb anos finais 5,3 (Santana do Mundaú: 9,2); aprendizado adequado no 5º ano 61% (Santana do Mundaú: 100%); alunos alfabetizados no 2º ano 90% (Santana do Mundaú: 100%); gasto com educação por aluno R$ 12.552 (Santana do Mundaú: R$ 14.903); VAAR por aluno, 2025 e 2026 R$ 1.731 (Santana do Mundaú: R$ 2.869); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Santana do Mundaú: R$ 0). Lado a lado no Observatório: [Santana do Mundaú e Ouro Branco](https://edutrilha.com.br/observatorio/comparar/2708105/2706109).
+- **Quebrangulo, comparada com Santana do Mundaú** (2.157 alunos contados no VAAR; Santana do Mundaú tem 1.884): Ideb anos iniciais 6,8 (Santana do Mundaú: 10,0); Ideb anos finais sem dado (Santana do Mundaú: 9,2); aprendizado adequado no 5º ano 63% (Santana do Mundaú: 100%); alunos alfabetizados no 2º ano 76% (Santana do Mundaú: 100%); gasto com educação por aluno R$ 11.856 (Santana do Mundaú: R$ 14.903); VAAR por aluno, 2025 e 2026 R$ 0 (Santana do Mundaú: R$ 2.869); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.742 (Santana do Mundaú: R$ 0). Lado a lado no Observatório: [Santana do Mundaú e Quebrangulo](https://edutrilha.com.br/observatorio/comparar/2708105/2707602).
+- **Olivença, comparada com Santana do Mundaú** (2.064 alunos contados no VAAR; Santana do Mundaú tem 1.884): Ideb anos iniciais 6,3 (Santana do Mundaú: 10,0); Ideb anos finais 5,0 (Santana do Mundaú: 9,2); aprendizado adequado no 5º ano 46% (Santana do Mundaú: 100%); alunos alfabetizados no 2º ano 92% (Santana do Mundaú: 100%); gasto com educação por aluno R$ 14.063 (Santana do Mundaú: R$ 14.903); VAAR por aluno, 2025 e 2026 R$ 1.921 (Santana do Mundaú: R$ 2.869); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Santana do Mundaú: R$ 0). Lado a lado no Observatório: [Santana do Mundaú e Olivença](https://edutrilha.com.br/observatorio/comparar/2708105/2706000).
 - **Mediana das redes municipais do estado, para comparar com Santana do Mundaú:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Santana do Mundaú: posição entre as redes municipais de Alagoas
-- **Santana do Mundaú, Ideb anos iniciais (2025):** 10,0; 1º de 102; mediana 6,2. Fonte: Inep. Resultado a conferir.
-- **Santana do Mundaú, mudança do Ideb anos iniciais, 2019 a 2025:** +2,5; 9º de 101; mediana +1,1. Fonte: Inep. Resultado a conferir.
-- **Santana do Mundaú, Ideb anos finais (2025):** 9,2; 1º de 101; mediana 5,0. Fonte: Inep. Resultado a conferir.
-- **Santana do Mundaú, mudança do Ideb anos finais, 2019 a 2025:** +3,7; 4º de 100; mediana +0,7. Fonte: Inep. Resultado a conferir.
-- **Santana do Mundaú, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 100%; 1º de 102; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
-- **Santana do Mundaú, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 97%; 4º de 102; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Santana do Mundaú, Ideb anos iniciais (2025):** 10,0; sem posição no estado até ser conferido; mediana 6,2. Fonte: Inep. Resultado a conferir.
+- **Santana do Mundaú, mudança do Ideb anos iniciais, 2019 a 2025:** +2,5; sem posição no estado até ser conferido; mediana +1,1. Fonte: Inep. Resultado a conferir.
+- **Santana do Mundaú, Ideb anos finais (2025):** 9,2; sem posição no estado até ser conferido; mediana 5,0. Fonte: Inep. Resultado a conferir.
+- **Santana do Mundaú, mudança do Ideb anos finais, 2019 a 2025:** +3,7; sem posição no estado até ser conferido; mediana +0,7. Fonte: Inep. Resultado a conferir.
+- **Santana do Mundaú, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 100%; sem posição no estado até ser conferido; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Santana do Mundaú, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 97%; sem posição no estado até ser conferido; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
 - **Santana do Mundaú, alunos alfabetizados no 2º ano:** 100%; 1º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
 - **Santana do Mundaú, distorção idade-série no fundamental:** 5,7%; 18º de 102; mediana 8,6%. Fonte: Inep.
 - **Santana do Mundaú, crianças de 0 a 3 anos na creche:** 96%; 4º de 102; mediana 46%. Fonte: Censo Escolar e IBGE.
@@ -164,13 +167,16 @@ As alavancas de maior valor: ICMS educacional: alfabetização no 2º ano (R$ 22
 R$ 14.903 por aluno em 2025: 31º lugar entre 102 redes do estado, do maior gasto para o menor (mediana R$ 13.677). Gastar mais não é, sozinho, melhor nem pior: o que importa é o que o gasto compra.
 
 **Como está o Ideb de Santana do Mundaú?**
-Ideb de 2025: anos iniciais 10,0; anos finais 9,2. Nos anos iniciais, +2,5 desde 2019 (mediana do estado +1,1). A conferir: Ideb 10,0 nos anos iniciais e 9,2 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+Ideb de 2025: anos iniciais 10,0; anos finais 9,2. Nos anos iniciais, +2,5 desde 2019 (mediana do estado +1,1). A conferir: Ideb 10,0 nos anos iniciais e 9,2 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 **Com quem Santana do Mundaú pode aprender?**
 Com redes de Alagoas de renda e número de alunos parecidos que estão à frente de Santana do Mundaú, indicador por indicador: em aulas com formação adequada, anos iniciais, Flexeiras (100%) e Roteiro (100%), contra 83% de Santana do Mundaú; em aulas com formação adequada, anos finais, Quebrangulo (84%) e Olivença (76%), contra 59% de Santana do Mundaú; em tempo integral nos anos iniciais, Feliz Deserto (100%) e Jacaré dos Homens (100%), contra 63% de Santana do Mundaú; em distorção idade-série no fundamental, Jacaré dos Homens (0,1%) e Belo Monte (2,3%), contra 5,7% de Santana do Mundaú. Cada rede está à frente só no indicador citado. As redes de população parecida (seção 'com quem comparar') não estão necessariamente à frente de Santana do Mundaú.
 
 **Com quais municípios comparar Santana do Mundaú?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Ouro Branco, Quebrangulo, Olivença. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Santana do Mundaú, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
+
+**Onde vejo os dados de Santana do Mundaú no Observatório EduTrilha?**
+Nas telas de Santana do Mundaú: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708105), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708105/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708105/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708105/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708105/plano).
 
 
 ## Santana do Mundaú: o que não se sabe
@@ -180,16 +186,19 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Ouro 
 26 escolas da rede municipal de Santana do Mundaú no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Ivaneide Pantaleao Ferreira (Santana do Mundaú, Inep 27055175)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055175).
 - **Perfil (Censo 2025):** urbana; 208 alunos; 10 turmas (20,8 alunos por turma); 24 professores; matrículas por etapa: creche 208; 208 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,5, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Maldja Agostinho (Santana do Mundaú, Inep 27055159)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055159).
 - **Perfil (Censo 2025):** urbana; 256 alunos; 11 turmas (23,3 alunos por turma); 23 professores; matrículas por etapa: creche 256; 256 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Esc de Ens Fund e Medio Mons Clovis Duarte de Barros (Santana do Mundaú, Inep 27023532)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023532).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 1.226 alunos; 34 turmas (36,1 alunos por turma); 33 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 106, anos finais 344, EJA 478; 423 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,5, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 72%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 2,8%; nos anos finais 9,6%.
@@ -201,12 +210,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Ouro 
 - **Saeb 2025, 5º ano, matemática:** média 347; já no adequado; aprovação 100%; Ideb 10,0; 106 matrículas na etapa. A Esc de Ens Fund e Medio Mons Clovis Duarte de Barros já está no adequado em Matemática no 5º ano (média 347,4). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola de Ensino Fundamental Ulisses Souza de Mendonca (Santana do Mundaú, Inep 27264009)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27264009).
 - **Perfil (Censo 2025):** anos iniciais; rural; 75 alunos; 3 turmas (25,0 alunos por turma); 2 professores; matrículas por etapa: creche 8, pré-escola 6, anos iniciais 17, EJA 44; 14 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Absolon Correia de Melo (Santana do Mundaú, Inep 27023141)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023141).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 215 alunos; 8 turmas (26,9 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 3, pré-escola 3, anos iniciais 8, anos finais 161, EJA 40; 172 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 78%; regularidade dos professores 1,9 de 5; distorção idade-série nos anos iniciais 12,5%; nos anos finais 6,8%.
@@ -215,90 +226,105 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Ouro 
 - **Saeb 2025, 9º ano, matemática:** média 371; já no adequado; aprovação 100%; Ideb 8,3; 161 matrículas na etapa. A Escola Municipal de Ensino Fundamental Absolon Correia de Melo já está no adequado em Matemática no 9º ano (média 370,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Ensino Fundamental Antonio Correia Barbosa (Santana do Mundaú, Inep 27219992)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219992).
 - **Perfil (Censo 2025):** anos iniciais; rural; 33 alunos; 2 turmas (16,5 alunos por turma); 1 professor; matrículas por etapa: creche 4, pré-escola 2, anos iniciais 7, EJA 20; 13 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 12%; regularidade dos professores 5,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Dr Carlos Marques (Santana do Mundaú, Inep 27226573)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226573).
 - **Perfil (Censo 2025):** anos iniciais; rural; 14 alunos; 1 turma (14,0 alunos por turma); 1 professor; matrículas por etapa: creche 3, pré-escola 1, anos iniciais 10; 14 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,4 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Elias Ferreira do Nascimento (Santana do Mundaú, Inep 27023109)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023109).
 - **Perfil (Censo 2025):** anos iniciais; rural; 39 alunos; 3 turmas (13,0 alunos por turma); 3 professores; matrículas por etapa: creche 9, pré-escola 9, anos iniciais 21; 14 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 4,8%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (7 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Joao de Medeiro Sarmento (Santana do Mundaú, Inep 27023508)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023508).
 - **Perfil (Censo 2025):** anos iniciais; rural; 52 alunos; 3 turmas (17,3 alunos por turma); 2 professores; matrículas por etapa: creche 11, pré-escola 13, anos iniciais 28; 24 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Joao de Melo Mendonca (Santana do Mundaú, Inep 27221466)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221466).
 - **Perfil (Censo 2025):** anos iniciais; rural; 24 alunos; 1 turma (24,0 alunos por turma); 1 professor; matrículas por etapa: creche 9, pré-escola 7, anos iniciais 8.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,1 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Joaquim Bernardo de Mendonca (Santana do Mundaú, Inep 27023524)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023524).
 - **Perfil (Censo 2025):** anos iniciais; rural; 15 alunos; 1 turma (15,0 alunos por turma); 1 professor; matrículas por etapa: creche 1, pré-escola 5, anos iniciais 9.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Jorge de Lima (Santana do Mundaú, Inep 27023257)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023257).
 - **Perfil (Censo 2025):** anos iniciais; rural; 10 alunos; 1 turma (10,0 alunos por turma); 1 professor; matrículas por etapa: creche 5, pré-escola 1, anos iniciais 4; 10 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Jose Bento (Santana do Mundaú, Inep 27023265)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023265).
 - **Perfil (Censo 2025):** anos iniciais; rural; 17 alunos; 1 turma (17,0 alunos por turma); 1 professor; matrículas por etapa: creche 4, pré-escola 3, anos iniciais 10.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 5,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Jose Henrique do Nascimento (Santana do Mundaú, Inep 27213706)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27213706).
 - **Perfil (Censo 2025):** anos iniciais; rural; 12 alunos; 1 turma (12,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 4, anos iniciais 8.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 5,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Jose Pureza da Silva (Santana do Mundaú, Inep 27023281)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023281).
 - **Perfil (Censo 2025):** anos iniciais; rural; 17 alunos; 1 turma (17,0 alunos por turma); 1 professor; matrículas por etapa: creche 5, pré-escola 5, anos iniciais 7; 17 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Jose Termista de Barros (Santana do Mundaú, Inep 27023290)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023290).
 - **Perfil (Censo 2025):** anos iniciais; rural; 61 alunos; 3 turmas (20,3 alunos por turma); 2 professores; matrículas por etapa: creche 7, pré-escola 9, anos iniciais 15, EJA 30.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 12%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Manoel Brandes (Santana do Mundaú, Inep 27023303)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023303).
 - **Perfil (Censo 2025):** anos iniciais; rural; 18 alunos; 1 turma (18,0 alunos por turma); 1 professor; matrículas por etapa: creche 3, pré-escola 4, anos iniciais 11.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Olavo Bilac (Santana do Mundaú, Inep 27219984)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219984).
 - **Perfil (Censo 2025):** anos iniciais; rural; 18 alunos; 1 turma (18,0 alunos por turma); 1 professor; matrículas por etapa: creche 7, pré-escola 3, anos iniciais 8.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,2 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Pedro Marques (Santana do Mundaú, Inep 27023370)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023370).
 - **Perfil (Censo 2025):** anos iniciais; rural; 25 alunos; 1 turma (25,0 alunos por turma); 1 professor; matrículas por etapa: creche 6, pré-escola 7, anos iniciais 12; 25 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Pequeno Principe (Santana do Mundaú, Inep 27213676)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27213676).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 932 alunos; 38 turmas (24,5 alunos por turma); 35 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 77, pré-escola 125, anos iniciais 266, anos finais 236, EJA 228; 670 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 57%; nos anos finais 71%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 2,3%; nos anos finais 10,2%.
@@ -310,36 +336,42 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Ouro 
 - **Saeb 2025, 5º ano, matemática:** média 349; já no adequado; aprovação 100%; Ideb 10,0; 266 matrículas na etapa. A Escola Municipal de Ensino Fundamental Pequeno Principe já está no adequado em Matemática no 5º ano (média 349,0). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Ensino Fundamental Prof Jose de Melo Gomes (Santana do Mundaú, Inep 27023478)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023478).
 - **Perfil (Censo 2025):** anos iniciais; rural; 134 alunos; 4 turmas (33,5 alunos por turma); 3 professores; matrículas por etapa: creche 17, pré-escola 6, anos iniciais 37, EJA 74; 23 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 12%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 8,1%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Sagrada Familia (Santana do Mundaú, Inep 27023389)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023389).
 - **Perfil (Censo 2025):** anos iniciais; rural; 35 alunos; 2 turmas (17,5 alunos por turma); 2 professores; matrículas por etapa: creche 7, pré-escola 8, anos iniciais 20.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Santa Rita (Santana do Mundaú, Inep 27023451)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023451).
 - **Perfil (Censo 2025):** anos iniciais; rural; 24 alunos; 2 turmas (12,0 alunos por turma); 1 professor; matrículas por etapa: creche 5, pré-escola 4, anos iniciais 15.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,4 de 5; distorção idade-série nos anos iniciais 6,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Sao Sebastiao (Santana do Mundaú, Inep 27213722)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27213722).
 - **Perfil (Censo 2025):** anos iniciais; rural; 44 alunos; 3 turmas (14,7 alunos por turma); 2 professores; matrículas por etapa: creche 3, pré-escola 1, anos iniciais 16, EJA 24.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Sao Vicente de Paula (Santana do Mundaú, Inep 27023400)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023400).
 - **Perfil (Censo 2025):** anos iniciais; rural; 7 alunos; 1 turma (7,0 alunos por turma); 1 professor; matrículas por etapa: creche 1, pré-escola 2, anos iniciais 4.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 5,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal Denilma Vilar Bulhoes de Barros (Santana do Mundaú, Inep 27023494)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023494).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 336 alunos; 15 turmas (22,4 alunos por turma); 18 professores; matrículas por etapa: creche 82, pré-escola 110, anos iniciais 144; 302 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 86%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 2,8%.

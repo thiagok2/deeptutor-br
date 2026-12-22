@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Traipu se destaca entre as 102 redes municipais do estado:** mudança do Ideb anos iniciais, 2019 a 2025, +2,5 (9º de 101); crianças de 0 a 3 anos na creche, 74% (12º de 102).
 - **Onde Traipu mais precisa avançar:** aulas com formação adequada, anos finais (102º de 102); Ideb anos finais (99º de 101); distorção idade-série no fundamental (92º de 102). Lista completa em 'deficiências'.
 
+## Traipu: onde ver no Observatório EduTrilha
+- **Telas de Traipu no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2709202), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709202/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709202/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709202/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709202/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Traipu: deficiências: onde a rede está atrás
-- **Traipu, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,5 mi a R$ 3,0 mi (R$ 754 por aluno; a 23ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 2,5 milhões e R$ 3,0 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Traipu, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Traipu, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,5 mi a R$ 3,0 mi (R$ 754 por aluno; a 23ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 2,5 milhões e R$ 3,0 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709202/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Traipu, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Traipu, pré-escola, que é obrigatória:** 80% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Traipu, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -97,12 +99,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Traipu, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 5 de 11 (45%). Subiram desde 2023: 8 de 11.
 
 Escolas de Traipu pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Traipu, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Governador Guilherme Palmeira (5º ano matemática, faltam 4,5).
+- **Traipu, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Governador Guilherme Palmeira (5º ano matemática, faltam 4,5). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709202/plano) mostra as escolas por grupo.
 - **Traipu, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 3 escolas. Escola Municipal de Educacao Basica Tiradentes (5º ano português, faltam 0,1); Escola Municipal de Educacao Basica Francisco Mangabeira (9º ano matemática, faltam 2,2; 9º ano português, faltam 3,7); Escola Municipal de Educacao Basica Rui Barbosa II (9º ano matemática, faltam 3,4).
 - **Traipu, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal de Educacao Basica Conego Ribeiro (9º ano português, faltam 6,0); Escola Municipal de Educacao Basica Ilva Ribeiro (5º ano português, faltam 6,1; 5º ano matemática, faltam 22,8); Escola Municipal de Educacao Basica Governador Guilherme Palmeira (5º ano português, faltam 7,3); Escola Municipal de Educacao Basica Jose Angelo Sobrinho (5º ano português, faltam 13,0; 9º ano português, faltam 19,5; 5º ano matemática, faltam 24,7).
 - **Traipu, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 9 escolas. Escola Municipal de Educacao Basica Artur Olimpio dos Santos (9º ano português, faltam 30,3; 9º ano matemática, faltam 59,7); Escola Municipal de Educacao Basica Professor Jose Medeiros (9º ano português, faltam 30,6); Escola Municipal de Educacao Basica Vicente Ferreira dos Santos (9º ano português, faltam 31,2; 9º ano matemática, faltam 65,0); Escola Municipal de Educacao Basica Tiradentes (5º ano matemática, faltam 35,4); Escola Municipal de Ensino Basico Professora Elza de Souza Costa (9º ano português, faltam 44,9; 9º ano matemática, faltam 59,5); Escola Municipal de Educacao Basica Coronel Neto (9º ano português, faltam 45,7; 9º ano matemática, faltam 67,9); Escola Municipal de Educacao Basica Padre Augusto de Melo (9º ano português, faltam 47,7); Escola Municipal de Educacao Basica Joaquim Gomes (9º ano português, faltam 59,2); Escola Municipal de Educacao Basica Rui Barbosa II (9º ano português, faltam 70,3).
 - **Traipu, já no adequado** (média no adequado ou acima): 11 escolas. Escola Municipal de Educacao Basica Agapito Rodrigues de Medeiros (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Artur Olimpio dos Santos (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Conego Ribeiro (9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Joaquim Gomes (9º ano matemática); Escola Municipal de Educacao Basica Jose Angelo Sobrinho (9º ano matemática); Escola Municipal de Educacao Basica Jose Carlos Santa Rita (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Luzia Bispo de Araujo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Opara (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Padre Augusto de Melo (9º ano matemática); Escola Municipal de Educacao Basica Professor Jose Medeiros (9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Vicente Ferreira dos Santos (5º ano português; 5º ano matemática).
-- **Traipu, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Traipu, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709202/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -115,11 +117,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Traipu que estão �
 - **Traipu, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Traipu: 80%): Poço das Trincheiras está à frente, com 108% (2.493 alunos no VAAR, renda R$ 510); Flexeiras está à frente, com 108% (1.898 alunos no VAAR, renda R$ 656). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Traipu: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Traipu, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Traipu, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Traipu, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Traipu, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2709202/2706406) põe as redes lado a lado.
 
-- **Pão de Açúcar, comparada com Traipu** (3.743 alunos contados no VAAR; Traipu tem 3.626): Ideb anos iniciais 6,2 (Traipu: 6,5); Ideb anos finais 4,5 (Traipu: 3,9); aprendizado adequado no 5º ano 51% (Traipu: 64%); alunos alfabetizados no 2º ano 70% (Traipu: 58%); gasto com educação por aluno R$ 14.111 (Traipu: R$ 15.693); VAAR por aluno, 2025 e 2026 R$ 1.502 (Traipu: R$ 1.629); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Traipu: R$ 754).
-- **Matriz de Camaragibe, comparada com Traipu** (3.749 alunos contados no VAAR; Traipu tem 3.626): Ideb anos iniciais 5,4 (Traipu: 6,5); Ideb anos finais 4,4 (Traipu: 3,9); aprendizado adequado no 5º ano 41% (Traipu: 64%); alunos alfabetizados no 2º ano 55% (Traipu: 58%); gasto com educação por aluno R$ 12.087 (Traipu: R$ 15.693); VAAR por aluno, 2025 e 2026 R$ 0 (Traipu: R$ 1.629); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.515 (Traipu: R$ 754).
-- **Junqueiro (resultado a conferir), comparada com Traipu** (3.651 alunos contados no VAAR; Traipu tem 3.626): Ideb anos iniciais 8,5 (Traipu: 6,5); Ideb anos finais 6,4 (Traipu: 3,9); aprendizado adequado no 5º ano 93% (Traipu: 64%); alunos alfabetizados no 2º ano 72% (Traipu: 58%); gasto com educação por aluno R$ 14.103 (Traipu: R$ 15.693); VAAR por aluno, 2025 e 2026 R$ 0 (Traipu: R$ 1.629); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.646 (Traipu: R$ 754).
+- **Pão de Açúcar, comparada com Traipu** (3.743 alunos contados no VAAR; Traipu tem 3.626): Ideb anos iniciais 6,2 (Traipu: 6,5); Ideb anos finais 4,5 (Traipu: 3,9); aprendizado adequado no 5º ano 51% (Traipu: 64%); alunos alfabetizados no 2º ano 70% (Traipu: 58%); gasto com educação por aluno R$ 14.111 (Traipu: R$ 15.693); VAAR por aluno, 2025 e 2026 R$ 1.502 (Traipu: R$ 1.629); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Traipu: R$ 754). Lado a lado no Observatório: [Traipu e Pão de Açúcar](https://edutrilha.com.br/observatorio/comparar/2709202/2706406).
+- **Matriz de Camaragibe, comparada com Traipu** (3.749 alunos contados no VAAR; Traipu tem 3.626): Ideb anos iniciais 5,4 (Traipu: 6,5); Ideb anos finais 4,4 (Traipu: 3,9); aprendizado adequado no 5º ano 41% (Traipu: 64%); alunos alfabetizados no 2º ano 55% (Traipu: 58%); gasto com educação por aluno R$ 12.087 (Traipu: R$ 15.693); VAAR por aluno, 2025 e 2026 R$ 0 (Traipu: R$ 1.629); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.515 (Traipu: R$ 754). Lado a lado no Observatório: [Traipu e Matriz de Camaragibe](https://edutrilha.com.br/observatorio/comparar/2709202/2705101).
+- **Junqueiro (resultado a conferir), comparada com Traipu** (3.651 alunos contados no VAAR; Traipu tem 3.626): Ideb anos iniciais 8,5 (Traipu: 6,5); Ideb anos finais 6,4 (Traipu: 3,9); aprendizado adequado no 5º ano 93% (Traipu: 64%); alunos alfabetizados no 2º ano 72% (Traipu: 58%); gasto com educação por aluno R$ 14.103 (Traipu: R$ 15.693); VAAR por aluno, 2025 e 2026 R$ 0 (Traipu: R$ 1.629); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.646 (Traipu: R$ 754). Lado a lado no Observatório: [Traipu e Junqueiro](https://edutrilha.com.br/observatorio/comparar/2709202/2704005).
 - **Mediana das redes municipais do estado, para comparar com Traipu:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Traipu: posição entre as redes municipais de Alagoas
@@ -181,7 +183,7 @@ Redes de Alagoas com população parecida com a de Traipu, lado a lado. Parecida
 R$ 6,8 mi de 2023 a 2026 (2023: R$ 289 mil · 2024: R$ 642 mil · 2025: R$ 3,6 mi · 2026: R$ 2,3 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.629 por aluno: 33º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Traipu deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 2,5 mi a R$ 3,0 mi em 2025 e 2026, R$ 754 por aluno. Em 2026, deixaram de entrar entre R$ 2,5 milhões e R$ 3,0 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 2,5 mi a R$ 3,0 mi em 2025 e 2026, R$ 754 por aluno. Em 2026, deixaram de entrar entre R$ 2,5 milhões e R$ 3,0 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709202/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Traipu deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 1,8 milhão e R$ 2,4 milhões do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -201,6 +203,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Traipu?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão de Açúcar, Matriz de Camaragibe, Junqueiro. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Traipu, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Traipu no Observatório EduTrilha?**
+Nas telas de Traipu: [Resultados](https://edutrilha.com.br/observatorio/municipio/2709202), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709202/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709202/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709202/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709202/plano).
+
 
 ## Traipu: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -209,34 +214,40 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 49 escolas da rede municipal de Traipu no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Maria Benedita dos Santos (Traipu, Inep 27056791)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056791).
 - **Perfil (Censo 2025):** rural; 123 alunos; 9 turmas (13,7 alunos por turma); 10 professores; matrículas por etapa: creche 77, pré-escola 46; 123 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Escola Municipal de Educacao Basica Gelflazio Quirino dos Santos (Traipu, Inep 27055809)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055809).
 - **Perfil (Censo 2025):** anos iniciais; rural; 61 alunos; 6 turmas (10,2 alunos por turma); 7 professores; matrículas por etapa: creche 23, pré-escola 8, anos iniciais 30; 61 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 12%; nos anos finais 0%; distorção idade-série nos anos iniciais 6,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Creche Municipal Maria do Socorro Melo (Traipu, Inep 27056813)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056813).
 - **Perfil (Censo 2025):** urbana; 72 alunos; 4 turmas (18,0 alunos por turma); 4 professores; matrículas por etapa: creche 72; 72 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Professora Jacira Silva Cavalcante (Traipu, Inep 27052672)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052672).
 - **Perfil (Censo 2025):** urbana; 278 alunos; 17 turmas (16,4 alunos por turma); 26 professores; matrículas por etapa: creche 278; 125 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 3,2, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Bartolomeu Pereira Lima (Traipu, Inep 27220516)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220516).
 - **Perfil (Censo 2025):** anos iniciais; rural; 67 alunos; 3 turmas (22,3 alunos por turma); 3 professores; matrículas por etapa: creche 14, pré-escola 5, anos iniciais 24, EJA 24.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** água potável, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 8,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (7 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Agapito Rodrigues de Medeiros (Traipu, Inep 27022102)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022102).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 696 alunos; 34 turmas (20,5 alunos por turma); 33 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 396, EJA 300; 253 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 72%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 12,9%.
@@ -245,6 +256,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 5º ano, matemática:** média 246; já no adequado; aprovação 99%; Ideb 6,5; 396 matrículas na etapa. A Escola Municipal de Educacao Basica Agapito Rodrigues de Medeiros já está no adequado em Matemática no 5º ano (média 245,5). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Artur Olimpio dos Santos (Traipu, Inep 27022170)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022170).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 227 alunos; 11 turmas (20,6 alunos por turma); 13 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 53, anos finais 87, EJA 87; 113 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 6,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 53%; nos anos finais 33%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 17,0%; nos anos finais 23,0%.
@@ -256,12 +268,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 5º ano, matemática:** média 264; já no adequado; aprovação 100%; Ideb 7,6; 53 matrículas na etapa. A Escola Municipal de Educacao Basica Artur Olimpio dos Santos já está no adequado em Matemática no 5º ano (média 264,3). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Barao do Rio Branco (Traipu, Inep 27022021)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022021).
 - **Perfil (Censo 2025):** anos iniciais; rural; 97 alunos; 6 turmas (16,2 alunos por turma); 6 professores; matrículas por etapa: creche 12, pré-escola 8, anos iniciais 19, EJA 58.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** banheiro, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 1,8 de 5; distorção idade-série nos anos iniciais 21,1%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Conego Ribeiro (Traipu, Inep 27022030)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022030).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 257 alunos; 15 turmas (17,1 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 35, pré-escola 17, anos iniciais 55, anos finais 105, EJA 45; 127 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 4,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 42%; nos anos finais 11%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 7,3%; nos anos finais 19,0%.
@@ -273,6 +287,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 5º ano, matemática:** média 235; já no adequado; aprovação 100%; Ideb 6,3; 55 matrículas na etapa. A Escola Municipal de Educacao Basica Conego Ribeiro já está no adequado em Matemática no 5º ano (média 234,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Coronel Neto (Traipu, Inep 27022099)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022099).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 252 alunos; 13 turmas (19,4 alunos por turma); 15 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 43, anos finais 58, EJA 151; 13 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; nos anos finais 19%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 2,3%; nos anos finais 25,9%.
@@ -281,30 +296,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 9º ano, matemática:** média 232; muito atrás, com muito espaço para subir; faltam 67,9 pontos para o adequado; aprovação 96%; Ideb 4,2; 58 matrículas na etapa. A Escola Municipal de Educacao Basica Coronel Neto está 67,9 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Dayanne Palmeira Machado (Traipu, Inep 27048039)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048039).
 - **Perfil (Censo 2025):** anos iniciais; rural; 69 alunos; 3 turmas (23,0 alunos por turma); 4 professores; matrículas por etapa: creche 15, pré-escola 2, anos iniciais 18, EJA 34; 6 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 1,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 5,6%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Dom Fernando Gomes (Traipu, Inep 27022161)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022161).
 - **Perfil (Censo 2025):** rural; 43 alunos; 1 turma (43,0 alunos por turma); 3 professores; matrículas por etapa: creche 43; 43 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 6,0, esporte 2,0, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Dom Pedro I (Traipu, Inep 27021661)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021661).
 - **Perfil (Censo 2025):** anos iniciais; rural; 109 alunos; 6 turmas (18,2 alunos por turma); 5 professores; matrículas por etapa: creche 21, pré-escola 12, anos iniciais 5, EJA 71.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Dom Pedro II (Traipu, Inep 27021670)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021670).
 - **Perfil (Censo 2025):** rural; 85 alunos; 4 turmas (21,3 alunos por turma); 4 professores; matrículas por etapa: creche 13, pré-escola 4, EJA 68.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Francisco Mangabeira (Traipu, Inep 27021629)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021629).
 - **Perfil (Censo 2025):** anos finais; urbana; 535 alunos; 21 turmas (25,5 alunos por turma); 24 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 450, EJA 85; 234 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 27%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos finais 23,3%.
@@ -313,12 +333,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 9º ano, matemática:** média 223; por pouco do próximo nível; faltam 2,2 pontos para o nível 2; aprovação 95%; Ideb 3,9; 450 matrículas na etapa. A Escola Municipal de Educacao Basica Francisco Mangabeira ficou a 2,2 pontos do nível 2 do Saeb em Matemática no 9º ano; o adequado está a 77,2 pontos.
 
 ### Escola Municipal de Educacao Basica Frei Damiao (Traipu, Inep 27021718)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021718).
 - **Perfil (Censo 2025):** anos iniciais; rural; 75 alunos; 5 turmas (15,0 alunos por turma); 5 professores; matrículas por etapa: creche 9, pré-escola 4, anos iniciais 17, EJA 45; 10 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 3,2, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 17,6%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Governador Guilherme Palmeira (Traipu, Inep 27022013)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022013).
 - **Perfil (Censo 2025):** anos iniciais; rural; 95 alunos; 6 turmas (15,8 alunos por turma); 6 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 40, pré-escola 27, anos iniciais 28; 49 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 7,1%.
@@ -328,6 +350,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 5º ano, matemática:** média 220; por pouco do adequado; faltam 4,5 pontos para o adequado; aprovação 90%; Ideb 5,1; 28 matrículas na etapa. A Escola Municipal de Educacao Basica Governador Guilherme Palmeira ficou a 4,5 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar. A aprovação desta etapa está em 90%, e isso puxa o Ideb para baixo.
 
 ### Escola Municipal de Educacao Basica Ilva Ribeiro (Traipu, Inep 27218775)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218775).
 - **Perfil (Censo 2025):** anos iniciais; rural; 204 alunos; 13 turmas (15,7 alunos por turma); 13 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 124, EJA 80; 13 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 61%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 1,6%.
@@ -336,6 +359,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 5º ano, matemática:** média 202; no caminho; faltam 22,8 pontos para o adequado; aprovação 100%; Ideb 5,3; 124 matrículas na etapa. A Escola Municipal de Educacao Basica Ilva Ribeiro está a 22,8 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Joaquim Gomes (Traipu, Inep 27022145)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022145).
 - **Perfil (Censo 2025):** anos finais; rural; 184 alunos; 6 turmas (30,7 alunos por turma); 8 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos finais 127, EJA 57; 127 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 32%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos finais 14,2%.
@@ -345,12 +369,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 9º ano, matemática:** média 330; já no adequado; aprovação 98%; Ideb 5,7; 127 matrículas na etapa. A Escola Municipal de Educacao Basica Joaquim Gomes já está no adequado em Matemática no 9º ano (média 329,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Jose Afonso de Freitas Melro (Traipu, Inep 27220532)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220532).
 - **Perfil (Censo 2025):** anos iniciais; rural; 149 alunos; 8 turmas (18,6 alunos por turma); 8 professores; matrículas por etapa: creche 13, pré-escola 10, anos iniciais 14, EJA 112; 8 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Jose Angelo Sobrinho (Traipu, Inep 27022234)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022234).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 252 alunos; 15 turmas (16,8 alunos por turma); 13 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 18, anos iniciais 33, anos finais 51, EJA 150; 84 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 8,7, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 3,0%; nos anos finais 23,5%.
@@ -362,12 +388,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 5º ano, matemática:** média 200; no caminho; faltam 24,7 pontos para o adequado; aprovação 100%; Ideb 5,2; 33 matrículas na etapa. A Escola Municipal de Educacao Basica Jose Angelo Sobrinho está a 24,7 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Jose Barbosa dos Santos (Traipu, Inep 27220524)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220524).
 - **Perfil (Censo 2025):** anos iniciais; rural; 239 alunos; 16 turmas (14,9 alunos por turma); 15 professores; matrículas por etapa: creche 46, pré-escola 26, anos iniciais 23, EJA 144; 23 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Jose Carlos Santa Rita (Traipu, Inep 27022080)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022080).
 - **Perfil (Censo 2025):** anos iniciais; rural; 78 alunos; 6 turmas (13,0 alunos por turma); 6 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 28, pré-escola 12, anos iniciais 38; 37 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** cozinha, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 75%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 5,3%.
@@ -376,6 +404,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 5º ano, matemática:** média 268; já no adequado; aprovação 100%; Ideb 8,0; 38 matrículas na etapa. A Escola Municipal de Educacao Basica Jose Carlos Santa Rita já está no adequado em Matemática no 5º ano (média 267,5). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Luzia Bispo de Araujo (Traipu, Inep 27021653)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021653).
 - **Perfil (Censo 2025):** anos iniciais; rural; 250 alunos; 13 turmas (19,2 alunos por turma); 13 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 53, pré-escola 25, anos iniciais 50, EJA 122; 53 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 1,6, esporte 2,0, acessibilidade 4,0. **Falta:** cozinha, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -384,6 +413,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 5º ano, matemática:** média 258; já no adequado; aprovação 100%; Ideb 7,4; 50 matrículas na etapa. A Escola Municipal de Educacao Basica Luzia Bispo de Araujo já está no adequado em Matemática no 5º ano (média 258,0). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Manoel Florencio Filho (Traipu, Inep 27021874)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021874).
 - **Perfil (Censo 2025):** anos iniciais; rural; 171 alunos; 15 turmas (11,4 alunos por turma); 14 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 26, pré-escola 20, anos iniciais 60, EJA 65; 45 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 42%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 1,7%.
@@ -391,30 +421,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Marcos Antonio dos Santos (Traipu, Inep 27217906)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217906).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 175 alunos; 10 turmas (17,5 alunos por turma); 11 professores; matrículas por etapa: anos iniciais 10, anos finais 43, EJA 122; 42 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 4,8, esporte 6,7, acessibilidade 4,0. **Falta:** cozinha, biblioteca ou sala de leitura, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 20,9%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (0 e 6), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Nossa Senhora Aparecida (Traipu, Inep 27021769)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021769).
 - **Perfil (Censo 2025):** anos iniciais; rural; 101 alunos; 5 turmas (20,2 alunos por turma); 7 professores; matrículas por etapa: creche 17, pré-escola 15, anos iniciais 33, EJA 36; 33 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 1,6, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Nossa Senhora de Fatima (Traipu, Inep 27021742)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021742).
 - **Perfil (Censo 2025):** anos iniciais; rural; 56 alunos; 3 turmas (18,7 alunos por turma); 3 professores; matrículas por etapa: creche 4, pré-escola 4, anos iniciais 10, EJA 38.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 3,2, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Nossa Senhora do Carmo (Traipu, Inep 27021777)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021777).
 - **Perfil (Censo 2025):** rural; 54 alunos; 3 turmas (18,0 alunos por turma); 3 professores; matrículas por etapa: creche 12, pré-escola 4, EJA 38.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 3,2, esporte 0,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Opara (Traipu, Inep 27224040)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224040).
 - **Perfil (Censo 2025):** anos iniciais; rural; 131 alunos; 9 turmas (14,6 alunos por turma); 9 professores; matrículas por etapa: creche 29, pré-escola 11, anos iniciais 51, EJA 40.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 4,8, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 40%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 2,0%.
@@ -423,6 +458,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 5º ano, matemática:** média 262; já no adequado; aprovação 100%; Ideb 7,4; 51 matrículas na etapa. A Escola Municipal de Educacao Basica Opara já está no adequado em Matemática no 5º ano (média 262,5). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Padre Augusto de Melo (Traipu, Inep 27022137)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022137).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 180 alunos; 13 turmas (13,8 alunos por turma); 12 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 13, pré-escola 8, anos iniciais 23, anos finais 72, EJA 64; 98 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 4%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 19,4%.
@@ -432,18 +468,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 9º ano, matemática:** média 339; já no adequado; aprovação 100%; Ideb 6,1; 72 matrículas na etapa. A Escola Municipal de Educacao Basica Padre Augusto de Melo já está no adequado em Matemática no 9º ano (média 339,1). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Padre Jose Batista de Azevedo (Traipu, Inep 27218848)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218848).
 - **Perfil (Censo 2025):** urbana; 153 alunos; 10 turmas (15,3 alunos por turma); 11 professores; matrículas por etapa: pré-escola 153.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Presidente Costa e Silva (Traipu, Inep 27021807)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021807).
 - **Perfil (Censo 2025):** anos iniciais; rural; 89 alunos; 3 turmas (29,7 alunos por turma); 3 professores; matrículas por etapa: creche 17, pré-escola 10, anos iniciais 28, EJA 34; 23 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 2,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 3,6%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (8 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Professor Afranio Lages (Traipu, Inep 27022056)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022056).
 - **Perfil (Censo 2025):** anos iniciais; rural; 168 alunos; 10 turmas (16,8 alunos por turma); 8 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 26, anos iniciais 30, EJA 112; 11 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 13,3%.
@@ -451,6 +490,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Professor Jose Medeiros (Traipu, Inep 27022196)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022196).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 145 alunos; 8 turmas (18,1 alunos por turma); 11 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 38, anos finais 107; 15 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 5,3%; nos anos finais 25,2%.
@@ -462,18 +502,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 5º ano, matemática:** média 281; já no adequado; aprovação 100%; Ideb 7,4; 38 matrículas na etapa. A Escola Municipal de Educacao Basica Professor Jose Medeiros já está no adequado em Matemática no 5º ano (média 280,8). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Professora Ivete dos Santos (Traipu, Inep 27277003)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27277003).
 - **Perfil (Censo 2025):** rural; 52 alunos; 4 turmas (13,0 alunos por turma); 4 professores; matrículas por etapa: creche 7, pré-escola 14, EJA 31.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Profª Maria Ivete dos Santos Canuto (Traipu, Inep 27217914)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217914).
 - **Perfil (Censo 2025):** anos iniciais; rural; 91 alunos; 6 turmas (15,2 alunos por turma); 7 professores; matrículas por etapa: creche 21, pré-escola 7, anos iniciais 22, EJA 41.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 4,8, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Rui Barbosa II (Traipu, Inep 27021840)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021840).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 234 alunos; 14 turmas (16,7 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 17, pré-escola 17, anos iniciais 33, anos finais 58, EJA 109; 57 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 7,6, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 9%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 20,7%.
@@ -483,18 +526,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 9º ano, matemática:** média 272; por pouco do próximo nível; faltam 3,4 pontos para o nível 4; aprovação 97%; Ideb 4,4; 58 matrículas na etapa. A Escola Municipal de Educacao Basica Rui Barbosa Ii ficou a 3,4 pontos do nível 4 do Saeb em Matemática no 9º ano; o adequado está a 28,4 pontos.
 
 ### Escola Municipal de Educacao Basica Sao Francisco (Traipu, Inep 27021831)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021831).
 - **Perfil (Censo 2025):** anos iniciais; rural; 100 alunos; 6 turmas (16,7 alunos por turma); 6 professores; matrículas por etapa: creche 21, pré-escola 9, anos iniciais 16, EJA 54; 16 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 6,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Sao Jorge (Traipu, Inep 27021858)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021858).
 - **Perfil (Censo 2025):** anos iniciais; rural; 191 alunos; 11 turmas (17,4 alunos por turma); 11 professores; matrículas por etapa: creche 5, pré-escola 11, anos iniciais 15, EJA 160.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 0%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 6,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Sao Jose I (Traipu, Inep 27022129)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022129).
 - **Perfil (Censo 2025):** anos iniciais; rural; 132 alunos; 8 turmas (16,5 alunos por turma); 10 professores; matrículas por etapa: creche 39, pré-escola 24, anos iniciais 31, EJA 38.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 70%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -502,12 +548,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Sao Jose II (Traipu, Inep 27021866)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021866).
 - **Perfil (Censo 2025):** anos iniciais; rural; 86 alunos; 5 turmas (17,2 alunos por turma); 5 professores; matrículas por etapa: creche 13, pré-escola 8, anos iniciais 21, EJA 44.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 2,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (9 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Sao Sebastiao (Traipu, Inep 27021882)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021882).
 - **Perfil (Censo 2025):** rural; 24 alunos; 1 turma (24,0 alunos por turma); 1 professor; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: EJA 24.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,9 de 5.
@@ -515,6 +563,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Tiradentes (Traipu, Inep 27021947)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021947).
 - **Perfil (Censo 2025):** anos iniciais; rural; 140 alunos; 10 turmas (14,0 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 21, pré-escola 13, anos iniciais 50, EJA 56.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 10,0%.
@@ -523,24 +572,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 5º ano, matemática:** média 190; muito atrás, com muito espaço para subir; faltam 35,4 pontos para o adequado; aprovação 95%; Ideb 4,5; 50 matrículas na etapa. A Escola Municipal de Educacao Basica Tiradentes está 35,4 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Vereador Aderbal Rolim (Traipu, Inep 27021955)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021955).
 - **Perfil (Censo 2025):** rural; 113 alunos; 3 turmas (37,7 alunos por turma); 3 professores; matrículas por etapa: creche 16, pré-escola 7, EJA 90.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Vereador Joao Soares (Traipu, Inep 27021971)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021971).
 - **Perfil (Censo 2025):** anos iniciais; rural; 96 alunos; 5 turmas (19,2 alunos por turma); 5 professores; matrículas por etapa: creche 23, anos iniciais 21, EJA 52.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 4,8%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Vereador Olimpio Pereira de Melo (Traipu, Inep 27217884)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217884).
 - **Perfil (Censo 2025):** rural; 39 alunos; 2 turmas (19,5 alunos por turma); 2 professores; matrículas por etapa: creche 5, pré-escola 7, EJA 27.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 2,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Vicente Ferreira dos Santos (Traipu, Inep 27022153)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022153).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 250 alunos; 14 turmas (17,9 alunos por turma); 19 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 30, pré-escola 29, anos iniciais 61, anos finais 56, EJA 74.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 7,6, esporte 3,3, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 8%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 6,6%; nos anos finais 39,3%.
@@ -552,6 +605,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão 
 - **Saeb 2025, 5º ano, matemática:** média 268; já no adequado; aprovação 100%; Ideb 8,0; 61 matrículas na etapa. A Escola Municipal de Educacao Basica Vicente Ferreira dos Santos já está no adequado em Matemática no 5º ano (média 268,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Ensino Basico Professora Elza de Souza Costa (Traipu, Inep 27022226)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022226).
 - **Perfil (Censo 2025):** anos finais; rural; 182 alunos; 8 turmas (22,8 alunos por turma); 10 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos finais 182; 84 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 28%; regularidade dos professores 4,4 de 5; distorção idade-série nos anos finais 22,5%.

@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde São Miguel dos Campos se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); aulas com formação adequada, anos finais, 78% (4º de 102); Ideb anos finais, 5,7 (20º de 101); aprendizado adequado no 9º ano, 38% (22º de 102).
 - **Onde São Miguel dos Campos mais precisa avançar:** mudança do Ideb anos iniciais, 2019 a 2025 (84º de 101); crianças de 4 e 5 anos na pré-escola (78º de 102). Lista completa em 'deficiências'.
 
+## São Miguel dos Campos: onde ver no Observatório EduTrilha
+- **Telas de São Miguel dos Campos no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708600), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708600/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708600/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708600/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708600/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## São Miguel dos Campos: deficiências: onde a rede está atrás
 - **São Miguel dos Campos, pré-escola, que é obrigatória:** 86% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **São Miguel dos Campos, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -91,12 +94,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **São Miguel dos Campos, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 4 de 4 (100%). Subiram desde 2023: 1 de 2.
 
 Escolas de São Miguel dos Campos pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **São Miguel dos Campos, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Colegio Municipal Esther Soares Torres (5º ano português, faltam 2,8).
+- **São Miguel dos Campos, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Colegio Municipal Esther Soares Torres (5º ano português, faltam 2,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708600/plano) mostra as escolas por grupo.
 - **São Miguel dos Campos, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal Dr Iramilton Leite (9º ano matemática); Escola Municipal Professora Ana Neri Malheiro de Oliveira (9º ano matemática, faltam 4,9).
 - **São Miguel dos Campos, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal Luzinete e Lindalva Jatoba (9º ano português, faltam 6,3); Escola Municipal Dr Iramilton Leite (9º ano português, faltam 7,0); Escola Municipal Jose Marcos da Rocha (9º ano português, faltam 12,1; 9º ano matemática, faltam 14,8); Colegio Municipal Esther Soares Torres (5º ano matemática, faltam 18,2).
 - **São Miguel dos Campos, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Luzinete e Lindalva Jatoba (9º ano matemática, faltam 31,4).
 - **São Miguel dos Campos, já no adequado** (média no adequado ou acima): 8 escolas. Escola Municipal Desembargador Jose Fernando Lima Souza (5º ano português; 5º ano matemática); Escola Municipal Dr Iramilton Leite (5º ano português; 5º ano matemática); Escola Municipal Jose Marcos da Rocha (5º ano português; 5º ano matemática); Escola Municipal Professora Ana Neri Malheiro de Oliveira (9º ano português); Escola Municipal Professora Ineide Nogueira Rocha (5º ano português; 5º ano matemática); Escola Municipal Professora Maria Rosa (5º ano português; 5º ano matemática); Escola Municipal Professora Noemia Bastos (5º ano português; 5º ano matemática); Escola Municipal Rui Palmeira (5º ano português; 5º ano matemática).
-- **São Miguel dos Campos, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **São Miguel dos Campos, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708600/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -109,11 +112,11 @@ Redes de Alagoas com renda e número de alunos parecidos com São Miguel dos Cam
 - **São Miguel dos Campos, com quem aprender em mudança do Ideb anos finais, 2019 a 2025** (São Miguel dos Campos: +0,6): Atalaia está à frente, com +1,6 (6.156 alunos no VAAR, renda R$ 712); Maragogi está à frente, com +1,5 (5.612 alunos no VAAR, renda R$ 834).
 
 ## São Miguel dos Campos: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de São Miguel dos Campos, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de São Miguel dos Campos, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de São Miguel dos Campos, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de São Miguel dos Campos, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2708600/2702405) põe as redes lado a lado.
 
-- **Delmiro Gouveia, comparada com São Miguel dos Campos** (8.248 alunos contados no VAAR; São Miguel dos Campos tem 7.002): Ideb anos iniciais 5,3 (São Miguel dos Campos: 6,3); Ideb anos finais 4,6 (São Miguel dos Campos: 5,7); aprendizado adequado no 5º ano 35% (São Miguel dos Campos: 56%); alunos alfabetizados no 2º ano 50% (São Miguel dos Campos: 75%); gasto com educação por aluno R$ 12.621 (São Miguel dos Campos: R$ 16.059); VAAR por aluno, 2025 e 2026 R$ 0 (São Miguel dos Campos: R$ 1.706); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.246 (São Miguel dos Campos: R$ 0).
-- **Coruripe (resultado a conferir), comparada com São Miguel dos Campos** (9.617 alunos contados no VAAR; São Miguel dos Campos tem 7.002): Ideb anos iniciais 10,0 (São Miguel dos Campos: 6,3); Ideb anos finais 8,8 (São Miguel dos Campos: 5,7); aprendizado adequado no 5º ano 100% (São Miguel dos Campos: 56%); alunos alfabetizados no 2º ano 99% (São Miguel dos Campos: 75%); gasto com educação por aluno R$ 13.090 (São Miguel dos Campos: R$ 16.059); VAAR por aluno, 2025 e 2026 R$ 2.005 (São Miguel dos Campos: R$ 1.706); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São Miguel dos Campos: R$ 0).
-- **Santana do Ipanema, comparada com São Miguel dos Campos** (6.216 alunos contados no VAAR; São Miguel dos Campos tem 7.002): Ideb anos iniciais 5,4 (São Miguel dos Campos: 6,3); Ideb anos finais 4,6 (São Miguel dos Campos: 5,7); aprendizado adequado no 5º ano 38% (São Miguel dos Campos: 56%); alunos alfabetizados no 2º ano 58% (São Miguel dos Campos: 75%); gasto com educação por aluno R$ 12.019 (São Miguel dos Campos: R$ 16.059); VAAR por aluno, 2025 e 2026 R$ 965 (São Miguel dos Campos: R$ 1.706); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 431 (São Miguel dos Campos: R$ 0).
+- **Delmiro Gouveia, comparada com São Miguel dos Campos** (8.248 alunos contados no VAAR; São Miguel dos Campos tem 7.002): Ideb anos iniciais 5,3 (São Miguel dos Campos: 6,3); Ideb anos finais 4,6 (São Miguel dos Campos: 5,7); aprendizado adequado no 5º ano 35% (São Miguel dos Campos: 56%); alunos alfabetizados no 2º ano 50% (São Miguel dos Campos: 75%); gasto com educação por aluno R$ 12.621 (São Miguel dos Campos: R$ 16.059); VAAR por aluno, 2025 e 2026 R$ 0 (São Miguel dos Campos: R$ 1.706); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.246 (São Miguel dos Campos: R$ 0). Lado a lado no Observatório: [São Miguel dos Campos e Delmiro Gouveia](https://edutrilha.com.br/observatorio/comparar/2708600/2702405).
+- **Coruripe (resultado a conferir), comparada com São Miguel dos Campos** (9.617 alunos contados no VAAR; São Miguel dos Campos tem 7.002): Ideb anos iniciais 10,0 (São Miguel dos Campos: 6,3); Ideb anos finais 8,8 (São Miguel dos Campos: 5,7); aprendizado adequado no 5º ano 100% (São Miguel dos Campos: 56%); alunos alfabetizados no 2º ano 99% (São Miguel dos Campos: 75%); gasto com educação por aluno R$ 13.090 (São Miguel dos Campos: R$ 16.059); VAAR por aluno, 2025 e 2026 R$ 2.005 (São Miguel dos Campos: R$ 1.706); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São Miguel dos Campos: R$ 0). Lado a lado no Observatório: [São Miguel dos Campos e Coruripe](https://edutrilha.com.br/observatorio/comparar/2708600/2702306).
+- **Santana do Ipanema, comparada com São Miguel dos Campos** (6.216 alunos contados no VAAR; São Miguel dos Campos tem 7.002): Ideb anos iniciais 5,4 (São Miguel dos Campos: 6,3); Ideb anos finais 4,6 (São Miguel dos Campos: 5,7); aprendizado adequado no 5º ano 38% (São Miguel dos Campos: 56%); alunos alfabetizados no 2º ano 58% (São Miguel dos Campos: 75%); gasto com educação por aluno R$ 12.019 (São Miguel dos Campos: R$ 16.059); VAAR por aluno, 2025 e 2026 R$ 965 (São Miguel dos Campos: R$ 1.706); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 431 (São Miguel dos Campos: R$ 0). Lado a lado no Observatório: [São Miguel dos Campos e Santana do Ipanema](https://edutrilha.com.br/observatorio/comparar/2708600/2708006).
 - **Mediana das redes municipais do estado, para comparar com São Miguel dos Campos:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## São Miguel dos Campos: posição entre as redes municipais de Alagoas
@@ -195,6 +198,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar São Miguel dos Campos?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Delmiro Gouveia, Coruripe, Santana do Ipanema. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de São Miguel dos Campos, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de São Miguel dos Campos no Observatório EduTrilha?**
+Nas telas de São Miguel dos Campos: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708600), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708600/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708600/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708600/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708600/plano).
+
 
 ## São Miguel dos Campos: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -203,26 +209,31 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Delmi
 25 escolas da rede municipal de São Miguel dos Campos no Censo recente, em ordem de nome.
 
 ### Cei Decite Cavalcante de Sa (São Miguel dos Campos, Inep 27054861)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054861).
 - **Perfil (Censo 2025):** urbana; 91 alunos; 5 turmas (18,2 alunos por turma); 5 professores; matrículas por etapa: creche 91; 91 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cei Professora Maria Hilca de Sa Teixeira (São Miguel dos Campos, Inep 27054853)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054853).
 - **Perfil (Censo 2025):** rural; 88 alunos; 5 turmas (17,6 alunos por turma); 12 professores; matrículas por etapa: creche 88; 88 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Maria Abigail Correia de Sa (São Miguel dos Campos, Inep 27055892)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055892).
 - **Perfil (Censo 2025):** urbana; 96 alunos; 6 turmas (16,0 alunos por turma); 8 professores; matrículas por etapa: creche 42, pré-escola 54; 96 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Professora Maria Cicera dos Santos Silva (São Miguel dos Campos, Inep 27056465)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056465).
 - **Perfil (Censo 2025):** urbana; 66 alunos; 6 turmas (11,0 alunos por turma); 5 professores; matrículas por etapa: creche 66; 66 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Colegio Municipal Esther Soares Torres (São Miguel dos Campos, Inep 27043550)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043550).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 313 alunos; 12 turmas (26,1 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 313; 313 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 74%; regularidade dos professores 1,2 de 5; distorção idade-série nos anos iniciais 3,2%.
@@ -232,59 +243,69 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Delmi
 - **Saeb 2025, 5º ano, matemática:** média 207; no caminho; faltam 18,2 pontos para o adequado; aprovação 100%; Ideb 5,5; 313 matrículas na etapa. A Colegio Municipal Esther Soares Torres está a 18,2 pontos do adequado em Matemática no 5º ano.
 
 ### Creche Municipal Dona Maria dos Santos (São Miguel dos Campos, Inep 27233200)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27233200).
 - **Perfil (Censo 2025):** urbana; 203 alunos; 13 turmas (15,6 alunos por turma); 13 professores; matrículas por etapa: creche 203; 191 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Elizabete Quintela Cavalcante (São Miguel dos Campos, Inep 27053970)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053970).
 - **Perfil (Censo 2025):** urbana; 68 alunos; 5 turmas (13,6 alunos por turma); 5 professores; matrículas por etapa: creche 68; 68 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 2,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Josefa Benedita dos Santos (São Miguel dos Campos, Inep 27226883)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226883).
 - **Perfil (Censo 2025):** urbana; 213 alunos; 14 turmas (15,2 alunos por turma); 14 professores; matrículas por etapa: creche 213; 126 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Pastora Maria da Conceicao (São Miguel dos Campos, Inep 27053938)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053938).
 - **Perfil (Censo 2025):** rural; 90 alunos; 6 turmas (15,0 alunos por turma); 6 professores; matrículas por etapa: creche 90; 90 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Professora Gilda Raimundo Marques de Souza Santos (São Miguel dos Campos, Inep 27054144)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054144).
 - **Perfil (Censo 2025):** urbana; 171 alunos; 11 turmas (15,5 alunos por turma); 11 professores; matrículas por etapa: creche 171; 171 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Professora Lourdes Maria Ferreira dos Santos (São Miguel dos Campos, Inep 27051196)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051196).
 - **Perfil (Censo 2025):** urbana; 236 alunos; 15 turmas (15,7 alunos por turma); 14 professores; matrículas por etapa: creche 236; 147 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 2,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Professora Maria Neide Gouveia de Oliveira (São Miguel dos Campos, Inep 27049965)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049965).
 - **Perfil (Censo 2025):** urbana; 222 alunos; 13 turmas (17,1 alunos por turma); 14 professores; matrículas por etapa: creche 222; 87 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Infantil Professora Linaura Lima da Silva (São Miguel dos Campos, Inep 27047610)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27047610).
 - **Perfil (Censo 2025):** urbana; 447 alunos; 24 turmas (18,6 alunos por turma); 16 professores; matrículas por etapa: pré-escola 447; 44 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Infantil Sao Miguel Arcanjo (São Miguel dos Campos, Inep 27215857)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215857).
 - **Perfil (Censo 2025):** urbana; 226 alunos; 13 turmas (17,4 alunos por turma); 9 professores; matrículas por etapa: pré-escola 226; 26 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 7,3, acessibilidade 6,0. **Falta:** internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Desembargador Jose Fernando Lima Souza (São Miguel dos Campos, Inep 27226310)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226310).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 637 alunos; 26 turmas (24,5 alunos por turma); 27 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 637; 591 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 88%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 4,9%.
@@ -294,6 +315,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Delmi
 - **Saeb 2025, 5º ano, matemática:** média 239; já no adequado; aprovação 100%; Ideb 6,4; 637 matrículas na etapa. A Escola Municipal Desembargador Jose Fernando Lima Souza já está no adequado em Matemática no 5º ano (média 238,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Dr Iramilton Leite (São Miguel dos Campos, Inep 27043630)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043630).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 757 alunos; 23 turmas (32,9 alunos por turma); 33 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 179, anos finais 578; 220 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 75%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 3,9%; nos anos finais 16,6%.
@@ -305,12 +327,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Delmi
 - **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 100%; Ideb 6,7; 179 matrículas na etapa. A Escola Municipal Dr Iramilton Leite já está no adequado em Matemática no 5º ano (média 234,5). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Integral Dionizia Apratto Tenorio (São Miguel dos Campos, Inep 27044181)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044181).
 - **Perfil (Censo 2025):** urbana; 284 alunos; 14 turmas (20,3 alunos por turma); 14 professores; matrículas por etapa: pré-escola 284; 284 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Jose Marcos da Rocha (São Miguel dos Campos, Inep 27044157)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044157).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 273 alunos; 14 turmas (19,5 alunos por turma); 16 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 42, anos iniciais 123, anos finais 98, EJA 10; 111 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 71%; nos anos finais 67%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 4,1%; nos anos finais 22,4%.
@@ -322,6 +346,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Delmi
 - **Saeb 2025, 5º ano, matemática:** média 238; já no adequado; aprovação 100%; Ideb 6,6; 123 matrículas na etapa. A Escola Municipal Jose Marcos da Rocha já está no adequado em Matemática no 5º ano (média 238,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Luzinete e Lindalva Jatoba (São Miguel dos Campos, Inep 27221733)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221733).
 - **Perfil (Censo 2025):** anos finais; urbana; 1.124 alunos; 35 turmas (32,1 alunos por turma); 51 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 808, EJA 316; 190 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 77%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos finais 13,9%.
@@ -331,6 +356,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Delmi
 - **Saeb 2025, 9º ano, matemática:** média 269; muito atrás, com muito espaço para subir; faltam 31,4 pontos para o adequado; aprovação 100%; Ideb 5,6; 808 matrículas na etapa. A Escola Municipal Luzinete e Lindalva Jatoba está 31,4 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Mario Soares Palmeira (São Miguel dos Campos, Inep 27043606)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043606).
 - **Perfil (Censo 2024):** anos finais; urbana; 767 alunos; 24 turmas (32,0 alunos por turma); 37 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 407, EJA 360; 12 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 75%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos finais 20,6%.
@@ -338,6 +364,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Delmi
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Professora Ana Neri Malheiro de Oliveira (São Miguel dos Campos, Inep 27053741)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053741).
 - **Perfil (Censo 2025):** anos finais; urbana; 1.441 alunos; 44 turmas (32,8 alunos por turma); 67 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 977, EJA 464; 242 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 81%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos finais 16,3%.
@@ -346,6 +373,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Delmi
 - **Saeb 2025, 9º ano, matemática:** média 270; por pouco do próximo nível; faltam 4,9 pontos para o nível 4; aprovação 100%; Ideb 5,8; 977 matrículas na etapa. A Escola Municipal Professora Ana Neri Malheiro de Oliveira ficou a 4,9 pontos do nível 4 do Saeb em Matemática no 9º ano; o adequado está a 29,9 pontos.
 
 ### Escola Municipal Professora Ineide Nogueira Rocha (São Miguel dos Campos, Inep 27319016)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27319016).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 711 alunos; 30 turmas (23,7 alunos por turma); 39 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 498, EJA 213; 150 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 81%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 5,8%.
@@ -354,6 +382,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Delmi
 - **Saeb 2025, 5º ano, matemática:** média 235; já no adequado; aprovação 100%; Ideb 6,4; 498 matrículas na etapa. A Escola Municipal Professora Ineide Nogueira Rocha já está no adequado em Matemática no 5º ano (média 235,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Professora Maria Rosa (São Miguel dos Campos, Inep 27044050)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044050).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 510 alunos; 20 turmas (25,5 alunos por turma); 16 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 510; 128 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 2,4%.
@@ -362,6 +391,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Delmi
 - **Saeb 2025, 5º ano, matemática:** média 235; já no adequado; aprovação 100%; Ideb 6,4; 510 matrículas na etapa. A Escola Municipal Professora Maria Rosa já está no adequado em Matemática no 5º ano (média 235,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Professora Noemia Bastos (São Miguel dos Campos, Inep 27044165)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044165).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 529 alunos; 24 turmas (22,0 alunos por turma); 25 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 138, anos iniciais 391; 216 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 86%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 5,1%.
@@ -370,6 +400,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Delmi
 - **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 100%; Ideb 6,1; 391 matrículas na etapa. A Escola Municipal Professora Noemia Bastos já está no adequado em Matemática no 5º ano (média 228,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Rui Palmeira (São Miguel dos Campos, Inep 27043843)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043843).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 382 alunos; 15 turmas (25,5 alunos por turma); 17 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 382; 169 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 5,8%.

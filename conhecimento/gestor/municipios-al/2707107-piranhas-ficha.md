@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Piranhas se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102).
 - **Onde Piranhas mais precisa avançar:** alunos alfabetizados no 2º ano (92º de 102); aprendizado adequado no 5º ano (87º de 102). Lista completa em 'deficiências'.
 
+## Piranhas: onde ver no Observatório EduTrilha
+- **Telas de Piranhas no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707107), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707107/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707107/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707107/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707107/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Piranhas: deficiências: onde a rede está atrás
 - **Piranhas, pré-escola, que é obrigatória:** 92% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Piranhas, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -92,12 +95,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Piranhas, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 7 (0%). Subiram desde 2023: 6 de 7.
 
 Escolas de Piranhas pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Piranhas, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Professora Sonia Maria Nunes Cordeiro (5º ano português, faltam 4,5).
+- **Piranhas, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Professora Sonia Maria Nunes Cordeiro (5º ano português, faltam 4,5). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707107/plano) mostra as escolas por grupo.
 - **Piranhas, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 3 escolas. Escola Municipal Luiz Tertuliano da Paz (5º ano matemática, faltam 0,2); Escola Municipal de Educacao Basica Dom Antonio Brandao (9º ano matemática, faltam 0,3; 5º ano português, faltam 1,9); Escola Municipal Professora Alzira Mazzoni de Almeida (9º ano português, faltam 4,2).
 - **Piranhas, no caminho** (entre 5 e 25 pontos abaixo do adequado): 7 escolas. Escola Municipal Professora Sonia Maria Nunes Cordeiro (5º ano matemática, faltam 8,3); Escola Municipal de Educacao Basica Professor Ivan Fernandes Lima (5º ano português, faltam 9,6; 5º ano matemática, faltam 19,7; 9º ano português, faltam 21,4); Escola Municipal Frei Damiao (5º ano matemática, faltam 9,6; 5º ano português, faltam 11,3); Escola Municipal Luiz Tertuliano da Paz (5º ano português, faltam 15,0); Escola Municipal de Educacao Basica Desembargador Antonio Nunes Araujo (5º ano matemática, faltam 17,3); Escola Municipal Deputado Jose Bandeira de Medeiros (5º ano português, faltam 21,3); Escola Municipal de Educacao Basica Dom Antonio Brandao (5º ano matemática, faltam 24,0).
 - **Piranhas, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 7 escolas. Escola Municipal de Educacao Basica Dom Antonio Brandao (9º ano português, faltam 30,5); Escola Municipal Luiz Tertuliano da Paz (9º ano português, faltam 37,9; 9º ano matemática, faltam 62,0); Escola Municipal Deputado Jose Bandeira de Medeiros (5º ano matemática, faltam 38,0; 9º ano português, faltam 42,3; 9º ano matemática, faltam 55,0); Escola Municipal de Educacao Basica Desembargador Antonio Nunes Araujo (9º ano português, faltam 38,1; 9º ano matemática, faltam 62,2); Escola Municipal de Educacao Basica Professor Ivan Fernandes Lima (9º ano matemática, faltam 44,9); Escola Municipal Professora Alzira Mazzoni de Almeida (9º ano matemática, faltam 46,5); Escola Municipal Frei Damiao (9º ano português, faltam 61,0; 9º ano matemática, faltam 69,7).
 - **Piranhas, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Desembargador Antonio Nunes Araujo (5º ano português); Escola Municipal Nossa Senhora da Saude (5º ano português; 5º ano matemática).
-- **Piranhas, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Piranhas, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707107/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -110,11 +113,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Piranhas que estão
 - **Piranhas, com quem aprender em aprendizado adequado no 9º ano** (Piranhas: 19%): Quebrangulo está à frente, com 41% (2.157 alunos no VAAR, renda R$ 699); São Miguel dos Campos está à frente, com 38% (7.002 alunos no VAAR, renda R$ 913).
 
 ## Piranhas: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Piranhas, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Piranhas, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Piranhas, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Piranhas, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2707107/2702603) põe as redes lado a lado.
 
-- **Feira Grande, comparada com Piranhas** (3.511 alunos contados no VAAR; Piranhas tem 4.052): Ideb anos iniciais 5,7 (Piranhas: 5,9); Ideb anos finais 4,6 (Piranhas: 5,1); aprendizado adequado no 5º ano 44% (Piranhas: 42%); alunos alfabetizados no 2º ano 57% (Piranhas: 51%); gasto com educação por aluno R$ 16.228 (Piranhas: R$ 12.962); VAAR por aluno, 2025 e 2026 R$ 1.089 (Piranhas: R$ 1.388); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 482 (Piranhas: R$ 0).
-- **Mata Grande, comparada com Piranhas** (3.527 alunos contados no VAAR; Piranhas tem 4.052): Ideb anos iniciais 4,9 (Piranhas: 5,9); Ideb anos finais 4,8 (Piranhas: 5,1); aprendizado adequado no 5º ano 30% (Piranhas: 42%); alunos alfabetizados no 2º ano 78% (Piranhas: 51%); gasto com educação por aluno R$ 13.396 (Piranhas: R$ 12.962); VAAR por aluno, 2025 e 2026 R$ 1.275 (Piranhas: R$ 1.388); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 340 (Piranhas: R$ 0).
-- **Traipu, comparada com Piranhas** (3.626 alunos contados no VAAR; Piranhas tem 4.052): Ideb anos iniciais 6,5 (Piranhas: 5,9); Ideb anos finais 3,9 (Piranhas: 5,1); aprendizado adequado no 5º ano 64% (Piranhas: 42%); alunos alfabetizados no 2º ano 58% (Piranhas: 51%); gasto com educação por aluno R$ 15.693 (Piranhas: R$ 12.962); VAAR por aluno, 2025 e 2026 R$ 1.629 (Piranhas: R$ 1.388); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 754 (Piranhas: R$ 0).
+- **Feira Grande, comparada com Piranhas** (3.511 alunos contados no VAAR; Piranhas tem 4.052): Ideb anos iniciais 5,7 (Piranhas: 5,9); Ideb anos finais 4,6 (Piranhas: 5,1); aprendizado adequado no 5º ano 44% (Piranhas: 42%); alunos alfabetizados no 2º ano 57% (Piranhas: 51%); gasto com educação por aluno R$ 16.228 (Piranhas: R$ 12.962); VAAR por aluno, 2025 e 2026 R$ 1.089 (Piranhas: R$ 1.388); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 482 (Piranhas: R$ 0). Lado a lado no Observatório: [Piranhas e Feira Grande](https://edutrilha.com.br/observatorio/comparar/2707107/2702603).
+- **Mata Grande, comparada com Piranhas** (3.527 alunos contados no VAAR; Piranhas tem 4.052): Ideb anos iniciais 4,9 (Piranhas: 5,9); Ideb anos finais 4,8 (Piranhas: 5,1); aprendizado adequado no 5º ano 30% (Piranhas: 42%); alunos alfabetizados no 2º ano 78% (Piranhas: 51%); gasto com educação por aluno R$ 13.396 (Piranhas: R$ 12.962); VAAR por aluno, 2025 e 2026 R$ 1.275 (Piranhas: R$ 1.388); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 340 (Piranhas: R$ 0). Lado a lado no Observatório: [Piranhas e Mata Grande](https://edutrilha.com.br/observatorio/comparar/2707107/2705002).
+- **Traipu, comparada com Piranhas** (3.626 alunos contados no VAAR; Piranhas tem 4.052): Ideb anos iniciais 6,5 (Piranhas: 5,9); Ideb anos finais 3,9 (Piranhas: 5,1); aprendizado adequado no 5º ano 64% (Piranhas: 42%); alunos alfabetizados no 2º ano 58% (Piranhas: 51%); gasto com educação por aluno R$ 15.693 (Piranhas: R$ 12.962); VAAR por aluno, 2025 e 2026 R$ 1.629 (Piranhas: R$ 1.388); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 754 (Piranhas: R$ 0). Lado a lado no Observatório: [Piranhas e Traipu](https://edutrilha.com.br/observatorio/comparar/2707107/2709202).
 - **Mediana das redes municipais do estado, para comparar com Piranhas:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Piranhas: posição entre as redes municipais de Alagoas
@@ -196,6 +199,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Piranhas?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Feira Grande, Mata Grande, Traipu. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Piranhas, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Piranhas no Observatório EduTrilha?**
+Nas telas de Piranhas: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707107), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707107/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707107/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707107/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707107/plano).
+
 
 ## Piranhas: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -204,40 +210,47 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Feira
 16 escolas da rede municipal de Piranhas no Censo recente, em ordem de nome.
 
 ### Cei Brizida Maria de Souza Leite (Piranhas, Inep 27054721)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054721).
 - **Perfil (Censo 2025):** urbana; 178 alunos; 12 turmas (14,8 alunos por turma); 12 professores; matrículas por etapa: creche 138, pré-escola 40.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cei Maria Erotildes Alves Gonzaga (Piranhas, Inep 27054713)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054713).
 - **Perfil (Censo 2025):** rural; 128 alunos; 8 turmas (16,0 alunos por turma); 8 professores; matrículas por etapa: creche 60, pré-escola 68.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Antonio Monteiro - Cmei (Piranhas, Inep 27280004)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27280004).
 - **Perfil (Censo 2025):** rural; 128 alunos; 10 turmas (12,8 alunos por turma); 10 professores; matrículas por etapa: creche 128.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Delmira Julia de Sena (Piranhas, Inep 27224627)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224627).
 - **Perfil (Censo 2025):** rural; 143 alunos; 8 turmas (17,9 alunos por turma); 8 professores; matrículas por etapa: pré-escola 143.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Professora Marinita do Nascimento Cordeiro (Piranhas, Inep 27051110)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051110).
 - **Perfil (Censo 2025):** urbana; 295 alunos; 17 turmas (17,4 alunos por turma); 17 professores; matrículas por etapa: creche 137, pré-escola 158.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Nossa Senhora da Saude (Piranhas, Inep 27279006)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27279006).
 - **Perfil (Censo 2025):** urbana; 123 alunos; 9 turmas (13,7 alunos por turma); 9 professores; matrículas por etapa: creche 123; 123 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 1,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Desembargador Antonio Nunes Araujo (Piranhas, Inep 27004074)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004074).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 243 alunos; 12 turmas (20,3 alunos por turma); 13 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 34, anos iniciais 89, anos finais 99, EJA 21; 20 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; nos anos finais 67%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 5,6%; nos anos finais 13,1%.
@@ -249,6 +262,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Feira
 - **Saeb 2025, 5º ano, matemática:** média 208; no caminho; faltam 17,3 pontos para o adequado; aprovação 100%; Ideb 5,7; 89 matrículas na etapa. A Escola Municipal de Educacao Basica Desembargador Antonio Nunes Araujo está a 17,3 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Dom Antonio Brandao (Piranhas, Inep 27004066)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004066).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 156 alunos; 10 turmas (15,6 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 17, anos iniciais 85, anos finais 54; 36 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 36%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 3,5%; nos anos finais 9,3%.
@@ -260,6 +274,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Feira
 - **Saeb 2025, 5º ano, matemática:** média 201; no caminho; faltam 24,0 pontos para o adequado; aprovação 100%; Ideb 4,9; 85 matrículas na etapa. A Escola Municipal de Educacao Basica Dom Antonio Brandao está a 24,0 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Professor Ivan Fernandes Lima (Piranhas, Inep 27230465)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27230465).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 688 alunos; 22 turmas (31,3 alunos por turma); 32 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 261, anos finais 427; 190 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 72%; nos anos finais 62%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 6,9%; nos anos finais 13,1%.
@@ -271,12 +286,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Feira
 - **Saeb 2025, 5º ano, matemática:** média 205; no caminho; faltam 19,7 pontos para o adequado; aprovação 100%; Ideb 5,3; 261 matrículas na etapa. A Escola Municipal de Educacao Basica Professor Ivan Fernandes Lima está a 19,7 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Infantil Antonio Rodrigues Pereira (Piranhas, Inep 27278000)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27278000).
 - **Perfil (Censo 2025):** urbana; 219 alunos; 13 turmas (16,8 alunos por turma); 13 professores; matrículas por etapa: pré-escola 219; 20 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 4,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Deputado Jose Bandeira de Medeiros (Piranhas, Inep 27004082)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004082).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 301 alunos; 11 turmas (27,4 alunos por turma); 13 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 164, anos finais 137; 86 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 56%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 0,6%; nos anos finais 8,0%.
@@ -288,6 +305,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Feira
 - **Saeb 2025, 5º ano, matemática:** média 187; muito atrás, com muito espaço para subir; faltam 38,0 pontos para o adequado; aprovação 100%; Ideb 4,8; 164 matrículas na etapa. A Escola Municipal Deputado Jose Bandeira de Medeiros está 38,0 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal Frei Damiao (Piranhas, Inep 27004210)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004210).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 186 alunos; 11 turmas (16,9 alunos por turma); 12 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 37, anos iniciais 83, anos finais 66; 41 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 54%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 6,1%.
@@ -299,6 +317,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Feira
 - **Saeb 2025, 5º ano, matemática:** média 215; no caminho; faltam 9,6 pontos para o adequado; aprovação 100%; Ideb 5,5; 83 matrículas na etapa. A Escola Municipal Frei Damiao está a 9,6 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Luiz Tertuliano da Paz (Piranhas, Inep 27224600)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224600).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 812 alunos; 28 turmas (29,0 alunos por turma); 32 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 422, anos finais 390; 115 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 72%; nos anos finais 63%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 4,5%; nos anos finais 9,2%.
@@ -310,6 +329,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Feira
 - **Saeb 2025, 5º ano, matemática:** média 200; por pouco do próximo nível; faltam 0,2 pontos para o nível 4; aprovação 100%; Ideb 5,1; 422 matrículas na etapa. A Escola Municipal Luiz Tertuliano da Paz ficou a 0,2 ponto do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 25,2 pontos.
 
 ### Escola Municipal Nossa Senhora da Saude (Piranhas, Inep 27222225)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27222225).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 728 alunos; 28 turmas (26,0 alunos por turma); 29 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 673, EJA 55; 104 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 4,2%.
@@ -318,6 +338,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Feira
 - **Saeb 2025, 5º ano, matemática:** média 231; já no adequado; aprovação 100%; Ideb 6,2; 673 matrículas na etapa. A Escola Municipal Nossa Senhora da Saude já está no adequado em Matemática no 5º ano (média 230,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Professora Alzira Mazzoni de Almeida (Piranhas, Inep 27004023)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004023).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 104 alunos; 7 turmas (14,9 alunos por turma); 11 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 16, anos iniciais 51, anos finais 37; 27 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 48%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 5,9%; nos anos finais 16,2%.
@@ -327,6 +348,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Feira
 - **Saeb 2025, 9º ano, matemática:** média 254; muito atrás, com muito espaço para subir; faltam 46,5 pontos para o adequado; aprovação 98%; Ideb 4,9; 37 matrículas na etapa. A Escola Municipal Professora Alzira Mazzoni de Almeida está 46,5 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Professora Sonia Maria Nunes Cordeiro (Piranhas, Inep 27222217)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27222217).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 206 alunos; 9 turmas (22,9 alunos por turma); 15 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 140, anos finais 66; 206 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 69%; nos anos finais 47%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 10,0%; nos anos finais 30,3%.

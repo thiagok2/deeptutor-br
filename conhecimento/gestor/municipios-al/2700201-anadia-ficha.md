@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Anadia se destaca entre as 102 redes municipais do estado:** aprendizado adequado no 5º ano, 81% (17º de 102); Ideb anos iniciais, 7,2 (17º de 102); mudança do Ideb anos finais, 2019 a 2025, +1,1 (23º de 100); mudança do Ideb anos iniciais, 2019 a 2025, +1,5 (25º de 101).
 - **Onde Anadia mais precisa avançar:** VAAR que deixou de entrar por aluno, 2025 e 2026 (99º de 102); VAAR por aluno, 2025 e 2026 (84º de 102); aulas com formação adequada, anos finais (82º de 102). Lista completa em 'deficiências'.
 
+## Anadia: onde ver no Observatório EduTrilha
+- **Telas de Anadia no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2700201), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700201/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700201/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700201/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700201/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Anadia: deficiências: onde a rede está atrás
-- **Anadia, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,4 mi a R$ 4,4 mi (R$ 1.783 por aluno; a 4ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 620 mil e R$ 840 mil; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 740 mil e R$ 1.000 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,5 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,0 milhão e R$ 1,2 milhão; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,1 milhão e R$ 1,3 milhão. É estimativa, não promessa.
-- **Anadia, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Anadia, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,4 mi a R$ 4,4 mi (R$ 1.783 por aluno; a 4ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 620 mil e R$ 840 mil; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 740 mil e R$ 1.000 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,5 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,0 milhão e R$ 1,2 milhão; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,1 milhão e R$ 1,3 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700201/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Anadia, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Anadia, pré-escola, que é obrigatória:** 96% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Anadia, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -89,7 +91,7 @@ Escolas de Anadia pelo Saeb de 2025, em grupos pela distância do aprendizado ad
 - **Anadia, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal de Ensino Fundamental Imaculada Conceicao (9º ano matemática, faltam 11,8; 9º ano português, faltam 17,2); Escola Municipal Pe Jackson do Nascimento (9º ano matemática, faltam 12,9); Escola Municipal Professor Jose Medeiros (9º ano português, faltam 21,9).
 - **Anadia, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal de Ens Fund Nossa Senhora da Piedade (9º ano português, faltam 33,4; 9º ano matemática, faltam 39,5).
 - **Anadia, já no adequado** (média no adequado ou acima): 8 escolas. Escola Municipal Cicero da Rocha Sobrinho (5º ano português; 5º ano matemática); Escola Municipal Dr Francisco Mello (5º ano português; 5º ano matemática); Escola Municipal Dr Geraldo Tenorio Silveira (5º ano português; 5º ano matemática); Escola Municipal Dr Ulisses Botelho (5º ano português; 5º ano matemática); Escola Municipal Governador Divaldo Suruagy (5º ano português; 5º ano matemática); Escola Municipal Jose Tenorio de Albuquerque Lins (5º ano português; 5º ano matemática); Escola Municipal Pe Jackson do Nascimento (9º ano português; 5º ano português; 5º ano matemática); Escola Municipal Professor Jose Medeiros (5º ano português; 5º ano matemática).
-- **Anadia, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Anadia, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700201/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -102,11 +104,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Anadia que estão �
 - **Anadia, com quem aprender em crianças de 0 a 3 anos na creche** (Anadia: 49%): Jacaré dos Homens está à frente, com 124% (1.004 alunos no VAAR, renda R$ 725); Belo Monte está à frente, com 111% (1.156 alunos no VAAR, renda R$ 553). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Anadia: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Anadia, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Anadia, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Anadia, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Anadia, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2700201/2706448) põe as redes lado a lado.
 
-- **Paripueira, comparada com Anadia** (2.528 alunos contados no VAAR; Anadia tem 2.188): Ideb anos iniciais 5,1 (Anadia: 7,2); Ideb anos finais 4,5 (Anadia: 5,3); aprendizado adequado no 5º ano 32% (Anadia: 81%); alunos alfabetizados no 2º ano 49% (Anadia: 77%); gasto com educação por aluno R$ 13.709 (Anadia: R$ 13.644); VAAR por aluno, 2025 e 2026 R$ 0 (Anadia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.322 (Anadia: R$ 1.783).
-- **Passo de Camaragibe, comparada com Anadia** (2.563 alunos contados no VAAR; Anadia tem 2.188): Ideb anos iniciais 5,6 (Anadia: 7,2); Ideb anos finais 4,3 (Anadia: 5,3); aprendizado adequado no 5º ano 40% (Anadia: 81%); alunos alfabetizados no 2º ano 55% (Anadia: 77%); gasto com educação por aluno R$ 12.344 (Anadia: R$ 13.644); VAAR por aluno, 2025 e 2026 R$ 1.438 (Anadia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Anadia: R$ 1.783).
-- **Ibateguara (resultado a conferir), comparada com Anadia** (2.307 alunos contados no VAAR; Anadia tem 2.188): Ideb anos iniciais 9,8 (Anadia: 7,2); Ideb anos finais 7,5 (Anadia: 5,3); aprendizado adequado no 5º ano 100% (Anadia: 81%); alunos alfabetizados no 2º ano 100% (Anadia: 77%); gasto com educação por aluno R$ 13.743 (Anadia: R$ 13.644); VAAR por aluno, 2025 e 2026 R$ 2.172 (Anadia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Anadia: R$ 1.783).
+- **Paripueira, comparada com Anadia** (2.528 alunos contados no VAAR; Anadia tem 2.188): Ideb anos iniciais 5,1 (Anadia: 7,2); Ideb anos finais 4,5 (Anadia: 5,3); aprendizado adequado no 5º ano 32% (Anadia: 81%); alunos alfabetizados no 2º ano 49% (Anadia: 77%); gasto com educação por aluno R$ 13.709 (Anadia: R$ 13.644); VAAR por aluno, 2025 e 2026 R$ 0 (Anadia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.322 (Anadia: R$ 1.783). Lado a lado no Observatório: [Anadia e Paripueira](https://edutrilha.com.br/observatorio/comparar/2700201/2706448).
+- **Passo de Camaragibe, comparada com Anadia** (2.563 alunos contados no VAAR; Anadia tem 2.188): Ideb anos iniciais 5,6 (Anadia: 7,2); Ideb anos finais 4,3 (Anadia: 5,3); aprendizado adequado no 5º ano 40% (Anadia: 81%); alunos alfabetizados no 2º ano 55% (Anadia: 77%); gasto com educação por aluno R$ 12.344 (Anadia: R$ 13.644); VAAR por aluno, 2025 e 2026 R$ 1.438 (Anadia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Anadia: R$ 1.783). Lado a lado no Observatório: [Anadia e Passo de Camaragibe](https://edutrilha.com.br/observatorio/comparar/2700201/2706505).
+- **Ibateguara (resultado a conferir), comparada com Anadia** (2.307 alunos contados no VAAR; Anadia tem 2.188): Ideb anos iniciais 9,8 (Anadia: 7,2); Ideb anos finais 7,5 (Anadia: 5,3); aprendizado adequado no 5º ano 100% (Anadia: 81%); alunos alfabetizados no 2º ano 100% (Anadia: 77%); gasto com educação por aluno R$ 13.743 (Anadia: R$ 13.644); VAAR por aluno, 2025 e 2026 R$ 2.172 (Anadia: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Anadia: R$ 1.783). Lado a lado no Observatório: [Anadia e Ibateguara](https://edutrilha.com.br/observatorio/comparar/2700201/2703007).
 - **Mediana das redes municipais do estado, para comparar com Anadia:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Anadia: posição entre as redes municipais de Alagoas
@@ -168,7 +170,7 @@ Redes de Alagoas com população parecida com a de Anadia, lado a lado. Parecida
 R$ 290 mil de 2023 a 2026 (2024: R$ 290 mil · 2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
 
 **Anadia deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 3,4 mi a R$ 4,4 mi em 2025 e 2026, R$ 1.783 por aluno. Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 620 mil e R$ 840 mil; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 740 mil e R$ 1.000 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,5 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,0 milhão e R$ 1,2 milhão; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,1 milhão e R$ 1,3 milhão. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 3,4 mi a R$ 4,4 mi em 2025 e 2026, R$ 1.783 por aluno. Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 620 mil e R$ 840 mil; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 740 mil e R$ 1.000 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,5 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,0 milhão e R$ 1,2 milhão; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,1 milhão e R$ 1,3 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700201/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Anadia deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 760 mil e R$ 990 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -188,6 +190,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Anadia?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paripueira, Passo de Camaragibe, Ibateguara. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Anadia, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Anadia no Observatório EduTrilha?**
+Nas telas de Anadia: [Resultados](https://edutrilha.com.br/observatorio/municipio/2700201), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700201/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700201/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700201/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700201/plano).
+
 
 ## Anadia: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -196,23 +201,27 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Parip
 16 escolas da rede municipal de Anadia no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Estevao da Rocha Lima (Anadia, Inep 27055787)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055787).
 - **Perfil (Censo 2025):** urbana; 130 alunos; 6 turmas (21,7 alunos por turma); 10 professores; matrículas por etapa: creche 64, pré-escola 66; 130 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Ozana Cavalcante (Anadia, Inep 27230279)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27230279).
 - **Perfil (Censo 2025):** rural; 135 alunos; 5 turmas (27,0 alunos por turma); 11 professores; matrículas por etapa: creche 96, pré-escola 39; 135 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 8,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 4,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Rita Barros Damaso (Anadia, Inep 27230260)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27230260).
 - **Perfil (Censo 2025):** urbana; 134 alunos; 6 turmas (22,3 alunos por turma); 12 professores; matrículas por etapa: creche 74, pré-escola 60; 134 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 3,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Cicero da Rocha Sobrinho (Anadia, Inep 27041409)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041409).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 171 alunos; 7 turmas (24,4 alunos por turma); 10 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 38, anos iniciais 133; 171 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 76%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 6,8%.
@@ -221,11 +230,13 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Parip
 - **Saeb 2025, 5º ano, matemática:** média 263; já no adequado; aprovação 100%; Ideb 7,2; 133 matrículas na etapa. A Escola Municipal Cicero da Rocha Sobrinho já está no adequado em Matemática no 5º ano (média 262,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Infantil Dr Luiz Ferreira de Souza (Anadia, Inep 27055191)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055191).
 - **Perfil (Censo 2025):** urbana; 125 alunos; 6 turmas (20,8 alunos por turma); 12 professores; matrículas por etapa: creche 125; 125 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ens Fund Nossa Senhora da Piedade (Anadia, Inep 27048691)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048691).
 - **Perfil (Censo 2025):** anos finais; urbana; 480 alunos; 11 turmas (43,6 alunos por turma); 31 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 293, EJA 187; 293 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 32%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos finais 12,3%.
@@ -234,6 +245,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Parip
 - **Saeb 2025, 9º ano, matemática:** média 260; muito atrás, com muito espaço para subir; faltam 39,5 pontos para o adequado; aprovação 100%; Ideb 5,0; 293 matrículas na etapa. A Escola Municipal de Ens Fund Nossa Senhora da Piedade está 39,5 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Ensino Fundamental Imaculada Conceicao (Anadia, Inep 27219720)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219720).
 - **Perfil (Censo 2025):** anos finais; urbana; 282 alunos; 8 turmas (35,3 alunos por turma); 17 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 282; 68 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 47%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos finais 5,0%.
@@ -242,6 +254,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Parip
 - **Saeb 2025, 9º ano, matemática:** média 288; no caminho; faltam 11,8 pontos para o adequado; aprovação 100%; Ideb 5,8; 282 matrículas na etapa. A Escola Municipal de Ensino Fundamental Imaculada Conceicao está a 11,8 pontos do adequado em Matemática no 9º ano.
 
 ### Escola Municipal Dr Francisco Mello (Anadia, Inep 27041417)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041417).
 - **Perfil (Censo 2025):** anos iniciais; rural; 147 alunos; 6 turmas (24,5 alunos por turma); 6 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 118, EJA 29; 44 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 4,2%.
@@ -250,6 +263,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Parip
 - **Saeb 2025, 5º ano, matemática:** média 257; já no adequado; aprovação 100%; Ideb 7,1; 118 matrículas na etapa. A Escola Municipal Dr Francisco Mello já está no adequado em Matemática no 5º ano (média 257,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Dr Geraldo Tenorio Silveira (Anadia, Inep 27041352)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041352).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 188 alunos; 9 turmas (20,9 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 188; 87 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 74%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 3,7%.
@@ -258,6 +272,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Parip
 - **Saeb 2025, 5º ano, matemática:** média 260; já no adequado; aprovação 100%; Ideb 7,3; 188 matrículas na etapa. A Escola Municipal Dr Geraldo Tenorio Silveira já está no adequado em Matemática no 5º ano (média 259,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Dr Ulisses Botelho (Anadia, Inep 27041514)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041514).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 196 alunos; 7 turmas (28,0 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 134, EJA 62; 51 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 6,0, acessibilidade 8,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 2,2%.
@@ -266,12 +281,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Parip
 - **Saeb 2025, 5º ano, matemática:** média 244; já no adequado; aprovação 100%; Ideb 6,8; 134 matrículas na etapa. A Escola Municipal Dr Ulisses Botelho já está no adequado em Matemática no 5º ano (média 243,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Ed Infantil Marlene Pedrosa (Anadia, Inep 27041549)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041549).
 - **Perfil (Censo 2025):** urbana; 96 alunos; 5 turmas (19,2 alunos por turma); 10 professores; matrículas por etapa: pré-escola 96; 96 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Governador Divaldo Suruagy (Anadia, Inep 27041476)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041476).
 - **Perfil (Censo 2025):** anos iniciais; rural; 148 alunos; 8 turmas (18,5 alunos por turma); 9 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 19, anos iniciais 57, EJA 72; 29 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 5,3%.
@@ -280,6 +297,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Parip
 - **Saeb 2025, 5º ano, matemática:** média 307; já no adequado; aprovação 100%; Ideb 8,5; 57 matrículas na etapa. A Escola Municipal Governador Divaldo Suruagy já está no adequado em Matemática no 5º ano (média 306,6). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Jose Tenorio de Albuquerque Lins (Anadia, Inep 27041522)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041522).
 - **Perfil (Censo 2025):** anos iniciais; rural; 220 alunos; 11 turmas (20,0 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 30, anos iniciais 89, EJA 101; 28 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; nos anos finais 4%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 4,5%.
@@ -288,6 +306,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Parip
 - **Saeb 2025, 5º ano, matemática:** média 245; já no adequado; aprovação 100%; Ideb 6,9; 89 matrículas na etapa. A Escola Municipal Jose Tenorio de Albuquerque Lins já está no adequado em Matemática no 5º ano (média 244,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Luiza de Oliveira Suruagy (Anadia, Inep 27041492)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041492).
 - **Perfil (Censo 2025):** anos iniciais; rural; 63 alunos; 5 turmas (12,6 alunos por turma); 5 professores; matrículas por etapa: pré-escola 11, anos iniciais 52.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 4%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 1,9%.
@@ -295,6 +314,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Parip
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Pe Jackson do Nascimento (Anadia, Inep 27041360)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041360).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 253 alunos; 11 turmas (23,0 alunos por turma); 18 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 91, anos finais 93, EJA 69; 184 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 53%; nos anos finais 42%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 2,2%; nos anos finais 9,7%.
@@ -306,6 +326,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Parip
 - **Saeb 2025, 5º ano, matemática:** média 279; já no adequado; aprovação 100%; Ideb 7,8; 91 matrículas na etapa. A Escola Municipal Pe Jackson do Nascimento já está no adequado em Matemática no 5º ano (média 279,1). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Professor Jose Medeiros (Anadia, Inep 27041387)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041387).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 316 alunos; 11 turmas (28,7 alunos por turma); 19 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 119, anos finais 197; 82 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 83%; nos anos finais 56%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 3,4%; nos anos finais 11,7%.

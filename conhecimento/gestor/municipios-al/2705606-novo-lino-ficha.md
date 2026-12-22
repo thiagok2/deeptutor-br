@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Novo Lino se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); VAAR por aluno, 2025 e 2026, R$ 2.713 (2º de 102); mudança do Ideb anos finais, 2019 a 2025, +1,1 (21º de 100).
 - **Onde Novo Lino mais precisa avançar:** crianças de 4 e 5 anos na pré-escola (96º de 102); aulas com formação adequada, anos iniciais (95º de 102); aulas com formação adequada, anos finais (90º de 102). Lista completa em 'deficiências'.
 
+## Novo Lino: onde ver no Observatório EduTrilha
+- **Telas de Novo Lino no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705606), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705606/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705606/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705606/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705606/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Novo Lino: deficiências: onde a rede está atrás
 - **Novo Lino, pré-escola, que é obrigatória:** 75% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Novo Lino, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -90,7 +93,7 @@ Escolas de Novo Lino pelo Saeb de 2025, em grupos pela distância do aprendizado
 - **Novo Lino, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal de Educacao Basica Maria Angelica Dias (5º ano matemática, faltam 7,9); Escola Municipal de Educacao Basica Coronel Jose Pessoa de Queiroz (5º ano português, faltam 20,3); Escola Municipal de Educacao Basica Mario Gomes de Barros (9º ano português, faltam 22,1).
 - **Novo Lino, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Educacao Basica Coronel Jose Pessoa de Queiroz (5º ano matemática, faltam 36,3); Escola Municipal de Educacao Basica Mario Gomes de Barros (9º ano matemática, faltam 41,6).
 - **Novo Lino, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal de Educacao Basica Maria Angelica Dias (5º ano português).
-- **Novo Lino, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Novo Lino, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705606/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -103,11 +106,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Novo Lino que estã
 - **Novo Lino, com quem aprender em aprendizado adequado no 5º ano** (Novo Lino: 48%): Belo Monte está à frente, com 85% (1.156 alunos no VAAR, renda R$ 553); Feliz Deserto está à frente, com 83% (815 alunos no VAAR, renda R$ 731).
 
 ## Novo Lino: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Novo Lino, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Novo Lino, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Novo Lino, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Novo Lino, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2705606/2702504) põe as redes lado a lado.
 
-- **Dois Riachos, comparada com Novo Lino** (1.501 alunos contados no VAAR; Novo Lino tem 1.701): Ideb anos iniciais 7,2 (Novo Lino: 5,9); Ideb anos finais 5,3 (Novo Lino: 5,2); aprendizado adequado no 5º ano 76% (Novo Lino: 48%); alunos alfabetizados no 2º ano 67% (Novo Lino: 68%); gasto com educação por aluno R$ 13.973 (Novo Lino: R$ 14.065); VAAR por aluno, 2025 e 2026 R$ 2.657 (Novo Lino: R$ 2.713); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Novo Lino: R$ 0).
-- **Flexeiras, comparada com Novo Lino** (1.898 alunos contados no VAAR; Novo Lino tem 1.701): Ideb anos iniciais 6,4 (Novo Lino: 5,9); Ideb anos finais 4,7 (Novo Lino: 5,2); aprendizado adequado no 5º ano 57% (Novo Lino: 48%); alunos alfabetizados no 2º ano 60% (Novo Lino: 68%); gasto com educação por aluno R$ 11.126 (Novo Lino: R$ 14.065); VAAR por aluno, 2025 e 2026 R$ 1.215 (Novo Lino: R$ 2.713); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Novo Lino: R$ 0).
-- **Branquinha (resultado a conferir), comparada com Novo Lino** (2.002 alunos contados no VAAR; Novo Lino tem 1.701): Ideb anos iniciais 9,7 (Novo Lino: 5,9); Ideb anos finais 8,6 (Novo Lino: 5,2); aprendizado adequado no 5º ano 99% (Novo Lino: 48%); alunos alfabetizados no 2º ano 91% (Novo Lino: 68%); gasto com educação por aluno R$ 13.939 (Novo Lino: R$ 14.065); VAAR por aluno, 2025 e 2026 R$ 2.258 (Novo Lino: R$ 2.713); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Novo Lino: R$ 0).
+- **Dois Riachos, comparada com Novo Lino** (1.501 alunos contados no VAAR; Novo Lino tem 1.701): Ideb anos iniciais 7,2 (Novo Lino: 5,9); Ideb anos finais 5,3 (Novo Lino: 5,2); aprendizado adequado no 5º ano 76% (Novo Lino: 48%); alunos alfabetizados no 2º ano 67% (Novo Lino: 68%); gasto com educação por aluno R$ 13.973 (Novo Lino: R$ 14.065); VAAR por aluno, 2025 e 2026 R$ 2.657 (Novo Lino: R$ 2.713); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Novo Lino: R$ 0). Lado a lado no Observatório: [Novo Lino e Dois Riachos](https://edutrilha.com.br/observatorio/comparar/2705606/2702504).
+- **Flexeiras, comparada com Novo Lino** (1.898 alunos contados no VAAR; Novo Lino tem 1.701): Ideb anos iniciais 6,4 (Novo Lino: 5,9); Ideb anos finais 4,7 (Novo Lino: 5,2); aprendizado adequado no 5º ano 57% (Novo Lino: 48%); alunos alfabetizados no 2º ano 60% (Novo Lino: 68%); gasto com educação por aluno R$ 11.126 (Novo Lino: R$ 14.065); VAAR por aluno, 2025 e 2026 R$ 1.215 (Novo Lino: R$ 2.713); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Novo Lino: R$ 0). Lado a lado no Observatório: [Novo Lino e Flexeiras](https://edutrilha.com.br/observatorio/comparar/2705606/2702801).
+- **Branquinha (resultado a conferir), comparada com Novo Lino** (2.002 alunos contados no VAAR; Novo Lino tem 1.701): Ideb anos iniciais 9,7 (Novo Lino: 5,9); Ideb anos finais 8,6 (Novo Lino: 5,2); aprendizado adequado no 5º ano 99% (Novo Lino: 48%); alunos alfabetizados no 2º ano 91% (Novo Lino: 68%); gasto com educação por aluno R$ 13.939 (Novo Lino: R$ 14.065); VAAR por aluno, 2025 e 2026 R$ 2.258 (Novo Lino: R$ 2.713); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Novo Lino: R$ 0). Lado a lado no Observatório: [Novo Lino e Branquinha](https://edutrilha.com.br/observatorio/comparar/2705606/2701100).
 - **Mediana das redes municipais do estado, para comparar com Novo Lino:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Novo Lino: posição entre as redes municipais de Alagoas
@@ -189,6 +192,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Novo Lino?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Dois Riachos, Flexeiras, Branquinha. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Novo Lino, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Novo Lino no Observatório EduTrilha?**
+Nas telas de Novo Lino: [Resultados](https://edutrilha.com.br/observatorio/municipio/2705606), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705606/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705606/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705606/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705606/plano).
+
 
 ## Novo Lino: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -197,30 +203,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Dois 
 14 escolas da rede municipal de Novo Lino no Censo recente, em ordem de nome.
 
 ### Creche Jose Tiago Gomes (Novo Lino, Inep 27221130)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221130).
 - **Perfil (Censo 2025):** urbana; 263 alunos; 7 turmas (37,6 alunos por turma); 13 professores; matrículas por etapa: creche 263; 263 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Alfredo Soares da Silva (Novo Lino, Inep 27030776)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030776).
 - **Perfil (Censo 2025):** anos iniciais; rural; 82 alunos; 5 turmas (16,4 alunos por turma); 6 professores; matrículas por etapa: creche 33, anos iniciais 6, EJA 43.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Antonio Carlos da Silva (Novo Lino, Inep 27219151)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219151).
 - **Perfil (Censo 2025):** anos iniciais; rural; 156 alunos; 8 turmas (19,5 alunos por turma); 7 professores; matrículas por etapa: creche 8, anos iniciais 20, EJA 128.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 6,7, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 5,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Aureliano Cavalcante Bandeira de Melo (Novo Lino, Inep 27030920)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030920).
 - **Perfil (Censo 2025):** anos iniciais; rural; 51 alunos; 3 turmas (17,0 alunos por turma); 4 professores; matrículas por etapa: anos iniciais 6, EJA 45.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Coronel Jose Pessoa de Queiroz (Novo Lino, Inep 27030784)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030784).
 - **Perfil (Censo 2025):** anos iniciais; rural; 215 alunos; 14 turmas (15,4 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 24, pré-escola 22, anos iniciais 68, EJA 101; 4 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 7,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 40%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 4,4%.
@@ -229,18 +240,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Dois 
 - **Saeb 2025, 5º ano, matemática:** média 189; muito atrás, com muito espaço para subir; faltam 36,3 pontos para o adequado; aprovação 100%; Ideb 4,8; 68 matrículas na etapa. A Escola Municipal de Educacao Basica Coronel Jose Pessoa de Queiroz está 36,3 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Durval Guimaraes Neto (Novo Lino, Inep 27030911)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030911).
 - **Perfil (Censo 2025):** anos iniciais; rural; 112 alunos; 7 turmas (16,0 alunos por turma); 8 professores; matrículas por etapa: pré-escola 23, anos iniciais 4, EJA 85.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Jose Ambrosio (Novo Lino, Inep 27031047)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031047).
 - **Perfil (Censo 2025):** urbana; 216 alunos; 16 turmas (13,5 alunos por turma); 16 professores; matrículas por etapa: pré-escola 216; 104 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 6,7, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Maria Angelica Dias (Novo Lino, Inep 27030814)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030814).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 1.640 alunos; 64 turmas (25,6 alunos por turma); 83 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 645, EJA 995; 368 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 47%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 4,5%.
@@ -249,12 +263,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Dois 
 - **Saeb 2025, 5º ano, matemática:** média 217; no caminho; faltam 7,9 pontos para o adequado; aprovação 100%; Ideb 5,9; 645 matrículas na etapa. A Escola Municipal de Educacao Basica Maria Angelica Dias está a 7,9 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Maria de Lourdes da Silva (Novo Lino, Inep 27030881)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030881).
 - **Perfil (Censo 2025):** anos iniciais; rural; 15 alunos; 2 turmas (7,5 alunos por turma); 3 professores; matrículas por etapa: anos iniciais 4, EJA 11.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 12%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Mario Gomes de Barros (Novo Lino, Inep 27030873)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030873).
 - **Perfil (Censo 2025):** anos finais; urbana; 665 alunos; 24 turmas (27,7 alunos por turma); 53 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 579, EJA 86; 197 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,5, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 41%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos finais 14,3%.
@@ -263,24 +279,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Dois 
 - **Saeb 2025, 9º ano, matemática:** média 258; muito atrás, com muito espaço para subir; faltam 41,6 pontos para o adequado; aprovação 100%; Ideb 5,2; 579 matrículas na etapa. A Escola Municipal de Educacao Basica Mario Gomes de Barros está 41,6 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Rui Barbosa (Novo Lino, Inep 27030938)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030938).
 - **Perfil (Censo 2025):** anos iniciais; rural; 12 alunos; 2 turmas (6,0 alunos por turma); 3 professores; matrículas por etapa: anos iniciais 4, EJA 8.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 12%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Santa Ana (Novo Lino, Inep 27030903)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030903).
 - **Perfil (Censo 2025):** anos iniciais; rural; 84 alunos; 5 turmas (16,8 alunos por turma); 4 professores; matrículas por etapa: pré-escola 15, anos iniciais 18, EJA 51.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Vereador Janio Soares da Silva (Novo Lino, Inep 27030865)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030865).
 - **Perfil (Censo 2025):** anos iniciais; rural; 33 alunos; 2 turmas (16,5 alunos por turma); 3 professores; matrículas por etapa: anos iniciais 4, EJA 29.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Vereador Lourival Noberto Lins (Novo Lino, Inep 27030962)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030962).
 - **Perfil (Censo 2025):** anos iniciais; rural; 130 alunos; 7 turmas (18,6 alunos por turma); 7 professores; matrículas por etapa: creche 16, anos iniciais 5, EJA 109.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 12%; distorção idade-série nos anos iniciais 0,0%.

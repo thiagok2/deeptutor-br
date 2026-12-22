@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Limoeiro de Anadia se destaca entre as 102 redes municipais do estado:** tempo integral nos anos iniciais, 82% (15º de 102); crianças de 0 a 3 anos na creche, 60% (22º de 102).
 - **Onde Limoeiro de Anadia mais precisa avançar:** mudança do Ideb anos iniciais, 2019 a 2025 (100º de 101); mudança do Ideb anos finais, 2019 a 2025 (99º de 100); Ideb anos iniciais (89º de 102). Lista completa em 'deficiências'.
 
+## Limoeiro de Anadia: onde ver no Observatório EduTrilha
+- **Telas de Limoeiro de Anadia no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2704203), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704203/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704203/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704203/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704203/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Limoeiro de Anadia: deficiências: onde a rede está atrás
-- **Limoeiro de Anadia, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,5 mi a R$ 3,1 mi (R$ 599 por aluno; a 27ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 2,5 milhões e R$ 3,1 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Limoeiro de Anadia, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Limoeiro de Anadia, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,5 mi a R$ 3,1 mi (R$ 599 por aluno; a 27ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 2,5 milhões e R$ 3,1 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704203/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Limoeiro de Anadia, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Limoeiro de Anadia, pré-escola, que é obrigatória:** 94% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Limoeiro de Anadia, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -96,12 +98,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Limoeiro de Anadia, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 3 (33%). Subiram desde 2023: 1 de 3.
 
 Escolas de Limoeiro de Anadia pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Limoeiro de Anadia, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Araci Cavalcante da Silva (5º ano matemática, faltam 4,6).
+- **Limoeiro de Anadia, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Araci Cavalcante da Silva (5º ano matemática, faltam 4,6). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704203/plano) mostra as escolas por grupo.
 - **Limoeiro de Anadia, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Educacao Basica Prefeito Pedro Ferreira da Silva (9º ano matemática, faltam 3,5).
 - **Limoeiro de Anadia, no caminho** (entre 5 e 25 pontos abaixo do adequado): 6 escolas. Escola Municipal de Educacao Basica Prefeito Pedro Ferreira da Silva (9º ano português, faltam 5,9); Escola Municipal de Educacao Basica Maria Julia Ferreira de Albuquerque (5º ano matemática, faltam 8,6; 5º ano português, faltam 14,2); Escola Municipal de Educacao Basica Araci Cavalcante da Silva (5º ano português, faltam 8,9); Escola Municipal de Educacao Basica Prefeito Benicio Ferreira Reis (9º ano português, faltam 10,9); Escola Municipal de Educacao Basica Olival Tenorio Costa Neto (5º ano matemática, faltam 13,1); Escola Municipal de Educacao Basica Nossa Senhora da Conceicao (9º ano português, faltam 22,2).
 - **Limoeiro de Anadia, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Educacao Basica Prefeito Benicio Ferreira Reis (9º ano matemática, faltam 32,1); Escola Municipal de Educacao Basica Nossa Senhora da Conceicao (9º ano matemática, faltam 47,1).
 - **Limoeiro de Anadia, já no adequado** (média no adequado ou acima): 9 escolas. Escola Municipal de Educacao Basica Benedito Galdino da Silva (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Joao de Deus Barbosa (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose Teodoro da Silva (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Maria Ferreira de Almeida (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Olival Tenorio Costa Neto (5º ano português); Escola Municipal de Educacao Basica Pedro Antonio Lino (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Pedro Araujo dos Santos (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Pedro Ribeiro (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Prefeito Pedro Ferreira da Silva (5º ano português; 5º ano matemática).
-- **Limoeiro de Anadia, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Limoeiro de Anadia, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704203/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -114,11 +116,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Limoeiro de Anadia 
 - **Limoeiro de Anadia, com quem aprender em VAAR que deixou de entrar por aluno, 2025 e 2026** (Limoeiro de Anadia: R$ 599): Atalaia está à frente, com R$ 0 (6.156 alunos no VAAR, renda R$ 712); Boca da Mata está à frente, com R$ 0 (3.011 alunos no VAAR, renda R$ 747).
 
 ## Limoeiro de Anadia: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Limoeiro de Anadia, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Limoeiro de Anadia, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Limoeiro de Anadia, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Limoeiro de Anadia, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2704203/2705507) põe as redes lado a lado.
 
-- **Murici (resultado a conferir), comparada com Limoeiro de Anadia** (4.569 alunos contados no VAAR; Limoeiro de Anadia tem 4.646): Ideb anos iniciais 9,2 (Limoeiro de Anadia: 5,4); Ideb anos finais 8,0 (Limoeiro de Anadia: 5,0); aprendizado adequado no 5º ano 99% (Limoeiro de Anadia: 57%); alunos alfabetizados no 2º ano 91% (Limoeiro de Anadia: 59%); gasto com educação por aluno R$ 12.384 (Limoeiro de Anadia: R$ 14.122); VAAR por aluno, 2025 e 2026 R$ 1.459 (Limoeiro de Anadia: R$ 1.348); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 333 (Limoeiro de Anadia: R$ 599).
-- **Satuba, comparada com Limoeiro de Anadia** (3.600 alunos contados no VAAR; Limoeiro de Anadia tem 4.646): Ideb anos iniciais 6,7 (Limoeiro de Anadia: 5,4); Ideb anos finais 5,6 (Limoeiro de Anadia: 5,0); aprendizado adequado no 5º ano 68% (Limoeiro de Anadia: 57%); alunos alfabetizados no 2º ano 74% (Limoeiro de Anadia: 59%); gasto com educação por aluno R$ 13.177 (Limoeiro de Anadia: R$ 14.122); VAAR por aluno, 2025 e 2026 R$ 1.081 (Limoeiro de Anadia: R$ 1.348); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Limoeiro de Anadia: R$ 599).
-- **Craíbas, comparada com Limoeiro de Anadia** (4.286 alunos contados no VAAR; Limoeiro de Anadia tem 4.646): Ideb anos iniciais 5,9 (Limoeiro de Anadia: 5,4); Ideb anos finais 4,8 (Limoeiro de Anadia: 5,0); aprendizado adequado no 5º ano 49% (Limoeiro de Anadia: 57%); alunos alfabetizados no 2º ano 64% (Limoeiro de Anadia: 59%); gasto com educação por aluno R$ 12.262 (Limoeiro de Anadia: R$ 14.122); VAAR por aluno, 2025 e 2026 R$ 877 (Limoeiro de Anadia: R$ 1.348); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.024 (Limoeiro de Anadia: R$ 599).
+- **Murici (resultado a conferir), comparada com Limoeiro de Anadia** (4.569 alunos contados no VAAR; Limoeiro de Anadia tem 4.646): Ideb anos iniciais 9,2 (Limoeiro de Anadia: 5,4); Ideb anos finais 8,0 (Limoeiro de Anadia: 5,0); aprendizado adequado no 5º ano 99% (Limoeiro de Anadia: 57%); alunos alfabetizados no 2º ano 91% (Limoeiro de Anadia: 59%); gasto com educação por aluno R$ 12.384 (Limoeiro de Anadia: R$ 14.122); VAAR por aluno, 2025 e 2026 R$ 1.459 (Limoeiro de Anadia: R$ 1.348); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 333 (Limoeiro de Anadia: R$ 599). Lado a lado no Observatório: [Limoeiro de Anadia e Murici](https://edutrilha.com.br/observatorio/comparar/2704203/2705507).
+- **Satuba, comparada com Limoeiro de Anadia** (3.600 alunos contados no VAAR; Limoeiro de Anadia tem 4.646): Ideb anos iniciais 6,7 (Limoeiro de Anadia: 5,4); Ideb anos finais 5,6 (Limoeiro de Anadia: 5,0); aprendizado adequado no 5º ano 68% (Limoeiro de Anadia: 57%); alunos alfabetizados no 2º ano 74% (Limoeiro de Anadia: 59%); gasto com educação por aluno R$ 13.177 (Limoeiro de Anadia: R$ 14.122); VAAR por aluno, 2025 e 2026 R$ 1.081 (Limoeiro de Anadia: R$ 1.348); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Limoeiro de Anadia: R$ 599). Lado a lado no Observatório: [Limoeiro de Anadia e Satuba](https://edutrilha.com.br/observatorio/comparar/2704203/2708907).
+- **Craíbas, comparada com Limoeiro de Anadia** (4.286 alunos contados no VAAR; Limoeiro de Anadia tem 4.646): Ideb anos iniciais 5,9 (Limoeiro de Anadia: 5,4); Ideb anos finais 4,8 (Limoeiro de Anadia: 5,0); aprendizado adequado no 5º ano 49% (Limoeiro de Anadia: 57%); alunos alfabetizados no 2º ano 64% (Limoeiro de Anadia: 59%); gasto com educação por aluno R$ 12.262 (Limoeiro de Anadia: R$ 14.122); VAAR por aluno, 2025 e 2026 R$ 877 (Limoeiro de Anadia: R$ 1.348); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.024 (Limoeiro de Anadia: R$ 599). Lado a lado no Observatório: [Limoeiro de Anadia e Craíbas](https://edutrilha.com.br/observatorio/comparar/2704203/2702355).
 - **Mediana das redes municipais do estado, para comparar com Limoeiro de Anadia:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Limoeiro de Anadia: posição entre as redes municipais de Alagoas
@@ -180,7 +182,7 @@ Redes de Alagoas com população parecida com a de Limoeiro de Anadia, lado a la
 R$ 8,6 mi de 2023 a 2026 (2023: R$ 831 mil · 2024: R$ 1,5 mi · 2025: R$ 3,5 mi · 2026: R$ 2,7 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.348 por aluno: 56º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Limoeiro de Anadia deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 2,5 mi a R$ 3,1 mi em 2025 e 2026, R$ 599 por aluno. Em 2026, deixaram de entrar entre R$ 2,5 milhões e R$ 3,1 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 2,5 mi a R$ 3,1 mi em 2025 e 2026, R$ 599 por aluno. Em 2026, deixaram de entrar entre R$ 2,5 milhões e R$ 3,1 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704203/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Limoeiro de Anadia deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 1,9 milhão e R$ 2,4 milhões do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -200,6 +202,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Limoeiro de Anadia?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Murici, Satuba, Craíbas. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Limoeiro de Anadia, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Limoeiro de Anadia no Observatório EduTrilha?**
+Nas telas de Limoeiro de Anadia: [Resultados](https://edutrilha.com.br/observatorio/municipio/2704203), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704203/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704203/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704203/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704203/plano).
+
 
 ## Limoeiro de Anadia: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -208,35 +213,41 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 24 escolas da rede municipal de Limoeiro de Anadia no Censo recente, em ordem de nome.
 
 ### Centro de Educacao Infantil Jorge Possidonio dos Reis (Limoeiro de Anadia, Inep 27053814)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053814).
 - **Perfil (Censo 2025):** rural; 127 alunos; 7 turmas (18,1 alunos por turma); 18 professores; matrículas por etapa: creche 67, pré-escola 60; 127 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 3,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Luzinete Maria da Conceicao (Limoeiro de Anadia, Inep 27054152)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054152).
 - **Perfil (Censo 2025):** rural; 242 alunos; 7 turmas (34,6 alunos por turma); 24 professores; matrículas por etapa: creche 139, pré-escola 103; 242 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Edite Barbosa de Almeida (Limoeiro de Anadia, Inep 27225828)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225828).
 - **Perfil (Censo 2025):** urbana; 153 alunos; 9 turmas (17,0 alunos por turma); 18 professores; matrículas por etapa: creche 92, pré-escola 61; 153 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 5,6, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 4,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Marina Soares Barbosa (Limoeiro de Anadia, Inep 27020061)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020061).
 - **Perfil (Censo 2025):** rural; 205 alunos; 7 turmas (29,3 alunos por turma); 24 professores; matrículas por etapa: creche 106, pré-escola 99; 205 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Nizete Barbosa da Silva Faustino (Limoeiro de Anadia, Inep 27226433)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226433).
 - **Perfil (Censo 2025):** rural; 368 alunos; 12 turmas (30,7 alunos por turma); 29 professores; matrículas por etapa: creche 224, pré-escola 144; 368 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Araci Cavalcante da Silva (Limoeiro de Anadia, Inep 27020100)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020100).
 - **Perfil (Censo 2025):** anos iniciais; rural; 390 alunos; 17 turmas (22,9 alunos por turma); 27 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 47, pré-escola 52, anos iniciais 123, EJA 168; 58 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 2,4%.
@@ -245,6 +256,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 220; por pouco do adequado; faltam 4,6 pontos para o adequado; aprovação 99%; Ideb 5,6; 123 matrículas na etapa. A Escola Municipal de Educacao Basica Araci Cavalcante da Silva ficou a 4,6 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Benedito Galdino da Silva (Limoeiro de Anadia, Inep 27020177)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020177).
 - **Perfil (Censo 2025):** anos iniciais; rural; 135 alunos; 9 turmas (15,0 alunos por turma); 21 professores; matrículas por etapa: creche 15, pré-escola 13, anos iniciais 54, EJA 53; 82 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 17%; nos anos finais 4%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 7,4%.
@@ -253,6 +265,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 240; já no adequado; aprovação 100%; Ideb 6,3; 54 matrículas na etapa. A Escola Municipal de Educacao Basica Benedito Galdino da Silva já está no adequado em Matemática no 5º ano (média 239,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Coronel Adauto Gomes Barbosa (Limoeiro de Anadia, Inep 27019853)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019853).
 - **Perfil (Censo 2025):** anos iniciais; rural; 194 alunos; 10 turmas (19,4 alunos por turma); 19 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 29, pré-escola 27, anos iniciais 58, EJA 80; 114 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 8,6%.
@@ -260,12 +273,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Izabel Ferreira Boia (Limoeiro de Anadia, Inep 27019926)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019926).
 - **Perfil (Censo 2025):** anos iniciais; rural; 126 alunos; 8 turmas (15,8 alunos por turma); 10 professores; matrículas por etapa: creche 13, pré-escola 13, anos iniciais 27, EJA 73; 27 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 11%; regularidade dos professores 4,2 de 5; distorção idade-série nos anos iniciais 11,1%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Joao de Deus Barbosa (Limoeiro de Anadia, Inep 27020185)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020185).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 469 alunos; 21 turmas (22,3 alunos por turma); 32 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 41, pré-escola 55, anos iniciais 192, anos finais 31, EJA 150; 107 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 75%; nos anos finais 33%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 6,3%; nos anos finais 3,2%.
@@ -274,6 +289,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 226; já no adequado; aprovação 100%; Ideb 6,1; 192 matrículas na etapa. A Escola Municipal de Educacao Basica Joao de Deus Barbosa já está no adequado em Matemática no 5º ano (média 225,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Jose Teodoro da Silva (Limoeiro de Anadia, Inep 27019845)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019845).
 - **Perfil (Censo 2025):** anos iniciais; rural; 493 alunos; 20 turmas (24,7 alunos por turma); 36 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 318, EJA 175; 154 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 56%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 7,2%.
@@ -282,6 +298,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 232; já no adequado; aprovação 98%; Ideb 6,0; 318 matrículas na etapa. A Escola Municipal de Educacao Basica Jose Teodoro da Silva já está no adequado em Matemática no 5º ano (média 232,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Maria Ferreira de Almeida (Limoeiro de Anadia, Inep 27020045)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020045).
 - **Perfil (Censo 2025):** anos iniciais; rural; 305 alunos; 14 turmas (21,8 alunos por turma); 25 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 33, pré-escola 49, anos iniciais 104, EJA 119; 186 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 83%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 2,9%.
@@ -290,6 +307,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 245; já no adequado; aprovação 99%; Ideb 6,4; 104 matrículas na etapa. A Escola Municipal de Educacao Basica Maria Ferreira de Almeida já está no adequado em Matemática no 5º ano (média 245,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Maria Julia Ferreira de Albuquerque (Limoeiro de Anadia, Inep 27020193)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020193).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 258 alunos; 11 turmas (23,5 alunos por turma); 25 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 165, EJA 93; 165 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 95%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 5,5%.
@@ -298,6 +316,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 216; no caminho; faltam 8,6 pontos para o adequado; aprovação 99%; Ideb 5,4; 165 matrículas na etapa. A Escola Municipal de Educacao Basica Maria Julia Ferreira de Albuquerque está a 8,6 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Maria Lima da Conceicao (Limoeiro de Anadia, Inep 27020150)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020150).
 - **Perfil (Censo 2025):** anos iniciais; rural; 145 alunos; 7 turmas (20,7 alunos por turma); 19 professores; matrículas por etapa: creche 18, pré-escola 11, anos iniciais 34, EJA 82; 63 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 2,9%.
@@ -305,6 +324,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Nossa Senhora da Conceicao (Limoeiro de Anadia, Inep 27222845)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27222845).
 - **Perfil (Censo 2025):** anos finais; urbana; 409 alunos; 13 turmas (31,5 alunos por turma); 22 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 374, EJA 35; 374 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 56%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos finais 12,6%.
@@ -314,6 +334,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 9º ano, matemática:** média 253; muito atrás, com muito espaço para subir; faltam 47,1 pontos para o adequado; aprovação 99%; Ideb 5,0; 374 matrículas na etapa. A Escola Municipal de Educacao Basica Nossa Senhora da Conceicao está 47,1 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Olival Tenorio Costa Neto (Limoeiro de Anadia, Inep 27020134)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020134).
 - **Perfil (Censo 2025):** anos iniciais; rural; 291 alunos; 13 turmas (22,4 alunos por turma); 21 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 36, pré-escola 27, anos iniciais 61, EJA 167; 124 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; nos anos finais 6%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 3,3%.
@@ -322,6 +343,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 212; no caminho; faltam 13,1 pontos para o adequado; aprovação 97%; Ideb 5,5; 61 matrículas na etapa. A Escola Municipal de Educacao Basica Olival Tenorio Costa Neto está a 13,1 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Pedro Antonio Lino (Limoeiro de Anadia, Inep 27019896)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019896).
 - **Perfil (Censo 2025):** anos iniciais; rural; 445 alunos; 16 turmas (27,8 alunos por turma); 29 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 236, EJA 209; 236 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 53%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 3,0%.
@@ -330,6 +352,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 251; já no adequado; aprovação 100%; Ideb 6,9; 236 matrículas na etapa. A Escola Municipal de Educacao Basica Pedro Antonio Lino já está no adequado em Matemática no 5º ano (média 250,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Pedro Araujo dos Santos (Limoeiro de Anadia, Inep 27020215)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020215).
 - **Perfil (Censo 2025):** anos iniciais; rural; 249 alunos; 12 turmas (20,8 alunos por turma); 19 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 129, EJA 120; 129 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 46%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 1,6%.
@@ -338,6 +361,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 235; já no adequado; aprovação 97%; Ideb 6,2; 129 matrículas na etapa. A Escola Municipal de Educacao Basica Pedro Araujo dos Santos já está no adequado em Matemática no 5º ano (média 234,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Pedro Ribeiro (Limoeiro de Anadia, Inep 27020118)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020118).
 - **Perfil (Censo 2025):** anos iniciais; rural; 552 alunos; 27 turmas (20,4 alunos por turma); 44 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 358, EJA 194; 358 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 73%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 3,1%.
@@ -346,6 +370,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 236; já no adequado; aprovação 100%; Ideb 6,3; 358 matrículas na etapa. A Escola Municipal de Educacao Basica Pedro Ribeiro já está no adequado em Matemática no 5º ano (média 235,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Prefeito Benicio Ferreira Reis (Limoeiro de Anadia, Inep 27019756)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019756).
 - **Perfil (Censo 2025):** anos finais; rural; 817 alunos; 26 turmas (31,4 alunos por turma); 38 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 753, EJA 64; 411 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 66%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos finais 11,7%.
@@ -354,6 +379,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 9º ano, matemática:** média 268; muito atrás, com muito espaço para subir; faltam 32,1 pontos para o adequado; aprovação 97%; Ideb 5,3; 753 matrículas na etapa. A Escola Municipal de Educacao Basica Prefeito Benicio Ferreira Reis está 32,1 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Prefeito Pedro Ferreira da Silva (Limoeiro de Anadia, Inep 27052354)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052354).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 717 alunos; 27 turmas (26,6 alunos por turma); 51 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 32, pré-escola 30, anos iniciais 132, anos finais 442, EJA 81; 636 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 91%; nos anos finais 53%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 5,3%; nos anos finais 12,2%.
@@ -365,6 +391,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - **Saeb 2025, 5º ano, matemática:** média 231; já no adequado; aprovação 99%; Ideb 6,4; 132 matrículas na etapa. A Escola Municipal de Educacao Basica Prefeito Pedro Ferreira da Silva já está no adequado em Matemática no 5º ano (média 230,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Presidente Ernesto Geisel (Limoeiro de Anadia, Inep 27020126)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020126).
 - **Perfil (Censo 2025):** anos iniciais; rural; 192 alunos; 9 turmas (21,3 alunos por turma); 19 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 22, pré-escola 22, anos iniciais 44, EJA 104; 88 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 20,5%.
@@ -372,6 +399,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Rodrigo da Rocha Cavalcante Camelo (Limoeiro de Anadia, Inep 27019993)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019993).
 - **Perfil (Censo 2025):** anos iniciais; rural; 231 alunos; 9 turmas (25,7 alunos por turma); 18 professores; matrículas por etapa: creche 23, pré-escola 17, anos iniciais 64, EJA 127; 104 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 7,8%.
@@ -379,6 +407,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Muric
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Rosalia Ferreira Reis (Limoeiro de Anadia, Inep 27020142)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020142).
 - **Perfil (Censo 2025):** anos iniciais; rural; 124 alunos; 6 turmas (20,7 alunos por turma); 15 professores; matrículas por etapa: creche 18, pré-escola 14, anos iniciais 34, EJA 58.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 5,9%.

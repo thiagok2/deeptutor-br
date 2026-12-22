@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Olivença se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); aulas com formação adequada, anos finais, 76% (5º de 102); alunos alfabetizados no 2º ano, 92% (11º de 102); VAAR por aluno, 2025 e 2026, R$ 1.921 (21º de 102).
 - **Onde Olivença mais precisa avançar:** aprendizado adequado no 5º ano (78º de 102). Lista completa em 'deficiências'.
 
+## Olivença: onde ver no Observatório EduTrilha
+- **Telas de Olivença no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706000), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706000/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706000/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706000/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706000/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Olivença: deficiências: onde a rede está atrás
 - **Olivença, fora do VAAR em 2027:** falta cumprir condição de habilitação; o valor fica em jogo até cumprir.
 - **Olivença, pré-escola, que é obrigatória:** 92% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -78,11 +81,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Olivença, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 2 (0%). Subiram desde 2023: 1 de 2.
 
 Escolas de Olivença pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Olivença, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal Marechal Deodoro da Fonseca (5º ano matemática, faltam 0,2); Escola Municipal Joao Vieira Neto (5º ano matemática, faltam 4,9).
+- **Olivença, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal Marechal Deodoro da Fonseca (5º ano matemática, faltam 0,2); Escola Municipal Joao Vieira Neto (5º ano matemática, faltam 4,9). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706000/plano) mostra as escolas por grupo.
 - **Olivença, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Professor Divaldo Suruagy (5º ano português, faltam 11,3; 9º ano português, faltam 23,2; 5º ano matemática, faltam 23,3).
 - **Olivença, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Educacao Basica Nossa Senhora do Carmo (9º ano português, faltam 31,8; 9º ano matemática, faltam 41,7); Escola Municipal Professor Divaldo Suruagy (9º ano matemática, faltam 35,4).
 - **Olivença, já no adequado** (média no adequado ou acima): 4 escolas. Escola Municipal Adeildo Nepomuceno Marques (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Nossa Senhora do Carmo (5º ano português; 5º ano matemática); Escola Municipal Joao Vieira Neto (5º ano português); Escola Municipal Marechal Deodoro da Fonseca (5º ano português).
-- **Olivença, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Olivença, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706000/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -95,11 +98,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Olivença que estã
 - **Olivença, com quem aprender em distorção idade-série no fundamental** (Olivença: 8,6%): Belo Monte está à frente, com 2,3% (1.156 alunos no VAAR, renda R$ 553); Minador do Negrão está à frente, com 4,8% (917 alunos no VAAR, renda R$ 647).
 
 ## Olivença: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Olivença, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Olivença, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Olivença, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Olivença, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2706000/2702009) põe as redes lado a lado.
 
-- **Coité do Nóia (resultado a conferir), comparada com Olivença** (1.791 alunos contados no VAAR; Olivença tem 2.064): Ideb anos iniciais 8,7 (Olivença: 6,3); Ideb anos finais 6,8 (Olivença: 5,0); aprendizado adequado no 5º ano 88% (Olivença: 46%); alunos alfabetizados no 2º ano 97% (Olivença: 92%); gasto com educação por aluno R$ 16.612 (Olivença: R$ 14.063); VAAR por aluno, 2025 e 2026 R$ 0 (Olivença: R$ 1.921); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.628 (Olivença: R$ 0).
-- **Pariconha, comparada com Olivença** (1.594 alunos contados no VAAR; Olivença tem 2.064): Ideb anos iniciais 5,7 (Olivença: 6,3); Ideb anos finais 4,9 (Olivença: 5,0); aprendizado adequado no 5º ano 40% (Olivença: 46%); alunos alfabetizados no 2º ano 73% (Olivença: 92%); gasto com educação por aluno R$ 20.529 (Olivença: R$ 14.063); VAAR por aluno, 2025 e 2026 R$ 1.122 (Olivença: R$ 1.921); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 270 (Olivença: R$ 0).
-- **Quebrangulo, comparada com Olivença** (2.157 alunos contados no VAAR; Olivença tem 2.064): Ideb anos iniciais 6,8 (Olivença: 6,3); Ideb anos finais sem dado (Olivença: 5,0); aprendizado adequado no 5º ano 63% (Olivença: 46%); alunos alfabetizados no 2º ano 76% (Olivença: 92%); gasto com educação por aluno R$ 11.856 (Olivença: R$ 14.063); VAAR por aluno, 2025 e 2026 R$ 0 (Olivença: R$ 1.921); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.742 (Olivença: R$ 0).
+- **Coité do Nóia (resultado a conferir), comparada com Olivença** (1.791 alunos contados no VAAR; Olivença tem 2.064): Ideb anos iniciais 8,7 (Olivença: 6,3); Ideb anos finais 6,8 (Olivença: 5,0); aprendizado adequado no 5º ano 88% (Olivença: 46%); alunos alfabetizados no 2º ano 97% (Olivença: 92%); gasto com educação por aluno R$ 16.612 (Olivença: R$ 14.063); VAAR por aluno, 2025 e 2026 R$ 0 (Olivença: R$ 1.921); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.628 (Olivença: R$ 0). Lado a lado no Observatório: [Olivença e Coité do Nóia](https://edutrilha.com.br/observatorio/comparar/2706000/2702009).
+- **Pariconha, comparada com Olivença** (1.594 alunos contados no VAAR; Olivença tem 2.064): Ideb anos iniciais 5,7 (Olivença: 6,3); Ideb anos finais 4,9 (Olivença: 5,0); aprendizado adequado no 5º ano 40% (Olivença: 46%); alunos alfabetizados no 2º ano 73% (Olivença: 92%); gasto com educação por aluno R$ 20.529 (Olivença: R$ 14.063); VAAR por aluno, 2025 e 2026 R$ 1.122 (Olivença: R$ 1.921); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 270 (Olivença: R$ 0). Lado a lado no Observatório: [Olivença e Pariconha](https://edutrilha.com.br/observatorio/comparar/2706000/2706422).
+- **Quebrangulo, comparada com Olivença** (2.157 alunos contados no VAAR; Olivença tem 2.064): Ideb anos iniciais 6,8 (Olivença: 6,3); Ideb anos finais sem dado (Olivença: 5,0); aprendizado adequado no 5º ano 63% (Olivença: 46%); alunos alfabetizados no 2º ano 76% (Olivença: 92%); gasto com educação por aluno R$ 11.856 (Olivença: R$ 14.063); VAAR por aluno, 2025 e 2026 R$ 0 (Olivença: R$ 1.921); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.742 (Olivença: R$ 0). Lado a lado no Observatório: [Olivença e Quebrangulo](https://edutrilha.com.br/observatorio/comparar/2706000/2707602).
 - **Mediana das redes municipais do estado, para comparar com Olivença:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Olivença: posição entre as redes municipais de Alagoas
@@ -181,6 +184,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Olivença?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coité do Nóia, Pariconha, Quebrangulo. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Olivença, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Olivença no Observatório EduTrilha?**
+Nas telas de Olivença: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706000), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706000/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706000/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706000/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706000/plano).
+
 
 ## Olivença: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -189,17 +195,20 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coit�
 10 escolas da rede municipal de Olivença no Censo recente, em ordem de nome.
 
 ### Centro de Educacao Infantil Jacira Ferreira Neri (Olivença, Inep 27054756)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054756).
 - **Perfil (Censo 2025):** urbana; 160 alunos; 11 turmas (14,5 alunos por turma); 11 professores; matrículas por etapa: creche 92, pré-escola 68; 69 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Mundo Infantil (Olivença, Inep 27221873)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221873).
 - **Perfil (Censo 2025):** urbana; 189 alunos; 13 turmas (14,5 alunos por turma); 12 professores; matrículas por etapa: creche 101, pré-escola 88; 88 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 2,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Adeildo Nepomuceno Marques (Olivença, Inep 27011569)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011569).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 301 alunos; 15 turmas (20,1 alunos por turma); 14 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 301; 91 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 71%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 4,0%.
@@ -208,12 +217,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coit�
 - **Saeb 2025, 5º ano, matemática:** média 226; já no adequado; aprovação 100%; Ideb 6,2; 301 matrículas na etapa. A Escola Municipal Adeildo Nepomuceno Marques já está no adequado em Matemática no 5º ano (média 225,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Capitao Yoyo (Olivença, Inep 27011623)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011623).
 - **Perfil (Censo 2025):** anos iniciais; rural; 242 alunos; 13 turmas (18,6 alunos por turma); 11 professores; matrículas por etapa: creche 52, pré-escola 53, anos iniciais 105, EJA 32; 26 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 2,9%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (9 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Nossa Senhora do Carmo (Olivença, Inep 27219569)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219569).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 948 alunos; 33 turmas (28,7 alunos por turma); 40 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 25, anos finais 518, EJA 405; 259 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 7,3, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 76%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 4,0%; nos anos finais 13,7%.
@@ -225,6 +236,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coit�
 - **Saeb 2025, 5º ano, matemática:** média 249; já no adequado; aprovação 100%; Ideb 6,6; 25 matrículas na etapa. A Escola Municipal de Educacao Basica Nossa Senhora do Carmo já está no adequado em Matemática no 5º ano (média 248,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Senador Teotonio Vilela (Olivença, Inep 27011615)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011615).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 220 alunos; 11 turmas (20,0 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 61, pré-escola 33, anos iniciais 126; 57 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 71%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 6,3%.
@@ -232,6 +244,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coit�
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Joao Vieira Neto (Olivença, Inep 27011585)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011585).
 - **Perfil (Censo 2025):** anos iniciais; rural; 307 alunos; 21 turmas (14,6 alunos por turma); 21 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 69, pré-escola 58, anos iniciais 180; 77 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 7,2, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 46%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 5,6%.
@@ -240,6 +253,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coit�
 - **Saeb 2025, 5º ano, matemática:** média 220; por pouco do adequado; faltam 4,9 pontos para o adequado; aprovação 100%; Ideb 5,9; 180 matrículas na etapa. A Escola Municipal Joao Vieira Neto ficou a 4,9 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal Marechal Deodoro da Fonseca (Olivença, Inep 27011593)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011593).
 - **Perfil (Censo 2025):** anos iniciais; rural; 196 alunos; 10 turmas (19,6 alunos por turma); 10 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 41, pré-escola 44, anos iniciais 111; 51 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 2,7%.
@@ -248,6 +262,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coit�
 - **Saeb 2025, 5º ano, matemática:** média 225; por pouco do adequado; faltam 0,2 pontos para o adequado; aprovação 100%; Ideb 6,1; 111 matrículas na etapa. A Escola Municipal Marechal Deodoro da Fonseca ficou a 0,2 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal Presidente Getulio Vargas (Olivença, Inep 27011607)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011607).
 - **Perfil (Censo 2025):** anos iniciais; rural; 72 alunos; 7 turmas (10,3 alunos por turma); 7 professores; matrículas por etapa: creche 16, pré-escola 10, anos iniciais 31, EJA 15.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 9,7%.
@@ -255,6 +270,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coit�
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Professor Divaldo Suruagy (Olivença, Inep 27011631)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011631).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 482 alunos; 17 turmas (28,4 alunos por turma); 25 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 59, anos finais 145, EJA 278; 47 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 78%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 5,1%; nos anos finais 15,9%.

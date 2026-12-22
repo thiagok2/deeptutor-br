@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Monteirópolis se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); alunos alfabetizados no 2º ano, 89% (16º de 102); VAAR por aluno, 2025 e 2026, R$ 1.937 (20º de 102); Ideb anos iniciais, 6,7 (24º de 102).
 - **Onde Monteirópolis mais precisa avançar:** aprendizado adequado no 9º ano (88º de 102). Lista completa em 'deficiências'.
 
+## Monteirópolis: onde ver no Observatório EduTrilha
+- **Telas de Monteirópolis no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705408), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705408/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705408/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705408/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705408/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Monteirópolis: deficiências: onde a rede está atrás
 - **Monteirópolis, pré-escola, que é obrigatória:** 90% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Monteirópolis, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -81,7 +84,7 @@ Escolas de Monteirópolis pelo Saeb de 2025, em grupos pela distância do aprend
 - **Monteirópolis, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Mul Educ Basica Joaquim Francisco de Melo (5º ano português, faltam 5,3); Escola Municipal Educ Basica Lino Francisco (5º ano matemática, faltam 9,0); Escola Municipal de Ensino Fundamental Jose Bezerra Rosa (9º ano português, faltam 19,8).
 - **Monteirópolis, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Ensino Fundamental Jose Bezerra Rosa (9º ano matemática, faltam 40,5); Escola Municipal Educ Basica Imaculada Conceicao (9º ano português, faltam 65,9; 9º ano matemática, faltam 86,9).
 - **Monteirópolis, já no adequado** (média no adequado ou acima): 5 escolas. Escola Mul Educ Basica Joaquim Francisco de Melo (5º ano matemática); Escola Municipal de Educacao Basica Santa Ana (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Jose Bezerra Rosa (5º ano português; 5º ano matemática); Escola Municipal Educ Basica Lino Francisco (5º ano português); Escola Municipal Educacao Basica Jose Clemente (5º ano português; 5º ano matemática).
-- **Monteirópolis, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Monteirópolis, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705408/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -94,11 +97,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Monteirópolis que 
 - **Monteirópolis, com quem aprender em aulas com formação adequada, anos finais** (Monteirópolis: 51%): Quebrangulo está à frente, com 84% (2.157 alunos no VAAR, renda R$ 699); Olivença está à frente, com 76% (2.064 alunos no VAAR, renda R$ 521).
 
 ## Monteirópolis: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Monteirópolis, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Monteirópolis, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Monteirópolis, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Monteirópolis, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2705408/2707909) põe as redes lado a lado.
 
-- **Santa Luzia do Norte, comparada com Monteirópolis** (1.144 alunos contados no VAAR; Monteirópolis tem 1.315): Ideb anos iniciais 5,2 (Monteirópolis: 6,7); Ideb anos finais 4,3 (Monteirópolis: 5,2); aprendizado adequado no 5º ano 34% (Monteirópolis: 58%); alunos alfabetizados no 2º ano 65% (Monteirópolis: 89%); gasto com educação por aluno R$ 12.814 (Monteirópolis: R$ 14.103); VAAR por aluno, 2025 e 2026 R$ 1.443 (Monteirópolis: R$ 1.937); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Monteirópolis: R$ 0).
-- **Campestre, comparada com Monteirópolis** (1.138 alunos contados no VAAR; Monteirópolis tem 1.315): Ideb anos iniciais 6,4 (Monteirópolis: 6,7); Ideb anos finais 5,8 (Monteirópolis: 5,2); aprendizado adequado no 5º ano 58% (Monteirópolis: 58%); alunos alfabetizados no 2º ano 89% (Monteirópolis: 89%); gasto com educação por aluno R$ 18.980 (Monteirópolis: R$ 14.103); VAAR por aluno, 2025 e 2026 R$ 1.303 (Monteirópolis: R$ 1.937); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 549 (Monteirópolis: R$ 0).
-- **Paulo Jacinto, comparada com Monteirópolis** (1.060 alunos contados no VAAR; Monteirópolis tem 1.315): Ideb anos iniciais 6,2 (Monteirópolis: 6,7); Ideb anos finais 5,0 (Monteirópolis: 5,2); aprendizado adequado no 5º ano 54% (Monteirópolis: 58%); alunos alfabetizados no 2º ano 52% (Monteirópolis: 89%); gasto com educação por aluno R$ 11.048 (Monteirópolis: R$ 14.103); VAAR por aluno, 2025 e 2026 R$ 1.301 (Monteirópolis: R$ 1.937); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Monteirópolis: R$ 0).
+- **Santa Luzia do Norte, comparada com Monteirópolis** (1.144 alunos contados no VAAR; Monteirópolis tem 1.315): Ideb anos iniciais 5,2 (Monteirópolis: 6,7); Ideb anos finais 4,3 (Monteirópolis: 5,2); aprendizado adequado no 5º ano 34% (Monteirópolis: 58%); alunos alfabetizados no 2º ano 65% (Monteirópolis: 89%); gasto com educação por aluno R$ 12.814 (Monteirópolis: R$ 14.103); VAAR por aluno, 2025 e 2026 R$ 1.443 (Monteirópolis: R$ 1.937); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Monteirópolis: R$ 0). Lado a lado no Observatório: [Monteirópolis e Santa Luzia do Norte](https://edutrilha.com.br/observatorio/comparar/2705408/2707909).
+- **Campestre, comparada com Monteirópolis** (1.138 alunos contados no VAAR; Monteirópolis tem 1.315): Ideb anos iniciais 6,4 (Monteirópolis: 6,7); Ideb anos finais 5,8 (Monteirópolis: 5,2); aprendizado adequado no 5º ano 58% (Monteirópolis: 58%); alunos alfabetizados no 2º ano 89% (Monteirópolis: 89%); gasto com educação por aluno R$ 18.980 (Monteirópolis: R$ 14.103); VAAR por aluno, 2025 e 2026 R$ 1.303 (Monteirópolis: R$ 1.937); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 549 (Monteirópolis: R$ 0). Lado a lado no Observatório: [Monteirópolis e Campestre](https://edutrilha.com.br/observatorio/comparar/2705408/2701357).
+- **Paulo Jacinto, comparada com Monteirópolis** (1.060 alunos contados no VAAR; Monteirópolis tem 1.315): Ideb anos iniciais 6,2 (Monteirópolis: 6,7); Ideb anos finais 5,0 (Monteirópolis: 5,2); aprendizado adequado no 5º ano 54% (Monteirópolis: 58%); alunos alfabetizados no 2º ano 52% (Monteirópolis: 89%); gasto com educação por aluno R$ 11.048 (Monteirópolis: R$ 14.103); VAAR por aluno, 2025 e 2026 R$ 1.301 (Monteirópolis: R$ 1.937); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Monteirópolis: R$ 0). Lado a lado no Observatório: [Monteirópolis e Paulo Jacinto](https://edutrilha.com.br/observatorio/comparar/2705408/2706604).
 - **Mediana das redes municipais do estado, para comparar com Monteirópolis:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Monteirópolis: posição entre as redes municipais de Alagoas
@@ -179,6 +182,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Monteirópolis?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa Luzia do Norte, Campestre, Paulo Jacinto. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Monteirópolis, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Monteirópolis no Observatório EduTrilha?**
+Nas telas de Monteirópolis: [Resultados](https://edutrilha.com.br/observatorio/municipio/2705408), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705408/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705408/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705408/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705408/plano).
+
 
 ## Monteirópolis: o que não se sabe
 - **Monteirópolis, não se sabe** (o dado não foi divulgado ou não está no banco; não quer dizer zero nem ruim): mudança do Ideb anos iniciais, 2019 a 2025. Quando falta o Ideb, o motivo comum é participação baixa no Saeb ou poucos alunos na série avaliada.
@@ -187,17 +193,20 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 13 escolas da rede municipal de Monteirópolis no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Andre Alves Feitosa (Monteirópolis, Inep 27054381)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054381).
 - **Perfil (Censo 2025):** rural; 164 alunos; 10 turmas (16,4 alunos por turma); 16 professores; matrículas por etapa: creche 118, pré-escola 46; 164 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Escola Alzira de Mendonca Medeiros (Monteirópolis, Inep 27050319)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050319).
 - **Perfil (Censo 2025):** urbana; 154 alunos; 8 turmas (19,3 alunos por turma); 11 professores; matrículas por etapa: creche 72, pré-escola 82; 154 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Mul Educ Basica Gervasio Zeferino de Sena (Monteirópolis, Inep 27010589)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010589).
 - **Perfil (Censo 2025):** anos iniciais; rural; 68 alunos; 4 turmas (17,0 alunos por turma); 5 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 27, EJA 41; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 7,4%.
@@ -205,6 +214,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Mul Educ Basica Joaquim Francisco de Melo (Monteirópolis, Inep 27010643)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010643).
 - **Perfil (Censo 2025):** anos iniciais; rural; 115 alunos; 7 turmas (16,4 alunos por turma); 10 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 68, EJA 47; 19 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 84%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -213,6 +223,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - **Saeb 2025, 5º ano, matemática:** média 226; já no adequado; aprovação 100%; Ideb 5,8; 68 matrículas na etapa. A Escola Mul Educ Basica Joaquim Francisco de Melo já está no adequado em Matemática no 5º ano (média 225,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Santa Ana (Monteirópolis, Inep 27010694)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010694).
 - **Perfil (Censo 2025):** anos iniciais; rural; 81 alunos; 7 turmas (11,6 alunos por turma); 8 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 63, EJA 18; 26 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 75%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 3,2%.
@@ -221,6 +232,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - **Saeb 2025, 5º ano, matemática:** média 227; já no adequado; aprovação 98%; Ideb 6,0; 63 matrículas na etapa. A Escola Municipal de Educacao Basica Santa Ana já está no adequado em Matemática no 5º ano (média 227,3). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Ensino Fundamental Jose Bezerra Rosa (Monteirópolis, Inep 27010759)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010759).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 753 alunos; 38 turmas (19,8 alunos por turma); 43 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 234, anos finais 285, EJA 234; 148 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 79%; nos anos finais 62%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 2,6%; nos anos finais 11,9%.
@@ -232,6 +244,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - **Saeb 2025, 5º ano, matemática:** média 251; já no adequado; aprovação 100%; Ideb 6,8; 234 matrículas na etapa. A Escola Municipal de Ensino Fundamental Jose Bezerra Rosa já está no adequado em Matemática no 5º ano (média 250,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Educ Basica Imaculada Conceicao (Monteirópolis, Inep 27010597)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010597).
 - **Perfil (Censo 2025):** anos finais; rural; 242 alunos; 11 turmas (22,0 alunos por turma); 18 professores; matrículas por etapa: anos finais 180, EJA 62; 135 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 47%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos finais 16,1%.
@@ -240,12 +253,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - **Saeb 2025, 9º ano, matemática:** média 213; muito atrás, com muito espaço para subir; faltam 86,9 pontos para o adequado; aprovação 100%; Ideb 3,7; 180 matrículas na etapa. A Escola Municipal Educ Basica Imaculada Conceicao está 86,9 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Educ Basica Joao Lino de Medeiros (Monteirópolis, Inep 27010600)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010600).
 - **Perfil (Censo 2025):** anos iniciais; rural; 89 alunos; 6 turmas (14,8 alunos por turma); 3 professores; matrículas por etapa: pré-escola 7, anos iniciais 34, EJA 48; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 0%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (9 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Educ Basica Lino Francisco (Monteirópolis, Inep 27010635)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010635).
 - **Perfil (Censo 2025):** anos iniciais; rural; 208 alunos; 11 turmas (18,9 alunos por turma); 10 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 85, EJA 123; 29 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 8,2%.
@@ -254,6 +269,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - **Saeb 2025, 5º ano, matemática:** média 216; no caminho; faltam 9,0 pontos para o adequado; aprovação 100%; Ideb 5,8; 85 matrículas na etapa. A Escola Municipal Educ Basica Lino Francisco está a 9,0 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Educacao Basica Jose Clemente (Monteirópolis, Inep 27010619)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010619).
 - **Perfil (Censo 2025):** anos iniciais; rural; 190 alunos; 13 turmas (14,6 alunos por turma); 13 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 11, pré-escola 21, anos iniciais 58, EJA 100; 58 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 65%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -262,6 +278,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - **Saeb 2025, 5º ano, matemática:** média 250; já no adequado; aprovação 100%; Ideb 6,7; 58 matrículas na etapa. A Escola Municipal Educacao Basica Jose Clemente já está no adequado em Matemática no 5º ano (média 250,1). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Educacao Basica Renato Maciel (Monteirópolis, Inep 27010660)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010660).
 - **Perfil (Censo 2025):** anos iniciais; rural; 85 alunos; 6 turmas (14,2 alunos por turma); 6 professores; matrículas por etapa: anos iniciais 46, EJA 39; 20 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -269,11 +286,13 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Educacao Basica Sao Jose (Monteirópolis, Inep 27010678)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010678).
 - **Perfil (Censo 2025):** rural; 125 alunos; 8 turmas (15,6 alunos por turma); 7 professores; matrículas por etapa: creche 53, pré-escola 13, EJA 59; 66 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Educacao Basica Sao Luiz (Monteirópolis, Inep 27010732)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010732).
 - **Perfil (Censo 2025):** rural; 47 alunos; 4 turmas (11,8 alunos por turma); 5 professores; matrículas por etapa: creche 21, pré-escola 26; 47 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.

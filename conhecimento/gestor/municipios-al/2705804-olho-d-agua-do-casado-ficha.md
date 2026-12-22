@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Olho d'Água do Casado se destaca entre as 102 redes municipais do estado:** mudança do Ideb anos finais, 2019 a 2025, +1,4 (14º de 100).
 - **Onde Olho d'Água do Casado mais precisa avançar:** Ideb anos iniciais (99º de 102); aprendizado adequado no 5º ano (97º de 102); crianças de 0 a 3 anos na creche (97º de 102). Lista completa em 'deficiências'.
 
+## Olho d'Água do Casado: onde ver no Observatório EduTrilha
+- **Telas de Olho d'Água do Casado no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705804), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705804/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705804/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705804/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705804/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Olho d'Água do Casado: deficiências: onde a rede está atrás
-- **Olho d'Água do Casado, VAAR que deixou de entrar em 2025 e 2026:** R$ 645 mil a R$ 788 mil (R$ 421 por aluno; a 40ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 640 mil e R$ 790 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Olho d'Água do Casado, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Olho d'Água do Casado, VAAR que deixou de entrar em 2025 e 2026:** R$ 645 mil a R$ 788 mil (R$ 421 por aluno; a 40ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 640 mil e R$ 790 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705804/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Olho d'Água do Casado, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Olho d'Água do Casado, pré-escola, que é obrigatória:** 85% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Olho d'Água do Casado, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -94,7 +96,7 @@ Escolas de Olho d'Água do Casado pelo Saeb de 2025, em grupos pela distância d
 - **Olho d'Água do Casado, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal de Educacao Basica Jeronimo Vieira Souza (5º ano matemática, faltam 1,5); Escola Municipal de Educacao Basica Dom Pedro II (9º ano matemática, faltam 2,3; 5º ano português, faltam 4,2).
 - **Olho d'Água do Casado, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Educacao Basica Jeronimo Vieira Souza (5º ano português, faltam 7,4); Escola Municipal de Educacao Basica Amelia Martins (5º ano português, faltam 12,5).
 - **Olho d'Água do Casado, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Escola Municipal de Educacao Basica Amelia Martins (5º ano matemática, faltam 30,3); Escola Municipal de Educacao Basica Antenor Serpa (9º ano português, faltam 31,6; 9º ano matemática, faltam 58,9); Escola Municipal de Educacao Basica Dom Pedro II (5º ano matemática, faltam 43,1; 9º ano português, faltam 48,1).
-- **Olho d'Água do Casado, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Olho d'Água do Casado, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705804/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -107,11 +109,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Olho d'Água do Cas
 - **Olho d'Água do Casado, com quem aprender em alunos alfabetizados no 2º ano** (Olho d'Água do Casado: 51%): Belo Monte está à frente, com 100% (1.156 alunos no VAAR, renda R$ 553); Maravilha está à frente, com 99% (1.724 alunos no VAAR, renda R$ 713).
 
 ## Olho d'Água do Casado: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Olho d'Água do Casado, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Olho d'Água do Casado, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Olho d'Água do Casado, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Olho d'Água do Casado, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2705804/2708709) põe as redes lado a lado.
 
-- **São Miguel dos Milagres, comparada com Olho d'Água do Casado** (1.736 alunos contados no VAAR; Olho d'Água do Casado tem 1.703): Ideb anos iniciais 5,0 (Olho d'Água do Casado: 5,0); Ideb anos finais 4,3 (Olho d'Água do Casado: 4,5); aprendizado adequado no 5º ano 42% (Olho d'Água do Casado: 34%); alunos alfabetizados no 2º ano 50% (Olho d'Água do Casado: 51%); gasto com educação por aluno R$ 15.480 (Olho d'Água do Casado: R$ 14.713); VAAR por aluno, 2025 e 2026 R$ 1.429 (Olho d'Água do Casado: R$ 939); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Olho d'Água do Casado: R$ 421).
-- **Campo Grande, comparada com Olho d'Água do Casado** (1.244 alunos contados no VAAR; Olho d'Água do Casado tem 1.703): Ideb anos iniciais 6,4 (Olho d'Água do Casado: 5,0); Ideb anos finais 6,7 (Olho d'Água do Casado: 4,5); aprendizado adequado no 5º ano 72% (Olho d'Água do Casado: 34%); alunos alfabetizados no 2º ano 72% (Olho d'Água do Casado: 51%); gasto com educação por aluno R$ 10.606 (Olho d'Água do Casado: R$ 14.713); VAAR por aluno, 2025 e 2026 R$ 1.769 (Olho d'Água do Casado: R$ 939); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 740 (Olho d'Água do Casado: R$ 421).
-- **Barra de São Miguel, comparada com Olho d'Água do Casado** (1.490 alunos contados no VAAR; Olho d'Água do Casado tem 1.703): Ideb anos iniciais 6,2 (Olho d'Água do Casado: 5,0); Ideb anos finais 4,7 (Olho d'Água do Casado: 4,5); aprendizado adequado no 5º ano 53% (Olho d'Água do Casado: 34%); alunos alfabetizados no 2º ano 61% (Olho d'Água do Casado: 51%); gasto com educação por aluno R$ 12.464 (Olho d'Água do Casado: R$ 14.713); VAAR por aluno, 2025 e 2026 R$ 1.551 (Olho d'Água do Casado: R$ 939); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Olho d'Água do Casado: R$ 421).
+- **São Miguel dos Milagres, comparada com Olho d'Água do Casado** (1.736 alunos contados no VAAR; Olho d'Água do Casado tem 1.703): Ideb anos iniciais 5,0 (Olho d'Água do Casado: 5,0); Ideb anos finais 4,3 (Olho d'Água do Casado: 4,5); aprendizado adequado no 5º ano 42% (Olho d'Água do Casado: 34%); alunos alfabetizados no 2º ano 50% (Olho d'Água do Casado: 51%); gasto com educação por aluno R$ 15.480 (Olho d'Água do Casado: R$ 14.713); VAAR por aluno, 2025 e 2026 R$ 1.429 (Olho d'Água do Casado: R$ 939); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Olho d'Água do Casado: R$ 421). Lado a lado no Observatório: [Olho d'Água do Casado e São Miguel dos Milagres](https://edutrilha.com.br/observatorio/comparar/2705804/2708709).
+- **Campo Grande, comparada com Olho d'Água do Casado** (1.244 alunos contados no VAAR; Olho d'Água do Casado tem 1.703): Ideb anos iniciais 6,4 (Olho d'Água do Casado: 5,0); Ideb anos finais 6,7 (Olho d'Água do Casado: 4,5); aprendizado adequado no 5º ano 72% (Olho d'Água do Casado: 34%); alunos alfabetizados no 2º ano 72% (Olho d'Água do Casado: 51%); gasto com educação por aluno R$ 10.606 (Olho d'Água do Casado: R$ 14.713); VAAR por aluno, 2025 e 2026 R$ 1.769 (Olho d'Água do Casado: R$ 939); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 740 (Olho d'Água do Casado: R$ 421). Lado a lado no Observatório: [Olho d'Água do Casado e Campo Grande](https://edutrilha.com.br/observatorio/comparar/2705804/2701506).
+- **Barra de São Miguel, comparada com Olho d'Água do Casado** (1.490 alunos contados no VAAR; Olho d'Água do Casado tem 1.703): Ideb anos iniciais 6,2 (Olho d'Água do Casado: 5,0); Ideb anos finais 4,7 (Olho d'Água do Casado: 4,5); aprendizado adequado no 5º ano 53% (Olho d'Água do Casado: 34%); alunos alfabetizados no 2º ano 61% (Olho d'Água do Casado: 51%); gasto com educação por aluno R$ 12.464 (Olho d'Água do Casado: R$ 14.713); VAAR por aluno, 2025 e 2026 R$ 1.551 (Olho d'Água do Casado: R$ 939); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Olho d'Água do Casado: R$ 421). Lado a lado no Observatório: [Olho d'Água do Casado e Barra de São Miguel](https://edutrilha.com.br/observatorio/comparar/2705804/2700607).
 - **Mediana das redes municipais do estado, para comparar com Olho d'Água do Casado:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Olho d'Água do Casado: posição entre as redes municipais de Alagoas
@@ -173,7 +175,7 @@ Redes de Alagoas com população parecida com a de Olho d'Água do Casado, lado 
 R$ 1,6 mi de 2023 a 2026 (2025: R$ 963 mil · 2026: R$ 637 mil; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 939 por aluno: 79º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Olho d'Água do Casado deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 645 mil a R$ 788 mil em 2025 e 2026, R$ 421 por aluno. Em 2026, deixaram de entrar entre R$ 640 mil e R$ 790 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 645 mil a R$ 788 mil em 2025 e 2026, R$ 421 por aluno. Em 2026, deixaram de entrar entre R$ 640 mil e R$ 790 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705804/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Olho d'Água do Casado deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 470 mil e R$ 610 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -193,6 +195,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Olho d'Água do Casado?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São Miguel dos Milagres, Campo Grande, Barra de São Miguel. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Olho d'Água do Casado, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Olho d'Água do Casado no Observatório EduTrilha?**
+Nas telas de Olho d'Água do Casado: [Resultados](https://edutrilha.com.br/observatorio/municipio/2705804), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705804/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705804/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705804/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705804/plano).
+
 
 ## Olho d'Água do Casado: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -201,11 +206,13 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 7 escolas da rede municipal de Olho d'Água do Casado no Censo recente, em ordem de nome.
 
 ### Creche Municipal Professora Nailde de Oliveira Sandes (Olho d'Água do Casado, Inep 27054586)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054586).
 - **Perfil (Censo 2025):** urbana; 82 alunos; 12 turmas (6,8 alunos por turma); 6 professores; matrículas por etapa: creche 82; 50 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Amelia Martins (Olho d'Água do Casado, Inep 27220095)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220095).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 600 alunos; 23 turmas (26,1 alunos por turma); 29 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 600; 86 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 56%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 6,5%.
@@ -214,6 +221,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 195; muito atrás, com muito espaço para subir; faltam 30,3 pontos para o adequado; aprovação 98%; Ideb 5,0; 600 matrículas na etapa. A Escola Municipal de Educacao Basica Amelia Martins está 30,3 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Antenor Serpa (Olho d'Água do Casado, Inep 27003701)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27003701).
 - **Perfil (Censo 2025):** anos finais; urbana; 776 alunos; 27 turmas (28,7 alunos por turma); 39 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 556, EJA 220; 5 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 56%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos finais 20,9%.
@@ -222,6 +230,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 9º ano, matemática:** média 241; muito atrás, com muito espaço para subir; faltam 58,9 pontos para o adequado; aprovação 95%; Ideb 4,5; 556 matrículas na etapa. A Escola Municipal de Educacao Basica Antenor Serpa está 58,9 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Dom Pedro II (Olho d'Água do Casado, Inep 27223809)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223809).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 162 alunos; 12 turmas (13,5 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 15, pré-escola 23, anos iniciais 78, anos finais 46.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 42%; nos anos finais 31%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 10,3%; nos anos finais 34,8%.
@@ -233,6 +242,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 182; muito atrás, com muito espaço para subir; faltam 43,1 pontos para o adequado; aprovação 100%; Ideb 4,5; 78 matrículas na etapa. A Escola Municipal de Educacao Basica Dom Pedro Ii está 43,1 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Jeronimo Vieira Souza (Olho d'Água do Casado, Inep 27003795)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27003795).
 - **Perfil (Censo 2025):** anos iniciais; rural; 108 alunos; 7 turmas (15,4 alunos por turma); 7 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 25, anos iniciais 83.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 35%; regularidade dos professores 4,5 de 5; distorção idade-série nos anos iniciais 1,2%.
@@ -241,6 +251,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 198; por pouco do próximo nível; faltam 1,5 pontos para o nível 4; aprovação 100%; Ideb 5,3; 83 matrículas na etapa. A Escola Municipal de Educacao Basica Jeronimo Vieira Souza ficou a 1,5 ponto do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 26,5 pontos.
 
 ### Escola Municipal de Educacao Basica Manoel Fernandes Leite (Olho d'Água do Casado, Inep 27003817)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27003817).
 - **Perfil (Censo 2025):** urbana; 253 alunos; 16 turmas (15,8 alunos por turma); 19 professores; matrículas por etapa: creche 46, pré-escola 207.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
@@ -248,6 +259,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Rui Barbosa (Olho d'Água do Casado, Inep 27003868)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27003868).
 - **Perfil (Censo 2025):** anos iniciais; rural; 35 alunos; 2 turmas (17,5 alunos por turma); 3 professores; matrículas por etapa: pré-escola 16, anos iniciais 19.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 10,5%.

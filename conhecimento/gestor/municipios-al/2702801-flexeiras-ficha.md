@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Flexeiras se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos iniciais, 100% (1º de 102); crianças de 4 e 5 anos na pré-escola, 108% (4º de 102).
 - **Onde Flexeiras mais precisa avançar:** crianças de 0 a 3 anos na creche (77º de 102); distorção idade-série no fundamental (77º de 102). Lista completa em 'deficiências'.
 
+## Flexeiras: onde ver no Observatório EduTrilha
+- **Telas de Flexeiras no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2702801), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702801/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702801/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702801/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702801/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Flexeiras: deficiências: onde a rede está atrás
-- **Flexeiras, VAAR que deixou de entrar em 2025 e 2026:** R$ 499 mil a R$ 675 mil (R$ 309 por aluno; a 46ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 500 mil e R$ 670 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Flexeiras, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Flexeiras, VAAR que deixou de entrar em 2025 e 2026:** R$ 499 mil a R$ 675 mil (R$ 309 por aluno; a 46ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 500 mil e R$ 670 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702801/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Flexeiras, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Crianças de 0 a 3 anos na creche: 35%, 77º de 102; mediana 46%.
   - Distorção idade-série no fundamental: 11,7%, 77º de 102; mediana 8,6%.
@@ -89,12 +91,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Flexeiras, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 0 de 1.
 
 Escolas de Flexeiras pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Flexeiras, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Ensino Fundamental Delcio Vercosa de Amorim (5º ano português, faltam 2,4).
+- **Flexeiras, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Ensino Fundamental Delcio Vercosa de Amorim (5º ano português, faltam 2,4). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702801/plano) mostra as escolas por grupo.
 - **Flexeiras, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Ensino Fundamental Guilherme Calheiros (9º ano português, faltam 3,6).
 - **Flexeiras, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Ensino Fundamental Flora Cavalcante (5º ano português, faltam 6,1; 5º ano matemática, faltam 16,4); Escola Municipal de Ensino Fundamental Nossa Senhora da Conceicao (5º ano português, faltam 10,7).
 - **Flexeiras, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Ensino Fundamental Nossa Senhora da Conceicao (5º ano matemática, faltam 30,6); Escola Municipal de Ensino Fundamental Guilherme Calheiros (9º ano matemática, faltam 62,1).
 - **Flexeiras, já no adequado** (média no adequado ou acima): 3 escolas. Escola Municipal de Ensino Fundamental Delcio Vercosa de Amorim (5º ano matemática); Escola Municipal de Ensino Fundamental Dr Jarbas Maya de Omena (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Senador Benedito de Lira (5º ano português; 5º ano matemática).
-- **Flexeiras, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Flexeiras, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702801/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -107,11 +109,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Flexeiras que estã
 - **Flexeiras, com quem aprender em alunos alfabetizados no 2º ano** (Flexeiras: 60%): Belo Monte está à frente, com 100% (1.156 alunos no VAAR, renda R$ 553); Maravilha está à frente, com 99% (1.724 alunos no VAAR, renda R$ 713).
 
 ## Flexeiras: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Flexeiras, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Flexeiras, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Flexeiras, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Flexeiras, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2702801/2701100) põe as redes lado a lado.
 
-- **Branquinha (resultado a conferir), comparada com Flexeiras** (2.002 alunos contados no VAAR; Flexeiras tem 1.898): Ideb anos iniciais 9,7 (Flexeiras: 6,4); Ideb anos finais 8,6 (Flexeiras: 4,7); aprendizado adequado no 5º ano 99% (Flexeiras: 57%); alunos alfabetizados no 2º ano 91% (Flexeiras: 60%); gasto com educação por aluno R$ 13.939 (Flexeiras: R$ 11.126); VAAR por aluno, 2025 e 2026 R$ 2.258 (Flexeiras: R$ 1.215); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Flexeiras: R$ 309).
-- **Maravilha, comparada com Flexeiras** (1.724 alunos contados no VAAR; Flexeiras tem 1.898): Ideb anos iniciais 6,4 (Flexeiras: 6,4); Ideb anos finais 5,4 (Flexeiras: 4,7); aprendizado adequado no 5º ano 60% (Flexeiras: 57%); alunos alfabetizados no 2º ano 99% (Flexeiras: 60%); gasto com educação por aluno R$ 12.911 (Flexeiras: R$ 11.126); VAAR por aluno, 2025 e 2026 R$ 1.724 (Flexeiras: R$ 1.215); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 433 (Flexeiras: R$ 309).
-- **Jequiá da Praia (resultado a conferir), comparada com Flexeiras** (1.787 alunos contados no VAAR; Flexeiras tem 1.898): Ideb anos iniciais 9,1 (Flexeiras: 6,4); Ideb anos finais 7,3 (Flexeiras: 4,7); aprendizado adequado no 5º ano 98% (Flexeiras: 57%); alunos alfabetizados no 2º ano 92% (Flexeiras: 60%); gasto com educação por aluno R$ 12.590 (Flexeiras: R$ 11.126); VAAR por aluno, 2025 e 2026 R$ 0 (Flexeiras: R$ 1.215); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.650 (Flexeiras: R$ 309).
+- **Branquinha (resultado a conferir), comparada com Flexeiras** (2.002 alunos contados no VAAR; Flexeiras tem 1.898): Ideb anos iniciais 9,7 (Flexeiras: 6,4); Ideb anos finais 8,6 (Flexeiras: 4,7); aprendizado adequado no 5º ano 99% (Flexeiras: 57%); alunos alfabetizados no 2º ano 91% (Flexeiras: 60%); gasto com educação por aluno R$ 13.939 (Flexeiras: R$ 11.126); VAAR por aluno, 2025 e 2026 R$ 2.258 (Flexeiras: R$ 1.215); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Flexeiras: R$ 309). Lado a lado no Observatório: [Flexeiras e Branquinha](https://edutrilha.com.br/observatorio/comparar/2702801/2701100).
+- **Maravilha, comparada com Flexeiras** (1.724 alunos contados no VAAR; Flexeiras tem 1.898): Ideb anos iniciais 6,4 (Flexeiras: 6,4); Ideb anos finais 5,4 (Flexeiras: 4,7); aprendizado adequado no 5º ano 60% (Flexeiras: 57%); alunos alfabetizados no 2º ano 99% (Flexeiras: 60%); gasto com educação por aluno R$ 12.911 (Flexeiras: R$ 11.126); VAAR por aluno, 2025 e 2026 R$ 1.724 (Flexeiras: R$ 1.215); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 433 (Flexeiras: R$ 309). Lado a lado no Observatório: [Flexeiras e Maravilha](https://edutrilha.com.br/observatorio/comparar/2702801/2704609).
+- **Jequiá da Praia (resultado a conferir), comparada com Flexeiras** (1.787 alunos contados no VAAR; Flexeiras tem 1.898): Ideb anos iniciais 9,1 (Flexeiras: 6,4); Ideb anos finais 7,3 (Flexeiras: 4,7); aprendizado adequado no 5º ano 98% (Flexeiras: 57%); alunos alfabetizados no 2º ano 92% (Flexeiras: 60%); gasto com educação por aluno R$ 12.590 (Flexeiras: R$ 11.126); VAAR por aluno, 2025 e 2026 R$ 0 (Flexeiras: R$ 1.215); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.650 (Flexeiras: R$ 309). Lado a lado no Observatório: [Flexeiras e Jequiá da Praia](https://edutrilha.com.br/observatorio/comparar/2702801/2703759).
 - **Mediana das redes municipais do estado, para comparar com Flexeiras:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Flexeiras: posição entre as redes municipais de Alagoas
@@ -173,7 +175,7 @@ Redes de Alagoas com população parecida com a de Flexeiras, lado a lado. Parec
 R$ 2,3 mi de 2023 a 2026 (2025: R$ 589 mil · 2026: R$ 1,7 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.215 por aluno: 64º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Flexeiras deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 499 mil a R$ 675 mil em 2025 e 2026, R$ 309 por aluno. Em 2025, deixaram de entrar entre R$ 500 mil e R$ 670 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 499 mil a R$ 675 mil em 2025 e 2026, R$ 309 por aluno. Em 2025, deixaram de entrar entre R$ 500 mil e R$ 670 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702801/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Flexeiras deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 580 mil e R$ 750 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -193,6 +195,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Flexeiras?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Branquinha, Maravilha, Jequiá da Praia. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Flexeiras, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Flexeiras no Observatório EduTrilha?**
+Nas telas de Flexeiras: [Resultados](https://edutrilha.com.br/observatorio/municipio/2702801), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702801/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702801/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702801/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702801/plano).
+
 
 ## Flexeiras: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -201,24 +206,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Branq
 10 escolas da rede municipal de Flexeiras no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Euclides Marinho Magalhaes (Flexeiras, Inep 27224430)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224430).
 - **Perfil (Censo 2025):** urbana; 256 alunos; 14 turmas (18,3 alunos por turma); 20 professores; matrículas por etapa: creche 256; 117 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Infantil Antonia Cavalcante de Almeida (Flexeiras, Inep 27214257)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27214257).
 - **Perfil (Censo 2025):** urbana; 150 alunos; 7 turmas (21,4 alunos por turma); 8 professores; matrículas por etapa: pré-escola 150; 21 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Infantil Professora Leonor Carvalho Marinho (Flexeiras, Inep 27028186)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028186).
 - **Perfil (Censo 2025):** urbana; 120 alunos; 6 turmas (20,0 alunos por turma); 6 professores; matrículas por etapa: pré-escola 120; 39 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Delcio Vercosa de Amorim (Flexeiras, Inep 27214354)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27214354).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 171 alunos; 7 turmas (24,4 alunos por turma); 8 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 132, EJA 39; 132 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 8,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 5,3%.
@@ -227,6 +236,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Branq
 - **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 99%; Ideb 5,9; 132 matrículas na etapa. A Escola Municipal de Ensino Fundamental Delcio Vercosa de Amorim já está no adequado em Matemática no 5º ano (média 228,0). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Ensino Fundamental Dr Jarbas Maya de Omena (Flexeiras, Inep 27028305)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028305).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 413 alunos; 14 turmas (29,5 alunos por turma); 19 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 281, EJA 132; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 2,8%.
@@ -235,6 +245,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Branq
 - **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 100%; Ideb 6,5; 281 matrículas na etapa. A Escola Municipal de Ensino Fundamental Dr Jarbas Maya de Omena já está no adequado em Matemática no 5º ano (média 234,1). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Ensino Fundamental Flora Cavalcante (Flexeiras, Inep 27219194)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219194).
 - **Perfil (Censo 2025):** anos iniciais; rural; 145 alunos; 8 turmas (18,1 alunos por turma); 10 professores; matrículas por etapa: pré-escola 32, anos iniciais 90, EJA 23; 37 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 12%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 12,2%.
@@ -243,6 +254,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Branq
 - **Saeb 2025, 5º ano, matemática:** média 209; no caminho; faltam 16,4 pontos para o adequado; aprovação 99%; Ideb 5,4; 90 matrículas na etapa. A Escola Municipal de Ensino Fundamental Flora Cavalcante está a 16,4 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Guilherme Calheiros (Flexeiras, Inep 27221075)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221075).
 - **Perfil (Censo 2025):** anos finais; urbana; 765 alunos; 23 turmas (33,3 alunos por turma); 24 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 765; 38 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 64%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos finais 18,0%.
@@ -252,12 +264,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Branq
 - **Saeb 2025, 9º ano, matemática:** média 238; muito atrás, com muito espaço para subir; faltam 62,1 pontos para o adequado; aprovação 99%; Ideb 4,7; 765 matrículas na etapa. A Escola Municipal de Ensino Fundamental Guilherme Calheiros está 62,1 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Ensino Fundamental Maria das Merces Gomes Fragoso (Flexeiras, Inep 27028364)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028364).
 - **Perfil (Censo 2025):** rural; 52 alunos; 2 turmas (26,0 alunos por turma); 2 professores; matrículas por etapa: EJA 52.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Nossa Senhora da Conceicao (Flexeiras, Inep 27028178)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27028178).
 - **Perfil (Censo 2025):** anos iniciais; rural; 160 alunos; 9 turmas (17,8 alunos por turma); 12 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 33, anos iniciais 77, EJA 50; 110 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 7%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 15,6%.
@@ -266,6 +280,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Branq
 - **Saeb 2025, 5º ano, matemática:** média 194; muito atrás, com muito espaço para subir; faltam 30,6 pontos para o adequado; aprovação 99%; Ideb 5,0; 77 matrículas na etapa. A Escola Municipal de Ensino Fundamental Nossa Senhora da Conceicao está 30,6 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Ensino Fundamental Senador Benedito de Lira (Flexeiras, Inep 27051897)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051897).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 271 alunos; 10 turmas (27,1 alunos por turma); 10 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 271; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 4,8%.

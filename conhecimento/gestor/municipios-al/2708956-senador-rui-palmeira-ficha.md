@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Senador Rui Palmeira se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102).
 - **Onde Senador Rui Palmeira mais precisa avançar:** aulas com formação adequada, anos finais (89º de 102); aprendizado adequado no 9º ano (77º de 102). Lista completa em 'deficiências'.
 
+## Senador Rui Palmeira: onde ver no Observatório EduTrilha
+- **Telas de Senador Rui Palmeira no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708956), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708956/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708956/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708956/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708956/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Senador Rui Palmeira: deficiências: onde a rede está atrás
 - **Senador Rui Palmeira, pré-escola, que é obrigatória:** 97% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Senador Rui Palmeira, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -83,11 +86,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Senador Rui Palmeira, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 4 (0%). Subiram desde 2023: 3 de 4.
 
 Escolas de Senador Rui Palmeira pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Senador Rui Palmeira, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Antonio Emilia (5º ano português, faltam 4,7).
+- **Senador Rui Palmeira, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Antonio Emilia (5º ano português, faltam 4,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708956/plano) mostra as escolas por grupo.
 - **Senador Rui Palmeira, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal de Educacao Basica Enio Ricardo Gomes (5º ano matemática, faltam 5,3); Escola Municipal de Educacao Basica Emidio Januario de Melo (5º ano português, faltam 7,8; 5º ano matemática, faltam 18,2); Escola Municipal de Educacao Basica Vereador Fernando Nepomuceno (5º ano português, faltam 18,4; 9º ano português, faltam 23,7); Escola Municipal de Educacao Basica Antonio Emilia (5º ano matemática, faltam 18,6; 9º ano português, faltam 19,9).
 - **Senador Rui Palmeira, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Educacao Basica Sagrado Coracao de Jesus (9º ano português, faltam 30,1; 9º ano matemática, faltam 55,7); Escola Municipal de Educacao Basica Vereador Fernando Nepomuceno (9º ano matemática, faltam 34,1; 5º ano matemática, faltam 47,1); Escola Municipal de Educacao Basica Enio Ricardo Gomes (9º ano português, faltam 34,5; 9º ano matemática, faltam 56,5); Escola Municipal de Educacao Basica Antonio Emilia (9º ano matemática, faltam 41,3).
 - **Senador Rui Palmeira, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Enio Ricardo Gomes (5º ano português); Escola Municipal de Educacao Basica Maria de Jesus Vieira de Carvalho (5º ano português; 5º ano matemática).
-- **Senador Rui Palmeira, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Senador Rui Palmeira, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708956/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -100,11 +103,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Senador Rui Palmeir
 - **Senador Rui Palmeira, com quem aprender em aulas com formação adequada, anos iniciais** (Senador Rui Palmeira: 64%): Flexeiras está à frente, com 100% (1.898 alunos no VAAR, renda R$ 656); Roteiro está à frente, com 100% (1.317 alunos no VAAR, renda R$ 665).
 
 ## Senador Rui Palmeira: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Senador Rui Palmeira, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Senador Rui Palmeira, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Senador Rui Palmeira, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Senador Rui Palmeira, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2708956/2707206) põe as redes lado a lado.
 
-- **Poço das Trincheiras, comparada com Senador Rui Palmeira** (2.493 alunos contados no VAAR; Senador Rui Palmeira tem 2.437): Ideb anos iniciais 5,4 (Senador Rui Palmeira: 6,5); Ideb anos finais 4,8 (Senador Rui Palmeira: 4,8); aprendizado adequado no 5º ano 42% (Senador Rui Palmeira: 49%); alunos alfabetizados no 2º ano 70% (Senador Rui Palmeira: 75%); gasto com educação por aluno R$ 15.607 (Senador Rui Palmeira: R$ 13.824); VAAR por aluno, 2025 e 2026 R$ 1.516 (Senador Rui Palmeira: R$ 1.434); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Senador Rui Palmeira: R$ 0).
-- **Ouro Branco, comparada com Senador Rui Palmeira** (2.045 alunos contados no VAAR; Senador Rui Palmeira tem 2.437): Ideb anos iniciais 6,4 (Senador Rui Palmeira: 6,5); Ideb anos finais 5,3 (Senador Rui Palmeira: 4,8); aprendizado adequado no 5º ano 61% (Senador Rui Palmeira: 49%); alunos alfabetizados no 2º ano 90% (Senador Rui Palmeira: 75%); gasto com educação por aluno R$ 12.552 (Senador Rui Palmeira: R$ 13.824); VAAR por aluno, 2025 e 2026 R$ 1.731 (Senador Rui Palmeira: R$ 1.434); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Senador Rui Palmeira: R$ 0).
-- **Santana do Mundaú (resultado a conferir), comparada com Senador Rui Palmeira** (1.884 alunos contados no VAAR; Senador Rui Palmeira tem 2.437): Ideb anos iniciais 10,0 (Senador Rui Palmeira: 6,5); Ideb anos finais 9,2 (Senador Rui Palmeira: 4,8); aprendizado adequado no 5º ano 100% (Senador Rui Palmeira: 49%); alunos alfabetizados no 2º ano 100% (Senador Rui Palmeira: 75%); gasto com educação por aluno R$ 14.903 (Senador Rui Palmeira: R$ 13.824); VAAR por aluno, 2025 e 2026 R$ 2.869 (Senador Rui Palmeira: R$ 1.434); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Senador Rui Palmeira: R$ 0).
+- **Poço das Trincheiras, comparada com Senador Rui Palmeira** (2.493 alunos contados no VAAR; Senador Rui Palmeira tem 2.437): Ideb anos iniciais 5,4 (Senador Rui Palmeira: 6,5); Ideb anos finais 4,8 (Senador Rui Palmeira: 4,8); aprendizado adequado no 5º ano 42% (Senador Rui Palmeira: 49%); alunos alfabetizados no 2º ano 70% (Senador Rui Palmeira: 75%); gasto com educação por aluno R$ 15.607 (Senador Rui Palmeira: R$ 13.824); VAAR por aluno, 2025 e 2026 R$ 1.516 (Senador Rui Palmeira: R$ 1.434); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Senador Rui Palmeira: R$ 0). Lado a lado no Observatório: [Senador Rui Palmeira e Poço das Trincheiras](https://edutrilha.com.br/observatorio/comparar/2708956/2707206).
+- **Ouro Branco, comparada com Senador Rui Palmeira** (2.045 alunos contados no VAAR; Senador Rui Palmeira tem 2.437): Ideb anos iniciais 6,4 (Senador Rui Palmeira: 6,5); Ideb anos finais 5,3 (Senador Rui Palmeira: 4,8); aprendizado adequado no 5º ano 61% (Senador Rui Palmeira: 49%); alunos alfabetizados no 2º ano 90% (Senador Rui Palmeira: 75%); gasto com educação por aluno R$ 12.552 (Senador Rui Palmeira: R$ 13.824); VAAR por aluno, 2025 e 2026 R$ 1.731 (Senador Rui Palmeira: R$ 1.434); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Senador Rui Palmeira: R$ 0). Lado a lado no Observatório: [Senador Rui Palmeira e Ouro Branco](https://edutrilha.com.br/observatorio/comparar/2708956/2706109).
+- **Santana do Mundaú (resultado a conferir), comparada com Senador Rui Palmeira** (1.884 alunos contados no VAAR; Senador Rui Palmeira tem 2.437): Ideb anos iniciais 10,0 (Senador Rui Palmeira: 6,5); Ideb anos finais 9,2 (Senador Rui Palmeira: 4,8); aprendizado adequado no 5º ano 100% (Senador Rui Palmeira: 49%); alunos alfabetizados no 2º ano 100% (Senador Rui Palmeira: 75%); gasto com educação por aluno R$ 14.903 (Senador Rui Palmeira: R$ 13.824); VAAR por aluno, 2025 e 2026 R$ 2.869 (Senador Rui Palmeira: R$ 1.434); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Senador Rui Palmeira: R$ 0). Lado a lado no Observatório: [Senador Rui Palmeira e Santana do Mundaú](https://edutrilha.com.br/observatorio/comparar/2708956/2708105).
 - **Mediana das redes municipais do estado, para comparar com Senador Rui Palmeira:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Senador Rui Palmeira: posição entre as redes municipais de Alagoas
@@ -186,6 +189,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Senador Rui Palmeira?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Poço das Trincheiras, Ouro Branco, Santana do Mundaú. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Senador Rui Palmeira, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Senador Rui Palmeira no Observatório EduTrilha?**
+Nas telas de Senador Rui Palmeira: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708956), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708956/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708956/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708956/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708956/plano).
+
 
 ## Senador Rui Palmeira: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -194,23 +200,27 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Poço
 15 escolas da rede municipal de Senador Rui Palmeira no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Professora Vilma Vieira de Melo (Senador Rui Palmeira, Inep 27054390)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054390).
 - **Perfil (Censo 2025):** urbana; 129 alunos; 9 turmas (14,3 alunos por turma); 13 professores; matrículas por etapa: creche 129; 34 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Nossa Senhora da Conceicao (Senador Rui Palmeira, Inep 27053849)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053849).
 - **Perfil (Censo 2025):** rural; 145 alunos; 10 turmas (14,5 alunos por turma); 16 professores; matrículas por etapa: creche 71, pré-escola 74; 74 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Ensino Infantil Professora Leonora da Conceicao (Senador Rui Palmeira, Inep 27050769)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050769).
 - **Perfil (Censo 2025):** urbana; 234 alunos; 15 turmas (15,6 alunos por turma); 19 professores; matrículas por etapa: creche 57, pré-escola 177; 109 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Amaurilio Ferreira Lima (Senador Rui Palmeira, Inep 27009106)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009106).
 - **Perfil (Censo 2025):** anos iniciais; rural; 83 alunos; 5 turmas (16,6 alunos por turma); 6 professores; matrículas por etapa: creche 11, pré-escola 20, anos iniciais 52; 20 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 10%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 5,8%.
@@ -218,6 +228,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Poço
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Antonio Emilia (Senador Rui Palmeira, Inep 27349012)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27349012).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 296 alunos; 16 turmas (18,5 alunos por turma); 19 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 18, pré-escola 27, anos iniciais 111, anos finais 71, EJA 69; 111 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 7,3, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 40%; nos anos finais 9%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 1,8%; nos anos finais 14,1%.
@@ -229,6 +240,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Poço
 - **Saeb 2025, 5º ano, matemática:** média 206; no caminho; faltam 18,6 pontos para o adequado; aprovação 100%; Ideb 5,5; 111 matrículas na etapa. A Escola Municipal de Educacao Basica Antonio Emilia está a 18,6 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Emidio Januario de Melo (Senador Rui Palmeira, Inep 27008932)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008932).
 - **Perfil (Censo 2025):** anos iniciais; rural; 127 alunos; 8 turmas (15,9 alunos por turma); 10 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 30, pré-escola 25, anos iniciais 72; 14 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 73%; nos anos finais 0%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 1,4%.
@@ -237,6 +249,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Poço
 - **Saeb 2025, 5º ano, matemática:** média 207; no caminho; faltam 18,2 pontos para o adequado; aprovação 100%; Ideb 5,4; 72 matrículas na etapa. A Escola Municipal de Educacao Basica Emidio Januario de Melo está a 18,2 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Enio Ricardo Gomes (Senador Rui Palmeira, Inep 27223744)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223744).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 391 alunos; 21 turmas (18,6 alunos por turma); 23 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 176, anos finais 164, EJA 51; 49 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 56%; nos anos finais 40%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 4,0%; nos anos finais 12,2%.
@@ -248,18 +261,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Poço
 - **Saeb 2025, 5º ano, matemática:** média 220; no caminho; faltam 5,3 pontos para o adequado; aprovação 100%; Ideb 5,9; 176 matrículas na etapa. A Escola Municipal de Educacao Basica Enio Ricardo Gomes está a 5,3 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Jose Ferreira Lima (Senador Rui Palmeira, Inep 27348016)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27348016).
 - **Perfil (Censo 2024):** rural; 69 alunos; 2 turmas (34,5 alunos por turma); 2 professores; matrículas por etapa: EJA 69.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2024, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Manoel Vieira da Silva (Senador Rui Palmeira, Inep 27008711)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008711).
 - **Perfil (Censo 2024):** rural; 18 alunos; 1 turma (18,0 alunos por turma); 1 professor; matrículas por etapa: EJA 18.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2024, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Maria de Jesus Vieira de Carvalho (Senador Rui Palmeira, Inep 27009122)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009122).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 281 alunos; 13 turmas (21,6 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 281; 102 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 74%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 2,1%.
@@ -268,12 +284,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Poço
 - **Saeb 2025, 5º ano, matemática:** média 236; já no adequado; aprovação 100%; Ideb 6,5; 281 matrículas na etapa. A Escola Municipal de Educacao Basica Maria de Jesus Vieira de Carvalho já está no adequado em Matemática no 5º ano (média 235,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Martins Ferreira Lima (Senador Rui Palmeira, Inep 27009149)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009149).
 - **Perfil (Censo 2025):** anos iniciais; rural; 41 alunos; 4 turmas (10,3 alunos por turma); 4 professores; matrículas por etapa: pré-escola 4, anos iniciais 16, EJA 21.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Nossa Senhora do Livramento (Senador Rui Palmeira, Inep 27009084)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009084).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 180 alunos; 12 turmas (15,0 alunos por turma); 18 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 149, EJA 31; 149 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 38%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 5,4%.
@@ -281,12 +299,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Poço
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Presidente Dutra (Senador Rui Palmeira, Inep 27009076)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009076).
 - **Perfil (Censo 2025):** anos iniciais; rural; 67 alunos; 4 turmas (16,8 alunos por turma); 5 professores; matrículas por etapa: creche 13, pré-escola 14, anos iniciais 40.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 3,2, esporte 6,0, acessibilidade 6,0. **Falta:** internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 5%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 5,0%.
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 10 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Escola Municipal de Educacao Basica Sagrado Coracao de Jesus (Senador Rui Palmeira, Inep 27008819)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27008819).
 - **Perfil (Censo 2025):** anos finais; urbana; 507 alunos; 17 turmas (29,8 alunos por turma); 29 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 473, EJA 34; 285 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 42%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos finais 13,1%.
@@ -295,6 +315,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Poço
 - **Saeb 2025, 9º ano, matemática:** média 244; muito atrás, com muito espaço para subir; faltam 55,7 pontos para o adequado; aprovação 100%; Ideb 4,8; 473 matrículas na etapa. A Escola Municipal de Educacao Basica Sagrado Coracao de Jesus está 55,7 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Vereador Fernando Nepomuceno (Senador Rui Palmeira, Inep 27009173)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27009173).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 503 alunos; 25 turmas (20,1 alunos por turma); 27 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 27, pré-escola 62, anos iniciais 181, anos finais 190, EJA 43; 144 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 35%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 6,6%; nos anos finais 16,3%.

@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Taquarana se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); VAAR por aluno, 2025 e 2026, R$ 1.758 (26º de 102).
 - **Onde Taquarana mais precisa avançar:** mudança do Ideb anos iniciais, 2019 a 2025 (87º de 101). Lista completa em 'deficiências'.
 
+## Taquarana: onde ver no Observatório EduTrilha
+- **Telas de Taquarana no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2709103), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709103/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709103/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709103/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709103/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Taquarana: deficiências: onde a rede está atrás
 - **Taquarana, pré-escola, que é obrigatória:** 97% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Taquarana, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -87,11 +90,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Taquarana, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 2 (0%). Subiram desde 2023: 2 de 2.
 
 Escolas de Taquarana pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Taquarana, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Edgar Tenorio de Lima (5º ano português, faltam 4,2).
+- **Taquarana, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Edgar Tenorio de Lima (5º ano português, faltam 4,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709103/plano) mostra as escolas por grupo.
 - **Taquarana, no caminho** (entre 5 e 25 pontos abaixo do adequado): 5 escolas. Escola Municipal de Educacao Basica Marechal Floriano Peixoto (5º ano matemática, faltam 5,2); Escola Municipal de Educacao Basica Miguel G da Costa (5º ano matemática, faltam 7,2); Escola Municipal de Educacao Basica Barao do Rio Branco (5º ano matemática, faltam 9,7); Escola Municipal de Educacao Basica Maria Iraci Teofilo de Castro (9º ano português, faltam 23,0); Escola Municipal de Educacao Basica Edgar Tenorio de Lima (9º ano português, faltam 24,0).
 - **Taquarana, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Educacao Basica Edgar Tenorio de Lima (9º ano matemática, faltam 36,3); Escola Municipal de Educacao Basica Maria Iraci Teofilo de Castro (9º ano matemática, faltam 40,3).
 - **Taquarana, já no adequado** (média no adequado ou acima): 6 escolas. Escola Municipal de Educacao Basica Barao do Rio Branco (5º ano português); Escola Municipal de Educacao Basica Bernadete Barbosa de Oliveira (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Edgar Tenorio de Lima (5º ano matemática); Escola Municipal de Educacao Basica Marechal Floriano Peixoto (5º ano português); Escola Municipal de Educacao Basica Miguel G da Costa (5º ano português); Escola Municipal de Educacao Basica Professora Divonete Cavalcante de Albuquerque (5º ano português; 5º ano matemática).
-- **Taquarana, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Taquarana, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709103/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -104,11 +107,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Taquarana que estã
 - **Taquarana, com quem aprender em distorção idade-série no fundamental** (Taquarana: 9,9%): Pão de Açúcar está à frente, com 2,7% (3.743 alunos no VAAR, renda R$ 738); Maravilha está à frente, com 4,2% (1.724 alunos no VAAR, renda R$ 713).
 
 ## Taquarana: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Taquarana, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Taquarana, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Taquarana, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Taquarana, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2709103/2700102) põe as redes lado a lado.
 
-- **Água Branca, comparada com Taquarana** (3.665 alunos contados no VAAR; Taquarana tem 3.486): Ideb anos iniciais 6,2 (Taquarana: 6,0); Ideb anos finais 4,8 (Taquarana: 5,1); aprendizado adequado no 5º ano 52% (Taquarana: 55%); alunos alfabetizados no 2º ano 68% (Taquarana: 61%); gasto com educação por aluno R$ 14.889 (Taquarana: R$ 14.998); VAAR por aluno, 2025 e 2026 R$ 1.623 (Taquarana: R$ 1.758); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Taquarana: R$ 0).
-- **Lagoa da Canoa, comparada com Taquarana** (2.774 alunos contados no VAAR; Taquarana tem 3.486): Ideb anos iniciais 6,7 (Taquarana: 6,0); Ideb anos finais 4,7 (Taquarana: 5,1); aprendizado adequado no 5º ano 58% (Taquarana: 55%); alunos alfabetizados no 2º ano 52% (Taquarana: 61%); gasto com educação por aluno R$ 14.560 (Taquarana: R$ 14.998); VAAR por aluno, 2025 e 2026 R$ 2.162 (Taquarana: R$ 1.758); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Taquarana: R$ 0).
-- **Porto Real do Colégio, comparada com Taquarana** (2.455 alunos contados no VAAR; Taquarana tem 3.486): Ideb anos iniciais 7,1 (Taquarana: 6,0); Ideb anos finais 3,8 (Taquarana: 5,1); aprendizado adequado no 5º ano 80% (Taquarana: 55%); alunos alfabetizados no 2º ano 76% (Taquarana: 61%); gasto com educação por aluno R$ 19.565 (Taquarana: R$ 14.998); VAAR por aluno, 2025 e 2026 R$ 1.543 (Taquarana: R$ 1.758); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Taquarana: R$ 0).
+- **Água Branca, comparada com Taquarana** (3.665 alunos contados no VAAR; Taquarana tem 3.486): Ideb anos iniciais 6,2 (Taquarana: 6,0); Ideb anos finais 4,8 (Taquarana: 5,1); aprendizado adequado no 5º ano 52% (Taquarana: 55%); alunos alfabetizados no 2º ano 68% (Taquarana: 61%); gasto com educação por aluno R$ 14.889 (Taquarana: R$ 14.998); VAAR por aluno, 2025 e 2026 R$ 1.623 (Taquarana: R$ 1.758); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Taquarana: R$ 0). Lado a lado no Observatório: [Taquarana e Água Branca](https://edutrilha.com.br/observatorio/comparar/2709103/2700102).
+- **Lagoa da Canoa, comparada com Taquarana** (2.774 alunos contados no VAAR; Taquarana tem 3.486): Ideb anos iniciais 6,7 (Taquarana: 6,0); Ideb anos finais 4,7 (Taquarana: 5,1); aprendizado adequado no 5º ano 58% (Taquarana: 55%); alunos alfabetizados no 2º ano 52% (Taquarana: 61%); gasto com educação por aluno R$ 14.560 (Taquarana: R$ 14.998); VAAR por aluno, 2025 e 2026 R$ 2.162 (Taquarana: R$ 1.758); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Taquarana: R$ 0). Lado a lado no Observatório: [Taquarana e Lagoa da Canoa](https://edutrilha.com.br/observatorio/comparar/2709103/2704104).
+- **Porto Real do Colégio, comparada com Taquarana** (2.455 alunos contados no VAAR; Taquarana tem 3.486): Ideb anos iniciais 7,1 (Taquarana: 6,0); Ideb anos finais 3,8 (Taquarana: 5,1); aprendizado adequado no 5º ano 80% (Taquarana: 55%); alunos alfabetizados no 2º ano 76% (Taquarana: 61%); gasto com educação por aluno R$ 19.565 (Taquarana: R$ 14.998); VAAR por aluno, 2025 e 2026 R$ 1.543 (Taquarana: R$ 1.758); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Taquarana: R$ 0). Lado a lado no Observatório: [Taquarana e Porto Real do Colégio](https://edutrilha.com.br/observatorio/comparar/2709103/2707503).
 - **Mediana das redes municipais do estado, para comparar com Taquarana:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Taquarana: posição entre as redes municipais de Alagoas
@@ -190,6 +193,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Taquarana?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água Branca, Lagoa da Canoa, Porto Real do Colégio. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Taquarana, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Taquarana no Observatório EduTrilha?**
+Nas telas de Taquarana: [Resultados](https://edutrilha.com.br/observatorio/municipio/2709103), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709103/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709103/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709103/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709103/plano).
+
 
 ## Taquarana: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -198,23 +204,27 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 22 escolas da rede municipal de Taquarana no Censo recente, em ordem de nome.
 
 ### Creche Municipal Professora Maria Genilza Costa (Taquarana, Inep 27054918)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054918).
 - **Perfil (Censo 2025):** urbana; 259 alunos; 10 turmas (25,9 alunos por turma); 17 professores; matrículas por etapa: creche 152, pré-escola 107; 259 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 7,6, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Esc Municipal e Creche Maria Gorete Soares de Alencar (Taquarana, Inep 27224112)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224112).
 - **Perfil (Censo 2025):** rural; 97 alunos; 7 turmas (13,9 alunos por turma); 11 professores; matrículas por etapa: creche 97; 97 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola em Tempo Integral Menino Jesus de Praga (Taquarana, Inep 27020924)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020924).
 - **Perfil (Censo 2025):** anos iniciais; rural; 104 alunos; 6 turmas (17,3 alunos por turma); 9 professores; matrículas por etapa: creche 9, pré-escola 34, anos iniciais 8, EJA 53; 51 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 73%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Antonio Madeiro (Taquarana, Inep 27020991)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020991).
 - **Perfil (Censo 2025):** rural; 41 alunos; 2 turmas (20,5 alunos por turma); 3 professores; matrículas por etapa: EJA 41.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
@@ -222,6 +232,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Barao do Rio Branco (Taquarana, Inep 27021009)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021009).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 203 alunos; 10 turmas (20,3 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 161, EJA 42; 161 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 88%; regularidade dos professores 1,9 de 5; distorção idade-série nos anos iniciais 0,6%.
@@ -231,6 +242,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 5º ano, matemática:** média 215; no caminho; faltam 9,7 pontos para o adequado; aprovação 100%; Ideb 5,8; 161 matrículas na etapa. A Escola Municipal de Educacao Basica Barao do Rio Branco está a 9,7 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Bernadete Barbosa de Oliveira (Taquarana, Inep 27021017)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021017).
 - **Perfil (Censo 2025):** anos iniciais; rural; 270 alunos; 12 turmas (22,5 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 34, pré-escola 42, anos iniciais 121, EJA 73; 130 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 70%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 0,8%.
@@ -239,6 +251,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 5º ano, matemática:** média 279; já no adequado; aprovação 100%; Ideb 7,6; 121 matrículas na etapa. A Escola Municipal de Educacao Basica Bernadete Barbosa de Oliveira já está no adequado em Matemática no 5º ano (média 279,1). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Craveiro Costa (Taquarana, Inep 27021025)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021025).
 - **Perfil (Censo 2025):** anos iniciais; rural; 203 alunos; 11 turmas (18,5 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 32, pré-escola 18, anos iniciais 32, EJA 121; 19 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 9,4%.
@@ -246,12 +259,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Cristovao Colombo (Taquarana, Inep 27021033)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021033).
 - **Perfil (Censo 2024):** urbana; 30 alunos; 2 turmas (15,0 alunos por turma); 2 professores; matrículas por etapa: creche 3, pré-escola 10, EJA 17; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Edgar Tenorio de Lima (Taquarana, Inep 27021050)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021050).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 448 alunos; 19 turmas (23,6 alunos por turma); 29 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 43, anos iniciais 157, anos finais 160, EJA 88; 194 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 81%; nos anos finais 61%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 1,9%; nos anos finais 10,0%.
@@ -263,18 +278,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 5º ano, matemática:** média 231; já no adequado; aprovação 100%; Ideb 5,9; 157 matrículas na etapa. A Escola Municipal de Educacao Basica Edgar Tenorio de Lima já está no adequado em Matemática no 5º ano (média 230,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Machado de Assis (Taquarana, Inep 27021114)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021114).
 - **Perfil (Censo 2025):** rural; 82 alunos; 5 turmas (16,4 alunos por turma); 8 professores; matrículas por etapa: creche 21, pré-escola 12, EJA 49; 33 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Marechal Deodoro da Fonseca (Taquarana, Inep 27020878)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020878).
 - **Perfil (Censo 2025):** rural; 41 alunos; 2 turmas (20,5 alunos por turma); 2 professores; matrículas por etapa: EJA 41.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Marechal Floriano Peixoto (Taquarana, Inep 27021122)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021122).
 - **Perfil (Censo 2025):** anos iniciais; rural; 179 alunos; 8 turmas (22,4 alunos por turma); 8 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 117, EJA 62; 51 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 4,3%.
@@ -283,6 +301,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 5º ano, matemática:** média 220; no caminho; faltam 5,2 pontos para o adequado; aprovação 100%; Ideb 5,9; 117 matrículas na etapa. A Escola Municipal de Educacao Basica Marechal Floriano Peixoto está a 5,2 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Maria Iraci Teofilo de Castro (Taquarana, Inep 27021238)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021238).
 - **Perfil (Censo 2025):** anos finais; urbana; 1.419 alunos; 43 turmas (33,0 alunos por turma); 63 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 1.257, EJA 162; 281 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 52%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos finais 17,7%.
@@ -292,6 +311,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 9º ano, matemática:** média 260; muito atrás, com muito espaço para subir; faltam 40,3 pontos para o adequado; aprovação 98%; Ideb 5,1; 1.257 matrículas na etapa. A Escola Municipal de Educacao Basica Maria Iraci Teofilo de Castro está 40,3 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Miguel G da Costa (Taquarana, Inep 27021149)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021149).
 - **Perfil (Censo 2025):** anos iniciais; rural; 246 alunos; 14 turmas (17,6 alunos por turma); 24 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 21, pré-escola 28, anos iniciais 95, EJA 102; 57 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 5,3%.
@@ -300,12 +320,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 7,2 pontos para o adequado; aprovação 100%; Ideb 5,8; 95 matrículas na etapa. A Escola Municipal de Educacao Basica Miguel G da Costa está a 7,2 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Professor Luiz Carlos (Taquarana, Inep 27021173)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021173).
 - **Perfil (Censo 2025):** rural; 55 alunos; 3 turmas (18,3 alunos por turma); 8 professores; matrículas por etapa: creche 13, pré-escola 15, EJA 27; 28 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Professora Divonete Cavalcante de Albuquerque (Taquarana, Inep 27020967)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020967).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 963 alunos; 42 turmas (22,9 alunos por turma); 52 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 181, anos iniciais 724, EJA 58; 221 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 7,2, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 3,9%.
@@ -314,30 +336,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 98%; Ideb 6,0; 724 matrículas na etapa. A Escola Municipal de Educacao Basica Professora Divonete Cavalcante de Albuquerque já está no adequado em Matemática no 5º ano (média 227,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Professora Maria Regina Rocha (Taquarana, Inep 27021041)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021041).
 - **Perfil (Censo 2025):** anos iniciais; rural; 108 alunos; 7 turmas (15,4 alunos por turma); 9 professores; matrículas por etapa: creche 14, pré-escola 18, anos iniciais 29, EJA 47; 22 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Tenente Tenorio (Taquarana, Inep 27021211)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021211).
 - **Perfil (Censo 2025):** rural; 47 alunos; 2 turmas (23,5 alunos por turma); 2 professores; matrículas por etapa: EJA 47.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,1 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Dom Sebastiao Leme (Taquarana, Inep 27020932)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020932).
 - **Perfil (Censo 2025):** rural; 133 alunos; 8 turmas (16,6 alunos por turma); 9 professores; matrículas por etapa: creche 35, pré-escola 40, EJA 58; 2 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal e Creche Casulo Julia Palmeira (Taquarana, Inep 27221091)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221091).
 - **Perfil (Censo 2025):** urbana; 224 alunos; 6 turmas (37,3 alunos por turma); 14 professores; matrículas por etapa: creche 224; 224 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Professora Zuleika Bertho da Silva (Taquarana, Inep 27020916)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27020916).
 - **Perfil (Censo 2025):** rural; 111 alunos; 6 turmas (18,5 alunos por turma); 10 professores; matrículas por etapa: creche 27, pré-escola 41, EJA 43; 68 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,7 de 5.
@@ -345,6 +372,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Ursulino Barbosa (Taquarana, Inep 27021246)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021246).
 - **Perfil (Censo 2025):** rural; 84 alunos; 4 turmas (21,0 alunos por turma); 5 professores; matrículas por etapa: creche 11, pré-escola 12, EJA 61; 23 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.

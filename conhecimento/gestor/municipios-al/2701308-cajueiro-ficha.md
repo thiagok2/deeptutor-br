@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Cajueiro se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); crianças de 4 e 5 anos na pré-escola, 101% (16º de 102); aulas com formação adequada, anos iniciais, 86% (20º de 102); crianças de 0 a 3 anos na creche, 59% (26º de 102).
 - **Onde Cajueiro mais precisa avançar:** distorção idade-série no fundamental (85º de 102); aprendizado adequado no 5º ano (84º de 102); Ideb anos iniciais (82º de 102). Lista completa em 'deficiências'.
 
+## Cajueiro: onde ver no Observatório EduTrilha
+- **Telas de Cajueiro no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701308), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701308/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701308/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701308/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701308/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Cajueiro: deficiências: onde a rede está atrás
 - **Cajueiro, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Distorção idade-série no fundamental: 13,0%, 85º de 102; mediana 8,6%.
@@ -89,7 +92,7 @@ Escolas de Cajueiro pelo Saeb de 2025, em grupos pela distância do aprendizado 
 - **Cajueiro, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal de Educacao Basica Cicero Cabral Toledo (5º ano matemática, faltam 7,3); Escola Municipal de Educacao Basica Sargento Aloisio Pereira (9º ano português, faltam 13,5); Escola Municipal de Educacao Basica Isaura Toledo Costa (5º ano português, faltam 20,0).
 - **Cajueiro, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Educacao Basica Isaura Toledo Costa (5º ano matemática, faltam 30,3); Escola Municipal de Educacao Basica Jose Febronio Ribeiro Costa (5º ano matemática, faltam 32,2); Escola Municipal de Educacao Basica Sargento Aloisio Pereira (9º ano matemática, faltam 42,8); Escola Municipal de Educacao Basica Nossa Senhora do Livramento (9º ano matemática, faltam 56,0).
 - **Cajueiro, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Cicero Cabral Toledo (5º ano português); Escola Municipal de Educacao Basica Manoel Toledo Costa (5º ano português; 5º ano matemática).
-- **Cajueiro, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Cajueiro, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701308/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -102,11 +105,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Cajueiro que estão
 - **Cajueiro, com quem aprender em mudança do Ideb anos iniciais, 2019 a 2025** (Cajueiro: +0,7): Traipu está à frente, com +2,5 (3.626 alunos no VAAR, renda R$ 600); Porto Real do Colégio está à frente, com +2,3 (2.455 alunos no VAAR, renda R$ 571).
 
 ## Cajueiro: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Cajueiro, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Cajueiro, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Cajueiro, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Cajueiro, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2701308/2706802) põe as redes lado a lado.
 
-- **Piaçabuçu, comparada com Cajueiro** (2.793 alunos contados no VAAR; Cajueiro tem 3.167): Ideb anos iniciais 5,6 (Cajueiro: 5,6); Ideb anos finais 4,5 (Cajueiro: 5,0); aprendizado adequado no 5º ano 53% (Cajueiro: 43%); alunos alfabetizados no 2º ano 71% (Cajueiro: 64%); gasto com educação por aluno R$ 10.609 (Cajueiro: R$ 12.178); VAAR por aluno, 2025 e 2026 R$ 1.444 (Cajueiro: R$ 1.432); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Cajueiro: R$ 0).
-- **Colônia Leopoldina (resultado a conferir), comparada com Cajueiro** (2.502 alunos contados no VAAR; Cajueiro tem 3.167): Ideb anos iniciais 9,4 (Cajueiro: 5,6); Ideb anos finais 5,9 (Cajueiro: 5,0); aprendizado adequado no 5º ano 99% (Cajueiro: 43%); alunos alfabetizados no 2º ano 99% (Cajueiro: 64%); gasto com educação por aluno R$ 14.928 (Cajueiro: R$ 12.178); VAAR por aluno, 2025 e 2026 R$ 2.032 (Cajueiro: R$ 1.432); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Cajueiro: R$ 0).
-- **Barra de Santo Antônio, comparada com Cajueiro** (2.614 alunos contados no VAAR; Cajueiro tem 3.167): Ideb anos iniciais 5,2 (Cajueiro: 5,6); Ideb anos finais 4,0 (Cajueiro: 5,0); aprendizado adequado no 5º ano 33% (Cajueiro: 43%); alunos alfabetizados no 2º ano 50% (Cajueiro: 64%); gasto com educação por aluno R$ 14.025 (Cajueiro: R$ 12.178); VAAR por aluno, 2025 e 2026 R$ 1.037 (Cajueiro: R$ 1.432); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 429 (Cajueiro: R$ 0).
+- **Piaçabuçu, comparada com Cajueiro** (2.793 alunos contados no VAAR; Cajueiro tem 3.167): Ideb anos iniciais 5,6 (Cajueiro: 5,6); Ideb anos finais 4,5 (Cajueiro: 5,0); aprendizado adequado no 5º ano 53% (Cajueiro: 43%); alunos alfabetizados no 2º ano 71% (Cajueiro: 64%); gasto com educação por aluno R$ 10.609 (Cajueiro: R$ 12.178); VAAR por aluno, 2025 e 2026 R$ 1.444 (Cajueiro: R$ 1.432); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Cajueiro: R$ 0). Lado a lado no Observatório: [Cajueiro e Piaçabuçu](https://edutrilha.com.br/observatorio/comparar/2701308/2706802).
+- **Colônia Leopoldina (resultado a conferir), comparada com Cajueiro** (2.502 alunos contados no VAAR; Cajueiro tem 3.167): Ideb anos iniciais 9,4 (Cajueiro: 5,6); Ideb anos finais 5,9 (Cajueiro: 5,0); aprendizado adequado no 5º ano 99% (Cajueiro: 43%); alunos alfabetizados no 2º ano 99% (Cajueiro: 64%); gasto com educação por aluno R$ 14.928 (Cajueiro: R$ 12.178); VAAR por aluno, 2025 e 2026 R$ 2.032 (Cajueiro: R$ 1.432); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Cajueiro: R$ 0). Lado a lado no Observatório: [Cajueiro e Colônia Leopoldina](https://edutrilha.com.br/observatorio/comparar/2701308/2702108).
+- **Barra de Santo Antônio, comparada com Cajueiro** (2.614 alunos contados no VAAR; Cajueiro tem 3.167): Ideb anos iniciais 5,2 (Cajueiro: 5,6); Ideb anos finais 4,0 (Cajueiro: 5,0); aprendizado adequado no 5º ano 33% (Cajueiro: 43%); alunos alfabetizados no 2º ano 50% (Cajueiro: 64%); gasto com educação por aluno R$ 14.025 (Cajueiro: R$ 12.178); VAAR por aluno, 2025 e 2026 R$ 1.037 (Cajueiro: R$ 1.432); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 429 (Cajueiro: R$ 0). Lado a lado no Observatório: [Cajueiro e Barra de Santo Antônio](https://edutrilha.com.br/observatorio/comparar/2701308/2700508).
 - **Mediana das redes municipais do estado, para comparar com Cajueiro:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Cajueiro: posição entre as redes municipais de Alagoas
@@ -188,6 +191,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Cajueiro?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaçabuçu, Colônia Leopoldina, Barra de Santo Antônio. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Cajueiro, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Cajueiro no Observatório EduTrilha?**
+Nas telas de Cajueiro: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701308), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701308/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701308/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701308/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701308/plano).
+
 
 ## Cajueiro: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -196,48 +202,56 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 20 escolas da rede municipal de Cajueiro no Censo recente, em ordem de nome.
 
 ### Creche Isaura Toledo Costa (Cajueiro, Inep 27219968)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219968).
 - **Perfil (Censo 2025):** urbana; 241 alunos; 8 turmas (30,1 alunos por turma); 8 professores; matrículas por etapa: creche 191, pré-escola 50; 241 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Lar Doce Lar (Cajueiro, Inep 27219950)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219950).
 - **Perfil (Censo 2025):** rural; 63 alunos; 3 turmas (21,0 alunos por turma); 3 professores; matrículas por etapa: creche 63; 63 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 3,2, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Mae Lili (Cajueiro, Inep 27053024)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053024).
 - **Perfil (Censo 2025):** urbana; 112 alunos; 4 turmas (28,0 alunos por turma); 9 professores; matrículas por etapa: creche 112; 112 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Minha Casa (Cajueiro, Inep 27219933)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219933).
 - **Perfil (Censo 2025):** rural; 64 alunos; 4 turmas (16,0 alunos por turma); 3 professores; matrículas por etapa: creche 40, pré-escola 24; 64 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Primeiros Passos (Cajueiro, Inep 27221938)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221938).
 - **Perfil (Censo 2025):** urbana; 110 alunos; 5 turmas (22,0 alunos por turma); 5 professores; matrículas por etapa: creche 110; 110 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Educacao Infantil Casinha da Crianca Cajueirense (Cajueiro, Inep 27026795)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026795).
 - **Perfil (Censo 2025):** urbana; 281 alunos; 12 turmas (23,4 alunos por turma); 12 professores; matrículas por etapa: creche 71, pré-escola 210; 281 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Educacao Infantil Cicero Cabral Toledo (Cajueiro, Inep 27027023)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027023).
 - **Perfil (Censo 2025):** urbana; 151 alunos; 6 turmas (25,2 alunos por turma); 6 professores; matrículas por etapa: creche 21, pré-escola 130; 151 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Altina Ribeiro Toledo (Cajueiro, Inep 27218015)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218015).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 88 alunos; 3 turmas (29,3 alunos por turma); 3 professores; matrículas por etapa: anos iniciais 88.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,7 de 5; distorção idade-série nos anos iniciais 2,3%.
@@ -245,12 +259,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Anita Lopes Toledo (Cajueiro, Inep 27026779)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026779).
 - **Perfil (Censo 2025):** anos iniciais; rural; 39 alunos; 2 turmas (19,5 alunos por turma); 2 professores; matrículas por etapa: creche 7, pré-escola 13, anos iniciais 19; 20 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 15,8%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Cicero Cabral Toledo (Cajueiro, Inep 27026809)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026809).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 337 alunos; 11 turmas (30,6 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 337; 61 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 72%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 6,8%.
@@ -259,12 +275,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 7,3 pontos para o adequado; aprovação 100%; Ideb 5,8; 337 matrículas na etapa. A Escola Municipal de Educacao Basica Cicero Cabral Toledo está a 7,3 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Elias de Albuquerque Pontes (Cajueiro, Inep 27026817)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026817).
 - **Perfil (Censo 2025):** anos iniciais; rural; 56 alunos; 3 turmas (18,7 alunos por turma); 3 professores; matrículas por etapa: creche 16, pré-escola 9, anos iniciais 31; 25 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 3,2%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Eustaquio Toledo Machado (Cajueiro, Inep 27026736)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026736).
 - **Perfil (Censo 2025):** anos iniciais; rural; 71 alunos; 3 turmas (23,7 alunos por turma); 3 professores; matrículas por etapa: anos iniciais 58, EJA 13.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 6,9%.
@@ -272,6 +290,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Isaura Toledo Costa (Cajueiro, Inep 27027007)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027007).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 244 alunos; 10 turmas (24,4 alunos por turma); 8 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 192, EJA 52; 43 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 10,9%.
@@ -280,6 +299,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 - **Saeb 2025, 5º ano, matemática:** média 195; muito atrás, com muito espaço para subir; faltam 30,3 pontos para o adequado; aprovação 100%; Ideb 5,0; 192 matrículas na etapa. A Escola Municipal de Educacao Basica Isaura Toledo Costa está 30,3 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Joao Teixeira Costa (Cajueiro, Inep 27026841)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026841).
 - **Perfil (Censo 2025):** anos iniciais; rural; 144 alunos; 10 turmas (14,4 alunos por turma); 8 professores; matrículas por etapa: creche 24, pré-escola 26, anos iniciais 63, EJA 31; 113 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 15,9%.
@@ -287,6 +307,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Jose Febronio Ribeiro Costa (Cajueiro, Inep 27216713)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27216713).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 332 alunos; 14 turmas (23,7 alunos por turma); 13 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 56, anos iniciais 241, EJA 35; 106 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 81%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 8,7%.
@@ -295,12 +316,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 - **Saeb 2025, 5º ano, matemática:** média 193; muito atrás, com muito espaço para subir; faltam 32,2 pontos para o adequado; aprovação 100%; Ideb 4,8; 241 matrículas na etapa. A Escola Municipal de Educacao Basica Jose Febronio Ribeiro Costa está 32,2 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Manoel Correia Costa (Cajueiro, Inep 27027015)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027015).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 75 alunos; 4 turmas (18,8 alunos por turma); 4 professores; matrículas por etapa: pré-escola 42, anos iniciais 33; 42 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Manoel Toledo Costa (Cajueiro, Inep 27026906)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026906).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 191 alunos; 7 turmas (27,3 alunos por turma); 6 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 191; 96 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 9,4%.
@@ -309,6 +332,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 - **Saeb 2025, 5º ano, matemática:** média 227; já no adequado; aprovação 100%; Ideb 6,2; 191 matrículas na etapa. A Escola Municipal de Educacao Basica Manoel Toledo Costa já está no adequado em Matemática no 5º ano (média 226,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Nossa Senhora do Livramento (Cajueiro, Inep 27225658)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225658).
 - **Perfil (Censo 2025):** anos finais; urbana; 817 alunos; 25 turmas (32,7 alunos por turma); 33 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 636, EJA 181; 623 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,6, esporte 4,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 45%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos finais 22,6%.
@@ -317,6 +341,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 - **Saeb 2025, 9º ano, matemática:** média 244; muito atrás, com muito espaço para subir; faltam 56,0 pontos para o adequado; aprovação 100%; Ideb 4,8; 636 matrículas na etapa. A Escola Municipal de Educacao Basica Nossa Senhora do Livramento está 56,0 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Sargento Aloisio Pereira (Cajueiro, Inep 27026973)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026973).
 - **Perfil (Censo 2025):** anos finais; urbana; 584 alunos; 17 turmas (34,4 alunos por turma); 24 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 471, EJA 113; 471 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 7,6, esporte 8,7, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 44%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos finais 17,2%.
@@ -326,6 +351,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 - **Saeb 2025, 9º ano, matemática:** média 257; muito atrás, com muito espaço para subir; faltam 42,8 pontos para o adequado; aprovação 99%; Ideb 5,2; 471 matrículas na etapa. A Escola Municipal de Educacao Basica Sargento Aloisio Pereira está 42,8 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Vereador Jose Maria Gomes (Cajueiro, Inep 27026752)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27026752).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 186 alunos; 7 turmas (26,6 alunos por turma); 7 professores; matrículas por etapa: anos iniciais 186.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 2,2%.

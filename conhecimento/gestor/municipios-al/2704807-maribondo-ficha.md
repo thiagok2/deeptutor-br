@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Maribondo se destaca entre as 102 redes municipais do estado:** tempo integral nos anos iniciais, 60% (23º de 102).
 - **Onde Maribondo mais precisa avançar:** aulas com formação adequada, anos finais (95º de 102); crianças de 4 e 5 anos na pré-escola (88º de 102); aprendizado adequado no 5º ano (80º de 102). Lista completa em 'deficiências'.
 
+## Maribondo: onde ver no Observatório EduTrilha
+- **Telas de Maribondo no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2704807), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704807/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704807/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704807/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704807/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Maribondo: deficiências: onde a rede está atrás
-- **Maribondo, VAAR que deixou de entrar em 2025 e 2026:** R$ 673 mil a R$ 823 mil (R$ 500 por aluno; a 30ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 670 mil e R$ 820 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Maribondo, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Maribondo, VAAR que deixou de entrar em 2025 e 2026:** R$ 673 mil a R$ 823 mil (R$ 500 por aluno; a 30ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 670 mil e R$ 820 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704807/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Maribondo, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Maribondo, pré-escola, que é obrigatória:** 82% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Maribondo, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -87,11 +89,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Maribondo, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 2 (0%). Subiram desde 2023: 2 de 2.
 
 Escolas de Maribondo pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Maribondo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Antonio Bonfim (5º ano português, faltam 3,7).
+- **Maribondo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Antonio Bonfim (5º ano português, faltam 3,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704807/plano) mostra as escolas por grupo.
 - **Maribondo, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal de Educacao Basica Antonio Bonfim (5º ano matemática, faltam 10,4); Escola Municipal de Educacao Basica D Pedro I (5º ano matemática, faltam 12,4); Escola Municipal de Educacao Basica Nossa Senhora do Perpetuo Socorro (9º ano português, faltam 17,4).
 - **Maribondo, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Educacao Basica Profª Eurides Costa (9º ano português, faltam 39,7; 9º ano matemática, faltam 58,9); Escola Municipal de Educacao Basica Nossa Senhora do Perpetuo Socorro (9º ano matemática, faltam 43,4).
 - **Maribondo, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal de Educacao Basica D Pedro I (5º ano português).
-- **Maribondo, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Maribondo, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704807/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -104,11 +106,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Maribondo que estã
 - **Maribondo, com quem aprender em Ideb anos iniciais** (Maribondo: 5,7): Belém está à frente, com 7,6 (735 alunos no VAAR, renda R$ 785); Anadia está à frente, com 7,2 (2.188 alunos no VAAR, renda R$ 686).
 
 ## Maribondo: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Maribondo, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Maribondo, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Maribondo, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Maribondo, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2704807/2703007) põe as redes lado a lado.
 
-- **Ibateguara (resultado a conferir), comparada com Maribondo** (2.307 alunos contados no VAAR; Maribondo tem 1.495): Ideb anos iniciais 9,8 (Maribondo: 5,7); Ideb anos finais 7,5 (Maribondo: 5,2); aprendizado adequado no 5º ano 100% (Maribondo: 45%); alunos alfabetizados no 2º ano 100% (Maribondo: 69%); gasto com educação por aluno R$ 13.743 (Maribondo: R$ 14.428); VAAR por aluno, 2025 e 2026 R$ 2.172 (Maribondo: R$ 1.106); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Maribondo: R$ 500).
-- **Passo de Camaragibe, comparada com Maribondo** (2.563 alunos contados no VAAR; Maribondo tem 1.495): Ideb anos iniciais 5,6 (Maribondo: 5,7); Ideb anos finais 4,3 (Maribondo: 5,2); aprendizado adequado no 5º ano 40% (Maribondo: 45%); alunos alfabetizados no 2º ano 55% (Maribondo: 69%); gasto com educação por aluno R$ 12.344 (Maribondo: R$ 14.428); VAAR por aluno, 2025 e 2026 R$ 1.438 (Maribondo: R$ 1.106); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Maribondo: R$ 500).
-- **Paripueira, comparada com Maribondo** (2.528 alunos contados no VAAR; Maribondo tem 1.495): Ideb anos iniciais 5,1 (Maribondo: 5,7); Ideb anos finais 4,5 (Maribondo: 5,2); aprendizado adequado no 5º ano 32% (Maribondo: 45%); alunos alfabetizados no 2º ano 49% (Maribondo: 69%); gasto com educação por aluno R$ 13.709 (Maribondo: R$ 14.428); VAAR por aluno, 2025 e 2026 R$ 0 (Maribondo: R$ 1.106); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.322 (Maribondo: R$ 500).
+- **Ibateguara (resultado a conferir), comparada com Maribondo** (2.307 alunos contados no VAAR; Maribondo tem 1.495): Ideb anos iniciais 9,8 (Maribondo: 5,7); Ideb anos finais 7,5 (Maribondo: 5,2); aprendizado adequado no 5º ano 100% (Maribondo: 45%); alunos alfabetizados no 2º ano 100% (Maribondo: 69%); gasto com educação por aluno R$ 13.743 (Maribondo: R$ 14.428); VAAR por aluno, 2025 e 2026 R$ 2.172 (Maribondo: R$ 1.106); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Maribondo: R$ 500). Lado a lado no Observatório: [Maribondo e Ibateguara](https://edutrilha.com.br/observatorio/comparar/2704807/2703007).
+- **Passo de Camaragibe, comparada com Maribondo** (2.563 alunos contados no VAAR; Maribondo tem 1.495): Ideb anos iniciais 5,6 (Maribondo: 5,7); Ideb anos finais 4,3 (Maribondo: 5,2); aprendizado adequado no 5º ano 40% (Maribondo: 45%); alunos alfabetizados no 2º ano 55% (Maribondo: 69%); gasto com educação por aluno R$ 12.344 (Maribondo: R$ 14.428); VAAR por aluno, 2025 e 2026 R$ 1.438 (Maribondo: R$ 1.106); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Maribondo: R$ 500). Lado a lado no Observatório: [Maribondo e Passo de Camaragibe](https://edutrilha.com.br/observatorio/comparar/2704807/2706505).
+- **Paripueira, comparada com Maribondo** (2.528 alunos contados no VAAR; Maribondo tem 1.495): Ideb anos iniciais 5,1 (Maribondo: 5,7); Ideb anos finais 4,5 (Maribondo: 5,2); aprendizado adequado no 5º ano 32% (Maribondo: 45%); alunos alfabetizados no 2º ano 49% (Maribondo: 69%); gasto com educação por aluno R$ 13.709 (Maribondo: R$ 14.428); VAAR por aluno, 2025 e 2026 R$ 0 (Maribondo: R$ 1.106); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.322 (Maribondo: R$ 500). Lado a lado no Observatório: [Maribondo e Paripueira](https://edutrilha.com.br/observatorio/comparar/2704807/2706448).
 - **Mediana das redes municipais do estado, para comparar com Maribondo:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Maribondo: posição entre as redes municipais de Alagoas
@@ -170,7 +172,7 @@ Redes de Alagoas com população parecida com a de Maribondo, lado a lado. Parec
 R$ 1,9 mi de 2023 a 2026 (2024: R$ 220 mil · 2025: R$ 984 mil · 2026: R$ 670 mil; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.106 por aluno: 70º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Maribondo deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 673 mil a R$ 823 mil em 2025 e 2026, R$ 500 por aluno. Em 2026, deixaram de entrar entre R$ 670 mil e R$ 820 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 673 mil a R$ 823 mil em 2025 e 2026, R$ 500 por aluno. Em 2026, deixaram de entrar entre R$ 670 mil e R$ 820 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704807/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Maribondo deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 490 mil e R$ 640 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -190,6 +192,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Maribondo?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Ibateguara, Passo de Camaragibe, Paripueira. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Maribondo, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Maribondo no Observatório EduTrilha?**
+Nas telas de Maribondo: [Resultados](https://edutrilha.com.br/observatorio/municipio/2704807), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704807/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704807/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704807/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704807/plano).
+
 
 ## Maribondo: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -198,23 +203,27 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Ibate
 14 escolas da rede municipal de Maribondo no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Professora Josefa Giselia Araujo (Maribondo, Inep 27056651)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056651).
 - **Perfil (Censo 2025):** urbana; 100 alunos; 5 turmas (20,0 alunos por turma); 8 professores; matrículas por etapa: creche 63, pré-escola 37; 100 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Casulo Maria Paes de Brito (Maribondo, Inep 27214133)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27214133).
 - **Perfil (Censo 2025):** urbana; 274 alunos; 20 turmas (13,7 alunos por turma); 20 professores; matrículas por etapa: creche 187, pré-escola 87; 274 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Amancio Rodrigues Ramos (Maribondo, Inep 27013316)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013316).
 - **Perfil (Censo 2025):** anos iniciais; rural; 41 alunos; 4 turmas (10,3 alunos por turma); 6 professores; matrículas por etapa: creche 2, pré-escola 4, anos iniciais 10, EJA 25; 10 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 10,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Antonio Bonfim (Maribondo, Inep 27013375)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013375).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 287 alunos; 13 turmas (22,1 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 36, anos iniciais 251; 251 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 7,3, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 85%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 10,4%.
@@ -223,6 +232,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Ibate
 - **Saeb 2025, 5º ano, matemática:** média 215; no caminho; faltam 10,4 pontos para o adequado; aprovação 100%; Ideb 5,6; 251 matrículas na etapa. A Escola Municipal de Educacao Basica Antonio Bonfim está a 10,4 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica D Pedro I (Maribondo, Inep 27013391)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013391).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 257 alunos; 10 turmas (25,7 alunos por turma); 10 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 257; 97 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 55%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 4,3%.
@@ -231,30 +241,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Ibate
 - **Saeb 2025, 5º ano, matemática:** média 213; no caminho; faltam 12,4 pontos para o adequado; aprovação 100%; Ideb 5,7; 257 matrículas na etapa. A Escola Municipal de Educacao Basica D Pedro I está a 12,4 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Leopoldina de Oliveira Messias (Maribondo, Inep 27013260)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013260).
 - **Perfil (Censo 2025):** anos iniciais; rural; 30 alunos; 3 turmas (10,0 alunos por turma); 2 professores; matrículas por etapa: creche 1, pré-escola 4, anos iniciais 9, EJA 16.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 5,6, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Manoel Militao Ramos (Maribondo, Inep 27013189)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013189).
 - **Perfil (Censo 2025):** anos iniciais; rural; 15 alunos; 3 turmas (5,0 alunos por turma); 2 professores; matrículas por etapa: creche 1, pré-escola 2, anos iniciais 12.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 5,6, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Manoel Pereira da Gama (Maribondo, Inep 27013456)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013456).
 - **Perfil (Censo 2025):** anos iniciais; rural; 19 alunos; 2 turmas (9,5 alunos por turma); 2 professores; matrículas por etapa: pré-escola 2, anos iniciais 17.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 5,6, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 17,6%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Miguel Vicente da Silva (Maribondo, Inep 27013308)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013308).
 - **Perfil (Censo 2025):** anos iniciais; rural; 29 alunos; 2 turmas (14,5 alunos por turma); 2 professores; matrículas por etapa: creche 2, pré-escola 7, anos iniciais 20; 20 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Nossa Senhora do Perpetuo Socorro (Maribondo, Inep 27013162)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013162).
 - **Perfil (Censo 2025):** anos finais; urbana; 624 alunos; 26 turmas (24,0 alunos por turma); 33 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 446, EJA 178; 446 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 38%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos finais 13,0%.
@@ -263,12 +278,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Ibate
 - **Saeb 2025, 9º ano, matemática:** média 257; muito atrás, com muito espaço para subir; faltam 43,4 pontos para o adequado; aprovação 100%; Ideb 5,2; 446 matrículas na etapa. A Escola Municipal de Educacao Basica Nossa Senhora do Perpetuo Socorro está 43,4 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Prof Alaide Lopes Barbosa (Maribondo, Inep 27013480)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013480).
 - **Perfil (Censo 2025):** anos iniciais; rural; 57 alunos; 5 turmas (11,4 alunos por turma); 4 professores; matrículas por etapa: pré-escola 11, anos iniciais 22, EJA 24.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 5,6, esporte 2,0, acessibilidade 0,0. **Falta:** esgoto, biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 18,2%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (8 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Profª Eurides Costa (Maribondo, Inep 27013413)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013413).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 220 alunos; 13 turmas (16,9 alunos por turma); 15 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 76, anos finais 78, EJA 66; 65 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 20%; nos anos finais 11%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 3,8%.
@@ -278,12 +295,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Ibate
 - **Saeb 2025, 9º ano, matemática:** média 241; muito atrás, com muito espaço para subir; faltam 58,9 pontos para o adequado; aprovação 99%; Ideb 4,6; 78 matrículas na etapa. A ESCOLA MUNICIPAL DE EDUCACAO BASICA PROFª EURIDES COSTA está 58,9 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Pre- Escolar Maria Jose Calheiros (Maribondo, Inep 27013464)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013464).
 - **Perfil (Censo 2025):** urbana; 54 alunos; 3 turmas (18,0 alunos por turma); 3 professores; matrículas por etapa: pré-escola 54.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Pre- Escolar Prof Jose Medeiros (Maribondo, Inep 27013472)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013472).
 - **Perfil (Censo 2025):** rural; 60 alunos; 4 turmas (15,0 alunos por turma); 4 professores; matrículas por etapa: creche 22, pré-escola 38.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 10,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.

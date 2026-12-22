@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Roteiro se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos iniciais, 100% (1º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); aulas com formação adequada, anos finais, 65% (13º de 102).
 - **Onde Roteiro mais precisa avançar:** alunos alfabetizados no 2º ano (98º de 102); mudança do Ideb anos iniciais, 2019 a 2025 (92º de 101); tempo integral nos anos iniciais (91º de 102). Lista completa em 'deficiências'.
 
+## Roteiro: onde ver no Observatório EduTrilha
+- **Telas de Roteiro no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707800), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707800/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707800/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707800/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707800/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Roteiro: deficiências: onde a rede está atrás
 - **Roteiro, pré-escola, que é obrigatória:** 97% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Roteiro, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -88,11 +91,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Roteiro, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 0 de 1.
 
 Escolas de Roteiro pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Roteiro, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Francisco Sebastiao Soares Palmeira (5º ano português, faltam 4,9).
+- **Roteiro, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Francisco Sebastiao Soares Palmeira (5º ano português, faltam 4,9). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707800/plano) mostra as escolas por grupo.
 - **Roteiro, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Grupo Escolar Dr Pedro Duarte (5º ano matemática, faltam 10,2); Escola Municipal Francisco Sebastiao Soares Palmeira (5º ano matemática, faltam 17,0).
 - **Roteiro, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Francisco Sebastiao Soares Palmeira (9º ano português, faltam 43,7; 9º ano matemática, faltam 64,4).
 - **Roteiro, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Ensino Fundamental Professora Carmelinda de Miranda Cesar (5º ano português; 5º ano matemática); Grupo Escolar Dr Pedro Duarte (5º ano português).
-- **Roteiro, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Roteiro, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707800/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -105,11 +108,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Roteiro que estão 
 - **Roteiro, com quem aprender em Ideb anos finais** (Roteiro: 4,3): Campo Grande está à frente, com 6,7 (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com 6,6 (1.156 alunos no VAAR, renda R$ 553).
 
 ## Roteiro: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Roteiro, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Roteiro, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Roteiro, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Roteiro, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2707800/2708204) põe as redes lado a lado.
 
-- **São Brás, comparada com Roteiro** (1.077 alunos contados no VAAR; Roteiro tem 1.317): Ideb anos iniciais 6,0 (Roteiro: 5,7); Ideb anos finais 5,5 (Roteiro: 4,3); aprendizado adequado no 5º ano 63% (Roteiro: 48%); alunos alfabetizados no 2º ano 77% (Roteiro: 49%); gasto com educação por aluno R$ 13.994 (Roteiro: R$ 18.245); VAAR por aluno, 2025 e 2026 R$ 1.113 (Roteiro: R$ 1.471); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 443 (Roteiro: R$ 0).
-- **Paulo Jacinto, comparada com Roteiro** (1.060 alunos contados no VAAR; Roteiro tem 1.317): Ideb anos iniciais 6,2 (Roteiro: 5,7); Ideb anos finais 5,0 (Roteiro: 4,3); aprendizado adequado no 5º ano 54% (Roteiro: 48%); alunos alfabetizados no 2º ano 52% (Roteiro: 49%); gasto com educação por aluno R$ 11.048 (Roteiro: R$ 18.245); VAAR por aluno, 2025 e 2026 R$ 1.301 (Roteiro: R$ 1.471); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Roteiro: R$ 0).
-- **Campestre, comparada com Roteiro** (1.138 alunos contados no VAAR; Roteiro tem 1.317): Ideb anos iniciais 6,4 (Roteiro: 5,7); Ideb anos finais 5,8 (Roteiro: 4,3); aprendizado adequado no 5º ano 58% (Roteiro: 48%); alunos alfabetizados no 2º ano 89% (Roteiro: 49%); gasto com educação por aluno R$ 18.980 (Roteiro: R$ 18.245); VAAR por aluno, 2025 e 2026 R$ 1.303 (Roteiro: R$ 1.471); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 549 (Roteiro: R$ 0).
+- **São Brás, comparada com Roteiro** (1.077 alunos contados no VAAR; Roteiro tem 1.317): Ideb anos iniciais 6,0 (Roteiro: 5,7); Ideb anos finais 5,5 (Roteiro: 4,3); aprendizado adequado no 5º ano 63% (Roteiro: 48%); alunos alfabetizados no 2º ano 77% (Roteiro: 49%); gasto com educação por aluno R$ 13.994 (Roteiro: R$ 18.245); VAAR por aluno, 2025 e 2026 R$ 1.113 (Roteiro: R$ 1.471); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 443 (Roteiro: R$ 0). Lado a lado no Observatório: [Roteiro e São Brás](https://edutrilha.com.br/observatorio/comparar/2707800/2708204).
+- **Paulo Jacinto, comparada com Roteiro** (1.060 alunos contados no VAAR; Roteiro tem 1.317): Ideb anos iniciais 6,2 (Roteiro: 5,7); Ideb anos finais 5,0 (Roteiro: 4,3); aprendizado adequado no 5º ano 54% (Roteiro: 48%); alunos alfabetizados no 2º ano 52% (Roteiro: 49%); gasto com educação por aluno R$ 11.048 (Roteiro: R$ 18.245); VAAR por aluno, 2025 e 2026 R$ 1.301 (Roteiro: R$ 1.471); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Roteiro: R$ 0). Lado a lado no Observatório: [Roteiro e Paulo Jacinto](https://edutrilha.com.br/observatorio/comparar/2707800/2706604).
+- **Campestre, comparada com Roteiro** (1.138 alunos contados no VAAR; Roteiro tem 1.317): Ideb anos iniciais 6,4 (Roteiro: 5,7); Ideb anos finais 5,8 (Roteiro: 4,3); aprendizado adequado no 5º ano 58% (Roteiro: 48%); alunos alfabetizados no 2º ano 89% (Roteiro: 49%); gasto com educação por aluno R$ 18.980 (Roteiro: R$ 18.245); VAAR por aluno, 2025 e 2026 R$ 1.303 (Roteiro: R$ 1.471); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 549 (Roteiro: R$ 0). Lado a lado no Observatório: [Roteiro e Campestre](https://edutrilha.com.br/observatorio/comparar/2707800/2701357).
 - **Mediana das redes municipais do estado, para comparar com Roteiro:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Roteiro: posição entre as redes municipais de Alagoas
@@ -191,6 +194,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Roteiro?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São Brás, Paulo Jacinto, Campestre. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Roteiro, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Roteiro no Observatório EduTrilha?**
+Nas telas de Roteiro: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707800), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707800/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707800/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707800/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707800/plano).
+
 
 ## Roteiro: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -199,18 +205,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 7 escolas da rede municipal de Roteiro no Censo recente, em ordem de nome.
 
 ### Centro de Educacao Infantil Nelia Chaves Sardinha (Roteiro, Inep 27052443)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052443).
 - **Perfil (Censo 2025):** urbana; 130 alunos; 9 turmas (14,4 alunos por turma); 9 professores; matrículas por etapa: creche 89, pré-escola 41; 76 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Nossa Senhora do Livramento (Roteiro, Inep 27224074)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224074).
 - **Perfil (Censo 2025):** urbana; 189 alunos; 11 turmas (17,2 alunos por turma); 11 professores; matrículas por etapa: creche 135, pré-escola 54; 189 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Professora Carmelinda de Miranda Cesar (Roteiro, Inep 27048810)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048810).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 258 alunos; 12 turmas (21,5 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 202, EJA 56; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 1,5%.
@@ -219,6 +228,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 235; já no adequado; aprovação 100%; Ideb 6,4; 202 matrículas na etapa. A Escola Municipal de Ensino Fundamental Professora Carmelinda de Miranda Cesar já está no adequado em Matemática no 5º ano (média 234,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Francisco Sebastiao Soares Palmeira (Roteiro, Inep 27043452)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043452).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 633 alunos; 21 turmas (30,1 alunos por turma); 32 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 108, anos finais 475, EJA 50; 9 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 68%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 10,2%; nos anos finais 22,5%.
@@ -230,6 +240,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 208; no caminho; faltam 17,0 pontos para o adequado; aprovação 100%; Ideb 5,5; 108 matrículas na etapa. A Escola Municipal Francisco Sebastiao Soares Palmeira está a 17,0 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Professora Elizangela Maria da Paz (Roteiro, Inep 27050785)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050785).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 267 alunos; 14 turmas (19,1 alunos por turma); 14 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 229, EJA 38; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 12%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 3,9%.
@@ -237,12 +248,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escolinha Caminho da Vida (Roteiro, Inep 27043479)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043479).
 - **Perfil (Censo 2025):** urbana; 149 alunos; 9 turmas (16,6 alunos por turma); 9 professores; matrículas por etapa: creche 23, pré-escola 126; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Grupo Escolar Dr Pedro Duarte (Roteiro, Inep 27043495)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043495).
 - **Perfil (Censo 2025):** anos iniciais; rural; 125 alunos; 9 turmas (13,9 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 26, pré-escola 17, anos iniciais 60, EJA 22; 60 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,8 de 5; distorção idade-série nos anos iniciais 0,0%.

@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Porto de Pedras se destaca entre as 102 redes municipais do estado:** mudança do Ideb anos iniciais, 2019 a 2025, +1,5 (25º de 101).
 - **Onde Porto de Pedras mais precisa avançar:** Ideb anos finais (97º de 101); aprendizado adequado no 5º ano (94º de 102); crianças de 0 a 3 anos na creche (94º de 102). Lista completa em 'deficiências'.
 
+## Porto de Pedras: onde ver no Observatório EduTrilha
+- **Telas de Porto de Pedras no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707404), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707404/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707404/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707404/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707404/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Porto de Pedras: deficiências: onde a rede está atrás
-- **Porto de Pedras, VAAR que deixou de entrar em 2025 e 2026:** R$ 424 mil a R$ 574 mil (R$ 271 por aluno; a 49ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 420 mil e R$ 570 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Porto de Pedras, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Porto de Pedras, VAAR que deixou de entrar em 2025 e 2026:** R$ 424 mil a R$ 574 mil (R$ 271 por aluno; a 49ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 420 mil e R$ 570 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707404/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Porto de Pedras, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Porto de Pedras, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Ideb anos finais: 4,2, 97º de 101; mediana 5,0.
@@ -98,12 +100,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Porto de Pedras, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
 Escolas de Porto de Pedras pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Porto de Pedras, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Grupo Escolar Carlos Procopio (5º ano português, faltam 1,3); Grupo Escolar Pe Alipio (5º ano português, faltam 3,0).
+- **Porto de Pedras, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Grupo Escolar Carlos Procopio (5º ano português, faltam 1,3); Grupo Escolar Pe Alipio (5º ano português, faltam 3,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707404/plano) mostra as escolas por grupo.
 - **Porto de Pedras, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Grupo Escolar Orlando Dorta (5º ano matemática, faltam 0,2; 5º ano português, faltam 1,2); Grupo Escolar Luiz Cunha (5º ano português, faltam 4,5).
 - **Porto de Pedras, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Grupo Escolar Pe Alipio (5º ano matemática, faltam 17,6); Grupo Escolar Carlos Procopio (5º ano matemática, faltam 24,0).
 - **Porto de Pedras, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Grupo Escolar Joao Antonio da Costa (5º ano matemática, faltam 30,6); Grupo Escolar Pe Alipio (9º ano português, faltam 38,4; 9º ano matemática, faltam 69,4); Grupo Escolar Luiz Cunha (5º ano matemática, faltam 42,0).
 - **Porto de Pedras, já no adequado** (média no adequado ou acima): 3 escolas. Grupo Escolar Assis Lima (5º ano português; 5º ano matemática); Grupo Escolar Joao Antonio da Costa (5º ano português); Grupo Escolar Leonila da Gloria Pinto Cunha (5º ano português; 5º ano matemática).
-- **Porto de Pedras, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Porto de Pedras, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707404/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -116,11 +118,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Porto de Pedras que
 - **Porto de Pedras, com quem aprender em aprendizado adequado no 9º ano** (Porto de Pedras: 15%): Campo Grande está à frente, com 75% (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com 68% (1.156 alunos no VAAR, renda R$ 553).
 
 ## Porto de Pedras: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Porto de Pedras, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Porto de Pedras, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Porto de Pedras, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Porto de Pedras, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2707404/2703601) põe as redes lado a lado.
 
-- **Japaratinga, comparada com Porto de Pedras** (1.722 alunos contados no VAAR; Porto de Pedras tem 1.838): Ideb anos iniciais 5,0 (Porto de Pedras: 5,9); Ideb anos finais 3,8 (Porto de Pedras: 4,2); aprendizado adequado no 5º ano 25% (Porto de Pedras: 37%); alunos alfabetizados no 2º ano 46% (Porto de Pedras: 53%); gasto com educação por aluno R$ 13.407 (Porto de Pedras: R$ 13.251); VAAR por aluno, 2025 e 2026 R$ 987 (Porto de Pedras: R$ 1.036); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 427 (Porto de Pedras: R$ 271).
-- **Jequiá da Praia (resultado a conferir), comparada com Porto de Pedras** (1.787 alunos contados no VAAR; Porto de Pedras tem 1.838): Ideb anos iniciais 9,1 (Porto de Pedras: 5,9); Ideb anos finais 7,3 (Porto de Pedras: 4,2); aprendizado adequado no 5º ano 98% (Porto de Pedras: 37%); alunos alfabetizados no 2º ano 92% (Porto de Pedras: 53%); gasto com educação por aluno R$ 12.590 (Porto de Pedras: R$ 13.251); VAAR por aluno, 2025 e 2026 R$ 0 (Porto de Pedras: R$ 1.036); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.650 (Porto de Pedras: R$ 271).
-- **Maravilha, comparada com Porto de Pedras** (1.724 alunos contados no VAAR; Porto de Pedras tem 1.838): Ideb anos iniciais 6,4 (Porto de Pedras: 5,9); Ideb anos finais 5,4 (Porto de Pedras: 4,2); aprendizado adequado no 5º ano 60% (Porto de Pedras: 37%); alunos alfabetizados no 2º ano 99% (Porto de Pedras: 53%); gasto com educação por aluno R$ 12.911 (Porto de Pedras: R$ 13.251); VAAR por aluno, 2025 e 2026 R$ 1.724 (Porto de Pedras: R$ 1.036); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 433 (Porto de Pedras: R$ 271).
+- **Japaratinga, comparada com Porto de Pedras** (1.722 alunos contados no VAAR; Porto de Pedras tem 1.838): Ideb anos iniciais 5,0 (Porto de Pedras: 5,9); Ideb anos finais 3,8 (Porto de Pedras: 4,2); aprendizado adequado no 5º ano 25% (Porto de Pedras: 37%); alunos alfabetizados no 2º ano 46% (Porto de Pedras: 53%); gasto com educação por aluno R$ 13.407 (Porto de Pedras: R$ 13.251); VAAR por aluno, 2025 e 2026 R$ 987 (Porto de Pedras: R$ 1.036); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 427 (Porto de Pedras: R$ 271). Lado a lado no Observatório: [Porto de Pedras e Japaratinga](https://edutrilha.com.br/observatorio/comparar/2707404/2703601).
+- **Jequiá da Praia (resultado a conferir), comparada com Porto de Pedras** (1.787 alunos contados no VAAR; Porto de Pedras tem 1.838): Ideb anos iniciais 9,1 (Porto de Pedras: 5,9); Ideb anos finais 7,3 (Porto de Pedras: 4,2); aprendizado adequado no 5º ano 98% (Porto de Pedras: 37%); alunos alfabetizados no 2º ano 92% (Porto de Pedras: 53%); gasto com educação por aluno R$ 12.590 (Porto de Pedras: R$ 13.251); VAAR por aluno, 2025 e 2026 R$ 0 (Porto de Pedras: R$ 1.036); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.650 (Porto de Pedras: R$ 271). Lado a lado no Observatório: [Porto de Pedras e Jequiá da Praia](https://edutrilha.com.br/observatorio/comparar/2707404/2703759).
+- **Maravilha, comparada com Porto de Pedras** (1.724 alunos contados no VAAR; Porto de Pedras tem 1.838): Ideb anos iniciais 6,4 (Porto de Pedras: 5,9); Ideb anos finais 5,4 (Porto de Pedras: 4,2); aprendizado adequado no 5º ano 60% (Porto de Pedras: 37%); alunos alfabetizados no 2º ano 99% (Porto de Pedras: 53%); gasto com educação por aluno R$ 12.911 (Porto de Pedras: R$ 13.251); VAAR por aluno, 2025 e 2026 R$ 1.724 (Porto de Pedras: R$ 1.036); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 433 (Porto de Pedras: R$ 271). Lado a lado no Observatório: [Porto de Pedras e Maravilha](https://edutrilha.com.br/observatorio/comparar/2707404/2704609).
 - **Mediana das redes municipais do estado, para comparar com Porto de Pedras:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Porto de Pedras: posição entre as redes municipais de Alagoas
@@ -182,7 +184,7 @@ Redes de Alagoas com população parecida com a de Porto de Pedras, lado a lado.
 R$ 2,4 mi de 2023 a 2026 (2023: R$ 183 mil · 2024: R$ 299 mil · 2025: R$ 549 mil · 2026: R$ 1,4 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.036 por aluno: 74º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Porto de Pedras deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 424 mil a R$ 574 mil em 2025 e 2026, R$ 271 por aluno. Em 2025, deixaram de entrar entre R$ 420 mil e R$ 570 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 424 mil a R$ 574 mil em 2025 e 2026, R$ 271 por aluno. Em 2025, deixaram de entrar entre R$ 420 mil e R$ 570 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707404/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Porto de Pedras deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 500 mil e R$ 650 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -202,6 +204,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Porto de Pedras?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japaratinga, Jequiá da Praia, Maravilha. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Porto de Pedras, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Porto de Pedras no Observatório EduTrilha?**
+Nas telas de Porto de Pedras: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707404), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707404/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707404/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707404/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707404/plano).
+
 
 ## Porto de Pedras: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -210,36 +215,42 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japar
 14 escolas da rede municipal de Porto de Pedras no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Sebastiao Falcao de Lima (Porto de Pedras, Inep 27217248)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217248).
 - **Perfil (Censo 2025):** rural; 168 alunos; 10 turmas (16,8 alunos por turma); 10 professores; matrículas por etapa: pré-escola 168.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Mul Julita Batista Cavalcante (Porto de Pedras, Inep 27340023)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27340023).
 - **Perfil (Censo 2025):** rural; 112 alunos; 5 turmas (22,4 alunos por turma); 5 professores; matrículas por etapa: creche 112; 112 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Eulalia Moreira Mendonca (Porto de Pedras, Inep 27033678)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033678).
 - **Perfil (Censo 2025):** rural; 56 alunos; 3 turmas (18,7 alunos por turma); 3 professores; matrículas por etapa: creche 56; 56 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Zulmira Maria dos Santos (Porto de Pedras, Inep 27048292)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048292).
 - **Perfil (Censo 2024):** urbana; 44 alunos; 3 turmas (14,7 alunos por turma); 3 professores; matrículas por etapa: creche 44; 44 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Jose Aloisio da Cunha (Porto de Pedras, Inep 27216594)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27216594).
 - **Perfil (Censo 2025):** anos iniciais; rural; 46 alunos; 4 turmas (11,5 alunos por turma); 4 professores; matrículas por etapa: creche 7, anos iniciais 16, EJA 23.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,4 de 5; distorção idade-série nos anos iniciais 12,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Grupo Escolar Assis Lima (Porto de Pedras, Inep 27033481)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033481).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 106 alunos; 7 turmas (15,1 alunos por turma); 7 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 84, EJA 22.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 3,6%.
@@ -248,6 +259,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japar
 - **Saeb 2025, 5º ano, matemática:** média 231; já no adequado; aprovação 99%; Ideb 6,3; 84 matrículas na etapa. A Grupo Escolar Assis Lima já está no adequado em Matemática no 5º ano (média 231,4). O próximo passo é manter e aprofundar.
 
 ### Grupo Escolar Carlos Procopio (Porto de Pedras, Inep 27033503)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033503).
 - **Perfil (Censo 2025):** anos iniciais; rural; 185 alunos; 12 turmas (15,4 alunos por turma); 14 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 64, anos iniciais 97, EJA 24.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 2,1%.
@@ -256,6 +268,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japar
 - **Saeb 2025, 5º ano, matemática:** média 201; no caminho; faltam 24,0 pontos para o adequado; aprovação 100%; Ideb 5,4; 97 matrículas na etapa. A Grupo Escolar Carlos Procopio está a 24,0 pontos do adequado em Matemática no 5º ano.
 
 ### Grupo Escolar Domingos Tomaz da Silva (Porto de Pedras, Inep 27033511)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033511).
 - **Perfil (Censo 2025):** anos iniciais; rural; 59 alunos; 5 turmas (11,8 alunos por turma); 5 professores; matrículas por etapa: pré-escola 7, anos iniciais 19, EJA 33.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 10,5%.
@@ -263,6 +276,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japar
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Grupo Escolar Joao Antonio da Costa (Porto de Pedras, Inep 27033538)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033538).
 - **Perfil (Censo 2025):** anos iniciais; rural; 233 alunos; 14 turmas (16,6 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 79, anos iniciais 135, EJA 19.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 64%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -271,12 +285,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japar
 - **Saeb 2025, 5º ano, matemática:** média 194; muito atrás, com muito espaço para subir; faltam 30,6 pontos para o adequado; aprovação 100%; Ideb 5,4; 135 matrículas na etapa. A Grupo Escolar Joao Antonio da Costa está 30,6 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Grupo Escolar Joao do Rego Melo (Porto de Pedras, Inep 27033546)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033546).
 - **Perfil (Censo 2025):** anos iniciais; rural; 36 alunos; 3 turmas (12,0 alunos por turma); 3 professores; matrículas por etapa: pré-escola 18, anos iniciais 8, EJA 10.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 12,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Grupo Escolar Leonila da Gloria Pinto Cunha (Porto de Pedras, Inep 27033406)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033406).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 116 alunos; 5 turmas (23,2 alunos por turma); 5 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 116.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 1,9 de 5; distorção idade-série nos anos iniciais 3,4%.
@@ -285,6 +301,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japar
 - **Saeb 2025, 5º ano, matemática:** média 227; já no adequado; aprovação 100%; Ideb 6,2; 116 matrículas na etapa. A Grupo Escolar Leonila da Gloria Pinto Cunha já está no adequado em Matemática no 5º ano (média 227,4). O próximo passo é manter e aprofundar.
 
 ### Grupo Escolar Luiz Cunha (Porto de Pedras, Inep 27033414)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033414).
 - **Perfil (Censo 2025):** anos iniciais; rural; 156 alunos; 11 turmas (14,2 alunos por turma); 14 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 39, anos iniciais 79, EJA 38; 118 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 42%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 3,8%.
@@ -293,6 +310,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japar
 - **Saeb 2025, 5º ano, matemática:** média 183; muito atrás, com muito espaço para subir; faltam 42,0 pontos para o adequado; aprovação 100%; Ideb 4,6; 79 matrículas na etapa. A Grupo Escolar Luiz Cunha está 42,0 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Grupo Escolar Orlando Dorta (Porto de Pedras, Inep 27033600)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033600).
 - **Perfil (Censo 2025):** anos iniciais; rural; 163 alunos; 10 turmas (16,3 alunos por turma); 17 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 46, anos iniciais 85, EJA 32; 85 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 5,9%.
@@ -301,6 +319,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japar
 - **Saeb 2025, 5º ano, matemática:** média 175; por pouco do próximo nível; faltam 0,2 pontos para o nível 3; aprovação 100%; Ideb 4,5; 85 matrículas na etapa. A Grupo Escolar Orlando Dorta ficou a 0,2 ponto do nível 3 do Saeb em Matemática no 5º ano; o adequado está a 50,2 pontos.
 
 ### Grupo Escolar Pe Alipio (Porto de Pedras, Inep 27033627)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033627).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 795 alunos; 28 turmas (28,4 alunos por turma); 40 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 128, anos finais 550, EJA 117; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 83%; nos anos finais 56%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 3,9%; nos anos finais 15,6%.

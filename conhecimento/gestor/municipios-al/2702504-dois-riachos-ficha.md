@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Dois Riachos se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); VAAR por aluno, 2025 e 2026, R$ 2.657 (3º de 102); Ideb anos iniciais, 7,2 (17º de 102); aprendizado adequado no 5º ano, 76% (19º de 102).
 - **Onde Dois Riachos mais precisa avançar:** aulas com formação adequada, anos finais (100º de 102); aulas com formação adequada, anos iniciais (99º de 102); crianças de 4 e 5 anos na pré-escola (91º de 102). Lista completa em 'deficiências'.
 
+## Dois Riachos: onde ver no Observatório EduTrilha
+- **Telas de Dois Riachos no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2702504), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702504/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702504/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702504/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702504/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Dois Riachos: deficiências: onde a rede está atrás
 - **Dois Riachos, pré-escola, que é obrigatória:** 81% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Dois Riachos, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -90,11 +93,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Dois Riachos, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
 Escolas de Dois Riachos pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Dois Riachos, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Capitao Domingos Vieira Melo (5º ano matemática, faltam 5,0).
+- **Dois Riachos, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Capitao Domingos Vieira Melo (5º ano matemática, faltam 5,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702504/plano) mostra as escolas por grupo.
 - **Dois Riachos, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Sao Sebastiao (9º ano português, faltam 11,3).
 - **Dois Riachos, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Sao Sebastiao (9º ano matemática, faltam 39,4).
 - **Dois Riachos, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal Capitao Domingos Vieira Melo (5º ano português); Escola Municipal Miguel Vieira de Novais (5º ano português; 5º ano matemática).
-- **Dois Riachos, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Dois Riachos, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702504/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -107,11 +110,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Dois Riachos que es
 - **Dois Riachos, com quem aprender em tempo integral nos anos iniciais** (Dois Riachos: 18%): Feliz Deserto está à frente, com 100% (815 alunos no VAAR, renda R$ 731); Jacaré dos Homens está à frente, com 100% (1.004 alunos no VAAR, renda R$ 725).
 
 ## Dois Riachos: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Dois Riachos, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Dois Riachos, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Dois Riachos, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Dois Riachos, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2702504/2702801) põe as redes lado a lado.
 
-- **Flexeiras, comparada com Dois Riachos** (1.898 alunos contados no VAAR; Dois Riachos tem 1.501): Ideb anos iniciais 6,4 (Dois Riachos: 7,2); Ideb anos finais 4,7 (Dois Riachos: 5,3); aprendizado adequado no 5º ano 57% (Dois Riachos: 76%); alunos alfabetizados no 2º ano 60% (Dois Riachos: 67%); gasto com educação por aluno R$ 11.126 (Dois Riachos: R$ 13.973); VAAR por aluno, 2025 e 2026 R$ 1.215 (Dois Riachos: R$ 2.657); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Dois Riachos: R$ 0).
-- **Branquinha (resultado a conferir), comparada com Dois Riachos** (2.002 alunos contados no VAAR; Dois Riachos tem 1.501): Ideb anos iniciais 9,7 (Dois Riachos: 7,2); Ideb anos finais 8,6 (Dois Riachos: 5,3); aprendizado adequado no 5º ano 99% (Dois Riachos: 76%); alunos alfabetizados no 2º ano 91% (Dois Riachos: 67%); gasto com educação por aluno R$ 13.939 (Dois Riachos: R$ 13.973); VAAR por aluno, 2025 e 2026 R$ 2.258 (Dois Riachos: R$ 2.657); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Dois Riachos: R$ 0).
-- **Novo Lino, comparada com Dois Riachos** (1.701 alunos contados no VAAR; Dois Riachos tem 1.501): Ideb anos iniciais 5,9 (Dois Riachos: 7,2); Ideb anos finais 5,2 (Dois Riachos: 5,3); aprendizado adequado no 5º ano 48% (Dois Riachos: 76%); alunos alfabetizados no 2º ano 68% (Dois Riachos: 67%); gasto com educação por aluno R$ 14.065 (Dois Riachos: R$ 13.973); VAAR por aluno, 2025 e 2026 R$ 2.713 (Dois Riachos: R$ 2.657); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Dois Riachos: R$ 0).
+- **Flexeiras, comparada com Dois Riachos** (1.898 alunos contados no VAAR; Dois Riachos tem 1.501): Ideb anos iniciais 6,4 (Dois Riachos: 7,2); Ideb anos finais 4,7 (Dois Riachos: 5,3); aprendizado adequado no 5º ano 57% (Dois Riachos: 76%); alunos alfabetizados no 2º ano 60% (Dois Riachos: 67%); gasto com educação por aluno R$ 11.126 (Dois Riachos: R$ 13.973); VAAR por aluno, 2025 e 2026 R$ 1.215 (Dois Riachos: R$ 2.657); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Dois Riachos: R$ 0). Lado a lado no Observatório: [Dois Riachos e Flexeiras](https://edutrilha.com.br/observatorio/comparar/2702504/2702801).
+- **Branquinha (resultado a conferir), comparada com Dois Riachos** (2.002 alunos contados no VAAR; Dois Riachos tem 1.501): Ideb anos iniciais 9,7 (Dois Riachos: 7,2); Ideb anos finais 8,6 (Dois Riachos: 5,3); aprendizado adequado no 5º ano 99% (Dois Riachos: 76%); alunos alfabetizados no 2º ano 91% (Dois Riachos: 67%); gasto com educação por aluno R$ 13.939 (Dois Riachos: R$ 13.973); VAAR por aluno, 2025 e 2026 R$ 2.258 (Dois Riachos: R$ 2.657); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Dois Riachos: R$ 0). Lado a lado no Observatório: [Dois Riachos e Branquinha](https://edutrilha.com.br/observatorio/comparar/2702504/2701100).
+- **Novo Lino, comparada com Dois Riachos** (1.701 alunos contados no VAAR; Dois Riachos tem 1.501): Ideb anos iniciais 5,9 (Dois Riachos: 7,2); Ideb anos finais 5,2 (Dois Riachos: 5,3); aprendizado adequado no 5º ano 48% (Dois Riachos: 76%); alunos alfabetizados no 2º ano 68% (Dois Riachos: 67%); gasto com educação por aluno R$ 14.065 (Dois Riachos: R$ 13.973); VAAR por aluno, 2025 e 2026 R$ 2.713 (Dois Riachos: R$ 2.657); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Dois Riachos: R$ 0). Lado a lado no Observatório: [Dois Riachos e Novo Lino](https://edutrilha.com.br/observatorio/comparar/2702504/2705606).
 - **Mediana das redes municipais do estado, para comparar com Dois Riachos:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Dois Riachos: posição entre as redes municipais de Alagoas
@@ -193,6 +196,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Dois Riachos?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexeiras, Branquinha, Novo Lino. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Dois Riachos, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Dois Riachos no Observatório EduTrilha?**
+Nas telas de Dois Riachos: [Resultados](https://edutrilha.com.br/observatorio/municipio/2702504), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702504/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702504/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702504/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702504/plano).
+
 
 ## Dois Riachos: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -201,53 +207,62 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexe
 27 escolas da rede municipal de Dois Riachos no Censo recente, em ordem de nome.
 
 ### Centro de Educacao Infantil Professora Ivonete Cirilo Pereira (Dois Riachos, Inep 27051870)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051870).
 - **Perfil (Censo 2025):** urbana; 207 alunos; 12 turmas (17,3 alunos por turma); 12 professores; matrículas por etapa: creche 63, pré-escola 144; 41 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional Infantil Tertulina Maria da Conceicao (Dois Riachos, Inep 27055531)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055531).
 - **Perfil (Censo 2025):** urbana; 100 alunos; 5 turmas (20,0 alunos por turma); 11 professores; matrículas por etapa: creche 100; 100 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 5,6, esporte 3,3, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Antonio Ferreira de Novais (Dois Riachos, Inep 27223973)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223973).
 - **Perfil (Censo 2025):** rural; 54 alunos; 3 turmas (18,0 alunos por turma); 5 professores; matrículas por etapa: creche 54; 54 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 0,0, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Alberico Cordeiro (Dois Riachos, Inep 27004805)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004805).
 - **Perfil (Censo 2025):** anos iniciais; rural; 205 alunos; 7 turmas (29,3 alunos por turma); 10 professores; matrículas por etapa: pré-escola 19, anos iniciais 40, EJA 146; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (7 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Antonio Eneas (Dois Riachos, Inep 27004813)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004813).
 - **Perfil (Censo 2025):** rural; 36 alunos; 1 turma (36,0 alunos por turma); 1 professor; matrículas por etapa: EJA 36.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,1 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Antonio F de Andrade Amaral (Dois Riachos, Inep 27004694)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004694).
 - **Perfil (Censo 2025):** rural; 29 alunos; 1 turma (29,0 alunos por turma); 1 professor; matrículas por etapa: EJA 29.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 1,6, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,6 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Antonio Marcelino (Dois Riachos, Inep 27222730)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27222730).
 - **Perfil (Censo 2025):** rural; 89 alunos; 3 turmas (29,7 alunos por turma); 4 professores; matrículas por etapa: EJA 89.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Arnon de Melo (Dois Riachos, Inep 27004830)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004830).
 - **Perfil (Censo 2025):** rural; 80 alunos; 2 turmas (40,0 alunos por turma); 4 professores; matrículas por etapa: EJA 80.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,4 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Capitao Domingos Vieira Melo (Dois Riachos, Inep 27004856)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004856).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 237 alunos; 16 turmas (14,8 alunos por turma); 22 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 11, anos iniciais 44, anos finais 53, EJA 129.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 88%; nos anos finais 8%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 2,3%; nos anos finais 5,7%.
@@ -257,30 +272,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexe
 - **Saeb 2025, 5º ano, matemática:** média 220; por pouco do adequado; faltam 5,0 pontos para o adequado; aprovação 100%; Ideb 6,3; 44 matrículas na etapa. A Escola Municipal Capitao Domingos Vieira Melo ficou a 5,0 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Filintro Tavares (Dois Riachos, Inep 27004864)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004864).
 - **Perfil (Censo 2025):** anos iniciais; rural; 76 alunos; 4 turmas (19,0 alunos por turma); 5 professores; matrículas por etapa: pré-escola 19, anos iniciais 35, EJA 22.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Professor Jose Vieira Guimaraes (Dois Riachos, Inep 27004791)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004791).
 - **Perfil (Censo 2025):** rural; 94 alunos; 4 turmas (23,5 alunos por turma); 6 professores; matrículas por etapa: EJA 94.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Jaime Lustosa de Altavila (Dois Riachos, Inep 27004600)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004600).
 - **Perfil (Censo 2025):** anos iniciais; rural; 92 alunos; 3 turmas (30,7 alunos por turma); 4 professores; matrículas por etapa: creche 4, pré-escola 5, anos iniciais 6, EJA 77.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 12%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 16,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Joel Messias Duarte (Dois Riachos, Inep 27004724)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004724).
 - **Perfil (Censo 2025):** rural; 40 alunos; 2 turmas (20,0 alunos por turma); 4 professores; matrículas por etapa: EJA 40.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Luis Constantino (Dois Riachos, Inep 27004759)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004759).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 98 alunos; 4 turmas (24,5 alunos por turma); 6 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 98; 98 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 5,6, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 41%; regularidade dos professores 1,7 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -288,18 +308,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexe
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Manoel Roberto (Dois Riachos, Inep 27004767)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004767).
 - **Perfil (Censo 2025):** anos iniciais; rural; 93 alunos; 4 turmas (23,3 alunos por turma); 6 professores; matrículas por etapa: creche 3, pré-escola 8, anos iniciais 4, EJA 78.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal Maria Jose Tavares (Dois Riachos, Inep 27004899)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004899).
 - **Perfil (Censo 2025):** anos iniciais; rural; 94 alunos; 5 turmas (18,8 alunos por turma); 7 professores; matrículas por etapa: creche 3, pré-escola 6, anos iniciais 19, EJA 66.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 1,6, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 25%; nos anos finais 12%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 5,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Miguel Vieira de Novais (Dois Riachos, Inep 27004775)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004775).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 297 alunos; 13 turmas (22,8 alunos por turma); 16 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 144, EJA 153; 9 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,2, esporte 8,0, acessibilidade 6,0. **Falta:** internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 48%; nos anos finais 12%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 6,9%.
@@ -309,6 +332,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexe
 - **Saeb 2025, 5º ano, matemática:** média 261; já no adequado; aprovação 100%; Ideb 7,2; 144 matrículas na etapa. A Escola Municipal Miguel Vieira de Novais já está no adequado em Matemática no 5º ano (média 260,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Nossa Senhora da Conceicao (Dois Riachos, Inep 27218880)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218880).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 125 alunos; 7 turmas (17,9 alunos por turma); 9 professores; matrículas por etapa: anos iniciais 30, EJA 95; 5 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** banheiro, cozinha, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 12%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -316,24 +340,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexe
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Nossa Senhora da Saude (Dois Riachos, Inep 27004635)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004635).
 - **Perfil (Censo 2025):** anos iniciais; rural; 67 alunos; 4 turmas (16,8 alunos por turma); 8 professores; matrículas por etapa: pré-escola 11, anos iniciais 21, EJA 35.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 7,2, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 4,8%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Ormindo da Graca (Dois Riachos, Inep 27004902)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004902).
 - **Perfil (Censo 2025):** rural; 46 alunos; 2 turmas (23,0 alunos por turma); 4 professores; matrículas por etapa: EJA 46.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,2 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Padre Cicero (Dois Riachos, Inep 27004910)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004910).
 - **Perfil (Censo 2025):** anos iniciais; rural; 86 alunos; 4 turmas (21,5 alunos por turma); 5 professores; matrículas por etapa: creche 4, pré-escola 9, anos iniciais 16, EJA 57.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 12%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 25,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Professor Luciano Jorge Peixoto (Dois Riachos, Inep 27004929)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004929).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 290 alunos; 11 turmas (26,4 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 161, EJA 129; 8 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,6, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 12%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 4,3%.
@@ -341,18 +369,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexe
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Santa Maria (Dois Riachos, Inep 27004937)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004937).
 - **Perfil (Censo 2025):** anos iniciais; rural; 170 alunos; 7 turmas (24,3 alunos por turma); 11 professores; matrículas por etapa: creche 13, pré-escola 17, anos iniciais 34, EJA 106.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 2,9%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (8 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Santo Antonio (Dois Riachos, Inep 27004643)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004643).
 - **Perfil (Censo 2025):** rural; 61 alunos; 2 turmas (30,5 alunos por turma); 4 professores; matrículas por etapa: EJA 61.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Sao Sebastiao (Dois Riachos, Inep 27004619)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004619).
 - **Perfil (Censo 2025):** anos finais; urbana; 543 alunos; 21 turmas (25,9 alunos por turma); 27 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 442, EJA 101; 13 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 7,2, esporte 8,7, acessibilidade 6,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 33%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos finais 17,0%.
@@ -361,12 +392,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexe
 - **Saeb 2025, 9º ano, matemática:** média 261; muito atrás, com muito espaço para subir; faltam 39,4 pontos para o adequado; aprovação 99%; Ideb 5,3; 442 matrículas na etapa. A Escola Municipal Sao Sebastiao está 39,4 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Simone Ferreira do Carmo (Dois Riachos, Inep 27004945)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004945).
 - **Perfil (Censo 2025):** anos iniciais; rural; 41 alunos; 2 turmas (20,5 alunos por turma); 3 professores; matrículas por etapa: pré-escola 9, anos iniciais 8, EJA 24; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 12%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal Valdemar Camilo Silva (Dois Riachos, Inep 27004651)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004651).
 - **Perfil (Censo 2025):** rural; 71 alunos; 3 turmas (23,7 alunos por turma); 4 professores; matrículas por etapa: EJA 71.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.

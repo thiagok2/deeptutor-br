@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Poço das Trincheiras se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); crianças de 4 e 5 anos na pré-escola, 108% (3º de 102).
 - **Onde Poço das Trincheiras mais precisa avançar:** Ideb anos iniciais (89º de 102); aprendizado adequado no 5º ano (85º de 102); tempo integral nos anos iniciais (78º de 102). Lista completa em 'deficiências'.
 
+## Poço das Trincheiras: onde ver no Observatório EduTrilha
+- **Telas de Poço das Trincheiras no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707206), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707206/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707206/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707206/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707206/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Poço das Trincheiras: deficiências: onde a rede está atrás
 - **Poço das Trincheiras, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Ideb anos iniciais: 5,4, 89º de 102; mediana 6,2.
@@ -88,12 +91,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Poço das Trincheiras, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 5 (0%). Subiram desde 2023: 2 de 5.
 
 Escolas de Poço das Trincheiras pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Poço das Trincheiras, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Joao Januario de Melo (5º ano português, faltam 3,0); Emeb Alexandre Fernandes Anexo da Emeb Sao Joaquim (5º ano português, faltam 4,3).
+- **Poço das Trincheiras, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Joao Januario de Melo (5º ano português, faltam 3,0); Emeb Alexandre Fernandes Anexo da Emeb Sao Joaquim (5º ano português, faltam 4,3). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707206/plano) mostra as escolas por grupo.
 - **Poço das Trincheiras, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 4 escolas. Escola Municipal de Educacao Basica Sao Joaquim (9º ano português, faltam 1,2); Escola Municipal de Educacao Basica Joao Januario de Melo (9º ano matemática, faltam 3,1); Emeb Alexandre Fernandes Anexo da Emeb Sao Joaquim (9º ano matemática, faltam 3,3); Emeb Muniz Falcao Anexo da Emef Diogenes Medeiros Wanderley (5º ano matemática, faltam 5,0).
 - **Poço das Trincheiras, no caminho** (entre 5 e 25 pontos abaixo do adequado): 6 escolas. Escola Municipal de Ensino Fundamental Diogenes Medeiros Wanderley (5º ano português, faltam 6,0; 5º ano matemática, faltam 19,0); Escola Municipal de Educacao Basica Joao Januario de Melo (5º ano matemática, faltam 7,0); Escola Municipal de Educacao Basica Sao Joaquim (5º ano português, faltam 7,0; 5º ano matemática, faltam 14,5; 9º ano matemática, faltam 22,4); Escola Municipal de Educacao Basica Leopoldo Wanderley (5º ano matemática, faltam 9,2); Emeb Muniz Falcao Anexo da Emef Diogenes Medeiros Wanderley (5º ano português, faltam 17,1); Emeb Alexandre Fernandes Anexo da Emeb Sao Joaquim (5º ano matemática, faltam 22,2).
 - **Poço das Trincheiras, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Ensino Fundamental Diogenes Medeiros Wanderley (9º ano português, faltam 31,7; 9º ano matemática, faltam 49,0); Escola Municipal de Ensino Fundamental Irineu Tenorio (9º ano português, faltam 33,6; 9º ano matemática, faltam 35,8); Escola Municipal de Educacao Basica Joao Januario de Melo (9º ano português, faltam 47,3); Emeb Alexandre Fernandes Anexo da Emeb Sao Joaquim (9º ano português, faltam 59,0).
 - **Poço das Trincheiras, já no adequado** (média no adequado ou acima): 3 escolas. Emeb Livio Wanderley Anexo da Emef Diogenes Medeiros Wanderley (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Leopoldo Wanderley (5º ano português); Escola Municipal de Ensino Fundamental Irineu Tenorio (5º ano português; 5º ano matemática).
-- **Poço das Trincheiras, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Poço das Trincheiras, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707206/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -106,11 +109,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Poço das Trincheir
 - **Poço das Trincheiras, com quem aprender em aulas com formação adequada, anos iniciais** (Poço das Trincheiras: 63%): Pariconha está à frente, com 96% (1.594 alunos no VAAR, renda R$ 607); Belo Monte está à frente, com 89% (1.156 alunos no VAAR, renda R$ 553).
 
 ## Poço das Trincheiras: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Poço das Trincheiras, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Poço das Trincheiras, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Poço das Trincheiras, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Poço das Trincheiras, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2707206/2708956) põe as redes lado a lado.
 
-- **Senador Rui Palmeira, comparada com Poço das Trincheiras** (2.437 alunos contados no VAAR; Poço das Trincheiras tem 2.493): Ideb anos iniciais 6,5 (Poço das Trincheiras: 5,4); Ideb anos finais 4,8 (Poço das Trincheiras: 4,8); aprendizado adequado no 5º ano 49% (Poço das Trincheiras: 42%); alunos alfabetizados no 2º ano 75% (Poço das Trincheiras: 70%); gasto com educação por aluno R$ 13.824 (Poço das Trincheiras: R$ 15.607); VAAR por aluno, 2025 e 2026 R$ 1.434 (Poço das Trincheiras: R$ 1.516); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Poço das Trincheiras: R$ 0).
-- **Maribondo, comparada com Poço das Trincheiras** (1.495 alunos contados no VAAR; Poço das Trincheiras tem 2.493): Ideb anos iniciais 5,7 (Poço das Trincheiras: 5,4); Ideb anos finais 5,2 (Poço das Trincheiras: 4,8); aprendizado adequado no 5º ano 45% (Poço das Trincheiras: 42%); alunos alfabetizados no 2º ano 69% (Poço das Trincheiras: 70%); gasto com educação por aluno R$ 14.428 (Poço das Trincheiras: R$ 15.607); VAAR por aluno, 2025 e 2026 R$ 1.106 (Poço das Trincheiras: R$ 1.516); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 500 (Poço das Trincheiras: R$ 0).
-- **Ouro Branco, comparada com Poço das Trincheiras** (2.045 alunos contados no VAAR; Poço das Trincheiras tem 2.493): Ideb anos iniciais 6,4 (Poço das Trincheiras: 5,4); Ideb anos finais 5,3 (Poço das Trincheiras: 4,8); aprendizado adequado no 5º ano 61% (Poço das Trincheiras: 42%); alunos alfabetizados no 2º ano 90% (Poço das Trincheiras: 70%); gasto com educação por aluno R$ 12.552 (Poço das Trincheiras: R$ 15.607); VAAR por aluno, 2025 e 2026 R$ 1.731 (Poço das Trincheiras: R$ 1.516); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Poço das Trincheiras: R$ 0).
+- **Senador Rui Palmeira, comparada com Poço das Trincheiras** (2.437 alunos contados no VAAR; Poço das Trincheiras tem 2.493): Ideb anos iniciais 6,5 (Poço das Trincheiras: 5,4); Ideb anos finais 4,8 (Poço das Trincheiras: 4,8); aprendizado adequado no 5º ano 49% (Poço das Trincheiras: 42%); alunos alfabetizados no 2º ano 75% (Poço das Trincheiras: 70%); gasto com educação por aluno R$ 13.824 (Poço das Trincheiras: R$ 15.607); VAAR por aluno, 2025 e 2026 R$ 1.434 (Poço das Trincheiras: R$ 1.516); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Poço das Trincheiras: R$ 0). Lado a lado no Observatório: [Poço das Trincheiras e Senador Rui Palmeira](https://edutrilha.com.br/observatorio/comparar/2707206/2708956).
+- **Maribondo, comparada com Poço das Trincheiras** (1.495 alunos contados no VAAR; Poço das Trincheiras tem 2.493): Ideb anos iniciais 5,7 (Poço das Trincheiras: 5,4); Ideb anos finais 5,2 (Poço das Trincheiras: 4,8); aprendizado adequado no 5º ano 45% (Poço das Trincheiras: 42%); alunos alfabetizados no 2º ano 69% (Poço das Trincheiras: 70%); gasto com educação por aluno R$ 14.428 (Poço das Trincheiras: R$ 15.607); VAAR por aluno, 2025 e 2026 R$ 1.106 (Poço das Trincheiras: R$ 1.516); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 500 (Poço das Trincheiras: R$ 0). Lado a lado no Observatório: [Poço das Trincheiras e Maribondo](https://edutrilha.com.br/observatorio/comparar/2707206/2704807).
+- **Ouro Branco, comparada com Poço das Trincheiras** (2.045 alunos contados no VAAR; Poço das Trincheiras tem 2.493): Ideb anos iniciais 6,4 (Poço das Trincheiras: 5,4); Ideb anos finais 5,3 (Poço das Trincheiras: 4,8); aprendizado adequado no 5º ano 61% (Poço das Trincheiras: 42%); alunos alfabetizados no 2º ano 90% (Poço das Trincheiras: 70%); gasto com educação por aluno R$ 12.552 (Poço das Trincheiras: R$ 15.607); VAAR por aluno, 2025 e 2026 R$ 1.731 (Poço das Trincheiras: R$ 1.516); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Poço das Trincheiras: R$ 0). Lado a lado no Observatório: [Poço das Trincheiras e Ouro Branco](https://edutrilha.com.br/observatorio/comparar/2707206/2706109).
 - **Mediana das redes municipais do estado, para comparar com Poço das Trincheiras:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Poço das Trincheiras: posição entre as redes municipais de Alagoas
@@ -192,6 +195,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Poço das Trincheiras?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Senador Rui Palmeira, Maribondo, Ouro Branco. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Poço das Trincheiras, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Poço das Trincheiras no Observatório EduTrilha?**
+Nas telas de Poço das Trincheiras: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707206), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707206/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707206/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707206/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707206/plano).
+
 
 ## Poço das Trincheiras: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -200,17 +206,20 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Senad
 11 escolas da rede municipal de Poço das Trincheiras no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Professora Alzira Alves Martins (Poço das Trincheiras, Inep 27055337)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055337).
 - **Perfil (Censo 2025):** rural; 204 alunos; 12 turmas (17,0 alunos por turma); 12 professores; matrículas por etapa: creche 98, pré-escola 106.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Profº Jose Monteiro Vanderlei (Poço das Trincheiras, Inep 27050297)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050297).
 - **Perfil (Censo 2025):** urbana; 226 alunos; 16 turmas (14,1 alunos por turma); 15 professores; matrículas por etapa: creche 102, pré-escola 124.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Emeb Alexandre Fernandes Anexo da Emeb Sao Joaquim (Poço das Trincheiras, Inep 27006832)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006832).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 182 alunos; 11 turmas (16,5 alunos por turma); 14 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 13, pré-escola 16, anos iniciais 55, anos finais 98.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 53%; nos anos finais 23%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 5,5%; nos anos finais 24,5%.
@@ -222,6 +231,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Senad
 - **Saeb 2025, 5º ano, matemática:** média 203; no caminho; faltam 22,2 pontos para o adequado; aprovação 100%; Ideb 5,4; 55 matrículas na etapa. A Emeb Alexandre Fernandes Anexo da Emeb Sao Joaquim está a 22,2 pontos do adequado em Matemática no 5º ano.
 
 ### Emeb Livio Wanderley Anexo da Emef Diogenes Medeiros Wanderley (Poço das Trincheiras, Inep 27006875)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006875).
 - **Perfil (Censo 2025):** anos iniciais; rural; 92 alunos; 6 turmas (15,3 alunos por turma); 7 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 15, anos iniciais 77.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 7,2, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 45%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 3,9%.
@@ -230,6 +240,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Senad
 - **Saeb 2025, 5º ano, matemática:** média 232; já no adequado; aprovação 100%; Ideb 6,3; 77 matrículas na etapa. A Emeb Livio Wanderley Anexo da Emef Diogenes Medeiros Wanderley já está no adequado em Matemática no 5º ano (média 231,9). O próximo passo é manter e aprofundar.
 
 ### Emeb Manoel Feitosa de Oliveira Anexo da Emeb Joao Januario de Melo (Poço das Trincheiras, Inep 27006883)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006883).
 - **Perfil (Censo 2025):** anos iniciais; rural; 97 alunos; 8 turmas (12,1 alunos por turma); 8 professores; matrículas por etapa: creche 8, pré-escola 22, anos iniciais 40, EJA 27; 18 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -237,6 +248,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Senad
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Emeb Muniz Falcao Anexo da Emef Diogenes Medeiros Wanderley (Poço das Trincheiras, Inep 27007022)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27007022).
 - **Perfil (Censo 2025):** anos iniciais; rural; 280 alunos; 16 turmas (17,5 alunos por turma); 16 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 41, pré-escola 80, anos iniciais 159; 55 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,2, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 1,9%.
@@ -245,6 +257,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Senad
 - **Saeb 2025, 5º ano, matemática:** média 195; por pouco do próximo nível; faltam 5,0 pontos para o nível 4; aprovação 100%; Ideb 5,0; 159 matrículas na etapa. A Emeb Muniz Falcao Anexo da Emef Diogenes Medeiros Wanderley ficou a 5,0 pontos do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 30,0 pontos.
 
 ### Escola Municipal de Educacao Basica Joao Januario de Melo (Poço das Trincheiras, Inep 27006972)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006972).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 199 alunos; 14 turmas (14,2 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 19, pré-escola 22, anos iniciais 68, anos finais 66, EJA 24.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; nos anos finais 11%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 1,5%; nos anos finais 10,6%.
@@ -256,6 +269,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Senad
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 7,0 pontos para o adequado; aprovação 100%; Ideb 5,7; 68 matrículas na etapa. A Escola Municipal de Educacao Basica Joao Januario de Melo está a 7,0 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Leopoldo Wanderley (Poço das Trincheiras, Inep 27006794)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006794).
 - **Perfil (Censo 2025):** anos iniciais; rural; 151 alunos; 11 turmas (13,7 alunos por turma); 10 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 28, pré-escola 13, anos iniciais 78, EJA 32; 74 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 40%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 6,4%.
@@ -264,6 +278,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Senad
 - **Saeb 2025, 5º ano, matemática:** média 216; no caminho; faltam 9,2 pontos para o adequado; aprovação 100%; Ideb 5,9; 78 matrículas na etapa. A Escola Municipal de Educacao Basica Leopoldo Wanderley está a 9,2 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Sao Joaquim (Poço das Trincheiras, Inep 27006999)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006999).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 236 alunos; 12 turmas (19,7 alunos por turma); 17 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 25, pré-escola 37, anos iniciais 105, anos finais 69.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 90%; nos anos finais 56%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 8,7%.
@@ -275,6 +290,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Senad
 - **Saeb 2025, 5º ano, matemática:** média 210; no caminho; faltam 14,5 pontos para o adequado; aprovação 100%; Ideb 5,5; 105 matrículas na etapa. A Escola Municipal de Educacao Basica Sao Joaquim está a 14,5 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Diogenes Medeiros Wanderley (Poço das Trincheiras, Inep 27218716)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218716).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 748 alunos; 30 turmas (24,9 alunos por turma); 37 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 246, anos finais 453, EJA 49; 63 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 69%; nos anos finais 54%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 4,9%; nos anos finais 11,5%.
@@ -286,6 +302,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Senad
 - **Saeb 2025, 5º ano, matemática:** média 206; no caminho; faltam 19,0 pontos para o adequado; aprovação 100%; Ideb 5,4; 246 matrículas na etapa. A Escola Municipal de Ensino Fundamental Diogenes Medeiros Wanderley está a 19,0 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Irineu Tenorio (Poço das Trincheiras, Inep 27006859)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006859).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 506 alunos; 30 turmas (16,9 alunos por turma); 26 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 224, anos finais 222, EJA 60; 58 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 70%; nos anos finais 51%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 1,8%; nos anos finais 14,0%.

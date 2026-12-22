@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Cacimbinhas se destaca entre as 102 redes municipais do estado:** alunos alfabetizados no 2º ano, 86% (20º de 102); distorção idade-série no fundamental, 6,2% (23º de 102).
 - **Onde Cacimbinhas mais precisa avançar:** mudança do Ideb anos finais, 2019 a 2025 (86º de 100). Lista completa em 'deficiências'.
 
+## Cacimbinhas: onde ver no Observatório EduTrilha
+- **Telas de Cacimbinhas no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701209), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701209/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701209/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701209/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701209/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Cacimbinhas: deficiências: onde a rede está atrás
-- **Cacimbinhas, VAAR que deixou de entrar em 2025 e 2026:** R$ 514 mil a R$ 696 mil (R$ 342 por aluno; a 41ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 510 mil e R$ 700 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Cacimbinhas, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Cacimbinhas, VAAR que deixou de entrar em 2025 e 2026:** R$ 514 mil a R$ 696 mil (R$ 342 por aluno; a 41ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 510 mil e R$ 700 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701209/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Cacimbinhas, pré-escola, que é obrigatória:** 88% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Cacimbinhas, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Mudança do Ideb anos finais, 2019 a 2025: +0,1, 86º de 100; mediana +0,7.
@@ -93,7 +95,7 @@ Escolas de Cacimbinhas pelo Saeb de 2025, em grupos pela distância do aprendiza
 - **Cacimbinhas, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Educacao Basica Liceu Cacimbinhense (9º ano matemática, faltam 4,6).
 - **Cacimbinhas, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Educacao Basica Liceu Cacimbinhense (9º ano português, faltam 39,0); Escola Municipal de Ensino Fundamental Jose Calado Cavalcante (9º ano português, faltam 43,9; 9º ano matemática, faltam 63,6).
 - **Cacimbinhas, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Ensino Fundamental Coronel Dezinho Duarte (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Jose Calado Cavalcante (5º ano português; 5º ano matemática).
-- **Cacimbinhas, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Cacimbinhas, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701209/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -106,11 +108,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Cacimbinhas que est
 - **Cacimbinhas, com quem aprender em tempo integral nos anos iniciais** (Cacimbinhas: 23%): Belém está à frente, com 100% (735 alunos no VAAR, renda R$ 785); Feliz Deserto está à frente, com 100% (815 alunos no VAAR, renda R$ 731).
 
 ## Cacimbinhas: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Cacimbinhas, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Cacimbinhas, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Cacimbinhas, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Cacimbinhas, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2701209/2706422) põe as redes lado a lado.
 
-- **Pariconha, comparada com Cacimbinhas** (1.594 alunos contados no VAAR; Cacimbinhas tem 1.772): Ideb anos iniciais 5,7 (Cacimbinhas: 6,4); Ideb anos finais 4,9 (Cacimbinhas: 4,7); aprendizado adequado no 5º ano 40% (Cacimbinhas: 59%); alunos alfabetizados no 2º ano 73% (Cacimbinhas: 86%); gasto com educação por aluno R$ 20.529 (Cacimbinhas: R$ 12.788); VAAR por aluno, 2025 e 2026 R$ 1.122 (Cacimbinhas: R$ 1.399); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 270 (Cacimbinhas: R$ 342).
-- **Coité do Nóia (resultado a conferir), comparada com Cacimbinhas** (1.791 alunos contados no VAAR; Cacimbinhas tem 1.772): Ideb anos iniciais 8,7 (Cacimbinhas: 6,4); Ideb anos finais 6,8 (Cacimbinhas: 4,7); aprendizado adequado no 5º ano 88% (Cacimbinhas: 59%); alunos alfabetizados no 2º ano 97% (Cacimbinhas: 86%); gasto com educação por aluno R$ 16.612 (Cacimbinhas: R$ 12.788); VAAR por aluno, 2025 e 2026 R$ 0 (Cacimbinhas: R$ 1.399); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.628 (Cacimbinhas: R$ 342).
-- **Olivença, comparada com Cacimbinhas** (2.064 alunos contados no VAAR; Cacimbinhas tem 1.772): Ideb anos iniciais 6,3 (Cacimbinhas: 6,4); Ideb anos finais 5,0 (Cacimbinhas: 4,7); aprendizado adequado no 5º ano 46% (Cacimbinhas: 59%); alunos alfabetizados no 2º ano 92% (Cacimbinhas: 86%); gasto com educação por aluno R$ 14.063 (Cacimbinhas: R$ 12.788); VAAR por aluno, 2025 e 2026 R$ 1.921 (Cacimbinhas: R$ 1.399); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Cacimbinhas: R$ 342).
+- **Pariconha, comparada com Cacimbinhas** (1.594 alunos contados no VAAR; Cacimbinhas tem 1.772): Ideb anos iniciais 5,7 (Cacimbinhas: 6,4); Ideb anos finais 4,9 (Cacimbinhas: 4,7); aprendizado adequado no 5º ano 40% (Cacimbinhas: 59%); alunos alfabetizados no 2º ano 73% (Cacimbinhas: 86%); gasto com educação por aluno R$ 20.529 (Cacimbinhas: R$ 12.788); VAAR por aluno, 2025 e 2026 R$ 1.122 (Cacimbinhas: R$ 1.399); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 270 (Cacimbinhas: R$ 342). Lado a lado no Observatório: [Cacimbinhas e Pariconha](https://edutrilha.com.br/observatorio/comparar/2701209/2706422).
+- **Coité do Nóia (resultado a conferir), comparada com Cacimbinhas** (1.791 alunos contados no VAAR; Cacimbinhas tem 1.772): Ideb anos iniciais 8,7 (Cacimbinhas: 6,4); Ideb anos finais 6,8 (Cacimbinhas: 4,7); aprendizado adequado no 5º ano 88% (Cacimbinhas: 59%); alunos alfabetizados no 2º ano 97% (Cacimbinhas: 86%); gasto com educação por aluno R$ 16.612 (Cacimbinhas: R$ 12.788); VAAR por aluno, 2025 e 2026 R$ 0 (Cacimbinhas: R$ 1.399); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.628 (Cacimbinhas: R$ 342). Lado a lado no Observatório: [Cacimbinhas e Coité do Nóia](https://edutrilha.com.br/observatorio/comparar/2701209/2702009).
+- **Olivença, comparada com Cacimbinhas** (2.064 alunos contados no VAAR; Cacimbinhas tem 1.772): Ideb anos iniciais 6,3 (Cacimbinhas: 6,4); Ideb anos finais 5,0 (Cacimbinhas: 4,7); aprendizado adequado no 5º ano 46% (Cacimbinhas: 59%); alunos alfabetizados no 2º ano 92% (Cacimbinhas: 86%); gasto com educação por aluno R$ 14.063 (Cacimbinhas: R$ 12.788); VAAR por aluno, 2025 e 2026 R$ 1.921 (Cacimbinhas: R$ 1.399); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Cacimbinhas: R$ 342). Lado a lado no Observatório: [Cacimbinhas e Olivença](https://edutrilha.com.br/observatorio/comparar/2701209/2706000).
 - **Mediana das redes municipais do estado, para comparar com Cacimbinhas:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Cacimbinhas: posição entre as redes municipais de Alagoas
@@ -172,7 +174,7 @@ Redes de Alagoas com população parecida com a de Cacimbinhas, lado a lado. Par
 R$ 2,5 mi de 2023 a 2026 (2025: R$ 741 mil · 2026: R$ 1,7 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.399 por aluno: 51º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Cacimbinhas deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 514 mil a R$ 696 mil em 2025 e 2026, R$ 342 por aluno. Em 2025, deixaram de entrar entre R$ 510 mil e R$ 700 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 514 mil a R$ 696 mil em 2025 e 2026, R$ 342 por aluno. Em 2025, deixaram de entrar entre R$ 510 mil e R$ 700 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701209/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Cacimbinhas deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 620 mil e R$ 810 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -192,6 +194,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Cacimbinhas?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pariconha, Coité do Nóia, Olivença. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Cacimbinhas, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Cacimbinhas no Observatório EduTrilha?**
+Nas telas de Cacimbinhas: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701209), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701209/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701209/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701209/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701209/plano).
+
 
 ## Cacimbinhas: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -200,29 +205,34 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paric
 10 escolas da rede municipal de Cacimbinhas no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Domingos Nascimento de Araujo (Cacimbinhas, Inep 27056252)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056252).
 - **Perfil (Censo 2025):** rural; 85 alunos; 6 turmas (14,2 alunos por turma); 12 professores; matrículas por etapa: creche 52, pré-escola 33; 85 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 5,6, esporte 2,0, acessibilidade 10,0. **Falta:** água potável, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Leandra Barros Cavalcante (Cacimbinhas, Inep 27011860)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011860).
 - **Perfil (Censo 2025):** rural; 122 alunos; 9 turmas (13,6 alunos por turma); 12 professores; matrículas por etapa: creche 64, pré-escola 58; 39 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Maria de Araujo Batalha (Cacimbinhas, Inep 27053466)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053466).
 - **Perfil (Censo 2025):** urbana; 145 alunos; 8 turmas (18,1 alunos por turma); 13 professores; matrículas por etapa: creche 82, pré-escola 63; 110 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Professor Joao Bosco Menezes Evaristo (Cacimbinhas, Inep 27050530)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050530).
 - **Perfil (Censo 2025):** urbana; 309 alunos; 18 turmas (17,2 alunos por turma); 17 professores; matrículas por etapa: creche 165, pré-escola 144.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Jose Pinheiro da Silva (Cacimbinhas, Inep 27012085)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012085).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 185 alunos; 13 turmas (14,2 alunos por turma); 16 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 64, anos finais 49, EJA 72; 29 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; nos anos finais 62%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 1,6%; nos anos finais 10,2%.
@@ -231,6 +241,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paric
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Liceu Cacimbinhense (Cacimbinhas, Inep 27011852)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011852).
 - **Perfil (Censo 2025):** anos finais; urbana; 576 alunos; 20 turmas (28,8 alunos por turma); 30 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 496, EJA 80; 110 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 42%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos finais 10,1%.
@@ -239,6 +250,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paric
 - **Saeb 2025, 9º ano, matemática:** média 245; por pouco do próximo nível; faltam 4,6 pontos para o nível 3; aprovação 99%; Ideb 4,7; 496 matrículas na etapa. A Escola Municipal de Educacao Basica Liceu Cacimbinhense ficou a 4,6 pontos do nível 3 do Saeb em Matemática no 9º ano; o adequado está a 54,6 pontos.
 
 ### Escola Municipal de Ensino Fundamental Coronel Dezinho Duarte (Cacimbinhas, Inep 27012026)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27012026).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 473 alunos; 21 turmas (22,5 alunos por turma); 20 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 473; 70 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 1,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 58%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 3,4%.
@@ -247,12 +259,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paric
 - **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 100%; Ideb 6,4; 473 matrículas na etapa. A Escola Municipal de Ensino Fundamental Coronel Dezinho Duarte já está no adequado em Matemática no 5º ano (média 234,0). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Ensino Fundamental Joao Oliveira dos Reis (Cacimbinhas, Inep 27224279)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224279).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 104 alunos; 5 turmas (20,8 alunos por turma); 10 professores; matrículas por etapa: anos iniciais 85, EJA 19; 85 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 6,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 8,2%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Jose Calado Cavalcante (Cacimbinhas, Inep 27011984)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011984).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 370 alunos; 20 turmas (18,5 alunos por turma); 22 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 134, anos finais 129, EJA 107.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; nos anos finais 56%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 3,0%; nos anos finais 3,9%.
@@ -264,6 +278,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paric
 - **Saeb 2025, 5º ano, matemática:** média 232; já no adequado; aprovação 100%; Ideb 6,3; 134 matrículas na etapa. A Escola Municipal de Ensino Fundamental Jose Calado Cavalcante já está no adequado em Matemática no 5º ano (média 232,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Ensino Fundamental Odilon Pereira Lima (Cacimbinhas, Inep 27224252)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224252).
 - **Perfil (Censo 2025):** urbana; 174 alunos; 13 turmas (13,4 alunos por turma); 15 professores; matrículas por etapa: EJA 174.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 1,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.

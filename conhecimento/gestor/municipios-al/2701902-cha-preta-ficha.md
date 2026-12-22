@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Chã Preta se destaca entre as 102 redes municipais do estado:** crianças de 4 e 5 anos na pré-escola, 102% (14º de 102); Ideb anos iniciais, 6,8 (22º de 102); alunos alfabetizados no 2º ano, 79% (24º de 102); aprendizado adequado no 5º ano, 65% (25º de 102).
 - **Onde Chã Preta mais precisa avançar:** aulas com formação adequada, anos iniciais (78º de 102). Lista completa em 'deficiências'.
 
+## Chã Preta: onde ver no Observatório EduTrilha
+- **Telas de Chã Preta no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701902), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701902/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701902/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701902/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701902/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Chã Preta: deficiências: onde a rede está atrás
-- **Chã Preta, VAAR que deixou de entrar em 2025 e 2026:** R$ 443 mil a R$ 541 mil (R$ 432 por aluno; a 34ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 440 mil e R$ 540 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Chã Preta, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Chã Preta, VAAR que deixou de entrar em 2025 e 2026:** R$ 443 mil a R$ 541 mil (R$ 432 por aluno; a 34ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 440 mil e R$ 540 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701902/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Chã Preta, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Chã Preta, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Aulas com formação adequada, anos iniciais: 60%, 78º de 102; mediana 72%.
@@ -79,7 +81,7 @@ Escolas de Chã Preta pelo Saeb de 2025, em grupos pela distância do aprendizad
 - **Chã Preta, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Professora Amelia Vasconcelos (9º ano português, faltam 15,0).
 - **Chã Preta, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Professora Amelia Vasconcelos (9º ano matemática, faltam 33,8).
 - **Chã Preta, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal Deputado Jose Medeiros (5º ano português; 5º ano matemática); Unidade Escolar Professor Pedro Texeira de Vasconcelos (5º ano português; 5º ano matemática).
-- **Chã Preta, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Chã Preta, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701902/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -92,11 +94,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Chã Preta que est�
 - **Chã Preta, com quem aprender em VAAR que deixou de entrar por aluno, 2025 e 2026** (Chã Preta: R$ 432): Belo Monte está à frente, com R$ 0 (1.156 alunos no VAAR, renda R$ 553); Dois Riachos está à frente, com R$ 0 (1.501 alunos no VAAR, renda R$ 615).
 
 ## Chã Preta: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Chã Preta, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Chã Preta, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Chã Preta, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Chã Preta, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2701902/2700904) põe as redes lado a lado.
 
-- **Belo Monte, comparada com Chã Preta** (1.156 alunos contados no VAAR; Chã Preta tem 1.138): Ideb anos iniciais 7,9 (Chã Preta: 6,8); Ideb anos finais 6,6 (Chã Preta: 5,4); aprendizado adequado no 5º ano 85% (Chã Preta: 65%); alunos alfabetizados no 2º ano 100% (Chã Preta: 79%); gasto com educação por aluno R$ 17.821 (Chã Preta: R$ 13.193); VAAR por aluno, 2025 e 2026 R$ 2.156 (Chã Preta: R$ 983); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Chã Preta: R$ 432).
-- **Tanque d'Arca, comparada com Chã Preta** (881 alunos contados no VAAR; Chã Preta tem 1.138): Ideb anos iniciais 6,3 (Chã Preta: 6,8); Ideb anos finais 4,9 (Chã Preta: 5,4); aprendizado adequado no 5º ano 69% (Chã Preta: 65%); alunos alfabetizados no 2º ano 68% (Chã Preta: 79%); gasto com educação por aluno R$ 18.393 (Chã Preta: R$ 13.193); VAAR por aluno, 2025 e 2026 R$ 1.902 (Chã Preta: R$ 983); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Chã Preta: R$ 432).
-- **Coqueiro Seco, comparada com Chã Preta** (942 alunos contados no VAAR; Chã Preta tem 1.138): Ideb anos iniciais 6,7 (Chã Preta: 6,8); Ideb anos finais 4,3 (Chã Preta: 5,4); aprendizado adequado no 5º ano 64% (Chã Preta: 65%); alunos alfabetizados no 2º ano 47% (Chã Preta: 79%); gasto com educação por aluno R$ 16.791 (Chã Preta: R$ 13.193); VAAR por aluno, 2025 e 2026 R$ 1.189 (Chã Preta: R$ 983); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 311 (Chã Preta: R$ 432).
+- **Belo Monte, comparada com Chã Preta** (1.156 alunos contados no VAAR; Chã Preta tem 1.138): Ideb anos iniciais 7,9 (Chã Preta: 6,8); Ideb anos finais 6,6 (Chã Preta: 5,4); aprendizado adequado no 5º ano 85% (Chã Preta: 65%); alunos alfabetizados no 2º ano 100% (Chã Preta: 79%); gasto com educação por aluno R$ 17.821 (Chã Preta: R$ 13.193); VAAR por aluno, 2025 e 2026 R$ 2.156 (Chã Preta: R$ 983); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Chã Preta: R$ 432). Lado a lado no Observatório: [Chã Preta e Belo Monte](https://edutrilha.com.br/observatorio/comparar/2701902/2700904).
+- **Tanque d'Arca, comparada com Chã Preta** (881 alunos contados no VAAR; Chã Preta tem 1.138): Ideb anos iniciais 6,3 (Chã Preta: 6,8); Ideb anos finais 4,9 (Chã Preta: 5,4); aprendizado adequado no 5º ano 69% (Chã Preta: 65%); alunos alfabetizados no 2º ano 68% (Chã Preta: 79%); gasto com educação por aluno R$ 18.393 (Chã Preta: R$ 13.193); VAAR por aluno, 2025 e 2026 R$ 1.902 (Chã Preta: R$ 983); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Chã Preta: R$ 432). Lado a lado no Observatório: [Chã Preta e Tanque d'Arca](https://edutrilha.com.br/observatorio/comparar/2701902/2709004).
+- **Coqueiro Seco, comparada com Chã Preta** (942 alunos contados no VAAR; Chã Preta tem 1.138): Ideb anos iniciais 6,7 (Chã Preta: 6,8); Ideb anos finais 4,3 (Chã Preta: 5,4); aprendizado adequado no 5º ano 64% (Chã Preta: 65%); alunos alfabetizados no 2º ano 47% (Chã Preta: 79%); gasto com educação por aluno R$ 16.791 (Chã Preta: R$ 13.193); VAAR por aluno, 2025 e 2026 R$ 1.189 (Chã Preta: R$ 983); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 311 (Chã Preta: R$ 432). Lado a lado no Observatório: [Chã Preta e Coqueiro Seco](https://edutrilha.com.br/observatorio/comparar/2701902/2702207).
 - **Mediana das redes municipais do estado, para comparar com Chã Preta:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Chã Preta: posição entre as redes municipais de Alagoas
@@ -158,7 +160,7 @@ Redes de Alagoas com população parecida com a de Chã Preta, lado a lado. Pare
 R$ 1,1 mi de 2023 a 2026 (2025: R$ 661 mil · 2026: R$ 457 mil; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 983 por aluno: 76º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Chã Preta deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 443 mil a R$ 541 mil em 2025 e 2026, R$ 432 por aluno. Em 2026, deixaram de entrar entre R$ 440 mil e R$ 540 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 443 mil a R$ 541 mil em 2025 e 2026, R$ 432 por aluno. Em 2026, deixaram de entrar entre R$ 440 mil e R$ 540 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701902/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Chã Preta deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 340 mil e R$ 450 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -178,6 +180,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Chã Preta?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Belo Monte, Tanque d'Arca, Coqueiro Seco. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Chã Preta, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Chã Preta no Observatório EduTrilha?**
+Nas telas de Chã Preta: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701902), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701902/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701902/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701902/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701902/plano).
+
 
 ## Chã Preta: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -186,17 +191,20 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Belo 
 11 escolas da rede municipal de Chã Preta no Censo recente, em ordem de nome.
 
 ### Creche Estadual Professora Maria Martins da Silva (Chã Preta, Inep 27054900)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054900).
 - **Perfil (Censo 2025):** urbana; 141 alunos; 5 turmas (28,2 alunos por turma); 10 professores; matrículas por etapa: creche 141; 141 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Clotildes Brandao de Souza (Chã Preta, Inep 27048756)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048756).
 - **Perfil (Censo 2025):** urbana; 174 alunos; 9 turmas (19,3 alunos por turma); 9 professores; matrículas por etapa: pré-escola 174.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Deputado Jose Medeiros (Chã Preta, Inep 27022331)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022331).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 328 alunos; 16 turmas (20,5 alunos por turma); 16 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 307, EJA 21.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 3,9%.
@@ -205,30 +213,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Belo 
 - **Saeb 2025, 5º ano, matemática:** média 245; já no adequado; aprovação 100%; Ideb 6,6; 307 matrículas na etapa. A Escola Municipal Deputado Jose Medeiros já está no adequado em Matemática no 5º ano (média 244,8). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Dona Marinita Teixeira (Chã Preta, Inep 27022340)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022340).
 - **Perfil (Censo 2024):** anos iniciais; rural; 12 alunos; 1 turma (12,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 3, anos iniciais 9.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2024, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Izabel Olimpia (Chã Preta, Inep 27022404)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022404).
 - **Perfil (Censo 2024):** anos iniciais; rural; 13 alunos; 1 turma (13,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 5, anos iniciais 8.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2024, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Maria Alzina Rebelo (Chã Preta, Inep 27219755)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219755).
 - **Perfil (Censo 2025):** urbana; 80 alunos; 4 turmas (20,0 alunos por turma); 8 professores; matrículas por etapa: creche 80; 80 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 1,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Nicolau Ferreira (Chã Preta, Inep 27022447)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022447).
 - **Perfil (Censo 2024):** anos iniciais; rural; 13 alunos; 1 turma (13,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 2, anos iniciais 11.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2024, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Presidente Eurico Dutra (Chã Preta, Inep 27022366)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022366).
 - **Perfil (Censo 2025):** anos iniciais; rural; 71 alunos; 5 turmas (14,2 alunos por turma); 5 professores; matrículas por etapa: pré-escola 19, anos iniciais 52.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 71%; nos anos finais 0%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -236,6 +249,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Belo 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Professora Amelia Vasconcelos (Chã Preta, Inep 27240002)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27240002).
 - **Perfil (Censo 2025):** anos finais; urbana; 451 alunos; 16 turmas (28,2 alunos por turma); 18 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos finais 411, EJA 40; 44 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 61%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos finais 10,5%.
@@ -244,12 +258,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Belo 
 - **Saeb 2025, 9º ano, matemática:** média 266; muito atrás, com muito espaço para subir; faltam 33,8 pontos para o adequado; aprovação 100%; Ideb 5,4; 411 matrículas na etapa. A Escola Municipal Professora Amelia Vasconcelos está 33,8 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Grupo Escolar Municipal Renato de Holanda Barros (Chã Preta, Inep 27216543)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27216543).
 - **Perfil (Censo 2025):** anos iniciais; rural; 27 alunos; 2 turmas (13,5 alunos por turma); 2 professores; matrículas por etapa: pré-escola 5, anos iniciais 22.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 9,1%.
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 10 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Unidade Escolar Professor Pedro Texeira de Vasconcelos (Chã Preta, Inep 27022480)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27022480).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 104 alunos; 5 turmas (20,8 alunos por turma); 5 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 104; 104 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 1,0%.

@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Pindoba se destaca entre as 102 redes municipais do estado:** tempo integral nos anos iniciais, 100% (1º de 102); crianças de 0 a 3 anos na creche, 76% (10º de 102); aulas com formação adequada, anos iniciais, 90% (10º de 102).
 - **Onde Pindoba mais precisa avançar:** VAAR por aluno, 2025 e 2026 (83º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026 (82º de 102); aulas com formação adequada, anos finais (81º de 102). Lista completa em 'deficiências'.
 
+## Pindoba: onde ver no Observatório EduTrilha
+- **Telas de Pindoba no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707008), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707008/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707008/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707008/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707008/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Pindoba: deficiências: onde a rede está atrás
-- **Pindoba, VAAR que deixou de entrar em 2025 e 2026:** R$ 337 mil a R$ 437 mil (R$ 1.093 por aluno; a 21ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 200 mil e R$ 260 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 100 mil e R$ 130 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 100 mil e R$ 130 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 140 mil e R$ 170 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Pindoba, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Pindoba, VAAR que deixou de entrar em 2025 e 2026:** R$ 337 mil a R$ 437 mil (R$ 1.093 por aluno; a 21ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 200 mil e R$ 260 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 100 mil e R$ 130 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 100 mil e R$ 130 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 140 mil e R$ 170 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707008/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Pindoba, partes do VAAR não recebidas em 2026:** aprendizagem. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Pindoba, pré-escola, que é obrigatória:** 87% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Pindoba, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -83,7 +85,7 @@ Escolas de Pindoba pelo Saeb de 2025, em grupos pela distância do aprendizado a
 - **Pindoba, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal de Ensino Fundamental Santa Clara (9º ano português, faltam 23,7).
 - **Pindoba, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal de Ensino Fundamental Santa Clara (9º ano matemática, faltam 46,5).
 - **Pindoba, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal de Ensino Fundamental Santa Clara (5º ano português; 5º ano matemática).
-- **Pindoba, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Pindoba, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707008/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -96,11 +98,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Pindoba que estão 
 - **Pindoba, com quem aprender em mudança do Ideb anos finais, 2019 a 2025** (Pindoba: +0,3): Feliz Deserto está à frente, com +1,3 (815 alunos no VAAR, renda R$ 731); Jundiá está à frente, com +1,2 (755 alunos no VAAR, renda R$ 714).
 
 ## Pindoba: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Pindoba, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Pindoba, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Pindoba, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Pindoba, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2707008/2704906) põe as redes lado a lado.
 
-- **Mar Vermelho, comparada com Pindoba** (514 alunos contados no VAAR; Pindoba tem 354): Ideb anos iniciais 5,9 (Pindoba: 6,4); Ideb anos finais 5,5 (Pindoba: 5,1); aprendizado adequado no 5º ano 49% (Pindoba: 61%); alunos alfabetizados no 2º ano 79% (Pindoba: 76%); gasto com educação por aluno R$ 20.806 (Pindoba: R$ 16.717); VAAR por aluno, 2025 e 2026 R$ 1.604 (Pindoba: R$ 470); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Pindoba: R$ 1.093).
-- **Feliz Deserto, comparada com Pindoba** (815 alunos contados no VAAR; Pindoba tem 354): Ideb anos iniciais 7,1 (Pindoba: 6,4); Ideb anos finais 6,5 (Pindoba: 5,1); aprendizado adequado no 5º ano 83% (Pindoba: 61%); alunos alfabetizados no 2º ano 82% (Pindoba: 76%); gasto com educação por aluno R$ 14.238 (Pindoba: R$ 16.717); VAAR por aluno, 2025 e 2026 R$ 1.119 (Pindoba: R$ 470); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 430 (Pindoba: R$ 1.093).
-- **Jundiá, comparada com Pindoba** (755 alunos contados no VAAR; Pindoba tem 354): Ideb anos iniciais 6,0 (Pindoba: 6,4); Ideb anos finais 5,3 (Pindoba: 5,1); aprendizado adequado no 5º ano 51% (Pindoba: 61%); alunos alfabetizados no 2º ano 72% (Pindoba: 76%); gasto com educação por aluno R$ 18.525 (Pindoba: R$ 16.717); VAAR por aluno, 2025 e 2026 R$ 2.368 (Pindoba: R$ 470); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Pindoba: R$ 1.093).
+- **Mar Vermelho, comparada com Pindoba** (514 alunos contados no VAAR; Pindoba tem 354): Ideb anos iniciais 5,9 (Pindoba: 6,4); Ideb anos finais 5,5 (Pindoba: 5,1); aprendizado adequado no 5º ano 49% (Pindoba: 61%); alunos alfabetizados no 2º ano 79% (Pindoba: 76%); gasto com educação por aluno R$ 20.806 (Pindoba: R$ 16.717); VAAR por aluno, 2025 e 2026 R$ 1.604 (Pindoba: R$ 470); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Pindoba: R$ 1.093). Lado a lado no Observatório: [Pindoba e Mar Vermelho](https://edutrilha.com.br/observatorio/comparar/2707008/2704906).
+- **Feliz Deserto, comparada com Pindoba** (815 alunos contados no VAAR; Pindoba tem 354): Ideb anos iniciais 7,1 (Pindoba: 6,4); Ideb anos finais 6,5 (Pindoba: 5,1); aprendizado adequado no 5º ano 83% (Pindoba: 61%); alunos alfabetizados no 2º ano 82% (Pindoba: 76%); gasto com educação por aluno R$ 14.238 (Pindoba: R$ 16.717); VAAR por aluno, 2025 e 2026 R$ 1.119 (Pindoba: R$ 470); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 430 (Pindoba: R$ 1.093). Lado a lado no Observatório: [Pindoba e Feliz Deserto](https://edutrilha.com.br/observatorio/comparar/2707008/2702702).
+- **Jundiá, comparada com Pindoba** (755 alunos contados no VAAR; Pindoba tem 354): Ideb anos iniciais 6,0 (Pindoba: 6,4); Ideb anos finais 5,3 (Pindoba: 5,1); aprendizado adequado no 5º ano 51% (Pindoba: 61%); alunos alfabetizados no 2º ano 72% (Pindoba: 76%); gasto com educação por aluno R$ 18.525 (Pindoba: R$ 16.717); VAAR por aluno, 2025 e 2026 R$ 2.368 (Pindoba: R$ 470); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Pindoba: R$ 1.093). Lado a lado no Observatório: [Pindoba e Jundiá](https://edutrilha.com.br/observatorio/comparar/2707008/2703908).
 - **Mediana das redes municipais do estado, para comparar com Pindoba:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Pindoba: posição entre as redes municipais de Alagoas
@@ -162,7 +164,7 @@ Redes de Alagoas com população parecida com a de Pindoba, lado a lado. Parecid
 R$ 166 mil de 2023 a 2026 (2025: R$ 0 · 2026: R$ 166 mil; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 470 por aluno: 83º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Pindoba deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 337 mil a R$ 437 mil em 2025 e 2026, R$ 1.093 por aluno. Em 2025, deixaram de entrar entre R$ 200 mil e R$ 260 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 100 mil e R$ 130 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 100 mil e R$ 130 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 140 mil e R$ 170 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 337 mil a R$ 437 mil em 2025 e 2026, R$ 1.093 por aluno. Em 2025, deixaram de entrar entre R$ 200 mil e R$ 260 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 100 mil e R$ 130 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 100 mil e R$ 130 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 140 mil e R$ 170 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707008/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Pindoba deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 120 mil e R$ 150 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -182,6 +184,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Pindoba?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Mar Vermelho, Feliz Deserto, Jundiá. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Pindoba, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Pindoba no Observatório EduTrilha?**
+Nas telas de Pindoba: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707008), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707008/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707008/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707008/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707008/plano).
+
 
 ## Pindoba: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -190,11 +195,13 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Mar V
 3 escolas da rede municipal de Pindoba no Censo recente, em ordem de nome.
 
 ### Creche Deputada Leda Cardoso (Pindoba, Inep 27055507)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055507).
 - **Perfil (Censo 2025):** urbana; 117 alunos; 7 turmas (16,7 alunos por turma); 7 professores; matrículas por etapa: creche 117; 117 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Santa Clara (Pindoba, Inep 27023028)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023028).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 307 alunos; 18 turmas (17,1 alunos por turma); 21 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 143, anos finais 126, EJA 38; 269 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 90%; nos anos finais 36%; regularidade dos professores 4,2 de 5; distorção idade-série nos anos iniciais 2,1%; nos anos finais 20,6%.
@@ -206,6 +213,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Mar V
 - **Saeb 2025, 5º ano, matemática:** média 233; já no adequado; aprovação 100%; Ideb 6,4; 143 matrículas na etapa. A Escola Municipal de Ensino Fundamental Santa Clara já está no adequado em Matemática no 5º ano (média 233,2). O próximo passo é manter e aprofundar.
 
 ### Pre Escola Municipal Deputada Ceci Cunha (Pindoba, Inep 27222640)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27222640).
 - **Perfil (Censo 2025):** urbana; 65 alunos; 4 turmas (16,3 alunos por turma); 4 professores; matrículas por etapa: pré-escola 65; 65 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,7 de 5.

@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Rio Largo se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); aulas com formação adequada, anos finais, 84% (3º de 102).
 - **Onde Rio Largo mais precisa avançar:** tempo integral nos anos iniciais (102º de 102); distorção idade-série no fundamental (96º de 102); crianças de 0 a 3 anos na creche (90º de 102). Lista completa em 'deficiências'.
 
+## Rio Largo: onde ver no Observatório EduTrilha
+- **Telas de Rio Largo no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707701), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707701/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707701/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707701/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707701/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Rio Largo: deficiências: onde a rede está atrás
 - **Rio Largo, pré-escola, que é obrigatória:** 81% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Rio Largo, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -101,12 +104,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Rio Largo, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 9 (0%). Subiram desde 2023: 5 de 8.
 
 Escolas de Rio Largo pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Rio Largo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 7 escolas. Emef Prefeito Antonio Lins de Souza (5º ano matemática, faltam 0,6); Escola Municipal de Ensino Fundamental Manoel Goncalves da Silva (5º ano português, faltam 2,1); Emeb Joao Paulo II (5º ano matemática, faltam 3,1); Emeb Professora Iete Melo Mathias (5º ano português, faltam 4,3); Emeb Professor Givaldo Moraes Sarmento (5º ano português, faltam 4,9); Emef Industrial Luigi Bauducco (5º ano matemática, faltam 5,0); Escola Municipal de Ensino Fundamental Odylo Alvares de Souza (5º ano português, faltam 5,0).
+- **Rio Largo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 7 escolas. Emef Prefeito Antonio Lins de Souza (5º ano matemática, faltam 0,6); Escola Municipal de Ensino Fundamental Manoel Goncalves da Silva (5º ano português, faltam 2,1); Emeb Joao Paulo II (5º ano matemática, faltam 3,1); Emeb Professora Iete Melo Mathias (5º ano português, faltam 4,3); Emeb Professor Givaldo Moraes Sarmento (5º ano português, faltam 4,9); Emef Industrial Luigi Bauducco (5º ano matemática, faltam 5,0); Escola Municipal de Ensino Fundamental Odylo Alvares de Souza (5º ano português, faltam 5,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707701/plano) mostra as escolas por grupo.
 - **Rio Largo, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Emeb Professora Iete Melo Mathias (5º ano matemática); Emef Prefeito Walter Doria de Figueiredo (9º ano matemática, faltam 3,5).
 - **Rio Largo, no caminho** (entre 5 e 25 pontos abaixo do adequado): 19 escolas. Emeb Professor Jose Carlos da Silva (5º ano matemática, faltam 6,0); Emeb Professor Pompeu Sarmento (5º ano português, faltam 6,3); Emeb Teresa Cristina Lins de Souza Costa (5º ano português, faltam 6,5; 5º ano matemática, faltam 22,0); Emeb Dalmario Souza (5º ano português, faltam 7,0; 5º ano matemática, faltam 14,2); Emef Professor Jose Edmilson de Souza (5º ano matemática, faltam 8,0); Emeb Dr Gustavo Paiva (5º ano matemática, faltam 11,1); Emef Machado de Assis (5º ano matemática, faltam 12,0); Colegio Municipal Judith Paiva (9º ano português, faltam 13,7); Emeb Jose Bonifacio de Andrada e Silva (5º ano matemática, faltam 14,7); Escola Municipal de Ensino Fundamental Dr Gastao Oiticica (5º ano matemática, faltam 15,6); Emeb Lapis de Cor (5º ano português, faltam 15,9); Emef Professora Emilia Milones (5º ano matemática, faltam 16,1); e mais 7.
 - **Rio Largo, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 10 escolas. Emeb Dr Gustavo Paiva (9º ano português, faltam 31,7; 9º ano matemática, faltam 59,1); Emeb Lapis de Cor (5º ano matemática, faltam 32,2); Emeb D Pedro I (9º ano português, faltam 34,4; 9º ano matemática, faltam 60,8); Colegio Municipal Judith Paiva (9º ano matemática, faltam 34,9); Emeb Professor Pompeu Sarmento (5º ano matemática, faltam 35,4); Emeb Dalmario Souza (9º ano português, faltam 35,5; 9º ano matemática, faltam 61,3); Emeb Marieta Leao (9º ano português, faltam 36,5; 5º ano matemática, faltam 44,2; 9º ano matemática, faltam 61,9); Emef Professora Rosineide Tereza Martins da Conceicao (9º ano português, faltam 41,3; 9º ano matemática, faltam 69,1); Escola Municipal de Ensino Fundamental Professora Evanda Carneiro de Vasconcelos (9º ano matemática, faltam 62,5); Escola Municipal de Ensino Fundamental Manoel Goncalves da Silva (9º ano matemática, faltam 66,5).
 - **Rio Largo, já no adequado** (média no adequado ou acima): 12 escolas. Emeb Dr Gustavo Paiva (5º ano português); Emeb Joao Paulo II (5º ano português); Emeb Jose Bonifacio de Andrada e Silva (5º ano português); Emeb Manoel Soares de Souza (5º ano português); Emeb Professor Jose Carlos da Silva (5º ano português); Emeb Renato Jarsen de Melo (5º ano português; 5º ano matemática); Emef Industrial Luigi Bauducco (5º ano português); Emef Machado de Assis (5º ano português); Emef Prefeito Antonio Lins de Souza (5º ano português); Emef Professor Jose Edmilson de Souza (5º ano português); Emef Professora Emilia Milones (5º ano português); Escola Municipal de Ensino Fundamental Dr Gastao Oiticica (5º ano português).
-- **Rio Largo, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Rio Largo, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707701/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -119,11 +122,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Rio Largo que estã
 - **Rio Largo, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Rio Largo: 81%): Santana do Ipanema está à frente, com 95% (6.216 alunos no VAAR, renda R$ 721); Delmiro Gouveia está à frente, com 90% (8.248 alunos no VAAR, renda R$ 920).
 
 ## Rio Largo: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Rio Largo, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Rio Largo, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Rio Largo, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Rio Largo, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2707701/2706307) põe as redes lado a lado.
 
-- **Palmeira dos Índios, comparada com Rio Largo** (7.713 alunos contados no VAAR; Rio Largo tem 15.252): Ideb anos iniciais 6,1 (Rio Largo: 5,7); Ideb anos finais 5,4 (Rio Largo: 4,6); aprendizado adequado no 5º ano 48% (Rio Largo: 44%); alunos alfabetizados no 2º ano 52% (Rio Largo: 52%); gasto com educação por aluno R$ 12.108 (Rio Largo: R$ 12.249); VAAR por aluno, 2025 e 2026 R$ 0 (Rio Largo: R$ 1.328); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.559 (Rio Largo: R$ 0).
-- **Marechal Deodoro, comparada com Rio Largo** (10.133 alunos contados no VAAR; Rio Largo tem 15.252): Ideb anos iniciais 6,5 (Rio Largo: 5,7); Ideb anos finais 4,7 (Rio Largo: 4,6); aprendizado adequado no 5º ano 62% (Rio Largo: 44%); alunos alfabetizados no 2º ano 67% (Rio Largo: 52%); gasto com educação por aluno R$ 11.825 (Rio Largo: R$ 12.249); VAAR por aluno, 2025 e 2026 R$ 0 (Rio Largo: R$ 1.328); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.418 (Rio Largo: R$ 0).
-- **União dos Palmares (resultado a conferir), comparada com Rio Largo** (9.276 alunos contados no VAAR; Rio Largo tem 15.252): Ideb anos iniciais 10,0 (Rio Largo: 5,7); Ideb anos finais 8,5 (Rio Largo: 4,6); aprendizado adequado no 5º ano 99% (Rio Largo: 44%); alunos alfabetizados no 2º ano 98% (Rio Largo: 52%); gasto com educação por aluno R$ 20.461 (Rio Largo: R$ 12.249); VAAR por aluno, 2025 e 2026 R$ 2.116 (Rio Largo: R$ 1.328); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Rio Largo: R$ 0).
+- **Palmeira dos Índios, comparada com Rio Largo** (7.713 alunos contados no VAAR; Rio Largo tem 15.252): Ideb anos iniciais 6,1 (Rio Largo: 5,7); Ideb anos finais 5,4 (Rio Largo: 4,6); aprendizado adequado no 5º ano 48% (Rio Largo: 44%); alunos alfabetizados no 2º ano 52% (Rio Largo: 52%); gasto com educação por aluno R$ 12.108 (Rio Largo: R$ 12.249); VAAR por aluno, 2025 e 2026 R$ 0 (Rio Largo: R$ 1.328); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.559 (Rio Largo: R$ 0). Lado a lado no Observatório: [Rio Largo e Palmeira dos Índios](https://edutrilha.com.br/observatorio/comparar/2707701/2706307).
+- **Marechal Deodoro, comparada com Rio Largo** (10.133 alunos contados no VAAR; Rio Largo tem 15.252): Ideb anos iniciais 6,5 (Rio Largo: 5,7); Ideb anos finais 4,7 (Rio Largo: 4,6); aprendizado adequado no 5º ano 62% (Rio Largo: 44%); alunos alfabetizados no 2º ano 67% (Rio Largo: 52%); gasto com educação por aluno R$ 11.825 (Rio Largo: R$ 12.249); VAAR por aluno, 2025 e 2026 R$ 0 (Rio Largo: R$ 1.328); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.418 (Rio Largo: R$ 0). Lado a lado no Observatório: [Rio Largo e Marechal Deodoro](https://edutrilha.com.br/observatorio/comparar/2707701/2704708).
+- **União dos Palmares (resultado a conferir), comparada com Rio Largo** (9.276 alunos contados no VAAR; Rio Largo tem 15.252): Ideb anos iniciais 10,0 (Rio Largo: 5,7); Ideb anos finais 8,5 (Rio Largo: 4,6); aprendizado adequado no 5º ano 99% (Rio Largo: 44%); alunos alfabetizados no 2º ano 98% (Rio Largo: 52%); gasto com educação por aluno R$ 20.461 (Rio Largo: R$ 12.249); VAAR por aluno, 2025 e 2026 R$ 2.116 (Rio Largo: R$ 1.328); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Rio Largo: R$ 0). Lado a lado no Observatório: [Rio Largo e União dos Palmares](https://edutrilha.com.br/observatorio/comparar/2707701/2709301).
 - **Mediana das redes municipais do estado, para comparar com Rio Largo:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Rio Largo: posição entre as redes municipais de Alagoas
@@ -205,6 +208,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Rio Largo?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palmeira dos Índios, Marechal Deodoro, União dos Palmares. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Rio Largo, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Rio Largo no Observatório EduTrilha?**
+Nas telas de Rio Largo: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707701), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707701/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707701/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707701/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707701/plano).
+
 
 ## Rio Largo: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -213,54 +219,63 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 39 escolas da rede municipal de Rio Largo no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Desembargador Francisco Wildo Lacerda Dantas (Rio Largo, Inep 27053709)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053709).
 - **Perfil (Censo 2025):** urbana; 576 alunos; 29 turmas (19,9 alunos por turma); 32 professores; matrículas por etapa: creche 218, pré-escola 358; 112 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 7,6, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cmei Padre Paulino Van de Rijt (Rio Largo, Inep 27220060)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220060).
 - **Perfil (Censo 2025):** urbana; 184 alunos; 9 turmas (20,4 alunos por turma); 15 professores; matrículas por etapa: creche 98, pré-escola 86; 98 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cmei Pedro Soares Cavalcante (Rio Largo, Inep 27052710)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052710).
 - **Perfil (Censo 2025):** urbana; 309 alunos; 16 turmas (19,3 alunos por turma); 16 professores; matrículas por etapa: creche 134, pré-escola 175.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cmei Professor Aquino Costa Japiassu (Rio Largo, Inep 27040909)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040909).
 - **Perfil (Censo 2025):** urbana; 165 alunos; 8 turmas (20,6 alunos por turma); 8 professores; matrículas por etapa: creche 32, pré-escola 133.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cmei Professor Deraldo Campos (Rio Largo, Inep 27040844)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040844).
 - **Perfil (Censo 2025):** urbana; 111 alunos; 6 turmas (18,5 alunos por turma); 6 professores; matrículas por etapa: creche 30, pré-escola 81.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cmei Professor Joao Ferreira da Rocha (Rio Largo, Inep 27040267)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040267).
 - **Perfil (Censo 2025):** urbana; 461 alunos; 23 turmas (20,0 alunos por turma); 25 professores; matrículas por etapa: creche 276, pré-escola 185; 155 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cmei Professora Maria Jose Batista da Silva (Rio Largo, Inep 27052265)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052265).
 - **Perfil (Censo 2025):** urbana; 229 alunos; 14 turmas (16,4 alunos por turma); 12 professores; matrículas por etapa: creche 40, pré-escola 189.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cmei Professora Railza Costa Barros (Rio Largo, Inep 27051862)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051862).
 - **Perfil (Censo 2025):** urbana; 199 alunos; 9 turmas (22,1 alunos por turma); 13 professores; matrículas por etapa: creche 20, pré-escola 179.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Colegio Municipal Judith Paiva (Rio Largo, Inep 27040119)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040119).
 - **Perfil (Censo 2025):** anos finais; urbana; 499 alunos; 12 turmas (41,6 alunos por turma); 21 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 499; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 94%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos finais 14,8%.
@@ -269,29 +284,34 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 9º ano, matemática:** média 265; muito atrás, com muito espaço para subir; faltam 34,9 pontos para o adequado; aprovação 96%; Ideb 5,2; 499 matrículas na etapa. A Colegio Municipal Judith Paiva está 34,9 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Creche Municipal Coralia Gomes da Silva (Rio Largo, Inep 27055612)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055612).
 - **Perfil (Censo 2025):** urbana; 158 alunos; 9 turmas (17,6 alunos por turma); 11 professores; matrículas por etapa: creche 158; 46 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Dr Celyrio Adamastor Barreto Accioly (Rio Largo, Inep 27053350)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053350).
 - **Perfil (Censo 2025):** urbana; 161 alunos; 9 turmas (17,9 alunos por turma); 17 professores; matrículas por etapa: creche 105, pré-escola 56; 161 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Juarina Pinto da Silva (Rio Largo, Inep 27052729)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052729).
 - **Perfil (Censo 2025):** urbana; 261 alunos; 12 turmas (21,8 alunos por turma); 19 professores; matrículas por etapa: creche 101, pré-escola 160; 137 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Vovo Ozana Beda (Rio Largo, Inep 27052737)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052737).
 - **Perfil (Censo 2025):** urbana; 388 alunos; 18 turmas (21,6 alunos por turma); 16 professores; matrículas por etapa: creche 203, pré-escola 185.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Emeb D Pedro I (Rio Largo, Inep 27040488)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040488).
 - **Perfil (Censo 2025):** anos finais; urbana; 1.075 alunos; 32 turmas (33,6 alunos por turma); 47 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 965, EJA 110; 89 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 81%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos finais 26,7%.
@@ -301,6 +321,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 9º ano, matemática:** média 239; muito atrás, com muito espaço para subir; faltam 60,8 pontos para o adequado; aprovação 97%; Ideb 4,5; 965 matrículas na etapa. A Emeb D Pedro I está 60,8 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Emeb Dalmario Souza (Rio Largo, Inep 27040739)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040739).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 266 alunos; 11 turmas (24,2 alunos por turma); 16 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 34, anos iniciais 87, anos finais 145; 105 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 7,6, esporte 6,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 51%; nos anos finais 78%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 9,2%; nos anos finais 24,8%.
@@ -312,6 +333,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 211; no caminho; faltam 14,2 pontos para o adequado; aprovação 100%; Ideb 5,5; 87 matrículas na etapa. A Emeb Dalmario Souza está a 14,2 pontos do adequado em Matemática no 5º ano.
 
 ### Emeb Dr Gustavo Paiva (Rio Largo, Inep 27040747)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040747).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 2.178 alunos; 64 turmas (34,0 alunos por turma); 88 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 536, anos finais 1.424, EJA 218; 181 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 84%; nos anos finais 83%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 9,5%; nos anos finais 22,8%.
@@ -323,6 +345,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 214; no caminho; faltam 11,1 pontos para o adequado; aprovação 100%; Ideb 5,7; 536 matrículas na etapa. A Emeb Dr Gustavo Paiva está a 11,1 pontos do adequado em Matemática no 5º ano.
 
 ### Emeb Joao Paulo II (Rio Largo, Inep 27040291)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040291).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 226 alunos; 10 turmas (22,6 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 54, anos iniciais 172; 13 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 96%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 3,5%.
@@ -331,6 +354,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 222; por pouco do adequado; faltam 3,1 pontos para o adequado; aprovação 100%; Ideb 5,9; 172 matrículas na etapa. A Emeb Joao Paulo Ii ficou a 3,1 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Emeb Jose Bonifacio de Andrada e Silva (Rio Largo, Inep 27040674)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040674).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 236 alunos; 10 turmas (23,6 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 236; 14 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 4,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 85%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 15,3%.
@@ -339,6 +363,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 210; no caminho; faltam 14,7 pontos para o adequado; aprovação 97%; Ideb 5,7; 236 matrículas na etapa. A Emeb Jose Bonifacio de Andrada e Silva está a 14,7 pontos do adequado em Matemática no 5º ano.
 
 ### Emeb Lapis de Cor (Rio Largo, Inep 27219887)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219887).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 441 alunos; 14 turmas (31,5 alunos por turma); 20 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 441.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 86%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 15,0%.
@@ -347,6 +372,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 193; muito atrás, com muito espaço para subir; faltam 32,2 pontos para o adequado; aprovação 99%; Ideb 5,0; 441 matrículas na etapa. A Emeb Lapis de Cor está 32,2 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Emeb Manoel Soares de Souza (Rio Largo, Inep 27040801)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040801).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 757 alunos; 28 turmas (27,0 alunos por turma); 31 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 127, anos iniciais 630.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 86%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 7,5%.
@@ -355,6 +381,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 208; no caminho; faltam 16,5 pontos para o adequado; aprovação 99%; Ideb 5,6; 630 matrículas na etapa. A Emeb Manoel Soares de Souza está a 16,5 pontos do adequado em Matemática no 5º ano.
 
 ### Emeb Marieta Leao (Rio Largo, Inep 27040313)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040313).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 601 alunos; 23 turmas (26,1 alunos por turma); 30 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 41, anos iniciais 153, anos finais 306, EJA 101; 113 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 1,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 89%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 12,4%; nos anos finais 35,9%.
@@ -366,6 +393,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 181; muito atrás, com muito espaço para subir; faltam 44,2 pontos para o adequado; aprovação 100%; Ideb 4,7; 153 matrículas na etapa. A Emeb Marieta Leao está 44,2 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Emeb Professor Givaldo Moraes Sarmento (Rio Largo, Inep 27359018)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27359018).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 204 alunos; 10 turmas (20,4 alunos por turma); 17 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 204; 14 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,2, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 68%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 23,0%.
@@ -374,6 +402,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 204; no caminho; faltam 21,2 pontos para o adequado; aprovação 100%; Ideb 5,4; 204 matrículas na etapa. A Emeb Professor Givaldo Moraes Sarmento está a 21,2 pontos do adequado em Matemática no 5º ano.
 
 ### Emeb Professor Jose Carlos da Silva (Rio Largo, Inep 27214699)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27214699).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 196 alunos; 9 turmas (21,8 alunos por turma); 12 professores; matrículas por etapa: creche 24, pré-escola 55, anos iniciais 117.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 49%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 3,4%.
@@ -382,6 +411,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 219; no caminho; faltam 6,0 pontos para o adequado; aprovação 100%; Ideb 6,1; 117 matrículas na etapa. A Emeb Professor Jose Carlos da Silva está a 6,0 pontos do adequado em Matemática no 5º ano.
 
 ### Emeb Professor Pompeu Sarmento (Rio Largo, Inep 27040852)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040852).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 276 alunos; 11 turmas (25,1 alunos por turma); 14 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 51, pré-escola 72, anos iniciais 153.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 76%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 2,0%.
@@ -390,6 +420,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 190; muito atrás, com muito espaço para subir; faltam 35,4 pontos para o adequado; aprovação 100%; Ideb 5,1; 153 matrículas na etapa. A Emeb Professor Pompeu Sarmento está 35,4 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Emeb Professora Iete Melo Mathias (Rio Largo, Inep 27049191)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049191).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 210 alunos; 10 turmas (21,0 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 210.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 92%; regularidade dos professores 4,3 de 5; distorção idade-série nos anos iniciais 7,1%.
@@ -398,6 +429,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 200; por pouco do próximo nível; aprovação 100%; Ideb 5,3; 210 matrículas na etapa. A Emeb Professora Iete Melo Mathias ficou a 0,0 ponto do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 25,0 pontos.
 
 ### Emeb Professora Marluce Lopes Cavalcante (Rio Largo, Inep 27355047)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27355047).
 - **Perfil (Censo 2025):** urbana; 229 alunos; 12 turmas (19,1 alunos por turma); 12 professores; matrículas por etapa: creche 83, pré-escola 146; 11 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** quadra de esportes, banheiro acessível, rampa.
 - **Professores e trajetória:** regularidade dos professores 2,1 de 5.
@@ -405,6 +437,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Emeb Renato Jarsen de Melo (Rio Largo, Inep 27040593)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040593).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 231 alunos; 8 turmas (28,9 alunos por turma); 11 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 41, anos iniciais 190; 2 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 56%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 10,0%.
@@ -413,6 +446,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 236; já no adequado; aprovação 100%; Ideb 6,5; 190 matrículas na etapa. A Emeb Renato Jarsen de Melo já está no adequado em Matemática no 5º ano (média 235,6). O próximo passo é manter e aprofundar.
 
 ### Emeb Teresa Cristina Lins de Souza Costa (Rio Largo, Inep 27040810)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040810).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 710 alunos; 25 turmas (28,4 alunos por turma); 26 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 710.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 6,3%.
@@ -421,6 +455,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 203; no caminho; faltam 22,0 pontos para o adequado; aprovação 100%; Ideb 5,3; 710 matrículas na etapa. A Emeb Teresa Cristina Lins de Souza Costa está a 22,0 pontos do adequado em Matemática no 5º ano.
 
 ### Emef Industrial Luigi Bauducco (Rio Largo, Inep 27040720)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040720).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 827 alunos; 30 turmas (27,6 alunos por turma); 40 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 827; 37 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 7,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 84%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 5,0%.
@@ -429,6 +464,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 220; por pouco do adequado; faltam 5,0 pontos para o adequado; aprovação 100%; Ideb 6,1; 827 matrículas na etapa. A Emef Industrial Luigi Bauducco ficou a 5,0 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Emef Machado de Assis (Rio Largo, Inep 27040798)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040798).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 214 alunos; 10 turmas (21,4 alunos por turma); 11 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 214; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 9,3%.
@@ -437,6 +473,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 213; no caminho; faltam 12,0 pontos para o adequado; aprovação 100%; Ideb 5,7; 214 matrículas na etapa. A Emef Machado de Assis está a 12,0 pontos do adequado em Matemática no 5º ano.
 
 ### Emef Prefeito Antonio Lins de Souza (Rio Largo, Inep 27359034)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27359034).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 365 alunos; 13 turmas (28,1 alunos por turma); 17 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 365.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 69%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 6,6%.
@@ -445,6 +482,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 0,6 pontos para o adequado; aprovação 100%; Ideb 6,3; 365 matrículas na etapa. A Emef Prefeito Antonio Lins de Souza ficou a 0,6 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Emef Prefeito Walter Doria de Figueiredo (Rio Largo, Inep 27353052)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27353052).
 - **Perfil (Censo 2025):** anos finais; urbana; 1.182 alunos; 36 turmas (32,8 alunos por turma); 59 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 979, EJA 203; 32 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 77%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos finais 25,2%.
@@ -453,6 +491,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 9º ano, matemática:** média 246; por pouco do próximo nível; faltam 3,5 pontos para o nível 3; aprovação 95%; Ideb 4,8; 979 matrículas na etapa. A Emef Prefeito Walter Doria de Figueiredo ficou a 3,5 pontos do nível 3 do Saeb em Matemática no 9º ano; o adequado está a 53,5 pontos.
 
 ### Emef Professor Jose Edmilson de Souza (Rio Largo, Inep 27040542)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040542).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 525 alunos; 20 turmas (26,3 alunos por turma); 22 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 83, anos iniciais 442; 42 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 6,1%.
@@ -461,6 +500,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 217; no caminho; faltam 8,0 pontos para o adequado; aprovação 100%; Ideb 5,9; 442 matrículas na etapa. A Emef Professor Jose Edmilson de Souza está a 8,0 pontos do adequado em Matemática no 5º ano.
 
 ### Emef Professora Emilia Milones (Rio Largo, Inep 27040577)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040577).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 262 alunos; 11 turmas (23,8 alunos por turma); 14 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 262.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 17,2%.
@@ -469,6 +509,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 209; no caminho; faltam 16,1 pontos para o adequado; aprovação 100%; Ideb 5,6; 262 matrículas na etapa. A Emef Professora Emilia Milones está a 16,1 pontos do adequado em Matemática no 5º ano.
 
 ### Emef Professora Rosineide Tereza Martins da Conceicao (Rio Largo, Inep 27359026)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27359026).
 - **Perfil (Censo 2025):** anos finais; urbana; 777 alunos; 22 turmas (35,3 alunos por turma); 32 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 641, EJA 136.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 90%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos finais 20,4%.
@@ -477,6 +518,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 9º ano, matemática:** média 231; muito atrás, com muito espaço para subir; faltam 69,1 pontos para o adequado; aprovação 97%; Ideb 4,3; 641 matrículas na etapa. A Emef Professora Rosineide Tereza Martins da Conceicao está 69,1 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Ensino Fundamental Dr Gastao Oiticica (Rio Largo, Inep 27040500)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040500).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 277 alunos; 13 turmas (21,3 alunos por turma); 17 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 221, EJA 56.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 7,3, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 75%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 8,6%.
@@ -485,6 +527,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 209; no caminho; faltam 15,6 pontos para o adequado; aprovação 99%; Ideb 5,7; 221 matrículas na etapa. A Escola Municipal de Ensino Fundamental Dr Gastao Oiticica está a 15,6 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Manoel Goncalves da Silva (Rio Largo, Inep 27054128)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054128).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 1.343 alunos; 42 turmas (32,0 alunos por turma); 57 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 659, anos finais 532, EJA 152; 53 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 88%; nos anos finais 79%; distorção idade-série nos anos iniciais 11,4%; nos anos finais 26,3%.
@@ -496,6 +539,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 202; no caminho; faltam 23,4 pontos para o adequado; aprovação 100%; Ideb 5,4; 659 matrículas na etapa. A Escola Municipal de Ensino Fundamental Manoel Goncalves da Silva está a 23,4 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Odylo Alvares de Souza (Rio Largo, Inep 27040828)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040828).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 294 alunos; 11 turmas (26,7 alunos por turma); 13 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 294.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 5,4%.
@@ -504,6 +548,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palme
 - **Saeb 2025, 5º ano, matemática:** média 204; no caminho; faltam 21,2 pontos para o adequado; aprovação 97%; Ideb 5,2; 294 matrículas na etapa. A Escola Municipal de Ensino Fundamental Odylo Alvares de Souza está a 21,2 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Professora Evanda Carneiro de Vasconcelos (Rio Largo, Inep 27040259)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27040259).
 - **Perfil (Censo 2025):** anos finais; urbana; 208 alunos; 8 turmas (26,0 alunos por turma); 25 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 208; 208 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 6,0, acessibilidade 6,0. **Falta:** banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 91%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos finais 26,9%.

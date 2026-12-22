@@ -2,14 +2,17 @@
 Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## São José da Laje: como está a rede, em poucas linhas
-- **São José da Laje, em uma frase:** Ideb dos anos iniciais entre os mais altos do estado (9,7, a conferir); subiu desde 2019; VAAR por aluno entre os mais altos. A maior oportunidade de dinheiro estimada é Fundeb: vagas de pré-escola (R$ 1,2 mi a R$ 1,6 mi por ano).
+- **São José da Laje, em uma frase:** Ideb dos anos iniciais de 9,7, resultado a conferir, sem posição no estado até ser conferido; subiu desde 2019; VAAR por aluno entre os mais altos. A maior oportunidade de dinheiro estimada é Fundeb: vagas de pré-escola (R$ 1,2 mi a R$ 1,6 mi por ano).
 - **São José da Laje, rede:** 4.142 matrículas na rede municipal (Censo Escolar 2025); 3.082 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 20.813 habitantes (Censo 2022).
-- **Onde São José da Laje se destaca entre as 102 redes municipais do estado:** alunos alfabetizados no 2º ano, 100% (1º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); mudança do Ideb anos finais, 2019 a 2025, +4,2 (1º de 100, a conferir); aprendizado adequado no 9º ano, 98% (2º de 102, a conferir).
+- **Onde São José da Laje se destaca entre as 102 redes municipais do estado:** alunos alfabetizados no 2º ano, 100% (1º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); aulas com formação adequada, anos iniciais, 90% (11º de 102); distorção idade-série no fundamental, 5,3% (14º de 102).
 - **Onde São José da Laje mais precisa avançar:** crianças de 4 e 5 anos na pré-escola (97º de 102); aulas com formação adequada, anos finais (83º de 102). Lista completa em 'deficiências'.
-- **São José da Laje, atenção:** A conferir: Ideb 9,7 nos anos iniciais e 8,8 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **São José da Laje, atenção:** A conferir: Ideb 9,7 nos anos iniciais e 8,8 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+
+## São José da Laje: onde ver no Observatório EduTrilha
+- **Telas de São José da Laje no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708303), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708303/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708303/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708303/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708303/plano). Quando indicar uma tela ao gestor, use estes links.
 
 ## São José da Laje: deficiências: onde a rede está atrás
-- **São José da Laje, resultado a conferir:** Ideb 9,7 nos anos iniciais e 8,8 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **São José da Laje, resultado a conferir:** Ideb 9,7 nos anos iniciais e 8,8 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 - **São José da Laje, pré-escola, que é obrigatória:** 75% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **São José da Laje, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Crianças de 4 e 5 anos na pré-escola: 75%, 97º de 102; mediana 91%.
@@ -78,7 +81,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 Escolas de São José da Laje pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **São José da Laje, já no adequado** (média no adequado ou acima): 8 escolas. Centro Educacional Professora Maria de Lourdes Rocha (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Prefeito Jose Nunes de Arruda (5º ano português; 5º ano matemática); Escola Municipal Professor Benicio Barbosa (9º ano português; 9º ano matemática); Escola Municipal Professor Francisco de Assis Pereira (9º ano português; 9º ano matemática); Escola Municipal Professora Maria da Conceicao Rodrigues da Silva (5º ano português; 5º ano matemática); Escola Municipal Professora Maria do Rosario Cavalcante Silva (9º ano português; 9º ano matemática); Escola Municipal Professora Vanda Paiva (5º ano português; 5º ano matemática); Escola Municipal Profª Hosana Araujo Vasconcelos (5º ano português; 5º ano matemática).
-- **São José da Laje, o que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **São José da Laje, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708303/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -91,20 +94,20 @@ Redes de Alagoas com renda e número de alunos parecidos com São José da Laje 
 - **São José da Laje, com quem aprender em crianças de 0 a 3 anos na creche** (São José da Laje: 63%): Porto Calvo está à frente, com 76% (3.820 alunos no VAAR, renda R$ 797); Traipu está à frente, com 74% (3.626 alunos no VAAR, renda R$ 600).
 
 ## São José da Laje: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de São José da Laje, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de São José da Laje, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de São José da Laje, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de São José da Laje, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2708303/2705705) põe as redes lado a lado.
 
-- **Olho d'Água das Flores, comparada com São José da Laje** (3.237 alunos contados no VAAR; São José da Laje tem 3.082): Ideb anos iniciais 6,2 (São José da Laje: 9,7); Ideb anos finais 4,7 (São José da Laje: 8,8); aprendizado adequado no 5º ano 51% (São José da Laje: 99%); alunos alfabetizados no 2º ano 59% (São José da Laje: 100%); gasto com educação por aluno R$ 13.007 (São José da Laje: R$ 16.145); VAAR por aluno, 2025 e 2026 R$ 1.632 (São José da Laje: R$ 1.978); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São José da Laje: R$ 0).
-- **Boca da Mata, comparada com São José da Laje** (3.011 alunos contados no VAAR; São José da Laje tem 3.082): Ideb anos iniciais 6,2 (São José da Laje: 9,7); Ideb anos finais 5,1 (São José da Laje: 8,8); aprendizado adequado no 5º ano 57% (São José da Laje: 99%); alunos alfabetizados no 2º ano 88% (São José da Laje: 100%); gasto com educação por aluno R$ 11.291 (São José da Laje: R$ 16.145); VAAR por aluno, 2025 e 2026 R$ 2.098 (São José da Laje: R$ 1.978); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São José da Laje: R$ 0).
-- **Igreja Nova, comparada com São José da Laje** (3.592 alunos contados no VAAR; São José da Laje tem 3.082): Ideb anos iniciais 5,3 (São José da Laje: 9,7); Ideb anos finais 4,9 (São José da Laje: 8,8); aprendizado adequado no 5º ano 52% (São José da Laje: 99%); alunos alfabetizados no 2º ano 68% (São José da Laje: 100%); gasto com educação por aluno R$ 15.841 (São José da Laje: R$ 16.145); VAAR por aluno, 2025 e 2026 R$ 0 (São José da Laje: R$ 1.978); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.632 (São José da Laje: R$ 0).
+- **Olho d'Água das Flores, comparada com São José da Laje** (3.237 alunos contados no VAAR; São José da Laje tem 3.082): Ideb anos iniciais 6,2 (São José da Laje: 9,7); Ideb anos finais 4,7 (São José da Laje: 8,8); aprendizado adequado no 5º ano 51% (São José da Laje: 99%); alunos alfabetizados no 2º ano 59% (São José da Laje: 100%); gasto com educação por aluno R$ 13.007 (São José da Laje: R$ 16.145); VAAR por aluno, 2025 e 2026 R$ 1.632 (São José da Laje: R$ 1.978); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São José da Laje: R$ 0). Lado a lado no Observatório: [São José da Laje e Olho d'Água das Flores](https://edutrilha.com.br/observatorio/comparar/2708303/2705705).
+- **Boca da Mata, comparada com São José da Laje** (3.011 alunos contados no VAAR; São José da Laje tem 3.082): Ideb anos iniciais 6,2 (São José da Laje: 9,7); Ideb anos finais 5,1 (São José da Laje: 8,8); aprendizado adequado no 5º ano 57% (São José da Laje: 99%); alunos alfabetizados no 2º ano 88% (São José da Laje: 100%); gasto com educação por aluno R$ 11.291 (São José da Laje: R$ 16.145); VAAR por aluno, 2025 e 2026 R$ 2.098 (São José da Laje: R$ 1.978); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São José da Laje: R$ 0). Lado a lado no Observatório: [São José da Laje e Boca da Mata](https://edutrilha.com.br/observatorio/comparar/2708303/2701001).
+- **Igreja Nova, comparada com São José da Laje** (3.592 alunos contados no VAAR; São José da Laje tem 3.082): Ideb anos iniciais 5,3 (São José da Laje: 9,7); Ideb anos finais 4,9 (São José da Laje: 8,8); aprendizado adequado no 5º ano 52% (São José da Laje: 99%); alunos alfabetizados no 2º ano 68% (São José da Laje: 100%); gasto com educação por aluno R$ 15.841 (São José da Laje: R$ 16.145); VAAR por aluno, 2025 e 2026 R$ 0 (São José da Laje: R$ 1.978); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.632 (São José da Laje: R$ 0). Lado a lado no Observatório: [São José da Laje e Igreja Nova](https://edutrilha.com.br/observatorio/comparar/2708303/2703205).
 - **Mediana das redes municipais do estado, para comparar com São José da Laje:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## São José da Laje: posição entre as redes municipais de Alagoas
-- **São José da Laje, Ideb anos iniciais (2025):** 9,7; 5º de 102; mediana 6,2. Fonte: Inep. Resultado a conferir.
-- **São José da Laje, mudança do Ideb anos iniciais, 2019 a 2025:** +3,7; 4º de 101; mediana +1,1. Fonte: Inep. Resultado a conferir.
-- **São José da Laje, Ideb anos finais (2025):** 8,8; 2º de 101; mediana 5,0. Fonte: Inep. Resultado a conferir.
-- **São José da Laje, mudança do Ideb anos finais, 2019 a 2025:** +4,2; 1º de 100; mediana +0,7. Fonte: Inep. Resultado a conferir.
-- **São José da Laje, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 99%; 7º de 102; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
-- **São José da Laje, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 98%; 2º de 102; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
+- **São José da Laje, Ideb anos iniciais (2025):** 9,7; sem posição no estado até ser conferido; mediana 6,2. Fonte: Inep. Resultado a conferir.
+- **São José da Laje, mudança do Ideb anos iniciais, 2019 a 2025:** +3,7; sem posição no estado até ser conferido; mediana +1,1. Fonte: Inep. Resultado a conferir.
+- **São José da Laje, Ideb anos finais (2025):** 8,8; sem posição no estado até ser conferido; mediana 5,0. Fonte: Inep. Resultado a conferir.
+- **São José da Laje, mudança do Ideb anos finais, 2019 a 2025:** +4,2; sem posição no estado até ser conferido; mediana +0,7. Fonte: Inep. Resultado a conferir.
+- **São José da Laje, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 99%; sem posição no estado até ser conferido; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
+- **São José da Laje, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 98%; sem posição no estado até ser conferido; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
 - **São José da Laje, alunos alfabetizados no 2º ano:** 100%; 1º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
 - **São José da Laje, distorção idade-série no fundamental:** 5,3%; 14º de 102; mediana 8,6%. Fonte: Inep.
 - **São José da Laje, crianças de 0 a 3 anos na creche:** 63%; 20º de 102; mediana 46%. Fonte: Censo Escolar e IBGE.
@@ -169,13 +172,16 @@ As alavancas de maior valor: Fundeb: vagas de pré-escola (R$ 1,2 mi a R$ 1,6 mi
 R$ 16.145 por aluno em 2025: 19º lugar entre 102 redes do estado, do maior gasto para o menor (mediana R$ 13.677). Gastar mais não é, sozinho, melhor nem pior: o que importa é o que o gasto compra.
 
 **Como está o Ideb de São José da Laje?**
-Ideb de 2025: anos iniciais 9,7; anos finais 8,8. Nos anos iniciais, +3,7 desde 2019 (mediana do estado +1,1). A conferir: Ideb 9,7 nos anos iniciais e 8,8 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+Ideb de 2025: anos iniciais 9,7; anos finais 8,8. Nos anos iniciais, +3,7 desde 2019 (mediana do estado +1,1). A conferir: Ideb 9,7 nos anos iniciais e 8,8 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 **Com quem São José da Laje pode aprender?**
 Com redes de Alagoas de renda e número de alunos parecidos que estão à frente de São José da Laje, indicador por indicador: em crianças de 4 e 5 anos na pré-escola, Flexeiras (108%) e Craíbas (106%), contra 75% de São José da Laje; em aulas com formação adequada, anos finais, Quebrangulo (84%) e Pilar (75%), contra 35% de São José da Laje; em tempo integral nos anos iniciais, Major Isidoro (100%) e Maravilha (100%), contra 51% de São José da Laje; em crianças de 0 a 3 anos na creche, Porto Calvo (76%) e Traipu (74%), contra 63% de São José da Laje. Cada rede está à frente só no indicador citado. As redes de população parecida (seção 'com quem comparar') não estão necessariamente à frente de São José da Laje.
 
 **Com quais municípios comparar São José da Laje?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho d'Água das Flores, Boca da Mata, Igreja Nova. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de São José da Laje, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
+
+**Onde vejo os dados de São José da Laje no Observatório EduTrilha?**
+Nas telas de São José da Laje: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708303), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708303/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708303/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708303/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708303/plano).
 
 
 ## São José da Laje: o que não se sabe
@@ -185,6 +191,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 25 escolas da rede municipal de São José da Laje no Censo recente, em ordem de nome.
 
 ### Centro Educacional Professora Maria de Lourdes Rocha (São José da Laje, Inep 27219321)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219321).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 951 alunos; 42 turmas (22,6 alunos por turma); 45 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 418, anos iniciais 261, anos finais 272; 300 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 90%; nos anos finais 33%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 3,1%; nos anos finais 6,6%.
@@ -196,76 +203,89 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 341; já no adequado; aprovação 100%; Ideb 9,6; 261 matrículas na etapa. A Centro Educacional Professora Maria de Lourdes Rocha já está no adequado em Matemática no 5º ano (média 340,7). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Creche Escola Crianca Crescer (São José da Laje, Inep 27223426)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223426).
 - **Perfil (Censo 2025):** urbana; 554 alunos; 13 turmas (42,6 alunos por turma); 32 professores; matrículas por etapa: creche 554; 554 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Escola Maria de Fatima Martins da Silva (São José da Laje, Inep 27056716)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056716).
 - **Perfil (Censo 2025):** urbana; 193 alunos; 3 turmas (64,3 alunos por turma); 6 professores; matrículas por etapa: creche 193; 193 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 7,2, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Escola Professora Telma Maria Soares Lopes (São José da Laje, Inep 27056708)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056708).
 - **Perfil (Censo 2025):** urbana; 147 alunos; 7 turmas (21,0 alunos por turma); 10 professores; matrículas por etapa: creche 147; 147 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Fausto Pestana Costa (São José da Laje, Inep 27023621)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023621).
 - **Perfil (Censo 2025):** anos iniciais; rural; 13 alunos; 1 turma (13,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 3, anos iniciais 10; 13 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Anacleto Coutinho (São José da Laje, Inep 27219313)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219313).
 - **Perfil (Censo 2025):** anos iniciais; rural; 23 alunos; 2 turmas (11,5 alunos por turma); 2 professores; matrículas por etapa: pré-escola 3, anos iniciais 20; 23 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 5,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Antonio Aquilino (São José da Laje, Inep 27219305)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219305).
 - **Perfil (Censo 2025):** anos iniciais; rural; 24 alunos; 2 turmas (12,0 alunos por turma); 2 professores; matrículas por etapa: pré-escola 9, anos iniciais 15; 24 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 13,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Dona Clara Camarao (São José da Laje, Inep 27023672)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023672).
 - **Perfil (Censo 2025):** anos iniciais; rural; 39 alunos; 3 turmas (13,0 alunos por turma); 3 professores; matrículas por etapa: pré-escola 10, anos iniciais 29; 39 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 0%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 3,4%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Joaquim da Costa Monteiro (São José da Laje, Inep 27023702)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023702).
 - **Perfil (Censo 2025):** anos iniciais; rural; 11 alunos; 1 turma (11,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 4, anos iniciais 7; 11 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 5,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Jose Batista Rios (São José da Laje, Inep 27023710)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023710).
 - **Perfil (Censo 2025):** anos iniciais; rural; 9 alunos; 1 turma (9,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 3, anos iniciais 6; 9 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal Manoel Dauriberto de Andrade (São José da Laje, Inep 27023648)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023648).
 - **Perfil (Censo 2025):** anos iniciais; rural; 17 alunos; 1 turma (17,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 3, anos iniciais 14; 17 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Maria Inacia de Andrade (São José da Laje, Inep 27023753)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023753).
 - **Perfil (Censo 2025):** anos iniciais; rural; 5 alunos; 1 turma (5,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 1, anos iniciais 4; 5 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Mariana Vasconcelos Pimentel (São José da Laje, Inep 27023761)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023761).
 - **Perfil (Censo 2025):** anos iniciais; rural; 14 alunos; 1 turma (14,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 3, anos iniciais 11; 14 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,9 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal Prefeito Jose Nunes de Arruda (São José da Laje, Inep 27023737)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023737).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 182 alunos; 10 turmas (18,2 alunos por turma); 8 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 182; 37 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 7,6, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 3,8%.
@@ -274,6 +294,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 335; já no adequado; aprovação 100%; Ideb 9,8; 182 matrículas na etapa. A Escola Municipal Prefeito Jose Nunes de Arruda já está no adequado em Matemática no 5º ano (média 334,7). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Professor Benicio Barbosa (São José da Laje, Inep 27023923)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023923).
 - **Perfil (Censo 2025):** anos finais; urbana; 463 alunos; 20 turmas (23,2 alunos por turma); 24 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 406, EJA 57; 66 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 7,2, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 55%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos finais 8,6%.
@@ -282,6 +303,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 9º ano, matemática:** média 391; já no adequado; aprovação 100%; Ideb 8,7; 406 matrículas na etapa. A Escola Municipal Professor Benicio Barbosa já está no adequado em Matemática no 9º ano (média 391,2). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Professor Francisco de Assis Pereira (São José da Laje, Inep 27238202)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27238202).
 - **Perfil (Censo 2025):** anos finais; urbana; 320 alunos; 12 turmas (26,7 alunos por turma); 17 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 320; 39 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 52%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos finais 6,3%.
@@ -290,6 +312,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 9º ano, matemática:** média 387; já no adequado; aprovação 100%; Ideb 8,7; 320 matrículas na etapa. A Escola Municipal Professor Francisco de Assis Pereira já está no adequado em Matemática no 9º ano (média 386,8). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Professora Maria da Conceicao Rodrigues da Silva (São José da Laje, Inep 27023966)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023966).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 385 alunos; 18 turmas (21,4 alunos por turma); 16 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 293, EJA 92; 72 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 91%; nos anos finais 0%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 4,4%.
@@ -298,6 +321,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 344; já no adequado; aprovação 100%; Ideb 9,7; 293 matrículas na etapa. A Escola Municipal Professora Maria da Conceicao Rodrigues da Silva já está no adequado em Matemática no 5º ano (média 343,8). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Professora Maria do Rosario Cavalcante Silva (São José da Laje, Inep 27023796)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023796).
 - **Perfil (Censo 2025):** anos finais; urbana; 236 alunos; 10 turmas (23,6 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 236; 35 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 29%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos finais 6,8%.
@@ -306,6 +330,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 9º ano, matemática:** média 404; já no adequado; aprovação 100%; Ideb 8,9; 236 matrículas na etapa. A Escola Municipal Professora Maria do Rosario Cavalcante Silva já está no adequado em Matemática no 9º ano (média 403,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Professora Vanda Paiva (São José da Laje, Inep 27023940)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023940).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 316 alunos; 14 turmas (22,6 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 316; 94 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 92%; nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 3,5%.
@@ -314,6 +339,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 336; já no adequado; aprovação 100%; Ideb 9,7; 316 matrículas na etapa. A Escola Municipal Professora Vanda Paiva já está no adequado em Matemática no 5º ano (média 336,5). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Profª Hosana Araujo Vasconcelos (São José da Laje, Inep 27023788)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023788).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 114 alunos; 7 turmas (16,3 alunos por turma); 6 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 114; 41 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 2,6%.
@@ -322,30 +348,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 - **Saeb 2025, 5º ano, matemática:** média 319; já no adequado; aprovação 100%; Ideb 9,4; 114 matrículas na etapa. A ESCOLA MUNICIPAL PROFª HOSANA ARAUJO VASCONCELOS já está no adequado em Matemática no 5º ano (média 318,8). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Rafael Lourenco da Fonseca (São José da Laje, Inep 27023800)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023800).
 - **Perfil (Censo 2025):** anos iniciais; rural; 20 alunos; 1 turma (20,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 6, anos iniciais 14; 20 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 1,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Sao Francisco (São José da Laje, Inep 27219283)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219283).
 - **Perfil (Censo 2025):** anos iniciais; rural; 24 alunos; 2 turmas (12,0 alunos por turma); 2 professores; matrículas por etapa: pré-escola 6, anos iniciais 18; 24 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Zacarias Lyra (São José da Laje, Inep 27023834)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023834).
 - **Perfil (Censo 2025):** anos iniciais; rural; 15 alunos; 1 turma (15,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 3, anos iniciais 12; 15 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Sao Jose (São José da Laje, Inep 27023869)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023869).
 - **Perfil (Censo 2025):** anos iniciais; rural; 18 alunos; 1 turma (18,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 5, anos iniciais 13; 18 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escolinha Mundo Encantado (São José da Laje, Inep 27219291)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219291).
 - **Perfil (Censo 2025):** anos iniciais; rural; 49 alunos; 2 turmas (24,5 alunos por turma); 2 professores; matrículas por etapa: creche 29, pré-escola 5, anos iniciais 15; 49 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 13,3%.

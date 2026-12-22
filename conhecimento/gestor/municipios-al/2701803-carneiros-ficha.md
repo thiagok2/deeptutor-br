@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Carneiros se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos iniciais, 84% (25º de 102).
 - **Onde Carneiros mais precisa avançar:** VAAR que deixou de entrar por aluno, 2025 e 2026 (85º de 102); VAAR por aluno, 2025 e 2026 (84º de 102); mudança do Ideb anos finais, 2019 a 2025 (79º de 100). Lista completa em 'deficiências'.
 
+## Carneiros: onde ver no Observatório EduTrilha
+- **Telas de Carneiros no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701803), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701803/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701803/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701803/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701803/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Carneiros: deficiências: onde a rede está atrás
-- **Carneiros, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,4 mi a R$ 3,1 mi (R$ 1.338 por aluno; a 18ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 950 mil e R$ 1,3 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 480 mil e R$ 640 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 470 mil e R$ 640 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,5 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 780 mil e R$ 950 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 680 mil e R$ 830 mil. É estimativa, não promessa.
-- **Carneiros, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Carneiros, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,4 mi a R$ 3,1 mi (R$ 1.338 por aluno; a 18ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 950 mil e R$ 1,3 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 480 mil e R$ 640 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 470 mil e R$ 640 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,5 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 780 mil e R$ 950 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 680 mil e R$ 830 mil. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701803/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Carneiros, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Carneiros, pré-escola, que é obrigatória:** 95% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Carneiros, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -88,7 +90,7 @@ Escolas de Carneiros pelo Saeb de 2025, em grupos pela distância do aprendizado
 - **Carneiros, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Ensino Fundamental Oton Gaspar de Farias (9º ano matemática, faltam 0,8).
 - **Carneiros, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal de Educacao Basica Professora Laura Bezerra dos Anjos (5º ano português, faltam 6,7; 5º ano matemática, faltam 16,2); Escola Municipal de Educacao Basica Joaquim de Souza Lima (5º ano matemática, faltam 7,5); Escola Municipal de Ensino Fundamental Geraldo Novais Agra (5º ano matemática, faltam 10,0); Escola Municipal de Ensino Fundamental Oton Gaspar de Farias (9º ano português, faltam 24,2).
 - **Carneiros, já no adequado** (média no adequado ou acima): 3 escolas. Escola Municipal de Educacao Basica Doracilia Maria das Virgens (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Joaquim de Souza Lima (5º ano português); Escola Municipal de Ensino Fundamental Geraldo Novais Agra (5º ano português).
-- **Carneiros, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Carneiros, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701803/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -101,11 +103,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Carneiros que estã
 - **Carneiros, com quem aprender em mudança do Ideb anos iniciais, 2019 a 2025** (Carneiros: +0,6): Traipu está à frente, com +2,5 (3.626 alunos no VAAR, renda R$ 600); Porto Real do Colégio está à frente, com +2,3 (2.455 alunos no VAAR, renda R$ 571).
 
 ## Carneiros: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Carneiros, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Carneiros, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Carneiros, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Carneiros, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2701803/2703601) põe as redes lado a lado.
 
-- **Japaratinga, comparada com Carneiros** (1.722 alunos contados no VAAR; Carneiros tem 2.050): Ideb anos iniciais 5,0 (Carneiros: 5,7); Ideb anos finais 3,8 (Carneiros: 5,0); aprendizado adequado no 5º ano 25% (Carneiros: 47%); alunos alfabetizados no 2º ano 46% (Carneiros: 60%); gasto com educação por aluno R$ 13.407 (Carneiros: R$ 13.156); VAAR por aluno, 2025 e 2026 R$ 987 (Carneiros: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 427 (Carneiros: R$ 1.338).
-- **Porto de Pedras, comparada com Carneiros** (1.838 alunos contados no VAAR; Carneiros tem 2.050): Ideb anos iniciais 5,9 (Carneiros: 5,7); Ideb anos finais 4,2 (Carneiros: 5,0); aprendizado adequado no 5º ano 37% (Carneiros: 47%); alunos alfabetizados no 2º ano 53% (Carneiros: 60%); gasto com educação por aluno R$ 13.251 (Carneiros: R$ 13.156); VAAR por aluno, 2025 e 2026 R$ 1.036 (Carneiros: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 271 (Carneiros: R$ 1.338).
-- **Jequiá da Praia (resultado a conferir), comparada com Carneiros** (1.787 alunos contados no VAAR; Carneiros tem 2.050): Ideb anos iniciais 9,1 (Carneiros: 5,7); Ideb anos finais 7,3 (Carneiros: 5,0); aprendizado adequado no 5º ano 98% (Carneiros: 47%); alunos alfabetizados no 2º ano 92% (Carneiros: 60%); gasto com educação por aluno R$ 12.590 (Carneiros: R$ 13.156); VAAR por aluno, 2025 e 2026 R$ 0 (Carneiros: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.650 (Carneiros: R$ 1.338).
+- **Japaratinga, comparada com Carneiros** (1.722 alunos contados no VAAR; Carneiros tem 2.050): Ideb anos iniciais 5,0 (Carneiros: 5,7); Ideb anos finais 3,8 (Carneiros: 5,0); aprendizado adequado no 5º ano 25% (Carneiros: 47%); alunos alfabetizados no 2º ano 46% (Carneiros: 60%); gasto com educação por aluno R$ 13.407 (Carneiros: R$ 13.156); VAAR por aluno, 2025 e 2026 R$ 987 (Carneiros: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 427 (Carneiros: R$ 1.338). Lado a lado no Observatório: [Carneiros e Japaratinga](https://edutrilha.com.br/observatorio/comparar/2701803/2703601).
+- **Porto de Pedras, comparada com Carneiros** (1.838 alunos contados no VAAR; Carneiros tem 2.050): Ideb anos iniciais 5,9 (Carneiros: 5,7); Ideb anos finais 4,2 (Carneiros: 5,0); aprendizado adequado no 5º ano 37% (Carneiros: 47%); alunos alfabetizados no 2º ano 53% (Carneiros: 60%); gasto com educação por aluno R$ 13.251 (Carneiros: R$ 13.156); VAAR por aluno, 2025 e 2026 R$ 1.036 (Carneiros: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 271 (Carneiros: R$ 1.338). Lado a lado no Observatório: [Carneiros e Porto de Pedras](https://edutrilha.com.br/observatorio/comparar/2701803/2707404).
+- **Jequiá da Praia (resultado a conferir), comparada com Carneiros** (1.787 alunos contados no VAAR; Carneiros tem 2.050): Ideb anos iniciais 9,1 (Carneiros: 5,7); Ideb anos finais 7,3 (Carneiros: 5,0); aprendizado adequado no 5º ano 98% (Carneiros: 47%); alunos alfabetizados no 2º ano 92% (Carneiros: 60%); gasto com educação por aluno R$ 12.590 (Carneiros: R$ 13.156); VAAR por aluno, 2025 e 2026 R$ 0 (Carneiros: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.650 (Carneiros: R$ 1.338). Lado a lado no Observatório: [Carneiros e Jequiá da Praia](https://edutrilha.com.br/observatorio/comparar/2701803/2703759).
 - **Mediana das redes municipais do estado, para comparar com Carneiros:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Carneiros: posição entre as redes municipais de Alagoas
@@ -167,7 +169,7 @@ Redes de Alagoas com população parecida com a de Carneiros, lado a lado. Parec
 R$ 0 de 2023 a 2026 (2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
 
 **Carneiros deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 2,4 mi a R$ 3,1 mi em 2025 e 2026, R$ 1.338 por aluno. Em 2025, deixaram de entrar entre R$ 950 mil e R$ 1,3 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 480 mil e R$ 640 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 470 mil e R$ 640 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,5 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 780 mil e R$ 950 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 680 mil e R$ 830 mil. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 2,4 mi a R$ 3,1 mi em 2025 e 2026, R$ 1.338 por aluno. Em 2025, deixaram de entrar entre R$ 950 mil e R$ 1,3 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 480 mil e R$ 640 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 470 mil e R$ 640 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 1,5 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 780 mil e R$ 950 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 680 mil e R$ 830 mil. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701803/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Carneiros deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 560 mil e R$ 720 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -187,6 +189,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Carneiros?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japaratinga, Porto de Pedras, Jequiá da Praia. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Carneiros, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Carneiros no Observatório EduTrilha?**
+Nas telas de Carneiros: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701803), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701803/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701803/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701803/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701803/plano).
+
 
 ## Carneiros: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -195,17 +200,20 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japar
 8 escolas da rede municipal de Carneiros no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Priscilla Rodrigues dos Anjos Silva (Carneiros, Inep 27054403)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054403).
 - **Perfil (Censo 2025):** urbana; 232 alunos; 13 turmas (17,8 alunos por turma); 13 professores; matrículas por etapa: creche 232.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Vereadora Iracy Vilela de Farias (Carneiros, Inep 27050416)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050416).
 - **Perfil (Censo 2025):** urbana; 242 alunos; 12 turmas (20,2 alunos por turma); 12 professores; matrículas por etapa: creche 23, pré-escola 219; 242 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Doracilia Maria das Virgens (Carneiros, Inep 27004414)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004414).
 - **Perfil (Censo 2025):** anos iniciais; rural; 188 alunos; 9 turmas (20,9 alunos por turma); 9 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 40, pré-escola 40, anos iniciais 108; 188 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 7,3, acessibilidade 2,0. **Falta:** banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 6,5%.
@@ -214,6 +222,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japar
 - **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 100%; Ideb 6,1; 108 matrículas na etapa. A Escola Municipal de Educacao Basica Doracilia Maria das Virgens já está no adequado em Matemática no 5º ano (média 233,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Geovani Rodrigues Vieira (Carneiros, Inep 27004562)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004562).
 - **Perfil (Censo 2025):** anos iniciais; rural; 120 alunos; 6 turmas (20,0 alunos por turma); 6 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 18, pré-escola 23, anos iniciais 79; 39 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 13,9%.
@@ -221,6 +230,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japar
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Joaquim de Souza Lima (Carneiros, Inep 27004422)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004422).
 - **Perfil (Censo 2025):** anos iniciais; rural; 217 alunos; 9 turmas (24,1 alunos por turma); 9 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 35, pré-escola 44, anos iniciais 138; 56 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 0,7%.
@@ -229,6 +239,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japar
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 7,5 pontos para o adequado; aprovação 100%; Ideb 5,8; 138 matrículas na etapa. A Escola Municipal de Educacao Basica Joaquim de Souza Lima está a 7,5 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Professora Laura Bezerra dos Anjos (Carneiros, Inep 27004481)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004481).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 217 alunos; 10 turmas (21,7 alunos por turma); 14 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 217; 132 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 4,6%.
@@ -237,6 +248,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japar
 - **Saeb 2025, 5º ano, matemática:** média 209; no caminho; faltam 16,2 pontos para o adequado; aprovação 100%; Ideb 5,5; 217 matrículas na etapa. A Escola Municipal de Educacao Basica Professora Laura Bezerra dos Anjos está a 16,2 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Geraldo Novais Agra (Carneiros, Inep 27004511)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004511).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 376 alunos; 13 turmas (28,9 alunos por turma); 13 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 376; 157 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 85%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 2,7%.
@@ -245,6 +257,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Japar
 - **Saeb 2025, 5º ano, matemática:** média 215; no caminho; faltam 10,0 pontos para o adequado; aprovação 100%; Ideb 5,9; 376 matrículas na etapa. A Escola Municipal de Ensino Fundamental Geraldo Novais Agra está a 10,0 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Ensino Fundamental Oton Gaspar de Farias (Carneiros, Inep 27004392)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27004392).
 - **Perfil (Censo 2025):** anos finais; urbana; 758 alunos; 20 turmas (37,9 alunos por turma); 31 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 679, EJA 79; 172 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 6,0. **Falta:** internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 39%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos finais 11,6%.

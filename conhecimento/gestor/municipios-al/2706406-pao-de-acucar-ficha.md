@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Pão de Açúcar se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); distorção idade-série no fundamental, 2,7% (3º de 102).
 - **Onde Pão de Açúcar mais precisa avançar:** tempo integral nos anos iniciais (96º de 102); aprendizado adequado no 9º ano (83º de 102); Ideb anos finais (82º de 101). Lista completa em 'deficiências'.
 
+## Pão de Açúcar: onde ver no Observatório EduTrilha
+- **Telas de Pão de Açúcar no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706406), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706406/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706406/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706406/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706406/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Pão de Açúcar: deficiências: onde a rede está atrás
 - **Pão de Açúcar, pré-escola, que é obrigatória:** 88% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Pão de Açúcar, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -92,12 +95,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Pão de Açúcar, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 7 (0%). Subiram desde 2023: 3 de 7.
 
 Escolas de Pão de Açúcar pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Pão de Açúcar, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 4 escolas. Unidade Municipal de Ensino Sitio Joao Leite (5º ano português, faltam 2,2); Unidade Municipal de Ensino Monsenhor Lyra (5º ano português, faltam 2,5); Unidade Municipal de Ensino Cap Manoel Rego (5º ano português, faltam 2,6); Unidade Municipal de Ensino Ana Tereza de Jesus (5º ano português, faltam 3,2).
+- **Pão de Açúcar, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 4 escolas. Unidade Municipal de Ensino Sitio Joao Leite (5º ano português, faltam 2,2); Unidade Municipal de Ensino Monsenhor Lyra (5º ano português, faltam 2,5); Unidade Municipal de Ensino Cap Manoel Rego (5º ano português, faltam 2,6); Unidade Municipal de Ensino Ana Tereza de Jesus (5º ano português, faltam 3,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706406/plano) mostra as escolas por grupo.
 - **Pão de Açúcar, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Unidade Municipal de Ensino Jose Tavares de Castro (9º ano matemática, faltam 2,5).
 - **Pão de Açúcar, no caminho** (entre 5 e 25 pontos abaixo do adequado): 9 escolas. Unidade Municipal Ver Antonio Machado Guimaraes (5º ano matemática, faltam 5,2); Unidade Municipal de Ensino Ana Tereza de Jesus (5º ano matemática, faltam 5,6); Unidade Municipal de Ensino Sao Miguel (5º ano matemática, faltam 6,5; 5º ano português, faltam 17,8); Unidade Municipal de Ensino Cap Manoel Rego (5º ano matemática, faltam 7,3); Unidade Municipal de Ensino Monsenhor Lyra (5º ano matemática, faltam 7,3); Unidade Municipal de Ensino Sitio Joao Leite (5º ano matemática, faltam 8,6); Unidade Municipal de Ensino Senador Rui Palmeira (5º ano matemática, faltam 10,6); Unidade Municipal de Ensino Jose Goncalves de Andrade (5º ano matemática, faltam 22,0); Unidade Municipal de Ensino Jose Tavares de Castro (9º ano português, faltam 23,4).
 - **Pão de Açúcar, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 6 escolas. Unidade Municipal de Ensino Jose Goncalves de Andrade (9º ano português, faltam 32,3; 9º ano matemática, faltam 64,9); Unidade Municipal de Ensino Ministro Augusto de Freitas Machado (9º ano português, faltam 33,7; 9º ano matemática, faltam 47,1); Unidade Municipal de Ensino Sitio Joao Leite (9º ano português, faltam 33,8; 9º ano matemática, faltam 64,3); Unidade Municipal de Ensino Professora Maria Tavares Pinto (9º ano português, faltam 43,2; 9º ano matemática, faltam 59,9); Unidade Municipal de Ensino Pedro Soares dos Prazeres (9º ano português, faltam 47,8; 9º ano matemática, faltam 58,6); Unidade Municipal de Ensino Campo Novo (9º ano matemática, faltam 72,7; 9º ano português, faltam 73,1).
 - **Pão de Açúcar, já no adequado** (média no adequado ou acima): 7 escolas. Unidade Municipal de Ensino Joaquim Fonseca (5º ano português; 5º ano matemática); Unidade Municipal de Ensino Jose Goncalves de Andrade (5º ano português); Unidade Municipal de Ensino Lindauro Costa (5º ano português; 5º ano matemática); Unidade Municipal de Ensino Pedro Soares dos Prazeres (5º ano português; 5º ano matemática); Unidade Municipal de Ensino Ronalco dos Anjos (5º ano português; 5º ano matemática); Unidade Municipal de Ensino Senador Rui Palmeira (5º ano português); Unidade Municipal Ver Antonio Machado Guimaraes (5º ano português).
-- **Pão de Açúcar, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Pão de Açúcar, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706406/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -110,11 +113,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Pão de Açúcar qu
 - **Pão de Açúcar, com quem aprender em mudança do Ideb anos finais, 2019 a 2025** (Pão de Açúcar: +0,2): Atalaia está à frente, com +1,6 (6.156 alunos no VAAR, renda R$ 712); Maragogi está à frente, com +1,5 (5.612 alunos no VAAR, renda R$ 834).
 
 ## Pão de Açúcar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Pão de Açúcar, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Pão de Açúcar, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Pão de Açúcar, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Pão de Açúcar, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2706406/2705101) põe as redes lado a lado.
 
-- **Matriz de Camaragibe, comparada com Pão de Açúcar** (3.749 alunos contados no VAAR; Pão de Açúcar tem 3.743): Ideb anos iniciais 5,4 (Pão de Açúcar: 6,2); Ideb anos finais 4,4 (Pão de Açúcar: 4,5); aprendizado adequado no 5º ano 41% (Pão de Açúcar: 51%); alunos alfabetizados no 2º ano 55% (Pão de Açúcar: 70%); gasto com educação por aluno R$ 12.087 (Pão de Açúcar: R$ 14.111); VAAR por aluno, 2025 e 2026 R$ 0 (Pão de Açúcar: R$ 1.502); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.515 (Pão de Açúcar: R$ 0).
-- **Junqueiro (resultado a conferir), comparada com Pão de Açúcar** (3.651 alunos contados no VAAR; Pão de Açúcar tem 3.743): Ideb anos iniciais 8,5 (Pão de Açúcar: 6,2); Ideb anos finais 6,4 (Pão de Açúcar: 4,5); aprendizado adequado no 5º ano 93% (Pão de Açúcar: 51%); alunos alfabetizados no 2º ano 72% (Pão de Açúcar: 70%); gasto com educação por aluno R$ 14.103 (Pão de Açúcar: R$ 14.111); VAAR por aluno, 2025 e 2026 R$ 0 (Pão de Açúcar: R$ 1.502); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.646 (Pão de Açúcar: R$ 0).
-- **Igaci, comparada com Pão de Açúcar** (3.735 alunos contados no VAAR; Pão de Açúcar tem 3.743): Ideb anos iniciais 5,9 (Pão de Açúcar: 6,2); Ideb anos finais 4,5 (Pão de Açúcar: 4,5); aprendizado adequado no 5º ano 44% (Pão de Açúcar: 51%); alunos alfabetizados no 2º ano 60% (Pão de Açúcar: 70%); gasto com educação por aluno R$ 12.536 (Pão de Açúcar: R$ 14.111); VAAR por aluno, 2025 e 2026 R$ 1.372 (Pão de Açúcar: R$ 1.502); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Pão de Açúcar: R$ 0).
+- **Matriz de Camaragibe, comparada com Pão de Açúcar** (3.749 alunos contados no VAAR; Pão de Açúcar tem 3.743): Ideb anos iniciais 5,4 (Pão de Açúcar: 6,2); Ideb anos finais 4,4 (Pão de Açúcar: 4,5); aprendizado adequado no 5º ano 41% (Pão de Açúcar: 51%); alunos alfabetizados no 2º ano 55% (Pão de Açúcar: 70%); gasto com educação por aluno R$ 12.087 (Pão de Açúcar: R$ 14.111); VAAR por aluno, 2025 e 2026 R$ 0 (Pão de Açúcar: R$ 1.502); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.515 (Pão de Açúcar: R$ 0). Lado a lado no Observatório: [Pão de Açúcar e Matriz de Camaragibe](https://edutrilha.com.br/observatorio/comparar/2706406/2705101).
+- **Junqueiro (resultado a conferir), comparada com Pão de Açúcar** (3.651 alunos contados no VAAR; Pão de Açúcar tem 3.743): Ideb anos iniciais 8,5 (Pão de Açúcar: 6,2); Ideb anos finais 6,4 (Pão de Açúcar: 4,5); aprendizado adequado no 5º ano 93% (Pão de Açúcar: 51%); alunos alfabetizados no 2º ano 72% (Pão de Açúcar: 70%); gasto com educação por aluno R$ 14.103 (Pão de Açúcar: R$ 14.111); VAAR por aluno, 2025 e 2026 R$ 0 (Pão de Açúcar: R$ 1.502); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.646 (Pão de Açúcar: R$ 0). Lado a lado no Observatório: [Pão de Açúcar e Junqueiro](https://edutrilha.com.br/observatorio/comparar/2706406/2704005).
+- **Igaci, comparada com Pão de Açúcar** (3.735 alunos contados no VAAR; Pão de Açúcar tem 3.743): Ideb anos iniciais 5,9 (Pão de Açúcar: 6,2); Ideb anos finais 4,5 (Pão de Açúcar: 4,5); aprendizado adequado no 5º ano 44% (Pão de Açúcar: 51%); alunos alfabetizados no 2º ano 60% (Pão de Açúcar: 70%); gasto com educação por aluno R$ 12.536 (Pão de Açúcar: R$ 14.111); VAAR por aluno, 2025 e 2026 R$ 1.372 (Pão de Açúcar: R$ 1.502); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Pão de Açúcar: R$ 0). Lado a lado no Observatório: [Pão de Açúcar e Igaci](https://edutrilha.com.br/observatorio/comparar/2706406/2703106).
 - **Mediana das redes municipais do estado, para comparar com Pão de Açúcar:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Pão de Açúcar: posição entre as redes municipais de Alagoas
@@ -196,6 +199,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Pão de Açúcar?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matriz de Camaragibe, Junqueiro, Igaci. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Pão de Açúcar, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Pão de Açúcar no Observatório EduTrilha?**
+Nas telas de Pão de Açúcar: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706406), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706406/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706406/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706406/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706406/plano).
+
 
 ## Pão de Açúcar: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -204,17 +210,20 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 26 escolas da rede municipal de Pão de Açúcar no Censo recente, em ordem de nome.
 
 ### Creche Irma Clementina Wourters (Pão de Açúcar, Inep 27053083)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053083).
 - **Perfil (Censo 2025):** urbana; 282 alunos; 16 turmas (17,6 alunos por turma); 16 professores; matrículas por etapa: creche 282; 77 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Marineuza do Bonfim Lisboa (Pão de Açúcar, Inep 27054748)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054748).
 - **Perfil (Censo 2025):** rural; 128 alunos; 7 turmas (18,3 alunos por turma); 7 professores; matrículas por etapa: creche 128; 128 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Unidade Munic de Ens Profª Mª Celeste M de Andrade (Pão de Açúcar, Inep 27006573)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006573).
 - **Perfil (Censo 2025):** anos iniciais; rural; 181 alunos; 13 turmas (13,9 alunos por turma); 12 professores; matrículas por etapa: creche 16, pré-escola 33, anos iniciais 57, EJA 75; 68 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 7,2, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 75%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -222,18 +231,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Unidade Municipal de Ens Prof Jaime de Altavilla (Pão de Açúcar, Inep 27006166)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006166).
 - **Perfil (Censo 2025):** anos finais; rural; 99 alunos; 3 turmas (33,0 alunos por turma); 6 professores; matrículas por etapa: anos finais 99; 99 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 56%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos finais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Unidade Municipal de Ensino Alvaro Rodrigues Farias (Pão de Açúcar, Inep 27006298)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006298).
 - **Perfil (Censo 2025):** rural; 17 alunos; 2 turmas (8,5 alunos por turma); 2 professores; matrículas por etapa: pré-escola 17; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Unidade Municipal de Ensino Ana Tereza de Jesus (Pão de Açúcar, Inep 27006131)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006131).
 - **Perfil (Censo 2025):** anos iniciais; rural; 117 alunos; 10 turmas (11,7 alunos por turma); 9 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 35, pré-escola 16, anos iniciais 66; 51 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -242,12 +254,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 219; no caminho; faltam 5,6 pontos para o adequado; aprovação 100%; Ideb 5,7; 66 matrículas na etapa. A Unidade Municipal de Ensino Ana Tereza de Jesus está a 5,6 pontos do adequado em Matemática no 5º ano.
 
 ### Unidade Municipal de Ensino Assentamento Alemar (Pão de Açúcar, Inep 27225844)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225844).
 - **Perfil (Censo 2025):** rural; 17 alunos; 3 turmas (5,7 alunos por turma); 3 professores; matrículas por etapa: creche 8, pré-escola 9; 17 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Unidade Municipal de Ensino Campo Novo (Pão de Açúcar, Inep 27006204)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006204).
 - **Perfil (Censo 2025):** anos finais; rural; 94 alunos; 4 turmas (23,5 alunos por turma); 7 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos finais 94.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 44%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos finais 7,4%.
@@ -257,6 +271,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 9º ano, matemática:** média 227; muito atrás, com muito espaço para subir; faltam 72,7 pontos para o adequado; aprovação 100%; Ideb 3,8; 94 matrículas na etapa. A Unidade Municipal de Ensino Campo Novo está 72,7 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Unidade Municipal de Ensino Cap Manoel Rego (Pão de Açúcar, Inep 27006352)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006352).
 - **Perfil (Censo 2025):** anos iniciais; rural; 250 alunos; 12 turmas (20,8 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 208, EJA 42; 9 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 70%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 1,4%.
@@ -265,6 +280,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 7,3 pontos para o adequado; aprovação 100%; Ideb 5,7; 208 matrículas na etapa. A Unidade Municipal de Ensino Cap Manoel Rego está a 7,3 pontos do adequado em Matemática no 5º ano.
 
 ### Unidade Municipal de Ensino Joaquim Fonseca (Pão de Açúcar, Inep 27006328)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006328).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 499 alunos; 26 turmas (19,2 alunos por turma); 24 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 101, anos iniciais 316, EJA 82; 30 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 8,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 73%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 1,6%.
@@ -273,6 +289,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 242; já no adequado; aprovação 100%; Ideb 6,6; 316 matrículas na etapa. A Unidade Municipal de Ensino Joaquim Fonseca já está no adequado em Matemática no 5º ano (média 242,4). O próximo passo é manter e aprofundar.
 
 ### Unidade Municipal de Ensino Jose Goncalves de Andrade (Pão de Açúcar, Inep 27006182)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006182).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 228 alunos; 22 turmas (10,4 alunos por turma); 16 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 15, pré-escola 12, anos iniciais 71, anos finais 82, EJA 48; 16 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,2, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; nos anos finais 22%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 2,8%; nos anos finais 9,8%.
@@ -284,6 +301,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 203; no caminho; faltam 22,0 pontos para o adequado; aprovação 100%; Ideb 5,5; 71 matrículas na etapa. A Unidade Municipal de Ensino Jose Goncalves de Andrade está a 22,0 pontos do adequado em Matemática no 5º ano.
 
 ### Unidade Municipal de Ensino Jose Tavares de Castro (Pão de Açúcar, Inep 27006280)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006280).
 - **Perfil (Censo 2025):** anos finais; rural; 65 alunos; 4 turmas (16,3 alunos por turma); 6 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 65; 65 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 43%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos finais 7,7%.
@@ -292,6 +310,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 9º ano, matemática:** média 272; por pouco do próximo nível; faltam 2,5 pontos para o nível 4; aprovação 99%; Ideb 5,3; 65 matrículas na etapa. A Unidade Municipal de Ensino Jose Tavares de Castro ficou a 2,5 pontos do nível 4 do Saeb em Matemática no 9º ano; o adequado está a 27,5 pontos.
 
 ### Unidade Municipal de Ensino Lindauro Costa (Pão de Açúcar, Inep 27006379)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006379).
 - **Perfil (Censo 2025):** anos iniciais; rural; 110 alunos; 9 turmas (12,2 alunos por turma); 8 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 16, pré-escola 15, anos iniciais 79; 31 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 1,3%.
@@ -300,6 +319,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 227; já no adequado; aprovação 100%; Ideb 6,2; 79 matrículas na etapa. A Unidade Municipal de Ensino Lindauro Costa já está no adequado em Matemática no 5º ano (média 226,9). O próximo passo é manter e aprofundar.
 
 ### Unidade Municipal de Ensino Manoel Rodrigues Correia (Pão de Açúcar, Inep 27006123)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006123).
 - **Perfil (Censo 2025):** rural; 71 alunos; 5 turmas (14,2 alunos por turma); 6 professores; matrículas por etapa: creche 17, pré-escola 15, EJA 39; 32 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 3,5 de 5.
@@ -307,6 +327,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Unidade Municipal de Ensino Ministro Augusto de Freitas Machado (Pão de Açúcar, Inep 27047873)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27047873).
 - **Perfil (Censo 2025):** anos finais; rural; 278 alunos; 9 turmas (30,9 alunos por turma); 14 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 278.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 69%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos finais 1,8%.
@@ -315,6 +336,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 9º ano, matemática:** média 253; muito atrás, com muito espaço para subir; faltam 47,1 pontos para o adequado; aprovação 100%; Ideb 4,9; 278 matrículas na etapa. A Unidade Municipal de Ensino Ministro Augusto de Freitas Machado está 47,1 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Unidade Municipal de Ensino Monsenhor Lyra (Pão de Açúcar, Inep 27006433)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006433).
 - **Perfil (Censo 2025):** anos iniciais; rural; 194 alunos; 11 turmas (17,6 alunos por turma); 10 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 15, pré-escola 25, anos iniciais 117, EJA 37; 9 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 5,1%.
@@ -323,6 +345,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 7,3 pontos para o adequado; aprovação 100%; Ideb 5,7; 117 matrículas na etapa. A Unidade Municipal de Ensino Monsenhor Lyra está a 7,3 pontos do adequado em Matemática no 5º ano.
 
 ### Unidade Municipal de Ensino Pe da Serra (Pão de Açúcar, Inep 27006107)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006107).
 - **Perfil (Censo 2025):** rural; 76 alunos; 4 turmas (19,0 alunos por turma); 4 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 76; 76 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 2,1 de 5.
@@ -330,6 +353,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Unidade Municipal de Ensino Pedro Soares dos Prazeres (Pão de Açúcar, Inep 27220389)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220389).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 284 alunos; 13 turmas (21,8 alunos por turma); 14 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 25, pré-escola 50, anos iniciais 108, anos finais 86, EJA 15.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; nos anos finais 33%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 1,2%.
@@ -341,6 +365,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 237; já no adequado; aprovação 100%; Ideb 6,6; 108 matrículas na etapa. A Unidade Municipal de Ensino Pedro Soares dos Prazeres já está no adequado em Matemática no 5º ano (média 237,4). O próximo passo é manter e aprofundar.
 
 ### Unidade Municipal de Ensino Prof Manoel Alves (Pão de Açúcar, Inep 27006336)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006336).
 - **Perfil (Censo 2025):** anos iniciais; rural; 41 alunos; 6 turmas (6,8 alunos por turma); 7 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 4, anos iniciais 37; 41 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -349,6 +374,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Unidade Municipal de Ensino Professora Maria Tavares Pinto (Pão de Açúcar, Inep 27222756)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27222756).
 - **Perfil (Censo 2025):** anos finais; urbana; 553 alunos; 18 turmas (30,7 alunos por turma); 25 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 553; 146 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 6,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 66%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos finais 5,1%.
@@ -357,6 +383,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 9º ano, matemática:** média 240; muito atrás, com muito espaço para subir; faltam 59,9 pontos para o adequado; aprovação 99%; Ideb 4,5; 553 matrículas na etapa. A Unidade Municipal de Ensino Professora Maria Tavares Pinto está 59,9 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Unidade Municipal de Ensino Ronalco dos Anjos (Pão de Açúcar, Inep 27006530)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006530).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 174 alunos; 9 turmas (19,3 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 47, anos iniciais 127; 47 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 85%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 1,6%.
@@ -365,6 +392,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 229; já no adequado; aprovação 100%; Ideb 6,0; 127 matrículas na etapa. A Unidade Municipal de Ensino Ronalco dos Anjos já está no adequado em Matemática no 5º ano (média 229,3). O próximo passo é manter e aprofundar.
 
 ### Unidade Municipal de Ensino Sao Miguel (Pão de Açúcar, Inep 27006468)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006468).
 - **Perfil (Censo 2025):** anos iniciais; rural; 149 alunos; 9 turmas (16,6 alunos por turma); 8 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 15, pré-escola 39, anos iniciais 95; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 6,7, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 98%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 2,1%.
@@ -374,6 +402,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 6,5 pontos para o adequado; aprovação 100%; Ideb 5,4; 95 matrículas na etapa. A Unidade Municipal de Ensino Sao Miguel está a 6,5 pontos do adequado em Matemática no 5º ano.
 
 ### Unidade Municipal de Ensino Senador Rui Palmeira (Pão de Açúcar, Inep 27006549)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006549).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 288 alunos; 17 turmas (16,9 alunos por turma); 17 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 91, anos iniciais 197; 2 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 74%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 2,0%.
@@ -382,6 +411,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 214; no caminho; faltam 10,6 pontos para o adequado; aprovação 100%; Ideb 5,8; 197 matrículas na etapa. A Unidade Municipal de Ensino Senador Rui Palmeira está a 10,6 pontos do adequado em Matemática no 5º ano.
 
 ### Unidade Municipal de Ensino Sitio Joao Leite (Pão de Açúcar, Inep 27006077)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006077).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 214 alunos; 13 turmas (16,5 alunos por turma); 15 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 16, pré-escola 21, anos iniciais 55, anos finais 122.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 6,7, tecnologia 7,6, esporte 8,7, acessibilidade 8,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; nos anos finais 56%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 1,8%; nos anos finais 0,8%.
@@ -393,6 +423,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - **Saeb 2025, 5º ano, matemática:** média 216; no caminho; faltam 8,6 pontos para o adequado; aprovação 100%; Ideb 5,7; 55 matrículas na etapa. A Unidade Municipal de Ensino Sitio Joao Leite está a 8,6 pontos do adequado em Matemática no 5º ano.
 
 ### Unidade Municipal Ens Julio Damasceno Ribeiro (Pão de Açúcar, Inep 27006492)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006492).
 - **Perfil (Censo 2025):** anos iniciais; rural; 94 alunos; 8 turmas (11,8 alunos por turma); 7 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 25, pré-escola 29, anos iniciais 40; 54 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,7 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -401,6 +432,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matri
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Unidade Municipal Ver Antonio Machado Guimaraes (Pão de Açúcar, Inep 27006212)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27006212).
 - **Perfil (Censo 2025):** anos iniciais; rural; 113 alunos; 9 turmas (12,6 alunos por turma); 8 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 28, pré-escola 29, anos iniciais 56; 29 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 4,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 0,0%.

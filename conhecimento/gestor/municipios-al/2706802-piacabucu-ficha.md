@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Piaçabuçu se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); distorção idade-série no fundamental, 6,0% (21º de 102).
 - **Onde Piaçabuçu mais precisa avançar:** tempo integral nos anos iniciais (101º de 102); aprendizado adequado no 9º ano (92º de 102); Ideb anos finais (82º de 101). Lista completa em 'deficiências'.
 
+## Piaçabuçu: onde ver no Observatório EduTrilha
+- **Telas de Piaçabuçu no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706802), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706802/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706802/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706802/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706802/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Piaçabuçu: deficiências: onde a rede está atrás
 - **Piaçabuçu, aplicado em educação, % dos impostos fora da lei (2025):** 5,6%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição.
 - **Piaçabuçu, Fundeb pago aos profissionais fora da lei (2025):** 48,5%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb.
@@ -97,7 +100,7 @@ Escolas de Piaçabuçu pelo Saeb de 2025, em grupos pela distância do aprendiza
 - **Piaçabuçu, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal Deputado Joao Beltrao Siqueira (5º ano matemática, faltam 10,6; 9º ano português, faltam 17,1); Grupo Escolar Municipal Dr Moacir Lopes Andrade (5º ano matemática, faltam 12,4); Escola Municipal Profª Enecila Acioli Gama (5º ano matemática, faltam 14,6); Escola Municipal Professor Uilson Ferreira Costa (5º ano matemática, faltam 16,7).
 - **Piaçabuçu, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal Padre Luis Barbosa Leite (9º ano português, faltam 38,4; 9º ano matemática, faltam 56,1); Grupo Escolar Municipal Jose Goncalves (9º ano português, faltam 38,4).
 - **Piaçabuçu, já no adequado** (média no adequado ou acima): 8 escolas. Escola Municipal Deputado Joao Beltrao Siqueira (5º ano português); Escola Municipal Deraldo Campos (5º ano português; 5º ano matemática); Escola Municipal Professor Uilson Ferreira Costa (5º ano português); Escola Municipal Profª Enecila Acioli Gama (5º ano português); Escola Municipal Santa Cruz (5º ano português; 5º ano matemática); Grupo Escolar Municipal Dr Genildo Capitulino Lessa Santos (5º ano português; 5º ano matemática); Grupo Escolar Municipal Dr Moacir Lopes Andrade (5º ano português); Grupo Escolar Municipal Serapiao Walter dos Santos (5º ano português; 5º ano matemática).
-- **Piaçabuçu, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Piaçabuçu, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706802/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -110,11 +113,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Piaçabuçu que est
 - **Piaçabuçu, com quem aprender em Ideb anos iniciais** (Piaçabuçu: 5,6): Belo Monte está à frente, com 7,9 (1.156 alunos no VAAR, renda R$ 553); Anadia está à frente, com 7,2 (2.188 alunos no VAAR, renda R$ 686).
 
 ## Piaçabuçu: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Piaçabuçu, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Piaçabuçu, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Piaçabuçu, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Piaçabuçu, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2706802/2702108) põe as redes lado a lado.
 
-- **Colônia Leopoldina (resultado a conferir), comparada com Piaçabuçu** (2.502 alunos contados no VAAR; Piaçabuçu tem 2.793): Ideb anos iniciais 9,4 (Piaçabuçu: 5,6); Ideb anos finais 5,9 (Piaçabuçu: 4,5); aprendizado adequado no 5º ano 99% (Piaçabuçu: 53%); alunos alfabetizados no 2º ano 99% (Piaçabuçu: 71%); gasto com educação por aluno R$ 14.928 (Piaçabuçu: R$ 10.609); VAAR por aluno, 2025 e 2026 R$ 2.032 (Piaçabuçu: R$ 1.444); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Piaçabuçu: R$ 0).
-- **Cajueiro, comparada com Piaçabuçu** (3.167 alunos contados no VAAR; Piaçabuçu tem 2.793): Ideb anos iniciais 5,6 (Piaçabuçu: 5,6); Ideb anos finais 5,0 (Piaçabuçu: 4,5); aprendizado adequado no 5º ano 43% (Piaçabuçu: 53%); alunos alfabetizados no 2º ano 64% (Piaçabuçu: 71%); gasto com educação por aluno R$ 12.178 (Piaçabuçu: R$ 10.609); VAAR por aluno, 2025 e 2026 R$ 1.432 (Piaçabuçu: R$ 1.444); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Piaçabuçu: R$ 0).
-- **Canapi, comparada com Piaçabuçu** (3.237 alunos contados no VAAR; Piaçabuçu tem 2.793): Ideb anos iniciais 6,6 (Piaçabuçu: 5,6); Ideb anos finais 5,4 (Piaçabuçu: 4,5); aprendizado adequado no 5º ano 54% (Piaçabuçu: 53%); alunos alfabetizados no 2º ano 79% (Piaçabuçu: 71%); gasto com educação por aluno R$ 12.991 (Piaçabuçu: R$ 10.609); VAAR por aluno, 2025 e 2026 R$ 2.227 (Piaçabuçu: R$ 1.444); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Piaçabuçu: R$ 0).
+- **Colônia Leopoldina (resultado a conferir), comparada com Piaçabuçu** (2.502 alunos contados no VAAR; Piaçabuçu tem 2.793): Ideb anos iniciais 9,4 (Piaçabuçu: 5,6); Ideb anos finais 5,9 (Piaçabuçu: 4,5); aprendizado adequado no 5º ano 99% (Piaçabuçu: 53%); alunos alfabetizados no 2º ano 99% (Piaçabuçu: 71%); gasto com educação por aluno R$ 14.928 (Piaçabuçu: R$ 10.609); VAAR por aluno, 2025 e 2026 R$ 2.032 (Piaçabuçu: R$ 1.444); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Piaçabuçu: R$ 0). Lado a lado no Observatório: [Piaçabuçu e Colônia Leopoldina](https://edutrilha.com.br/observatorio/comparar/2706802/2702108).
+- **Cajueiro, comparada com Piaçabuçu** (3.167 alunos contados no VAAR; Piaçabuçu tem 2.793): Ideb anos iniciais 5,6 (Piaçabuçu: 5,6); Ideb anos finais 5,0 (Piaçabuçu: 4,5); aprendizado adequado no 5º ano 43% (Piaçabuçu: 53%); alunos alfabetizados no 2º ano 64% (Piaçabuçu: 71%); gasto com educação por aluno R$ 12.178 (Piaçabuçu: R$ 10.609); VAAR por aluno, 2025 e 2026 R$ 1.432 (Piaçabuçu: R$ 1.444); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Piaçabuçu: R$ 0). Lado a lado no Observatório: [Piaçabuçu e Cajueiro](https://edutrilha.com.br/observatorio/comparar/2706802/2701308).
+- **Canapi, comparada com Piaçabuçu** (3.237 alunos contados no VAAR; Piaçabuçu tem 2.793): Ideb anos iniciais 6,6 (Piaçabuçu: 5,6); Ideb anos finais 5,4 (Piaçabuçu: 4,5); aprendizado adequado no 5º ano 54% (Piaçabuçu: 53%); alunos alfabetizados no 2º ano 79% (Piaçabuçu: 71%); gasto com educação por aluno R$ 12.991 (Piaçabuçu: R$ 10.609); VAAR por aluno, 2025 e 2026 R$ 2.227 (Piaçabuçu: R$ 1.444); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Piaçabuçu: R$ 0). Lado a lado no Observatório: [Piaçabuçu e Canapi](https://edutrilha.com.br/observatorio/comparar/2706802/2701605).
 - **Mediana das redes municipais do estado, para comparar com Piaçabuçu:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Piaçabuçu: posição entre as redes municipais de Alagoas
@@ -196,6 +199,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Piaçabuçu?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Colônia Leopoldina, Cajueiro, Canapi. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Piaçabuçu, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Piaçabuçu no Observatório EduTrilha?**
+Nas telas de Piaçabuçu: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706802), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706802/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706802/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706802/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706802/plano).
+
 
 ## Piaçabuçu: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -204,23 +210,27 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Colô
 15 escolas da rede municipal de Piaçabuçu no Censo recente, em ordem de nome.
 
 ### Creche Escola Vicentina de Castro Silva (Piaçabuçu, Inep 27045714)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045714).
 - **Perfil (Censo 2025):** urbana; 79 alunos; 4 turmas (19,8 alunos por turma); 9 professores; matrículas por etapa: creche 79; 79 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Dalvinha de Castro (Piaçabuçu, Inep 27055000)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055000).
 - **Perfil (Censo 2025):** rural; 92 alunos; 5 turmas (18,4 alunos por turma); 9 professores; matrículas por etapa: creche 92; 92 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Coronel Pedro de Goes (Piaçabuçu, Inep 27045935)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045935).
 - **Perfil (Censo 2025):** anos iniciais; rural; 51 alunos; 3 turmas (17,0 alunos por turma); 3 professores; matrículas por etapa: creche 7, pré-escola 14, anos iniciais 30.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 3,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Deputado Joao Beltrao Siqueira (Piaçabuçu, Inep 27053768)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053768).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 419 alunos; 22 turmas (19,0 alunos por turma); 20 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 70, anos iniciais 186, anos finais 116, EJA 47; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; nos anos finais 67%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 3,8%; nos anos finais 11,2%.
@@ -232,6 +242,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Colô
 - **Saeb 2025, 5º ano, matemática:** média 214; no caminho; faltam 10,6 pontos para o adequado; aprovação 100%; Ideb 6,1; 186 matrículas na etapa. A Escola Municipal Deputado Joao Beltrao Siqueira está a 10,6 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Deraldo Campos (Piaçabuçu, Inep 27045749)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045749).
 - **Perfil (Censo 2025):** anos iniciais; rural; 243 alunos; 10 turmas (24,3 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 22, pré-escola 49, anos iniciais 154, EJA 18; 30 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 8,0. **Falta:** rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 3,2%.
@@ -240,6 +251,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Colô
 - **Saeb 2025, 5º ano, matemática:** média 243; já no adequado; aprovação 100%; Ideb 6,8; 154 matrículas na etapa. A Escola Municipal Deraldo Campos já está no adequado em Matemática no 5º ano (média 243,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Padre Luis Barbosa Leite (Piaçabuçu, Inep 27221610)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221610).
 - **Perfil (Censo 2025):** anos finais; urbana; 540 alunos; 16 turmas (33,8 alunos por turma); 25 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 516, EJA 24.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 49%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos finais 6,4%.
@@ -248,6 +260,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Colô
 - **Saeb 2025, 9º ano, matemática:** média 244; muito atrás, com muito espaço para subir; faltam 56,1 pontos para o adequado; aprovação 100%; Ideb 4,7; 516 matrículas na etapa. A Escola Municipal Padre Luis Barbosa Leite está 56,1 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Professor Uilson Ferreira Costa (Piaçabuçu, Inep 27226450)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226450).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 261 alunos; 12 turmas (21,8 alunos por turma); 14 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 261.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 6,1%.
@@ -256,6 +269,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Colô
 - **Saeb 2025, 5º ano, matemática:** média 208; no caminho; faltam 16,7 pontos para o adequado; aprovação 100%; Ideb 5,6; 261 matrículas na etapa. A Escola Municipal Professor Uilson Ferreira Costa está a 16,7 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Profª Enecila Acioli Gama (Piaçabuçu, Inep 27223930)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223930).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 183 alunos; 11 turmas (16,6 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 31, pré-escola 61, anos iniciais 91.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 6,6%.
@@ -264,6 +278,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Colô
 - **Saeb 2025, 5º ano, matemática:** média 210; no caminho; faltam 14,6 pontos para o adequado; aprovação 100%; Ideb 6,0; 91 matrículas na etapa. A ESCOLA MUNICIPAL PROFª ENECILA ACIOLI GAMA está a 14,6 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Santa Cruz (Piaçabuçu, Inep 27045870)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045870).
 - **Perfil (Censo 2025):** anos iniciais; rural; 153 alunos; 11 turmas (13,9 alunos por turma); 10 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 17, pré-escola 29, anos iniciais 81, EJA 26; 64 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 68%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 3,7%.
@@ -272,6 +287,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Colô
 - **Saeb 2025, 5º ano, matemática:** média 245; já no adequado; aprovação 100%; Ideb 6,7; 81 matrículas na etapa. A Escola Municipal Santa Cruz já está no adequado em Matemática no 5º ano (média 245,3). O próximo passo é manter e aprofundar.
 
 ### Grupo Escolar Municipal Dr Genildo Capitulino Lessa Santos (Piaçabuçu, Inep 27045943)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045943).
 - **Perfil (Censo 2025):** anos iniciais; rural; 134 alunos; 9 turmas (14,9 alunos por turma); 9 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 13, pré-escola 32, anos iniciais 70, EJA 19; 17 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -280,6 +296,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Colô
 - **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 100%; Ideb 6,3; 70 matrículas na etapa. A Grupo Escolar Municipal Dr Genildo Capitulino Lessa Santos já está no adequado em Matemática no 5º ano (média 234,0). O próximo passo é manter e aprofundar.
 
 ### Grupo Escolar Municipal Dr Moacir Lopes Andrade (Piaçabuçu, Inep 27045889)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045889).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 254 alunos; 12 turmas (21,2 alunos por turma); 13 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 42, anos iniciais 169, EJA 43.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 91%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 1,2%.
@@ -288,12 +305,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Colô
 - **Saeb 2025, 5º ano, matemática:** média 213; no caminho; faltam 12,4 pontos para o adequado; aprovação 100%; Ideb 5,7; 169 matrículas na etapa. A Grupo Escolar Municipal Dr Moacir Lopes Andrade está a 12,4 pontos do adequado em Matemática no 5º ano.
 
 ### Grupo Escolar Municipal Faustino Victor de Araujo (Piaçabuçu, Inep 27045919)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045919).
 - **Perfil (Censo 2025):** urbana; 259 alunos; 14 turmas (18,5 alunos por turma); 17 professores; matrículas por etapa: creche 69, pré-escola 190.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Grupo Escolar Municipal Jose Goncalves (Piaçabuçu, Inep 27045951)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045951).
 - **Perfil (Censo 2025):** anos finais; urbana; 396 alunos; 14 turmas (28,3 alunos por turma); 24 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 311, EJA 85.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 64%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos finais 14,5%.
@@ -302,6 +321,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Colô
 - **Saeb 2025, 9º ano, matemática:** média 222; por pouco do próximo nível; faltam 2,9 pontos para o nível 2; aprovação 100%; Ideb 4,3; 311 matrículas na etapa. A Grupo Escolar Municipal Jose Goncalves ficou a 2,9 pontos do nível 2 do Saeb em Matemática no 9º ano; o adequado está a 77,9 pontos.
 
 ### Grupo Escolar Municipal Messias Calumby (Piaçabuçu, Inep 27045927)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045927).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 178 alunos; 8 turmas (22,3 alunos por turma); 9 professores; matrículas por etapa: anos iniciais 178.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 61%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 1,7%.
@@ -309,6 +329,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Colô
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Grupo Escolar Municipal Serapiao Walter dos Santos (Piaçabuçu, Inep 27045846)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27045846).
 - **Perfil (Censo 2025):** anos iniciais; rural; 135 alunos; 9 turmas (15,0 alunos por turma); 6 professores; matrículas por etapa: creche 12, pré-escola 34, anos iniciais 72, EJA 17.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 0,0%.

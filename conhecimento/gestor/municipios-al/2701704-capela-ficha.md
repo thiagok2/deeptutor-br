@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Capela se destaca entre as 102 redes municipais do estado:** crianças de 4 e 5 anos na pré-escola, 100% (18º de 102); tempo integral nos anos iniciais, 64% (18º de 102).
 - **Onde Capela mais precisa avançar:** distorção idade-série no fundamental (89º de 102); aprendizado adequado no 9º ano (85º de 102); mudança do Ideb anos iniciais, 2019 a 2025 (82º de 101). Lista completa em 'deficiências'.
 
+## Capela: onde ver no Observatório EduTrilha
+- **Telas de Capela no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701704), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701704/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701704/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701704/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701704/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Capela: deficiências: onde a rede está atrás
-- **Capela, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,2 mi a R$ 1,5 mi (R$ 568 por aluno; a 28ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 1,2 milhão e R$ 1,5 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Capela, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Capela, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,2 mi a R$ 1,5 mi (R$ 568 por aluno; a 28ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 1,2 milhão e R$ 1,5 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701704/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Capela, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Capela, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Distorção idade-série no fundamental: 13,5%, 89º de 102; mediana 8,6%.
@@ -95,12 +97,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Capela, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 4 (0%). Subiram desde 2023: 3 de 3.
 
 Escolas de Capela pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Capela, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Dr Abdon de Paula Gomes (5º ano matemática, faltam 0,4).
+- **Capela, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Dr Abdon de Paula Gomes (5º ano matemática, faltam 0,4). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701704/plano) mostra as escolas por grupo.
 - **Capela, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 3 escolas. Escola Municipal de Educacao Basica Dr Abdon de Paula Gomes (9º ano matemática, faltam 2,0); Escola Mul de Educacao Basica Joao de Deus (9º ano matemática, faltam 3,8); Escola Municipal de Educacao Basica Bartolomeu Ferreira de Melo (9º ano português, faltam 4,0).
 - **Capela, no caminho** (entre 5 e 25 pontos abaixo do adequado): 6 escolas. Escola Mul de Educacao Basica Joao de Deus (5º ano português, faltam 7,8); Escola Municipal de Educacao Basica Antonio Moreira (5º ano matemática, faltam 10,2); Escola Municipal de Educacao Basica Governador Geraldo Medeiros de Melo (5º ano matemática, faltam 10,3); Escola Municipal de Educacao Basica Bartolomeu Ferreira de Melo (5º ano português, faltam 10,9); Escola Municipal de Educacao Basica Dr Abdon de Paula Gomes (9º ano português, faltam 21,0); Escola Mul e Ed Basica Porfirio Moreira S Neto (5º ano português, faltam 23,4).
 - **Capela, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Educacao Basica Bartolomeu Ferreira de Melo (5º ano matemática, faltam 32,0; 9º ano matemática, faltam 61,9); Escola Mul e Ed Basica Porfirio Moreira S Neto (5º ano matemática, faltam 32,2); Escola Mul de Educacao Basica Joao de Deus (9º ano português, faltam 33,1; 5º ano matemática, faltam 36,6); Escola Mul de Educ Basica Cicero Cabral Toledo (9º ano português, faltam 39,4; 9º ano matemática, faltam 65,1).
 - **Capela, já no adequado** (média no adequado ou acima): 4 escolas. Esc Mul de Educ Bas Maria Stela Cabral de Almeida (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Antonio Moreira (5º ano português); Escola Municipal de Educacao Basica Dr Abdon de Paula Gomes (5º ano português); Escola Municipal de Educacao Basica Governador Geraldo Medeiros de Melo (5º ano português).
-- **Capela, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Capela, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701704/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -113,11 +115,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Capela que estão �
 - **Capela, com quem aprender em aprendizado adequado no 5º ano** (Capela: 45%): Anadia está à frente, com 81% (2.188 alunos no VAAR, renda R$ 686); Porto Real do Colégio está à frente, com 80% (2.455 alunos no VAAR, renda R$ 571).
 
 ## Capela: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Capela, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Capela, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Capela, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Capela, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2701704/2703304) põe as redes lado a lado.
 
-- **Inhapi, comparada com Capela** (3.276 alunos contados no VAAR; Capela tem 2.403): Ideb anos iniciais 6,6 (Capela: 5,8); Ideb anos finais 4,6 (Capela: 4,6); aprendizado adequado no 5º ano 64% (Capela: 45%); alunos alfabetizados no 2º ano 74% (Capela: 64%); gasto com educação por aluno R$ 15.893 (Capela: R$ 14.519); VAAR por aluno, 2025 e 2026 R$ 982 (Capela: R$ 1.316); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 706 (Capela: R$ 568).
-- **Messias, comparada com Capela** (2.784 alunos contados no VAAR; Capela tem 2.403): Ideb anos iniciais 5,6 (Capela: 5,8); Ideb anos finais 4,3 (Capela: 4,6); aprendizado adequado no 5º ano 41% (Capela: 45%); alunos alfabetizados no 2º ano 52% (Capela: 64%); gasto com educação por aluno R$ 11.323 (Capela: R$ 14.519); VAAR por aluno, 2025 e 2026 R$ 0 (Capela: R$ 1.316); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.436 (Capela: R$ 568).
-- **Estrela de Alagoas, comparada com Capela** (2.131 alunos contados no VAAR; Capela tem 2.403): Ideb anos iniciais 5,6 (Capela: 5,8); Ideb anos finais 4,5 (Capela: 4,6); aprendizado adequado no 5º ano 40% (Capela: 45%); alunos alfabetizados no 2º ano 60% (Capela: 64%); gasto com educação por aluno R$ 11.316 (Capela: R$ 14.519); VAAR por aluno, 2025 e 2026 R$ 1.834 (Capela: R$ 1.316); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Capela: R$ 568).
+- **Inhapi, comparada com Capela** (3.276 alunos contados no VAAR; Capela tem 2.403): Ideb anos iniciais 6,6 (Capela: 5,8); Ideb anos finais 4,6 (Capela: 4,6); aprendizado adequado no 5º ano 64% (Capela: 45%); alunos alfabetizados no 2º ano 74% (Capela: 64%); gasto com educação por aluno R$ 15.893 (Capela: R$ 14.519); VAAR por aluno, 2025 e 2026 R$ 982 (Capela: R$ 1.316); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 706 (Capela: R$ 568). Lado a lado no Observatório: [Capela e Inhapi](https://edutrilha.com.br/observatorio/comparar/2701704/2703304).
+- **Messias, comparada com Capela** (2.784 alunos contados no VAAR; Capela tem 2.403): Ideb anos iniciais 5,6 (Capela: 5,8); Ideb anos finais 4,3 (Capela: 4,6); aprendizado adequado no 5º ano 41% (Capela: 45%); alunos alfabetizados no 2º ano 52% (Capela: 64%); gasto com educação por aluno R$ 11.323 (Capela: R$ 14.519); VAAR por aluno, 2025 e 2026 R$ 0 (Capela: R$ 1.316); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.436 (Capela: R$ 568). Lado a lado no Observatório: [Capela e Messias](https://edutrilha.com.br/observatorio/comparar/2701704/2705200).
+- **Estrela de Alagoas, comparada com Capela** (2.131 alunos contados no VAAR; Capela tem 2.403): Ideb anos iniciais 5,6 (Capela: 5,8); Ideb anos finais 4,5 (Capela: 4,6); aprendizado adequado no 5º ano 40% (Capela: 45%); alunos alfabetizados no 2º ano 60% (Capela: 64%); gasto com educação por aluno R$ 11.316 (Capela: R$ 14.519); VAAR por aluno, 2025 e 2026 R$ 1.834 (Capela: R$ 1.316); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Capela: R$ 568). Lado a lado no Observatório: [Capela e Estrela de Alagoas](https://edutrilha.com.br/observatorio/comparar/2701704/2702553).
 - **Mediana das redes municipais do estado, para comparar com Capela:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Capela: posição entre as redes municipais de Alagoas
@@ -179,7 +181,7 @@ Redes de Alagoas com população parecida com a de Capela, lado a lado. Parecida
 R$ 3,2 mi de 2023 a 2026 (2025: R$ 1,9 mi · 2026: R$ 1,2 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.316 por aluno: 59º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Capela deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 1,2 mi a R$ 1,5 mi em 2025 e 2026, R$ 568 por aluno. Em 2026, deixaram de entrar entre R$ 1,2 milhão e R$ 1,5 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 1,2 mi a R$ 1,5 mi em 2025 e 2026, R$ 568 por aluno. Em 2026, deixaram de entrar entre R$ 1,2 milhão e R$ 1,5 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701704/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Capela deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 870 mil e R$ 1,1 milhão do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -199,6 +201,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Capela?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Inhapi, Messias, Estrela de Alagoas. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Capela, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Capela no Observatório EduTrilha?**
+Nas telas de Capela: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701704), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701704/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701704/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701704/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701704/plano).
+
 
 ## Capela: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -207,30 +212,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Inhap
 16 escolas da rede municipal de Capela no Censo recente, em ordem de nome.
 
 ### Centro M de Ed Inf Maria da Salete Amorim de Medeiros (Capela, Inep 27221601)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221601).
 - **Perfil (Censo 2025):** rural; 76 alunos; 5 turmas (15,2 alunos por turma); 5 professores; matrículas por etapa: creche 32, pré-escola 44; 76 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Carla Andrea Almeida de Melo (Capela, Inep 27223400)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223400).
 - **Perfil (Censo 2025):** urbana; 213 alunos; 14 turmas (15,2 alunos por turma); 14 professores; matrículas por etapa: creche 213; 213 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Paulo Jorge de Barros Morais (Capela, Inep 27221571)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221571).
 - **Perfil (Censo 2025):** urbana; 146 alunos; 8 turmas (18,3 alunos por turma); 8 professores; matrículas por etapa: creche 146; 146 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Esc Mul de Educ Bas Josefa Maximiniana de Araujo (Capela, Inep 27027198)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027198).
 - **Perfil (Censo 2025):** anos iniciais; rural; 11 alunos; 1 turma (11,0 alunos por turma); 2 professores; matrículas por etapa: anos iniciais 11; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Esc Mul de Educ Bas Maria Stela Cabral de Almeida (Capela, Inep 27027368)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027368).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 243 alunos; 11 turmas (22,1 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 36, anos iniciais 91, EJA 116; 59 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 8,8%.
@@ -239,18 +249,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Inhap
 - **Saeb 2025, 5º ano, matemática:** média 264; já no adequado; aprovação 100%; Ideb 7,1; 91 matrículas na etapa. A Esc Mul de Educ Bas Maria Stela Cabral de Almeida já está no adequado em Matemática no 5º ano (média 263,9). O próximo passo é manter e aprofundar.
 
 ### Escola Mul de Educ Bas Jose Ferreira de Souza (Capela, Inep 27027104)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027104).
 - **Perfil (Censo 2025):** anos iniciais; rural; 17 alunos; 1 turma (17,0 alunos por turma); 2 professores; matrículas por etapa: creche 3, pré-escola 5, anos iniciais 9; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 22,2%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Mul de Educ Bas Manoel Antonio de Melo (Capela, Inep 27027236)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027236).
 - **Perfil (Censo 2025):** anos iniciais; rural; 8 alunos; 1 turma (8,0 alunos por turma); 2 professores; matrículas por etapa: anos iniciais 8.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 3,3, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,6 de 5; distorção idade-série nos anos iniciais 25,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Mul de Educ Basica Cicero Cabral Toledo (Capela, Inep 27027430)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027430).
 - **Perfil (Censo 2025):** anos finais; urbana; 403 alunos; 14 turmas (28,8 alunos por turma); 23 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 403; 403 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 51%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos finais 17,9%.
@@ -259,6 +272,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Inhap
 - **Saeb 2025, 9º ano, matemática:** média 235; muito atrás, com muito espaço para subir; faltam 65,1 pontos para o adequado; aprovação 99%; Ideb 4,5; 403 matrículas na etapa. A Escola Mul de Educ Basica Cicero Cabral Toledo está 65,1 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Mul de Educacao Basica Joao de Deus (Capela, Inep 27027058)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027058).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 299 alunos; 20 turmas (15,0 alunos por turma); 18 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 39, anos iniciais 72, anos finais 59, EJA 129; 148 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 43%; nos anos finais 44%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 15,3%; nos anos finais 27,1%.
@@ -270,6 +284,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Inhap
 - **Saeb 2025, 5º ano, matemática:** média 188; muito atrás, com muito espaço para subir; faltam 36,6 pontos para o adequado; aprovação 100%; Ideb 5,1; 72 matrículas na etapa. A Escola Mul de Educacao Basica Joao de Deus está 36,6 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Mul e Ed Basica Porfirio Moreira S Neto (Capela, Inep 27230643)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27230643).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 324 alunos; 14 turmas (23,1 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 70, anos iniciais 86, EJA 168; 74 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 79%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 4,7%.
@@ -278,6 +293,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Inhap
 - **Saeb 2025, 5º ano, matemática:** média 193; muito atrás, com muito espaço para subir; faltam 32,2 pontos para o adequado; aprovação 100%; Ideb 4,9; 86 matrículas na etapa. A Escola Mul e Ed Basica Porfirio Moreira S Neto está 32,2 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Antonio Moreira (Capela, Inep 27239608)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27239608).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 447 alunos; 19 turmas (23,5 alunos por turma); 22 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 104, anos iniciais 234, EJA 109; 140 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 7,7%.
@@ -286,6 +302,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Inhap
 - **Saeb 2025, 5º ano, matemática:** média 215; no caminho; faltam 10,2 pontos para o adequado; aprovação 100%; Ideb 5,8; 234 matrículas na etapa. A Escola Municipal de Educacao Basica Antonio Moreira está a 10,2 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Bartolomeu Ferreira de Melo (Capela, Inep 27027155)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027155).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 221 alunos; 11 turmas (20,1 alunos por turma); 17 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 90, anos finais 78, EJA 53; 133 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 56%; nos anos finais 33%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 8,9%; nos anos finais 11,5%.
@@ -297,6 +314,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Inhap
 - **Saeb 2025, 5º ano, matemática:** média 193; muito atrás, com muito espaço para subir; faltam 32,0 pontos para o adequado; aprovação 99%; Ideb 5,0; 90 matrículas na etapa. A Escola Municipal de Educacao Basica Bartolomeu Ferreira de Melo está 32,0 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Dr Abdon de Paula Gomes (Capela, Inep 27027422)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027422).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 846 alunos; 29 turmas (29,2 alunos por turma); 31 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 145, anos finais 369, EJA 332; 488 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 8,7, acessibilidade 6,0. **Falta:** banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 75%; nos anos finais 54%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 13,1%; nos anos finais 20,6%.
@@ -308,6 +326,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Inhap
 - **Saeb 2025, 5º ano, matemática:** média 225; por pouco do adequado; faltam 0,4 pontos para o adequado; aprovação 97%; Ideb 5,9; 145 matrículas na etapa. A Escola Municipal de Educacao Basica Dr Abdon de Paula Gomes ficou a 0,4 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Governador Geraldo Medeiros de Melo (Capela, Inep 27027120)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027120).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 507 alunos; 22 turmas (23,0 alunos por turma); 25 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 121, anos iniciais 266, EJA 120; 182 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 8,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 72%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 4,9%.
@@ -316,12 +335,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Inhap
 - **Saeb 2025, 5º ano, matemática:** média 215; no caminho; faltam 10,3 pontos para o adequado; aprovação 100%; Ideb 5,7; 266 matrículas na etapa. A Escola Municipal de Educacao Basica Governador Geraldo Medeiros de Melo está a 10,3 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Joao Cancio de Melo (Capela, Inep 27027180)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027180).
 - **Perfil (Censo 2025):** anos iniciais; rural; 12 alunos; 1 turma (12,0 alunos por turma); 2 professores; matrículas por etapa: creche 2, pré-escola 3, anos iniciais 7.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 14,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Ricardo Gondim Carneiro de Albuquerque (Capela, Inep 27027341)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27027341).
 - **Perfil (Censo 2025):** anos iniciais; rural; 37 alunos; 2 turmas (18,5 alunos por turma); 4 professores; matrículas por etapa: creche 1, pré-escola 4, anos iniciais 3, EJA 29.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 33,3%.

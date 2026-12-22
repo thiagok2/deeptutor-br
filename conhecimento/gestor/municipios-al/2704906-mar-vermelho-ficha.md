@@ -6,6 +6,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Mar Vermelho, rede:** 658 matrículas na rede municipal (Censo Escolar 2025); 514 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 3.155 habitantes (Censo 2022).
 - **Onde Mar Vermelho se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); crianças de 0 a 3 anos na creche, 72% (14º de 102); distorção idade-série no fundamental, 5,3% (14º de 102); mudança do Ideb anos finais, 2019 a 2025, +1,3 (16º de 100).
 
+## Mar Vermelho: onde ver no Observatório EduTrilha
+- **Telas de Mar Vermelho no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2704906), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704906/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704906/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704906/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704906/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Mar Vermelho: deficiências: onde a rede está atrás
 - **Mar Vermelho, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Aprendizado adequado no 5º ano: 49%, 66º de 102; mediana 54%.
@@ -72,11 +75,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Mar Vermelho, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 1 (100%). Subiram desde 2023: 1 de 1.
 
 Escolas de Mar Vermelho pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Mar Vermelho, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Jose Bernardo Vieira (5º ano matemática, faltam 3,0).
+- **Mar Vermelho, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Jose Bernardo Vieira (5º ano matemática, faltam 3,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704906/plano) mostra as escolas por grupo.
 - **Mar Vermelho, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Profº Orlando Lins (5º ano matemática, faltam 6,1; 9º ano português, faltam 12,0).
 - **Mar Vermelho, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Profº Orlando Lins (9º ano matemática, faltam 34,1).
 - **Mar Vermelho, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal Jose Bernardo Vieira (5º ano português); Escola Municipal Profº Orlando Lins (5º ano português).
-- **Mar Vermelho, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Mar Vermelho, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704906/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -89,11 +92,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Mar Vermelho que es
 - **Mar Vermelho, com quem aprender em aulas com formação adequada, anos iniciais** (Mar Vermelho: 69%): Coqueiro Seco está à frente, com 96% (942 alunos no VAAR, renda R$ 846); Jacaré dos Homens está à frente, com 84% (1.004 alunos no VAAR, renda R$ 725).
 
 ## Mar Vermelho: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Mar Vermelho, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Mar Vermelho, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Mar Vermelho, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Mar Vermelho, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2704906/2707008) põe as redes lado a lado.
 
-- **Pindoba, comparada com Mar Vermelho** (354 alunos contados no VAAR; Mar Vermelho tem 514): Ideb anos iniciais 6,4 (Mar Vermelho: 5,9); Ideb anos finais 5,1 (Mar Vermelho: 5,5); aprendizado adequado no 5º ano 61% (Mar Vermelho: 49%); alunos alfabetizados no 2º ano 76% (Mar Vermelho: 79%); gasto com educação por aluno R$ 16.717 (Mar Vermelho: R$ 20.806); VAAR por aluno, 2025 e 2026 R$ 470 (Mar Vermelho: R$ 1.604); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.093 (Mar Vermelho: R$ 0).
-- **Feliz Deserto, comparada com Mar Vermelho** (815 alunos contados no VAAR; Mar Vermelho tem 514): Ideb anos iniciais 7,1 (Mar Vermelho: 5,9); Ideb anos finais 6,5 (Mar Vermelho: 5,5); aprendizado adequado no 5º ano 83% (Mar Vermelho: 49%); alunos alfabetizados no 2º ano 82% (Mar Vermelho: 79%); gasto com educação por aluno R$ 14.238 (Mar Vermelho: R$ 20.806); VAAR por aluno, 2025 e 2026 R$ 1.119 (Mar Vermelho: R$ 1.604); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 430 (Mar Vermelho: R$ 0).
-- **Jundiá, comparada com Mar Vermelho** (755 alunos contados no VAAR; Mar Vermelho tem 514): Ideb anos iniciais 6,0 (Mar Vermelho: 5,9); Ideb anos finais 5,3 (Mar Vermelho: 5,5); aprendizado adequado no 5º ano 51% (Mar Vermelho: 49%); alunos alfabetizados no 2º ano 72% (Mar Vermelho: 79%); gasto com educação por aluno R$ 18.525 (Mar Vermelho: R$ 20.806); VAAR por aluno, 2025 e 2026 R$ 2.368 (Mar Vermelho: R$ 1.604); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Mar Vermelho: R$ 0).
+- **Pindoba, comparada com Mar Vermelho** (354 alunos contados no VAAR; Mar Vermelho tem 514): Ideb anos iniciais 6,4 (Mar Vermelho: 5,9); Ideb anos finais 5,1 (Mar Vermelho: 5,5); aprendizado adequado no 5º ano 61% (Mar Vermelho: 49%); alunos alfabetizados no 2º ano 76% (Mar Vermelho: 79%); gasto com educação por aluno R$ 16.717 (Mar Vermelho: R$ 20.806); VAAR por aluno, 2025 e 2026 R$ 470 (Mar Vermelho: R$ 1.604); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.093 (Mar Vermelho: R$ 0). Lado a lado no Observatório: [Mar Vermelho e Pindoba](https://edutrilha.com.br/observatorio/comparar/2704906/2707008).
+- **Feliz Deserto, comparada com Mar Vermelho** (815 alunos contados no VAAR; Mar Vermelho tem 514): Ideb anos iniciais 7,1 (Mar Vermelho: 5,9); Ideb anos finais 6,5 (Mar Vermelho: 5,5); aprendizado adequado no 5º ano 83% (Mar Vermelho: 49%); alunos alfabetizados no 2º ano 82% (Mar Vermelho: 79%); gasto com educação por aluno R$ 14.238 (Mar Vermelho: R$ 20.806); VAAR por aluno, 2025 e 2026 R$ 1.119 (Mar Vermelho: R$ 1.604); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 430 (Mar Vermelho: R$ 0). Lado a lado no Observatório: [Mar Vermelho e Feliz Deserto](https://edutrilha.com.br/observatorio/comparar/2704906/2702702).
+- **Jundiá, comparada com Mar Vermelho** (755 alunos contados no VAAR; Mar Vermelho tem 514): Ideb anos iniciais 6,0 (Mar Vermelho: 5,9); Ideb anos finais 5,3 (Mar Vermelho: 5,5); aprendizado adequado no 5º ano 51% (Mar Vermelho: 49%); alunos alfabetizados no 2º ano 72% (Mar Vermelho: 79%); gasto com educação por aluno R$ 18.525 (Mar Vermelho: R$ 20.806); VAAR por aluno, 2025 e 2026 R$ 2.368 (Mar Vermelho: R$ 1.604); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Mar Vermelho: R$ 0). Lado a lado no Observatório: [Mar Vermelho e Jundiá](https://edutrilha.com.br/observatorio/comparar/2704906/2703908).
 - **Mediana das redes municipais do estado, para comparar com Mar Vermelho:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Mar Vermelho: posição entre as redes municipais de Alagoas
@@ -175,6 +178,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Mar Vermelho?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pindoba, Feliz Deserto, Jundiá. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Mar Vermelho, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Mar Vermelho no Observatório EduTrilha?**
+Nas telas de Mar Vermelho: [Resultados](https://edutrilha.com.br/observatorio/municipio/2704906), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704906/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704906/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704906/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704906/plano).
+
 
 ## Mar Vermelho: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -183,18 +189,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pindo
 5 escolas da rede municipal de Mar Vermelho no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Nossa Senhora da Conceicao (Mar Vermelho, Inep 27224805)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224805).
 - **Perfil (Censo 2025):** urbana; 101 alunos; 6 turmas (16,8 alunos por turma); 6 professores; matrículas por etapa: creche 101; 101 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Infantil Maria Odete Lopes de Almeida (Mar Vermelho, Inep 27224902)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224902).
 - **Perfil (Censo 2025):** urbana; 61 alunos; 4 turmas (15,3 alunos por turma); 4 professores; matrículas por etapa: pré-escola 61; 27 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Jose Bernardo Vieira (Mar Vermelho, Inep 27013650)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013650).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 109 alunos; 5 turmas (21,8 alunos por turma); 6 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 109; 44 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 5,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 85%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 2,8%.
@@ -203,6 +212,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pindo
 - **Saeb 2025, 5º ano, matemática:** média 222; por pouco do adequado; faltam 3,0 pontos para o adequado; aprovação 100%; Ideb 6,0; 109 matrículas na etapa. A Escola Municipal Jose Bernardo Vieira ficou a 3,0 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal Profº Orlando Lins (Mar Vermelho, Inep 27013499)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013499).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 307 alunos; 15 turmas (20,5 alunos por turma); 20 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 87, anos finais 179, EJA 41; 124 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 5,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; nos anos finais 57%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 1,1%; nos anos finais 7,8%.
@@ -214,6 +224,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pindo
 - **Saeb 2025, 5º ano, matemática:** média 219; no caminho; faltam 6,1 pontos para o adequado; aprovação 100%; Ideb 5,9; 87 matrículas na etapa. A ESCOLA MUNICIPAL PROFº ORLANDO LINS está a 6,1 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Roldao Sampaio de Souza (Mar Vermelho, Inep 27013669)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013669).
 - **Perfil (Censo 2025):** anos iniciais; rural; 80 alunos; 5 turmas (16,0 alunos por turma); 7 professores; matrículas por etapa: creche 4, pré-escola 15, anos iniciais 42, EJA 19; 30 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; nos anos finais 0%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 9,5%.

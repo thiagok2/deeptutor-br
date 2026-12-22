@@ -2,16 +2,18 @@
 Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## Campo Alegre: como está a rede, em poucas linhas
-- **Campo Alegre, em uma frase:** Ideb dos anos iniciais entre os mais altos do estado (9,2, a conferir); subiu desde 2019; VAAR por aluno entre os mais baixos; deixou de receber R$ 14,1 mi a R$ 18,0 mi do VAAR em 2025 e 2026. A maior oportunidade de dinheiro estimada é Fundeb: vagas de pré-escola (R$ 742 mil a R$ 968 mil por ano).
+- **Campo Alegre, em uma frase:** Ideb dos anos iniciais de 9,2, resultado a conferir, sem posição no estado até ser conferido; subiu desde 2019; VAAR por aluno entre os mais baixos; deixou de receber R$ 14,1 mi a R$ 18,0 mi do VAAR em 2025 e 2026. A maior oportunidade de dinheiro estimada é Fundeb: vagas de pré-escola (R$ 742 mil a R$ 968 mil por ano).
 - **Campo Alegre, rede:** 12.517 matrículas na rede municipal (Censo Escolar 2025); 5.602 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 32.106 habitantes (Censo 2022).
-- **Onde Campo Alegre se destaca entre as 102 redes municipais do estado:** Ideb anos finais, 8,6 (4º de 101, a conferir); aprendizado adequado no 9º ano, 90% (7º de 102, a conferir); mudança do Ideb anos finais, 2019 a 2025, +2,9 (7º de 100, a conferir); Ideb anos iniciais, 9,2 (8º de 102, a conferir).
+- **Onde Campo Alegre se destaca entre as 102 redes municipais do estado:** distorção idade-série no fundamental, 5,1% (12º de 102); tempo integral nos anos iniciais, 95% (12º de 102); crianças de 0 a 3 anos na creche, 65% (18º de 102); alunos alfabetizados no 2º ano, 84% (21º de 102).
 - **Onde Campo Alegre mais precisa avançar:** VAAR que deixou de entrar por aluno, 2025 e 2026 (102º de 102); VAAR por aluno, 2025 e 2026 (84º de 102); aulas com formação adequada, anos finais (80º de 102). Lista completa em 'deficiências'.
-- **Campo Alegre, atenção:** A conferir: Ideb 9,2 nos anos iniciais e 8,6 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Campo Alegre, atenção:** A conferir: Ideb 9,2 nos anos iniciais e 8,6 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+
+## Campo Alegre: onde ver no Observatório EduTrilha
+- **Telas de Campo Alegre no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701407), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701407/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701407/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701407/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701407/plano). Quando indicar uma tela ao gestor, use estes links.
 
 ## Campo Alegre: deficiências: onde a rede está atrás
-- **Campo Alegre, resultado a conferir:** Ideb 9,2 nos anos iniciais e 8,6 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
-- **Campo Alegre, VAAR que deixou de entrar em 2025 e 2026:** R$ 14,1 mi a R$ 18,0 mi (R$ 2.861 por aluno; a 1ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 5,6 milhões e R$ 7,5 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,5 milhões e R$ 3,4 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 3,1 milhões e R$ 4,1 milhões. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 8,5 milhões e R$ 10,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 4,1 milhões e R$ 5,0 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 4,4 milhões e R$ 5,4 milhões. É estimativa, não promessa.
-- **Campo Alegre, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Campo Alegre, resultado a conferir:** Ideb 9,2 nos anos iniciais e 8,6 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Campo Alegre, VAAR que deixou de entrar em 2025 e 2026:** R$ 14,1 mi a R$ 18,0 mi (R$ 2.861 por aluno; a 1ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 5,6 milhões e R$ 7,5 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,5 milhões e R$ 3,4 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 3,1 milhões e R$ 4,1 milhões. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 8,5 milhões e R$ 10,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 4,1 milhões e R$ 5,0 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 4,4 milhões e R$ 5,4 milhões. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701407/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Campo Alegre, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Campo Alegre, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Campo Alegre, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -96,7 +98,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 Escolas de Campo Alegre pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Campo Alegre, já no adequado** (média no adequado ou acima): 13 escolas. E M e B Miguel Matias (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Cicero Mizael dos Santos (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Felizardo Souza Lima (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Helenilda Correia Araujo de Melo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Joao Fernandes Vieira Filho (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Joao Paulo II (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Menino Jesus de Praga (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Monsenhor Hildebrando Verissimo Guimaraes (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Pedro de Oliveira Santos (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Maria Lourinete Porto Guimaraes (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Zenobia Ferreira da Silva (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Senador Rui Palmeira (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Vereador Joao Rogerio dos Santos (5º ano português; 5º ano matemática).
-- **Campo Alegre, o que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Campo Alegre, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701407/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -109,20 +111,20 @@ Redes de Alagoas com renda e número de alunos parecidos com Campo Alegre que es
 - **Campo Alegre, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Campo Alegre: 89%): Cajueiro está à frente, com 101% (3.167 alunos no VAAR, renda R$ 736); Capela está à frente, com 100% (2.403 alunos no VAAR, renda R$ 744). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Campo Alegre: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Campo Alegre, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Campo Alegre, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Campo Alegre, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Campo Alegre, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2701407/2704500) põe as redes lado a lado.
 
-- **Maragogi, comparada com Campo Alegre** (5.612 alunos contados no VAAR; Campo Alegre tem 5.602): Ideb anos iniciais 5,8 (Campo Alegre: 9,2); Ideb anos finais 5,0 (Campo Alegre: 8,6); aprendizado adequado no 5º ano 48% (Campo Alegre: 97%); alunos alfabetizados no 2º ano 52% (Campo Alegre: 84%); gasto com educação por aluno R$ 12.878 (Campo Alegre: R$ 11.891); VAAR por aluno, 2025 e 2026 R$ 1.370 (Campo Alegre: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campo Alegre: R$ 2.861).
-- **São Sebastião, comparada com Campo Alegre** (5.413 alunos contados no VAAR; Campo Alegre tem 5.602): Ideb anos iniciais 6,6 (Campo Alegre: 9,2); Ideb anos finais 4,8 (Campo Alegre: 8,6); aprendizado adequado no 5º ano 65% (Campo Alegre: 97%); alunos alfabetizados no 2º ano 72% (Campo Alegre: 84%); gasto com educação por aluno R$ 12.580 (Campo Alegre: R$ 11.891); VAAR por aluno, 2025 e 2026 R$ 1.450 (Campo Alegre: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campo Alegre: R$ 2.861).
-- **São Luís do Quitunde, comparada com Campo Alegre** (4.644 alunos contados no VAAR; Campo Alegre tem 5.602): Ideb anos iniciais 5,9 (Campo Alegre: 9,2); Ideb anos finais 5,2 (Campo Alegre: 8,6); aprendizado adequado no 5º ano 47% (Campo Alegre: 97%); alunos alfabetizados no 2º ano 62% (Campo Alegre: 84%); gasto com educação por aluno R$ 12.599 (Campo Alegre: R$ 11.891); VAAR por aluno, 2025 e 2026 R$ 1.340 (Campo Alegre: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campo Alegre: R$ 2.861).
+- **Maragogi, comparada com Campo Alegre** (5.612 alunos contados no VAAR; Campo Alegre tem 5.602): Ideb anos iniciais 5,8 (Campo Alegre: 9,2); Ideb anos finais 5,0 (Campo Alegre: 8,6); aprendizado adequado no 5º ano 48% (Campo Alegre: 97%); alunos alfabetizados no 2º ano 52% (Campo Alegre: 84%); gasto com educação por aluno R$ 12.878 (Campo Alegre: R$ 11.891); VAAR por aluno, 2025 e 2026 R$ 1.370 (Campo Alegre: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campo Alegre: R$ 2.861). Lado a lado no Observatório: [Campo Alegre e Maragogi](https://edutrilha.com.br/observatorio/comparar/2701407/2704500).
+- **São Sebastião, comparada com Campo Alegre** (5.413 alunos contados no VAAR; Campo Alegre tem 5.602): Ideb anos iniciais 6,6 (Campo Alegre: 9,2); Ideb anos finais 4,8 (Campo Alegre: 8,6); aprendizado adequado no 5º ano 65% (Campo Alegre: 97%); alunos alfabetizados no 2º ano 72% (Campo Alegre: 84%); gasto com educação por aluno R$ 12.580 (Campo Alegre: R$ 11.891); VAAR por aluno, 2025 e 2026 R$ 1.450 (Campo Alegre: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campo Alegre: R$ 2.861). Lado a lado no Observatório: [Campo Alegre e São Sebastião](https://edutrilha.com.br/observatorio/comparar/2701407/2708808).
+- **São Luís do Quitunde, comparada com Campo Alegre** (4.644 alunos contados no VAAR; Campo Alegre tem 5.602): Ideb anos iniciais 5,9 (Campo Alegre: 9,2); Ideb anos finais 5,2 (Campo Alegre: 8,6); aprendizado adequado no 5º ano 47% (Campo Alegre: 97%); alunos alfabetizados no 2º ano 62% (Campo Alegre: 84%); gasto com educação por aluno R$ 12.599 (Campo Alegre: R$ 11.891); VAAR por aluno, 2025 e 2026 R$ 1.340 (Campo Alegre: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campo Alegre: R$ 2.861). Lado a lado no Observatório: [Campo Alegre e São Luís do Quitunde](https://edutrilha.com.br/observatorio/comparar/2701407/2708501).
 - **Mediana das redes municipais do estado, para comparar com Campo Alegre:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Campo Alegre: posição entre as redes municipais de Alagoas
-- **Campo Alegre, Ideb anos iniciais (2025):** 9,2; 8º de 102; mediana 6,2. Fonte: Inep. Resultado a conferir.
-- **Campo Alegre, mudança do Ideb anos iniciais, 2019 a 2025:** +2,2; 12º de 101; mediana +1,1. Fonte: Inep. Resultado a conferir.
-- **Campo Alegre, Ideb anos finais (2025):** 8,6; 4º de 101; mediana 5,0. Fonte: Inep. Resultado a conferir.
-- **Campo Alegre, mudança do Ideb anos finais, 2019 a 2025:** +2,9; 7º de 100; mediana +0,7. Fonte: Inep. Resultado a conferir.
-- **Campo Alegre, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 97%; 10º de 102; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
-- **Campo Alegre, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 90%; 7º de 102; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Campo Alegre, Ideb anos iniciais (2025):** 9,2; sem posição no estado até ser conferido; mediana 6,2. Fonte: Inep. Resultado a conferir.
+- **Campo Alegre, mudança do Ideb anos iniciais, 2019 a 2025:** +2,2; sem posição no estado até ser conferido; mediana +1,1. Fonte: Inep. Resultado a conferir.
+- **Campo Alegre, Ideb anos finais (2025):** 8,6; sem posição no estado até ser conferido; mediana 5,0. Fonte: Inep. Resultado a conferir.
+- **Campo Alegre, mudança do Ideb anos finais, 2019 a 2025:** +2,9; sem posição no estado até ser conferido; mediana +0,7. Fonte: Inep. Resultado a conferir.
+- **Campo Alegre, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 97%; sem posição no estado até ser conferido; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
+- **Campo Alegre, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 90%; sem posição no estado até ser conferido; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
 - **Campo Alegre, alunos alfabetizados no 2º ano:** 84%; 21º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
 - **Campo Alegre, distorção idade-série no fundamental:** 5,1%; 12º de 102; mediana 8,6%. Fonte: Inep.
 - **Campo Alegre, crianças de 0 a 3 anos na creche:** 65%; 18º de 102; mediana 46%. Fonte: Censo Escolar e IBGE.
@@ -175,7 +177,7 @@ Redes de Alagoas com população parecida com a de Campo Alegre, lado a lado. Pa
 R$ 1,5 mi de 2023 a 2026 (2023: R$ 525 mil · 2024: R$ 946 mil · 2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
 
 **Campo Alegre deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 14,1 mi a R$ 18,0 mi em 2025 e 2026, R$ 2.861 por aluno. Em 2025, deixaram de entrar entre R$ 5,6 milhões e R$ 7,5 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,5 milhões e R$ 3,4 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 3,1 milhões e R$ 4,1 milhões. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 8,5 milhões e R$ 10,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 4,1 milhões e R$ 5,0 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 4,4 milhões e R$ 5,4 milhões. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 14,1 mi a R$ 18,0 mi em 2025 e 2026, R$ 2.861 por aluno. Em 2025, deixaram de entrar entre R$ 5,6 milhões e R$ 7,5 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,5 milhões e R$ 3,4 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 3,1 milhões e R$ 4,1 milhões. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 8,5 milhões e R$ 10,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 4,1 milhões e R$ 5,0 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 4,4 milhões e R$ 5,4 milhões. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701407/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Campo Alegre deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 3,6 milhões e R$ 4,7 milhões do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -187,13 +189,16 @@ As alavancas de maior valor: Fundeb: vagas de pré-escola (R$ 742 mil a R$ 968 m
 R$ 11.891 por aluno em 2025: 89º lugar entre 102 redes do estado, do maior gasto para o menor (mediana R$ 13.677). Gastar mais não é, sozinho, melhor nem pior: o que importa é o que o gasto compra.
 
 **Como está o Ideb de Campo Alegre?**
-Ideb de 2025: anos iniciais 9,2; anos finais 8,6. Nos anos iniciais, +2,2 desde 2019 (mediana do estado +1,1). A conferir: Ideb 9,2 nos anos iniciais e 8,6 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+Ideb de 2025: anos iniciais 9,2; anos finais 8,6. Nos anos iniciais, +2,2 desde 2019 (mediana do estado +1,1). A conferir: Ideb 9,2 nos anos iniciais e 8,6 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 **Com quem Campo Alegre pode aprender?**
 Com redes de Alagoas de renda e número de alunos parecidos que estão à frente de Campo Alegre, indicador por indicador: em VAAR que deixou de entrar por aluno, 2025 e 2026, Atalaia (R$ 0) e Boca da Mata (R$ 0), contra R$ 2.861 de Campo Alegre; em VAAR por aluno, 2025 e 2026, Canapi (R$ 2.227) e Lagoa da Canoa (R$ 2.162), contra R$ 0 de Campo Alegre; em aulas com formação adequada, anos finais, São Miguel dos Campos (78%) e Pilar (75%), contra 37% de Campo Alegre; em crianças de 4 e 5 anos na pré-escola, Cajueiro (101%) e Capela (100%), contra 89% de Campo Alegre. Cada rede está à frente só no indicador citado. As redes de população parecida (seção 'com quem comparar') não estão necessariamente à frente de Campo Alegre.
 
 **Com quais municípios comparar Campo Alegre?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Maragogi, São Sebastião, São Luís do Quitunde. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Campo Alegre, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
+
+**Onde vejo os dados de Campo Alegre no Observatório EduTrilha?**
+Nas telas de Campo Alegre: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701407), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701407/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701407/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701407/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701407/plano).
 
 
 ## Campo Alegre: o que não se sabe
@@ -203,36 +208,42 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marag
 21 escolas da rede municipal de Campo Alegre no Censo recente, em ordem de nome.
 
 ### Centro de Educacao Infantil Lizete Alves Ferreira (Campo Alegre, Inep 27050009)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050009).
 - **Perfil (Censo 2025):** rural; 290 alunos; 10 turmas (29,0 alunos por turma); 10 professores; matrículas por etapa: creche 290; 290 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Professora Cicera Marinho de Melo (Campo Alegre, Inep 27366014)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27366014).
 - **Perfil (Censo 2025):** rural; 258 alunos; 9 turmas (28,7 alunos por turma); 9 professores; matrículas por etapa: creche 258; 258 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Professora Jaci Vieira da Costa (Campo Alegre, Inep 27227162)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27227162).
 - **Perfil (Censo 2025):** urbana; 386 alunos; 10 turmas (38,6 alunos por turma); 11 professores; matrículas por etapa: creche 386; 386 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Professora Maria Jose Vieira da Costa Silva (Campo Alegre, Inep 27050742)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050742).
 - **Perfil (Censo 2025):** urbana; 303 alunos; 14 turmas (21,6 alunos por turma); 14 professores; matrículas por etapa: creche 303; 303 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Professora Maria Valcira de Medeiros (Campo Alegre, Inep 27050025)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050025).
 - **Perfil (Censo 2025):** rural; 98 alunos; 5 turmas (19,6 alunos por turma); 5 professores; matrículas por etapa: creche 98; 98 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### E M e B Miguel Matias (Campo Alegre, Inep 27042022)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27042022).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 2.603 alunos; 125 turmas (20,8 alunos por turma); 127 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 810, EJA 1.793; 710 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 86%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 2,2%.
@@ -241,6 +252,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marag
 - **Saeb 2025, 5º ano, matemática:** média 312; já no adequado; aprovação 100%; Ideb 9,2; 810 matrículas na etapa. A E M e B Miguel Matias já está no adequado em Matemática no 5º ano (média 311,7). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Cicero Mizael dos Santos (Campo Alegre, Inep 27049434)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049434).
 - **Perfil (Censo 2025):** anos iniciais; rural; 330 alunos; 14 turmas (23,6 alunos por turma); 17 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 330; 312 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 88%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 7,3%.
@@ -249,18 +261,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marag
 - **Saeb 2025, 5º ano, matemática:** média 318; já no adequado; aprovação 100%; Ideb 9,7; 330 matrículas na etapa. A Escola Municipal de Educacao Basica Cicero Mizael dos Santos já está no adequado em Matemática no 5º ano (média 317,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Cicero Salustiano dos Santos Filho (Campo Alegre, Inep 27048748)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048748).
 - **Perfil (Censo 2025):** rural; 369 alunos; 15 turmas (24,6 alunos por turma); 15 professores; matrículas por etapa: pré-escola 369; 369 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Elita Tenorio Maia (Campo Alegre, Inep 27217965)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217965).
 - **Perfil (Censo 2024):** rural; 90 alunos; 6 turmas (15,0 alunos por turma); 4 professores; matrículas por etapa: pré-escola 11, EJA 79; 11 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Felizardo Souza Lima (Campo Alegre, Inep 27042154)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27042154).
 - **Perfil (Censo 2025):** anos finais; rural; 1.837 alunos; 76 turmas (24,2 alunos por turma); 83 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 739, EJA 1.098; 631 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 40%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos finais 10,4%.
@@ -269,6 +284,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marag
 - **Saeb 2025, 9º ano, matemática:** média 348; já no adequado; aprovação 100%; Ideb 8,0; 739 matrículas na etapa. A Escola Municipal de Educacao Basica Felizardo Souza Lima já está no adequado em Matemática no 9º ano (média 347,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Helenilda Correia Araujo de Melo (Campo Alegre, Inep 27042057)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27042057).
 - **Perfil (Censo 2025):** anos iniciais; rural; 1.039 alunos; 52 turmas (20,0 alunos por turma); 55 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 86, anos iniciais 184, EJA 769; 270 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 79%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 2,2%.
@@ -277,6 +293,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marag
 - **Saeb 2025, 5º ano, matemática:** média 294; já no adequado; aprovação 100%; Ideb 8,7; 184 matrículas na etapa. A Escola Municipal de Educacao Basica Helenilda Correia Araujo de Melo já está no adequado em Matemática no 5º ano (média 294,5). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Joao Fernandes Vieira Filho (Campo Alegre, Inep 27041980)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041980).
 - **Perfil (Censo 2025):** anos finais; rural; 680 alunos; 39 turmas (17,4 alunos por turma); 39 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 178, EJA 502; 166 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 28%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos finais 6,7%.
@@ -285,6 +302,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marag
 - **Saeb 2025, 9º ano, matemática:** média 374; já no adequado; aprovação 100%; Ideb 8,8; 178 matrículas na etapa. A Escola Municipal de Educacao Basica Joao Fernandes Vieira Filho já está no adequado em Matemática no 9º ano (média 374,1). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Joao Paulo II (Campo Alegre, Inep 27041972)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041972).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 1.006 alunos; 51 turmas (19,7 alunos por turma); 51 professores; matrículas por etapa: pré-escola 72, anos iniciais 167, EJA 767; 239 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 8,4, esporte 10,0, acessibilidade 6,0. **Falta:** rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 2,4%.
@@ -293,6 +311,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marag
 - **Saeb 2025, 5º ano, matemática:** média 288; já no adequado; aprovação 100%; Ideb 8,3; 167 matrículas na etapa. A Escola Municipal de Educacao Basica Joao Paulo Ii já está no adequado em Matemática no 5º ano (média 288,1). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Menino Jesus de Praga (Campo Alegre, Inep 27217868)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217868).
 - **Perfil (Censo 2025):** anos iniciais; rural; 272 alunos; 10 turmas (27,2 alunos por turma); 14 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 272; 272 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 61%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 2,9%.
@@ -301,6 +320,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marag
 - **Saeb 2025, 5º ano, matemática:** média 298; já no adequado; aprovação 100%; Ideb 9,1; 272 matrículas na etapa. A Escola Municipal de Educacao Basica Menino Jesus de Praga já está no adequado em Matemática no 5º ano (média 298,2). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Monsenhor Hildebrando Verissimo Guimaraes (Campo Alegre, Inep 27221970)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221970).
 - **Perfil (Censo 2025):** anos finais; urbana; 995 alunos; 28 turmas (35,5 alunos por turma); 37 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 995; 929 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 31%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos finais 6,4%.
@@ -309,6 +329,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marag
 - **Saeb 2025, 9º ano, matemática:** média 369; já no adequado; aprovação 100%; Ideb 8,7; 995 matrículas na etapa. A Escola Municipal de Educacao Basica Monsenhor Hildebrando Verissimo Guimaraes já está no adequado em Matemática no 9º ano (média 368,7). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Pedro de Oliveira Santos (Campo Alegre, Inep 27221989)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221989).
 - **Perfil (Censo 2025):** anos iniciais; rural; 257 alunos; 9 turmas (28,6 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 257; 257 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 90%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 0,4%.
@@ -318,6 +339,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marag
 - **Saeb 2025, 5º ano, matemática:** média 307; já no adequado; aprovação 100%; Ideb 9,4; 257 matrículas na etapa. A Escola Municipal de Educacao Basica Pedro de Oliveira Santos já está no adequado em Matemática no 5º ano (média 306,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Professora Maria Lourinete Porto Guimaraes (Campo Alegre, Inep 27048500)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048500).
 - **Perfil (Censo 2025):** anos iniciais; rural; 305 alunos; 13 turmas (23,5 alunos por turma); 32 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 91, anos iniciais 214; 305 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 57%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 2,8%.
@@ -326,6 +348,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marag
 - **Saeb 2025, 5º ano, matemática:** média 297; já no adequado; aprovação 100%; Ideb 9,1; 214 matrículas na etapa. A Escola Municipal de Educacao Basica Professora Maria Lourinete Porto Guimaraes já está no adequado em Matemática no 5º ano (média 297,0). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Professora Zenobia Ferreira da Silva (Campo Alegre, Inep 27049442)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049442).
 - **Perfil (Censo 2025):** anos finais; urbana; 170 alunos; 7 turmas (24,3 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 170; 161 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 60%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos finais 8,8%.
@@ -334,6 +357,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marag
 - **Saeb 2025, 9º ano, matemática:** média 354; já no adequado; aprovação 100%; Ideb 8,0; 170 matrículas na etapa. A Escola Municipal de Educacao Basica Professora Zenobia Ferreira da Silva já está no adequado em Matemática no 9º ano (média 354,3). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Senador Rui Palmeira (Campo Alegre, Inep 27042073)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27042073).
 - **Perfil (Censo 2025):** anos iniciais; rural; 761 alunos; 47 turmas (16,2 alunos por turma); 47 professores; matrículas por etapa: pré-escola 17, anos iniciais 63, EJA 681; 80 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 1,6%.
@@ -342,6 +366,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marag
 - **Saeb 2025, 5º ano, matemática:** média 313; já no adequado; aprovação 100%; Ideb 9,6; 63 matrículas na etapa. A Escola Municipal de Educacao Basica Senador Rui Palmeira já está no adequado em Matemática no 5º ano (média 313,4). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Vereador Joao Rogerio dos Santos (Campo Alegre, Inep 27221962)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221962).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 242 alunos; 9 turmas (26,9 alunos por turma); 11 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 242; 242 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 4,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 1,2%.
@@ -350,6 +375,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marag
 - **Saeb 2025, 5º ano, matemática:** média 315; já no adequado; aprovação 100%; Ideb 9,5; 242 matrículas na etapa. A Escola Municipal de Educacao Basica Vereador Joao Rogerio dos Santos já está no adequado em Matemática no 5º ano (média 314,6). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal de Educacao Basica Virgem dos Pobres (Campo Alegre, Inep 27217850)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217850).
 - **Perfil (Censo 2025):** urbana; 316 alunos; 13 turmas (24,3 alunos por turma); 13 professores; matrículas por etapa: pré-escola 316; 316 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,8 de 5.

@@ -2,14 +2,17 @@
 Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## União dos Palmares: como está a rede, em poucas linhas
-- **União dos Palmares, em uma frase:** Ideb dos anos iniciais entre os mais altos do estado (10,0, a conferir); subiu desde 2019; VAAR por aluno entre os mais altos. A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 2,1 mi a R$ 2,7 mi por ano).
+- **União dos Palmares, em uma frase:** Ideb dos anos iniciais de 10,0, resultado a conferir, sem posição no estado até ser conferido; subiu desde 2019; VAAR por aluno entre os mais altos. A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 2,1 mi a R$ 2,7 mi por ano).
 - **União dos Palmares, rede:** 12.274 matrículas na rede municipal (Censo Escolar 2025); 9.276 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 59.280 habitantes (Censo 2022).
-- **Onde União dos Palmares se destaca entre as 102 redes municipais do estado:** aprendizado adequado no 9º ano, 98% (1º de 102, a conferir); Ideb anos iniciais, 10,0 (1º de 102, a conferir); VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); mudança do Ideb anos finais, 2019 a 2025, +3,8 (2º de 100, a conferir).
+- **Onde União dos Palmares se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); alunos alfabetizados no 2º ano, 98% (8º de 102); distorção idade-série no fundamental, 4,3% (9º de 102); VAAR por aluno, 2025 e 2026, R$ 2.116 (13º de 102).
 - **Onde União dos Palmares mais precisa avançar:** aulas com formação adequada, anos finais (85º de 102); aulas com formação adequada, anos iniciais (77º de 102). Lista completa em 'deficiências'.
-- **União dos Palmares, atenção:** A conferir: Ideb 10,0 nos anos iniciais e 8,5 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **União dos Palmares, atenção:** A conferir: Ideb 10,0 nos anos iniciais e 8,5 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+
+## União dos Palmares: onde ver no Observatório EduTrilha
+- **Telas de União dos Palmares no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2709301), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709301/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709301/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709301/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709301/plano). Quando indicar uma tela ao gestor, use estes links.
 
 ## União dos Palmares: deficiências: onde a rede está atrás
-- **União dos Palmares, resultado a conferir:** Ideb 10,0 nos anos iniciais e 8,5 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **União dos Palmares, resultado a conferir:** Ideb 10,0 nos anos iniciais e 8,5 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 - **União dos Palmares, pré-escola, que é obrigatória:** 87% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **União dos Palmares, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Aulas com formação adequada, anos finais: 35%, 85º de 102; mediana 50%.
@@ -82,7 +85,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 Escolas de União dos Palmares pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **União dos Palmares, já no adequado** (média no adequado ou acima): 20 escolas. Escola Municipal Dr Antonio Gomes de Barros (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Dr Jose de Medeiros Sarmento (5º ano português; 5º ano matemática); Escola Municipal Dr Mario Gomes de Barros (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Edvar de Souza Santos (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Fernando Juazeiro (5º ano português; 5º ano matemática); Escola Municipal Herculano Albuquerque (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Jairo Correia Viana (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Joao Costa de Oliveira (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Joaquim Gomes de Araujo (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Jose Clarindo Paes (9º ano português; 9º ano matemática); Escola Municipal Laura Pereira da Silva (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Manoel Rosa da Paz (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); e mais 8.
-- **União dos Palmares, o que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **União dos Palmares, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709301/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -95,20 +98,20 @@ Redes de Alagoas com renda e número de alunos parecidos com União dos Palmares
 - **União dos Palmares, com quem aprender em crianças de 0 a 3 anos na creche** (União dos Palmares: 42%): Porto Calvo está à frente, com 76% (3.820 alunos no VAAR, renda R$ 797); Limoeiro de Anadia está à frente, com 60% (4.646 alunos no VAAR, renda R$ 652).
 
 ## União dos Palmares: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de União dos Palmares, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de União dos Palmares, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de União dos Palmares, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de União dos Palmares, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2709301/2706703) põe as redes lado a lado.
 
-- **Penedo, comparada com União dos Palmares** (7.493 alunos contados no VAAR; União dos Palmares tem 9.276): Ideb anos iniciais 6,2 (União dos Palmares: 10,0); Ideb anos finais 5,1 (União dos Palmares: 8,5); aprendizado adequado no 5º ano 59% (União dos Palmares: 99%); alunos alfabetizados no 2º ano 73% (União dos Palmares: 98%); gasto com educação por aluno R$ 12.931 (União dos Palmares: R$ 20.461); VAAR por aluno, 2025 e 2026 R$ 1.665 (União dos Palmares: R$ 2.116); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (União dos Palmares: R$ 0).
-- **Marechal Deodoro, comparada com União dos Palmares** (10.133 alunos contados no VAAR; União dos Palmares tem 9.276): Ideb anos iniciais 6,5 (União dos Palmares: 10,0); Ideb anos finais 4,7 (União dos Palmares: 8,5); aprendizado adequado no 5º ano 62% (União dos Palmares: 99%); alunos alfabetizados no 2º ano 67% (União dos Palmares: 98%); gasto com educação por aluno R$ 11.825 (União dos Palmares: R$ 20.461); VAAR por aluno, 2025 e 2026 R$ 0 (União dos Palmares: R$ 2.116); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.418 (União dos Palmares: R$ 0).
-- **São Miguel dos Campos, comparada com União dos Palmares** (7.002 alunos contados no VAAR; União dos Palmares tem 9.276): Ideb anos iniciais 6,3 (União dos Palmares: 10,0); Ideb anos finais 5,7 (União dos Palmares: 8,5); aprendizado adequado no 5º ano 56% (União dos Palmares: 99%); alunos alfabetizados no 2º ano 75% (União dos Palmares: 98%); gasto com educação por aluno R$ 16.059 (União dos Palmares: R$ 20.461); VAAR por aluno, 2025 e 2026 R$ 1.706 (União dos Palmares: R$ 2.116); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (União dos Palmares: R$ 0).
+- **Penedo, comparada com União dos Palmares** (7.493 alunos contados no VAAR; União dos Palmares tem 9.276): Ideb anos iniciais 6,2 (União dos Palmares: 10,0); Ideb anos finais 5,1 (União dos Palmares: 8,5); aprendizado adequado no 5º ano 59% (União dos Palmares: 99%); alunos alfabetizados no 2º ano 73% (União dos Palmares: 98%); gasto com educação por aluno R$ 12.931 (União dos Palmares: R$ 20.461); VAAR por aluno, 2025 e 2026 R$ 1.665 (União dos Palmares: R$ 2.116); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (União dos Palmares: R$ 0). Lado a lado no Observatório: [União dos Palmares e Penedo](https://edutrilha.com.br/observatorio/comparar/2709301/2706703).
+- **Marechal Deodoro, comparada com União dos Palmares** (10.133 alunos contados no VAAR; União dos Palmares tem 9.276): Ideb anos iniciais 6,5 (União dos Palmares: 10,0); Ideb anos finais 4,7 (União dos Palmares: 8,5); aprendizado adequado no 5º ano 62% (União dos Palmares: 99%); alunos alfabetizados no 2º ano 67% (União dos Palmares: 98%); gasto com educação por aluno R$ 11.825 (União dos Palmares: R$ 20.461); VAAR por aluno, 2025 e 2026 R$ 0 (União dos Palmares: R$ 2.116); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.418 (União dos Palmares: R$ 0). Lado a lado no Observatório: [União dos Palmares e Marechal Deodoro](https://edutrilha.com.br/observatorio/comparar/2709301/2704708).
+- **São Miguel dos Campos, comparada com União dos Palmares** (7.002 alunos contados no VAAR; União dos Palmares tem 9.276): Ideb anos iniciais 6,3 (União dos Palmares: 10,0); Ideb anos finais 5,7 (União dos Palmares: 8,5); aprendizado adequado no 5º ano 56% (União dos Palmares: 99%); alunos alfabetizados no 2º ano 75% (União dos Palmares: 98%); gasto com educação por aluno R$ 16.059 (União dos Palmares: R$ 20.461); VAAR por aluno, 2025 e 2026 R$ 1.706 (União dos Palmares: R$ 2.116); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (União dos Palmares: R$ 0). Lado a lado no Observatório: [União dos Palmares e São Miguel dos Campos](https://edutrilha.com.br/observatorio/comparar/2709301/2708600).
 - **Mediana das redes municipais do estado, para comparar com União dos Palmares:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## União dos Palmares: posição entre as redes municipais de Alagoas
-- **União dos Palmares, Ideb anos iniciais (2025):** 10,0; 1º de 102; mediana 6,2. Fonte: Inep. Resultado a conferir.
-- **União dos Palmares, mudança do Ideb anos iniciais, 2019 a 2025:** +4,1; 3º de 101; mediana +1,1. Fonte: Inep. Resultado a conferir.
-- **União dos Palmares, Ideb anos finais (2025):** 8,5; 6º de 101; mediana 5,0. Fonte: Inep. Resultado a conferir.
-- **União dos Palmares, mudança do Ideb anos finais, 2019 a 2025:** +3,8; 2º de 100; mediana +0,7. Fonte: Inep. Resultado a conferir.
-- **União dos Palmares, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 99%; 6º de 102; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
-- **União dos Palmares, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 98%; 1º de 102; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
+- **União dos Palmares, Ideb anos iniciais (2025):** 10,0; sem posição no estado até ser conferido; mediana 6,2. Fonte: Inep. Resultado a conferir.
+- **União dos Palmares, mudança do Ideb anos iniciais, 2019 a 2025:** +4,1; sem posição no estado até ser conferido; mediana +1,1. Fonte: Inep. Resultado a conferir.
+- **União dos Palmares, Ideb anos finais (2025):** 8,5; sem posição no estado até ser conferido; mediana 5,0. Fonte: Inep. Resultado a conferir.
+- **União dos Palmares, mudança do Ideb anos finais, 2019 a 2025:** +3,8; sem posição no estado até ser conferido; mediana +0,7. Fonte: Inep. Resultado a conferir.
+- **União dos Palmares, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 99%; sem posição no estado até ser conferido; mediana 54%. Fonte: Saeb/Inep. Resultado a conferir.
+- **União dos Palmares, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 98%; sem posição no estado até ser conferido; mediana 24%. Fonte: Saeb/Inep. Resultado a conferir.
 - **União dos Palmares, alunos alfabetizados no 2º ano:** 98%; 8º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
 - **União dos Palmares, distorção idade-série no fundamental:** 4,3%; 9º de 102; mediana 8,6%. Fonte: Inep.
 - **União dos Palmares, crianças de 0 a 3 anos na creche:** 42%; 61º de 102; mediana 46%. Fonte: Censo Escolar e IBGE.
@@ -173,13 +176,16 @@ As alavancas de maior valor: Fundeb: vagas de creche (R$ 2,1 mi a R$ 2,7 mi por 
 R$ 20.461 por aluno em 2025: 3º lugar entre 102 redes do estado, do maior gasto para o menor (mediana R$ 13.677). Gastar mais não é, sozinho, melhor nem pior: o que importa é o que o gasto compra.
 
 **Como está o Ideb de União dos Palmares?**
-Ideb de 2025: anos iniciais 10,0; anos finais 8,5. Nos anos iniciais, +4,1 desde 2019 (mediana do estado +1,1). A conferir: Ideb 10,0 nos anos iniciais e 8,5 nos anos finais em 2025. É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+Ideb de 2025: anos iniciais 10,0; anos finais 8,5. Nos anos iniciais, +4,1 desde 2019 (mediana do estado +1,1). A conferir: Ideb 10,0 nos anos iniciais e 8,5 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 **Com quem União dos Palmares pode aprender?**
 Com redes de Alagoas de renda e número de alunos parecidos que estão à frente de União dos Palmares, indicador por indicador: em aulas com formação adequada, anos finais, Rio Largo (84%) e São Miguel dos Campos (78%), contra 35% de União dos Palmares; em aulas com formação adequada, anos iniciais, Pilar (95%) e São Sebastião (87%), contra 61% de União dos Palmares; em crianças de 4 e 5 anos na pré-escola, Girau do Ponciano (99%) e Santana do Ipanema (95%), contra 87% de União dos Palmares; em crianças de 0 a 3 anos na creche, Porto Calvo (76%) e Limoeiro de Anadia (60%), contra 42% de União dos Palmares. Cada rede está à frente só no indicador citado. As redes de população parecida (seção 'com quem comparar') não estão necessariamente à frente de União dos Palmares.
 
 **Com quais municípios comparar União dos Palmares?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Penedo, Marechal Deodoro, São Miguel dos Campos. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de União dos Palmares, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
+
+**Onde vejo os dados de União dos Palmares no Observatório EduTrilha?**
+Nas telas de União dos Palmares: [Resultados](https://edutrilha.com.br/observatorio/municipio/2709301), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709301/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709301/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709301/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709301/plano).
 
 
 ## União dos Palmares: o que não se sabe
@@ -189,42 +195,50 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 30 escolas da rede municipal de União dos Palmares no Censo recente, em ordem de nome.
 
 ### Centro Educacional Infantil Professora Jandira Muniz Gama (União dos Palmares, Inep 27055108)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055108).
 - **Perfil (Censo 2025):** rural; 162 alunos; 10 turmas (16,2 alunos por turma); 10 professores; matrículas por etapa: creche 90, pré-escola 72; 56 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional Infantil Professora Josefa Selma Oliveira de Souza (União dos Palmares, Inep 27055493)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055493).
 - **Perfil (Censo 2025):** rural; 181 alunos; 12 turmas (15,1 alunos por turma); 12 professores; matrículas por etapa: creche 88, pré-escola 93; 88 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Marianise Bento da Silva Holanda (União dos Palmares, Inep 27056902)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056902).
 - **Perfil (Censo 2025):** urbana; 88 alunos; 6 turmas (14,7 alunos por turma); 6 professores; matrículas por etapa: creche 88; 88 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 8,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Professora Clemir Lins de Lima (União dos Palmares, Inep 27054250)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054250).
 - **Perfil (Censo 2025):** rural; 110 alunos; 7 turmas (15,7 alunos por turma); 7 professores; matrículas por etapa: creche 110; 65 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Professora Ericleide Vicente Daniel (União dos Palmares, Inep 27056023)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056023).
 - **Perfil (Censo 2025):** urbana; 139 alunos; 8 turmas (17,4 alunos por turma); 8 professores; matrículas por etapa: creche 139; 139 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 5,6, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Professora Suzete Wanderley de Freitas (União dos Palmares, Inep 27055116)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055116).
 - **Perfil (Censo 2025):** urbana; 244 alunos; 10 turmas (24,4 alunos por turma); 10 professores; matrículas por etapa: creche 182, pré-escola 62; 182 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Domingos da Silva Pino (União dos Palmares, Inep 27023982)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27023982).
 - **Perfil (Censo 2025):** urbana; 508 alunos; 26 turmas (19,5 alunos por turma); 26 professores; matrículas por etapa: creche 213, pré-escola 295; 166 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 3,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Dr Antonio Gomes de Barros (União dos Palmares, Inep 27024865)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024865).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 607 alunos; 45 turmas (13,5 alunos por turma); 34 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 4, pré-escola 4, anos iniciais 227, anos finais 233, EJA 139; 168 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 54%; nos anos finais 20%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 3,1%; nos anos finais 4,7%.
@@ -236,6 +250,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 331; já no adequado; aprovação 100%; Ideb 9,6; 227 matrículas na etapa. A Escola Municipal Dr Antonio Gomes de Barros já está no adequado em Matemática no 5º ano (média 330,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Dr Jose de Medeiros Sarmento (União dos Palmares, Inep 27024881)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024881).
 - **Perfil (Censo 2025):** anos iniciais; rural; 310 alunos; 24 turmas (12,9 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 32, pré-escola 50, anos iniciais 103, EJA 125; 82 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 33%; nos anos finais 5%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 1,0%.
@@ -244,6 +259,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 344; já no adequado; aprovação 100%; Ideb 9,8; 103 matrículas na etapa. A Escola Municipal Dr Jose de Medeiros Sarmento já está no adequado em Matemática no 5º ano (média 344,2). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Dr Mario Gomes de Barros (União dos Palmares, Inep 27024687)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024687).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 827 alunos; 33 turmas (25,1 alunos por turma); 29 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 354, anos finais 448, EJA 25; 237 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 83%; nos anos finais 54%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 1,7%; nos anos finais 8,0%.
@@ -255,6 +271,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 335; já no adequado; aprovação 100%; Ideb 9,9; 354 matrículas na etapa. A Escola Municipal Dr Mario Gomes de Barros já está no adequado em Matemática no 5º ano (média 334,8). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Edvar de Souza Santos (União dos Palmares, Inep 27249018)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27249018).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 353 alunos; 18 turmas (19,6 alunos por turma); 21 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 46, pré-escola 64, anos iniciais 140, anos finais 103; 149 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 65%; nos anos finais 28%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 3,6%; nos anos finais 6,8%.
@@ -266,6 +283,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 337; já no adequado; aprovação 100%; Ideb 10,0; 140 matrículas na etapa. A Escola Municipal Edvar de Souza Santos já está no adequado em Matemática no 5º ano (média 337,0). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Fernando Juazeiro (União dos Palmares, Inep 27024890)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024890).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 355 alunos; 17 turmas (20,9 alunos por turma); 17 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 355; 150 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 87%; nos anos finais 0%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 3,1%.
@@ -274,6 +292,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 328; já no adequado; aprovação 100%; Ideb 9,9; 355 matrículas na etapa. A Escola Municipal Fernando Juazeiro já está no adequado em Matemática no 5º ano (média 327,6). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Herculano Albuquerque (União dos Palmares, Inep 27024903)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024903).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 462 alunos; 24 turmas (19,3 alunos por turma); 23 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 32, pré-escola 19, anos iniciais 65, anos finais 51, EJA 295; 72 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 6,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 33%; nos anos finais 0%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 9,8%.
@@ -285,6 +304,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 313; já no adequado; aprovação 100%; Ideb 9,8; 65 matrículas na etapa. A Escola Municipal Herculano Albuquerque já está no adequado em Matemática no 5º ano (média 312,8). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Jairo Correia Viana (União dos Palmares, Inep 27249000)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27249000).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 876 alunos; 50 turmas (17,5 alunos por turma); 36 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 260, anos finais 456, EJA 160; 276 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 7,3, acessibilidade 10,0. **Falta:** rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 90%; nos anos finais 57%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 4,2%; nos anos finais 10,1%.
@@ -296,6 +316,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 330; já no adequado; aprovação 100%; Ideb 10,0; 260 matrículas na etapa. A Escola Municipal Jairo Correia Viana já está no adequado em Matemática no 5º ano (média 330,5). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Joao Costa de Oliveira (União dos Palmares, Inep 27024709)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024709).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 1.046 alunos; 43 turmas (24,3 alunos por turma); 29 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 539, anos finais 421, EJA 86; 457 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 59%; nos anos finais 55%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 2,0%; nos anos finais 6,4%.
@@ -307,6 +328,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 336; já no adequado; aprovação 100%; Ideb 10,0; 539 matrículas na etapa. A Escola Municipal Joao Costa de Oliveira já está no adequado em Matemática no 5º ano (média 336,4). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Joaquim Gomes de Araujo (União dos Palmares, Inep 27024741)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024741).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 523 alunos; 29 turmas (18,0 alunos por turma); 29 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 221, anos finais 152, EJA 150; 172 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 40%; nos anos finais 39%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 2,7%; nos anos finais 3,9%.
@@ -318,6 +340,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 328; já no adequado; aprovação 100%; Ideb 10,0; 221 matrículas na etapa. A Escola Municipal Joaquim Gomes de Araujo já está no adequado em Matemática no 5º ano (média 327,7). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Jose Clarindo Paes (União dos Palmares, Inep 27024369)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024369).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 362 alunos; 35 turmas (10,3 alunos por turma); 27 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 36, pré-escola 59, anos iniciais 150, anos finais 53, EJA 64; 30 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** quadra de esportes, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; nos anos finais 15%; regularidade dos professores 4,2 de 5; distorção idade-série nos anos iniciais 2,0%; nos anos finais 5,7%.
@@ -327,6 +350,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 9º ano, matemática:** média 362; já no adequado; aprovação 100%; Ideb 8,0; 53 matrículas na etapa. A Escola Municipal Jose Clarindo Paes já está no adequado em Matemática no 9º ano (média 361,7). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Laura Pereira da Silva (União dos Palmares, Inep 27024113)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024113).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 616 alunos; 23 turmas (26,8 alunos por turma); 28 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 291, anos finais 325; 185 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 6,0, acessibilidade 8,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; nos anos finais 30%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 1,4%; nos anos finais 2,8%.
@@ -338,12 +362,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 334; já no adequado; aprovação 100%; Ideb 10,0; 291 matrículas na etapa. A Escola Municipal Laura Pereira da Silva já está no adequado em Matemática no 5º ano (média 333,6). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Luiza de Franca (União dos Palmares, Inep 27024954)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024954).
 - **Perfil (Censo 2025):** urbana; 274 alunos; 15 turmas (18,3 alunos por turma); 15 professores; matrículas por etapa: creche 131, pré-escola 143; 131 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 1,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Manoel Rosa da Paz (União dos Palmares, Inep 27024962)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024962).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 301 alunos; 20 turmas (15,1 alunos por turma); 17 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 23, pré-escola 31, anos iniciais 108, anos finais 76, EJA 63; 238 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; nos anos finais 14%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 6,5%; nos anos finais 17,1%.
@@ -355,12 +381,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 323; já no adequado; aprovação 100%; Ideb 9,9; 108 matrículas na etapa. A Escola Municipal Manoel Rosa da Paz já está no adequado em Matemática no 5º ano (média 323,3). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Maria Leal Feitosa (União dos Palmares, Inep 27025055)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025055).
 - **Perfil (Censo 2025):** urbana; 218 alunos; 12 turmas (18,2 alunos por turma); 12 professores; matrículas por etapa: creche 85, pré-escola 133; 85 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Maria Maria de Castro Sarmento (União dos Palmares, Inep 27024130)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024130).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 353 alunos; 35 turmas (10,1 alunos por turma); 25 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 32, pré-escola 49, anos iniciais 127, anos finais 74, EJA 71; 119 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 6,7, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 22%; nos anos finais 34%; regularidade dos professores 4,4 de 5; distorção idade-série nos anos iniciais 1,6%; nos anos finais 5,4%.
@@ -372,6 +400,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 334; já no adequado; aprovação 100%; Ideb 9,9; 127 matrículas na etapa. A Escola Municipal Maria Maria de Castro Sarmento já está no adequado em Matemática no 5º ano (média 333,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Pe Donald Robert Macgyllivray (União dos Palmares, Inep 27024717)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024717).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 650 alunos; 38 turmas (17,1 alunos por turma); 33 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 90, anos iniciais 271, anos finais 192, EJA 97; 226 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 10,0, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 41%; nos anos finais 41%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 1,5%; nos anos finais 7,8%.
@@ -383,6 +412,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 327; já no adequado; aprovação 100%; Ideb 10,0; 271 matrículas na etapa. A Escola Municipal Pe Donald Robert Macgyllivray já está no adequado em Matemática no 5º ano (média 327,3). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Pedro Candido da Silva (União dos Palmares, Inep 27024857)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024857).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 179 alunos; 23 turmas (7,8 alunos por turma); 14 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 17, pré-escola 14, anos iniciais 35, anos finais 59, EJA 54; 43 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 0,0, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 38%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 5,7%; nos anos finais 1,7%.
@@ -392,6 +422,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 9º ano, matemática:** média 366; já no adequado; aprovação 100%; Ideb 8,4; 59 matrículas na etapa. A Escola Municipal Pedro Candido da Silva já está no adequado em Matemática no 9º ano (média 365,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Pedro Pereira da Silva (União dos Palmares, Inep 27024970)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024970).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 235 alunos; 24 turmas (9,8 alunos por turma); 17 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 20, pré-escola 31, anos iniciais 93, anos finais 69, EJA 22; 123 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 10,0, tecnologia 7,2, esporte 7,3, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 54%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 1,1%; nos anos finais 2,9%.
@@ -403,6 +434,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 336; já no adequado; aprovação 100%; Ideb 10,0; 93 matrículas na etapa. A Escola Municipal Pedro Pereira da Silva já está no adequado em Matemática no 5º ano (média 336,2). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Profa Maria Augusta Duarte Sarmento (União dos Palmares, Inep 27049329)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049329).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 277 alunos; 17 turmas (16,3 alunos por turma); 13 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 60, pré-escola 67, anos iniciais 150; 161 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 66%; nos anos finais 6%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 1,3%.
@@ -411,6 +443,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 338; já no adequado; aprovação 100%; Ideb 9,9; 150 matrículas na etapa. A Escola Municipal Profa Maria Augusta Duarte Sarmento já está no adequado em Matemática no 5º ano (média 337,5). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Professora Elizabete Santos (União dos Palmares, Inep 27025020)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27025020).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 361 alunos; 38 turmas (9,5 alunos por turma); 24 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 35, pré-escola 50, anos iniciais 106, anos finais 92, EJA 78; 116 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 7,2, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 7%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 0,9%; nos anos finais 4,3%.
@@ -422,6 +455,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 334; já no adequado; aprovação 100%; Ideb 10,0; 106 matrículas na etapa. A Escola Municipal Professora Elizabete Santos já está no adequado em Matemática no 5º ano (média 334,4). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Professora Filomena Medeiros (União dos Palmares, Inep 27024008)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024008).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 321 alunos; 12 turmas (26,8 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 321; 122 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 8,7, acessibilidade 8,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 52%; nos anos finais 12%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 1,6%.
@@ -430,6 +464,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 325; já no adequado; aprovação 100%; Ideb 9,9; 321 matrículas na etapa. A Escola Municipal Professora Filomena Medeiros já está no adequado em Matemática no 5º ano (média 324,8). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Salome da Rocha Barros (União dos Palmares, Inep 27218074)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218074).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 1.033 alunos; 50 turmas (20,7 alunos por turma); 50 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 66, pré-escola 118, anos iniciais 409, anos finais 368, EJA 72; 331 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 6,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 59%; nos anos finais 54%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 2,9%; nos anos finais 8,4%.
@@ -441,6 +476,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 - **Saeb 2025, 5º ano, matemática:** média 334; já no adequado; aprovação 100%; Ideb 9,9; 409 matrículas na etapa. A Escola Municipal Salome da Rocha Barros já está no adequado em Matemática no 5º ano (média 333,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola Municipal Zumbi dos Palmares (União dos Palmares, Inep 27024300)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27024300).
 - **Perfil (Censo 2025):** rural; 303 alunos; 14 turmas (21,6 alunos por turma); 14 professores; matrículas por etapa: creche 109, pré-escola 194; 109 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,5 de 5.

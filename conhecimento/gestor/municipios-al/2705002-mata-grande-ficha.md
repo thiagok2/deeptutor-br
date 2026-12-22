@@ -6,9 +6,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Mata Grande, rede:** 5.064 matrículas na rede municipal (Censo Escolar 2025); 3.527 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 21.844 habitantes (Censo 2022).
 - **Onde Mata Grande mais precisa avançar:** Ideb anos iniciais (102º de 102); aprendizado adequado no 5º ano (101º de 102); tempo integral nos anos iniciais (100º de 102). Lista completa em 'deficiências'.
 
+## Mata Grande: onde ver no Observatório EduTrilha
+- **Telas de Mata Grande no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705002), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705002/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705002/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705002/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705002/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Mata Grande: deficiências: onde a rede está atrás
-- **Mata Grande, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,0 mi a R$ 1,4 mi (R$ 340 por aluno; a 42ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,0 milhão e R$ 1,4 milhão do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Mata Grande, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Mata Grande, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,0 mi a R$ 1,4 mi (R$ 340 por aluno; a 42ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,0 milhão e R$ 1,4 milhão do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705002/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Mata Grande, pré-escola, que é obrigatória:** 84% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Mata Grande, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Ideb anos iniciais: 4,9, 102º de 102; mediana 6,2.
@@ -96,7 +98,7 @@ Escolas de Mata Grande pelo Saeb de 2025, em grupos pela distância do aprendiza
 - **Mata Grande, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Educacao Basica Monsenhor Aloysio Vianna Martins (9º ano matemática, faltam 3,6).
 - **Mata Grande, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal de Educacao Basica Jose Nezeiro Gomes (5º ano português, faltam 7,2; 5º ano matemática, faltam 17,4; 9º ano português, faltam 24,4); Escola Municipal de Educacao Basica Professora Ananete Cavalcante Gomes (5º ano matemática, faltam 13,6; 5º ano português, faltam 15,3); Escola Municipal de Educacao Basica Monsenhor Aloysio Vianna Martins (5º ano português, faltam 18,5); Escola Municipal de Educacao Basica Jeoval Barbosa dos Santos (5º ano português, faltam 21,0).
 - **Mata Grande, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 5 escolas. Escola Municipal de Educacao Basica Monsenhor Aloysio Vianna Martins (9º ano português, faltam 30,6; 5º ano matemática, faltam 31,4); Escola Municipal de Educacao Basica Professora Maria Olina Soares (5º ano matemática, faltam 31,9; 5º ano português, faltam 33,8; 9º ano português, faltam 63,7; 9º ano matemática, faltam 90,5); Escola Municipal de Educacao Basica Jeoval Barbosa dos Santos (5º ano matemática, faltam 36,9; 9º ano português, faltam 58,2; 9º ano matemática, faltam 70,2); Escola Municipal de Educacao Basica Jose Nezeiro Gomes (9º ano matemática, faltam 44,5); Escola Municipal de Educacao Basica Professora Ananete Cavalcante Gomes (9º ano português, faltam 60,8; 9º ano matemática, faltam 73,3).
-- **Mata Grande, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Mata Grande, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705002/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -109,11 +111,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Mata Grande que est
 - **Mata Grande, com quem aprender em mudança do Ideb anos iniciais, 2019 a 2025** (Mata Grande: ±0,0): Traipu está à frente, com +2,5 (3.626 alunos no VAAR, renda R$ 600); Porto Real do Colégio está à frente, com +2,3 (2.455 alunos no VAAR, renda R$ 571).
 
 ## Mata Grande: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Mata Grande, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Mata Grande, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Mata Grande, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Mata Grande, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2705002/2703205) põe as redes lado a lado.
 
-- **Igreja Nova, comparada com Mata Grande** (3.592 alunos contados no VAAR; Mata Grande tem 3.527): Ideb anos iniciais 5,3 (Mata Grande: 4,9); Ideb anos finais 4,9 (Mata Grande: 4,8); aprendizado adequado no 5º ano 52% (Mata Grande: 30%); alunos alfabetizados no 2º ano 68% (Mata Grande: 78%); gasto com educação por aluno R$ 15.841 (Mata Grande: R$ 13.396); VAAR por aluno, 2025 e 2026 R$ 0 (Mata Grande: R$ 1.275); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.632 (Mata Grande: R$ 340).
-- **Boca da Mata, comparada com Mata Grande** (3.011 alunos contados no VAAR; Mata Grande tem 3.527): Ideb anos iniciais 6,2 (Mata Grande: 4,9); Ideb anos finais 5,1 (Mata Grande: 4,8); aprendizado adequado no 5º ano 57% (Mata Grande: 30%); alunos alfabetizados no 2º ano 88% (Mata Grande: 78%); gasto com educação por aluno R$ 11.291 (Mata Grande: R$ 13.396); VAAR por aluno, 2025 e 2026 R$ 2.098 (Mata Grande: R$ 1.275); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Mata Grande: R$ 340).
-- **Piranhas, comparada com Mata Grande** (4.052 alunos contados no VAAR; Mata Grande tem 3.527): Ideb anos iniciais 5,9 (Mata Grande: 4,9); Ideb anos finais 5,1 (Mata Grande: 4,8); aprendizado adequado no 5º ano 42% (Mata Grande: 30%); alunos alfabetizados no 2º ano 51% (Mata Grande: 78%); gasto com educação por aluno R$ 12.962 (Mata Grande: R$ 13.396); VAAR por aluno, 2025 e 2026 R$ 1.388 (Mata Grande: R$ 1.275); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Mata Grande: R$ 340).
+- **Igreja Nova, comparada com Mata Grande** (3.592 alunos contados no VAAR; Mata Grande tem 3.527): Ideb anos iniciais 5,3 (Mata Grande: 4,9); Ideb anos finais 4,9 (Mata Grande: 4,8); aprendizado adequado no 5º ano 52% (Mata Grande: 30%); alunos alfabetizados no 2º ano 68% (Mata Grande: 78%); gasto com educação por aluno R$ 15.841 (Mata Grande: R$ 13.396); VAAR por aluno, 2025 e 2026 R$ 0 (Mata Grande: R$ 1.275); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.632 (Mata Grande: R$ 340). Lado a lado no Observatório: [Mata Grande e Igreja Nova](https://edutrilha.com.br/observatorio/comparar/2705002/2703205).
+- **Boca da Mata, comparada com Mata Grande** (3.011 alunos contados no VAAR; Mata Grande tem 3.527): Ideb anos iniciais 6,2 (Mata Grande: 4,9); Ideb anos finais 5,1 (Mata Grande: 4,8); aprendizado adequado no 5º ano 57% (Mata Grande: 30%); alunos alfabetizados no 2º ano 88% (Mata Grande: 78%); gasto com educação por aluno R$ 11.291 (Mata Grande: R$ 13.396); VAAR por aluno, 2025 e 2026 R$ 2.098 (Mata Grande: R$ 1.275); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Mata Grande: R$ 340). Lado a lado no Observatório: [Mata Grande e Boca da Mata](https://edutrilha.com.br/observatorio/comparar/2705002/2701001).
+- **Piranhas, comparada com Mata Grande** (4.052 alunos contados no VAAR; Mata Grande tem 3.527): Ideb anos iniciais 5,9 (Mata Grande: 4,9); Ideb anos finais 5,1 (Mata Grande: 4,8); aprendizado adequado no 5º ano 42% (Mata Grande: 30%); alunos alfabetizados no 2º ano 51% (Mata Grande: 78%); gasto com educação por aluno R$ 12.962 (Mata Grande: R$ 13.396); VAAR por aluno, 2025 e 2026 R$ 1.388 (Mata Grande: R$ 1.275); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Mata Grande: R$ 340). Lado a lado no Observatório: [Mata Grande e Piranhas](https://edutrilha.com.br/observatorio/comparar/2705002/2707107).
 - **Mediana das redes municipais do estado, para comparar com Mata Grande:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Mata Grande: posição entre as redes municipais de Alagoas
@@ -175,7 +177,7 @@ Redes de Alagoas com população parecida com a de Mata Grande, lado a lado. Par
 R$ 4,5 mi de 2023 a 2026 (2025: R$ 1,2 mi · 2026: R$ 3,3 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.275 por aluno: 62º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Mata Grande deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 1,0 mi a R$ 1,4 mi em 2025 e 2026, R$ 340 por aluno. Em 2025, deixaram de entrar entre R$ 1,0 milhão e R$ 1,4 milhão do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 1,0 mi a R$ 1,4 mi em 2025 e 2026, R$ 340 por aluno. Em 2025, deixaram de entrar entre R$ 1,0 milhão e R$ 1,4 milhão do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705002/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Mata Grande deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 1,1 milhão e R$ 1,5 milhão do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -195,6 +197,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Mata Grande?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igreja Nova, Boca da Mata, Piranhas. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Mata Grande, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Mata Grande no Observatório EduTrilha?**
+Nas telas de Mata Grande: [Resultados](https://edutrilha.com.br/observatorio/municipio/2705002), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705002/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705002/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705002/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705002/plano).
+
 
 ## Mata Grande: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -203,40 +208,47 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 37 escolas da rede municipal de Mata Grande no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Diva Vilar Malta (Mata Grande, Inep 27054543)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054543).
 - **Perfil (Censo 2025):** urbana; 351 alunos; 14 turmas (25,1 alunos por turma); 21 professores; matrículas por etapa: creche 351; 183 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 6,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Cria Professora Jane Cleide Pereira de Sa (Mata Grande, Inep 27055086)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055086).
 - **Perfil (Censo 2025):** rural; 200 alunos; 8 turmas (25,0 alunos por turma); 10 professores; matrículas por etapa: creche 200; 54 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Angical (Mata Grande, Inep 27002098)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002098).
 - **Perfil (Censo 2025):** anos iniciais; rural; 83 alunos; 5 turmas (16,6 alunos por turma); 6 professores; matrículas por etapa: creche 9, pré-escola 7, anos iniciais 35, EJA 32.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Belo Horizonte (Mata Grande, Inep 27002136)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002136).
 - **Perfil (Censo 2025):** anos iniciais; rural; 22 alunos; 2 turmas (11,0 alunos por turma); 2 professores; matrículas por etapa: creche 4, pré-escola 4, anos iniciais 14.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Buenos Aires (Mata Grande, Inep 27213781)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27213781).
 - **Perfil (Censo 2025):** anos iniciais; rural; 84 alunos; 5 turmas (16,8 alunos por turma); 6 professores; matrículas por etapa: creche 5, pré-escola 10, anos iniciais 39, EJA 30.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 10 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Escola Municipal de Educacao Basica Cafundo I (Mata Grande, Inep 27213919)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27213919).
 - **Perfil (Censo 2025):** anos iniciais; rural; 37 alunos; 2 turmas (18,5 alunos por turma); 2 professores; matrículas por etapa: creche 7, pré-escola 11, anos iniciais 19.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Capim Acu (Mata Grande, Inep 27002160)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002160).
 - **Perfil (Censo 2025):** anos iniciais; rural; 43 alunos; 3 turmas (14,3 alunos por turma); 4 professores; matrículas por etapa: creche 1, pré-escola 10, anos iniciais 23, EJA 9.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -244,48 +256,56 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Colonia (Mata Grande, Inep 27002683)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002683).
 - **Perfil (Censo 2025):** anos iniciais; rural; 26 alunos; 2 turmas (13,0 alunos por turma); 2 professores; matrículas por etapa: creche 1, pré-escola 3, anos iniciais 22.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Crispim (Mata Grande, Inep 27002179)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002179).
 - **Perfil (Censo 2025):** anos iniciais; rural; 62 alunos; 3 turmas (20,7 alunos por turma); 3 professores; matrículas por etapa: creche 4, pré-escola 13, anos iniciais 27, EJA 18.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 7,4%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (8 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Dr Artur de Araujo Jorge (Mata Grande, Inep 27002187)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002187).
 - **Perfil (Censo 2025):** anos iniciais; rural; 91 alunos; 4 turmas (22,8 alunos por turma); 6 professores; matrículas por etapa: creche 2, pré-escola 12, anos iniciais 28, EJA 49.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 6,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 12%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (7 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Dr Guilherme Gracindo Soares Palmeira (Mata Grande, Inep 27002802)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002802).
 - **Perfil (Censo 2025):** anos iniciais; rural; 34 alunos; 3 turmas (11,3 alunos por turma); 3 professores; matrículas por etapa: creche 3, pré-escola 6, anos iniciais 11, EJA 14.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Dr Manoel Candido Carneiro da Silva (Mata Grande, Inep 27002799)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002799).
 - **Perfil (Censo 2025):** anos iniciais; rural; 15 alunos; 2 turmas (7,5 alunos por turma); 2 professores; matrículas por etapa: pré-escola 3, anos iniciais 12.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Gerson Albuquerque Maranhao (Mata Grande, Inep 27002691)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002691).
 - **Perfil (Censo 2025):** anos iniciais; rural; 63 alunos; 4 turmas (15,8 alunos por turma); 5 professores; matrículas por etapa: creche 5, pré-escola 6, anos iniciais 16, EJA 36.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Jaburu (Mata Grande, Inep 27002276)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002276).
 - **Perfil (Censo 2025):** anos iniciais; rural; 34 alunos; 2 turmas (17,0 alunos por turma); 2 professores; matrículas por etapa: creche 4, pré-escola 9, anos iniciais 21.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 6,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Jeoval Barbosa dos Santos (Mata Grande, Inep 27054535)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054535).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 353 alunos; 15 turmas (23,5 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 121, pré-escola 15, anos iniciais 58, anos finais 117, EJA 42.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 10,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 33%; distorção idade-série nos anos iniciais 0,0%; nos anos finais 6,0%.
@@ -297,6 +317,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 - **Saeb 2025, 5º ano, matemática:** média 188; muito atrás, com muito espaço para subir; faltam 36,9 pontos para o adequado; aprovação 100%; Ideb 4,8; 58 matrículas na etapa. A Escola Municipal de Educacao Basica Jeoval Barbosa dos Santos está 36,9 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Jose Nezeiro Gomes (Mata Grande, Inep 27054519)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054519).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 143 alunos; 10 turmas (14,3 alunos por turma); 12 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 34, pré-escola 7, anos iniciais 30, anos finais 72.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 18%; distorção idade-série nos anos iniciais 0,0%; nos anos finais 5,6%.
@@ -308,24 +329,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 - **Saeb 2025, 5º ano, matemática:** média 208; no caminho; faltam 17,4 pontos para o adequado; aprovação 100%; Ideb 5,4; 30 matrículas na etapa. A Escola Municipal de Educacao Basica Jose Nezeiro Gomes está a 17,4 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Lagoa de Santa Cruz (Mata Grande, Inep 27002322)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002322).
 - **Perfil (Censo 2025):** anos iniciais; rural; 51 alunos; 3 turmas (17,0 alunos por turma); 4 professores; matrículas por etapa: creche 2, pré-escola 9, anos iniciais 22, EJA 18.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 13,6%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Marechal Candido Rondon (Mata Grande, Inep 27002357)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002357).
 - **Perfil (Censo 2025):** anos iniciais; rural; 19 alunos; 2 turmas (9,5 alunos por turma); 2 professores; matrículas por etapa: creche 1, pré-escola 6, anos iniciais 12.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Maria Judite Vilar (Mata Grande, Inep 27054527)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054527).
 - **Perfil (Censo 2025):** anos iniciais; rural; 184 alunos; 10 turmas (18,4 alunos por turma); 10 professores; matrículas por etapa: pré-escola 84, anos iniciais 100.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 6,0. **Falta:** internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 42%; distorção idade-série nos anos iniciais 1,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Monsenhor Aloysio Vianna Martins (Mata Grande, Inep 27220443)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220443).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 1.164 alunos; 35 turmas (33,3 alunos por turma); 46 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 479, anos finais 599, EJA 86; 46 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 55%; nos anos finais 47%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 4,6%; nos anos finais 8,8%.
@@ -337,6 +362,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 - **Saeb 2025, 5º ano, matemática:** média 194; muito atrás, com muito espaço para subir; faltam 31,4 pontos para o adequado; aprovação 99%; Ideb 4,9; 479 matrículas na etapa. A Escola Municipal de Educacao Basica Monsenhor Aloysio Vianna Martins está 31,4 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Nezinho Pereira (Mata Grande, Inep 27002896)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002896).
 - **Perfil (Censo 2025):** anos iniciais; rural; 80 alunos; 6 turmas (13,3 alunos por turma); 8 professores; matrículas por etapa: creche 3, pré-escola 12, anos iniciais 28, EJA 37.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -344,30 +370,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Olho Dagua Seco (Mata Grande, Inep 27002390)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002390).
 - **Perfil (Censo 2025):** anos iniciais; rural; 24 alunos; 2 turmas (12,0 alunos por turma); 2 professores; matrículas por etapa: creche 5, pré-escola 7, anos iniciais 12.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Pe de Ladeira (Mata Grande, Inep 27002594)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002594).
 - **Perfil (Censo 2025):** anos iniciais; rural; 59 alunos; 5 turmas (11,8 alunos por turma); 5 professores; matrículas por etapa: creche 1, pré-escola 11, anos iniciais 23, EJA 24.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 4,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Pedro Rodrigues de Oliveira Ribeiro (Mata Grande, Inep 27002438)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002438).
 - **Perfil (Censo 2025):** anos iniciais; rural; 15 alunos; 2 turmas (7,5 alunos por turma); 2 professores; matrículas por etapa: creche 2, pré-escola 3, anos iniciais 10.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 6,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 12%; nos anos finais 12%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 10,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Poco Branco (Mata Grande, Inep 27002055)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002055).
 - **Perfil (Censo 2025):** anos iniciais; rural; 49 alunos; 3 turmas (16,3 alunos por turma); 3 professores; matrículas por etapa: creche 6, pré-escola 16, anos iniciais 27.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 12%; nos anos finais 12%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Professor Afranio Salgado Lages (Mata Grande, Inep 27002810)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002810).
 - **Perfil (Censo 2025):** anos iniciais; rural; 87 alunos; 5 turmas (17,4 alunos por turma); 5 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 19, pré-escola 22, anos iniciais 46.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -375,6 +406,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Professora Ananete Cavalcante Gomes (Mata Grande, Inep 27217116)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217116).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 454 alunos; 21 turmas (21,6 alunos por turma); 27 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 113, anos finais 228, EJA 113; 74 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 42%; nos anos finais 42%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 9,7%; nos anos finais 12,7%.
@@ -386,12 +418,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 - **Saeb 2025, 5º ano, matemática:** média 211; no caminho; faltam 13,6 pontos para o adequado; aprovação 99%; Ideb 5,3; 113 matrículas na etapa. A Escola Municipal de Educacao Basica Professora Ananete Cavalcante Gomes está a 13,6 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Professora Lysette Lisboa Martins (Mata Grande, Inep 27002527)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002527).
 - **Perfil (Censo 2025):** urbana; 219 alunos; 8 turmas (27,4 alunos por turma); 8 professores; matrículas por etapa: pré-escola 219.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Professora Maria Olina Soares (Mata Grande, Inep 27002659)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002659).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 431 alunos; 14 turmas (30,8 alunos por turma); 21 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 124, anos finais 263, EJA 44; 97 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 10,0, tecnologia 10,0, esporte 7,3, acessibilidade 2,0. **Falta:** banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 65%; nos anos finais 65%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 10,5%; nos anos finais 15,6%.
@@ -403,18 +437,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 - **Saeb 2025, 5º ano, matemática:** média 193; muito atrás, com muito espaço para subir; faltam 31,9 pontos para o adequado; aprovação 100%; Ideb 4,7; 124 matrículas na etapa. A Escola Municipal de Educacao Basica Professora Maria Olina Soares está 31,9 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Renato Ribeiro Torres (Mata Grande, Inep 27002829)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002829).
 - **Perfil (Censo 2025):** anos iniciais; rural; 64 alunos; 4 turmas (16,0 alunos por turma); 4 professores; matrículas por etapa: creche 9, pré-escola 12, anos iniciais 43.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Saco dos Mirandas (Mata Grande, Inep 27002454)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002454).
 - **Perfil (Censo 2025):** anos iniciais; rural; 31 alunos; 2 turmas (15,5 alunos por turma); 2 professores; matrículas por etapa: creche 3, pré-escola 10, anos iniciais 18.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Santa Luzia (Mata Grande, Inep 27002624)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002624).
 - **Perfil (Censo 2025):** anos iniciais; rural; 52 alunos; 3 turmas (17,3 alunos por turma); 3 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 6, pré-escola 13, anos iniciais 33.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -422,6 +459,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Santa Rosa (Mata Grande, Inep 27002489)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002489).
 - **Perfil (Censo 2025):** anos iniciais; rural; 102 alunos; 5 turmas (20,4 alunos por turma); 7 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 7, pré-escola 15, anos iniciais 30, EJA 50.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -429,18 +467,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Sao Jose (Mata Grande, Inep 27002667)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002667).
 - **Perfil (Censo 2025):** anos iniciais; rural; 92 alunos; 5 turmas (18,4 alunos por turma); 6 professores; matrículas por etapa: creche 4, pré-escola 14, anos iniciais 19, EJA 55.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Simiana (Mata Grande, Inep 27002780)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002780).
 - **Perfil (Censo 2025):** anos iniciais; rural; 138 alunos; 8 turmas (17,3 alunos por turma); 11 professores; matrículas por etapa: creche 3, pré-escola 11, anos iniciais 35, EJA 89.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Terra Nova (Mata Grande, Inep 27213854)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27213854).
 - **Perfil (Censo 2025):** anos iniciais; rural; 36 alunos; 3 turmas (12,0 alunos por turma); 3 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 1, pré-escola 10, anos iniciais 25.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 56%; nos anos finais 12%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -448,6 +489,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igrej
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Tingui (Mata Grande, Inep 27002497)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27002497).
 - **Perfil (Censo 2025):** anos iniciais; rural; 72 alunos; 4 turmas (18,0 alunos por turma); 5 professores; matrículas por etapa: creche 5, pré-escola 11, anos iniciais 29, EJA 27.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 6,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 6,9%.

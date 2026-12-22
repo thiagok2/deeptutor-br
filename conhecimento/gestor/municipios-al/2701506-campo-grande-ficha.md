@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Campo Grande se destaca entre as 102 redes municipais do estado:** mudança do Ideb anos finais, 2019 a 2025, +2,5 (8º de 100); aprendizado adequado no 9º ano, 75% (11º de 102); crianças de 4 e 5 anos na pré-escola, 103% (11º de 102); Ideb anos finais, 6,7 (12º de 101).
 - **Onde Campo Grande mais precisa avançar:** crianças de 0 a 3 anos na creche (102º de 102); distorção idade-série no fundamental (102º de 102); aulas com formação adequada, anos finais (101º de 102). Lista completa em 'deficiências'.
 
+## Campo Grande: onde ver no Observatório EduTrilha
+- **Telas de Campo Grande no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701506), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701506/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701506/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701506/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701506/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Campo Grande: deficiências: onde a rede está atrás
-- **Campo Grande, VAAR que deixou de entrar em 2025 e 2026:** R$ 829 mil a R$ 1,0 mi (R$ 740 por aluno; a 24ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 830 mil e R$ 1,0 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Campo Grande, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Campo Grande, VAAR que deixou de entrar em 2025 e 2026:** R$ 829 mil a R$ 1,0 mi (R$ 740 por aluno; a 24ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 830 mil e R$ 1,0 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701506/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Campo Grande, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Campo Grande, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Crianças de 0 a 3 anos na creche: 14%, 102º de 102; mediana 46%.
@@ -91,7 +93,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 Escolas de Campo Grande pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Campo Grande, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola de Ensino Fundamental Evanio Higino da Silva (9º ano matemática, faltam 3,7).
 - **Campo Grande, já no adequado** (média no adequado ou acima): 4 escolas. Escola de Ens Fund e Medio Prof Douglas Apratto Tenorio (9º ano português; 9º ano matemática); Escola de Ensino Fund Manoel Isidoro da Silva (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Evanio Higino da Silva (9º ano português; 5º ano português; 5º ano matemática); Escola Municipal Luis Belarmino dos Santos (5º ano português; 5º ano matemática).
-- **Campo Grande, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Campo Grande, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701506/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -104,11 +106,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Campo Grande que es
 - **Campo Grande, com quem aprender em aulas com formação adequada, anos iniciais** (Campo Grande: 60%): Flexeiras está à frente, com 100% (1.898 alunos no VAAR, renda R$ 656); Roteiro está à frente, com 100% (1.317 alunos no VAAR, renda R$ 665).
 
 ## Campo Grande: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Campo Grande, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Campo Grande, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Campo Grande, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Campo Grande, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2701506/2700607) põe as redes lado a lado.
 
-- **Barra de São Miguel, comparada com Campo Grande** (1.490 alunos contados no VAAR; Campo Grande tem 1.244): Ideb anos iniciais 6,2 (Campo Grande: 6,4); Ideb anos finais 4,7 (Campo Grande: 6,7); aprendizado adequado no 5º ano 53% (Campo Grande: 72%); alunos alfabetizados no 2º ano 61% (Campo Grande: 72%); gasto com educação por aluno R$ 12.464 (Campo Grande: R$ 10.606); VAAR por aluno, 2025 e 2026 R$ 1.551 (Campo Grande: R$ 1.769); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campo Grande: R$ 740).
-- **Olho d'Água do Casado, comparada com Campo Grande** (1.703 alunos contados no VAAR; Campo Grande tem 1.244): Ideb anos iniciais 5,0 (Campo Grande: 6,4); Ideb anos finais 4,5 (Campo Grande: 6,7); aprendizado adequado no 5º ano 34% (Campo Grande: 72%); alunos alfabetizados no 2º ano 51% (Campo Grande: 72%); gasto com educação por aluno R$ 14.713 (Campo Grande: R$ 10.606); VAAR por aluno, 2025 e 2026 R$ 939 (Campo Grande: R$ 1.769); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 421 (Campo Grande: R$ 740).
-- **São Miguel dos Milagres, comparada com Campo Grande** (1.736 alunos contados no VAAR; Campo Grande tem 1.244): Ideb anos iniciais 5,0 (Campo Grande: 6,4); Ideb anos finais 4,3 (Campo Grande: 6,7); aprendizado adequado no 5º ano 42% (Campo Grande: 72%); alunos alfabetizados no 2º ano 50% (Campo Grande: 72%); gasto com educação por aluno R$ 15.480 (Campo Grande: R$ 10.606); VAAR por aluno, 2025 e 2026 R$ 1.429 (Campo Grande: R$ 1.769); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campo Grande: R$ 740).
+- **Barra de São Miguel, comparada com Campo Grande** (1.490 alunos contados no VAAR; Campo Grande tem 1.244): Ideb anos iniciais 6,2 (Campo Grande: 6,4); Ideb anos finais 4,7 (Campo Grande: 6,7); aprendizado adequado no 5º ano 53% (Campo Grande: 72%); alunos alfabetizados no 2º ano 61% (Campo Grande: 72%); gasto com educação por aluno R$ 12.464 (Campo Grande: R$ 10.606); VAAR por aluno, 2025 e 2026 R$ 1.551 (Campo Grande: R$ 1.769); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campo Grande: R$ 740). Lado a lado no Observatório: [Campo Grande e Barra de São Miguel](https://edutrilha.com.br/observatorio/comparar/2701506/2700607).
+- **Olho d'Água do Casado, comparada com Campo Grande** (1.703 alunos contados no VAAR; Campo Grande tem 1.244): Ideb anos iniciais 5,0 (Campo Grande: 6,4); Ideb anos finais 4,5 (Campo Grande: 6,7); aprendizado adequado no 5º ano 34% (Campo Grande: 72%); alunos alfabetizados no 2º ano 51% (Campo Grande: 72%); gasto com educação por aluno R$ 14.713 (Campo Grande: R$ 10.606); VAAR por aluno, 2025 e 2026 R$ 939 (Campo Grande: R$ 1.769); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 421 (Campo Grande: R$ 740). Lado a lado no Observatório: [Campo Grande e Olho d'Água do Casado](https://edutrilha.com.br/observatorio/comparar/2701506/2705804).
+- **São Miguel dos Milagres, comparada com Campo Grande** (1.736 alunos contados no VAAR; Campo Grande tem 1.244): Ideb anos iniciais 5,0 (Campo Grande: 6,4); Ideb anos finais 4,3 (Campo Grande: 6,7); aprendizado adequado no 5º ano 42% (Campo Grande: 72%); alunos alfabetizados no 2º ano 50% (Campo Grande: 72%); gasto com educação por aluno R$ 15.480 (Campo Grande: R$ 10.606); VAAR por aluno, 2025 e 2026 R$ 1.429 (Campo Grande: R$ 1.769); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Campo Grande: R$ 740). Lado a lado no Observatório: [Campo Grande e São Miguel dos Milagres](https://edutrilha.com.br/observatorio/comparar/2701506/2708709).
 - **Mediana das redes municipais do estado, para comparar com Campo Grande:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Campo Grande: posição entre as redes municipais de Alagoas
@@ -170,7 +172,7 @@ Redes de Alagoas com população parecida com a de Campo Grande, lado a lado. Pa
 R$ 2,2 mi de 2023 a 2026 (2025: R$ 1,1 mi · 2026: R$ 1,1 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.769 por aluno: 25º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Campo Grande deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 829 mil a R$ 1,0 mi em 2025 e 2026, R$ 740 por aluno. Em 2026, deixaram de entrar entre R$ 830 mil e R$ 1,0 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 829 mil a R$ 1,0 mi em 2025 e 2026, R$ 740 por aluno. Em 2026, deixaram de entrar entre R$ 830 mil e R$ 1,0 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701506/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Campo Grande deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 670 mil e R$ 870 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -190,6 +192,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Campo Grande?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Barra de São Miguel, Olho d'Água do Casado, São Miguel dos Milagres. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Campo Grande, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Campo Grande no Observatório EduTrilha?**
+Nas telas de Campo Grande: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701506), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701506/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701506/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701506/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701506/plano).
+
 
 ## Campo Grande: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -198,6 +203,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Barra
 22 escolas da rede municipal de Campo Grande no Censo recente, em ordem de nome.
 
 ### Escola de Ens Fund e Medio Prof Douglas Apratto Tenorio (Campo Grande, Inep 27017630)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017630).
 - **Perfil (Censo 2025):** anos finais; urbana; 314 alunos; 12 turmas (26,2 alunos por turma); 23 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 314; 73 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 6,7, acessibilidade 6,0. **Falta:** internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 31%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos finais 27,7%.
@@ -206,30 +212,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Barra
 - **Saeb 2025, 9º ano, matemática:** média 336; já no adequado; aprovação 95%; Ideb 7,4; 314 matrículas na etapa. A Escola de Ens Fund e Medio Prof Douglas Apratto Tenorio já está no adequado em Matemática no 9º ano (média 335,8). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fund Antonio Ponciano da Silva (Campo Grande, Inep 27017451)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017451).
 - **Perfil (Censo 2025):** anos iniciais; rural; 82 alunos; 4 turmas (20,5 alunos por turma); 7 professores; matrículas por etapa: pré-escola 1, anos iniciais 12, EJA 69; 11 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 12%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fund Apolinario G dos Santos (Campo Grande, Inep 27017460)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017460).
 - **Perfil (Censo 2025):** anos iniciais; rural; 48 alunos; 3 turmas (16,0 alunos por turma); 4 professores; matrículas por etapa: creche 1, pré-escola 2, anos iniciais 20, EJA 25; 19 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 1,9 de 5; distorção idade-série nos anos iniciais 15,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fund Leobino Jose dos Santos (Campo Grande, Inep 27017486)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017486).
 - **Perfil (Censo 2025):** anos iniciais; rural; 39 alunos; 2 turmas (19,5 alunos por turma); 3 professores; matrículas por etapa: pré-escola 4, anos iniciais 9, EJA 26; 8 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 11,1%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola de Ensino Fund Manoel Felisberto da Cruz (Campo Grande, Inep 27017508)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017508).
 - **Perfil (Censo 2025):** anos iniciais; rural; 35 alunos; 3 turmas (11,7 alunos por turma); 4 professores; matrículas por etapa: pré-escola 2, anos iniciais 18, EJA 15.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 12%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 22,2%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fund Manoel Isidoro da Silva (Campo Grande, Inep 27017680)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017680).
 - **Perfil (Censo 2025):** anos iniciais; rural; 149 alunos; 8 turmas (18,6 alunos por turma); 10 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 20, anos iniciais 81, EJA 48.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 4,3 de 5; distorção idade-série nos anos iniciais 22,2%.
@@ -238,36 +249,42 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Barra
 - **Saeb 2025, 5º ano, matemática:** média 258; já no adequado; aprovação 100%; Ideb 7,3; 81 matrículas na etapa. A Escola de Ensino Fund Manoel Isidoro da Silva já está no adequado em Matemática no 5º ano (média 257,8). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fund Manoel Lopes da Silva (Campo Grande, Inep 27017524)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017524).
 - **Perfil (Censo 2025):** anos iniciais; rural; 17 alunos; 1 turma (17,0 alunos por turma); 1 professor; matrículas por etapa: creche 1, pré-escola 5, anos iniciais 11; 11 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 1,9 de 5; distorção idade-série nos anos iniciais 27,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fund Nossa Senhora da Conceicao (Campo Grande, Inep 27017540)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017540).
 - **Perfil (Censo 2025):** anos iniciais; rural; 78 alunos; 5 turmas (15,6 alunos por turma); 6 professores; matrículas por etapa: pré-escola 10, anos iniciais 18, EJA 50.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 16,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fund Paulo de Queiroz Moura (Campo Grande, Inep 27017648)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017648).
 - **Perfil (Censo 2025):** anos iniciais; rural; 61 alunos; 3 turmas (20,3 alunos por turma); 4 professores; matrículas por etapa: creche 3, pré-escola 15, anos iniciais 14, EJA 29.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola de Ensino Fund Sulino Jose da Rocha (Campo Grande, Inep 27218406)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218406).
 - **Perfil (Censo 2025):** anos iniciais; rural; 66 alunos; 4 turmas (16,5 alunos por turma); 5 professores; matrículas por etapa: pré-escola 4, anos iniciais 17, EJA 45.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 17,6%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fundamental Duque de Caxias (Campo Grande, Inep 27017656)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017656).
 - **Perfil (Censo 2025):** anos iniciais; rural; 40 alunos; 2 turmas (20,0 alunos por turma); 3 professores; matrículas por etapa: creche 2, pré-escola 2, anos iniciais 7, EJA 29; 7 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fundamental Evanio Higino da Silva (Campo Grande, Inep 27255000)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27255000).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 495 alunos; 20 turmas (24,8 alunos por turma); 36 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 78, anos finais 104, EJA 313; 77 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 5,6, esporte 8,7, acessibilidade 2,0. **Falta:** internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 56%; nos anos finais 31%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 19,2%; nos anos finais 40,4%.
@@ -279,12 +296,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Barra
 - **Saeb 2025, 5º ano, matemática:** média 247; já no adequado; aprovação 97%; Ideb 6,3; 78 matrículas na etapa. A Escola de Ensino Fundamental Evanio Higino da Silva já está no adequado em Matemática no 5º ano (média 247,0). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Francisco Ferreira da Silva (Campo Grande, Inep 27017664)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017664).
 - **Perfil (Censo 2025):** anos iniciais; rural; 61 alunos; 3 turmas (20,3 alunos por turma); 5 professores; matrículas por etapa: pré-escola 2, anos iniciais 7, EJA 52; 7 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fundamental Jose Paulo da Silva (Campo Grande, Inep 27017478)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017478).
 - **Perfil (Censo 2025):** anos iniciais; rural; 203 alunos; 9 turmas (22,6 alunos por turma); 14 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 1, pré-escola 13, anos iniciais 35, EJA 154.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 0%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 8,6%.
@@ -292,24 +311,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Barra
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola de Ensino Fundamental Manoel Joao Soares (Campo Grande, Inep 27017516)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017516).
 - **Perfil (Censo 2025):** anos iniciais; rural; 42 alunos; 3 turmas (14,0 alunos por turma); 5 professores; matrículas por etapa: pré-escola 10, anos iniciais 15, EJA 17; 14 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 20,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fundamental Pedro Paulo da Silva (Campo Grande, Inep 27017559)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017559).
 - **Perfil (Censo 2025):** anos iniciais; rural; 39 alunos; 2 turmas (19,5 alunos por turma); 2 professores; matrículas por etapa: anos iniciais 5, EJA 34; 5 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 1,6 de 5; distorção idade-série nos anos iniciais 40,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fundamental Princesa Isabel (Campo Grande, Inep 27017567)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017567).
 - **Perfil (Censo 2025):** anos iniciais; rural; 11 alunos; 1 turma (11,0 alunos por turma); 1 professor; matrículas por etapa: creche 1, pré-escola 3, anos iniciais 7; 7 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 12%; regularidade dos professores 1,3 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fundamental Senhor do Bomfim (Campo Grande, Inep 27017575)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017575).
 - **Perfil (Censo 2025):** anos iniciais; rural; 41 alunos; 2 turmas (20,5 alunos por turma); 2 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 23, EJA 18; 23 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 34,8%.
@@ -317,18 +340,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Barra
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola de Ensino Fundamental Tancredo Neves (Campo Grande, Inep 27017583)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017583).
 - **Perfil (Censo 2025):** anos iniciais; rural; 38 alunos; 2 turmas (19,0 alunos por turma); 3 professores; matrículas por etapa: creche 1, pré-escola 6, anos iniciais 9, EJA 22; 9 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 11,1%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola de Ensino Fundamental Ver Leocadio Soares (Campo Grande, Inep 27017605)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017605).
 - **Perfil (Censo 2025):** anos iniciais; rural; 58 alunos; 3 turmas (19,3 alunos por turma); 4 professores; matrículas por etapa: pré-escola 9, anos iniciais 15, EJA 34; 15 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 1,6 de 5; distorção idade-série nos anos iniciais 20,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Infantil e Fundamental Semente (Campo Grande, Inep 27218392)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218392).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 606 alunos; 29 turmas (20,9 alunos por turma); 50 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 40, pré-escola 89, anos iniciais 120, EJA 357; 89 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 6,7, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 54%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 6,7%.
@@ -336,6 +362,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Barra
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Luis Belarmino dos Santos (Campo Grande, Inep 27017494)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017494).
 - **Perfil (Censo 2025):** anos iniciais; rural; 117 alunos; 6 turmas (19,5 alunos por turma); 8 professores; matrículas por etapa: pré-escola 15, anos iniciais 37, EJA 65.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 5,4%.

@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Major Isidoro se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); tempo integral nos anos iniciais, 100% (1º de 102); crianças de 0 a 3 anos na creche, 68% (16º de 102); VAAR por aluno, 2025 e 2026, R$ 1.996 (17º de 102).
 - **Onde Major Isidoro mais precisa avançar:** mudança do Ideb anos iniciais, 2019 a 2025 (78º de 101). Lista completa em 'deficiências'.
 
+## Major Isidoro: onde ver no Observatório EduTrilha
+- **Telas de Major Isidoro no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2704401), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704401/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704401/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704401/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704401/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Major Isidoro: deficiências: onde a rede está atrás
 - **Major Isidoro, pré-escola, que é obrigatória:** 88% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Major Isidoro, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -86,12 +89,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Major Isidoro, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 5 (0%). Subiram desde 2023: 4 de 5.
 
 Escolas de Major Isidoro pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Major Isidoro, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal Jose Ferreira de Brito (5º ano matemática, faltam 1,3); Escola Municipal Rita Ferreira de Souza (5º ano português, faltam 3,3); Escola Municipal Vereador Ederlindo Rodrigues Tenorio (5º ano matemática, faltam 4,7).
+- **Major Isidoro, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal Jose Ferreira de Brito (5º ano matemática, faltam 1,3); Escola Municipal Rita Ferreira de Souza (5º ano português, faltam 3,3); Escola Municipal Vereador Ederlindo Rodrigues Tenorio (5º ano matemática, faltam 4,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704401/plano) mostra as escolas por grupo.
 - **Major Isidoro, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal Rita Ferreira de Souza (9º ano português, faltam 1,8).
 - **Major Isidoro, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal Paulo Leite Moraes (5º ano matemática, faltam 5,9); Centro Educacional Municipal Arnaldo Alves da Rocha (9º ano português, faltam 16,9); Escola Municipal Jose Lopes Sobrinho (9º ano português, faltam 24,8).
 - **Major Isidoro, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 5 escolas. Escola Municipal Silvio Amaral (9º ano português, faltam 32,9; 9º ano matemática, faltam 62,8); Escola Municipal Vereador Ederlindo Rodrigues Tenorio (9º ano português, faltam 35,7; 9º ano matemática, faltam 58,2); Escola Municipal Rita Ferreira de Souza (9º ano matemática, faltam 38,0); Centro Educacional Municipal Arnaldo Alves da Rocha (9º ano matemática, faltam 39,5); Escola Municipal Jose Lopes Sobrinho (9º ano matemática, faltam 45,8).
 - **Major Isidoro, já no adequado** (média no adequado ou acima): 7 escolas. Escola Municipal Jose Ferreira de Brito (5º ano português); Escola Municipal Jose Lopes Sobrinho (5º ano português; 5º ano matemática); Escola Municipal Luiz Gonzaga Alapenha do Amaral (5º ano português; 5º ano matemática); Escola Municipal Manoel Leao de Oliveira (5º ano português; 5º ano matemática); Escola Municipal Paulo Leite Moraes (5º ano português); Escola Municipal Rita Ferreira de Souza (5º ano matemática); Escola Municipal Vereador Ederlindo Rodrigues Tenorio (5º ano português).
-- **Major Isidoro, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Major Isidoro, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704401/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -104,11 +107,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Major Isidoro que e
 - **Major Isidoro, com quem aprender em alunos alfabetizados no 2º ano** (Major Isidoro: 65%): Maravilha está à frente, com 99% (1.724 alunos no VAAR, renda R$ 713); Ouro Branco está à frente, com 90% (2.045 alunos no VAAR, renda R$ 758).
 
 ## Major Isidoro: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Major Isidoro, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Major Isidoro, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Major Isidoro, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Major Isidoro, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2704401/2703809) põe as redes lado a lado.
 
-- **Joaquim Gomes, comparada com Major Isidoro** (2.999 alunos contados no VAAR; Major Isidoro tem 2.521): Ideb anos iniciais 5,3 (Major Isidoro: 6,4); Ideb anos finais 4,5 (Major Isidoro: 5,3); aprendizado adequado no 5º ano 33% (Major Isidoro: 64%); alunos alfabetizados no 2º ano 58% (Major Isidoro: 65%); gasto com educação por aluno R$ 11.726 (Major Isidoro: R$ 17.572); VAAR por aluno, 2025 e 2026 R$ 870 (Major Isidoro: R$ 1.996); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 427 (Major Isidoro: R$ 0).
-- **Lagoa da Canoa, comparada com Major Isidoro** (2.774 alunos contados no VAAR; Major Isidoro tem 2.521): Ideb anos iniciais 6,7 (Major Isidoro: 6,4); Ideb anos finais 4,7 (Major Isidoro: 5,3); aprendizado adequado no 5º ano 58% (Major Isidoro: 64%); alunos alfabetizados no 2º ano 52% (Major Isidoro: 65%); gasto com educação por aluno R$ 14.560 (Major Isidoro: R$ 17.572); VAAR por aluno, 2025 e 2026 R$ 2.162 (Major Isidoro: R$ 1.996); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Major Isidoro: R$ 0).
-- **Água Branca, comparada com Major Isidoro** (3.665 alunos contados no VAAR; Major Isidoro tem 2.521): Ideb anos iniciais 6,2 (Major Isidoro: 6,4); Ideb anos finais 4,8 (Major Isidoro: 5,3); aprendizado adequado no 5º ano 52% (Major Isidoro: 64%); alunos alfabetizados no 2º ano 68% (Major Isidoro: 65%); gasto com educação por aluno R$ 14.889 (Major Isidoro: R$ 17.572); VAAR por aluno, 2025 e 2026 R$ 1.623 (Major Isidoro: R$ 1.996); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Major Isidoro: R$ 0).
+- **Joaquim Gomes, comparada com Major Isidoro** (2.999 alunos contados no VAAR; Major Isidoro tem 2.521): Ideb anos iniciais 5,3 (Major Isidoro: 6,4); Ideb anos finais 4,5 (Major Isidoro: 5,3); aprendizado adequado no 5º ano 33% (Major Isidoro: 64%); alunos alfabetizados no 2º ano 58% (Major Isidoro: 65%); gasto com educação por aluno R$ 11.726 (Major Isidoro: R$ 17.572); VAAR por aluno, 2025 e 2026 R$ 870 (Major Isidoro: R$ 1.996); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 427 (Major Isidoro: R$ 0). Lado a lado no Observatório: [Major Isidoro e Joaquim Gomes](https://edutrilha.com.br/observatorio/comparar/2704401/2703809).
+- **Lagoa da Canoa, comparada com Major Isidoro** (2.774 alunos contados no VAAR; Major Isidoro tem 2.521): Ideb anos iniciais 6,7 (Major Isidoro: 6,4); Ideb anos finais 4,7 (Major Isidoro: 5,3); aprendizado adequado no 5º ano 58% (Major Isidoro: 64%); alunos alfabetizados no 2º ano 52% (Major Isidoro: 65%); gasto com educação por aluno R$ 14.560 (Major Isidoro: R$ 17.572); VAAR por aluno, 2025 e 2026 R$ 2.162 (Major Isidoro: R$ 1.996); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Major Isidoro: R$ 0). Lado a lado no Observatório: [Major Isidoro e Lagoa da Canoa](https://edutrilha.com.br/observatorio/comparar/2704401/2704104).
+- **Água Branca, comparada com Major Isidoro** (3.665 alunos contados no VAAR; Major Isidoro tem 2.521): Ideb anos iniciais 6,2 (Major Isidoro: 6,4); Ideb anos finais 4,8 (Major Isidoro: 5,3); aprendizado adequado no 5º ano 52% (Major Isidoro: 64%); alunos alfabetizados no 2º ano 68% (Major Isidoro: 65%); gasto com educação por aluno R$ 14.889 (Major Isidoro: R$ 17.572); VAAR por aluno, 2025 e 2026 R$ 1.623 (Major Isidoro: R$ 1.996); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Major Isidoro: R$ 0). Lado a lado no Observatório: [Major Isidoro e Água Branca](https://edutrilha.com.br/observatorio/comparar/2704401/2700102).
 - **Mediana das redes municipais do estado, para comparar com Major Isidoro:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Major Isidoro: posição entre as redes municipais de Alagoas
@@ -189,6 +192,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Major Isidoro?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Joaquim Gomes, Lagoa da Canoa, Água Branca. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Major Isidoro, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Major Isidoro no Observatório EduTrilha?**
+Nas telas de Major Isidoro: [Resultados](https://edutrilha.com.br/observatorio/municipio/2704401), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704401/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704401/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704401/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704401/plano).
+
 
 ## Major Isidoro: o que não se sabe
 - **Major Isidoro, não se sabe** (o dado não foi divulgado ou não está no banco; não quer dizer zero nem ruim): mudança do Ideb anos finais, 2019 a 2025. Quando falta o Ideb, o motivo comum é participação baixa no Saeb ou poucos alunos na série avaliada.
@@ -197,12 +203,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Joaqu
 15 escolas da rede municipal de Major Isidoro no Censo recente, em ordem de nome.
 
 ### Centro de Educacao Infantil Sonia Suruagy do Amaral (Major Isidoro, Inep 27333019)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27333019).
 - **Perfil (Censo 2025):** urbana; 276 alunos; 18 turmas (15,3 alunos por turma); 24 professores; matrículas por etapa: creche 167, pré-escola 109; 276 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 1,3, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional Municipal Arnaldo Alves da Rocha (Major Isidoro, Inep 27219100)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219100).
 - **Perfil (Censo 2025):** anos finais; urbana; 496 alunos; 14 turmas (35,4 alunos por turma); 40 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 496; 496 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 8,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 68%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos finais 12,9%.
@@ -212,24 +220,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Joaqu
 - **Saeb 2025, 9º ano, matemática:** média 260; muito atrás, com muito espaço para subir; faltam 39,5 pontos para o adequado; aprovação 100%; Ideb 5,3; 496 matrículas na etapa. A Centro Educacional Municipal Arnaldo Alves da Rocha está 39,5 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Centro Municipal de Educacao Infantil Suzana Prudente Lopes (Major Isidoro, Inep 27049701)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049701).
 - **Perfil (Censo 2025):** rural; 141 alunos; 9 turmas (15,7 alunos por turma); 16 professores; matrículas por etapa: creche 91, pré-escola 50; 130 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,2, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Antonio Ferreira de Brito (Major Isidoro, Inep 27010120)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010120).
 - **Perfil (Censo 2025):** rural; 50 alunos; 4 turmas (12,5 alunos por turma); 4 professores; matrículas por etapa: creche 28, pré-escola 22; 50 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 8,4, esporte 1,3, acessibilidade 8,0. **Falta:** quadra de esportes, rampa.
 - **Professores e trajetória:** regularidade dos professores 2,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Infantil Maria Nazare Souza (Major Isidoro, Inep 27050122)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050122).
 - **Perfil (Censo 2025):** urbana; 283 alunos; 16 turmas (17,7 alunos por turma); 27 professores; matrículas por etapa: creche 186, pré-escola 97; 283 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Jose Ferreira de Brito (Major Isidoro, Inep 27010147)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010147).
 - **Perfil (Censo 2025):** anos iniciais; rural; 172 alunos; 10 turmas (17,2 alunos por turma); 20 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 17, pré-escola 18, anos iniciais 74, EJA 63; 109 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 56%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 1,4%.
@@ -239,6 +251,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Joaqu
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 1,3 pontos para o adequado; aprovação 100%; Ideb 6,2; 74 matrículas na etapa. A Escola Municipal Jose Ferreira de Brito ficou a 1,3 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal Jose Lopes Sobrinho (Major Isidoro, Inep 27219119)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219119).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 352 alunos; 17 turmas (20,7 alunos por turma); 32 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 132, anos finais 96, EJA 124; 228 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 41%; nos anos finais 61%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 2,3%; nos anos finais 7,3%.
@@ -250,6 +263,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Joaqu
 - **Saeb 2025, 5º ano, matemática:** média 256; já no adequado; aprovação 100%; Ideb 7,2; 132 matrículas na etapa. A Escola Municipal Jose Lopes Sobrinho já está no adequado em Matemática no 5º ano (média 255,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Luiz Gonzaga Alapenha do Amaral (Major Isidoro, Inep 27010481)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010481).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 373 alunos; 18 turmas (20,7 alunos por turma); 31 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 307, EJA 66; 307 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 7,2, esporte 0,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 68%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 4,2%.
@@ -258,6 +272,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Joaqu
 - **Saeb 2025, 5º ano, matemática:** média 238; já no adequado; aprovação 100%; Ideb 6,6; 307 matrículas na etapa. A Escola Municipal Luiz Gonzaga Alapenha do Amaral já está no adequado em Matemática no 5º ano (média 238,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Manoel Leao de Oliveira (Major Isidoro, Inep 27010384)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010384).
 - **Perfil (Censo 2025):** anos iniciais; rural; 247 alunos; 13 turmas (19,0 alunos por turma); 22 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 44, pré-escola 32, anos iniciais 95, EJA 76; 171 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 44%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -266,6 +281,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Joaqu
 - **Saeb 2025, 5º ano, matemática:** média 245; já no adequado; aprovação 100%; Ideb 7,1; 95 matrículas na etapa. A Escola Municipal Manoel Leao de Oliveira já está no adequado em Matemática no 5º ano (média 244,9). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Olival Rodrigues Tenorio (Major Isidoro, Inep 27010333)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010333).
 - **Perfil (Censo 2025):** anos iniciais; rural; 182 alunos; 12 turmas (15,2 alunos por turma); 17 professores; nível socioeconômico (Inse) 1 de 8; matrículas por etapa: creche 46, pré-escola 36, anos iniciais 84, EJA 16; 166 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 7,2, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 69%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 2,4%.
@@ -273,6 +289,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Joaqu
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Paulo Leite Moraes (Major Isidoro, Inep 27010490)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010490).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 258 alunos; 15 turmas (17,2 alunos por turma); 28 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 168, EJA 90; 168 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,2, esporte 1,3, acessibilidade 8,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 2,4%.
@@ -281,12 +298,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Joaqu
 - **Saeb 2025, 5º ano, matemática:** média 219; no caminho; faltam 5,9 pontos para o adequado; aprovação 100%; Ideb 6,0; 168 matrículas na etapa. A Escola Municipal Paulo Leite Moraes está a 5,9 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Pedro Jose Gregorio (Major Isidoro, Inep 27010317)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010317).
 - **Perfil (Censo 2025):** rural; 42 alunos; 3 turmas (14,0 alunos por turma); 3 professores; matrículas por etapa: creche 27, pré-escola 15; 42 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** regularidade dos professores 2,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Rita Ferreira de Souza (Major Isidoro, Inep 27010236)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010236).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 280 alunos; 16 turmas (17,5 alunos por turma); 24 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 59, anos finais 68, EJA 153; 127 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 7,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 56%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 1,5%.
@@ -298,6 +317,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Joaqu
 - **Saeb 2025, 5º ano, matemática:** média 226; já no adequado; aprovação 100%; Ideb 5,9; 59 matrículas na etapa. A Escola Municipal Rita Ferreira de Souza já está no adequado em Matemática no 5º ano (média 226,3). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Silvio Amaral (Major Isidoro, Inep 27010520)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010520).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 305 alunos; 15 turmas (20,3 alunos por turma); 25 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 41, pré-escola 19, anos iniciais 77, anos finais 93, EJA 75; 230 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 6,7, tecnologia 10,0, esporte 7,3, acessibilidade 10,0. **Falta:** rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 27%; nos anos finais 67%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 4,3%.
@@ -307,6 +327,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Joaqu
 - **Saeb 2025, 9º ano, matemática:** média 237; muito atrás, com muito espaço para subir; faltam 62,8 pontos para o adequado; aprovação 100%; Ideb 4,7; 93 matrículas na etapa. A Escola Municipal Silvio Amaral está 62,8 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Vereador Ederlindo Rodrigues Tenorio (Major Isidoro, Inep 27010538)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27010538).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 447 alunos; 20 turmas (22,4 alunos por turma); 43 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 55, pré-escola 32, anos iniciais 113, anos finais 189, EJA 58; 389 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 7,2, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 56%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 10,6%.

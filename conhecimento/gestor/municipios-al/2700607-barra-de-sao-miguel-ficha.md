@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Barra de São Miguel se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos finais, 89% (1º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); aulas com formação adequada, anos iniciais, 95% (7º de 102); crianças de 4 e 5 anos na pré-escola, 103% (12º de 102).
 - **Onde Barra de São Miguel mais precisa avançar:** distorção idade-série no fundamental (91º de 102). Lista completa em 'deficiências'.
 
+## Barra de São Miguel: onde ver no Observatório EduTrilha
+- **Telas de Barra de São Miguel no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2700607), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700607/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700607/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700607/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700607/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Barra de São Miguel: deficiências: onde a rede está atrás
 - **Barra de São Miguel, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Distorção idade-série no fundamental: 14,2%, 91º de 102; mediana 8,6%.
@@ -79,11 +82,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Barra de São Miguel, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
 Escolas de Barra de São Miguel pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Barra de São Miguel, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Francelina Maria da Conceicao de Lira (5º ano matemática, faltam 3,7); Escola Municipal de Educacao Basica Professora Flora Soares de Araujo (5º ano matemática, faltam 4,2).
+- **Barra de São Miguel, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Francelina Maria da Conceicao de Lira (5º ano matemática, faltam 3,7); Escola Municipal de Educacao Basica Professora Flora Soares de Araujo (5º ano matemática, faltam 4,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700607/plano) mostra as escolas por grupo.
 - **Barra de São Miguel, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Educacao Basica Professora Medea Cavalcanti de Albuquerque (9º ano português, faltam 2,2).
 - **Barra de São Miguel, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal de Educacao Basica Professora Medea Cavalcanti de Albuquerque (9º ano matemática, faltam 55,1).
 - **Barra de São Miguel, já no adequado** (média no adequado ou acima): 4 escolas. Escola Municipal de Educacao Basica Francelina Maria da Conceicao de Lira (5º ano português); Escola Municipal de Educacao Basica Jose Vieira de Andrade (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Flora Soares de Araujo (5º ano português); Escola Municipal de Educacao Basica Profª Marinalva Goncalves Ferreira da Silva (5º ano português; 5º ano matemática).
-- **Barra de São Miguel, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Barra de São Miguel, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700607/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -96,11 +99,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Barra de São Migue
 - **Barra de São Miguel, com quem aprender em alunos alfabetizados no 2º ano** (Barra de São Miguel: 61%): Maravilha está à frente, com 99% (1.724 alunos no VAAR, renda R$ 713); Jacuípe está à frente, com 93% (997 alunos no VAAR, renda R$ 678).
 
 ## Barra de São Miguel: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Barra de São Miguel, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Barra de São Miguel, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Barra de São Miguel, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Barra de São Miguel, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2700607/2701506) põe as redes lado a lado.
 
-- **Campo Grande, comparada com Barra de São Miguel** (1.244 alunos contados no VAAR; Barra de São Miguel tem 1.490): Ideb anos iniciais 6,4 (Barra de São Miguel: 6,2); Ideb anos finais 6,7 (Barra de São Miguel: 4,7); aprendizado adequado no 5º ano 72% (Barra de São Miguel: 53%); alunos alfabetizados no 2º ano 72% (Barra de São Miguel: 61%); gasto com educação por aluno R$ 10.606 (Barra de São Miguel: R$ 12.464); VAAR por aluno, 2025 e 2026 R$ 1.769 (Barra de São Miguel: R$ 1.551); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 740 (Barra de São Miguel: R$ 0).
-- **Olho d'Água do Casado, comparada com Barra de São Miguel** (1.703 alunos contados no VAAR; Barra de São Miguel tem 1.490): Ideb anos iniciais 5,0 (Barra de São Miguel: 6,2); Ideb anos finais 4,5 (Barra de São Miguel: 4,7); aprendizado adequado no 5º ano 34% (Barra de São Miguel: 53%); alunos alfabetizados no 2º ano 51% (Barra de São Miguel: 61%); gasto com educação por aluno R$ 14.713 (Barra de São Miguel: R$ 12.464); VAAR por aluno, 2025 e 2026 R$ 939 (Barra de São Miguel: R$ 1.551); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 421 (Barra de São Miguel: R$ 0).
-- **São Miguel dos Milagres, comparada com Barra de São Miguel** (1.736 alunos contados no VAAR; Barra de São Miguel tem 1.490): Ideb anos iniciais 5,0 (Barra de São Miguel: 6,2); Ideb anos finais 4,3 (Barra de São Miguel: 4,7); aprendizado adequado no 5º ano 42% (Barra de São Miguel: 53%); alunos alfabetizados no 2º ano 50% (Barra de São Miguel: 61%); gasto com educação por aluno R$ 15.480 (Barra de São Miguel: R$ 12.464); VAAR por aluno, 2025 e 2026 R$ 1.429 (Barra de São Miguel: R$ 1.551); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Barra de São Miguel: R$ 0).
+- **Campo Grande, comparada com Barra de São Miguel** (1.244 alunos contados no VAAR; Barra de São Miguel tem 1.490): Ideb anos iniciais 6,4 (Barra de São Miguel: 6,2); Ideb anos finais 6,7 (Barra de São Miguel: 4,7); aprendizado adequado no 5º ano 72% (Barra de São Miguel: 53%); alunos alfabetizados no 2º ano 72% (Barra de São Miguel: 61%); gasto com educação por aluno R$ 10.606 (Barra de São Miguel: R$ 12.464); VAAR por aluno, 2025 e 2026 R$ 1.769 (Barra de São Miguel: R$ 1.551); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 740 (Barra de São Miguel: R$ 0). Lado a lado no Observatório: [Barra de São Miguel e Campo Grande](https://edutrilha.com.br/observatorio/comparar/2700607/2701506).
+- **Olho d'Água do Casado, comparada com Barra de São Miguel** (1.703 alunos contados no VAAR; Barra de São Miguel tem 1.490): Ideb anos iniciais 5,0 (Barra de São Miguel: 6,2); Ideb anos finais 4,5 (Barra de São Miguel: 4,7); aprendizado adequado no 5º ano 34% (Barra de São Miguel: 53%); alunos alfabetizados no 2º ano 51% (Barra de São Miguel: 61%); gasto com educação por aluno R$ 14.713 (Barra de São Miguel: R$ 12.464); VAAR por aluno, 2025 e 2026 R$ 939 (Barra de São Miguel: R$ 1.551); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 421 (Barra de São Miguel: R$ 0). Lado a lado no Observatório: [Barra de São Miguel e Olho d'Água do Casado](https://edutrilha.com.br/observatorio/comparar/2700607/2705804).
+- **São Miguel dos Milagres, comparada com Barra de São Miguel** (1.736 alunos contados no VAAR; Barra de São Miguel tem 1.490): Ideb anos iniciais 5,0 (Barra de São Miguel: 6,2); Ideb anos finais 4,3 (Barra de São Miguel: 4,7); aprendizado adequado no 5º ano 42% (Barra de São Miguel: 53%); alunos alfabetizados no 2º ano 50% (Barra de São Miguel: 61%); gasto com educação por aluno R$ 15.480 (Barra de São Miguel: R$ 12.464); VAAR por aluno, 2025 e 2026 R$ 1.429 (Barra de São Miguel: R$ 1.551); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Barra de São Miguel: R$ 0). Lado a lado no Observatório: [Barra de São Miguel e São Miguel dos Milagres](https://edutrilha.com.br/observatorio/comparar/2700607/2708709).
 - **Mediana das redes municipais do estado, para comparar com Barra de São Miguel:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Barra de São Miguel: posição entre as redes municipais de Alagoas
@@ -182,6 +185,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Barra de São Miguel?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo Grande, Olho d'Água do Casado, São Miguel dos Milagres. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Barra de São Miguel, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Barra de São Miguel no Observatório EduTrilha?**
+Nas telas de Barra de São Miguel: [Resultados](https://edutrilha.com.br/observatorio/municipio/2700607), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700607/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700607/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700607/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700607/plano).
+
 
 ## Barra de São Miguel: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -190,18 +196,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 11 escolas da rede municipal de Barra de São Miguel no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Leonita Vieira Cavalcante de Mello (Barra de São Miguel, Inep 27034143)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27034143).
 - **Perfil (Censo 2025):** urbana; 128 alunos; 7 turmas (18,3 alunos por turma); 8 professores; matrículas por etapa: creche 86, pré-escola 42; 128 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Professora Josilene Silva Martiniano (Barra de São Miguel, Inep 27053555)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053555).
 - **Perfil (Censo 2025):** urbana; 123 alunos; 7 turmas (17,6 alunos por turma); 7 professores; matrículas por etapa: creche 60, pré-escola 63; 86 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Professora Maria Isabel de Andrade Lopes (Barra de São Miguel, Inep 27034160)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27034160).
 - **Perfil (Censo 2025):** rural; 117 alunos; 6 turmas (19,5 alunos por turma); 6 professores; matrículas por etapa: creche 70, pré-escola 47; 117 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** regularidade dos professores 2,6 de 5.
@@ -209,23 +218,27 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Centro Municipal de Educacao Infantil Rubinete Marques da Silva (Barra de São Miguel, Inep 27034151)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27034151).
 - **Perfil (Censo 2025):** urbana; 118 alunos; 6 turmas (19,7 alunos por turma); 6 professores; matrículas por etapa: creche 66, pré-escola 52; 118 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cmei Leonor Wendeborn Iafelice (Barra de São Miguel, Inep 27049230)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049230).
 - **Perfil (Censo 2025):** rural; 79 alunos; 5 turmas (15,8 alunos por turma); 5 professores; matrículas por etapa: creche 51, pré-escola 28; 79 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 7,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cmei Professora Maria Jose dos Anjos (Barra de São Miguel, Inep 27054098)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054098).
 - **Perfil (Censo 2025):** urbana; 102 alunos; 6 turmas (17,0 alunos por turma); 5 professores; matrículas por etapa: creche 63, pré-escola 39; 63 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Francelina Maria da Conceicao de Lira (Barra de São Miguel, Inep 27052842)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052842).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 170 alunos; 7 turmas (24,3 alunos por turma); 9 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 170; 170 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 12,4%.
@@ -234,6 +247,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 5º ano, matemática:** média 221; por pouco do adequado; faltam 3,7 pontos para o adequado; aprovação 100%; Ideb 5,9; 170 matrículas na etapa. A Escola Municipal de Educacao Basica Francelina Maria da Conceicao de Lira ficou a 3,7 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Jose Vieira de Andrade (Barra de São Miguel, Inep 27034127)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27034127).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 145 alunos; 6 turmas (24,2 alunos por turma); 8 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 145.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 1,9 de 5; distorção idade-série nos anos iniciais 4,8%.
@@ -242,6 +256,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 5º ano, matemática:** média 237; já no adequado; aprovação 100%; Ideb 6,6; 145 matrículas na etapa. A Escola Municipal de Educacao Basica Jose Vieira de Andrade já está no adequado em Matemática no 5º ano (média 237,3). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Professora Flora Soares de Araujo (Barra de São Miguel, Inep 27051595)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051595).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 353 alunos; 13 turmas (27,2 alunos por turma); 19 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 292, EJA 61; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 10,6%.
@@ -251,6 +266,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 5º ano, matemática:** média 221; por pouco do adequado; faltam 4,2 pontos para o adequado; aprovação 100%; Ideb 6,0; 292 matrículas na etapa. A Escola Municipal de Educacao Basica Professora Flora Soares de Araujo ficou a 4,2 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal de Educacao Basica Professora Medea Cavalcanti de Albuquerque (Barra de São Miguel, Inep 27034135)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27034135).
 - **Perfil (Censo 2025):** anos finais; urbana; 512 alunos; 16 turmas (32,0 alunos por turma); 22 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 461, EJA 51; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 6,0, acessibilidade 10,0. **Falta:** rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 89%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos finais 21,5%.
@@ -259,6 +275,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 9º ano, matemática:** média 245; muito atrás, com muito espaço para subir; faltam 55,1 pontos para o adequado; aprovação 97%; Ideb 4,7; 461 matrículas na etapa. A Escola Municipal de Educacao Basica Professora Medea Cavalcanti de Albuquerque está 55,1 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Educacao Basica Profª Marinalva Goncalves Ferreira da Silva (Barra de São Miguel, Inep 27034100)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27034100).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 123 alunos; 5 turmas (24,6 alunos por turma); 7 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 123; 56 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 8,9%.

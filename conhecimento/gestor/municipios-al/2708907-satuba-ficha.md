@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Satuba se destaca entre as 102 redes municipais do estado:** Ideb anos finais, 5,6 (21º de 101); aprendizado adequado no 9º ano, 37% (23º de 102); aprendizado adequado no 5º ano, 68% (24º de 102); aulas com formação adequada, anos finais, 59% (24º de 102).
 - **Onde Satuba mais precisa avançar:** crianças de 0 a 3 anos na creche (101º de 102); crianças de 4 e 5 anos na pré-escola (101º de 102). Lista completa em 'deficiências'.
 
+## Satuba: onde ver no Observatório EduTrilha
+- **Telas de Satuba no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708907), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708907/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708907/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708907/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708907/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Satuba: deficiências: onde a rede está atrás
-- **Satuba, VAAR que deixou de entrar em 2025 e 2026:** R$ 945 mil a R$ 1,3 mi (R$ 309 por aluno; a 47ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 950 mil e R$ 1,3 milhão do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Satuba, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Satuba, VAAR que deixou de entrar em 2025 e 2026:** R$ 945 mil a R$ 1,3 mi (R$ 309 por aluno; a 47ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 950 mil e R$ 1,3 milhão do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708907/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Satuba, pré-escola, que é obrigatória:** 61% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Satuba, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Crianças de 0 a 3 anos na creche: 17%, 101º de 102; mediana 46%.
@@ -96,7 +98,7 @@ Escolas de Satuba pelo Saeb de 2025, em grupos pela distância do aprendizado ad
 - **Satuba, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de 1º Grau Josefa Silva Costa (9º ano matemática, faltam 2,3).
 - **Satuba, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal Heckel Tavares (9º ano matemática, faltam 15,5); Escola Municipal Professor Helio Borges de Aquino Neto (9º ano matemática, faltam 17,1); Escola Municipal de 1º Grau Josefa Silva Costa (9º ano português, faltam 19,1).
 - **Satuba, já no adequado** (média no adequado ou acima): 6 escolas. Escola Municipal Cicera Ariana Galdencio de Sauza (5º ano português; 5º ano matemática); Escola Municipal Heckel Tavares (9º ano português); Escola Municipal Higia Ramalho de C Vasconcelos (5º ano português; 5º ano matemática); Escola Municipal Professor Helio Borges de Aquino Neto (9º ano português); Escola Municipal Professora Eunice Paes de Lima (5º ano português; 5º ano matemática); Grupo Escolar Deputado Rubens Canuto (5º ano português; 5º ano matemática).
-- **Satuba, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Satuba, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708907/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -109,11 +111,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Satuba que estão �
 - **Satuba, com quem aprender em distorção idade-série no fundamental** (Satuba: 10,5%): Pão de Açúcar está à frente, com 2,7% (3.743 alunos no VAAR, renda R$ 738); Boca da Mata está à frente, com 5,3% (3.011 alunos no VAAR, renda R$ 747).
 
 ## Satuba: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Satuba, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Satuba, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Satuba, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Satuba, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2708907/2709400) põe as redes lado a lado.
 
-- **Viçosa, comparada com Satuba** (3.387 alunos contados no VAAR; Satuba tem 3.600): Ideb anos iniciais 6,0 (Satuba: 6,7); Ideb anos finais 5,5 (Satuba: 5,6); aprendizado adequado no 5º ano 51% (Satuba: 68%); alunos alfabetizados no 2º ano 64% (Satuba: 74%); gasto com educação por aluno R$ 12.652 (Satuba: R$ 13.177); VAAR por aluno, 2025 e 2026 R$ 1.170 (Satuba: R$ 1.081); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 288 (Satuba: R$ 309).
-- **Porto Calvo, comparada com Satuba** (3.820 alunos contados no VAAR; Satuba tem 3.600): Ideb anos iniciais 5,9 (Satuba: 6,7); Ideb anos finais 4,8 (Satuba: 5,6); aprendizado adequado no 5º ano 48% (Satuba: 68%); alunos alfabetizados no 2º ano 55% (Satuba: 74%); gasto com educação por aluno R$ 13.838 (Satuba: R$ 13.177); VAAR por aluno, 2025 e 2026 R$ 1.968 (Satuba: R$ 1.081); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Satuba: R$ 309).
-- **Igaci, comparada com Satuba** (3.735 alunos contados no VAAR; Satuba tem 3.600): Ideb anos iniciais 5,9 (Satuba: 6,7); Ideb anos finais 4,5 (Satuba: 5,6); aprendizado adequado no 5º ano 44% (Satuba: 68%); alunos alfabetizados no 2º ano 60% (Satuba: 74%); gasto com educação por aluno R$ 12.536 (Satuba: R$ 13.177); VAAR por aluno, 2025 e 2026 R$ 1.372 (Satuba: R$ 1.081); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Satuba: R$ 309).
+- **Viçosa, comparada com Satuba** (3.387 alunos contados no VAAR; Satuba tem 3.600): Ideb anos iniciais 6,0 (Satuba: 6,7); Ideb anos finais 5,5 (Satuba: 5,6); aprendizado adequado no 5º ano 51% (Satuba: 68%); alunos alfabetizados no 2º ano 64% (Satuba: 74%); gasto com educação por aluno R$ 12.652 (Satuba: R$ 13.177); VAAR por aluno, 2025 e 2026 R$ 1.170 (Satuba: R$ 1.081); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 288 (Satuba: R$ 309). Lado a lado no Observatório: [Satuba e Viçosa](https://edutrilha.com.br/observatorio/comparar/2708907/2709400).
+- **Porto Calvo, comparada com Satuba** (3.820 alunos contados no VAAR; Satuba tem 3.600): Ideb anos iniciais 5,9 (Satuba: 6,7); Ideb anos finais 4,8 (Satuba: 5,6); aprendizado adequado no 5º ano 48% (Satuba: 68%); alunos alfabetizados no 2º ano 55% (Satuba: 74%); gasto com educação por aluno R$ 13.838 (Satuba: R$ 13.177); VAAR por aluno, 2025 e 2026 R$ 1.968 (Satuba: R$ 1.081); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Satuba: R$ 309). Lado a lado no Observatório: [Satuba e Porto Calvo](https://edutrilha.com.br/observatorio/comparar/2708907/2707305).
+- **Igaci, comparada com Satuba** (3.735 alunos contados no VAAR; Satuba tem 3.600): Ideb anos iniciais 5,9 (Satuba: 6,7); Ideb anos finais 4,5 (Satuba: 5,6); aprendizado adequado no 5º ano 44% (Satuba: 68%); alunos alfabetizados no 2º ano 60% (Satuba: 74%); gasto com educação por aluno R$ 12.536 (Satuba: R$ 13.177); VAAR por aluno, 2025 e 2026 R$ 1.372 (Satuba: R$ 1.081); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Satuba: R$ 309). Lado a lado no Observatório: [Satuba e Igaci](https://edutrilha.com.br/observatorio/comparar/2708907/2703106).
 - **Mediana das redes municipais do estado, para comparar com Satuba:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Satuba: posição entre as redes municipais de Alagoas
@@ -175,7 +177,7 @@ Redes de Alagoas com população parecida com a de Satuba, lado a lado. Parecida
 R$ 4,4 mi de 2023 a 2026 (2023: R$ 166 mil · 2024: R$ 340 mil · 2025: R$ 894 mil · 2026: R$ 3,0 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.081 por aluno: 72º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Satuba deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 945 mil a R$ 1,3 mi em 2025 e 2026, R$ 309 por aluno. Em 2025, deixaram de entrar entre R$ 950 mil e R$ 1,3 milhão do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 945 mil a R$ 1,3 mi em 2025 e 2026, R$ 309 por aluno. Em 2025, deixaram de entrar entre R$ 950 mil e R$ 1,3 milhão do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708907/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Satuba deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 1,1 milhão e R$ 1,4 milhão do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -195,6 +197,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Satuba?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viçosa, Porto Calvo, Igaci. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Satuba, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Satuba no Observatório EduTrilha?**
+Nas telas de Satuba: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708907), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708907/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708907/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708907/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708907/plano).
+
 
 ## Satuba: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -203,23 +208,27 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 13 escolas da rede municipal de Satuba no Censo recente, em ordem de nome.
 
 ### Centro Educacional Professora Haroldi Gabriel Brito (Satuba, Inep 27055310)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055310).
 - **Perfil (Censo 2025):** urbana; 171 alunos; 9 turmas (19,0 alunos por turma); 11 professores; matrículas por etapa: creche 56, pré-escola 115; 56 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Casulo Dr Celestino Chagas da Silva (Satuba, Inep 27221105)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221105).
 - **Perfil (Censo 2025):** urbana; 95 alunos; 7 turmas (13,6 alunos por turma); 8 professores; matrículas por etapa: creche 95; 76 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Professor Cicero Alexandre (Satuba, Inep 27221377)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221377).
 - **Perfil (Censo 2025):** rural; 42 alunos; 4 turmas (10,5 alunos por turma); 5 professores; matrículas por etapa: creche 29, pré-escola 13; 42 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal Cicera Ariana Galdencio de Sauza (Satuba, Inep 27226956)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226956).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 291 alunos; 12 turmas (24,3 alunos por turma); 16 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 49, anos iniciais 242; 81 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 68%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 9,1%.
@@ -228,6 +237,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 5º ano, matemática:** média 262; já no adequado; aprovação 100%; Ideb 7,2; 242 matrículas na etapa. A Escola Municipal Cicera Ariana Galdencio de Sauza já está no adequado em Matemática no 5º ano (média 262,3). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de 1º Grau Josefa Silva Costa (Satuba, Inep 27221040)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221040).
 - **Perfil (Censo 2025):** anos finais; urbana; 831 alunos; 30 turmas (27,7 alunos por turma); 36 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 571, EJA 260; 148 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 60%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos finais 12,3%.
@@ -236,6 +246,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 9º ano, matemática:** média 248; por pouco do próximo nível; faltam 2,3 pontos para o nível 3; aprovação 99%; Ideb 5,0; 571 matrículas na etapa. A ESCOLA MUNICIPAL DE 1º GRAU JOSEFA SILVA COSTA ficou a 2,3 pontos do nível 3 do Saeb em Matemática no 9º ano; o adequado está a 52,3 pontos.
 
 ### Escola Municipal Heckel Tavares (Satuba, Inep 27041085)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041085).
 - **Perfil (Censo 2025):** anos finais; urbana; 268 alunos; 7 turmas (38,3 alunos por turma); 11 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 268; 77 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 46%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos finais 11,2%.
@@ -244,6 +255,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 9º ano, matemática:** média 284; no caminho; faltam 15,5 pontos para o adequado; aprovação 100%; Ideb 6,3; 268 matrículas na etapa. A Escola Municipal Heckel Tavares está a 15,5 pontos do adequado em Matemática no 9º ano.
 
 ### Escola Municipal Higia Ramalho de C Vasconcelos (Satuba, Inep 27041123)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041123).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 227 alunos; 8 turmas (28,4 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 227; 58 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 71%; regularidade dos professores 1,9 de 5; distorção idade-série nos anos iniciais 6,6%.
@@ -252,6 +264,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 5º ano, matemática:** média 229; já no adequado; aprovação 100%; Ideb 6,4; 227 matrículas na etapa. A Escola Municipal Higia Ramalho de C Vasconcelos já está no adequado em Matemática no 5º ano (média 228,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Professor Helio Borges de Aquino Neto (Satuba, Inep 27311015)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27311015).
 - **Perfil (Censo 2025):** anos finais; urbana; 943 alunos; 26 turmas (36,3 alunos por turma); 23 professores; nível socioeconômico (Inse) 5 de 8; matrículas por etapa: anos finais 762, EJA 181; 159 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 63%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos finais 14,7%.
@@ -261,6 +274,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 9º ano, matemática:** média 283; no caminho; faltam 17,1 pontos para o adequado; aprovação 99%; Ideb 6,0; 762 matrículas na etapa. A Escola Municipal Professor Helio Borges de Aquino Neto está a 17,1 pontos do adequado em Matemática no 9º ano.
 
 ### Escola Municipal Professora Eunice Paes de Lima (Satuba, Inep 27217469)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217469).
 - **Perfil (Censo 2025):** anos iniciais; rural; 207 alunos; 11 turmas (18,8 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 61, anos iniciais 146; 59 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 7,3, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 4,1%.
@@ -269,6 +283,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 5º ano, matemática:** média 250; já no adequado; aprovação 100%; Ideb 7,1; 146 matrículas na etapa. A Escola Municipal Professora Eunice Paes de Lima já está no adequado em Matemática no 5º ano (média 250,2). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Professora Livia Maria Marques Malta (Satuba, Inep 27056570)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056570).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 651 alunos; 26 turmas (25,0 alunos por turma); 29 professores; matrículas por etapa: pré-escola 61, anos iniciais 590; 186 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 7,6, esporte 10,0, acessibilidade 6,0. **Falta:** internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 70%; distorção idade-série nos anos iniciais 9,2%.
@@ -276,6 +291,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 158 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Escola Municipal Profª Irene Francisco Lopes (Satuba, Inep 27041131)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041131).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 185 alunos; 11 turmas (16,8 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 68, anos iniciais 117; 94 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 6,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 9,4%.
@@ -283,6 +299,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Grupo Escolar Deputado Rubens Canuto (Satuba, Inep 27041166)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041166).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 307 alunos; 10 turmas (30,7 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 307; 206 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 77%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 6,5%.
@@ -291,6 +308,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 5º ano, matemática:** média 229; já no adequado; aprovação 100%; Ideb 6,2; 307 matrículas na etapa. A Grupo Escolar Deputado Rubens Canuto já está no adequado em Matemática no 5º ano (média 229,0). O próximo passo é manter e aprofundar.
 
 ### Jardim Infantil Aristeu Lopes de Oliveira (Satuba, Inep 27041174)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27041174).
 - **Perfil (Censo 2025):** urbana; 185 alunos; 10 turmas (18,5 alunos por turma); 12 professores; matrículas por etapa: pré-escola 185; 70 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,2 de 5.

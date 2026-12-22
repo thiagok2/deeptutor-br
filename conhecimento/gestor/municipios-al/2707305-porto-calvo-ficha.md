@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Porto Calvo se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); crianças de 0 a 3 anos na creche, 76% (9º de 102); VAAR por aluno, 2025 e 2026, R$ 1.968 (19º de 102); mudança do Ideb anos finais, 2019 a 2025, +1,0 (24º de 100).
 - **Onde Porto Calvo mais precisa avançar:** aulas com formação adequada, anos iniciais (96º de 102); tempo integral nos anos iniciais (92º de 102); alunos alfabetizados no 2º ano (82º de 102). Lista completa em 'deficiências'.
 
+## Porto Calvo: onde ver no Observatório EduTrilha
+- **Telas de Porto Calvo no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707305), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707305/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707305/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707305/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707305/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Porto Calvo: deficiências: onde a rede está atrás
 - **Porto Calvo, pré-escola, que é obrigatória:** 86% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Porto Calvo, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -90,12 +93,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Porto Calvo, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 4 (0%). Subiram desde 2023: 4 de 4.
 
 Escolas de Porto Calvo pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Porto Calvo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 4 escolas. Emef Alcebiades Buarque Cavalcante (5º ano matemática, faltam 0,8); Emef Dom Pedro I (5º ano matemática, faltam 0,8; 5º ano português, faltam 2,8); Emef Domingos Fernandes Calabar (5º ano português, faltam 3,9); Emef Nivaldo Nunes de Moura e Anexos (5º ano português, faltam 4,8).
+- **Porto Calvo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 4 escolas. Emef Alcebiades Buarque Cavalcante (5º ano matemática, faltam 0,8); Emef Dom Pedro I (5º ano matemática, faltam 0,8; 5º ano português, faltam 2,8); Emef Domingos Fernandes Calabar (5º ano português, faltam 3,9); Emef Nivaldo Nunes de Moura e Anexos (5º ano português, faltam 4,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707305/plano) mostra as escolas por grupo.
 - **Porto Calvo, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Emef Nivaldo Nunes de Moura e Anexos (9º ano português, faltam 1,3); Emef Deputada Ceci Cunha (9º ano português, faltam 3,0; 9º ano matemática, faltam 3,4).
 - **Porto Calvo, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Emef Lamenha Filho (5º ano matemática, faltam 5,3); Emef de Canaan (5º ano português, faltam 17,6; 5º ano matemática, faltam 18,3); Emef Domingos Fernandes Calabar (5º ano matemática, faltam 21,2); Emef Nivaldo Nunes de Moura e Anexos (5º ano matemática, faltam 23,0).
 - **Porto Calvo, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Emef Domingos Fernandes Calabar (9º ano português, faltam 32,1; 9º ano matemática, faltam 63,3); Emef Nossa Senhora da Conceicao e Anexos (9º ano português, faltam 36,9; 9º ano matemática, faltam 61,1); Emef Nivaldo Nunes de Moura e Anexos (9º ano matemática, faltam 55,8).
 - **Porto Calvo, já no adequado** (média no adequado ou acima): 4 escolas. Emef Alcebiades Buarque Cavalcante (5º ano português); Emef Jose Pimentel Prado (5º ano português; 5º ano matemática); Emef Lamenha Filho (5º ano português); Emef Nossa Senhora da Conceicao e Anexos (5º ano português; 5º ano matemática).
-- **Porto Calvo, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Porto Calvo, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707305/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -108,11 +111,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Porto Calvo que est
 - **Porto Calvo, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Porto Calvo: 86%): São Miguel dos Milagres está à frente, com 112% (1.736 alunos no VAAR, renda R$ 959); Flexeiras está à frente, com 108% (1.898 alunos no VAAR, renda R$ 656). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Porto Calvo: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Porto Calvo, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Porto Calvo, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Porto Calvo, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Porto Calvo, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2707305/2709400) põe as redes lado a lado.
 
-- **Viçosa, comparada com Porto Calvo** (3.387 alunos contados no VAAR; Porto Calvo tem 3.820): Ideb anos iniciais 6,0 (Porto Calvo: 5,9); Ideb anos finais 5,5 (Porto Calvo: 4,8); aprendizado adequado no 5º ano 51% (Porto Calvo: 48%); alunos alfabetizados no 2º ano 64% (Porto Calvo: 55%); gasto com educação por aluno R$ 12.652 (Porto Calvo: R$ 13.838); VAAR por aluno, 2025 e 2026 R$ 1.170 (Porto Calvo: R$ 1.968); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 288 (Porto Calvo: R$ 0).
-- **Igaci, comparada com Porto Calvo** (3.735 alunos contados no VAAR; Porto Calvo tem 3.820): Ideb anos iniciais 5,9 (Porto Calvo: 5,9); Ideb anos finais 4,5 (Porto Calvo: 4,8); aprendizado adequado no 5º ano 44% (Porto Calvo: 48%); alunos alfabetizados no 2º ano 60% (Porto Calvo: 55%); gasto com educação por aluno R$ 12.536 (Porto Calvo: R$ 13.838); VAAR por aluno, 2025 e 2026 R$ 1.372 (Porto Calvo: R$ 1.968); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Porto Calvo: R$ 0).
-- **Junqueiro (resultado a conferir), comparada com Porto Calvo** (3.651 alunos contados no VAAR; Porto Calvo tem 3.820): Ideb anos iniciais 8,5 (Porto Calvo: 5,9); Ideb anos finais 6,4 (Porto Calvo: 4,8); aprendizado adequado no 5º ano 93% (Porto Calvo: 48%); alunos alfabetizados no 2º ano 72% (Porto Calvo: 55%); gasto com educação por aluno R$ 14.103 (Porto Calvo: R$ 13.838); VAAR por aluno, 2025 e 2026 R$ 0 (Porto Calvo: R$ 1.968); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.646 (Porto Calvo: R$ 0).
+- **Viçosa, comparada com Porto Calvo** (3.387 alunos contados no VAAR; Porto Calvo tem 3.820): Ideb anos iniciais 6,0 (Porto Calvo: 5,9); Ideb anos finais 5,5 (Porto Calvo: 4,8); aprendizado adequado no 5º ano 51% (Porto Calvo: 48%); alunos alfabetizados no 2º ano 64% (Porto Calvo: 55%); gasto com educação por aluno R$ 12.652 (Porto Calvo: R$ 13.838); VAAR por aluno, 2025 e 2026 R$ 1.170 (Porto Calvo: R$ 1.968); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 288 (Porto Calvo: R$ 0). Lado a lado no Observatório: [Porto Calvo e Viçosa](https://edutrilha.com.br/observatorio/comparar/2707305/2709400).
+- **Igaci, comparada com Porto Calvo** (3.735 alunos contados no VAAR; Porto Calvo tem 3.820): Ideb anos iniciais 5,9 (Porto Calvo: 5,9); Ideb anos finais 4,5 (Porto Calvo: 4,8); aprendizado adequado no 5º ano 44% (Porto Calvo: 48%); alunos alfabetizados no 2º ano 60% (Porto Calvo: 55%); gasto com educação por aluno R$ 12.536 (Porto Calvo: R$ 13.838); VAAR por aluno, 2025 e 2026 R$ 1.372 (Porto Calvo: R$ 1.968); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Porto Calvo: R$ 0). Lado a lado no Observatório: [Porto Calvo e Igaci](https://edutrilha.com.br/observatorio/comparar/2707305/2703106).
+- **Junqueiro (resultado a conferir), comparada com Porto Calvo** (3.651 alunos contados no VAAR; Porto Calvo tem 3.820): Ideb anos iniciais 8,5 (Porto Calvo: 5,9); Ideb anos finais 6,4 (Porto Calvo: 4,8); aprendizado adequado no 5º ano 93% (Porto Calvo: 48%); alunos alfabetizados no 2º ano 72% (Porto Calvo: 55%); gasto com educação por aluno R$ 14.103 (Porto Calvo: R$ 13.838); VAAR por aluno, 2025 e 2026 R$ 0 (Porto Calvo: R$ 1.968); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.646 (Porto Calvo: R$ 0). Lado a lado no Observatório: [Porto Calvo e Junqueiro](https://edutrilha.com.br/observatorio/comparar/2707305/2704005).
 - **Mediana das redes municipais do estado, para comparar com Porto Calvo:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Porto Calvo: posição entre as redes municipais de Alagoas
@@ -194,6 +197,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Porto Calvo?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viçosa, Igaci, Junqueiro. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Porto Calvo, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Porto Calvo no Observatório EduTrilha?**
+Nas telas de Porto Calvo: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707305), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707305/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707305/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707305/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707305/plano).
+
 
 ## Porto Calvo: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -202,23 +208,27 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 15 escolas da rede municipal de Porto Calvo no Censo recente, em ordem de nome.
 
 ### Cei Solar da Crianca (Porto Calvo, Inep 27049590)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049590).
 - **Perfil (Censo 2025):** urbana; 518 alunos; 24 turmas (21,6 alunos por turma); 24 professores; matrículas por etapa: creche 386, pré-escola 132; 518 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Educacional Infantil Maria Cicera da Silva Souza (Porto Calvo, Inep 27056554)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056554).
 - **Perfil (Censo 2025):** urbana; 113 alunos; 5 turmas (22,6 alunos por turma); 5 professores; matrículas por etapa: creche 113; 113 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 0,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Escola Vovo do Carmo (Porto Calvo, Inep 27227030)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27227030).
 - **Perfil (Censo 2025):** urbana; 206 alunos; 9 turmas (22,9 alunos por turma); 19 professores; matrículas por etapa: creche 136, pré-escola 70; 206 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Emef Alcebiades Buarque Cavalcante (Porto Calvo, Inep 27031403)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031403).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 212 alunos; 11 turmas (19,3 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 31, anos iniciais 133, EJA 48.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 4,0, esporte 0,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 70%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 8,3%.
@@ -227,12 +237,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 0,8 pontos para o adequado; aprovação 100%; Ideb 6,2; 133 matrículas na etapa. A Emef Alcebiades Buarque Cavalcante ficou a 0,8 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Emef Bernardo Sobrinho e Anexos (Porto Calvo, Inep 27031543)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031543).
 - **Perfil (Censo 2025):** anos iniciais; rural; 300 alunos; 14 turmas (21,4 alunos por turma); 14 professores; matrículas por etapa: creche 38, pré-escola 42, anos iniciais 81, EJA 139.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 2%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 9,9%.
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 17 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Emef de Canaan (Porto Calvo, Inep 27221750)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221750).
 - **Perfil (Censo 2025):** anos iniciais; rural; 635 alunos; 23 turmas (27,6 alunos por turma); 23 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 90, anos iniciais 352, EJA 193; 40 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,6, esporte 3,3, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 43%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 2,0%.
@@ -241,6 +253,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 5º ano, matemática:** média 207; no caminho; faltam 18,3 pontos para o adequado; aprovação 100%; Ideb 5,2; 352 matrículas na etapa. A Emef de Canaan está a 18,3 pontos do adequado em Matemática no 5º ano.
 
 ### Emef Deputada Ceci Cunha (Porto Calvo, Inep 27221776)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221776).
 - **Perfil (Censo 2025):** anos finais; urbana; 976 alunos; 28 turmas (34,9 alunos por turma); 35 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 848, EJA 128; 277 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 66%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos finais 18,9%.
@@ -249,6 +262,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 9º ano, matemática:** média 247; por pouco do próximo nível; faltam 3,4 pontos para o nível 3; aprovação 99%; Ideb 4,9; 848 matrículas na etapa. A Emef Deputada Ceci Cunha ficou a 3,4 pontos do nível 3 do Saeb em Matemática no 9º ano; o adequado está a 53,4 pontos.
 
 ### Emef Dom Pedro I (Porto Calvo, Inep 27031446)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031446).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 242 alunos; 12 turmas (20,2 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 32, anos iniciais 210; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 34%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 5,2%.
@@ -257,6 +271,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 0,8 pontos para o adequado; aprovação 100%; Ideb 5,8; 210 matrículas na etapa. A Emef Dom Pedro I ficou a 0,8 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Emef Domingos Fernandes Calabar (Porto Calvo, Inep 27216144)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27216144).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 963 alunos; 32 turmas (30,1 alunos por turma); 38 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 220, anos finais 429, EJA 314; 233 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 65%; nos anos finais 83%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 4,5%; nos anos finais 15,9%.
@@ -268,6 +283,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 5º ano, matemática:** média 204; no caminho; faltam 21,2 pontos para o adequado; aprovação 100%; Ideb 5,4; 220 matrículas na etapa. A Emef Domingos Fernandes Calabar está a 21,2 pontos do adequado em Matemática no 5º ano.
 
 ### Emef Jose Pimentel Prado (Porto Calvo, Inep 27031462)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031462).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 351 alunos; 16 turmas (21,9 alunos por turma); 16 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 28, anos iniciais 178, EJA 145.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 36%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 4,5%.
@@ -276,6 +292,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 5º ano, matemática:** média 235; já no adequado; aprovação 100%; Ideb 6,6; 178 matrículas na etapa. A Emef Jose Pimentel Prado já está no adequado em Matemática no 5º ano (média 234,9). O próximo passo é manter e aprofundar.
 
 ### Emef Lamenha Filho (Porto Calvo, Inep 27031624)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031624).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 664 alunos; 24 turmas (27,7 alunos por turma); 26 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 52, anos iniciais 313, EJA 299; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,6, esporte 0,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 57%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 3,5%.
@@ -284,12 +301,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 5º ano, matemática:** média 220; no caminho; faltam 5,3 pontos para o adequado; aprovação 100%; Ideb 5,8; 313 matrículas na etapa. A Emef Lamenha Filho está a 5,3 pontos do adequado em Matemática no 5º ano.
 
 ### Emef Manoel Ferreira de Barros (Porto Calvo, Inep 27031470)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031470).
 - **Perfil (Censo 2025):** urbana; 215 alunos; 14 turmas (15,4 alunos por turma); 26 professores; matrículas por etapa: creche 151, pré-escola 64; 215 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Emef Nivaldo Nunes de Moura e Anexos (Porto Calvo, Inep 27221725)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221725).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 487 alunos; 27 turmas (18,0 alunos por turma); 27 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 69, pré-escola 44, anos iniciais 111, anos finais 63, EJA 200; 14 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 2,0. **Falta:** internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 30%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 1,8%; nos anos finais 11,1%.
@@ -301,6 +320,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 5º ano, matemática:** média 202; no caminho; faltam 23,0 pontos para o adequado; aprovação 100%; Ideb 5,4; 111 matrículas na etapa. A Emef Nivaldo Nunes de Moura e Anexos está a 23,0 pontos do adequado em Matemática no 5º ano.
 
 ### Emef Nossa Senhora da Conceicao e Anexos (Porto Calvo, Inep 27031640)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031640).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 481 alunos; 23 turmas (20,9 alunos por turma); 25 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 51, pré-escola 31, anos iniciais 87, anos finais 105, EJA 207; 163 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 25%; nos anos finais 46%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 10,3%; nos anos finais 23,8%.
@@ -312,6 +332,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viço
 - **Saeb 2025, 5º ano, matemática:** média 243; já no adequado; aprovação 100%; Ideb 6,7; 87 matrículas na etapa. A Emef Nossa Senhora da Conceicao e Anexos já está no adequado em Matemática no 5º ano (média 243,1). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Infantil Cantinho Feliz (Porto Calvo, Inep 27031683)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031683).
 - **Perfil (Censo 2025):** urbana; 223 alunos; 10 turmas (22,3 alunos por turma); 10 professores; matrículas por etapa: creche 161, pré-escola 62; 223 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.

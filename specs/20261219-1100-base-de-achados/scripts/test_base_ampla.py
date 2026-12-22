@@ -25,7 +25,7 @@ def test_rede_sem_nenhum_dado_nao_quebra_e_diz_que_nao_se_sabe():
     est = ba.Estado([vazia, outra])
     c = {"linhas": {}, "series": {}, "ideb": [], "extras": [], "porte": {}}
     texto = ba.ficha(vazia, c, {}, None, est, "22/12/2026", "Alagoas", {}, {}, {}, {})
-    assert "None" not in texto and "nan" not in texto
+    assert not re.search(r"\bNone\b|\bnan\b", texto)  # palavra inteira: "Financiamento" tem "nan"
     assert "não se sabe" in texto.lower()
     assert "R$ 0" not in texto and " 0%" not in texto
 
@@ -87,6 +87,9 @@ def test_numeros_de_murici_batem_com_a_api(murici):
     assert ba.reais(c["linhas"]["gasto_por_aluno"]["valor"]) in texto
     assert ba.aviso_conferir(c["a_conferir"]) in texto  # o aviso do backend, reescrito para não soar como elogio
     assert "não é prova de qualidade" in texto
+    assert "sem posição no estado até ser conferido" in texto
+    assert "https://edutrilha.com.br/observatorio/municipio/2705507/plano" in texto  # links das telas do município  # resultado a conferir não ganha lugar no ranking
+    assert "se destaca" not in texto or "Ideb anos iniciais, 9,2" not in texto
     p = plano.da_rede(2705507, "Murici", "AL")
     for a in p["alavancas"]:
         assert a["fala"] in texto

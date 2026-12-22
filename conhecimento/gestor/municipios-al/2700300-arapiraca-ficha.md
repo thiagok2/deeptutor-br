@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Arapiraca se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos finais, 73% (8º de 102); aulas com formação adequada, anos iniciais, 86% (21º de 102).
 - **Onde Arapiraca mais precisa avançar:** VAAR que deixou de entrar por aluno, 2025 e 2026 (88º de 102); crianças de 0 a 3 anos na creche (86º de 102); VAAR por aluno, 2025 e 2026 (84º de 102). Lista completa em 'deficiências'.
 
+## Arapiraca: onde ver no Observatório EduTrilha
+- **Telas de Arapiraca no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2700300), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700300/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700300/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700300/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700300/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Arapiraca: deficiências: onde a rede está atrás
-- **Arapiraca, VAAR que deixou de entrar em 2025 e 2026:** R$ 34,2 mi a R$ 43,6 mi (R$ 1.423 por aluno; a 15ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 13,5 milhões e R$ 18,2 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 6,4 milhões e R$ 8,7 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 7,0 milhões e R$ 9,5 milhões. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 20,7 milhões e R$ 25,3 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 10,6 milhões e R$ 12,9 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 10,2 milhões e R$ 12,4 milhões. É estimativa, não promessa.
-- **Arapiraca, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Arapiraca, VAAR que deixou de entrar em 2025 e 2026:** R$ 34,2 mi a R$ 43,6 mi (R$ 1.423 por aluno; a 15ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 13,5 milhões e R$ 18,2 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 6,4 milhões e R$ 8,7 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 7,0 milhões e R$ 9,5 milhões. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 20,7 milhões e R$ 25,3 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 10,6 milhões e R$ 12,9 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 10,2 milhões e R$ 12,4 milhões. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700300/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Arapiraca, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Arapiraca, pré-escola, que é obrigatória:** 87% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Arapiraca, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -103,12 +105,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Arapiraca, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 4 de 26 (15%). Subiram desde 2023: 21 de 25.
 
 Escolas de Arapiraca pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Arapiraca, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 14 escolas. Escola de Ensino Fund Jose Pereira Sobrinho (5º ano matemática, faltam 0,2); Escola de Ensino Fundamental Benjamin Felisberto da Silva (5º ano português, faltam 0,2); Escola de Ensino Fundamental Domingos Lopes da Silva (5º ano matemática, faltam 0,3); Escola de Ensino Fundamental Ver Pedro Arestides da Silva (5º ano matemática, faltam 0,7); Escola de Ensino Fundamental Clodoaldo Pedro da Silva (5º ano português, faltam 0,8); Escola de Ensino Fundamental Governador Divaldo Suruagy (9º ano português, faltam 1,4); Escola de Ensino Fundamental Jesus Redentor (5º ano português, faltam 1,7); Escola de Ensino Fundamental Professor Luiz Alberto de Melo (5º ano português, faltam 1,9); Escola de Ensino Fundamental Anna Bernardes Silveira (5º ano matemática, faltam 2,8); Escola de Ensino Fundamental Otavio Lourenco de Souza (5º ano português, faltam 3,1); Escola de Ensino Fundamental Guimaraes Passos (5º ano matemática, faltam 4,1); Escola de Ensino Fundamental em Tempo Integral Professora Carmem Yolanda Alves Ferreira (5º ano português, faltam 4,4); Escola de Ensino Fundamental Djalma Matheus Santana (5º ano português, faltam 4,6); Escola de Ensino Fundamental Conego Epitacio Rodrigues (5º ano matemática, faltam 4,8).
+- **Arapiraca, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 14 escolas. Escola de Ensino Fund Jose Pereira Sobrinho (5º ano matemática, faltam 0,2); Escola de Ensino Fundamental Benjamin Felisberto da Silva (5º ano português, faltam 0,2); Escola de Ensino Fundamental Domingos Lopes da Silva (5º ano matemática, faltam 0,3); Escola de Ensino Fundamental Ver Pedro Arestides da Silva (5º ano matemática, faltam 0,7); Escola de Ensino Fundamental Clodoaldo Pedro da Silva (5º ano português, faltam 0,8); Escola de Ensino Fundamental Governador Divaldo Suruagy (9º ano português, faltam 1,4); Escola de Ensino Fundamental Jesus Redentor (5º ano português, faltam 1,7); Escola de Ensino Fundamental Professor Luiz Alberto de Melo (5º ano português, faltam 1,9); Escola de Ensino Fundamental Anna Bernardes Silveira (5º ano matemática, faltam 2,8); Escola de Ensino Fundamental Otavio Lourenco de Souza (5º ano português, faltam 3,1); Escola de Ensino Fundamental Guimaraes Passos (5º ano matemática, faltam 4,1); Escola de Ensino Fundamental em Tempo Integral Professora Carmem Yolanda Alves Ferreira (5º ano português, faltam 4,4); Escola de Ensino Fundamental Djalma Matheus Santana (5º ano português, faltam 4,6); Escola de Ensino Fundamental Conego Epitacio Rodrigues (5º ano matemática, faltam 4,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700300/plano) mostra as escolas por grupo.
 - **Arapiraca, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 9 escolas. Escola de Ensino Fundamental Domingos Lopes da Silva (9º ano matemática, faltam 0,5); Escola de Ensino Fundamental Conego Epitacio Rodrigues (9º ano matemática, faltam 0,8; 9º ano português, faltam 2,8); Escola de Ensino Fundamental Ver Joao Saturnino de Almeida (9º ano matemática, faltam 0,9); Escola de Ensino Fundamental Guimaraes Passos (9º ano português, faltam 1,5); Escola de Ensino Fundamental Professor Jose Clebson dos Santos (9º ano matemática, faltam 1,6); Escola de Ensino Fundamental Pedro Correia das Gracas (9º ano matemática, faltam 1,7); Escola de Ensino Fundamental Monsenhor Jose Soares (9º ano matemática, faltam 2,1); Escola de Ensino Fund Jose Pereira Sobrinho (9º ano matemática, faltam 2,2); Escola de Ensino Fundamental Djalma Matheus Santana (9º ano matemática, faltam 4,5).
 - **Arapiraca, no caminho** (entre 5 e 25 pontos abaixo do adequado): 26 escolas. Escola de Ensino Fundamental em Tempo Integral Zelia Barbosa Rocha (5º ano matemática, faltam 5,8); Escola de Ensino Fundamental Manoel Rodrigues da Silva (9º ano português, faltam 6,2); Escola de Ensino Fundamental Professora Marieta Rodrigues Peixoto (5º ano matemática, faltam 6,6; 9º ano português, faltam 22,5); Escola de Ensino Fundamental 31 de Marco (9º ano português, faltam 6,9); Escola de Ensino Fundamental Crispiniano Ferreira de Brito (5º ano matemática, faltam 7,0; 9º ano português, faltam 11,1); Escola de Ensino Fundamental em Tempo Integral Profª Maria Cleonice Barbosa de Almeida (5º ano matemática, faltam 7,1); Escola de Ensino Fund Manoel Humberto da Costa (5º ano português, faltam 7,2; 5º ano matemática, faltam 14,3; 9º ano português, faltam 18,5); Escola de Ensino Fundamental Djalma Matheus Santana (9º ano português, faltam 7,2; 5º ano matemática, faltam 9,7); Escola de Ensino Fundamental Jesus Redentor (5º ano matemática, faltam 7,9; 9º ano português, faltam 15,7); Escola de Ensino Fundamental em Tempo Integral Jose Ursulino Malaquias (5º ano português, faltam 8,3; 5º ano matemática, faltam 12,5); Escola de Ensino Fundamental em Tempo Integral Pontes de Miranda (5º ano português, faltam 8,7; 5º ano matemática, faltam 15,2); Escola de Ensino Fundamental Clodoaldo Pedro da Silva (5º ano matemática, faltam 8,8); e mais 14.
 - **Arapiraca, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 17 escolas. Escola de Ensino Fund Jose Pereira Sobrinho (9º ano português, faltam 30,5); Escola de Ensino Fundamental Joao Batista Pereira da Silva (9º ano matemática, faltam 33,1); Escola de Ensino Fundamental em Tempo Integral Professora Carmem Yolanda Alves Ferreira (9º ano português, faltam 34,4; 9º ano matemática, faltam 58,2); Escola de Ensino Fundamental Governador Fernando Collor de Mello (9º ano matemática, faltam 34,8); Escola de Ensino Fund Ten Cel Laury Capistrano (9º ano matemática, faltam 35,4); Escola de Ensino Fundamental Germino Pedro dos Santos (9º ano matemática, faltam 35,9); Escola de Ensino Fundamental Manoel Rodrigues da Silva (9º ano matemática, faltam 36,4); Escola de Ensino Fundamental Jesus Redentor (9º ano matemática, faltam 37,1); Escola de Ensino Fundamental 31 de Marco (9º ano matemática, faltam 39,7); Escola de Ensino Fundamental Professor Luiz Alberto de Melo (9º ano matemática, faltam 40,7); Escola de Ensino Fundamental Ver Pedro Arestides da Silva (9º ano matemática, faltam 40,8); Escola de Ensino Fundamental Guimaraes Passos (9º ano matemática, faltam 43,6); e mais 5.
 - **Arapiraca, já no adequado** (média no adequado ou acima): 42 escolas. Escola de Ensino Fund Cel Pedro Suruagy (5º ano português; 5º ano matemática); Escola de Ensino Fund Deputado Jose Pereira Lucio (9º ano português; 5º ano português; 5º ano matemática); Escola de Ensino Fund em Tempo Integral Professora Claudecy Bispo dos Santos (5º ano português; 5º ano matemática); Escola de Ensino Fund Jany Camelo Lima (5º ano português; 5º ano matemática); Escola de Ensino Fund Jose Pereira Sobrinho (5º ano português); Escola de Ensino Fund Lena Castelo Branco (5º ano português; 5º ano matemática); Escola de Ensino Fundamental 31 de Marco (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Ana Rita de Cassia (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Anna Bernardes Silveira (5º ano português); Escola de Ensino Fundamental Antonio Cesario de Oliveira (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Benjamin Felisberto da Silva (5º ano matemática); Escola de Ensino Fundamental Bom Jardim (5º ano português; 5º ano matemática); e mais 30.
-- **Arapiraca, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Arapiraca, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700300/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -120,11 +122,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Arapiraca que estã
 - **Arapiraca, com quem aprender em aulas com formação adequada, anos finais** (Arapiraca: 73%): Rio Largo está à frente, com 84% (15.252 alunos no VAAR, renda R$ 779).
 
 ## Arapiraca: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Arapiraca, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Arapiraca, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Arapiraca, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Arapiraca, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2700300/2707701) põe as redes lado a lado.
 
-- **Rio Largo, comparada com Arapiraca** (15.252 alunos contados no VAAR; Arapiraca tem 27.317): Ideb anos iniciais 5,7 (Arapiraca: 6,3); Ideb anos finais 4,6 (Arapiraca: 5,4); aprendizado adequado no 5º ano 44% (Arapiraca: 56%); alunos alfabetizados no 2º ano 52% (Arapiraca: 63%); gasto com educação por aluno R$ 12.249 (Arapiraca: R$ 10.184); VAAR por aluno, 2025 e 2026 R$ 1.328 (Arapiraca: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Arapiraca: R$ 1.423).
-- **Palmeira dos Índios, comparada com Arapiraca** (7.713 alunos contados no VAAR; Arapiraca tem 27.317): Ideb anos iniciais 6,1 (Arapiraca: 6,3); Ideb anos finais 5,4 (Arapiraca: 5,4); aprendizado adequado no 5º ano 48% (Arapiraca: 56%); alunos alfabetizados no 2º ano 52% (Arapiraca: 63%); gasto com educação por aluno R$ 12.108 (Arapiraca: R$ 10.184); VAAR por aluno, 2025 e 2026 R$ 0 (Arapiraca: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.559 (Arapiraca: R$ 1.423).
-- **Marechal Deodoro, comparada com Arapiraca** (10.133 alunos contados no VAAR; Arapiraca tem 27.317): Ideb anos iniciais 6,5 (Arapiraca: 6,3); Ideb anos finais 4,7 (Arapiraca: 5,4); aprendizado adequado no 5º ano 62% (Arapiraca: 56%); alunos alfabetizados no 2º ano 67% (Arapiraca: 63%); gasto com educação por aluno R$ 11.825 (Arapiraca: R$ 10.184); VAAR por aluno, 2025 e 2026 R$ 0 (Arapiraca: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.418 (Arapiraca: R$ 1.423).
+- **Rio Largo, comparada com Arapiraca** (15.252 alunos contados no VAAR; Arapiraca tem 27.317): Ideb anos iniciais 5,7 (Arapiraca: 6,3); Ideb anos finais 4,6 (Arapiraca: 5,4); aprendizado adequado no 5º ano 44% (Arapiraca: 56%); alunos alfabetizados no 2º ano 52% (Arapiraca: 63%); gasto com educação por aluno R$ 12.249 (Arapiraca: R$ 10.184); VAAR por aluno, 2025 e 2026 R$ 1.328 (Arapiraca: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Arapiraca: R$ 1.423). Lado a lado no Observatório: [Arapiraca e Rio Largo](https://edutrilha.com.br/observatorio/comparar/2700300/2707701).
+- **Palmeira dos Índios, comparada com Arapiraca** (7.713 alunos contados no VAAR; Arapiraca tem 27.317): Ideb anos iniciais 6,1 (Arapiraca: 6,3); Ideb anos finais 5,4 (Arapiraca: 5,4); aprendizado adequado no 5º ano 48% (Arapiraca: 56%); alunos alfabetizados no 2º ano 52% (Arapiraca: 63%); gasto com educação por aluno R$ 12.108 (Arapiraca: R$ 10.184); VAAR por aluno, 2025 e 2026 R$ 0 (Arapiraca: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.559 (Arapiraca: R$ 1.423). Lado a lado no Observatório: [Arapiraca e Palmeira dos Índios](https://edutrilha.com.br/observatorio/comparar/2700300/2706307).
+- **Marechal Deodoro, comparada com Arapiraca** (10.133 alunos contados no VAAR; Arapiraca tem 27.317): Ideb anos iniciais 6,5 (Arapiraca: 6,3); Ideb anos finais 4,7 (Arapiraca: 5,4); aprendizado adequado no 5º ano 62% (Arapiraca: 56%); alunos alfabetizados no 2º ano 67% (Arapiraca: 63%); gasto com educação por aluno R$ 11.825 (Arapiraca: R$ 10.184); VAAR por aluno, 2025 e 2026 R$ 0 (Arapiraca: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.418 (Arapiraca: R$ 1.423). Lado a lado no Observatório: [Arapiraca e Marechal Deodoro](https://edutrilha.com.br/observatorio/comparar/2700300/2704708).
 - **Mediana das redes municipais do estado, para comparar com Arapiraca:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Arapiraca: posição entre as redes municipais de Alagoas
@@ -186,7 +188,7 @@ Redes de Alagoas com população parecida com a de Arapiraca, lado a lado. Parec
 R$ 9,9 mi de 2023 a 2026 (2023: R$ 3,4 mi · 2024: R$ 6,5 mi · 2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
 
 **Arapiraca deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 34,2 mi a R$ 43,6 mi em 2025 e 2026, R$ 1.423 por aluno. Em 2025, deixaram de entrar entre R$ 13,5 milhões e R$ 18,2 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 6,4 milhões e R$ 8,7 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 7,0 milhões e R$ 9,5 milhões. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 20,7 milhões e R$ 25,3 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 10,6 milhões e R$ 12,9 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 10,2 milhões e R$ 12,4 milhões. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 34,2 mi a R$ 43,6 mi em 2025 e 2026, R$ 1.423 por aluno. Em 2025, deixaram de entrar entre R$ 13,5 milhões e R$ 18,2 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 6,4 milhões e R$ 8,7 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 7,0 milhões e R$ 9,5 milhões. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 20,7 milhões e R$ 25,3 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 10,6 milhões e R$ 12,9 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 10,2 milhões e R$ 12,4 milhões. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700300/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Arapiraca deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 7,9 milhões e R$ 10,3 milhões do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -206,6 +208,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Arapiraca?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio Largo, Palmeira dos Índios, Marechal Deodoro. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Arapiraca, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Arapiraca no Observatório EduTrilha?**
+Nas telas de Arapiraca: [Resultados](https://edutrilha.com.br/observatorio/municipio/2700300), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700300/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700300/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700300/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700300/plano).
+
 
 ## Arapiraca: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -214,192 +219,225 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 94 escolas da rede municipal de Arapiraca no Censo recente, em ordem de nome.
 
 ### Centro de Educacao Infantil Andre Luiz (Arapiraca, Inep 27222390)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27222390).
 - **Perfil (Censo 2025):** urbana; 53 alunos; 3 turmas (17,7 alunos por turma); 3 professores; matrículas por etapa: creche 53; 53 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,2 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Boa Vista (Arapiraca, Inep 27223582)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223582).
 - **Perfil (Censo 2025):** urbana; 206 alunos; 10 turmas (20,6 alunos por turma); 10 professores; matrículas por etapa: creche 66, pré-escola 140; 45 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Camara Junior (Arapiraca, Inep 27223043)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223043).
 - **Perfil (Censo 2025):** urbana; 93 alunos; 6 turmas (15,5 alunos por turma); 6 professores; matrículas por etapa: creche 93; 93 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Comunitaria Pocao (Arapiraca, Inep 27223620)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223620).
 - **Perfil (Censo 2025):** rural; 146 alunos; 7 turmas (20,9 alunos por turma); 7 professores; matrículas por etapa: creche 97, pré-escola 49; 97 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Eric Jones Batista dos Santos (Arapiraca, Inep 27053679)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053679).
 - **Perfil (Censo 2025):** urbana; 209 alunos; 12 turmas (17,4 alunos por turma); 12 professores; matrículas por etapa: creche 99, pré-escola 110; 99 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Eurides Correia (Arapiraca, Inep 27223590)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223590).
 - **Perfil (Censo 2025):** urbana; 106 alunos; 8 turmas (13,3 alunos por turma); 7 professores; matrículas por etapa: pré-escola 106.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Geraldo Silva (Arapiraca, Inep 27226875)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226875).
 - **Perfil (Censo 2025):** urbana; 116 alunos; 6 turmas (19,3 alunos por turma); 7 professores; matrículas por etapa: creche 116; 116 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Joana D Angelis (Arapiraca, Inep 27016129)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016129).
 - **Perfil (Censo 2025):** urbana; 315 alunos; 21 turmas (15,0 alunos por turma); 20 professores; matrículas por etapa: creche 193, pré-escola 122; 193 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Joana Santana Leite (Arapiraca, Inep 27225810)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225810).
 - **Perfil (Censo 2025):** urbana; 124 alunos; 8 turmas (15,5 alunos por turma); 8 professores; matrículas por etapa: creche 124; 124 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Joao Jesuino (Arapiraca, Inep 27223655)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223655).
 - **Perfil (Censo 2025):** rural; 208 alunos; 12 turmas (17,3 alunos por turma); 13 professores; matrículas por etapa: creche 78, pré-escola 130; 63 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 3,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Joao Lucio da Silva (Arapiraca, Inep 27223663)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223663).
 - **Perfil (Censo 2025):** urbana; 224 alunos; 13 turmas (17,2 alunos por turma); 12 professores; matrículas por etapa: creche 147, pré-escola 77; 147 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Jose Pedro Bento (Arapiraca, Inep 27223671)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223671).
 - **Perfil (Censo 2025):** rural; 116 alunos; 6 turmas (19,3 alunos por turma); 6 professores; matrículas por etapa: creche 116; 116 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Lar da Esperanca (Arapiraca, Inep 27223604)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223604).
 - **Perfil (Censo 2025):** urbana; 146 alunos; 9 turmas (16,2 alunos por turma); 10 professores; matrículas por etapa: creche 146; 146 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Manoel Correia de Melo (Arapiraca, Inep 27056384)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056384).
 - **Perfil (Censo 2025):** urbana; 192 alunos; 12 turmas (16,0 alunos por turma); 10 professores; matrículas por etapa: creche 114, pré-escola 78; 114 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Manoel Rolim (Arapiraca, Inep 27049353)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049353).
 - **Perfil (Censo 2025):** rural; 116 alunos; 7 turmas (16,6 alunos por turma); 7 professores; matrículas por etapa: creche 62, pré-escola 54; 62 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Maria Bergman (Arapiraca, Inep 27223566)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223566).
 - **Perfil (Censo 2025):** urbana; 132 alunos; 8 turmas (16,5 alunos por turma); 8 professores; matrículas por etapa: creche 132; 132 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 1,3, acessibilidade 0,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Maria de Lourdes Pereira Cavalcante (Arapiraca, Inep 27053652)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053652).
 - **Perfil (Censo 2025):** urbana; 205 alunos; 13 turmas (15,8 alunos por turma); 13 professores; matrículas por etapa: creche 109, pré-escola 96; 109 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Maria Tereza Auto Teofilo (Arapiraca, Inep 27223051)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223051).
 - **Perfil (Censo 2025):** urbana; 56 alunos; 3 turmas (18,7 alunos por turma); 3 professores; matrículas por etapa: creche 56; 56 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Nossa Senhora Aparecida (Arapiraca, Inep 27056007)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056007).
 - **Perfil (Censo 2025):** urbana; 246 alunos; 13 turmas (18,9 alunos por turma); 13 professores; matrículas por etapa: creche 135, pré-escola 111; 135 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Nossa Senhora do Perpetuo Socorro (Arapiraca, Inep 27223680)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223680).
 - **Perfil (Censo 2025):** rural; 168 alunos; 8 turmas (21,0 alunos por turma); 8 professores; matrículas por etapa: creche 62, pré-escola 106.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,6, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Pontes de Miranda (Arapiraca, Inep 27222977)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27222977).
 - **Perfil (Censo 2025):** urbana; 268 alunos; 15 turmas (17,9 alunos por turma); 15 professores; matrículas por etapa: creche 170, pré-escola 98; 170 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Professora Aliete Silva Bispo (Arapiraca, Inep 27056015)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056015).
 - **Perfil (Censo 2025):** urbana; 201 alunos; 12 turmas (16,8 alunos por turma); 11 professores; matrículas por etapa: creche 119, pré-escola 82; 119 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 7,2, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Professora Joana Emiliana de Oliveira (Arapiraca, Inep 27055981)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055981).
 - **Perfil (Censo 2025):** urbana; 219 alunos; 13 turmas (16,8 alunos por turma); 13 professores; matrículas por etapa: creche 100, pré-escola 119; 100 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Professora Luiza Maria de Oliveira Santana (Arapiraca, Inep 27048640)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048640).
 - **Perfil (Censo 2025):** urbana; 213 alunos; 11 turmas (19,4 alunos por turma); 10 professores; matrículas por etapa: creche 138, pré-escola 75; 116 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Professora Maria Olga Tavares Barbosa (Arapiraca, Inep 27055990)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055990).
 - **Perfil (Censo 2025):** urbana; 253 alunos; 14 turmas (18,1 alunos por turma); 14 professores; matrículas por etapa: creche 159, pré-escola 94; 159 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Profª Berenice Miranda Neto (Arapiraca, Inep 27051145)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051145).
 - **Perfil (Censo 2025):** urbana; 431 alunos; 23 turmas (18,7 alunos por turma); 22 professores; matrículas por etapa: creche 131, pré-escola 300; 131 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Profª Deusdeth Barbosa da Silva (Arapiraca, Inep 27048926)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048926).
 - **Perfil (Censo 2025):** urbana; 419 alunos; 21 turmas (20,0 alunos por turma); 21 professores; matrículas por etapa: creche 235, pré-escola 184; 235 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,7 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Santo Antonio (Arapiraca, Inep 27223612)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223612).
 - **Perfil (Censo 2025):** rural; 238 alunos; 12 turmas (19,8 alunos por turma); 12 professores; matrículas por etapa: creche 126, pré-escola 112; 126 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Sebastiana Bezerra Guimaraes (Arapiraca, Inep 27239802)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27239802).
 - **Perfil (Censo 2025):** rural; 161 alunos; 9 turmas (17,9 alunos por turma); 18 professores; matrículas por etapa: creche 99, pré-escola 62; 161 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Vale do Perucaba (Arapiraca, Inep 27056805)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056805).
 - **Perfil (Censo 2025):** urbana; 153 alunos; 12 turmas (12,8 alunos por turma); 12 professores; matrículas por etapa: creche 102, pré-escola 51; 150 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Vicente Barbosa de Magalhaes (Arapiraca, Inep 27223647)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223647).
 - **Perfil (Censo 2025):** rural; 47 alunos; 4 turmas (11,8 alunos por turma); 6 professores; matrículas por etapa: creche 47.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro de Educacao Infantil Zelia Barbosa Rocha (Arapiraca, Inep 27224651)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224651).
 - **Perfil (Censo 2025):** urbana; 123 alunos; 6 turmas (20,5 alunos por turma); 7 professores; matrículas por etapa: creche 76, pré-escola 47; 76 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola de Ensino Fund Cel Pedro Suruagy (Arapiraca, Inep 27016650)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016650).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 354 alunos; 15 turmas (23,6 alunos por turma); 13 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 87, anos iniciais 247, EJA 20.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 91%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 13,4%.
@@ -408,6 +446,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 239; já no adequado; aprovação 100%; Ideb 6,6; 247 matrículas na etapa. A Escola de Ensino Fund Cel Pedro Suruagy já está no adequado em Matemática no 5º ano (média 238,7). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fund Deputado Jose Pereira Lucio (Arapiraca, Inep 27017249)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017249).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 489 alunos; 19 turmas (25,7 alunos por turma); 21 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 273, anos finais 189, EJA 27; 15 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 74%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 4,0%; nos anos finais 14,8%.
@@ -419,6 +458,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 258; já no adequado; aprovação 100%; Ideb 7,0; 273 matrículas na etapa. A Escola de Ensino Fund Deputado Jose Pereira Lucio já está no adequado em Matemática no 5º ano (média 258,0). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fund em Tempo Integral Professora Claudecy Bispo dos Santos (Arapiraca, Inep 27017117)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017117).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 552 alunos; 22 turmas (25,1 alunos por turma); 18 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 42, anos iniciais 510; 237 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 86%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 5,7%.
@@ -427,6 +467,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 249; já no adequado; aprovação 100%; Ideb 7,0; 510 matrículas na etapa. A Escola de Ensino Fund em Tempo Integral Professora Claudecy Bispo dos Santos já está no adequado em Matemática no 5º ano (média 248,7). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fund Jany Camelo Lima (Arapiraca, Inep 27016668)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016668).
 - **Perfil (Censo 2025):** anos iniciais; rural; 417 alunos; 18 turmas (23,2 alunos por turma); 18 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 55, pré-escola 99, anos iniciais 263; 37 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 91%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 4,2%.
@@ -435,6 +476,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 242; já no adequado; aprovação 100%; Ideb 6,5; 263 matrículas na etapa. A Escola de Ensino Fund Jany Camelo Lima já está no adequado em Matemática no 5º ano (média 242,4). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fund Jose Pereira Sobrinho (Arapiraca, Inep 27016676)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016676).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 349 alunos; 16 turmas (21,8 alunos por turma); 20 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 16, pré-escola 27, anos iniciais 125, anos finais 181.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 7,6, esporte 2,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; nos anos finais 89%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 0,8%; nos anos finais 14,9%.
@@ -446,6 +488,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 225; por pouco do adequado; faltam 0,2 pontos para o adequado; aprovação 100%; Ideb 6,0; 125 matrículas na etapa. A Escola de Ensino Fund Jose Pereira Sobrinho ficou a 0,2 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola de Ensino Fund Lena Castelo Branco (Arapiraca, Inep 27016684)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016684).
 - **Perfil (Censo 2025):** anos iniciais; rural; 154 alunos; 8 turmas (19,3 alunos por turma); 8 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 13, pré-escola 38, anos iniciais 103; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 5,8%.
@@ -454,6 +497,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 242; já no adequado; aprovação 100%; Ideb 6,6; 103 matrículas na etapa. A Escola de Ensino Fund Lena Castelo Branco já está no adequado em Matemática no 5º ano (média 241,7). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fund Manoel Humberto da Costa (Arapiraca, Inep 27016706)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016706).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 578 alunos; 19 turmas (30,4 alunos por turma); 26 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 271, anos finais 296, EJA 11; 2 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,6, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 91%; nos anos finais 82%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 7,0%; nos anos finais 16,2%.
@@ -465,6 +509,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 211; no caminho; faltam 14,3 pontos para o adequado; aprovação 100%; Ideb 5,5; 271 matrículas na etapa. A Escola de Ensino Fund Manoel Humberto da Costa está a 14,3 pontos do adequado em Matemática no 5º ano.
 
 ### Escola de Ensino Fund Ten Cel Laury Capistrano (Arapiraca, Inep 27017362)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017362).
 - **Perfil (Censo 2025):** anos finais; rural; 259 alunos; 9 turmas (28,8 alunos por turma); 14 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 259; 10 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 64%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos finais 17,8%.
@@ -473,6 +518,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 9º ano, matemática:** média 265; muito atrás, com muito espaço para subir; faltam 35,4 pontos para o adequado; aprovação 100%; Ideb 5,3; 259 matrículas na etapa. A Escola de Ensino Fund Ten Cel Laury Capistrano está 35,4 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola de Ensino Fundamental 31 de Marco (Arapiraca, Inep 27017311)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017311).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 563 alunos; 20 turmas (28,2 alunos por turma); 34 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 174, anos finais 265, EJA 124; 2 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 86%; nos anos finais 86%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 15,5%; nos anos finais 31,3%.
@@ -484,6 +530,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 238; já no adequado; aprovação 99%; Ideb 6,4; 174 matrículas na etapa. A Escola de Ensino Fundamental 31 de Marco já está no adequado em Matemática no 5º ano (média 238,3). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Ana Rita de Cassia (Arapiraca, Inep 27016757)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016757).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 391 alunos; 18 turmas (21,7 alunos por turma); 19 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 118, anos iniciais 273; 6 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 85%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 4,4%.
@@ -492,6 +539,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 245; já no adequado; aprovação 100%; Ideb 6,8; 273 matrículas na etapa. A Escola de Ensino Fundamental Ana Rita de Cassia já está no adequado em Matemática no 5º ano (média 244,7). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Anna Bernardes Silveira (Arapiraca, Inep 27016374)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016374).
 - **Perfil (Censo 2025):** anos iniciais; rural; 210 alunos; 10 turmas (21,0 alunos por turma); 10 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 60, anos iniciais 150.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 10,0%.
@@ -500,6 +548,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 222; por pouco do adequado; faltam 2,8 pontos para o adequado; aprovação 98%; Ideb 5,9; 150 matrículas na etapa. A Escola de Ensino Fundamental Anna Bernardes Silveira ficou a 2,8 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola de Ensino Fundamental Antonio Cesario de Oliveira (Arapiraca, Inep 27017346)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017346).
 - **Perfil (Censo 2025):** anos iniciais; rural; 371 alunos; 15 turmas (24,7 alunos por turma); 15 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 81, anos iniciais 290; 30 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 68%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 9,0%.
@@ -508,6 +557,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 99%; Ideb 6,2; 290 matrículas na etapa. A Escola de Ensino Fundamental Antonio Cesario de Oliveira já está no adequado em Matemática no 5º ano (média 233,8). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Benjamin Felisberto da Silva (Arapiraca, Inep 27218600)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218600).
 - **Perfil (Censo 2025):** anos iniciais; rural; 128 alunos; 8 turmas (16,0 alunos por turma); 7 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 35, pré-escola 26, anos iniciais 67.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 1,3, acessibilidade 4,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 3,0%.
@@ -516,6 +566,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 99%; Ideb 5,9; 67 matrículas na etapa. A Escola de Ensino Fundamental Benjamin Felisberto da Silva já está no adequado em Matemática no 5º ano (média 228,1). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Bom Jardim (Arapiraca, Inep 27016773)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016773).
 - **Perfil (Censo 2025):** anos iniciais; rural; 141 alunos; 10 turmas (14,1 alunos por turma); 10 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 22, pré-escola 21, anos iniciais 65, EJA 33; 22 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 1,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -524,6 +575,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 100%; Ideb 6,0; 65 matrículas na etapa. A Escola de Ensino Fundamental Bom Jardim já está no adequado em Matemática no 5º ano (média 228,1). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Carlos Alberto de Albuquerque Melo (Arapiraca, Inep 27016285)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016285).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 332 alunos; 14 turmas (23,7 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 332; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 81%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 11,1%.
@@ -532,6 +584,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 100%; Ideb 6,2; 332 matrículas na etapa. A Escola de Ensino Fundamental Carlos Alberto de Albuquerque Melo já está no adequado em Matemática no 5º ano (média 228,2). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Clodoaldo Pedro da Silva (Arapiraca, Inep 27017214)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017214).
 - **Perfil (Censo 2025):** anos iniciais; rural; 217 alunos; 11 turmas (19,7 alunos por turma); 11 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 14, pré-escola 45, anos iniciais 158; 5 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 5,7%.
@@ -540,6 +593,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 216; no caminho; faltam 8,8 pontos para o adequado; aprovação 100%; Ideb 5,7; 158 matrículas na etapa. A Escola de Ensino Fundamental Clodoaldo Pedro da Silva está a 8,8 pontos do adequado em Matemática no 5º ano.
 
 ### Escola de Ensino Fundamental Conego Epitacio Rodrigues (Arapiraca, Inep 27017176)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017176).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 343 alunos; 12 turmas (28,6 alunos por turma); 17 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 60, anos iniciais 148, anos finais 135; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 78%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 2,0%; nos anos finais 21,5%.
@@ -551,6 +605,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 220; por pouco do adequado; faltam 4,8 pontos para o adequado; aprovação 100%; Ideb 5,8; 148 matrículas na etapa. A Escola de Ensino Fundamental Conego Epitacio Rodrigues ficou a 4,8 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola de Ensino Fundamental Crispiniano Ferreira de Brito (Arapiraca, Inep 27017150)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017150).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 1.138 alunos; 48 turmas (23,7 alunos por turma); 57 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 153, anos iniciais 402, anos finais 439, EJA 144; 83 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 84%; nos anos finais 62%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 6,5%; nos anos finais 16,2%.
@@ -562,6 +617,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 7,0 pontos para o adequado; aprovação 99%; Ideb 5,8; 402 matrículas na etapa. A Escola de Ensino Fundamental Crispiniano Ferreira de Brito está a 7,0 pontos do adequado em Matemática no 5º ano.
 
 ### Escola de Ensino Fundamental Djalma Matheus Santana (Arapiraca, Inep 27017222)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017222).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 844 alunos; 28 turmas (30,1 alunos por turma); 36 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 341, anos finais 428, EJA 75; 47 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 77%; nos anos finais 63%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 7,0%; nos anos finais 16,6%.
@@ -573,6 +629,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 215; no caminho; faltam 9,7 pontos para o adequado; aprovação 100%; Ideb 5,6; 341 matrículas na etapa. A Escola de Ensino Fundamental Djalma Matheus Santana está a 9,7 pontos do adequado em Matemática no 5º ano.
 
 ### Escola de Ensino Fundamental Domingos Lopes da Silva (Arapiraca, Inep 27017184)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017184).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 709 alunos; 23 turmas (30,8 alunos por turma); 33 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 168, anos finais 457, EJA 84; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 79%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 13,7%; nos anos finais 16,4%.
@@ -584,6 +641,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 225; por pouco do adequado; faltam 0,3 pontos para o adequado; aprovação 100%; Ideb 6,0; 168 matrículas na etapa. A Escola de Ensino Fundamental Domingos Lopes da Silva ficou a 0,3 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola de Ensino Fundamental em Tempo Integral Dom Constantino Luers (Arapiraca, Inep 27224554)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224554).
 - **Perfil (Censo 2025):** anos iniciais; rural; 166 alunos; 8 turmas (20,8 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 141, EJA 25; 141 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 83%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 8,5%.
@@ -592,6 +650,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 204; no caminho; faltam 20,8 pontos para o adequado; aprovação 100%; Ideb 5,3; 141 matrículas na etapa. A Escola de Ensino Fundamental em Tempo Integral Dom Constantino Luers está a 20,8 pontos do adequado em Matemática no 5º ano.
 
 ### Escola de Ensino Fundamental em Tempo Integral Eneas Benedito dos Santos (Arapiraca, Inep 27016811)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016811).
 - **Perfil (Censo 2025):** anos iniciais; rural; 345 alunos; 15 turmas (23,0 alunos por turma); 14 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 345; 345 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 93%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 5,2%.
@@ -600,6 +659,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 238; já no adequado; aprovação 100%; Ideb 6,3; 345 matrículas na etapa. A Escola de Ensino Fundamental em Tempo Integral Eneas Benedito dos Santos já está no adequado em Matemática no 5º ano (média 237,5). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental em Tempo Integral Jose Ursulino Malaquias (Arapiraca, Inep 27239403)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27239403).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 354 alunos; 18 turmas (19,7 alunos por turma); 18 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 67, anos iniciais 287; 120 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 94%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 5,9%.
@@ -608,6 +668,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 212; no caminho; faltam 12,5 pontos para o adequado; aprovação 100%; Ideb 5,5; 287 matrículas na etapa. A Escola de Ensino Fundamental em Tempo Integral Jose Ursulino Malaquias está a 12,5 pontos do adequado em Matemática no 5º ano.
 
 ### Escola de Ensino Fundamental em Tempo Integral Pontes de Miranda (Arapiraca, Inep 27225666)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225666).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 311 alunos; 13 turmas (23,9 alunos por turma); 13 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 81, anos iniciais 230; 230 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 1,3, acessibilidade 6,0. **Falta:** quadra de esportes, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 90%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 9,6%.
@@ -616,6 +677,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 210; no caminho; faltam 15,2 pontos para o adequado; aprovação 100%; Ideb 5,4; 230 matrículas na etapa. A Escola de Ensino Fundamental em Tempo Integral Pontes de Miranda está a 15,2 pontos do adequado em Matemática no 5º ano.
 
 ### Escola de Ensino Fundamental em Tempo Integral Professor Benildo Barbosa Medeiros (Arapiraca, Inep 27239209)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27239209).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 367 alunos; 15 turmas (24,5 alunos por turma); 15 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 42, anos iniciais 325; 204 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 86%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 12,6%.
@@ -624,6 +686,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 231; já no adequado; aprovação 100%; Ideb 6,3; 325 matrículas na etapa. A Escola de Ensino Fundamental em Tempo Integral Professor Benildo Barbosa Medeiros já está no adequado em Matemática no 5º ano (média 231,4). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental em Tempo Integral Professor Mario Cesar Fontes (Arapiraca, Inep 27048624)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048624).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 972 alunos; 33 turmas (29,5 alunos por turma); 33 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 972; 397 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 94%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 9,9%.
@@ -632,6 +695,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 100%; Ideb 6,2; 972 matrículas na etapa. A Escola de Ensino Fundamental em Tempo Integral Professor Mario Cesar Fontes já está no adequado em Matemática no 5º ano (média 227,8). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental em Tempo Integral Professora Carmem Yolanda Alves Ferreira (Arapiraca, Inep 27054926)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054926).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 560 alunos; 22 turmas (25,5 alunos por turma); 25 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 276, anos finais 211, EJA 73; 148 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 25%; nos anos finais 43%; distorção idade-série nos anos iniciais 6,2%; nos anos finais 26,5%.
@@ -643,6 +707,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 208; no caminho; faltam 17,0 pontos para o adequado; aprovação 99%; Ideb 5,4; 276 matrículas na etapa. A Escola de Ensino Fundamental em Tempo Integral Professora Carmem Yolanda Alves Ferreira está a 17,0 pontos do adequado em Matemática no 5º ano.
 
 ### Escola de Ensino Fundamental em Tempo Integral Profª Maria Cleonice Barbosa de Almeida (Arapiraca, Inep 27048560)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048560).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 717 alunos; 28 turmas (25,6 alunos por turma); 29 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 664, EJA 53; 242 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 13,9%.
@@ -651,6 +716,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 7,1 pontos para o adequado; aprovação 100%; Ideb 5,8; 664 matrículas na etapa. A ESCOLA DE ENSINO FUNDAMENTAL EM TEMPO INTEGRAL PROFª MARIA CLEONICE BARBOSA DE ALMEIDA está a 7,1 pontos do adequado em Matemática no 5º ano.
 
 ### Escola de Ensino Fundamental em Tempo Integral Zelia Barbosa Rocha (Arapiraca, Inep 27016641)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016641).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 389 alunos; 15 turmas (25,9 alunos por turma); 15 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 58, anos iniciais 331; 201 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 10,3%.
@@ -659,6 +725,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 219; no caminho; faltam 5,8 pontos para o adequado; aprovação 100%; Ideb 6,0; 331 matrículas na etapa. A Escola de Ensino Fundamental em Tempo Integral Zelia Barbosa Rocha está a 5,8 pontos do adequado em Matemática no 5º ano.
 
 ### Escola de Ensino Fundamental Fundacao Joao Xxiii (Arapiraca, Inep 27016587)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016587).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 322 alunos; 12 turmas (26,8 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 42, anos iniciais 280; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 90%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 5,0%.
@@ -667,6 +734,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 237; já no adequado; aprovação 100%; Ideb 6,6; 280 matrículas na etapa. A Escola de Ensino Fundamental Fundacao Joao Xxiii já está no adequado em Matemática no 5º ano (média 236,6). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Germino Pedro dos Santos (Arapiraca, Inep 27017192)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017192).
 - **Perfil (Censo 2025):** anos finais; rural; 386 alunos; 13 turmas (29,7 alunos por turma); 16 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 356, EJA 30; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 8,4, esporte 10,0, acessibilidade 6,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 86%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos finais 14,0%.
@@ -675,6 +743,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 9º ano, matemática:** média 264; muito atrás, com muito espaço para subir; faltam 35,9 pontos para o adequado; aprovação 100%; Ideb 5,4; 356 matrículas na etapa. A Escola de Ensino Fundamental Germino Pedro dos Santos está 35,9 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola de Ensino Fundamental Governador Divaldo Suruagy (Arapiraca, Inep 27016820)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016820).
 - **Perfil (Censo 2025):** anos finais; urbana; 270 alunos; 9 turmas (30,0 alunos por turma); 16 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 270; 270 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 67%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos finais 22,6%.
@@ -684,6 +753,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 9º ano, matemática:** média 252; muito atrás, com muito espaço para subir; faltam 47,9 pontos para o adequado; aprovação 100%; Ideb 5,4; 270 matrículas na etapa. A Escola de Ensino Fundamental Governador Divaldo Suruagy está 47,9 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola de Ensino Fundamental Governador Fernando Collor de Mello (Arapiraca, Inep 27016595)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016595).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 974 alunos; 32 turmas (30,4 alunos por turma); 46 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 362, anos finais 520, EJA 92; 53 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 94%; nos anos finais 78%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 5,5%; nos anos finais 14,8%.
@@ -695,6 +765,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 241; já no adequado; aprovação 100%; Ideb 6,4; 362 matrículas na etapa. A Escola de Ensino Fundamental Governador Fernando Collor de Mello já está no adequado em Matemática no 5º ano (média 240,6). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Guimaraes Passos (Arapiraca, Inep 27017257)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017257).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 380 alunos; 13 turmas (29,2 alunos por turma); 19 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 137, anos finais 225, EJA 18.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 74%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 6,6%; nos anos finais 12,0%.
@@ -706,6 +777,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 221; por pouco do adequado; faltam 4,1 pontos para o adequado; aprovação 100%; Ideb 6,0; 137 matrículas na etapa. A Escola de Ensino Fundamental Guimaraes Passos ficou a 4,1 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola de Ensino Fundamental Jesus Redentor (Arapiraca, Inep 27016536)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016536).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 415 alunos; 18 turmas (23,1 alunos por turma); 23 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 58, anos iniciais 217, anos finais 123, EJA 17; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 89%; nos anos finais 71%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 16,6%; nos anos finais 27,6%.
@@ -717,6 +789,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 217; no caminho; faltam 7,9 pontos para o adequado; aprovação 99%; Ideb 5,7; 217 matrículas na etapa. A Escola de Ensino Fundamental Jesus Redentor está a 7,9 pontos do adequado em Matemática no 5º ano.
 
 ### Escola de Ensino Fundamental Joao Batista Pereira da Silva (Arapiraca, Inep 27016838)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016838).
 - **Perfil (Censo 2025):** anos finais; urbana; 802 alunos; 25 turmas (32,1 alunos por turma); 34 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 642, EJA 160; 16 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 10,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 65%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos finais 17,4%.
@@ -725,12 +798,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 9º ano, matemática:** média 267; muito atrás, com muito espaço para subir; faltam 33,1 pontos para o adequado; aprovação 96%; Ideb 5,3; 642 matrículas na etapa. A Escola de Ensino Fundamental Joao Batista Pereira da Silva está 33,1 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola de Ensino Fundamental Joao Carlos de Souza (Arapiraca, Inep 27017265)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017265).
 - **Perfil (Censo 2025):** anos iniciais; rural; 144 alunos; 10 turmas (14,4 alunos por turma); 10 professores; matrículas por etapa: creche 26, pré-escola 22, anos iniciais 31, EJA 65; 79 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fundamental Joao do Nascimento Silva (Arapiraca, Inep 27051765)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051765).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 262 alunos; 13 turmas (20,2 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 57, anos iniciais 205; 14 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 6,8%.
@@ -739,6 +814,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 246; já no adequado; aprovação 100%; Ideb 6,9; 205 matrículas na etapa. A Escola de Ensino Fundamental Joao do Nascimento Silva já está no adequado em Matemática no 5º ano (média 245,9). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Joao Lucio da Silva (Arapiraca, Inep 27017273)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017273).
 - **Perfil (Censo 2025):** anos iniciais; rural; 194 alunos; 9 turmas (21,6 alunos por turma); 8 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 14, pré-escola 42, anos iniciais 138.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 8,0%.
@@ -747,12 +823,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 225; já no adequado; aprovação 100%; Ideb 5,9; 138 matrículas na etapa. A Escola de Ensino Fundamental Joao Lucio da Silva já está no adequado em Matemática no 5º ano (média 225,3). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Jose Jarbas Silverio Lucio (Arapiraca, Inep 27051773)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051773).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 385 alunos; 16 turmas (24,1 alunos por turma); 16 professores; matrículas por etapa: pré-escola 100, anos iniciais 285; 13 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 2,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola de Ensino Fundamental Loja Maconica Perfeita Uniaoii (Arapiraca, Inep 27223710)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223710).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 181 alunos; 9 turmas (20,1 alunos por turma); 9 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 12, pré-escola 40, anos iniciais 129; 5 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,0 de 5; distorção idade-série nos anos iniciais 6,2%.
@@ -761,6 +839,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 253; já no adequado; aprovação 100%; Ideb 7,0; 129 matrículas na etapa. A Escola de Ensino Fundamental Loja Maconica Perfeita Uniaoii já está no adequado em Matemática no 5º ano (média 252,9). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Manoel Joao da Silva Educacao em Tempo Integral (Arapiraca, Inep 27016986)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016986).
 - **Perfil (Censo 2025):** anos iniciais; rural; 366 alunos; 17 turmas (21,5 alunos por turma); 17 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 45, pré-escola 57, anos iniciais 264; 314 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 3,3, tecnologia 10,0, esporte 6,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 1,5%.
@@ -769,6 +848,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 243; já no adequado; aprovação 100%; Ideb 6,6; 264 matrículas na etapa. A Escola de Ensino Fundamental Manoel Joao da Silva Educacao em Tempo Integral já está no adequado em Matemática no 5º ano (média 242,9). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Manoel Rodrigues da Silva (Arapiraca, Inep 27016781)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016781).
 - **Perfil (Censo 2025):** anos finais; rural; 292 alunos; 9 turmas (32,4 alunos por turma); 15 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 292; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 7,2, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 80%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos finais 17,8%.
@@ -777,6 +857,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 9º ano, matemática:** média 264; muito atrás, com muito espaço para subir; faltam 36,4 pontos para o adequado; aprovação 97%; Ideb 5,4; 292 matrículas na etapa. A Escola de Ensino Fundamental Manoel Rodrigues da Silva está 36,4 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola de Ensino Fundamental Maria das Dores de Carvalho Lima (Arapiraca, Inep 27016870)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016870).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 342 alunos; 16 turmas (21,4 alunos por turma); 14 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 93, anos iniciais 249.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 92%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 6,8%.
@@ -785,6 +866,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 235; já no adequado; aprovação 100%; Ideb 6,4; 249 matrículas na etapa. A Escola de Ensino Fundamental Maria das Dores de Carvalho Lima já está no adequado em Matemática no 5º ano (média 234,7). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Maria de Nazare (Arapiraca, Inep 27016846)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016846).
 - **Perfil (Censo 2025):** anos finais; urbana; 701 alunos; 20 turmas (35,1 alunos por turma); 27 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 665, EJA 36; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 83%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos finais 13,4%.
@@ -793,6 +875,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 9º ano, matemática:** média 300; já no adequado; aprovação 100%; Ideb 6,5; 665 matrículas na etapa. A Escola de Ensino Fundamental Maria de Nazare já está no adequado em Matemática no 9º ano (média 300,4). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Monsenhor Jose Soares (Arapiraca, Inep 27016951)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016951).
 - **Perfil (Censo 2025):** anos finais; urbana; 300 alunos; 10 turmas (30,0 alunos por turma); 18 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 237, EJA 63; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 2,0. **Falta:** quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 67%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos finais 24,1%.
@@ -801,6 +884,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 9º ano, matemática:** média 273; por pouco do próximo nível; faltam 2,1 pontos para o nível 4; aprovação 100%; Ideb 5,8; 237 matrículas na etapa. A Escola de Ensino Fundamental Monsenhor Jose Soares ficou a 2,1 pontos do nível 4 do Saeb em Matemática no 9º ano; o adequado está a 27,1 pontos.
 
 ### Escola de Ensino Fundamental Otavio Lourenco de Souza (Arapiraca, Inep 27016854)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016854).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 204 alunos; 9 turmas (22,7 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 58, anos iniciais 146.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 83%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 6,8%.
@@ -809,6 +893,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 208; no caminho; faltam 17,4 pontos para o adequado; aprovação 99%; Ideb 5,5; 146 matrículas na etapa. A Escola de Ensino Fundamental Otavio Lourenco de Souza está a 17,4 pontos do adequado em Matemática no 5º ano.
 
 ### Escola de Ensino Fundamental Pedro Correia das Gracas (Arapiraca, Inep 27017338)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017338).
 - **Perfil (Censo 2025):** anos finais; urbana; 375 alunos; 13 turmas (28,8 alunos por turma); 22 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 344, EJA 31; 4 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 2,0. **Falta:** quadra de esportes, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 68%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos finais 22,1%.
@@ -817,6 +902,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 9º ano, matemática:** média 248; por pouco do próximo nível; faltam 1,7 pontos para o nível 3; aprovação 98%; Ideb 4,9; 344 matrículas na etapa. A Escola de Ensino Fundamental Pedro Correia das Gracas ficou a 1,7 ponto do nível 3 do Saeb em Matemática no 9º ano; o adequado está a 51,7 pontos.
 
 ### Escola de Ensino Fundamental Professor Jayme de Altavilla (Arapiraca, Inep 27017320)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017320).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 690 alunos; 28 turmas (24,6 alunos por turma); 26 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 176, anos iniciais 514; 42 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 3,9%.
@@ -825,6 +911,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 100%; Ideb 6,2; 514 matrículas na etapa. A Escola de Ensino Fundamental Professor Jayme de Altavilla já está no adequado em Matemática no 5º ano (média 227,8). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Professor Jose Clebson dos Santos (Arapiraca, Inep 27054055)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054055).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 369 alunos; 14 turmas (26,4 alunos por turma); 18 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 37, anos iniciais 168, anos finais 164.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 78%; distorção idade-série nos anos iniciais 3,6%; nos anos finais 12,2%.
@@ -836,6 +923,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 232; já no adequado; aprovação 100%; Ideb 6,3; 168 matrículas na etapa. A Escola de Ensino Fundamental Professor Jose Clebson dos Santos já está no adequado em Matemática no 5º ano (média 231,7). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Professor Lourenco de Almeida (Arapiraca, Inep 27017354)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017354).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 392 alunos; 14 turmas (28,0 alunos por turma); 19 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 43, anos iniciais 273, anos finais 76.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 81%; nos anos finais 78%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 7,3%; nos anos finais 14,5%.
@@ -845,6 +933,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 100%; Ideb 6,5; 273 matrículas na etapa. A Escola de Ensino Fundamental Professor Lourenco de Almeida já está no adequado em Matemática no 5º ano (média 227,8). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Professor Luiz Alberto de Melo (Arapiraca, Inep 27016803)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016803).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 401 alunos; 13 turmas (30,8 alunos por turma); 18 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 53, anos finais 348; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 4,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; nos anos finais 73%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 7,5%; nos anos finais 25,9%.
@@ -856,6 +945,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 211; no caminho; faltam 13,8 pontos para o adequado; aprovação 100%; Ideb 5,6; 53 matrículas na etapa. A Escola de Ensino Fundamental Professor Luiz Alberto de Melo está a 13,8 pontos do adequado em Matemática no 5º ano.
 
 ### Escola de Ensino Fundamental Professora Lindinalva Eulalia de Farias (Arapiraca, Inep 27017206)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017206).
 - **Perfil (Censo 2025):** anos iniciais; rural; 542 alunos; 23 turmas (23,6 alunos por turma); 21 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 96, anos iniciais 446; 58 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 1,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 80%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 3,4%.
@@ -864,12 +954,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 232; já no adequado; aprovação 100%; Ideb 6,5; 446 matrículas na etapa. A Escola de Ensino Fundamental Professora Lindinalva Eulalia de Farias já está no adequado em Matemática no 5º ano (média 232,5). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Professora Maria Pastoura de Melo (Arapiraca, Inep 27052869)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052869).
 - **Perfil (Censo 2025):** anos iniciais; rural; 378 alunos; 17 turmas (22,2 alunos por turma); 15 professores; matrículas por etapa: pré-escola 125, anos iniciais 253.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 6,0. **Falta:** rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 4,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola de Ensino Fundamental Professora Marieta Rodrigues Peixoto (Arapiraca, Inep 27016730)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016730).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 568 alunos; 20 turmas (28,4 alunos por turma); 24 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 98, anos iniciais 266, anos finais 204; 5 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 64%; nos anos finais 78%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 3,4%; nos anos finais 12,3%.
@@ -881,12 +973,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 6,6 pontos para o adequado; aprovação 100%; Ideb 5,9; 266 matrículas na etapa. A Escola de Ensino Fundamental Professora Marieta Rodrigues Peixoto está a 6,6 pontos do adequado em Matemática no 5º ano.
 
 ### Escola de Ensino Fundamental Professora Renilda de Albuquerque Nunes (Arapiraca, Inep 27056392)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056392).
 - **Perfil (Censo 2025):** anos finais; urbana; 558 alunos; 18 turmas (31,0 alunos por turma); 30 professores; matrículas por etapa: anos finais 535, EJA 23; 334 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 8,4, esporte 10,0, acessibilidade 6,0. **Falta:** sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 87%; distorção idade-série nos anos finais 15,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola de Ensino Fundamental Suely de Almeida Lima (Arapiraca, Inep 27219682)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27219682).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 357 alunos; 16 turmas (22,3 alunos por turma); 14 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 90, anos iniciais 267; 2 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 91%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 4,9%.
@@ -895,6 +989,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 261; já no adequado; aprovação 100%; Ideb 7,4; 267 matrículas na etapa. A Escola de Ensino Fundamental Suely de Almeida Lima já está no adequado em Matemática no 5º ano (média 261,1). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Tiburcio Valeriano da Silva (Arapiraca, Inep 27016463)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016463).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 426 alunos; 17 turmas (25,1 alunos por turma); 24 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 202, anos finais 224; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 79%; nos anos finais 75%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 15,8%; nos anos finais 25,4%.
@@ -906,6 +1001,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 232; já no adequado; aprovação 100%; Ideb 6,2; 202 matrículas na etapa. A Escola de Ensino Fundamental Tiburcio Valeriano da Silva já está no adequado em Matemática no 5º ano (média 232,2). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Ver Joao Saturnino de Almeida (Arapiraca, Inep 27016790)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016790).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 788 alunos; 25 turmas (31,5 alunos por turma); 36 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 399, anos finais 352, EJA 37; 33 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 68%; nos anos finais 71%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 7,5%; nos anos finais 21,9%.
@@ -917,6 +1013,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 242; já no adequado; aprovação 100%; Ideb 6,7; 399 matrículas na etapa. A Escola de Ensino Fundamental Ver Joao Saturnino de Almeida já está no adequado em Matemática no 5º ano (média 242,4). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Ver Pedro Arestides da Silva (Arapiraca, Inep 27017389)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017389).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 330 alunos; 14 turmas (23,6 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 60, anos iniciais 151, anos finais 119; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** esgoto, quadra de esportes, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 86%; nos anos finais 56%; regularidade dos professores 1,7 de 5; distorção idade-série nos anos iniciais 9,9%; nos anos finais 29,4%.
@@ -928,6 +1025,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 0,7 pontos para o adequado; aprovação 100%; Ideb 6,0; 151 matrículas na etapa. A Escola de Ensino Fundamental Ver Pedro Arestides da Silva ficou a 0,7 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola de Ensino Fundamental Voluntaria Maria das Neves Barbosa Borges (Arapiraca, Inep 27016862)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27016862).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 390 alunos; 14 turmas (27,9 alunos por turma); 14 professores; nível socioeconômico (Inse) 5 de 8; matrículas por etapa: pré-escola 37, anos iniciais 353; 1 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 5,1%.
@@ -936,6 +1034,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 - **Saeb 2025, 5º ano, matemática:** média 260; já no adequado; aprovação 100%; Ideb 7,4; 353 matrículas na etapa. A Escola de Ensino Fundamental Voluntaria Maria das Neves Barbosa Borges já está no adequado em Matemática no 5º ano (média 260,3). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Walter Bezerra Lima (Arapiraca, Inep 27017400)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27017400).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 328 alunos; 12 turmas (27,3 alunos por turma); 11 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 43, anos iniciais 285; 3 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 91%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 2,1%.

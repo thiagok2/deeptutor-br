@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Quebrangulo se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos finais, 84% (2º de 102); crianças de 4 e 5 anos na pré-escola, 101% (15º de 102); aprendizado adequado no 9º ano, 41% (20º de 102); Ideb anos iniciais, 6,8 (22º de 102).
 - **Onde Quebrangulo mais precisa avançar:** VAAR que deixou de entrar por aluno, 2025 e 2026 (98º de 102); VAAR por aluno, 2025 e 2026 (84º de 102); distorção idade-série no fundamental (79º de 102). Lista completa em 'deficiências'.
 
+## Quebrangulo: onde ver no Observatório EduTrilha
+- **Telas de Quebrangulo no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707602), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707602/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707602/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707602/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707602/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Quebrangulo: deficiências: onde a rede está atrás
-- **Quebrangulo, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,3 mi a R$ 4,2 mi (R$ 1.742 por aluno; a 5ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 610 mil e R$ 820 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 690 mil e R$ 940 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,0 milhões e R$ 2,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1.000 mil e R$ 1,2 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,2 milhão. É estimativa, não promessa.
-- **Quebrangulo, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Quebrangulo, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,3 mi a R$ 4,2 mi (R$ 1.742 por aluno; a 5ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 610 mil e R$ 820 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 690 mil e R$ 940 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,0 milhões e R$ 2,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1.000 mil e R$ 1,2 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,2 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707602/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Quebrangulo, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Quebrangulo, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - VAAR por aluno, 2025 e 2026: R$ 0, 84º de 102; mediana R$ 1.394.
@@ -81,7 +83,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 Escolas de Quebrangulo pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Quebrangulo, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Educacao Basica Rodrigo Jacinto Tenorio (5º ano matemática, faltam 5,2); Escola Municipal Professora Mirta Correia Costa (9º ano matemática, faltam 21,2).
 - **Quebrangulo, já no adequado** (média no adequado ou acima): 4 escolas. Escola Mul de Educ Bas Jovelina Saldanha da C Lima (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Cristino Paciente Veiga (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Rodrigo Jacinto Tenorio (5º ano português); Escola Municipal Professora Mirta Correia Costa (9º ano português).
-- **Quebrangulo, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Quebrangulo, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707602/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -94,11 +96,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Quebrangulo que est
 - **Quebrangulo, com quem aprender em mudança do Ideb anos iniciais, 2019 a 2025** (Quebrangulo: +1,1): Traipu está à frente, com +2,5 (3.626 alunos no VAAR, renda R$ 600); Porto Real do Colégio está à frente, com +2,3 (2.455 alunos no VAAR, renda R$ 571).
 
 ## Quebrangulo: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Quebrangulo, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Quebrangulo, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Quebrangulo, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Quebrangulo, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2707602/2708105) põe as redes lado a lado.
 
-- **Santana do Mundaú (resultado a conferir), comparada com Quebrangulo** (1.884 alunos contados no VAAR; Quebrangulo tem 2.157): Ideb anos iniciais 10,0 (Quebrangulo: 6,8); Ideb anos finais 9,2 (Quebrangulo: sem dado); aprendizado adequado no 5º ano 100% (Quebrangulo: 63%); alunos alfabetizados no 2º ano 100% (Quebrangulo: 76%); gasto com educação por aluno R$ 14.903 (Quebrangulo: R$ 11.856); VAAR por aluno, 2025 e 2026 R$ 2.869 (Quebrangulo: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Quebrangulo: R$ 1.742).
-- **Olivença, comparada com Quebrangulo** (2.064 alunos contados no VAAR; Quebrangulo tem 2.157): Ideb anos iniciais 6,3 (Quebrangulo: 6,8); Ideb anos finais 5,0 (Quebrangulo: sem dado); aprendizado adequado no 5º ano 46% (Quebrangulo: 63%); alunos alfabetizados no 2º ano 92% (Quebrangulo: 76%); gasto com educação por aluno R$ 14.063 (Quebrangulo: R$ 11.856); VAAR por aluno, 2025 e 2026 R$ 1.921 (Quebrangulo: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Quebrangulo: R$ 1.742).
-- **Coité do Nóia (resultado a conferir), comparada com Quebrangulo** (1.791 alunos contados no VAAR; Quebrangulo tem 2.157): Ideb anos iniciais 8,7 (Quebrangulo: 6,8); Ideb anos finais 6,8 (Quebrangulo: sem dado); aprendizado adequado no 5º ano 88% (Quebrangulo: 63%); alunos alfabetizados no 2º ano 97% (Quebrangulo: 76%); gasto com educação por aluno R$ 16.612 (Quebrangulo: R$ 11.856); VAAR por aluno, 2025 e 2026 R$ 0 (Quebrangulo: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.628 (Quebrangulo: R$ 1.742).
+- **Santana do Mundaú (resultado a conferir), comparada com Quebrangulo** (1.884 alunos contados no VAAR; Quebrangulo tem 2.157): Ideb anos iniciais 10,0 (Quebrangulo: 6,8); Ideb anos finais 9,2 (Quebrangulo: sem dado); aprendizado adequado no 5º ano 100% (Quebrangulo: 63%); alunos alfabetizados no 2º ano 100% (Quebrangulo: 76%); gasto com educação por aluno R$ 14.903 (Quebrangulo: R$ 11.856); VAAR por aluno, 2025 e 2026 R$ 2.869 (Quebrangulo: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Quebrangulo: R$ 1.742). Lado a lado no Observatório: [Quebrangulo e Santana do Mundaú](https://edutrilha.com.br/observatorio/comparar/2707602/2708105).
+- **Olivença, comparada com Quebrangulo** (2.064 alunos contados no VAAR; Quebrangulo tem 2.157): Ideb anos iniciais 6,3 (Quebrangulo: 6,8); Ideb anos finais 5,0 (Quebrangulo: sem dado); aprendizado adequado no 5º ano 46% (Quebrangulo: 63%); alunos alfabetizados no 2º ano 92% (Quebrangulo: 76%); gasto com educação por aluno R$ 14.063 (Quebrangulo: R$ 11.856); VAAR por aluno, 2025 e 2026 R$ 1.921 (Quebrangulo: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Quebrangulo: R$ 1.742). Lado a lado no Observatório: [Quebrangulo e Olivença](https://edutrilha.com.br/observatorio/comparar/2707602/2706000).
+- **Coité do Nóia (resultado a conferir), comparada com Quebrangulo** (1.791 alunos contados no VAAR; Quebrangulo tem 2.157): Ideb anos iniciais 8,7 (Quebrangulo: 6,8); Ideb anos finais 6,8 (Quebrangulo: sem dado); aprendizado adequado no 5º ano 88% (Quebrangulo: 63%); alunos alfabetizados no 2º ano 97% (Quebrangulo: 76%); gasto com educação por aluno R$ 16.612 (Quebrangulo: R$ 11.856); VAAR por aluno, 2025 e 2026 R$ 0 (Quebrangulo: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.628 (Quebrangulo: R$ 1.742). Lado a lado no Observatório: [Quebrangulo e Coité do Nóia](https://edutrilha.com.br/observatorio/comparar/2707602/2702009).
 - **Mediana das redes municipais do estado, para comparar com Quebrangulo:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Quebrangulo: posição entre as redes municipais de Alagoas
@@ -158,7 +160,7 @@ Redes de Alagoas com população parecida com a de Quebrangulo, lado a lado. Par
 R$ 0 de 2023 a 2026 (2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
 
 **Quebrangulo deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 3,3 mi a R$ 4,2 mi em 2025 e 2026, R$ 1.742 por aluno. Em 2025, deixaram de entrar entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 610 mil e R$ 820 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 690 mil e R$ 940 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,0 milhões e R$ 2,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1.000 mil e R$ 1,2 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,2 milhão. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 3,3 mi a R$ 4,2 mi em 2025 e 2026, R$ 1.742 por aluno. Em 2025, deixaram de entrar entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 610 mil e R$ 820 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 690 mil e R$ 940 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,0 milhões e R$ 2,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1.000 mil e R$ 1,2 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,2 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707602/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Quebrangulo deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 740 mil e R$ 960 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -178,6 +180,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Quebrangulo?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santana do Mundaú, Olivença, Coité do Nóia. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Quebrangulo, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Quebrangulo no Observatório EduTrilha?**
+Nas telas de Quebrangulo: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707602), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707602/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707602/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707602/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707602/plano).
+
 
 ## Quebrangulo: o que não se sabe
 - **Quebrangulo, não se sabe** (o dado não foi divulgado ou não está no banco; não quer dizer zero nem ruim): Ideb anos finais (2025); mudança do Ideb anos finais, 2019 a 2025. Quando falta o Ideb, o motivo comum é participação baixa no Saeb ou poucos alunos na série avaliada.
@@ -186,12 +191,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 7 escolas da rede municipal de Quebrangulo no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Joao Paulo II (Quebrangulo, Inep 27050165)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050165).
 - **Perfil (Censo 2025):** urbana; 341 alunos; 15 turmas (22,7 alunos por turma); 15 professores; matrículas por etapa: creche 341; 341 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 3,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Mul de Educ Bas Jovelina Saldanha da C Lima (Quebrangulo, Inep 27015530)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27015530).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 630 alunos; 25 turmas (25,2 alunos por turma); 25 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 454, EJA 176; 330 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 86%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 6,8%.
@@ -200,12 +207,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - **Saeb 2025, 5º ano, matemática:** média 248; já no adequado; aprovação 97%; Ideb 6,7; 454 matrículas na etapa. A Escola Mul de Educ Bas Jovelina Saldanha da C Lima já está no adequado em Matemática no 5º ano (média 248,4). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica 16 de Marco (Quebrangulo, Inep 27048683)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27048683).
 - **Perfil (Censo 2025):** urbana; 269 alunos; 13 turmas (20,7 alunos por turma); 13 professores; matrículas por etapa: pré-escola 269; 269 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Ideb dos anos iniciais:** 2019: 5,4. Só histórico: a escola não tem Ideb dos anos iniciais desde 2019.
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Cristino Paciente Veiga (Quebrangulo, Inep 27015696)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27015696).
 - **Perfil (Censo 2025):** anos iniciais; rural; 387 alunos; 23 turmas (16,8 alunos por turma); 22 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 62, pré-escola 63, anos iniciais 158, EJA 104; 90 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 5,1%.
@@ -214,12 +223,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - **Saeb 2025, 5º ano, matemática:** média 255; já no adequado; aprovação 100%; Ideb 6,9; 158 matrículas na etapa. A Escola Municipal de Educacao Basica Cristino Paciente Veiga já está no adequado em Matemática no 5º ano (média 254,7). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Desembargador Tenorio (Quebrangulo, Inep 27047903)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27047903).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 269 alunos; 13 turmas (20,7 alunos por turma); 14 professores; matrículas por etapa: anos iniciais 269; 134 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 83%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 0,4%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Educacao Basica Rodrigo Jacinto Tenorio (Quebrangulo, Inep 27015718)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27015718).
 - **Perfil (Censo 2025):** anos iniciais; rural; 269 alunos; 18 turmas (14,9 alunos por turma); 16 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 14, pré-escola 58, anos iniciais 144, EJA 53; 41 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 55%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 9,0%.
@@ -228,6 +239,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santa
 - **Saeb 2025, 5º ano, matemática:** média 220; no caminho; faltam 5,2 pontos para o adequado; aprovação 99%; Ideb 5,8; 144 matrículas na etapa. A Escola Municipal de Educacao Basica Rodrigo Jacinto Tenorio está a 5,2 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Professora Mirta Correia Costa (Quebrangulo, Inep 27226395)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226395).
 - **Perfil (Censo 2025):** anos finais; rural; 861 alunos; 29 turmas (29,7 alunos por turma); 36 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 723, EJA 138; 357 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 84%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos finais 21,2%.

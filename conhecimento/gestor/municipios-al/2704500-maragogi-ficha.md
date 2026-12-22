@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Maragogi se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); mudança do Ideb anos finais, 2019 a 2025, +1,5 (13º de 100); aulas com formação adequada, anos iniciais, 87% (15º de 102); mudança do Ideb anos iniciais, 2019 a 2025, +1,6 (23º de 101).
 - **Onde Maragogi mais precisa avançar:** crianças de 0 a 3 anos na creche (93º de 102); alunos alfabetizados no 2º ano (86º de 102); aulas com formação adequada, anos finais (78º de 102). Lista completa em 'deficiências'.
 
+## Maragogi: onde ver no Observatório EduTrilha
+- **Telas de Maragogi no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2704500), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704500/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704500/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704500/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704500/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Maragogi: deficiências: onde a rede está atrás
 - **Maragogi, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Maragogi, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -92,12 +95,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Maragogi, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 9 (11%). Subiram desde 2023: 6 de 9.
 
 Escolas de Maragogi pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Maragogi, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Emeb Dr Jose Jorge de Farias Sales (9º ano português, faltam 5,0).
+- **Maragogi, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Emeb Dr Jose Jorge de Farias Sales (9º ano português, faltam 5,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704500/plano) mostra as escolas por grupo.
 - **Maragogi, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 5 escolas. Emeb Manoel de Medeiros Costa (9º ano português, faltam 0,2; 5º ano matemática, faltam 4,3); Escola Municipal de Educacao Basica Eurico Acioly Wanderley (9º ano matemática, faltam 1,1); Emeb Antonio Vercosa Coelho (9º ano português, faltam 1,3); Emeb Esperidiao Francisco Nogueira (9º ano português, faltam 1,4); Emeb Dr Jose Jorge de Farias Sales (9º ano matemática, faltam 1,8).
 - **Maragogi, no caminho** (entre 5 e 25 pontos abaixo do adequado): 10 escolas. Emeb Vereador Jose Vicente Madureira (5º ano português, faltam 5,4); Escola Mun de Edu Bas Maria Candida Correia de Brito (5º ano português, faltam 5,9; 5º ano matemática, faltam 20,4); Emeb Dr Edvaldo de Melo Sena (5º ano português, faltam 11,9); Escola Municipal de Educacao Basica Arlindo Estanislau da Silva (5º ano matemática, faltam 13,9); Emeb Manoel de Medeiros Costa (5º ano português, faltam 14,1); Escola Municipal de Educacao Basica Othon Berardo (5º ano matemática, faltam 17,2); Escola Municipal de Educacao Basica Eurico Acioly Wanderley (9º ano português, faltam 17,4); Escola Municipal de Educacao Basica Ayres Pereira da Costa (5º ano matemática, faltam 20,8); Escola Mun de Edu Bas Homero da Rocha de Holanda Cavalcante (5º ano português, faltam 22,6; 5º ano matemática, faltam 24,5); Emeb Antonio Vercosa Coelho (5º ano português, faltam 24,5).
 - **Maragogi, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 9 escolas. Emeb Vereador Jose Vicente Madureira (5º ano matemática, faltam 30,1); Emeb Dr Edvaldo de Melo Sena (5º ano matemática, faltam 30,3); Escola Municipal de Ensino Fundamental Professora Yone Silvia Henzel (9º ano português, faltam 35,9; 9º ano matemática, faltam 62,9); Emeb Antonio Vercosa Coelho (5º ano matemática, faltam 39,0; 9º ano matemática, faltam 56,0); Escola Municipal de Educacao Basica Arlindo Estanislau da Silva (9º ano português, faltam 39,5; 9º ano matemática, faltam 59,5); Emeb Esperidiao Francisco Nogueira (9º ano matemática, faltam 40,0); Escola Municipal de Educacao Basica Ayres Pereira da Costa (9º ano português, faltam 42,9; 9º ano matemática, faltam 62,2); Emeb Manoel de Medeiros Costa (9º ano matemática, faltam 64,4); Escola Municipal de Educacao Basica Othon Berardo (9º ano português, faltam 90,2; 9º ano matemática, faltam 99,2).
 - **Maragogi, já no adequado** (média no adequado ou acima): 6 escolas. Emeb Dr Jose Jorge de Farias Sales (5º ano português; 5º ano matemática); Emeb Esperidiao Francisco Nogueira (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Arlindo Estanislau da Silva (5º ano português); Escola Municipal de Educacao Basica Ayres Pereira da Costa (5º ano português); Escola Municipal de Educacao Basica Eurico Acioly Wanderley (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Othon Berardo (5º ano português).
-- **Maragogi, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Maragogi, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704500/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -110,11 +113,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Maragogi que estão
 - **Maragogi, com quem aprender em Ideb anos iniciais** (Maragogi: 5,8): Lagoa da Canoa está à frente, com 6,7 (2.774 alunos no VAAR, renda R$ 633); Satuba está à frente, com 6,7 (3.600 alunos no VAAR, renda R$ 970).
 
 ## Maragogi: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Maragogi, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Maragogi, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Maragogi, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Maragogi, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2704500/2701407) põe as redes lado a lado.
 
-- **Campo Alegre (resultado a conferir), comparada com Maragogi** (5.602 alunos contados no VAAR; Maragogi tem 5.612): Ideb anos iniciais 9,2 (Maragogi: 5,8); Ideb anos finais 8,6 (Maragogi: 5,0); aprendizado adequado no 5º ano 97% (Maragogi: 48%); alunos alfabetizados no 2º ano 84% (Maragogi: 52%); gasto com educação por aluno R$ 11.891 (Maragogi: R$ 12.878); VAAR por aluno, 2025 e 2026 R$ 0 (Maragogi: R$ 1.370); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 2.861 (Maragogi: R$ 0).
-- **São Sebastião, comparada com Maragogi** (5.413 alunos contados no VAAR; Maragogi tem 5.612): Ideb anos iniciais 6,6 (Maragogi: 5,8); Ideb anos finais 4,8 (Maragogi: 5,0); aprendizado adequado no 5º ano 65% (Maragogi: 48%); alunos alfabetizados no 2º ano 72% (Maragogi: 52%); gasto com educação por aluno R$ 12.580 (Maragogi: R$ 12.878); VAAR por aluno, 2025 e 2026 R$ 1.450 (Maragogi: R$ 1.370); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Maragogi: R$ 0).
-- **São Luís do Quitunde, comparada com Maragogi** (4.644 alunos contados no VAAR; Maragogi tem 5.612): Ideb anos iniciais 5,9 (Maragogi: 5,8); Ideb anos finais 5,2 (Maragogi: 5,0); aprendizado adequado no 5º ano 47% (Maragogi: 48%); alunos alfabetizados no 2º ano 62% (Maragogi: 52%); gasto com educação por aluno R$ 12.599 (Maragogi: R$ 12.878); VAAR por aluno, 2025 e 2026 R$ 1.340 (Maragogi: R$ 1.370); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Maragogi: R$ 0).
+- **Campo Alegre (resultado a conferir), comparada com Maragogi** (5.602 alunos contados no VAAR; Maragogi tem 5.612): Ideb anos iniciais 9,2 (Maragogi: 5,8); Ideb anos finais 8,6 (Maragogi: 5,0); aprendizado adequado no 5º ano 97% (Maragogi: 48%); alunos alfabetizados no 2º ano 84% (Maragogi: 52%); gasto com educação por aluno R$ 11.891 (Maragogi: R$ 12.878); VAAR por aluno, 2025 e 2026 R$ 0 (Maragogi: R$ 1.370); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 2.861 (Maragogi: R$ 0). Lado a lado no Observatório: [Maragogi e Campo Alegre](https://edutrilha.com.br/observatorio/comparar/2704500/2701407).
+- **São Sebastião, comparada com Maragogi** (5.413 alunos contados no VAAR; Maragogi tem 5.612): Ideb anos iniciais 6,6 (Maragogi: 5,8); Ideb anos finais 4,8 (Maragogi: 5,0); aprendizado adequado no 5º ano 65% (Maragogi: 48%); alunos alfabetizados no 2º ano 72% (Maragogi: 52%); gasto com educação por aluno R$ 12.580 (Maragogi: R$ 12.878); VAAR por aluno, 2025 e 2026 R$ 1.450 (Maragogi: R$ 1.370); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Maragogi: R$ 0). Lado a lado no Observatório: [Maragogi e São Sebastião](https://edutrilha.com.br/observatorio/comparar/2704500/2708808).
+- **São Luís do Quitunde, comparada com Maragogi** (4.644 alunos contados no VAAR; Maragogi tem 5.612): Ideb anos iniciais 5,9 (Maragogi: 5,8); Ideb anos finais 5,2 (Maragogi: 5,0); aprendizado adequado no 5º ano 47% (Maragogi: 48%); alunos alfabetizados no 2º ano 62% (Maragogi: 52%); gasto com educação por aluno R$ 12.599 (Maragogi: R$ 12.878); VAAR por aluno, 2025 e 2026 R$ 1.340 (Maragogi: R$ 1.370); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Maragogi: R$ 0). Lado a lado no Observatório: [Maragogi e São Luís do Quitunde](https://edutrilha.com.br/observatorio/comparar/2704500/2708501).
 - **Mediana das redes municipais do estado, para comparar com Maragogi:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Maragogi: posição entre as redes municipais de Alagoas
@@ -196,6 +199,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Maragogi?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo Alegre, São Sebastião, São Luís do Quitunde. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Maragogi, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Maragogi no Observatório EduTrilha?**
+Nas telas de Maragogi: [Resultados](https://edutrilha.com.br/observatorio/municipio/2704500), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704500/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704500/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704500/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704500/plano).
+
 
 ## Maragogi: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -204,53 +210,62 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 30 escolas da rede municipal de Maragogi no Censo recente, em ordem de nome.
 
 ### Cmei Norma Vasconcellos Cedrim (Maragogi, Inep 27056929)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056929).
 - **Perfil (Censo 2025):** urbana; 118 alunos; 5 turmas (23,6 alunos por turma); 5 professores; matrículas por etapa: creche 48, pré-escola 70; 118 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Cmei Vovo Amara (Maragogi, Inep 27052320)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052320).
 - **Perfil (Censo 2025):** urbana; 198 alunos; 10 turmas (19,8 alunos por turma); 11 professores; matrículas por etapa: creche 154, pré-escola 44; 198 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Municipal Emilia (Maragogi, Inep 27224643)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224643).
 - **Perfil (Censo 2025):** rural; 20 alunos; 1 turma (20,0 alunos por turma); 1 professor; matrículas por etapa: creche 20; 20 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 6,0, esporte 1,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 1,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Nossa Senhora de Fatima (Maragogi, Inep 27220940)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220940).
 - **Perfil (Censo 2025):** urbana; 93 alunos; 7 turmas (13,3 alunos por turma); 7 professores; matrículas por etapa: creche 93; 93 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Tiaraju Nunes (Maragogi, Inep 27224635)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224635).
 - **Perfil (Censo 2025):** rural; 101 alunos; 5 turmas (20,2 alunos por turma); 7 professores; matrículas por etapa: creche 54, pré-escola 47; 101 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 5,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** cozinha, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Crechecmei Maria do Carmo Coelho (Maragogi, Inep 27227065)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27227065).
 - **Perfil (Censo 2025):** urbana; 181 alunos; 7 turmas (25,9 alunos por turma); 8 professores; matrículas por etapa: creche 81, pré-escola 100; 181 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Crechecmei Professor Mario Lacerda (Maragogi, Inep 27052311)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052311).
 - **Perfil (Censo 2025):** urbana; 205 alunos; 9 turmas (22,8 alunos por turma); 10 professores; matrículas por etapa: creche 111, pré-escola 94; 205 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Emeb Amaro Ferraz de Macedo (Maragogi, Inep 27288005)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27288005).
 - **Perfil (Censo 2025):** anos iniciais; rural; 18 alunos; 1 turma (18,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 6, anos iniciais 12; 6 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 2,4, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 8,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Emeb Antonio Vercosa Coelho (Maragogi, Inep 27032833)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032833).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 531 alunos; 26 turmas (20,4 alunos por turma); 23 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 42, anos iniciais 245, anos finais 163, EJA 81; 140 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 52%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 7,3%; nos anos finais 17,2%.
@@ -262,6 +277,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 5º ano, matemática:** média 186; muito atrás, com muito espaço para subir; faltam 39,0 pontos para o adequado; aprovação 100%; Ideb 4,7; 245 matrículas na etapa. A Emeb Antonio Vercosa Coelho está 39,0 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Emeb Dr Edvaldo de Melo Sena (Maragogi, Inep 27032744)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032744).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 360 alunos; 24 turmas (15,0 alunos por turma); 21 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 78, anos iniciais 220, EJA 62; 40 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 92%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 0,5%.
@@ -270,6 +286,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 5º ano, matemática:** média 195; muito atrás, com muito espaço para subir; faltam 30,3 pontos para o adequado; aprovação 100%; Ideb 5,1; 220 matrículas na etapa. A Emeb Dr Edvaldo de Melo Sena está 30,3 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Emeb Dr Jose Jorge de Farias Sales (Maragogi, Inep 27032540)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032540).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 944 alunos; 34 turmas (27,8 alunos por turma); 43 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 32, anos iniciais 345, anos finais 567; 166 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 8,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 71%; nos anos finais 34%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 12,5%; nos anos finais 26,5%.
@@ -281,6 +298,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 5º ano, matemática:** média 245; já no adequado; aprovação 100%; Ideb 6,8; 345 matrículas na etapa. A Emeb Dr Jose Jorge de Farias Sales já está no adequado em Matemática no 5º ano (média 245,1). O próximo passo é manter e aprofundar.
 
 ### Emeb Esperidiao Francisco Nogueira (Maragogi, Inep 27032590)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032590).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 353 alunos; 14 turmas (25,2 alunos por turma); 19 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 212, anos finais 141; 76 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 71%; nos anos finais 25%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 0,9%; nos anos finais 1,4%.
@@ -292,6 +310,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 5º ano, matemática:** média 247; já no adequado; aprovação 100%; Ideb 6,9; 212 matrículas na etapa. A Emeb Esperidiao Francisco Nogueira já está no adequado em Matemática no 5º ano (média 246,9). O próximo passo é manter e aprofundar.
 
 ### Emeb Manoel de Medeiros Costa (Maragogi, Inep 27032892)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032892).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 779 alunos; 26 turmas (30,0 alunos por turma); 31 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 98, anos iniciais 299, anos finais 382; 90 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 8,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 83%; nos anos finais 28%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 3,7%; nos anos finais 16,2%.
@@ -303,12 +322,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 5º ano, matemática:** média 196; por pouco do próximo nível; faltam 4,3 pontos para o nível 4; aprovação 100%; Ideb 5,1; 299 matrículas na etapa. A Emeb Manoel de Medeiros Costa ficou a 4,3 pontos do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 29,3 pontos.
 
 ### Emeb Maria Amalia Brito Bezerra de Melo Filha (Maragogi, Inep 27032930)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032930).
 - **Perfil (Censo 2025):** anos iniciais; rural; 48 alunos; 3 turmas (16,0 alunos por turma); 3 professores; matrículas por etapa: pré-escola 13, anos iniciais 35.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 5,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 6%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 2,9%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (7 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Emeb Maria Lucia Lucena Acioly da Silva (Maragogi, Inep 27218996)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27218996).
 - **Perfil (Censo 2025):** anos iniciais; rural; 60 alunos; 6 turmas (10,0 alunos por turma); 3 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 12, anos iniciais 48.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 2,1%.
@@ -316,6 +337,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Emeb Vereador Jose Vicente Madureira (Maragogi, Inep 27032779)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032779).
 - **Perfil (Censo 2025):** anos iniciais; rural; 77 alunos; 6 turmas (12,8 alunos por turma); 6 professores; matrículas por etapa: pré-escola 25, anos iniciais 52; 24 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 5,6, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 4,2 de 5; distorção idade-série nos anos iniciais 7,7%.
@@ -324,36 +346,42 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 5º ano, matemática:** média 195; muito atrás, com muito espaço para subir; faltam 30,1 pontos para o adequado; aprovação 97%; Ideb 5,1; 52 matrículas na etapa. A Emeb Vereador Jose Vicente Madureira está 30,1 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Emef Djalma Acioli Lindoso (Maragogi, Inep 27225445)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225445).
 - **Perfil (Censo 2025):** anos iniciais; rural; 24 alunos; 2 turmas (12,0 alunos por turma); 2 professores; matrículas por etapa: pré-escola 4, anos iniciais 20; 9 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,5, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 12%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 10,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Emef Jose Cassiano Ferreira (Maragogi, Inep 27225607)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225607).
 - **Perfil (Censo 2025):** anos iniciais; rural; 19 alunos; 5 turmas (3,8 alunos por turma); 1 professor; matrículas por etapa: pré-escola 4, anos iniciais 15.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Emef Jose Ribeiro de Vasconcelos (Maragogi, Inep 27225453)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225453).
 - **Perfil (Censo 2025):** anos iniciais; rural; 35 alunos; 3 turmas (11,7 alunos por turma); 1 professor; matrículas por etapa: pré-escola 2, anos iniciais 15, EJA 18; 10 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 4,2 de 5; distorção idade-série nos anos iniciais 6,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (7 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Emef Julita Dias Viana (Maragogi, Inep 27226107)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226107).
 - **Perfil (Censo 2025):** anos iniciais; rural; 16 alunos; 3 turmas (5,3 alunos por turma); 1 professor; matrículas por etapa: pré-escola 3, anos iniciais 13.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 3,2, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,2 de 5; distorção idade-série nos anos iniciais 7,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Emef Prof Mauricio Ribeiro de Albuquerque (Maragogi, Inep 27235203)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27235203).
 - **Perfil (Censo 2025):** anos iniciais; rural; 34 alunos; 2 turmas (17,0 alunos por turma); 2 professores; matrículas por etapa: pré-escola 4, anos iniciais 30; 9 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 4,3 de 5; distorção idade-série nos anos iniciais 3,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Mun de Edu Bas Homero da Rocha de Holanda Cavalcante (Maragogi, Inep 27032876)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032876).
 - **Perfil (Censo 2025):** anos iniciais; rural; 84 alunos; 7 turmas (12,0 alunos por turma); 7 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 23, anos iniciais 61; 24 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 5,6, esporte 0,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 48%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 11,5%.
@@ -362,6 +390,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 5º ano, matemática:** média 200; no caminho; faltam 24,5 pontos para o adequado; aprovação 99%; Ideb 4,9; 61 matrículas na etapa. A Escola Mun de Edu Bas Homero da Rocha de Holanda Cavalcante está a 24,5 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Mun de Edu Bas Maria Candida Correia de Brito (Maragogi, Inep 27032639)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032639).
 - **Perfil (Censo 2025):** anos iniciais; rural; 75 alunos; 6 turmas (12,5 alunos por turma); 5 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 23, anos iniciais 52; 19 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 7,2, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 96%; nos anos finais 0%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 13,5%.
@@ -370,6 +399,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 5º ano, matemática:** média 205; no caminho; faltam 20,4 pontos para o adequado; aprovação 96%; Ideb 5,2; 52 matrículas na etapa. A Escola Mun de Edu Bas Maria Candida Correia de Brito está a 20,4 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Arlindo Estanislau da Silva (Maragogi, Inep 27032655)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032655).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 800 alunos; 40 turmas (20,0 alunos por turma); 37 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 77, anos iniciais 407, anos finais 239, EJA 77; 129 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 96%; nos anos finais 54%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 2,5%; nos anos finais 15,1%.
@@ -381,6 +411,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 5º ano, matemática:** média 211; no caminho; faltam 13,9 pontos para o adequado; aprovação 100%; Ideb 5,6; 407 matrículas na etapa. A Escola Municipal de Educacao Basica Arlindo Estanislau da Silva está a 13,9 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Ayres Pereira da Costa (Maragogi, Inep 27032515)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032515).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 703 alunos; 33 turmas (21,3 alunos por turma); 34 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 51, anos iniciais 310, anos finais 226, EJA 116; 77 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 45%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 6,8%; nos anos finais 18,6%.
@@ -392,6 +423,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 5º ano, matemática:** média 204; no caminho; faltam 20,8 pontos para o adequado; aprovação 100%; Ideb 5,5; 310 matrículas na etapa. A Escola Municipal de Educacao Basica Ayres Pereira da Costa está a 20,8 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Eurico Acioly Wanderley (Maragogi, Inep 27032841)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032841).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 227 alunos; 12 turmas (18,9 alunos por turma); 14 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 16, anos iniciais 83, anos finais 128; 50 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; nos anos finais 35%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 3,6%; nos anos finais 6,3%.
@@ -403,12 +435,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 5º ano, matemática:** média 226; já no adequado; aprovação 100%; Ideb 6,0; 83 matrículas na etapa. A Escola Municipal de Educacao Basica Eurico Acioly Wanderley já está no adequado em Matemática no 5º ano (média 226,5). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Joao Paulo da Silva (Maragogi, Inep 27032850)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032850).
 - **Perfil (Censo 2025):** anos iniciais; rural; 47 alunos; 7 turmas (6,7 alunos por turma); 3 professores; matrículas por etapa: pré-escola 17, anos iniciais 30; 47 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 16,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Othon Berardo (Maragogi, Inep 27032973)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032973).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 194 alunos; 10 turmas (19,4 alunos por turma); 10 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 27, anos iniciais 67, anos finais 100; 27 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 4,5, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; nos anos finais 53%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 0,0%; nos anos finais 27,0%.
@@ -420,12 +454,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo
 - **Saeb 2025, 5º ano, matemática:** média 208; no caminho; faltam 17,2 pontos para o adequado; aprovação 100%; Ideb 5,7; 67 matrículas na etapa. A Escola Municipal de Educacao Basica Othon Berardo está a 17,2 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Raul de Melo Morato (Maragogi, Inep 27032701)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032701).
 - **Perfil (Censo 2025):** anos iniciais; rural; 60 alunos; 3 turmas (20,0 alunos por turma); 3 professores; matrículas por etapa: pré-escola 16, anos iniciais 44; 17 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 12%; nos anos finais 0%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 4,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental Professora Yone Silvia Henzel (Maragogi, Inep 27225780)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225780).
 - **Perfil (Censo 2025):** anos finais; rural; 230 alunos; 13 turmas (17,7 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 155, EJA 75; 155 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 65%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos finais 14,2%.

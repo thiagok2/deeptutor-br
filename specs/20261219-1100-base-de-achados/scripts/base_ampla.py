@@ -128,8 +128,8 @@ def aviso_conferir(t: str | None) -> str | None:
     if not t:
         return t
     return t.replace("Menos de 2% das redes municipais do país chegaram a esse ponto. O número é o que o Inep publicou; confira com a rede antes de usar.",
-                     "É um número muito acima do comum (menos de 2% das redes municipais do país chegam a ele): não é prova de qualidade "
-                     "nem serve para ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.")
+                     "É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, "
+                     "não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.")
 
 
 def marca_conferir(r: dict, k: str) -> str:
@@ -252,9 +252,11 @@ def retrato(r: dict, est: Estado) -> list[str]:
     linhas.append(f"- **Rede:** " + (f"{br(mat[ult], 0)} matrículas na rede municipal (Censo Escolar {ult})" if ult else "matrículas da rede municipal não estão no banco")
                   + (f"; {br(porte, 0)} alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE)" if porte else "")
                   + (f", em um município de {br(r['populacao'], 0)} habitantes (Censo 2022)" if r.get("populacao") else "") + ".")
+    if r["a_conferir"]:  # resultado a conferir não vira destaque nem posição (teste de 22/12/2026: "1º lugar" virou elogio)
+        fortes = [x for x in fortes if x[1] not in DO_SAEB]
     if fortes:
         linhas.append(f"- **Onde {nome} se destaca entre as {est.n} redes municipais do estado:** " + "; ".join(
-            f"{minusc(curto_rot(k))}, {valor_fmt(k, m[k])} ({ordinal(pos)} de {n}{', a conferir' if r['a_conferir'] and k in DO_SAEB else ''})" for _, k, pos, n in fortes[:4]) + ".")
+            f"{minusc(curto_rot(k))}, {valor_fmt(k, m[k])} ({ordinal(pos)} de {n})" for _, k, pos, n in fortes[:4]) + ".")
     if fracos:
         linhas.append(f"- **Onde {nome} mais precisa avançar:** " + "; ".join(
             f"{minusc(curto_rot(k))} ({ordinal(pos)} de {n})" for _, k, pos, n in fracos[:3]) + ". Lista completa em 'deficiências'.")
@@ -278,8 +280,10 @@ def frase(r: dict, est: Estado) -> str:
     nome, m, it = r["nome"], r["m"], r["item"] or {}
     partes = []
     res = _faixa_pos(est, "ideb_ai", m["ideb_ai"])
-    if res:
-        partes.append(f"Ideb dos anos iniciais {res} do estado ({br(m['ideb_ai'], 1)}{', a conferir' if r['a_conferir'] else ''})")
+    if res and r["a_conferir"]:
+        partes.append(f"Ideb dos anos iniciais de {br(m['ideb_ai'], 1)}, resultado a conferir, sem posição no estado até ser conferido")
+    elif res:
+        partes.append(f"Ideb dos anos iniciais {res} do estado ({br(m['ideb_ai'], 1)})")
     mud = m["ideb_ai_mud"]
     if mud is not None:
         partes.append("subiu desde 2019" if mud > 0.05 else "caiu desde 2019" if mud < -0.05 else "parado desde 2019")
@@ -307,6 +311,31 @@ RECURSO = {
     "permanencia": "Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência)",
     "aprendizagem": "Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás)",
 }
+OBS = "https://edutrilha.com.br/observatorio"  # endereço público do Observatório (rotas em sis2tea-frontend/src/observatorio/Observatorio.tsx)
+
+
+def obs(cod: str, aba: str = "") -> str:
+    """Link da tela do município no Observatório: '' Resultados, '/rede', '/demografia', '/financiamento', '/plano'."""
+    return f"{OBS}/municipio/{cod}{aba}"
+
+
+def telas(nome: str, cod: str) -> str:
+    return (f"[Resultados]({obs(cod)}), [Rede e profissionais]({obs(cod, '/rede')}), [Demografia]({obs(cod, '/demografia')}), "
+            f"[Financiamento]({obs(cod, '/financiamento')}) e [Plano de ganho]({obs(cod, '/plano')})")
+
+
+PASSO_ESCOLAS = ("**Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. "
+                 "No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. "
+                 "No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.")
+
+
+def passo_vaar(falas: str) -> str:
+    """Próximo passo depois do VAAR que deixou de entrar: a parte que não melhorou, o recurso do EduTrilha e a tela do Observatório."""
+    recs = ([RECURSO["permanencia"]] if "permanência" in falas else []) + ([RECURSO["aprendizagem"]] if "aprendizagem" in falas else [])
+    if not recs:
+        return ""
+    return (f" **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: {' e '.join(recs)}. "
+            "No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.")
 
 
 def deficiencias(r: dict, c: dict, p: dict, est: Estado) -> list[str]:
@@ -317,12 +346,8 @@ def deficiencias(r: dict, c: dict, p: dict, est: Estado) -> list[str]:
     if it.get("perda_max"):
         out.append(f"- **VAAR que deixou de entrar em 2025 e 2026:** {faixa(it['perda_min'], it['perda_max'])} ({reais(m['perda_aluno'])} por aluno; "
                    f"a {sum(1 for x in est.valores('perda_aluno') if x > m['perda_aluno']) + 1}ª maior perda por aluno entre as {sum(1 for x in est.valores('perda_aluno') if x > 0)} redes do estado que perderam). "
-                   + " ".join(a["fala"] for a in p.get("alavancas", []) if a["alavanca"] in ("perda_2025", "perda_2026")))
-        falas = " ".join(a["fala"] for a in p.get("alavancas", []) if a["alavanca"] in ("perda_2025", "perda_2026"))
-        recs = ([RECURSO["permanencia"]] if "permanência" in falas else []) + ([RECURSO["aprendizagem"]] if "aprendizagem" in falas else [])
-        if recs:
-            out.append(f"- **O que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: {' e '.join(recs)}. "
-                       "No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.")
+                   + " ".join(a["fala"] for a in p.get("alavancas", []) if a["alavanca"] in ("perda_2025", "perda_2026"))
+                   + passo_vaar(" ".join(a["fala"] for a in p.get("alavancas", []) if a["alavanca"] in ("perda_2025", "perda_2026"))))
     partes = [n for n, k in (("aprendizagem", "aprendizagem_2026"), ("permanência", "permanencia_2026")) if it.get(k) is False]
     if it and partes:
         out.append(f"- **Partes do VAAR não recebidas em 2026:** {' e '.join(partes)}. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.")
@@ -507,7 +532,8 @@ def comparacao(r: dict, parecidos: list[dict], est: Estado) -> list[str]:
     for o in [est.por[x["codigo"]] for x in parecidos if x["codigo"] in est.por]:
         marca = " (resultado a conferir)" if o["a_conferir"] else ""
         lin.append(f"- **{o['nome']}{marca}, comparada com {r['nome']}** ({br(o['alunos'], 0) if o['alunos'] else 'sem dado de'} alunos contados no VAAR; {r['nome']} tem {br(r['alunos'], 0) if r['alunos'] else 'sem dado'}): "
-                   + "; ".join(f"{minusc(curto_rot(k))} {valor_fmt(k, o['m'][k])} ({r['nome']}: {valor_fmt(k, r['m'][k])})" for k in cols) + ".")
+                   + "; ".join(f"{minusc(curto_rot(k))} {valor_fmt(k, o['m'][k])} ({r['nome']}: {valor_fmt(k, r['m'][k])})" for k in cols)
+                   + f". Lado a lado no Observatório: [{r['nome']} e {o['nome']}]({OBS}/comparar/{r['codigo']}/{o['codigo']}).")
     lin.append(f"- **Mediana das redes municipais do estado, para comparar com {r['nome']}:** " + "; ".join(f"{minusc(curto_rot(k))} {valor_fmt(k, est.mediana(k))}" for k in cols) + ".")
     return lin
 
@@ -528,7 +554,8 @@ def perguntas(r: dict, c: dict, p: dict, est: Estado, pares_txt: list[str]) -> l
                f"Em 2025 e 2026, {reais(m['vaar_aluno'])} por aluno: {ordinal(est.posicao('vaar_aluno', m['vaar_aluno'])[0])} lugar entre as {est.n} redes do estado (mediana {reais(est.mediana('vaar_aluno'))})." if m["vaar_aluno"] is not None else ""))
     if it.get("perda_max"):
         add(f"{nome} deixou de receber dinheiro do VAAR? Por quê?", f"Sim, pela estimativa da regra: {faixa(it['perda_min'], it['perda_max'])} em 2025 e 2026, "
-            f"{reais(m['perda_aluno'])} por aluno. " + " ".join(a["fala"] for a in p.get("alavancas", []) if a["alavanca"] in ("perda_2025", "perda_2026")))
+            f"{reais(m['perda_aluno'])} por aluno. " + " ".join(a["fala"] for a in p.get("alavancas", []) if a["alavanca"] in ("perda_2025", "perda_2026"))
+            + passo_vaar(" ".join(a["fala"] for a in p.get("alavancas", []) if a["alavanca"] in ("perda_2025", "perda_2026"))))
     elif it:
         add(f"{nome} deixou de receber dinheiro do VAAR?", "Pela estimativa da regra, não: a rede recebeu o que a regra permitia em 2025 e 2026.")
     e27 = next((a for a in p.get("alavancas", []) if a["alavanca"] == "estimativa_2027"), None)
@@ -562,6 +589,7 @@ def perguntas(r: dict, c: dict, p: dict, est: Estado, pares_txt: list[str]) -> l
         add(f"Com quais municípios comparar {nome}?", f"Pelo tamanho da população (Censo 2022), os mais parecidos no estado são {', '.join(cmp)}. "
             f"Parecido em tamanho não quer dizer melhor: para saber quem está à frente de {nome}, ver 'com quem aprender'. "
             "A seção 'com quem comparar' desta ficha põe os números lado a lado.")
+    add(f"Onde vejo os dados de {nome} no Observatório EduTrilha?", f"Nas telas de {nome}: {telas(nome, r['codigo'])}.")
     return q
 
 
@@ -656,15 +684,16 @@ def escolas_txt(p: dict, linhas_c: dict) -> list[str]:
             corte = 12 if len(por_escola) > 14 else len(por_escola)
             itens = [f"{nome_escola(n)} ({'; '.join(v)})" for n, v in list(por_escola.items())[:corte]]
             mais = f"; e mais {len(por_escola) - corte}" if len(por_escola) > corte else ""
-            out.append(f"- **{titulo}** ({expl}): {len(nomes)} {'escola' if len(nomes) == 1 else 'escolas'}. " + "; ".join(itens) + mais + ".")
+            out.append(f"- **{titulo}** ({expl}): {len(nomes)} {'escola' if len(nomes) == 1 else 'escolas'}. " + "; ".join(itens) + mais + "."
+                       + (" " + PASSO_ESCOLAS if g == "pouco_corte" else ""))
         abaixo = {x["grupo"] for x in esc} - {"adequado"}
         if abaixo:
             comeco = ("começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade"
                       if "pouco_corte" in abaixo else "levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade")
-            out.append(f"- **O que fazer com essas escolas:** {comeco}. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) "
-                       "e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.")
+            out.append(f"- **Próximo passo com essas escolas:** {comeco}. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, "
+                       "e o Tutor treina cada aluno. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.")
         else:
-            out.append("- **O que fazer com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o próximo passo é manter, conferir o resultado "
+            out.append("- **Próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado "
                        "quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.")
         out += ["", "O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha."]
     return out
@@ -769,6 +798,7 @@ def escolas_secao(r: dict, p: dict, escolas: dict, censo: dict) -> list[str]:
     ordem = sorted(ativas.items(), key=lambda kv: kv[1]["nome"])
     for inep, e in ordem:
         l.append(f"### {nome_escola(e['nome'])} ({nome}, Inep {inep})")
+        l.append(f"- **No Observatório:** [página da escola]({OBS}/escola/{inep}).")
         l += perfil_escola(censo.get(inep))
         cz = censo.get(inep)
         oferece = set((cz["etapas"] or "").split("+")) if cz and cz.get("etapas") else None
@@ -866,6 +896,8 @@ def ficha(r: dict, c: dict, p: dict, o: dict | None, est: Estado, data: str, uf_
         if linhas:
             partes.extend([f"## {nome}: {t}", *([com_nome(l) for l in linhas] if nomear else linhas), ""])
     sec("como está a rede, em poucas linhas", retrato(r, est))
+    sec("onde ver no Observatório EduTrilha", [f"- **Telas de {nome} no Observatório EduTrilha:** {telas(nome, r['codigo'])}. "
+                                               "Quando indicar uma tela ao gestor, use estes links."])
     sec("deficiências: onde a rede está atrás", deficiencias(r, c, p, est))
     sec("o que a rede já ganhou com o resultado", ja_ganhou(r, c, p))
     sec("o VAAR ano a ano", vaar_ano(p))
@@ -887,14 +919,21 @@ def ficha(r: dict, c: dict, p: dict, o: dict | None, est: Estado, data: str, uf_
         pp = est.posicao(k, v)
         med = est.mediana(k)
         if pp:
-            pos.append(f"- **{rot}:** {valor_fmt(k, v)}; {ordinal(pp[0])} de {pp[1]}{'' if d else ', do maior para o menor'}; mediana {valor_fmt(k, med)}. Fonte: {fonte}.{nota_100(k, v)}{marca_conferir(r, k)}")
+            lugar = ("sem posição no estado até ser conferido" if r["a_conferir"] and k in DO_SAEB
+                     else f"{ordinal(pp[0])} de {pp[1]}{'' if d else ', do maior para o menor'}")
+            pos.append(f"- **{rot}:** {valor_fmt(k, v)}; {lugar}; mediana {valor_fmt(k, med)}. Fonte: {fonte}.{nota_100(k, v)}{marca_conferir(r, k)}")
     sec(f"posição entre as redes municipais de {uf_nome}", pos)
     sec("quem oferece a educação no município", oferta_txt(o))
     sec("outros indicadores (professores, trajetória dos alunos, o município)", outros_txt(c, med_extras or {}))
     sec("perguntas que o gestor faz", perguntas(r, c, p, est, [(t[2], t[1]) for t in pares]), nomear=False)
     sec("o que não se sabe", nao_se_sabe(r))
     sec("cada escola da rede", escolas_secao(r, p, escolas or {}, censo or {}), nomear=False)
-    return "\n".join(partes).rstrip() + "\n"
+    texto = "\n".join(partes).rstrip() + "\n"
+    # cada menção a uma tela vira link para a tela deste município (pedido do Thiago, 22/12/2026)
+    texto = texto.replace("a tela Plano de ganho", f"a tela [Plano de ganho]({obs(r['codigo'], '/plano')})")
+    if r["parecidos"]:
+        texto = texto.replace("a tela Comparar põe", f"a tela [Comparar]({OBS}/comparar/{r['codigo']}/{r['parecidos'][0]['codigo']}) põe")
+    return texto
 
 
 # ---------------------------------------------------------------- arquivos do estado
@@ -907,11 +946,13 @@ def chave_nome(n: str) -> str:
 def ranking_estado(est: Estado, uf: str, uf_nome: str, data: str) -> str:
     l = [f"# {uf_nome}: ranking das redes municipais pelo ganho com o resultado",
          f"Dados de {data}. As {est.n} redes municipais de {uf_nome}, cada critério ordenado sozinho (sem nota única). "
-         "Rede com resultado a conferir leva a marca (a conferir). Gerado do banco do Observatório.", ""]
+         "Nos critérios do Ideb e do Saeb, rede com resultado a conferir fica fora da ordem, listada à parte, até ser conferida. Gerado do banco do Observatório. "
+         f"No Observatório EduTrilha: [redes municipais de {uf_nome}]({OBS}/uf/{est.redes[0]['codigo'][:2]}/plano-municipal).", ""]
     crit = ["vaar_aluno", "ideb_ai_mud", "ideb_af_mud", "adequado_5", "alfabetizacao", "perda_aluno", "creche", "tempo_integral"]
     for k in crit:
         d = next(i[3] for i in INDICADORES if i[0] == k)
-        com = sorted([r for r in est.redes if r["m"][k] is not None], key=lambda r: (-(r["m"][k] * (d or 1)), r["nome"]))
+        fora = sorted([r for r in est.redes if r["m"][k] is not None and r["a_conferir"] and k in DO_SAEB], key=lambda r: chave_nome(r["nome"]))
+        com = sorted([r for r in est.redes if r["m"][k] is not None and r not in fora], key=lambda r: (-(r["m"][k] * (d or 1)), r["nome"]))
         l += [f"## {uf_nome}: {minusc(ROTULO[k])}, as 10 primeiras e as 5 últimas", f"Mediana: {valor_fmt(k, est.mediana(k))}. Redes com dado: {len(com)}.{nota_100(k, max(r['m'][k] for r in com) if com else None)}", ""]
         grupos: list = []  # (posição, valor, redes empatadas)
         for i, r in enumerate(com, 1):
@@ -930,6 +971,8 @@ def ranking_estado(est: Estado, uf: str, uf_nome: str, data: str) -> str:
             nomes = ", ".join(f"{x['nome']}{' (a conferir)' if x['a_conferir'] else ''}" for x in sorted(rs, key=lambda x: chave_nome(x["nome"])))
             return f"{pos}. {nomes}: {valor_fmt(k, v)}" if len(rs) == 1 else f"{pos}. Empatadas, {len(rs)} redes, todas com {valor_fmt(k, v)}: {nomes}."
         l += [linha(g) for g in topo] + (["…"] if fundo and fundo[0][0] > topo[-1][0] + len(topo[-1][2]) else []) + [linha(g) for g in fundo] + [""]
+        if fora:
+            l += [f"Fora da ordem, resultado a conferir ({len(fora)} redes): " + ", ".join(f"{x['nome']} ({valor_fmt(k, x['m'][k])})" for x in fora) + ".", ""]
     l += [f"## {uf_nome}: todas as redes municipais, uma por linha"]
     for r in sorted(est.redes, key=lambda r: chave_nome(r["nome"])):
         m = r["m"]

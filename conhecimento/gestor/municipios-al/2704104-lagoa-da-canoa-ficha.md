@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Lagoa da Canoa se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); VAAR por aluno, 2025 e 2026, R$ 2.162 (11º de 102); Ideb anos iniciais, 6,7 (24º de 102); crianças de 4 e 5 anos na pré-escola, 98% (25º de 102).
 - **Onde Lagoa da Canoa mais precisa avançar:** aulas com formação adequada, anos finais (95º de 102); alunos alfabetizados no 2º ano (86º de 102); aprendizado adequado no 9º ano (80º de 102). Lista completa em 'deficiências'.
 
+## Lagoa da Canoa: onde ver no Observatório EduTrilha
+- **Telas de Lagoa da Canoa no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2704104), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704104/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704104/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704104/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704104/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Lagoa da Canoa: deficiências: onde a rede está atrás
 - **Lagoa da Canoa, pré-escola, que é obrigatória:** 98% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Lagoa da Canoa, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -91,12 +94,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Lagoa da Canoa, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 3 (0%). Subiram desde 2023: 2 de 3.
 
 Escolas de Lagoa da Canoa pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **Lagoa da Canoa, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola de Ens Fund Joao Angelino dos Santos (5º ano português, faltam 0,3).
+- **Lagoa da Canoa, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola de Ens Fund Joao Angelino dos Santos (5º ano português, faltam 0,3). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704104/plano) mostra as escolas por grupo.
 - **Lagoa da Canoa, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 3 escolas. Escola de Ens Fund Professor Jose Rodrigues Filho (9º ano matemática, faltam 1,7); Escola de Ens Fund Joao Angelino dos Santos (5º ano matemática, faltam 3,1); Escola de Ensino Fundamental Deputado Jose Lucio de Melo (5º ano português, faltam 3,3).
 - **Lagoa da Canoa, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola de Ensino Fundamental Deputado Jose Lucio de Melo (5º ano matemática, faltam 15,1); Escola de Ens Fund Governador Luiz Cavalcante (9º ano português, faltam 20,3).
 - **Lagoa da Canoa, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Escola de Ens Fund Governador Luiz Cavalcante (9º ano matemática, faltam 39,4); Escola de Ens Fund Professor Jose Rodrigues Filho (9º ano português, faltam 40,0); Escola de Ensino Fundamental Deputado Jose Lucio de Melo (9º ano português, faltam 55,2; 9º ano matemática, faltam 74,6).
 - **Lagoa da Canoa, já no adequado** (média no adequado ou acima): 5 escolas. Escola de Ens Fund Presidente Emilio Garrastazu Medici (5º ano português; 5º ano matemática); Escola de Ens Fund Ulisses Lopes de Oliveira (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Deputado Manoel Pereira Filho (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Nossa Senhora Aparecida (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Vereador Jose Bezerra Leite (5º ano português; 5º ano matemática).
-- **Lagoa da Canoa, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Lagoa da Canoa, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704104/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -109,11 +112,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Lagoa da Canoa que 
 - **Lagoa da Canoa, com quem aprender em Ideb anos finais** (Lagoa da Canoa: 4,7): Campo Grande está à frente, com 6,7 (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com 6,6 (1.156 alunos no VAAR, renda R$ 553).
 
 ## Lagoa da Canoa: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Lagoa da Canoa, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Lagoa da Canoa, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Lagoa da Canoa, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Lagoa da Canoa, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2704104/2700102) põe as redes lado a lado.
 
-- **Água Branca, comparada com Lagoa da Canoa** (3.665 alunos contados no VAAR; Lagoa da Canoa tem 2.774): Ideb anos iniciais 6,2 (Lagoa da Canoa: 6,7); Ideb anos finais 4,8 (Lagoa da Canoa: 4,7); aprendizado adequado no 5º ano 52% (Lagoa da Canoa: 58%); alunos alfabetizados no 2º ano 68% (Lagoa da Canoa: 52%); gasto com educação por aluno R$ 14.889 (Lagoa da Canoa: R$ 14.560); VAAR por aluno, 2025 e 2026 R$ 1.623 (Lagoa da Canoa: R$ 2.162); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Lagoa da Canoa: R$ 0).
-- **Taquarana, comparada com Lagoa da Canoa** (3.486 alunos contados no VAAR; Lagoa da Canoa tem 2.774): Ideb anos iniciais 6,0 (Lagoa da Canoa: 6,7); Ideb anos finais 5,1 (Lagoa da Canoa: 4,7); aprendizado adequado no 5º ano 55% (Lagoa da Canoa: 58%); alunos alfabetizados no 2º ano 61% (Lagoa da Canoa: 52%); gasto com educação por aluno R$ 14.998 (Lagoa da Canoa: R$ 14.560); VAAR por aluno, 2025 e 2026 R$ 1.758 (Lagoa da Canoa: R$ 2.162); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Lagoa da Canoa: R$ 0).
-- **Major Isidoro, comparada com Lagoa da Canoa** (2.521 alunos contados no VAAR; Lagoa da Canoa tem 2.774): Ideb anos iniciais 6,4 (Lagoa da Canoa: 6,7); Ideb anos finais 5,3 (Lagoa da Canoa: 4,7); aprendizado adequado no 5º ano 64% (Lagoa da Canoa: 58%); alunos alfabetizados no 2º ano 65% (Lagoa da Canoa: 52%); gasto com educação por aluno R$ 17.572 (Lagoa da Canoa: R$ 14.560); VAAR por aluno, 2025 e 2026 R$ 1.996 (Lagoa da Canoa: R$ 2.162); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Lagoa da Canoa: R$ 0).
+- **Água Branca, comparada com Lagoa da Canoa** (3.665 alunos contados no VAAR; Lagoa da Canoa tem 2.774): Ideb anos iniciais 6,2 (Lagoa da Canoa: 6,7); Ideb anos finais 4,8 (Lagoa da Canoa: 4,7); aprendizado adequado no 5º ano 52% (Lagoa da Canoa: 58%); alunos alfabetizados no 2º ano 68% (Lagoa da Canoa: 52%); gasto com educação por aluno R$ 14.889 (Lagoa da Canoa: R$ 14.560); VAAR por aluno, 2025 e 2026 R$ 1.623 (Lagoa da Canoa: R$ 2.162); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Lagoa da Canoa: R$ 0). Lado a lado no Observatório: [Lagoa da Canoa e Água Branca](https://edutrilha.com.br/observatorio/comparar/2704104/2700102).
+- **Taquarana, comparada com Lagoa da Canoa** (3.486 alunos contados no VAAR; Lagoa da Canoa tem 2.774): Ideb anos iniciais 6,0 (Lagoa da Canoa: 6,7); Ideb anos finais 5,1 (Lagoa da Canoa: 4,7); aprendizado adequado no 5º ano 55% (Lagoa da Canoa: 58%); alunos alfabetizados no 2º ano 61% (Lagoa da Canoa: 52%); gasto com educação por aluno R$ 14.998 (Lagoa da Canoa: R$ 14.560); VAAR por aluno, 2025 e 2026 R$ 1.758 (Lagoa da Canoa: R$ 2.162); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Lagoa da Canoa: R$ 0). Lado a lado no Observatório: [Lagoa da Canoa e Taquarana](https://edutrilha.com.br/observatorio/comparar/2704104/2709103).
+- **Major Isidoro, comparada com Lagoa da Canoa** (2.521 alunos contados no VAAR; Lagoa da Canoa tem 2.774): Ideb anos iniciais 6,4 (Lagoa da Canoa: 6,7); Ideb anos finais 5,3 (Lagoa da Canoa: 4,7); aprendizado adequado no 5º ano 64% (Lagoa da Canoa: 58%); alunos alfabetizados no 2º ano 65% (Lagoa da Canoa: 52%); gasto com educação por aluno R$ 17.572 (Lagoa da Canoa: R$ 14.560); VAAR por aluno, 2025 e 2026 R$ 1.996 (Lagoa da Canoa: R$ 2.162); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Lagoa da Canoa: R$ 0). Lado a lado no Observatório: [Lagoa da Canoa e Major Isidoro](https://edutrilha.com.br/observatorio/comparar/2704104/2704401).
 - **Mediana das redes municipais do estado, para comparar com Lagoa da Canoa:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Lagoa da Canoa: posição entre as redes municipais de Alagoas
@@ -195,6 +198,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Lagoa da Canoa?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água Branca, Taquarana, Major Isidoro. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Lagoa da Canoa, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Lagoa da Canoa no Observatório EduTrilha?**
+Nas telas de Lagoa da Canoa: [Resultados](https://edutrilha.com.br/observatorio/municipio/2704104), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704104/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704104/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704104/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704104/plano).
+
 
 ## Lagoa da Canoa: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -203,23 +209,27 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 24 escolas da rede municipal de Lagoa da Canoa no Censo recente, em ordem de nome.
 
 ### Creche Escola Menino Jesus (Lagoa da Canoa, Inep 27247007)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27247007).
 - **Perfil (Censo 2025):** urbana; 207 alunos; 10 turmas (20,7 alunos por turma); 10 professores; matrículas por etapa: creche 207; 207 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Jose Catu dos Santos (Lagoa da Canoa, Inep 27055868)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055868).
 - **Perfil (Censo 2025):** rural; 78 alunos; 6 turmas (13,0 alunos por turma); 6 professores; matrículas por etapa: creche 57, pré-escola 21; 78 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 5,6, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola de Ens Fund Deputado Jose Marques da Silva (Lagoa da Canoa, Inep 27019500)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019500).
 - **Perfil (Censo 2025):** anos iniciais; rural; 179 alunos; 12 turmas (14,9 alunos por turma); 12 professores; matrículas por etapa: creche 18, pré-escola 19, anos iniciais 40, EJA 102; 77 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 0%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 2,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (7 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ens Fund Dom Pedro I (Lagoa da Canoa, Inep 27019624)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019624).
 - **Perfil (Censo 2025):** anos iniciais; rural; 213 alunos; 12 turmas (17,8 alunos por turma); 12 professores; matrículas por etapa: creche 18, pré-escola 21, anos iniciais 43, EJA 131; 82 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 4,7%.
@@ -227,6 +237,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola de Ens Fund Governador Luiz Cavalcante (Lagoa da Canoa, Inep 27216764)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27216764).
 - **Perfil (Censo 2025):** anos finais; urbana; 561 alunos; 18 turmas (31,2 alunos por turma); 30 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 519, EJA 42.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 0,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 38%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos finais 12,5%.
@@ -235,6 +246,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 9º ano, matemática:** média 261; muito atrás, com muito espaço para subir; faltam 39,4 pontos para o adequado; aprovação 99%; Ideb 5,2; 519 matrículas na etapa. A Escola de Ens Fund Governador Luiz Cavalcante está 39,4 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola de Ens Fund Joao Angelino dos Santos (Lagoa da Canoa, Inep 27019543)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019543).
 - **Perfil (Censo 2025):** anos iniciais; rural; 209 alunos; 13 turmas (16,1 alunos por turma); 13 professores; matrículas por etapa: creche 24, pré-escola 41, anos iniciais 76, EJA 68; 38 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 6,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 65%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 5,3%.
@@ -243,30 +255,35 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 5º ano, matemática:** média 197; por pouco do próximo nível; faltam 3,1 pontos para o nível 4; aprovação 97%; Ideb 5,2; 76 matrículas na etapa. A Escola de Ens Fund Joao Angelino dos Santos ficou a 3,1 pontos do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 28,1 pontos.
 
 ### Escola de Ens Fund Jose Francisco de Brito (Lagoa da Canoa, Inep 27019640)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019640).
 - **Perfil (Censo 2025):** anos iniciais; rural; 158 alunos; 11 turmas (14,4 alunos por turma); 11 professores; matrículas por etapa: creche 9, pré-escola 8, anos iniciais 19, EJA 122; 36 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 5,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (7 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ens Fund Jose Jovino da Silva (Lagoa da Canoa, Inep 27019560)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019560).
 - **Perfil (Censo 2025):** anos iniciais; rural; 72 alunos; 4 turmas (18,0 alunos por turma); 4 professores; matrículas por etapa: creche 9, pré-escola 5, anos iniciais 22, EJA 36; 36 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 12%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 4,5%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ens Fund Jose Rocha dos Santos (Lagoa da Canoa, Inep 27019578)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019578).
 - **Perfil (Censo 2025):** anos iniciais; rural; 47 alunos; 4 turmas (11,8 alunos por turma); 4 professores; matrículas por etapa: creche 7, pré-escola 7, anos iniciais 19, EJA 14.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 5,6, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ens Fund Luiz Eustaquio Toledo (Lagoa da Canoa, Inep 27019586)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019586).
 - **Perfil (Censo 2025):** anos iniciais; rural; 77 alunos; 6 turmas (12,8 alunos por turma); 6 professores; matrículas por etapa: creche 12, pré-escola 10, anos iniciais 24, EJA 31; 46 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 0,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ens Fund Presidente Emilio Garrastazu Medici (Lagoa da Canoa, Inep 27019705)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019705).
 - **Perfil (Censo 2025):** anos iniciais; rural; 134 alunos; 8 turmas (16,8 alunos por turma); 8 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 32, pré-escola 18, anos iniciais 84; 134 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; regularidade dos professores 3,2 de 5; distorção idade-série nos anos iniciais 1,2%.
@@ -275,12 +292,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 5º ano, matemática:** média 278; já no adequado; aprovação 100%; Ideb 7,8; 84 matrículas na etapa. A Escola de Ens Fund Presidente Emilio Garrastazu Medici já está no adequado em Matemática no 5º ano (média 278,1). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Escola de Ens Fund Professor Jose Moacir Teofilo (Lagoa da Canoa, Inep 27019713)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019713).
 - **Perfil (Censo 2025):** anos iniciais; rural; 45 alunos; 4 turmas (11,3 alunos por turma); 4 professores; matrículas por etapa: creche 14, pré-escola 13, anos iniciais 18; 45 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 16,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (5 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ens Fund Professor Jose Rodrigues Filho (Lagoa da Canoa, Inep 27220427)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220427).
 - **Perfil (Censo 2025):** anos finais; urbana; 679 alunos; 32 turmas (21,2 alunos por turma); 45 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 370, EJA 309; 71 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 53%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos finais 16,8%.
@@ -289,6 +308,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 9º ano, matemática:** média 223; por pouco do próximo nível; faltam 1,7 pontos para o nível 2; aprovação 95%; Ideb 4,1; 370 matrículas na etapa. A Escola de Ens Fund Professor Jose Rodrigues Filho ficou a 1,7 ponto do nível 2 do Saeb em Matemática no 9º ano; o adequado está a 76,7 pontos.
 
 ### Escola de Ens Fund Ulisses Lopes de Oliveira (Lagoa da Canoa, Inep 27019616)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019616).
 - **Perfil (Censo 2025):** anos iniciais; rural; 246 alunos; 13 turmas (18,9 alunos por turma); 13 professores; matrículas por etapa: creche 22, pré-escola 25, anos iniciais 48, EJA 151; 95 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 0%; regularidade dos professores 4,1 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -297,12 +317,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 5º ano, matemática:** média 246; já no adequado; aprovação 98%; Ideb 6,2; 48 matrículas na etapa. A Escola de Ens Fund Ulisses Lopes de Oliveira já está no adequado em Matemática no 5º ano (média 245,8). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Deputado Jose Bernardes Neto (Lagoa da Canoa, Inep 27019683)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019683).
 - **Perfil (Censo 2025):** anos iniciais; rural; 217 alunos; 14 turmas (15,5 alunos por turma); 14 professores; matrículas por etapa: creche 13, pré-escola 10, anos iniciais 22, EJA 172; 45 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fundamental Deputado Jose Lucio de Melo (Lagoa da Canoa, Inep 27019691)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019691).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 560 alunos; 30 turmas (18,7 alunos por turma); 34 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 95, anos finais 171, EJA 294; 46 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 7,6, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 28%; nos anos finais 16%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 8,4%; nos anos finais 19,9%.
@@ -314,6 +336,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 5º ano, matemática:** média 210; no caminho; faltam 15,1 pontos para o adequado; aprovação 98%; Ideb 5,0; 95 matrículas na etapa. A Escola de Ensino Fundamental Deputado Jose Lucio de Melo está a 15,1 pontos do adequado em Matemática no 5º ano.
 
 ### Escola de Ensino Fundamental Deputado Manoel Pereira Filho (Lagoa da Canoa, Inep 27019594)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019594).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 369 alunos; 18 turmas (20,5 alunos por turma); 18 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 369; 50 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 70%; nos anos finais 0%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 5,4%.
@@ -322,24 +345,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 5º ano, matemática:** média 237; já no adequado; aprovação 100%; Ideb 6,4; 369 matrículas na etapa. A Escola de Ensino Fundamental Deputado Manoel Pereira Filho já está no adequado em Matemática no 5º ano (média 237,2). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Dom Pedro II (Lagoa da Canoa, Inep 27230252)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27230252).
 - **Perfil (Censo 2025):** anos iniciais; rural; 36 alunos; 3 turmas (12,0 alunos por turma); 3 professores; matrículas por etapa: creche 8, pré-escola 4, anos iniciais 11, EJA 13; 23 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (1 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fundamental Governador Divaldo Suruagy (Lagoa da Canoa, Inep 27019527)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019527).
 - **Perfil (Censo 2025):** anos iniciais; rural; 268 alunos; 13 turmas (20,6 alunos por turma); 20 professores; matrículas por etapa: creche 19, pré-escola 30, anos iniciais 47, EJA 172; 74 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 4,3%.
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 14 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Escola de Ensino Fundamental Hermeto Pascoal (Lagoa da Canoa, Inep 27019535)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019535).
 - **Perfil (Censo 2025):** anos iniciais; rural; 43 alunos; 3 turmas (14,3 alunos por turma); 3 professores; matrículas por etapa: creche 12, pré-escola 9, anos iniciais 11, EJA 11; 32 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 12%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fundamental Nossa Senhora Aparecida (Lagoa da Canoa, Inep 27019659)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019659).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 349 alunos; 20 turmas (17,5 alunos por turma); 20 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 30, pré-escola 65, anos iniciais 190, EJA 64; 45 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 10,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 69%; nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 2,6%.
@@ -348,12 +375,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 5º ano, matemática:** média 272; já no adequado; aprovação 100%; Ideb 7,8; 190 matrículas na etapa. A Escola de Ensino Fundamental Nossa Senhora Aparecida já está no adequado em Matemática no 5º ano (média 272,5). O próximo passo é manter e aprofundar.
 
 ### Escola de Ensino Fundamental Professor Murilo Rocha Mendes (Lagoa da Canoa, Inep 27019721)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019721).
 - **Perfil (Censo 2025):** anos iniciais; rural; 56 alunos; 4 turmas (14,0 alunos por turma); 4 professores; matrículas por etapa: creche 13, pré-escola 13, anos iniciais 30; 56 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos iniciais 3,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (4 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola de Ensino Fundamental Vereador Jose Bezerra Leite (Lagoa da Canoa, Inep 27019551)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019551).
 - **Perfil (Censo 2025):** anos iniciais; rural; 144 alunos; 9 turmas (16,0 alunos por turma); 9 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 16, pré-escola 29, anos iniciais 72, EJA 27; 83 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; nos anos finais 0%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 5,6%.
@@ -362,6 +391,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água
 - **Saeb 2025, 5º ano, matemática:** média 260; já no adequado; aprovação 99%; Ideb 7,2; 72 matrículas na etapa. A Escola de Ensino Fundamental Vereador Jose Bezerra Leite já está no adequado em Matemática no 5º ano (média 260,0). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Infantil Peixinho Dourado (Lagoa da Canoa, Inep 27019667)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27019667).
 - **Perfil (Censo 2025):** urbana; 192 alunos; 8 turmas (24,0 alunos por turma); 8 professores; matrículas por etapa: creche 21, pré-escola 171; 192 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** regularidade dos professores 3,4 de 5.

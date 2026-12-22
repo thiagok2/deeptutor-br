@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde São Luís do Quitunde se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); mudança do Ideb anos finais, 2019 a 2025, +1,1 (21º de 100); distorção idade-série no fundamental, 6,2% (23º de 102).
 - **Onde São Luís do Quitunde mais precisa avançar:** crianças de 4 e 5 anos na pré-escola (99º de 102); crianças de 0 a 3 anos na creche (95º de 102); aulas com formação adequada, anos iniciais (79º de 102). Lista completa em 'deficiências'.
 
+## São Luís do Quitunde: onde ver no Observatório EduTrilha
+- **Telas de São Luís do Quitunde no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708501), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708501/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708501/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708501/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708501/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## São Luís do Quitunde: deficiências: onde a rede está atrás
 - **São Luís do Quitunde, pré-escola, que é obrigatória:** 70% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **São Luís do Quitunde, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -96,12 +99,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **São Luís do Quitunde, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 4 (25%). Subiram desde 2023: 4 de 4.
 
 Escolas de São Luís do Quitunde pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
-- **São Luís do Quitunde, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 5 escolas. Escola Municipal Professora Maria do Carmo de Moraes (9º ano português, faltam 1,2); Escola Municipal Monteiro Lobato (5º ano português, faltam 1,7); Escola Municipal Dr Julio Queiroz (5º ano matemática, faltam 2,2); Escola Municipal Divino Redentor (5º ano português, faltam 2,9); Escola Municipal Maria Jose do Rego (5º ano matemática, faltam 3,3).
+- **São Luís do Quitunde, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 5 escolas. Escola Municipal Professora Maria do Carmo de Moraes (9º ano português, faltam 1,2); Escola Municipal Monteiro Lobato (5º ano português, faltam 1,7); Escola Municipal Dr Julio Queiroz (5º ano matemática, faltam 2,2); Escola Municipal Divino Redentor (5º ano português, faltam 2,9); Escola Municipal Maria Jose do Rego (5º ano matemática, faltam 3,3). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708501/plano) mostra as escolas por grupo.
 - **São Luís do Quitunde, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal Procurador Marcelo Toledo Silva (5º ano matemática, faltam 0,2); Escola Municipal Divino Redentor (5º ano matemática, faltam 0,4).
 - **São Luís do Quitunde, no caminho** (entre 5 e 25 pontos abaixo do adequado): 8 escolas. Escola Municipal Samuel Otacilio de Moraes (5º ano português, faltam 5,1; 5º ano matemática, faltam 9,8); Escola Municipal Maria Jose do Rego (5º ano português, faltam 6,0); Escola Municipal Marieta Lins Sarmento (5º ano matemática, faltam 9,8); Escola Municipal Procurador Marcelo Toledo Silva (5º ano português, faltam 11,8); Escola Municipal Jose Fajardo de Moraes Filho (5º ano português, faltam 13,7; 5º ano matemática, faltam 16,5); Escola Municipal Monteiro Lobato (5º ano matemática, faltam 18,9); Escola Municipal Professora Maria do Carmo de Moraes (9º ano matemática, faltam 19,8); Colegio Municipal Adevan Vercosa e Silva (9º ano português, faltam 23,7).
 - **São Luís do Quitunde, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 5 escolas. Escola Municipal Jose Jorge do Rego (5º ano português, faltam 30,7; 5º ano matemática, faltam 47,8); Escola Municipal Jose de Melo Goncalves (5º ano português, faltam 31,2; 5º ano matemática, faltam 46,7); Escola Municipal Democrito Sarmento (9º ano português, faltam 35,0; 9º ano matemática, faltam 63,2); Escola Municipal Jose Fajardo de Moraes Filho (9º ano português, faltam 45,2; 9º ano matemática, faltam 56,7); Colegio Municipal Adevan Vercosa e Silva (9º ano matemática, faltam 45,3).
 - **São Luís do Quitunde, já no adequado** (média no adequado ou acima): 4 escolas. Escola Municipal Dr Julio Queiroz (5º ano português); Escola Municipal Dr Severino Carlos Correia Maranhao (5º ano português; 5º ano matemática); Escola Municipal Marieta Lins Sarmento (5º ano português); Escola Municipal Profª Adalgisa Maria da Silva (5º ano português; 5º ano matemática).
-- **São Luís do Quitunde, o que fazer com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **São Luís do Quitunde, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708501/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -114,11 +117,11 @@ Redes de Alagoas com renda e número de alunos parecidos com São Luís do Quitu
 - **São Luís do Quitunde, com quem aprender em aprendizado adequado no 5º ano** (São Luís do Quitunde: 47%): Anadia está à frente, com 81% (2.188 alunos no VAAR, renda R$ 686); Porto Real do Colégio está à frente, com 80% (2.455 alunos no VAAR, renda R$ 571).
 
 ## São Luís do Quitunde: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de São Luís do Quitunde, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de São Luís do Quitunde, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de São Luís do Quitunde, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de São Luís do Quitunde, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2708501/2708402) põe as redes lado a lado.
 
-- **São José da Tapera, comparada com São Luís do Quitunde** (5.716 alunos contados no VAAR; São Luís do Quitunde tem 4.644): Ideb anos iniciais 5,9 (São Luís do Quitunde: 5,9); Ideb anos finais 5,4 (São Luís do Quitunde: 5,2); aprendizado adequado no 5º ano 50% (São Luís do Quitunde: 47%); alunos alfabetizados no 2º ano 74% (São Luís do Quitunde: 62%); gasto com educação por aluno R$ 12.585 (São Luís do Quitunde: R$ 12.599); VAAR por aluno, 2025 e 2026 R$ 0 (São Luís do Quitunde: R$ 1.340); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.386 (São Luís do Quitunde: R$ 0).
-- **São Sebastião, comparada com São Luís do Quitunde** (5.413 alunos contados no VAAR; São Luís do Quitunde tem 4.644): Ideb anos iniciais 6,6 (São Luís do Quitunde: 5,9); Ideb anos finais 4,8 (São Luís do Quitunde: 5,2); aprendizado adequado no 5º ano 65% (São Luís do Quitunde: 47%); alunos alfabetizados no 2º ano 72% (São Luís do Quitunde: 62%); gasto com educação por aluno R$ 12.580 (São Luís do Quitunde: R$ 12.599); VAAR por aluno, 2025 e 2026 R$ 1.450 (São Luís do Quitunde: R$ 1.340); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São Luís do Quitunde: R$ 0).
-- **Campo Alegre (resultado a conferir), comparada com São Luís do Quitunde** (5.602 alunos contados no VAAR; São Luís do Quitunde tem 4.644): Ideb anos iniciais 9,2 (São Luís do Quitunde: 5,9); Ideb anos finais 8,6 (São Luís do Quitunde: 5,2); aprendizado adequado no 5º ano 97% (São Luís do Quitunde: 47%); alunos alfabetizados no 2º ano 84% (São Luís do Quitunde: 62%); gasto com educação por aluno R$ 11.891 (São Luís do Quitunde: R$ 12.599); VAAR por aluno, 2025 e 2026 R$ 0 (São Luís do Quitunde: R$ 1.340); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 2.861 (São Luís do Quitunde: R$ 0).
+- **São José da Tapera, comparada com São Luís do Quitunde** (5.716 alunos contados no VAAR; São Luís do Quitunde tem 4.644): Ideb anos iniciais 5,9 (São Luís do Quitunde: 5,9); Ideb anos finais 5,4 (São Luís do Quitunde: 5,2); aprendizado adequado no 5º ano 50% (São Luís do Quitunde: 47%); alunos alfabetizados no 2º ano 74% (São Luís do Quitunde: 62%); gasto com educação por aluno R$ 12.585 (São Luís do Quitunde: R$ 12.599); VAAR por aluno, 2025 e 2026 R$ 0 (São Luís do Quitunde: R$ 1.340); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.386 (São Luís do Quitunde: R$ 0). Lado a lado no Observatório: [São Luís do Quitunde e São José da Tapera](https://edutrilha.com.br/observatorio/comparar/2708501/2708402).
+- **São Sebastião, comparada com São Luís do Quitunde** (5.413 alunos contados no VAAR; São Luís do Quitunde tem 4.644): Ideb anos iniciais 6,6 (São Luís do Quitunde: 5,9); Ideb anos finais 4,8 (São Luís do Quitunde: 5,2); aprendizado adequado no 5º ano 65% (São Luís do Quitunde: 47%); alunos alfabetizados no 2º ano 72% (São Luís do Quitunde: 62%); gasto com educação por aluno R$ 12.580 (São Luís do Quitunde: R$ 12.599); VAAR por aluno, 2025 e 2026 R$ 1.450 (São Luís do Quitunde: R$ 1.340); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São Luís do Quitunde: R$ 0). Lado a lado no Observatório: [São Luís do Quitunde e São Sebastião](https://edutrilha.com.br/observatorio/comparar/2708501/2708808).
+- **Campo Alegre (resultado a conferir), comparada com São Luís do Quitunde** (5.602 alunos contados no VAAR; São Luís do Quitunde tem 4.644): Ideb anos iniciais 9,2 (São Luís do Quitunde: 5,9); Ideb anos finais 8,6 (São Luís do Quitunde: 5,2); aprendizado adequado no 5º ano 97% (São Luís do Quitunde: 47%); alunos alfabetizados no 2º ano 84% (São Luís do Quitunde: 62%); gasto com educação por aluno R$ 11.891 (São Luís do Quitunde: R$ 12.599); VAAR por aluno, 2025 e 2026 R$ 0 (São Luís do Quitunde: R$ 1.340); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 2.861 (São Luís do Quitunde: R$ 0). Lado a lado no Observatório: [São Luís do Quitunde e Campo Alegre](https://edutrilha.com.br/observatorio/comparar/2708501/2701407).
 - **Mediana das redes municipais do estado, para comparar com São Luís do Quitunde:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## São Luís do Quitunde: posição entre as redes municipais de Alagoas
@@ -200,6 +203,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar São Luís do Quitunde?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São José da Tapera, São Sebastião, Campo Alegre. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de São Luís do Quitunde, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de São Luís do Quitunde no Observatório EduTrilha?**
+Nas telas de São Luís do Quitunde: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708501), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708501/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708501/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708501/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708501/plano).
+
 
 ## São Luís do Quitunde: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -208,23 +214,27 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 28 escolas da rede municipal de São Luís do Quitunde no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Ernesto Gomes Maranhao (São Luís do Quitunde, Inep 27032205)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032205).
 - **Perfil (Censo 2025):** urbana; 272 alunos; 14 turmas (19,4 alunos por turma); 14 professores; matrículas por etapa: pré-escola 272.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Ester Lopes Barbosa (São Luís do Quitunde, Inep 27031934)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031934).
 - **Perfil (Censo 2025):** rural; 46 alunos; 4 turmas (11,5 alunos por turma); 5 professores; matrículas por etapa: creche 22, pré-escola 24; 46 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 4,0 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Luiz Ernesto Correia Maranhao (São Luís do Quitunde, Inep 27054330)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054330).
 - **Perfil (Censo 2025):** rural; 226 alunos; 12 turmas (18,8 alunos por turma); 10 professores; matrículas por etapa: creche 98, pré-escola 128.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Maria Amelia Machado Bezerra (São Luís do Quitunde, Inep 27031926)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031926).
 - **Perfil (Censo 2025):** rural; 93 alunos; 6 turmas (15,5 alunos por turma); 5 professores; matrículas por etapa: creche 41, pré-escola 52.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
@@ -232,12 +242,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Centro Municipal de Educacao Infantil Odilon Raimundo Maciel Marques Luz (São Luís do Quitunde, Inep 27053393)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053393).
 - **Perfil (Censo 2025):** urbana; 216 alunos; 12 turmas (18,0 alunos por turma); 9 professores; matrículas por etapa: creche 216.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Centro Municipal de Educacao Infantil Sao Luiz de Franca (São Luís do Quitunde, Inep 27220958)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220958).
 - **Perfil (Censo 2025):** urbana; 132 alunos; 7 turmas (18,9 alunos por turma); 9 professores; matrículas por etapa: creche 47, pré-escola 85; 132 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
@@ -245,6 +257,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Colegio Municipal Adevan Vercosa e Silva (São Luís do Quitunde, Inep 27031691)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031691).
 - **Perfil (Censo 2025):** anos finais; urbana; 490 alunos; 16 turmas (30,6 alunos por turma); 20 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 490; 12 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 66%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos finais 8,8%.
@@ -253,6 +266,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 9º ano, matemática:** média 255; muito atrás, com muito espaço para subir; faltam 45,3 pontos para o adequado; aprovação 100%; Ideb 5,1; 490 matrículas na etapa. A Colegio Municipal Adevan Vercosa e Silva está 45,3 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Aluisio Branco Bezerra (São Luís do Quitunde, Inep 27031837)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031837).
 - **Perfil (Censo 2025):** anos iniciais; rural; 45 alunos; 3 turmas (15,0 alunos por turma); 3 professores; matrículas por etapa: creche 3, pré-escola 14, anos iniciais 28.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** água potável, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 12%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 14,3%.
@@ -260,6 +274,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Basileu Meira Barbosa (São Luís do Quitunde, Inep 27031870)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031870).
 - **Perfil (Censo 2025):** anos iniciais; rural; 36 alunos; 3 turmas (12,0 alunos por turma); 3 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 6, pré-escola 8, anos iniciais 22.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** água potável, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 4,5%.
@@ -267,6 +282,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Democrito Sarmento (São Luís do Quitunde, Inep 27032094)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032094).
 - **Perfil (Censo 2025):** anos finais; urbana; 749 alunos; 31 turmas (24,2 alunos por turma); 32 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 568, EJA 181; 30 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 30%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos finais 11,3%.
@@ -275,6 +291,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 9º ano, matemática:** média 237; muito atrás, com muito espaço para subir; faltam 63,2 pontos para o adequado; aprovação 100%; Ideb 4,6; 568 matrículas na etapa. A Escola Municipal Democrito Sarmento está 63,2 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
 
 ### Escola Municipal Divino Redentor (São Luís do Quitunde, Inep 27031772)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031772).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 254 alunos; 11 turmas (23,1 alunos por turma); 12 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 223, EJA 31.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 2,0. **Falta:** internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 3,6%.
@@ -283,6 +300,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 200; por pouco do próximo nível; faltam 0,4 pontos para o nível 4; aprovação 100%; Ideb 5,4; 223 matrículas na etapa. A Escola Municipal Divino Redentor ficou a 0,4 ponto do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 25,4 pontos.
 
 ### Escola Municipal Dr Julio Queiroz (São Luís do Quitunde, Inep 27031756)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031756).
 - **Perfil (Censo 2025):** anos iniciais; rural; 366 alunos; 16 turmas (22,9 alunos por turma); 16 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 366.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 2,2%.
@@ -291,6 +309,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 223; por pouco do adequado; faltam 2,2 pontos para o adequado; aprovação 100%; Ideb 6,3; 366 matrículas na etapa. A Escola Municipal Dr Julio Queiroz ficou a 2,2 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal Dr Severino Carlos Correia Maranhao (São Luís do Quitunde, Inep 27230694)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27230694).
 - **Perfil (Censo 2025):** anos iniciais; rural; 115 alunos; 10 turmas (11,5 alunos por turma); 8 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 92, EJA 23; 92 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 83%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 3,3%.
@@ -299,18 +318,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 226; já no adequado; aprovação 100%; Ideb 6,2; 92 matrículas na etapa. A Escola Municipal Dr Severino Carlos Correia Maranhao já está no adequado em Matemática no 5º ano (média 226,0). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Francisco Martins (São Luís do Quitunde, Inep 27214664)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27214664).
 - **Perfil (Censo 2025):** anos iniciais; rural; 12 alunos; 1 turma (12,0 alunos por turma); 2 professores; matrículas por etapa: creche 2, pré-escola 3, anos iniciais 7.
 - **Infraestrutura (nota de 0 a 10):** básica 8,5, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** água potável, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 88%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 14,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal Inacio Uchoa (São Luís do Quitunde, Inep 27052419)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052419).
 - **Perfil (Censo 2025):** anos iniciais; rural; 30 alunos; 2 turmas (15,0 alunos por turma); 2 professores; matrículas por etapa: creche 4, pré-escola 7, anos iniciais 19.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Jose de Melo Goncalves (São Luís do Quitunde, Inep 27032116)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032116).
 - **Perfil (Censo 2025):** anos iniciais; rural; 133 alunos; 9 turmas (14,8 alunos por turma); 7 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 23, pré-escola 30, anos iniciais 80.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; regularidade dos professores 4,2 de 5; distorção idade-série nos anos iniciais 2,5%.
@@ -319,6 +341,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 178; muito atrás, com muito espaço para subir; faltam 46,7 pontos para o adequado; aprovação 100%; Ideb 4,4; 80 matrículas na etapa. A Escola Municipal Jose de Melo Goncalves está 46,7 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal Jose Fajardo de Moraes Filho (São Luís do Quitunde, Inep 27053407)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053407).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 242 alunos; 9 turmas (26,9 alunos por turma); 18 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 123, anos finais 119; 211 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 3%; nos anos finais 56%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 0,8%; nos anos finais 4,2%.
@@ -330,6 +353,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 208; no caminho; faltam 16,5 pontos para o adequado; aprovação 100%; Ideb 5,3; 123 matrículas na etapa. A Escola Municipal Jose Fajardo de Moraes Filho está a 16,5 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Jose Jorge do Rego (São Luís do Quitunde, Inep 27215660)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215660).
 - **Perfil (Censo 2025):** anos iniciais; rural; 89 alunos; 8 turmas (11,1 alunos por turma); 6 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 16, pré-escola 18, anos iniciais 55.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** água potável, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 70%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 7,3%.
@@ -338,12 +362,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 177; muito atrás, com muito espaço para subir; faltam 47,8 pontos para o adequado; aprovação 100%; Ideb 4,4; 55 matrículas na etapa. A Escola Municipal Jose Jorge do Rego está 47,8 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal Jose Pereira e Silva (São Luís do Quitunde, Inep 27226727)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226727).
 - **Perfil (Censo 2024):** anos iniciais; rural; 41 alunos; 4 turmas (10,3 alunos por turma); 3 professores; matrículas por etapa: creche 5, pré-escola 10, anos iniciais 26.
 - **Infraestrutura (nota de 0 a 10):** básica 8,5, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** água potável, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 7,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2024, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Maria Jose do Rego (São Luís do Quitunde, Inep 27214486)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27214486).
 - **Perfil (Censo 2025):** anos iniciais; rural; 63 alunos; 5 turmas (12,6 alunos por turma); 6 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 63; 63 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 65%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 7,9%.
@@ -352,6 +378,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 222; por pouco do adequado; faltam 3,3 pontos para o adequado; aprovação 100%; Ideb 5,7; 63 matrículas na etapa. A Escola Municipal Maria Jose do Rego ficou a 3,3 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
 
 ### Escola Municipal Marieta Lins Sarmento (São Luís do Quitunde, Inep 27032132)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032132).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 90 alunos; 5 turmas (18,0 alunos por turma); 6 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 90; 90 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** água potável, banheiro, cozinha, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 70%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 13,3%.
@@ -360,6 +387,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 215; no caminho; faltam 9,8 pontos para o adequado; aprovação 100%; Ideb 6,0; 90 matrículas na etapa. A Escola Municipal Marieta Lins Sarmento está a 9,8 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Monteiro Lobato (São Luís do Quitunde, Inep 27031829)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031829).
 - **Perfil (Censo 2025):** anos iniciais; rural; 116 alunos; 5 turmas (23,2 alunos por turma); 6 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 116; 116 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. **Falta:** internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 52%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 4,3%.
@@ -368,12 +396,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 206; no caminho; faltam 18,9 pontos para o adequado; aprovação 100%; Ideb 5,5; 116 matrículas na etapa. A Escola Municipal Monteiro Lobato está a 18,9 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Nova Reforma (São Luís do Quitunde, Inep 27031799)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27031799).
 - **Perfil (Censo 2025):** anos iniciais; rural; 66 alunos; 4 turmas (16,5 alunos por turma); 4 professores; matrículas por etapa: creche 17, pré-escola 8, anos iniciais 41.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** água potável, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 88%; nos anos finais 0%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 7,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Municipal Procurador Marcelo Toledo Silva (São Luís do Quitunde, Inep 27053415)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053415).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 129 alunos; 6 turmas (21,5 alunos por turma); 7 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 129; 129 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 8,7, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 58%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 3,9%.
@@ -382,6 +412,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 200; por pouco do próximo nível; faltam 0,2 pontos para o nível 4; aprovação 100%; Ideb 5,2; 129 matrículas na etapa. A Escola Municipal Procurador Marcelo Toledo Silva ficou a 0,2 ponto do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 25,2 pontos.
 
 ### Escola Municipal Professora Maria do Carmo de Moraes (São Luís do Quitunde, Inep 27032124)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032124).
 - **Perfil (Censo 2025):** anos finais; urbana; 530 alunos; 16 turmas (33,1 alunos por turma); 20 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 530; 13 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 48%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos finais 8,3%.
@@ -390,6 +421,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 9º ano, matemática:** média 280; no caminho; faltam 19,8 pontos para o adequado; aprovação 99%; Ideb 5,8; 530 matrículas na etapa. A Escola Municipal Professora Maria do Carmo de Moraes está a 19,8 pontos do adequado em Matemática no 9º ano.
 
 ### Escola Municipal Profª Adalgisa Maria da Silva (São Luís do Quitunde, Inep 27032213)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032213).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 496 alunos; 20 turmas (24,8 alunos por turma); 18 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 496; 23 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 49%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 2,4%.
@@ -398,6 +430,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 230; já no adequado; aprovação 100%; Ideb 6,4; 496 matrículas na etapa. A ESCOLA MUNICIPAL PROFª ADALGISA MARIA DA SILVA já está no adequado em Matemática no 5º ano (média 229,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal Samuel Otacilio de Moraes (São Luís do Quitunde, Inep 27226719)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226719).
 - **Perfil (Censo 2025):** anos iniciais; rural; 186 alunos; 8 turmas (23,3 alunos por turma); 6 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 18, pré-escola 47, anos iniciais 121.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 35%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 4,1%.
@@ -406,6 +439,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 - **Saeb 2025, 5º ano, matemática:** média 215; no caminho; faltam 9,8 pontos para o adequado; aprovação 100%; Ideb 5,6; 121 matrículas na etapa. A Escola Municipal Samuel Otacilio de Moraes está a 9,8 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal Santa Luzia (São Luís do Quitunde, Inep 27225429)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27225429).
 - **Perfil (Censo 2025):** anos iniciais; rural; 64 alunos; 4 turmas (16,0 alunos por turma); 4 professores; matrículas por etapa: creche 12, pré-escola 11, anos iniciais 27, EJA 14.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 0,0. **Falta:** água potável, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 3,7%.

@@ -7,6 +7,9 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Olho d'Água Grande se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); mudança do Ideb anos iniciais, 2019 a 2025, +3,2 (7º de 101); VAAR por aluno, 2025 e 2026, R$ 2.180 (9º de 102); aprendizado adequado no 5º ano, 82% (16º de 102).
 - **Onde Olho d'Água Grande mais precisa avançar:** distorção idade-série no fundamental (100º de 102); aulas com formação adequada, anos iniciais (100º de 102); crianças de 4 e 5 anos na pré-escola (100º de 102). Lista completa em 'deficiências'.
 
+## Olho d'Água Grande: onde ver no Observatório EduTrilha
+- **Telas de Olho d'Água Grande no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705903), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705903/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705903/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705903/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705903/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Olho d'Água Grande: deficiências: onde a rede está atrás
 - **Olho d'Água Grande, pré-escola, que é obrigatória:** 66% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Olho d'Água Grande, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -89,7 +92,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 Escolas de Olho d'Água Grande pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Olho d'Água Grande, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Esc Mun de Ensino Fundamental Dr Euclides Boia (9º ano português, faltam 11,0).
 - **Olho d'Água Grande, já no adequado** (média no adequado ou acima): 4 escolas. Esc Mun Andre Lima (5º ano português; 5º ano matemática); Esc Mun de Ensino Fundamental Dr Euclides Boia (9º ano matemática); Esc Mun Eunice Dolores Brito (5º ano português; 5º ano matemática); Esc Mun Francisco Bezerra de Araujo (5º ano português; 5º ano matemática).
-- **Olho d'Água Grande, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Olho d'Água Grande, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705903/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -102,11 +105,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Olho d'Água Grande
 - **Olho d'Água Grande, com quem aprender em crianças de 0 a 3 anos na creche** (Olho d'Água Grande: 22%): Belo Monte está à frente, com 111% (1.156 alunos no VAAR, renda R$ 553); Olivença está à frente, com 60% (2.064 alunos no VAAR, renda R$ 521). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Olho d'Água Grande: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Olho d'Água Grande, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Olho d'Água Grande, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Olho d'Água Grande, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Olho d'Água Grande, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2705903/2706208) põe as redes lado a lado.
 
-- **Palestina, comparada com Olho d'Água Grande** (870 alunos contados no VAAR; Olho d'Água Grande tem 901): Ideb anos iniciais 6,9 (Olho d'Água Grande: 7,5); Ideb anos finais 5,0 (Olho d'Água Grande: 5,5); aprendizado adequado no 5º ano 65% (Olho d'Água Grande: 82%); alunos alfabetizados no 2º ano 77% (Olho d'Água Grande: 88%); gasto com educação por aluno R$ 15.847 (Olho d'Água Grande: R$ 15.852); VAAR por aluno, 2025 e 2026 R$ 1.249 (Olho d'Água Grande: R$ 2.180); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 320 (Olho d'Água Grande: R$ 0).
-- **Jundiá, comparada com Olho d'Água Grande** (755 alunos contados no VAAR; Olho d'Água Grande tem 901): Ideb anos iniciais 6,0 (Olho d'Água Grande: 7,5); Ideb anos finais 5,3 (Olho d'Água Grande: 5,5); aprendizado adequado no 5º ano 51% (Olho d'Água Grande: 82%); alunos alfabetizados no 2º ano 72% (Olho d'Água Grande: 88%); gasto com educação por aluno R$ 18.525 (Olho d'Água Grande: R$ 15.852); VAAR por aluno, 2025 e 2026 R$ 2.368 (Olho d'Água Grande: R$ 2.180); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Olho d'Água Grande: R$ 0).
-- **Belém, comparada com Olho d'Água Grande** (735 alunos contados no VAAR; Olho d'Água Grande tem 901): Ideb anos iniciais 7,6 (Olho d'Água Grande: 7,5); Ideb anos finais 5,9 (Olho d'Água Grande: 5,5); aprendizado adequado no 5º ano 71% (Olho d'Água Grande: 82%); alunos alfabetizados no 2º ano 74% (Olho d'Água Grande: 88%); gasto com educação por aluno R$ 17.912 (Olho d'Água Grande: R$ 15.852); VAAR por aluno, 2025 e 2026 R$ 774 (Olho d'Água Grande: R$ 2.180); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.835 (Olho d'Água Grande: R$ 0).
+- **Palestina, comparada com Olho d'Água Grande** (870 alunos contados no VAAR; Olho d'Água Grande tem 901): Ideb anos iniciais 6,9 (Olho d'Água Grande: 7,5); Ideb anos finais 5,0 (Olho d'Água Grande: 5,5); aprendizado adequado no 5º ano 65% (Olho d'Água Grande: 82%); alunos alfabetizados no 2º ano 77% (Olho d'Água Grande: 88%); gasto com educação por aluno R$ 15.847 (Olho d'Água Grande: R$ 15.852); VAAR por aluno, 2025 e 2026 R$ 1.249 (Olho d'Água Grande: R$ 2.180); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 320 (Olho d'Água Grande: R$ 0). Lado a lado no Observatório: [Olho d'Água Grande e Palestina](https://edutrilha.com.br/observatorio/comparar/2705903/2706208).
+- **Jundiá, comparada com Olho d'Água Grande** (755 alunos contados no VAAR; Olho d'Água Grande tem 901): Ideb anos iniciais 6,0 (Olho d'Água Grande: 7,5); Ideb anos finais 5,3 (Olho d'Água Grande: 5,5); aprendizado adequado no 5º ano 51% (Olho d'Água Grande: 82%); alunos alfabetizados no 2º ano 72% (Olho d'Água Grande: 88%); gasto com educação por aluno R$ 18.525 (Olho d'Água Grande: R$ 15.852); VAAR por aluno, 2025 e 2026 R$ 2.368 (Olho d'Água Grande: R$ 2.180); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Olho d'Água Grande: R$ 0). Lado a lado no Observatório: [Olho d'Água Grande e Jundiá](https://edutrilha.com.br/observatorio/comparar/2705903/2703908).
+- **Belém, comparada com Olho d'Água Grande** (735 alunos contados no VAAR; Olho d'Água Grande tem 901): Ideb anos iniciais 7,6 (Olho d'Água Grande: 7,5); Ideb anos finais 5,9 (Olho d'Água Grande: 5,5); aprendizado adequado no 5º ano 71% (Olho d'Água Grande: 82%); alunos alfabetizados no 2º ano 74% (Olho d'Água Grande: 88%); gasto com educação por aluno R$ 17.912 (Olho d'Água Grande: R$ 15.852); VAAR por aluno, 2025 e 2026 R$ 774 (Olho d'Água Grande: R$ 2.180); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.835 (Olho d'Água Grande: R$ 0). Lado a lado no Observatório: [Olho d'Água Grande e Belém](https://edutrilha.com.br/observatorio/comparar/2705903/2700805).
 - **Mediana das redes municipais do estado, para comparar com Olho d'Água Grande:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Olho d'Água Grande: posição entre as redes municipais de Alagoas
@@ -188,6 +191,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Olho d'Água Grande?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palestina, Jundiá, Belém. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Olho d'Água Grande, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Olho d'Água Grande no Observatório EduTrilha?**
+Nas telas de Olho d'Água Grande: [Resultados](https://edutrilha.com.br/observatorio/municipio/2705903), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705903/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705903/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705903/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705903/plano).
+
 
 ## Olho d'Água Grande: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -196,12 +202,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pales
 16 escolas da rede municipal de Olho d'Água Grande no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Maria Gomes de Araujo (Olho d'Água Grande, Inep 27049515)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049515).
 - **Perfil (Censo 2025):** urbana; 93 alunos; 8 turmas (11,6 alunos por turma); 7 professores; matrículas por etapa: creche 44, pré-escola 49; 93 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
 - **Professores e trajetória:** regularidade dos professores 2,9 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Esc Mun 31 de Marco (Olho d'Água Grande, Inep 27021254)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021254).
 - **Perfil (Censo 2025):** anos iniciais; rural; 98 alunos; 4 turmas (24,5 alunos por turma); 6 professores; matrículas por etapa: pré-escola 4, anos iniciais 25, EJA 69.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 5,6, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 0%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 12,0%.
@@ -209,6 +217,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pales
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Esc Mun Andre Lima (Olho d'Água Grande, Inep 27214702)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27214702).
 - **Perfil (Censo 2025):** anos iniciais; rural; 63 alunos; 3 turmas (21,0 alunos por turma); 5 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 35, EJA 28.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 5,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 0%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 5,7%.
@@ -217,12 +226,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pales
 - **Saeb 2025, 5º ano, matemática:** média 297; já no adequado; aprovação 95%; Ideb 7,7; 35 matrículas na etapa. A Esc Mun Andre Lima já está no adequado em Matemática no 5º ano (média 296,8). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
 
 ### Esc Mun Cleonice Claudino (Olho d'Água Grande, Inep 27021262)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021262).
 - **Perfil (Censo 2025):** anos iniciais; rural; 112 alunos; 6 turmas (18,7 alunos por turma); 9 professores; matrículas por etapa: creche 9, pré-escola 13, anos iniciais 30, EJA 60.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 5,6, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 31%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Esc Mun de Ensino Fundamental Dr Euclides Boia (Olho d'Água Grande, Inep 27220281)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27220281).
 - **Perfil (Censo 2025):** anos finais; urbana; 320 alunos; 10 turmas (32,0 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 320.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 8,7, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 66%; regularidade dos professores 4,0 de 5; distorção idade-série nos anos finais 33,8%.
@@ -231,6 +242,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pales
 - **Saeb 2025, 9º ano, matemática:** média 306; já no adequado; aprovação 90%; Ideb 5,5; 320 matrículas na etapa. A Esc Mun de Ensino Fundamental Dr Euclides Boia já está no adequado em Matemática no 9º ano (média 306,2). O próximo passo é manter e aprofundar. A aprovação desta etapa está em 90%, e isso puxa o Ideb para baixo.
 
 ### Esc Mun Eunice Dolores Brito (Olho d'Água Grande, Inep 27021300)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021300).
 - **Perfil (Censo 2025):** anos iniciais; rural; 120 alunos; 7 turmas (17,1 alunos por turma); 7 professores; matrículas por etapa: creche 3, pré-escola 14, anos iniciais 39, EJA 64.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 0%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 20,5%.
@@ -239,6 +251,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pales
 - **Saeb 2025, 5º ano, matemática:** média 236; já no adequado; aprovação 96%; Ideb 6,2; 39 matrículas na etapa. A Esc Mun Eunice Dolores Brito já está no adequado em Matemática no 5º ano (média 235,9). O próximo passo é manter e aprofundar.
 
 ### Esc Mun Francisco Bezerra de Araujo (Olho d'Água Grande, Inep 27221156)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221156).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 321 alunos; 15 turmas (21,4 alunos por turma); 27 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 169, EJA 152; 169 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 41%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 7,1%.
@@ -247,24 +260,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pales
 - **Saeb 2025, 5º ano, matemática:** média 270; já no adequado; aprovação 100%; Ideb 7,6; 169 matrículas na etapa. A Esc Mun Francisco Bezerra de Araujo já está no adequado em Matemática no 5º ano (média 270,5). O próximo passo é manter e aprofundar.
 
 ### Esc Mun Joao Batista dos Santos (Olho d'Água Grande, Inep 27021319)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021319).
 - **Perfil (Censo 2025):** anos iniciais; rural; 73 alunos; 4 turmas (18,3 alunos por turma); 6 professores; matrículas por etapa: creche 2, pré-escola 8, anos iniciais 7, EJA 56.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 2,4, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 12%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 0,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Esc Mun Joao Ferreira Nunes (Olho d'Água Grande, Inep 27021327)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021327).
 - **Perfil (Censo 2025):** anos iniciais; rural; 13 alunos; 1 turma (13,0 alunos por turma); 2 professores; matrículas por etapa: pré-escola 3, anos iniciais 10.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 67%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 20,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Esc Mun Manoel Aureliano Lima (Olho d'Água Grande, Inep 27021343)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021343).
 - **Perfil (Censo 2025):** anos iniciais; rural; 30 alunos; 2 turmas (15,0 alunos por turma); 3 professores; matrículas por etapa: pré-escola 3, anos iniciais 27.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 5,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 12%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 14,8%.
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 10 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Esc Mun Manoel Pereira Filho (Olho d'Água Grande, Inep 27021351)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021351).
 - **Perfil (Censo 2025):** anos iniciais; rural; 69 alunos; 4 turmas (17,3 alunos por turma); 5 professores; matrículas por etapa: creche 3, pré-escola 7, anos iniciais 27, EJA 32.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 5,6, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 3,4 de 5; distorção idade-série nos anos iniciais 14,8%.
@@ -272,24 +289,28 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pales
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Esc Mun Marluce Ferreira Nunes (Olho d'Água Grande, Inep 27021378)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021378).
 - **Perfil (Censo 2025):** anos iniciais; rural; 31 alunos; 3 turmas (10,3 alunos por turma); 5 professores; matrículas por etapa: pré-escola 4, anos iniciais 11, EJA 16.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 0,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 0%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 18,2%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (2 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Esc Mun Siqueira Campos (Olho d'Água Grande, Inep 27021416)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021416).
 - **Perfil (Censo 2025):** anos iniciais; rural; 36 alunos; 2 turmas (18,0 alunos por turma); 4 professores; matrículas por etapa: pré-escola 5, anos iniciais 6, EJA 25.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos iniciais 16,7%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Esc Mun Tarcisio de Jesus (Olho d'Água Grande, Inep 27021424)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27021424).
 - **Perfil (Censo 2025):** anos iniciais; rural; 13 alunos; 2 turmas (6,5 alunos por turma); 3 professores; matrículas por etapa: pré-escola 2, anos iniciais 11.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 5,6, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; nos anos finais 12%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 27,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola tem menos de 10 alunos no 5º e no 9º ano (3 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Escola Mun Senador Rui Palmeira (Olho d'Água Grande, Inep 27050378)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050378).
 - **Perfil (Censo 2025):** anos iniciais; rural; 46 alunos; 2 turmas (23,0 alunos por turma); 3 professores; matrículas por etapa: pré-escola 4, anos iniciais 4, EJA 38.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 6,0, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 0%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -297,6 +318,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pales
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal Jose Tavares (Olho d'Água Grande, Inep 27050394)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27050394).
 - **Perfil (Censo 2025):** anos iniciais; rural; 6 alunos; 1 turma (6,0 alunos por turma); 1 professor; matrículas por etapa: pré-escola 2, anos iniciais 4.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 0,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 1,3 de 5; distorção idade-série nos anos iniciais 0,0%.

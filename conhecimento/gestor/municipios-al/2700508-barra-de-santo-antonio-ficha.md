@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Barra de Santo Antônio se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos finais, 65% (12º de 102).
 - **Onde Barra de Santo Antônio mais precisa avançar:** aprendizado adequado no 9º ano (101º de 102); aprendizado adequado no 5º ano (99º de 102); Ideb anos finais (98º de 101). Lista completa em 'deficiências'.
 
+## Barra de Santo Antônio: onde ver no Observatório EduTrilha
+- **Telas de Barra de Santo Antônio no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2700508), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700508/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700508/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700508/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700508/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Barra de Santo Antônio: deficiências: onde a rede está atrás
-- **Barra de Santo Antônio, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,0 mi a R$ 1,2 mi (R$ 429 por aluno; a 37ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 1,0 milhão e R$ 1,2 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Barra de Santo Antônio, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Barra de Santo Antônio, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,0 mi a R$ 1,2 mi (R$ 429 por aluno; a 37ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 1,0 milhão e R$ 1,2 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700508/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Barra de Santo Antônio, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Barra de Santo Antônio, pré-escola, que é obrigatória:** 76% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Barra de Santo Antônio, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -102,7 +104,7 @@ Escolas de Barra de Santo Antônio pelo Saeb de 2025, em grupos pela distância 
 - **Barra de Santo Antônio, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Grupo Escolar Municipal Ana Joaquina de Mendonca (5º ano matemática, faltam 3,6); Grupo Escolar Edjackson Leocadio dos Santos (9º ano matemática, faltam 3,9).
 - **Barra de Santo Antônio, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Grupo Escolar Municipal Ana Joaquina de Mendonca (5º ano português, faltam 5,6); Escola Municipal de Ensino Fundamental Major Nelson Augusto do Nascimento (5º ano português, faltam 17,4); Escola Municipal de Ensino Fundamental 7 de Setembro (5º ano português, faltam 23,9).
 - **Barra de Santo Antônio, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Escola Municipal de Ensino Fundamental Major Nelson Augusto do Nascimento (5º ano matemática, faltam 30,7; 9º ano português, faltam 45,3; 9º ano matemática, faltam 69,3); Escola Municipal de Ensino Fundamental 7 de Setembro (5º ano matemática, faltam 33,4; 9º ano português, faltam 70,5; 9º ano matemática, faltam 91,8); Grupo Escolar Edjackson Leocadio dos Santos (9º ano português, faltam 42,5).
-- **Barra de Santo Antônio, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Barra de Santo Antônio, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700508/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -115,11 +117,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Barra de Santo Ant�
 - **Barra de Santo Antônio, com quem aprender em Ideb anos iniciais** (Barra de Santo Antônio: 5,2): Anadia está à frente, com 7,2 (2.188 alunos no VAAR, renda R$ 686); Chã Preta está à frente, com 6,8 (1.138 alunos no VAAR, renda R$ 675).
 
 ## Barra de Santo Antônio: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Barra de Santo Antônio, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Barra de Santo Antônio, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Barra de Santo Antônio, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Barra de Santo Antônio, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2700508/2700706) põe as redes lado a lado.
 
-- **Batalha, comparada com Barra de Santo Antônio** (2.382 alunos contados no VAAR; Barra de Santo Antônio tem 2.614): Ideb anos iniciais 6,3 (Barra de Santo Antônio: 5,2); Ideb anos finais 4,9 (Barra de Santo Antônio: 4,0); aprendizado adequado no 5º ano 57% (Barra de Santo Antônio: 33%); alunos alfabetizados no 2º ano 58% (Barra de Santo Antônio: 50%); gasto com educação por aluno R$ 12.587 (Barra de Santo Antônio: R$ 14.025); VAAR por aluno, 2025 e 2026 R$ 0 (Barra de Santo Antônio: R$ 1.037); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.896 (Barra de Santo Antônio: R$ 429).
-- **Cajueiro, comparada com Barra de Santo Antônio** (3.167 alunos contados no VAAR; Barra de Santo Antônio tem 2.614): Ideb anos iniciais 5,6 (Barra de Santo Antônio: 5,2); Ideb anos finais 5,0 (Barra de Santo Antônio: 4,0); aprendizado adequado no 5º ano 43% (Barra de Santo Antônio: 33%); alunos alfabetizados no 2º ano 64% (Barra de Santo Antônio: 50%); gasto com educação por aluno R$ 12.178 (Barra de Santo Antônio: R$ 14.025); VAAR por aluno, 2025 e 2026 R$ 1.432 (Barra de Santo Antônio: R$ 1.037); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Barra de Santo Antônio: R$ 429).
-- **Piaçabuçu, comparada com Barra de Santo Antônio** (2.793 alunos contados no VAAR; Barra de Santo Antônio tem 2.614): Ideb anos iniciais 5,6 (Barra de Santo Antônio: 5,2); Ideb anos finais 4,5 (Barra de Santo Antônio: 4,0); aprendizado adequado no 5º ano 53% (Barra de Santo Antônio: 33%); alunos alfabetizados no 2º ano 71% (Barra de Santo Antônio: 50%); gasto com educação por aluno R$ 10.609 (Barra de Santo Antônio: R$ 14.025); VAAR por aluno, 2025 e 2026 R$ 1.444 (Barra de Santo Antônio: R$ 1.037); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Barra de Santo Antônio: R$ 429).
+- **Batalha, comparada com Barra de Santo Antônio** (2.382 alunos contados no VAAR; Barra de Santo Antônio tem 2.614): Ideb anos iniciais 6,3 (Barra de Santo Antônio: 5,2); Ideb anos finais 4,9 (Barra de Santo Antônio: 4,0); aprendizado adequado no 5º ano 57% (Barra de Santo Antônio: 33%); alunos alfabetizados no 2º ano 58% (Barra de Santo Antônio: 50%); gasto com educação por aluno R$ 12.587 (Barra de Santo Antônio: R$ 14.025); VAAR por aluno, 2025 e 2026 R$ 0 (Barra de Santo Antônio: R$ 1.037); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.896 (Barra de Santo Antônio: R$ 429). Lado a lado no Observatório: [Barra de Santo Antônio e Batalha](https://edutrilha.com.br/observatorio/comparar/2700508/2700706).
+- **Cajueiro, comparada com Barra de Santo Antônio** (3.167 alunos contados no VAAR; Barra de Santo Antônio tem 2.614): Ideb anos iniciais 5,6 (Barra de Santo Antônio: 5,2); Ideb anos finais 5,0 (Barra de Santo Antônio: 4,0); aprendizado adequado no 5º ano 43% (Barra de Santo Antônio: 33%); alunos alfabetizados no 2º ano 64% (Barra de Santo Antônio: 50%); gasto com educação por aluno R$ 12.178 (Barra de Santo Antônio: R$ 14.025); VAAR por aluno, 2025 e 2026 R$ 1.432 (Barra de Santo Antônio: R$ 1.037); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Barra de Santo Antônio: R$ 429). Lado a lado no Observatório: [Barra de Santo Antônio e Cajueiro](https://edutrilha.com.br/observatorio/comparar/2700508/2701308).
+- **Piaçabuçu, comparada com Barra de Santo Antônio** (2.793 alunos contados no VAAR; Barra de Santo Antônio tem 2.614): Ideb anos iniciais 5,6 (Barra de Santo Antônio: 5,2); Ideb anos finais 4,5 (Barra de Santo Antônio: 4,0); aprendizado adequado no 5º ano 53% (Barra de Santo Antônio: 33%); alunos alfabetizados no 2º ano 71% (Barra de Santo Antônio: 50%); gasto com educação por aluno R$ 10.609 (Barra de Santo Antônio: R$ 14.025); VAAR por aluno, 2025 e 2026 R$ 1.444 (Barra de Santo Antônio: R$ 1.037); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Barra de Santo Antônio: R$ 429). Lado a lado no Observatório: [Barra de Santo Antônio e Piaçabuçu](https://edutrilha.com.br/observatorio/comparar/2700508/2706802).
 - **Mediana das redes municipais do estado, para comparar com Barra de Santo Antônio:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Barra de Santo Antônio: posição entre as redes municipais de Alagoas
@@ -181,7 +183,7 @@ Redes de Alagoas com população parecida com a de Barra de Santo Antônio, lado
 R$ 3,1 mi de 2023 a 2026 (2023: R$ 413 mil · 2025: R$ 1,7 mi · 2026: R$ 1,0 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.037 por aluno: 73º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Barra de Santo Antônio deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 1,0 mi a R$ 1,2 mi em 2025 e 2026, R$ 429 por aluno. Em 2026, deixaram de entrar entre R$ 1,0 milhão e R$ 1,2 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 1,0 mi a R$ 1,2 mi em 2025 e 2026, R$ 429 por aluno. Em 2026, deixaram de entrar entre R$ 1,0 milhão e R$ 1,2 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700508/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Barra de Santo Antônio deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 710 mil e R$ 920 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -201,6 +203,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Barra de Santo Antônio?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Batalha, Cajueiro, Piaçabuçu. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Barra de Santo Antônio, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Barra de Santo Antônio no Observatório EduTrilha?**
+Nas telas de Barra de Santo Antônio: [Resultados](https://edutrilha.com.br/observatorio/municipio/2700508), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700508/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700508/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700508/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700508/plano).
+
 
 ## Barra de Santo Antônio: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -209,36 +214,42 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Batal
 11 escolas da rede municipal de Barra de Santo Antônio no Censo recente, em ordem de nome.
 
 ### Centro Municipal de Educacao Infantil Vera Lucia Chagas dos Santos (Barra de Santo Antônio, Inep 27052168)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052168).
 - **Perfil (Censo 2025):** rural; 447 alunos; 22 turmas (20,3 alunos por turma); 22 professores; matrículas por etapa: creche 211, pré-escola 236; 211 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,3 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Escola Rumes Farias (Barra de Santo Antônio, Inep 27221393)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221393).
 - **Perfil (Censo 2025):** urbana; 144 alunos; 8 turmas (18,0 alunos por turma); 8 professores; matrículas por etapa: creche 72, pré-escola 72.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,1 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Maria Dolores Guedes (Barra de Santo Antônio, Inep 27032000)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27032000).
 - **Perfil (Censo 2025):** anos iniciais; rural; 130 alunos; 7 turmas (18,6 alunos por turma); 8 professores; matrículas por etapa: creche 31, pré-escola 29, anos iniciais 70; 130 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 4,8, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 12%; nos anos finais 12%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 2,9%.
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 15 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### Escola Mul de Ens Fund Manoel M de Carvalho (Barra de Santo Antônio, Inep 27033988)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033988).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 269 alunos; 11 turmas (24,5 alunos por turma); 12 professores; matrículas por etapa: anos iniciais 269; 99 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 7,6, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes, internet para os alunos, rampa.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 68%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 7,4%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal Benedito Casado dos Santos (Barra de Santo Antônio, Inep 27226492)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226492).
 - **Perfil (Censo 2025):** anos iniciais; rural; 201 alunos; 8 turmas (25,1 alunos por turma); 8 professores; matrículas por etapa: anos iniciais 201; 121 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 7,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 44%; regularidade dos professores 2,8 de 5; distorção idade-série nos anos iniciais 6,0%.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola não tem turma de 5º nem de 9º ano, as séries avaliadas (os alunos fazem o Saeb na escola para onde vão). Não se aplica.
 
 ### Escola Municipal de Ensino Fundamental 7 de Setembro (Barra de Santo Antônio, Inep 27034054)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27034054).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 402 alunos; 17 turmas (23,6 alunos por turma); 21 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 202, anos finais 200; 200 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 82%; nos anos finais 44%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 7,4%; nos anos finais 15,5%.
@@ -250,6 +261,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Batal
 - **Saeb 2025, 5º ano, matemática:** média 192; muito atrás, com muito espaço para subir; faltam 33,4 pontos para o adequado; aprovação 99%; Ideb 4,8; 202 matrículas na etapa. A Escola Municipal de Ensino Fundamental 7 de Setembro está 33,4 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal de Ensino Fundamental Major Nelson Augusto do Nascimento (Barra de Santo Antônio, Inep 27033970)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033970).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 454 alunos; 16 turmas (28,4 alunos por turma); 19 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 197, anos finais 257; 328 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 0,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 52%; nos anos finais 56%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 4,6%; nos anos finais 5,8%.
@@ -261,12 +273,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Batal
 - **Saeb 2025, 5º ano, matemática:** média 194; muito atrás, com muito espaço para subir; faltam 30,7 pontos para o adequado; aprovação 100%; Ideb 5,0; 197 matrículas na etapa. A Escola Municipal de Ensino Fundamental Major Nelson Augusto do Nascimento está 30,7 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
 
 ### Escola Municipal Edson Leocadio dos Santos (Barra de Santo Antônio, Inep 27230058)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27230058).
 - **Perfil (Censo 2025):** rural; 102 alunos; 6 turmas (17,0 alunos por turma); 6 professores; matrículas por etapa: creche 48, pré-escola 54; 102 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,5 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Grupo Escolar Edjackson Leocadio dos Santos (Barra de Santo Antônio, Inep 27034038)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27034038).
 - **Perfil (Censo 2025):** anos finais; urbana; 756 alunos; 30 turmas (25,2 alunos por turma); 35 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 496, EJA 260; 279 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 6,7, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 82%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos finais 20,4%.
@@ -276,12 +290,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Batal
 - **Saeb 2025, 9º ano, matemática:** média 221; por pouco do próximo nível; faltam 3,9 pontos para o nível 2; aprovação 98%; Ideb 4,1; 496 matrículas na etapa. A Grupo Escolar Edjackson Leocadio dos Santos ficou a 3,9 pontos do nível 2 do Saeb em Matemática no 9º ano; o adequado está a 78,9 pontos.
 
 ### Grupo Escolar Mul Antonio Alves de Araujo (Barra de Santo Antônio, Inep 27034011)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27034011).
 - **Perfil (Censo 2024):** anos iniciais; rural; 28 alunos; 3 turmas (9,3 alunos por turma); 2 professores; matrículas por etapa: creche 3, pré-escola 6, anos iniciais 19; 28 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 8,4, esporte 0,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos finais 0%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 5,3%.
 - **Sem Ideb nem Saeb:** pelo Censo 2024, a escola tem menos de 10 alunos no 5º e no 9º ano (6 e 0), e o Inep não divulga resultado de escola com tão poucos alunos avaliados. Não se aplica.
 
 ### Grupo Escolar Municipal Ana Joaquina de Mendonca (Barra de Santo Antônio, Inep 27033996)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27033996).
 - **Perfil (Censo 2025):** anos iniciais; urbana; 252 alunos; 8 turmas (31,5 alunos por turma); 8 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 252; 50 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 53%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 13,1%.

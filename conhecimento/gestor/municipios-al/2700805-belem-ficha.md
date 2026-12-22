@@ -7,9 +7,11 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Belém se destaca entre as 102 redes municipais do estado:** tempo integral nos anos iniciais, 100% (1º de 102); crianças de 4 e 5 anos na pré-escola, 112% (2º de 102); distorção idade-série no fundamental, 3,4% (5º de 102); mudança do Ideb anos iniciais, 2019 a 2025, +2,1 (14º de 101).
 - **Onde Belém mais precisa avançar:** VAAR que deixou de entrar por aluno, 2025 e 2026 (100º de 102); VAAR por aluno, 2025 e 2026 (82º de 102). Lista completa em 'deficiências'.
 
+## Belém: onde ver no Observatório EduTrilha
+- **Telas de Belém no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2700805), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700805/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700805/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700805/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700805/plano). Quando indicar uma tela ao gestor, use estes links.
+
 ## Belém: deficiências: onde a rede está atrás
-- **Belém, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,2 mi a R$ 1,5 mi (R$ 1.835 por aluno; a 3ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 670 mil e R$ 910 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 320 mil e R$ 430 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 350 mil e R$ 470 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 500 mil e R$ 620 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
-- **Belém, o que fazer para não perder de novo:** agir na parte que não melhorou. Recurso do EduTrilha que ajuda: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.
+- **Belém, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,2 mi a R$ 1,5 mi (R$ 1.835 por aluno; a 3ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 670 mil e R$ 910 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 320 mil e R$ 430 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 350 mil e R$ 470 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 500 mil e R$ 620 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700805/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 - **Belém, partes do VAAR não recebidas em 2026:** aprendizagem. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Belém, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - VAAR por aluno, 2025 e 2026: R$ 774, 82º de 102; mediana R$ 1.394.
@@ -77,7 +79,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 Escolas de Belém pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
 - **Belém, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Educacao Basica Arizio de Vasconcelos (9º ano matemática, faltam 19,4); Escola Municipal de Educacao Basica Jose Cardoso da Silva (5º ano matemática, faltam 22,7).
 - **Belém, já no adequado** (média no adequado ou acima): 3 escolas. Escola Municipal de Educacao Basica Arizio de Vasconcelos (9º ano português; 5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose Cardoso da Silva (5º ano português); Escola Municipal de Educacao Basica Pedro Cicero da Silva (5º ano português; 5º ano matemática).
-- **Belém, o que fazer com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. Recurso do EduTrilha que ajuda: Avaliação (achar as habilidades que faltam, por escola e turma) e Tutor (treinar com cada aluno). No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.
+- **Belém, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700805/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -90,11 +92,11 @@ Redes de Alagoas com renda e número de alunos parecidos com Belém que estão �
 - **Belém, com quem aprender em crianças de 0 a 3 anos na creche** (Belém: 55%): Jacaré dos Homens está à frente, com 124% (1.004 alunos no VAAR, renda R$ 725); Minador do Negrão está à frente, com 97% (917 alunos no VAAR, renda R$ 647). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Belém: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Belém, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Belém, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.
+Redes de Alagoas com população parecida com a de Belém, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Belém, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2700805/2705309) põe as redes lado a lado.
 
-- **Minador do Negrão, comparada com Belém** (917 alunos contados no VAAR; Belém tem 735): Ideb anos iniciais 5,6 (Belém: 7,6); Ideb anos finais 4,8 (Belém: 5,9); aprendizado adequado no 5º ano 48% (Belém: 71%); alunos alfabetizados no 2º ano 48% (Belém: 74%); gasto com educação por aluno R$ 16.653 (Belém: R$ 17.912); VAAR por aluno, 2025 e 2026 R$ 0 (Belém: R$ 774); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.485 (Belém: R$ 1.835).
-- **Jaramataia, comparada com Belém** (1.004 alunos contados no VAAR; Belém tem 735): Ideb anos iniciais 6,1 (Belém: 7,6); Ideb anos finais 4,8 (Belém: 5,9); aprendizado adequado no 5º ano 46% (Belém: 71%); alunos alfabetizados no 2º ano 71% (Belém: 74%); gasto com educação por aluno R$ 17.295 (Belém: R$ 17.912); VAAR por aluno, 2025 e 2026 R$ 1.382 (Belém: R$ 774); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Belém: R$ 1.835).
-- **Jacaré dos Homens, comparada com Belém** (1.004 alunos contados no VAAR; Belém tem 735): Ideb anos iniciais 6,7 (Belém: 7,6); Ideb anos finais 5,4 (Belém: 5,9); aprendizado adequado no 5º ano 72% (Belém: 71%); alunos alfabetizados no 2º ano 80% (Belém: 74%); gasto com educação por aluno R$ 19.061 (Belém: R$ 17.912); VAAR por aluno, 2025 e 2026 R$ 2.258 (Belém: R$ 774); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Belém: R$ 1.835).
+- **Minador do Negrão, comparada com Belém** (917 alunos contados no VAAR; Belém tem 735): Ideb anos iniciais 5,6 (Belém: 7,6); Ideb anos finais 4,8 (Belém: 5,9); aprendizado adequado no 5º ano 48% (Belém: 71%); alunos alfabetizados no 2º ano 48% (Belém: 74%); gasto com educação por aluno R$ 16.653 (Belém: R$ 17.912); VAAR por aluno, 2025 e 2026 R$ 0 (Belém: R$ 774); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.485 (Belém: R$ 1.835). Lado a lado no Observatório: [Belém e Minador do Negrão](https://edutrilha.com.br/observatorio/comparar/2700805/2705309).
+- **Jaramataia, comparada com Belém** (1.004 alunos contados no VAAR; Belém tem 735): Ideb anos iniciais 6,1 (Belém: 7,6); Ideb anos finais 4,8 (Belém: 5,9); aprendizado adequado no 5º ano 46% (Belém: 71%); alunos alfabetizados no 2º ano 71% (Belém: 74%); gasto com educação por aluno R$ 17.295 (Belém: R$ 17.912); VAAR por aluno, 2025 e 2026 R$ 1.382 (Belém: R$ 774); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Belém: R$ 1.835). Lado a lado no Observatório: [Belém e Jaramataia](https://edutrilha.com.br/observatorio/comparar/2700805/2703700).
+- **Jacaré dos Homens, comparada com Belém** (1.004 alunos contados no VAAR; Belém tem 735): Ideb anos iniciais 6,7 (Belém: 7,6); Ideb anos finais 5,4 (Belém: 5,9); aprendizado adequado no 5º ano 72% (Belém: 71%); alunos alfabetizados no 2º ano 80% (Belém: 74%); gasto com educação por aluno R$ 19.061 (Belém: R$ 17.912); VAAR por aluno, 2025 e 2026 R$ 2.258 (Belém: R$ 774); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Belém: R$ 1.835). Lado a lado no Observatório: [Belém e Jacaré dos Homens](https://edutrilha.com.br/observatorio/comparar/2700805/2703403).
 - **Mediana das redes municipais do estado, para comparar com Belém:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
 
 ## Belém: posição entre as redes municipais de Alagoas
@@ -156,7 +158,7 @@ Redes de Alagoas com população parecida com a de Belém, lado a lado. Parecida
 R$ 752 mil de 2023 a 2026 (2024: R$ 183 mil · 2025: R$ 0 · 2026: R$ 569 mil; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 774 por aluno: 82º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
 **Belém deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 1,2 mi a R$ 1,5 mi em 2025 e 2026, R$ 1.835 por aluno. Em 2025, deixaram de entrar entre R$ 670 mil e R$ 910 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 320 mil e R$ 430 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 350 mil e R$ 470 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 500 mil e R$ 620 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa.
+Sim, pela estimativa da regra: R$ 1,2 mi a R$ 1,5 mi em 2025 e 2026, R$ 1.835 por aluno. Em 2025, deixaram de entrar entre R$ 670 mil e R$ 910 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 320 mil e R$ 430 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 350 mil e R$ 470 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 500 mil e R$ 620 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700805/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
 
 **Quanto Belém deve receber do VAAR em 2027?**
 Pela estimativa, a rede deve receber entre R$ 400 mil e R$ 520 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
@@ -176,6 +178,9 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 **Com quais municípios comparar Belém?**
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Minador do Negrão, Jaramataia, Jacaré dos Homens. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Belém, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
+**Onde vejo os dados de Belém no Observatório EduTrilha?**
+Nas telas de Belém: [Resultados](https://edutrilha.com.br/observatorio/municipio/2700805), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700805/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700805/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700805/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700805/plano).
+
 
 ## Belém: o que não se sabe
 - Todos os indicadores desta ficha têm dado.
@@ -184,18 +189,21 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Minad
 8 escolas da rede municipal de Belém no Censo recente, em ordem de nome.
 
 ### Creche Casulo Sebastiana Ferreira da Costa (Belém, Inep 27223779)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223779).
 - **Perfil (Censo 2025):** urbana; 172 alunos; 8 turmas (21,5 alunos por turma); 8 professores; matrículas por etapa: creche 103, pré-escola 69; 172 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 6,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,8 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Creche Lourinete Dielisse Santa Rosa (Belém, Inep 27223760)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27223760).
 - **Perfil (Censo 2025):** rural; 104 alunos; 5 turmas (20,8 alunos por turma); 5 professores; matrículas por etapa: creche 53, pré-escola 51; 104 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 2,4 de 5.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Arizio de Vasconcelos (Belém, Inep 27011666)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011666).
 - **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 897 alunos; 34 turmas (26,4 alunos por turma); 47 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 91, anos finais 268, EJA 538; 359 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 4,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 55%; nos anos finais 72%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 2,2%; nos anos finais 6,0%.
@@ -207,12 +215,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Minad
 - **Saeb 2025, 5º ano, matemática:** média 268; já no adequado; aprovação 100%; Ideb 7,6; 91 matrículas na etapa. A Escola Municipal de Educacao Basica Arizio de Vasconcelos já está no adequado em Matemática no 5º ano (média 267,6). O próximo passo é manter e aprofundar.
 
 ### Escola Municipal de Educacao Basica Getulio Vargas (Belém, Inep 27011704)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011704).
 - **Perfil (Censo 2025):** rural; 7 alunos; 1 turma (7,0 alunos por turma); 1 professor; matrículas por etapa: EJA 7.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,3 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2025, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Joao Mateus da Silva (Belém, Inep 27011739)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011739).
 - **Perfil (Censo 2025):** anos iniciais; rural; 123 alunos; 6 turmas (20,5 alunos por turma); 7 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 80, EJA 43; 80 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 44%; nos anos finais 11%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 2,5%.
@@ -220,6 +230,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Minad
 - Sem resultado do Saeb de 2025 por disciplina no banco.
 
 ### Escola Municipal de Educacao Basica Jose Cardoso da Silva (Belém, Inep 27011755)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011755).
 - **Perfil (Censo 2025):** anos iniciais; rural; 94 alunos; 7 turmas (13,4 alunos por turma); 8 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 28, anos iniciais 53, EJA 13; 81 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, sala de atendimento especializado.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 11%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 0,0%.
@@ -228,12 +239,14 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Minad
 - **Saeb 2025, 5º ano, matemática:** média 202; no caminho; faltam 22,7 pontos para o adequado; aprovação 100%; Ideb 5,6; 53 matrículas na etapa. A Escola Municipal de Educacao Basica Jose Cardoso da Silva está a 22,7 pontos do adequado em Matemática no 5º ano.
 
 ### Escola Municipal de Educacao Basica Manoel Soares da Silva (Belém, Inep 27011801)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011801).
 - **Perfil (Censo 2024):** rural; 14 alunos; 1 turma (14,0 alunos por turma); 1 professor; matrículas por etapa: EJA 14.
 - **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 7,2, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
 - **Professores e trajetória:** regularidade dos professores 3,6 de 5.
 - **Sem Ideb nem Saeb:** pelo Censo 2024, a escola só tem EJA, que não faz essas avaliações. Não se aplica.
 
 ### Escola Municipal de Educacao Basica Pedro Cicero da Silva (Belém, Inep 27011828)
+- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27011828).
 - **Perfil (Censo 2025):** anos iniciais; rural; 185 alunos; 10 turmas (18,5 alunos por turma); 11 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 96, EJA 89; 96 alunos em tempo integral.
 - **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
 - **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 0,0%.
