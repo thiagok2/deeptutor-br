@@ -26,13 +26,14 @@ from criar_parceiros import BUILTIN, ENABLED, _plano, compartilhadas  # noqa: E4
 
 P = RAIZ / "specs" / "20261219-1100-base-de-achados"
 ARQ = {"maceio": P / "perguntas-teste-maceio.md", "redes": P / "perguntas-teste-murici-palmeira-estado.md", "receita": P / "perguntas-teste-receita-desempenho.md", "outras": P / "perguntas-teste-reformuladas.md",
-       "ampla": RAIZ / "specs" / "20261222-1313-base-ampla-municipios" / "perguntas-teste-base-ampla.md"}
+       "ampla": RAIZ / "specs" / "20261222-1313-base-ampla-municipios" / "perguntas-teste-base-ampla.md",
+       "plano": AQUI / "perguntas-teste-plano.md"}
 
 
 def destino(conj, n, sec):
     if conj == "maceio":
         return "maceio"
-    if conj == "ampla":
+    if conj in ("ampla", "plano"):
         return {"A": "murici", "B": "maceio", "C": "palmeira", "D": "alagoas"}[sec]
     if conj == "outras":
         return {"A": "maceio", "B": "murici", "C": "palmeira", "D": "alagoas"}[sec]
