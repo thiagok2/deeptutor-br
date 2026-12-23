@@ -196,3 +196,18 @@ async def usuarios(
         "por_pagina": por_pagina,
         "itens": linhas[inicio : inicio + por_pagina],
     }
+
+
+@router.post("/entrada")
+def entrada_no_edutrilha() -> dict[str, str]:
+    """O endereço do link "EduTrilha" do rodapé: já logado, com bilhete de 60 s, para conta vinculada.
+
+    specs/20261223-0815-rodape-e-sobre, requisito 2. O bilhete nunca vai para log.
+    """
+    from deeptutor.edutrilha.entrada import url_de_entrada
+    from deeptutor.multi_user.identity import get_user_by_id
+
+    user = get_current_user()
+    found = get_user_by_id(user.id)
+    eid = str(found[1].get("edutrilha_id") or "") if found else ""
+    return {"url": url_de_entrada(eid or None)}

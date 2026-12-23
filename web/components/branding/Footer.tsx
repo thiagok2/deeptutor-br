@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { LogoMark } from "@/components/branding/Logo";
 import { SeloDeBuild } from "@/features/edutrilha/MarcaDeDesenvolvimento";
+import { LinkDoEduTrilha } from "@/features/edutrilha/LinkDoEduTrilha";
 
 /**
  * Single-row, compact by design — mounted in AppShell (so it sits under every
@@ -50,15 +51,19 @@ export function Footer({
           <SeloDeBuild />
           <span>© 2026 EduTrilha Tutor</span>
           {brand ? (
-            <a
-              href={process.env.NEXT_PUBLIC_EDUTRILHA_URL || "https://edutrilha.com.br/"}
-              target="_blank"
-              rel="noopener noreferrer"
-              title="Abrir o EduTrilha: turmas, trilhas e acompanhamento dos seus alunos"
-              className="hover:text-white hover:underline"
-            >
-              EduTrilha ↗
-            </a>
+            <>
+              {/* fork (EduTrilha): entra já logado quando a conta é vinculada (spec 20261223-0815). */}
+              <LinkDoEduTrilha className="hover:text-white hover:underline">EduTrilha ↗</LinkDoEduTrilha>
+              <a
+                href={process.env.NEXT_PUBLIC_OBSERVATORIO_URL || "https://edutrilha.com.br/observatorio"}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Abrir o Observatório: os números públicos de cada rede de Alagoas"
+                className="hover:text-white hover:underline"
+              >
+                Observatório ↗
+              </a>
+            </>
           ) : null}
           <Link
             href="/about"

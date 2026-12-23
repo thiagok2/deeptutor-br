@@ -71,13 +71,13 @@ describe("Observatório", () => {
   it("não sobra arquivo nem referência", () => {
     expect(existsSync(path.join(root, "public/brand/logo-observatorio.svg"))).toBe(false);
     expect(existsSync(path.join(root, "components/branding/Watermark.tsx"))).toBe(false);
-    for (const file of [
-      "components/branding/Logo.tsx",
-      "components/branding/Footer.tsx",
-      "app/(auth)/layout.tsx",
-      "app/(utility)/about/page.tsx",
-    ]) {
+    for (const file of ["components/branding/Logo.tsx", "app/(auth)/layout.tsx"]) {
       expect(read(file), file).not.toMatch(/observat[oó]rio|Watermark|Meu Tutor EPT/i);
+    }
+    // O rodapé e o Sobre podem apontar para o Observatório público do EduTrilha
+    // (spec 20261223-0815-rodape-e-sobre), mas a marca antiga não volta.
+    for (const file of ["components/branding/Footer.tsx", "app/(utility)/about/page.tsx"]) {
+      expect(read(file), file).not.toMatch(/logo-observatorio|Watermark|Meu Tutor EPT/i);
     }
   });
 });

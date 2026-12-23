@@ -1,5 +1,5 @@
 {
-  "fingerprint": "9e439276ccab79004207a64334c326fea84b7746ca95617e891e41153ea8a778",
+  "fingerprint": "78ecc1ae95bdc9f913a2053a269feb3ce31734a39cb9495372c4840cfcda7dc6",
   "routers": {
     "deeptutor.api.routers.auth:router": [
       {
@@ -6166,6 +6166,14 @@
         "methods": [
           "GET"
         ]
+      },
+      {
+        "path": "/entrada",
+        "name": "entrada_no_edutrilha",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
       }
     ],
     "deeptutor.edutrilha.contexto.api:router": [
@@ -6196,6 +6204,14 @@
       {
         "path": "/figura/{questao_id}.svg",
         "name": "figura",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/folhas-do-banco",
+        "name": "folhas_do_banco",
         "kind": "http",
         "methods": [
           "GET"

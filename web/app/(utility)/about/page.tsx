@@ -1,5 +1,11 @@
+import Image from "next/image";
 import Link from "next/link";
+import type { ReactNode } from "react";
+
 import { Logo } from "@/components/branding/Logo";
+import { LinkDoEduTrilha } from "@/features/edutrilha/LinkDoEduTrilha";
+
+const OBSERVATORIO_URL = process.env.NEXT_PUBLIC_OBSERVATORIO_URL || "https://edutrilha.com.br/observatorio";
 
 const RECURSOS: { titulo: string; texto: string }[] = [
   {
@@ -44,10 +50,53 @@ const RECURSOS: { titulo: string; texto: string }[] = [
   },
 ];
 
+const LINK = "font-medium text-[var(--primary)] hover:underline";
+
+/** Uma das três soluções: texto de um lado, a tela do outro (uma coluna no celular). */
+function Solucao({
+  id,
+  rotulo,
+  titulo,
+  imagem,
+  alt,
+  invertida = false,
+  children,
+}: {
+  id: string;
+  rotulo: string;
+  titulo: string;
+  imagem: string;
+  alt: string;
+  invertida?: boolean;
+  children: ReactNode;
+}) {
+  return (
+    <section id={id} aria-labelledby={`${id}-titulo`} className="grid items-center gap-6 md:grid-cols-2 md:gap-10">
+      <div className={invertida ? "md:order-2" : undefined}>
+        <p className="text-xs font-semibold uppercase tracking-wide text-[#1e3a8a] dark:text-[#93b4ff]">{rotulo}</p>
+        <h2 id={`${id}-titulo`} className="mt-1 text-xl font-semibold text-[var(--foreground)]">
+          {titulo}
+        </h2>
+        <div className="mt-3 space-y-3 text-sm leading-relaxed text-[var(--muted-foreground)]">{children}</div>
+      </div>
+      <figure className={invertida ? "md:order-1" : undefined}>
+        <Image
+          src={imagem}
+          alt={alt}
+          width={1280}
+          height={800}
+          sizes="(min-width: 768px) 480px, 100vw"
+          className="h-auto w-full rounded-xl border border-[var(--border)] shadow-[0_12px_32px_-16px_rgba(30,58,138,0.35)]"
+        />
+      </figure>
+    </section>
+  );
+}
+
 export default function AboutPage() {
   return (
     <div className="relative h-screen overflow-y-auto bg-[var(--background)] [scrollbar-gutter:stable]">
-      <div className="relative mx-auto w-full max-w-3xl px-6 py-16">
+      <div className="relative mx-auto w-full max-w-5xl px-6 py-16">
         <div className="mb-10 text-center">
           <Logo size={32} className="justify-center" textClassName="text-xl" />
           <p className="mt-3 text-sm text-[var(--muted-foreground)]">
@@ -55,34 +104,129 @@ export default function AboutPage() {
           </p>
         </div>
 
-        <div className="rounded-lg border border-[var(--border)] bg-[var(--card)] p-6 text-sm leading-relaxed text-[var(--foreground)]">
+        <div className="mx-auto max-w-3xl rounded-lg border border-[var(--border)] bg-[var(--card)] p-6 text-sm leading-relaxed text-[var(--foreground)]">
           <p>
-            O <strong className="font-medium">EduTrilha Tutor</strong> é
-            parceiro do professor na aprendizagem: acompanha, conversa e
-            sugere trilhas do saber para cada turma, com a ajuda de
-            especialistas e de um tutor com inteligência artificial.
+            O EduTrilha é um conjunto de três soluções para a escola pública: o{" "}
+            <strong className="font-medium">EduTrilha</strong>, onde a escola e a rede acompanham turmas e
+            estudantes; o <strong className="font-medium">Observatório da Educação</strong>, aberto a qualquer
+            pessoa, com os indicadores públicos de cada rede; e o{" "}
+            <strong className="font-medium">EduTrilha Tutor</strong>, parceiro do professor no planejamento,
+            com especialistas e inteligência artificial.
           </p>
           <p className="mt-4">
-            Os dados de escolas, turmas e estudantes continuam no EduTrilha. O
-            Tutor entra com a mesma conta, e o que aprende ali ajuda a rede a
-            enfrentar os desafios das avaliações, como o SAEB e o IDEB.
+            As três falam a mesma língua: a escala do Saeb, as estações de aprendizagem e o Ideb. O que a
+            escola registra no EduTrilha chega ao Tutor como contexto, e o Observatório mostra, com dados do
+            Inep, onde cada rede está e quanto falta para a meta.
           </p>
         </div>
 
-        <h2 className="mb-3 mt-8 text-sm font-semibold uppercase tracking-wide text-[#1e3a8a]">
-          O que já dá para fazer
-        </h2>
-        <ul className="grid gap-3 sm:grid-cols-2">
-          {RECURSOS.map((r) => (
-            <li key={r.titulo} className="rounded-lg border border-[var(--border)] bg-[var(--card)] p-4">
-              <p className="text-sm font-semibold text-[var(--foreground)]">{r.titulo}</p>
-              <p className="mt-1 text-[13px] leading-relaxed text-[var(--muted-foreground)]">{r.texto}</p>
+        <div className="mt-14 space-y-16">
+          <Solucao
+            id="edutrilha"
+            rotulo="Gestão da escola e da rede"
+            titulo="EduTrilha"
+            imagem="/sobre/edutrilha.webp"
+            alt="Painel da escola no EduTrilha, com dados de demonstração: presença do dia, risco de evasão, estudantes na trilha e faltas por dia da semana."
+          >
+            <p>
+              O dia a dia da escola em um só lugar: turmas, frequência, notas, avaliações diagnósticas e as
+              trilhas de cada estudante. O painel da escola mostra primeiro quem precisa de atenção, como o
+              risco de evasão e as famílias a procurar.
+            </p>
+            <p>
+              Professores, gestores e a rede veem cada um o que lhes cabe, e as avaliações separam os
+              estudantes em estações de aprendizagem, do Insuficiente ao Avançado.
+            </p>
+            <p>
+              <LinkDoEduTrilha className={LINK}>Abrir o EduTrilha ↗</LinkDoEduTrilha>
+            </p>
+          </Solucao>
+
+          <Solucao
+            id="observatorio"
+            rotulo="Dados públicos, para todos"
+            titulo="Observatório da Educação"
+            imagem="/sobre/observatorio.webp"
+            alt="Página de Maceió no Observatório da Educação: Ideb 2025, meta estimada, nota do Saeb e rendimento, comparados com Alagoas e o Brasil."
+            invertida
+          >
+            <p>
+              O retrato de cada estado, município e escola a partir dos dados públicos do Inep: Ideb, notas
+              do Saeb, aprovação, metas, a rede e os profissionais, demografia e financiamento.
+            </p>
+            <p>
+              Cada número aparece ao lado do estado e do Brasil, para mostrar onde a rede está e o quanto
+              falta. Não precisa de conta: qualquer pessoa pode consultar.
+            </p>
+            <p>
+              <a href={OBSERVATORIO_URL} target="_blank" rel="noopener noreferrer" className={LINK}>
+                Abrir o Observatório ↗
+              </a>
+            </p>
+          </Solucao>
+
+          <Solucao
+            id="tutor"
+            rotulo="Parceiro do professor"
+            titulo="EduTrilha Tutor"
+            imagem="/sobre/tutor.webp"
+            alt="Tela inicial do EduTrilha Tutor, com dados de demonstração: a professora escolhe a turma e vê as estações de Língua Portuguesa e Matemática."
+          >
+            <p>
+              O professor escolhe a turma e a conversa já parte dos dados dela: quantos estudantes em cada
+              estação e o que cada estação precisa aprender a seguir.
+            </p>
+            <p>
+              Especialistas de Matemática e Língua Portuguesa ajudam a planejar oficinas, montar atividades e
+              cadernos com questões do banco, e adaptar a tarefa ao PEI de cada estudante. Nome de estudante
+              e dado de saúde não vão para a inteligência artificial.
+            </p>
+          </Solucao>
+        </div>
+
+        <section aria-labelledby="ligacao-titulo" className="mx-auto mt-16 max-w-3xl">
+          <h2 id="ligacao-titulo" className="mb-3 text-sm font-semibold uppercase tracking-wide text-[#1e3a8a]">
+            Como as três se ligam
+          </h2>
+          <ol className="grid gap-3 md:grid-cols-3">
+            <li className="rounded-lg border border-[var(--border)] bg-[var(--card)] p-4">
+              <p className="text-sm font-semibold text-[var(--foreground)]">1. Onde a rede está</p>
+              <p className="mt-1 text-[13px] leading-relaxed text-[var(--muted-foreground)]">
+                O Observatório mostra o Ideb e o Saeb da rede, e a distância até a meta.
+              </p>
             </li>
-          ))}
-        </ul>
+            <li className="rounded-lg border border-[var(--border)] bg-[var(--card)] p-4">
+              <p className="text-sm font-semibold text-[var(--foreground)]">2. Quem precisa de quê</p>
+              <p className="mt-1 text-[13px] leading-relaxed text-[var(--muted-foreground)]">
+                O EduTrilha leva esse retrato para a sala: cada turma, cada estudante, cada estação.
+              </p>
+            </li>
+            <li className="rounded-lg border border-[var(--border)] bg-[var(--card)] p-4">
+              <p className="text-sm font-semibold text-[var(--foreground)]">3. O que fazer na aula</p>
+              <p className="mt-1 text-[13px] leading-relaxed text-[var(--muted-foreground)]">
+                O Tutor ajuda o professor a planejar para cada estação. Uma só conta: quem entra no Tutor
+                abre o EduTrilha já conectado.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section aria-labelledby="recursos-titulo" className="mx-auto mt-12 max-w-3xl">
+          <h2 id="recursos-titulo" className="mb-3 text-sm font-semibold uppercase tracking-wide text-[#1e3a8a]">
+            O que já dá para fazer no Tutor
+          </h2>
+          <ul className="grid gap-3 sm:grid-cols-2">
+            {RECURSOS.map((r) => (
+              <li key={r.titulo} className="rounded-lg border border-[var(--border)] bg-[var(--card)] p-4">
+                <p className="text-sm font-semibold text-[var(--foreground)]">{r.titulo}</p>
+                <p className="mt-1 text-[13px] leading-relaxed text-[var(--muted-foreground)]">{r.texto}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
 
         <p className="mt-6 text-center text-xs text-[var(--muted-foreground)]">
-          Por enquanto, o foco é o 9º ano.
+          Por enquanto, o foco do Tutor é o 9º ano. As telas desta página usam dados de demonstração.
         </p>
 
         <p className="mt-6 text-center text-xs text-[var(--muted-foreground)]">
@@ -90,10 +234,7 @@ export default function AboutPage() {
         </p>
 
         <p className="mt-6 text-center text-sm text-[var(--muted-foreground)]">
-          <Link
-            href="/login"
-            className="text-[var(--primary)] hover:underline font-medium"
-          >
+          <Link href="/login" className="font-medium text-[var(--primary)] hover:underline">
             Entrar
           </Link>
         </p>
