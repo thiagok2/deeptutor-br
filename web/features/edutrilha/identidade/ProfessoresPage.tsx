@@ -5,6 +5,9 @@ import { PAINEL_DA_PAGINA } from "@/features/edutrilha/brand/painel";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 
+import { BotaoVerComo } from "@/features/edutrilha/VerComo";
+import { formatarCpf } from "@/features/edutrilha/display-name";
+import { ZerarUso } from "@/features/edutrilha/equipe/ZerarUso";
 import { apiFetch, apiUrl } from "@/lib/api";
 import { ROTULO_PERFIL } from "./useFicha";
 
@@ -15,15 +18,26 @@ interface Item {
   escola: string;
   rede: string;
   outras_escolas: number;
+  uso?: { janela_pct: number | null; semana_pct: number | null; bloqueado: boolean | null } | null;
+  /** Só chega para o administrador. */
+  cpf?: string;
 }
 interface Lista {
   integracao: boolean;
+  administrador?: boolean;
   total: number;
   itens: Item[];
 }
 const POR_PAGINA = 20;
 
-/** Professores com escola e rede (do EduTrilha), busca e paginação no servidor. Clicar abre a ficha. */
+function Pct({ v }: { v: number | null | undefined }) {
+  return <span className={`tabular-nums ${(v ?? 0) >= 80 ? "text-amber-500" : ""}`}>{v ?? 0}%</span>;
+}
+
+/**
+ * Tela única de professores (specs/20261223-1130-tela-de-professores): escola e rede do EduTrilha, uso da cota,
+ * e as ações. Busca e paginação no servidor. Clicar no nome abre a ficha. CPF e "Ver como" só para o administrador.
+ */
 export function ProfessoresPage() {
   const [q, setQ] = useState("");
   const [escola, setEscola] = useState("");
@@ -59,9 +73,11 @@ export function ProfessoresPage() {
   const campo = "rounded-md border border-[var(--border)] bg-transparent px-2.5 py-1.5 text-[13px]";
 
   return (
-    <div className="h-full overflow-y-auto"><div className={`mx-auto max-w-4xl ${PAINEL_DA_PAGINA}`}>
+    <div className="h-full overflow-y-auto"><div className={`mx-auto max-w-5xl ${PAINEL_DA_PAGINA}`}>
       <h1 className="text-lg font-semibold">Professores</h1>
-      <p className="mt-1 text-[12.5px] text-[var(--muted-foreground)]">Dados da integração com o EduTrilha.</p>
+      <p className="mt-1 text-[12.5px] text-[var(--muted-foreground)]">
+        Escola e rede vêm do EduTrilha. Uso é quanto cada um já usou do limite; zerar libera sem apagar o histórico.
+      </p>
       <div className="mt-4 flex flex-wrap gap-2">
         <input className={`${campo} min-w-[14rem] flex-1`} placeholder="Buscar por nome, escola ou rede" value={q} onChange={mudar(setQ)} aria-label="Buscar" />
         <input className={campo} placeholder="Escola" value={escola} onChange={mudar(setEscola)} aria-label="Filtrar por escola" />
@@ -81,8 +97,9 @@ export function ProfessoresPage() {
               <tr>
                 <th className="py-2">Professor</th>
                 <th>Perfil</th>
-                <th>Escola</th>
-                <th>Rede</th>
+                <th>Escola · Rede</th>
+                <th title="Semana · janela de horas">Uso</th>
+                <th />
               </tr>
             </thead>
             <tbody>
@@ -92,13 +109,30 @@ export function ProfessoresPage() {
                     <Link href={`/ficha/${p.id}`} prefetch={false} className="font-medium underline-offset-2 hover:underline">
                       {p.nome}
                     </Link>
+                    {lista.administrador ? (
+                      <div className="text-[11.5px] text-[var(--muted-foreground)]">{p.cpf ? `CPF ${formatarCpf(p.cpf)}` : "CPF não informado"}</div>
+                    ) : null}
                   </td>
                   <td>{ROTULO_PERFIL[p.perfil] ?? p.perfil}</td>
                   <td>
                     {p.escola || "—"}
                     {p.outras_escolas > 0 ? <span className="text-[var(--muted-foreground)]"> +{p.outras_escolas}</span> : null}
+                    {p.rede ? <div className="text-[11.5px] text-[var(--muted-foreground)]">{p.rede}</div> : null}
                   </td>
-                  <td>{p.rede || "—"}</td>
+                  <td className="whitespace-nowrap">
+                    {p.uso ? (
+                      <>
+                        <Pct v={p.uso.semana_pct} /> · <Pct v={p.uso.janela_pct} />
+                        {p.uso.bloqueado ? <div className="text-[11.5px] text-amber-600">No limite</div> : null}
+                      </>
+                    ) : "—"}
+                  </td>
+                  <td className="text-right">
+                    <div className="flex items-center justify-end gap-1">
+                      {lista.administrador ? <BotaoVerComo contaId={p.id} nome={p.nome} /> : null}
+                      <ZerarUso contaId={p.id} nome={p.nome} aoZerar={(e) => (e ? setErro(e) : void carregar())} />
+                    </div>
+                  </td>
                 </tr>
               ))}
             </tbody>

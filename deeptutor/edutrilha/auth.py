@@ -176,6 +176,42 @@ def link_account(person: Person, cpf: str = "") -> tuple[str, dict]:
     return username, record
 
 
+def preencher_cpfs(cpf_por_pessoa: dict[str, str], *, gravar: bool) -> dict[str, int]:
+    """Carga única: grava o CPF das contas vinculadas que ainda não o têm (specs/20261223-1130-tela-de-professores).
+
+    ``cpf_por_pessoa`` vai do id da pessoa no EduTrilha ao CPF. Nunca troca um CPF já gravado; devolve só contagens.
+    """
+    from deeptutor.multi_user import identity
+
+    conta = {"vinculadas": 0, "ja_tinham": 0, "preenchidas": 0, "sem_cpf_no_edutrilha": 0}
+    with identity._USERS_WRITE_LOCK:
+        users = identity.load_users()
+        for record in users.values():
+            pessoa = record.get("edutrilha_id")
+            if not pessoa:
+                continue
+            conta["vinculadas"] += 1
+            if record.get("cpf"):
+                conta["ja_tinham"] += 1
+                continue
+            digitos = cpf_digits(cpf_por_pessoa.get(str(pessoa), ""))
+            if not digitos:
+                conta["sem_cpf_no_edutrilha"] += 1
+                continue
+            record["cpf"] = digitos
+            conta["preenchidas"] += 1
+        if gravar and conta["preenchidas"]:
+            identity._write_users(users)
+    return conta
+
+
+def pessoas_sem_cpf() -> list[str]:
+    """Ids no EduTrilha das contas vinculadas que ainda não têm CPF guardado."""
+    from deeptutor.multi_user import identity
+
+    return [str(r["edutrilha_id"]) for r in identity.load_users().values() if r.get("edutrilha_id") and not r.get("cpf")]
+
+
 def set_disabled(username: str, disabled: bool) -> bool:
     """Marca a conta como desativada ou ativa. ``False`` se ela não existe."""
     from deeptutor.multi_user import identity

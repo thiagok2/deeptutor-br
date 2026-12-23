@@ -477,8 +477,6 @@ class UserInfo(BaseModel):
     bio: str = ""
     grade: str = ""
     birth_date: str = ""
-    # Fork (EduTrilha): CPF da conta vinculada; só a lista do administrador o preenche.
-    cpf: str = ""
 
 
 class LearnerProfileRequest(BaseModel):
@@ -1833,11 +1831,7 @@ async def revoke_device(
 @router.get("/users", response_model=list[UserInfo])
 async def get_users(_: TokenPayload = Depends(require_admin)) -> list[UserInfo]:
     """List all registered users. Requires admin role."""
-    # Fork (EduTrilha): só esta lista, de administrador, mostra o CPF da conta vinculada.
-    from deeptutor.multi_user.identity import load_users
-
-    cpfs = {name: str(rec.get("cpf") or "") for name, rec in load_users().items()}
-    return [UserInfo(**u, cpf=cpfs.get(u["username"], "")) for u in list_users()]
+    return [UserInfo(**u) for u in list_users()]
 
 
 def _require_local_learner(current: TokenPayload) -> tuple[str, dict]:

@@ -2877,6 +2877,8 @@ export default function ChatWorkspace() {
               className={`relative isolate flex w-full flex-1 min-h-0 flex-col ${hasMessages ? "" : "max-md:overflow-y-auto"}`}
             >
               {!sessionLoading && !sessionLoadFailed ? <FundoEducacional suave={hasMessages} /> : null}
+              {/* fork (EduTrilha): em tela larga, uma folha levemente elevada atrás da conversa e da caixa de texto, até o fim da tela. */}
+              {hasMessages ? <div aria-hidden="true" className="et-folha-da-conversa" /> : null}
               {sessionLoading || sessionLoadFailed ? (
                 <div className="flex w-full flex-1 min-h-0 justify-center px-6">
                   <div className="h-full w-full max-w-[960px]">
@@ -2920,8 +2922,6 @@ export default function ChatWorkspace() {
                 // inside the masked scroll container (its top/bottom fade
                 // would clip the rail's ends).
                 <div className="relative flex w-full flex-1 min-h-0 flex-col">
-                  {/* fork (EduTrilha): em tela larga, uma folha levemente elevada atrás da conversa. */}
-                  <div aria-hidden="true" className="et-folha-da-conversa" />
                   <div
                     ref={messagesContainerRef}
                     data-chat-scroll-root="true"

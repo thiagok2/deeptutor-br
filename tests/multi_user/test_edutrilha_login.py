@@ -195,20 +195,17 @@ def test_password_and_token_are_not_stored_and_cpf_is_never_logged(tutor, caplog
     assert record["cpf"] == CPF
 
 
-def test_cpf_appears_only_in_the_admin_user_list(tutor):
+def test_cpf_never_leaves_in_the_teacher_profile_nor_the_upstream_user_list(tutor):
     client, connect = tutor
     connect(_ok(["DOCENTE"]))
     teacher = _sign_in(client)
     assert teacher.status_code == 200
     assert CPF not in json.dumps(client.get("/api/auth/profile").json())
-    assert client.get("/api/auth/users").status_code in (401, 403)
 
     connect(_ok(["ADMINISTRADOR"], nome="Admin"))
     assert _sign_in(client, "111.444.777-35").status_code == 200
-    users = {u["full_name"]: u for u in client.get("/api/auth/users").json()}
-
-    assert users["Maria Silva"]["cpf"] == CPF
-    assert users["Admin"]["cpf"] == "11144477735"
+    # A lista do upstream fica como no upstream: o CPF aparece só na tela de professores (ficha/api.py).
+    assert CPF not in json.dumps(client.get("/api/auth/users").json())
 
 
 def test_cpf_survives_a_rewrite_of_the_record(tutor):
@@ -353,8 +350,8 @@ def test_verify_refuses_with_the_same_message_for_any_wrong_credential():
 
 
 def test_cpf_is_read_only_by_login_and_the_admin_list():
-    """O CPF fica guardado na conta, mas nunca vai para a IA: só o login (grava) e a
-    lista do administrador (mostra) podem ler o campo. Código novo que leia ``cpf``
+    """O CPF fica guardado na conta, mas nunca vai para a IA: só o login (grava), a carga única
+    e a tela de professores do administrador (mostra) podem ler o campo. Código novo que leia ``cpf``
     da conta precisa passar por aqui e justificar."""
     import pathlib
     import re
@@ -363,7 +360,7 @@ def test_cpf_is_read_only_by_login_and_the_admin_list():
     permitidos = {
         "edutrilha/auth.py",
         "multi_user/identity.py",
-        "api/routers/auth.py",
+        "edutrilha/ficha/api.py",
     }
     leitura = re.compile(r"""(?:get\(\s*|\[\s*)["']cpf["']""")
     achados = sorted(

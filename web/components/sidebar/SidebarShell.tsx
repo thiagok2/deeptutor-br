@@ -17,7 +17,7 @@ import {
   type CSSProperties,
 } from "react";
 import { useAppShell } from "@/context/AppShellContext";
-import { ChevronsLeft, ChevronsRight, PanelLeftClose, Search, Settings, SquarePen, Users, GraduationCap } from "lucide-react";
+import { ChevronsLeft, ChevronsRight, PanelLeftClose, Search, Settings, SquarePen, GraduationCap } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useChatWorkspaces } from "@/hooks/useChatWorkspaces";
 
@@ -437,11 +437,6 @@ export function SidebarShell({
           <Tooltip label="Professores" side="top">
             <Link prefetch={false} href="/professores" onClick={() => drawer?.close()} aria-label="Professores" className="dt-sidebar-settings">
               <GraduationCap size={17} strokeWidth={1.65} />
-            </Link>
-          </Tooltip>
-          <Tooltip label="Uso da equipe" side="top">
-            <Link prefetch={false} href="/equipe" onClick={() => drawer?.close()} aria-label="Uso da equipe" className="dt-sidebar-settings">
-              <Users size={17} strokeWidth={1.65} />
             </Link>
           </Tooltip>
           <Tooltip label={t("Settings")} side="top">

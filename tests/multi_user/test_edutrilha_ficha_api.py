@@ -107,3 +107,24 @@ def test_redes_permitidas_admin_ve_tudo():
     from deeptutor.edutrilha.ficha import api as rotas
 
     assert rotas._redes_permitidas(SimpleNamespace(id="x", is_admin=True)) is None
+
+
+def test_tela_unica_traz_o_uso_e_o_cpf_so_para_o_administrador(tutor, catalogo, monkeypatch):  # noqa: F811
+    """specs/20261223-1130-tela-de-professores: uso da cota na mesma lista; CPF só para o administrador."""
+    from types import SimpleNamespace
+
+    from deeptutor.edutrilha.ficha import api as rotas
+
+    _professor(tutor)
+    admin = _admin()
+    monkeypatch.setattr(ficha_mod, "escolas_dos_professores", lambda ids, agora=None: None)
+    item = admin.get(f"{BASE}/usuarios").json()["itens"][0]
+    assert set(item["uso"]) == {"janela_pct", "semana_pct", "bloqueado"}
+    assert "cpf" in item  # o administrador vê (vazio se a conta entrou antes de o CPF ser guardado)
+
+    gestor = SimpleNamespace(id="g", is_admin=False, username="g")
+    monkeypatch.setattr(rotas, "_quem", lambda: (gestor, "GESTOR_REDE"))
+    monkeypatch.setattr(rotas, "_redes_permitidas", lambda u: None)
+    corpo = admin.get(f"{BASE}/usuarios").json()
+    assert corpo["administrador"] is False
+    assert all("cpf" not in i for i in corpo["itens"])

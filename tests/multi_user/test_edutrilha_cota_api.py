@@ -95,3 +95,30 @@ def test_a_pasta_da_equipe_e_a_do_turno_sao_a_mesma(tutor, catalogo):  # noqa: F
     eu = CurrentUser(id=alvo, username="p", role="user", scope=scope_for_user(alvo, is_admin=False))
     with user_context(eu, prepare_paths=True):
         assert get_owner_path_service().get_user_root() == _raiz(alvo)
+
+
+def test_gestor_de_rede_so_zera_e_ve_professor_da_propria_rede(tutor, catalogo, monkeypatch):  # noqa: F811
+    """specs/20261223-1130-tela-de-professores: zerar segue a mesma regra de rede da Ficha."""
+    from types import SimpleNamespace
+
+    from deeptutor.edutrilha import ficha as ficha_mod
+    from deeptutor.edutrilha.cota import api as cota_rotas
+    from deeptutor.edutrilha.ficha import api as ficha_rotas
+    from deeptutor.edutrilha.ficha.modelos import Escola
+    from deeptutor.multi_user.identity import load_users
+
+    _professor(tutor)
+    alvo = _id_do_professor()
+    eid = next(r["edutrilha_id"] for r in load_users().values() if r.get("edutrilha_id"))
+    gestor = SimpleNamespace(id="g", is_admin=False, username="g")
+    monkeypatch.setattr(cota_rotas, "_quem", lambda: (gestor, "GESTOR_REDE"))
+    monkeypatch.setattr(ficha_rotas, "_redes_permitidas", lambda u: {"r1"})
+    admin = _admin()  # só para passar pela autenticação; quem age vem do _quem trocado
+
+    monkeypatch.setattr(ficha_mod, "escolas_dos_professores", lambda ids, agora=None: {eid: (Escola("e2", "E2", "", "r2", "Rede 2"),)})
+    assert admin.post(f"{BASE}/{alvo}/zerar", json={"alvo": "janela"}).status_code == 404
+    assert admin.get(f"{BASE}/equipe").json()["professores"] == []
+
+    monkeypatch.setattr(ficha_mod, "escolas_dos_professores", lambda ids, agora=None: {eid: (Escola("e1", "E1", "", "r1", "Rede 1"),)})
+    assert admin.post(f"{BASE}/{alvo}/zerar", json={"alvo": "janela"}).status_code == 200
+    assert [l["id"] for l in admin.get(f"{BASE}/equipe").json()["professores"]] == [alvo]

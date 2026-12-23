@@ -95,11 +95,23 @@ async def minha_cota():
     return estado_da_conta(user.id, funcao, raiz=None if user.is_admin else _raiz(user.id), admin=user.is_admin)
 
 
+def _exige_alcance(ator, rec: dict) -> None:
+    """Gestor de rede só mexe em professor da própria rede (a mesma regra da Ficha)."""
+    from deeptutor.edutrilha.ficha.api import na_rede_do_ator
+
+    if not na_rede_do_ator(ator, rec["edutrilha_id"]):
+        raise HTTPException(status_code=404, detail="Professor não encontrado.")
+
+
 @router.get("/equipe")
 async def equipe():
-    _exige_equipe()
+    from deeptutor.edutrilha.ficha.api import na_rede_do_ator
+
+    ator = _exige_equipe()
     linhas = []
     for nome, rec in _contas_da_equipe():
+        if not na_rede_do_ator(ator, rec["edutrilha_id"]):
+            continue
         funcao = str(rec.get("edutrilha_role") or "DOCENTE")
         est = estado_da_conta(rec["id"], funcao, raiz=_raiz(rec["id"]))
         linhas.append(
@@ -117,7 +129,8 @@ async def equipe():
 @router.post("/{user_id}/zerar")
 async def zerar(user_id: str, corpo: Zerar):
     ator = _exige_equipe()
-    _conta(user_id)
+    _, rec = _conta(user_id)
+    _exige_alcance(ator, rec)
     estado_mod.zerar(user_id, corpo.alvo, time.time(), ator.username, raiz=_raiz(user_id))
     _auditar("cota_zerar", user_id, {"alvo": corpo.alvo})
     return {"ok": True}

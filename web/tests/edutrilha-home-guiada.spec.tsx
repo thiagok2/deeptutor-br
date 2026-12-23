@@ -198,12 +198,14 @@ describe("o + da caixa de mensagem", () => {
 
 describe("ver como (administrador)", () => {
   const reload = vi.fn();
+  const assign = vi.fn();
   beforeEach(() => {
     reload.mockReset();
-    Object.defineProperty(window, "location", { value: { ...window.location, reload }, writable: true });
+    assign.mockReset();
+    Object.defineProperty(window, "location", { value: { ...window.location, reload, assign }, writable: true });
   });
 
-  it("só o administrador vê o menu; sortear um professor pede ao servidor e recarrega", async () => {
+  it("só o administrador vê o menu; sortear um professor pede ao servidor e vai para a tela inicial", async () => {
     auth.status.mockResolvedValue(docente);
     const prof = render(<><MenuVerComo /><FaixaVerComo /></>);
     await act(async () => {});
@@ -215,7 +217,8 @@ describe("ver como (administrador)", () => {
     expect(await adm.findByText("Ver como gestor")).toBeInTheDocument();
     expect(adm.queryByRole("status")).toBeNull();
     fireEvent.click(adm.getByText("Ver como professor"));
-    await waitFor(() => expect(reload).toHaveBeenCalledTimes(1));
+    await waitFor(() => expect(assign).toHaveBeenCalledWith("/"));
+    expect(reload).not.toHaveBeenCalled();
     const [url, init] = api.apiFetch.mock.calls.at(-1)!;
     expect(url).toBe("/api/edutrilha/ver-como/sortear");
     expect(init).toMatchObject({ method: "POST", body: JSON.stringify({ grupo: "professor" }) });
@@ -229,6 +232,7 @@ describe("ver como (administrador)", () => {
     await waitFor(() => expect(api.apiFetch).toHaveBeenCalledWith("/api/edutrilha/ver-como/sortear", expect.objectContaining({ body: JSON.stringify({ grupo: "professor" }) })));
     fireEvent.click(tela.getAllByRole("button", { name: "Voltar à minha tela" })[0]);
     await waitFor(() => expect(api.apiFetch).toHaveBeenCalledWith("/api/edutrilha/ver-como", expect.objectContaining({ method: "DELETE" })));
+    await waitFor(() => expect(reload).toHaveBeenCalled());
   });
 
   it("sem ninguém para sortear, a mensagem do servidor aparece e a página não recarrega", async () => {
@@ -238,6 +242,7 @@ describe("ver como (administrador)", () => {
     fireEvent.click(await adm.findByText("Ver como gestor"));
     expect(await adm.findByRole("alert")).toHaveTextContent("Não há ninguém deste grupo para sortear.");
     expect(reload).not.toHaveBeenCalled();
+    expect(assign).not.toHaveBeenCalled();
   });
 });
 
@@ -252,7 +257,7 @@ describe("ligações com o upstream", () => {
     ["components/chat/home/ComposerTray.tsx", "controls?.mode"],
     ["components/auth/ProfileLink.tsx", "MenuVerComo"],
     ["components/layout/AppShell.tsx", "FaixaVerComo"],
-    ["app/(admin)/admin/users/page.tsx", "BotaoVerComo"],
+    ["features/edutrilha/identidade/ProfessoresPage.tsx", "BotaoVerComo"],
   ])("%s continua chamando %s", (arquivo, marca) => {
     expect(ler(arquivo)).toContain(marca);
   });

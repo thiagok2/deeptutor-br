@@ -23,7 +23,7 @@ import { LearnerProfileEditor } from "@/features/multi-user/components/LearnerPr
 import { GuardianRelationshipsEditor } from "@/features/multi-user/components/GuardianRelationshipsEditor";
 import { UserAvatar } from "@/components/UserAvatar";
 import { DisableAccountButton } from "@/features/edutrilha/DisableAccountButton";
-import { displayName, formatarCpf } from "@/features/edutrilha/display-name";
+import { displayName } from "@/features/edutrilha/display-name";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { filterUsersByQuery } from "@/lib/admin-users";
 import { accountRoleLabelKey } from "@/lib/account-role";
@@ -44,7 +44,6 @@ import {
 import Link from "next/link";
 import { formatDate as formatLocaleDate, type Language } from "@/lib/datetime";
 import { normalizeLanguage } from "@/i18n/languages";
-import { BotaoVerComo } from "@/features/edutrilha/VerComo";
 
 // Delegates to the shared locale mapping so a new UI language only has to be
 // taught to lib/datetime; the guard here is for the empty or unparseable
@@ -579,12 +578,6 @@ export default function AdminUsersPage() {
                                   {t("(you)")}
                                 </span>
                               )}
-                              {/* fork (EduTrilha): CPF para o administrador saber com que CPF entrar. */}
-                              {user.cpf ? (
-                                <span className="block text-xs font-normal tabular-nums text-[var(--muted-foreground)]">
-                                  CPF {formatarCpf(user.cpf)}
-                                </span>
-                              ) : null}
                             </span>
                           </div>
                         </td>
@@ -621,10 +614,6 @@ export default function AdminUsersPage() {
                         </td>
                         <td className="px-5 py-3.5">
                           <div className="flex items-center justify-end gap-1.5">
-                            {/* fork (EduTrilha): ver o Tutor como esta pessoa (contas ligadas ao EduTrilha) */}
-                            {user.linked && !isAdmin && !user.disabled && user.id && (
-                              <BotaoVerComo contaId={user.id} nome={displayName(user)} />
-                            )}
                             {canManageAssignments && (
                               <Tooltip label={t("Manage assignments")} side="top">
                                 <button

@@ -62,6 +62,18 @@ def _redes_permitidas(user) -> set[str] | None:
     return {e.rede_id for e in (ficha.escolas if ficha else ()) if e.rede_id}
 
 
+def na_rede_do_ator(ator, edutrilha_id: str) -> bool:
+    """O administrador alcança todos; o gestor de rede, só professores de uma escola da própria rede.
+
+    Vale para ver a Ficha e para zerar a cota (``cota/api.py``).
+    """
+    redes = _redes_permitidas(ator)
+    if redes is None:
+        return True
+    escolas = (ficha_mod.escolas_dos_professores([edutrilha_id]) or {}).get(edutrilha_id, ())
+    return any(e.rede_id in redes for e in escolas)
+
+
 def _contas() -> list[tuple[str, dict]]:
     from deeptutor.multi_user.identity import load_users
 
@@ -139,13 +151,10 @@ async def minha_ficha():
 @router.get("/ficha/{user_id}")
 async def ficha_do_professor(user_id: str):
     ator = _exige_equipe()
-    redes = _redes_permitidas(ator)
     for nome, rec in _contas():
         if rec.get("id") == user_id:
-            if redes is not None:
-                alvo = ficha_mod.escolas_dos_professores([rec["edutrilha_id"]]) or {}
-                if not any(e.rede_id in redes for e in alvo.get(rec["edutrilha_id"], ())):
-                    raise HTTPException(status_code=404, detail="Professor não encontrado.")
+            if not na_rede_do_ator(ator, rec["edutrilha_id"]):
+                raise HTTPException(status_code=404, detail="Professor não encontrado.")
             return _resposta(user_id, str(rec.get("full_name") or nome), str(rec.get("edutrilha_role") or "DOCENTE"), rec["edutrilha_id"])
     raise HTTPException(status_code=404, detail="Professor não encontrado.")
 
@@ -194,13 +203,34 @@ async def usuarios(
     linhas.sort(key=lambda l: _normal(l["nome"]))
     total = len(linhas)
     inicio = (pagina - 1) * por_pagina
+    itens = linhas[inicio : inicio + por_pagina]
+    # specs/20261223-1130-tela-de-professores: uma tela só. O uso só é lido para a página que aparece,
+    # e o CPF só vai para o administrador (fica no cadastro; nunca vai para a IA).
+    cpfs = {rec["id"]: str(rec.get("cpf") or "") for _, rec in contas} if ator.is_admin else {}
+    for item in itens:
+        item["uso"] = _uso(item["id"], item["perfil"])
+        if ator.is_admin:
+            item["cpf"] = cpfs.get(item["id"], "")
     return {
         "integracao": integrada,
+        "administrador": bool(ator.is_admin),
         "total": total,
         "pagina": pagina,
         "por_pagina": por_pagina,
-        "itens": linhas[inicio : inicio + por_pagina],
+        "itens": itens,
     }
+
+
+def _uso(user_id: str, perfil: str) -> dict[str, Any] | None:
+    """O mesmo uso da cota que o professor vê (janela, semana e se está no limite); ``None`` se não der para ler."""
+    from deeptutor.edutrilha.cota.verificacao import estado_da_conta
+
+    try:
+        est = estado_da_conta(user_id, perfil, raiz=_raiz(user_id))
+    except Exception:
+        logger.warning("professores: uso da cota indisponível", exc_info=True)
+        return None
+    return {k: est.get(k) for k in ("janela_pct", "semana_pct", "bloqueado")}
 
 
 @router.post("/entrada")
