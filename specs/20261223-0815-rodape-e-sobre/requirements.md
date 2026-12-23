@@ -56,6 +56,16 @@ eles se ligam.
 5. A página SHALL usar só os nomes públicos (EduTrilha, Observatório, EduTrilha Tutor); nenhum nome interno de
    sistema ou repositório (como `sis2tea`) SHALL aparecer.
 
+### Requisito 4: duas funções em destaque (pedido de 23/12/2026)
+**User Story:** Como visitante da página Sobre, eu quero conhecer duas funções importantes das soluções: o
+EduTrilha Diagnóstico e o Tutor gestor.
+1. A página Sobre SHALL ter um bloco "Em destaque", depois das três soluções, com duas seções só de texto (sem tela,
+   por decisão do Thiago): **EduTrilha Diagnóstico** (a Trilha do Saber: avaliação diagnóstica no papel, na escala
+   do Saeb, cartão-resposta lido por foto, conferência das questões pela rede, estação-alvo) e **Tutor gestor** (o
+   parceiro da rede do gestor: Maceió, Murici, Palmeira dos Índios ou Alagoas; base revisada e Observatório, sem
+   internet; alterna "Como gestor" e "Como professor").
+2. O texto SHALL citar só o que já existe; o co-writer do gestor (adiado) não entra.
+
 ## Fora do escopo
 - Entrada automática no sentido contrário (do EduTrilha para o Tutor).
 - Login automático no Observatório, que é público.

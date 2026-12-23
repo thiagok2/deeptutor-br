@@ -13,5 +13,6 @@
 - [x] 7. Prints (Observatório público, EduTrilha local com demonstração, Tutor local) e página Sobre
       (`web/public/sobre/*.webp`). De quebra: o cabeçalho de identidade corta antes do logo central (com duas
       escolas de nome longo ele passava por cima do logo em 1280px).
+- [x] 7b. 23/12: bloco "Em destaque" no Sobre (EduTrilha Diagnóstico e Tutor gestor, só texto) + teste (requisito 4)
 - [ ] 8. Commits separados (Tutor no develop; EduTrilha num ramo próprio), só com ok
 - [ ] 9. Produção: segredo nos dois servidores no Coolify, só com ok

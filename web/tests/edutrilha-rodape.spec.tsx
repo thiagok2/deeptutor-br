@@ -61,6 +61,12 @@ describe("página Sobre", () => {
       "https://edutrilha.com.br/observatorio",
     );
     expect(screen.getByRole("link", { name: /Abrir o EduTrilha/ })).toHaveAttribute("href", EDUTRILHA_URL);
+    // As duas funções em destaque (só texto, sem tela).
+    for (const titulo of ["Em destaque", "EduTrilha Diagnóstico", "Tutor gestor"]) {
+      expect(screen.getByRole("heading", { name: titulo })).toBeInTheDocument();
+    }
+    expect(container.textContent).toMatch(/cartão-resposta é lido por foto/);
+    expect(container.textContent).toMatch(/Maceió, Murici, Palmeira dos Índios ou Alagoas/);
     expect(container.textContent).not.toMatch(/sis2tea/i);
     expect(readFileSync(join(process.cwd(), "app/(utility)/about/page.tsx"), "utf8")).not.toMatch(/sis2tea/i);
   });

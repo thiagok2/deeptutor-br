@@ -50,6 +50,36 @@ const RECURSOS: { titulo: string; texto: string }[] = [
   },
 ];
 
+/** Duas funções em destaque, só com texto por enquanto (sem tela). */
+const DESTAQUES: { id: string; rotulo: string; titulo: string; texto: string; pontos: string[] }[] = [
+  {
+    id: "diagnostico",
+    rotulo: "No EduTrilha · Trilha do Saber",
+    titulo: "EduTrilha Diagnóstico",
+    texto:
+      "Uma avaliação diagnóstica de Língua Portuguesa e Matemática, aplicada no papel, com questões ancoradas nos descritores da matriz do Saeb e nas habilidades do ReCAL e da BNCC.",
+    pontos: [
+      "O cartão-resposta é lido por foto no celular, e a professora confere antes de salvar.",
+      "O resultado segue a escala do Saeb: cada estudante fica em uma estação, do Insuficiente ao Avançado.",
+      "A rede confere as questões antes de liberar o resultado para a escola.",
+      "A meta do Ideb vira uma estação-alvo, e as estações da turma chegam ao Tutor como ponto de partida das oficinas.",
+    ],
+  },
+  {
+    id: "tutor-gestor",
+    rotulo: "No Tutor · Parceiro do gestor",
+    titulo: "Tutor gestor",
+    texto:
+      "O gestor da escola ou da secretaria conversa com o parceiro da sua rede: Maceió, Murici, Palmeira dos Índios ou Alagoas.",
+    pontos: [
+      "Responde a partir de uma base revisada e dos dados públicos do Observatório, e diz de onde veio cada número.",
+      "Cada parceiro fala só da sua rede, sem misturar números de outras.",
+      "Não busca na internet: tudo o que ele diz pode ser conferido.",
+      "O gestor que também dá aula alterna entre “Como gestor” e “Como professor”.",
+    ],
+  },
+];
+
 const LINK = "font-medium text-[var(--primary)] hover:underline";
 
 /** Uma das três soluções: texto de um lado, a tela do outro (uma coluna no celular). */
@@ -183,6 +213,38 @@ export default function AboutPage() {
             </p>
           </Solucao>
         </div>
+
+        <section aria-labelledby="destaques-titulo" className="mt-16">
+          <h2
+            id="destaques-titulo"
+            className="mb-3 text-center text-sm font-semibold uppercase tracking-wide text-[#1e3a8a] dark:text-[#93b4ff]"
+          >
+            Em destaque
+          </h2>
+          <div className="grid gap-4 md:grid-cols-2">
+            {DESTAQUES.map((d) => (
+              <article
+                key={d.id}
+                id={d.id}
+                aria-labelledby={`${d.id}-titulo`}
+                className="rounded-xl border border-[var(--border)] bg-[var(--card)] p-6"
+              >
+                <p className="text-xs font-semibold uppercase tracking-wide text-[#1e3a8a] dark:text-[#93b4ff]">
+                  {d.rotulo}
+                </p>
+                <h3 id={`${d.id}-titulo`} className="mt-1 text-lg font-semibold text-[var(--foreground)]">
+                  {d.titulo}
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-[var(--muted-foreground)]">{d.texto}</p>
+                <ul className="mt-3 list-disc space-y-1.5 pl-5 text-[13px] leading-relaxed text-[var(--muted-foreground)]">
+                  {d.pontos.map((p) => (
+                    <li key={p}>{p}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+        </section>
 
         <section aria-labelledby="ligacao-titulo" className="mx-auto mt-16 max-w-3xl">
           <h2 id="ligacao-titulo" className="mb-3 text-sm font-semibold uppercase tracking-wide text-[#1e3a8a]">
