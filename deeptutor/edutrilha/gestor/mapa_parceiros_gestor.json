@@ -9,6 +9,16 @@
   "estadual": {
     "AL": "parceiro-do-gestor-alagoas"
   },
+  "conferencia": {
+    "descricao": "Parceiros cuja resposta tem os números conferidos contra o material do turno antes de sair (spec 20261222-2032-conferencia-de-numeros). modo: corrigir (segunda chance e aviso) ou registrar (só mede).",
+    "modo": "corrigir",
+    "parceiros": [
+      "parceiro-do-gestor-maceio",
+      "parceiro-do-gestor-murici",
+      "parceiro-do-gestor-palmeira-dos-indios",
+      "parceiro-do-gestor-alagoas"
+    ]
+  },
   "busca": {
     "descricao": "Nome da rede que entra na busca automática do parceiro quando a pergunta não cita outro município de Alagoas (spec 20261222-1640-busca-do-parceiro).",
     "parceiro-do-gestor-maceio": "Maceió",

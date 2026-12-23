@@ -465,3 +465,81 @@ async def test_kb_seed_still_runs_when_the_hook_fails(monkeypatch: pytest.Monkey
 
     assert "[Knowledge Base Context]" in seed
     assert [e["kwargs"]["query"] for e in registry.executed] == ["Intended Audience"]
+
+
+# ---- Fork EduTrilha: conferência de números (spec 20261222-2032-conferencia-de-numeros) ----
+
+_FICHA_CRAIBAS = (
+    "[2702355-craibas-ficha.md › Craíbas (AL): ficha › posição]\n"
+    "- **Craíbas, Ideb anos iniciais (2025):** 5,9; 63º de 102.\n"
+    "- **Satuba, comparada com Craíbas** (3.600 alunos): Ideb anos iniciais 6,7 (Craíbas: 5,9)."
+)
+
+
+def _contexto_conferido(modo: str) -> UnifiedContext:
+    return UnifiedContext(
+        session_id="s1",
+        user_message="Como está Craíbas?",
+        knowledge_bases=["gestor-ficha-palmeira"],
+        language="pt",
+        metadata={"turn_id": "t1", "conferir_numeros": {"rede": "Palmeira dos Índios", "modo": modo}},
+    )
+
+
+def _texto_publicado(events: list[StreamEvent]) -> str:
+    return "".join(e.content or "" for e in events if e.type == StreamEventType.CONTENT)
+
+
+def _conferencias(events: list[StreamEvent]) -> list[dict[str, Any]]:
+    return [
+        e.metadata["conferencia"]
+        for e in events
+        if e.type == StreamEventType.PROGRESS and e.metadata.get("trace_kind") == "conferencia_numeros"
+    ]
+
+
+@pytest.mark.asyncio
+async def test_numero_sem_fonte_volta_uma_vez_e_a_resposta_errada_nao_aparece(monkeypatch: pytest.MonkeyPatch) -> None:
+    registry = _SeedRegistry(metadata={"content": _FICHA_CRAIBAS})
+    client = _ScriptedChatClient(
+        [[_llm_chunk(content="Craíbas tem Ideb 6,7.")], [_llm_chunk(content="Craíbas tem Ideb 5,9 (63º de 102).")]]
+    )
+    pipeline = _make_pipeline(monkeypatch, registry, client)
+    events = await _run(pipeline, _contexto_conferido("corrigir"))
+
+    assert client.call_count == 2
+    segunda = "\n".join(str(m.get("content")) for m in client.calls[1]["messages"])
+    assert "Estes números da sua resposta não estão nas fontes deste turno" in segunda
+    assert "6,7" not in _texto_publicado(events)
+    result = [e for e in events if e.type == StreamEventType.RESULT][-1]
+    assert result.metadata["response"] == "Craíbas tem Ideb 5,9 (63º de 102)."
+    assert [c["acao"] for c in _conferencias(events)] == ["segunda_chance", "ok"]
+
+
+@pytest.mark.asyncio
+async def test_segunda_chance_ainda_sem_fonte_sai_com_aviso(monkeypatch: pytest.MonkeyPatch) -> None:
+    registry = _SeedRegistry(metadata={"content": _FICHA_CRAIBAS})
+    client = _ScriptedChatClient(
+        [[_llm_chunk(content="Craíbas tem Ideb 6,7.")], [_llm_chunk(content="Craíbas tem 6,7 mesmo.")]]
+    )
+    pipeline = _make_pipeline(monkeypatch, registry, client)
+    events = await _run(pipeline, _contexto_conferido("corrigir"))
+
+    assert client.call_count == 2
+    final = "Craíbas tem 6,7 mesmo.\n\nNão achei na base: 6,7 (Craíbas). Confira antes de usar."
+    result = [e for e in events if e.type == StreamEventType.RESULT][-1]
+    assert result.metadata["response"] == final
+    assert _texto_publicado(events) == final
+    assert [c["acao"] for c in _conferencias(events)] == ["segunda_chance", "aviso"]
+
+
+@pytest.mark.asyncio
+async def test_modo_registrar_so_mede(monkeypatch: pytest.MonkeyPatch) -> None:
+    registry = _SeedRegistry(metadata={"content": _FICHA_CRAIBAS})
+    client = _ScriptedChatClient([[_llm_chunk(content="Craíbas tem Ideb 6,7.")]])
+    pipeline = _make_pipeline(monkeypatch, registry, client)
+    events = await _run(pipeline, _contexto_conferido("registrar"))
+
+    assert client.call_count == 1
+    assert _texto_publicado(events) == "Craíbas tem Ideb 6,7."
+    assert [c["acao"] for c in _conferencias(events)] == ["registrado"]

@@ -804,6 +804,11 @@ class PartnerRunner:
                     "chars_per_kb": ajuste["caracteres_por_base"],
                     "extra": resumo_das_outras_redes(msg.content or "", ajuste),
                 }
+                from deeptutor.edutrilha.conferencia.turno import ajuste_da_conferencia
+
+                conferencia = ajuste_da_conferencia(self.partner_id, ajuste["rede"])
+                if conferencia:
+                    metadata["conferir_numeros"] = conferencia
         except Exception:  # noqa: BLE001 - sem ajuste, a busca segue como no DeepTutor
             logger.warning("Ajuste da busca do parceiro %s falhou", self.partner_id, exc_info=True)
         if options.shared_context:

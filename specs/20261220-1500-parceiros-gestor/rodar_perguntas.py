@@ -147,6 +147,20 @@ def trocar_modelo(a):
         print(pid, a.modelo, ref)
 
 
+def _resumo_da_conferencia(qs):
+    """Quantas respostas tiveram número sem fonte na primeira passada e quantas ainda tinham no fim."""
+    com = [q for q in qs if q.get("conferencia")]
+    if not com:
+        return
+    primeira = [q for q in com if q["conferencia"][0]["sem_fonte"]]
+    fim = [q for q in com if q["conferencia"][-1]["sem_fonte"]]
+    print(f"conferência: {len(com)} respostas conferidas; com número sem fonte na 1ª passada: {len(primeira)}; no fim: {len(fim)}")
+    for q in primeira:
+        for c in q["conferencia"]:
+            nums = "; ".join(f"{s['numero']} ({s['motivo']}{': ' + ', '.join(s['redes']) if s['redes'] else ''})" for s in c["sem_fonte"])
+            print(f"  {q['id']} passada {c['passada']} {c['acao']}: {nums or 'ok'}")
+
+
 async def rodar(a):
     from deeptutor.partners.bus.events import InboundMessage
     from deeptutor.services.partners import PartnerTurnOptions, get_partner_manager
@@ -189,6 +203,8 @@ async def rodar(a):
                     if tipo == "sources":  # a lista inteira de trechos, sem cortar: base e arquivo de cada um
                         item["trechos"] = [f"{x.get('kb_name', '')}:{x.get('title', '')}" for x in (md.get("sources") or []) if isinstance(x, dict)]
                     ferr.append(item)
+                elif tipo == "progress" and (getattr(e, "metadata", None) or {}).get("trace_kind") == "conferencia_numeros":
+                    q.setdefault("conferencia", []).append(e.metadata["conferencia"])
             pid = plano[q["parceiro"]]["id"]; s = uuid.uuid4().hex[:10]
             try:
                 q["resposta"] = await asyncio.wait_for(m._partners[pid].runner.process_message(InboundMessage(channel="web", sender_id="web", chat_id=s, content=q["pergunta"], session_key_override=f"teste-{s}"), on_event=ev, options=PartnerTurnOptions(persist=False, allow_commands=False)), 240)
@@ -200,6 +216,7 @@ async def rodar(a):
             print(q["id"], q["parceiro"], q["segundos"], "ERRO " + q["erro"] if q.get("erro") else len(q["resposta"]), flush=True)
     await asyncio.gather(*(uma(q) for q in qs))
     saida.write_text(json.dumps(qs, ensure_ascii=False, indent=1, default=str), encoding="utf-8"); print(saida, "| modelo:", ", ".join(sorted(usados)) or "padrão do administrador")
+    _resumo_da_conferencia(qs)
     for ch in {q["parceiro"] for q in qs}:
         await m.stop_partner(plano[ch]["id"], preserve_auto_start=True)
     for f, b in cfgs.items():

@@ -1507,7 +1507,34 @@ class AgenticLoopPipeline:
             content = str(instruction or "").strip()
             if content:
                 return content
+        # Fork EduTrilha: número sem fonte volta ao modelo uma vez (deeptutor/edutrilha/conferencia).
+        conferencia = getattr(self, "_conferencia", None)
+        if conferencia is not None:
+            return conferencia.instrucao_do_fim(final_text)
         return ""
+
+    async def _fechar_conferencia(self) -> list[dict[str, Any]]:
+        """Fork EduTrilha: espera o registro da conferência chegar ao trace e devolve as passadas do turno."""
+        conferencia = getattr(self, "_conferencia", None)
+        if conferencia is None:
+            return []
+        try:
+            return await conferencia.fechar()
+        except Exception:  # noqa: BLE001
+            logger.warning("registro da conferência de números falhou", exc_info=True)
+            return []
+
+    def _comecar_conferencia(self, context: UnifiedContext, messages: list[dict[str, Any]], stream: StreamBus) -> None:
+        """Fork EduTrilha: liga a conferência de números do turno quando o runtime pediu."""
+        self._conferencia = None
+        try:
+            from deeptutor.edutrilha.conferencia.turno import ConferenciaDoTurno
+
+            self._conferencia = ConferenciaDoTurno.comecar(
+                context, messages, stream, self.event_source, self.event_stage
+            )
+        except Exception:  # noqa: BLE001 - sem conferência, o turno segue como no upstream
+            logger.warning("conferência de números não ligou", exc_info=True)
 
     def _capability_tool_round_output_policy(
         self,
@@ -1554,6 +1581,10 @@ class AgenticLoopPipeline:
                 continue
             if override is not None:
                 return str(override).strip()
+        # Fork EduTrilha: resposta com o aviso de número sem fonte depois da segunda chance.
+        conferencia = getattr(self, "_conferencia", None)
+        if conferencia is not None:
+            return conferencia.texto_final(final_text)
         return None
 
     def _has_capability_finish_guard(self, context: UnifiedContext) -> bool:
@@ -1587,7 +1618,9 @@ class AgenticLoopPipeline:
                     return True
             elif bool(getattr(cap, "buffers_visible_output", False)):
                 return True
-        return False
+        # Fork EduTrilha: a resposta conferida só sai depois da conferência.
+        conferencia = getattr(self, "_conferencia", None)
+        return bool(conferencia is not None and conferencia.guarda_a_resposta)
 
     async def _capability_pre_loop_briefings(
         self,
@@ -2148,7 +2181,12 @@ class AgenticLoopPipeline:
         if len(kbs) > KB_SEED_MAX_KBS:
             kbs = kbs[:KB_SEED_MAX_KBS]
         results = await asyncio.gather(
-            *(self._seed_search_one_kb(kb, query, stream, chars_per_kb=chars_per_kb) for kb in kbs)
+            # Only pass the budget when the caller pinned one, so the upstream call shape is unchanged.
+            *(
+                self._seed_search_one_kb(kb, query, stream, **budget)
+                for budget in [{"chars_per_kb": chars_per_kb} if chars_per_kb != KB_SEED_CHARS_PER_KB else {}]
+                for kb in kbs
+            )
         )
         sections: list[str] = []
         sources: list[dict[str, Any]] = []

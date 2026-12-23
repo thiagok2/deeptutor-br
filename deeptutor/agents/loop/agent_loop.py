@@ -254,6 +254,8 @@ class AgentLoop:
                 kb_seed=seed_block,
                 include_tool_manifest=bool(self.tool_schemas),
             )
+            # Fork EduTrilha: conferência de números do parceiro do gestor (sem a chave, nada muda).
+            self.pipeline._comecar_conferencia(self.context, messages, self.stream)
             try:
                 engine = os.getenv("DEEPTUTOR_CHAT_ENGINE", "python").strip().lower()
                 if engine == "typescript-native":
@@ -296,6 +298,8 @@ class AgentLoop:
         if outcome.provider_response_state is not None:
             self.context.runtime.provider_response_state = outcome.provider_response_state
 
+        # Fork EduTrilha: o registro da conferência de números entra no trace antes do resultado.
+        conferencia = await self.pipeline._fechar_conferencia()
         if state.sources:
             await self.stream.sources(
                 state.sources,
@@ -312,6 +316,8 @@ class AgentLoop:
             "settlement_rounds": state.settlement_rounds,
             "tool_steps": state.tool_steps,
         }
+        if conferencia:
+            payload["conferencia_numeros"] = conferencia
         if os.getenv("DEEPTUTOR_CHAT_ENGINE") == "typescript-native":
             payload["execution_runtime"] = "python-effects"
             payload["compatibility_reason"] = self.pipeline._native_compatibility_reason()
