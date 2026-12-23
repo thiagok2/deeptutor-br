@@ -25,4 +25,5 @@
   - busca.py: outras_redes_citadas / resumo_das_outras_redes (até 3 redes); runtime põe em kb_seed["extra"]; pipeline junta aos trechos.
   - Alma: número de outra rede só se veio num trecho com o nome dela; se não veio, diz que não está aqui e manda a tela Comparar.
   - 32 perguntas (build/gestor-testes/v6-32.json): 28 certas, 4 parciais, nenhum número inventado.
-- [ ] 8. Produção, só com ok do Thiago
+- [x] 8. Produção: imagem 735a691b0, gpt-5.4 no catálogo, 9 bases e 4 parceiros recriados; 4 perguntas com pegadinha
+      certas (Craíbas × Palmeira, VAAR de Maceió, Ideb 9,2 de Murici, PEE de Alagoas) — 22/12

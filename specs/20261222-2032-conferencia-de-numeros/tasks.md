@@ -19,7 +19,8 @@ Requirements e design aprovados pelo Thiago (22/12).
       Palmeira sem os pontos de atenção; PEE sem o placar), nenhum número errado entregue. A conferência pegou um erro
       real (Major Isidoro com R$ 11.039) e a segunda chance o tirou. Tempo mediano 4,4 s, igual à v6 — 22/12
 - [x] 9. Commit no develop (ok do Thiago) — 22/12
-- [ ] 10. Produção junto com o resto da busca do parceiro, só com ok do Thiago
+- [x] 10. Produção junto com o resto da busca do parceiro (gpt-5.4 nos 4 parceiros do gestor); no histórico de Maceió,
+      20 números conferidos, 0 sem fonte — 22/12
 
 Ajuda para medir de novo: `DEEPTUTOR_CONFERENCIA_MODO=registrar DEEPTUTOR_CONFERENCIA_DUMP=<pasta>` no
 `rodar_perguntas.py rodar ...` grava resposta, material e resultado de cada conferência; um script de 20 linhas
