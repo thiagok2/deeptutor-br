@@ -76,7 +76,7 @@ describe("Observatório", () => {
     }
     // O rodapé e o Sobre podem apontar para o Observatório público do EduTrilha
     // (spec 20261223-0815-rodape-e-sobre), mas a marca antiga não volta.
-    for (const file of ["components/branding/Footer.tsx", "app/(utility)/about/page.tsx"]) {
+    for (const file of ["components/branding/Footer.tsx", "app/(publico)/sobre/page.tsx"]) {
       expect(read(file), file).not.toMatch(/logo-observatorio|Watermark|Meu Tutor EPT/i);
     }
   });
@@ -114,7 +114,7 @@ describe("links do upstream", () => {
   it("ficam escondidos; o crédito segue em texto", () => {
     expect(read("features/edutrilha/upstream-links.ts")).toContain("SHOW_UPSTREAM_LINKS = false");
     expect(read("features/settings/sections/AboutSettingsSection.tsx")).toContain("SHOW_UPSTREAM_LINKS &&");
-    const about = read("app/(utility)/about/page.tsx");
+    const about = read("app/(publico)/sobre/page.tsx");
     expect(about).toContain("DeepTutor");
     expect(about).not.toContain("github.com");
   });

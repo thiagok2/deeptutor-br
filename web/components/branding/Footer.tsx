@@ -66,7 +66,7 @@ export function Footer({
             </>
           ) : null}
           <Link
-            href="/about"
+            href="/sobre"
             className={light ? "hover:text-[var(--foreground)] hover:underline" : "hover:text-white hover:underline"}
           >
             Sobre

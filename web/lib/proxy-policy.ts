@@ -54,6 +54,9 @@ export function isAuthExempt(pathname: string): boolean {
   return (
     pathname.startsWith(LOGIN_PATH) ||
     pathname.startsWith("/register") ||
+    // fork (EduTrilha): a página Sobre é pública e indexável, com o sitemap (spec 20261223-0815, requisito 5).
+    pathname === "/sobre" ||
+    pathname === "/sitemap.xml" ||
     pathname === HANDOFF_PATH ||
     pathname.startsWith("/_next") ||
     pathname.startsWith("/favicon") ||

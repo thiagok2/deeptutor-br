@@ -66,6 +66,32 @@ EduTrilha Diagnóstico e o Tutor gestor.
    internet; alterna "Como gestor" e "Como professor").
 2. O texto SHALL citar só o que já existe; o co-writer do gestor (adiado) não entra.
 
+### Requisito 5: Sobre por sistema, pública e indexável (pedido de 23/12/2026, tarde)
+1. A página SHALL ter uma caixa por sistema: **EduTrilha** (Gestão escolar e EduTrilha Diagnóstico lado a lado),
+   **EduTrilha Tutor** (Tutor professor e Tutor gestor lado a lado) e **Observatório da Educação** (caixa própria).
+   Substitui o bloco "Em destaque" do requisito 4.
+2. A página SHALL abrir sem login, em `/sobre`, renderizada no servidor; `/about` SHALL redirecionar (308) para lá e o
+   rodapé SHALL apontar para `/sobre`. Só `/sobre`, `/robots.txt` e `/sitemap.xml` saem da trava de login.
+3. SEO: título e descrição próprios, palavras-chave, URL canônica, Open Graph, dados estruturados (schema.org:
+   Organization, WebPage e as três soluções), `robots.txt` liberando só `/sobre` e `sitemap.xml` com ela.
+
+### Requisito 6: imagens de cada função e galeria do Observatório (23/12/2026)
+1. EduTrilha Diagnóstico e Tutor gestor SHALL ter a sua tela, da base de demonstração (Resultado da escola na Trilha
+   do Saber, sem nome de estudante; a tela inicial do gestor com o Parceiro do Gestor de Maceió).
+2. O Observatório SHALL mostrar várias telas numa galeria: uma grande e as miniaturas numa fileira embaixo (rolando de
+   lado no celular), clicáveis: Início, Resultados (Ideb de Maceió), Rede e profissionais, Demografia e Financiamento.
+   O Plano de ganho fica de fora (é prévia, para o gestor).
+
+### Requisito 7: carrossel em todas as funções, IA em destaque e números do Observatório (23/12/2026)
+1. Cada função SHALL ter um carrossel de telas (setas, miniaturas e "N de M"): Gestão escolar (painel da escola, da
+   rede, do professor, turmas, frequência), EduTrilha Diagnóstico (resultado da escola, painel da avaliação, acerto
+   por descritor, avaliações da rede, banco de itens), Tutor professor (tela inicial, folha do aluno, folha do
+   professor) e Tutor gestor. Com uma tela só, sem miniaturas.
+2. A página SHALL apresentar a inteligência artificial com força (título, chamada e abertura) e ter a seção "Como a
+   inteligência artificial do Tutor funciona": LLM, RAG, engenharia de contexto, prompts de especialista, trabalho em
+   segundo plano e dados só de leitura. Sem nome de modelo ou fornecedor (podem mudar).
+3. O Observatório SHALL citar cerca de 20 fontes públicas e centenas de gigabytes de dados processados, todos abertos.
+
 ## Fora do escopo
 - Entrada automática no sentido contrário (do EduTrilha para o Tutor).
 - Login automático no Observatório, que é público.

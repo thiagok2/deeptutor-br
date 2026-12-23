@@ -149,6 +149,8 @@ const nextConfig = {
       // then measures that aborted render with a negative end time — the
       // "cannot have a negative time stamp" overlay (vercel/next.js#86060).
       { source: "/", destination: "/chat", permanent: false },
+      // fork (EduTrilha): a página Sobre virou pública em /sobre (spec 20261223-0815, requisito 5).
+      { source: "/about", destination: "/sobre", permanent: true },
       // Existing clips used the singular URL; preserve their record query.
       { source: "/notebook/:path*", destination: "/notebooks/:path*", permanent: true },
       { source: "/mastery/:pathId/study", destination: "/learning/mastery/:pathId/sessions", statusCode: 301 },
