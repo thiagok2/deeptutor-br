@@ -29,11 +29,11 @@ beforeEach(() => {
 afterEach(cleanup);
 
 describe("CabecalhoIdentidade", () => {
-  it("mostra nome, perfil e escola e leva ao resumo", async () => {
+  it("mostra o primeiro nome, perfil e escola e leva ao resumo", async () => {
     rede.status.mockResolvedValue({ display_name: "Maria Silva", perfil: "DOCENTE" });
     rede.fetch.mockResolvedValue(ok(ficha));
     render(<CabecalhoIdentidade />);
-    const link = await screen.findByText("Maria Silva · Docente · Escola Nabuco");
+    const link = await screen.findByText("Maria · Docente · Escola Nabuco");
     expect(link.closest("a")?.getAttribute("href")).toBe("/ficha");
   });
 
@@ -41,7 +41,7 @@ describe("CabecalhoIdentidade", () => {
     rede.status.mockResolvedValue({ display_name: "Maria Silva", perfil: "DOCENTE" });
     rede.fetch.mockRejectedValue(new Error("fora"));
     render(<CabecalhoIdentidade />);
-    expect(await screen.findByText("Maria Silva · Docente")).toBeTruthy();
+    expect(await screen.findByText("Maria · Docente")).toBeTruthy();
   });
 
   it("conta sem perfil do EduTrilha não mostra nada e não consulta a ficha", async () => {

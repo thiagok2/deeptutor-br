@@ -42,6 +42,22 @@ ao segundo (`3miaR` em itálico). `normalizeMarkdownForDisplay` (`web/lib/markdo
 cifrão de "R$" fora de código (`R\$`), antes de tudo. Fórmula de verdade (`$\frac{1}{4}$`, usada pelo parceiro de
 Matemática) continua desenhada.
 
+## Requisito 7 — tela limpa no celular
+- Rodapé: `AppShell` embrulha o `<Footer brand />` em `max-md:hidden` (login e Sobre continuam com rodapé).
+- `CabecalhoIdentidade`: primeiro nome (`nome.split(/\s+/)[0]`); o logo grande ganha `max-md:hidden`.
+- `SaudacaoDoProfessor` e o título de `ContextoDaConversa` ganham `max-md:hidden`.
+- `NomeDoTutor` (`features/edutrilha/brand/NomeDoTutor.tsx`) escreve "EduTrilha Tutor" em texto, no lugar da imagem
+  cortada, na barra do celular (`AppShell`) e no menu lateral (`ClassicSidebarShell`).
+- `ChatWorkspace`, tela inicial: no celular o bloco de saudação e turmas deixa de ser área de rolagem própria
+  (`max-md:flex-none`) e quem rola é a coluna inteira (`max-md:overflow-y-auto`, só sem mensagens). No computador
+  continua como antes.
+
+## Requisito 8 — folha da conversa
+Uma camada `.et-folha-da-conversa` (`features/edutrilha/theme.css`) dentro do invólucro da área que rola, em
+`ChatWorkspace`: absoluta, centrada, `min(1120px, 100% - 32px)` de largura, cantos de cima arredondados, branco a
+62%, borda azul a 6% e duas sombras azuladas leves. `z-index: -1` dentro do `isolate` da área do chat: fica atrás
+das mensagens e na frente do `FundoEducacional` (-z-10). Só existe a partir de 1024 px.
+
 ## Requisito 6 — adiado
 O painel "Janela de contexto" mede o chat principal, e o professor não vê o nome do modelo. Mostrar o modelo do
 parceiro ali exige buscar a configuração do parceiro; fica para outra rodada.

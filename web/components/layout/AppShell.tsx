@@ -22,6 +22,7 @@ import { useTranslation } from "react-i18next";
 import { useDevice } from "@/hooks/useDevice";
 import { ModelGoPromoCard } from "@/components/sidebar/ModelGoPromoCard";
 import type { ReactNode } from "react";
+import { NomeDoTutor } from "@/features/edutrilha/brand/NomeDoTutor";
 
 /* Lets the sidebar dismiss the drawer after a nav click without every layout
    threading a callback down through WorkspaceSidebar/UtilitySidebar. Null on
@@ -134,13 +135,7 @@ export default function AppShell({ sidebar, pageBar, children, homeHref = "/" }:
                 height={20}
                 className="h-5 w-5"
               />
-              <Image
-                src="/brand/color-word.png"
-                alt="EduTrilha Tutor"
-                width={1200}
-                height={310}
-                className="h-[18px] w-auto"
-              />
+              <NomeDoTutor className="text-[16px]" />
             </Link>
           </div>
 
@@ -156,7 +151,10 @@ export default function AppShell({ sidebar, pageBar, children, homeHref = "/" }:
               </Suspense>
             </div>
           </PageChromeProvider>
-          <Footer brand />
+          {/* fork (EduTrilha): no celular o rodapé some, para sobrar espaço para a conversa. */}
+          <div className="shrink-0 max-md:hidden">
+            <Footer brand />
+          </div>
         </main>
         {SHOW_UPSTREAM_LINKS && <ModelGoPromoCard />}
       </div>

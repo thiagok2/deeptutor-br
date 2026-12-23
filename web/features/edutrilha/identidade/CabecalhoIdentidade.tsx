@@ -26,12 +26,14 @@ export function CabecalhoIdentidade() {
   const ficha = useFicha(undefined, quem !== null);
   if (!quem || !quem.nome) return null;
   const escolas = (ficha?.ficha?.escolas ?? []).map((e) => e.nome).filter(Boolean).join(" / ");
-  const partes = [quem.nome, ROTULO_PERFIL[quem.perfil] ?? "Docente", escolas].filter(Boolean);
+  // Só o primeiro nome: o nome inteiro tomava a linha no celular.
+  const primeiroNome = quem.nome.trim().split(/\s+/)[0] ?? quem.nome;
+  const partes = [primeiroNome, ROTULO_PERFIL[quem.perfil] ?? "Docente", escolas].filter(Boolean);
   return (
     <div className="relative flex min-h-[44px] items-center justify-end px-4 text-[12px] text-[var(--muted-foreground)]">
       <span
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 select-none items-center gap-2.5"
+        className="pointer-events-none absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 select-none items-center gap-2.5 max-md:hidden"
       >
         <EduTrilhaMark size={30} className="drop-shadow-sm" />
         <span className="text-[22px] font-black uppercase leading-none tracking-[0.22em] text-[#1e3a8a] dark:text-[#93b4ff]">
@@ -41,8 +43,9 @@ export function CabecalhoIdentidade() {
       <Link
         href="/ficha"
         prefetch={false}
-        title="Ver meu resumo"
-        className="max-w-full truncate rounded px-1.5 py-0.5 hover:bg-[var(--muted)] hover:text-[var(--foreground)]"
+        title={`${partes.join(" · ")} — ver meu resumo`}
+        // No computador o logo fica no centro: a linha para antes dele e o resto vai no título.
+        className="max-w-full truncate rounded md:max-w-[calc(50%-128px)] px-1.5 py-0.5 hover:bg-[var(--muted)] hover:text-[var(--foreground)]"
       >
         {partes.join(" · ")}
       </Link>

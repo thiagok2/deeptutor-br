@@ -101,3 +101,39 @@ html:root[data-ui-layout] .dt-composer-surface .dt-composer-lead {
   font-size: 17.5px;
   line-height: 1.6;
 }
+
+/* Folha da conversa (spec 20261222-2346-ajustes-tela-do-chat, requisito 8): em tela larga, a coluna
+   das mensagens fica numa superfície um pouco mais clara e elevada que o fundo, com sombra leve. Fica
+   parada atrás da área que rola, com a largura da coluna (1120 px), e encosta na caixa de texto. No
+   celular e em tela estreita não aparece. */
+.et-folha-da-conversa {
+  display: none;
+}
+@media (min-width: 1024px) {
+  .et-folha-da-conversa {
+    display: block;
+    pointer-events: none;
+    position: absolute;
+    top: 12px;
+    bottom: 0;
+    left: 50%;
+    width: min(1120px, calc(100% - 32px));
+    transform: translateX(-50%);
+    /* Atrás das mensagens (que não têm posição) e na frente do FundoEducacional (-z-10), dentro do
+       `isolate` da área do chat. Sem máscara: ela cortaria a própria sombra. */
+    z-index: -1;
+    border-radius: 20px 20px 0 0;
+    background: rgba(255, 255, 255, 0.62);
+    border: 1px solid rgba(30, 58, 138, 0.06);
+    border-bottom: 0;
+    box-shadow:
+      0 1px 2px rgba(15, 23, 42, 0.04),
+      0 -2px 24px -10px rgba(30, 58, 138, 0.12),
+      0 18px 40px -20px rgba(30, 58, 138, 0.18);
+  }
+  .dark .et-folha-da-conversa {
+    background: rgba(255, 255, 255, 0.035);
+    border-color: rgba(255, 255, 255, 0.06);
+    box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.5);
+  }
+}

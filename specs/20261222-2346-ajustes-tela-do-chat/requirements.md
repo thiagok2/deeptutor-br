@@ -64,6 +64,24 @@ chat principal, que só encaminha a pergunta e publica a resposta do parceiro se
 1. QUANDO a mensagem for respondida por um parceiro, ENTÃO o painel SHALL mostrar também o modelo do parceiro
    ("Respondido por Parceiro do Gestor · Maceió — gpt-5.4").
 
+### Requisito 7: tela limpa no celular (pedido de 23/12, prints de produção no Android e no iPhone)
+**User Story:** Como professor no celular, eu quero ver as turmas e a caixa de texto sem poluição, para começar rápido.
+"Celular" = tela abaixo de 768 px (`max-md`).
+1. No celular, o rodapé azul SHALL sumir.
+2. No cabeçalho de identidade, o nome SHALL ser só o primeiro nome, em qualquer tela; no celular, o logo grande
+   "EDUTRILHA" sobreposto SHALL sumir.
+3. "Explicar / Praticar / Planejar" e "Ideias para você" SHALL sair de qualquer tela (já feito no requisito 4).
+4. No celular, a saudação "Helena, que tal…" e a pergunta "Sobre qual turma vamos conversar?" SHALL sumir.
+5. O nome na barra do alto SHALL ser "EduTrilha Tutor" inteiro (a imagem `color-word.png` tem o fim cortado).
+6. No celular, a lista de turmas SHALL aparecer inteira, sem rolagem própria, e a caixa de texto SHALL vir logo
+   abaixo dela; se não couber, a tela inicial inteira rola.
+
+### Requisito 8: a conversa numa folha levemente elevada (tela larga)
+1. Em tela a partir de 1024 px, a coluna das mensagens SHALL ficar sobre uma superfície um pouco mais clara que o
+   fundo, com sombra leve, como um relevo próximo; sutil, sem moldura forte.
+2. A superfície SHALL ficar parada enquanto a conversa rola e SHALL ter a largura da coluna.
+3. Abaixo de 1024 px (celular e tela estreita), nada muda.
+
 ## Fora do escopo
 - Mudar o texto das respostas (respostas mais curtas no gestor ficam para outra rodada).
 - Item 5 da mensagem do Thiago veio vazio.

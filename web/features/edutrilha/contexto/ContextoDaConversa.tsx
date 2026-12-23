@@ -39,7 +39,7 @@ export function ContextoDaConversa({ aoIniciar }: { aoIniciar?: (pedido: string)
   return (
     <section aria-label="Contexto da conversa" className="mt-5 flex flex-col gap-3">
       <div>
-        <p className={`mb-2 ${titulo}`}>Sobre qual turma vamos conversar?</p>
+        <p className={`mb-2 ${titulo} max-md:hidden`}>Sobre qual turma vamos conversar?</p>
         <div className="flex flex-wrap gap-2">
           {visiveis.map((turma) => {
             const ativa = selecao.turmaId === turma.id;

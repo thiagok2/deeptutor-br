@@ -40,6 +40,7 @@ import {
   readSessionOrder,
   writeSessionOrder,
 } from "@/lib/sidebar-layout";
+import { NomeDoTutor } from "@/features/edutrilha/brand/NomeDoTutor";
 
 // Session data arrives after mount; defer its organization UI with it so
 // every workspace route does not download it as part of the initial shell.
@@ -263,14 +264,7 @@ export function ClassicSidebarShell({
             height={22}
             className="h-[22px] w-[22px] transition-transform duration-200 group-hover:scale-105"
           />
-          <Image
-            src="/brand/color-word.png"
-            alt="EduTrilha Tutor"
-            width={1200}
-            height={310}
-            priority
-            className="h-[22px] w-auto transition-transform duration-200 group-hover:scale-105"
-          />
+          <NomeDoTutor className="text-[19px] transition-transform duration-200 group-hover:scale-105" />
         </Link>
         {/* The rail is a desktop affordance; in the drawer the scrim and the
             top-bar toggle already own "make this go away". */}

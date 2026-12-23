@@ -2859,7 +2859,10 @@ export default function ChatWorkspace() {
                 />
               </PageBarSlot>
             </div>
-            <div className="relative isolate flex w-full flex-1 min-h-0 flex-col">
+            {/* fork (EduTrilha): no celular, a tela inicial rola inteira (turmas e caixa de texto juntas). */}
+            <div
+              className={`relative isolate flex w-full flex-1 min-h-0 flex-col ${hasMessages ? "" : "max-md:overflow-y-auto"}`}
+            >
               {!sessionLoading && !sessionLoadFailed ? <FundoEducacional suave={hasMessages} /> : null}
               {sessionLoading || sessionLoadFailed ? (
                 <div className="flex w-full flex-1 min-h-0 justify-center px-6">
@@ -2873,7 +2876,8 @@ export default function ChatWorkspace() {
                 </div>
               ) : !hasMessages ? (
                 // fork (EduTrilha): rola em vez de cortar quando as turmas/estações não cabem.
-                <div className="flex w-full flex-1 min-h-0 flex-col overflow-y-auto pb-14 animate-fade-in px-6">
+                // No celular a lista não rola sozinha: ela cresce e empurra a caixa de texto para baixo.
+                <div className="flex w-full flex-col animate-fade-in px-6 max-md:flex-none max-md:pb-3 md:min-h-0 md:flex-1 md:overflow-y-auto md:pb-14">
                   {/* fork (EduTrilha): a pergunta vai para dentro da barra da página (dt-page-bar); sem a barra (celular), fica aqui no alto. */}
                   {!saudacaoNaBarra && (
                     <div className="mx-auto flex w-full max-w-[960px] items-center justify-center gap-2.5 pt-0">
@@ -2896,6 +2900,8 @@ export default function ChatWorkspace() {
                 // inside the masked scroll container (its top/bottom fade
                 // would clip the rail's ends).
                 <div className="relative flex w-full flex-1 min-h-0 flex-col">
+                  {/* fork (EduTrilha): em tela larga, uma folha levemente elevada atrás da conversa. */}
+                  <div aria-hidden="true" className="et-folha-da-conversa" />
                   <div
                     ref={messagesContainerRef}
                     data-chat-scroll-root="true"
