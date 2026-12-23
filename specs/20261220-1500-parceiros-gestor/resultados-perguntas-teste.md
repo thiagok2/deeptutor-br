@@ -55,3 +55,51 @@ Controle, rodada 3, gpt-4.1-mini: 10 certas, 5 parciais (2, 3, 4, 7 e 16) e 1 er
 
 ## Como repetir
 `rodar_perguntas.py atualizar` e depois `rodar_perguntas.py rodar --saida <nome> --modelo gpt-4.1-mini`. As respostas completas ficam em `build/gestor-testes/`, fora do Git.
+
+## Rodada v7 (23/12/2026, local, gpt-4.1)
+
+48 perguntas: as 32 da rodada v6 (22 da base ampla e 10 do plano) e as 16 de controle. Saídas:
+`build/gestor-testes/v7-23dez.json` e `v7-23dez-plano.json` (8 perguntas do plano refeitas: a primeira tentativa bateu no
+limite de chamadas da OpenAI, HTTP 429). Os quatro parceiros estão no **gpt-4.1** no ambiente local (não no 4.1-mini de A5).
+
+| Medida | v5 (gpt-4.1) | v6 | v7 |
+|---|---|---|---|
+| Números esperados, 32 comuns | 88% | 89% | 90% |
+| Números esperados, controle | — | — | 76% |
+| Cita o arquivo | — | — | 48 de 48 |
+| Tempo mediano | — | — | 4,7 s |
+
+**Controle, leitura do Claude:** 12 certas, 2 parciais (5 e 7) e 2 erradas (2 e 15). Em 21/12 eram 10 certas, 5 parciais e 1
+errada. Viraram certas: 3 (VAAR de 2027 é estimativa até a portaria), 4 (creche: cerca de R$ 1,03 milhão, é receita),
+12 (Ideb de Palmeira: 6,1 e 5,4) e 16 (19 municípios; diz que a lista não veio e aponta onde ver).
+
+Ainda falham:
+- 2 (Maceió, "escola indo mal no 9º ano"): ordena por tamanho e distância do adequado, não pelo Ideb mais baixo (Padre
+  Pinho 3,4 e Hevia Valeria Maia Amorim 3,7).
+- 15 (Alagoas, "o médio melhorou porque aprenderam mais?"): diz que veio dos dois e usa uma escola de exemplo; o esperado é
+  "sobretudo fluxo" (72% aprovação, 28% nota).
+- 7 (Maceió, "perdemos dinheiro por causa do 9º ano?"): responde pelo ICMS e pelo VAAR perdido, sem dizer que o 9º ano é o
+  ponto fraco do adequado para o próximo ciclo e que em 2027 a rede está habilitada.
+- 5 (Maceió, salário médio): diz "rede municipal" e, na mesma frase, "inclui redes pública e privada"; falta a ressalva da
+  quebra da série.
+
+`ampla:16` aparece com 0% na medida automática, mas está certa (lista as 13 redes a conferir): a medida procura "102".
+
+## Rodada v8 (23/12/2026, local, gpt-4.1): correção dos erros sistemáticos
+
+Os quatro erros da v7 tinham o dado certo na base; faltava regra ou o trecho não vinha na busca. Mudanças, iguais nos quatro
+parceiros:
+- Almas, "Antes de responder", regras 7 a 10: "escola indo mal" pela ordem do Ideb mais baixo da etapa; "melhorou porque
+  aprenderam mais?" pela decomposição fluxo × nota da rede; "perdemos dinheiro por causa da etapa X?" pela etapa (adequado,
+  condicionalidade III do VAAR, situação atual); salário da RAIS com pública + privada e quebra de série.
+- `numeros_da_rede.py`: o bloco fixo passa a levar "Melhores e piores escolas" e "percentual no adequado" (municípios) e
+  "por aprendizagem ou por aprovação" e "Melhores e piores escolas" (Estado). Almas completas com 26 a 28 mil caracteres.
+
+Rodada completa (`v8-23dez.json`, todas as perguntas da lista). Na mesma medida automática, mesmas perguntas da v7: 32 comuns
+86% → 88%; controle 67% → 93%; nenhuma pergunta caiu mais de 20 pontos; tempo mediano 4,7 s → 3,7 s.
+
+Controle das quatro: 5 (salário) e 15 (médio, 72% fluxo e 28% nota) **certas**. 2 **parcial**: começa por Padre Pinho 3,4,
+mas ainda mistura tamanho e falta Hevia 3,7. 7 **parcial**: nas rodadas isoladas liga o 9º ano à condicionalidade III, mas
+ainda abre pelo VAAR perdido e não cita os 18% no adequado nem a habilitação para 2027.
+
+Falta em produção: `rodar_perguntas.py atualizar --so-alma` no servidor (P8), só com ok.

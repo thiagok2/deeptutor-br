@@ -19,7 +19,9 @@ G = AQUI.parents[1] / "conhecimento" / "gestor"
 # rede -> (arquivo da ficha ou None, arquivo do plano, [(arquivo, seções)])
 FICHA = {"murici": "2705507-murici", "maceio": "2704302-maceio", "palmeira": "2706307-palmeira-dos-indios"}
 SECOES_FICHA = ("como está a rede", "onde ver no Observatório", "deficiências", "o VAAR ano a ano", "o que aconteceu de 2019 a 2025")
-ESTADO = [("alagoas/AL-seduc-respostas-diretas.md", ("Ideb da rede estadual", "VAAR em 2027")),
+SECOES_RESPOSTAS = ("Melhores e piores escolas", "percentual de alunos no nível adequado")
+ESTADO = [("alagoas/AL-seduc-respostas-diretas.md", ("Ideb da rede estadual", "VAAR em 2027", "por aprendizagem ou por aprovação",
+                                                   "Melhores e piores escolas")),
           ("alagoas/AL-seduc-plano-de-ganho.md", ("Resumo para decisão",)),
           ("alagoas/AL-seduc-metas-pee.md", ("Resumo do placar",))]
 LINKS_ESTADO = ("- **Telas do Estado no Observatório EduTrilha:** [Alagoas](https://edutrilha.com.br/observatorio/uf/27), "
@@ -60,6 +62,8 @@ def bloco(chave: str) -> str:
         ficha = (G / "municipios-al" / f"{pre}-ficha.md").read_text(encoding="utf-8")
         partes = secoes(ficha, SECOES_FICHA)
         pasta = "palmeira" if chave == "palmeira" else chave
+        # piores escolas por etapa e o adequado ano a ano: a busca nem sempre os traz (rodada v7, perguntas 2 e 7)
+        partes += secoes((G / pasta / f"{pre}-respostas-diretas.md").read_text(encoding="utf-8"), SECOES_RESPOSTAS)
         partes += [re.sub(r"^### 2\. Resumo do placar", f"### {NOME[chave]}: resumo do placar do PME 2015–2025", x)
                    for x in secoes((G / pasta / f"{pre}-metas-pme.md").read_text(encoding="utf-8"), ("Resumo do placar",))]
     return CABECALHO + "\n" + "\n\n".join(partes) + "\n"
