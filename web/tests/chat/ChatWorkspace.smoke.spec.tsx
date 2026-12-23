@@ -88,6 +88,10 @@ const fixture = vi.hoisted(() => ({
 
 // fork (EduTrilha): estes testes são da tela completa; a home guiada tem testes próprios
 vi.mock("@/features/edutrilha/useListaGuiada", () => ({ useListaGuiada: () => null }))
+// fork (EduTrilha): o botão de Atividade consulta quem está logado; aqui sem rede, como as outras consultas do teste.
+vi.mock("@/hooks/useAuthStatus", () => ({
+  useAuthStatus: () => ({ enabled: false, authenticated: false, isAdmin: false, userId: null, statusAvailable: true, loading: false, learningPolicy: null }),
+}))
 vi.mock('@/features/chat/ChatStateAdapter', () => ({
   useChatStateAdapter: () => fixture.adapter,
 }))

@@ -114,7 +114,8 @@ html:root[data-ui-layout] .dt-composer-surface .dt-composer-lead {
     display: block;
     pointer-events: none;
     position: absolute;
-    top: 12px;
+    /* Sem borda, canto ou margem no topo: a folha não começa nem termina, só corre por baixo (pedido de 23/12). */
+    top: 0;
     bottom: 0;
     left: 50%;
     width: min(1120px, calc(100% - 32px));
@@ -122,14 +123,14 @@ html:root[data-ui-layout] .dt-composer-surface .dt-composer-lead {
     /* Atrás das mensagens (que não têm posição) e na frente do FundoEducacional (-z-10), dentro do
        `isolate` da área do chat. Sem máscara: ela cortaria a própria sombra. */
     z-index: -1;
-    border-radius: 20px 20px 0 0;
+    border-radius: 0;
     background: rgba(255, 255, 255, 0.62);
     border: 1px solid rgba(30, 58, 138, 0.06);
+    border-top: 0;
     border-bottom: 0;
     box-shadow:
-      0 1px 2px rgba(15, 23, 42, 0.04),
-      0 -2px 24px -10px rgba(30, 58, 138, 0.12),
-      0 18px 40px -20px rgba(30, 58, 138, 0.18);
+      12px 0 32px -24px rgba(30, 58, 138, 0.18),
+      -12px 0 32px -24px rgba(30, 58, 138, 0.18);
   }
   .dark .et-folha-da-conversa {
     background: rgba(255, 255, 255, 0.035);

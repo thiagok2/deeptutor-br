@@ -39,16 +39,16 @@ export function ContextoDaConversa({ aoIniciar }: { aoIniciar?: (pedido: string)
   return (
     <section aria-label="Contexto da conversa" className="mt-5 flex flex-col gap-3">
       <div>
-        <p className={`mb-2 ${titulo} max-md:hidden`}>Sobre qual turma vamos conversar?</p>
-        <div className="flex flex-wrap gap-2">
+        {/* Turmas na largura da caixa de texto, em grade, maiores que as estações (pedido de 23/12). */}
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
           {visiveis.map((turma) => {
             const ativa = selecao.turmaId === turma.id;
             const alunos = totalDeAlunos(turma);
             return (
-              <div key={turma.id} className={`${cartao} ${ativa ? marcado : comum} relative flex flex-col gap-1 pr-9`}>
+              <div key={turma.id} className={`${cartao} ${ativa ? marcado : comum} relative flex flex-col gap-1 !py-4 !pl-5 !pr-10`}>
                 <button type="button" aria-pressed={ativa} onClick={() => alternarTurma(turma.id)} className="text-left">
-                  <span className="block font-medium text-[var(--foreground)]">{turma.nome}</span>
-                  <span className="block text-[12px] text-[var(--muted-foreground)]">
+                  <span className="block text-[15px] font-semibold text-[var(--foreground)]">{turma.nome}</span>
+                  <span className="mt-0.5 block text-[12.5px] text-[var(--muted-foreground)]">
                     {[anoPorExtenso(turma.ano), alunos ? `${alunos} alunos` : ""].filter(Boolean).join(" · ")}
                   </span>
                 </button>
@@ -56,7 +56,6 @@ export function ContextoDaConversa({ aoIniciar }: { aoIniciar?: (pedido: string)
                   href={`/turma/${turma.id}`}
                   prefetch={false}
                   aria-label={`Detalhes da turma ${turma.nome}`}
-                  title="Ver detalhes da turma"
                   className="absolute right-1.5 top-1.5 flex h-6 w-6 items-center justify-center rounded-full opacity-60 transition hover:bg-black/10 hover:opacity-100 focus-visible:opacity-100"
                 >
                   <Info size={14} strokeWidth={2} aria-hidden="true" />
@@ -65,7 +64,7 @@ export function ContextoDaConversa({ aoIniciar }: { aoIniciar?: (pedido: string)
             );
           })}
           {ctx.turmas.length > MAX_TURMAS_VISIVEIS ? (
-            <button type="button" onClick={() => setTodas((v) => !v)} className="px-2 text-[12px] underline underline-offset-2">
+            <button type="button" onClick={() => setTodas((v) => !v)} className="col-span-full justify-self-center px-2 text-[12px] underline underline-offset-2">
               {todas ? "Mostrar menos" : `Ver todas (${ctx.turmas.length})`}
             </button>
           ) : null}
@@ -74,7 +73,7 @@ export function ContextoDaConversa({ aoIniciar }: { aoIniciar?: (pedido: string)
 
       {ctx.turma && ctx.estacoes.length > 0 ? (
         <div ref={estacoesRef}>
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap justify-center gap-2">
             {ctx.estacoes.map((e) => {
               const ativa = ctx.estacao?.componente === e.componente && ctx.estacao.faixa === e.faixa;
               return (

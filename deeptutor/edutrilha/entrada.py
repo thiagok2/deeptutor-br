@@ -57,6 +57,11 @@ def url_de_entrada(edutrilha_id: str | None) -> str:
     base = edutrilha.base_url()
     if not base:
         return ""
+    # Em produção a tela e a API do EduTrilha têm o mesmo endereço; no ambiente local a tela fica em outra porta
+    # (Vite, 5173) e a API na 8001. EDUTRILHA_ENTRADA_URL aponta só a entrada para a tela; vazio, vale o endereço da API.
+    tela = (os.environ.get("EDUTRILHA_ENTRADA_URL") or "").strip().rstrip("/")
+    if tela.startswith(("https://", "http://localhost", "http://127.0.0.1")):
+        base = tela
     if not edutrilha_id or not segredo():
         return base + "/"
     return f"{base}{PORTA}#bilhete={bilhete(edutrilha_id)}"

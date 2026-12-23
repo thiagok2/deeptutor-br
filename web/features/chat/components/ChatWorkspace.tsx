@@ -17,6 +17,7 @@ import { navigateTask, scopedUrl } from "@/lib/workspace-scope";
 import { watchingRoute } from "@/lib/learning-routes";
 
 import { useChatWorkspaces } from "@/hooks/useChatWorkspaces";
+import { useAuthStatus } from "@/hooks/useAuthStatus";
 import { useComposerResources } from "@/hooks/useComposerResources";
 import { useActiveWorkspaceId } from "@/hooks/useActiveWorkspaceId";
 import dynamic from "next/dynamic";
@@ -510,6 +511,10 @@ export default function ChatWorkspace() {
    * needs configuration (see `handleSelectCapability`).
    */
   const viewerPanelRef = useRef<SessionViewerPanelHandle | null>(null);
+  // fork (EduTrilha): o botão do painel de Atividade é só do administrador (ou da instalação sem login);
+  // para professor e gestor ele não dizia nada (pedido de 23/12).
+  const autenticacao = useAuthStatus();
+  const veAtividade = !autenticacao.loading && (!autenticacao.enabled || autenticacao.isAdmin);
   const ensureActivityPanelOpen = useCallback(() => {
     setViewerOpen(true);
     viewerPanelRef.current?.focusActivityHome();
@@ -2847,13 +2852,15 @@ export default function ChatWorkspace() {
                   label={t("Markdown note")}
                   title={t("Write Markdown in chat")}
                 />
-                <HeaderActionButton
-                  onClick={toggleViewerPanel}
-                  active={viewerPanelOpen}
-                  icon={PanelRight}
-                  label={t("Activity")}
-                  title={t("Session activity, attachments & previews")}
-                />
+                {veAtividade ? (
+                  <HeaderActionButton
+                    onClick={toggleViewerPanel}
+                    active={viewerPanelOpen}
+                    icon={PanelRight}
+                    label={t("Activity")}
+                    title={t("Session activity, attachments & previews")}
+                  />
+                ) : null}
                 <ChatSessionMenu
                   sessionId={state.sessionId}
                   workspaceId={sessionStoreId}
@@ -2904,7 +2911,8 @@ export default function ChatWorkspace() {
                   {homeDoGestor ? (
                     <HomeDoGestor dados={meuParceiro} />
                   ) : (
-                    <>
+                    // fork (EduTrilha): mesma largura útil da caixa de texto da tela inicial (768px menos o px-6), centralizado com ela.
+                    <div className="mx-auto w-full max-w-[720px]">
                       <SaudacaoDoProfessor />
                       <ContextoDaConversa
                         aoIniciar={(pedido) => {
@@ -2912,7 +2920,7 @@ export default function ChatWorkspace() {
                           void handleSend(pedido);
                         }}
                       />
-                    </>
+                    </div>
                   )}
                   </div>
                 </div>
@@ -3301,6 +3309,7 @@ export default function ChatWorkspace() {
               taskDraftIds={draftTaskIds}
               onTaskDraftChange={ids => setDraftTaskSelections(value => ({ ...value, [state.sessionKey]: ids }))}
               ref={viewerPanelRef}
+              semAtividade={!autenticacao.loading && !veAtividade}
               open={viewerPanelOpen && previewSource === null}
               sessionId={state.sessionId}
               sessionKey={state.sessionKey}

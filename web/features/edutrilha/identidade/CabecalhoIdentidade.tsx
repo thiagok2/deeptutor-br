@@ -1,19 +1,23 @@
 "use client";
 
-import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 
+import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { fetchAuthStatus } from "@/lib/auth";
 import { EduTrilhaMark } from "../brand/EduTrilhaMark";
 import { ROTULO_PERFIL, useFicha } from "./useFicha";
 
 /**
- * Fork (EduTrilha): nome · perfil · escola, discreto, no alto da página (fica visível com o
- * menu recolhido). Clicar abre a página-resumo da ficha. Só aparece para conta vinculada ao
- * EduTrilha; sem ficha mostra apenas nome e perfil.
+ * Fork (EduTrilha): só o primeiro nome, discreto, no alto da página (fica visível com o menu
+ * recolhido). Clicar abre um quadro com função e escola, e dali a página-resumo da ficha: a linha
+ * "nome · função · escolas" ficava longa demais (pedido de 23/12). Só aparece para conta vinculada
+ * ao EduTrilha; sem ficha o quadro mostra apenas nome e função.
  */
 export function CabecalhoIdentidade() {
   const [quem, setQuem] = useState<{ nome: string; perfil: string } | null>(null);
+  const [aberto, setAberto] = useState(false);
+  const router = useRouter();
   useEffect(() => {
     let vivo = true;
     void fetchAuthStatus().then((s) => {
@@ -26,10 +30,10 @@ export function CabecalhoIdentidade() {
   }, []);
   const ficha = useFicha(undefined, quem !== null);
   if (!quem || !quem.nome) return null;
-  const escolas = (ficha?.ficha?.escolas ?? []).map((e) => e.nome).filter(Boolean).join(" / ");
+  const escolas = (ficha?.ficha?.escolas ?? []).map((e) => e.nome).filter(Boolean);
   // Só o primeiro nome: o nome inteiro tomava a linha no celular.
   const primeiroNome = quem.nome.trim().split(/\s+/)[0] ?? quem.nome;
-  const partes = [primeiroNome, ROTULO_PERFIL[quem.perfil] ?? "Docente", escolas].filter(Boolean);
+  const funcao = ROTULO_PERFIL[quem.perfil] ?? "Docente";
   return (
     <div className="relative flex min-h-[44px] items-center justify-end px-4 text-[12px] text-[var(--muted-foreground)]">
       <span
@@ -41,15 +45,43 @@ export function CabecalhoIdentidade() {
           EduTrilha
         </span>
       </span>
-      <Link
-        href="/ficha"
-        prefetch={false}
-        title={`${partes.join(" · ")} — ver meu resumo`}
-        // No computador o logo fica no centro: a linha para antes dele e o resto vai no título.
-        className="max-w-full truncate rounded md:max-w-[calc(50%-128px)] px-1.5 py-0.5 hover:bg-[var(--muted)] hover:text-[var(--foreground)]"
+      <button
+        type="button"
+        aria-haspopup="dialog"
+        aria-label={`${primeiroNome}: ver função e escola`}
+        onClick={() => setAberto(true)}
+        className="max-w-full truncate rounded px-1.5 py-0.5 hover:bg-[var(--muted)] hover:text-[var(--foreground)]"
       >
-        {partes.join(" · ")}
-      </Link>
+        {primeiroNome}
+      </button>
+      <ConfirmDialog
+        open={aberto}
+        title={quem.nome.trim()}
+        confirmLabel="Ver meu resumo"
+        cancelLabel="Fechar"
+        onConfirm={() => {
+          setAberto(false);
+          router.push("/ficha");
+        }}
+        onCancel={() => setAberto(false)}
+      >
+        <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1.5 text-[13px]">
+          <dt className="text-[var(--muted-foreground)]">Função</dt>
+          <dd className="text-[var(--foreground)]">{funcao}</dd>
+          {escolas.length ? (
+            <>
+              <dt className="text-[var(--muted-foreground)]">{escolas.length > 1 ? "Escolas" : "Escola"}</dt>
+              <dd className="text-[var(--foreground)]">
+                {escolas.map((e) => (
+                  <span key={e} className="block">
+                    {e}
+                  </span>
+                ))}
+              </dd>
+            </>
+          ) : null}
+        </dl>
+      </ConfirmDialog>
     </div>
   );
 }

@@ -9,6 +9,8 @@ import { ProfessoresPage } from "@/features/edutrilha/identidade/ProfessoresPage
 const rede = vi.hoisted(() => ({ fetch: vi.fn(), status: vi.fn() }));
 vi.mock("@/lib/api", () => ({ apiFetch: rede.fetch, apiUrl: (p: string) => p }));
 vi.mock("@/lib/auth", () => ({ fetchAuthStatus: rede.status }));
+const rotas = vi.hoisted(() => ({ push: vi.fn() }));
+vi.mock("next/navigation", () => ({ useRouter: () => ({ push: rotas.push, replace: vi.fn(), prefetch: vi.fn() }) }));
 
 const ficha = {
   conta: { id: "u1", nome: "Maria Silva", perfil: "DOCENTE" },
@@ -29,19 +31,29 @@ beforeEach(() => {
 afterEach(cleanup);
 
 describe("CabecalhoIdentidade", () => {
-  it("mostra o primeiro nome, perfil e escola e leva ao resumo", async () => {
+  it("mostra só o primeiro nome; função e escola ficam no quadro, que leva ao resumo", async () => {
     rede.status.mockResolvedValue({ display_name: "Maria Silva", perfil: "DOCENTE" });
     rede.fetch.mockResolvedValue(ok(ficha));
     render(<CabecalhoIdentidade />);
-    const link = await screen.findByText("Maria · Docente · Escola Nabuco");
-    expect(link.closest("a")?.getAttribute("href")).toBe("/ficha");
+    const botao = await screen.findByRole("button", { name: /Maria: ver função e escola/ });
+    expect(botao.textContent).toBe("Maria");
+    expect(screen.queryByText("Escola Nabuco")).toBeNull();
+    await waitFor(() => expect(rede.fetch).toHaveBeenCalled());
+    fireEvent.click(botao);
+    expect(await screen.findByText("Escola Nabuco")).toBeTruthy();
+    expect(screen.getByText("Docente")).toBeTruthy();
+    expect(screen.getByText("Maria Silva")).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "Ver meu resumo" }));
+    expect(rotas.push).toHaveBeenCalledWith("/ficha");
   });
 
-  it("sem ficha mostra só nome e perfil", async () => {
+  it("sem ficha o quadro mostra só nome e função", async () => {
     rede.status.mockResolvedValue({ display_name: "Maria Silva", perfil: "DOCENTE" });
     rede.fetch.mockRejectedValue(new Error("fora"));
     render(<CabecalhoIdentidade />);
-    expect(await screen.findByText("Maria · Docente")).toBeTruthy();
+    fireEvent.click(await screen.findByRole("button", { name: /Maria: ver função e escola/ }));
+    expect(await screen.findByText("Docente")).toBeTruthy();
+    expect(screen.queryByText("Escola")).toBeNull();
   });
 
   it("conta sem perfil do EduTrilha não mostra nada e não consulta a ficha", async () => {

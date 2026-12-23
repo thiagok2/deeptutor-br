@@ -132,10 +132,8 @@ const nextConfig = {
     proxyTimeout: 30 * 60 * 1000,
   },
 
-  // Move dev indicator to bottom-right corner
-  devIndicators: {
-    position: "bottom-right",
-  },
+  // fork (EduTrilha): sem o botão "N" do Next no modo de desenvolvimento (em produção ele nunca aparece).
+  devIndicators: false,
 
   // Transpile mermaid and related packages for proper ESM handling
   transpilePackages: ["mermaid"],

@@ -60,6 +60,13 @@ def test_sem_vinculo_ou_sem_segredo_abre_como_hoje(monkeypatch):
     assert entrada.url_de_entrada(str(uuid4())) == BASE + "/"
 
 
+def test_endereco_da_tela_separado_so_no_ambiente_local(ligado, monkeypatch):
+    monkeypatch.setenv("EDUTRILHA_ENTRADA_URL", "http://localhost:5173/")
+    assert entrada.url_de_entrada("u-1").startswith("http://localhost:5173/entrar-pelo-tutor#bilhete=")
+    monkeypatch.setenv("EDUTRILHA_ENTRADA_URL", "http://outro.site")  # http fora da própria máquina: ignorado
+    assert entrada.url_de_entrada("u-1").startswith(BASE + "/entrar-pelo-tutor#bilhete=")
+
+
 def test_sem_endereco_do_edutrilha_deixa_a_tela_decidir(monkeypatch):
     monkeypatch.setenv(entrada.SEGREDO_ENV, SEGREDO)
     monkeypatch.setattr(edutrilha, "base_url", lambda: "")

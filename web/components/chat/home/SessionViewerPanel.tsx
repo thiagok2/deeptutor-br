@@ -294,6 +294,9 @@ export interface SessionViewerPanelProps {
   resourceCatalog?: ComposerResourceCatalog;
   /** Connected agents a side chat can be handed to. */
   agents?: { name: string; kind?: string }[];
+  /** fork (EduTrilha): sem a aba Atividade (professor e gestor). O painel mostra só as abas abertas
+   *  (nota, arquivo, conversa ao lado) e fecha quando a última fecha; o cartão de configuração, se houver, aparece sozinho. */
+  semAtividade?: boolean;
 }
 
 const NO_AGENTS: { name: string; kind?: string }[] = [];
@@ -527,6 +530,7 @@ function SessionViewerPanelInner(
     onTaskDraftChange,
     resourceCatalog,
     agents = NO_AGENTS,
+    semAtividade = false,
   }: SessionViewerPanelProps,
   ref: React.Ref<SessionViewerPanelHandle>,
 ) {
@@ -1350,6 +1354,10 @@ function SessionViewerPanelInner(
   // paste a URL or pick a local file to open as the first tab.
   const visible = open && entered;
   const activeTab = tabs.find((tab) => tab.id === activeTabId) ?? null;
+  // fork (EduTrilha): sem a aba Atividade, o painel sem abas (e sem cartão de configuração) não tem o que mostrar.
+  useEffect(() => {
+    if (semAtividade && open && tabs.length === 0 && !configSection) onClose();
+  }, [semAtividade, open, tabs.length, configSection, onClose]);
   const fileTab = activeTab?.kind === "file" ? activeTab : null;
   const fileSource = fileTab?.source;
   const sourceUrl = fileSource?.url;
@@ -1459,6 +1467,7 @@ function SessionViewerPanelInner(
         onNewTab={openNewTab}
         onClosePanel={onClose}
         agents={agents}
+        semAtividade={semAtividade}
         actions={
           fileSource && previewUrl && fileAvailable ? (
             <FileTabActions fileUrl={previewUrl} filename={fileSource.filename} />
@@ -1537,6 +1546,9 @@ function SessionViewerPanelInner(
             tabEvents={activeTab.events}
             sessionId={sessionId}
           />
+        ) : semAtividade ? (
+          // fork (EduTrilha): no lugar da Atividade, só o cartão de configuração (se houver).
+          configSection ? <div className="h-full overflow-y-auto p-4">{configSection}</div> : null
         ) : (
           <ActivityHome
             sessionId={sessionId}
@@ -1597,7 +1609,9 @@ function TabBar({
   onClosePanel,
   agents,
   actions,
+  semAtividade = false,
 }: {
+  semAtividade?: boolean;
   tabs: ViewerTab[];
   /** Connected agents, so an agent's side chat wears its own glyph. */
   agents: { name: string; kind?: string }[];
@@ -1616,15 +1630,17 @@ function TabBar({
   return (
     <div className="flex h-12 shrink-0 items-center gap-1 pl-2.5 pr-2">
       <div className="flex min-w-0 flex-1 items-center gap-0.5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-        <button
-          type="button"
-          onClick={onSelectHome}
-          aria-pressed={homeActive}
-          className={`${TAB_PILL} ${TAB_FOCUS} gap-1.5 px-2.5 ${homeActive ? TAB_ACTIVE : TAB_IDLE}`}
-        >
-          <Activity size={13} strokeWidth={1.8} className="shrink-0" />
-          <span>{t("Activity")}</span>
-        </button>
+        {semAtividade ? null : (
+          <button
+            type="button"
+            onClick={onSelectHome}
+            aria-pressed={homeActive}
+            className={`${TAB_PILL} ${TAB_FOCUS} gap-1.5 px-2.5 ${homeActive ? TAB_ACTIVE : TAB_IDLE}`}
+          >
+            <Activity size={13} strokeWidth={1.8} className="shrink-0" />
+            <span>{t("Activity")}</span>
+          </button>
+        )}
         {tabs.map((tab) => {
           const active = tab.id === activeTabId;
           const Icon = tabIcon(tab);
