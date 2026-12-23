@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 
 import { apiFetch, apiUrl } from "@/lib/api";
 
+import { eGestor, useMeuParceiro, useModoDoGestor } from "../gestor/meuParceiro";
 import { useFicha, type FichaTurma } from "../identidade/useFicha";
 import { useListaGuiada } from "../useListaGuiada";
 import { estacoesDaTurma, type EstacaoDaTurma, type ResumoDaEstacao } from "./modelo";
@@ -22,7 +23,10 @@ export interface ContextoDaTela {
 
 export function useContextoDaTela(): ContextoDaTela {
   const lista = useListaGuiada();
-  const permitido = Boolean(lista?.contexto);
+  const meu = useMeuParceiro();
+  const modo = useModoDoGestor();
+  // O docente sempre; o gestor que dá aula, no modo professor (spec 20261223-0859-acesso-por-perfil, D2).
+  const permitido = Boolean(lista?.contexto) || (eGestor(meu) && Boolean(meu?.da_aula) && modo === "professor");
   const dados = useFicha(undefined, permitido);
   const selecao = useSelecao();
   return useMemo(() => {

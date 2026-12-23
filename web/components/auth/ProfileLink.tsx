@@ -7,7 +7,7 @@ import { useTranslation } from "react-i18next";
 import { fetchAuthStatus, type AuthStatus } from "@/lib/auth";
 import { UserAvatar } from "@/components/UserAvatar";
 import { displayName } from "@/features/edutrilha/display-name";
-import { PreviaProfessor } from "@/features/edutrilha/GuiadaComposer";
+import { MenuVerComo } from "@/features/edutrilha/VerComo";
 import Tooltip from "@/shared/ui/Tooltip";
 
 interface ProfileLinkProps {
@@ -61,7 +61,7 @@ export function ProfileLink({ collapsed = false }: ProfileLinkProps) {
 
   return (
     <>
-      <PreviaProfessor />
+      <MenuVerComo />
       <Tooltip label={t("My profile")} as="div" className="w-full" side="right">
         <Link
           href="/profile"

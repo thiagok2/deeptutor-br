@@ -220,5 +220,6 @@ def test_ligacoes_no_upstream_continuam_no_lugar():
     raiz = Path(__file__).resolve().parents[2] / "deeptutor"
     assert "politica_da_conta" in (raiz / "multi_user/learning_access.py").read_text()
     roteador = (raiz / "api/routers/auth.py").read_text()
-    assert "perfil_da_conta" in roteador
+    assert "para_o_status" in roteador  # perfil da tela (e pessoa vista pelo administrador) no status
+    assert "pessoa_vista" in (raiz / "multi_user/learning_access.py").read_text()  # ver como alguém
     assert "edutrilha_role" in (raiz / "multi_user/identity.py").read_text()

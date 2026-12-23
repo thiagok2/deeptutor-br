@@ -38,7 +38,6 @@ _SAMESITE = "none" if _SECURE else "lax"
 
 from deeptutor.edutrilha.auth import is_linked, set_disabled
 from deeptutor.edutrilha.login import sign_in
-from deeptutor.edutrilha.politica_docente import perfil_da_conta
 from deeptutor.multi_user.audit import log_admin_action, log_usage
 from deeptutor.multi_user.context import (
     reset_current_user,
@@ -455,8 +454,10 @@ class AuthStatusResponse(BaseModel):
     learning_policy: dict | None = None
     # Fork (EduTrilha): nome da pessoa quando o usuário é um identificador técnico.
     display_name: str | None = None
-    # Fork (EduTrilha): perfil no EduTrilha (DOCENTE, GESTOR_ESCOLAR, GESTOR_REDE).
+    # Fork (EduTrilha): perfil no EduTrilha (DOCENTE, GESTOR_ESCOLAR, GESTOR_REDE); o da pessoa vista, se houver.
     perfil: str | None = None
+    # Fork (EduTrilha): o administrador está vendo o Tutor como esta pessoa (edutrilha/ver_como.py).
+    ver_como: dict | None = None
 
 
 class UserInfo(BaseModel):
@@ -1069,6 +1070,10 @@ async def auth_status(
         # what clients need to render the scoped experience.
         if learning_policy is not None and preset != "learner":
             preset = "learner"
+    # fork (EduTrilha): perfil da tela e pessoa vista pelo administrador (edutrilha/ver_como.py)
+    from deeptutor.edutrilha.ver_como import para_o_status
+
+    perfil_da_tela = para_o_status(payload.user_id, payload.role == "admin") if payload else (None, None)
     return AuthStatusResponse(
         enabled=True,
         authenticated=payload is not None,
@@ -1080,7 +1085,8 @@ async def auth_status(
         preset=preset,
         learning_policy=learning_policy,
         display_name=display_name,
-        perfil=perfil_da_conta(payload.user_id) if payload else None,
+        perfil=perfil_da_tela[0],
+        ver_como=perfil_da_tela[1],
     )
 
 

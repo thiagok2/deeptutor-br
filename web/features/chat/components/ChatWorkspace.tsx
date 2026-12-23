@@ -5,6 +5,8 @@ import { useTemContexto } from "@/features/edutrilha/contexto/AtalhosDoContexto"
 import { ContextoDaConversa } from "@/features/edutrilha/contexto/ContextoDaConversa";
 import { SeloDeContexto } from "@/features/edutrilha/contexto/SeloDeContexto";
 import { contextoParaEnvio } from "@/features/edutrilha/contexto/selecao";
+import { CONVITE_DO_GESTOR, HomeDoGestor, TrocaDeModo } from "@/features/edutrilha/gestor/HomeDoGestor";
+import { eGestor, modoParaEnvio, useMeuParceiro, useModoDoGestor } from "@/features/edutrilha/gestor/meuParceiro";
 import { COMMAND_CONFIRMATION_FAILED } from "@/features/chat/transport/command-delivery";
 
 import { useChatPartnerChoice } from "@/features/chat/controllers/useChatPartnerChoice";
@@ -889,6 +891,11 @@ export default function ChatWorkspace() {
   // place it is the old click-to-rename heading.
   const titleInBar = usePageBarOffers("instance");
   const saudacaoNaBarra = usePageBarOffers("meta");
+  // fork (EduTrilha): a home de acordo com o perfil. O gestor vê o seu parceiro; o que também dá aula escolhe o modo.
+  const meuParceiro = useMeuParceiro();
+  const modoDoGestor = useModoDoGestor();
+  const gestorDaAula = eGestor(meuParceiro) && Boolean(meuParceiro?.da_aula);
+  const homeDoGestor = eGestor(meuParceiro) && !(gestorDaAula && modoDoGestor === "professor");
   const saudacaoDaHome = (
     <>
       <img
@@ -900,7 +907,10 @@ export default function ChatWorkspace() {
         draggable={false}
       />
       <h1 className="bg-gradient-to-r from-[#1e3a8a] via-[#3b82f6] to-[#93c5fd] bg-clip-text font-serif text-[20px] font-medium leading-[1.2] tracking-[-0.01em] text-transparent opacity-75">
-        {t(welcomeGreeting)}
+        {/* fork (EduTrilha): "O que vamos planejar para a sua turma?" é do professor; o gestor ouve sobre a rede. */}
+        {homeDoGestor && welcomeGreeting === "What would you like to learn?"
+          ? "O que vamos olhar na sua rede hoje?"
+          : t(welcomeGreeting)}
       </h1>
     </>
   );
@@ -2261,6 +2271,9 @@ export default function ChatWorkspace() {
       // fork (EduTrilha): turma/estação escolhidas; só ids, o servidor monta o texto
       const contextoEdu = contextoParaEnvio();
       if (contextoEdu) config = { ...(config ?? {}), edutrilha_contexto: contextoEdu };
+      // fork (EduTrilha): o gestor que dá aula pediu o modo professor; o servidor confere se ele dá aula.
+      const modoEdu = modoParaEnvio();
+      if (modoEdu) config = { ...(config ?? {}), edutrilha_modo: modoEdu };
       const memoryPayload = [...memoryReferencesPayload];
       const messageContent =
         content ||
@@ -2885,13 +2898,20 @@ export default function ChatWorkspace() {
                     </div>
                   )}
                   <div className="mx-auto mt-2 w-full max-w-[960px]">
-                  <SaudacaoDoProfessor />
-                  <ContextoDaConversa
-                    aoIniciar={(pedido) => {
-                      shouldAutoScrollRef.current = true;
-                      void handleSend(pedido);
-                    }}
-                  />
+                  {gestorDaAula && <TrocaDeModo modo={modoDoGestor} />}
+                  {homeDoGestor ? (
+                    <HomeDoGestor dados={meuParceiro} />
+                  ) : (
+                    <>
+                      <SaudacaoDoProfessor />
+                      <ContextoDaConversa
+                        aoIniciar={(pedido) => {
+                          shouldAutoScrollRef.current = true;
+                          void handleSend(pedido);
+                        }}
+                      />
+                    </>
+                  )}
                   </div>
                 </div>
               ) : (
@@ -3208,7 +3228,7 @@ export default function ChatWorkspace() {
                     onWithdraw={withdrawQueuedMessage}
                   />
                 }
-                inputPlaceholder={askHint || undefined}
+                inputPlaceholder={askHint || (homeDoGestor ? CONVITE_DO_GESTOR : undefined)}
                 inputPlaceholderCompletion={askHint}
               />
               <SeloDeContexto />

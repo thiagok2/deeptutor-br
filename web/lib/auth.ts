@@ -18,8 +18,10 @@ export interface AuthStatus {
   username?: string;
   /** Fork (EduTrilha): nome da pessoa em contas vinculadas. */
   display_name?: string | null;
-  /** Fork (EduTrilha): perfil no EduTrilha (DOCENTE, GESTOR_ESCOLAR, GESTOR_REDE). */
+  /** Fork (EduTrilha): perfil no EduTrilha (DOCENTE, GESTOR_ESCOLAR, GESTOR_REDE); o da pessoa vista, se houver. */
   perfil?: string | null;
+  /** Fork (EduTrilha): o administrador está vendo o Tutor como esta pessoa (features/edutrilha/acoesDoVerComo.ts). */
+  ver_como?: { conta_id: string; nome: string; perfil: string } | null;
   role?: string;
   is_admin?: boolean;
   /** Server-side account preset; null for identities without a local account. */

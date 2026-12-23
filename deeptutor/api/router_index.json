@@ -6174,6 +6174,46 @@
         "methods": [
           "POST"
         ]
+      },
+      {
+        "path": "/meu-parceiro",
+        "name": "meu_parceiro",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/ver-como",
+        "name": "ver_como_atual",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/ver-como",
+        "name": "ver_como_iniciar",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/ver-como/sortear",
+        "name": "ver_como_sortear",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/ver-como",
+        "name": "ver_como_encerrar",
+        "kind": "http",
+        "methods": [
+          "DELETE"
+        ]
       }
     ],
     "deeptutor.edutrilha.contexto.api:router": [

@@ -142,7 +142,7 @@ def test_endpoint_pei_so_para_docente(monkeypatch):
 
     from deeptutor.edutrilha.contexto import api
 
-    monkeypatch.setattr(api, "e_docente", lambda: False)
+    monkeypatch.setattr(api, "ve_turmas", lambda: False)
     with pytest.raises(HTTPException) as e:
         asyncio.run(api.pei_do_aluno("t", "a"))
     assert e.value.status_code == 403
@@ -151,7 +151,7 @@ def test_endpoint_pei_so_para_docente(monkeypatch):
 def test_endpoint_pei_devolve_texto_sem_cache(monkeypatch):
     from deeptutor.edutrilha.contexto import api, pei as pei_mod
 
-    monkeypatch.setattr(api, "e_docente", lambda: True)
+    monkeypatch.setattr(api, "ve_turmas", lambda: True)
     monkeypatch.setattr(api, "ficha_da_conta", lambda uid: object())
     monkeypatch.setattr(pei_mod, "ler_pei_completo", lambda f, t, a: {"existe": True, "texto": "# PEI\n## Necessidades\nx", "atualizado_em": "01/12/2026"})
     r = asyncio.run(api.pei_do_aluno("t", "a"))
@@ -164,7 +164,7 @@ def test_endpoint_pei_turma_alheia_vira_404(monkeypatch):
 
     from deeptutor.edutrilha.contexto import api, pei as pei_mod
 
-    monkeypatch.setattr(api, "e_docente", lambda: True)
+    monkeypatch.setattr(api, "ve_turmas", lambda: True)
     monkeypatch.setattr(api, "ficha_da_conta", lambda uid: object())
     monkeypatch.setattr(pei_mod, "ler_pei_completo", lambda f, t, a: None)
     with pytest.raises(HTTPException) as e:

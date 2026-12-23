@@ -9,6 +9,33 @@
   "estadual": {
     "AL": "parceiro-do-gestor-alagoas"
   },
+  "padrao": {
+    "descricao": "Parceiro de quem é gestor e não tem parceiro próprio (rede fora das quatro, sem código IBGE ou banco fora do ar). Decisão do Thiago, 23/12/2026 (spec 20261223-0859-acesso-por-perfil, D1).",
+    "parceiro": "parceiro-do-gestor-alagoas"
+  },
+  "telas": {
+    "descricao": "Como a tela apresenta cada parceiro ao gestor (spec 20261223-0859-acesso-por-perfil). observatorio: caminho depois de /observatorio.",
+    "parceiro-do-gestor-maceio": {
+      "nome": "Parceiro do Gestor · Maceió",
+      "rede": "rede municipal de Maceió",
+      "observatorio": "/municipio/2704302"
+    },
+    "parceiro-do-gestor-murici": {
+      "nome": "Parceiro do Gestor · Murici",
+      "rede": "rede municipal de Murici",
+      "observatorio": "/municipio/2705507"
+    },
+    "parceiro-do-gestor-palmeira-dos-indios": {
+      "nome": "Parceiro do Gestor · Palmeira dos Índios",
+      "rede": "rede municipal de Palmeira dos Índios",
+      "observatorio": "/municipio/2706307"
+    },
+    "parceiro-do-gestor-alagoas": {
+      "nome": "Parceiro do Gestor · Alagoas",
+      "rede": "rede estadual de Alagoas",
+      "observatorio": "/uf/AL"
+    }
+  },
   "conferencia": {
     "descricao": "Parceiros cuja resposta tem os números conferidos contra o material do turno antes de sair (spec 20261222-2032-conferencia-de-numeros). modo: corrigir (segunda chance e aviso) ou registrar (só mede).",
     "modo": "corrigir",

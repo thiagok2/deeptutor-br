@@ -109,14 +109,24 @@ def conceder_modelo(user_id: str) -> bool:
     if not profile_id or not model_id:
         logger.warning("Sem modelo ativo do Administrador: o professor ficará sem modelo")
         return False
-    from deeptutor.edutrilha.gestor.acesso import parceiros_da_conta
+    from deeptutor.edutrilha.gestor.acesso import parceiros_da_conta, todos_os_parceiros_do_gestor
+    from deeptutor.multi_user.grants import load_grant
 
+    # Os especialistas que o Administrador atribuiu (Matemática, Português) ficam; antes o login os apagava
+    # (spec 20261223-0859-acesso-por-perfil). Os do gestor são refeitos a cada login, pelo vínculo de hoje.
+    do_gestor = todos_os_parceiros_do_gestor()
+    atribuidos = [
+        pid
+        for item in (load_grant(user_id).get("partners") or [])
+        if (pid := str(item.get("partner_id") or item.get("id") or "").strip()) and pid not in do_gestor
+    ]
+    parceiros = [*parceiros_da_conta(user_id), *atribuidos]
     save_grant(
         user_id,
         {
             "models": {"llm": [{"profile_id": profile_id, "model_ids": [model_id]}]},
-            # O gestor recebe o(s) parceiro(s) da sua rede; refeito a cada login, como o modelo. Docente: nenhum.
-            "partners": [{"partner_id": pid} for pid in parceiros_da_conta(user_id)],
+            # O gestor recebe primeiro o parceiro da sua rede (é o que a conversa dele usa).
+            "partners": [{"partner_id": pid} for pid in dict.fromkeys(parceiros)],
             "enabled_tools": [],
             "mcp_tools": [],
             "cli_apps": [],

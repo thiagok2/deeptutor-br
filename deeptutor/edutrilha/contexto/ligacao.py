@@ -28,15 +28,50 @@ def _selecao_para_dict(s: Selecao) -> dict[str, str]:
     return {k: v for k, v in (("turma_id", s.turma_id), ("componente", s.componente), ("faixa", s.faixa)) if v}
 
 
-PERFIS_COM_CONTEXTO = frozenset({"DOCENTE"})  # o recurso é do docente; o gestor ganha o seu depois
+PERFIS_COM_CONTEXTO = frozenset({"DOCENTE"})  # o recurso é do docente; o gestor que dá aula o usa pelo modo professor
+# O gestor que também dá aula escolhe na tela "Como professor"; o turno chega com este valor em ``config``.
+MODO_CHAVE = "edutrilha_modo"
+MODO_PROFESSOR = "professor"
 
 
 def e_docente() -> bool:
     from deeptutor.edutrilha.politica_docente import perfil_da_conta
-    from deeptutor.multi_user.context import get_current_user
+    from deeptutor.edutrilha.ver_como import conta_da_tela
 
-    user = get_current_user()
-    return not user.is_admin and perfil_da_conta(user.id) in PERFIS_COM_CONTEXTO
+    conta = conta_da_tela()
+    return conta is not None and perfil_da_conta(conta) in PERFIS_COM_CONTEXTO
+
+
+def gestor_da_aula(user_id: str) -> bool:
+    """Gestor com turmas na Ficha (dá aula também): pode usar o modo professor. Erro: ``False``."""
+    try:
+        from deeptutor.edutrilha.gestor.acesso import e_gestor
+
+        if not e_gestor(user_id):
+            return False
+        ficha = ficha_da_conta(user_id)
+        return bool(ficha is not None and ficha.turmas)
+    except Exception:
+        logger.warning("contexto: não foi possível saber se o gestor dá aula", exc_info=False)
+        return False
+
+
+def ve_turmas() -> bool:
+    """Quem lê as turmas pela API do contexto: o docente e o gestor que dá aula (só as turmas da sua Ficha)."""
+    from deeptutor.edutrilha.ver_como import conta_da_tela
+
+    conta = conta_da_tela()
+    return conta is not None and (e_docente() or gestor_da_aula(conta))
+
+
+def _como_professor(payload: dict[str, Any]) -> bool:
+    """O gestor pediu o modo professor e de fato dá aula (conferido no servidor, nunca só pelo navegador)."""
+    from deeptutor.edutrilha.ver_como import conta_da_tela
+
+    if (payload.get("config") or {}).get(MODO_CHAVE) != MODO_PROFESSOR:
+        return False
+    conta = conta_da_tela()
+    return conta is not None and gestor_da_aula(conta)
 
 
 def aplicar(policy: dict[str, Any] | None, payload: dict[str, Any]) -> dict[str, Any]:
@@ -44,7 +79,7 @@ def aplicar(policy: dict[str, Any] | None, payload: dict[str, Any]) -> dict[str,
     try:
         if not (policy and policy.get("guiada")):
             return limpo
-        if not e_docente():
+        if not e_docente() and not _como_professor(payload):
             return _rota_do_gestor(limpo)
         bruto = (payload.get("config") or {}).get("edutrilha_contexto")
         selecao = Selecao.de_dict(bruto)
@@ -63,10 +98,10 @@ def aplicar(policy: dict[str, Any] | None, payload: dict[str, Any]) -> dict[str,
 def _rota_do_gestor(limpo: dict[str, Any]) -> dict[str, Any]:
     """Gestor: a conversa vai direto ao parceiro da sua rede (concedido no login); sem parceiro, segue como está."""
     from deeptutor.edutrilha.gestor.acesso import parceiro_do_turno
-    from deeptutor.multi_user.context import get_current_user
+    from deeptutor.edutrilha.ver_como import conta_da_tela
 
-    user = get_current_user()
-    pid = None if user.is_admin else parceiro_do_turno(user.id)
+    conta = conta_da_tela()
+    pid = parceiro_do_turno(conta) if conta else None
     if not pid:
         return limpo
     return {**limpo, "consult_partner_id": pid, "partner_discussion_group_id": None}
@@ -78,9 +113,10 @@ def _parceiro_da_turma(selecao: Selecao) -> str | None:
         if not selecao.tem_turma:
             return None
         from deeptutor.edutrilha.contexto.parceiro import parceiro_da_selecao
-        from deeptutor.multi_user.context import get_current_user
+        from deeptutor.edutrilha.ver_como import conta_da_tela
 
-        pid = parceiro_da_selecao(ficha_da_conta(get_current_user().id), selecao)
+        conta = conta_da_tela()
+        pid = parceiro_da_selecao(ficha_da_conta(conta) if conta else None, selecao)
         if not pid:
             return None
         # O parceiro precisa existir e estar atribuído a quem pergunta; senão o chat
@@ -110,7 +146,13 @@ def ficha_da_conta(user_id: str):
     return ficha_mod.ficha_do_professor(eid, raiz=raiz)
 
 
-def texto_do_contexto(user_id: str, selecao_bruta: dict[str, Any], mensagem: str = "") -> str:
+def texto_do_contexto(
+    user_id: str, selecao_bruta: dict[str, Any], mensagem: str = "", autor_id: str | None = None
+) -> str:
+    """O bloco do contexto: lê a Ficha de ``user_id`` (a conta da tela); o caderno criado fica com ``autor_id``.
+
+    ``autor_id`` é a conta real; difere de ``user_id`` quando o administrador vê como alguém (o caderno fica com ele).
+    """
     from deeptutor.edutrilha.politica_docente import perfil_da_conta
 
     ficha = ficha_da_conta(user_id)
@@ -127,7 +169,7 @@ def texto_do_contexto(user_id: str, selecao_bruta: dict[str, Any], mensagem: str
     from deeptutor.edutrilha.banco_questoes import pedido as pedido_mod
     from deeptutor.edutrilha.banco_questoes.pedido import bloco_do_pedido
 
-    caderno = bloco_do_pedido(user_id=user_id, mensagem=mensagem, selecao=selecao, dados=dados, ficha=ficha)
+    caderno = bloco_do_pedido(user_id=autor_id or user_id, mensagem=mensagem, selecao=selecao, dados=dados, ficha=ficha)
     if caderno:
         bloco = f"{bloco}\n\n{caderno}" if bloco else caderno
     else:
@@ -146,13 +188,14 @@ def juntar(atual: str, payload: dict[str, Any]) -> str:
     try:
         if CHAVE not in payload:
             return atual
+        from deeptutor.edutrilha.ver_como import conta_da_tela
         from deeptutor.multi_user.context import get_current_user
 
-        user = get_current_user()
-        if user.is_admin:
+        conta = conta_da_tela()
+        if conta is None:
             return atual
         mensagem = str(payload.get("content") or payload.get("message") or "")
-        texto = texto_do_contexto(user.id, payload.get(CHAVE) or {}, mensagem)
+        texto = texto_do_contexto(conta, payload.get(CHAVE) or {}, mensagem, autor_id=get_current_user().id)
         if not texto:
             return atual
         return f"{atual}\n\n{texto}" if atual else texto

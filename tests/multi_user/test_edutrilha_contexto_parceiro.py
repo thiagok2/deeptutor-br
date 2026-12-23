@@ -55,7 +55,7 @@ def test_sem_par_no_mapa_ou_sem_turma():
 @pytest.fixture
 def docente(monkeypatch):
     monkeypatch.setattr(ligacao, "e_docente", lambda: True)
-    monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: type("U", (), {"id": "u"})())
+    monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: type("U", (), {"id": "u", "is_admin": False})())
     monkeypatch.setattr(ligacao, "ficha_da_conta", lambda uid: _ficha())
     monkeypatch.setattr(
         "deeptutor.multi_user.partner_access.visible_partner_cards",

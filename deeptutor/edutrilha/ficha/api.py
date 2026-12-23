@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import logging
 import unicodedata
+from typing import Any
 
 from fastapi import APIRouter, HTTPException, Query
 
@@ -122,13 +123,17 @@ def _resposta(user_id: str, nome: str, perfil: str | None, edutrilha_id: str | N
 
 @router.get("/ficha")
 async def minha_ficha():
+    """A Ficha da tela: a própria, ou a da pessoa que o administrador está vendo (``ver_como``)."""
+    from deeptutor.edutrilha.politica_docente import perfil_da_conta
+    from deeptutor.edutrilha.ver_como import conta_da_tela
     from deeptutor.multi_user.identity import get_user_by_id
 
-    user, perfil = _quem()
-    found = get_user_by_id(user.id)
+    user = get_current_user()
+    conta = conta_da_tela() or user.id
+    found = get_user_by_id(conta)
     rec = found[1] if found else {}
-    nome = str(rec.get("full_name") or user.username)
-    return _resposta(user.id, nome, perfil, rec.get("edutrilha_id"))
+    nome = str(rec.get("full_name") or (found[0] if found else user.username))
+    return _resposta(conta, nome, perfil_da_conta(conta), rec.get("edutrilha_id"))
 
 
 @router.get("/ficha/{user_id}")
@@ -211,3 +216,87 @@ def entrada_no_edutrilha() -> dict[str, str]:
     found = get_user_by_id(user.id)
     eid = str(found[1].get("edutrilha_id") or "") if found else ""
     return {"url": url_de_entrada(eid or None)}
+
+
+@router.get("/meu-parceiro")
+def meu_parceiro() -> dict[str, Any]:
+    """Como a home se apresenta a quem entrou (spec 20261223-0859-acesso-por-perfil).
+
+    ``parceiro``: o parceiro do gestor concedido no login (nome, rede, página no Observatório), ou ``None``.
+    ``padrao``: o gestor não tem parceiro próprio e quem atende é o padrão (Alagoas). ``da_aula``: gestor com
+    turmas, que pode usar o modo professor. Vale para a conta da tela (``ver_como``); administrador sem pessoa vista: vazio.
+    """
+    from deeptutor.edutrilha.contexto.ligacao import gestor_da_aula
+    from deeptutor.edutrilha.gestor import acesso
+    from deeptutor.edutrilha.politica_docente import perfil_da_conta
+
+    from deeptutor.edutrilha.ver_como import conta_da_tela
+
+    conta = conta_da_tela()
+    vazio: dict[str, Any] = {"perfil": None, "parceiro": None, "padrao": False, "da_aula": False}
+    if conta is None:
+        return vazio
+    perfil = perfil_da_conta(conta)
+    if not acesso.e_gestor(conta):
+        return {**vazio, "perfil": perfil}
+    pid = acesso.parceiro_do_turno(conta)
+    padrao = bool(pid) and pid == acesso.parceiro_padrao() and pid not in acesso.parceiros_proprios(conta)
+    return {
+        "perfil": perfil,
+        "parceiro": acesso.apresentacao(pid) if pid else None,
+        "padrao": padrao,
+        "da_aula": gestor_da_aula(conta),
+    }
+
+
+# --- O administrador vê o Tutor como uma pessoa (specs/20261223-1021-ver-como-pessoa) ----------------------------
+
+
+def _administrador():
+    user = get_current_user()
+    if not user.is_admin:
+        raise HTTPException(status_code=403, detail="Só o administrador vê como outra pessoa.")
+    return user
+
+
+@router.get("/ver-como")
+def ver_como_atual() -> dict[str, Any]:
+    """Quem o administrador está vendo agora (``pessoa`` = ``None`` quando é a própria tela)."""
+    from deeptutor.edutrilha import ver_como
+
+    user = get_current_user()
+    return {"pessoa": ver_como.resumo(ver_como.pessoa_vista(user.id)) if user.is_admin else None}
+
+
+@router.post("/ver-como")
+def ver_como_iniciar(corpo: dict[str, Any]) -> dict[str, Any]:
+    from deeptutor.edutrilha import ver_como
+
+    admin = _administrador()
+    try:
+        return {"pessoa": ver_como.iniciar(admin.id, str(corpo.get("conta_id") or ""))}
+    except ver_como.VerComoRecusado as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+@router.post("/ver-como/sortear")
+def ver_como_sortear(corpo: dict[str, Any]) -> dict[str, Any]:
+    """Sorteia um professor com turmas (``grupo=professor``) ou um gestor (``grupo=gestor``)."""
+    from deeptutor.edutrilha import ver_como
+
+    admin = _administrador()
+    try:
+        pessoa = ver_como.sortear(admin.id, str(corpo.get("grupo") or ""))
+    except ver_como.VerComoRecusado as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    if pessoa is None:
+        raise HTTPException(status_code=404, detail="Não há ninguém deste grupo para sortear.")
+    return {"pessoa": pessoa}
+
+
+@router.delete("/ver-como")
+def ver_como_encerrar() -> dict[str, Any]:
+    from deeptutor.edutrilha import ver_como
+
+    ver_como.encerrar(_administrador().id)
+    return {"pessoa": None}

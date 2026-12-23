@@ -142,7 +142,7 @@ def test_guardas_de_sync_no_upstream():
 
 
 def test_rotas_estacao_e_nomes(tutor, catalogo, monkeypatch):  # noqa: F811
-    monkeypatch.setattr(api_mod, "e_docente", lambda: True)
+    monkeypatch.setattr(api_mod, "ve_turmas", lambda: True)
     monkeypatch.setattr(api_mod, "ficha_da_conta", lambda uid: _ficha())
     monkeypatch.setattr(avaliacao, "_consultar", lambda s: _dados())
     prof = _professor(tutor)
@@ -161,7 +161,7 @@ def test_rotas_estacao_e_nomes(tutor, catalogo, monkeypatch):  # noqa: F811
 
 
 def test_rotas_nao_entregam_dados_a_quem_nao_e_docente(tutor, catalogo, monkeypatch):  # noqa: F811
-    monkeypatch.setattr(api_mod, "e_docente", lambda: False)
+    monkeypatch.setattr(api_mod, "ve_turmas", lambda: False)
     prof = _professor(tutor)
     assert prof.get("/api/edutrilha/contexto/estacao", params=SEL).json() == {"disponivel": False}
     assert prof.get(f"/api/edutrilha/contexto/nomes?codigos={codigo_do_aluno('x')}").json() == {"nomes": {}}
@@ -183,3 +183,58 @@ def test_juntar_leva_o_pei_do_aluno_citado_na_mensagem(monkeypatch):
     vistas.clear()
     ligacao.juntar("", {ligacao.CHAVE: {}, "content": "adapte para o João"})
     assert vistas == []
+
+
+# --- Gestor que também dá aula: modo professor (spec 20261223-0859-acesso-por-perfil, D2) ---
+
+
+@pytest.fixture
+def gestor(monkeypatch):
+    """Conta de gestor, com o parceiro de Maceió concedido e (por padrão) com turmas na Ficha."""
+    from deeptutor.edutrilha.gestor import acesso
+
+    monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: SimpleNamespace(id="g1", is_admin=False))
+    monkeypatch.setattr(ligacao, "e_docente", lambda: False)
+    monkeypatch.setattr(acesso, "e_gestor", lambda uid: True)
+    monkeypatch.setattr(acesso, "parceiro_do_turno", lambda uid: "parceiro-do-gestor-maceio")
+    monkeypatch.setattr(ligacao, "ficha_da_conta", lambda uid: _ficha())
+    monkeypatch.setattr(ligacao, "_parceiro_da_turma", lambda selecao: "parceiro-de-matem-tica-9-ano")
+
+
+def test_gestor_sem_pedir_o_modo_professor_vai_ao_parceiro_da_rede(gestor):
+    saida = ligacao.aplicar(GUIADA, {"content": "oi", "config": {"edutrilha_contexto": SEL}})
+    assert saida["consult_partner_id"] == "parceiro-do-gestor-maceio"
+    assert ligacao.CHAVE not in saida
+
+
+def test_gestor_que_da_aula_no_modo_professor_conversa_sobre_a_turma(gestor):
+    payload = {"content": "oi", "config": {"edutrilha_contexto": SEL, ligacao.MODO_CHAVE: ligacao.MODO_PROFESSOR}}
+    saida = ligacao.aplicar(GUIADA, payload)
+    assert saida[ligacao.CHAVE] == SEL
+    assert saida["consult_partner_id"] == "parceiro-de-matem-tica-9-ano"
+
+
+def test_gestor_sem_turmas_nao_entra_no_modo_professor_mesmo_pedindo(gestor, monkeypatch):
+    monkeypatch.setattr(ligacao, "ficha_da_conta", lambda uid: Ficha("p1", "X", escolas=(), turmas=()))
+    payload = {"content": "oi", "config": {"edutrilha_contexto": SEL, ligacao.MODO_CHAVE: ligacao.MODO_PROFESSOR}}
+    saida = ligacao.aplicar(GUIADA, payload)
+    assert saida["consult_partner_id"] == "parceiro-do-gestor-maceio" and ligacao.CHAVE not in saida
+
+
+def test_quem_nao_e_gestor_nao_usa_o_modo_professor(gestor, monkeypatch):
+    from deeptutor.edutrilha.gestor import acesso
+
+    monkeypatch.setattr(acesso, "e_gestor", lambda uid: False)  # conta sem perfil ou com perfil desconhecido
+    monkeypatch.setattr(acesso, "parceiro_do_turno", lambda uid: None)
+    payload = {"content": "oi", "config": {"edutrilha_contexto": SEL, ligacao.MODO_CHAVE: ligacao.MODO_PROFESSOR}}
+    assert ligacao.CHAVE not in ligacao.aplicar(GUIADA, payload)
+
+
+def test_turmas_pela_api_docente_e_gestor_que_da_aula(gestor, monkeypatch):
+    assert ligacao.ve_turmas() is True
+    monkeypatch.setattr(ligacao, "ficha_da_conta", lambda uid: None)
+    assert ligacao.ve_turmas() is False
+    monkeypatch.setattr(ligacao, "e_docente", lambda: True)
+    assert ligacao.ve_turmas() is True
+    monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: SimpleNamespace(id="a", is_admin=True))
+    assert ligacao.ve_turmas() is False

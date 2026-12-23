@@ -1,0 +1,115 @@
+"use client";
+
+/**
+ * fork (EduTrilha): as três peças de tela do "ver como" (specs/20261223-1021-ver-como-pessoa).
+ *
+ * - `MenuVerComo`: no menu do usuário, "Ver como professor" e "Ver como gestor" (sorteiam), ou "Voltar à minha tela".
+ * - `FaixaVerComo`: no alto, "Vendo como Helena · Docente", com "Sortear outro" e "Voltar".
+ * - `BotaoVerComo`: na lista de usuários do administrador, para escolher a pessoa.
+ *
+ * Quem está sendo visto vem só do status de login (`ver_como`); as ações estão em `acoesDoVerComo.ts`.
+ */
+
+import { useEffect, useState } from "react";
+import { Eye, EyeOff, Shuffle } from "lucide-react";
+
+import { fetchAuthStatus, type AuthStatus } from "@/lib/auth";
+
+import { ROTULO_PERFIL } from "./identidade/useFicha";
+import { encerrarVerComo, sortearVerComo, verComo, type GrupoParaSortear } from "./acoesDoVerComo";
+
+function useStatus(): AuthStatus | null {
+  const [status, setStatus] = useState<AuthStatus | null>(null);
+  useEffect(() => {
+    let vivo = true;
+    void fetchAuthStatus().then((s) => vivo && setStatus(s));
+    return () => {
+      vivo = false;
+    };
+  }, []);
+  return status;
+}
+
+/** Erro da última ação, mostrado onde ela foi pedida. */
+function useAcao(): [string | null, (acao: () => Promise<string | null>) => void] {
+  const [erro, setErro] = useState<string | null>(null);
+  return [erro, (acao) => void acao().then(setErro)];
+}
+
+const ITEM =
+  "flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-[13.5px] text-[var(--muted-foreground)] transition-colors hover:bg-[var(--background)]/50 hover:text-[var(--foreground)]";
+
+const SORTEIOS: { grupo: GrupoParaSortear; rotulo: string }[] = [
+  { grupo: "professor", rotulo: "Ver como professor" },
+  { grupo: "gestor", rotulo: "Ver como gestor" },
+];
+
+/** Item do menu do usuário: só o administrador vê. */
+export function MenuVerComo() {
+  const status = useStatus();
+  const [erro, agir] = useAcao();
+  if (!status?.is_admin) return null;
+  if (status.ver_como) {
+    return (
+      <button type="button" onClick={() => agir(encerrarVerComo)} className={ITEM}>
+        <EyeOff size={16} strokeWidth={1.7} />
+        <span className="truncate">Voltar à minha tela</span>
+      </button>
+    );
+  }
+  return (
+    <>
+      {SORTEIOS.map(({ grupo, rotulo }) => (
+        <button key={grupo} type="button" onClick={() => agir(() => sortearVerComo(grupo))} className={ITEM}>
+          <Eye size={16} strokeWidth={1.7} />
+          <span className="truncate">{rotulo}</span>
+        </button>
+      ))}
+      {erro && <p role="alert" className="px-3 pb-1 text-[12px] text-red-600">{erro}</p>}
+    </>
+  );
+}
+
+/** Faixa no alto enquanto o administrador vê como alguém. */
+export function FaixaVerComo() {
+  const status = useStatus();
+  const [erro, agir] = useAcao();
+  const pessoa = status?.is_admin ? status.ver_como : null;
+  if (!pessoa) return null;
+  const grupo: GrupoParaSortear = pessoa.perfil === "DOCENTE" ? "professor" : "gestor";
+  return (
+    <div
+      role="status"
+      className="flex flex-wrap items-center justify-center gap-x-3 gap-y-0.5 bg-[var(--accent)] px-3 py-1 text-[12.5px] text-[var(--accent-foreground)]"
+    >
+      <span>
+        Vendo como <strong className="font-semibold">{pessoa.nome}</strong> · {ROTULO_PERFIL[pessoa.perfil] ?? pessoa.perfil}
+      </span>
+      <button type="button" onClick={() => agir(() => sortearVerComo(grupo))} className="inline-flex items-center gap-1 underline">
+        <Shuffle size={12} strokeWidth={2} />
+        Sortear outro
+      </button>
+      <button type="button" onClick={() => agir(encerrarVerComo)} className="font-semibold underline">
+        Voltar à minha tela
+      </button>
+      {erro && <span role="alert">{erro}</span>}
+    </div>
+  );
+}
+
+/** Na lista de usuários do administrador: ver o Tutor como esta conta (só contas ligadas ao EduTrilha). */
+export function BotaoVerComo({ contaId, nome }: { contaId: string; nome: string }) {
+  const [erro, agir] = useAcao();
+  return (
+    <button
+      type="button"
+      title={erro ?? `Ver o Tutor como ${nome}`}
+      aria-label={`Ver como ${nome}`}
+      onClick={() => agir(() => verComo(contaId))}
+      className="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-2 py-1 text-[12px] text-[var(--muted-foreground)] transition-colors hover:bg-[var(--muted)] hover:text-[var(--foreground)]"
+    >
+      <Eye size={14} strokeWidth={1.8} />
+      Ver como
+    </button>
+  );
+}

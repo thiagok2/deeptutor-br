@@ -8,7 +8,8 @@ import { act, fireEvent, render, screen, waitFor } from "@testing-library/react"
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 import { PageCustomizationProvider, usePageCustomization } from "@/context/PageCustomizationContext";
-import { FaixaPrevia, PreviaProfessor, RecursosOuAnexar } from "@/features/edutrilha/GuiadaComposer";
+import { RecursosOuAnexar } from "@/features/edutrilha/GuiadaComposer";
+import { FaixaVerComo, MenuVerComo } from "@/features/edutrilha/VerComo";
 import {
   listaDoAcesso,
   MODOS_CONHECIDOS,
@@ -17,7 +18,6 @@ import {
 } from "@/features/edutrilha/home-guiada";
 import { ESTACOES_EXEMPLO, NIVEIS, pedidoDaEstacao } from "@/features/edutrilha/contexto-professor";
 import { IDEIAS, proximaIdeia } from "@/features/edutrilha/ideias";
-import { PREVIA_KEY } from "@/features/edutrilha/useListaGuiada";
 import { DEFAULT_PAGE_CUSTOMIZATION } from "@/lib/page-customization";
 
 const api = vi.hoisted(() => ({ apiFetch: vi.fn() }));
@@ -28,6 +28,8 @@ vi.mock("react-i18next", () => ({ useTranslation: () => ({ t: (key: string) => k
 
 const docente = { enabled: true, authenticated: true, is_admin: false, perfil: "DOCENTE" };
 const admin = { enabled: true, authenticated: true, is_admin: true, perfil: "ADMINISTRADOR" };
+// O administrador vendo como uma professora: o servidor já manda o perfil dela e quem é (spec ver-como-pessoa).
+const adminVendoHelena = { ...admin, perfil: "DOCENTE", ver_como: { conta_id: "u-helena", nome: "Helena Marques", perfil: "DOCENTE" } };
 
 beforeEach(() => {
   window.localStorage.clear();
@@ -37,7 +39,7 @@ beforeEach(() => {
 });
 
 describe("lista de liberação", () => {
-  it("o administrador vê tudo, e só vê a tela do professor com a prévia ligada", () => {
+  it("o administrador vê tudo, e só vê a tela do professor vendo como alguém", () => {
     expect(listaDoAcesso({ isAdmin: true })).toBeNull();
     expect(listaDoAcesso({ isAdmin: true, previa: true })).toBe(POR_PERFIL.DOCENTE);
   });
@@ -154,7 +156,7 @@ function Leitor() {
 }
 
 describe("a tela segue quem é a pessoa", () => {
-  it("professor recebe a tela guiada; administrador, a de sempre; prévia liga e desliga", async () => {
+  it("professor recebe a tela guiada; administrador, a de sempre; vendo como alguém, a dessa pessoa", async () => {
     auth.status.mockResolvedValue(docente);
     const prof = render(<PageCustomizationProvider><Leitor /></PageCustomizationProvider>);
     await waitFor(() => expect(prof.getByTestId("voz")).toHaveTextContent("false"));
@@ -171,7 +173,7 @@ describe("a tela segue quem é a pessoa", () => {
     expect(adm.getByTestId("modos")).toHaveTextContent("0");
     adm.unmount();
 
-    window.localStorage.setItem(PREVIA_KEY, "1");
+    auth.status.mockResolvedValue(adminVendoHelena);
     const previa = render(<PageCustomizationProvider><Leitor /></PageCustomizationProvider>);
     await waitFor(() => expect(previa.getByTestId("voz")).toHaveTextContent("false"));
   });
@@ -194,22 +196,48 @@ describe("o + da caixa de mensagem", () => {
   });
 });
 
-describe("prévia do administrador", () => {
-  it("só o administrador vê o item; clicar liga, a faixa aparece e dá para voltar", async () => {
+describe("ver como (administrador)", () => {
+  const reload = vi.fn();
+  beforeEach(() => {
+    reload.mockReset();
+    Object.defineProperty(window, "location", { value: { ...window.location, reload }, writable: true });
+  });
+
+  it("só o administrador vê o menu; sortear um professor pede ao servidor e recarrega", async () => {
     auth.status.mockResolvedValue(docente);
-    const prof = render(<><PreviaProfessor /><FaixaPrevia /></>);
+    const prof = render(<><MenuVerComo /><FaixaVerComo /></>);
     await act(async () => {});
     expect(prof.queryByText("Ver como professor")).toBeNull();
     prof.unmount();
 
     auth.status.mockResolvedValue(admin);
-    const adm = render(<><PreviaProfessor /><FaixaPrevia /></>);
-    fireEvent.click(await adm.findByText("Ver como professor"));
-    expect(window.localStorage.getItem(PREVIA_KEY)).toBe("1");
-    expect(await adm.findByRole("status")).toHaveTextContent("Você está vendo como professor");
-    fireEvent.click(adm.getByRole("button", { name: "Voltar" }));
-    await waitFor(() => expect(adm.queryByRole("status")).toBeNull());
-    expect(window.localStorage.getItem(PREVIA_KEY)).toBeNull();
+    const adm = render(<><MenuVerComo /><FaixaVerComo /></>);
+    expect(await adm.findByText("Ver como gestor")).toBeInTheDocument();
+    expect(adm.queryByRole("status")).toBeNull();
+    fireEvent.click(adm.getByText("Ver como professor"));
+    await waitFor(() => expect(reload).toHaveBeenCalledTimes(1));
+    const [url, init] = api.apiFetch.mock.calls.at(-1)!;
+    expect(url).toBe("/api/edutrilha/ver-como/sortear");
+    expect(init).toMatchObject({ method: "POST", body: JSON.stringify({ grupo: "professor" }) });
+  });
+
+  it("vendo como alguém: a faixa diz quem é, sorteia outro do mesmo perfil e volta", async () => {
+    auth.status.mockResolvedValue(adminVendoHelena);
+    const tela = render(<><MenuVerComo /><FaixaVerComo /></>);
+    expect(await tela.findByRole("status")).toHaveTextContent("Vendo como Helena Marques · Docente");
+    fireEvent.click(tela.getByRole("button", { name: /Sortear outro/ }));
+    await waitFor(() => expect(api.apiFetch).toHaveBeenCalledWith("/api/edutrilha/ver-como/sortear", expect.objectContaining({ body: JSON.stringify({ grupo: "professor" }) })));
+    fireEvent.click(tela.getAllByRole("button", { name: "Voltar à minha tela" })[0]);
+    await waitFor(() => expect(api.apiFetch).toHaveBeenCalledWith("/api/edutrilha/ver-como", expect.objectContaining({ method: "DELETE" })));
+  });
+
+  it("sem ninguém para sortear, a mensagem do servidor aparece e a página não recarrega", async () => {
+    auth.status.mockResolvedValue(admin);
+    api.apiFetch.mockResolvedValue({ ok: false, json: async () => ({ detail: "Não há ninguém deste grupo para sortear." }) });
+    const adm = render(<MenuVerComo />);
+    fireEvent.click(await adm.findByText("Ver como gestor"));
+    expect(await adm.findByRole("alert")).toHaveTextContent("Não há ninguém deste grupo para sortear.");
+    expect(reload).not.toHaveBeenCalled();
   });
 });
 
@@ -222,8 +250,9 @@ describe("ligações com o upstream", () => {
     ["components/chat/home/ChatComposer.tsx", "seletorDeModelo"],
     ["components/chat/home/StarterSuggestions.tsx", "proximaIdeia"],
     ["components/chat/home/ComposerTray.tsx", "controls?.mode"],
-    ["components/auth/ProfileLink.tsx", "PreviaProfessor"],
-    ["components/layout/AppShell.tsx", "FaixaPrevia"],
+    ["components/auth/ProfileLink.tsx", "MenuVerComo"],
+    ["components/layout/AppShell.tsx", "FaixaVerComo"],
+    ["app/(admin)/admin/users/page.tsx", "BotaoVerComo"],
   ])("%s continua chamando %s", (arquivo, marca) => {
     expect(ler(arquivo)).toContain(marca);
   });

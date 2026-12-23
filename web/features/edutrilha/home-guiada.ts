@@ -111,7 +111,7 @@ function pedidosDasEstacoes(recebidas: readonly Estacao[]) {
 export interface Acesso {
   isAdmin: boolean;
   perfil?: string | null;
-  /** Prévia do Administrador: ver a Home como o professor vê. */
+  /** O administrador está vendo como alguém (``ver_como`` no status): segue a lista do perfil dessa pessoa. */
   previa?: boolean;
 }
 

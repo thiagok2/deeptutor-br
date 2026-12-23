@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from uuid import uuid4
+
 from deeptutor.edutrilha.gestor import RedeDoGestor, consultas, parceiros_do_gestor, redes_do_gestor
 
 
@@ -100,12 +102,14 @@ def test_docente_nunca_recebe_parceiro_do_gestor(tutor, catalogo, monkeypatch): 
     assert acesso.parceiro_do_turno(uid) is None
 
 
-def test_gestor_sem_rede_ou_com_banco_fora_fica_sem_parceiro_e_o_login_segue(tutor, catalogo, monkeypatch):  # noqa: F811
+def test_gestor_sem_rede_ou_com_banco_fora_vai_ao_parceiro_de_alagoas_e_o_login_segue(tutor, catalogo, monkeypatch):  # noqa: F811
+    # Decisão D1 (spec 20261223-0859-acesso-por-perfil): sem parceiro próprio, o de Alagoas atende.
     client, connect = tutor
     monkeypatch.setattr(acesso, "redes_do_gestor", lambda pessoa: [])
     connect(_ok(["GESTOR_REDE"]))
     uid = _sign_in(client).json()["user_id"]
-    assert _partners(uid) == [] and acesso.parceiro_do_turno(uid) is None
+    assert _partners(uid) == ["parceiro-do-gestor-alagoas"]
+    assert acesso.parceiro_do_turno(uid) == "parceiro-do-gestor-alagoas"
 
     def quebra(pessoa):
         raise RuntimeError("banco fora")
@@ -113,6 +117,65 @@ def test_gestor_sem_rede_ou_com_banco_fora_fica_sem_parceiro_e_o_login_segue(tut
     monkeypatch.setattr(acesso, "redes_do_gestor", quebra)
     connect(_ok(["GESTOR_REDE"]))
     assert _sign_in(client).status_code == 200
+    assert _partners(uid) == ["parceiro-do-gestor-alagoas"]
+
+
+def test_docente_nunca_recebe_o_parceiro_padrao_do_gestor(tutor, catalogo, monkeypatch):  # noqa: F811
+    client, connect = tutor
+    monkeypatch.setattr(acesso, "redes_do_gestor", lambda pessoa: [])
+    connect(_ok(["DOCENTE"]))
+    uid = _sign_in(client).json()["user_id"]
+    assert _partners(uid) == [] and acesso.parceiro_do_turno(uid) is None
+
+
+def test_especialista_atribuido_pelo_administrador_sobrevive_ao_login(tutor, catalogo, monkeypatch):  # noqa: F811
+    # Antes, cada login regravava a concessão só com os parceiros do gestor e o professor perdia o especialista.
+    from deeptutor.multi_user.grants import load_grant, save_grant
+
+    client, connect = tutor
+    monkeypatch.setattr(acesso, "redes_do_gestor", lambda pessoa: MACEIO)
+    sub = str(uuid4())
+    connect(_ok(["DOCENTE"], sub=sub))
+    uid = _sign_in(client).json()["user_id"]
+    g = load_grant(uid)
+    g["partners"] = [{"partner_id": "parceiro-de-matem-tica-9-ano"}, {"partner_id": "parceiro-do-gestor-murici"}]
+    save_grant(uid, g)
+    _sign_in(client)
+    # o especialista fica; o parceiro do gestor que não vem do vínculo (docente não tem) sai
+    assert _partners(uid) == ["parceiro-de-matem-tica-9-ano"]
+
+    connect(_ok(["GESTOR_REDE"], sub=sub))
+    _sign_in(client)
+    # gestor: o da rede primeiro (é o destino da conversa), o especialista atribuído depois
+    assert _partners(uid) == ["parceiro-do-gestor-maceio", "parceiro-de-matem-tica-9-ano"]
+    assert acesso.parceiro_do_turno(uid) == "parceiro-do-gestor-maceio"
+
+
+def test_especialista_do_professor_nunca_vira_destino_da_conversa_do_gestor(tutor, catalogo, monkeypatch):  # noqa: F811
+    from deeptutor.multi_user.grants import load_grant, save_grant
+
+    client, connect = tutor
+    monkeypatch.setattr(acesso, "redes_do_gestor", lambda pessoa: MACEIO)
+    connect(_ok(["GESTOR_REDE"]))
+    uid = _sign_in(client).json()["user_id"]
+    g = load_grant(uid)
+    g["partners"] = [{"partner_id": "parceiro-de-matem-tica-9-ano"}]
+    save_grant(uid, g)
+    assert acesso.parceiro_do_turno(uid) is None
+
+
+def test_apresentacao_do_parceiro_tem_nome_rede_e_observatorio():
+    assert acesso.apresentacao("parceiro-do-gestor-maceio") == {
+        "id": "parceiro-do-gestor-maceio",
+        "nome": "Parceiro do Gestor · Maceió",
+        "rede": "rede municipal de Maceió",
+        "observatorio_url": "https://edutrilha.com.br/observatorio/municipio/2704302",
+    }
+    assert acesso.apresentacao("parceiro-do-gestor-alagoas")["observatorio_url"].endswith("/observatorio/uf/AL")
+    assert acesso.apresentacao("parceiro-de-matem-tica-9-ano") is None
+    # todo parceiro do gestor do mapa tem apresentação
+    for pid in acesso.todos_os_parceiros_do_gestor():
+        assert acesso.apresentacao(pid) is not None, pid
 
 
 def test_a_conversa_do_gestor_vai_ao_parceiro_e_so_a_dele(tutor, catalogo, monkeypatch):  # noqa: F811
@@ -137,3 +200,33 @@ def test_conta_sem_parceiro_ou_administrador_segue_sem_rota(monkeypatch):
     monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: SimpleNamespace(id="u", is_admin=False))
     monkeypatch.setattr(acesso, "parceiro_do_turno", lambda uid: None)
     assert ligacao.aplicar({"guiada": True}, payload) == payload
+
+
+def test_meu_parceiro_apresenta_o_parceiro_do_gestor_e_nada_ao_docente(tutor, catalogo, monkeypatch):  # noqa: F811
+    from deeptutor.edutrilha.contexto import ligacao
+    from deeptutor.edutrilha.ficha import api as ficha_api
+
+    monkeypatch.setattr(ligacao, "ficha_da_conta", lambda uid: None)
+    conta = {}
+    monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: SimpleNamespace(id=conta["uid"], is_admin=False))
+    client, connect = tutor
+    monkeypatch.setattr(acesso, "redes_do_gestor", lambda pessoa: MACEIO)
+    connect(_ok(["GESTOR_ESCOLAR"]))
+    conta["uid"] = _sign_in(client).json()["user_id"]
+    r = ficha_api.meu_parceiro()
+    assert r["perfil"] == "GESTOR_ESCOLAR" and r["padrao"] is False and r["da_aula"] is False
+    assert r["parceiro"]["nome"] == "Parceiro do Gestor · Maceió"
+    assert r["parceiro"]["observatorio_url"].endswith("/observatorio/municipio/2704302")
+
+    # rede sem parceiro próprio: atende o de Alagoas, e a tela sabe que é o padrão
+    monkeypatch.setattr(acesso, "redes_do_gestor", lambda pessoa: [])
+    connect(_ok(["GESTOR_REDE"]))
+    conta["uid"] = _sign_in(client).json()["user_id"]
+    r = ficha_api.meu_parceiro()
+    assert r["parceiro"]["id"] == "parceiro-do-gestor-alagoas" and r["padrao"] is True
+
+    connect(_ok(["DOCENTE"]))
+    conta["uid"] = _sign_in(client).json()["user_id"]
+    assert ficha_api.meu_parceiro() == {
+        "perfil": "DOCENTE", "parceiro": None, "padrao": False, "da_aula": False,
+    }

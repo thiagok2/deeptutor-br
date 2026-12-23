@@ -20,10 +20,10 @@ from fastapi import APIRouter, HTTPException, Query, Response
 from deeptutor.edutrilha.contexto import codigos as cod
 from deeptutor.edutrilha.contexto.avaliacao import ler_estacao
 from deeptutor.edutrilha.contexto.bloco import descritores_frageis_do_grupo, estacoes_da_turma, proxima_estacao
-from deeptutor.edutrilha.contexto.ligacao import e_docente, ficha_da_conta
+from deeptutor.edutrilha.contexto.ligacao import ficha_da_conta, ve_turmas
 from deeptutor.edutrilha.contexto.selecao import Selecao
 from deeptutor.edutrilha.contexto.turma import ler_turma, nomes_dos_codigos
-from deeptutor.multi_user.context import get_current_user
+from deeptutor.edutrilha.ver_como import conta_da_tela
 
 logger = logging.getLogger(__name__)
 router = APIRouter()
@@ -31,11 +31,10 @@ MAX_CODIGOS = 60
 
 
 def _dados(turma_id: str, componente: str, faixa: str):
-    user = get_current_user()
-    if not e_docente():
+    if not ve_turmas():
         return None, None, Selecao()
     selecao = Selecao.de_dict({"turma_id": turma_id, "componente": componente, "faixa": faixa})
-    ficha = ficha_da_conta(user.id)
+    ficha = ficha_da_conta(conta_da_tela())
     return ficha, (ler_estacao(ficha, selecao) if selecao.tem_estacao else None), selecao
 
 
@@ -77,11 +76,11 @@ async def estacao(turma_id: str = Query(...), componente: str = Query(...), faix
 async def nomes(codigos: str = Query("", max_length=1500)):
     """Nome de cada identificador pedido, só dos alunos das turmas da própria Ficha. O modelo nunca recebe isto."""
     try:
-        user = get_current_user()
+        conta = conta_da_tela()
         pedidos = [c for c in dict.fromkeys(codigos.split(",")) if cod.PADRAO.fullmatch(c)][:MAX_CODIGOS]
-        if user.is_admin or not pedidos:
+        if conta is None or not pedidos:
             return {"nomes": {}}
-        return {"nomes": nomes_dos_codigos(ficha_da_conta(user.id), pedidos) or {}}
+        return {"nomes": nomes_dos_codigos(ficha_da_conta(conta), pedidos) or {}}
     except Exception:
         logger.warning("contexto: erro nos nomes dos alunos", exc_info=True)
         return {"nomes": {}}
@@ -91,11 +90,11 @@ async def nomes(codigos: str = Query("", max_length=1500)):
 async def turma(turma_id: str):
     """Página da turma. Só para turma da Ficha da própria conta; senão ``{"disponivel": false}``."""
     try:
-        user = get_current_user()
+        conta = conta_da_tela()
         selecao = Selecao.de_dict({"turma_id": turma_id})
-        if user.is_admin or not selecao.tem_turma:
+        if conta is None or not selecao.tem_turma:
             return {"disponivel": False}
-        pagina = ler_turma(ficha_da_conta(user.id), selecao.turma_id)
+        pagina = ler_turma(ficha_da_conta(conta), selecao.turma_id)
         return pagina or {"disponivel": False}
     except Exception:
         logger.warning("contexto: erro na página da turma", exc_info=True)
@@ -174,9 +173,9 @@ async def pei_do_aluno(turma_id: str, codigo: str):
 
     from deeptutor.edutrilha.contexto.pei import ler_pei_completo
 
-    if not e_docente():
+    if not ve_turmas():
         raise HTTPException(status_code=403, detail="Só para professores")
-    ficha = ficha_da_conta(get_current_user().id)
+    ficha = ficha_da_conta(conta_da_tela())
     try:
         dados = await asyncio.to_thread(ler_pei_completo, ficha, turma_id, codigo)
     except Exception:

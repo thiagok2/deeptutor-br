@@ -17,7 +17,8 @@ export function CabecalhoIdentidade() {
   useEffect(() => {
     let vivo = true;
     void fetchAuthStatus().then((s) => {
-      if (vivo && s?.perfil) setQuem({ nome: s.display_name || s.username || "", perfil: s.perfil });
+      // Administrador vendo como alguém: o nome é o da pessoa vista, como o resto da linha (ver_como).
+      if (vivo && s?.perfil) setQuem({ nome: s.ver_como?.nome || s.display_name || s.username || "", perfil: s.perfil });
     });
     return () => {
       vivo = false;
