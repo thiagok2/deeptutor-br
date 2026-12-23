@@ -51,7 +51,7 @@ async def sign_in(
     url = edutrilha.base_url() if cpf else ""
     if url:
         person = await edutrilha.verify(cpf, password, url=url, origin=origin)
-        username, record = edutrilha.link_account(person)
+        username, record = edutrilha.link_account(person, cpf)
         if not person.is_admin:
             from deeptutor.edutrilha import politica_docente
 

@@ -727,3 +727,28 @@ test("private inspection and unsafe preview URLs never become a page", () => {
     assert.ok(segments.every((segment) => segment.kind !== "source_view"));
   }
 });
+
+test("a consulted partner's answer stays the answer when the consult call closes after it", () => {
+  // Real order from a gestor partner turn (session unified_1797992552938, msg 50):
+  // the partner's text is published while consult_subagent is still open, and
+  // the call's completion and result arrive after it.
+  const consult = { call_id: "chat-loop-0-tool-0", call_kind: "subagent_consult" };
+  const segments = extractMessageSegments(
+    [
+      event("progress", { call_id: "round-0", call_kind: "agent_loop_round", trace_kind: "call_status", call_state: "running" }, "Explorando"),
+      event("progress", { call_id: "round-0", call_kind: "agent_loop_round", trace_kind: "call_status", call_state: "complete", call_role: "narration" }),
+      event("tool_call", { call_id: "chat-loop-0-tool-0", call_kind: "tool_planning", trace_kind: "tool_call" }, "consult_subagent"),
+      event("progress", { ...consult, trace_kind: "call_status", call_state: "running" }, "Query: caso eu conseguisse"),
+      event("progress", { ...consult, trace_kind: "subagent_event" }, "caso eu conseguisse melhorar"),
+      event("content", { call_id: "chat-final-response-1", call_kind: "llm_final_response" }, "**Se esses alunos fossem para o adequado**, o ganho seria pequeno."),
+      event("progress", { ...consult, trace_kind: "call_status", call_state: "complete" }, "Retrieve complete (4154 chars)"),
+      event("tool_result", { call_id: "chat-loop-0-tool-0", call_kind: "tool_planning", trace_kind: "tool_result" }, "**Se esses alunos fossem para o adequado**, o ganho seria pequeno."),
+    ],
+    "",
+    { streaming: false },
+  );
+  const last = segments[segments.length - 1];
+  assert.equal(last.kind, "text");
+  assert.match(last.kind === "text" ? last.text : "", /ganho seria pequeno/);
+  assert.equal(segments.filter((s) => s.kind === "trace").length, 1);
+});

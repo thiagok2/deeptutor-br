@@ -175,19 +175,49 @@ def test_timeout_is_unavailable_and_not_a_wrong_password(tutor):
     assert _sign_in(client).status_code == 503
 
 
-def test_cpf_password_and_token_are_not_stored_or_logged(tutor, caplog):
+def test_password_and_token_are_not_stored_and_cpf_is_never_logged(tutor, caplog):
+    """Senha e token nunca vão a disco nem a log. O CPF fica só na conta vinculada,
+    para a lista do administrador (spec 20261222-2346-ajustes-tela-do-chat, req. 5)."""
     client, connect = tutor
     seen: list[httpx.Request] = []
     connect(_ok(["DOCENTE"], seen=seen))
     caplog.set_level(logging.DEBUG)
 
-    assert _sign_in(client).status_code == 200
+    assert _sign_in(client, "529.982.247-25").status_code == 200
 
     assert str(seen[0].url) == f"{URL}/api/auth/login"
     stored = identity.USERS_FILE.read_text(encoding="utf-8")
-    for secret in (CPF, SECRET_PASSWORD, "cabecalho."):
+    for secret in (SECRET_PASSWORD, "cabecalho."):
         assert secret not in stored
+    for secret in (CPF, "529.982.247-25", SECRET_PASSWORD, "cabecalho."):
         assert secret not in caplog.text
+    ((_, record),) = identity.load_users().items()
+    assert record["cpf"] == CPF
+
+
+def test_cpf_appears_only_in_the_admin_user_list(tutor):
+    client, connect = tutor
+    connect(_ok(["DOCENTE"]))
+    teacher = _sign_in(client)
+    assert teacher.status_code == 200
+    assert CPF not in json.dumps(client.get("/api/auth/profile").json())
+    assert client.get("/api/auth/users").status_code in (401, 403)
+
+    connect(_ok(["ADMINISTRADOR"], nome="Admin"))
+    assert _sign_in(client, "111.444.777-35").status_code == 200
+    users = {u["full_name"]: u for u in client.get("/api/auth/users").json()}
+
+    assert users["Maria Silva"]["cpf"] == CPF
+    assert users["Admin"]["cpf"] == "11144477735"
+
+
+def test_cpf_survives_a_rewrite_of_the_record(tutor):
+    person = edutrilha.Person(edutrilha_id=str(uuid4()), name="Maria", is_admin=False)
+    username, _ = edutrilha.link_account(person, CPF)
+
+    identity.save_user(username, "outro-hash")
+
+    assert identity.load_users()[username]["cpf"] == CPF
 
 
 def test_linked_account_never_accepts_a_local_password(tutor, monkeypatch):
@@ -320,3 +350,25 @@ def test_verify_refuses_with_the_same_message_for_any_wrong_credential():
         asyncio.run(_REAL_VERIFY(CPF, "x", url=URL, transport=_server(401)))
 
     assert error.value.detail == "CPF ou senha inválidos"
+
+
+def test_cpf_is_read_only_by_login_and_the_admin_list():
+    """O CPF fica guardado na conta, mas nunca vai para a IA: só o login (grava) e a
+    lista do administrador (mostra) podem ler o campo. Código novo que leia ``cpf``
+    da conta precisa passar por aqui e justificar."""
+    import pathlib
+    import re
+
+    raiz = pathlib.Path(edutrilha.__file__).resolve().parents[1]
+    permitidos = {
+        "edutrilha/auth.py",
+        "multi_user/identity.py",
+        "api/routers/auth.py",
+    }
+    leitura = re.compile(r"""(?:get\(\s*|\[\s*)["']cpf["']""")
+    achados = sorted(
+        str(p.relative_to(raiz))
+        for p in raiz.rglob("*.py")
+        if leitura.search(p.read_text(encoding="utf-8", errors="ignore"))
+    )
+    assert set(achados) <= permitidos, achados

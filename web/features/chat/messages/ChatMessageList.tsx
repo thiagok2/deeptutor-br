@@ -131,6 +131,7 @@ import { useConnectedAgentKinds } from "@/hooks/useConnectedAgentKinds";
 import { usePartner } from "@/hooks/usePartnerRoster";
 import { AnswererMark } from "@/features/chat/trace/AnswererMark";
 import { answererOf, parseAnswerBy } from "@/features/chat/trace/answerer";
+import { EsperaDoGestor, respondidaPeloGestor } from "@/features/edutrilha/EsperaDoGestor";
 import {
   authoritativeResearchReport,
   isConfirmedResearchFollowup,
@@ -1029,6 +1030,10 @@ export const AssistantMessage = memo(function AssistantMessage({
         }
         processSummary={headerProcessSummary}
       />
+      {/* fork (EduTrilha): espera do parceiro do gestor, até o primeiro texto chegar. */}
+      {isStreaming && !msg.content?.trim() && respondidaPeloGestor(events) ? (
+        <EsperaDoGestor />
+      ) : null}
       {outlinePreview && outlinePreview.sub_topics.length > 0 ? (
         <>
           {/* Layout for the merged research bubble:

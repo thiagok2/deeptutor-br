@@ -964,12 +964,26 @@ export function normalizeAtxHeadings(content: string): string {
     .join("\n");
 }
 
+// Fork (EduTrilha): "R$" é sempre a moeda, nunca a abertura ou o fecho de uma
+// fórmula. Sem isto, "R$ 7,3 mi em 2023, R$ 13,3 mi" virava uma fórmula do
+// primeiro cifrão ao segundo ("7,3miem2023" em itálico). Escapa o cifrão de
+// "R$" fora de código; o "$...$" de fórmula de verdade continua valendo.
+const REAL_CURRENCY_REGEX = /(?<![\\A-Za-z])R\$/g;
+
+export function escapeRealCurrencyForMath(content: string): string {
+  if (!content || !content.includes("R$")) return content;
+  const { masked, restore } = maskProtectedSpans(content, PROTECTED_SPAN_REGEX, "BRL");
+  return restore(masked.replace(REAL_CURRENCY_REGEX, () => "R\\$"));
+}
+
 export function normalizeMarkdownForDisplay(content: string): string {
   if (!content) return "";
 
   const normalized = stripInvisibleCharacters(
     normalizeAtxHeadings(
-      decodeEscapedUnicodeRuns(String(content).replace(/\r\n/g, "\n")),
+      decodeEscapedUnicodeRuns(
+        escapeRealCurrencyForMath(String(content).replace(/\r\n/g, "\n")),
+      ),
     ),
   )
     .replace(EMPTY_DETAILS_REGEX, "")

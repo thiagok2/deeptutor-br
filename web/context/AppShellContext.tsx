@@ -54,6 +54,7 @@ import {
   type AppLanguage,
 } from "@/context/app-shell-storage";
 import { fetchAuthStatus } from "@/lib/auth";
+import { jaEscolheuOMenu, menuComecaCompacto } from "@/features/edutrilha/menu-lateral";
 import {
   recoveryPrincipal,
   RECOVERY_PRINCIPAL_CHANGED,
@@ -189,9 +190,17 @@ export function AppShellProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     // Hydrate client-only preferences after SSR-safe first render.
     setSidebarCollapsedState(readStoredSidebarCollapsed());
+    // fork (EduTrilha): usuário comum sem escolha gravada começa com o menu compacto.
+    let vivo = true;
+    void menuComecaCompacto().then((compacto) => {
+      if (vivo && compacto && !jaEscolheuOMenu()) setSidebarCollapsedState(true);
+    });
     setCodeBlockThemeState(readStoredCodeBlockTheme());
     setCodeBlockShowLineNumbersState(readStoredCodeBlockShowLineNumbers());
     setCodeBlockWrapLongLinesState(readStoredCodeBlockWrapLongLines());
+    return () => {
+      vivo = false;
+    };
   }, []);
 
   useEffect(() => {

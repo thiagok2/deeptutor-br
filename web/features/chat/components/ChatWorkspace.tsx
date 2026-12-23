@@ -50,7 +50,6 @@ import {
   shouldSurfaceLoadFailure,
 } from "@/lib/session-load";
 import { PageCustomizeButton } from "@/components/customization/PageCustomizeButton";
-import StarterSuggestions from "@/components/chat/home/StarterSuggestions";
 import FundoEducacional from "@/features/edutrilha/FundoEducacional";
 import { buildSessionActivity } from "@/lib/session-activity";
 import Tooltip from "@/shared/ui/Tooltip";
@@ -3207,20 +3206,8 @@ export default function ChatWorkspace() {
                 inputPlaceholderCompletion={askHint}
               />
               <SeloDeContexto />
-              {/* Starters sit between the composer and the spacer, so they ride
-                up with the composer on the empty screen and disappear the
-                moment the conversation has a first message. Picking one only
-                writes it into the composer: sending stays the learner's. */}
-              {!hasMessages ? (
-                temContextoEdu ? null : (
-                  <StarterSuggestions
-                    workspaceId={state.workspaceId || ""}
-                    onPick={handlePrefillComposer}
-                    disabled={state.isStreaming}
-                    atalhosGenericos={false}
-                  />
-                )
-              ) : null}
+              {/* fork (EduTrilha): sem "Ideias para você" na tela inicial — tela mais limpa
+                  (specs/20261222-2346-ajustes-tela-do-chat, requisito 4). */}
               <div
                 aria-hidden="true"
                 className="shrink-0"

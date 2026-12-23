@@ -1,8 +1,10 @@
 """Entrada com a conta do EduTrilha (spec 20261208-2340-login).
 
 O EduTrilha confere o CPF e a senha. O Tutor lê quatro campos do token dele,
-cria ou atualiza a conta vinculada e descarta o resto. CPF, senha e token não
-vão para disco nem para log.
+cria ou atualiza a conta vinculada e descarta o resto. Senha e token não vão
+para disco nem para log. O CPF fica na conta vinculada (``users.json``) só para
+o administrador ver na lista de usuários (spec 20261222-2346-ajustes-tela-do-chat,
+requisito 5); nunca vai para log nem para o modelo de IA.
 """
 
 from __future__ import annotations
@@ -138,7 +140,7 @@ async def verify(
         raise _refuse(UNAVAILABLE) from None
 
 
-def link_account(person: Person) -> tuple[str, dict]:
+def link_account(person: Person, cpf: str = "") -> tuple[str, dict]:
     """Cria ou atualiza a conta vinculada e devolve ``(usuario, registro)``.
 
     Não usa ``identity.save_user``: aquela função promove a primeira conta a
@@ -167,6 +169,8 @@ def link_account(person: Person) -> tuple[str, dict]:
         record["full_name"] = person.name
         record["edutrilha_id"] = person.edutrilha_id
         record["edutrilha_role"] = person.perfil
+        if cpf_digits(cpf):
+            record["cpf"] = cpf_digits(cpf)
         users[username] = record
         identity._write_users(users)
     return username, record

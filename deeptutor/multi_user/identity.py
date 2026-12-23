@@ -103,6 +103,8 @@ def _canonical_record(
         record["edutrilha_id"] = str(value["edutrilha_id"])
     if value.get("edutrilha_role"):
         record["edutrilha_role"] = str(value["edutrilha_role"])
+    if value.get("cpf"):
+        record["cpf"] = str(value["cpf"])
     if "learner_profile" in value:
         record["learner_profile"] = normalize_profile(value.get("learner_profile"))
     return record
@@ -391,6 +393,8 @@ def save_user(
             record["edutrilha_id"] = existing["edutrilha_id"]
         if existing.get("edutrilha_role"):
             record["edutrilha_role"] = existing["edutrilha_role"]
+        if existing.get("cpf"):
+            record["cpf"] = existing["cpf"]
         users[username] = record
         _write_users(users)
     return record

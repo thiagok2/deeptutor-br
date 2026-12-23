@@ -23,7 +23,7 @@ import { LearnerProfileEditor } from "@/features/multi-user/components/LearnerPr
 import { GuardianRelationshipsEditor } from "@/features/multi-user/components/GuardianRelationshipsEditor";
 import { UserAvatar } from "@/components/UserAvatar";
 import { DisableAccountButton } from "@/features/edutrilha/DisableAccountButton";
-import { displayName } from "@/features/edutrilha/display-name";
+import { displayName, formatarCpf } from "@/features/edutrilha/display-name";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { filterUsersByQuery } from "@/lib/admin-users";
 import { accountRoleLabelKey } from "@/lib/account-role";
@@ -578,6 +578,12 @@ export default function AdminUsersPage() {
                                   {t("(you)")}
                                 </span>
                               )}
+                              {/* fork (EduTrilha): CPF para o administrador saber com que CPF entrar. */}
+                              {user.cpf ? (
+                                <span className="block text-xs font-normal tabular-nums text-[var(--muted-foreground)]">
+                                  CPF {formatarCpf(user.cpf)}
+                                </span>
+                              ) : null}
                             </span>
                           </div>
                         </td>

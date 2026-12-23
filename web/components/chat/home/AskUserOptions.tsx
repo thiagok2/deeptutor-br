@@ -378,6 +378,8 @@ export function extractMessageSegments(
   let anonymousDraftIdx: number | null = null;
   let pendingTextIdx: number | null = null;
   let pendingTraceIdx: number | null = null;
+  // Region where each call opened, so its completion can return there.
+  const regionByCall = new Map<string, number>();
   let seq = 0;
   // Calls the reader sees as a card. Their *payloads* are not trace material
   // — the card is what those say. The call itself is: stopping to ask is a
@@ -420,6 +422,26 @@ export function extractMessageSegments(
     // records none — its text is on the wire and separates the regions by
     // itself. A reloaded one has no text events at all, so this mark is the
     // only thing that still says which paragraph a row belonged under.
+    // EduTrilha: the end of a call (its result, its closing status) belongs to
+    // the region where the call opened, even when text arrived in between. A
+    // consulted partner publishes its answer while the consult call is still
+    // open; without this the call's completion opened a region *below* that
+    // answer, which demoted the answer into the folded process.
+    if (
+      pendingTraceIdx === null &&
+      (event.type === "tool_result" || event.type === "progress")
+    ) {
+      const home = callIdsOf(event)
+        .map((id) => regionByCall.get(id))
+        .find((idx) => idx !== undefined);
+      if (home !== undefined) {
+        const homeSeg = segments[home];
+        if (homeSeg.kind === "trace") {
+          homeSeg.events.push(event);
+          return;
+        }
+      }
+    }
     const raw = ((event.metadata ?? {}) as Record<string, unknown>)
       .assistant_content_offset;
     const offset = typeof raw === "number" ? raw : null;
@@ -441,6 +463,9 @@ export function extractMessageSegments(
     }
     const seg = segments[pendingTraceIdx];
     if (seg.kind === "trace") seg.events.push(event);
+    for (const id of callIdsOf(event)) {
+      if (!regionByCall.has(id)) regionByCall.set(id, pendingTraceIdx);
+    }
     // Read from the first event in the region that recorded a mark — a region
     // often opens on a status marker, which carries none.
     if (offset !== null && !answerOffsets.has(pendingTraceIdx)) {

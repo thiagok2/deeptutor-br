@@ -456,7 +456,8 @@ describe('ChatWorkspace smoke', () => {
     expect(heading.textContent).toMatch(
       /What would you like to learn|Good morning|Good afternoon|Good evening|It's late|Morning —|Afternoon —|Evening —|Burning the midnight/
     )
-    expect(screen.getByTestId('starter-suggestions')).toBeInTheDocument()
+    // fork (EduTrilha): a tela inicial não mostra mais "Ideias para você" (spec 20261222-2346-ajustes-tela-do-chat)
+    expect(screen.queryByTestId('starter-suggestions')).toBeNull()
     expect(screen.getByTestId('composer')).toHaveAttribute('data-streaming', 'false')
     expect(screen.queryByTestId('message-list')).toBeNull()
 

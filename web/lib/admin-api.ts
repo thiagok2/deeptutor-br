@@ -12,6 +12,8 @@ export interface UserRecord {
   /** Fork (EduTrilha): conta vinculada e o nome da pessoa. */
   linked?: boolean;
   full_name?: string;
+  /** Fork (EduTrilha): CPF da conta vinculada, só na lista do administrador. */
+  cpf?: string;
   /** Avatar marker: "", "icon:<name>:<color>", or "img:<version>". */
   avatar?: string;
   preset?: AccountPreset;
