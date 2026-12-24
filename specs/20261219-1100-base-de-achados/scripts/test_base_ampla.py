@@ -9,6 +9,9 @@ import re
 import pytest
 
 import base_ampla as ba
+import bloco_escola as be
+import fontes_ficha
+import secoes_rede as sr
 
 BANCO = os.environ.get("BASE_AMPLA_BANCO", "postgresql://localhost/edutrilha")
 
@@ -38,14 +41,108 @@ def test_etapa_que_a_rede_nao_tem_e_nao_se_aplica():
     assert "Não se sabe" in linhas and "Ideb anos iniciais" in linhas
 
 
+def _ideb(ideb, nota, rend, lp=None, mt=None, motivo=None):
+    return {"ideb": ideb, "nota": nota, "rendimento": rend, "portugues": lp, "matematica": mt, "motivo": motivo}
+
+
 def test_ideb_antigo_de_escola_vira_historico():
     r = _rede("Teste")
-    escolas = {"1": {"nome": "ESCOLA A", "ideb": {"ANOS_FINAIS": [(2017, 4.0), (2019, 4.2)], "ANOS_INICIAIS": [(2023, 5.0), (2025, 5.5)]}}}
+    escolas = {"1": {"nome": "ESCOLA A", "ideb": {}}}
+    extra = {"1": {"ideb": {"ANOS_FINAIS": {2017: _ideb(4.0, 4.2, 0.95), 2019: _ideb(4.2, 4.4, 0.95)},
+                            "ANOS_INICIAIS": {2023: _ideb(5.0, 5.2, 0.96), 2025: _ideb(5.5, 5.6, 0.98)}}}}
     censo = {"1": {"nome": "ESCOLA A", "edicao": 2025, "etapas": "AI", "alunos": 100, "turmas": 5, "alunos_por_turma": 20.0, "professores": 6,
                    "inse_nivel": 3, "localizacao": "URBANA"}}
-    texto = "\n".join(ba.escolas_secao(r, {}, escolas, censo))
+    texto = "\n".join(ba.escolas_secao(r, {}, escolas, censo, extra))
     assert "Só histórico: no Censo de 2025 a escola não oferece mais os anos finais" in texto
-    assert re.search(r"anos iniciais:\*\* 2023: 5,0 · 2025: 5,5\.$", texto, re.M)
+    assert "anos iniciais:** 2019: a escola não tinha a etapa · 2021: a escola não tinha a etapa · 2023: 5,0" in texto
+    assert "### [Escola A](https://edutrilha.com.br/observatorio/escola/1) (Teste, Inep 1)" in texto
+
+
+# ---------------------------------------------------------------- bloco da escola (spec 20261224-1100, D3)
+
+def test_p1_toda_etapa_com_ideb_mostra_as_quatro_edicoes_com_o_motivo():
+    linhas = {2019: _ideb(4.0, 4.78, 0.83, 177.7, 187.6), 2021: _ideb(None, None, None), 2023: _ideb(None, None, None, motivo="ND"),
+              2025: _ideb(5.9, 6.01, 0.99, 208.8, 222.5)}
+    t = be.edicoes_txt(linhas)
+    assert [x.split(":")[0] for x in t.split(" · ")] == ["2019", "2021", "2023", "2025"]
+    assert "2021: sem nota divulgada" in t and "2023: não divulgado pelo Inep por participantes insuficientes no Saeb" in t
+    assert "2025: 5,9 (aprendizagem 6,01 × aprovação 99%; português 208,8; matemática 222,5)" in t
+    assert be.edicoes_txt({2025: _ideb(5.0, 5.1, 0.98)}).startswith("2019: a escola não tinha a etapa · 2021: a escola não tinha a etapa")
+
+
+def test_trajetoria_por_regra_fixa_e_a_mesma_conta_do_observatorio():
+    padre = {2019: _ideb(4.0, 4.78, 0.83), 2021: _ideb(None, None, None), 2023: _ideb(6.0, 6.33, 0.94), 2025: _ideb(5.9, 6.01, 0.99)}
+    # Pela divisão do cartão "O que puxou o Ideb": nota 1,23 × 0,91 = 1,12 contra aprovação 0,16 × 5,40 = 0,86.
+    assert be.trajetoria(padre) == "subiu 1,9 desde 2019, pela aprendizagem; estável no último ciclo (2023 a 2025)."
+    queda = {2023: _ideb(5.2, 5.45, 0.96), 2025: _ideb(4.3, 4.56, 0.94)}
+    assert be.trajetoria(queda) == "caiu 0,9 no último ciclo (2023 a 2025), pela aprendizagem: queda grande."
+    assert be.trajetoria({2025: _ideb(5.0, 5.1, 0.98)}) is None
+
+
+def test_faixas_do_saeb_pela_distancia_do_corte():
+    assert be.faixa_saeb(208.8, 200) == "já no adequado"
+    assert be.faixa_saeb(222.5, 225) == "faltam 2,5, perto de chegar"
+    assert be.faixa_saeb(210, 225) == "faltam 15,0, no caminho"
+    assert be.faixa_saeb(236.3, 300) == "faltam 63,7, muito atrás"
+
+
+def test_fluxo_mostra_a_serie_que_destoa_da_etapa():
+    rend = {2023: {"ANOS_FINAIS": {"aprovacao": 96.0, "reprovacao": 2.4, "abandono": 1.6}},
+            2025: {"ANOS_FINAIS": {"aprovacao": 94.1, "reprovacao": 2.1, "abandono": 3.8}}}
+    aprov = {("ANOS_FINAIS", 2025): {0: 94.1, 1: 97.0, 3: 84.0}}
+    t = be.fluxo(rend, aprov, [("ANOS_FINAIS", "anos finais")])
+    assert "anos finais: aprovação 94,1%, reprovação 2,1%, abandono 3,8% (abandono em 2023: 1,6%)" in t
+    assert "8º ano com 84,0%" in t and "6º ano" not in t
+
+
+def test_cmei_tem_itens_infantis_e_nao_tem_laboratorio():
+    c = {"edicao": 2025, "matriculas_anos_iniciais": 0, "matriculas_anos_finais": 0, "matriculas_creche": 80, "tem_banheiro": True,
+         "tem_parque_infantil": True, "tem_sala_repouso": False, "tem_laboratorio_ciencias": False, "tem_quadra_esportes": False,
+         "tem_conselho_escolar": True, "tem_gremio_estudantil": False}
+    t = be.escola_txt(c)
+    assert "parque infantil" in t and "sala de repouso" in t
+    assert "laboratório" not in t and "quadra" not in t and "grêmio" not in t and "computador" not in t
+    assert be.perfil(c | {"alunos": 80}, {}, {}, None).startswith("- **Perfil (Censo 2025):** creche;")
+
+
+def test_nome_da_escola_com_siglas_e_romanos():
+    assert ba.nome_escola("CMEI MARIA DA SILVA II") == "CMEI Maria da Silva II"
+    assert ba.nome_escola("EMEIF JOSE DOS SANTOS") == "EMEIF Jose dos Santos"
+
+
+def test_fonte_mapeada_ganha_link_e_a_outra_fica_como_esta():
+    t = fontes_ficha.linkar("- a. Fonte: Siope.\n- b. Fonte: MDS.\n- c. Fonte: Inep, taxas de transição.")
+    assert "Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope)." in t
+    assert "Fonte: MDS." in t and "[Inep, taxas de transição](https://www.gov.br/inep/" in t
+    for rotulo in fontes_ficha.FONTE_LINK:  # toda chave do mapa existe na lista oficial
+        assert fontes_ficha.url(rotulo), rotulo
+
+
+def test_aviso_do_saeb_vem_antes_da_participacao():
+    ctx = {"saeb_publicas_5ef_participacao_percentual": {2023: 96.1}, "saeb_publicas_5ef_escolas_abaixo_80": {2023: 2.0},
+           "saeb_publicas_5ef_escolas_avaliadas": {2023: 118.0}}
+    linhas = sr.saeb_rede_txt({}, ctx)
+    assert "o Saeb não separa rede municipal de estadual" in linhas[0] and "96,1%" not in linhas[0]
+    assert "2023: 96,1% dos alunos, 2 de 118 escolas abaixo de 80%" in linhas[1]
+
+
+def test_vaar_diz_a_condicao_que_falhou_e_o_ano_ainda_nao_pago():
+    v = {"disponivel": True, "anos": [{"ano": 2025, "situacao": "zerada", "falhas": ["III"], "mudanca": -0.36, "valor": 0},
+                                     {"ano": 2027, "situacao": "dois", "falhas": None, "mudanca": 0.34, "valor": None}]}
+    t = "\n".join(sr.vaar_condicoes(v))
+    assert "VAAR de 2025, condições:** zerada por uma condição, sem melhorar a aprendizagem; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem caiu 0,36" in t
+    assert "VAAR de 2027, condições:** vai receber pelos dois resultados" in t
+
+
+def test_dinheiro_uniao_e_rede_e_valor_a_conferir():
+    d = {"entra": [], "outros": [], "vai": [{"nome": "Gasto com creche", "unidade": "R$", "valores": [
+        {"ano": 2024, "valor": 7_500_000.0, "a_conferir": "valor redondo (R$ 7.500.000)"}, {"ano": 2025, "valor": 16_300_000.0, "a_conferir": None}]}],
+         "uniao_rede": [{"area": "transporte", "programa": "PNATE", "anos": [{"ano": 2025, "uniao": 35_000.0, "rede": 95_400_000.0,
+                                                                            "proprio": 95_365_000.0, "proprio_percentual": 100.0}]}],
+         "falta": None, "cuidado": "c."}
+    t = "\n".join(sr.dinheiro_txt(d))
+    assert "Gasto com creche: 2024: R$ 7,5 mi · 2025: R$ 16,3 mi; a conferir: 2024, valor redondo, R$ 7.500.000." in t
+    assert "a União mandou R$ 35 mil e a rede declarou R$ 95,4 mi: R$ 95,4 mi saíram do caixa da prefeitura (100%)" in t
 
 
 def test_escola_fechada_vai_para_a_lista_curta():
@@ -92,10 +189,54 @@ def test_numeros_de_murici_batem_com_a_api(murici):
     assert "se destaca" not in texto or "Ideb anos iniciais, 9,2" not in texto
     p = plano.da_rede(2705507, "Murici", "AL")
     for a in p["alavancas"]:
-        assert a["fala"] in texto
+        assert a["fala"].replace(" " + ba.RESSALVA, "") in texto  # a ressalva vai uma vez por seção (B2)
     for titulo in ("deficiências", "o que a rede já ganhou", "o VAAR ano a ano", "oportunidades", "cada escola da rede",
                    "perguntas que o gestor faz", "o que não se sabe"):
         assert f"## Murici: {titulo}" in texto
+
+
+def _escolas(texto: str) -> str:
+    esc = texto.split(": cada escola da rede\n", 1)[1] if ": cada escola da rede\n" in texto else ""
+    return esc.split(": de onde vêm os números desta ficha\n", 1)[0]  # a seção das fontes (R13) vem depois das escolas
+
+
+def test_p2_ideb_mostrado_e_aprendizagem_vezes_aprovacao(murici):
+    _, primeira, _ = murici
+    achados = 0
+    for texto in primeira.values():
+        for ideb, nota, aprov in re.findall(r"(\d+,\d) \(aprendizagem (\d+,\d+) × aprovação (\d+)%", _escolas(texto)):
+            achados += 1
+            assert abs(float(nota.replace(",", ".")) * int(aprov) / 100 - float(ideb.replace(",", "."))) <= 0.1, (ideb, nota, aprov)
+    assert achados > 1000
+
+
+def test_p3_p4_legenda_diz_o_que_e_do_edutrilha_e_escola_nao_tem_microdado(murici):
+    _, primeira, _ = murici
+    texto = next(t for c, t in primeira.items() if c.endswith("2704302-maceio-ficha.md"))
+    legenda = texto.split(": como ler o bloco de cada escola\n", 1)[1].split("\n## ", 1)[0]
+    for item in ("Trajetória (regra do EduTrilha)", "Faixas (do EduTrilha)", "A conferir (regra do EduTrilha)"):
+        assert item in legenda
+    for texto in primeira.values():  # P4: nada dos microdados do Saeb (participação, questionários) por escola
+        esc = _escolas(texto)
+        assert "microdados" not in esc and "respostas)" not in esc and "abaixo de 80%" not in esc
+
+
+def test_p6_fonte_mapeada_sempre_tem_link(murici):
+    _, primeira, _ = murici
+    for caminho, texto in primeira.items():
+        for rotulo in re.findall(r"Fonte: (?!\[)([^.;\n\[]+)", texto):
+            assert rotulo.strip() not in fontes_ficha.FONTE_LINK, (caminho, rotulo)
+
+
+def test_aviso_do_saeb_sempre_que_a_participacao_aparece(murici):
+    _, primeira, _ = murici
+    vistos = 0
+    for caminho, texto in primeira.items():
+        for linha in texto.splitlines():
+            if "articipação no Saeb, escolas públicas" in linha:
+                vistos += 1
+                assert linha.index("não separa rede municipal de estadual") < linha.index("Fonte:"), caminho
+    assert vistos >= 100
 
 
 def test_maceio_nao_tem_aviso_e_nenhuma_ficha_tem_defeito(murici):
@@ -105,3 +246,113 @@ def test_maceio_nao_tem_aviso_e_nenhuma_ficha_tem_defeito(murici):
     for caminho, texto in primeira.items():
         assert not re.search(r"\bNone\b|\bnan\b|\binf\b|\{|\}", texto), caminho
         assert "|---" not in texto, caminho  # sem tabela: o pedaço cortado perderia o cabeçalho
+
+
+def test_dinheiro_por_tipo_e_por_fonte():
+    linha = lambda nome, v: {"nome": nome, "unidade": "R$", "valores": [{"ano": 2025, "valor": v, "a_conferir": None}]}
+    t = "\n".join(sr.dinheiro_txt({"entra": [], "vai": [], "outros": [], "uniao_rede": [],
+                                   "por_tipo": [linha("Despesa com educação: pessoal", 383_600_000.0)],
+                                   "por_fonte": [linha("Despesa com educação paga com o Fundeb", 356_100_000.0)]}))
+    assert "Despesa com educação por tipo, pela contabilidade enviada ao Tesouro, de 2021 a 2025:** Fonte: Siconfi" in t
+    assert "Despesa com educação: pessoal: 2025: R$ 383,6 mi." in t
+    assert "Com que dinheiro a educação foi paga (fonte de recurso)" in t
+
+
+def test_contratos_somam_pessoa_fisica_sem_nome():
+    linhas = [{"ano": 2024, "credor": "EMPRESA A LTDA", "contratos": 2, "aditivos": 1, "valor": 50_000_000.0, "maior_objeto": "Merenda escolar."},
+              {"ano": 2024, "credor": "pessoa física", "contratos": 5, "valor": 709_000.0, "maior_objeto": "Locação de imóvel de [pessoa física]"},
+              {"ano": 2009, "credor": "EMPRESA VELHA", "contratos": 1, "valor": 1.0, "maior_objeto": None}]
+    t = "\n".join(sr.contratos_txt(linhas))
+    assert "2024: 7 registros (1 deles aditivos ou apostilamentos), R$ 50,7 mi no total; maiores: EMPRESA A LTDA, R$ 50,0 mi (Merenda escolar); pessoa física: 5 contratos, R$ 709 mil." in t
+    assert "2009" not in t and "Locação" not in t  # ano fora da janela; objeto de pessoa física não vai para a ficha
+    assert sr.contratos_txt([]) == []
+
+
+def test_pdde_da_escola_pago_devido_saldo_e_suspensao():
+    import bloco_escola as be
+
+    pdde = {2024: [{"programa": "PDDE Básico", "devido": 16_890.0, "pago": 8_445.0}],
+            2025: [{"programa": "PDDE Básico", "devido": 16_890.0, "pago": 16_890.0}, {"programa": "Escola das Adolescências", "devido": 13_000.0, "pago": 13_000.0}]}
+    pdde[2020] = [{"programa": "PDDE", "devido": 3_720.0, "pago": None}]
+    t = be.pdde_txt(pdde, {2024: {"saldo_em_conta": None, "prestacao_suspensa": False}, 2025: {"saldo_em_conta": 1_000.5, "prestacao_suspensa": True,
+                                                                                              "pendencias": "prestação de contas do caixa escolar pendente"}})
+    assert "2020: não informado (R$ 3,7 mil previstos)" in t
+    assert "2024: R$ 16,9 mil" not in t and "2024: R$ 8,4 mil (R$ 8,4 mil devidos e não pagos); 2025: R$ 29,9 mil." in t
+    assert "Em 2025: Escola das Adolescências e PDDE Básico." in t
+    assert "Saldo em conta no dia da consulta: R$ 1,0 mil." in t
+    assert "Em 2025, o PDDE Info apontava: prestação de contas do caixa escolar pendente; com pendência" in t
+    assert be.pdde_txt({}, {}) is None
+
+
+def test_linha_do_tempo_na_ficha_com_fonte_e_certeza():
+    itens = [{"data": "2015-11-23", "ano": 2015, "tema": "plano", "texto": "PME aprovado pela Lei nº 6.493.", "fonte": "Diário Oficial",
+              "link": "https://exemplo.org/a", "certeza": "confirmado"},
+             {"data": None, "ano": 2024, "tema": "programa", "texto": "Adesão ao tempo integral", "fonte": "Secretaria", "link": None, "certeza": "informado"}]
+    t = "\n".join(sr.linha_do_tempo_txt(itens))
+    assert "- **23/11/2015 (plano):** PME aprovado pela Lei nº 6.493. Fonte: [Diário Oficial](https://exemplo.org/a); confirmado." in t
+    assert "- **2024 (programa):** Adesão ao tempo integral. Fonte: Secretaria; informado pela rede." in t
+    assert t.startswith("- **Cuidado ao ler:** Texto livre") and sr.linha_do_tempo_txt([]) == []
+
+
+def test_cobertura_vem_antes_dos_numeros_na_ficha():
+    d = {"cobertura": {"despesa": ["Total de referência: R$ 776,0 mi.", "Por tipo: 100% desse total."], "fora": ["O que a rede estadual gasta."],
+                       "receita": ["ICMS educacional não aparece separado."]}}
+    t = sr.cobertura_txt(d)
+    assert t[0] == "- **Atenção, o que estes números cobrem:** Total de referência: R$ 776,0 mi. Por tipo: 100% desse total."
+    assert t[1].startswith("- **Fica fora desse total:**") and "ICMS educacional" in t[2]
+    assert sr.cobertura_txt({}) == []
+
+
+def test_pdde_na_rede_vem_com_a_explicacao():
+    d = {"entra": [{"indicador": "pdde_repasse_rede_municipal", "nome": "PDDE pago aos caixas escolares das escolas municipais", "unidade": "R$",
+                    "valores": [{"ano": 2025, "valor": 2_050_000.0, "a_conferir": None}]}], "vai": [], "outros": [], "uniao_rede": []}
+    t = "\n".join(sr.dinheiro_txt(d))
+    assert "PDDE pago aos caixas escolares das escolas municipais: 2025: R$ 2,0 mi." in t
+    assert "- **O que é o PDDE:** Programa Dinheiro Direto na Escola" in t and "pendência suspende o repasse" in t
+
+
+def test_pdde_nas_escolas_da_rede_na_ficha():
+    d = {"ano": 2025, "itens": [{"nome": "ESCOLA A", "pago": 20_000.0, "devido": 20_000.0, "suspensa": False},
+                                {"nome": "ESCOLA B", "pago": 0.0, "devido": 8_000.0, "suspensa": True,
+                                 "pendencias": "prestação de contas do caixa escolar pendente; mandato do dirigente do caixa escolar vencido"}],
+         "motivos": ["prestação de contas pendente", "mandato vencido"]}
+    t = "\n".join(sr.pdde_escolas_txt(d))
+    assert "PDDE nas escolas municipais em 2025:** R$ 20 mil pagos a 1 de 2 escolas; R$ 8 mil previstos e não pagos." in t
+    assert "em 2025: prestação de contas do caixa escolar pendente (1):** Escola B. Juntas receberam R$ 0 de R$ 8 mil previstos." in t
+    assert "mandato do dirigente do caixa escolar vencido (1):** Escola B." in t and "Escola A, R$ 20 mil" in t
+    assert "Tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE)" in t
+    assert "\n  - prestação de contas pendente\n  - mandato vencido" in t
+    assert sr.pdde_escolas_txt({}) == []
+
+
+def test_de_onde_vem_o_dinheiro_na_ficha():
+    d = {"entra": [], "vai": [], "outros": [], "uniao_rede": [],
+         "de_onde": [{"indicador": "receita_imposto_iss", "nome": "Receita: ISS", "unidade": "R$",
+                      "valores": [{"ano": 2025, "valor": 610_300_000.0, "a_conferir": None}]}]}
+    t = "\n".join(sr.dinheiro_txt(d))
+    assert "De onde vem o dinheiro: impostos um a um e dinheiro carimbado" in t and "Fonte: Siconfi, Matriz de Saldos Contábeis." in t
+    assert "  - Receita: ISS: 2025: R$ 610,3 mi." in t
+
+
+def test_dinheiro_que_depende_de_resultado_abre_a_secao():
+    d = {"cobertura": {"despesa": ["Total."], "fora": ["Estadual."], "receita": ["Impostos."],
+                       "resultado": ["Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 2,0 mi em 2025."],
+                       "travado": ["PDDE: 27 escolas com pendência em 2025 deixaram de receber R$ 455 mil."]}}
+    t = sr.cobertura_txt(d)
+    assert t[0].startswith("- **Dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS")
+    assert t[1] == "  - Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 2,0 mi em 2025." and t[2].startswith("  - Como funciona: o VAAR")
+    assert "Fonte: Sefaz-AL, Índices de Participação dos Municípios no ICMS" in t[3]
+    assert t[4] == "- **Dinheiro travado ou que deixou de entrar:**" and "27 escolas" in t[5]
+    assert t[6].startswith("- **Atenção, o que estes números cobrem:**") and "BR-cada-receita-como-gastar.md" in t[-1]
+
+
+def test_r13_toda_fonte_da_ficha_diz_quem_produz_e_de_onde_tiramos(murici):
+    """Spec 20261224-1254, R13: a seção do fim lista cada fonte citada; rótulo sem entrada em ORIGEM_ROTULO falha aqui."""
+    _, primeira, _ = murici
+    for caminho, texto in primeira.items():
+        if not caminho.endswith("-ficha.md"):
+            continue
+        sem = [r for r in fontes_ficha.rotulos(texto) if r not in fontes_ficha.ORIGEM_ROTULO]
+        assert sem == [], (caminho, sem)
+        fim = texto.split(": de onde vêm os números desta ficha\n", 1)[1]
+        assert "quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE" in fim

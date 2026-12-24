@@ -5,7 +5,7 @@ Uso (da raiz):
   .venv/bin/python specs/20261220-1500-parceiros-gestor/rodar_perguntas.py criar
   .venv/bin/python specs/20261220-1500-parceiros-gestor/rodar_perguntas.py atualizar [--chaves murici,maceio] [--so-alma]
   .venv/bin/python specs/20261220-1500-parceiros-gestor/rodar_perguntas.py modelo --modelo gpt-4.1-mini [--chaves murici,maceio]
-  .venv/bin/python specs/20261220-1500-parceiros-gestor/rodar_perguntas.py rodar [--so receita:44,45] [--paralelo 6] [--saida NOME] [--modelo perfil:modelo | nome-do-modelo]
+  .venv/bin/python specs/20261220-1500-parceiros-gestor/rodar_perguntas.py rodar [--so receita:44,45] [--paralelo 6] [--saida NOME] [--modelo perfil:modelo | nome-do-modelo]  (padrão: gpt-4.1-mini)
 `atualizar` serve para toda mudança em conhecimento/gestor/ ou nas almas: monta os arquivos, refaz a base, troca a cópia que cada
 parceiro guarda (sem isso ele segue respondendo com a base velha) e grava a alma. As conversas do parceiro não são tocadas. Roda na
 máquina onde o DeepTutor guarda os dados (no servidor, dentro do contêiner). Em `rodar`, --modelo vale só para a
@@ -28,12 +28,18 @@ from numeros_da_rede import alma_completa  # noqa: E402
 P = RAIZ / "specs" / "20261219-1100-base-de-achados"
 ARQ = {"maceio": P / "perguntas-teste-maceio.md", "redes": P / "perguntas-teste-murici-palmeira-estado.md", "receita": P / "perguntas-teste-receita-desempenho.md", "outras": P / "perguntas-teste-reformuladas.md",
        "ampla": RAIZ / "specs" / "20261222-1313-base-ampla-municipios" / "perguntas-teste-base-ampla.md",
-       "plano": AQUI / "perguntas-teste-plano.md"}
+       "plano": AQUI / "perguntas-teste-plano.md",
+       "rastro": RAIZ / "specs" / "20261224-1254-receitas-despesas-e-planos" / "perguntas-teste-rastro-do-dinheiro.md"}
+
+
+MODELO_DE_TESTE = "gpt-4.1-mini"  # decisão de 24/12/2026: rodadas de teste no mini (~5x mais barato que o gpt-4.1)
 
 
 def destino(conj, n, sec):
     if conj == "maceio":
         return "maceio"
+    if conj == "rastro":
+        return {"A": "maceio", "B": "murici", "C": "palmeira", "D": "alagoas"}[sec]
     if conj in ("ampla", "plano"):
         return {"A": "murici", "B": "maceio", "C": "palmeira", "D": "alagoas"}[sec]
     if conj == "outras":
@@ -226,6 +232,8 @@ async def rodar(a):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("acao", choices=["listar", "criar", "atualizar", "modelo", "rodar"]); ap.add_argument("--so"); ap.add_argument("--paralelo", type=int, default=6); ap.add_argument("--saida", default="rodada"); ap.add_argument("--modelo"); ap.add_argument("--chaves"); ap.add_argument("--so-alma", action="store_true")
     a = ap.parse_args()
+    if a.acao == "rodar" and not a.modelo:
+        a.modelo = MODELO_DE_TESTE  # testes no mini por custo; para outro, passe --modelo
     if a.acao == "listar":
         [print(q["id"], q["parceiro"], "|", q["pergunta"], "|", q["esperado"][:60]) for q in perguntas()]
     elif a.acao == "atualizar":

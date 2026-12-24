@@ -1,17 +1,18 @@
 # Messias (AL): ficha da rede municipal
-Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
+Dados do banco do Observatório EduTrilha de 24/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## Messias: como está a rede, em poucas linhas
-- **Messias, em uma frase:** Ideb dos anos iniciais entre os mais baixos do estado (5,6); caiu desde 2019; VAAR por aluno entre os mais baixos; deixou de receber R$ 3,5 mi a R$ 4,5 mi do VAAR em 2025 e 2026. A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 724 mil a R$ 897 mil por ano).
+- **Messias, em uma frase:** Ideb dos anos iniciais entre os mais baixos do estado (5,6); caiu desde 2019; VAAR por aluno entre os mais baixos; deixou de receber R$ 3,5 mi a R$ 4,5 mi do VAAR em 2025 e 2026 (estimativa do EduTrilha; a conta está em 'deficiências'). A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 724 mil a R$ 897 mil por ano).
 - **Messias, rede:** 3.443 matrículas na rede municipal (Censo Escolar 2025); 2.784 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 15.405 habitantes (Censo 2022).
 - **Onde Messias se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos finais, 60% (22º de 102).
 - **Onde Messias mais precisa avançar:** mudança do Ideb anos iniciais, 2019 a 2025 (101º de 101); mudança do Ideb anos finais, 2019 a 2025 (98º de 100); aprendizado adequado no 9º ano (96º de 102). Lista completa em 'deficiências'.
 
 ## Messias: onde ver no Observatório EduTrilha
-- **Telas de Messias no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705200), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705200/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705200/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705200/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano). Quando indicar uma tela ao gestor, use estes links.
+- **Telas de Messias no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705200), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705200/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705200/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705200/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano).
 
 ## Messias: deficiências: onde a rede está atrás
-- **Messias, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,5 mi a R$ 4,5 mi (R$ 1.436 por aluno; a 14ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 670 mil e R$ 910 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 710 mil e R$ 960 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,6 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,1 milhão e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,3 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+- **Messias, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,5 mi a R$ 4,5 mi (R$ 1.436 por aluno; a 14ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 670 mil e R$ 910 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 710 mil e R$ 960 mil. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,6 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,1 milhão e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,3 milhão. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Messias, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Messias, pré-escola, que é obrigatória:** 93% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Messias, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -37,6 +38,10 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Messias, VAAR em 2025:** entrou R$ 0 (FNDE); deixou de entrar R$ 1,4 mi a R$ 1,9 mi (estimativa).
 - **Messias, VAAR em 2026:** entrou R$ 0 (FNDE); deixou de entrar R$ 2,1 mi a R$ 2,6 mi (estimativa).
 - **Messias, VAAR em 2027:** deve entrar R$ 781 mil a R$ 1,0 mi (estimativa).
+- **Messias, VAAR de 2025, condições:** zerada por uma condição, sem melhorar a aprendizagem; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem caiu 0,23 no indicador do Inep.
+- **Messias, VAAR de 2026, condições:** zerada por uma condição, sem melhorar a aprendizagem; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem caiu 0,28 no indicador do Inep.
+- **Messias, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,03 no indicador do Inep.
+- **Messias, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
 
 ## Messias: o que aconteceu de 2019 a 2025
 - **Messias, Ideb dos anos iniciais:** 2019: 6,1 · 2021: 5,5 · 2023: 5,7 · 2025: 5,6. De 2019 a 2025, −0,5 ponto; a mediana das redes do estado mudou +1,1.
@@ -45,8 +50,8 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Messias, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 23% / 10% · 2021: 24% / 6% · 2023: 19% / 8% · 2025: 20% / 6%.
 - **Messias, VAAR recebido (FNDE; 2026 é o previsto):** 2024: R$ 328 mil · 2025: R$ 0 · 2026: R$ 0.
 - **Messias, VAAR que deixou de entrar (estimativa pela regra):** 2025: R$ 1,4 mi a R$ 1,9 mi · 2026: R$ 2,1 mi a R$ 2,6 mi.
-- **Messias, gasto com educação por aluno, em reais de 2025:** R$ 8.247 em 2019 e R$ 11.323 em 2025 (+37% acima da inflação). Fonte: Tesouro/Siconfi.
-- **Messias, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.748 em 2019 e R$ 7.514 em 2025 (+58%). Fonte: Siconfi.
+- **Messias, gasto com educação por aluno, em reais de 2025:** R$ 8.247 em 2019 e R$ 11.323 em 2025 (+37% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Messias, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.748 em 2019 e R$ 7.514 em 2025 (+58%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 
 ## Messias: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
@@ -66,27 +71,139 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Messias, escolas da rede municipal:** 2019: 10 · 2020: 10 · 2021: 11 · 2022: 11 · 2023: 11 · 2024: 11 · 2025: 12.
 - **Messias, turmas da rede municipal:** 2019: 140 · 2020: 124 · 2021: 143 · 2022: 148 · 2023: 144 · 2024: 145 · 2025: 148.
 
-## Messias: dinheiro da educação
+## Messias: Saeb da rede: aprendizado e participação
+- **Messias, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 54% · 2021: 48% · 2023: 52% · 2025: 49%.
+- **Messias, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 50% · 2021: 30% · 2023: 37% · 2025: 32%.
+- **Messias, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 23% · 2021: 24% · 2023: 19% · 2025: 20%.
+- **Messias, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 10% · 2021: 6% · 2023: 8% · 2025: 6%.
+- **Messias, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
+- **Messias, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
+  - 5º ano: 2019: 99,7% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 89,9% dos alunos, 1 de 5 escolas abaixo de 80% · 2023: 97,7% dos alunos, 0 de 5 escolas abaixo de 80%.
+  - 9º ano: 2019: 90,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 81,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 94,1% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 88,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 92,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,8% dos alunos, 0 de 1 escolas abaixo de 80%.
+
+## Messias: professores por vínculo e taxas de transição
+- **Messias, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
+  - toda a educação básica: 2019: efetivos 50%, temporários 50% · 2020: efetivos 51%, temporários 49% · 2021: efetivos 41%, temporários 58% · 2022: efetivos 38%, temporários 62% · 2023: efetivos 35%, temporários 65% · 2024: efetivos 37%, temporários 57% · 2025: efetivos 33%, temporários 67%.
+  - creche: 2019: efetivos 13%, temporários 87% · 2020: efetivos 31%, temporários 69% · 2021: efetivos 10%, temporários 90% · 2022: efetivos 11%, temporários 89% · 2023: efetivos 5%, temporários 95% · 2024: efetivos 14%, temporários 50% · 2025: efetivos 0%, temporários 100%.
+  - pré-escola: 2019: efetivos 24%, temporários 76% · 2020: efetivos 24%, temporários 76% · 2021: efetivos 27%, temporários 73% · 2022: efetivos 13%, temporários 87% · 2023: efetivos 15%, temporários 85% · 2024: efetivos 12%, temporários 88% · 2025: efetivos 14%, temporários 86%.
+  - anos iniciais: 2019: efetivos 39%, temporários 61% · 2020: efetivos 41%, temporários 59% · 2021: efetivos 32%, temporários 65% · 2022: efetivos 25%, temporários 75% · 2023: efetivos 22%, temporários 78% · 2024: efetivos 29%, temporários 68% · 2025: efetivos 21%, temporários 79%.
+  - anos finais: 2019: efetivos 69%, temporários 31% · 2020: efetivos 71%, temporários 29% · 2021: efetivos 64%, temporários 36% · 2022: efetivos 61%, temporários 39% · 2023: efetivos 56%, temporários 44% · 2024: efetivos 57%, temporários 43% · 2025: efetivos 51%, temporários 49%.
+- **Messias, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 96,2%, repetência 2,9%, evasão 0,9%, migração para a EJA 0,0% (em 2018 para 2019: promoção 97,6%, repetência 1,2%, evasão 1,0%, migração para a EJA 0,2%).
+  - anos finais: 2021 para 2022: promoção 89,5%, repetência 3,9%, evasão 4,0%, migração para a EJA 2,6% (em 2018 para 2019: promoção 82,9%, repetência 8,2%, evasão 4,3%, migração para a EJA 4,6%).
+  - ensino médio: 2021 para 2022: promoção 78,8%, repetência 6,5%, evasão 12,4%, migração para a EJA 2,3% (em 2018 para 2019: promoção 67,5%, repetência 10,4%, evasão 18,7%, migração para a EJA 3,4%).
+
+## Messias: diretor e questionários do Saeb
+- **Messias, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (7 respostas) · 2021: 67% (3 respostas) · 2023: 60% (5 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (7 respostas) · 2021: 86% (7 respostas) · 2023: 100% (5 respostas).
+  - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 14% (7 respostas) · 2021: 0% (7 respostas) · 2023: 0% (5 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 81% (16 respostas) · 2021: 81% (16 respostas) · 2023: 67% (15 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 25% (16 respostas) · 2021: 25% (16 respostas).
+
+## Messias: dinheiro da educação: quanto entra e onde vai
+- **Messias, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
+  - Prêmio do Fundeb por melhorar (VAAR): a rede não recebeu em 2025 (faltou cumprir alguma das condições).
+  - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 3,1 mi em 2027 (estimativa, com o índice ainda preliminar), ou 33 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
+  - Se a nota do IQEAL subir 0,01 (com os outros municípios parados), a prefeitura ganha cerca de R$ 70 mil a mais por ano.
+  - Como funciona: o VAAR é parte da complementação da União ao Fundeb e vai para a rede que cumpre as condições (entre elas, 80% dos alunos no Saeb) e melhora atendimento e aprendizagem medida pelo Saeb, a prova do Ideb; conta a melhora, não o nível. O ICMS educacional de Alagoas reparte 18% da cota municipal do ICMS pelo IQEAL (nota de qualidade educacional da SEPLAG e da SEDUC), comparando a nota do município com a soma dos 102. Os dois já estão dentro do Fundeb e do ICMS: melhorar não traz dinheiro à parte, aumenta essa parte.
+  - VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686).
+- **Messias, dinheiro travado ou que deixou de entrar:**
+  - VAAR que deixou de entrar em 2025 e 2026 por condição não cumprida ou resultado que não melhorou: entre R$ 3,5 mi e R$ 4,5 mi (estimativa do plano da rede).
+- **Messias, atenção, o que estes números cobrem:** Total de referência: a despesa liquidada na função Educação que a prefeitura declarou ao Tesouro em 2025, R$ 39,0 mi. As porcentagens abaixo são partes desse total, não de todo o dinheiro da educação no município. Por tipo (pessoal, custeio, investimento e dívida): 100% desse total. Com que dinheiro foi pago (fonte de recurso): 100% desse total. Itens destacados (empresas, terceirizados, entidades, temporários, material, obras): mostram os maiores gastos, mas não somam o total; por isso, sem porcentagem. Por área (Siope): é o que a prefeitura declarou ao Siope, com classificação própria; não soma exatamente o total do Tesouro.
+- **Messias, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 170 mil (empenhada: R$ 39,2 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 247 mil para os caixas escolares do município em 2025, escolas municipais e estaduais juntas); aparece na seção do PDDE; o PDDE por escola ainda não foi carregado para este município. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
+- **Messias, receitas, o que temos e o que falta:** Do total de referência, 100% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios). Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 40,5 mi; salário-educação, R$ 2,0 mi; programas do FNDE, R$ 646 mil; Estado, R$ 547 mil; rendimentos de aplicação, R$ 149 mil. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 57,3 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 57,5 mi). Saldo com que 2025 começou: R$ -165 mil de dinheiro carimbado para a educação em caixa em 31/12/2024, dos quais R$ -75 mil de precatórios; parte já tinha destino em contas a pagar. A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: o que foi pago em cada contrato.
+- **Messias, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
 - **Messias, gasto com educação por aluno (2025):** R$ 11.323 (total R$ 39,0 mi); mediana do estado R$ 13.677.
 - **Messias, Fundeb por aluno (2025):** R$ 8.973 (total R$ 30,9 mi); mediana do estado R$ 11.716.
 - **Messias, receita corrente por habitante (2025):** R$ 7.514 (total R$ 115,8 mi); mediana do estado R$ 8.447.
 - **Messias, VAAR por aluno, 2025 e 2026:** R$ 0; mediana do estado R$ 1.394.
 - **Messias, Fundeb como parte da receita corrente da prefeitura (2025):** 27%. É quanto a educação pesa no caixa do município.
 - **Messias, repasses do FNDE por aluno (2025):** R$ 690 (merenda, transporte, salário-educação).
-- **Messias, aplicado em educação, % dos impostos (2025):** 26,2%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: Siope.
-- **Messias, Fundeb pago aos profissionais (2025):** 73,0%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: Siope.
-- **Messias, Fundeb que sobrou no ano (2025):** 9,3%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: Siope.
+- **Messias, aplicado em educação, % dos impostos (2025):** 26,2%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Messias, Fundeb pago aos profissionais (2025):** 73,0%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Messias, Fundeb que sobrou no ano (2025):** 9,3%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Messias, dinheiro que entra na educação, de 2021 a 2025:** Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Fundeb: cota do município: 2021: R$ 17,7 mi · 2022: R$ 16,5 mi · 2023: R$ 17,3 mi · 2024: R$ 20,4 mi · 2025: R$ 20,5 mi.
+  - Fundeb: complementação da União: 2022: R$ 7,3 mi · 2023: R$ 8,0 mi · 2024: R$ 9,1 mi · 2025: R$ 10,4 mi.
+  - Complementação VAAR do Fundeb, valor apurado: 2024: R$ 328 mil.
+  - Salário-educação recebido: 2021: R$ 299 mil · 2022: R$ 345 mil · 2023: R$ 396 mil · 2024: R$ 1,6 mi · 2025: R$ 1,8 mi; a conferir: 2024, mais que o triplo do ano anterior.
+  - Merenda escolar (PNAE) recebida: 2021: R$ 347 mil · 2022: R$ 324 mil · 2023: R$ 503 mil · 2024: R$ 515 mil · 2025: R$ 463 mil.
+  - Transporte escolar (PNATE) recebido: 2021: R$ 84.239 · 2022: R$ 131 mil · 2023: R$ 73.689 · 2024: R$ 69.748 · 2025: R$ 82.299.
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 179 mil · 2024: R$ 179 mil.
+  - Liberado pelo FNDE à prefeitura: manutenção da educação infantil: 2024: R$ 137 mil · 2025: R$ 114 mil.
+  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2024: R$ 469 mil.
+  - Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos: 2022: R$ 19.800.
+  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 190 mil · 2022: R$ 167 mil · 2023: R$ 203 mil · 2024: R$ 126 mil · 2025: R$ 247 mil.
+- **Messias, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
+  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 32,8 mi · 2023: R$ 33,8 mi · 2024: R$ 38,5 mi · 2025: R$ 42,1 mi.
+  - Receita: cota do ICMS: 2022: R$ 8,9 mi · 2023: R$ 9,9 mi · 2024: R$ 10,5 mi · 2025: R$ 9,4 mi.
+  - Receita: ISS: 2022: R$ 943 mil · 2023: R$ 1,5 mi · 2024: R$ 1,6 mi · 2025: R$ 2,7 mi.
+  - Receita: IPTU: 2022: R$ 44.134 · 2023: R$ 38.134 · 2024: R$ 489 mil · 2025: R$ 171 mil.
+  - Receita: cota do IPVA: 2022: R$ 571 mil · 2023: R$ 692 mil · 2024: R$ 729 mil · 2025: R$ 892 mil.
+  - Receita: ITBI: 2022: R$ 57.391 · 2023: R$ 193 mil · 2024: R$ 217 mil · 2025: R$ 428 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 1,7 mi · 2023: R$ 2,0 mi · 2024: R$ 1,2 mi · 2025: R$ 1,5 mi.
+  - Receita: ITR: 2022: R$ 40.147 · 2023: R$ 132 mil · 2024: R$ 68.554 · 2025: R$ 41.579.
+  - Receita: cota do IPI-exportação: 2022: R$ 3.302 · 2023: R$ 4.562 · 2024: R$ 10.338 · 2025: R$ 11.131.
+  - Recebido para a educação: Fundeb: 2022: R$ 31,4 mi · 2023: R$ 33,6 mi · 2024: R$ 39,0 mi · 2025: R$ 40,5 mi.
+  - Recebido para a educação: salário-educação: 2022: R$ 345 mil · 2023: R$ 396 mil · 2024: R$ 1,6 mi · 2025: R$ 2,0 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 475 mil · 2023: R$ 757 mil · 2024: R$ 1,1 mi · 2025: R$ 646 mil.
+  - Recebido para a educação: verba do Estado: 2024: R$ 306 mil · 2025: R$ 547 mil.
+  - Recebido para a educação: convênios com a União: 2024: R$ 316 mil.
+  - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 179 mil · 2023: R$ 354 mil · 2024: R$ 156 mil · 2025: R$ 149 mil.
+  - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2022: R$ 23,6 mi · 2023: −R$ 7,6 mi · 2024: −R$ 165 mil · 2025: −R$ 5,5 mi.
+  - Em caixa em 31/12: precatórios do Fundef e do Fundeb: 2023: −R$ 5,6 mi · 2024: R$ -75.159 · 2025: R$ -13.585.
+- **Messias, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com fundamental: 2021: R$ 15,4 mi · 2022: R$ 18,1 mi · 2023: R$ 23,2 mi · 2024: R$ 22,7 mi · 2025: R$ 21,1 mi.
+  - Gasto com pré-escola: 2021: R$ 1,3 mi · 2022: R$ 2,8 mi · 2023: R$ 3,0 mi · 2024: R$ 4,0 mi · 2025: R$ 3,8 mi.
+  - Gasto com creche: 2021: R$ 547 mil · 2022: R$ 3,0 mi · 2023: R$ 3,0 mi · 2024: R$ 2,9 mi · 2025: R$ 2,3 mi; a conferir: 2022, mais que o triplo do ano anterior.
+  - Gasto com EJA: 2021: R$ 562 mil · 2022: R$ 2,3 mi · 2023: R$ 2,5 mi · 2024: R$ 2,2 mi · 2025: R$ 2,9 mi; a conferir: 2022, mais que o triplo do ano anterior.
+  - Gasto com educação especial: 2023: R$ 6.111.
+  - Gasto com administração geral da educação: 2021: R$ 2,3 mi · 2022: R$ 3,4 mi · 2023: R$ 3,0 mi · 2024: R$ 4,8 mi · 2025: R$ 9,1 mi.
+  - Gasto com merenda: 2021: R$ 275 mil · 2022: R$ 398 mil · 2023: R$ 467 mil · 2024: R$ 461 mil · 2025: R$ 442 mil.
+  - Gasto com transporte escolar: 2021: R$ 141 mil · 2022: R$ 96.497 · 2024: R$ 313 mil · 2025: R$ 942 mil; a conferir: 2025, mais que o triplo do ano anterior.
+- **Messias, despesa com educação por tipo, pela contabilidade enviada ao Tesouro, de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
+  - Despesa com educação: pessoal e encargos: 2021: R$ 14,0 mi · 2022: R$ 20,6 mi · 2023: R$ 28,7 mi · 2024: R$ 26,3 mi · 2025: R$ 28,2 mi.
+  - Despesa com educação: custeio (o dia a dia): 2021: R$ 2,0 mi · 2022: R$ 6,4 mi · 2023: R$ 4,9 mi · 2024: R$ 8,6 mi · 2025: R$ 9,9 mi.
+  - Despesa com educação: obras, equipamentos e inversões: 2021: R$ 1,3 mi · 2022: R$ 869 mil · 2023: R$ 109 mil · 2024: R$ 1,3 mi · 2025: R$ 896 mil.
+  - Despesa com educação: contratos por tempo determinado: 2021: R$ 4,0 mi · 2022: R$ 9,5 mi · 2023: R$ 12,2 mi · 2024: R$ 13,4 mi · 2025: R$ 14,9 mi.
+  - Despesa com educação: serviços contratados de empresas: 2021: R$ 818 mil · 2022: R$ 2,9 mi · 2023: R$ 2,0 mi · 2024: R$ 4,2 mi · 2025: R$ 3,2 mi.
+  - Despesa com educação: repasses a entidades sem fins lucrativos: 2024: R$ 824 mil · 2025: R$ 1,5 mi.
+  - Despesa com educação: obras e instalações: 2021: R$ 1,2 mi · 2022: R$ 461 mil · 2025: R$ 194 mil.
+- **Messias, com que dinheiro a educação foi paga (fonte de recurso), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
+  - Despesa com educação: paga com recursos livres da prefeitura: 2022: R$ 594 mil · 2023: R$ 5,1 mi · 2024: R$ 7,1 mi · 2025: R$ 5,6 mi.
+  - Despesa com educação: paga com o Fundeb: 2022: R$ 23,5 mi · 2023: R$ 23,0 mi · 2024: R$ 25,7 mi · 2025: R$ 29,7 mi.
+  - Despesa com educação: paga com precatórios do Fundef e do Fundeb: 2023: R$ 4,6 mi · 2024: R$ 75.159 · 2025: R$ 13.794.
+  - Despesa com educação: paga com o salário-educação: 2022: R$ 279 mil · 2023: R$ 404 mil · 2024: R$ 1,6 mi · 2025: R$ 2,0 mi.
+  - Despesa com educação: paga com programas do FNDE (PDDE, merenda, transporte e outros): 2022: R$ 520 mil · 2023: R$ 637 mil · 2024: R$ 1,1 mi · 2025: R$ 970 mil.
+  - Despesa com educação: paga com dinheiro do Estado (convênios e programas): 2024: R$ 211 mil · 2025: R$ 703 mil.
+- **Messias, para comparar, de 2021 a 2025:**
+  - Mínimo que a prefeitura devia aplicar em ensino (25%): 2021: R$ 9,0 mi · 2022: R$ 11,2 mi · 2023: R$ 12,1 mi · 2024: R$ 13,4 mi · 2025: R$ 14,4 mi.
+  - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 9,1 mi · 2022: R$ 12,9 mi · 2023: R$ 12,9 mi · 2024: R$ 14,7 mi · 2025: R$ 15,0 mi.
+  - Fundeb em salários da educação (mínimo 70%): 2021: 74,4% · 2022: 84,4% · 2023: 81,5% · 2024: 72,3% · 2025: 73,0%.
+  - Parte da despesa com educação que vai para pessoal: 2021: 81,1% · 2022: 74,0% · 2023: 85,1% · 2024: 72,5% · 2025: 72,4%.
+  - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 2,1% · 2023: 15,2% · 2024: 19,7% · 2025: 14,3%.
+  - Gasto em educação por aluno (liquidado): 2021: R$ 5.651 · 2022: R$ 8.706 · 2023: R$ 10.263 · 2024: R$ 10.580 · 2025: R$ 11.323.
+- **Messias, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+- **Messias, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 347 mil e a rede declarou R$ 275 mil: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 324 mil e a rede declarou R$ 398 mil: R$ 74 mil saíram do caixa da prefeitura (19%); 2023, a União mandou R$ 503 mil e a rede declarou R$ 467 mil: a rede declarou menos do que a União mandou (a conferir); 2024, a União mandou R$ 515 mil e a rede declarou R$ 461 mil: a rede declarou menos do que a União mandou (a conferir); 2025, a União mandou R$ 463 mil e a rede declarou R$ 442 mil: a rede declarou menos do que a União mandou (a conferir).
+- **Messias, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 84 mil e a rede declarou R$ 141 mil: R$ 57 mil saíram do caixa da prefeitura (40%); 2022, a União mandou R$ 131 mil e a rede declarou R$ 96 mil: a rede declarou menos do que a União mandou (a conferir); 2024, a União mandou R$ 70 mil e a rede declarou R$ 313 mil: R$ 243 mil saíram do caixa da prefeitura (78%); 2025, a União mandou R$ 82 mil e a rede declarou R$ 942 mil: R$ 860 mil saíram do caixa da prefeitura (91%).
+- **Messias, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
 ## Messias: oportunidades: o que faz entrar mais dinheiro
-- **Messias, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 780 mil e R$ 1,0 milhão do VAAR em 2027. É estimativa, não promessa. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
-- **Messias, VAAR: mais alunos no aprendizado adequado (R$ 13 mil a R$ 14 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 10 mil por ano: cerca de R$ 603 por aluno que chega lá. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
-- **Messias, VAAR: informar a situação final de cada aluno no Censo (R$ 24 mil a R$ 26 mil por ano).** 47 alunos ficaram sem situação final (aprovado, reprovado ou abandono) informada no Censo de 2025. Cada aluno registrado vale cerca de R$ 537 por ano no VAAR; registrar todos vale entre R$ 20 mil e R$ 30 mil. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Gestão Escolar.
-- **Messias, ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano).** No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
-- **Messias, ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 70 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
-- **Messias, Fundeb: vagas de creche (R$ 724 mil a R$ 897 mil por ano).** Para atender metade das crianças de 0 a 3 anos, faltam cerca de 96 vagas (população do Censo 2022). Cada vaga traz de R$ 7.538 (parcial) a R$ 9.347 (integral) por ano do Fundeb: entre R$ 720 mil e R$ 900 mil por ano. É receita, não sobra: a vaga também tem custo. É estimativa, não promessa.
-- **Messias, Fundeb: vagas de pré-escola (R$ 264 mil a R$ 344 mil por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 38 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 260 mil e R$ 340 mil por ano. É receita, não sobra: a vaga também tem custo. É estimativa, não promessa.
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+- **Messias, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 780 mil e R$ 1,0 milhão do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
+- **Messias, VAAR: mais alunos no aprendizado adequado (R$ 13 mil a R$ 14 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 10 mil por ano: cerca de R$ 603 por aluno que chega lá.
+- **Messias, VAAR: informar a situação final de cada aluno no Censo (R$ 24 mil a R$ 26 mil por ano).** 47 alunos ficaram sem situação final (aprovado, reprovado ou abandono) informada no Censo de 2025. Cada aluno registrado vale cerca de R$ 537 por ano no VAAR; registrar todos vale entre R$ 20 mil e R$ 30 mil.
+- **Messias, ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano).** No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano.
+- **Messias, ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 70 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano.
+- **Messias, Fundeb: vagas de creche (R$ 724 mil a R$ 897 mil por ano).** Para atender metade das crianças de 0 a 3 anos, faltam cerca de 96 vagas (população do Censo 2022). Cada vaga traz de R$ 7.538 (parcial) a R$ 9.347 (integral) por ano do Fundeb: entre R$ 720 mil e R$ 900 mil por ano. É receita, não sobra: a vaga também tem custo.
+- **Messias, Fundeb: vagas de pré-escola (R$ 264 mil a R$ 344 mil por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 38 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 260 mil e R$ 340 mil por ano. É receita, não sobra: a vaga também tem custo.
+- **Messias, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Messias: onde o esforço rende mais (reais por ano para cada aluno alcançado)
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano) (botão de informação de cada alavanca).
+
 1. **Messias, VAAR: mais alunos no aprendizado adequado:** R$ 603 por ano para cada aluno que chega ao adequado; 22 alunos a alcançar; todos: R$ 13 mil a R$ 14 mil por ano.
 2. **Messias, VAAR: informar a situação final de cada aluno no Censo:** R$ 537 por ano para cada aluno com a situação final informada; 47 alunos a alcançar; todos: R$ 24 mil a R$ 26 mil por ano.
 
@@ -94,7 +211,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Messias, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 1 de 5 (20%). Subiram desde 2023: 3 de 5.
 - **Messias, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
-Escolas de Messias pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
+Escolas de Messias pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **Messias, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Dinah Fonseca Duarte (5º ano matemática, faltam 1,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano) mostra as escolas por grupo.
 - **Messias, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Unidade Escolar de Ensino Fundamental Idelfonso Prado de Ome (5º ano matemática, faltam 1,7).
 - **Messias, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal Professora Maria Marluce Raimundo da Silva (5º ano matemática, faltam 13,7); Escola Municipal de Educacao Basica Emilio de Maia (5º ano matemática, faltam 16,7); Unidade Escolar de Ensino Fundamental Idelfonso Prado de Ome (5º ano português, faltam 17,4); Escola Sandra Lucia de Oliveira (5º ano português, faltam 20,2).
@@ -102,15 +219,15 @@ Escolas de Messias pelo Saeb de 2025, em grupos pela distância do aprendizado a
 - **Messias, já no adequado** (média no adequado ou acima): 3 escolas. Escola Municipal de Educacao Basica Dinah Fonseca Duarte (5º ano português); Escola Municipal de Educacao Basica Emilio de Maia (5º ano português); Escola Municipal Professora Maria Marluce Raimundo da Silva (5º ano português).
 - **Messias, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano) mostra as escolas por grupo.
 
-O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
 ## Messias: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Messias que estão à frente de Messias em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
-- **Messias, com quem aprender em mudança do Ideb anos iniciais, 2019 a 2025** (Messias: −0,5): Traipu está à frente, com +2,5 (3.626 alunos no VAAR, renda R$ 600); Porto Real do Colégio está à frente, com +2,3 (2.455 alunos no VAAR, renda R$ 571).
-- **Messias, com quem aprender em mudança do Ideb anos finais, 2019 a 2025** (Messias: −0,2): Campo Grande está à frente, com +2,5 (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com +2,4 (1.156 alunos no VAAR, renda R$ 553).
-- **Messias, com quem aprender em aprendizado adequado no 9º ano** (Messias: 13%): Campo Grande está à frente, com 75% (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com 68% (1.156 alunos no VAAR, renda R$ 553).
-- **Messias, com quem aprender em Ideb anos finais** (Messias: 4,3): Campo Grande está à frente, com 6,7 (1.244 alunos no VAAR, renda R$ 550); Belo Monte está à frente, com 6,6 (1.156 alunos no VAAR, renda R$ 553).
+- **Messias, com quem aprender em mudança do Ideb anos iniciais, 2019 a 2025** (Messias: −0,5): Traipu está à frente, com +2,5 (3.626 alunos no VAAR, renda domiciliar média por pessoa R$ 600); Porto Real do Colégio está à frente, com +2,3 (2.455 alunos no VAAR, renda domiciliar média por pessoa R$ 571).
+- **Messias, com quem aprender em mudança do Ideb anos finais, 2019 a 2025** (Messias: −0,2): Campo Grande está à frente, com +2,5 (1.244 alunos no VAAR, renda domiciliar média por pessoa R$ 550); Belo Monte está à frente, com +2,4 (1.156 alunos no VAAR, renda domiciliar média por pessoa R$ 553).
+- **Messias, com quem aprender em aprendizado adequado no 9º ano** (Messias: 13%): Campo Grande está à frente, com 75% (1.244 alunos no VAAR, renda domiciliar média por pessoa R$ 550); Belo Monte está à frente, com 68% (1.156 alunos no VAAR, renda domiciliar média por pessoa R$ 553).
+- **Messias, com quem aprender em Ideb anos finais** (Messias: 4,3): Campo Grande está à frente, com 6,7 (1.244 alunos no VAAR, renda domiciliar média por pessoa R$ 550); Belo Monte está à frente, com 6,6 (1.156 alunos no VAAR, renda domiciliar média por pessoa R$ 553).
 
 ## Messias: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Messias, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Messias, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2705200/2702553) põe as redes lado a lado.
@@ -118,29 +235,29 @@ Redes de Alagoas com população parecida com a de Messias, lado a lado. Parecid
 - **Estrela de Alagoas, comparada com Messias** (2.131 alunos contados no VAAR; Messias tem 2.784): Ideb anos iniciais 5,6 (Messias: 5,6); Ideb anos finais 4,5 (Messias: 4,3); aprendizado adequado no 5º ano 40% (Messias: 41%); alunos alfabetizados no 2º ano 60% (Messias: 52%); gasto com educação por aluno R$ 11.316 (Messias: R$ 11.323); VAAR por aluno, 2025 e 2026 R$ 1.834 (Messias: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Messias: R$ 1.436). Lado a lado no Observatório: [Messias e Estrela de Alagoas](https://edutrilha.com.br/observatorio/comparar/2705200/2702553).
 - **Canapi, comparada com Messias** (3.237 alunos contados no VAAR; Messias tem 2.784): Ideb anos iniciais 6,6 (Messias: 5,6); Ideb anos finais 5,4 (Messias: 4,3); aprendizado adequado no 5º ano 54% (Messias: 41%); alunos alfabetizados no 2º ano 79% (Messias: 52%); gasto com educação por aluno R$ 12.991 (Messias: R$ 11.323); VAAR por aluno, 2025 e 2026 R$ 2.227 (Messias: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Messias: R$ 1.436). Lado a lado no Observatório: [Messias e Canapi](https://edutrilha.com.br/observatorio/comparar/2705200/2701605).
 - **Inhapi, comparada com Messias** (3.276 alunos contados no VAAR; Messias tem 2.784): Ideb anos iniciais 6,6 (Messias: 5,6); Ideb anos finais 4,6 (Messias: 4,3); aprendizado adequado no 5º ano 64% (Messias: 41%); alunos alfabetizados no 2º ano 74% (Messias: 52%); gasto com educação por aluno R$ 15.893 (Messias: R$ 11.323); VAAR por aluno, 2025 e 2026 R$ 982 (Messias: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 706 (Messias: R$ 1.436). Lado a lado no Observatório: [Messias e Inhapi](https://edutrilha.com.br/observatorio/comparar/2705200/2703304).
-- **Mediana das redes municipais do estado, para comparar com Messias:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
+- **Mediana das redes municipais do estado, para comparar com Messias:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
 ## Messias: posição entre as redes municipais de Alagoas
-- **Messias, Ideb anos iniciais (2025):** 5,6; 82º de 102; mediana 6,2. Fonte: Inep.
-- **Messias, mudança do Ideb anos iniciais, 2019 a 2025:** −0,5; 101º de 101; mediana +1,1. Fonte: Inep.
-- **Messias, Ideb anos finais (2025):** 4,3; 90º de 101; mediana 5,0. Fonte: Inep.
-- **Messias, mudança do Ideb anos finais, 2019 a 2025:** −0,2; 98º de 100; mediana +0,7. Fonte: Inep.
-- **Messias, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 41%; 88º de 102; mediana 54%. Fonte: Saeb/Inep.
-- **Messias, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 13%; 96º de 102; mediana 24%. Fonte: Saeb/Inep.
+- **Messias, Ideb anos iniciais (2025):** 5,6; 82º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Messias, mudança do Ideb anos iniciais, 2019 a 2025:** −0,5; 101º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Messias, Ideb anos finais (2025):** 4,3; 90º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Messias, mudança do Ideb anos finais, 2019 a 2025:** −0,2; 98º de 100; mediana +0,7. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Messias, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 41%; 88º de 102; mediana 54%. Fonte: [Saeb/Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
+- **Messias, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 13%; 96º de 102; mediana 24%. Fonte: [Saeb/Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Messias, alunos alfabetizados no 2º ano:** 52%; 86º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
-- **Messias, distorção idade-série no fundamental:** 7,4%; 35º de 102; mediana 8,6%. Fonte: Inep.
-- **Messias, crianças de 0 a 3 anos na creche:** 41%; 65º de 102; mediana 46%. Fonte: Censo Escolar e IBGE.
-- **Messias, crianças de 4 e 5 anos na pré-escola:** 93%; 47º de 102; mediana 91%. Fonte: Censo Escolar e IBGE.
-- **Messias, tempo integral nos anos iniciais (rede municipal):** 31%; 59º de 102; mediana 35%. Fonte: Censo Escolar.
-- **Messias, aulas com formação adequada, anos iniciais:** 57%; 84º de 102; mediana 72%. Fonte: Inep.
-- **Messias, aulas com formação adequada, anos finais:** 60%; 22º de 102; mediana 50%. Fonte: Inep.
-- **Messias, VAAR por aluno, 2025 e 2026:** R$ 0; 84º de 102; mediana R$ 1.394. Fonte: FNDE.
-- **Messias, VAAR que deixou de entrar por aluno, 2025 e 2026:** R$ 1.436; 89º de 102; mediana R$ 0. Fonte: estimativa EduTrilha pela regra do VAAR.
-- **Messias, gasto com educação por aluno (2025):** R$ 11.323; 93º de 102, do maior para o menor; mediana R$ 13.677. Fonte: Tesouro/Siconfi.
+- **Messias, distorção idade-série no fundamental:** 7,4%; 35º de 102; mediana 8,6%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Messias, crianças de 0 a 3 anos na creche:** 41%; 65º de 102; mediana 46%. Fonte: [Censo Escolar e IBGE](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Messias, crianças de 4 e 5 anos na pré-escola:** 93%; 47º de 102; mediana 91%. Fonte: [Censo Escolar e IBGE](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Messias, tempo integral nos anos iniciais (rede municipal):** 31%; 59º de 102; mediana 35%. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Messias, aulas com formação adequada, anos iniciais:** 57%; 84º de 102; mediana 72%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Messias, aulas com formação adequada, anos finais:** 60%; 22º de 102; mediana 50%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Messias, VAAR por aluno, 2025 e 2026:** R$ 0; 84º de 102; mediana R$ 1.394. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **Messias, VAAR que deixou de entrar por aluno, 2025 e 2026:** R$ 1.436; 89º de 102; 50 das 102 redes perderam. Fonte: estimativa EduTrilha pela regra do VAAR.
+- **Messias, gasto com educação por aluno (2025):** R$ 11.323; 93º de 102, do maior para o menor; mediana R$ 13.677. Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Messias, Fundeb por aluno (2025):** R$ 8.973; 97º de 102, do maior para o menor; mediana R$ 11.716. Fonte: Tesouro Nacional.
-- **Messias, receita corrente por habitante (2025):** R$ 7.514; 74º de 102, do maior para o menor; mediana R$ 8.447. Fonte: Siconfi.
-- **Messias, alunos por turma:** 23,3; 32º de 102, do maior para o menor; mediana 21,5. Fonte: Censo Escolar.
-- **Messias, renda por habitante, por mês (2022):** R$ 644; 72º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
+- **Messias, receita corrente por habitante (2025):** R$ 7.514; 74º de 102, do maior para o menor; mediana R$ 8.447. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Messias, alunos por turma:** 23,3; 32º de 102, do maior para o menor; mediana 21,5. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Messias, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 644; 72º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Messias, pessoas no CadÚnico:** 74%; 70º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
 ## Messias: quem oferece a educação no município
@@ -150,9 +267,9 @@ Redes de Alagoas com população parecida com a de Messias, lado a lado. Parecid
 
 ## Messias: outros indicadores (professores, trajetória dos alunos, o município)
 - **Messias, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 5.473; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: Siope.
-  - Gasto por aluno na pré-escola (2025): R$ 7.921; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: Siope.
-  - Gasto por aluno no fundamental (2025): R$ 9.112; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: Siope.
+  - Gasto por aluno na creche (2025): R$ 5.473; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 7.921; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 9.112; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com educação, % do PIB do município (2023): 10,2%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
 - **Messias, professores**
   - Salário médio de professor, 40 horas (2025): R$ 4.652; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
@@ -175,14 +292,15 @@ Redes de Alagoas com população parecida com a de Messias, lado a lado. Parecid
   - População rural (2022): 12,9%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
 ## Messias: perguntas que o gestor faz
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Messias recebeu do VAAR?**
 R$ 328 mil de 2023 a 2026 (2024: R$ 328 mil · 2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
 
 **Messias deixou de receber dinheiro do VAAR? Por quê?**
-Sim, pela estimativa da regra: R$ 3,5 mi a R$ 4,5 mi em 2025 e 2026, R$ 1.436 por aluno. Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 670 mil e R$ 910 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 710 mil e R$ 960 mil. É estimativa, não promessa. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,6 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,1 milhão e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,3 milhão. É estimativa, não promessa. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano) mostra o que entrou, o que deixou de entrar e as alavancas.
+Sim, pela estimativa da regra: R$ 3,5 mi a R$ 4,5 mi em 2025 e 2026, R$ 1.436 por aluno. Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 670 mil e R$ 910 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 710 mil e R$ 960 mil. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,6 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,1 milhão e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,3 milhão. É estimativa do EduTrilha; como é feita e o próximo passo estão em 'deficiências'.
 
 **Quanto Messias deve receber do VAAR em 2027?**
-Pela estimativa, a rede deve receber entre R$ 780 mil e R$ 1,0 milhão do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
+Pela estimativa, a rede deve receber entre R$ 780 mil e R$ 1,0 milhão do VAAR em 2027. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
 
 **O que Messias pode fazer para ganhar mais dinheiro para a educação?**
 As alavancas de maior valor: Fundeb: vagas de creche (R$ 724 mil a R$ 897 mil por ano); Fundeb: vagas de pré-escola (R$ 264 mil a R$ 344 mil por ano); ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano). São estimativas, não promessa. Vaga nova e tempo integral também têm custo.
@@ -204,103 +322,142 @@ Nas telas de Messias: [Resultados](https://edutrilha.com.br/observatorio/municip
 
 
 ## Messias: o que não se sabe
-- Todos os indicadores desta ficha têm dado.
+- Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
+
+## Messias: como ler o bloco de cada escola
+Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada número diz o ano; o que falta não aparece ou diz por quê.
+- **Ideb:** índice do Inep, de 0 a 10. Ideb = aprendizagem × aprovação: a aprendizagem é a nota padronizada do Saeb (de 0 a 10, feita das médias de português e matemática) e a aprovação é o rendimento da etapa (de 0 a 100%). Cada bloco mostra as edições 2019, 2021, 2023 e 2025, com essa composição. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Edição sem nota:** "não divulgado pelo Inep por participantes insuficientes no Saeb" é o ND da legenda do Inep (há também ND*, a pedido; ND**, situação adversa na aplicação; ND***, 20% ou mais do material extraviado); "a escola não tinha a etapa" quer dizer que o Inep não tem linha da escola naquela edição; "sem nota divulgada", que o Inep não publicou nota nem motivo.
+- **Trajetória (regra do EduTrilha):** compara a primeira edição com nota desde 2019 com a última, e as duas últimas com nota. Diferença menor que 0,3: estável; queda de 0,7 ou mais: queda grande. "Pela aprendizagem" ou "pela aprovação" diz qual parte pesou mais: a mudança do Ideb é dividida em duas partes que somam a mudança toda (a da nota, com a aprovação média das duas edições, e a da aprovação, com a nota média), a mesma conta do cartão 'O que puxou o Ideb' do Observatório.
+- **Saeb e o adequado:** médias de português e matemática do Saeb, por escola (Inep). O corte do adequado é a proposta do Todos pela Educação (2006), não uma régua do Inep: 5º ano, 200 em português e 225 em matemática; 9º ano, 275 e 300. Fonte: [Todos pela Educação](https://todospelaeducacao.org.br/).
+- **Faixas (do EduTrilha):** até 5 pontos abaixo do corte, perto de chegar; de 5 a 25, no caminho; mais de 25, muito atrás.
+- **Fluxo:** dos alunos da etapa, quantos foram aprovados, reprovados ou abandonaram; a série aparece quando a aprovação dela fica 10 pontos ou mais abaixo da etapa. Fonte: [Inep, taxas de rendimento](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar).
+- **Indicadores do Inep por escola:** formação adequada (parte das aulas dadas por professor com licenciatura na área da aula); permanência dos professores (regularidade, de 0 a 5: quanto o corpo docente se manteve na escola nos últimos 5 anos); professores com esforço alto (níveis 5 e 6 do indicador de esforço: muitas turmas, escolas, etapas e alunos); distorção idade-série (alunos com 2 anos ou mais de atraso); Inse (nível socioeconômico dos alunos, de 1 a 8); complexidade de gestão (de 1 a 6: porte, turnos, etapas); horas de aula por dia e alunos por turma. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Perfil e escola:** matrículas, turmas, professores, itens do prédio, computadores, transporte, equipe, conselho e grêmio são o que a escola declarou ao Censo. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **A conferir (regra do EduTrilha):** salas declaradas acima de duas vezes as turmas mais 5, ou matrículas que dobram ou caem à metade de um ano para o outro (escolas com 30 alunos ou mais). O número é o que a escola declarou; falta conferir com ela.
 
 ## Messias: cada escola da rede
-12 escolas da rede municipal de Messias no Censo recente, em ordem de nome.
+12 escolas da rede municipal de Messias no Censo recente, em ordem de nome. A legenda está na seção anterior.
 
-### Centro Educacional Infantil Luiz Jose Carvalho Camelo (Messias, Inep 27056660)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056660).
-- **Perfil (Censo 2025):** urbana; 158 alunos; 9 turmas (17,6 alunos por turma); 5 professores; matrículas por etapa: creche 100, pré-escola 58; 5 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
+### [Centro Educacional Infantil Luiz Jose Carvalho Camelo](https://edutrilha.com.br/observatorio/escola/27056660) (Messias, Inep 27056660)
+- **Perfil (Censo 2025):** creche e pré-escola; urbana; 158 alunos; 9 turmas; 5 professores; 5 em tempo integral; educação especial: 10 alunos, 6% (rede municipal: 4,6%); complexidade de gestão (Inep) 2 de 6.
+- **Escola (Censo 2025):** falta sala de repouso, biblioteca ou sala de leitura, rampa e sala de atendimento especializado; tem parque infantil, banheiro infantil, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório e banheiro acessível; transporte escolar público para 52 alunos; equipe declarada: com psicólogo e assistente social; sem bibliotecário, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Centro Educacional Municipal Luiz de Amorim Leao e Extensoes (Messias, Inep 27029930)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27029930).
-- **Perfil (Censo 2025):** anos finais; urbana; 1.025 alunos; 34 turmas (30,1 alunos por turma); 51 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 823, EJA 202; 164 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
-- **Professores e trajetória:** aulas com formação adequada nos anos finais 59%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos finais 13,6%.
-- **Ideb dos anos finais:** 2019: 4,5 · 2021: 4,1 · 2023: 4,2 · 2025: 4,3.
-- **Saeb 2025, 9º ano, português:** média 234; muito atrás, com muito espaço para subir; faltam 40,5 pontos para o adequado; aprovação 97%; Ideb 4,3; 823 matrículas na etapa. A Centro Educacional Municipal Luiz de Amorim Leao e Extensoes está 40,5 pontos abaixo do adequado em Língua Portuguesa no 9º ano: tem muito espaço para subir.
-- **Saeb 2025, 9º ano, matemática:** média 231; muito atrás, com muito espaço para subir; faltam 69,0 pontos para o adequado; aprovação 97%; Ideb 4,3; 823 matrículas na etapa. A Centro Educacional Municipal Luiz de Amorim Leao e Extensoes está 69,0 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
+### [Centro Educacional Municipal Luiz de Amorim Leao e Extensoes](https://edutrilha.com.br/observatorio/escola/27029930) (Messias, Inep 27029930)
+- **Perfil (Censo 2025):** anos finais; urbana; 1.025 alunos (1.535 em 2019); 34 turmas (alunos por turma: 31,7 nos anos finais); 51 professores; 164 em tempo integral; horas de aula por dia: 5,0 nos anos finais; educação especial: 50 alunos, 5% (rede municipal: 4,6%); nível socioeconômico dos alunos (Inse, Inep) 4 de 8; complexidade de gestão (Inep) 5 de 6.
+- **Ideb dos anos finais:** 2019: 4,5 (aprendizagem 4,72 × aprovação 95%; português 238,8; matemática 244,6) · 2021: 4,1 (aprendizagem 4,40 × aprovação 94%; português 234,9; matemática 229,1) · 2023: 4,2 (aprendizagem 4,43 × aprovação 95%; português 233,2; matemática 232,4) · 2025: 4,3 (aprendizagem 4,42 × aprovação 97%; português 234,5; matemática 231,0). Trajetória: estável desde 2019; estável no último ciclo (2023 a 2025).
+- **Saeb 2025, 9º ano:** português 234,5 (adequado a partir de 275: faltam 40,5, muito atrás); matemática 231,0 (adequado a partir de 300: faltam 69,0, muito atrás).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos finais: aprovação 97,4%, reprovação 2,2%, abandono 0,4% (abandono em 2023: 1,7%).
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 59% nos anos finais; professores com curso superior: 86% nos anos finais; permanência dos professores na escola (regularidade, Inep) 3,6 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 57% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 13,6% nos anos finais.
+- **Escola (Censo 2025):** falta laboratório de informática e laboratório de ciências; tem água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa e sala de atendimento especializado; 1 computador ou tablet para os alunos; transporte escolar público para 706 alunos; equipe declarada: com psicólogo, bibliotecário, assistente social e coordenador pedagógico; sem fonoaudiólogo; conselho escolar: sim; grêmio estudantil: sim.
 
-### Creche Arlindo Eusebio da Silva (Messias, Inep 27052010)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052010).
-- **Perfil (Censo 2025):** urbana; 94 alunos; 5 turmas (18,8 alunos por turma); 5 professores; matrículas por etapa: creche 94; 94 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa, sala de atendimento especializado.
-- **Professores e trajetória:** regularidade dos professores 1,7 de 5.
+### [Creche Arlindo Eusebio da Silva](https://edutrilha.com.br/observatorio/escola/27052010) (Messias, Inep 27052010)
+- **Perfil (Censo 2025):** creche; urbana; 94 alunos (107 em 2019); 5 turmas; 5 professores; 94 em tempo integral; educação especial: 5 alunos, 5% (rede municipal: 4,6%); complexidade de gestão (Inep) 1 de 6.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 1,7 de 5.
+- **Escola (Censo 2025):** falta sala de repouso, biblioteca ou sala de leitura, rampa e sala de atendimento especializado; tem parque infantil, banheiro infantil, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório e banheiro acessível; transporte escolar público para 13 alunos; equipe declarada: com psicólogo e assistente social; sem bibliotecário, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Creche Joao Batista de Farias (Messias, Inep 27051820)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051820).
-- **Perfil (Censo 2025):** rural; 43 alunos; 3 turmas (14,3 alunos por turma); 3 professores; matrículas por etapa: creche 43; 43 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 1,3, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
-- **Professores e trajetória:** regularidade dos professores 1,1 de 5.
+### [Creche Joao Batista de Farias](https://edutrilha.com.br/observatorio/escola/27051820) (Messias, Inep 27051820)
+- **Perfil (Censo 2025):** creche; rural; 43 alunos (55 em 2019); 3 turmas; 3 professores; 43 em tempo integral; educação especial: 1 alunos, 2% (rede municipal: 4,6%); complexidade de gestão (Inep) 1 de 6.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 1,1 de 5.
+- **Escola (Censo 2025):** falta parque infantil, sala de repouso, banheiro acessível, rampa e sala de atendimento especializado; tem banheiro infantil, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório e biblioteca ou sala de leitura; transporte escolar público para 42 alunos; equipe declarada: com psicólogo e assistente social; sem bibliotecário, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Creche Margarida Maia de Omena e Extensao (Messias, Inep 27029956)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27029956).
-- **Perfil (Censo 2025):** urbana; 83 alunos; 5 turmas (16,6 alunos por turma); 5 professores; matrículas por etapa: creche 83; 83 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 2,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
-- **Professores e trajetória:** regularidade dos professores 2,0 de 5.
+### [Creche Margarida Maia de Omena e Extensao](https://edutrilha.com.br/observatorio/escola/27029956) (Messias, Inep 27029956)
+- **Perfil (Censo 2025):** creche; urbana; 83 alunos (120 em 2019); 5 turmas; 5 professores; 83 em tempo integral; complexidade de gestão (Inep) 1 de 6.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 2,0 de 5.
+- **Escola (Censo 2025):** falta sala de repouso, refeitório, biblioteca ou sala de leitura, banheiro acessível, rampa e sala de atendimento especializado; tem parque infantil, banheiro infantil, material pedagógico para a educação infantil, água potável, banheiro e cozinha; transporte escolar público para 74 alunos; equipe declarada: com psicólogo e assistente social; sem bibliotecário, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Escola Municipal de Educacao Basica Dinah Fonseca Duarte (Messias, Inep 27238008)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27238008).
-- **Perfil (Censo 2025):** anos iniciais; urbana; 288 alunos; 11 turmas (26,2 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 288; 80 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** internet para os alunos, sala de atendimento especializado.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; regularidade dos professores 2,1 de 5; distorção idade-série nos anos iniciais 3,5%.
-- **Ideb dos anos iniciais:** 2019: 6,8 · 2021: 6,2 · 2023: 6,2 · 2025: 6,2.
-- **Saeb 2025, 5º ano, português:** média 218; já no adequado; aprovação 100%; Ideb 6,2; 288 matrículas na etapa. A Escola Municipal de Educacao Basica Dinah Fonseca Duarte já está no adequado em Língua Portuguesa no 5º ano (média 218,5). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 223; por pouco do adequado; faltam 1,8 pontos para o adequado; aprovação 100%; Ideb 6,2; 288 matrículas na etapa. A Escola Municipal de Educacao Basica Dinah Fonseca Duarte ficou a 1,8 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
+### [Escola Municipal de Educacao Basica Dinah Fonseca Duarte](https://edutrilha.com.br/observatorio/escola/27238008) (Messias, Inep 27238008)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 288 alunos (445 em 2019); 11 turmas (alunos por turma: 26,2 nos anos iniciais); 13 professores; 80 em tempo integral; horas de aula por dia: 5,1 nos anos iniciais; educação especial: 15 alunos, 5% (rede municipal: 4,6%); nível socioeconômico dos alunos (Inse, Inep) 4 de 8; complexidade de gestão (Inep) 2 de 6.
+- **Ideb dos anos iniciais:** 2019: 6,8 (aprendizagem 6,81 × aprovação 100%; português 224,9; matemática 249,3) · 2021: 6,2 (aprendizagem 6,21 × aprovação 100%; português 218,3; matemática 224,3) · 2023: 6,2 (aprendizagem 6,21 × aprovação 100%; português 215,4; matemática 226,7) · 2025: 6,2 (aprendizagem 6,19 × aprovação 100%; português 218,5; matemática 223,2). Trajetória: caiu 0,6 desde 2019, pela aprendizagem; estável no último ciclo (2023 a 2025).
+- **Saeb 2025, 5º ano:** português 218,5 (adequado a partir de 200: já no adequado); matemática 223,2 (adequado a partir de 225: faltam 1,8, perto de chegar).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 78% nos anos iniciais; professores com curso superior: 77% nos anos iniciais; permanência dos professores na escola (regularidade, Inep) 2,1 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 31% nos anos iniciais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 3,5% nos anos iniciais.
+- **Escola (Censo 2025):** falta laboratório de informática, laboratório de ciências, internet para os alunos e sala de atendimento especializado; tem água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, quadra de esportes, banheiro acessível e rampa; nenhum computador ou tablet para os alunos; transporte escolar público para 95 alunos; equipe declarada: com psicólogo, assistente social e coordenador pedagógico; sem bibliotecário e fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
 
-### Escola Municipal de Educacao Basica Emilio de Maia (Messias, Inep 27313018)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27313018).
-- **Perfil (Censo 2025):** anos iniciais; urbana; 354 alunos; 16 turmas (22,1 alunos por turma); 15 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 88, anos iniciais 266; 70 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 53%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 2,6%.
-- **Ideb dos anos iniciais:** 2019: 6,1 · 2023: 5,1 · 2025: 5,6.
-- **Saeb 2025, 5º ano, português:** média 204; já no adequado; aprovação 100%; Ideb 5,6; 266 matrículas na etapa. A Escola Municipal de Educacao Basica Emilio de Maia já está no adequado em Língua Portuguesa no 5º ano (média 203,6). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 208; no caminho; faltam 16,7 pontos para o adequado; aprovação 100%; Ideb 5,6; 266 matrículas na etapa. A Escola Municipal de Educacao Basica Emilio de Maia está a 16,7 pontos do adequado em Matemática no 5º ano.
+### [Escola Municipal de Educacao Basica Emilio de Maia](https://edutrilha.com.br/observatorio/escola/27313018) (Messias, Inep 27313018)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 354 alunos (265 em 2019); 16 turmas (alunos por turma: 24,2 nos anos iniciais); 15 professores; 70 em tempo integral; horas de aula por dia: 5,1 nos anos iniciais; educação especial: 17 alunos, 5% (rede municipal: 4,6%); nível socioeconômico dos alunos (Inse, Inep) 3 de 8; complexidade de gestão (Inep) 3 de 6.
+- **Ideb dos anos iniciais:** 2019: 6,1 (aprendizagem 6,13 × aprovação 100%; português 198,2; matemática 238,9) · 2021: não divulgado pelo Inep por participantes insuficientes no Saeb · 2023: 5,1 (aprendizagem 5,09 × aprovação 100%; português 183,6; matemática 198,2) · 2025: 5,6 (aprendizagem 5,64 × aprovação 100%; português 203,6; matemática 208,3). Trajetória: caiu 0,5 desde 2019, pela aprendizagem; subiu 0,5 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 5º ano:** português 203,6 (adequado a partir de 200: já no adequado); matemática 208,3 (adequado a partir de 225: faltam 16,7, no caminho).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 53% nos anos iniciais; professores com curso superior: 64% nos anos iniciais; permanência dos professores na escola (regularidade, Inep) 2,6 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 55% nos anos iniciais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 2,6% nos anos iniciais.
+- **Escola (Censo 2025):** falta biblioteca ou sala de leitura, quadra de esportes, laboratório de informática, laboratório de ciências, internet para os alunos e sala de atendimento especializado; tem água potável, banheiro, cozinha, refeitório, banheiro acessível e rampa; nenhum computador ou tablet para os alunos; transporte escolar público para 114 alunos; equipe declarada: com psicólogo, assistente social e coordenador pedagógico; sem bibliotecário e fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
 
-### Escola Municipal de Educacao Basica Maria Tereza Calheiros (Messias, Inep 27052273)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27052273).
-- **Perfil (Censo 2025):** urbana; 106 alunos; 6 turmas (17,7 alunos por turma); 6 professores; matrículas por etapa: creche 106; 106 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 2,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa, sala de atendimento especializado.
-- **Professores e trajetória:** regularidade dos professores 1,4 de 5.
-- **Ideb dos anos iniciais:** 2019: 5,9. Só histórico: a escola não tem Ideb dos anos iniciais desde 2019.
-- Sem resultado do Saeb de 2025 por disciplina no banco.
+### [Escola Municipal de Educacao Basica Maria Tereza Calheiros](https://edutrilha.com.br/observatorio/escola/27052273) (Messias, Inep 27052273)
+- **Perfil (Censo 2025):** creche; urbana; 106 alunos (153 em 2019); 6 turmas; 6 professores; 106 em tempo integral; educação especial: 1 alunos, 1% (rede municipal: 4,6%); complexidade de gestão (Inep) 1 de 6.
+- **Ideb dos anos iniciais:** 2019: 5,9 (aprendizagem 5,88 × aprovação 100%; português 211,4; matemática 213,7) · 2021: sem nota divulgada · 2023: a escola não tinha a etapa · 2025: a escola não tinha a etapa.
+- **Fluxo em 2020 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 1,4 de 5.
+- **Escola (Censo 2025):** falta banheiro infantil, sala de repouso, banheiro acessível, rampa e sala de atendimento especializado; tem parque infantil, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório e biblioteca ou sala de leitura; transporte escolar público para 32 alunos; equipe declarada: com psicólogo e assistente social; sem bibliotecário, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
 
-### Escola Municipal Professora Maria Marluce Raimundo da Silva (Messias, Inep 27224325)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224325).
-- **Perfil (Censo 2025):** anos iniciais; urbana; 529 alunos; 25 turmas (21,2 alunos por turma); 26 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 139, anos iniciais 390; 67 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 61%; regularidade dos professores 2,4 de 5; distorção idade-série nos anos iniciais 2,1%.
-- **Ideb dos anos iniciais:** 2019: 5,5 · 2021: 5,0 · 2023: 5,6 · 2025: 5,7.
-- **Saeb 2025, 5º ano, português:** média 204; já no adequado; aprovação 100%; Ideb 5,7; 390 matrículas na etapa. A Escola Municipal Professora Maria Marluce Raimundo da Silva já está no adequado em Língua Portuguesa no 5º ano (média 204,0). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 211; no caminho; faltam 13,7 pontos para o adequado; aprovação 100%; Ideb 5,7; 390 matrículas na etapa. A Escola Municipal Professora Maria Marluce Raimundo da Silva está a 13,7 pontos do adequado em Matemática no 5º ano.
+### [Escola Municipal Professora Maria Marluce Raimundo da Silva](https://edutrilha.com.br/observatorio/escola/27224325) (Messias, Inep 27224325)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 529 alunos (588 em 2019); 25 turmas (alunos por turma: 22,9 nos anos iniciais); 26 professores; 67 em tempo integral; horas de aula por dia: 4,8 nos anos iniciais; educação especial: 20 alunos, 4% (rede municipal: 4,6%); nível socioeconômico dos alunos (Inse, Inep) 3 de 8; complexidade de gestão (Inep) 3 de 6.
+- **Ideb dos anos iniciais:** 2019: 5,5 (aprendizagem 5,51 × aprovação 100%; português 193,5; matemática 211,2) · 2021: 5,0 (aprendizagem 5,00 × aprovação 100%; português 185,2; matemática 192,0) · 2023: 5,6 (aprendizagem 5,61 × aprovação 100%; português 204,8; matemática 205,7) · 2025: 5,7 (aprendizagem 5,70 × aprovação 100%; português 204,0; matemática 211,3). Trajetória: estável desde 2019; estável no último ciclo (2023 a 2025).
+- **Saeb 2025, 5º ano:** português 204,0 (adequado a partir de 200: já no adequado); matemática 211,3 (adequado a partir de 225: faltam 13,7, no caminho).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 99,7%, reprovação 0,0%, abandono 0,3% (abandono em 2023: 0,0%).
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 61% nos anos iniciais; professores com curso superior: 63% nos anos iniciais; permanência dos professores na escola (regularidade, Inep) 2,4 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 16% nos anos iniciais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 2,1% nos anos iniciais.
+- **Escola (Censo 2025):** falta refeitório, quadra de esportes, laboratório de informática e laboratório de ciências; tem água potável, banheiro, cozinha, biblioteca ou sala de leitura, internet para os alunos, banheiro acessível, rampa e sala de atendimento especializado; 2 computadores ou tablets para os alunos; transporte escolar público para 103 alunos; equipe declarada: com psicólogo, assistente social e coordenador pedagógico; sem bibliotecário e fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
 
-### Escola Sandra Lucia de Oliveira (Messias, Inep 27053687)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053687).
-- **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 454 alunos; 16 turmas (28,4 alunos por turma); 20 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 242, anos finais 212; 224 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** internet para os alunos, rampa, sala de atendimento especializado.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 40%; nos anos finais 65%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 3,3%; nos anos finais 10,4%.
-- **Ideb dos anos iniciais:** 2021: 5,7 · 2023: 5,7 · 2025: 4,8.
-- **Saeb 2025, 5º ano, português:** média 180; no caminho; faltam 20,2 pontos para o adequado; aprovação 100%; Ideb 4,8; 242 matrículas na etapa. A Escola Sandra Lucia de Oliveira está a 20,2 pontos do adequado em Língua Portuguesa no 5º ano.
-- **Saeb 2025, 5º ano, matemática:** média 186; muito atrás, com muito espaço para subir; faltam 38,5 pontos para o adequado; aprovação 100%; Ideb 4,8; 242 matrículas na etapa. A Escola Sandra Lucia de Oliveira está 38,5 pontos abaixo do adequado em Matemática no 5º ano: tem muito espaço para subir.
+### [Escola Sandra Lucia de Oliveira](https://edutrilha.com.br/observatorio/escola/27053687) (Messias, Inep 27053687)
+- **Perfil (Censo 2025):** anos iniciais e anos finais; urbana; 454 alunos (227 em 2021); 16 turmas (alunos por turma: 26,9 nos anos iniciais e 30,3 nos anos finais); 20 professores; 224 em tempo integral; horas de aula por dia: 6,8 nos anos iniciais e 5,3 nos anos finais; educação especial: 24 alunos, 5% (rede municipal: 4,6%); nível socioeconômico dos alunos (Inse, Inep) 3 de 8; complexidade de gestão (Inep) 3 de 6.
+- **Ideb dos anos iniciais:** 2019: a escola não tinha a etapa · 2021: 5,7 (aprendizagem 5,79 × aprovação 98%; português 208,0; matemática 211,8) · 2023: 5,7 (aprendizagem 5,72 × aprovação 100%; português 204,2; matemática 211,6) · 2025: 4,8 (aprendizagem 4,79 × aprovação 100%; português 179,8; matemática 186,5). Trajetória: caiu 0,9 desde 2021, pela aprendizagem: queda grande; caiu 0,9 no último ciclo (2023 a 2025), pela aprendizagem: queda grande.
+- **Saeb 2025, 5º ano:** português 179,8 (adequado a partir de 200: faltam 20,2, no caminho); matemática 186,5 (adequado a partir de 225: faltam 38,5, muito atrás).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%; anos finais: aprovação 98,1%, reprovação 1,4%, abandono 0,5% (abandono em 2023: 0,0%).
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 40% nos anos iniciais e 65% nos anos finais; professores com curso superior: 60% nos anos iniciais e 82% nos anos finais; permanência dos professores na escola (regularidade, Inep) 2,5 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 20% nos anos iniciais e 46% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 3,3% nos anos iniciais e 10,4% nos anos finais.
+- **Escola (Censo 2025):** falta laboratório de informática, laboratório de ciências, internet para os alunos, rampa e sala de atendimento especializado; tem água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, quadra de esportes e banheiro acessível; 1 computador ou tablet para os alunos; transporte escolar público para 188 alunos; equipe declarada: com psicólogo, assistente social e coordenador pedagógico; sem bibliotecário e fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
 
-### Unidade Escolar de Ensino Fundamental Idelfonso Prado de Ome (Messias, Inep 27030113)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030113).
-- **Perfil (Censo 2025):** anos iniciais; rural; 153 alunos; 8 turmas (19,1 alunos por turma); 9 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 39, anos iniciais 91, EJA 23; 27 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 4,0, acessibilidade 6,0. **Falta:** internet para os alunos, sala de atendimento especializado.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 38%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 5,5%.
-- **Ideb dos anos iniciais:** 2019: 5,2 · 2021: 4,7 · 2023: 4,8 · 2025: 5,1.
-- **Saeb 2025, 5º ano, português:** média 183; no caminho; faltam 17,4 pontos para o adequado; aprovação 100%; Ideb 5,1; 91 matrículas na etapa. A Unidade Escolar de Ensino Fundamental Idelfonso Prado de Ome está a 17,4 pontos do adequado em Língua Portuguesa no 5º ano.
-- **Saeb 2025, 5º ano, matemática:** média 198; por pouco do próximo nível; faltam 1,7 pontos para o nível 4; aprovação 100%; Ideb 5,1; 91 matrículas na etapa. A Unidade Escolar de Ensino Fundamental Idelfonso Prado de Ome ficou a 1,7 ponto do nível 4 do Saeb em Matemática no 5º ano; o adequado está a 26,7 pontos.
+### [Unidade Escolar de Ensino Fundamental Idelfonso Prado de Ome](https://edutrilha.com.br/observatorio/escola/27030113) (Messias, Inep 27030113)
+- **Perfil (Censo 2025):** anos iniciais; rural; 153 alunos (217 em 2019); 8 turmas (alunos por turma: 18,2 nos anos iniciais); 9 professores; 27 em tempo integral; horas de aula por dia: 5,2 nos anos iniciais; educação especial: 5 alunos, 3% (rede municipal: 4,6%); nível socioeconômico dos alunos (Inse, Inep) 3 de 8; complexidade de gestão (Inep) 4 de 6.
+- **Ideb dos anos iniciais:** 2019: 5,2 (aprendizagem 5,17 × aprovação 100%; português 180,8; matemática 205,2) · 2021: 4,7 (aprendizagem 4,67 × aprovação 100%; português 179,7; matemática 180,3) · 2023: 4,8 (aprendizagem 4,79 × aprovação 100%; português 176,5; matemática 189,4) · 2025: 5,1 (aprendizagem 5,07 × aprovação 100%; português 182,6; matemática 198,3). Trajetória: estável desde 2019; subiu 0,3 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 5º ano:** português 182,6 (adequado a partir de 200: faltam 17,4, no caminho); matemática 198,3 (adequado a partir de 225: faltam 26,7, muito atrás).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 38% nos anos iniciais; professores com curso superior: 43% nos anos iniciais; permanência dos professores na escola (regularidade, Inep) 3,1 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 14% nos anos iniciais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 5,5% nos anos iniciais.
+- **Escola (Censo 2025):** falta refeitório, laboratório de informática, laboratório de ciências, internet para os alunos e sala de atendimento especializado; tem água potável, banheiro, cozinha, biblioteca ou sala de leitura, quadra de esportes, banheiro acessível e rampa; nenhum computador ou tablet para os alunos; transporte escolar público para 148 alunos; equipe declarada: com psicólogo, assistente social e coordenador pedagógico; sem bibliotecário e fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
 
-### Unidade Escolar Manoel Serapiao Calheiros (Messias, Inep 27030075)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27030075).
-- **Perfil (Censo 2025):** urbana; 156 alunos; 10 turmas (15,6 alunos por turma); 7 professores; matrículas por etapa: pré-escola 156; 8 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 8,4, esporte 2,0, acessibilidade 6,0. **Falta:** quadra de esportes, internet para os alunos, sala de atendimento especializado.
-- **Professores e trajetória:** regularidade dos professores 2,5 de 5.
+### [Unidade Escolar Manoel Serapiao Calheiros](https://edutrilha.com.br/observatorio/escola/27030075) (Messias, Inep 27030075)
+- **Perfil (Censo 2025):** pré-escola; urbana; 156 alunos (254 em 2019); 10 turmas; 7 professores; 8 em tempo integral; educação especial: 10 alunos, 6% (rede municipal: 4,6%); complexidade de gestão (Inep) 2 de 6.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 2,5 de 5.
+- **Escola (Censo 2025):** falta parque infantil, sala de repouso, refeitório e sala de atendimento especializado; tem banheiro infantil, material pedagógico para a educação infantil, água potável, banheiro, cozinha, biblioteca ou sala de leitura, banheiro acessível e rampa; transporte escolar público para 50 alunos; equipe declarada: com psicólogo e assistente social; sem bibliotecário, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
+
+## Messias: de onde vêm os números desta ficha
+Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
+- **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
+- **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
+- **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
+- **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
+- **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
+- **Indicador Criança Alfabetizada/Inep:** quem produz o dado: Inep, com a avaliação de alfabetização do 2º ano. De onde o EduTrilha tirou: resultados publicados pelo Inep.
+- **Inep, indicadores educacionais:** quem produz o dado: Inep, com o Censo Escolar e os questionários do Saeb. De onde o EduTrilha tirou: planilhas de indicadores educacionais no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais
+- **Censo Escolar e IBGE:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; e o IBGE (população). De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE; a divisão é conta do EduTrilha. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados
+- **Censo Escolar:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep. De onde o EduTrilha tirou: microdados e resultados do Censo Escolar no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados
+- **estimativa EduTrilha pela regra do VAAR:** quem produz o dado: EduTrilha, pela regra do VAAR, com dados do Inep e do FNDE. De onde o EduTrilha tirou: conta do EduTrilha.
+- **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
+- **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
+- **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
+- **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

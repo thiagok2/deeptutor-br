@@ -200,7 +200,7 @@ def municipio(ibge, nome, saida):
         R += [f"- **O índice caiu de 2026 para 2027 ({fmt(I[2026][c], 4)} para {fmt(I[2027][c], 4)})**, enquanto a soma do Estado subiu {fmt(100 * (soma[2027] / soma[2026] - 1), 0, p=True)}: o município perde parte da divisão.", ""]
     pop = m.get(("populacao", 2022))
     R += [f"**Em reais:** a cota do ICMS dos 102 municípios somou {fmt(mi(D['bolo']), 0)} milhões em 2025 (Siconfi); 18% são {fmt(mi(D['bolo'] * PESO_ICMS), 0)} milhões. Com o índice de 2027, a parte de {nome} seria de cerca de **{fmt(mi(hoje), 2)} milhões por ano** ({fmt(hoje / n, 0, rs=True)} por aluno da rede). **Não é valor publicado**: é a conta índice × bolo de 2025, bruta, antes dos 20% do Fundeb.", "",
-          "| Se o IQEAL chegasse a | Índice | Ganho bruto por ano (milhões) | Livre dos 20% do Fundeb (milhões) |", "|---|---|---|---|"]
+          "| Se o IQEAL chegasse a | Índice | Ganho bruto por ano (milhões) | Sem os 20% que vão ao Fundeb (milhões) |", "|---|---|---|---|"]
     for r, v in alvos:
         x = ganho(D, c, v); R.append(f"| {r} | {fmt(v, 4)} | +{fmt(mi(x), 2)} | +{fmt(mi(0.8 * x), 2)} |")
     if not alvos:

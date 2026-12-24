@@ -1,5 +1,5 @@
 # Alagoas: ranking das redes municipais pelo ganho com o resultado
-Dados de 22/12/2026. As 102 redes municipais de Alagoas, cada critério ordenado sozinho (sem nota única). Nos critérios do Ideb e do Saeb, rede com resultado a conferir fica fora da ordem, listada à parte, até ser conferida. Gerado do banco do Observatório. No Observatório EduTrilha: [redes municipais de Alagoas](https://edutrilha.com.br/observatorio/uf/27/plano-municipal).
+Dados de 24/12/2026. As 102 redes municipais de Alagoas, cada critério ordenado sozinho (sem nota única). Nos critérios do Ideb e do Saeb, rede com resultado a conferir fica fora da ordem, listada à parte, até ser conferida. Gerado do banco do Observatório. No Observatório EduTrilha: [redes municipais de Alagoas](https://edutrilha.com.br/observatorio/uf/27/plano-municipal).
 
 ## Alagoas: VAAR por aluno, 2025 e 2026, as 10 primeiras e as 5 últimas
 Mediana: R$ 1.394. Redes com dado: 102.

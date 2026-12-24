@@ -1,5 +1,5 @@
 # Mar Vermelho (AL): ficha da rede municipal
-Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
+Dados do banco do Observatório EduTrilha de 24/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## Mar Vermelho: como está a rede, em poucas linhas
 - **Mar Vermelho, em uma frase:** Ideb dos anos iniciais abaixo da mediana do estado (5,9); subiu desde 2019; VAAR por aluno acima da mediana. A maior oportunidade de dinheiro estimada é ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano).
@@ -7,7 +7,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Mar Vermelho se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); crianças de 0 a 3 anos na creche, 72% (14º de 102); distorção idade-série no fundamental, 5,3% (14º de 102); mudança do Ideb anos finais, 2019 a 2025, +1,3 (16º de 100).
 
 ## Mar Vermelho: onde ver no Observatório EduTrilha
-- **Telas de Mar Vermelho no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2704906), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704906/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704906/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704906/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704906/plano). Quando indicar uma tela ao gestor, use estes links.
+- **Telas de Mar Vermelho no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2704906), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704906/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704906/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704906/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704906/plano).
 
 ## Mar Vermelho: deficiências: onde a rede está atrás
 - **Mar Vermelho, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -26,6 +26,10 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Mar Vermelho, VAAR em 2025:** entrou R$ 357 mil (FNDE).
 - **Mar Vermelho, VAAR em 2026:** entrou R$ 468 mil (previsto pelo FNDE).
 - **Mar Vermelho, VAAR em 2027:** deve entrar R$ 159 mil a R$ 208 mil (estimativa).
+- **Mar Vermelho, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 1,36 no indicador do Inep.
+- **Mar Vermelho, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,84 no indicador do Inep.
+- **Mar Vermelho, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,22 no indicador do Inep.
+- **Mar Vermelho, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
 
 ## Mar Vermelho: o que aconteceu de 2019 a 2025
 - **Mar Vermelho, Ideb dos anos iniciais:** 2019: 5,1 · 2021: 5,1 · 2023: 5,8 · 2025: 5,9. De 2019 a 2025, +0,8 ponto; a mediana das redes do estado mudou +1,1.
@@ -33,8 +37,8 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Mar Vermelho, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 39% / 27% · 2021: 48% / 28% · 2023: 43% / 46% · 2025: 49% / 49%.
 - **Mar Vermelho, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 16% / 14% · 2021: 41% / 21% · 2023: 37% / 23% · 2025: 37% / 24%.
 - **Mar Vermelho, VAAR recebido (FNDE; 2026 é o previsto):** 2025: R$ 357 mil · 2026: R$ 468 mil.
-- **Mar Vermelho, gasto com educação por aluno, em reais de 2025:** R$ 8.507 em 2019 e R$ 20.806 em 2025 (+145% acima da inflação). Fonte: Tesouro/Siconfi.
-- **Mar Vermelho, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 7.396 em 2019 e R$ 15.557 em 2025 (+110%). Fonte: Siconfi.
+- **Mar Vermelho, gasto com educação por aluno, em reais de 2025:** R$ 8.507 em 2019 e R$ 20.806 em 2025 (+145% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Mar Vermelho, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 7.396 em 2019 e R$ 15.557 em 2025 (+110%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 
 ## Mar Vermelho: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
@@ -54,42 +58,150 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Mar Vermelho, escolas da rede municipal:** 2019: 5 · 2020: 5 · 2021: 5 · 2022: 5 · 2023: 5 · 2024: 5 · 2025: 5.
 - **Mar Vermelho, turmas da rede municipal:** 2019: 33 · 2020: 35 · 2021: 39 · 2022: 42 · 2023: 37 · 2024: 36 · 2025: 35.
 
-## Mar Vermelho: dinheiro da educação
+## Mar Vermelho: Saeb da rede: aprendizado e participação
+- **Mar Vermelho, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 39% · 2021: 48% · 2023: 43% · 2025: 49%.
+- **Mar Vermelho, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 27% · 2021: 28% · 2023: 46% · 2025: 49%.
+- **Mar Vermelho, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 16% · 2021: 41% · 2023: 37% · 2025: 37%.
+- **Mar Vermelho, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 14% · 2021: 21% · 2023: 22% · 2025: 24%.
+- **Mar Vermelho, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
+- **Mar Vermelho, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
+  - 5º ano: 2019: 91,7% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 82,4% dos alunos, 2 de 3 escolas abaixo de 80% · 2023: 94,6% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 9º ano: 2019: 89,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 101,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 102,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 97,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 98,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+
+## Mar Vermelho: professores por vínculo e taxas de transição
+- **Mar Vermelho, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
+  - toda a educação básica: 2019: efetivos 68%, temporários 32% · 2020: efetivos 67%, temporários 33% · 2021: efetivos 60%, temporários 40% · 2022: efetivos 56%, temporários 44% · 2023: efetivos 46%, temporários 54% · 2024: efetivos 44%, temporários 56% · 2025: efetivos 45%, temporários 55%.
+  - creche: 2019: efetivos 100%, temporários 0% · 2020: efetivos 80%, temporários 20% · 2021: efetivos 100%, temporários 0% · 2022: efetivos 80%, temporários 20% · 2023: efetivos 33%, temporários 67% · 2024: efetivos 50%, temporários 50% · 2025: efetivos 33%, temporários 67%.
+  - pré-escola: 2019: efetivos 60%, temporários 40% · 2020: efetivos 75%, temporários 25% · 2021: efetivos 50%, temporários 50% · 2022: efetivos 40%, temporários 60% · 2023: efetivos 40%, temporários 60% · 2024: efetivos 33%, temporários 67% · 2025: efetivos 50%, temporários 50%.
+  - anos iniciais: 2019: efetivos 82%, temporários 18% · 2020: efetivos 74%, temporários 26% · 2021: efetivos 83%, temporários 17% · 2022: efetivos 83%, temporários 17% · 2023: efetivos 69%, temporários 31% · 2024: efetivos 60%, temporários 40% · 2025: efetivos 54%, temporários 46%.
+  - anos finais: 2019: efetivos 46%, temporários 54% · 2020: efetivos 53%, temporários 47% · 2021: efetivos 43%, temporários 57% · 2022: efetivos 40%, temporários 60% · 2023: efetivos 43%, temporários 57% · 2024: efetivos 35%, temporários 65% · 2025: efetivos 43%, temporários 57%.
+- **Mar Vermelho, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 97,0%, repetência 1,7%, evasão 1,3%, migração para a EJA 0,0% (em 2018 para 2019: promoção 93,1%, repetência 6,2%, evasão 0,7%, migração para a EJA 0,0%).
+  - anos finais: 2021 para 2022: promoção 91,4%, repetência 5,6%, evasão 1,5%, migração para a EJA 1,5% (em 2018 para 2019: promoção 86,4%, repetência 6,6%, evasão 1,6%, migração para a EJA 5,4%).
+  - ensino médio: 2021 para 2022: promoção 91,3%, repetência 0,0%, evasão 6,2%, migração para a EJA 2,5% (em 2018 para 2019: promoção 85,0%, repetência 3,1%, evasão 7,1%, migração para a EJA 4,8%).
+
+## Mar Vermelho: diretor e questionários do Saeb
+- **Mar Vermelho, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (3 respostas) · 2021: 25% (4 respostas) · 2023: 67% (3 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (4 respostas) · 2021: 75% (4 respostas) · 2023: 100% (3 respostas).
+  - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (4 respostas) · 2021: 0% (4 respostas) · 2023: 0% (3 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 71% (7 respostas) · 2021: 71% (7 respostas) · 2023: 67% (6 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 14% (7 respostas) · 2021: 14% (7 respostas).
+
+## Mar Vermelho: dinheiro da educação: quanto entra e onde vai
+- **Mar Vermelho, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
+  - Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 357 mil em 2025, cerca de 5 de cada 100 reais do Fundeb que ela teve no ano. É gasto como o resto do Fundeb: só na educação básica da rede.
+  - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 2,4 mi em 2027 (estimativa, com o índice ainda preliminar), ou 35 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
+  - Se a nota do IQEAL subir 0,01 (com os outros municípios parados), a prefeitura ganha cerca de R$ 70 mil a mais por ano.
+  - Como funciona: o VAAR é parte da complementação da União ao Fundeb e vai para a rede que cumpre as condições (entre elas, 80% dos alunos no Saeb) e melhora atendimento e aprendizagem medida pelo Saeb, a prova do Ideb; conta a melhora, não o nível. O ICMS educacional de Alagoas reparte 18% da cota municipal do ICMS pelo IQEAL (nota de qualidade educacional da SEPLAG e da SEDUC), comparando a nota do município com a soma dos 102. Os dois já estão dentro do Fundeb e do ICMS: melhorar não traz dinheiro à parte, aumenta essa parte.
+  - VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686).
+- **Mar Vermelho, atenção, o que estes números cobrem:** Total de referência: a despesa liquidada na função Educação que a prefeitura declarou ao Tesouro em 2025, R$ 13,7 mi. As porcentagens abaixo são partes desse total, não de todo o dinheiro da educação no município. Por tipo (pessoal, custeio, investimento e dívida): 103% desse total. Com que dinheiro foi pago (fonte de recurso): 103% desse total. Itens destacados (empresas, terceirizados, entidades, temporários, material, obras): mostram os maiores gastos, mas não somam o total; por isso, sem porcentagem. Por área (Siope): é o que a prefeitura declarou ao Siope, com classificação própria; não soma exatamente o total do Tesouro.
+- **Mar Vermelho, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 1,5 mi (empenhada: R$ 15,2 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 47 mil para os caixas escolares do município em 2025, escolas municipais e estaduais juntas); aparece na seção do PDDE; o PDDE por escola ainda não foi carregado para este município. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
+- **Mar Vermelho, receitas, o que temos e o que falta:** Do total de referência, 99% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios); o resto foi pago com outras fontes. Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 6,6 mi; salário-educação, R$ 387 mil; programas do FNDE, R$ 167 mil; precatórios, R$ 8,1 mi; Estado, R$ 399 mil; convênios com a União, R$ 1,9 mi; rendimentos de aplicação, R$ 186 mil. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 30,4 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 30,9 mi). Saldo com que 2025 começou: R$ -555 mil de dinheiro carimbado para a educação em caixa em 31/12/2024; parte já tinha destino em contas a pagar. A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: o que foi pago em cada contrato.
+- **Mar Vermelho, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
 - **Mar Vermelho, gasto com educação por aluno (2025):** R$ 20.806 (total R$ 13,7 mi); mediana do estado R$ 13.677.
 - **Mar Vermelho, Fundeb por aluno (2025):** R$ 10.052 (total R$ 6,6 mi); mediana do estado R$ 11.716.
 - **Mar Vermelho, receita corrente por habitante (2025):** R$ 15.557 (total R$ 49,1 mi); mediana do estado R$ 8.447.
 - **Mar Vermelho, VAAR por aluno, 2025 e 2026:** R$ 1.604; mediana do estado R$ 1.394.
 - **Mar Vermelho, Fundeb como parte da receita corrente da prefeitura (2025):** 13%. É quanto a educação pesa no caixa do município.
 - **Mar Vermelho, repasses do FNDE por aluno (2025):** R$ 810 (merenda, transporte, salário-educação).
-- **Mar Vermelho, aplicado em educação, % dos impostos (2025):** 25,1%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: Siope.
-- **Mar Vermelho, Fundeb pago aos profissionais (2025):** 75,8%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: Siope.
-- **Mar Vermelho, Fundeb que sobrou no ano (2025):** 3,0%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: Siope.
+- **Mar Vermelho, aplicado em educação, % dos impostos (2025):** 25,1%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Mar Vermelho, Fundeb pago aos profissionais (2025):** 75,8%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Mar Vermelho, Fundeb que sobrou no ano (2025):** 3,0%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Mar Vermelho, dinheiro que entra na educação, de 2021 a 2025:** Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Fundeb: cota do município: 2021: R$ 3,3 mi · 2022: R$ 3,2 mi · 2023: R$ 3,3 mi · 2024: R$ 4,3 mi · 2025: R$ 4,4 mi.
+  - Fundeb: complementação da União: 2022: R$ 775 mil · 2023: R$ 631 mil · 2024: R$ 1,3 mi · 2025: R$ 2,2 mi.
+  - Complementação VAAR do Fundeb, valor apurado: 2025: R$ 357 mil.
+  - Salário-educação recebido: 2021: R$ 62.570 · 2022: R$ 69.768 · 2023: R$ 85.954 · 2024: R$ 331 mil · 2025: R$ 357 mil; a conferir: 2024, mais que o triplo do ano anterior.
+  - Merenda escolar (PNAE) recebida: 2021: R$ 78.324 · 2022: R$ 51.649 · 2023: R$ 90.307 · 2024: R$ 110 mil · 2025: R$ 104 mil.
+  - Transporte escolar (PNATE) recebido: 2021: R$ 90.854 · 2022: R$ 77.015 · 2023: R$ 56.562 · 2024: R$ 65.666 · 2025: R$ 71.657.
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 101 mil · 2024: R$ 101 mil.
+  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2022: R$ 50.926 · 2024: R$ 250 mil.
+  - Precatório do antigo Fundef: 2025: R$ 8,1 mi.
+  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 42.948 · 2022: R$ 52.953 · 2023: R$ 56.191 · 2024: R$ 110 mil · 2025: R$ 47.242.
+- **Mar Vermelho, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
+  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 17,3 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2022: R$ 3,4 mi · 2023: R$ 5,9 mi · 2024: R$ 6,1 mi · 2025: R$ 6,6 mi.
+  - Receita: ISS: 2022: R$ 338 mil · 2023: R$ 534 mil · 2024: R$ 559 mil.
+  - Receita: IPTU: 2022: R$ 125 mil · 2024: R$ 79.438 · 2025: R$ 94.974.
+  - Receita: cota do IPVA: 2022: R$ 149 mil · 2023: R$ 201 mil · 2024: R$ 195 mil · 2025: R$ 211 mil.
+  - Receita: ITBI: 2022: R$ 125 mil · 2023: R$ 140 mil · 2024: R$ 225 mil · 2025: R$ 75.519.
+  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 189 mil · 2023: R$ 97.593 · 2024: R$ 145 mil · 2025: R$ 1,2 mi.
+  - Receita: ITR: 2022: R$ 4.061 · 2023: R$ 4.649 · 2024: R$ 5.829 · 2025: R$ 5.159.
+  - Receita: cota do IPI-exportação: 2022: R$ 5.069 · 2023: R$ 2.187 · 2024: R$ 4.789 · 2025: R$ 7.769.
+  - Recebido para a educação: Fundeb: 2022: R$ 4,3 mi · 2023: R$ 4,3 mi · 2024: R$ 5,6 mi · 2025: R$ 6,6 mi.
+  - Recebido para a educação: salário-educação: 2022: R$ 69.775 · 2023: R$ 85.954 · 2024: R$ 331 mil · 2025: R$ 387 mil.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 129 mil · 2023: R$ 277 mil · 2024: R$ 527 mil · 2025: R$ 167 mil.
+  - Recebido para a educação: precatórios do Fundef e do Fundeb: 2025: R$ 8,1 mi.
+  - Recebido para a educação: verba do Estado: 2022: R$ 84.359 · 2023: R$ 489 mil · 2024: R$ 173 mil · 2025: R$ 399 mil.
+  - Recebido para a educação: convênios com a União: 2025: R$ 1,9 mi.
+  - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 127 mil · 2023: R$ 28.489 · 2024: R$ 24.795 · 2025: R$ 186 mil.
+  - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2022: R$ -59.076 · 2023: −R$ 856 mil · 2024: −R$ 555 mil · 2025: R$ 16,0 mi.
+  - Em caixa em 31/12: precatórios do Fundef e do Fundeb: 2025: R$ 7,3 mi.
+- **Mar Vermelho, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com fundamental: 2021: R$ 3,2 mi · 2022: R$ 3,7 mi · 2023: R$ 5,4 mi · 2024: R$ 5,6 mi · 2025: R$ 5,6 mi.
+  - Gasto com pré-escola: 2021: R$ 824 mil · 2022: R$ 189 mil · 2023: R$ 867 mil · 2024: R$ 730 mil · 2025: R$ 1,2 mi; a conferir: 2022, menos que um terço do ano anterior; 2023, mais que o triplo do ano anterior.
+  - Gasto com creche: 2021: R$ 614 mil · 2022: R$ 486 mil · 2023: R$ 207 mil · 2024: R$ 215 mil · 2025: R$ 295 mil; a conferir: 2021, mais que o triplo do ano anterior.
+  - Gasto com EJA: 2021: R$ 129 mil · 2022: R$ 138 mil · 2023: R$ 231 mil · 2024: R$ 251 mil · 2025: R$ 262 mil.
+  - Gasto com médio: 2021: R$ 124 mil · 2024: R$ 173 mil · 2025: R$ 150 mil.
+  - Gasto com administração geral da educação: 2022: R$ 1,7 mi · 2023: R$ 1,9 mi · 2024: R$ 1,6 mi · 2025: R$ 6,5 mi; a conferir: 2025, mais que o triplo do ano anterior.
+  - Gasto com merenda: 2021: R$ 61.535 · 2022: R$ 76.537 · 2023: R$ 137 mil · 2024: R$ 145 mil · 2025: R$ 162 mil.
+  - Gasto com transporte escolar: 2021: R$ 70.439 · 2022: R$ 71.609 · 2023: R$ 251 mil · 2024: R$ 65.876 · 2025: R$ 63.656; a conferir: 2023, mais que o triplo do ano anterior; 2024, menos que um terço do ano anterior.
+- **Mar Vermelho, despesa com educação por tipo, pela contabilidade enviada ao Tesouro, de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
+  - Despesa com educação: pessoal e encargos: 2022: R$ 3,5 mi · 2023: R$ 3,7 mi · 2024: R$ 4,0 mi · 2025: R$ 5,0 mi.
+  - Despesa com educação: custeio (o dia a dia): 2022: R$ 2,2 mi · 2023: R$ 2,2 mi · 2024: R$ 2,4 mi · 2025: R$ 7,8 mi.
+  - Despesa com educação: obras, equipamentos e inversões: 2022: R$ 25.431 · 2023: R$ 2,2 mi · 2024: R$ 2,2 mi · 2025: R$ 1,2 mi.
+  - Despesa com educação: contratos por tempo determinado: 2022: R$ 1,1 mi · 2023: R$ 1,2 mi · 2024: R$ 1,4 mi · 2025: R$ 1,8 mi.
+  - Despesa com educação: serviços contratados de empresas: 2022: R$ 907 mil · 2023: R$ 825 mil · 2024: R$ 452 mil · 2025: R$ 1,8 mi.
+  - Despesa com educação: repasses a entidades sem fins lucrativos: 2025: R$ 27.588.
+  - Despesa com educação: obras e instalações: 2023: R$ 1,9 mi · 2024: R$ 2,2 mi · 2025: R$ 148 mil.
+- **Mar Vermelho, com que dinheiro a educação foi paga (fonte de recurso), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
+  - Despesa com educação: paga com recursos livres da prefeitura: 2023: R$ 3,1 mi · 2024: R$ 2,2 mi · 2025: R$ 2,0 mi.
+  - Despesa com educação: paga com o Fundeb: 2022: R$ 3,6 mi · 2023: R$ 4,3 mi · 2024: R$ 5,0 mi · 2025: R$ 6,2 mi.
+  - Despesa com educação: paga com precatórios do Fundef e do Fundeb: 2025: R$ 4,7 mi.
+  - Despesa com educação: paga com o salário-educação: 2022: R$ 68.349 · 2023: R$ 87.495 · 2024: R$ 333 mil · 2025: R$ 383 mil.
+  - Despesa com educação: paga com programas do FNDE (PDDE, merenda, transporte e outros): 2022: R$ 210 mil · 2023: R$ 175 mil · 2024: R$ 381 mil · 2025: R$ 176 mil.
+  - Despesa com educação: paga com dinheiro do Estado (convênios e programas): 2022: R$ 113 mil · 2023: R$ 517 mil · 2024: R$ 175 mil · 2025: R$ 227 mil.
+- **Mar Vermelho, para comparar, de 2021 a 2025:**
+  - Mínimo que a prefeitura devia aplicar em ensino (25%): 2021: R$ 4,0 mi · 2022: R$ 5,2 mi · 2023: R$ 6,4 mi · 2024: R$ 6,8 mi · 2025: R$ 7,7 mi.
+  - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 3,3 mi · 2022: R$ 5,6 mi · 2023: R$ 8,5 mi · 2024: R$ 7,0 mi · 2025: R$ 7,7 mi.
+  - Fundeb em salários da educação (mínimo 70%): 2021: 62,5% · 2022: 85,0% · 2023: 93,1% · 2024: 78,8% · 2025: 75,8%.
+  - Parte da despesa com educação que vai para pessoal: 2022: 60,5% · 2023: 46,2% · 2024: 45,9% · 2025: 35,6%.
+  - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,0% · 2023: 37,7% · 2024: 25,9% · 2025: 13,9%.
+  - Gasto em educação por aluno (liquidado): 2021: R$ 7.009 · 2022: R$ 8.403 · 2023: R$ 12.805 · 2024: R$ 13.887 · 2025: R$ 20.806.
+- **Mar Vermelho, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+- **Mar Vermelho, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 78 mil e a rede declarou R$ 62 mil: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 52 mil e a rede declarou R$ 77 mil: R$ 25 mil saíram do caixa da prefeitura (32%); 2023, a União mandou R$ 90 mil e a rede declarou R$ 137 mil: R$ 47 mil saíram do caixa da prefeitura (34%); 2024, a União mandou R$ 110 mil e a rede declarou R$ 145 mil: R$ 34 mil saíram do caixa da prefeitura (24%); 2025, a União mandou R$ 104 mil e a rede declarou R$ 162 mil: R$ 57 mil saíram do caixa da prefeitura (35%).
+- **Mar Vermelho, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 91 mil e a rede declarou R$ 70 mil: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 77 mil e a rede declarou R$ 72 mil: a rede declarou menos do que a União mandou (a conferir); 2023, a União mandou R$ 57 mil e a rede declarou R$ 251 mil: R$ 195 mil saíram do caixa da prefeitura (78%); 2024, a União mandou R$ 66 mil e a rede declarou R$ 66 mil: R$ 210 saíram do caixa da prefeitura (0%); 2025, a União mandou R$ 72 mil e a rede declarou R$ 64 mil: a rede declarou menos do que a União mandou (a conferir).
+- **Mar Vermelho, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
 ## Mar Vermelho: oportunidades: o que faz entrar mais dinheiro
-- **Mar Vermelho, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 160 mil e R$ 210 mil do VAAR em 2027. É estimativa, não promessa. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
-- **Mar Vermelho, ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano).** No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
-- **Mar Vermelho, ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 69 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+- **Mar Vermelho, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 160 mil e R$ 210 mil do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
+- **Mar Vermelho, ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano).** No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano.
+- **Mar Vermelho, ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 69 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano.
+- **Mar Vermelho, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor.
 
 ## Mar Vermelho: escolas da rede: por onde começar
 - **Mar Vermelho, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 1 de 2 (50%). Subiram desde 2023: 1 de 2.
 - **Mar Vermelho, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 1 (100%). Subiram desde 2023: 1 de 1.
 
-Escolas de Mar Vermelho pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
+Escolas de Mar Vermelho pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **Mar Vermelho, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Jose Bernardo Vieira (5º ano matemática, faltam 3,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704906/plano) mostra as escolas por grupo.
 - **Mar Vermelho, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Profº Orlando Lins (5º ano matemática, faltam 6,1; 9º ano português, faltam 12,0).
 - **Mar Vermelho, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Profº Orlando Lins (9º ano matemática, faltam 34,1).
 - **Mar Vermelho, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal Jose Bernardo Vieira (5º ano português); Escola Municipal Profº Orlando Lins (5º ano português).
 - **Mar Vermelho, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704906/plano) mostra as escolas por grupo.
 
-O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
 ## Mar Vermelho: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Mar Vermelho que estão à frente de Mar Vermelho em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
-- **Mar Vermelho, com quem aprender em aprendizado adequado no 5º ano** (Mar Vermelho: 49%): Feliz Deserto está à frente, com 83% (815 alunos no VAAR, renda R$ 731); Jacaré dos Homens está à frente, com 72% (1.004 alunos no VAAR, renda R$ 725).
-- **Mar Vermelho, com quem aprender em Ideb anos iniciais** (Mar Vermelho: 5,9): Belém está à frente, com 7,6 (735 alunos no VAAR, renda R$ 785); Feliz Deserto está à frente, com 7,1 (815 alunos no VAAR, renda R$ 731).
-- **Mar Vermelho, com quem aprender em mudança do Ideb anos iniciais, 2019 a 2025** (Mar Vermelho: +0,8): Belém está à frente, com +2,1 (735 alunos no VAAR, renda R$ 785); Jacaré dos Homens está à frente, com +2,0 (1.004 alunos no VAAR, renda R$ 725).
-- **Mar Vermelho, com quem aprender em aulas com formação adequada, anos iniciais** (Mar Vermelho: 69%): Coqueiro Seco está à frente, com 96% (942 alunos no VAAR, renda R$ 846); Jacaré dos Homens está à frente, com 84% (1.004 alunos no VAAR, renda R$ 725).
+- **Mar Vermelho, com quem aprender em aprendizado adequado no 5º ano** (Mar Vermelho: 49%): Feliz Deserto está à frente, com 83% (815 alunos no VAAR, renda domiciliar média por pessoa R$ 731); Jacaré dos Homens está à frente, com 72% (1.004 alunos no VAAR, renda domiciliar média por pessoa R$ 725).
+- **Mar Vermelho, com quem aprender em Ideb anos iniciais** (Mar Vermelho: 5,9): Belém está à frente, com 7,6 (735 alunos no VAAR, renda domiciliar média por pessoa R$ 785); Feliz Deserto está à frente, com 7,1 (815 alunos no VAAR, renda domiciliar média por pessoa R$ 731).
+- **Mar Vermelho, com quem aprender em mudança do Ideb anos iniciais, 2019 a 2025** (Mar Vermelho: +0,8): Belém está à frente, com +2,1 (735 alunos no VAAR, renda domiciliar média por pessoa R$ 785); Jacaré dos Homens está à frente, com +2,0 (1.004 alunos no VAAR, renda domiciliar média por pessoa R$ 725).
+- **Mar Vermelho, com quem aprender em aulas com formação adequada, anos iniciais** (Mar Vermelho: 69%): Coqueiro Seco está à frente, com 96% (942 alunos no VAAR, renda domiciliar média por pessoa R$ 846); Jacaré dos Homens está à frente, com 84% (1.004 alunos no VAAR, renda domiciliar média por pessoa R$ 725).
 
 ## Mar Vermelho: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Mar Vermelho, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Mar Vermelho, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2704906/2707008) põe as redes lado a lado.
@@ -97,29 +209,29 @@ Redes de Alagoas com população parecida com a de Mar Vermelho, lado a lado. Pa
 - **Pindoba, comparada com Mar Vermelho** (354 alunos contados no VAAR; Mar Vermelho tem 514): Ideb anos iniciais 6,4 (Mar Vermelho: 5,9); Ideb anos finais 5,1 (Mar Vermelho: 5,5); aprendizado adequado no 5º ano 61% (Mar Vermelho: 49%); alunos alfabetizados no 2º ano 76% (Mar Vermelho: 79%); gasto com educação por aluno R$ 16.717 (Mar Vermelho: R$ 20.806); VAAR por aluno, 2025 e 2026 R$ 470 (Mar Vermelho: R$ 1.604); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.093 (Mar Vermelho: R$ 0). Lado a lado no Observatório: [Mar Vermelho e Pindoba](https://edutrilha.com.br/observatorio/comparar/2704906/2707008).
 - **Feliz Deserto, comparada com Mar Vermelho** (815 alunos contados no VAAR; Mar Vermelho tem 514): Ideb anos iniciais 7,1 (Mar Vermelho: 5,9); Ideb anos finais 6,5 (Mar Vermelho: 5,5); aprendizado adequado no 5º ano 83% (Mar Vermelho: 49%); alunos alfabetizados no 2º ano 82% (Mar Vermelho: 79%); gasto com educação por aluno R$ 14.238 (Mar Vermelho: R$ 20.806); VAAR por aluno, 2025 e 2026 R$ 1.119 (Mar Vermelho: R$ 1.604); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 430 (Mar Vermelho: R$ 0). Lado a lado no Observatório: [Mar Vermelho e Feliz Deserto](https://edutrilha.com.br/observatorio/comparar/2704906/2702702).
 - **Jundiá, comparada com Mar Vermelho** (755 alunos contados no VAAR; Mar Vermelho tem 514): Ideb anos iniciais 6,0 (Mar Vermelho: 5,9); Ideb anos finais 5,3 (Mar Vermelho: 5,5); aprendizado adequado no 5º ano 51% (Mar Vermelho: 49%); alunos alfabetizados no 2º ano 72% (Mar Vermelho: 79%); gasto com educação por aluno R$ 18.525 (Mar Vermelho: R$ 20.806); VAAR por aluno, 2025 e 2026 R$ 2.368 (Mar Vermelho: R$ 1.604); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Mar Vermelho: R$ 0). Lado a lado no Observatório: [Mar Vermelho e Jundiá](https://edutrilha.com.br/observatorio/comparar/2704906/2703908).
-- **Mediana das redes municipais do estado, para comparar com Mar Vermelho:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
+- **Mediana das redes municipais do estado, para comparar com Mar Vermelho:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
 ## Mar Vermelho: posição entre as redes municipais de Alagoas
-- **Mar Vermelho, Ideb anos iniciais (2025):** 5,9; 63º de 102; mediana 6,2. Fonte: Inep.
-- **Mar Vermelho, mudança do Ideb anos iniciais, 2019 a 2025:** +0,8; 61º de 101; mediana +1,1. Fonte: Inep.
-- **Mar Vermelho, Ideb anos finais (2025):** 5,5; 22º de 101; mediana 5,0. Fonte: Inep.
-- **Mar Vermelho, mudança do Ideb anos finais, 2019 a 2025:** +1,3; 16º de 100; mediana +0,7. Fonte: Inep.
-- **Mar Vermelho, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 49%; 66º de 102; mediana 54%. Fonte: Saeb/Inep.
-- **Mar Vermelho, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 30%; 38º de 102; mediana 24%. Fonte: Saeb/Inep.
+- **Mar Vermelho, Ideb anos iniciais (2025):** 5,9; 63º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Mar Vermelho, mudança do Ideb anos iniciais, 2019 a 2025:** +0,8; 61º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Mar Vermelho, Ideb anos finais (2025):** 5,5; 22º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Mar Vermelho, mudança do Ideb anos finais, 2019 a 2025:** +1,3; 16º de 100; mediana +0,7. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Mar Vermelho, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 49%; 66º de 102; mediana 54%. Fonte: [Saeb/Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
+- **Mar Vermelho, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 30%; 38º de 102; mediana 24%. Fonte: [Saeb/Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Mar Vermelho, alunos alfabetizados no 2º ano:** 79%; 24º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
-- **Mar Vermelho, distorção idade-série no fundamental:** 5,3%; 14º de 102; mediana 8,6%. Fonte: Inep.
-- **Mar Vermelho, crianças de 0 a 3 anos na creche:** 72%; 14º de 102; mediana 46%. Fonte: Censo Escolar e IBGE.
-- **Mar Vermelho, crianças de 4 e 5 anos na pré-escola:** 100%; 18º de 102; mediana 91%. Fonte: Censo Escolar e IBGE.
-- **Mar Vermelho, tempo integral nos anos iniciais (rede municipal):** 46%; 42º de 102; mediana 35%. Fonte: Censo Escolar.
-- **Mar Vermelho, aulas com formação adequada, anos iniciais:** 69%; 60º de 102; mediana 72%. Fonte: Inep.
-- **Mar Vermelho, aulas com formação adequada, anos finais:** 51%; 50º de 102; mediana 50%. Fonte: Inep.
-- **Mar Vermelho, VAAR por aluno, 2025 e 2026:** R$ 1.604; 36º de 102; mediana R$ 1.394. Fonte: FNDE.
-- **Mar Vermelho, VAAR que deixou de entrar por aluno, 2025 e 2026:** R$ 0; 1º de 102; mediana R$ 0. Fonte: estimativa EduTrilha pela regra do VAAR.
-- **Mar Vermelho, gasto com educação por aluno (2025):** R$ 20.806; 1º de 102, do maior para o menor; mediana R$ 13.677. Fonte: Tesouro/Siconfi.
+- **Mar Vermelho, distorção idade-série no fundamental:** 5,3%; 14º de 102; mediana 8,6%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Mar Vermelho, crianças de 0 a 3 anos na creche:** 72%; 14º de 102; mediana 46%. Fonte: [Censo Escolar e IBGE](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Mar Vermelho, crianças de 4 e 5 anos na pré-escola:** 100%; 18º de 102; mediana 91%. Fonte: [Censo Escolar e IBGE](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Mar Vermelho, tempo integral nos anos iniciais (rede municipal):** 46%; 42º de 102; mediana 35%. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Mar Vermelho, aulas com formação adequada, anos iniciais:** 69%; 60º de 102; mediana 72%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Mar Vermelho, aulas com formação adequada, anos finais:** 51%; 50º de 102; mediana 50%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Mar Vermelho, VAAR por aluno, 2025 e 2026:** R$ 1.604; 36º de 102; mediana R$ 1.394. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **Mar Vermelho, VAAR que deixou de entrar por aluno, 2025 e 2026:** R$ 0; 1º de 102; 50 das 102 redes perderam. Fonte: estimativa EduTrilha pela regra do VAAR.
+- **Mar Vermelho, gasto com educação por aluno (2025):** R$ 20.806; 1º de 102, do maior para o menor; mediana R$ 13.677. Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Mar Vermelho, Fundeb por aluno (2025):** R$ 10.052; 83º de 102, do maior para o menor; mediana R$ 11.716. Fonte: Tesouro Nacional.
-- **Mar Vermelho, receita corrente por habitante (2025):** R$ 15.557; 2º de 102, do maior para o menor; mediana R$ 8.447. Fonte: Siconfi.
-- **Mar Vermelho, alunos por turma:** 18,8; 82º de 102, do maior para o menor; mediana 21,5. Fonte: Censo Escolar.
-- **Mar Vermelho, renda por habitante, por mês (2022):** R$ 905; 11º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
+- **Mar Vermelho, receita corrente por habitante (2025):** R$ 15.557; 2º de 102, do maior para o menor; mediana R$ 8.447. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Mar Vermelho, alunos por turma:** 18,8; 82º de 102, do maior para o menor; mediana 21,5. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Mar Vermelho, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 905; 11º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Mar Vermelho, pessoas no CadÚnico:** 81%; 48º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
 ## Mar Vermelho: quem oferece a educação no município
@@ -129,9 +241,9 @@ Redes de Alagoas com população parecida com a de Mar Vermelho, lado a lado. Pa
 
 ## Mar Vermelho: outros indicadores (professores, trajetória dos alunos, o município)
 - **Mar Vermelho, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 2.812; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: Siope.
-  - Gasto por aluno na pré-escola (2025): R$ 16.389; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: Siope.
-  - Gasto por aluno no fundamental (2025): R$ 13.526; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: Siope.
+  - Gasto por aluno na creche (2025): R$ 2.812; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 16.389; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 13.526; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com educação, % do PIB do município (2023): 17,4%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
 - **Mar Vermelho, professores**
   - Salário médio de professor, 40 horas (2025): R$ 11.615; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
@@ -154,6 +266,7 @@ Redes de Alagoas com população parecida com a de Mar Vermelho, lado a lado. Pa
   - População rural (2022): 51,7%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
 ## Mar Vermelho: perguntas que o gestor faz
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Mar Vermelho recebeu do VAAR?**
 R$ 825 mil de 2023 a 2026 (2025: R$ 357 mil · 2026: R$ 468 mil; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.604 por aluno: 36º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
@@ -161,7 +274,7 @@ R$ 825 mil de 2023 a 2026 (2025: R$ 357 mil · 2026: R$ 468 mil; 2026 é o previ
 Pela estimativa da regra, não: a rede recebeu o que a regra permitia em 2025 e 2026.
 
 **Quanto Mar Vermelho deve receber do VAAR em 2027?**
-Pela estimativa, a rede deve receber entre R$ 160 mil e R$ 210 mil do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
+Pela estimativa, a rede deve receber entre R$ 160 mil e R$ 210 mil do VAAR em 2027. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
 
 **O que Mar Vermelho pode fazer para ganhar mais dinheiro para a educação?**
 As alavancas de maior valor: ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano); ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 69 mil por ano). São estimativas, não promessa.
@@ -183,52 +296,94 @@ Nas telas de Mar Vermelho: [Resultados](https://edutrilha.com.br/observatorio/mu
 
 
 ## Mar Vermelho: o que não se sabe
-- Todos os indicadores desta ficha têm dado.
+- Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
+
+## Mar Vermelho: como ler o bloco de cada escola
+Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada número diz o ano; o que falta não aparece ou diz por quê.
+- **Ideb:** índice do Inep, de 0 a 10. Ideb = aprendizagem × aprovação: a aprendizagem é a nota padronizada do Saeb (de 0 a 10, feita das médias de português e matemática) e a aprovação é o rendimento da etapa (de 0 a 100%). Cada bloco mostra as edições 2019, 2021, 2023 e 2025, com essa composição. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Edição sem nota:** "não divulgado pelo Inep por participantes insuficientes no Saeb" é o ND da legenda do Inep (há também ND*, a pedido; ND**, situação adversa na aplicação; ND***, 20% ou mais do material extraviado); "a escola não tinha a etapa" quer dizer que o Inep não tem linha da escola naquela edição; "sem nota divulgada", que o Inep não publicou nota nem motivo.
+- **Trajetória (regra do EduTrilha):** compara a primeira edição com nota desde 2019 com a última, e as duas últimas com nota. Diferença menor que 0,3: estável; queda de 0,7 ou mais: queda grande. "Pela aprendizagem" ou "pela aprovação" diz qual parte pesou mais: a mudança do Ideb é dividida em duas partes que somam a mudança toda (a da nota, com a aprovação média das duas edições, e a da aprovação, com a nota média), a mesma conta do cartão 'O que puxou o Ideb' do Observatório.
+- **Saeb e o adequado:** médias de português e matemática do Saeb, por escola (Inep). O corte do adequado é a proposta do Todos pela Educação (2006), não uma régua do Inep: 5º ano, 200 em português e 225 em matemática; 9º ano, 275 e 300. Fonte: [Todos pela Educação](https://todospelaeducacao.org.br/).
+- **Faixas (do EduTrilha):** até 5 pontos abaixo do corte, perto de chegar; de 5 a 25, no caminho; mais de 25, muito atrás.
+- **Fluxo:** dos alunos da etapa, quantos foram aprovados, reprovados ou abandonaram; a série aparece quando a aprovação dela fica 10 pontos ou mais abaixo da etapa. Fonte: [Inep, taxas de rendimento](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar).
+- **Indicadores do Inep por escola:** formação adequada (parte das aulas dadas por professor com licenciatura na área da aula); permanência dos professores (regularidade, de 0 a 5: quanto o corpo docente se manteve na escola nos últimos 5 anos); professores com esforço alto (níveis 5 e 6 do indicador de esforço: muitas turmas, escolas, etapas e alunos); distorção idade-série (alunos com 2 anos ou mais de atraso); Inse (nível socioeconômico dos alunos, de 1 a 8); complexidade de gestão (de 1 a 6: porte, turnos, etapas); horas de aula por dia e alunos por turma. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Perfil e escola:** matrículas, turmas, professores, itens do prédio, computadores, transporte, equipe, conselho e grêmio são o que a escola declarou ao Censo. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **A conferir (regra do EduTrilha):** salas declaradas acima de duas vezes as turmas mais 5, ou matrículas que dobram ou caem à metade de um ano para o outro (escolas com 30 alunos ou mais). O número é o que a escola declarou; falta conferir com ela.
 
 ## Mar Vermelho: cada escola da rede
-5 escolas da rede municipal de Mar Vermelho no Censo recente, em ordem de nome.
+5 escolas da rede municipal de Mar Vermelho no Censo recente, em ordem de nome. A legenda está na seção anterior.
 
-### Centro Educacional Infantil Nossa Senhora da Conceicao (Mar Vermelho, Inep 27224805)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224805).
-- **Perfil (Censo 2025):** urbana; 101 alunos; 6 turmas (16,8 alunos por turma); 6 professores; matrículas por etapa: creche 101; 101 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, sala de atendimento especializado.
-- **Professores e trajetória:** regularidade dos professores 3,5 de 5.
+### [Centro Educacional Infantil Nossa Senhora da Conceicao](https://edutrilha.com.br/observatorio/escola/27224805) (Mar Vermelho, Inep 27224805)
+- **Perfil (Censo 2025):** creche; urbana; 101 alunos (54 em 2019); 6 turmas; 6 professores; 101 em tempo integral; educação especial: 3 alunos, 3% (rede municipal: 6,1%); complexidade de gestão (Inep) 1 de 6.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 3,5 de 5.
+- **Escola (Censo 2025):** falta sala de repouso, biblioteca ou sala de leitura e sala de atendimento especializado; tem parque infantil, banheiro infantil, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, banheiro acessível e rampa; transporte escolar público para 91 alunos; equipe declarada: sem psicólogo, bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Escola Municipal de Educacao Infantil Maria Odete Lopes de Almeida (Mar Vermelho, Inep 27224902)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27224902).
-- **Perfil (Censo 2025):** urbana; 61 alunos; 4 turmas (15,3 alunos por turma); 4 professores; matrículas por etapa: pré-escola 61; 27 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 0,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, sala de atendimento especializado.
-- **Professores e trajetória:** regularidade dos professores 3,8 de 5.
+### [Escola Municipal de Educacao Infantil Maria Odete Lopes de Almeida](https://edutrilha.com.br/observatorio/escola/27224902) (Mar Vermelho, Inep 27224902)
+- **Perfil (Censo 2025):** pré-escola; urbana; 61 alunos (85 em 2019); 4 turmas; 4 professores; 27 em tempo integral; educação especial: 6 alunos, 10% (rede municipal: 6,1%); complexidade de gestão (Inep) 1 de 6.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 3,8 de 5.
+- **Escola (Censo 2025):** falta parque infantil, sala de repouso, material pedagógico para a educação infantil, refeitório, biblioteca ou sala de leitura, banheiro acessível e sala de atendimento especializado; tem banheiro infantil, água potável, banheiro, cozinha e rampa; transporte escolar público para 38 alunos; equipe declarada: sem psicólogo, bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Escola Municipal Jose Bernardo Vieira (Mar Vermelho, Inep 27013650)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013650).
-- **Perfil (Censo 2025):** anos iniciais; urbana; 109 alunos; 5 turmas (21,8 alunos por turma); 6 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: anos iniciais 109; 44 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 5,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 85%; regularidade dos professores 2,3 de 5; distorção idade-série nos anos iniciais 2,8%.
-- **Ideb dos anos iniciais:** 2019: 5,2 · 2023: 6,3 · 2025: 6,0.
-- **Saeb 2025, 5º ano, português:** média 210; já no adequado; aprovação 100%; Ideb 6,0; 109 matrículas na etapa. A Escola Municipal Jose Bernardo Vieira já está no adequado em Língua Portuguesa no 5º ano (média 209,7). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 222; por pouco do adequado; faltam 3,0 pontos para o adequado; aprovação 100%; Ideb 6,0; 109 matrículas na etapa. A Escola Municipal Jose Bernardo Vieira ficou a 3,0 pontos do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
+### [Escola Municipal Jose Bernardo Vieira](https://edutrilha.com.br/observatorio/escola/27013650) (Mar Vermelho, Inep 27013650)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 109 alunos (122 em 2019); 5 turmas (alunos por turma: 21,8 nos anos iniciais); 6 professores; 44 em tempo integral; horas de aula por dia: 5,5 nos anos iniciais; educação especial: 4 alunos, 4% (rede municipal: 6,1%); nível socioeconômico dos alunos (Inse, Inep) 2 de 8; complexidade de gestão (Inep) 1 de 6.
+- **Ideb dos anos iniciais:** 2019: 5,2 (aprendizagem 5,35 × aprovação 98%; português 195,7; matemática 200,5) · 2021: não divulgado pelo Inep por participantes insuficientes no Saeb · 2023: 6,3 (aprendizagem 6,31 × aprovação 100%; português 214,4; matemática 233,1) · 2025: 6,0 (aprendizagem 6,01 × aprovação 100%; português 209,7; matemática 222,0). Trajetória: subiu 0,8 desde 2019, pela aprendizagem; caiu 0,3 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 5º ano:** português 209,7 (adequado a partir de 200: já no adequado); matemática 222,0 (adequado a partir de 225: faltam 3,0, perto de chegar).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 85% nos anos iniciais; professores com curso superior: 100% nos anos iniciais; permanência dos professores na escola (regularidade, Inep) 2,3 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 17% nos anos iniciais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 2,8% nos anos iniciais.
+- **Escola (Censo 2025):** falta biblioteca ou sala de leitura, laboratório de informática, laboratório de ciências e internet para os alunos; tem água potável, banheiro, cozinha, refeitório, quadra de esportes, banheiro acessível, rampa e sala de atendimento especializado; 2 computadores ou tablets para os alunos; transporte escolar público para 87 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim; grêmio estudantil: não.
 
-### Escola Municipal Profº Orlando Lins (Mar Vermelho, Inep 27013499)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013499).
-- **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 307 alunos; 15 turmas (20,5 alunos por turma); 20 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 87, anos finais 179, EJA 41; 124 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 5,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, sala de atendimento especializado.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 60%; nos anos finais 57%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 1,1%; nos anos finais 7,8%.
-- **Ideb dos anos iniciais:** 2019: 5,1 · 2021: 5,8 · 2023: 5,3 · 2025: 5,9.
-- **Ideb dos anos finais:** 2019: 4,2 · 2021: 5,0 · 2023: 5,2 · 2025: 5,5.
-- **Saeb 2025, 9º ano, português:** média 263; no caminho; faltam 12,0 pontos para o adequado; aprovação 99%; Ideb 5,5; 179 matrículas na etapa. A ESCOLA MUNICIPAL PROFº ORLANDO LINS está a 12,0 pontos do adequado em Língua Portuguesa no 9º ano.
-- **Saeb 2025, 9º ano, matemática:** média 266; muito atrás, com muito espaço para subir; faltam 34,1 pontos para o adequado; aprovação 99%; Ideb 5,5; 179 matrículas na etapa. A ESCOLA MUNICIPAL PROFº ORLANDO LINS está 34,1 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
-- **Saeb 2025, 5º ano, português:** média 205; já no adequado; aprovação 100%; Ideb 5,9; 87 matrículas na etapa. A ESCOLA MUNICIPAL PROFº ORLANDO LINS já está no adequado em Língua Portuguesa no 5º ano (média 204,6). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 219; no caminho; faltam 6,1 pontos para o adequado; aprovação 100%; Ideb 5,9; 87 matrículas na etapa. A ESCOLA MUNICIPAL PROFº ORLANDO LINS está a 6,1 pontos do adequado em Matemática no 5º ano.
+### [Escola Municipal Profº Orlando Lins](https://edutrilha.com.br/observatorio/escola/27013499) (Mar Vermelho, Inep 27013499)
+- **Perfil (Censo 2025):** anos iniciais e anos finais; urbana; 307 alunos (398 em 2019); 15 turmas (alunos por turma: 17,4 nos anos iniciais e 25,6 nos anos finais); 20 professores; 124 em tempo integral; horas de aula por dia: 6,2 nos anos iniciais e 5,6 nos anos finais; educação especial: 23 alunos, 7% (rede municipal: 6,1%); nível socioeconômico dos alunos (Inse, Inep) 3 de 8; complexidade de gestão (Inep) 4 de 6.
+- **Ideb dos anos iniciais:** 2019: 5,1 (aprendizagem 5,31 × aprovação 96%; português 187,0; matemática 206,7) · 2021: 5,8 (aprendizagem 5,82 × aprovação 100%; português 206,5; matemática 214,8) · 2023: 5,3 (aprendizagem 5,34 × aprovação 100%; português 185,6; matemática 209,4) · 2025: 5,9 (aprendizagem 5,86 × aprovação 100%; português 204,6; matemática 218,9). Trajetória: subiu 0,8 desde 2019, pela aprendizagem; subiu 0,6 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 5º ano:** português 204,6 (adequado a partir de 200: já no adequado); matemática 218,9 (adequado a partir de 225: faltam 6,1, no caminho).
+- **Ideb dos anos finais:** 2019: 4,2 (aprendizagem 4,59 × aprovação 91%; português 233,1; matemática 242,0) · 2021: 5,0 (aprendizagem 5,34 × aprovação 93%; português 257,5; matemática 263,2) · 2023: 5,2 (aprendizagem 5,42 × aprovação 97%; português 259,3; matemática 265,9) · 2025: 5,5 (aprendizagem 5,48 × aprovação 99%; português 263,0; matemática 265,9). Trajetória: subiu 1,3 desde 2019, pela aprendizagem; subiu 0,3 no último ciclo (2023 a 2025), pela aprovação.
+- **Saeb 2025, 9º ano:** português 263,0 (adequado a partir de 275: faltam 12,0, no caminho); matemática 265,9 (adequado a partir de 300: faltam 34,1, muito atrás).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%; anos finais: aprovação 99,4%, reprovação 0,6%, abandono 0,0% (abandono em 2023: 0,4%).
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 60% nos anos iniciais e 57% nos anos finais; professores com curso superior: 80% nos anos iniciais e 100% nos anos finais; permanência dos professores na escola (regularidade, Inep) 3,6 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 0% nos anos iniciais e 58% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 1,1% nos anos iniciais e 7,8% nos anos finais.
+- **Escola (Censo 2025):** falta biblioteca ou sala de leitura, laboratório de informática, laboratório de ciências e sala de atendimento especializado; tem água potável, banheiro, cozinha, refeitório, quadra de esportes, internet para os alunos, banheiro acessível e rampa; nenhum computador ou tablet para os alunos; transporte escolar público para 160 alunos; equipe declarada: com psicólogo, assistente social e coordenador pedagógico; sem bibliotecário e fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
 
-### Escola Municipal Roldao Sampaio de Souza (Mar Vermelho, Inep 27013669)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27013669).
-- **Perfil (Censo 2025):** anos iniciais; rural; 80 alunos; 5 turmas (16,0 alunos por turma); 7 professores; matrículas por etapa: creche 4, pré-escola 15, anos iniciais 42, EJA 19; 30 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; nos anos finais 0%; regularidade dos professores 2,9 de 5; distorção idade-série nos anos iniciais 9,5%.
-- **Ideb dos anos iniciais:** 2019: 5,1. Só histórico: a escola não tem Ideb dos anos iniciais desde 2019.
-- Sem resultado do Saeb de 2025 por disciplina no banco.
+### [Escola Municipal Roldao Sampaio de Souza](https://edutrilha.com.br/observatorio/escola/27013669) (Mar Vermelho, Inep 27013669)
+- **Perfil (Censo 2025):** anos iniciais; rural; 80 alunos (71 em 2019); 5 turmas (alunos por turma: 12,5 nos anos iniciais); 7 professores; 30 em tempo integral; horas de aula por dia: 5,1 nos anos iniciais; educação especial: 4 alunos, 5% (rede municipal: 6,1%); complexidade de gestão (Inep) 4 de 6.
+- **Ideb dos anos iniciais:** 2019: 5,1 (aprendizagem 5,52 × aprovação 93%; português 193,2; matemática 212,0) · 2021: não divulgado pelo Inep por participantes insuficientes no Saeb · 2023: a escola não tinha a etapa · 2025: a escola não tinha a etapa.
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 50% nos anos iniciais e 0% nos anos finais; professores com curso superior: 100% nos anos iniciais e 100% nos anos finais; permanência dos professores na escola (regularidade, Inep) 2,9 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 0% nos anos iniciais e 50% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 9,5% nos anos iniciais.
+- **Escola (Censo 2025):** falta refeitório, biblioteca ou sala de leitura, quadra de esportes, laboratório de informática, laboratório de ciências, internet para os alunos, banheiro acessível e rampa; tem água potável, banheiro, cozinha e sala de atendimento especializado; nenhum computador ou tablet para os alunos; transporte escolar público para 44 alunos; equipe declarada: sem psicólogo, bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim; grêmio estudantil: não.
 
 Escolas que já foram da rede municipal de Mar Vermelho e não aparecem no Censo de 2024 nem no de 2025 (fecharam, mudaram de rede ou pararam de informar): Escola Municipal Aurea Barbosa Cabral de Melo, Escola Municipal Guedes de Miranda, Escola Municipal Jose Guedes de Ataide.
+
+## Mar Vermelho: de onde vêm os números desta ficha
+Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
+- **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
+- **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
+- **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
+- **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
+- **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
+- **Indicador Criança Alfabetizada/Inep:** quem produz o dado: Inep, com a avaliação de alfabetização do 2º ano. De onde o EduTrilha tirou: resultados publicados pelo Inep.
+- **Inep, indicadores educacionais:** quem produz o dado: Inep, com o Censo Escolar e os questionários do Saeb. De onde o EduTrilha tirou: planilhas de indicadores educacionais no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais
+- **Censo Escolar e IBGE:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; e o IBGE (população). De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE; a divisão é conta do EduTrilha. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados
+- **Censo Escolar:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep. De onde o EduTrilha tirou: microdados e resultados do Censo Escolar no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados
+- **estimativa EduTrilha pela regra do VAAR:** quem produz o dado: EduTrilha, pela regra do VAAR, com dados do Inep e do FNDE. De onde o EduTrilha tirou: conta do EduTrilha.
+- **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
+- **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
+- **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
+- **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

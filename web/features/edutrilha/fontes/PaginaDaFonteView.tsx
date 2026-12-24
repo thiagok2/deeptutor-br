@@ -1,10 +1,12 @@
 "use client";
 
 import Image from "next/image";
-import { ExternalLink, Printer } from "lucide-react";
+import { useMemo } from "react";
+import { ArrowUp, ExternalLink, Printer } from "lucide-react";
 
 import MarkdownRenderer from "@/components/common/MarkdownRenderer";
-import { dataLegivel, type PaginaDaFonte } from "./fontes";
+import { IndiceDaFonte } from "./IndiceDaFonte";
+import { dataLegivel, indiceDaPagina, type PaginaDaFonte } from "./fontes";
 
 /**
  * Fork (EduTrilha): como a fonte aparece para o gestor. Mesmo texto que o modelo leu, sem o que era instrução para
@@ -12,8 +14,12 @@ import { dataLegivel, type PaginaDaFonte } from "./fontes";
  */
 export function PaginaDaFonteView({ pagina }: { pagina: PaginaDaFonte }) {
   const data = dataLegivel(pagina.atualizado_em);
+  const indice = useMemo(() => indiceDaPagina(pagina.corpo), [pagina.corpo]);
+  const temIndice = indice.length >= 2 || indice.some((i) => i.filhos.length > 0);
   return (
-    <div className="min-h-dvh bg-[var(--background)] print:bg-white">
+    // O app trava a rolagem de html/body: a página rola por conta própria e, na impressão, solta tudo para sair inteira.
+    <div className="pagina-da-fonte fixed inset-0 overflow-y-auto bg-[var(--background)] [scrollbar-gutter:stable] print:static print:overflow-visible print:bg-white">
+      <style>{`@media print { html, body { height: auto !important; overflow: visible !important; } }`}</style>
       <header className="border-b border-[var(--border)] bg-gradient-to-b from-[#2563eb]/[0.08] to-transparent print:border-0 print:bg-none">
         <div className="mx-auto flex max-w-[880px] items-center gap-2 px-6 py-3 text-[12.5px] text-[var(--muted-foreground)]">
           <Image src="/brand/color-logo.png" alt="" width={18} height={18} className="h-[18px] w-[18px]" />
@@ -79,10 +85,22 @@ export function PaginaDaFonteView({ pagina }: { pagina: PaginaDaFonte }) {
           </section>
         ) : null}
 
+        {temIndice ? <IndiceDaFonte itens={indice} /> : null}
+
         <article className="mt-8 text-[var(--foreground)]">
           <MarkdownRenderer content={pagina.corpo} variant="prose" learningTextSize={16} />
         </article>
       </main>
+
+      {temIndice ? (
+        <a
+          href="#indice"
+          aria-label="Voltar ao índice"
+          className="fixed bottom-5 right-5 inline-flex items-center gap-1 rounded-full border border-[var(--border)] bg-[var(--background)]/95 px-3 py-1.5 font-sans text-[12.5px] text-[var(--muted-foreground)] shadow-sm backdrop-blur transition hover:text-[var(--foreground)] print:hidden"
+        >
+          <ArrowUp size={13} aria-hidden="true" /> Índice
+        </a>
+      ) : null}
     </div>
   );
 }

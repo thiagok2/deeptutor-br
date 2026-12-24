@@ -1,0 +1,722 @@
+# Candidatos para a linha do tempo (2704302), pelo Querido Diário
+
+> Lista para LER e ESCOLHER: nada aqui entra sozinho. O que valer vira registro no YAML da linha do tempo,
+> com o link da edição e a certeza (`confirmado` quando o próprio diário traz o ato).
+
+- **2015-01-05** · avaliação · busca: `Ideb resultado`
+  - garantir a lisura e evitar qualquer interferência e assédio sobre seus membros, o nome dos componentes da Comissão Julgadora será publicado no Diário Oficial do Município, quando da publicação do resultado do referido edital. 7.2. A avaliação e a seleção das propostas deverá será realizada de 31/01 a 02/02/2015. 7.3. A FMAC reserva-se no direito de contratar os selecionados conforme seu…
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-05/199b2aa80c5f15ed6d0154e9462367c7ffb2c4b0.pdf
+- **2015-01-05** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - Município, e considerando o que consta do processo Administrativo nº 7000. 103688/2014de 21/10/2014. RESOLVE autorizar o afastamento do (a) servidor (a) ROSIMEIRES ATAIDE FERNANDES, PROFESSOR, FUNDEB, Matrícula19595-2, sem prejuízo de seus vencimentos. Carlos Junior Spegiorin Silveira Secretário Municipal de Administração Recursos Humanos e Patrimônio Nilse de Lima Oliveira Palmeira Diretora
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-05/199b2aa80c5f15ed6d0154e9462367c7ffb2c4b0.pdf
+- **2015-01-05** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - processo Data Auto Código Nome 5770/2014 29/08/2014 G100702481 5550 MARIA JULIA DE MENDONÇA LOPES 5506/2014 21/08/2014 G113100018 5550 SELDA LEITE BREDERODES DA COSTA 5918/2014 02/09/2014 G107900476 5452 GEORGE FRANCO TOLEDO 02 - Negar Provimento aos Recursos a seguir discriminados mantendo as penalidades impostas: Nº processo Data Auto Código Nome 5502/2014 21/08/2014 G103601406
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-05/199b2aa80c5f15ed6d0154e9462367c7ffb2c4b0.pdf
+- **2015-01-06** · avaliação · busca: `Ideb resultado`
+  - Dezembro de 2014. ONDE SE LÊ: “PORTE II”. LEIA-SE: “PORTE III”. Publique-se: Maceió/AL, 06 de Janeiro de 2015. Juliana Alves Fernandes Correia Presidente da CPLOSE/SEMINFRA HOMOLOGAÇÃO Homologo o resultado do processo licitatório, modalidade Pregão Eletrônico nº. 63/2014, tipo MENOR PREÇO, relativo ao Processo Administrativo nº. 5800.026918/2014, da Secretaria Municipal de Saúde - SMS, tendo por
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-06/1305292ba24a3d16a2725707be6b84fde27f4b22.pdf
+- **2015-01-06** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Palmeira Prefeito de Maceió PORTARIA Nº. 006 MACEIÓ/ AL, 05 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Jair Galvão Freire Neto para o cargo em comissão de Secretário, Símbolo NES-1, CPF n°. [CPF], do(a) Secretaria Municipal de Promoção do Turismo - SEMPTUR, do Quadro de Pessoal do Poder
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-06/1305292ba24a3d16a2725707be6b84fde27f4b22.pdf
+- **2015-01-07** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - PORTARIA Nº. 007 MACEIÓ/AL, 05 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Paula Tereza Maia Couto Spier, para o cargo em comissão de Secretário Adjunto Administrativo, Financeiro e Contábil, Símbolo DAS-6, do(a) Secretaria Municipal de Finanças - SMF, do Quadro de Pessoal do Poder Executivo Municipal
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-07/32b07aaee3354e84482fcb97955cc59861b094bb.pdf
+- **2015-01-08** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - PORTARIA Nº. 013 MACEIÓ/AL, 06 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Edvaldo dos Santos, para o cargo em comissão de Gerente de Programas, Símbolo DAS-2, do(a) Gabinete do Prefeito - GP, do Quadro de Pessoal do Poder Executivo Municipal. Rui Soares Palmeira Prefeito de Maceió *Reproduzida por
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-08/77c1db5f4f31c4b13fe733cd0d0cd88ca55c388c.pdf
+- **2015-01-09** · avaliação · busca: `Ideb resultado`
+  - Sol. Parceria Para realização de evento. ANTONIO JOSÉ GOMES DE MOURA Secretário Municipal de Esporte e Lazer MUNICÍPIO DE MACEIÓ Secretaria Municipal de Infraestrutura e Urbanização - SEMINFRA Resultado de Julgamento – Recurso Administrativo - Proposta Técnica Concorrência Pública nº. 15/2014 A Comissão Permanente de Licitações de Obras e Serviços de Engenharia - CPLOSE da SEMINFRA, torna
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-09/5b24fcfe333bb1d409c60124a2faf28f02107c15.pdf
+- **2015-01-09** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Palmeira Prefeito de Maceió PORTARIA Nº. 025 MACEIÓ/ AL, 08 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Bruna Xavier Brito para o cargo em comissão de Assessor(a), Símbolo DAS-3, CPF n°. 060.760.774- 25, do(a) Gabinete do Prefeito - GP, do Quadro de Pessoal do Poder Executivo Municipal. Rui Soares
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-09/5b24fcfe333bb1d409c60124a2faf28f02107c15.pdf
+- **2015-01-12** · avaliação · busca: `Ideb resultado`
+  - planejamento escolar da disciplina ofertada e, se necessário, solicitar orientações aos departamentos específicos; c) A escrituração do Diário de Classe é de responsabilidade do Professor; d) O resultado final do estudante dependerá da oferta de todos os componentes curriculares; e) Para as turmas concluintes, o período de reposição será a partir do dia 02/02/15, até a conclusão da carga horária;
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-12/058731815fd60a33cf0d7a8634ea6b66ba0bbf5e.pdf
+- **2015-01-12** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Soares Palmeira Prefeito de Maceió PORTARIA Nº. 036 MACEIÓ/AL, 09 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Mirella de Lima Gomes Rego para o cargo em comissão de Assessor(a), Símbolo DAS-3, CPF n°. [CPF], do(a) Gabinete do Prefeito - GP, do Quadro de Pessoal do Poder Executivo Municipal.
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-12/058731815fd60a33cf0d7a8634ea6b66ba0bbf5e.pdf
+- **2015-01-13** · avaliação · busca: `Ideb resultado`
+  - [CPF]4 2500/002.353/2015 Maceió/AL, 12 de Janeiro de 2015. LÚCIO ELIAS LOPES CALHEIROS DIRETOR DE ADMINISTRAÇÃO TRIBUTÁRIA HOMOLOGAÇÃO Homologo o resultado do processo licitatório, modalidade Pregão Eletrônico Nºs. 064/2014, tipo menor preço, relativo ao processo administrativo da SMF nº 02500.043847/2013, tendo por objeto a contratação de empresa especializada
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-13/2b66316118146723156a7ef215ceb6940eb8c12f.pdf
+- **2015-01-13** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Soares Palmeira Prefeito de Maceió PORTARIA Nº. 048 MACEIÓ/ AL, 12 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Ana Flávia Rodrigues Leão Melro para o cargo em comissão de Assessor(a) Especial, Símbolo DAS-6, CPF n°. [CPF], do(a) Gabinete do Prefeito - GP, do Quadro de Pessoal do Poder Executivo
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-13/2b66316118146723156a7ef215ceb6940eb8c12f.pdf
+- **2015-01-14** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Palmeira Prefeito de Maceió PORTARIA Nº. 067 MACEIÓ/ AL, 13 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Dellane de Miranda Freitas Mamede para o cargo em comissão de Chefe de Divisão de Protocolo, Símbolo DAS-2, CPF n°. 055.158.414- 92, do(a) Secretaria Municipal de Saúde - SMS, do Quadro de Pessoal
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-14/c5e54ca67a20f1110dc519a49da1a7bb282430f0.pdf
+- **2015-01-15** · avaliação · busca: `Ideb resultado`
+  - MACEIÓ SECRETARIA MUNICIPAL DE INFRAESTRUTURA E URBANIZAÇÃO - SEMIFRA RESULTADO DE JULGAMENTO DE HABILITAÇÃO CONCORRÊNCIA PÚBLICA Nº. 25/2014 A Comissão Permanente de Licitações de Obras e Serviços de Engenharia - CPLOSE da Secretaria Municipal de Infraestrutura e Urbanização - SEMINFRA, torna público, o Resultado de Julgamento do Envelope nº 01 – “Documentos de Habilitação” da Concorrência
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-15/650e5bb769ea38383d381e05fd65a34cc49a3811.pdf
+- **2015-01-15** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - 09 meses e 05 dias a MÁRCIO CÁSSIO MEDEIROS GOES, CPF n. [CPF], PASEP n. 1.700.164.861-0, sob matrícula n. 6505-6, da Fundação Universitária de Desenvolvimento de Extensão e Pesquisa - FUNDEB, ocupante do cargo de Professor/Educação Física, Classe II, Nível 06, com jornada de 20 (vinte) horas semanais, conforme dispõe o art. 3º, §1º, inciso II, da Lei Municipal n. 4.731, de 02 de julho
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-15/650e5bb769ea38383d381e05fd65a34cc49a3811.pdf
+- **2015-01-15** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - 14 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, e de acordo com o Processo Administrativo nº. 03000.001427/2015. Resolve nomear o Conselheiro Tutelar Suplente da Região Administrativa III o Sr. Thiago James de Alcântara, para compor o Conselho Tutelar dos Direitos da Criança e do Adolescente, em substituição ao Conselheiro
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-15/650e5bb769ea38383d381e05fd65a34cc49a3811.pdf
+- **2015-01-16** · avaliação · busca: `Ideb resultado`
+  - denominado “PANIFICAÇÃO CRUZ DAS ALMAS”, situada na Avenida Penedo, nº. 39 – Bairro: Cruz das Almas – Maceió/AL; não foi exigido apresentação de Estudo de Impacto Ambiental. NOME DA FIRMA: RESULTA INVESTIMENTOS LTDA., inscrito no CNPJ sob o nº. 00.622.780/0001-01, situado na Rua Professor Vital Barbosa, nº. 700 – Bairro: Ponta Verde - Maceió/AL, com atividade de: CONSTRUÇÃO CIVIL (EDIFÍCIOS)
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-16/d03f35600e2be3c6bc5f8a84fe2775818113a02e.pdf
+- **2015-01-16** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Soares Palmeira Prefeito de Maceió PORTARIA Nº. 086 MACEIÓ/AL, 15 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Ana Maria Azevedo Madeira de Abreu para o cargo em comissão de Diretor(a) Administrativo e Financeiro, Símbolo DAS-5, CPF n°. [CPF], do(a) Instituto de Previdência do Município - IPREV
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-16/d03f35600e2be3c6bc5f8a84fe2775818113a02e.pdf
+- **2015-01-19** · avaliação · busca: `Ideb resultado`
+  - Maceió, relativas ao exercício financeiro de 2015, compreendendo: I. Estratégias e Prioridades da Administração Pública Municipal; II. Prioridades e Metas da Administração Municipal por Áreas de Resultados; III. Metas Fiscais; IV. Organização e Estrutura dos Orçamentos; V. Diretrizes Gerais para Elaboração e Execução dos Orçamentos e suas Alterações; VI. Diretrizes específicas para do Planejamento
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-19/3fd009a94802853c98d3e1a1517870fa468381b2.pdf
+- **2015-01-19** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - Estado 42.536.000,00 44.300.000,00 44.500.000,00 Transferências multigovernamentais 122.249.213 141.587.948 139.771.855 148.857.026 158.532.732 168.837.360 Transferências de recursos do FUNDEB 122.249.213 141.587.948 139.771.855 148.857.026 158.532.732 168.837.360 Lei de Diretrizes Orçamentárias Plano Plurianual ARF (LRF, Art. 4º,§ 3º)
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-19/3fd009a94802853c98d3e1a1517870fa468381b2.pdf
+- **2015-01-19** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - das Disposições Constitucionais Transitórias da Constituição, especificando: I. Número e data do ajuizamento da ação originária; II. Tipo e número do precatório; III. Tipo de causa julgada; IV. Nome do beneficiário; V. Data do trânsito em julgado da sentença; VI. Data da expedição do precatório; VII. Data de recebimento do precatório; VIII. Valor do precatório atualizado. CAPÍTULO IX DAS…
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-19/3fd009a94802853c98d3e1a1517870fa468381b2.pdf
+- **2015-01-20** · avaliação · busca: `Ideb resultado`
+  - Administração, Recursos Humanos e Patrimônio de Maceió – SINTCOMARHP, eleitos em 10 de dezembro de 2014, que teve como vencedora a Chapa de Numero 1, denominada de Chapa Única, onde obteve o seguinte resultado: votaram 223 eleitores filiados em um total de 435 aptos a votar, sendo 196 SIM, 16 NÃO, 2 BRANCOS e 9 NULOS, conforme a lista de votantes, onde verificou-se ter sido alcançado o quórum em…
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-20/a86b984c8c760b9252d53e252c7d3d59fc2152c9.pdf
+- **2015-01-20** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - PORTARIA Nº. 0105 MACEIÓ/ AL 19 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Thiago Cassimiro da Silva Costa para o cargo em comissão de Coordenador de Controle de Estacionamento, Símbolo DAS-3, CPF n°. [CPF], do(a) Superintendência Municipal de Transportes e Trânsito - SMTT, do Quadro
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-20/a86b984c8c760b9252d53e252c7d3d59fc2152c9.pdf
+- **2015-01-21** · avaliação · busca: `Ideb resultado`
+  - autos à Divisão de Recursos Humanos – RH/SMF para dar conhecimento através de publicação no Diário Oficial do Município – DOM.. Maceió/AL, 20 de Janeiro de 2015. HOMOLOGAÇÃO Homologo o resultado do processo licitatório, modalidade Pregão Presencial nº. 01/2015, tipo MENOR PREÇO, relativo ao Processo Administrativo nº. 0700.93225/2014, da Secretaria Municipal de Infraestrutura e Urbanização
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-21/5bcfbeb664708eec2fe10bf07db30c8074fa3733.pdf
+- **2015-01-21** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Soares Palmeira Prefeito de Maceió PORTARIA Nº. 0109 MACEIÓ/ AL, 20 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear José Lages Júnior para o cargo em comissão de Secretário Adjunto de Administração Tributária, Símbolo DAS-6, CPF n°. [CPF], do(a) Secretaria Municipal de Finanças - SMF, do Quadro de
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-21/5bcfbeb664708eec2fe10bf07db30c8074fa3733.pdf
+- **2015-01-22** · avaliação · busca: `Ideb resultado`
+  - ORM0155 NEWBER RONALD C DAS NEVES JUNIOR 20/12/2014 09:23 G000472706 OHJ5160 PB SERVICOS LTDA EPP 07/01/2015 10:40 G107900908 OHE3042 REGINALDO CAVALCANTI 19/12/2014 10:32 G000469046 ORL9071 RESULTA INVESTIMENTOS LTDA 23/12/2014 11:14 G000471682 OHK0017 RICARDO LIMA CALHEIROS 23/12/2014 09:25 G000471669 ORK1568 RODRIGO ALMEIDA DE SOUZA E SILVA 07/01/2015 11:43 G107900910 KJJ2023 RONERIO
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-22/a2e9550a59fe037f7a15cc1e3dbf0255504ad4d6.pdf
+- **2015-01-22** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Palmeira Prefeito de Maceió PORTARIA Nº. 0118 MACEIÓ/AL, 21 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Gilmar da Rocha Nunes para o cargo em comissão de Diretor(a) de Planejamento e Gestão, Símbolo DAS-5, CPF n°. [CPF], do(a) Secretaria Municipal de Assistência Social - SEMAS, do Quadro
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-22/a2e9550a59fe037f7a15cc1e3dbf0255504ad4d6.pdf
+- **2015-01-23** · avaliação · busca: `Ideb resultado`
+  - Construções Ltda. - EPP; MIRAMAR Construtora Ltda.; ÚNICA Engenharia e Empreendimentos Imobiliários Ltda. - EPP e SAMPAIO Construções Ltda., na última Sessão Pública realizada no dia 14.01.2015 (Resultado do julgamento de habilitação anunciadas pela CPLOSE), comunica as demais licitantes interessadas que as mesmas poderão fazer uso de seu direito em contestar as alegações presentes nos referidos
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-23/756dd68e19f3d7e31ec9e16d7decea3cfaca3787.pdf
+- **2015-01-23** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Palmeira Prefeito de Maceió PORTARIA Nº. 0132 MACEIÓ/ AL, 22 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Josiete de Barros Cardoso para o cargo em comissão de Coordenador(a) de Monitoramento e Avaliação dos Serviços Socioassistenciais de Execução Indireta, Símbolo DAS-3, CPF n°. [CPF], do(a)
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-23/756dd68e19f3d7e31ec9e16d7decea3cfaca3787.pdf
+- **2015-01-26** · avaliação · busca: `Ideb resultado`
+  - REGIME JURÍDICO A Contratação tem natureza temporária e é pautada em excepcional interesse, de modo que os Contratados ficarão submetidos ao regime jurídico estatutário. Deste instrumento não resultará qualquer vínculo de natureza trabalhista entre o Contratante e os Contratados. DA DISPENSA DE PROCESSO SELETIVO SIMPLIFICADO Ficou dispensada a seleção mediante processo simplificado por expressa
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-26/7003737bb33ccd0d65344d3d7ec1db6de5b75e58.pdf
+- **2015-01-26** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Palmeira Prefeito de Maceió PORTARIA Nº. 0142 MACEIÓ/ AL, 23 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Gabriele Belém de Argolo Melo para o cargo em comissão de Assessor dos Órgãos Colegiados, Símbolo DAS-3, CPF n°. [CPF], do(a) Secretaria Municipal de Assistência Social - SEMAS, do Quadro
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-26/7003737bb33ccd0d65344d3d7ec1db6de5b75e58.pdf
+- **2015-01-27** · avaliação · busca: `Ideb resultado`
+  - Geral do Município – PGM. Assunto: Solicitação de Informações. Destino:Arquivamento no Gabinete do Procurador Geral. VITAL JORGE LINS CAVALCANTE DE FREITAS Procurador-Geral Adjunto do Município RESULTADO DE JULGAMENTO DE HABILITAÇÃO SELEÇÃO PÚBLICA Nº. 001/2014. OBJETO: Seleção de instituição sem fins lucrativos para celebração de Contrato de Gestão objetivando o gerenciamento, a operacionalização
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-27/753f257db15b9b1d95ffe95c0e18fa56e76d49fd.pdf
+- **2015-01-27** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Soares Palmeira Prefeito de Maceió PORTARIA Nº. 0149 MACEIÓ/AL, 26 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Manuella Porto Cardoso Fireman para o cargo em comissão de Coordenador(a), Símbolo DAS-3, CPF n°. [CPF], do(a) Secretaria Municipal de Governo - SMG, do Quadro de Pessoal do Poder Executivo
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-27/753f257db15b9b1d95ffe95c0e18fa56e76d49fd.pdf
+- **2015-01-28** · avaliação · busca: `Ideb resultado`
+  - SOUZA MIGUEL, matrícula nº 930048- 1, para ocupar a função de Vice-Diretora da Escola Municipal Luíza Suruagy. ANA DAYSE REZENDE DOREA Secretária Municipal de Educação HOMOLOGAÇÃO Homologo o resultado do processo licitatório, modalidade Pregão Eletrônico Nº. 069/2014, tipo menor preço, relativo ao processo administrativo da SEMINFRA – Proc. nº. 00700/099577/2014, tendo por objeto aquisição
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-28/8fd17ceef3bcb9b1931b5c824a5abc348651d212.pdf
+- **2015-01-28** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Soares Palmeira Prefeito de Maceió PORTARIA Nº. 0156 MACEIÓ/AL, 27 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Cláudia Mayara Cavalcante de Andrade para o cargo em comissão de Assessor(a) de Comunicação, Símbolo DAS-4, CPF n°. [CPF], do(a) Secretaria Municipal de Segurança Comunitária e Cidadania
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-28/8fd17ceef3bcb9b1931b5c824a5abc348651d212.pdf
+- **2015-01-29** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Palmeira Prefeito de Maceió PORTARIA Nº. 0168 MACEIÓ/ AL, 28 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Kátia Lanúzia Vilar de Oliveira para o cargo em comissão de Chefe de Gabinete, Símbolo DAS-4, CPF n°. [CPF], do(a) Secretaria Municipal de Administração, Recursos Humanos e Patrimônio
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-29/7734f6e3cd6d860bef55bc95537366f0b9e88815.pdf
+- **2015-01-30** · avaliação · busca: `Ideb resultado`
+  - 33.90.14.00.00 – Diárias – Civil. Fonte de Recurso – 2000.02.008 – Índice de Gestão Descentralizada. Celiany Rocha Appelt Secretária Municipal de Assistência Social HOMOLOGAÇÃO Homologo o resultado do processo licitatório, modalidade Pregão Eletrônico nº. 34/2014, tipo MENOR PREÇO, relativo ao Processo Administrativo nº. 3000.93459/2013, da SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL –
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-30/e43257cd25c1f40cd2781f8a4f904a7e66bff79c.pdf
+- **2015-01-30** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - Transferência da LC 61/1989 32.767,35 25.545,8625.114,74 28.735,9924.264,35 20.951,36 24.155,40 24.920,29 29.100,59 649.679,00309.408,48 8.213.106,74 8.127.755,0510.392.359,98 Transferências do FUNDEB 10.750.683,15 8.037.103,247.604.188,50 10.622.779,3610.614.747,81 7.682.965,75 8.446.498,45 8.109.070,70 9.199.481,12 104.977.808,00107.800.739,85 28.816.910,24 28.908.384,7643.450.648,82 Outras
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-30/e43257cd25c1f40cd2781f8a4f904a7e66bff79c.pdf
+- **2015-01-30** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Palmeira Prefeito de Maceió PORTARIA Nº. 0199 MACEIÓ/AL, 29 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Abelardo do Nascimento Miranda para o cargo em comissão de Assessor(a), Símbolo DAS-3, CPF n°. [CPF], do(a) Gabinete do Prefeito - GP, do Quadro de Pessoal do Poder Executivo Municipal
+  - https://data.queridodiario.ok.org.br/2704302/2015-01-30/e43257cd25c1f40cd2781f8a4f904a7e66bff79c.pdf
+- **2015-02-02** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Maceió *Reproduzida por Incorreção PORTARIA Nº. 0158 MACEIÓ/AL, 27 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Anaias Farias do Nascimento, para o cargo em comissão de Chefe de Divisão de Controle e Movimentações, Símbolo DAS-2, CPF n°. [CPF], do(a) Secretaria Municipal de Educação - SEMED, do
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-02/454986d318ef07f728c76c537232ada12fa2f8bb.pdf
+- **2015-02-03** · avaliação · busca: `Ideb resultado`
+  - JURÍDICO A contratação tem natureza temporária e é pautada em excepcional interesse público, de modo que o(a) Contratado(a) ficará submetido ao regime jurídico estatutário. Deste instrumento não resultará qualquer vínculo de natureza trabalhista entre o Contratante e o Contratado. DA DISPENSA DE PROCESSO SELETIVO SIMPLIFICADO Ficou dispensada a seleção mediante processo simplificado por expressa
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-03/594b90389a562108bf2fdbb4c1793bc35c641027.pdf
+- **2015-02-03** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Soares Palmeira Prefeito de Maceió PORTARIA Nº. 0258 MACEIÓ/AL, 02 DE FEVEREIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Maria de Fatima Silva Santos para o cargo em comissão de Assessor(a), Símbolo DAS-3, CPF n°. [CPF], do(a) Gabinete do Prefeito - GP, do Quadro de Pessoal do Poder Executivo Municipal
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-03/594b90389a562108bf2fdbb4c1793bc35c641027.pdf
+- **2015-02-04** · avaliação · busca: `Ideb resultado`
+  - os seus termos, e ainda dando prosseguimento ao certame licitatório. Maceió/AL, 04 de Fevereiro de 2015. Juliana Alves Fernandes Correia Presidente da CPLOSE/SEMINFRA HOMOLOGAÇÃO Homologo o resultado do processo licitatório, modalidade Pregão Presencial Nº03/2015, tipo menor preço, relativo ao processo administrativo da SEMINFRA – nº 00700.089934/2014, tendo por objeto a Aquisição de 10.000
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-04/b7f2df99063cf54b44d38236d926ba9111928ab1.pdf
+- **2015-02-04** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - BEZERRA SURUAGY MONTENEGRO (INTERINA) PORTARIA Nº. 0258 MACEIÓ/AL, 02 DE FEVEREIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Egladje Fortes de Almeida, para o cargo em comissão de Assessor(a), Símbolo DAS-3, CPF n°. [CPF], do(a) Gabinete do Prefeito - GP, do Quadro de Pessoal do Poder Executivo Municipal.
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-04/b7f2df99063cf54b44d38236d926ba9111928ab1.pdf
+- **2015-02-05** · avaliação · busca: `Ideb resultado`
+  - APMM (Praça dos Palmares, 36, Ed. Delmiro Gouveia, sala 801, Centro, Maceió/AL); e das 14:30 às 15:30 horas, apuração dos votos e fechamento da ata de eleição com homologação e proclamação do resultado da chapa vencedora; f) 1º de abril: transmissão dos cargos e posse da nova Diretoria do biênio 2015/2017. Maceió/AL, 04 de Fevereiro de 2015. David Ferreira da Guia Presidente (APMM) PORTARIA
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-05/ec19d2c63e9ecc9a109293347ec8a6850c2aad89.pdf
+- **2015-02-05** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - BEZERRA SURUAGY MONTENEGRO (INTERINA) PORTARIA Nº. 0207 MACEIÓ/AL, 29 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Manoel Severino de Santana Filho, para o cargo em comissão de Assessor(a) Técnico, Símbolo DAS-4, CPF n°. [CPF], do(a) Gabinete do Prefeito - GP, do Quadro de Pessoal do Poder Executivo
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-05/ec19d2c63e9ecc9a109293347ec8a6850c2aad89.pdf
+- **2015-02-06** · avaliação · busca: `Ideb resultado`
+  - REAL TRANSPORTES URBANOS LTDA 11/09/2014 14:15 G116901207 NMI1639 REJANE MARIA DE ALMEIDA HERBAS 03/09/2014 08:02 G000463313 ORD2464 RENTAL CAR LM LTDA 28/08/2014 09:40 G100501271 AWX2109 RESULTA INVESTIMENTOS LTDA 03/09/2014 09:34 G107000349 OHK0017 RINALDO RAFAEL DE SOUZA 12/09/2014 13:42 G109702304 NMK7384 FRANCISCO LINS DA SILVA 11/09/2014 16:54 G000463330 NMG5069 FRANCISCO RODRIGUES
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-06/96468e700f8fc5c0c5a2e751724bf9180593d3e1.pdf
+- **2015-02-06** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - para conhecimento e devidas providências. Processo nº 00100. 010712 / 2015 Origem: Protocolo Setorial – GP. Interessado: Ministério da Fazenda - Secretaria da Receita Federal do Brasil. Assunto: Nome do Responsável Pela Prestação de Informação. Destino: Secretaria Municipal de Finanças, para conhecimento e devidas providências. Processo: 01600.008035/2015. Origem: Secretaria Municipal de Proteção
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-06/96468e700f8fc5c0c5a2e751724bf9180593d3e1.pdf
+- **2015-02-09** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - de 25 de Outubro de 2013, resolve conceder diária em favor da senhora a seguir mencionada, tendo em vista deslocamento a serviço, conforme especificações abaixo: Processo nº. 03000.007158/2015 Nome da beneficiária: Severina Gilvanete Davino Alves Ferreira CPF nº. [CPF] Matrícula nº. 936110-3 Cargo: Conselheira Tutelar Quantidade total de diárias: ½ (meia) Valor total das diárias: R$
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-09/2784b83fe29d6029d332c01ffe99febfb1240599.pdf
+- **2015-02-10** · avaliação · busca: `Ideb resultado`
+  - (um) ano. Art. 4º - Atendendo o art. 8º do Decreto nº. 6.427 de 18 de Junho de 2004, é designado o Servidor Brivaldo Reis Branco Júnior, matrícula nº. 10021-8, como responsável para homologar o resultado das avaliações de desempenho e encaminhá-las à SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO, RECURSOS HUMANOS E PATRIMÔNIO - SEMARHP, para implantação na folha de pagamento do órgão. Art. 5º. Esta
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-10/f054f96884aaa79d394fbba1ccdbda12751ae5b7.pdf
+- **2015-02-10** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - BEZERRA SURUAGY MONTENEGRO (INTERINA) PORTARIA Nº. 0169 MACEIÓ/ AL, 28 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear Jean Carlos Gomes Ferreira da Silva, para o cargo em comissão de Chefe de Gabinete, Símbolo DAS-4, CPF n°. [CPF], do(a) Secretaria Municipal de Proteção ao Meio Ambiente - SEMPMA, do
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-10/f054f96884aaa79d394fbba1ccdbda12751ae5b7.pdf
+- **2015-02-11** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - BEZERRA SURUAGY MONTENEGRO (INTERINA) PORTARIA Nº. 0157 MACEIÓ/AL, 27 DE JANEIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear ROBERTA MARIA GOMES DE OLIVEIRA, para o cargo em comissão de Assessor Direto, Símbolo DAS-4, CPF n°. [CPF], do(a) Secretaria Municipal de Administração, Recursos Humanos e Patrimônio
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-11/4b2fc348342b17c5b524cb59e32f1e5e4592a405.pdf
+- **2015-02-12** · avaliação · busca: `Ideb resultado`
+  - Finanças MUNICÍPIO DE MACEIÓ Secretaria Municipal de Infraestrutura e Urbanização - SEMINFRA Resultado de Julgamento – Recurso Administrativo Concorrência Pública Nº. 25/2014 A Comissão Permanente de Licitações de Obras e Serviços de Engenharia - CPLOSE da SEMINFRA, torna público, o resultado do julgamento do Recurso Administrativo e Contrarrazões interpostos contra a decisão da CPLOSE
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-12/7bfbb675380bcdf0a09b0903758c80dabff84d94.pdf
+- **2015-02-12** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - quantificação dos valores devidos. Art. - 10º Os recursos arrecadados pela Cota de Regulação de Serviços Públicos de Saneamento Básico pelo Município de Maceió serão depositados em conta específica em nome da ARSMAC, sendo assegurada a prestação de contas da respectiva arrecadação e aplicação dessas receitas, inclusive por meios eletrônicos (Internet). Art. 11º - Este Decreto entra em vigor na…
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-12/7bfbb675380bcdf0a09b0903758c80dabff84d94.pdf
+- **2015-02-13** · avaliação · busca: `Ideb resultado`
+  - falaram: Karina Padilha, Vânia Oliveira, Ismélia Tavares solicitando que o referido material seja o mais breve possível colocado à disposição do grupo para melhor compreensão e obtenção de bons resultados. O presidente, Clayton Santos comentou sobre o recesso da FMAC e após consultar o presidente Vinicius Palmeiras foi informado que no período de dezenove de fevereiro a primeiro de março a FMAC
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-13/069cb0068303cc73d43854b2544efb2964dffb27.pdf
+- **2015-02-13** · gestão · busca: `"Secretário Municipal de Educação" nomear`
+  - Soares Palmeira Prefeito de Maceió PORTARIA Nº. 0331 MACEIÓ/AL, 12 DE FEVEREIRO DE 2015. O PREFEITO DO MUNICÍPIO DE MACEIÓ, no uso de suas atribuições e prerrogativas legais, Resolve nomear RAFAEL CREDER BENTES para o cargo em comissão de Assessor(a) Técnico, Símbolo DAS-4, CPF n°. [CPF], do(a) Gabinete do Prefeito - GP, do Quadro de Pessoal do Poder Executivo Municipal
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-13/069cb0068303cc73d43854b2544efb2964dffb27.pdf
+- **2015-02-16** · avaliação · busca: `Ideb resultado`
+  - desempenho das metas físicas e financeiras da Lei Orçamentária Anual, com sazonalidade quadrimestral, preconizando o controle social. Art. 14 - Havendo o comprometimento do cumprimento das metas de resultado primário e nominal, por uma insuficiente realização de receita, o Poder Executivo promoverá redução nas suas despesas, nos termos do artigo 9º da Lei Complementar Nº 101, de 04 de maio de 2000
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-16/5174fd4d94121192ac77096936256715ef476dc5.pdf
+- **2015-02-16** · avaliação · busca: `Ideb resultado` · edição extra
+  - desempenho das metas físicas e financeiras da Lei Orçamentária Anual, com sazonalidade quadrimestral, preconizando o controle social. Art. 14 - Havendo o comprometimento do cumprimento das metas de resultado primário e nomi- nal, por uma insuficiente realização de receita, o Poder Executivo promoverá redução nas suas despesas, nos termos do artigo 9º da Lei Complementar nº. 101, de 04 de Maio de…
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-16/4f2bd9fe1ab8ca3d571f42598f12e6fba3804e8d.pdf
+- **2015-02-16** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"` · edição extra
+  - BANCÁRIOS DE RECURSOS VINCULADOS - ROYALTIES 392.899 4.1.3.2.5.01.02.00.00.0000 RECEITA DE REMUNERAÇÃO DE DEPÓSITOS BANCÁRIOS DE RECURSOS VINCULADOS - FUNDEB 679.261 RECEITA DE REMUNERAÇÃO DE DEPÓSITOS BANCÁRIOS DE RECURSOS VINCULADOS - FUNDEB 4.1.3.2.5.01.02.09.00.0000 679.261 4.1.3.2.5.01.03.00.00.0000 RECEITA DE REMUNERAÇÃO DE DEPÓSITOS BANCÁRIOS DE RECURSOS VINCULADOS - FNS/SUS 2
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-16/4f2bd9fe1ab8ca3d571f42598f12e6fba3804e8d.pdf
+- **2015-02-16** · dinheiro · busca: `"piso salarial" magistério`
+  - Concede aposentadoria especial de magistério com proventos integrais. A DIRETORA PRESIDENTE DO IPREV – MACEIÓ, no uso da atribuição que lhe confere o art. 114, inciso II da Lei Municipal n. 5.828 de 18 de Setembro de 2009 e, Tendo em vista o que consta no processo administrativo n. 7000.94608/2014, RESOLVE: Conceder Aposentadoria Especial de Magistério de 33 anos, 01 mês e 27 dias a MARCIA
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-16/5174fd4d94121192ac77096936256715ef476dc5.pdf
+- **2015-02-16** · gestão · busca: `"processo seletivo" professor`
+  - PRAZOS EXECUTIVOS: O lançamento do Edital nº. 04, previsto na Cláusula segunda do contrato ora aditado, deverá ser providenciado dentro do calendário a ser ajustado com a SEMED, desde que o processo seletivo possa ser concluído e pago dentro da nova vigência contratual. DAS DEMAIS CLÁUSULAS CONTRATUAIS: Permanecem inalteradas as demais cláusulas previstas no Contrato nº. 003/2014, incluindo
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-16/5174fd4d94121192ac77096936256715ef476dc5.pdf
+- **2015-02-16** · obra · busca: `"Proinfância"` · edição extra
+  - 06.00.0000 331 REC. DE REMUN. DE DEPÓSITOS BANCÁRIOS DE RECURSOS DO FNDE EDUCAÇÃO INCLUSIVA 4.1.3.2.5.01.11.07.00.0000 168.136 REC. DE REMUN. DE DEPÓSITOS BANCÁRIOS DE RECURSOS DO FNDE PROINFÂNCIA 4.1.3.2.5.01.11.09.00.0000 40.380 4.1.3.2.5.01.99.00.00.0000 RECEITA DE REMUNERAÇÃO DE OUTROS DEPÓSITOS BANCÁRIOS DE RECURSOS VINCULADOS 6.590.847 RECEITA DE REMUNERAÇÃO DE OUTROS DEPÓSITOS
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-16/4f2bd9fe1ab8ca3d571f42598f12e6fba3804e8d.pdf
+- **2015-02-23** · gestão · busca: `"processo seletivo" professor`
+  - consta do processo Administrativo nº 7000.005885/2015 de 21/01/2015. RESOLVE autorizar o afastamento do (a) servidor (a) ZÉLIA CAVALCANTE DE ALMEIDA AMORIM, Matrícula 15060-6, ocupante do cargo de Professor, SEMED, em razão do pedido de Aposentadoria voluntária, sem prejuízo de seus vencimentos. Fellipe de Miranda Freitas Mamede Secretário Municipal de Administração, Recursos Humanos e Patrimônio
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-23/b566b9fff2ea475dffddef8461432b6670345953.pdf
+- **2015-02-24** · avaliação · busca: `Ideb resultado`
+  - XI do art. 15 do Decreto Municipal nº 7.966, de 07 de outubro de 2014, publicado em 08 de outubro de 2014, passa a vigorar com a seguinte redação: “XI – Balanço Patrimonial e Demonstrativo de Resultados do Último Exercício, já exigíveis, nos termos da exigência legal, vedada a substituição por Balancetes ou Balanços provisórios;” Art. 4º O inciso XII do art. 15 do Decreto Municipal nº 7.966
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-24/72c501cacf71f521367b7c7806547920b2c45018.pdf
+- **2015-02-25** · gestão · busca: `"processo seletivo" professor`
+  - Maceió/AL; não foi exigido apresentação de Estudo de Impacto Ambiental. NOME DA FIRMA: CLAUDOVAL BARBOSA DE MELO – PANIFICAÇÃO – ME, inscrito no CNPJ sob o nº. 05.605.339/0001-35, situado na Rua Professor Virgínio de Campos, nº. 38 - Bairro: Farol - Maceió/AL, com atividade de: PADARIA E CONFEITARIA COM PREDOMINÂNCIA DE REVENDA. Torna público que requereu a Secretaria Municipal de Proteção ao
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-25/f4039a391f20d6734d2fb41e25158713bef2d4a1.pdf
+- **2015-02-26** · avaliação · busca: `Ideb resultado`
+  - REGIME JURÍDICO A Contratação tem natureza temporária e é pautada em excepcional interesse, de modo que os Contratados ficarão submetidos ao regime jurídico estatutário. Deste instrumento não resultará qualquer vínculo de natureza trabalhista entre o Contratante e os Contratados. DA DISPENSA DE PROCESSO SELETIVO SIMPLIFICADO Ficou dispensada a seleção mediante processo simplificado por expressa
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-26/4fb36e1b9c2953bf68ba67d2a7dc11f3b6f6de1d.pdf
+- **2015-02-26** · gestão · busca: `"processo seletivo" professor`
+  - fundamento no PARECER PA/PGM nº. 797/2015, RESOLVE conceder a licença para tratar de interesses particulares ao servidor público municipal, PHILIPPE JEAN MARIE MEILHAC, ocupante do cargo de Professor/Português, sob a matrícula de nº 923705-4, pertencente ao Quadro de Pessoal da Secretaria Municipal de Educação - SEMED, sem remuneração, pelo prazo de 02 (dois) anos, nos ditames do art. 104
+  - https://data.queridodiario.ok.org.br/2704302/2015-02-26/4fb36e1b9c2953bf68ba67d2a7dc11f3b6f6de1d.pdf
+- **2015-03-04** · avaliação · busca: `Ideb resultado`
+  - Urbanização - SEMINFRA, diante da interposição do RECURSO ADMINISTRATIVO interposto pela licitante desclassificada DUPPLA Construções Ltda. - EPP na última Sessão Pública realizada no dia 23/02/2015 (Resultado do julgamento de Proposta de Preços anunciada pela CPLOSE), comunica as demais licitantes interessadas que as mesmas poderão fazer uso de seu direito em contestar as alegações presentes no…
+  - https://data.queridodiario.ok.org.br/2704302/2015-03-04/e02871376d8c8a629a8e563e4589b7590f6d9585.pdf
+- **2015-03-04** · obra · busca: `creche inauguração`
+  - contrato nº 488/2012 tem por objeto a prorrogação do prazo de vigência, de execução, acréscimo de serviços e de valor além do fixado no contrato principal, indispensáveis a conclusão das obras da Creche Pré-escola Village Campestre, de acordo com especificações constantes no Anexo I que passa a integrar o presente Contrato. DO VALOR - O valor global do contrato inicialmente fixado em R$ 1.338
+  - https://data.queridodiario.ok.org.br/2704302/2015-03-04/e02871376d8c8a629a8e563e4589b7590f6d9585.pdf
+- **2015-03-05** · dinheiro · busca: `"piso salarial" magistério`
+  - Maceió/AL, 03 de Março de 2015. Celiany Rocha Appelt Secretária Municipal de Assistência Social SEMED - SECRETARIA MUNICIPAL DE EDUCAÇÃO PROGRESSÃO DE NÍVEL POR AVALIAÇÃO DE DESEMPENHO - MAGISTÉRIO 2012-20114 Mat. DG Nome Admissão Nível 929384 1 ABRAAO CARLOS BARROS COSTA 05/02/2007 MG21C02 22760 9 ADAIR PEREIRA 01/09/2001 MG41C05 23105 3 ADALGISA CHRISTINE DA SILVA ATAIDE 25/10/2001 MG01C05
+  - https://data.queridodiario.ok.org.br/2704302/2015-03-05/0ab1973e3a11d1859a0ad3071d8d60ebfe8c41e2.pdf
+- **2015-03-09** · avaliação · busca: `Ideb resultado`
+  - Administração pelo período de 09/03/2015 à 16/03/2015. Art. 2º) Esta Portaria entra em vigor na data de sua publicação. SYLVANA MEDEIROS TORRES SECRETÁRIA MUNICIPAL DE SAÚDE HOMOLOGAÇÃO Homologo o resultado do processo licitatório, modalidade Pregão Eletrônico nº. 001/2015, tipo MENOR PREÇO, relativo ao Processo Administrativo nº. 5800-007463/2014, da Secretaria Municipal de Saúde, tendo por…
+  - https://data.queridodiario.ok.org.br/2704302/2015-03-09/8e53d0e5f3e775fd1d9d330f09e41274b0f678ea.pdf
+- **2015-03-09** · dinheiro · busca: `"piso salarial" magistério`
+  - Maceió-AL, 06 de Março de 2015. Celiany Rocha Appelt Secretária Municipal de Assistência Social SEMAS - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL PROGRESSÃO DE NÍVEL POR AVALIAÇÃO DE DESEMPENHO – MAGISTÉRIO 2011 - 2013 Mat DG Nome Admissão Nível novo 931422 9 ANNE KELLY FERREIRA MARTINS 17/1/2008 MG21C02 932484 4 CICERA RUBIA PRUDENCIO COUTINHO 9/5/2008 MG21C02 931442 3 CRISTIANE REGINA DE…
+  - https://data.queridodiario.ok.org.br/2704302/2015-03-09/8e53d0e5f3e775fd1d9d330f09e41274b0f678ea.pdf
+- **2015-03-10** · avaliação · busca: `Ideb resultado`
+  - 2013; Portaria GM/MS nº 1382, de 09 de julho de 2013 e Portaria GM/MS nº 2804, de 09 de setembro de 2014. b) O Contrato nº 0070/2014; c) O Processo Administrativo nº 5800.19805/2015 – SMS que resultou neste Termo Aditivo; d) Os preceitos de direito público, aplicando-se, supletivamente, no que couber, os princípios da Teoria Geral dos Contratos e as disposições de direito privado, na forma
+  - https://data.queridodiario.ok.org.br/2704302/2015-03-10/f3cca16a5fa85bb9bfc0eedea07862651de52733.pdf
+- **2015-03-17** · dinheiro · busca: `"piso salarial" magistério`
+  - Concede aposentadoria especial de magistério com proventos integrais. A DIRETORA PRESIDENTE DO IPREV – MACEIÓ, no uso da atribuição que lhe confere o art. 114, inciso II da Lei Municipal n. 5.828 de 18 de Setembro de 2009 e, Tendo em vista o que consta no processo administrativo n. 7000.124299/2014, RESOLVE: Conceder Aposentadoria Especial de Magistério de 29 anos, 07 meses e 09 dias a MARIA
+  - https://data.queridodiario.ok.org.br/2704302/2015-03-17/04620d9a8cfc640a4cced9359551d5de84f92cb9.pdf
+- **2015-03-23** · dinheiro · busca: `"piso salarial" magistério`
+  - remuneratórias para efeito de remuneração de pessoal do serviço público; Com efeito, não se permite vincular um cargo a outro cargo, tampouco é possível vincular os vencimentos de um cargo ao piso salarial estabelecido para as categorias profissionais, posto que, se isso ocorresse, qualquer acréscimo dado a um corresponderia igualmente a outro, o que traria consequências desastrosas ao equilíbrio
+  - https://data.queridodiario.ok.org.br/2704302/2015-03-23/9d83b4675df597e58855911b113dc86cc3302a34.pdf
+- **2015-03-23** · obra · busca: `creche inauguração`
+  - preceito legal que autorize o pagamento dos vencimentos dos Médicos Veterinários no mesmo patamar dos Médicos. Pelo contrário, o Plano de Cargos, Carreiras e Vencimentos dos Profissionais Médicos, inaugurado pela já citada Lei nº Municipal nº 5.990/2011, refere-se apenas aos cargos públicos de provimento efetivo de Médico (art. 1º), com o claro intuito de conferir tratamento diferenciado para a…
+  - https://data.queridodiario.ok.org.br/2704302/2015-03-23/9d83b4675df597e58855911b113dc86cc3302a34.pdf
+- **2015-03-24** · dinheiro · busca: `"piso salarial" magistério`
+  - Administrativa – PA/PGM. Processo nº 06500.027119/2014. Origem: Secretaria Municipal de Educação – SEMED. Interessado: Comissão de Avaliação e Desempenho. Assunto: Retroativo das progressões de nível do magistério. Destino: Secretaria Municipal de Educação – SEMED. Processo nº 07600.022123/2015. Origem:Agência Reguladora de Serviços de Saneamento Básico do Município de Maceió – ARSMAC.…
+  - https://data.queridodiario.ok.org.br/2704302/2015-03-24/cad277323a9927a5d619c500e6a505ccea521e6f.pdf
+- **2015-03-26** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - TRANSFEENCIAS MULTIGOVERNAMENTAIS 11.802.720,00 16.372.449,00 10.440.552,00 10.445.104,00 49.060.825,00 TRANSFEENCIAS RECURSOS FUNDEB 10.109.860,00 10.700.716,00 7.788.521,00 8.646.031,00 37.245.128,00 TRANSFEENCIAS RECURSOS COMP. FUNDEB 1.692.860,00 5.671.733,00 2.652.031,00 1.799.073,00 11.815.697,00 TRANSFEENCIAS INSTITUIÇÕES PRIVADAS 2.526,00 2.652,00 55.674,00
+  - https://data.queridodiario.ok.org.br/2704302/2015-03-26/fd1005ffa2f2bbfb17352ef6bbab262094b58487.pdf
+- **2015-03-31** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - 0010.622.779,368.127.755,05 8.446.498,457.682.965,75 8.213.106,74 10.392.359,98 7.604.188,50 8.109.070,70 8.037.103,24 9.199.481,12 10.109.860,07 10.700.716,11 107.245.885,07 Transferências do FUNDEB 462.695.806,0023.752.065,9228.908.384,76 56.085.766,7726.566.291,18 28.816.910,24 43.450.648,82 31.653.615,27 30.432.865,45 32.208.703,80 32.339.567,78 43.224.901,54 25.653.703,95 403.093.425,48
+  - https://data.queridodiario.ok.org.br/2704302/2015-03-31/67a70ae4a08e2ed95130f411b443138db1a2b925.pdf
+- **2015-03-31** · obra · busca: `creche inauguração`
+  - Bimestre DESPESAS COM AÇÕES TÍPICAS DE MDE 164.760.776,00 21.965.478,30164.760.776,00 6,5710.828.675,3423- EDUCAÇÃO INFANTIL 13,33 164.760.776,00 21.965.478,30164.760.776,00 6,5710.828.675,34 23.1 - Creche 13,33 18.811.119,00 0,0018.811.119,00 0,000,00 23.1.1 - Despesas Custeadas com Recursos do FUNDEB 0,00 145.949.657,00 21.965.478,30145.949.657,00 7,4210.828.675,34 23.1.2 - Despesas Custeadas
+  - https://data.queridodiario.ok.org.br/2704302/2015-03-31/67a70ae4a08e2ed95130f411b443138db1a2b925.pdf
+- **2015-04-01** · plano · busca: `"Plano Municipal de Educação"`
+  - de Maceió, no uso de suas atribuições legais e, con- siderando o que determina a Lei nº. 13.005/2014, RESOLVE: Art. 1º Nomear a Equipe Técnica para a elaboração do documento base do Plano Municipal de Educação de Maceió, com os seguintes representantes: a) Representante – SEMED: Titular Ana Patrícia Calheiro Santos, matrícula nº 022482-0 e Suplente Eliane Maria Teo- doro, matrícula nº 19420-4
+  - https://data.queridodiario.ok.org.br/2704302/2015-04-01/3b063db7bc3efa27991d57baec9080c34b5439fc.pdf
+- **2015-04-06** · dinheiro · busca: `"piso salarial" magistério`
+  - nº 4000-71570/2014-Jose Claudio Silva à SEMARHP, 69-Processo nº 1100-123885/2014-BRA SERVIÇOS TECNICOS LTDA ao GABI- NETE DO PROCURADOR GERAL DO MUNICÍPIO, 70-Processo nº 6500-27119/2014-CAD/ Magistério ao GABINETE DO PROCU- RADOR GERAL DO MUNICÍPIO, 71-Processo nº 5800-91486/2014-Nelma Maria Cordeiro dos Santos à SEMARHP, 72-Processo nº 5800-66122/2014-Lucia- no da Silva à SEMARHP, 73-Processo
+  - https://data.queridodiario.ok.org.br/2704302/2015-04-06/d8bed35a955915a67c96ce275e223542c5a6bcf0.pdf
+- **2015-04-10** · obra · busca: `creche inauguração`
+  - recursos num total de US$ 63,500 milhões, através de convê- nios federais relativos às implantações de diversos equipamentos públicos, a exem- plo de praças poliesportivas, unidades bá- sicas de saúde, creches, escolas, Centro de Referência Especializado de Assistência Social (CREAS), Centro de Referência de Assistência Social (CRAS), galpão de co- letiva seletiva de lixo e galpão frigorífico…
+  - https://data.queridodiario.ok.org.br/2704302/2015-04-10/dfa9968b8d0e94b055e8210557b30cd081e3ace6.pdf
+- **2015-04-15** · obra · busca: `creche inauguração`
+  - FAZ SABER QUE A CÂMARA MUNICIPAL APROVOU E ELE DE ACORDO COM O § 6º DO ART. 36 DA LEI ORGÂNICA DO MUNICÍ- PIO, PROMULGA A SEGUINTE LEI: Art. 1º. – Fica denominada de Profª FER- NANDA PAES SILVA a Creche Escola, recém construída no Loteamento Bela Vista, Benedito Bentes, nesta cidade. Art. 3º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposi- ções em contrário. Sala das
+  - https://data.queridodiario.ok.org.br/2704302/2015-04-15/5c8cff69f69665cae1a33a3cd18853e03792b1b7.pdf
+- **2015-04-27** · obra · busca: `creche inauguração`
+  - o Art. 60 da Lei Orgânica do Município de Maceió, RESOLVE: Art. 1º - DESIGNAR a servidora JOSE- ANE SILVA DE LIVEIRA, matrícula nº. 934921-9, ocupante do cargo em Comis- são de Coordenadora de Creche Conven- cional desta Semed, para responder pela Coordenação Geral de Recursos Huma- nos, no período de 27 a 30 de Abril do corrente ano. Art. 2º - Esta Portaria entra em vigor na data de sua…
+  - https://data.queridodiario.ok.org.br/2704302/2015-04-27/0f63121d886b39093dbb8d5ee725f5c1bb96d287.pdf
+- **2015-04-28** · dinheiro · busca: `"piso salarial" magistério`
+  - DE ABRIL DE 2015. A SECRETÁRIA MUNICIPAL DE EDU- CAÇÃO, no uso de suas atribuições e prerrogativas legais e, considerando o disposto no Artigo 54, inciso I, da Lei nº. 4.167/97 – Estatuto do Magistério Público Municipal e Art. 142, Inciso II da Lei Or- gânica do Município de Maceió. RESOLVE: Art. 1º - Nomear a COMISSÃO ELEI- TORAL CENTRAL, para o processo de Eleição de Diretores e Vice-Diretores
+  - https://data.queridodiario.ok.org.br/2704302/2015-04-28/cea268f83d4a66fcf2b59e34ae842ed5a7dc61f1.pdf
+- **2015-04-30** · obra · busca: `creche inauguração`
+  - 01 05 09 13 17 21 25 29 GRUPAMENTOS GRUPO DE APOIO E AÇÃO OPERACIONAL - GAAO SEGUNDA À SEXTA 08:00h ÀS 14:00h 07:00h ÀS 07:00h 08:00h ÀS 14:00h SEGUNDA À SEXTA 07:00h ÀS 13:00h SEGUNDA À SEXTA CRECHE - ESCOLA RECANTO DAS ESTRELAS / BENEDITO BENTES 07:00h ÀS 19:00h 19:00h ÀS 07:00h POSTO DE CADASTRAMENTO SMTT / TRANSPAL NOME MATRÍCULA CARGO GO SANDRA PASSOS CORREIA 18.404-7 GM JOSE EVERALDO DOS
+  - https://data.queridodiario.ok.org.br/2704302/2015-04-30/f71944bf7a588b686c99a0f581cecc4a3fdec881.pdf
+- **2015-05-05** · obra · busca: `creche inauguração`
+  - BENTES CARLOS FERREIRA DE MELO JUNIOR 17.756-3 GM NOITES IMPARES CICDADE SORRISO PETI SELMA BANDEIRA REFORÇO NA UPA B. BENTES 08:00h ÀS 14:00h SEGUNDA À SEXTA 07:00h ÀS 13:00h SEGUNDA À SEXTA CRECHE - ESCOLA RECANTO DAS ESTRELAS / BENEDITO BENTES 07:00h ÀS 19:00h 19:00h ÀS 07:00h NOME MATRÍCULA CARGO GO CLAUDIO JOSE TEODOZIO 928.015-4 INSP. X NOME MATRÍCULA CARGO GO ANTONIO CLAUDIO L. DE OLIVEIRA
+  - https://data.queridodiario.ok.org.br/2704302/2015-05-05/480b2ec3e20bad8380d58f806d90a855db59ce39.pdf
+- **2015-05-06** · obra · busca: `creche inauguração`
+  - sina- lização horizontal com faixas diferencia- das que evidenciem áreas escolares. § 1º - A sinalização deverá envolver todo o quarteirão no entorno das escolas públicas e privadas, inclusive creches, em ruas e avenidas onde existir tráfego de veículos. § 2º - As faixas devem fazer a indicação a partir dos 100 (cem) metros antecedentes à frente da escola e nos 100 (cem) metros seguintes à
+  - https://data.queridodiario.ok.org.br/2704302/2015-05-06/0946ad348d2b4f07c3fb2dae1cea797b18a12e84.pdf
+- **2015-05-07** · obra · busca: `creche inauguração`
+  - Direitos da Cidadania LGBT. §2º - A área de concentração da Parada de orgulho das Diversidades será sempre a Praça Rayol, no bairro Jaraguá. Art. 2º - Fica determinado que o próximo monumento a ser inaugurado em Maceió deverá ser implantado na Praça Rayol e dedicado à norma constitucional de com- bate à discriminação e ao preconceito, particularmente o que prescreve o inciso II da Lei Orgânica de
+  - https://data.queridodiario.ok.org.br/2704302/2015-05-07/232997667c07375fe2d54b2c2e15cca632861f12.pdf
+- **2015-05-13** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - MULTIGOVERNAMENTAIS 14.085.021,00 11.366.805,00 12.605.579,00 11.533.202,00 49.590.607,00 TRANSFEENCIAS RECURSOS FUNDEB 11.070.160,00 9.564.530,00 9.585.587,00 9.578.886,00 39.799.163,00 TRANSFEENCIAS RECURSOS COMP. FUNDEB 3.014.861,00 1.802.275,00 3.019.992,00 1.954.316,00 9.791.444,00 TRANSFEENCIAS INSTITUIÇÕES PRIVADAS
+  - https://data.queridodiario.ok.org.br/2704302/2015-05-13/13f37991f344e7ebad09f454d55625c8d39d0e1f.pdf
+- **2015-05-14** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - repassado em 24(vinte e quatro) parcelas, conforme PER CAPITA por aluno da Educação Especial, determinado pelo FUNDEB. DAS DESPESAS: Para a execução total deste convênio, o Município de Maceió disponibilizará recursos do FUNDEB, conforme a renda per capta estipulada por estudante pelo FUNDEB. A despesa do presente CONVÊNIO correrá por conta da seguinte dotação orçamentária: Programa de Trabalho
+  - https://data.queridodiario.ok.org.br/2704302/2015-05-14/88846ec0337d15c3445d462346b8167a6e93d5b5.pdf
+- **2015-05-15** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - Fundo a Fundo Transferências Multigovernamentais 155.987.211 168.837.360 179.811.788 Transferências de Recursos do FUNDEB 119.068.454 126.807.904 135.050.418 Transferências de Recursos da Comple- 36.918.757 42.029.456 44.761.371 mentação da União ao FUNDEB Transferências de Instituições Privadas 134.981 3.777.949 4.023.516 Transferências de Convênio 33.696.553 164.765.543 175
+  - https://data.queridodiario.ok.org.br/2704302/2015-05-15/3a29d4140313826c8ef71c294deb48c711b54090.pdf
+- **2015-05-15** · plano · busca: `"Plano Municipal de Educação"`
+  - orçamento fiscal e da seguridade social, isolada e conjuntamente por fonte de re- cursos; VI. Programação referente à manu- tenção e ao desenvolvimento do ensino se- gundo meta definida no Plano Municipal de Educação (Lei nº. 6.109/2012) e obser- vando os limites mínimos constitucionais, detalhando fonte e valores por categoria de programação; VII. Programa de trabalho dos orça- mentos fiscal e da
+  - https://data.queridodiario.ok.org.br/2704302/2015-05-15/3a29d4140313826c8ef71c294deb48c711b54090.pdf
+- **2015-05-18** · obra · busca: `creche inauguração`
+  - DEPARTAMENTO DE FISCALIZA- ÇÃO DE EDIFIC. E URBANISMO- -DFEU EMBARGO /2015 AUTUADO: CRECHE – CRIAR ATI- VIDADE OU SEU REP. LEGAL E DE KÍCIA MARIA DA SILVA – CPF/CNPJ: [CPF]. ENDEREÇO – RUA GERMANO LOPES CORDEIRO, Nº 139, QUADRA F, LOTE 11, LOTEAMENTO BOSQUE DO PLA- NALTO – GRUTA
+  - https://data.queridodiario.ok.org.br/2704302/2015-05-18/9fc4d93d5f1cfc887dfdb332ccdab6a9b189c248.pdf
+- **2015-05-21** · plano · busca: `"Plano Municipal de Educação"`
+  - de camisas para divulgação das campanhas R$ 10.000,00 R$ 5.000,00 R$ 10.000,00 ---- 4 . Realizar capacitação para as equipes de referencia do CREAS de acordo com os eixos do plano municipal de educação permanente e da política nacional de capacitação PAEFI M.S.E CENTRO POP SEAS( Abordagem Social) 4.1. Contratação de profissionais (pessoa física ou jurídica) para
+  - https://data.queridodiario.ok.org.br/2704302/2015-05-21/2137fc4ecebd2dc7d2c9410987cb1128af16f2ec.pdf
+- **2015-05-27** · obra · busca: `creche inauguração`
+  - NUTRIZ 07:00h ÀS 13:00h SEGUNDA À SEXTA GRUPAMENTOS GRUPO DE APOIO E AÇÃO OPERACIONAL - GAAO 08:00h ÀS 14:00h MACEIÓ CENTRO DE INCLUSÃO DIGITAL SEGUNDA À SEXTA 07:00h ÀS 13:00h X 12:00h ÀS 18:00h CRECHE - ESCOLA RECANTO DAS ESTRELAS / BENEDITO BENTES 07:00h ÀS 19:00h 19:00h ÀS 07:00h MERCIO ANTONIO SOUZA DA MOTA 20.726-8 GM 4º 04 09 14 19 24 29 01 06 11 16 21 26 CLAUDIO REGIO DA SILVA 24.028-1 GM
+  - https://data.queridodiario.ok.org.br/2704302/2015-05-27/e67d0152beec4e2e1a4a5daccab584202fbd8c57.pdf
+- **2015-05-28** · obra · busca: `creche inauguração`
+  - galvanizado, com avanço decaixa de 12cm, em lona naigt and day, impresão digital e adesivo de recorte, resolução 1200 dpi´s. arte a ser enviada na solicitação. 4 1.857,75 06 Placa de inauguração, medindo 80 x 50cm, em vidro de 8mm de espessura, texto com aplicação de vinil transparente invertido, em pvc de 2mm com adesivo, impressão digital, fixada por 4 botons, arte a ser enviada na
+  - https://data.queridodiario.ok.org.br/2704302/2015-05-28/b178cd76af2ea6ad496c7825b8cd3289c5a424b1.pdf
+- **2015-06-02** · obra · busca: `creche inauguração`
+  - nístico. Conjuntos habitacionais de interesse social. Construção dos equipamentos comu- nitários vinculados (escola, unidade básica de saúde – UBS, centro de referência em assis- tência social – CRAS e creche). Sistemática de análise e aprovação. Localização na mes- ma área de equipamentos. Consulta acerca da unicidade do alvará de licença. – Saída em 19/02/2015. 35. 4000.092281/2014 – Uchoa…
+  - https://data.queridodiario.ok.org.br/2704302/2015-06-02/d7efc0674f2ae3ca33c345ca00050b8dd46516c6.pdf
+- **2015-06-02** · plano · busca: `"Plano Municipal de Educação"`
+  - A Equipe Coordenadora terá as se- guintes atribuições: a) Validar o documento-base, elaborado pela equipe técnica; b) Organizar e liderar um amplo e qualifica- do debate da proposta do Plano Municipal de Educação, e; c) Sistematizar as contribuições e encaminhar o documento final para a Secretária Munici- pal de Educação. Art. 3º - Esta Portaria entrará em vigor a partir da data de sua publicação
+  - https://data.queridodiario.ok.org.br/2704302/2015-06-02/d7efc0674f2ae3ca33c345ca00050b8dd46516c6.pdf
+- **2015-06-04** · obra · busca: `creche inauguração`
+  - posto de serviço Terminal de Ônibus do Benedito Bentes – 4º GO, no horário de 12x48, para o posto de serviço Creche – Es- cola Recanto das Estrelas – 1º GO, no horá- rio de 12x48, a contar do dia 08 de junho de 2015; GM Alexandre Henrique C. dos Santos, Mat. 19.521-9, do posto de serviço Creche – Esco- la Recanto das Estrelas – 1º GO, no horário de 12x48, para o posto de serviço Terminal de Ônibus
+  - https://data.queridodiario.ok.org.br/2704302/2015-06-04/93e5565864c51b4ae685ded131284c16283e84fa.pdf
+- **2015-06-23** · dinheiro · busca: `"piso salarial" magistério`
+  - retroativo; §1º O pagamento do retroativo a que se re- fere o inciso I dar-se-à nos meses de julho e agosto do corrente ano. §2º Ficam excetuados do ajuste referido no caput os profissionais do magistério. §3º Os efeitos desta Lei são extensivos aos proventos de aposentadorias e pensões contemplados com a regra da paridade, nos termos do art. 7º da EC nº 41/2003, obedecendo à data base do regime
+  - https://data.queridodiario.ok.org.br/2704302/2015-06-23/22bc239970908a4590f88fd974b6401feffe725d.pdf
+- **2015-06-25** · dinheiro · busca: `"piso salarial" magistério`
+  - Este parecer discute o projeto de Lei nº 102/2015 que Reajusta os Vencimentos dos Profissionais do Magistério Público da Educação de Maceió. 1. Nosso Parecer: Favorável. O Projeto de Lei nº 102/2015, de autoria do Poder Executivo, que reajusta os ven- cimentos dos profissionais do magistério público da educação de Maceió. 2. Justificativa: 2.1 A Relevância do Projeto de Lei O Poder Executivo
+  - https://data.queridodiario.ok.org.br/2704302/2015-06-25/d91342a88c7de035ab1cffef3783e7a60f668ef3.pdf
+- **2015-06-26** · dinheiro · busca: `"piso salarial" magistério`
+  - retroativo; §1º O pagamento do retroativo a que se re- fere o inciso I dar-se-á nos meses de Julho e Agosto do corrente ano. §2º Ficam excetuados do ajuste referido no caput os profissionais do magistério. §3º Os efeitos desta Lei são extensivos aos proventos de aposentadorias e pensões contemplados com a regra da paridade, nos termos do art. 7º da EC nº. 41/2003, obedecendo à data base do regime
+  - https://data.queridodiario.ok.org.br/2704302/2015-06-26/b611024f2adb3df582ae4c64455265155754e732.pdf
+- **2015-06-26** · obra · busca: `creche inauguração`
+  - ÀS 13:00h SEGUNDA À SEXTA GRUPAMENTOS MACEIÓ CENTRO DE INCLUSÃO DIGITAL SEGUNDA À SEXTA 07:00h ÀS 13:00h X 12:00h ÀS 18:00h 08:00h ÀS 14:00h SEGUNDA À SEXTA 07:00h ÀS 13:00h SEGUNDA À SEXTA CRECHE - ESCOLA RECANTO DAS ESTRELAS / BENEDITO BENTES 07:00h ÀS 19:00h 19:00h ÀS 07:00h USF DJALMA LOUREIRO (CLIMA BOM) 07:00h ÀS 19:00h USF CAIC BENEDITO BENTES 08:00h ÀS 14:00h SEGUNDA À SEXTA POSTO
+  - https://data.queridodiario.ok.org.br/2704302/2015-06-26/b611024f2adb3df582ae4c64455265155754e732.pdf
+- **2015-07-01** · obra · busca: `creche inauguração`
+  - Soares Vereadora Votos favoráveies Votos Contrários PARECER COMISSÃO DE CONSTITUIÇÃO, JUSTIÇA E REDAÇÃO FINAL PROCESSO Nº 2015/2015 PROJETO DE LEI Nº 78/2015 ASSUNTO: INSTITUI O PROGRAMA BOLSA CRECHE ÀS CRIANÇAS QUE NÃO OBTENHAM VAGAS NA REDE MUNICIPAL DE MACEIÓ, POR IN- TERMÉDIO DE CONVÊNIOS COM ESCOLAS PARTICULARES DE EDU- CAÇÃO INFANTIL INTERESSADO: VERADOR SILVÂ- NIO BARBOSA RELATORA: TEREZA
+  - https://data.queridodiario.ok.org.br/2704302/2015-07-01/80b7254b6b0633e46fbbac1cf8fff816ed894f91.pdf
+- **2015-07-02** · dinheiro · busca: `"piso salarial" magistério`
+  - Admi- nistração, Recursos Humanos e Patrimô- nio - SEMARHP. Interessado: Sindicato dos Trabalhadores da Educação de Alagoas - SINTEAL. Assunto: Reajuste dos Vencimentos dos Profissionais do Magistério Público da Educação de Maceió. Destino: Encaminho os autos à Secretaria Municipal de Administração, Recursos Humanos e Patrimônio - SEMARHP, para conhecimento e adoção das medidas per- tinentes
+  - https://data.queridodiario.ok.org.br/2704302/2015-07-02/50fa8c320d95e005e6f64908c95234d222041912.pdf
+- **2015-07-09** · obra · busca: `creche inauguração`
+  - ASSUNTO: INSTITUI O PROGRAMA BOLSA CRECHE ÀS CRIANÇAS QUE NÃO OBTENHAM VAGAS NA REDE MUNICIPAL DE MACEIÓ, POR INTERMÉDIO DE CONVÊNIOS COM ESCOLAS PARTICULARES DE EDUCAÇÃO INFANTIL INTERESSADO: VERADOR SILVÂNIO BARBOSA RELATORA: TEREZA NELMA RELATÓRIO Através do PROJETO DE LEI Nº 78/2015 o vereador Silvânio Barbosa quer a “INSTITUI O PROGRAMA BOLSA CRECHE ÀS CRIANÇAS QUE NÃO OBTENHAM VAGAS
+  - https://data.queridodiario.ok.org.br/2704302/2015-07-09/c14568081d5057f95f09fea2f3dd64df1c891f78.pdf
+- **2015-07-17** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - meses e 26 dias a MARIA LÚCIA SANTOS DA SILVA, CPF n. [CPF], PASEP n. 1.004.523.014-2, sob matrícula n. 17410-6, da Fundação Universitária de Desenvolvimento de Extensão e Pesquisa - FUNDEB, ocupante do cargo de Professor/Especialista, Classe II, Nível 06, com carga horária de 40 (quarenta) horas semanais, conforme dispõe o art. 3º, § 1º, inciso II, da Lei Municipal n. 4.731, de
+  - https://data.queridodiario.ok.org.br/2704302/2015-07-17/ed6639b2077f4067f73ba5f11f5afa2a58402333.pdf
+- **2015-07-17** · obra · busca: `creche inauguração`
+  - no que concerne à idéia que norteia a concepção das três (ou quatro, se assim preferirmos) dimensões dos direitos fundamentais, no sentido de que estes, tendo tido sua trajetória existencial inaugurada com o reconhecimento formal nas primeiras Constituições escritas dos clássicos direitos de matriz liberal-burguesa, se encontram em constante processo de transformação, culminando com a recepção
+  - https://data.queridodiario.ok.org.br/2704302/2015-07-17/ed6639b2077f4067f73ba5f11f5afa2a58402333.pdf
+- **2015-07-22** · dinheiro · busca: `"piso salarial" magistério`
+  - MARIA BETÂNIA ARAGÃO DE MAYA GOMES, matricula 23644-6, para o nível MG01B06, referente ao interstício de 2013-2015, realizada pela Comissão de Avaliação para o Desempenho dos Servidores do Magistério, designada pela Portaria nº. 2.602 de 02 de Julho de 2013, revogando a Portaria nº. 56/14 publicada no Diário Oficial do Município - DOM, de 16 de Julho de 2014. Ana Dayse Rezende Dórea…
+  - https://data.queridodiario.ok.org.br/2704302/2015-07-22/d345ca6de11cfc9a4dda30553e6cf4c7f9d34c76.pdf
+- **2015-07-24** · obra · busca: `creche inauguração`
+  - TERMINAL DE ÔNIBUS DO BENEDITO BENTES CRAS SANTOS DUMONT JUNTA MILITAR - BENEDITO BENTES FARMARCIA POPULAR (BENEDITO BENTES) SMTT POSTO DE CADASTRAMENTO SMTT / TRANSPAL UPA DO BENEDITO BENTES CRECHE - ESCOLA RECANTO DAS ESTRELAS / BENEDITO BENTES MACEIÓ CENTRO DE INCLUSÃO DIGITAL UNIDADE DE SAÚDE GRACILICANO RAMOS CIDADE SORRISO PETI SELMA BANDEIRA USF ROBSON CAVALCANTE DE MELO (CJ. FREITAS
+  - https://data.queridodiario.ok.org.br/2704302/2015-07-24/2e846f97bf4ec62896cce6048dfb0e41e589ad9f.pdf
+- **2015-07-28** · programa · busca: `"tempo integral"`
+  - Deslocamento: No período de 16 a 21/08/2015 Destino: São Paulo/SP Objetivo do deslocamento: Participar do CONARH/2015 e de evento relacionado a experiência exitosas desenvolvidas na educação em tempo integral. Dotação orçamentária: 12.001.4460000 Elementos de Despesa 3 3 90 14 00 00 00 0000– Diárias – Civil. Ana Dayse Rezende Dorea Secretaria/SEMED SÚMULA DO CONTRATO DE N°. 0464/2015. PARTES: O
+  - https://data.queridodiario.ok.org.br/2704302/2015-07-28/66bd943c3c920e6df843d50f798ad64ba9d99607.pdf
+- **2015-07-31** · dinheiro · busca: `"piso salarial" magistério`
+  - matrícula de nº 924680- 0, pertencente ao Quadro de Pessoal da Secretaria Municipal de Saúde - SMS, em virtude da nomeação desta última para tomar posse do cargo inacumulável de Professor do Magistério Superior, na Universidade Federal de Alagoas, a contar de 30 de junho de 2014. RUI SOARES PALMEIRA Prefeito de Maceió FELLIPE DE MIRANDA FREITAS MAMEDE Secretário Municipal de Administração
+  - https://data.queridodiario.ok.org.br/2704302/2015-07-31/f6576a83ffce528fec0e359bf5dfb8ac2a4af626.pdf
+- **2015-08-05** · obra · busca: `creche inauguração`
+  - que opinou pelo deferimento da autorização e pagamento das horas extraordinárias pleiteadas nos autos do Processo nº 06500.054721/2015. CONSIDERANDO a justificativa das atividades executadas na Creche Tereza de Lisieux. RESOLVE: Art. 1º Autorizar a execução de trabalhos em horário extraordinário pelas servidoras Rozália Marques dos Santos, matrícula n° 046779 e Gisleide Ferreira Alves da Silva
+  - https://data.queridodiario.ok.org.br/2704302/2015-08-05/9d4590c291bad322ba918ba681e5a520f03d8a31.pdf
+- **2015-08-13** · dinheiro · busca: `"piso salarial" magistério`
+  - profissionais do Magistério Público Municipal, na forma desta Lei Ordinária, a serem eleitos para mandatos de 04(quatro) anos, permitida uma única recondução. § 1º. O Diretor e o Vice-Diretor, eleito nos termos desta Lei Ordinária, exerce funções gratificadas eletivas do Magistério. § 2º. A Função Gratificada Eletiva do Magistério, referida
+  - https://data.queridodiario.ok.org.br/2704302/2015-08-13/0c2f118074140e3f2a87f3a4fbaa71625f720f50.pdf
+- **2015-08-14** · obra · busca: `creche inauguração`
+  - 3Maceió, Sexta-feira,14 de Agosto de 2015Diário OficialPrefeitura Municipal de Maceió Processo: 06500.044197/2015 Assunto: Manutenção predial das escolas e creches do Município Interessado: Secretaria Municipal de Educação – SEMED HOMOLOGAÇÃO O PREFEITO DO MUNICÍPIO DE MACEIO, no uso de suas atribuições legais, e em conformidade com a Lei nº 8.666, de
+  - https://data.queridodiario.ok.org.br/2704302/2015-08-14/93bbc1a5cc799fd1681033ec89f4425a4a9e22f4.pdf
+- **2015-08-14** · plano · busca: `"Plano Municipal de Educação"`
+  - Maceió, no uso de suas atribuições legais e seguindo o que determina a Lei Federal nº. 13.005/2014, RESOLVE: Art. 1º- Nomear a Comissão Coordenadora para elaboração e acompanhamento do Plano Municipal de Educação, com os seguintes representantes: a- Secretaria Municipal de Educação - Titular: Severino Soares do Nascimento e Suplente: Maria Ângela Pereira da Silva; b- Secretaria Municipal de
+  - https://data.queridodiario.ok.org.br/2704302/2015-08-14/93bbc1a5cc799fd1681033ec89f4425a4a9e22f4.pdf
+- **2015-08-20** · dinheiro · busca: `"piso salarial" magistério`
+  - atri- buições, conforme a Lei nº. 4.731/1998, Decreto Municipal nº. 6.683/2006, e avaliação viabilizada pela CAD/Magistério desta SECRETÁRIA MUNICIPAL DE EDUCAÇÃO - SEMED, designada pela Portaria nº. 606 de 30 de Março de 2012, HOMOLOGA A PROGRESSÃO POR MÉRITO DOS SERVIDORES DO MAGISTÉRIO, MEDIAN- TE AVALIAÇÃO DE DESEMPENHO, referente ao 2º lote do interstício de 2012- 2014, consoante relação…
+  - https://data.queridodiario.ok.org.br/2704302/2015-08-20/f193596cb5685a7dba09c3802f10cb77b646cf51.pdf
+- **2015-08-24** · obra · busca: `creche inauguração`
+  - o uso de espaços públicos de publicidade para campanhas educativas sobre atos de violência contra a mulher. Assim, o Executivo usaria os “espações públicos e de publicidade, tais como escolas, creches, hospitais, veículos e outros, do município de Maceió, para campanhas educativas e permanentes, sobre atos de violência contra mulher”. O teor da propaganda seria discutido com o Centro de Referência
+  - https://data.queridodiario.ok.org.br/2704302/2015-08-24/7c6148bb011c330b2c41a91ac4e810c297f42cbd.pdf
+- **2015-08-28** · obra · busca: `creche inauguração`
+  - 20 25 30 02 07 12 17 22 27 MATRÍCULA CARGO GO 17.626-5 GM NOITES PARES 02 04 06 08 10 12 14 16 18 20 22 28 30 17.585-4 GM NOITES IMPARES 01 03 05 07 13 15 17 19 21 23 25 27 29 MATRÍCULA CARGO GO CRECHE - ESCOLA RECANTO DAS ESTRELAS / BENEDITO BENTES 07:00h ÀS 19:00h 19:00h ÀS 07:00h 19:00h ÀS 07:00h PETI SELMA BANDEIRA 19:00h ÀS 07:00h MACEIÓ CENTRO DE INCLUSÃO DIGITAL SEGUNDA À SEXTA 07:00h
+  - https://data.queridodiario.ok.org.br/2704302/2015-08-28/a27d7ceaedeb2bb4ea3d0b7054286f3fd8999835.pdf
+- **2015-09-02** · obra · busca: `creche inauguração`
+  - constante da Ação: 08.244.0024.4407 – DESENVOLVIMENTO DE AÇÕES COMPLEMENTARES E ESPECIAIS. Emenda de Alteração de Meta nº 11 – Vereadora Fatima Santiago Altera a meta estabelecida para CONSTRUÇÃO DE CRECHE ESCOLA constante da Ação: 15.451.0011.1177 – DESAPROPRIAÇÕES URBANAS. Emenda de Alteração de Meta nº 12 – Vereadora Fatima Santiago Altera a meta estabelecida para REALIZAÇÃO DE 100 (cem) EXAMES
+  - https://data.queridodiario.ok.org.br/2704302/2015-09-02/8405a795dbab93872097f225b0635377cb936f16.pdf
+- **2015-09-14** · obra · busca: `creche inauguração`
+  - constante da Ação: 08.244.0024.4407 – DESENVOLVIMENTO DE AÇÕES COMPLEMENTARES E ESPECIAIS. Emenda de Alteração de Meta nº 11 – Vereadora Fatima Santiago Altera a meta estabelecida para CONSTRUÇÃO DE CRECHE ESCOLA constante da Ação: 15.451.0011.1177 – DESAPROPRIAÇÕES URBANAS. Emenda de Alteração de Meta nº 12 – Vereadora Fatima Santiago Altera a meta estabelecida para REALIZAÇÃO DE 100 (cem) EXAMES
+  - https://data.queridodiario.ok.org.br/2704302/2015-09-14/0b2b24cffef8a04d18a5891d67fe79d9effeaf79.pdf
+- **2015-09-17** · obra · busca: `creche inauguração`
+  - 409 Escola Estadual Dr.José Maria Correia das Neves R. Agnelo Barbosa – Prado 3ª Zona Eleitoral 229,246,258,281,285,299,307,320,324,329,341,342,345,350,361,370,374,387,395,402 Caic- Creche Municipal Francisco de Mello Av. Senador Rui Palmeira – Trapiche da Barra 138,139,140,141,142,150,151,152,153,154,155,160,161,162,164,165,166,167,168,169,1 70,171,172,173,174,175,176,177,193,194
+  - https://data.queridodiario.ok.org.br/2704302/2015-09-17/f61adef6e340ec8aff95ca50070dd6c73e3d815a.pdf
+- **2015-09-22** · obra · busca: `creche inauguração`
+  - 411 Escola Estadual Dr.José Maria Correia das Neves R. Agnelo Barbosa – Prado 3ª Zona Eleitoral 229,246,258,281,285,299,307,320,324,329,341,342,345,350,361,370,374,387,395,402 Caic- Creche Municipal Francisco de Mello Av. Senador Rui Palmeira – Trapiche da Barra 138,139,140,141,142,150,151,152,153,154,155,160,161,162,164,165,166,167,168,169,1 70,171,172,173,174,175,176,177,193,194
+  - https://data.queridodiario.ok.org.br/2704302/2015-09-22/875265f633d726d820705c594bc10391296ca60d.pdf
+- **2015-09-23** · obra · busca: `creche inauguração`
+  - diárias: 01(uma). Valor total das diárias: R$ 530,00 (Quinhentos e trinta reais). Período de deslocamento: 29/09/2015 a 30/09/2015. Destino: São Paulo/SP. Objetivo do deslocamento: Participar da Inauguração dos Novos Escritórios da Presidência e Diretoria da empresa Almaviva do Brasil Telemarketing e Informática S.A.. Dotação orçamentária: 02.001.04.122.0009.2358 - Elemento de Despesas: 3390140000
+  - https://data.queridodiario.ok.org.br/2704302/2015-09-23/65c3f1dfb0538e491622021ff320d4721c83f318.pdf
+- **2015-09-25** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - Transferência da LC 61/1989 32.767,35 25.545,8625.114,74 28.735,9924.264,35 20.951,36 24.155,40 24.920,29 29.100,59 649.679,00309.408,48 8.213.106,74 8.127.755,0510.392.359,98 Transferências do FUNDEB 10.750.683,15 8.037.103,247.604.188,50 10.622.779,3610.614.747,81 7.682.965,75 8.446.498,45 8.109.070,70 9.199.481,12 104.977.808,00107.800.739,85 28.816.910,24 28.908.384,7643.450.648,82 Outras
+  - https://data.queridodiario.ok.org.br/2704302/2015-09-25/d78bfa7362bb0fa6e449aac04b1f5feae6fad978.pdf
+- **2015-09-28** · obra · busca: `creche inauguração`
+  - CIDADE SORRISO 19:00h ÀS 07:00h PETI SELMA BANDEIRA MACEIÓ CENTRO DE INCLUSÃO DIGITAL SEGUNDA À SEXTA 07:00h ÀS 13:00h X X 12:00h ÀS 18:00h UPA DO BENEDITO BENTES 07:00h ÀS 19:00h 19:00h ÀS 07:00h CRECHE - ESCOLA RECANTO DAS ESTRELAS / BENEDITO BENTES 07:00h ÀS 19:00h 19:00h ÀS 07:00h SUB 4º 02 07 12 17 22 27 04 09 14 19 24 29 925.726-8 SUB 5º 05 10 15 20 25 30 02 07 12 17 22 27 MATRÍCULA CARGO
+  - https://data.queridodiario.ok.org.br/2704302/2015-09-28/f12128057f37d099275ff33df1100741598652b6.pdf
+- **2015-10-07** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - 10.370.799,00 11.606.281,00 13.104.680,00 45.544.881,00 TRANSFERÊNCIAS DE RECURSOS FUNDEB 8.656.149,00 8.566.523,00 9.802.543,00 11.303.444,00 38.328.659,00 TRANSFEENCIAS RECURSOS COMP. FUNDEB 1.806.972,00 1.804.276,00 1.803.738,00 1.801.236,00 7.216.222,00 TRANSFEENCIAS
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-07/e9ccd5170d6cff6a87f95d4baf0c870b1d85dbe4.pdf
+- **2015-10-08** · dinheiro · busca: `"piso salarial" magistério`
+  - conforme a Lei nº. 4.731/1998, Decreto Municipal nº. 6.683/20606, e avaliação viabilizada pela CAD/Magistério, designada pela Portaria nº. 606 de 30 de Março de 2012, homologa a progressão por mérito, mediante avaliação de desempenho, referente ao interstício de 2012-2014, das servidoras do magistério: Andrea Martins de Menezes Costa, matrícula nº. 22356-5, para o nível 06, Lisete Inácio Feitosa
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-08/700c0f72c95151a232740b7d7d5165fd3b957ebb.pdf
+- **2015-10-08** · plano · busca: `"Plano Municipal de Educação"`
+  - orçamento fiscal e da seguridade social, isolada e conjuntamente por fonte de recursos; VI. Programação referente à manutenção e ao desenvolvimento do ensino segundo meta definida no Plano Municipal de Educação (Lei nº 6.109/2012) e observando os limites mínimos constitucionais, detalhando fonte e valores por categoria de programação; VII. Programa de trabalho dos orçamentos fiscal e da seguridade
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-08/700c0f72c95151a232740b7d7d5165fd3b957ebb.pdf
+- **2015-10-09** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - 577 105.194 TRANSFEENCIAS MULTIGOVERNAMENTAIS 7.767.706 10.370.799 11.606.281 13.104.680 42.849.466 TRANSFERÊNCIAS DE RECURSOS FUNDEB 7.767.706 8.566.523 9.802.543 11.303.444 37.440.216 TRANSFEENCIAS RECURSOS COMP. FUNDEB 0 1.804.276 1.803.738 1.801.236 5.409.250 TRANSFEENCIAS INSTITUIÇÕES PRIVADAS 31.792 1.093 2.082 2.112 37.079 OUTRAS REC. CORRENTES 4.642
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-09/107903ddec42750c4c314780811532d4dfdadf51.pdf
+- **2015-10-09** · plano · busca: `"Plano Municipal de Educação"`
+  - orçamento fiscal e da seguridade social, isolada e conjuntamente por fonte de recursos; VI. Programação referente à manutenção e ao desenvolvimento do ensino segundo meta definida no Plano Municipal de Educação (Lei nº 6.109/2012) e observando os limites mínimos constitucionais, detalhando fonte e valores por categoria de programação; VII. Programa de trabalho dos orçamentos fiscal e da seguridade
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-09/107903ddec42750c4c314780811532d4dfdadf51.pdf
+- **2015-10-14** · plano · busca: `"Plano Municipal de Educação"`
+  - estruturar o Plano Municipal de Educação, após exaustivas discussões com a sociedade civil, em especial os segmentos católico e evangélico. O normativo em comento recebeu parecer favorável da Procuradoria-Geral do Município de Maceió, e segue, agora seu regular trâmite. Não há criação de despesas, posto que o Projeto trata apenas de alteração do Plano Municipal de Educação, relativamente
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-14/b2381ab9391bf1339bc55e5e94d9dc88afc25fa2.pdf
+- **2015-10-16** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - ROYALTIES 1.3.2.5.01.02.00.00.0000 RECEITA DE REMUNERAÇÃO DE DEPÓSITOS BANCÁRIOS DE RECURSOS VINCULADOS - 548.720,00 FUNDEB 1.3.2.5.01.02.09.00.0000 RECEITA DE REMUNERAÇÃO DE DEPÓSITOS BANCÁRIOS DE RECURSOS VINCULADOS 548.720,00 -FUNDEB 1.3.2.5.01.05.00.00.0000 RECEITA DE REM. DE DEPÓSITOS BANCÁRIOS DE REC. VINCULADOS - MANUTENÇÃO E 3.130.915,00 DESENVOLVIMENTO
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-16/05c981bd7c3422f9bdb3f6d886152eb49a548b68.pdf
+- **2015-10-16** · dinheiro · busca: `"piso salarial" magistério`
+  - o qual está escrito da seguinte forma: “A Direção de Unidade Escolar da Rede Pú- blica Municipal de Ensino é constituída por 01 (um) Diretor, e, um Vice-Diretor, dentre os profissionais do Magistério Público, na forma desta Lei Municipal, na forma desta Lei Ordinária, a serem eleitos para manda- tos de 04 (quatro) anos, permitida uma única recondução”. Entendo a necessidade de alterarmos
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-16/d69d863423322d50e8ba00785148ce11f3e36d5e.pdf
+- **2015-10-16** · obra · busca: `"Proinfância"`
+  - ENTIDADES 117.013.943,00 2.4.7.1.02.00.00.00.0000 TRANSFERÊNCIAS DE CONVÊNIOS DA UNIÃO DESTINADAS A PROGRAMAS DE EDUCAÇÃO 5.000,00 2.4.7.1.02.02.00.00.0000 T.C.PAC 203177/2012-PROINFÂNCIA 5.000,00 2.4.7.1.99.00.00.00.0000 OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS DA UNIÃO 117.008.943,00 2.4.7.1.99.10.00.00.0000 OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS DA UNIÃO - CONTRATO
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-16/05c981bd7c3422f9bdb3f6d886152eb49a548b68.pdf
+- **2015-10-21** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - Profissionais da Educação - FUNDEB. A título de exemplo, podemos citar o dis- positivo inserto no inciso XXVI do arti- go 4º da referida proposição, que confere competência ao Conselho Municipal de Educação para acompanhar e fiscalizar a aplicação do Programa Nacional de Apoio ao Transporte Escolar (PNATE), emitindo pareceres técnicos, por meio da Câmara Específica do FUNDEB. Importante destacar
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-21/030ba75bf97a0a86e484cae3df8f604f8117d9cb.pdf
+- **2015-10-21** · plano · busca: `"Plano Municipal de Educação"`
+  - avaliando a aplicação dos recursos públicos, quando repassados a essas escolas de acordo com os princípios contidos no art. 141 da Lei Orgânica do Município; III – analisar e aprovar: a) o Plano Municipal de Educação, nos termos da Legislação vigente; b) os regimentos e Bases Curriculares das Instituições Educacionais do Sistema Mu- nicipal de Ensino; c) as transferências de bens às escolas pú-…
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-21/030ba75bf97a0a86e484cae3df8f604f8117d9cb.pdf
+- **2015-10-21** · programa · busca: `"tempo integral"`
+  - educa- ção, anualmente, oferecendo subsídios ao Sistema Municipal de Ensino de Maceió; XIX – mobilizar a sociedade civil e o Es- tado para a progressiva ampliação da jor- nada escolar para o tempo integral; XX – acompanhar e/ou propor articulação da área educacional com programas de ou- tras secretarias; XXI – propor políticas de valorização dos profissionais da educação, visando ao seu melhor
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-21/030ba75bf97a0a86e484cae3df8f604f8117d9cb.pdf
+- **2015-10-22** · dinheiro · busca: `"piso salarial" magistério`
+  - 19 DE OUTUBRO DE 2015 A SECRETÁRIA MUNICIPAL DE EDUCAÇÃO, no uso de suas atribuições e prerrogativas legais e, considerando o disposto no Artigo 54, inciso I, da Lei 4.167/97 – Estatuto do Magistério Público Municipal e Art. 142, Inciso II da Lei Orgânica do Município de Maceió. RESOLVE: Art. 1º – Designar os técnicos que irão compor a Coordenação para o Processo de Eleição de Diretores
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-22/226482bc3f30ee8e4c563c98259df568807721e8.pdf
+- **2015-10-23** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - AL, 22 DE OUTUBRO DE 2015. O PREFEITO DO MUNICÍPIO DE MA- CEIÓ, no uso de suas atribuições e prerro- gativas legais, RESOLVE publicar a composição da Câ- mara Específica do FUNDEB do CONSE- LHO MUNICIPAL DE EDUCAÇÃO DE MACEIÓ-COMED, para a conclusão do mandato – biênio 2014/2016, em substi- tuição aos representantes do segmento PAIS DE ALUNOS, segundo o disposto no inciso
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-23/32faecdcb129778f5191580f73ed317f519a806f.pdf
+- **2015-10-28** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - Fundo a Fundo Transferências Multigovernamentais 155.987.211 168.837.360 179.811.788 Transferências de Recursos do FUNDEB 119.068.454 126.807.904 135.050.418 Transferências de Recursos da Comple- 36.918.757 42.029.456 44.761.371 mentação da União ao FUNDEB Transferências de Instituições Privadas 134.981 3.777.949 4.023.516 Transferências de Convênio 33.696.553 164.765.543 175
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-28/4f5bfd8316c0baa9b09644cdda5755ac2c9f034f.pdf
+- **2015-10-28** · plano · busca: `"Plano Municipal de Educação"`
+  - orçamento fiscal e da seguridade social, isolada e conjuntamente por fonte de recursos; VI. Programação referente à manutenção e ao desenvolvimento do ensino segundo meta definida no Plano Municipal de Educação (Lei nº. 6.109/2012) e observando os limites mínimos constitucionais, detalhando fonte e valores por categoria de programação; VII. Programa de trabalho dos orçamentos fiscal e da…
+  - https://data.queridodiario.ok.org.br/2704302/2015-10-28/4f5bfd8316c0baa9b09644cdda5755ac2c9f034f.pdf
+- **2015-11-10** · plano · busca: `"Plano Municipal de Educação"` · edição extra
+  - O Prefeito Municipal propõe a apreciação de Projeto de Lei que dispõe sobre a alteração da lei nº 6.109, de 1º de fevereiro de 2012, e aprovação do Plano Municipal de Educação, para a vigência 2015 a 2025. O tema “Plano Municipal de Educação” tem sido pauta de discussões profundas em toda a sociedade nos últimos meses, sobretudo a questão da denominada “ideologia de gêneros” cuja ideia central
+  - https://data.queridodiario.ok.org.br/2704302/2015-11-10/89a65cbb988f74f034b3c83976cbe007e9837b2d.pdf
+- **2015-11-10** · plano · busca: `"Plano Municipal de Educação"`
+  - estruturar o Plano Municipal de Educação, após exaustivas discussões com a sociedade civil, em especial os segmentos católico e evangélico. O normativo em comento recebeu parecer favorável da Procuradoria-Geral do Município de Maceió, e segue, agora seu regular trâmite. Não há criação de despesas, posto que o Projeto trata apenas de alteração do Plano Municipal de Educação, relativamente
+  - https://data.queridodiario.ok.org.br/2704302/2015-11-10/b2873f51f734607c0b34a826c7a9d0dcc0861d6c.pdf
+- **2015-11-19** · avaliação · busca: `"Saeb"`
+  - Cloroalcoolquímico PEE – Plano Estadual de Educação PME – Plano Municipal de Educação PNE – Plano Nacional de Educação PNUD – Programa das Nações Unidas para o Desenvolvimento PVC – Policloreto de Vinila SAEB – Sistema de Avaliação da Educação Básica SEE – Secretaria de Estado da Educação e do Esporte SEMED – Secretaria Municipal de Educação UNICAMP – Universidade Estadual de Campinas UNICEF –…
+  - https://data.queridodiario.ok.org.br/2704302/2015-11-19/d636da52576bacc9e2aeba3ed1f68217e029d080.pdf
+- **2015-11-19** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - GEDIV/SEE SEMED SINTEAL COMED CMDCA FADEDI-AL FAEJA ONG MULUNGU COMEN CEE DA – Dívida Ativa DGE – Diretoria de Gerenciamento Escolar EDC - Dicloretano FEMAC – Fundação Educação de Maceió FUNDEB – Fundo Nacional para Manutenção e Desenvolvimento da Educação Básica e Valorização dos Profissionais do Magistério IBGE – Instituto Brasileiro de Geografia e Estatística IDI – Índice de Desenvolvimento
+  - https://data.queridodiario.ok.org.br/2704302/2015-11-19/d636da52576bacc9e2aeba3ed1f68217e029d080.pdf
+- **2015-11-19** · obra · busca: `"Proinfância"`
+  -   Governo Federal, estando disponível no momento o Programa Nacional de Reestruturação e Aquisição de Equipamentos para a Rede Escolar Pública de Educação Infantil (Proinfância), que disponibilizou recursos para a construção de 20 unidades, em fase de construção e com possibilidade de captação de recursos federais para mais unidades, condicionadas à contrapartida do município
+  - https://data.queridodiario.ok.org.br/2704302/2015-11-19/d636da52576bacc9e2aeba3ed1f68217e029d080.pdf
+- **2015-11-19** · plano · busca: `"Plano Municipal de Educação"`
+  - Nº 6.109, DE 1º DE FEVEREIRO DE 2012, E APROVA O PME DE MACEIÓ, PARA A VIGÊNCIA 2015 A 2025 E DÁ OUTRAS PROVIDENCIAS. A CÂMARA MUNICIPAL DE MACEIÓ decreta: Art. 1º Fica aprovado o Plano Municipal de Educação de Maceió com vigência de dez anos, 2015 a 2025, a contar da data de publicação desta Lei, com vistas ao cumprimento do disposto no art. 214 da Constituição Federal, no art. 133 da Lei
+  - https://data.queridodiario.ok.org.br/2704302/2015-11-19/d636da52576bacc9e2aeba3ed1f68217e029d080.pdf
+- **2015-11-19** · programa · busca: `"tempo integral"`
+  - rapidamente para cumprir seu papel na oferta da educação básica e na coordenação do Sistema Estadual de Ensino. Além dos aspectos já discutidos, torna-se urgente a implantação da educação em tempo integral (meta 6) e da Educação Profissional. Isso leva a constatação da ausência de dados mais concretos referentes a essas modalidades em Alagoas, uma vez que para cumprir as metas do PEE para o ensino
+  - https://data.queridodiario.ok.org.br/2704302/2015-11-19/d636da52576bacc9e2aeba3ed1f68217e029d080.pdf
+- **2015-11-24** · avaliação · busca: `"Saeb"`
+  - Cloroalcoolquímico PEE – Plano Estadual de Educação PME – Plano Municipal de Educação PNE – Plano Nacional de Educação PNUD – Programa das Nações Unidas para o Desenvolvimento PVC – Policloreto de Vinila SAEB – Sistema de Avaliação da Educação Básica SEE – Secretaria de Estado da Educação e do Esporte SEMED – Secretaria Municipal de Educação UNICAMP – Universidade Estadual de Campinas UNICEF –…
+  - https://data.queridodiario.ok.org.br/2704302/2015-11-24/46363c9b0403c5f6a484b32ecd72ebfdf30beb95.pdf
+- **2015-11-24** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - que as metas sejam alcançadas. Isto exige um aperfeiçoamento técnico das equipes municipais para efetivar a compatibilização entre as várias fontes de financiamento – Fundo Municipal de Educação, FUNDEB, Salário-Educação, PAR e fontes adicionais originárias dos royalites do petróleo e Fundo do Pré-Sal, Programas permanentes transferidos do FNDE – que devem ser coordenados executivamente pela SEMED
+  - https://data.queridodiario.ok.org.br/2704302/2015-11-24/a5acec76f2566bfa69fbcf0085a5064c2e9bf8ee.pdf
+- **2015-11-24** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - GEDIV/SEE SEMED SINTEAL COMED CMDCA FADEDI-AL FAEJA ONG MULUNGU COMEN CEE DA – Dívida Ativa DGE – Diretoria de Gerenciamento Escolar EDC - Dicloretano FEMAC – Fundação Educação de Maceió FUNDEB – Fundo Nacional para Manutenção e Desenvolvimento da Educação Básica e Valorização dos Profissionais do Magistério IBGE – Instituto Brasileiro de Geografia e Estatística IDI – Índice de Desenvolvimento
+  - https://data.queridodiario.ok.org.br/2704302/2015-11-24/46363c9b0403c5f6a484b32ecd72ebfdf30beb95.pdf
+- **2015-11-24** · obra · busca: `"Proinfância"`
+  - através da colaboração com o Governo Federal, estando disponível no momento o Programa Nacional de Reestruturação e Aquisição de Equipamentos para a Rede Escolar Pública de Educação Infantil (Proinfância), que disponibilizou recursos para a construção de 20 unidades, em fase de construção e com possibilidade de captação de recursos federais para mais unidades, condicionadas à contrapartida do…
+  - https://data.queridodiario.ok.org.br/2704302/2015-11-24/46363c9b0403c5f6a484b32ecd72ebfdf30beb95.pdf
+- **2015-11-24** · plano · busca: `"Plano Municipal de Educação"`
+  - meio de seus Conselhos Escolares e o Conselho Municipal de Educação, assegurar que esteja vinculado e coerente com as metas e estratégias do Plano Nacional de Educação, Plano Estadual e Plano Municipal de Educação, e garantir durante a construção de unidades de ensino próximas às comunidades demandantes, evitando o longo deslocamento de crianças e adolescentes e assegurando a presença da escola
+  - https://data.queridodiario.ok.org.br/2704302/2015-11-24/a5acec76f2566bfa69fbcf0085a5064c2e9bf8ee.pdf
+- **2015-11-24** · plano · busca: `"Plano Municipal de Educação"`
+  - E DÁ OUTRAS PROVIDENCIAS. O PREFEITO DO MUNICÍPIO DE MACEIÓ, Faço saber que a Câmara Municipal de Vereadores de Maceió decreta e eu sanciono a seguinte Lei: Art. 1º Fica aprovado o Plano Municipal de Educação de Maceió com vigência de dez anos, 2015 a 2025, a contar da data de publicação desta Lei, com vistas ao cumprimento do disposto no art. 214 da Constituição Federal, no art. 133 da Lei
+  - https://data.queridodiario.ok.org.br/2704302/2015-11-24/46363c9b0403c5f6a484b32ecd72ebfdf30beb95.pdf
+- **2015-11-24** · programa · busca: `"tempo integral"`
+  - saúde, proteção à infância e adolescência, e em parceria com a sociedade civil, com vistas ao cumprimento das metas nacionais do PNE; 1.25) Ampliar gradualmente a oferta de educação infantil em tempo integral, para as crianças de 0 (zero) a 5 (cinco) anos, conforme estabelecido nas Diretrizes Curriculares Nacionais para a Educação Infantil, priorizando as áreas de mais baixo IDH do município; 1
+  - https://data.queridodiario.ok.org.br/2704302/2015-11-24/a5acec76f2566bfa69fbcf0085a5064c2e9bf8ee.pdf
+- **2015-11-24** · programa · busca: `"tempo integral"`
+  - rapidamente para cumprir seu papel na oferta da educação básica e na coordenação do Sistema Estadual de Ensino. Além dos aspectos já discutidos, torna-se urgente a implantação da educação em tempo integral (meta 6) e da Educação Profissional. Isso leva a constatação da ausência de dados mais concretos referentes a essas modalidades em Alagoas, uma vez que para cumprir as metas do PEE para o ensino
+  - https://data.queridodiario.ok.org.br/2704302/2015-11-24/46363c9b0403c5f6a484b32ecd72ebfdf30beb95.pdf
+- **2015-12-10** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - 1.537.703,00 Transferências da LC 61/1989 29.100,59 28.735,99 3.935,85 0,00 51.900,99 15.776,36 15.662,97 27.756,49 14.865,32 15.322,61 16.380,58 17.756,18 237.193,93 691.908,00 Transferências do FUNDEB 9.199.481,12 10.622.779,36 10.109.860,07 10.700.716,11 8.495.384,46 9.268.540,44 10.745.306,43 9.745.054,05 8.045.515,71 7.862.112,94 7.767.706,05 8.348.979,45 110.911.436,19 115.753.670,00 Outras
+  - https://data.queridodiario.ok.org.br/2704302/2015-12-10/b3125e45327fdcf124884efc1e08c79ae32bcbb3.pdf
+- **2015-12-31** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"` · edição extra
+  - ROYALTIES 1.3.2.5.01.02.00.00.0000 RECEITA DE REMUNERAÇÃO DE DEPÓSITOS BANCÁRIOS DE RECURSOS VINCULADOS - 548.720,00 FUNDEB 1.3.2.5.01.02.09.00.0000 RECEITA DE REMUNERAÇÃO DE DEPÓSITOS BANCÁRIOS DE RECURSOS VINCULADOS 548.720,00 -FUNDEB 1.3.2.5.01.05.00.00.0000 RECEITA DE REM. DE DEPÓSITOS BANCÁRIOS DE REC. VINCULADOS - MANUTENÇÃO E 3.130.915,00 DESENVOLVIMENTO
+  - https://data.queridodiario.ok.org.br/2704302/2015-12-31/e1be9849c3dd4c515542641cb66288a851d008e2.pdf
+- **2015-12-31** · obra · busca: `"Proinfância"` · edição extra
+  - ENTIDADES 117.013.943,00 2.4.7.1.02.00.00.00.0000 TRANSFERÊNCIAS DE CONVÊNIOS DA UNIÃO DESTINADAS A PROGRAMAS DE EDUCAÇÃO 5.000,00 2.4.7.1.02.02.00.00.0000 T.C.PAC 203177/2012-PROINFÂNCIA 5.000,00 2.4.7.1.99.00.00.00.0000 OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS DA UNIÃO 117.008.943,00 2.4.7.1.99.10.00.00.0000 OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS DA UNIÃO - CONTRATO
+  - https://data.queridodiario.ok.org.br/2704302/2015-12-31/e1be9849c3dd4c515542641cb66288a851d008e2.pdf
+- **2016-02-03** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - 776 71.611 TRANSFEENCIAS MULTIGOVERNAMENTAIS 11.802.720 16.372.449 10.582.332 24.258.246 63.015.747 TRANSFERÊNCIAS DE RECURSOS FUNDEB 10.109.860 10.700.716 8.495.384 9.268.540 38.574.500 TRANSFEENCIAS RECURSOS COMP. FUNDEB 1.692.860 5.671.733 2.086.948 14.989.706 24.441.247 TRANSFEENCIAS INSTITUIÇÕES PRIVADAS 2.526 2.652 142.060 1.688 148.926 OUTRAS REC. CORRENTES
+  - https://data.queridodiario.ok.org.br/2704302/2016-02-03/c8b94ad25c0066da5cc2849b9d0c35789c5cea1b.pdf
+- **2016-02-03** · plano · busca: `"Plano Municipal de Educação"`
+  - portador de necessidades especiais, na escola municipal mais próxima de sua residência, e dá outras providências; – a Lei Municipal nº 6.333, de 1º de fevereiro de 2012, que aprova o Plano Municipal de Educação – PME de Maceió; – a Lei Orgânica do Município de Maceió, de 19 de dezembro de 2012; – o Decreto nº 3.956, de 8 de outubro de 2001, que promulga a Convenção Interamericana para a Eliminação
+  - https://data.queridodiario.ok.org.br/2704302/2016-02-03/c8b94ad25c0066da5cc2849b9d0c35789c5cea1b.pdf
+- **2016-02-19** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - 1.537.703,00 Transferências da LC 61/1989 3.935,85 0,00 51.900,99 15.776,36 15.662,97 27.756,49 14.865,32 15.322,61 16.380,58 17.756,18 16.746,18 16.084,92 212.188,45 691.908,00 Transferências do FUNDEB 10.109.860,07 10.700.716,11 8.495.384,46 9.268.540,44 10.745.306,43 9.745.054,05 8.045.515,71 7.862.112,94 7.767.706,05 8.348.979,45 8.822.059,72 11.190.575,58 111.101.811,01 115.753.670,00 Outras
+  - https://data.queridodiario.ok.org.br/2704302/2016-02-19/6b8194acd40f6ddacad2398e3fc13fb1fe7aac79.pdf
+- **2016-03-01** · obra · busca: `"Proinfância"`
+  - execução indireta de EMPREITADA POR PREÇO UNITÁRIO, cujo objeto é a CONTRATAÇÃO DE EMPRESA NO RAMO DA ENGENHARIA PARA CONSTRUÇÃO UNIDADE DE EDUCAÇÃO INFANTIL (CRECHE/PRÉ-ESCOLA NOVO JARDIM II) PROINFÂNCIA – TIPO 1, NO CONJUNTO CIDADE UNIVERSITÁRIA, MACEIÓ/AL., ficando a abertura dos Envelopes nº. 01 e Envelopes nº. 02, agendada para às 12:00hs do dia 31/03/2016, na sala da Diretoria da Comissão
+  - https://data.queridodiario.ok.org.br/2704302/2016-03-01/8f66aef1f2a504dcfc9961e8f5dbaa57760a0711.pdf
+- **2016-03-10** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - da Junta Médica Oficial, RESOLVE conceder Licença para Tratamento de Saúde de 87 dias ao(à) servidor(a) público(a) municipal, MARIA DO SOCORRO DE SOUZA LEITE, ocupante do cargo de , lotado na FUNDEB (), sob a matrícula de nº.15432, durante o período de 29/12/2015 a 27/03/2016, com retorno as atividades a partir do dia 28/03/2016, nos termos do art. 101 e seguintes da Lei Municipal nº. 4.973
+  - https://data.queridodiario.ok.org.br/2704302/2016-03-10/4da88ef0b75d1fa0b92ba77f8ed53f2b3916a2f3.pdf
+- **2016-03-23** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - Junta Médica Oficial, RESOLVE conceder Licença Maternidade de 180 dias à servidora pública municipal, MARIA DE FATIMA MARQUES ARAUJO , ocupante do cargo de PROFESSOR / EDUCACAO INFANTIL lotado na FUNDEB (SEMED), sob a matrícula de nº. 929342, durante o período compreendido entre o dia 07/01/2016 a 04/07/2016, com retorno as atividades a partir do dia 05/07/2016, nos termos do art. 106 e seguintes
+  - https://data.queridodiario.ok.org.br/2704302/2016-03-23/f613d2896fb8b981537546fb07879869aaeff648.pdf
+- **2016-03-30** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - Licença para Tratamento de Saúde em Pessoa da Família de 30 dias ao(à) servidor(a) público(a) municipal, EDIENE CONCEICAO DA SILVA, ocupante do cargo de PROFESSOR / EDUCACAO INFANTIL lotado na FUNDEB (SEMED), sob a matrícula de nº. 936419, durante o período compreendido entre o dia 01/02/2016 a 01/03/2016, com retorno as atividades a partir do dia 02/03/2016, 2016, nos termos do art. 101 e
+  - https://data.queridodiario.ok.org.br/2704302/2016-03-30/3db2b2f8428db009fcc31d32770c0b4b637eadc8.pdf
+- **2016-04-01** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - 00 Transferências da LC nº 61/1989 51.900,99 15.776,36 15.662,97 27.756,49 14.865,32 15.322,61 16.380,58 17.756,18 16.746,18 16.084,92 16.643,25 10.921,34 235.817,19 282.924,00 Transferências do FUNDEB 8.495.384,46 9.268.540,44 10.745.306,43 9.745.054,05 8.045.515,71 7.862.112,94 7.767.706,05 8.348.979,45 8.822.059,72 11.190.575,58 8.819.464,81 10.285.643,82 109.396.343,46 114.488.769,00 Outras
+  - https://data.queridodiario.ok.org.br/2704302/2016-04-01/91d70a8942fe4cbf81da03ded6100e7edfc37379.pdf
+- **2016-05-06** · dinheiro · busca: `Fundeb "Conselho de Acompanhamento"`
+  - Oficial, RESOLVE conceder Licença para Tratamento de Saúde de 30 dias ao(à) servidor(a) público(a) municipal, HELENA PALMIRA MULLER, ocupante do cargo de PROFESSOR / EDUCACAO INFANTIL , lotado na FUNDEB (SEMED), sob a matrícula de nº.929842, durante o período de 14/01/2016 a 12/02/2016, com retorno as atividades a partir do dia 13/02/2016, nos termos do art. 101 e seguintes da Lei Municipal nº
+  - https://data.queridodiario.ok.org.br/2704302/2016-05-06/87b9c4335f6c21efa0fa78e24619cbbf2f3ed089.pdf
+- **2016-05-12** · programa · busca: `"tempo integral"`
+  - Patrimônio – SEMARHP, para conhecimento e providências. Processo: 5800.032671/2016. Origem: Protocolo Setorial – SMS. Interessado: SINDSAUDE. Assunto: Solicitação de Liberação de Carga Horária em Tempo Integral de Carlos Alberto Santos Mattos Destino: Secretaria Municipal de Administração, Recursos Humanos e Patrimônio – SEMARHP, para conhecimento e providências. Processo: 07600.038528/2016…
+  - https://data.queridodiario.ok.org.br/2704302/2016-05-12/8282351953b2accfa2440a32c3faf94a38150973.pdf
+- **2016-06-06** · obra · busca: `"Proinfância"`
+  - Processo Administrativo SEMED nº. 6500/66857/2015, tendo por objeto a contratação de empresa do ramo da engenharia para construção de unidade de educação infantil (Creche/Pré-Escola Santa Maria) PROINFÂNCIA – Tipo 1, Conjunto Benedito Bentes, Maceió-AL, o PRAZO DE VIGÊNCIA terá o seu início contado a partir da eficácia publicação no Diário Oficial do Município – DOM, por 18(dezoito) meses corridos
+  - https://data.queridodiario.ok.org.br/2704302/2016-06-06/8f8bce98971e0850972ddcccd14278a4400e07ed.pdf
+- **2016-06-15** · obra · busca: `"Proinfância"`
+  - Obriga-se a CONTRATADA, por força deste instrumento, a execução CONTRATAÇÃO DE EMPRESA DO RAMO DA ENGENHARIA PARA CONSTRUÇÃO DE UNIDADE DE EDUCAÇÃO INFANTIL (CRECHE/PRÉ-ESCOLA SANTA MARIA) PROINFÂNCIA – TIPO 1, NO CONJUNTO BENEDITO BENTES – MACEIÓ/AL, sendo executados com base nas normas, especificações e métodos da ABNT(ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICA) e as recomendações dos fabricantes
+  - https://data.queridodiario.ok.org.br/2704302/2016-06-15/75032d93f1bf6181e1e79f2089875ca4f61e7553.pdf
+- **2016-06-17** · obra · busca: `"Proinfância"`
+  - para conhecimento e providências. Processo: 06500.066857/2015. Origem: Protoco Setorial – SEMED. Interessado: SEMED – Coordenação de Engenharia. Assunto: Abertura de Licitação Santa Maria – PROINFÂNCIA. Destino: Secretaria Municipal de Educação – SEMED, para conhecimento e providências. Processo: 00100.050569/2016 Origem: Protocolo Setorial – GP. Interessado: Poder Judiciário de Alagoas. Assunto:
+  - https://data.queridodiario.ok.org.br/2704302/2016-06-17/6aa577d442037c88f877163e30016fd2dd43a844.pdf
+- **2016-07-11** · plano · busca: `"Plano Municipal de Educação"`
+  - – a Lei nº 13.146 de 6 de julho de 2015 – Institui a Lei Brasileira de Inclusão da Pessoa com Deficiência; – a Lei nº 6.493, de 23 de novembro de 2015, que aprova o Plano Municipal de Educação – PME de Maceió, RESOLVE: CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES Art. 1º Regulamentar o funcionamento do Ensino Fundamental, na modalidade da Educação de Jovens, Adultos
+  - https://data.queridodiario.ok.org.br/2704302/2016-07-11/e878b3ab7e230570fdadb45c865683986f7539fd.pdf
+- **2016-07-29** · plano · busca: `"Plano Municipal de Educação"`
+  - de serviços de saúde e produção científica; §2º. Curso de capacitação, preferencial- mente, destinados aos funcionários que prestam atendimentos na rede municipal de saúde, aliados ao Plano Municipal de Educação Permanente em Saúde e diretri- zes da SMS; § 3º. Uso de salas, laboratórios para ati- vidades práticas, salas e auditórios para eventos destinados aos funcionários que prestem atendimentos
+  - https://data.queridodiario.ok.org.br/2704302/2016-07-29/1a291c571de2c50e62ddb6627685e6b8c7ff5057.pdf
+- **2016-09-08** · plano · busca: `"Plano Municipal de Educação"`
+  - orçamento fiscal e da seguridade social, isolada e conjuntamente por fonte de recursos; VI. Programação referente à manutenção e ao desenvolvimento do ensino segundo meta definida no Plano Municipal de Educação (Lei nº 6.109/2012) e observando os limites mínimos constitucionais, detalhando fonte e valores por categoria de programação; VII. Programa de trabalho dos orçamentos fiscal e da seguridade
+  - https://data.queridodiario.ok.org.br/2704302/2016-09-08/4c65378e9e51089c8d5052adc0d66a41c8105ff7.pdf
+- **2016-10-10** · plano · busca: `"Plano Municipal de Educação"`
+  - realização do monitoramento anual do Plano Municipal de Educação (PME), Lei nº. 6.493/2015, RESOLVE: Art. 1º Nomear a Equipe Técnica para o Monitoramento e Avaliação do Plano Municipal de Educação, com os seguintes representantes: Art. 2º É de competência da Equipe Técnica desempenhar tarefas específicas, tais como: a. Analisar o Plano Municipal de Educação; b. Preencher a Ficha de Monitoramento
+  - https://data.queridodiario.ok.org.br/2704302/2016-10-10/ef0a21fdd3a152db19645093d54020b82adab38c.pdf
+- **2016-10-14** · obra · busca: `"Proinfância"`
+  - ENTIDADES 123.814.039,00 2.4.7.1.02.00.00.00.0000 TRANSFERÊNCIAS DE CONVÊNIOS DA UNIÃO DESTINADAS A PROGRAMAS DE EDUCAÇÃO 200.000,00 2.4.7.1.02.02.00.00.0000 T.C.PAC 203177/2012-PROINFÂNCIA 100.000,00 2.4.7.1.02.05.00.00.0000 TRANSFERÊNCIA DE CONVÊNIO DA UNIÃODESTINADOS A PROGRAMAS DE 100.000,00 EDUCAÇÃOMEC/FNDE/PAC/PAR 2.4.7.1.99.00.00.00.0000 OUTRAS TRANSFERÊNCIAS
+  - https://data.queridodiario.ok.org.br/2704302/2016-10-14/5782d9e06bd27ac08542924984da32898fcf02c6.pdf
+- **2016-11-04** · programa · busca: `"tempo integral"`
+  - requereu a SECRETARIA MUNICIPAL DE PROTEÇÃO AO MEIO AMBIENTE – SEMPMA - Maceió-AL, a AUTORIZAÇÃO Ambiental Municipal de: PRÉVIA, IMPLANTAÇÃO E OPERAÇÃO do empreendimento denominado “ESCOLA DE TEMPO INTEGRAL DIONE VILLAR”, situada na Avenida Jornalista José Batista dos Santos, nº. 277 - Bairro: Gruta de Lourdes - Maceió/AL; não foi exigido apresentação de Estudo de Impacto Ambiental. IPREV -…
+  - https://data.queridodiario.ok.org.br/2704302/2016-11-04/54bca244b9ad37dbd5a5b55531d44e0ca4d654d0.pdf
+- **2016-11-09** · plano · busca: `"Plano Municipal de Educação"`
+  - seguindo o que determina o artigo 4º da Lei nº. 6.493 de 23 de Novembro de 2015, do Plano Municipal de Educação (PME) de Maceió, que estabelece as instituições para o monitoramento e avaliação do PME, RESOLVE: Art. 1º Instituir a Comissão Coordenadora para o Monitoramento e Avaliação do Plano Municipal de Educação de Maceió, que será composta por 01(um) titular e 01(um) suplente a ser indicado
+  - https://data.queridodiario.ok.org.br/2704302/2016-11-09/194fec09bd7d306adc1add809d50ad2c8d1eecce.pdf
+- **2016-11-14** · plano · busca: `"Plano Municipal de Educação"`
+  - seguindo o que determina o artigo 4º da Lei nº. 6.493 de 23 de Novembro de 2015, do Plano Municipal de Educação (PME) de Maceió, que estabelece as instituições para o monitoramento e avaliação do PME, RESOLVE: Art. 1º Instituir a Comissão Coordenadora para o Monitoramento e Avaliação do Plano Municipal de Educação de Maceió, que será composta por 1(um) titular e 1(um) suplente a ser indicado por
+  - https://data.queridodiario.ok.org.br/2704302/2016-11-14/a45df4eef2416fb1470b397b0007e439541280ff.pdf
+- **2016-12-26** · obra · busca: `"Proinfância"`
+  - ENTIDADES 123.814.039,00 2.4.7.1.02.00.00.00.0000 TRANSFERÊNCIAS DE CONVÊNIOS DA UNIÃO DESTINADAS A PROGRAMAS DE EDUCAÇÃO 200.000,00 2.4.7.1.02.02.00.00.0000 T.C.PAC 203177/2012-PROINFÂNCIA 100.000,00 2.4.7.1.02.05.00.00.0000 TRANSFERÊNCIA DE CONVÊNIO DA UNIÃODESTINADOS A PROGRAMAS DE 100.000,00 EDUCAÇÃOMEC/FNDE/PAC/PAR 2.4.7.1.99.00.00.00.0000 OUTRAS TRANSFERÊNCIAS
+  - https://data.queridodiario.ok.org.br/2704302/2016-12-26/869563cf6cc6a0c78f5addb903a63dbe995f8f7c.pdf
+- **2016-12-30** · obra · busca: `"Proinfância"` · edição extra
+  - ENTIDADES 123.814.039,00 2.4.7.1.02.00.00.00.0000 TRANSFERÊNCIAS DE CONVÊNIOS DA UNIÃO DESTINADAS A PROGRAMAS DE EDUCAÇÃO 200.000,00 2.4.7.1.02.02.00.00.0000 T.C.PAC 203177/2012-PROINFÂNCIA 100.000,00 2.4.7.1.02.05.00.00.0000 TRANSFERÊNCIA DE CONVÊNIO DA UNIÃODESTINADOS A PROGRAMAS DE 100.000,00 EDUCAÇÃOMEC/FNDE/PAC/PAR 2.4.7.1.99.00.00.00.0000 OUTRAS TRANSFERÊNCIAS
+  - https://data.queridodiario.ok.org.br/2704302/2016-12-30/ce4858ba4ec0ae21295e3ea3ebc5008b2759530e.pdf
+- **2017-01-25** · plano · busca: `"Plano Municipal de Educação"`
+  - Educação Ambiental, compete: I. contribuir com ações que promovam a inserção da temática ambiental nos currículos escolares da rede municipal; II. fornecer subsídios para a elaboração do Plano Municipal de Educação, no que diz respeito à sustentabilidade; III. auxiliar na elaboração do Programa de Educação Ambiental, Cidadania Ecológica e Promoção da Paz da rede municipal de ensino; IV. estimular
+  - https://data.queridodiario.ok.org.br/2704302/2017-01-25/9f934cdbeb5dc7754d5db5d5149a2aac339504a5.pdf
+- **2017-01-30** · plano · busca: `"Plano Municipal de Educação"`
+  - Educação Ambiental, compete: I. contribuir com ações que promovam a inserção da temática ambiental nos currículos escolares da rede municipal; II. fornecer subsídios para a elaboração do Plano Municipal de Educação, no que diz respeito à sustentabilidade; III. auxiliar na elaboração do Programa de Educação Ambiental, Cidadania Ecológica e Promoção da Paz da rede municipal de ensino; IV. estimular
+  - https://data.queridodiario.ok.org.br/2704302/2017-01-30/d4b24b4791efc6d6b7076d2242e4359f003de985.pdf
+- **2017-02-02** · avaliação · busca: `"Saeb"`
+  - n. 001/97. [...] 3. No mérito, deve ser dado provimento ao recurso ordinário, uma vez que não havia previsão legal para a exigência do teste de aptidão física, no momento da publicação da Edital SAEB n. 001/97, ou seja, sob a égide da Lei Estadual n. 6.677/94, vigente na época da publicação das regras do certame. Precedentes: AgRg no RMS 34.676/GO, Rel. Ministro Castro Meira, Segunda Turma, DJe
+  - https://data.queridodiario.ok.org.br/2704302/2017-02-02/506540a697003b8259c0d63938b386ffa82ef61a.pdf
+- **2017-02-02** · plano · busca: `"Plano Municipal de Educação"`
+  - formulação dos processos de planejamento orçamentário do município, observando as diretivas dos planos municipais: Plano Diretor, Plano de Cultura, Plano de Habitação, Plano de Saneamento e Plano Municipal de Educação; II - acompanhar, monitorar e avaliar a execução de planos, programas, projetos e ações governamentais no município; III - articular, coordenar e atualizar o Sistema de Planejamento…
+  - https://data.queridodiario.ok.org.br/2704302/2017-02-02/506540a697003b8259c0d63938b386ffa82ef61a.pdf
+- **2017-02-02** · programa · busca: `"tempo integral"`
+  - ações das Escolas de Educação Integral e jornada ampliada para escolas de tempo integral; VI - estabelecer políticas intersetoriais entre instituições assistência social, esporte e lazer e meio ambiente com vistas ao atendimento multidisciplinar dos alunos da Rede Pública Municipal de Ensino das Escolas de Tempo Integral; VII - estabelecer intersetorialidade com as diversas coordenadorias, núcleos
+  - https://data.queridodiario.ok.org.br/2704302/2017-02-02/506540a697003b8259c0d63938b386ffa82ef61a.pdf
+- **2017-02-09** · dinheiro · busca: `"VAAR"`
+  - FEVEREIRO DE 2017. O SECRETÁRIO MUNICIPAL DE GES- TÃO, no uso de suas atribuições e ten- do em vista o que consta no Processo nº 5800.33445/2014, RESOLVE, conceder ao servidor ELIEZER DE MELO KORE- VAAR, matricula nº 944379-7, ocupante do cargo de Serviços Administrativos, da Secretaria Municipal de Saúde, do Quadro de Pessoal do Poder Executivo Municipal, adicional de Insalubridade em grau médio
+  - https://data.queridodiario.ok.org.br/2704302/2017-02-09/f53c64601e6a7184966e28a519ac0469925981d1.pdf
+- **2017-03-17** · programa · busca: `"tempo integral"`
+  - ações das Escolas de Educação Integral e jornada ampliada para escolas de tempo integral; VI - estabelecer políticas intersetoriais entre instituições assistência social, espor- te e lazer e meio ambiente com vistas ao atendimento multidisciplinar dos alunos da Rede Pública Municipal de Ensino das Escolas de Tempo Integral; VII - estabelecer intersetorialidade com as diversas coordenadorias,…
+  - https://data.queridodiario.ok.org.br/2704302/2017-03-17/3578cf5cb7ed659f0f8897d2e4631284c9fedee8.pdf
+- **2017-05-15** · plano · busca: `"Plano Municipal de Educação"`
+  - orçamento fiscal e da seguridade social, isolada e conjuntamente por fonte de recursos; VIII - Programação referente à manutenção e ao desenvolvimento do ensino segundo meta definida no Plano Municipal de Educação (Lei nº 6.109/2012) e observando os limites mínimos constitucionais, detalhando fonte e valores por categoria de programação; IX - Programa de trabalho dos orçamentos fiscal e da…
+  - https://data.queridodiario.ok.org.br/2704302/2017-05-15/3eaca8dfc47eabd5bfc45f8bdaba06bbfc3949f1.pdf
+- **2017-05-23** · programa · busca: `"tempo integral"`
+  - companhias já oferecem viagens locais e interestaduais no Brasil em ônibus equipados com Wi-Fi. Além do transpor- te rodoviário, trens e até mesmo aviões já dispõem de conectividade com a web em tempo integral durante o trajeto. Logo, a propositura apresentada trás como sugestão a implantação do referido ser- viço, nos ônibus que fazem o transporte público de passageiro em nossa cidade, ao que não
+  - https://data.queridodiario.ok.org.br/2704302/2017-05-23/e5f8ccb55e8a1133920001f100fc0f1ed96082c0.pdf
+- **2017-06-09** · plano · busca: `"Plano Municipal de Educação"`
+  - a) o disposto na Lei de Diretrizes e Bases da Educação Nacional, Lei nº. 9.394/1996; b) o disposto na Lei do Plano Nacional de Educação, Lei nº. 13.005/2014; c) o disposto na Lei do Plano Municipal de Educação, Lei nº. 6.4943/2015; RESOLVE: Art. 1º- Instituir o Sistema de Avaliação Educacional da Rede Municipal de Ensi- no de Maceió, com os seguintes objetivos: I - acompanhar a aprendizagem
+  - https://data.queridodiario.ok.org.br/2704302/2017-06-09/6a16bf99c00c3ec26468c655d612141db1d38a0b.pdf
+- **2017-06-21** · plano · busca: `"Plano Municipal de Educação"`
+  - orçamento fiscal e da seguridade social, isolada e conjuntamente por fonte de re- cursos; VIII - Programação referente à manu- tenção e ao desenvolvimento do ensino se- gundo meta definida no Plano Municipal de Educação (Lei nº 6.109/2012) e obser- vando os limites mínimos constitucionais, detalhando fonte e valores por categoria de programação; IX - Programa de trabalho dos orça- mentos fiscal e…
+  - https://data.queridodiario.ok.org.br/2704302/2017-06-21/acecfbafbc7fc9c0e9ab6d17af53282d9cec9182.pdf
+- **2017-07-13** · plano · busca: `"Plano Municipal de Educação"`
+  - orçamento fiscal e da seguridade social, isolada e conjuntamente por fonte de re- cursos; VIII - Programação referente à manu- tenção e ao desenvolvimento do ensino se- gundo meta definida no Plano Municipal de Educação (Lei nº 6.109/2012) e obser- vando os limites mínimos constitucionais, detalhando fonte e valores por categoria de programação; IX - Programa de trabalho dos orça- mentos fiscal e…
+  - https://data.queridodiario.ok.org.br/2704302/2017-07-13/38ca331aeae6c9efeb5b83fa63a3bdc5f7c8bbd3.pdf
+- **2017-09-15** · plano · busca: `"Plano Municipal de Educação"`
+  - Capoeira e dos Capoeiristas em Maceió; – a Lei Federal nº 12.288/07/2010, que instituiu o Estatuto da Igualdade Racial;– o Parecer nº 359/2010 e Resolução nº 82/2010 do CEE/CP-AL;– o Plano Municipal de Educação de Maceió, lei nº6.493/2015 a 2025; – que, ao Conselho Municipal de Educação, estão atribuídas, diretamente, competências relativas à organização do Sistema Municipal de Ensino, descritas
+  - https://data.queridodiario.ok.org.br/2704302/2017-09-15/00421deff2be1bc8ab71eaf150dcd59b6fbd7deb.pdf
+- **2018-02-20** · programa · busca: `"tempo integral"`
+  - Turno Carga Horária Diária Carga Horária Semanal/ anual Início Término Educação Infantil Matutino 4h 20hX40 semanas = 800h (200 dias) 7h 11h Vespertino 13h 17h Tempo Integral Integral 10h 50hX40 semanas = 2000h (200 dias) 7h 17h Etapa/ Modalidade Turno Carga Horária Diária Carga Horária Semanal/ anual Início Intervalo Términ o
+  - https://data.queridodiario.ok.org.br/2704302/2018-02-20/c146a24429d81aa0dc5810f2c061d8b7eaa703d3.pdf
+- **2018-03-01** · programa · busca: `"tempo integral"`
+  - Etapa Turno Carga Horária Diária Carga Horária Semanal/ anual Início Término Educação Infantil Matutino 4h 20hX40 semanas= 800h (200 dias) 7h 11h Vespertino 13h 17h Tempo Integral Integral 10h 50hX40 semanas= 2000h (200 dias) 7h 17h Etapa/ Modalidade Turno Carga Horária Diária Carga Horária Semanal/ anual Início
+  - https://data.queridodiario.ok.org.br/2704302/2018-03-01/0933551d343323f2b52174d76484bef5d160b593.pdf
+- **2018-05-24** · obra · busca: `"Proinfância"`
+  - EPP, pessoa jurídica de direito privado, inscrita no CNPJ/MF sob o nº. 05.582.326/0001-98 DO OBJETO: Construção de unidade de Educação Infantil (Creche/ Pré-escola Recanto das Orquídeas) Proinfância- Tipo 1, na Avenida Cachoeira do Meirim no conjunto Benedito Bentes – Maceió/AL. DO VALOR: O valor global do presente Contrato é de R$ 1.991.793,72 (Hum milhão, novecentos e noventa e um, setecentos
+  - https://data.queridodiario.ok.org.br/2704302/2018-05-24/a8f566169b15e62f64917489a020135c017650e4.pdf
+- **2019-01-14** · programa · busca: `"tempo integral"`
+  - SAÚDE COORDENAÇÃO DE VIGILÂNCIA SANITÁRIA / SMS, em 10 de Dezembro de 2018. PROCESSO n°. 05800.108740/2018 RAZÃO SOCIAL: L S R – LER, SABER E RECREAR LTDA NOME FANTASIA: ESCOLA DE TEMPO INTEGRAL DIONE VILLAR CNPJ Nº. 24.125.896/0001-01 ENDEREÇO: Av. Jornalista José Batista dos Santos, nº. 227 - Bairro: Gruta de Lourdes - Maceió/AL ASSUNTO: Auto de infração DECISÃO ADMINISTRATIVA
+  - https://data.queridodiario.ok.org.br/2704302/2019-01-14/92f28efd5731cb8f1dd4eab4363787896f8503ba.pdf
+- **2019-02-12** · avaliação · busca: `"Saeb"`
+  - 3(três) anos de efetiva docência na educação básica; IV. Ter conhecimento e habilidade no uso pedagógico dos dados das avaliações externas, principalmente, Sistema de Avaliação da Educação Básica (SAEB), no planejamento de ações de melhoria da proficiência e fluxo das escolas. V. Ter participado e/ ou acompanhado projetos e programas de formação continuada. VI. Ter experiência em articulação
+  - https://data.queridodiario.ok.org.br/2704302/2019-02-12/f5a0c3e32a6ba3edbc477e26ce5692f10874fb8f.pdf
+- **2020-03-24** · programa · busca: `"tempo integral"`
+  - 3 DISPÕE SOBRE A INSTITUIÇÃO DA COMISSÃO DE ESTUDOS E TRABALHO - CET PARA DISCUSSÃO E AJUSTES DA PROPOSTA DE EDUCAÇÃO INTEGRAL EM TEMPO INTEGRAL A SER IMPLANTADA EM UMA ESCOLA DA REDE MUNICIPAL DE ENSINO DE MACEIÓ E DÁ OUTRAS PROVIDÊNCIAS A SECRETÁRIA MUNICIPAL DE EDUCAÇÃO DE MACEIÓ no uso de suas atribuições e prerrogativas legais
+  - https://data.queridodiario.ok.org.br/2704302/2020-03-24/9977ab37e9e681fde5f883de9d0f30a0fddca20a.pdf
+- **2020-04-28** · programa · busca: `"tempo integral"`
+  - o Mercado da Produção, Mercado e Feiras do Tabuleiro, Mercado do Benedito Bentes, Mercado do Bebedouro, Mercado Jacintinho, Mercado do Jacintinho Novo e Mercado dos Caetés serão fechados em tempo integral às segundas-feiras, e terá horário reduzido de funcionamento de terça à domingo das 05:00 às 14:00 horas; II - Os demais mercados e feiras administrados por esta Secretaria com predominância
+  - https://data.queridodiario.ok.org.br/2704302/2020-04-28/d95bc96ceb134751805eaa1c159d2d0777aefbea.pdf
+- **2020-04-30** · programa · busca: `"tempo integral"`
+  - cardiotocografia, serviço de radiologia, laboratório clínico, posto de coleta de leite humano e banco de sangue. a) Apresentar declaração da chefia do setor informando a disponibilização em tempo integral dos exames e serviços no HUPAA. Atendimento a recomendação do Item 73 da VISA Chefia do Setor de Urgência e Emergência jul/20 Locais onde os serviços são oferecidos O atendimento
+  - https://data.queridodiario.ok.org.br/2704302/2020-04-30/68f80280e712d2f860a18739978c1b448015fab5.pdf
+- **2020-05-06** · programa · busca: `"tempo integral"`
+  - afastado de suas atividades no Centro Pesqueiro, pelo período mínimo de 14 dias, contados a partir da aparição dos primeiros sintomas. Ar. 5º - O Centro Pesqueiro Jaraguá será fechado em tempo integral às segundas-feiras, para limpeza geral e passará a ter horário reduzido de funcionamento, de terça à domingo, das 05:00 às 14:00 horas; Art. 6º - Esta Portaria entra em vigor na data
+  - https://data.queridodiario.ok.org.br/2704302/2020-05-06/b58078329ff94844e801512dbf9bf935729297d2.pdf
+- **2021-02-03** · avaliação · busca: `"Saeb"`
+  - superação de dificuldades de aprendizagem, observadas a partir dos resultados das avaliações diagnósticas realizadas pelas unidades de ensino e dos resultados das avaliações externas (Prova Alagoas e SAEB); II - o desenvolvimento das aprendizagens prioritárias de acordo com as competências e habilidades, conforme o Referencial Curricular de Maceió - RCM; III - a autonomia e o protagonismo dos…
+  - https://data.queridodiario.ok.org.br/2704302/2021-02-03/1aa3af261d1d9e6dc183a6864a21f849ef18effa.pdf
+- **2021-05-04** · programa · busca: `"tempo integral"`
+  - direito social de todos, conforme artigo 6º da CF, e que os poderes públicos são responsáveis pela efetivação desse direito, conforme artigos 166 e 167. Entretanto, trata pouco da educação de tempo integral. Percebe-se uma tentativa de normatizar uma educação integrada em todo o capítulo III da Carta Magna, quando dispõe, no artigo 205, que: A educação, direito de todos e dever do Estado
+  - https://data.queridodiario.ok.org.br/2704302/2021-05-04/ae0996a7cf05c09fddbaf13d3d29c505dd33e5f6.pdf
+- **2021-06-23** · programa · busca: `"tempo integral"`
+  - atendimento da população e à racionalização de esforços e recursos; XIII - mobilizar a sociedade civil e os diversos entes estatais para garantir a progressiva ampliação da jornada escolar para o tempo integral; XIV - propor políticas de valorização dos profissionais da educação, visando ao seu melhor desempenho pedagógico; XV - mobilizar a sociedade civil e os diversos entes estatais para…
+  - https://data.queridodiario.ok.org.br/2704302/2021-06-23/264b4d91bb44ee00a7e45cc8b131bcbe36637639.pdf
+- **2021-08-11** · avaliação · busca: `"Saeb"`
+  - obtidos a partir do Censo Escolar, realizado anualmente. As médias de desempenho utilizadas são as da Prova Brasil, para escolas e municípios, e do Sistema de Avaliação da Educação Básica (Saeb), para os estados e o País, realizados a cada dois anos. As metas estabelecidas pelo Ideb são diferenciadas para cada escola e rede de ensino, com o objetivo único de alcançar 6 pontos até 2022
+  - https://data.queridodiario.ok.org.br/2704302/2021-08-11/161c6dba92175d446c4e44d7dbbc8b331868847c.pdf
+- **2021-09-29** · programa · busca: `"tempo integral"`
+  - eficácia da Lei em projeto, só serão admitidos os profissionais de fisioterapia habilitados e registrados perante o órgão de classe respectivo. Pelo serviço desenvolvido, este deverá ser em tempo integral, observado o que dispõe a carga horária estabelecida para o profissional de fisioterapia. Por fim, prevê a atuação interdisciplinar com o demais profissionais que atuam no centro obstétrico
+  - https://data.queridodiario.ok.org.br/2704302/2021-09-29/c0e58b2e64c68c8f5352375981489eeb872018f4.pdf
+- **2021-10-01** · programa · busca: `"tempo integral"` · edição extra
+  - especializado para população em situação de rua SEMAS 6 Criar biblioteca no centro municipal de excelência do Benedito Bentes SEMED 8 Construir um centro municipal de educação infantil em tempo integral SEMED Fonte: Portal Participa Maceió Finalmente, cabe destacar que a restrição de financiamento das EC’s sofrerá variações em seu valor no decorrer do período de execução PPA, o que
+  - https://data.queridodiario.ok.org.br/2704302/2021-10-01/9d3dd4128d885cef682e7e1e41b4c218ec06f2a6.pdf
+- **2021-10-11** · avaliação · busca: `"Saeb"`
+  - modalidades no âmbito do Sistema Municipal de Ensino de Maceió; - a necessidade da oferta de complementação de estudos para os estudantes da rede municipal de ensino que serão submetidos à Prova Saeb. RESOLVE: Art. 1º. Criar o Projeto Conquista Maceió no âmbito da Rede Municipal de Ensino de Maceió. Art. 2º. O Projeto Conquista Maceió objetiva ofertar, no contraturno escolar, aulas
+  - https://data.queridodiario.ok.org.br/2704302/2021-10-11/bcdcc6b5c9c6eb0c555f6e10de05bc7e2de4b0de.pdf
+- **2021-10-18** · programa · busca: `"tempo integral"` · edição extra
+  - 00 35.999.430,00 12.365.0020 OPERACIONALIZAÇÃO E DESENVOLVIMENTO DA REDE DE ENSINO 0,00 1.500.000,00 0,00 1.500.000,00 12.365.0020.142508 CONSTRUIR CENTRO MUNICIPAL DE EDUCAÇÃO INFANTIL EM TEMPO INTEGRAL - EC 0,00 1.500.000,00 0,00 1.500.000,00 12.365.0031 PROTEÇÃO E DEFESA DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE 0,00 24.000.000,00 0,00 24.000.000,00 12.365.0031.127909 CONSTRUIR E EQUIPAR
+  - https://data.queridodiario.ok.org.br/2704302/2021-10-18/bea8b5c905ebc231f1a9e4c7fa2efde8f0695e91.pdf
+- **2021-11-18** · avaliação · busca: `"Saeb"` · edição extra
+  - Anos Iniciais do Ensino Fundamental, elevar o percentual de estudantes ao nível adequado em Língua Portuguesa e Matemática de acordo com os parâmetros do Sistema de Avaliação da Educação Básica (SAEB), elevar os indicadores de fluxo escolar e garantir o direito de aprender dos/as estudantes e a formação continuada aos/às gestores/as, professores/as, e coordenadores/as pedagógicos/as no…
+  - https://data.queridodiario.ok.org.br/2704302/2021-11-18/d6a73a255dc64de7f362b5af4e985cb3da7844be.pdf
+- **2021-11-24** · avaliação · busca: `"Saeb"`
+  - Anos Iniciais do Ensino Fundamental, elevar o percentual de estudantes ao nível adequado em Língua Portuguesa e Matemática de acordo com os parâmetros do Sistema de Avaliação da Educação Básica (SAEB), elevar os indicadores de fluxo escolar e garantir o direito de aprender dos/as estudantes e a formação continuada aos/às gestores/as, professores/as, e coordenadores/as pedagógicos/as no…
+  - https://data.queridodiario.ok.org.br/2704302/2021-11-24/84ceb76fdec0e520a14c655d057627dbf61dff55.pdf
+- **2021-12-07** · programa · busca: `"tempo integral"`
+  - atendimento da população e à racionalização de esforços e recursos; XIII - mobilizar a sociedade civil e os diversos entes estatais para garantir a progressiva ampliação da jornada escolar para o tempo integral; XIV - propor políticas de valorização dos profissionais da educação, visando ao seu melhor desempenho pedagógico; XV - mobilizar a sociedade civil e os diversos entes estatais para…
+  - https://data.queridodiario.ok.org.br/2704302/2021-12-07/13484780042f5bce2e5e4fd3f0bf0d332044346d.pdf
+- **2021-12-27** · programa · busca: `"tempo integral"`
+  - §2º A presença do fisioterapeuta não se confunde com a presença do acompanhante instituído pela Lei Federal n° 11.108/2005. Art. 2º. O serviço de fisioterapia deverá estar disponível em tempo integral nas maternidades e estabelecimentos hospitalares congêneres da rede pública municipal conveniada com o SUS no âmbito do município de Maceió, em consonância com a Lei federal n° 8.856/1994
+  - https://data.queridodiario.ok.org.br/2704302/2021-12-27/f46218ee64a152f8d6a3c0b85dd98f35beb26a36.pdf
+- **2021-12-31** · programa · busca: `"tempo integral"` · edição extra
+  - ao plano esse pleito. A emenda aditiva irá contribuir com a manutenção da capital com menor número de alunos matriculados, fazendo também com que seja ampliado naquela região o estudo em tempo integral, que criará adultos mais capazes e preparados para o mercado de trabalho. A proposição deste investimento se mostra necessária diante das atuais condições do sistema educacional naquela região
+  - https://data.queridodiario.ok.org.br/2704302/2021-12-31/babbc44d694095cb55eb50ba7b16845ba78937eb.pdf
+- **2022-01-03** · avaliação · busca: `"Saeb"`
+  - Anos Iniciais do Ensino Fundamental, elevar o percentual de estudantes ao nível adequado em Língua Portuguesa e Matemática de acordo com os parâmetros do Sistema de Avaliação da Educação Básica (SAEB), elevar os indicadores de fluxo escolar e garantir o direito de aprender dos/as estudantes e a formação continuada aos/às gestores/as, professores/as, e coordenadores/as pedagógicos/as no…
+  - https://data.queridodiario.ok.org.br/2704302/2022-01-03/a242793099292b77a8806795ebce861872c845d9.pdf
+- **2022-01-24** · programa · busca: `"tempo integral"` · edição extra
+  - 8 130609 CONSTRUIR ESCOLAS DE ENSINO FUNDAMENTAL UNIDADES DE ENSINO UNIDADE 2 142508 CONSTRUIR CENTRO MUNICIPAL DE EDUCAÇÃO INFANTIL EM TEMPO INTEGRAL - EC 103-OBRA REALIZADA PORCENTAGEM 25 142606 CRIAR BIBLIOTECA NO CENTRO MUNICIPAL DE EXCELÊNCIA NO BENEDITO BENTES - EC 161-UNIDADES APARELHADAS UNIDADE 1 227609 IMPLEMENTAR
+  - https://data.queridodiario.ok.org.br/2704302/2022-01-24/c07f5345ed2cb3063170540e27d46afe210a8d91.pdf
+- **2022-01-25** · programa · busca: `"tempo integral"` · edição extra
+  - 178-UNIDADE CONSTRUÍDA UNIDADE 1 130609 CONSTRUIR ESCOLAS DE ENSINO FUNDAMENTAL UNIDADES DE ENSINO UNIDADE 2 142508 CONSTRUIR CENTRO MUNICIPAL DE EDUCAÇÃO INFANTIL EM TEMPO INTEGRAL - EC 103-OBRA REALIZADA PORCENTAGEM 25 142606 CRIAR BIBLIOTECA NO CENTRO MUNICIPAL DE EXCELÊNCIA NO BENEDITO BENTES - EC 161-UNIDADES APARELHADAS UNIDADE 1 227609
+  - https://data.queridodiario.ok.org.br/2704302/2022-01-25/e4c404052841a7c678863340d2e2b4a6db86079e.pdf
+- **2022-01-27** · programa · busca: `"tempo integral"` · edição extra
+  - 00 35.999.430,00 12.365.0020 OPERACIONALIZAÇÃO E DESENVOLVIMENTO DA REDE DE ENSINO 0,00 1.500.000,00 0,00 1.500.000,00 12.365.0020.142508 CONSTRUIR CENTRO MUNICIPAL DE EDUCAÇÃO INFANTIL EM TEMPO INTEGRAL - EC 0,00 1.500.000,00 0,00 1.500.000,00 12.365.0031 PROTEÇÃO E DEFESA DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE 0,00 24.000.000,00 0,00 24.000.000,00 12.365.0031.127909 CONSTRUIR E EQUIPAR
+  - https://data.queridodiario.ok.org.br/2704302/2022-01-27/35e80cee740c65b17c4ec05db1b68300e4ccf8f9.pdf
+- **2022-03-18** · avaliação · busca: `"Saeb"`
+  - obtidos a partir do Censo Escolar, realizado anualmente. As médias de desempenho utilizadas são as da Prova Brasil, para escolas e municípios, e do Sistema de Avaliação da Educação Básica (Saeb), para os estados e o País, realizados a cada dois anos. As metas estabelecidas pelo Ideb são diferenciadas para cada escola e rede de ensino, com o objetivo único de alcançar 6 pontos até 2022
+  - https://data.queridodiario.ok.org.br/2704302/2022-03-18/f99a4b636489ad9b35079c3372e560d2470ac64f.pdf
+- **2022-03-23** · programa · busca: `"tempo integral"` · edição extra
+  - 31.90 0.1.03 169.456.724 31.91 0.1.03 44.000.000 12 365 0020.1425 CONSTRUIR CENTRO MUNICIPAL DE EDUCAÇÃO INFANTIL EM TEMPO INTEGRAL - EC 1.500.000 P 142508 CONSTRUIR CENTRO MUNICIPAL DE EDUCAÇÃO INFANTIL EM TEMPO INTEGRAL - EC 1.500.000 33.90 0.1.01 50.000 44.90 0.1.01 1.450.000 12 365 0031.1279 CONSTRUIR E EQUIPAR CMEIS 24.000
+  - https://data.queridodiario.ok.org.br/2704302/2022-03-23/8eb0d7c3362acd2102766f482ade8790950056cb.pdf
+- **2022-05-13** · programa · busca: `"tempo integral"` · edição extra
+  - 178-UNIDADE CONSTRUÍDA UNIDADE 1 130609 CONSTRUIR ESCOLAS DE ENSINO FUNDAMENTAL UNIDADES DE ENSINO CONSTRUÍDAS E EQUIPADAS UNIDADE 3 142508 CONSTRUIR CENTRO MUNICIPAL DE EDUCAÇÃO INFANTIL EM TEMPO INTEGRAL - EC 103-OBRA REALIZADA PORCENTAGEM 25 142606 CRIAR BIBLIOTECA NO CENTRO MUNICIPAL DE EXCELÊNCIA NO BENEDITO BENTES - EC 161-UNIDADES APARELHADAS UNIDADE 1 0022 SAÚDE COM QUALIDADE, ACESSO
+  - https://data.queridodiario.ok.org.br/2704302/2022-05-13/fdb32094038de1314fe3f8343061579acfdd4038.pdf
+- **2022-06-15** · avaliação · busca: `"Saeb"`
+  - Portuguesa e Matemática para as turmas dos anos finais do Ensino Fundamental; III - aplicação de simulados para as turmas dos 2º, 5º e 9º anos do Ensino Fundamental para testagem para a prova Saeb; IV - realização de oficinas para planejamento e acompanhamento dos resultados das turmas participantes do Projeto Conquista Maceió junto à equipe pedagógica e professores. Art. 4º - Caberá
+  - https://data.queridodiario.ok.org.br/2704302/2022-06-15/d4dd9770fc0a4d09a1565a0f98a75b6d36d01611.pdf
+- **2022-09-06** · dinheiro · busca: `"VAAR"` · edição extra
+  - do NOVO FUNDEB; • a Resolução FNDE nº 1 de 27 de julho de 2022 que aprova as metodologias de aferição das condicionalidades de melhoria de gestão para fins de distribuição da Complementação VAAR, às redes públicas de ensino, para vigência no exercício de 2023 e dá outras providências; • o Parecer CNE/CP nº 4/2021 de 11 de maio de 2021, que dispõe da Base Nacional Comum de Competências
+  - https://data.queridodiario.ok.org.br/2704302/2022-09-06/dcc6623e287bbc99aed422ce216b30d6fb1a79d7.pdf
+- **2024-03-08** · obra · busca: `"Proinfância"`
+  - MUNICIPAL DE ENSINO, CONTRUIR CRECHE/PRÉ ESCOLAS, IMPLEMENTAR O PLANO DE AÇÕES ARTICULADAS; FONTES DE RECURSOS: 1.500.001001 – MDE; 1.544.000000 – FUNDEF; 1.569.000106 – PAR; 1.569.000112 – PROINFÂNCIA; ELEMENTO DE DESPESA: 44.90.51 – OBRAS E INSTALAÇÕES; GRUPO: 004 – INVESTIMENTOS; MODALIDADE: REGIME DE CONTRATAÇÃO INTEGRADA PREVISTO NA LEI Nº 12.462/2011 DATA DA CELEBRAÇÃO: 07 de
+  - https://data.queridodiario.ok.org.br/2704302/2024-03-08/9cc7fb2793241989e81ae22eb07af0a74b3da213.pdf
+- **2024-03-22** · avaliação · busca: `"Saeb"` · edição extra
+  - habilidade no uso pedagógico e gerencial dos dados de avaliações externas, principalmente, do Sistema de Avaliação de Alagoas-SAVEAL, Avaliação de Fluência e do Sistema de Avaliação da Educação Básica – SAEB, no planejamento de ações de melhoria da proficiência e fluxo das escolas; IV. Participação e/ ou acompanhamento em projetos e programas educacionais; V. Capacidade de liderança e trabalho em
+  - https://data.queridodiario.ok.org.br/2704302/2024-03-22/361019d4bad3101438ebc7c10e07a41bf177a3ad.pdf
+- **2024-10-15** · dinheiro · busca: `"VAAR"` · edição extra
+  - 1.7.1.5.51.0.0.00 Transferências de Recursos de Complementação da União ao FUNDEB - VAAF 52.678.579,00 1.7.1.5.52.0.0.00 Transferências de Recursos de Complementação da União ao FUNDEB - VAAR 7.420.346,00 1.7.1.6.00.0.0.00 Transferências de Recursos do Fundo Nacional de Assistência Social - FNAS 8.677.113,00 1.7.1.6.50.0.0.00 Transferências de Recursos do Fundo Nacional de
+  - https://data.queridodiario.ok.org.br/2704302/2024-10-15/16a1099aca38c2ba84432ea9667271a838bcfe45.pdf
+- **2024-12-27** · dinheiro · busca: `"VAAR"`
+  - EQUIPAR CMEIS FONTE DE RECURSO: 1.500.001001 - MDE 1.501.000035 - OUTROS RECURSOS NÃO VINCULADOS - COMPENSAÇÃO DANOS PATRIMONIAIS E EXTRAPATRIMONIAIS 1.5.40.001070 - FUNDEB 1.5.43.000000 - VAAR 1.5.41.001070 - VAAF ELEMENTOS DE DESPESA: 33.50.43 – SUBVENÇÕES SOCIAIS SUBELEMENTO DE DESPESA: 33.50.43.08 - INSTITUIÇÕES DE CARATER EDUCACIONAL MODALIDADE:07 - LICITAÇÃO INEXIGÍVEL GRUPO:003
+  - https://data.queridodiario.ok.org.br/2704302/2024-12-27/c448cd78fb3c718685439859a29fd7eb881af2a6.pdf
+- **2025-01-15** · dinheiro · busca: `"VAAR"` · edição extra
+  - 1.7.1.5.51.0.0.00 Transferências de Recursos de Complementação da União ao FUNDEB - VAAF 52.678.579,00 1.7.1.5.52.0.0.00 Transferências de Recursos de Complementação da União ao FUNDEB - VAAR 7.420.346,00 1.7.1.6.00.0.0.00 Transferências de Recursos do Fundo Nacional de Assistência Social - FNAS 8.677.113,00 1.7.1.6.50.0.0.00 Transferências de Recursos do Fundo Nacional de
+  - https://data.queridodiario.ok.org.br/2704302/2025-01-15/9c8fba05f80ad79d6d126bc48fb610dbe7ce713c.pdf
+- **2025-01-17** · dinheiro · busca: `"VAAR"` · edição extra
+  - 1.5.51.0.0.00 Transferências de Recursos de Complementação da União ao FUNDEB - VAAF 52.678.579,00 1.7.1.5.52.0.0.00 Transferências de Recursos de Complementação da União ao FUNDEB - VAAR 7.420.346,00 1.7.1.6.00.0.0.00 Transferências de Recursos do Fundo Nacional de Assistência 8.677.113,00 Social - FNAS 1.7.1.6.50.0.0.00 Transferências de Recursos do Fundo
+  - https://data.queridodiario.ok.org.br/2704302/2025-01-17/6f82f11935e702434c274d08b74bb903a79c7678.pdf
+- **2026-02-09** · dinheiro · busca: `"VAAR"` · edição extra
+  - 1.7.1.5.51.0.0.00 Transferências de Recursos de Complementação da União ao FUNDEB - VAAF 95.010.994,00 1.7.1.5.52.0.0.00 Transferências de Recursos de Complementação da União ao FUNDEB - VAAR 7.749.810,00 1.7.1.6.00.0.0.00 Transferências de Recursos do Fundo Nacional de Assistência Social - FNAS 11.112.936,00 1.7.1.6.50.0.0.00 Transferências de Recursos do Fundo Nacional
+  - https://data.queridodiario.ok.org.br/2704302/2026-02-09/3308063d7d6cfd8f1ecc7ecb0b04619f31228265.pdf
+- **2026-10-28** · programa · busca: `"Programa Escola em Tempo Integral"`
+  - âmbito do Programa Escola em Tempo Integral; - a Lei n° 13.415/2017, que regulamenta a BNCC, que tem como finalidade definir o conjunto orgânico e progressivo de aprendizagens essenciais que todos os estudantes devem desenvolver ao longo das etapas e modalidades da Educação Básica. - a Lei nº 14.640 de 31 de julho de 2023, que institui o Programa Escola em Tempo Integral, e seu inciso
+  - https://data.queridodiario.ok.org.br/2704302/2026-10-28/bf227fbdcf305a5273b1e699f0a572da6f27e759.pdf
+- **2026-10-29** · programa · busca: `"Programa Escola em Tempo Integral"` · edição extra
+  - Criança e do Adolescente, Lei nº 8.069, de 13 de julho de 1990; - o Objetivo 6, do Plano Nacional de Educação (Lei Federal nº 15.388/2026); - a Lei nº 14.640/2023, que institui o Programa Escola em Tempo Integral; - a Lei nº 14.533/2023, que institui a Política Nacional de Educação Digital; - as Resoluções CEB/CNE: Nº 07/2010, que estabelece as Diretrizes Curriculares Nacionais para o
+  - https://data.queridodiario.ok.org.br/2704302/2026-10-29/ed95a16e6bcbf098030dfe38df08822979098b41.pdf

@@ -90,19 +90,20 @@ def pagina(saida: Path, nome: str) -> dict:
     return json.loads((saida / f"{nome}.json").read_text(encoding="utf-8"))
 
 
-def test_escolas_ligadas_uma_vez_por_secao_e_abaixo_do_titulo(base):
+def test_escolas_ligadas_uma_vez_por_secao_e_no_titulo(base):
     gestor, saida = base
     gf.main([])
     corpo = pagina(saida, "escolas")["corpo"]
     alfa = "https://edutrilha.com.br/observatorio/escola/27000001"
     # Panorama: Alfa e Beta ligadas uma vez; a segunda menção de Alfa fica sem link.
-    panorama = corpo.split("## Escola Municipal Alfa")[0]
+    panorama = corpo.split("## [Escola Municipal Alfa]")[0]
     assert panorama.count(f"({alfa})") == 1
     assert "[Escola Municipal Beta](https://edutrilha.com.br/observatorio/escola/27000002)" in panorama
-    # Seção da escola: o link vai abaixo do título, e não repete no texto.
-    secao = corpo.split("## Escola Municipal Alfa")[1]
-    assert secao.count(alfa) == 1
-    assert f"[Ver a escola no Observatório]({alfa})" in secao
+    # Seção da escola: o link vai no nome, no título, e não repete no texto.
+    assert f"## [Escola Municipal Alfa]({alfa}) — Cidade/AL (INEP 27000001) — anos iniciais" in corpo
+    secao = corpo.split(f"## [Escola Municipal Alfa]({alfa})")[1]
+    assert alfa not in secao
+    assert "Ver a escola no Observatório" not in corpo
     assert pagina(saida, "escolas")["observatorio"] == "https://edutrilha.com.br/observatorio/municipio/2704302"
 
 
@@ -239,3 +240,14 @@ def test_p1_publicacao_nunca_leva_anotacao(tmp_path, monkeypatch):
     publicados = [p for p in saida.rglob("*") if p.is_file()]
     assert publicados, "a publicação não gerou nada"
     assert all(p.suffix == ".md" for p in publicados)
+
+
+def test_link_da_escola_da_ficha_vai_para_o_titulo():
+    url = "https://edutrilha.com.br/observatorio/escola/27227090"
+    texto = f"### Escola Municipal Padre Brandao Lima (Maceió, Inep 27227090)\n- **No Observatório:** [página da escola]({url}).\n- **Perfil:** 729 alunos."
+    assert gf.link_no_titulo(texto) == (
+        f"### [Escola Municipal Padre Brandao Lima]({url}) (Maceió, Inep 27227090)\n- **Perfil:** 729 alunos."
+    )
+    # Título que não é seguido só do link fica como está.
+    outro = "## Escolas\n- **No Observatório:** veja as telas."
+    assert gf.link_no_titulo(outro) == outro

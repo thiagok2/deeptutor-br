@@ -33,3 +33,48 @@ export function dataLegivel(iso: string | null): string {
   const m = iso ? /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso) : null;
   return m ? `${m[3]}/${m[2]}/${m[1]}` : "";
 }
+
+export interface ItemDoIndice {
+  titulo: string;
+  id: string;
+  filhos: { titulo: string; id: string }[];
+}
+
+/** Mesmo `id` que o MarkdownRenderer põe nos títulos (`markdownHeadingId`), para o índice achar a seção. */
+export const idDoTitulo = (titulo: string) =>
+  titulo
+    .toLowerCase()
+    .replace(/[^\w\s-]/g, "")
+    .replace(/\s+/g, "-");
+
+const semMarcacao = (t: string) =>
+  t
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/[*_`]/g, "")
+    .trim();
+
+/**
+ * Índice da página: as seções `##` com as `###` de dentro. Se todas as seções começam com o mesmo "Lugar: ", o
+ * prefixo sai do rótulo (o título da página já diz o lugar).
+ */
+export function indiceDaPagina(corpo: string): ItemDoIndice[] {
+  const itens: ItemDoIndice[] = [];
+  let emCodigo = false;
+  for (const linha of corpo.split("\n")) {
+    if (/^\s*(```|~~~)/.test(linha)) emCodigo = !emCodigo;
+    if (emCodigo) continue;
+    const m = /^(#{2,3})\s+(.+?)\s*#*\s*$/.exec(linha);
+    if (!m) continue;
+    const titulo = semMarcacao(m[2]);
+    const id = idDoTitulo(titulo);
+    if (!id) continue;
+    if (m[1] === "##") itens.push({ titulo, id, filhos: [] });
+    else if (itens.length) itens[itens.length - 1].filhos.push({ titulo, id });
+    else itens.push({ titulo, id, filhos: [] });
+  }
+  const prefixo = /^([^:]{2,40}): /.exec(itens[0]?.titulo ?? "")?.[0];
+  if (prefixo && itens.length > 1 && itens.every((i) => i.titulo.startsWith(prefixo))) {
+    for (const i of itens) i.titulo = i.titulo.slice(prefixo.length);
+  }
+  return itens;
+}

@@ -145,6 +145,36 @@ def ligar_escolas(texto: str) -> str:
     return "\n".join(saida)
 
 
+LINHA_SO_DA_ESCOLA = re.compile(
+    r"^\s*(?:-\s*\*\*No Observatório:\*\*\s*)?\[(?:Ver a escola no Observatório|página da escola)\]"
+    r"\((https://edutrilha\.com\.br/observatorio/escola/\d{8})\)\.?\s*$"
+)
+NOME_NO_TITULO = re.compile(r"^(#{2,6} )(.+?)( — | \(|$)")
+
+
+def link_no_titulo(texto: str) -> str:
+    """Pedido de 24/12: a linha só com o link da escola logo abaixo do título ("Ver a escola no Observatório",
+    "No Observatório: página da escola") sai, e o nome da escola no título vira o link."""
+    linhas = texto.split("\n")
+    saida: list[str] = []
+    i = 0
+    while i < len(linhas):
+        linha = linhas[i]
+        if linha.startswith("##") and "](" not in linha:
+            j = i + 1
+            while j < len(linhas) and not linhas[j].strip():
+                j += 1
+            m = LINHA_SO_DA_ESCOLA.match(linhas[j]) if j < len(linhas) else None
+            nome = NOME_NO_TITULO.match(linha)
+            if m and nome:
+                saida.append(f"{nome.group(1)}[{nome.group(2)}]({m.group(1)}){linha[nome.end(2):]}")
+                i = j + 1
+                continue
+        saida.append(linha)
+        i += 1
+    return "\n".join(saida)
+
+
 def aplicar_links_extra(texto: str, itens: list[dict], avisos: list[str]) -> str:
     for item in itens:
         url, trecho, secao = item.get("url", ""), item.get("trecho", ""), item.get("secao")
@@ -262,6 +292,7 @@ def gerar_pagina(md: Path, oficiais: dict, avisos: list[str]) -> tuple[dict, lis
     texto = ligar_escolas(texto)
     texto = aplicar_links_extra(texto, anot.get("links_extra") or [], avisos)
     texto = aplicar_fontes_oficiais(texto, anot.get("fontes_oficiais") or [], oficiais, avisos)
+    texto = link_no_titulo(texto)
     titulo_md, apresentacao, origem, corpo = separar_titulo_e_origem(texto)
 
     ibge = IBGE.search(titulo_md + "\n" + apresentacao)

@@ -1,9 +1,12 @@
 // specs/20261224-0154-fontes-rastreaveis: a página de uma fonte do parceiro do gestor (R2, R4, D3, D4).
-import { render, screen } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 
 import { PaginaDaFonteView } from "@/features/edutrilha/fontes/PaginaDaFonteView";
-import { dataLegivel, nomeDaPagina, type PaginaDaFonte } from "@/features/edutrilha/fontes/fontes";
+import { dataLegivel, idDoTitulo, indiceDaPagina, nomeDaPagina, type PaginaDaFonte } from "@/features/edutrilha/fontes/fontes";
+import { markdownHeadingId } from "@/components/common/markdown-renderer-core";
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { generateMetadata, generateStaticParams } from "@/app/fontes/[arquivo]/page";
 
 const base: PaginaDaFonte = {
@@ -64,5 +67,46 @@ describe("rota /fontes/[arquivo]", () => {
     expect(nomeDaPagina("x-y.md")).toBe("x-y");
     expect(dataLegivel("2026-12-24")).toBe("24/12/2026");
     expect(dataLegivel(null)).toBe("");
+  });
+});
+
+describe("índice da página", () => {
+  it("seções com subseções, sem o prefixo do lugar e sem o link do título", () => {
+    const corpo = "## Maceió: resumo\n\ntexto\n\n## Maceió: escolas\n\n### [Escola Alfa](https://x/escola/1) (Maceió, Inep 1)\n```\n## não é título\n```";
+    expect(indiceDaPagina(corpo)).toEqual([
+      { titulo: "resumo", id: idDoTitulo("Maceió: resumo"), filhos: [] },
+      {
+        titulo: "escolas",
+        id: idDoTitulo("Maceió: escolas"),
+        filhos: [{ titulo: "Escola Alfa (Maceió, Inep 1)", id: idDoTitulo("Escola Alfa (Maceió, Inep 1)") }],
+      },
+    ]);
+  });
+
+  it("o id é o mesmo que o MarkdownRenderer põe no título", () => {
+    for (const t of ["Maceió: o que não se sabe", "Escola Municipal Padre Brandao Lima (Maceió, Inep 27227090)", "1. Ideb — 2025"]) {
+      expect(idDoTitulo(t)).toBe(markdownHeadingId(t));
+    }
+  });
+
+  it("na ficha de Maceió, as escolas ficam dentro da sua seção e a busca acha pelo nome", async () => {
+    const ficha = JSON.parse(
+      readFileSync(path.join(process.cwd(), "features/edutrilha/fontes/geradas/2704302-maceio-ficha.json"), "utf-8"),
+    ) as PaginaDaFonte;
+    const indice = indiceDaPagina(ficha.corpo);
+    expect(indice.length).toBe(19);
+    expect(indice.find((i) => i.titulo === "cada escola da rede")?.filhos.length).toBe(158);
+
+    render(<PaginaDaFonteView pagina={ficha} />);
+    const nav = screen.getByRole("navigation", { name: "Índice" });
+    fireEvent.change(screen.getByRole("searchbox", { name: "Procurar no índice" }), { target: { value: "brandao" } });
+    const link = within(nav).getByRole("link", { name: /Padre Brandao Lima/ });
+    const alvo = link.getAttribute("href")!.slice(1);
+    // O título na página tem esse id e o nome da escola é o link do Observatório (sem a linha repetida embaixo).
+    await waitFor(() => expect(document.getElementById(alvo)).not.toBeNull());
+    const titulo = document.getElementById(alvo)!;
+    expect(within(titulo).getByRole("link").getAttribute("href")).toBe("https://edutrilha.com.br/observatorio/escola/27227090");
+    expect(screen.queryByText("página da escola")).toBeNull();
+    expect(screen.getByRole("link", { name: "Voltar ao índice" }).getAttribute("href")).toBe("#indice");
   });
 });

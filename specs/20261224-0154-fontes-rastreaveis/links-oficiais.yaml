@@ -25,6 +25,16 @@ inep:
   indicadores-educacionais:
     nome: "Inep: indicadores educacionais"
     url: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais
+  # Conferidos em 24/12/2026 (spec 20261224-1100, tarefa 13), resposta 200 e título da página.
+  sinopse-educacao-basica:
+    nome: "Inep: Sinopse Estatística da Educação Básica"
+    url: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+  taxas-de-transicao:
+    nome: "Inep: taxas de transição"
+    url: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+  taxas-de-rendimento:
+    nome: "Inep: taxas de rendimento escolar"
+    url: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar
   vaar-indicadores:
     nome: "Inep: indicadores da complementação VAAR"
     url: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
@@ -45,6 +55,10 @@ fnde-mec:
   resolucao-fnde-14-2026:
     nome: "FNDE: Resolução CD nº 14/2026"
     url: https://www.gov.br/fnde/pt-br/acesso-a-informacao/legislacao/resolucoes/2026/resolucao-cd-fnde-no-14-de-12-de-agosto-de-2026
+  # Conferido em 24/12/2026 (spec 20261224-1254, tarefa 13): resposta 200.
+  pdde-info:
+    nome: "FNDE: PDDE Info (repasses do PDDE por escola)"
+    url: https://www.fnde.gov.br/pddeinfo/
   # 429 (limite de pedidos do gov.br) na conferência; o endereço já está na base e foi usado nela.
   guia-fundeb-2026-2027:
     nome: "MEC: guia do Fundeb 2026–2027"
@@ -74,3 +88,22 @@ financas-e-territorio:
   sidra-censo-10295:
     nome: "IBGE/Sidra: tabela 10295 (Censo 2022)"
     url: https://sidra.ibge.gov.br/tabela/10295
+
+outras:
+  # Conferido em 24/12/2026: resposta 200. O corte do "adequado" do Saeb (200, 225, 275, 300) é a proposta do Todos pela Educação (2006).
+  todos-pela-educacao:
+    nome: "Todos pela Educação"
+    url: https://todospelaeducacao.org.br/
+  # Conferidos em 24/12/2026 (spec 20261224-1254, tarefa 13): resposta 200.
+  siconfi-msc:
+    nome: "Tesouro Nacional: API do Siconfi (Matriz de Saldos Contábeis)"
+    url: https://apidatalake.tesouro.gov.br/docs/siconfi/
+  querido-diario:
+    nome: "Querido Diário (diários oficiais dos municípios)"
+    url: https://queridodiario.ok.org.br/
+  maceio-transparencia-contratos:
+    nome: "Prefeitura de Maceió: Portal da Transparência, contratos"
+    url: https://www.transparencia.maceio.al.gov.br/transparencia/pages/contratos.faces
+  sefaz-al-ipm-icms:
+    nome: "Diário Oficial de Alagoas: Portaria Sefaz nº 1.332/2026, índices de participação dos municípios no ICMS (Anexo II, com o IQEAL)"
+    url: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686

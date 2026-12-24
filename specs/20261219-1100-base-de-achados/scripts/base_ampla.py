@@ -19,9 +19,13 @@ import statistics
 import sys
 import unicodedata
 
-from app.observatorio import comparar, contexto, db, plano
+from app.observatorio import comparar, contexto, db, dinheiro as dinheiro_rede, plano, saeb_rede, vaar
 from app.observatorio.a_conferir import EDICAO, LIMITES  # a regra do "a conferir" mora no backend
 from app.observatorio.db import cursor
+
+import bloco_escola
+import fontes_ficha
+import secoes_rede
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 UFS = {"AL": ("27", "Alagoas")}
@@ -82,26 +86,26 @@ def slug(nome: str) -> str:
 
 # chave, rótulo, formato, direção (+1 maior é melhor, −1 menor é melhor, 0 só contexto), fonte
 INDICADORES = [
-    ("ideb_ai", "Ideb anos iniciais (2025)", "dec", +1, "Inep"),
-    ("ideb_ai_mud", "Mudança do Ideb anos iniciais, 2019 a 2025", "mud", +1, "Inep"),
-    ("ideb_af", "Ideb anos finais (2025)", "dec", +1, "Inep"),
-    ("ideb_af_mud", "Mudança do Ideb anos finais, 2019 a 2025", "mud", +1, "Inep"),
+    ("ideb_ai", "Ideb anos iniciais (2025)", "dec", +1, "Inep, Ideb"),
+    ("ideb_ai_mud", "Mudança do Ideb anos iniciais, 2019 a 2025", "mud", +1, "Inep, Ideb"),
+    ("ideb_af", "Ideb anos finais (2025)", "dec", +1, "Inep, Ideb"),
+    ("ideb_af_mud", "Mudança do Ideb anos finais, 2019 a 2025", "mud", +1, "Inep, Ideb"),
     ("adequado_5", "Aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT)", "pct", +1, "Saeb/Inep"),
     ("adequado_9", "Aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT)", "pct", +1, "Saeb/Inep"),
     ("alfabetizacao", "Alunos alfabetizados no 2º ano", "pct", +1, "Indicador Criança Alfabetizada/Inep"),
-    ("distorcao", "Distorção idade-série no fundamental", "pct1", -1, "Inep"),
+    ("distorcao", "Distorção idade-série no fundamental", "pct1", -1, "Inep, indicadores educacionais"),
     ("creche", "Crianças de 0 a 3 anos na creche", "pct", +1, "Censo Escolar e IBGE"),
     ("pre_escola", "Crianças de 4 e 5 anos na pré-escola", "pct", +1, "Censo Escolar e IBGE"),
     ("tempo_integral", "Tempo integral nos anos iniciais (rede municipal)", "pct", +1, "Censo Escolar"),
-    ("formacao_ai", "Aulas com formação adequada, anos iniciais", "pct", +1, "Inep"),
-    ("formacao_af", "Aulas com formação adequada, anos finais", "pct", +1, "Inep"),
+    ("formacao_ai", "Aulas com formação adequada, anos iniciais", "pct", +1, "Inep, indicadores educacionais"),
+    ("formacao_af", "Aulas com formação adequada, anos finais", "pct", +1, "Inep, indicadores educacionais"),
     ("vaar_aluno", "VAAR por aluno, 2025 e 2026", "reais", +1, "FNDE"),
     ("perda_aluno", "VAAR que deixou de entrar por aluno, 2025 e 2026", "reais", -1, "estimativa EduTrilha pela regra do VAAR"),
     ("gasto_aluno", "Gasto com educação por aluno (2025)", "reais", 0, "Tesouro/Siconfi"),
     ("fundeb_aluno", "Fundeb por aluno (2025)", "reais", 0, "Tesouro Nacional"),
     ("receita_hab", "Receita corrente por habitante (2025)", "reais", 0, "Siconfi"),
     ("alunos_turma", "Alunos por turma", "dec", 0, "Censo Escolar"),
-    ("renda", "Renda por habitante, por mês (2022)", "reais", 0, "Censo IBGE"),
+    ("renda", "Renda domiciliar média por pessoa, por mês (Censo 2022)", "reais", 0, "Censo IBGE"),
     ("cadunico", "Pessoas no CadÚnico", "pct", 0, "MDS"),
 ]
 ROTULO = {k: r for k, r, *_ in INDICADORES}
@@ -291,7 +295,7 @@ def frase(r: dict, est: Estado) -> str:
     if vaar:
         partes.append(f"VAAR por aluno {vaar}")
     if it.get("perda_max"):
-        partes.append(f"deixou de receber {faixa(it['perda_min'], it['perda_max'])} do VAAR em 2025 e 2026")
+        partes.append(f"deixou de receber {faixa(it['perda_min'], it['perda_max'])} do VAAR em 2025 e 2026 (estimativa do EduTrilha; a conta está em 'deficiências')")
     top = r.get("maior_alavanca")
     txt = "; ".join(partes) + "." if partes else "Poucos dados de resultado no banco."
     txt = txt[0].upper() + txt[1:]
@@ -307,6 +311,10 @@ POR_ALUNO = {"abandono": "para cada aluno que deixa de abandonar a escola", "sit
              "adequado_media": "para cada aluno que chega ao adequado, fora dos mais vulneráveis"}
 
 
+RESSALVA = "É estimativa, não promessa."
+# B1: a mesma explicação onde o total do VAAR perdido aparece. A conta é a do plano de ganho; se ela mudar lá, muda aqui.
+COMO_PERDA = ("Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e "
+              "melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.")
 RECURSO = {
     "permanencia": "Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência)",
     "aprendizagem": "Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás)",
@@ -347,7 +355,8 @@ def deficiencias(r: dict, c: dict, p: dict, est: Estado) -> list[str]:
         out.append(f"- **VAAR que deixou de entrar em 2025 e 2026:** {faixa(it['perda_min'], it['perda_max'])} ({reais(m['perda_aluno'])} por aluno; "
                    f"a {sum(1 for x in est.valores('perda_aluno') if x > m['perda_aluno']) + 1}ª maior perda por aluno entre as {sum(1 for x in est.valores('perda_aluno') if x > 0)} redes do estado que perderam). "
                    + " ".join(a["fala"] for a in p.get("alavancas", []) if a["alavanca"] in ("perda_2025", "perda_2026"))
-                   + passo_vaar(" ".join(a["fala"] for a in p.get("alavancas", []) if a["alavanca"] in ("perda_2025", "perda_2026"))))
+                   + passo_vaar(" ".join(a["fala"] for a in p.get("alavancas", []) if a["alavanca"] in ("perda_2025", "perda_2026")))
+                   + " " + COMO_PERDA)
     partes = [n for n, k in (("aprendizagem", "aprendizagem_2026"), ("permanência", "permanencia_2026")) if it.get(k) is False]
     if it and partes:
         out.append(f"- **Partes do VAAR não recebidas em 2026:** {' e '.join(partes)}. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.")
@@ -417,7 +426,10 @@ def esforco(p: dict) -> list[str]:
         if a["alavanca"] in POR_ALUNO and a["alunos"] and a["valor_min"] is not None and a["valor_max"] is not None:
             ls.append(((a["valor_min"] + a["valor_max"]) / 2 / a["alunos"], a))
     ls.sort(key=lambda t: -t[0])
-    return [f"{i}. **{ALAVANCAS.get(a['alavanca'], a['alavanca'])}:** {reais(v)} por ano {POR_ALUNO[a['alavanca']]}; {br(a['alunos'], 0)} alunos a alcançar; "
+    if not ls:
+        return []
+    return ["Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos "
+            "que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela Plano de ganho (botão de informação de cada alavanca).", ""] + [f"{i}. **{ALAVANCAS.get(a['alavanca'], a['alavanca'])}:** {reais(v)} por ano {POR_ALUNO[a['alavanca']]}; {br(a['alunos'], 0)} alunos a alcançar; "
             f"todos: {faixa(a['valor_min'], a['valor_max'])} por ano." for i, (v, a) in enumerate(ls, 1)]
 
 def passado(r: dict, c: dict, p: dict, est: Estado) -> list[str]:
@@ -491,14 +503,17 @@ def dinheiro(r: dict, c: dict, p: dict, est: Estado) -> list[str]:
 
 
 def oportunidades(p: dict) -> list[str]:
-    out = []
+    out, recursos = [], []
     for a in sorted(p.get("alavancas", []), key=lambda a: a["ordem"]):
         if a["alavanca"].startswith("perda_"):
             continue
         nome = ALAVANCAS.get(a["alavanca"], a["alavanca"])
         valor = f" ({faixa(a['valor_min'], a['valor_max'])} por ano)" if a["valor_min"] is not None and a["valor_max"] is not None and a["alavanca"] != "estimativa_2027" else ""
-        rec = f" Recurso do EduTrilha que ajuda: {a['recurso']}." if a.get("recurso") else ""
-        out.append(f"- **{nome}{valor}.** {a['fala']}{rec}")
+        out.append(f"- **{nome}{valor}.** {a['fala']}")
+        if a.get("recurso") and a["recurso"] not in recursos:
+            recursos.append(a["recurso"])
+    if recursos:  # B2: fora das linhas de número, numa frase só
+        out.append(f"- **Recursos do EduTrilha ligados a essas alavancas:** {'; '.join(recursos)}.")
     return out
 
 
@@ -519,10 +534,12 @@ def aprender(r: dict, est: Estado, fracos_primeiro: bool = True) -> list[str]:
         nota = " Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás." if k in ("creche", "pre_escola") and any(o["m"][k] > 100 for o in pares) else ""
         rot = minusc(curto_rot(k))
         out.append((f"- **{nome}, com quem aprender em {rot}** ({nome}: {valor_fmt(k, r['m'][k])}): " + "; ".join(
-            f"{o['nome']} está à frente, com {valor_fmt(k, o['m'][k])} ({br(o['alunos'], 0)} alunos no VAAR, renda {reais(o['m']['renda'])})" for o in pares) + "." + nota,
+            f"{o['nome']} está à frente, com {valor_fmt(k, o['m'][k])} ({br(o['alunos'], 0)} alunos no VAAR, renda domiciliar média por pessoa {reais(o['m']['renda'])})" for o in pares) + "." + nota,
             rot, " e ".join(f"{o['nome']} ({valor_fmt(k, o['m'][k])})" for o in pares) + f", contra {valor_fmt(k, r['m'][k])} de {nome}"))
         if len(out) == 4:
             break
+    nomes = {o["nome"]: o for _, k in alvo if k in vistos for o in est.pares(r, k)}
+    r["par_unico"] = next(iter(nomes.values())) if len(nomes) == 1 else None
     return out
 
 
@@ -534,7 +551,9 @@ def comparacao(r: dict, parecidos: list[dict], est: Estado) -> list[str]:
         lin.append(f"- **{o['nome']}{marca}, comparada com {r['nome']}** ({br(o['alunos'], 0) if o['alunos'] else 'sem dado de'} alunos contados no VAAR; {r['nome']} tem {br(r['alunos'], 0) if r['alunos'] else 'sem dado'}): "
                    + "; ".join(f"{minusc(curto_rot(k))} {valor_fmt(k, o['m'][k])} ({r['nome']}: {valor_fmt(k, r['m'][k])})" for k in cols)
                    + f". Lado a lado no Observatório: [{r['nome']} e {o['nome']}]({OBS}/comparar/{r['codigo']}/{o['codigo']}).")
-    lin.append(f"- **Mediana das redes municipais do estado, para comparar com {r['nome']}:** " + "; ".join(f"{minusc(curto_rot(k))} {valor_fmt(k, est.mediana(k))}" for k in cols) + ".")
+    perderam = sum(1 for x in est.valores("perda_aluno") if x > 0)
+    lin.append(f"- **Mediana das redes municipais do estado, para comparar com {r['nome']}:** " + "; ".join(f"{minusc(curto_rot(k))} {valor_fmt(k, est.mediana(k))}" for k in cols if k != "perda_aluno")
+               + f"; VAAR que deixou de entrar: {perderam} das {est.n} redes perderam" + (" (mais da metade não perdeu, então a mediana não diz nada)." if 2 * perderam < est.n else "."))
     return lin
 
 
@@ -555,7 +574,7 @@ def perguntas(r: dict, c: dict, p: dict, est: Estado, pares_txt: list[str]) -> l
     if it.get("perda_max"):
         add(f"{nome} deixou de receber dinheiro do VAAR? Por quê?", f"Sim, pela estimativa da regra: {faixa(it['perda_min'], it['perda_max'])} em 2025 e 2026, "
             f"{reais(m['perda_aluno'])} por aluno. " + " ".join(a["fala"] for a in p.get("alavancas", []) if a["alavanca"] in ("perda_2025", "perda_2026"))
-            + passo_vaar(" ".join(a["fala"] for a in p.get("alavancas", []) if a["alavanca"] in ("perda_2025", "perda_2026"))))
+            + " É estimativa do EduTrilha; como é feita e o próximo passo estão em 'deficiências'.")
     elif it:
         add(f"{nome} deixou de receber dinheiro do VAAR?", "Pela estimativa da regra, não: a rede recebeu o que a regra permitia em 2025 e 2026.")
     e27 = next((a for a in p.get("alavancas", []) if a["alavanca"] == "estimativa_2027"), None)
@@ -612,7 +631,7 @@ def nao_se_sabe(r: dict) -> list[str]:
     if faltam:
         out.append(f"- **Não se sabe** (o dado não foi divulgado ou não está no banco; não quer dizer zero nem ruim): {'; '.join(minusc(f) for f in faltam)}. "
                    "Quando falta o Ideb, o motivo comum é participação baixa no Saeb ou poucos alunos na série avaliada.")
-    return out or ["- Todos os indicadores desta ficha têm dado."]
+    return out or ["- Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta."]
 
 
 # séries do Censo e de outras fontes, lidas direto do banco (sem conta: o valor publicado, ano a ano)
@@ -671,7 +690,8 @@ def escolas_txt(p: dict, linhas_c: dict) -> list[str]:
             out.append(frase)
     esc = p.get("escolas") or []
     if esc:
-        out += ["", f"Escolas de {r_nome(p)} pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:"]
+        out += ["", f"Escolas de {r_nome(p)} pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um "
+                    "grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas."]
         for g, titulo, expl in GRUPOS:
             do_g = sorted((x for x in esc if x["grupo"] == g), key=lambda x: (x["falta"], x["nome"]))
             if not do_g:
@@ -695,60 +715,14 @@ def escolas_txt(p: dict, linhas_c: dict) -> list[str]:
         else:
             out.append("- **Próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado "
                        "quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.")
-        out += ["", "O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha."]
+        out += ["", "O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha."]
     return out
 
 
 ULTIMO_CENSO = 2025
 ETAPAS = {"CRE": "creche", "PRE": "pré-escola", "AI": "anos iniciais", "AF": "anos finais", "EM": "ensino médio", "EJA": "EJA"}
-FALTA = [("sem_agua_potavel", "água potável", True), ("sem_esgoto", "esgoto", True), ("sem_banheiro", "banheiro", True), ("sem_cozinha", "cozinha", True),
-         ("tem_biblioteca_ou_leitura", "biblioteca ou sala de leitura", False), ("tem_quadra_esportes", "quadra de esportes", False),
-         ("tem_internet_alunos", "internet para os alunos", False), ("tem_banheiro_acessivel", "banheiro acessível", False),
-         ("tem_rampa", "rampa", False), ("tem_sala_atendimento_especial", "sala de atendimento especializado", False)]
-
-
 def plural(n: float, um: str, varios: str) -> str:
     return f"{br(n, 0)} {um if round(n) == 1 else varios}"
-
-
-def perfil_escola(c: dict | None) -> list[str]:
-    if not c:
-        return []
-    out = []
-    etapas = ", ".join(ETAPAS.get(e, e) for e in (c["etapas"] or "").split("+") if e)
-    base = [x for x in [etapas, (c["localizacao"] or "").lower() or None,
-                        plural(c["alunos"], "aluno", "alunos") if c["alunos"] else None,
-                        f"{plural(c['turmas'], 'turma', 'turmas')} ({br(c['alunos_por_turma'], 1)} alunos por turma)" if c["turmas"] and c["alunos_por_turma"] else None,
-                        plural(c["professores"], "professor", "professores") if c["professores"] else None,
-                        f"nível socioeconômico (Inse) {c['inse_nivel']} de 8" if c["inse_nivel"] else None] if x]
-    por_etapa = [f"{n} {br(c[k], 0)}" for k, n in (("matriculas_creche", "creche"), ("matriculas_pre_escola", "pré-escola"), ("matriculas_anos_iniciais", "anos iniciais"),
-                                                    ("matriculas_anos_finais", "anos finais"), ("matriculas_eja", "EJA")) if c.get(k)]
-    if por_etapa:
-        base.append("matrículas por etapa: " + ", ".join(por_etapa))
-    integ = sum(c.get(k) or 0 for k in ("matriculas_integral_creche", "matriculas_integral_pre_escola", "matriculas_integral_anos_iniciais", "matriculas_integral_anos_finais"))
-    if integ:
-        base.append(f"{br(integ, 0)} alunos em tempo integral")
-    if base:
-        out.append(f"- **Perfil (Censo {c['edicao']}):** {'; '.join(base)}.")
-
-    infra = [f"{n} {br(c[k], 1)}" for k, n in (("infra_basico", "básica"), ("infra_pedagogico", "pedagógica"), ("infra_tecnologia", "tecnologia"),
-                                                ("infra_esporte", "esporte"), ("infra_acessibilidade", "acessibilidade")) if c.get(k) is not None]
-    falta = [n for k, n, ruim in FALTA if (c.get(k) is True if ruim else c.get(k) is False)]
-    if infra or falta:
-        out.append("- **Infraestrutura" + (f" (nota de 0 a 10):** {', '.join(infra)}." if infra else ":**") + (f" **Falta:** {', '.join(falta)}." if falta else " Não falta nenhum dos itens básicos olhados."))
-    def duas(rot: str, ki: str, kf: str, casas: int) -> str | None:
-        vi, vf = c.get(ki), c.get(kf)
-        if vi is not None and vf is not None:
-            return f"{rot} nos anos iniciais {pct(vi, casas)}; nos anos finais {pct(vf, casas)}"
-        if vi is not None:
-            return f"{rot} nos anos iniciais {pct(vi, casas)}"
-        return f"{rot} nos anos finais {pct(vf, casas)}" if vf is not None else None
-    prof = [x for x in [duas("aulas com formação adequada", "formacao_adequada_anos_iniciais", "formacao_adequada_anos_finais", 0),
-                        f"regularidade dos professores {br(c['regularidade_docente'], 1)} de 5" if c.get("regularidade_docente") is not None else None,
-                        duas("distorção idade-série", "distorcao_anos_iniciais", "distorcao_anos_finais", 1)] if x]
-    if prof:
-        out.append(f"- **Professores e trajetória:** {'; '.join(prof)}.")
-    return out
 
 
 def sem_avaliacao(cz: dict) -> str:
@@ -770,72 +744,71 @@ def sem_avaliacao(cz: dict) -> str:
 
 PARTICULAS = {"de", "da", "do", "das", "dos", "e", "em", "na", "no"}
 ROMANOS = {"Ii", "Iii", "Iv", "Vi", "Vii", "Viii", "Ix", "Xi", "Xii"}
+# Siglas de tipo de escola que aparecem nos nomes das escolas municipais de Alagoas (Censo): ficam em maiúsculas (A11).
+SIGLAS = {"Cmei", "Cemei", "Emeb", "Emeif", "Emef", "Emei", "Cei", "Caic"}
 
 
 def nome_escola(n: str) -> str:
     """Nome do Censo (maiúsculas) em forma de leitura: 'Escola Luiz Pedro da Silva II'."""
     ps = n.title().split()
-    return " ".join(p.upper() if p in ROMANOS else (p.lower() if i and p.lower() in PARTICULAS else p) for i, p in enumerate(ps))
+    return " ".join(p.upper() if p in ROMANOS or p in SIGLAS else (p.lower() if i and p.lower() in PARTICULAS else p) for i, p in enumerate(ps))
 
 
-def escolas_secao(r: dict, p: dict, escolas: dict, censo: dict) -> list[str]:
-    """Uma seção por escola municipal: Ideb ano a ano e, quando fez o Saeb de 2025, cada etapa e disciplina com grupo, falta e fala."""
-    nome = r["nome"]
-    plano_por = {}
+LEGENDA_ESCOLAS = [
+    "Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada número diz o ano; o que falta não aparece ou diz por quê.",
+    "- **Ideb:** índice do Inep, de 0 a 10. Ideb = aprendizagem × aprovação: a aprendizagem é a nota padronizada do Saeb (de 0 a 10, "
+    "feita das médias de português e matemática) e a aprovação é o rendimento da etapa (de 0 a 100%). Cada bloco mostra as edições "
+    "2019, 2021, 2023 e 2025, com essa composição. Fonte: Inep, Ideb.",
+    "- **Edição sem nota:** \"não divulgado pelo Inep por participantes insuficientes no Saeb\" é o ND da legenda do Inep (há também ND*, "
+    "a pedido; ND**, situação adversa na aplicação; ND***, 20% ou mais do material extraviado); \"a escola não tinha a etapa\" quer dizer "
+    "que o Inep não tem linha da escola naquela edição; \"sem nota divulgada\", que o Inep não publicou nota nem motivo.",
+    "- **Trajetória (regra do EduTrilha):** compara a primeira edição com nota desde 2019 com a última, e as duas últimas com nota. "
+    "Diferença menor que 0,3: estável; queda de 0,7 ou mais: queda grande. \"Pela aprendizagem\" ou \"pela aprovação\" diz qual parte "
+    "pesou mais: a mudança do Ideb é dividida em duas partes que somam a mudança toda (a da nota, com a aprovação média das duas edições, e a "
+    "da aprovação, com a nota média), a mesma conta do cartão 'O que puxou o Ideb' do Observatório.",
+    "- **Saeb e o adequado:** médias de português e matemática do Saeb, por escola (Inep). O corte do adequado é a proposta do Todos pela "
+    "Educação (2006), não uma régua do Inep: 5º ano, 200 em português e 225 em matemática; 9º ano, 275 e 300. Fonte: Todos pela Educação.",
+    "- **Faixas (do EduTrilha):** até 5 pontos abaixo do corte, perto de chegar; de 5 a 25, no caminho; mais de 25, muito atrás.",
+    "- **Fluxo:** dos alunos da etapa, quantos foram aprovados, reprovados ou abandonaram; a série aparece quando a aprovação dela fica "
+    f"{bloco_escola.DESTOA} pontos ou mais abaixo da etapa. Fonte: Inep, taxas de rendimento.",
+    "- **Indicadores do Inep por escola:** formação adequada (parte das aulas dadas por professor com licenciatura na área da aula); "
+    "permanência dos professores (regularidade, de 0 a 5: quanto o corpo docente se manteve na escola nos últimos 5 anos); professores com "
+    "esforço alto (níveis 5 e 6 do indicador de esforço: muitas turmas, escolas, etapas e alunos); distorção idade-série (alunos com 2 anos "
+    "ou mais de atraso); Inse (nível socioeconômico dos alunos, de 1 a 8); complexidade de gestão (de 1 a 6: porte, turnos, etapas); horas "
+    "de aula por dia e alunos por turma. Fonte: Inep, indicadores educacionais.",
+    "- **Perfil e escola:** matrículas, turmas, professores, itens do prédio, computadores, transporte, equipe, conselho e grêmio são o que "
+    "a escola declarou ao Censo. Fonte: Censo Escolar.",
+    "- **A conferir (regra do EduTrilha):** salas declaradas acima de duas vezes as turmas mais 5, ou matrículas que dobram ou caem à "
+    f"metade de um ano para o outro (escolas com {br(bloco_escola.MINIMO_ALUNOS, 0)} alunos ou mais). O número é o que a escola declarou; "
+    "falta conferir com ela.",
+]
+
+
+def escolas_secao(r: dict, p: dict, escolas: dict, censo: dict, extra: dict | None = None) -> list[str]:
+    """Um bloco por escola municipal ativa (D3), em ordem de nome. `extra`: o que `bloco_escola.carregar` leu da escola."""
+    nome, extra = r["nome"], extra or {}
+    todas = {i: {"nome": e["nome"]} for i, e in escolas.items()}
     for x in p.get("escolas") or []:
-        plano_por.setdefault(x["codigo_inep"], []).append(x)
-    todas = dict(escolas)  # inep -> {nome, ideb: {etapa: [(ano, v)]}}
-    for inep, xs in plano_por.items():
-        todas.setdefault(inep, {"nome": xs[0]["nome"], "ideb": {}})
-    if not todas and not censo:
-        return []
+        todas.setdefault(x["codigo_inep"], {"nome": x["nome"]})
     for inep, cz in censo.items():
-        todas.setdefault(inep, {"nome": cz["nome"], "ideb": {}})
-    titulo_g = {g: t for g, t, _ in GRUPOS}
-    ativas = {i: e for i, e in todas.items() if i in plano_por or (censo.get(i) and censo[i]["edicao"] >= ULTIMO_CENSO - 1)}
+        todas.setdefault(inep, {"nome": cz["nome"]})
+    if not todas:
+        return []
+    no_plano = {x["codigo_inep"] for x in p.get("escolas") or []}
+    ativas = {i: e for i, e in todas.items() if i in no_plano or (censo.get(i) and censo[i]["edicao"] >= ULTIMO_CENSO - 1)}
     antigas = sorted(nome_escola(e["nome"]) for i, e in todas.items() if i not in ativas)
-    l = [f"{len(ativas)} escolas da rede municipal de {nome} no Censo recente, em ordem de nome.", ""]
-    ordem = sorted(ativas.items(), key=lambda kv: kv[1]["nome"])
-    for inep, e in ordem:
-        l.append(f"### {nome_escola(e['nome'])} ({nome}, Inep {inep})")
-        l.append(f"- **No Observatório:** [página da escola]({OBS}/escola/{inep}).")
-        l += perfil_escola(censo.get(inep))
-        cz = censo.get(inep)
-        oferece = set((cz["etapas"] or "").split("+")) if cz and cz.get("etapas") else None
-        for et, sigla, rot in (("ANOS_INICIAIS", "AI", "anos iniciais"), ("ANOS_FINAIS", "AF", "anos finais")):
-            pts = e["ideb"].get(et)
-            motivo = (e.get("motivo") or {}).get(et)
-            if pts:
-                ult = pts[-1][0]
-                nota = ""
-                if oferece is not None and sigla not in oferece:
-                    nota = f" Só histórico: no Censo de {cz['edicao']} a escola não oferece mais os {rot}."
-                elif ult < EDICAO - 2:
-                    nota = f" Só histórico: a escola não tem Ideb dos {rot} desde {ult}" + (f" ({motivo.lower()})" if motivo else "") + "."
-                elif ult < EDICAO:
-                    nota = f" Sem Ideb em {EDICAO}" + (f": {motivo.lower()}" if motivo else "") + "."
-                l.append(f"- **Ideb dos {rot}:** {serie(pts, lambda v: br(v, 1))}.{nota}")
-            elif motivo and (oferece is None or sigla in oferece):
-                l.append(f"- **Ideb dos {rot} em {EDICAO}:** não divulgado ({motivo.lower()}).")
-        for x in sorted(plano_por.get(inep, []), key=lambda x: (x["etapa"], x["disciplina"])):
-            det = [f"média {br(x['media'], 0)}", titulo_g.get(x["grupo"], x["grupo"]).lower()]
-            if x["falta"] and x["falta"] > 0:
-                det.append(f"faltam {br(x['falta'], 1)} pontos para o {x['alvo']}")
-            if x["rendimento"] is not None:
-                det.append(f"aprovação {pct(100 * x['rendimento'])}")
-            if x["ideb"] is not None:
-                det.append(f"Ideb {br(x['ideb'], 1)}")
-            if x["alunos"]:
-                det.append(f"{br(x['alunos'], 0)} matrículas na etapa")
-            l.append(f"- **Saeb 2025, {ETAPA.get(x['etapa'], x['etapa'])}, {DISC.get(x['disciplina'], x['disciplina'])}:** {'; '.join(det)}. {x['fala']}")
-        cz = censo.get(inep) or {}
-        so_infantil = cz.get("matriculas_anos_iniciais") == 0 and cz.get("matriculas_anos_finais") == 0 and (cz.get("matriculas_creche") or cz.get("matriculas_pre_escola"))
-        if inep not in plano_por and not e["ideb"] and so_infantil:
-            l.append(f"- **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.")
-        elif inep not in plano_por and not e["ideb"]:
+    especial = bloco_escola.rede_especial({i: c for i, c in censo.items() if c.get("edicao") == ULTIMO_CENSO})
+    l = [f"{len(ativas)} escolas da rede municipal de {nome} no Censo recente, em ordem de nome. A legenda está na seção anterior.", ""]
+    for inep, e in sorted(ativas.items(), key=lambda kv: kv[1]["nome"]):
+        cz, ex = censo.get(inep) or {}, extra.get(inep) or {}
+        l.append(f"### [{nome_escola(e['nome'])}]({OBS}/escola/{inep}) ({nome}, Inep {inep})")
+        linhas = bloco_escola.bloco(inep, ex, cz, ex, especial, EDICAO)
+        l += linhas
+        tem_ideb = any(x.startswith("- **Ideb") for x in linhas)
+        if not tem_ideb and bloco_escola.so_infantil(cz):
+            l.append("- **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.")
+        elif not tem_ideb:
             l.append(sem_avaliacao(cz))
-        elif inep not in plano_por:
-            l.append("- Sem resultado do Saeb de 2025 por disciplina no banco.")
         l.append("")
     if antigas:
         l.append(f"Escolas que já foram da rede municipal de {nome} e não aparecem no Censo de {ULTIMO_CENSO - 1} nem no de {ULTIMO_CENSO} "
@@ -875,11 +848,17 @@ def oferta_txt(o: dict | None) -> list[str]:
 
 
 def ficha(r: dict, c: dict, p: dict, o: dict | None, est: Estado, data: str, uf_nome: str, series: dict | None = None, med_extras: dict | None = None,
-          escolas: dict | None = None, censo: dict | None = None) -> str:
+          escolas: dict | None = None, censo: dict | None = None, extra_esc: dict | None = None, rede: dict | None = None) -> str:
+    """`rede`: vaar (vaar.da_rede), dinheiro (dinheiro.montar), saeb (saeb_rede.montar) e ctx (secoes_rede.carregar_contexto)."""
     nome = r["nome"]
     pares = aprender(r, est)
     pares_txt = [f"Redes de {uf_nome} com renda e número de alunos parecidos com {nome} que estão à frente de {nome} em cada indicador abaixo. "
                  "Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.", ""] + [t[0] for t in pares] if pares else []
+    unico = r.get("par_unico")
+    if pares_txt and unico and r.get("alunos") and unico.get("alunos"):  # B5: com uma rede só, dizer que não há par de porte bem parecido
+        pares_txt.append(f"- **{nome}, sem rede de porte bem parecido no estado:** só {unico['nome']} cabe no critério (renda até 40% diferente e de 0,4 a 2,5 "
+                         f"vezes o número de alunos). {nome} tem {br(r['alunos'], 0)} alunos contados no VAAR e {unico['nome']}, {br(unico['alunos'], 0)}: "
+                         f"a comparação ajuda, mas as redes não são do mesmo tamanho.")
     partes = [f"# {nome} ({r['uf']}): ficha da rede municipal",
               f"Dados do banco do Observatório EduTrilha de {data}. Gerado automaticamente para comparação entre as {est.n} redes municipais de {uf_nome}; "
               "não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.", ""]
@@ -894,19 +873,31 @@ def ficha(r: dict, c: dict, p: dict, o: dict | None, est: Estado, data: str, uf_
 
     def sec(t, linhas, nomear=True):
         if linhas:
-            partes.extend([f"## {nome}: {t}", *([com_nome(l) for l in linhas] if nomear else linhas), ""])
+            # B2: a ressalva vai uma vez por seção, no começo, e não em cada linha.
+            ressalva = any(RESSALVA in l for l in linhas)
+            linhas = [l.replace(" " + RESSALVA, "").replace(RESSALVA, "") for l in linhas] if ressalva else linhas
+            topo = [f"Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. {RESSALVA}"] if ressalva else []
+            partes.extend([f"## {nome}: {t}", *topo, *([com_nome(l) for l in linhas] if nomear else linhas), ""])
+    rede = rede or {}
+    ctx = rede.get("ctx") or {}
     sec("como está a rede, em poucas linhas", retrato(r, est))
-    sec("onde ver no Observatório EduTrilha", [f"- **Telas de {nome} no Observatório EduTrilha:** {telas(nome, r['codigo'])}. "
-                                               "Quando indicar uma tela ao gestor, use estes links."])
+    sec("onde ver no Observatório EduTrilha", [f"- **Telas de {nome} no Observatório EduTrilha:** {telas(nome, r['codigo'])}."])
     sec("deficiências: onde a rede está atrás", deficiencias(r, c, p, est))
     sec("o que a rede já ganhou com o resultado", ja_ganhou(r, c, p))
-    sec("o VAAR ano a ano", vaar_ano(p))
+    sec("o VAAR ano a ano", vaar_ano(p) + secoes_rede.vaar_condicoes(rede.get("vaar") or {}))
     sec("o que aconteceu de 2019 a 2025", passado(r, c, p, est))
+    sec("linha do tempo do município", secoes_rede.linha_do_tempo_txt(rede.get("linha_do_tempo") or []))
     sec("a rede ano a ano, 2019 a 2025", ano_a_ano(series or {}))
-    sec("dinheiro da educação", dinheiro(r, c, p, est))
+    sec("Saeb da rede: aprendizado e participação", secoes_rede.saeb_rede_txt(rede.get("saeb") or {}, ctx))
+    sec("professores por vínculo e taxas de transição", secoes_rede.vinculo_txt(ctx) + secoes_rede.transicao_txt(ctx))
+    sec("diretor e questionários do Saeb", secoes_rede.questionarios_txt(ctx))
+    sec("dinheiro da educação: quanto entra e onde vai", secoes_rede.cobertura_txt(rede.get("dinheiro") or {}) + dinheiro(r, c, p, est)
+        + secoes_rede.dinheiro_txt(rede.get("dinheiro") or {})
+        + secoes_rede.contratos_txt(rede.get("contratos") or []))
     sec("oportunidades: o que faz entrar mais dinheiro", oportunidades(p))
     sec("onde o esforço rende mais (reais por ano para cada aluno alcançado)", esforco(p))
     sec("escolas da rede: por onde começar", escolas_txt(p, c["linhas"]))
+    sec("PDDE nas escolas da rede", secoes_rede.pdde_escolas_txt(rede.get("pdde_escolas") or {}))
     sec("com quem aprender (perfil parecido, resultado melhor)",
         pares_txt)
     cmp_l = comparacao(r, r["parecidos"], est)
@@ -921,14 +912,18 @@ def ficha(r: dict, c: dict, p: dict, o: dict | None, est: Estado, data: str, uf_
         if pp:
             lugar = ("sem posição no estado até ser conferido" if r["a_conferir"] and k in DO_SAEB
                      else f"{ordinal(pp[0])} de {pp[1]}{'' if d else ', do maior para o menor'}")
-            pos.append(f"- **{rot}:** {valor_fmt(k, v)}; {lugar}; mediana {valor_fmt(k, med)}. Fonte: {fonte}.{nota_100(k, v)}{marca_conferir(r, k)}")
+            ref = (f"{sum(1 for x in est.valores(k) if x > 0)} das {est.n} redes perderam" if k == "perda_aluno" else f"mediana {valor_fmt(k, med)}")
+            pos.append(f"- **{rot}:** {valor_fmt(k, v)}; {lugar}; {ref}. Fonte: {fonte}.{nota_100(k, v)}{marca_conferir(r, k)}")
     sec(f"posição entre as redes municipais de {uf_nome}", pos)
     sec("quem oferece a educação no município", oferta_txt(o))
     sec("outros indicadores (professores, trajetória dos alunos, o município)", outros_txt(c, med_extras or {}))
     sec("perguntas que o gestor faz", perguntas(r, c, p, est, [(t[2], t[1]) for t in pares]), nomear=False)
     sec("o que não se sabe", nao_se_sabe(r))
-    sec("cada escola da rede", escolas_secao(r, p, escolas or {}, censo or {}), nomear=False)
-    texto = "\n".join(partes).rstrip() + "\n"
+    blocos = escolas_secao(r, p, escolas or {}, censo or {}, extra_esc)
+    sec("como ler o bloco de cada escola", LEGENDA_ESCOLAS if blocos else [], nomear=False)
+    sec("cada escola da rede", blocos, nomear=False)
+    texto = fontes_ficha.linkar("\n".join(partes).rstrip() + "\n")
+    texto += "\n" + "\n".join(fontes_ficha.secao_origens(texto, f"{nome}: de onde vêm os números desta ficha"))
     # cada menção a uma tela vira link para a tela deste município (pedido do Thiago, 22/12/2026)
     texto = texto.replace("a tela Plano de ganho", f"a tela [Plano de ganho]({obs(r['codigo'], '/plano')})")
     if r["parecidos"]:
@@ -1053,7 +1048,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--uf", default="AL")
     ap.add_argument("--banco", default="postgresql://localhost/edutrilha")
-    ap.add_argument("--so", type=int, help="só a ficha deste código IBGE (os arquivos do estado não são gravados)")
+    ap.add_argument("--so", "--municipio", dest="so", type=int, help="só a ficha deste código IBGE (os arquivos do estado não são gravados)")
     ap.add_argument("--saida", default=os.path.join(RAIZ, "conhecimento", "gestor"))
     a = ap.parse_args()
     cod_uf, uf_nome = UFS[a.uf]
@@ -1087,7 +1082,8 @@ def main():
         for l in cur.fetchall():
             if l["valor"] is not None:
                 series.setdefault(l["cod"], {}).setdefault(l["indicador"], {})[l["ano"]] = l["valor"]
-        cur.execute("""SELECT DISTINCT ON (ce.codigo_inep) ce.codigo_ibge::text AS cod, ce.codigo_inep::text AS inep, ins.nome, ce.edicao, ce.etapas,
+        colunas_ci = ", ".join(f"ci.{k}" for k in bloco_escola.COLUNAS_CENSO)
+        cur.execute(f"""SELECT DISTINCT ON (ce.codigo_inep) ce.codigo_ibge::text AS cod, ce.codigo_inep::text AS inep, ins.nome, ce.edicao, ce.etapas,
                               ce.alunos, ce.turmas, ce.professores, ce.alunos_por_turma::float8 AS alunos_por_turma, ce.inse_nivel,
                               ce.infra_basico::float8 AS infra_basico, ce.infra_pedagogico::float8 AS infra_pedagogico, ce.infra_tecnologia::float8 AS infra_tecnologia,
                               ce.infra_esporte::float8 AS infra_esporte, ce.infra_acessibilidade::float8 AS infra_acessibilidade,
@@ -1098,8 +1094,7 @@ def main():
                               ci.matriculas_integral_creche, ci.matriculas_integral_pre_escola, ci.matriculas_integral_anos_iniciais, ci.matriculas_integral_anos_finais,
                               ci.matriculas_creche, ci.matriculas_pre_escola, ci.matriculas_anos_iniciais, ci.matriculas_anos_finais, ci.matriculas_eja,
                               ci.matriculas_ano_5, ci.matriculas_ano_9,
-                              (ci.tem_biblioteca OR ci.tem_sala_leitura) AS tem_biblioteca_ou_leitura, ci.tem_quadra_esportes, ci.tem_internet_alunos,
-                              ci.tem_banheiro_acessivel, ci.tem_rampa, ci.tem_sala_atendimento_especial
+                              (ci.tem_biblioteca OR ci.tem_sala_leitura) AS tem_biblioteca_ou_leitura, ce.complexidade_gestao, {colunas_ci}
                        FROM observatorio.comparacao_escola ce JOIN observatorio.instituicoes ins ON ins.codigo_inep = ce.codigo_inep
                        LEFT JOIN observatorio.censo_da_instituicao ci ON ci.codigo_inep = ce.codigo_inep AND ci.edicao = ce.edicao
                        WHERE ce.rede = 'MUNICIPAL' AND ce.codigo_ibge BETWEEN %s AND %s
@@ -1117,11 +1112,14 @@ def main():
                        ORDER BY 1, 2, i.etapa, i.edicao""", [int(cod_uf) * 100000, int(cod_uf) * 100000 + 99999])
         escolas: dict[str, dict] = {}
         for l in cur.fetchall():
-            e = escolas.setdefault(l["cod"], {}).setdefault(l["inep"], {"nome": l["nome"], "ideb": {}})
+            e = escolas.setdefault(l["cod"], {}).setdefault(l["inep"], {"nome": l["nome"], "ideb": {}})  # o nome de cada escola; o Ideb completo vem de bloco_escola
             if l["etapa"] and l["ideb"] is not None:
                 e["ideb"].setdefault(l["etapa"], []).append((l["edicao"], l["ideb"]))
             elif l["etapa"] and l["motivo"]:
                 e.setdefault("motivo", {})[l["etapa"]] = l["motivo"]
+    de, ate = (a.so, a.so) if a.so else (int(cod_uf) * 100000, int(cod_uf) * 100000 + 99999)
+    extra_esc = bloco_escola.carregar(de, ate)
+    ctx_rede = secoes_rede.carregar_contexto(de, ate)
     conta = {"criados": 0, "mudados": 0, "mantidos": 0}
     pasta = os.path.join(a.saida, f"municipios-{a.uf.lower()}")
     for r in redes:
@@ -1134,7 +1132,12 @@ def main():
         o = contexto.oferta({"nivel": "MUNICIPIO", "codigo": int(r["codigo"]), "nome": r["nome"], "uf": r["uf"]}, int(r["codigo"]), r["uf"])
         r["series"] = series.get(r["codigo"], {})
         texto = ficha(r, extra[r["codigo"]], p if p.get("disponivel") else {}, o, est, data, uf_nome, series.get(r["codigo"]), med_extras,
-                      escolas.get(r["codigo"], {}), censo_esc.get(r["codigo"], {}))
+                      escolas.get(r["codigo"], {}), censo_esc.get(r["codigo"], {}), extra_esc,
+                      {"vaar": vaar.da_rede(int(r["codigo"])), "dinheiro": dinheiro_rede.montar(int(r["codigo"])),
+                       "saeb": saeb_rede.montar(int(r["codigo"])), "ctx": ctx_rede.get(r["codigo"], {}),
+                       "contratos": secoes_rede.contratos(int(r["codigo"])),
+                       "linha_do_tempo": secoes_rede.linha_do_tempo(int(r["codigo"])),
+                       "pdde_escolas": secoes_rede.pdde_escolas(int(r["codigo"]))})
         gravar(os.path.join(pasta, f"{r['codigo']}-{slug(r['nome'])}-ficha.md"), texto, conta)
     if not a.so:
         resumo = est_api.get("resumo", {})

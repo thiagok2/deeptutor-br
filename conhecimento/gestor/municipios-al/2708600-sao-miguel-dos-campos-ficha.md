@@ -1,5 +1,5 @@
 # São Miguel dos Campos (AL): ficha da rede municipal
-Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
+Dados do banco do Observatório EduTrilha de 24/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## São Miguel dos Campos: como está a rede, em poucas linhas
 - **São Miguel dos Campos, em uma frase:** Ideb dos anos iniciais acima da mediana do estado (6,3); subiu desde 2019; VAAR por aluno acima da mediana. A maior oportunidade de dinheiro estimada é Fundeb: vagas de pré-escola (R$ 1,5 mi a R$ 2,0 mi por ano).
@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde São Miguel dos Campos mais precisa avançar:** mudança do Ideb anos iniciais, 2019 a 2025 (84º de 101); crianças de 4 e 5 anos na pré-escola (78º de 102). Lista completa em 'deficiências'.
 
 ## São Miguel dos Campos: onde ver no Observatório EduTrilha
-- **Telas de São Miguel dos Campos no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708600), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708600/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708600/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708600/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708600/plano). Quando indicar uma tela ao gestor, use estes links.
+- **Telas de São Miguel dos Campos no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708600), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708600/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708600/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708600/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708600/plano).
 
 ## São Miguel dos Campos: deficiências: onde a rede está atrás
 - **São Miguel dos Campos, pré-escola, que é obrigatória:** 86% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -30,6 +30,10 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **São Miguel dos Campos, VAAR em 2025:** entrou R$ 5,4 mi (FNDE).
 - **São Miguel dos Campos, VAAR em 2026:** entrou R$ 6,6 mi (previsto pelo FNDE).
 - **São Miguel dos Campos, VAAR em 2027:** deve entrar R$ 2,2 mi a R$ 2,9 mi (estimativa).
+- **São Miguel dos Campos, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,56 no indicador do Inep.
+- **São Miguel dos Campos, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,39 no indicador do Inep.
+- **São Miguel dos Campos, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,46 no indicador do Inep.
+- **São Miguel dos Campos, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
 
 ## São Miguel dos Campos: o que aconteceu de 2019 a 2025
 - **São Miguel dos Campos, Ideb dos anos iniciais:** 2019: 5,8 · 2021: 5,8 · 2023: 6,1 · 2025: 6,3. De 2019 a 2025, +0,5 ponto; a mediana das redes do estado mudou +1,1.
@@ -37,8 +41,8 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **São Miguel dos Campos, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 51% / 48% · 2021: 50% / 44% · 2023: 56% / 49% · 2025: 60% / 52%.
 - **São Miguel dos Campos, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 35% / 20% · 2021: 34% / 16% · 2023: 49% / 24% · 2025: 52% / 25%.
 - **São Miguel dos Campos, VAAR recebido (FNDE; 2026 é o previsto):** 2023: R$ 1,2 mi · 2024: R$ 2,2 mi · 2025: R$ 5,4 mi · 2026: R$ 6,6 mi.
-- **São Miguel dos Campos, gasto com educação por aluno, em reais de 2025:** R$ 9.814 em 2019 e R$ 16.059 em 2025 (+64% acima da inflação). Fonte: Tesouro/Siconfi.
-- **São Miguel dos Campos, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 6.005 em 2019 e R$ 8.642 em 2025 (+44%). Fonte: Siconfi.
+- **São Miguel dos Campos, gasto com educação por aluno, em reais de 2025:** R$ 9.814 em 2019 e R$ 16.059 em 2025 (+64% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **São Miguel dos Campos, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 6.005 em 2019 e R$ 8.642 em 2025 (+44%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 
 ## São Miguel dos Campos: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
@@ -58,30 +62,144 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **São Miguel dos Campos, escolas da rede municipal:** 2019: 19 · 2020: 19 · 2021: 21 · 2022: 22 · 2023: 23 · 2024: 24 · 2025: 24.
 - **São Miguel dos Campos, turmas da rede municipal:** 2019: 370 · 2020: 365 · 2021: 377 · 2022: 402 · 2023: 405 · 2024: 404 · 2025: 393.
 
-## São Miguel dos Campos: dinheiro da educação
+## São Miguel dos Campos: Saeb da rede: aprendizado e participação
+- **São Miguel dos Campos, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 51% · 2021: 50% · 2023: 56% · 2025: 60%.
+- **São Miguel dos Campos, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 48% · 2021: 44% · 2023: 49% · 2025: 52%.
+- **São Miguel dos Campos, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 35% · 2021: 34% · 2023: 50% · 2025: 52%.
+- **São Miguel dos Campos, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 20% · 2021: 16% · 2023: 24% · 2025: 25%.
+- **São Miguel dos Campos, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
+- **São Miguel dos Campos, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
+  - 5º ano: 2019: 85,6% dos alunos, 2 de 9 escolas abaixo de 80% · 2021: 95,7% dos alunos, 0 de 9 escolas abaixo de 80% · 2023: 85,0% dos alunos, 1 de 8 escolas abaixo de 80%.
+  - 9º ano: 2019: 90,1% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 89,1% dos alunos, 2 de 6 escolas abaixo de 80% · 2023: 81,2% dos alunos, 2 de 5 escolas abaixo de 80%.
+  - ensino médio: 2019: 87,4% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 80,2% dos alunos, 2 de 3 escolas abaixo de 80% · 2023: 96,7% dos alunos, 1 de 4 escolas abaixo de 80%.
+
+## São Miguel dos Campos: professores por vínculo e taxas de transição
+- **São Miguel dos Campos, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
+  - toda a educação básica: 2019: efetivos 77%, temporários 23% · 2020: efetivos 77%, temporários 23% · 2021: efetivos 72%, temporários 28% · 2022: efetivos 59%, temporários 41% · 2023: efetivos 54%, temporários 45% · 2024: efetivos 45%, temporários 49% · 2025: efetivos 40%, temporários 57%.
+  - creche: 2019: efetivos 61%, temporários 39% · 2020: efetivos 65%, temporários 35% · 2021: efetivos 60%, temporários 40% · 2022: efetivos 42%, temporários 58% · 2023: efetivos 37%, temporários 62% · 2024: efetivos 29%, temporários 71% · 2025: efetivos 22%, temporários 78%.
+  - pré-escola: 2019: efetivos 76%, temporários 24% · 2020: efetivos 72%, temporários 28% · 2021: efetivos 78%, temporários 22% · 2022: efetivos 53%, temporários 47% · 2023: efetivos 51%, temporários 49% · 2024: efetivos 46%, temporários 36% · 2025: efetivos 45%, temporários 55%.
+  - anos iniciais: 2019: efetivos 73%, temporários 27% · 2020: efetivos 73%, temporários 27% · 2021: efetivos 71%, temporários 29% · 2022: efetivos 58%, temporários 42% · 2023: efetivos 57%, temporários 42% · 2024: efetivos 47%, temporários 52% · 2025: efetivos 38%, temporários 60%.
+  - anos finais: 2019: efetivos 85%, temporários 15% · 2020: efetivos 79%, temporários 21% · 2021: efetivos 74%, temporários 26% · 2022: efetivos 69%, temporários 31% · 2023: efetivos 70%, temporários 30% · 2024: efetivos 66%, temporários 34% · 2025: efetivos 61%, temporários 39%.
+- **São Miguel dos Campos, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 97,1%, repetência 1,9%, evasão 0,7%, migração para a EJA 0,3% (em 2018 para 2019: promoção 87,8%, repetência 9,5%, evasão 2,0%, migração para a EJA 0,7%).
+  - anos finais: 2021 para 2022: promoção 92,1%, repetência 0,9%, evasão 4,1%, migração para a EJA 2,9% (em 2018 para 2019: promoção 75,6%, repetência 13,6%, evasão 3,2%, migração para a EJA 7,6%).
+  - ensino médio: 2021 para 2022: promoção 79,2%, repetência 4,4%, evasão 13,0%, migração para a EJA 3,4% (em 2018 para 2019: promoção 64,0%, repetência 14,2%, evasão 9,8%, migração para a EJA 12,0%).
+
+## São Miguel dos Campos: diretor e questionários do Saeb
+- **São Miguel dos Campos, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 7% (14 respostas) · 2021: 62% (8 respostas) · 2023: 13% (15 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (14 respostas) · 2021: 100% (15 respostas) · 2023: 100% (15 respostas).
+  - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 29% (14 respostas) · 2021: 23% (13 respostas) · 2023: 27% (15 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 67% (39 respostas) · 2021: 60% (45 respostas) · 2023: 79% (43 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 41% (39 respostas) · 2021: 56% (45 respostas).
+
+## São Miguel dos Campos: dinheiro da educação: quanto entra e onde vai
+- **São Miguel dos Campos, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
+  - Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 5,4 mi em 2025, cerca de 4 de cada 100 reais do Fundeb que ela teve no ano. É gasto como o resto do Fundeb: só na educação básica da rede.
+  - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 4,2 mi em 2027 (estimativa, com o índice ainda preliminar), ou 9 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
+  - Se a nota do IQEAL subir 0,01 (com os outros municípios parados), a prefeitura ganha cerca de R$ 70 mil a mais por ano.
+  - Como funciona: o VAAR é parte da complementação da União ao Fundeb e vai para a rede que cumpre as condições (entre elas, 80% dos alunos no Saeb) e melhora atendimento e aprendizagem medida pelo Saeb, a prova do Ideb; conta a melhora, não o nível. O ICMS educacional de Alagoas reparte 18% da cota municipal do ICMS pelo IQEAL (nota de qualidade educacional da SEPLAG e da SEDUC), comparando a nota do município com a soma dos 102. Os dois já estão dentro do Fundeb e do ICMS: melhorar não traz dinheiro à parte, aumenta essa parte.
+  - VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686).
+- **São Miguel dos Campos, dinheiro travado ou que deixou de entrar:**
+  - PDDE: 23 escolas com pendência em 2025 deixaram de receber R$ 39 mil que estavam previstos para elas. Resolver a pendência (prestação de contas, cadastro do caixa escolar) destrava o dinheiro.
+- **São Miguel dos Campos, atenção, o que estes números cobrem:** Total de referência: a despesa liquidada na função Educação que a prefeitura declarou ao Tesouro em 2025, R$ 147,4 mi. As porcentagens abaixo são partes desse total, não de todo o dinheiro da educação no município. Por tipo (pessoal, custeio, investimento e dívida): 100% desse total. Com que dinheiro foi pago (fonte de recurso): 100% desse total. Itens destacados (empresas, terceirizados, entidades, temporários, material, obras): mostram os maiores gastos, mas não somam o total; por isso, sem porcentagem. Por área (Siope): é o que a prefeitura declarou ao Siope, com classificação própria; não soma exatamente o total do Tesouro.
+- **São Miguel dos Campos, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 4,9 mi (empenhada: R$ 152,3 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 346 mil para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
+- **São Miguel dos Campos, receitas, o que temos e o que falta:** Do total de referência, 95% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios); o resto foi pago com outras fontes. Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 135,8 mi; salário-educação, R$ 5,6 mi; programas do FNDE, R$ 1,7 mi; precatórios, R$ 1,7 mi; Estado, R$ 2,3 mi; convênios com a União, R$ 469 mil; rendimentos de aplicação, R$ 3,3 mi. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 165,5 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 165,5 mi). Saldo com que 2025 começou: R$ 14,3 mi de dinheiro carimbado para a educação em caixa em 31/12/2024, dos quais R$ 18,3 mi de precatórios; parte já tinha destino em contas a pagar. A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: o que foi pago em cada contrato.
+- **São Miguel dos Campos, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
 - **São Miguel dos Campos, gasto com educação por aluno (2025):** R$ 16.059 (total R$ 147,4 mi); mediana do estado R$ 13.677.
 - **São Miguel dos Campos, Fundeb por aluno (2025):** R$ 12.038 (total R$ 110,5 mi); mediana do estado R$ 11.716.
 - **São Miguel dos Campos, receita corrente por habitante (2025):** R$ 8.642 (total R$ 449,3 mi); mediana do estado R$ 8.447.
 - **São Miguel dos Campos, VAAR por aluno, 2025 e 2026:** R$ 1.706; mediana do estado R$ 1.394.
 - **São Miguel dos Campos, Fundeb como parte da receita corrente da prefeitura (2025):** 25%. É quanto a educação pesa no caixa do município.
 - **São Miguel dos Campos, repasses do FNDE por aluno (2025):** R$ 746 (merenda, transporte, salário-educação).
-- **São Miguel dos Campos, aplicado em educação, % dos impostos (2025):** 26,9%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: Siope.
-- **São Miguel dos Campos, Fundeb pago aos profissionais (2025):** 70,2%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: Siope.
-- **São Miguel dos Campos, Fundeb que sobrou no ano (2025):** 0,1%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: Siope.
+- **São Miguel dos Campos, aplicado em educação, % dos impostos (2025):** 26,9%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **São Miguel dos Campos, Fundeb pago aos profissionais (2025):** 70,2%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **São Miguel dos Campos, Fundeb que sobrou no ano (2025):** 0,1%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **São Miguel dos Campos, dinheiro que entra na educação, de 2021 a 2025:** Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Fundeb: cota do município: 2021: R$ 37,8 mi · 2022: R$ 43,8 mi · 2023: R$ 47,7 mi · 2024: R$ 59,3 mi · 2025: R$ 62,2 mi.
+  - Fundeb: complementação da União: 2021: R$ 9,1 mi · 2022: R$ 17,9 mi · 2023: R$ 25,9 mi · 2024: R$ 37,2 mi · 2025: R$ 48,3 mi.
+  - Complementação VAAR do Fundeb, valor apurado: 2023: R$ 1,2 mi · 2024: R$ 2,2 mi · 2025: R$ 5,4 mi.
+  - Salário-educação recebido: 2021: R$ 764 mil · 2022: R$ 886 mil · 2023: R$ 1,1 mi · 2024: R$ 4,6 mi · 2025: R$ 5,2 mi; a conferir: 2024, mais que o triplo do ano anterior.
+  - Merenda escolar (PNAE) recebida: 2021: R$ 1,0 mi · 2022: R$ 714 mil · 2023: R$ 1,3 mi · 2024: R$ 1,6 mi · 2025: R$ 1,6 mi.
+  - Transporte escolar (PNATE) recebido: 2021: R$ 41.497 · 2022: R$ 132 mil · 2023: R$ 113 mil · 2024: R$ 63.078 · 2025: R$ 114 mil; a conferir: 2022, mais que o triplo do ano anterior.
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 738 mil · 2024: R$ 738 mil.
+  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2022: R$ 443 mil · 2023: R$ 1,2 mi · 2025: R$ 469 mil.
+  - Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos: 2022: R$ 73.260 · 2025: R$ 6.000.
+  - Precatório do antigo Fundef: 2024: R$ 20,8 mi · 2025: R$ 1,7 mi; a conferir: 2025, menos que um terço do ano anterior.
+  - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 314 mil · 2022: R$ 608 mil · 2023: R$ 365 mil · 2024: R$ 360 mil · 2025: R$ 346 mil.
+  - PDDE pago à prefeitura (escolas sem caixa escolar): 2022: R$ 1.960 · 2025: R$ 1.800.
+- **São Miguel dos Campos, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
+  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 65,5 mi · 2023: R$ 67,6 mi · 2024: R$ 77,6 mi · 2025: R$ 85,6 mi.
+  - Receita: cota do ICMS: 2022: R$ 32,7 mi · 2023: R$ 33,2 mi · 2024: R$ 40,7 mi · 2025: R$ 45,0 mi.
+  - Receita: ISS: 2022: R$ 9,9 mi · 2023: R$ 11,7 mi · 2024: R$ 18,2 mi · 2025: R$ 19,0 mi.
+  - Receita: IPTU: 2022: R$ 1,4 mi · 2023: R$ 1,5 mi · 2024: R$ 1,7 mi · 2025: R$ 2,8 mi.
+  - Receita: cota do IPVA: 2022: R$ 6,6 mi · 2023: R$ 6,1 mi · 2024: R$ 5,3 mi · 2025: R$ 5,2 mi.
+  - Receita: ITBI: 2022: R$ 474 mil · 2023: R$ 399 mil · 2024: R$ 317 mil · 2025: R$ 323 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 2,7 mi · 2023: R$ 3,9 mi · 2024: R$ 6,2 mi · 2025: R$ 7,4 mi.
+  - Receita: ITR: 2022: R$ 62.596 · 2023: R$ 113 mil · 2024: R$ 117 mil · 2025: R$ 134 mil.
+  - Receita: cota do IPI-exportação: 2022: R$ 13.292 · 2023: R$ 16.286 · 2024: R$ 40.820 · 2025: R$ 52.950.
+  - Recebido para a educação: Fundeb: 2023: R$ 93,9 mi · 2024: R$ 119,8 mi · 2025: R$ 135,8 mi.
+  - Recebido para a educação: salário-educação: 2023: R$ 1,1 mi · 2024: R$ 4,6 mi · 2025: R$ 5,6 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2023: R$ 2,6 mi · 2024: R$ 2,4 mi · 2025: R$ 1,7 mi.
+  - Recebido para a educação: precatórios do Fundef e do Fundeb: 2024: R$ 20,8 mi · 2025: R$ 1,7 mi.
+  - Recebido para a educação: verba do Estado: 2023: R$ 2,3 mi · 2024: R$ 2,4 mi · 2025: R$ 2,3 mi.
+  - Recebido para a educação: convênios com a União: 2025: R$ 469 mil.
+  - Recebido para a educação: rendimentos de aplicação financeira: 2023: R$ 1,1 mi · 2024: R$ 1,3 mi · 2025: R$ 3,3 mi.
+  - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2023: −R$ 14,1 mi · 2024: R$ 14,3 mi · 2025: −R$ 6,8 mi.
+  - Em caixa em 31/12: precatórios do Fundef e do Fundeb: 2023: −R$ 5,9 mi · 2024: R$ 18,3 mi · 2025: R$ 2,0 mi.
+- **São Miguel dos Campos, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com fundamental: 2021: R$ 47,9 mi · 2022: R$ 75,7 mi · 2023: R$ 92,4 mi · 2024: R$ 99,6 mi · 2025: R$ 107,4 mi.
+  - Gasto com pré-escola: 2021: R$ 4,4 mi · 2022: R$ 4,5 mi · 2023: R$ 5,1 mi · 2024: R$ 5,8 mi · 2025: R$ 10,5 mi.
+  - Gasto com creche: 2021: R$ 3,4 mi · 2022: R$ 4,4 mi · 2023: R$ 8,3 mi · 2024: R$ 13,4 mi · 2025: R$ 18,4 mi.
+  - Gasto com EJA: 2021: R$ 2,1 mi · 2022: R$ 779 mil · 2023: R$ 2,4 mi · 2024: R$ 5,0 mi · 2025: R$ 5,9 mi; a conferir: 2023, mais que o triplo do ano anterior.
+  - Gasto com educação especial: 2022: R$ 435 mil · 2023: R$ 194 mil.
+  - Gasto com médio: 2021: R$ 276 mil · 2024: R$ 42.047 · 2025: R$ 546 mil; a conferir: 2025, mais que o triplo do ano anterior.
+  - Gasto com administração geral da educação: 2025: R$ 460 mil.
+  - Gasto com merenda: 2021: R$ 2,1 mi · 2022: R$ 5,6 mi · 2023: R$ 10,4 mi · 2024: R$ 1,5 mi · 2025: R$ 1,7 mi; a conferir: 2024, menos que um terço do ano anterior.
+  - Gasto com transporte escolar: 2021: R$ 103 mil · 2022: R$ 1,6 mi · 2023: R$ 3,2 mi · 2024: R$ 2,6 mi · 2025: R$ 2,4 mi; a conferir: 2022, mais que o triplo do ano anterior.
+- **São Miguel dos Campos, despesa com educação por tipo, pela contabilidade enviada ao Tesouro, de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
+  - Despesa com educação: pessoal e encargos: 2021: R$ 49,4 mi · 2022: R$ 62,9 mi · 2023: R$ 53,4 mi · 2024: R$ 76,6 mi · 2025: R$ 77,7 mi.
+  - Despesa com educação: custeio (o dia a dia): 2021: R$ 8,8 mi · 2022: R$ 27,6 mi · 2023: R$ 56,1 mi · 2024: R$ 46,0 mi · 2025: R$ 60,1 mi.
+  - Despesa com educação: obras, equipamentos e inversões: 2021: R$ 1,8 mi · 2022: R$ 1,8 mi · 2023: R$ 8,9 mi · 2024: R$ 5,0 mi · 2025: R$ 9,6 mi.
+  - Despesa com educação: contratos por tempo determinado: 2021: R$ 8,2 mi · 2022: R$ 17,4 mi · 2024: R$ 21,8 mi · 2025: R$ 21,8 mi.
+  - Despesa com educação: serviços contratados de empresas: 2021: R$ 2,2 mi · 2022: R$ 11,5 mi · 2023: R$ 15,6 mi · 2024: R$ 32,8 mi · 2025: R$ 46,0 mi.
+  - Despesa com educação: obras e instalações: 2021: R$ 1,8 mi · 2022: R$ 567 mil · 2023: R$ 6,8 mi · 2024: R$ 4,9 mi · 2025: R$ 6,9 mi.
+- **São Miguel dos Campos, com que dinheiro a educação foi paga (fonte de recurso), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
+  - Despesa com educação: paga com recursos livres da prefeitura: 2023: R$ 31,4 mi · 2024: R$ 18,2 mi · 2025: R$ 20,7 mi.
+  - Despesa com educação: paga com o Fundeb: 2023: R$ 73,5 mi · 2024: R$ 92,7 mi · 2025: R$ 106,3 mi.
+  - Despesa com educação: paga com precatórios do Fundef e do Fundeb: 2023: R$ 6,1 mi · 2024: R$ 3,3 mi · 2025: R$ 1,6 mi.
+  - Despesa com educação: paga com o salário-educação: 2023: R$ 983 mil · 2024: R$ 4,4 mi · 2025: R$ 5,9 mi.
+  - Despesa com educação: paga com programas do FNDE (PDDE, merenda, transporte e outros): 2023: R$ 1,4 mi · 2024: R$ 3,1 mi · 2025: R$ 2,6 mi.
+  - Despesa com educação: paga com dinheiro do Estado (convênios e programas): 2023: R$ 3,1 mi · 2024: R$ 2,4 mi · 2025: R$ 2,3 mi.
+- **São Miguel dos Campos, para comparar, de 2021 a 2025:**
+  - Mínimo que a prefeitura devia aplicar em ensino (25%): 2021: R$ 25,2 mi · 2022: R$ 29,9 mi · 2023: R$ 32,0 mi · 2024: R$ 37,5 mi · 2025: R$ 41,4 mi.
+  - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 26,9 mi · 2022: R$ 36,5 mi · 2023: R$ 36,8 mi · 2024: R$ 37,6 mi · 2025: R$ 44,6 mi.
+  - Fundeb em salários da educação (mínimo 70%): 2021: 74,7% · 2022: 73,6% · 2023: 89,8% · 2024: 73,8% · 2025: 70,2%.
+  - Parte da despesa com educação que vai para pessoal: 2021: 82,4% · 2022: 68,1% · 2023: 45,1% · 2024: 60,0% · 2025: 52,7%.
+  - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,0% · 2023: 26,5% · 2024: 14,3% · 2025: 14,1%.
+  - Gasto em educação por aluno (liquidado): 2021: R$ 6.621 · 2022: R$ 9.810 · 2023: R$ 12.421 · 2024: R$ 13.157 · 2025: R$ 16.059.
+- **São Miguel dos Campos, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+- **São Miguel dos Campos, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 1,0 mi e a rede declarou R$ 2,1 mi: R$ 1,1 mi saíram do caixa da prefeitura (52%); 2022, a União mandou R$ 714 mil e a rede declarou R$ 5,6 mi: R$ 4,9 mi saíram do caixa da prefeitura (87%); 2023, a União mandou R$ 1,3 mi e a rede declarou R$ 10,4 mi: R$ 9,0 mi saíram do caixa da prefeitura (87%); 2024, a União mandou R$ 1,6 mi e a rede declarou R$ 1,5 mi: a rede declarou menos do que a União mandou (a conferir); 2025, a União mandou R$ 1,6 mi e a rede declarou R$ 1,7 mi: R$ 169 mil saíram do caixa da prefeitura (10%).
+- **São Miguel dos Campos, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 41 mil e a rede declarou R$ 103 mil: R$ 61 mil saíram do caixa da prefeitura (60%); 2022, a União mandou R$ 132 mil e a rede declarou R$ 1,6 mi: R$ 1,5 mi saíram do caixa da prefeitura (92%); 2023, a União mandou R$ 113 mil e a rede declarou R$ 3,2 mi: R$ 3,0 mi saíram do caixa da prefeitura (96%); 2024, a União mandou R$ 63 mil e a rede declarou R$ 2,6 mi: R$ 2,6 mi saíram do caixa da prefeitura (98%); 2025, a União mandou R$ 114 mil e a rede declarou R$ 2,4 mi: R$ 2,3 mi saíram do caixa da prefeitura (95%).
+- **São Miguel dos Campos, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
 ## São Miguel dos Campos: oportunidades: o que faz entrar mais dinheiro
-- **São Miguel dos Campos, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 2,2 milhões e R$ 2,9 milhões do VAAR em 2027. É estimativa, não promessa. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
-- **São Miguel dos Campos, VAAR: todos os alunos no Saeb (R$ 16 mil a R$ 17 mil por ano).** 93,9% dos alunos fizeram o Saeb de 2025. Cada aluno a mais na prova vale cerca de R$ 236 por ano; chegar a 100% vale cerca de R$ 20 mil. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Gestão Escolar.
-- **São Miguel dos Campos, VAAR: aprendizado dos demais alunos (R$ 13 mil a R$ 14 mil por ano).** Se vierem só de quem não é dos mais vulneráveis, entram cerca de R$ 10 mil por ano, bem menos. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
-- **São Miguel dos Campos, VAAR: aprendizado dos alunos mais vulneráveis (R$ 26 mil a R$ 28 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram cerca de R$ 30 mil por ano: a regra do VAAR paga mais quando quem está atrás avança. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
-- **São Miguel dos Campos, VAAR: mais alunos no aprendizado adequado (R$ 41 mil a R$ 44 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 40 mil por ano: cerca de R$ 821 por aluno que chega lá. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
-- **São Miguel dos Campos, VAAR: reduzir o abandono (R$ 11 mil por ano).** Em 2025, 9 alunos abandonaram a rede. Cada aluno que deixa de abandonar vale cerca de R$ 1.211 por ano no VAAR; levar o abandono a zero vale cerca de R$ 10 mil. Reduzir em parte já rende em parte: a conta é proporcional. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Gestão Escolar.
-- **São Miguel dos Campos, VAAR: informar a situação final de cada aluno no Censo (R$ 33 mil a R$ 36 mil por ano).** 57 alunos ficaram sem situação final (aprovado, reprovado ou abandono) informada no Censo de 2025. Cada aluno registrado vale cerca de R$ 607 por ano no VAAR; registrar todos vale entre R$ 30 mil e R$ 40 mil. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Gestão Escolar.
-- **São Miguel dos Campos, ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano).** No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
-- **São Miguel dos Campos, ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 69 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
-- **São Miguel dos Campos, Fundeb: vagas de pré-escola (R$ 1,5 mi a R$ 2,0 mi por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 217 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 1,5 milhão e R$ 2,0 milhões por ano. É receita, não sobra: a vaga também tem custo. É estimativa, não promessa.
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+- **São Miguel dos Campos, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 2,2 milhões e R$ 2,9 milhões do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
+- **São Miguel dos Campos, VAAR: todos os alunos no Saeb (R$ 16 mil a R$ 17 mil por ano).** 93,9% dos alunos fizeram o Saeb de 2025. Cada aluno a mais na prova vale cerca de R$ 236 por ano; chegar a 100% vale cerca de R$ 20 mil.
+- **São Miguel dos Campos, VAAR: aprendizado dos demais alunos (R$ 13 mil a R$ 14 mil por ano).** Se vierem só de quem não é dos mais vulneráveis, entram cerca de R$ 10 mil por ano, bem menos.
+- **São Miguel dos Campos, VAAR: aprendizado dos alunos mais vulneráveis (R$ 26 mil a R$ 28 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram cerca de R$ 30 mil por ano: a regra do VAAR paga mais quando quem está atrás avança.
+- **São Miguel dos Campos, VAAR: mais alunos no aprendizado adequado (R$ 41 mil a R$ 44 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 40 mil por ano: cerca de R$ 821 por aluno que chega lá.
+- **São Miguel dos Campos, VAAR: reduzir o abandono (R$ 11 mil por ano).** Em 2025, 9 alunos abandonaram a rede. Cada aluno que deixa de abandonar vale cerca de R$ 1.211 por ano no VAAR; levar o abandono a zero vale cerca de R$ 10 mil. Reduzir em parte já rende em parte: a conta é proporcional.
+- **São Miguel dos Campos, VAAR: informar a situação final de cada aluno no Censo (R$ 33 mil a R$ 36 mil por ano).** 57 alunos ficaram sem situação final (aprovado, reprovado ou abandono) informada no Censo de 2025. Cada aluno registrado vale cerca de R$ 607 por ano no VAAR; registrar todos vale entre R$ 30 mil e R$ 40 mil.
+- **São Miguel dos Campos, ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano).** No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano.
+- **São Miguel dos Campos, ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 69 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano.
+- **São Miguel dos Campos, Fundeb: vagas de pré-escola (R$ 1,5 mi a R$ 2,0 mi por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 217 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 1,5 milhão e R$ 2,0 milhões por ano. É receita, não sobra: a vaga também tem custo.
+- **São Miguel dos Campos, recursos do EduTrilha ligados a essas alavancas:** Gestão Escolar; Avaliação e Tutor.
 
 ## São Miguel dos Campos: onde o esforço rende mais (reais por ano para cada aluno alcançado)
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708600/plano) (botão de informação de cada alavanca).
+
 1. **São Miguel dos Campos, VAAR: reduzir o abandono:** R$ 1.211 por ano para cada aluno que deixa de abandonar a escola; 9 alunos a alcançar; todos: R$ 11 mil por ano.
 2. **São Miguel dos Campos, VAAR: mais alunos no aprendizado adequado:** R$ 821 por ano para cada aluno que chega ao adequado; 52 alunos a alcançar; todos: R$ 41 mil a R$ 44 mil por ano.
 3. **São Miguel dos Campos, VAAR: informar a situação final de cada aluno no Censo:** R$ 607 por ano para cada aluno com a situação final informada; 57 alunos a alcançar; todos: R$ 33 mil a R$ 36 mil por ano.
@@ -93,7 +211,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **São Miguel dos Campos, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 7 de 8 (88%). Subiram desde 2023: 6 de 7.
 - **São Miguel dos Campos, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 4 de 4 (100%). Subiram desde 2023: 1 de 2.
 
-Escolas de São Miguel dos Campos pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
+Escolas de São Miguel dos Campos pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **São Miguel dos Campos, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Colegio Municipal Esther Soares Torres (5º ano português, faltam 2,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708600/plano) mostra as escolas por grupo.
 - **São Miguel dos Campos, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal Dr Iramilton Leite (9º ano matemática); Escola Municipal Professora Ana Neri Malheiro de Oliveira (9º ano matemática, faltam 4,9).
 - **São Miguel dos Campos, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal Luzinete e Lindalva Jatoba (9º ano português, faltam 6,3); Escola Municipal Dr Iramilton Leite (9º ano português, faltam 7,0); Escola Municipal Jose Marcos da Rocha (9º ano português, faltam 12,1; 9º ano matemática, faltam 14,8); Colegio Municipal Esther Soares Torres (5º ano matemática, faltam 18,2).
@@ -101,15 +219,30 @@ Escolas de São Miguel dos Campos pelo Saeb de 2025, em grupos pela distância d
 - **São Miguel dos Campos, já no adequado** (média no adequado ou acima): 8 escolas. Escola Municipal Desembargador Jose Fernando Lima Souza (5º ano português; 5º ano matemática); Escola Municipal Dr Iramilton Leite (5º ano português; 5º ano matemática); Escola Municipal Jose Marcos da Rocha (5º ano português; 5º ano matemática); Escola Municipal Professora Ana Neri Malheiro de Oliveira (9º ano português); Escola Municipal Professora Ineide Nogueira Rocha (5º ano português; 5º ano matemática); Escola Municipal Professora Maria Rosa (5º ano português; 5º ano matemática); Escola Municipal Professora Noemia Bastos (5º ano português; 5º ano matemática); Escola Municipal Rui Palmeira (5º ano português; 5º ano matemática).
 - **São Miguel dos Campos, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708600/plano) mostra as escolas por grupo.
 
-O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
+
+## São Miguel dos Campos: PDDE nas escolas da rede
+- **São Miguel dos Campos, PDDE nas escolas municipais em 2025:** R$ 350 mil pagos a 21 de 23 escolas; R$ 39 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **São Miguel dos Campos, escolas com pendência no PDDE em 2025: prefeitura não aderiu ao PDDE no ano (23):** Cei Decite Cavalcante De Sa; Cei Professora Maria Hilca De Sa Teixeira; Centro Municipal De Educacao Infantil Maria Abigail Correia De Sa; Colegio Municipal Esther Soares Torres; Creche Municipal Dona Maria Dos Santos; Creche Municipal Elizabete Quintela Cavalcante; Creche Municipal Josefa Benedita Dos Santos; Creche Municipal Pastora Maria Da Conceicao; Creche Municipal Professora Gilda Raimundo Marques De Souza Santos; Creche Municipal Professora Lourdes Maria Ferreira Dos Santos; Creche Municipal Professora Maria Neide Gouveia De Oliveira; Escola Municipal De Educacao Infantil Professora Linaura Lima Da Silva; Escola Municipal De Educacao Infantil Sao Miguel Arcanjo; Escola Municipal Desembargador Jose Fernando Lima Souza; Escola Municipal Dr Iramilton Leite; Escola Municipal Integral Dionizia Apratto Tenorio; Escola Municipal Jose Marcos Da Rocha; Escola Municipal Luzinete E Lindalva Jatoba; Escola Municipal Professora Ana Neri Malheiro De Oliveira; Escola Municipal Professora Ineide Nogueira Rocha; Escola Municipal Professora Maria Rosa; Escola Municipal Professora Noemia Bastos; Escola Municipal Rui Palmeira. Juntas receberam R$ 350 mil de R$ 389 mil previstos.
+- **São Miguel dos Campos, escolas com pendência no PDDE em 2025: mandato do dirigente do caixa escolar vencido (1):** Centro Municipal De Educacao Infantil Maria Abigail Correia De Sa. Juntas receberam R$ 2 mil de R$ 2 mil previstos.
+- **São Miguel dos Campos, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
+  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
+  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
+  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
+  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
+  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
+  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
+  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
+  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
+- **São Miguel dos Campos, maiores valores do PDDE no ano:** Escola Municipal Professora Ana Neri Malheiro De Oliveira, R$ 51 mil; Escola Municipal Dr Iramilton Leite, R$ 36 mil; Escola Municipal Luzinete E Lindalva Jatoba, R$ 33 mil; Escola Municipal Professora Ineide Nogueira Rocha, R$ 26 mil; Escola Municipal Professora Noemia Bastos, R$ 20 mil.
 
 ## São Miguel dos Campos: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com São Miguel dos Campos que estão à frente de São Miguel dos Campos em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
-- **São Miguel dos Campos, com quem aprender em mudança do Ideb anos iniciais, 2019 a 2025** (São Miguel dos Campos: +0,5): Atalaia está à frente, com +2,0 (6.156 alunos no VAAR, renda R$ 712); Maragogi está à frente, com +1,6 (5.612 alunos no VAAR, renda R$ 834).
-- **São Miguel dos Campos, com quem aprender em crianças de 4 e 5 anos na pré-escola** (São Miguel dos Campos: 86%): Cajueiro está à frente, com 101% (3.167 alunos no VAAR, renda R$ 736); Santana do Ipanema está à frente, com 95% (6.216 alunos no VAAR, renda R$ 721). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
-- **São Miguel dos Campos, com quem aprender em distorção idade-série no fundamental** (São Miguel dos Campos: 9,6%): Pão de Açúcar está à frente, com 2,7% (3.743 alunos no VAAR, renda R$ 738); Boca da Mata está à frente, com 5,3% (3.011 alunos no VAAR, renda R$ 747).
-- **São Miguel dos Campos, com quem aprender em mudança do Ideb anos finais, 2019 a 2025** (São Miguel dos Campos: +0,6): Atalaia está à frente, com +1,6 (6.156 alunos no VAAR, renda R$ 712); Maragogi está à frente, com +1,5 (5.612 alunos no VAAR, renda R$ 834).
+- **São Miguel dos Campos, com quem aprender em mudança do Ideb anos iniciais, 2019 a 2025** (São Miguel dos Campos: +0,5): Atalaia está à frente, com +2,0 (6.156 alunos no VAAR, renda domiciliar média por pessoa R$ 712); Maragogi está à frente, com +1,6 (5.612 alunos no VAAR, renda domiciliar média por pessoa R$ 834).
+- **São Miguel dos Campos, com quem aprender em crianças de 4 e 5 anos na pré-escola** (São Miguel dos Campos: 86%): Cajueiro está à frente, com 101% (3.167 alunos no VAAR, renda domiciliar média por pessoa R$ 736); Santana do Ipanema está à frente, com 95% (6.216 alunos no VAAR, renda domiciliar média por pessoa R$ 721). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
+- **São Miguel dos Campos, com quem aprender em distorção idade-série no fundamental** (São Miguel dos Campos: 9,6%): Pão de Açúcar está à frente, com 2,7% (3.743 alunos no VAAR, renda domiciliar média por pessoa R$ 738); Boca da Mata está à frente, com 5,3% (3.011 alunos no VAAR, renda domiciliar média por pessoa R$ 747).
+- **São Miguel dos Campos, com quem aprender em mudança do Ideb anos finais, 2019 a 2025** (São Miguel dos Campos: +0,6): Atalaia está à frente, com +1,6 (6.156 alunos no VAAR, renda domiciliar média por pessoa R$ 712); Maragogi está à frente, com +1,5 (5.612 alunos no VAAR, renda domiciliar média por pessoa R$ 834).
 
 ## São Miguel dos Campos: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de São Miguel dos Campos, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de São Miguel dos Campos, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2708600/2702405) põe as redes lado a lado.
@@ -117,29 +250,29 @@ Redes de Alagoas com população parecida com a de São Miguel dos Campos, lado 
 - **Delmiro Gouveia, comparada com São Miguel dos Campos** (8.248 alunos contados no VAAR; São Miguel dos Campos tem 7.002): Ideb anos iniciais 5,3 (São Miguel dos Campos: 6,3); Ideb anos finais 4,6 (São Miguel dos Campos: 5,7); aprendizado adequado no 5º ano 35% (São Miguel dos Campos: 56%); alunos alfabetizados no 2º ano 50% (São Miguel dos Campos: 75%); gasto com educação por aluno R$ 12.621 (São Miguel dos Campos: R$ 16.059); VAAR por aluno, 2025 e 2026 R$ 0 (São Miguel dos Campos: R$ 1.706); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.246 (São Miguel dos Campos: R$ 0). Lado a lado no Observatório: [São Miguel dos Campos e Delmiro Gouveia](https://edutrilha.com.br/observatorio/comparar/2708600/2702405).
 - **Coruripe (resultado a conferir), comparada com São Miguel dos Campos** (9.617 alunos contados no VAAR; São Miguel dos Campos tem 7.002): Ideb anos iniciais 10,0 (São Miguel dos Campos: 6,3); Ideb anos finais 8,8 (São Miguel dos Campos: 5,7); aprendizado adequado no 5º ano 100% (São Miguel dos Campos: 56%); alunos alfabetizados no 2º ano 99% (São Miguel dos Campos: 75%); gasto com educação por aluno R$ 13.090 (São Miguel dos Campos: R$ 16.059); VAAR por aluno, 2025 e 2026 R$ 2.005 (São Miguel dos Campos: R$ 1.706); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (São Miguel dos Campos: R$ 0). Lado a lado no Observatório: [São Miguel dos Campos e Coruripe](https://edutrilha.com.br/observatorio/comparar/2708600/2702306).
 - **Santana do Ipanema, comparada com São Miguel dos Campos** (6.216 alunos contados no VAAR; São Miguel dos Campos tem 7.002): Ideb anos iniciais 5,4 (São Miguel dos Campos: 6,3); Ideb anos finais 4,6 (São Miguel dos Campos: 5,7); aprendizado adequado no 5º ano 38% (São Miguel dos Campos: 56%); alunos alfabetizados no 2º ano 58% (São Miguel dos Campos: 75%); gasto com educação por aluno R$ 12.019 (São Miguel dos Campos: R$ 16.059); VAAR por aluno, 2025 e 2026 R$ 965 (São Miguel dos Campos: R$ 1.706); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 431 (São Miguel dos Campos: R$ 0). Lado a lado no Observatório: [São Miguel dos Campos e Santana do Ipanema](https://edutrilha.com.br/observatorio/comparar/2708600/2708006).
-- **Mediana das redes municipais do estado, para comparar com São Miguel dos Campos:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
+- **Mediana das redes municipais do estado, para comparar com São Miguel dos Campos:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
 ## São Miguel dos Campos: posição entre as redes municipais de Alagoas
-- **São Miguel dos Campos, Ideb anos iniciais (2025):** 6,3; 44º de 102; mediana 6,2. Fonte: Inep.
-- **São Miguel dos Campos, mudança do Ideb anos iniciais, 2019 a 2025:** +0,5; 84º de 101; mediana +1,1. Fonte: Inep.
-- **São Miguel dos Campos, Ideb anos finais (2025):** 5,7; 20º de 101; mediana 5,0. Fonte: Inep.
-- **São Miguel dos Campos, mudança do Ideb anos finais, 2019 a 2025:** +0,6; 52º de 100; mediana +0,7. Fonte: Inep.
-- **São Miguel dos Campos, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 56%; 50º de 102; mediana 54%. Fonte: Saeb/Inep.
-- **São Miguel dos Campos, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 38%; 22º de 102; mediana 24%. Fonte: Saeb/Inep.
+- **São Miguel dos Campos, Ideb anos iniciais (2025):** 6,3; 44º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **São Miguel dos Campos, mudança do Ideb anos iniciais, 2019 a 2025:** +0,5; 84º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **São Miguel dos Campos, Ideb anos finais (2025):** 5,7; 20º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **São Miguel dos Campos, mudança do Ideb anos finais, 2019 a 2025:** +0,6; 52º de 100; mediana +0,7. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **São Miguel dos Campos, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 56%; 50º de 102; mediana 54%. Fonte: [Saeb/Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
+- **São Miguel dos Campos, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 38%; 22º de 102; mediana 24%. Fonte: [Saeb/Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **São Miguel dos Campos, alunos alfabetizados no 2º ano:** 75%; 34º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
-- **São Miguel dos Campos, distorção idade-série no fundamental:** 9,6%; 61º de 102; mediana 8,6%. Fonte: Inep.
-- **São Miguel dos Campos, crianças de 0 a 3 anos na creche:** 50%; 44º de 102; mediana 46%. Fonte: Censo Escolar e IBGE.
-- **São Miguel dos Campos, crianças de 4 e 5 anos na pré-escola:** 86%; 78º de 102; mediana 91%. Fonte: Censo Escolar e IBGE.
-- **São Miguel dos Campos, tempo integral nos anos iniciais (rede municipal):** 56%; 28º de 102; mediana 35%. Fonte: Censo Escolar.
-- **São Miguel dos Campos, aulas com formação adequada, anos iniciais:** 84%; 24º de 102; mediana 72%. Fonte: Inep.
-- **São Miguel dos Campos, aulas com formação adequada, anos finais:** 78%; 4º de 102; mediana 50%. Fonte: Inep.
-- **São Miguel dos Campos, VAAR por aluno, 2025 e 2026:** R$ 1.706; 30º de 102; mediana R$ 1.394. Fonte: FNDE.
-- **São Miguel dos Campos, VAAR que deixou de entrar por aluno, 2025 e 2026:** R$ 0; 1º de 102; mediana R$ 0. Fonte: estimativa EduTrilha pela regra do VAAR.
-- **São Miguel dos Campos, gasto com educação por aluno (2025):** R$ 16.059; 20º de 102, do maior para o menor; mediana R$ 13.677. Fonte: Tesouro/Siconfi.
+- **São Miguel dos Campos, distorção idade-série no fundamental:** 9,6%; 61º de 102; mediana 8,6%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **São Miguel dos Campos, crianças de 0 a 3 anos na creche:** 50%; 44º de 102; mediana 46%. Fonte: [Censo Escolar e IBGE](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **São Miguel dos Campos, crianças de 4 e 5 anos na pré-escola:** 86%; 78º de 102; mediana 91%. Fonte: [Censo Escolar e IBGE](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **São Miguel dos Campos, tempo integral nos anos iniciais (rede municipal):** 56%; 28º de 102; mediana 35%. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **São Miguel dos Campos, aulas com formação adequada, anos iniciais:** 84%; 24º de 102; mediana 72%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **São Miguel dos Campos, aulas com formação adequada, anos finais:** 78%; 4º de 102; mediana 50%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **São Miguel dos Campos, VAAR por aluno, 2025 e 2026:** R$ 1.706; 30º de 102; mediana R$ 1.394. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **São Miguel dos Campos, VAAR que deixou de entrar por aluno, 2025 e 2026:** R$ 0; 1º de 102; 50 das 102 redes perderam. Fonte: estimativa EduTrilha pela regra do VAAR.
+- **São Miguel dos Campos, gasto com educação por aluno (2025):** R$ 16.059; 20º de 102, do maior para o menor; mediana R$ 13.677. Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **São Miguel dos Campos, Fundeb por aluno (2025):** R$ 12.038; 41º de 102, do maior para o menor; mediana R$ 11.716. Fonte: Tesouro Nacional.
-- **São Miguel dos Campos, receita corrente por habitante (2025):** R$ 8.642; 48º de 102, do maior para o menor; mediana R$ 8.447. Fonte: Siconfi.
-- **São Miguel dos Campos, alunos por turma:** 23,4; 30º de 102, do maior para o menor; mediana 21,5. Fonte: Censo Escolar.
-- **São Miguel dos Campos, renda por habitante, por mês (2022):** R$ 913; 9º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
+- **São Miguel dos Campos, receita corrente por habitante (2025):** R$ 8.642; 48º de 102, do maior para o menor; mediana R$ 8.447. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **São Miguel dos Campos, alunos por turma:** 23,4; 30º de 102, do maior para o menor; mediana 21,5. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **São Miguel dos Campos, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 913; 9º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **São Miguel dos Campos, pessoas no CadÚnico:** 66%; 92º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
 ## São Miguel dos Campos: quem oferece a educação no município
@@ -149,9 +282,9 @@ Redes de Alagoas com população parecida com a de São Miguel dos Campos, lado 
 
 ## São Miguel dos Campos: outros indicadores (professores, trajetória dos alunos, o município)
 - **São Miguel dos Campos, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 12.371; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: Siope.
-  - Gasto por aluno na pré-escola (2025): R$ 8.781; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: Siope.
-  - Gasto por aluno no fundamental (2025): R$ 19.555; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: Siope.
+  - Gasto por aluno na creche (2025): R$ 12.371; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 8.781; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 19.555; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com educação, % do PIB do município (2023): 7,7%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
 - **São Miguel dos Campos, professores**
   - Salário médio de professor, 40 horas (2025): R$ 2.506; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
@@ -174,6 +307,7 @@ Redes de Alagoas com população parecida com a de São Miguel dos Campos, lado 
   - População rural (2022): 4,1%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
 ## São Miguel dos Campos: perguntas que o gestor faz
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto São Miguel dos Campos recebeu do VAAR?**
 R$ 15,3 mi de 2023 a 2026 (2023: R$ 1,2 mi · 2024: R$ 2,2 mi · 2025: R$ 5,4 mi · 2026: R$ 6,6 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.706 por aluno: 30º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
@@ -181,7 +315,7 @@ R$ 15,3 mi de 2023 a 2026 (2023: R$ 1,2 mi · 2024: R$ 2,2 mi · 2025: R$ 5,4 mi
 Pela estimativa da regra, não: a rede recebeu o que a regra permitia em 2025 e 2026.
 
 **Quanto São Miguel dos Campos deve receber do VAAR em 2027?**
-Pela estimativa, a rede deve receber entre R$ 2,2 milhões e R$ 2,9 milhões do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
+Pela estimativa, a rede deve receber entre R$ 2,2 milhões e R$ 2,9 milhões do VAAR em 2027. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
 
 **O que São Miguel dos Campos pode fazer para ganhar mais dinheiro para a educação?**
 As alavancas de maior valor: Fundeb: vagas de pré-escola (R$ 1,5 mi a R$ 2,0 mi por ano); ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano); ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 69 mil por ano). São estimativas, não promessa. Vaga nova e tempo integral também têm custo.
@@ -203,209 +337,263 @@ Nas telas de São Miguel dos Campos: [Resultados](https://edutrilha.com.br/obser
 
 
 ## São Miguel dos Campos: o que não se sabe
-- Todos os indicadores desta ficha têm dado.
+- Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
+
+## São Miguel dos Campos: como ler o bloco de cada escola
+Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada número diz o ano; o que falta não aparece ou diz por quê.
+- **Ideb:** índice do Inep, de 0 a 10. Ideb = aprendizagem × aprovação: a aprendizagem é a nota padronizada do Saeb (de 0 a 10, feita das médias de português e matemática) e a aprovação é o rendimento da etapa (de 0 a 100%). Cada bloco mostra as edições 2019, 2021, 2023 e 2025, com essa composição. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Edição sem nota:** "não divulgado pelo Inep por participantes insuficientes no Saeb" é o ND da legenda do Inep (há também ND*, a pedido; ND**, situação adversa na aplicação; ND***, 20% ou mais do material extraviado); "a escola não tinha a etapa" quer dizer que o Inep não tem linha da escola naquela edição; "sem nota divulgada", que o Inep não publicou nota nem motivo.
+- **Trajetória (regra do EduTrilha):** compara a primeira edição com nota desde 2019 com a última, e as duas últimas com nota. Diferença menor que 0,3: estável; queda de 0,7 ou mais: queda grande. "Pela aprendizagem" ou "pela aprovação" diz qual parte pesou mais: a mudança do Ideb é dividida em duas partes que somam a mudança toda (a da nota, com a aprovação média das duas edições, e a da aprovação, com a nota média), a mesma conta do cartão 'O que puxou o Ideb' do Observatório.
+- **Saeb e o adequado:** médias de português e matemática do Saeb, por escola (Inep). O corte do adequado é a proposta do Todos pela Educação (2006), não uma régua do Inep: 5º ano, 200 em português e 225 em matemática; 9º ano, 275 e 300. Fonte: [Todos pela Educação](https://todospelaeducacao.org.br/).
+- **Faixas (do EduTrilha):** até 5 pontos abaixo do corte, perto de chegar; de 5 a 25, no caminho; mais de 25, muito atrás.
+- **Fluxo:** dos alunos da etapa, quantos foram aprovados, reprovados ou abandonaram; a série aparece quando a aprovação dela fica 10 pontos ou mais abaixo da etapa. Fonte: [Inep, taxas de rendimento](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar).
+- **Indicadores do Inep por escola:** formação adequada (parte das aulas dadas por professor com licenciatura na área da aula); permanência dos professores (regularidade, de 0 a 5: quanto o corpo docente se manteve na escola nos últimos 5 anos); professores com esforço alto (níveis 5 e 6 do indicador de esforço: muitas turmas, escolas, etapas e alunos); distorção idade-série (alunos com 2 anos ou mais de atraso); Inse (nível socioeconômico dos alunos, de 1 a 8); complexidade de gestão (de 1 a 6: porte, turnos, etapas); horas de aula por dia e alunos por turma. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Perfil e escola:** matrículas, turmas, professores, itens do prédio, computadores, transporte, equipe, conselho e grêmio são o que a escola declarou ao Censo. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **A conferir (regra do EduTrilha):** salas declaradas acima de duas vezes as turmas mais 5, ou matrículas que dobram ou caem à metade de um ano para o outro (escolas com 30 alunos ou mais). O número é o que a escola declarou; falta conferir com ela.
 
 ## São Miguel dos Campos: cada escola da rede
-25 escolas da rede municipal de São Miguel dos Campos no Censo recente, em ordem de nome.
+25 escolas da rede municipal de São Miguel dos Campos no Censo recente, em ordem de nome. A legenda está na seção anterior.
 
-### Cei Decite Cavalcante de Sa (São Miguel dos Campos, Inep 27054861)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054861).
-- **Perfil (Censo 2025):** urbana; 91 alunos; 5 turmas (18,2 alunos por turma); 5 professores; matrículas por etapa: creche 91; 91 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
+### [CEI Decite Cavalcante de Sa](https://edutrilha.com.br/observatorio/escola/27054861) (São Miguel dos Campos, Inep 27054861)
+- **Perfil (Censo 2025):** creche; urbana; 91 alunos (142 em 2023); 5 turmas; 5 professores; 91 em tempo integral; educação especial: 7 alunos, 8% (rede municipal: 7,0%); complexidade de gestão (Inep) 1 de 6.
+- **Escola (Censo 2025):** falta biblioteca ou sala de leitura e rampa; tem parque infantil, banheiro infantil, sala de repouso, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, banheiro acessível e sala de atendimento especializado; transporte escolar público para 25 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2024: R$ 0 (R$ 4,8 mil devidos e não pagos); 2025: R$ 0 (R$ 4,6 mil devidos e não pagos). Saldo em conta no dia da consulta: R$ 3,2 mil. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Cei Professora Maria Hilca de Sa Teixeira (São Miguel dos Campos, Inep 27054853)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054853).
-- **Perfil (Censo 2025):** rural; 88 alunos; 5 turmas (17,6 alunos por turma); 12 professores; matrículas por etapa: creche 88; 88 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
+### [CEI Professora Maria Hilca de Sa Teixeira](https://edutrilha.com.br/observatorio/escola/27054853) (São Miguel dos Campos, Inep 27054853)
+- **Perfil (Censo 2025):** creche; rural; 88 alunos (133 em 2023); 5 turmas; 12 professores; 88 em tempo integral; educação especial: 6 alunos, 7% (rede municipal: 7,0%); complexidade de gestão (Inep) 1 de 6.
+- **Escola (Censo 2025):** falta biblioteca ou sala de leitura e rampa; tem parque infantil, banheiro infantil, sala de repouso, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, banheiro acessível e sala de atendimento especializado; transporte escolar público para 82 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2024: R$ 0 (R$ 8,2 mil devidos e não pagos); 2025: R$ 10,7 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 39,7 mil. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Centro Municipal de Educacao Infantil Maria Abigail Correia de Sa (São Miguel dos Campos, Inep 27055892)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055892).
-- **Perfil (Censo 2025):** urbana; 96 alunos; 6 turmas (16,0 alunos por turma); 8 professores; matrículas por etapa: creche 42, pré-escola 54; 96 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
+### [Centro Municipal de Educacao Infantil Maria Abigail Correia de Sa](https://edutrilha.com.br/observatorio/escola/27055892) (São Miguel dos Campos, Inep 27055892)
+- **Perfil (Censo 2025):** creche e pré-escola; urbana; 96 alunos (44 em 2024); 6 turmas; 8 professores; 96 em tempo integral; educação especial: 5 alunos, 5% (rede municipal: 7,0%); complexidade de gestão (Inep) 1 de 6.
+- **Escola (Censo 2025):** falta parque infantil, biblioteca ou sala de leitura e banheiro acessível; tem banheiro infantil, sala de repouso, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, rampa e sala de atendimento especializado; transporte escolar público para 53 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2025: R$ 1,8 mil. Em 2025: PDDE. Saldo em conta no dia da consulta: R$ 36,5 mil. Em 2025, o PDDE Info apontava: mandato do dirigente do caixa escolar vencido; prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Centro Municipal de Educacao Infantil Professora Maria Cicera dos Santos Silva (São Miguel dos Campos, Inep 27056465)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27056465).
-- **Perfil (Censo 2025):** urbana; 66 alunos; 6 turmas (11,0 alunos por turma); 5 professores; matrículas por etapa: creche 66; 66 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
+### [Centro Municipal de Educacao Infantil Professora Maria Cicera dos Santos Silva](https://edutrilha.com.br/observatorio/escola/27056465) (São Miguel dos Campos, Inep 27056465)
+- **Perfil (Censo 2025):** creche; urbana; 66 alunos; 6 turmas; 5 professores; 66 em tempo integral; educação especial: 1 alunos, 2% (rede municipal: 7,0%); complexidade de gestão (Inep) 1 de 6.
+- **Escola (Censo 2025):** falta parque infantil e biblioteca ou sala de leitura; tem banheiro infantil, sala de repouso, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, banheiro acessível, rampa e sala de atendimento especializado; transporte escolar público para 39 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Colegio Municipal Esther Soares Torres (São Miguel dos Campos, Inep 27043550)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043550).
-- **Perfil (Censo 2025):** anos iniciais; urbana; 313 alunos; 12 turmas (26,1 alunos por turma); 12 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 313; 313 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 74%; regularidade dos professores 1,2 de 5; distorção idade-série nos anos iniciais 3,2%.
-- **Ideb dos anos iniciais:** 2025: 5,5.
-- **Ideb dos anos finais:** 2019: 4,5 · 2021: 4,8. Só histórico: no Censo de 2025 a escola não oferece mais os anos finais.
-- **Saeb 2025, 5º ano, português:** média 197; por pouco do adequado; faltam 2,8 pontos para o adequado; aprovação 100%; Ideb 5,5; 313 matrículas na etapa. A Colegio Municipal Esther Soares Torres ficou a 2,8 pontos do adequado em Língua Portuguesa no 5º ano: está entre as que mais rápido podem virar.
-- **Saeb 2025, 5º ano, matemática:** média 207; no caminho; faltam 18,2 pontos para o adequado; aprovação 100%; Ideb 5,5; 313 matrículas na etapa. A Colegio Municipal Esther Soares Torres está a 18,2 pontos do adequado em Matemática no 5º ano.
+### [Colegio Municipal Esther Soares Torres](https://edutrilha.com.br/observatorio/escola/27043550) (São Miguel dos Campos, Inep 27043550)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 313 alunos (368 em 2019); 12 turmas (alunos por turma: 26,1 nos anos iniciais); 12 professores; 313 em tempo integral; horas de aula por dia: 8,1 nos anos iniciais; educação especial: 31 alunos, 10% (rede municipal: 7,0%); nível socioeconômico dos alunos (Inse, Inep) 4 de 8; complexidade de gestão (Inep) 1 de 6.
+- **Ideb dos anos iniciais:** 2019: sem nota divulgada · 2021: sem nota divulgada · 2023: não divulgado pelo Inep por participantes insuficientes no Saeb · 2025: 5,5 (aprendizagem 5,49 × aprovação 100%; português 197,2; matemática 206,8).
+- **Saeb 2025, 5º ano:** português 197,2 (adequado a partir de 200: faltam 2,8, perto de chegar); matemática 206,8 (adequado a partir de 225: faltam 18,2, no caminho).
+- **Ideb dos anos finais:** 2019: 4,5 (aprendizagem 4,93 × aprovação 91%; português 248,6; matemática 247,1) · 2021: 4,8 (aprendizagem 4,82 × aprovação 100%; português 243,7; matemática 245,3) · 2023: a escola não tinha a etapa · 2025: a escola não tinha a etapa. Trajetória: subiu 0,3 no último ciclo (2019 a 2021), pela aprovação. Só histórico: no Censo de 2025 a escola não oferece mais os anos finais.
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 74% nos anos iniciais; professores com curso superior: 83% nos anos iniciais; permanência dos professores na escola (regularidade, Inep) 1,2 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 25% nos anos iniciais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 3,2% nos anos iniciais.
+- **Escola (Censo 2025):** falta laboratório de informática e laboratório de ciências; tem água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa e sala de atendimento especializado; 50 computadores ou tablets para os alunos; transporte escolar público para 171 alunos; equipe declarada: com psicólogo, bibliotecário e assistente social; sem fonoaudiólogo e coordenador pedagógico; conselho escolar: sim; grêmio estudantil: não.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 15,4 mil; 2022: R$ 32,8 mil; 2023: R$ 9,1 mil; 2024: R$ 11,1 mil; 2025: R$ 10,8 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 19. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
-### Creche Municipal Dona Maria dos Santos (São Miguel dos Campos, Inep 27233200)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27233200).
-- **Perfil (Censo 2025):** urbana; 203 alunos; 13 turmas (15,6 alunos por turma); 13 professores; matrículas por etapa: creche 203; 191 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
-- **Professores e trajetória:** regularidade dos professores 3,1 de 5.
+### [Creche Municipal Dona Maria dos Santos](https://edutrilha.com.br/observatorio/escola/27233200) (São Miguel dos Campos, Inep 27233200)
+- **Perfil (Censo 2025):** creche; urbana; 203 alunos (105 em 2019); 13 turmas; 13 professores; 191 em tempo integral; educação especial: 13 alunos, 6% (rede municipal: 7,0%); complexidade de gestão (Inep) 1 de 6.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 3,1 de 5.
+- **Escola (Censo 2025):** falta parque infantil e biblioteca ou sala de leitura; tem banheiro infantil, sala de repouso, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, banheiro acessível, rampa e sala de atendimento especializado; transporte escolar público para 70 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 7,9 mil; 2022: R$ 7,3 mil; 2023: R$ 30,6 mil; 2024: R$ 10,0 mil; 2025: R$ 9,8 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 11,6 mil. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Creche Municipal Elizabete Quintela Cavalcante (São Miguel dos Campos, Inep 27053970)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053970).
-- **Perfil (Censo 2025):** urbana; 68 alunos; 5 turmas (13,6 alunos por turma); 5 professores; matrículas por etapa: creche 68; 68 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
-- **Professores e trajetória:** regularidade dos professores 2,2 de 5.
+### [Creche Municipal Elizabete Quintela Cavalcante](https://edutrilha.com.br/observatorio/escola/27053970) (São Miguel dos Campos, Inep 27053970)
+- **Perfil (Censo 2025):** creche; urbana; 68 alunos (49 em 2021); 5 turmas; 5 professores; 68 em tempo integral; educação especial: 3 alunos, 4% (rede municipal: 7,0%); complexidade de gestão (Inep) 1 de 6.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 2,2 de 5.
+- **Escola (Censo 2025):** falta biblioteca ou sala de leitura e banheiro acessível; tem parque infantil, banheiro infantil, sala de repouso, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, rampa e sala de atendimento especializado; transporte escolar público para 25 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2022: R$ 2,0 mil; 2023: R$ 6,4 mil; 2024: R$ 3,8 mil; 2025: R$ 6,2 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 30,8 mil. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **A conferir com a escola:** Matrículas mais que dobraram de 2021 para 2022 (49 → 101).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Creche Municipal Josefa Benedita dos Santos (São Miguel dos Campos, Inep 27226883)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226883).
-- **Perfil (Censo 2025):** urbana; 213 alunos; 14 turmas (15,2 alunos por turma); 14 professores; matrículas por etapa: creche 213; 126 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
-- **Professores e trajetória:** regularidade dos professores 2,8 de 5.
+### [Creche Municipal Josefa Benedita dos Santos](https://edutrilha.com.br/observatorio/escola/27226883) (São Miguel dos Campos, Inep 27226883)
+- **Perfil (Censo 2025):** creche; urbana; 213 alunos (291 em 2019); 14 turmas; 14 professores; 126 em tempo integral; educação especial: 9 alunos, 4% (rede municipal: 7,0%); complexidade de gestão (Inep) 2 de 6.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 2,8 de 5.
+- **Escola (Censo 2025):** falta biblioteca ou sala de leitura e rampa; tem parque infantil, banheiro infantil, sala de repouso, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, banheiro acessível e sala de atendimento especializado; transporte escolar público para 66 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 11,1 mil; 2022: R$ 10,5 mil; 2023: R$ 7,3 mil (R$ 20,0 mil devidos e não pagos); 2024: R$ 30,9 mil; 2025: R$ 10,0 mil. Em 2025: PDDE e PDDE QUALIDADE. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Creche Municipal Pastora Maria da Conceicao (São Miguel dos Campos, Inep 27053938)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053938).
-- **Perfil (Censo 2025):** rural; 90 alunos; 6 turmas (15,0 alunos por turma); 6 professores; matrículas por etapa: creche 90; 90 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
-- **Professores e trajetória:** regularidade dos professores 3,1 de 5.
+### [Creche Municipal Pastora Maria da Conceicao](https://edutrilha.com.br/observatorio/escola/27053938) (São Miguel dos Campos, Inep 27053938)
+- **Perfil (Censo 2025):** creche; rural; 90 alunos (95 em 2021); 6 turmas; 6 professores; 90 em tempo integral; educação especial: 6 alunos, 7% (rede municipal: 7,0%); complexidade de gestão (Inep) 1 de 6.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 3,1 de 5.
+- **Escola (Censo 2025):** falta biblioteca ou sala de leitura e rampa; tem parque infantil, banheiro infantil, sala de repouso, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, banheiro acessível e sala de atendimento especializado; transporte escolar público para 27 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2022: R$ 4,4 mil (R$ 25,9 mil devidos e não pagos); 2023: R$ 5,9 mil; 2024: R$ 9,9 mil; 2025: R$ 9,9 mil (R$ 25,9 mil devidos e não pagos). Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 33,7 mil. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Creche Municipal Professora Gilda Raimundo Marques de Souza Santos (São Miguel dos Campos, Inep 27054144)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054144).
-- **Perfil (Censo 2025):** urbana; 171 alunos; 11 turmas (15,5 alunos por turma); 11 professores; matrículas por etapa: creche 171; 171 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 4,0. **Falta:** quadra de esportes, internet para os alunos, banheiro acessível, rampa.
+### [Creche Municipal Professora Gilda Raimundo Marques de Souza Santos](https://edutrilha.com.br/observatorio/escola/27054144) (São Miguel dos Campos, Inep 27054144)
+- **Perfil (Censo 2025):** creche; urbana; 171 alunos (127 em 2022); 11 turmas; 11 professores; 171 em tempo integral; educação especial: 5 alunos, 3% (rede municipal: 7,0%); complexidade de gestão (Inep) 1 de 6.
+- **Escola (Censo 2025):** falta banheiro acessível e rampa; tem parque infantil, banheiro infantil, sala de repouso, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura e sala de atendimento especializado; transporte escolar público para 80 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2023: R$ 0 (R$ 24,5 mil devidos e não pagos); 2024: R$ 0 (R$ 4,5 mil devidos e não pagos); 2025: R$ 0 (R$ 5,2 mil devidos e não pagos). Saldo em conta no dia da consulta: R$ 5,8 mil. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Creche Municipal Professora Lourdes Maria Ferreira dos Santos (São Miguel dos Campos, Inep 27051196)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27051196).
-- **Perfil (Censo 2025):** urbana; 236 alunos; 15 turmas (15,7 alunos por turma); 14 professores; matrículas por etapa: creche 236; 147 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 3,3, acessibilidade 8,0. **Falta:** quadra de esportes, internet para os alunos, rampa.
-- **Professores e trajetória:** regularidade dos professores 2,4 de 5.
+### [Creche Municipal Professora Lourdes Maria Ferreira dos Santos](https://edutrilha.com.br/observatorio/escola/27051196) (São Miguel dos Campos, Inep 27051196)
+- **Perfil (Censo 2025):** creche; urbana; 236 alunos (180 em 2019); 15 turmas; 14 professores; 147 em tempo integral; educação especial: 7 alunos, 3% (rede municipal: 7,0%); complexidade de gestão (Inep) 2 de 6.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 2,4 de 5.
+- **Escola (Censo 2025):** falta rampa; tem parque infantil, banheiro infantil, sala de repouso, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, banheiro acessível e sala de atendimento especializado; transporte escolar público para 82 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 0 (R$ 5,4 mil devidos e não pagos); 2022: R$ 0 (R$ 6,1 mil devidos e não pagos); 2023: R$ 10,7 mil; 2024: R$ 10,4 mil; 2025: R$ 10,5 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 33,7 mil. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Creche Municipal Professora Maria Neide Gouveia de Oliveira (São Miguel dos Campos, Inep 27049965)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049965).
-- **Perfil (Censo 2025):** urbana; 222 alunos; 13 turmas (17,1 alunos por turma); 14 professores; matrículas por etapa: creche 222; 87 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, rampa.
-- **Professores e trajetória:** regularidade dos professores 2,5 de 5.
+### [Creche Municipal Professora Maria Neide Gouveia de Oliveira](https://edutrilha.com.br/observatorio/escola/27049965) (São Miguel dos Campos, Inep 27049965)
+- **Perfil (Censo 2025):** creche; urbana; 222 alunos (278 em 2019); 13 turmas; 14 professores; 87 em tempo integral; educação especial: 15 alunos, 7% (rede municipal: 7,0%); complexidade de gestão (Inep) 2 de 6.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 2,5 de 5.
+- **Escola (Censo 2025):** falta parque infantil, biblioteca ou sala de leitura e rampa; tem banheiro infantil, sala de repouso, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, banheiro acessível e sala de atendimento especializado; transporte escolar público para 43 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 12,0 mil (R$ 3,3 mil devidos e não pagos); 2022: R$ 10,7 mil; 2023: R$ 27,3 mil; 2024: R$ 10,5 mil; 2025: R$ 10,0 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 4,6 mil. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Escola Municipal de Educacao Infantil Professora Linaura Lima da Silva (São Miguel dos Campos, Inep 27047610)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27047610).
-- **Perfil (Censo 2025):** urbana; 447 alunos; 24 turmas (18,6 alunos por turma); 16 professores; matrículas por etapa: pré-escola 447; 44 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
-- **Professores e trajetória:** regularidade dos professores 3,3 de 5.
+### [Escola Municipal de Educacao Infantil Professora Linaura Lima da Silva](https://edutrilha.com.br/observatorio/escola/27047610) (São Miguel dos Campos, Inep 27047610)
+- **Perfil (Censo 2025):** pré-escola; urbana; 447 alunos (486 em 2019); 24 turmas; 16 professores; 44 em tempo integral; educação especial: 48 alunos, 11% (rede municipal: 7,0%); complexidade de gestão (Inep) 2 de 6.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 3,3 de 5.
+- **Escola (Censo 2025):** falta sala de repouso e biblioteca ou sala de leitura; tem parque infantil, banheiro infantil, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, banheiro acessível, rampa e sala de atendimento especializado; transporte escolar público para 257 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 23,9 mil; 2022: R$ 61,1 mil; 2023: R$ 21,9 mil; 2024: R$ 15,4 mil; 2025: R$ 15,6 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 90. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Escola Municipal de Educacao Infantil Sao Miguel Arcanjo (São Miguel dos Campos, Inep 27215857)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27215857).
-- **Perfil (Censo 2025):** urbana; 226 alunos; 13 turmas (17,4 alunos por turma); 9 professores; matrículas por etapa: pré-escola 226; 26 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 7,3, acessibilidade 6,0. **Falta:** internet para os alunos, banheiro acessível.
-- **Professores e trajetória:** regularidade dos professores 2,5 de 5.
+### [Escola Municipal de Educacao Infantil Sao Miguel Arcanjo](https://edutrilha.com.br/observatorio/escola/27215857) (São Miguel dos Campos, Inep 27215857)
+- **Perfil (Censo 2025):** pré-escola; urbana; 226 alunos (250 em 2019); 13 turmas; 9 professores; 26 em tempo integral; educação especial: 26 alunos, 12% (rede municipal: 7,0%); complexidade de gestão (Inep) 2 de 6.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 2,5 de 5.
+- **Escola (Censo 2025):** falta parque infantil, sala de repouso e banheiro acessível; tem banheiro infantil, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, rampa e sala de atendimento especializado; transporte escolar público para 184 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 0 (R$ 5,9 mil devidos e não pagos); 2022: R$ 9,3 mil; 2023: R$ 6,2 mil (R$ 23,3 mil devidos e não pagos); 2024: R$ 32,8 mil; 2025: R$ 9,5 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 42. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Escola Municipal Desembargador Jose Fernando Lima Souza (São Miguel dos Campos, Inep 27226310)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27226310).
-- **Perfil (Censo 2025):** anos iniciais; urbana; 637 alunos; 26 turmas (24,5 alunos por turma); 27 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 637; 591 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 10,0, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 88%; regularidade dos professores 2,6 de 5; distorção idade-série nos anos iniciais 4,9%.
-- **Ideb dos anos iniciais:** 2019: 5,4 · 2021: 5,9 · 2023: 5,8 · 2025: 6,4.
-- **Ideb dos anos finais:** 2019: 4,9. Só histórico: no Censo de 2025 a escola não oferece mais os anos finais.
-- **Saeb 2025, 5º ano, português:** média 218; já no adequado; aprovação 100%; Ideb 6,4; 637 matrículas na etapa. A Escola Municipal Desembargador Jose Fernando Lima Souza já está no adequado em Língua Portuguesa no 5º ano (média 217,5). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 239; já no adequado; aprovação 100%; Ideb 6,4; 637 matrículas na etapa. A Escola Municipal Desembargador Jose Fernando Lima Souza já está no adequado em Matemática no 5º ano (média 238,6). O próximo passo é manter e aprofundar.
+### [Escola Municipal Desembargador Jose Fernando Lima Souza](https://edutrilha.com.br/observatorio/escola/27226310) (São Miguel dos Campos, Inep 27226310)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 637 alunos (1.171 em 2019); 26 turmas (alunos por turma: 24,5 nos anos iniciais); 27 professores; 591 em tempo integral; horas de aula por dia: 7,7 nos anos iniciais; educação especial: 50 alunos, 8% (rede municipal: 7,0%); nível socioeconômico dos alunos (Inse, Inep) 3 de 8; complexidade de gestão (Inep) 2 de 6.
+- **Ideb dos anos iniciais:** 2019: 5,4 (aprendizagem 6,07 × aprovação 89%; português 204,3; matemática 230,2) · 2021: 5,9 (aprendizagem 5,94 × aprovação 100%; português 206,2; matemática 221,3) · 2023: 5,8 (aprendizagem 5,82 × aprovação 100%; português 200,1; matemática 220,8) · 2025: 6,4 (aprendizagem 6,47 × aprovação 100%; português 217,5; matemática 238,6). Trajetória: subiu 1,0 desde 2019, pela aprovação; subiu 0,6 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 5º ano:** português 217,5 (adequado a partir de 200: já no adequado); matemática 238,6 (adequado a partir de 225: já no adequado).
+- **Ideb dos anos finais:** 2019: 4,9 (aprendizagem 5,24 × aprovação 94%; português 253,7; matemática 260,5) · 2021: sem nota divulgada · 2023: a escola não tinha a etapa · 2025: a escola não tinha a etapa. Só histórico: no Censo de 2025 a escola não oferece mais os anos finais.
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 99,7%, reprovação 0,3%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 88% nos anos iniciais; professores com curso superior: 89% nos anos iniciais; permanência dos professores na escola (regularidade, Inep) 2,6 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 18% nos anos iniciais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 4,9% nos anos iniciais.
+- **Escola (Censo 2025):** tem água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, quadra de esportes, laboratório de informática, laboratório de ciências, internet para os alunos, banheiro acessível, rampa e sala de atendimento especializado; 62 computadores ou tablets para os alunos; transporte escolar público para 454 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim; grêmio estudantil: não.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 51,8 mil; 2022: R$ 41,1 mil; 2023: R$ 10,4 mil; 2024: R$ 20,7 mil; 2025: R$ 19,9 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 39. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
-### Escola Municipal Dr Iramilton Leite (São Miguel dos Campos, Inep 27043630)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043630).
-- **Perfil (Censo 2025):** anos iniciais, anos finais; urbana; 757 alunos; 23 turmas (32,9 alunos por turma); 33 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 179, anos finais 578; 220 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 2,0, acessibilidade 10,0. **Falta:** quadra de esportes.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; nos anos finais 75%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos iniciais 3,9%; nos anos finais 16,6%.
-- **Ideb dos anos iniciais:** 2019: 5,6 · 2021: 5,6 · 2023: 6,2 · 2025: 6,7.
-- **Ideb dos anos finais:** 2019: 5,1 · 2021: 4,9 · 2025: 5,7.
-- **Saeb 2025, 9º ano, português:** média 268; no caminho; faltam 7,0 pontos para o adequado; aprovação 100%; Ideb 5,7; 578 matrículas na etapa. A Escola Municipal Dr Iramilton Leite está a 7,0 pontos do adequado em Língua Portuguesa no 9º ano.
-- **Saeb 2025, 9º ano, matemática:** média 275; por pouco do próximo nível; aprovação 100%; Ideb 5,7; 578 matrículas na etapa. A Escola Municipal Dr Iramilton Leite ficou a 0,0 ponto do nível 4 do Saeb em Matemática no 9º ano; o adequado está a 25,0 pontos.
-- **Saeb 2025, 5º ano, português:** média 233; já no adequado; aprovação 100%; Ideb 6,7; 179 matrículas na etapa. A Escola Municipal Dr Iramilton Leite já está no adequado em Língua Portuguesa no 5º ano (média 232,7). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 234; já no adequado; aprovação 100%; Ideb 6,7; 179 matrículas na etapa. A Escola Municipal Dr Iramilton Leite já está no adequado em Matemática no 5º ano (média 234,5). O próximo passo é manter e aprofundar.
+### [Escola Municipal Dr Iramilton Leite](https://edutrilha.com.br/observatorio/escola/27043630) (São Miguel dos Campos, Inep 27043630)
+- **Perfil (Censo 2025):** anos iniciais e anos finais; urbana; 757 alunos (740 em 2019); 23 turmas (alunos por turma: 25,6 nos anos iniciais e 36,1 nos anos finais); 33 professores; 220 em tempo integral; horas de aula por dia: 5,6 nos anos iniciais e 5,0 nos anos finais; educação especial: 46 alunos, 6% (rede municipal: 7,0%); nível socioeconômico dos alunos (Inse, Inep) 4 de 8; complexidade de gestão (Inep) 3 de 6.
+- **Ideb dos anos iniciais:** 2019: 5,6 (aprendizagem 5,80 × aprovação 97%; português 196,9; matemática 223,0) · 2021: 5,6 (aprendizagem 5,60 × aprovação 100%; português 196,4; matemática 213,1) · 2023: 6,2 (aprendizagem 6,21 × aprovação 100%; português 212,4; matemática 229,5) · 2025: 6,7 (aprendizagem 6,67 × aprovação 100%; português 232,7; matemática 234,5). Trajetória: subiu 1,1 desde 2019, pela aprendizagem; subiu 0,5 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 5º ano:** português 232,7 (adequado a partir de 200: já no adequado); matemática 234,5 (adequado a partir de 225: já no adequado).
+- **Ideb dos anos finais:** 2019: 5,1 (aprendizagem 5,49 × aprovação 92%; português 261,6; matemática 267,9) · 2021: 4,9 (aprendizagem 4,99 × aprovação 97%; português 249,8; matemática 249,7) · 2023: não divulgado pelo Inep por participantes insuficientes no Saeb · 2025: 5,7 (aprendizagem 5,72 × aprovação 100%; português 268,0; matemática 275,0). Trajetória: subiu 0,6 desde 2019, pela aprovação; subiu 0,8 no último ciclo (2021 a 2025), pela aprendizagem.
+- **Saeb 2025, 9º ano:** português 268,0 (adequado a partir de 275: faltam 7,0, no caminho); matemática 275,0 (adequado a partir de 300: faltam 25,0, muito atrás).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%; anos finais: aprovação 99,8%, reprovação 0,2%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 100% nos anos iniciais e 75% nos anos finais; professores com curso superior: 100% nos anos iniciais e 96% nos anos finais; permanência dos professores na escola (regularidade, Inep) 3,1 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 22% nos anos iniciais e 65% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 3,9% nos anos iniciais e 16,6% nos anos finais.
+- **Escola (Censo 2025):** falta refeitório, quadra de esportes, laboratório de informática e laboratório de ciências; tem água potável, banheiro, cozinha, biblioteca ou sala de leitura, internet para os alunos, banheiro acessível, rampa e sala de atendimento especializado; 100 computadores ou tablets para os alunos; transporte escolar público para 266 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim; grêmio estudantil: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 28,4 mil; 2022: R$ 60,0 mil; 2023: R$ 27,7 mil; 2024: R$ 26,9 mil (R$ 13,0 mil devidos e não pagos); 2025: R$ 35,8 mil (R$ 3,0 mil devidos e não pagos). Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 13. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
-### Escola Municipal Integral Dionizia Apratto Tenorio (São Miguel dos Campos, Inep 27044181)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044181).
-- **Perfil (Censo 2025):** urbana; 284 alunos; 14 turmas (20,3 alunos por turma); 14 professores; matrículas por etapa: pré-escola 284; 284 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 10,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível.
-- **Professores e trajetória:** regularidade dos professores 2,8 de 5.
+### [Escola Municipal Integral Dionizia Apratto Tenorio](https://edutrilha.com.br/observatorio/escola/27044181) (São Miguel dos Campos, Inep 27044181)
+- **Perfil (Censo 2025):** pré-escola; urbana; 284 alunos (374 em 2019); 14 turmas; 14 professores; 284 em tempo integral; educação especial: 30 alunos, 11% (rede municipal: 7,0%); complexidade de gestão (Inep) 1 de 6.
+- **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 2,8 de 5.
+- **Escola (Censo 2025):** falta parque infantil, biblioteca ou sala de leitura e banheiro acessível; tem banheiro infantil, sala de repouso, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, rampa e sala de atendimento especializado; transporte escolar público para 141 alunos; equipe declarada: com psicólogo e coordenador pedagógico; sem bibliotecário, assistente social e fonoaudiólogo; conselho escolar: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 20,2 mil; 2022: R$ 21,9 mil; 2023: R$ 36,7 mil; 2024: R$ 12,0 mil; 2025: R$ 13,8 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 10,4 mil. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Escola Municipal Jose Marcos da Rocha (São Miguel dos Campos, Inep 27044157)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044157).
-- **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 273 alunos; 14 turmas (19,5 alunos por turma); 16 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 42, anos iniciais 123, anos finais 98, EJA 10; 111 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 71%; nos anos finais 67%; regularidade dos professores 2,2 de 5; distorção idade-série nos anos iniciais 4,1%; nos anos finais 22,4%.
-- **Ideb dos anos iniciais:** 2019: 5,2 · 2021: 5,8 · 2023: 6,8 · 2025: 6,6.
-- **Ideb dos anos finais:** 2023: 4,9 · 2025: 5,8.
-- **Saeb 2025, 9º ano, português:** média 263; no caminho; faltam 12,1 pontos para o adequado; aprovação 100%; Ideb 5,8; 98 matrículas na etapa. A Escola Municipal Jose Marcos da Rocha está a 12,1 pontos do adequado em Língua Portuguesa no 9º ano.
-- **Saeb 2025, 9º ano, matemática:** média 285; no caminho; faltam 14,8 pontos para o adequado; aprovação 100%; Ideb 5,8; 98 matrículas na etapa. A Escola Municipal Jose Marcos da Rocha está a 14,8 pontos do adequado em Matemática no 9º ano.
-- **Saeb 2025, 5º ano, português:** média 226; já no adequado; aprovação 100%; Ideb 6,6; 123 matrículas na etapa. A Escola Municipal Jose Marcos da Rocha já está no adequado em Língua Portuguesa no 5º ano (média 226,4). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 238; já no adequado; aprovação 100%; Ideb 6,6; 123 matrículas na etapa. A Escola Municipal Jose Marcos da Rocha já está no adequado em Matemática no 5º ano (média 238,4). O próximo passo é manter e aprofundar.
+### [Escola Municipal Jose Marcos da Rocha](https://edutrilha.com.br/observatorio/escola/27044157) (São Miguel dos Campos, Inep 27044157)
+- **Perfil (Censo 2025):** anos iniciais e anos finais; rural; 273 alunos (265 em 2019); 14 turmas (alunos por turma: 24,6 nos anos iniciais e 24,5 nos anos finais); 16 professores; 111 em tempo integral; horas de aula por dia: 5,5 nos anos iniciais e 6,1 nos anos finais; educação especial: 27 alunos, 10% (rede municipal: 7,0%); nível socioeconômico dos alunos (Inse, Inep) 3 de 8; complexidade de gestão (Inep) 4 de 6.
+- **Ideb dos anos iniciais:** 2019: 5,2 (aprendizagem 5,57 × aprovação 93%; português 192,9; matemática 214,6) · 2021: 5,8 (aprendizagem 5,82 × aprovação 100%; português 197,3; matemática 223,7) · 2023: 6,8 (aprendizagem 6,76 × aprovação 100%; português 231,2; matemática 240,5) · 2025: 6,6 (aprendizagem 6,63 × aprovação 100%; português 226,4; matemática 238,4). Trajetória: subiu 1,4 desde 2019, pela aprendizagem; estável no último ciclo (2023 a 2025).
+- **Saeb 2025, 5º ano:** português 226,4 (adequado a partir de 200: já no adequado); matemática 238,4 (adequado a partir de 225: já no adequado).
+- **Ideb dos anos finais:** 2019: sem nota divulgada · 2021: não divulgado pelo Inep por participantes insuficientes no Saeb · 2023: 4,9 (aprendizagem 5,06 × aprovação 96%; português 255,7; matemática 247,6) · 2025: 5,8 (aprendizagem 5,80 × aprovação 100%; português 262,9; matemática 285,2). Trajetória: subiu 0,9 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 9º ano:** português 262,9 (adequado a partir de 275: faltam 12,1, no caminho); matemática 285,2 (adequado a partir de 300: faltam 14,8, no caminho).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%; anos finais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 71% nos anos iniciais e 67% nos anos finais; professores com curso superior: 100% nos anos iniciais e 100% nos anos finais; permanência dos professores na escola (regularidade, Inep) 2,2 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 43% nos anos iniciais e 75% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 4,1% nos anos iniciais e 22,4% nos anos finais.
+- **Escola (Censo 2025):** falta laboratório de informática e laboratório de ciências; tem água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa e sala de atendimento especializado; 24 computadores ou tablets para os alunos; transporte escolar público para 33 alunos; equipe declarada: com psicólogo, bibliotecário, assistente social e coordenador pedagógico; sem fonoaudiólogo; conselho escolar: sim; grêmio estudantil: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 10,5 mil; 2022: R$ 33,9 mil; 2023: R$ 15,3 mil; 2024: R$ 23,4 mil; 2025: R$ 16,0 mil. Em 2025: PDDE e PDDE QUALIDADE. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
-### Escola Municipal Luzinete e Lindalva Jatoba (São Miguel dos Campos, Inep 27221733)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27221733).
-- **Perfil (Censo 2025):** anos finais; urbana; 1.124 alunos; 35 turmas (32,1 alunos por turma); 51 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 808, EJA 316; 190 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
-- **Professores e trajetória:** aulas com formação adequada nos anos finais 77%; regularidade dos professores 2,7 de 5; distorção idade-série nos anos finais 13,9%.
-- **Ideb dos anos iniciais:** 2019: 6,2 · 2021: 6,8. Só histórico: no Censo de 2025 a escola não oferece mais os anos iniciais.
-- **Ideb dos anos finais:** 2019: 5,0 · 2021: 5,1 · 2025: 5,6.
-- **Saeb 2025, 9º ano, português:** média 269; no caminho; faltam 6,3 pontos para o adequado; aprovação 100%; Ideb 5,6; 808 matrículas na etapa. A Escola Municipal Luzinete e Lindalva Jatoba está a 6,3 pontos do adequado em Língua Portuguesa no 9º ano.
-- **Saeb 2025, 9º ano, matemática:** média 269; muito atrás, com muito espaço para subir; faltam 31,4 pontos para o adequado; aprovação 100%; Ideb 5,6; 808 matrículas na etapa. A Escola Municipal Luzinete e Lindalva Jatoba está 31,4 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
+### [Escola Municipal Luzinete e Lindalva Jatoba](https://edutrilha.com.br/observatorio/escola/27221733) (São Miguel dos Campos, Inep 27221733)
+- **Perfil (Censo 2025):** anos finais; urbana; 1.124 alunos (954 em 2019); 35 turmas (alunos por turma: 36,7 nos anos finais); 51 professores; 190 em tempo integral; horas de aula por dia: 4,9 nos anos finais; educação especial: 52 alunos, 5% (rede municipal: 7,0%); nível socioeconômico dos alunos (Inse, Inep) 3 de 8; complexidade de gestão (Inep) 5 de 6.
+- **Ideb dos anos iniciais:** 2019: 6,2 (aprendizagem 6,34 × aprovação 98%; português 219,5; matemática 229,7) · 2021: 6,8 (aprendizagem 6,80 × aprovação 100%; português 233,5; matemática 240,8) · 2023: a escola não tinha a etapa · 2025: a escola não tinha a etapa. Trajetória: subiu 0,6 no último ciclo (2019 a 2021), pela aprendizagem. Só histórico: no Censo de 2025 a escola não oferece mais os anos iniciais.
+- **Ideb dos anos finais:** 2019: 5,0 (aprendizagem 5,40 × aprovação 93%; português 258,2; matemática 265,8) · 2021: 5,1 (aprendizagem 5,11 × aprovação 100%; português 253,6; matemática 252,7) · 2023: não divulgado pelo Inep por participantes insuficientes no Saeb · 2025: 5,6 (aprendizagem 5,62 × aprovação 100%; português 268,7; matemática 268,6). Trajetória: subiu 0,6 desde 2019, pela aprovação; subiu 0,5 no último ciclo (2021 a 2025), pela aprendizagem.
+- **Saeb 2025, 9º ano:** português 268,7 (adequado a partir de 275: faltam 6,3, no caminho); matemática 268,6 (adequado a partir de 300: faltam 31,4, muito atrás).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos finais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 77% nos anos finais; professores com curso superior: 100% nos anos finais; permanência dos professores na escola (regularidade, Inep) 2,7 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 68% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 13,9% nos anos finais.
+- **Escola (Censo 2025):** falta laboratório de informática e laboratório de ciências; tem água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa e sala de atendimento especializado; 64 computadores ou tablets para os alunos; transporte escolar público para 552 alunos; equipe declarada: com psicólogo, bibliotecário, assistente social e coordenador pedagógico; sem fonoaudiólogo; conselho escolar: sim; grêmio estudantil: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 42,7 mil; 2022: R$ 60,7 mil; 2023: R$ 22,9 mil; 2024: R$ 20,9 mil (R$ 13,0 mil devidos e não pagos); 2025: R$ 32,5 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 21. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
-### Escola Municipal Mario Soares Palmeira (São Miguel dos Campos, Inep 27043606)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043606).
-- **Perfil (Censo 2024):** anos finais; urbana; 767 alunos; 24 turmas (32,0 alunos por turma); 37 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 407, EJA 360; 12 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
-- **Professores e trajetória:** aulas com formação adequada nos anos finais 75%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos finais 20,6%.
-- **Ideb dos anos finais:** 2019: 5,5 · 2021: 5,6 · 2023: 5,5. Sem Ideb em 2025.
-- Sem resultado do Saeb de 2025 por disciplina no banco.
+### [Escola Municipal Mario Soares Palmeira](https://edutrilha.com.br/observatorio/escola/27043606) (São Miguel dos Campos, Inep 27043606)
+- **Perfil (Censo 2024):** anos finais; urbana; 767 alunos (1.003 em 2019); 24 turmas (alunos por turma: 34,6 nos anos finais); 37 professores; 12 em tempo integral; horas de aula por dia: 4,7 nos anos finais; educação especial: 29 alunos, 4% (rede municipal: 7,0%); nível socioeconômico dos alunos (Inse, Inep) 3 de 8; complexidade de gestão (Inep) 5 de 6.
+- **Ideb dos anos finais:** 2019: 5,5 (aprendizagem 5,62 × aprovação 97%; português 264,1; matemática 273,1) · 2021: 5,6 (aprendizagem 5,62 × aprovação 100%; português 270,5; matemática 266,4) · 2023: 5,5 (aprendizagem 5,51 × aprovação 100%; português 270,7; matemática 260,1) · 2025: a escola não tinha a etapa. Trajetória: estável desde 2019; estável no último ciclo (2021 a 2023).
+- **Fluxo em 2024 (Inep, taxas de rendimento):** anos finais: aprovação 97,7%, reprovação 0,5%, abandono 1,8% (abandono em 2022: 0,3%).
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 75% nos anos finais; professores com curso superior: 100% nos anos finais; permanência dos professores na escola (regularidade, Inep) 3,3 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 81% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 20,6% nos anos finais.
+- **Escola (Censo 2024):** falta laboratório de informática e laboratório de ciências; tem água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa e sala de atendimento especializado; 72 computadores ou tablets para os alunos; transporte escolar público para 416 alunos; equipe declarada: com psicólogo, bibliotecário e coordenador pedagógico; sem assistente social e fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
 
-### Escola Municipal Professora Ana Neri Malheiro de Oliveira (São Miguel dos Campos, Inep 27053741)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27053741).
-- **Perfil (Censo 2025):** anos finais; urbana; 1.441 alunos; 44 turmas (32,8 alunos por turma); 67 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos finais 977, EJA 464; 242 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 6,7, tecnologia 10,0, esporte 8,7, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
-- **Professores e trajetória:** aulas com formação adequada nos anos finais 81%; regularidade dos professores 3,1 de 5; distorção idade-série nos anos finais 16,3%.
-- **Ideb dos anos finais:** 2023: 5,8 · 2025: 5,8.
-- **Saeb 2025, 9º ano, português:** média 281; já no adequado; aprovação 100%; Ideb 5,8; 977 matrículas na etapa. A Escola Municipal Professora Ana Neri Malheiro de Oliveira já está no adequado em Língua Portuguesa no 9º ano (média 280,6). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 9º ano, matemática:** média 270; por pouco do próximo nível; faltam 4,9 pontos para o nível 4; aprovação 100%; Ideb 5,8; 977 matrículas na etapa. A Escola Municipal Professora Ana Neri Malheiro de Oliveira ficou a 4,9 pontos do nível 4 do Saeb em Matemática no 9º ano; o adequado está a 29,9 pontos.
+### [Escola Municipal Professora Ana Neri Malheiro de Oliveira](https://edutrilha.com.br/observatorio/escola/27053741) (São Miguel dos Campos, Inep 27053741)
+- **Perfil (Censo 2025):** anos finais; urbana; 1.441 alunos (1.073 em 2021); 44 turmas (alunos por turma: 36,2 nos anos finais); 67 professores; 242 em tempo integral; horas de aula por dia: 5,1 nos anos finais; educação especial: 83 alunos, 6% (rede municipal: 7,0%); nível socioeconômico dos alunos (Inse, Inep) 3 de 8; complexidade de gestão (Inep) 5 de 6.
+- **Ideb dos anos finais:** 2019: a escola não tinha a etapa · 2021: não divulgado pelo Inep por participantes insuficientes no Saeb · 2023: 5,8 (aprendizagem 5,76 × aprovação 100%; português 272,4; matemática 273,0) · 2025: 5,8 (aprendizagem 5,84 × aprovação 100%; português 280,6; matemática 270,1). Trajetória: estável no último ciclo (2023 a 2025).
+- **Saeb 2025, 9º ano:** português 280,6 (adequado a partir de 275: já no adequado); matemática 270,1 (adequado a partir de 300: faltam 29,9, muito atrás).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos finais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 81% nos anos finais; professores com curso superior: 100% nos anos finais; permanência dos professores na escola (regularidade, Inep) 3,1 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 78% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 16,3% nos anos finais.
+- **Escola (Censo 2025):** falta refeitório e laboratório de informática; tem água potável, banheiro, cozinha, biblioteca ou sala de leitura, quadra de esportes, laboratório de ciências, internet para os alunos, banheiro acessível, rampa e sala de atendimento especializado; 76 computadores ou tablets para os alunos; transporte escolar público para 533 alunos; equipe declarada: com psicólogo, bibliotecário, assistente social e coordenador pedagógico; sem fonoaudiólogo; conselho escolar: sim; grêmio estudantil: sim.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2022: R$ 59,4 mil; 2023: R$ 31,9 mil; 2024: R$ 38,4 mil (R$ 13,0 mil devidos e não pagos); 2025: R$ 51,1 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 10,5 mil. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
-### Escola Municipal Professora Ineide Nogueira Rocha (São Miguel dos Campos, Inep 27319016)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27319016).
-- **Perfil (Censo 2025):** anos iniciais; urbana; 711 alunos; 30 turmas (23,7 alunos por turma); 39 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: anos iniciais 498, EJA 213; 150 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 81%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 5,8%.
-- **Ideb dos anos iniciais:** 2019: 6,1 · 2021: 5,5 · 2023: 6,1 · 2025: 6,4.
-- **Saeb 2025, 5º ano, português:** média 217; já no adequado; aprovação 100%; Ideb 6,4; 498 matrículas na etapa. A Escola Municipal Professora Ineide Nogueira Rocha já está no adequado em Língua Portuguesa no 5º ano (média 217,1). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 235; já no adequado; aprovação 100%; Ideb 6,4; 498 matrículas na etapa. A Escola Municipal Professora Ineide Nogueira Rocha já está no adequado em Matemática no 5º ano (média 235,4). O próximo passo é manter e aprofundar.
+### [Escola Municipal Professora Ineide Nogueira Rocha](https://edutrilha.com.br/observatorio/escola/27319016) (São Miguel dos Campos, Inep 27319016)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 711 alunos (825 em 2019); 30 turmas (alunos por turma: 24,9 nos anos iniciais); 39 professores; 150 em tempo integral; horas de aula por dia: 5,3 nos anos iniciais; educação especial: 57 alunos, 8% (rede municipal: 7,0%); nível socioeconômico dos alunos (Inse, Inep) 3 de 8; complexidade de gestão (Inep) 5 de 6.
+- **Ideb dos anos iniciais:** 2019: 6,1 (aprendizagem 6,21 × aprovação 98%; português 210,9; matemática 231,3) · 2021: 5,5 (aprendizagem 5,56 × aprovação 99%; português 192,0; matemática 215,1) · 2023: 6,1 (aprendizagem 6,09 × aprovação 100%; português 208,3; matemática 227,6) · 2025: 6,4 (aprendizagem 6,40 × aprovação 100%; português 217,1; matemática 235,4). Trajetória: subiu 0,3 desde 2019, pela aprendizagem; subiu 0,3 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 5º ano:** português 217,1 (adequado a partir de 200: já no adequado); matemática 235,4 (adequado a partir de 225: já no adequado).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 81% nos anos iniciais; professores com curso superior: 91% nos anos iniciais; permanência dos professores na escola (regularidade, Inep) 2,5 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 23% nos anos iniciais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 5,8% nos anos iniciais.
+- **Escola (Censo 2025):** falta laboratório de informática e laboratório de ciências; tem água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa e sala de atendimento especializado; 60 computadores ou tablets para os alunos; transporte escolar público para 175 alunos; equipe declarada: com psicólogo, bibliotecário, assistente social e coordenador pedagógico; sem fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 18,9 mil; 2022: R$ 65,1 mil; 2023: R$ 28,5 mil; 2024: R$ 27,9 mil; 2025: R$ 26,0 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 193. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
-### Escola Municipal Professora Maria Rosa (São Miguel dos Campos, Inep 27044050)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044050).
-- **Perfil (Censo 2025):** anos iniciais; urbana; 510 alunos; 20 turmas (25,5 alunos por turma); 16 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 510; 128 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. **Falta:** rampa.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 100%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 2,4%.
-- **Ideb dos anos iniciais:** 2019: 6,0 · 2021: 5,6 · 2023: 6,1 · 2025: 6,4.
-- **Saeb 2025, 5º ano, português:** média 219; já no adequado; aprovação 100%; Ideb 6,4; 510 matrículas na etapa. A Escola Municipal Professora Maria Rosa já está no adequado em Língua Portuguesa no 5º ano (média 219,0). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 235; já no adequado; aprovação 100%; Ideb 6,4; 510 matrículas na etapa. A Escola Municipal Professora Maria Rosa já está no adequado em Matemática no 5º ano (média 235,4). O próximo passo é manter e aprofundar.
+### [Escola Municipal Professora Maria Rosa](https://edutrilha.com.br/observatorio/escola/27044050) (São Miguel dos Campos, Inep 27044050)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 510 alunos (847 em 2019); 20 turmas (alunos por turma: 25,5 nos anos iniciais); 16 professores; 128 em tempo integral; horas de aula por dia: 5,2 nos anos iniciais; educação especial: 34 alunos, 7% (rede municipal: 7,0%); nível socioeconômico dos alunos (Inse, Inep) 4 de 8; complexidade de gestão (Inep) 2 de 6.
+- **Ideb dos anos iniciais:** 2019: 6,0 (aprendizagem 6,01 × aprovação 99%; português 207,9; matemática 223,3) · 2021: 5,6 (aprendizagem 5,71 × aprovação 98%; português 201,2; matemática 214,1) · 2023: 6,1 (aprendizagem 6,09 × aprovação 100%; português 212,9; matemática 222,9) · 2025: 6,4 (aprendizagem 6,44 × aprovação 100%; português 219,0; matemática 235,4). Trajetória: subiu 0,4 desde 2019, pela aprendizagem; subiu 0,3 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 5º ano:** português 219,0 (adequado a partir de 200: já no adequado); matemática 235,4 (adequado a partir de 225: já no adequado).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 100% nos anos iniciais; professores com curso superior: 100% nos anos iniciais; permanência dos professores na escola (regularidade, Inep) 3,5 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 19% nos anos iniciais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 2,4% nos anos iniciais.
+- **Escola (Censo 2025):** falta laboratório de informática, laboratório de ciências e rampa; tem água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível e sala de atendimento especializado; 60 computadores ou tablets para os alunos; transporte escolar público para 474 alunos; equipe declarada: com psicólogo, assistente social e coordenador pedagógico; sem bibliotecário e fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 26,2 mil; 2022: R$ 49,0 mil; 2023: R$ 17,0 mil; 2024: R$ 21,9 mil; 2025: R$ 16,8 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 6. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
-### Escola Municipal Professora Noemia Bastos (São Miguel dos Campos, Inep 27044165)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27044165).
-- **Perfil (Censo 2025):** anos iniciais; urbana; 529 alunos; 24 turmas (22,0 alunos por turma); 25 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 138, anos iniciais 391; 216 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 86%; regularidade dos professores 3,0 de 5; distorção idade-série nos anos iniciais 5,1%.
-- **Ideb dos anos iniciais:** 2021: 6,0 · 2023: 6,0 · 2025: 6,1.
-- **Saeb 2025, 5º ano, português:** média 205; já no adequado; aprovação 100%; Ideb 6,1; 391 matrículas na etapa. A Escola Municipal Professora Noemia Bastos já está no adequado em Língua Portuguesa no 5º ano (média 205,3). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 100%; Ideb 6,1; 391 matrículas na etapa. A Escola Municipal Professora Noemia Bastos já está no adequado em Matemática no 5º ano (média 228,2). O próximo passo é manter e aprofundar.
+### [Escola Municipal Professora Noemia Bastos](https://edutrilha.com.br/observatorio/escola/27044165) (São Miguel dos Campos, Inep 27044165)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 529 alunos (499 em 2019); 24 turmas (alunos por turma: 24,4 nos anos iniciais); 25 professores; 216 em tempo integral; horas de aula por dia: 5,6 nos anos iniciais; educação especial: 41 alunos, 8% (rede municipal: 7,0%); nível socioeconômico dos alunos (Inse, Inep) 4 de 8; complexidade de gestão (Inep) 3 de 6.
+- **Ideb dos anos iniciais:** 2019: não divulgado pelo Inep por participantes insuficientes no Saeb · 2021: 6,0 (aprendizagem 6,01 × aprovação 100%; português 202,6; matemática 228,4) · 2023: 6,0 (aprendizagem 6,05 × aprovação 100%; português 204,4; matemática 229,0) · 2025: 6,1 (aprendizagem 6,05 × aprovação 100%; português 205,3; matemática 228,2). Trajetória: estável desde 2021; estável no último ciclo (2023 a 2025).
+- **Saeb 2025, 5º ano:** português 205,3 (adequado a partir de 200: já no adequado); matemática 228,2 (adequado a partir de 225: já no adequado).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 86% nos anos iniciais; professores com curso superior: 100% nos anos iniciais; permanência dos professores na escola (regularidade, Inep) 3,0 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 26% nos anos iniciais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 5,1% nos anos iniciais.
+- **Escola (Censo 2025):** falta laboratório de informática e laboratório de ciências; tem água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa e sala de atendimento especializado; 26 computadores ou tablets para os alunos; transporte escolar público para 204 alunos; equipe declarada: com psicólogo, bibliotecário, assistente social e coordenador pedagógico; sem fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 20,9 mil; 2022: R$ 34,3 mil; 2023: R$ 44,3 mil; 2024: R$ 20,1 mil; 2025: R$ 20,4 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 1,1 mil. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
-### Escola Municipal Rui Palmeira (São Miguel dos Campos, Inep 27043843)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27043843).
-- **Perfil (Censo 2025):** anos iniciais; urbana; 382 alunos; 15 turmas (25,5 alunos por turma); 17 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos iniciais 382; 169 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 3,3, tecnologia 10,0, esporte 10,0, acessibilidade 10,0. Não falta nenhum dos itens básicos olhados.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 62%; regularidade dos professores 2,5 de 5; distorção idade-série nos anos iniciais 5,8%.
-- **Ideb dos anos iniciais:** 2019: 5,7 · 2021: 5,6 · 2023: 6,1 · 2025: 6,3.
-- **Saeb 2025, 5º ano, português:** média 218; já no adequado; aprovação 100%; Ideb 6,3; 382 matrículas na etapa. A Escola Municipal Rui Palmeira já está no adequado em Língua Portuguesa no 5º ano (média 218,1). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 100%; Ideb 6,3; 382 matrículas na etapa. A Escola Municipal Rui Palmeira já está no adequado em Matemática no 5º ano (média 228,5). O próximo passo é manter e aprofundar.
+### [Escola Municipal Rui Palmeira](https://edutrilha.com.br/observatorio/escola/27043843) (São Miguel dos Campos, Inep 27043843)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 382 alunos (564 em 2019); 15 turmas (alunos por turma: 25,5 nos anos iniciais); 17 professores; 169 em tempo integral; horas de aula por dia: 5,6 nos anos iniciais; educação especial: 41 alunos, 11% (rede municipal: 7,0%); nível socioeconômico dos alunos (Inse, Inep) 4 de 8; complexidade de gestão (Inep) 2 de 6.
+- **Ideb dos anos iniciais:** 2019: 5,7 (aprendizagem 6,05 × aprovação 95%; português 203,8; matemática 229,5) · 2021: 5,6 (aprendizagem 5,60 × aprovação 100%; português 196,4; matemática 213,2) · 2023: 6,1 (aprendizagem 6,05 × aprovação 100%; português 210,8; matemática 223,0) · 2025: 6,3 (aprendizagem 6,29 × aprovação 100%; português 218,1; matemática 228,5). Trajetória: subiu 0,6 desde 2019, pela aprovação; estável no último ciclo (2023 a 2025).
+- **Saeb 2025, 5º ano:** português 218,1 (adequado a partir de 200: já no adequado); matemática 228,5 (adequado a partir de 225: já no adequado).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 62% nos anos iniciais; professores com curso superior: 94% nos anos iniciais; permanência dos professores na escola (regularidade, Inep) 2,5 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 18% nos anos iniciais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 5,8% nos anos iniciais.
+- **Escola (Censo 2025):** falta laboratório de informática e laboratório de ciências; tem água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa e sala de atendimento especializado; 64 computadores ou tablets para os alunos; transporte escolar público para 143 alunos; equipe declarada: com psicólogo, bibliotecário, assistente social e coordenador pedagógico; sem fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2021: R$ 24,0 mil; 2022: R$ 46,1 mil; 2023: R$ 24,5 mil; 2024: R$ 13,2 mil; 2025: R$ 13,1 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 5. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
 Escolas que já foram da rede municipal de São Miguel dos Campos e não aparecem no Censo de 2024 nem no de 2025 (fecharam, mudaram de rede ou pararam de informar): Escola Municipal Imaculada Conceicao, Escola Municipal Joao Sampaio, Escola Municipal Jose Nogueira Mendes, Escola Municipal Maria Abigail Correia de Sa, Escola Municipal Professora Maria Nildes Alves de Moura, Escola Municipal Valdemar Cavalcante, Escola Municipal Visconde de Sinimbu.
+
+## São Miguel dos Campos: de onde vêm os números desta ficha
+Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
+- **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
+- **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
+- **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
+- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
+- **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
+- **Indicador Criança Alfabetizada/Inep:** quem produz o dado: Inep, com a avaliação de alfabetização do 2º ano. De onde o EduTrilha tirou: resultados publicados pelo Inep.
+- **Inep, indicadores educacionais:** quem produz o dado: Inep, com o Censo Escolar e os questionários do Saeb. De onde o EduTrilha tirou: planilhas de indicadores educacionais no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais
+- **Censo Escolar e IBGE:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; e o IBGE (população). De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE; a divisão é conta do EduTrilha. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados
+- **Censo Escolar:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep. De onde o EduTrilha tirou: microdados e resultados do Censo Escolar no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados
+- **estimativa EduTrilha pela regra do VAAR:** quem produz o dado: EduTrilha, pela regra do VAAR, com dados do Inep e do FNDE. De onde o EduTrilha tirou: conta do EduTrilha.
+- **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
+- **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
+- **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
+- **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

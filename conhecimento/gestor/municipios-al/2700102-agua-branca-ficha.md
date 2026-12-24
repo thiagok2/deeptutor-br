@@ -1,5 +1,5 @@
 # Água Branca (AL): ficha da rede municipal
-Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
+Dados do banco do Observatório EduTrilha de 24/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## Água Branca: como está a rede, em poucas linhas
 - **Água Branca, em uma frase:** Ideb dos anos iniciais acima da mediana do estado (6,2); subiu desde 2019; VAAR por aluno acima da mediana. A maior oportunidade de dinheiro estimada é Fundeb: alunos em tempo integral (R$ 1,4 mi a R$ 1,7 mi por ano).
@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Onde Água Branca mais precisa avançar:** tempo integral nos anos iniciais (94º de 102); distorção idade-série no fundamental (93º de 102). Lista completa em 'deficiências'.
 
 ## Água Branca: onde ver no Observatório EduTrilha
-- **Telas de Água Branca no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2700102), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700102/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700102/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700102/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700102/plano). Quando indicar uma tela ao gestor, use estes links.
+- **Telas de Água Branca no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2700102), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700102/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700102/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700102/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700102/plano).
 
 ## Água Branca: deficiências: onde a rede está atrás
 - **Água Branca, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -35,6 +35,10 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Água Branca, VAAR em 2025:** entrou R$ 2,5 mi (FNDE).
 - **Água Branca, VAAR em 2026:** entrou R$ 3,4 mi (previsto pelo FNDE).
 - **Água Branca, VAAR em 2027:** deve entrar R$ 1,1 mi a R$ 1,4 mi (estimativa).
+- **Água Branca, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,34 no indicador do Inep.
+- **Água Branca, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,27 no indicador do Inep.
+- **Água Branca, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,42 no indicador do Inep.
+- **Água Branca, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
 
 ## Água Branca: o que aconteceu de 2019 a 2025
 - **Água Branca, Ideb dos anos iniciais:** 2019: 4,9 · 2021: 5,3 · 2023: 5,6 · 2025: 6,2. De 2019 a 2025, +1,3 ponto; a mediana das redes do estado mudou +1,1.
@@ -42,8 +46,8 @@ Dados do banco do Observatório EduTrilha de 22/12/2026. Gerado automaticamente 
 - **Água Branca, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 35% / 24% · 2021: 37% / 31% · 2023: 46% / 39% · 2025: 58% / 47%.
 - **Água Branca, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 26% / 10% · 2021: 25% / 10% · 2023: 29% / 16% · 2025: 31% / 17%.
 - **Água Branca, VAAR recebido (FNDE; 2026 é o previsto):** 2023: R$ 254 mil · 2024: R$ 474 mil · 2025: R$ 2,5 mi · 2026: R$ 3,4 mi.
-- **Água Branca, gasto com educação por aluno, em reais de 2025:** R$ 6.769 em 2019 e R$ 14.889 em 2025 (+120% acima da inflação). Fonte: Tesouro/Siconfi.
-- **Água Branca, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 3.902 em 2019 e R$ 8.100 em 2025 (+108%). Fonte: Siconfi.
+- **Água Branca, gasto com educação por aluno, em reais de 2025:** R$ 6.769 em 2019 e R$ 14.889 em 2025 (+120% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Água Branca, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 3.902 em 2019 e R$ 8.100 em 2025 (+108%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 
 ## Água Branca: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
@@ -63,31 +67,139 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Água Branca, escolas da rede municipal:** 2019: 9 · 2020: 9 · 2021: 10 · 2022: 9 · 2023: 11 · 2024: 11 · 2025: 11.
 - **Água Branca, turmas da rede municipal:** 2019: 208 · 2020: 204 · 2021: 208 · 2022: 224 · 2023: 229 · 2024: 217 · 2025: 210.
 
-## Água Branca: dinheiro da educação
+## Água Branca: Saeb da rede: aprendizado e participação
+- **Água Branca, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 35% · 2021: 37% · 2023: 46% · 2025: 58%.
+- **Água Branca, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 24% · 2021: 31% · 2023: 39% · 2025: 47%.
+- **Água Branca, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 26% · 2021: 25% · 2023: 29% · 2025: 31%.
+- **Água Branca, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 10% · 2021: 10% · 2023: 16% · 2025: 17%.
+- **Água Branca, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
+- **Água Branca, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
+  - 5º ano: 2019: 93,4% dos alunos, 0 de 8 escolas abaixo de 80% · 2021: 84,0% dos alunos, 1 de 8 escolas abaixo de 80% · 2023: 98,2% dos alunos, 0 de 8 escolas abaixo de 80%.
+  - 9º ano: 2019: 92,3% dos alunos, 1 de 5 escolas abaixo de 80% · 2021: 91,4% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 97,0% dos alunos, 0 de 4 escolas abaixo de 80%.
+  - ensino médio: 2019: 95,8% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 90,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 99,6% dos alunos, 0 de 2 escolas abaixo de 80%.
+
+## Água Branca: professores por vínculo e taxas de transição
+- **Água Branca, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
+  - toda a educação básica: 2019: efetivos 74%, temporários 26% · 2020: efetivos 70%, temporários 29% · 2021: efetivos 73%, temporários 27% · 2022: efetivos 64%, temporários 36% · 2023: efetivos 62%, temporários 38% · 2024: efetivos 62%, temporários 38% · 2025: efetivos 59%, temporários 41%.
+  - creche: 2019: efetivos 86%, temporários 14% · 2020: efetivos 100%, temporários 0% · 2021: efetivos 73%, temporários 27% · 2022: efetivos 32%, temporários 68% · 2023: efetivos 31%, temporários 69% · 2024: efetivos 21%, temporários 79% · 2025: efetivos 28%, temporários 72%.
+  - pré-escola: 2019: efetivos 100%, temporários 0% · 2020: efetivos 92%, temporários 8% · 2021: efetivos 93%, temporários 7% · 2022: efetivos 75%, temporários 25% · 2023: efetivos 81%, temporários 19% · 2024: efetivos 92%, temporários 8% · 2025: efetivos 81%, temporários 19%.
+  - anos iniciais: 2019: efetivos 83%, temporários 17% · 2020: efetivos 83%, temporários 17% · 2021: efetivos 90%, temporários 10% · 2022: efetivos 78%, temporários 22% · 2023: efetivos 80%, temporários 20% · 2024: efetivos 70%, temporários 30% · 2025: efetivos 67%, temporários 33%.
+  - anos finais: 2019: efetivos 78%, temporários 22% · 2020: efetivos 74%, temporários 25% · 2021: efetivos 79%, temporários 21% · 2022: efetivos 73%, temporários 27% · 2023: efetivos 73%, temporários 27% · 2024: efetivos 78%, temporários 22% · 2025: efetivos 70%, temporários 30%.
+- **Água Branca, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 92,6%, repetência 6,4%, evasão 0,6%, migração para a EJA 0,4% (em 2018 para 2019: promoção 83,7%, repetência 13,8%, evasão 1,4%, migração para a EJA 1,1%).
+  - anos finais: 2021 para 2022: promoção 83,6%, repetência 8,7%, evasão 4,0%, migração para a EJA 3,7% (em 2018 para 2019: promoção 72,7%, repetência 14,3%, evasão 6,6%, migração para a EJA 6,4%).
+  - ensino médio: 2021 para 2022: promoção 90,9%, repetência 1,4%, evasão 5,6%, migração para a EJA 2,1% (em 2018 para 2019: promoção 87,0%, repetência 1,9%, evasão 7,9%, migração para a EJA 3,2%).
+
+## Água Branca: diretor e questionários do Saeb
+- **Água Branca, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 25% (8 respostas) · 2021: 0% (10 respostas) · 2023: 10% (10 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (10 respostas) · 2021: 91% (11 respostas) · 2023: 90% (10 respostas).
+  - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (10 respostas) · 2021: 0% (11 respostas) · 2023: 0% (10 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 44% (32 respostas) · 2021: 40% (25 respostas) · 2023: 62% (29 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 22% (32 respostas) · 2021: 8% (25 respostas).
+
+## Água Branca: dinheiro da educação: quanto entra e onde vai
+- **Água Branca, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
+  - Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 2,5 mi em 2025, cerca de 3 de cada 100 reais do Fundeb que ela teve no ano. É gasto como o resto do Fundeb: só na educação básica da rede.
+  - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 3,0 mi em 2027 (estimativa, com o índice ainda preliminar), ou 34 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
+  - Se a nota do IQEAL subir 0,01 (com os outros municípios parados), a prefeitura ganha cerca de R$ 70 mil a mais por ano.
+  - Como funciona: o VAAR é parte da complementação da União ao Fundeb e vai para a rede que cumpre as condições (entre elas, 80% dos alunos no Saeb) e melhora atendimento e aprendizagem medida pelo Saeb, a prova do Ideb; conta a melhora, não o nível. O ICMS educacional de Alagoas reparte 18% da cota municipal do ICMS pelo IQEAL (nota de qualidade educacional da SEPLAG e da SEDUC), comparando a nota do município com a soma dos 102. Os dois já estão dentro do Fundeb e do ICMS: melhorar não traz dinheiro à parte, aumenta essa parte.
+  - VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686).
+- **Água Branca, atenção, o que estes números cobrem:** Total de referência: a despesa liquidada na função Educação que a prefeitura declarou ao Tesouro em 2025, R$ 71,0 mi. As porcentagens abaixo são partes desse total, não de todo o dinheiro da educação no município. Por tipo (pessoal, custeio, investimento e dívida): 100% desse total. Com que dinheiro foi pago (fonte de recurso): 100% desse total. Itens destacados (empresas, terceirizados, entidades, temporários, material, obras): mostram os maiores gastos, mas não somam o total; por isso, sem porcentagem. Por área (Siope): é o que a prefeitura declarou ao Siope, com classificação própria; não soma exatamente o total do Tesouro.
+- **Água Branca, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 11,0 mi (empenhada: R$ 82,0 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 368 mil para os caixas escolares do município em 2025, escolas municipais e estaduais juntas); aparece na seção do PDDE; o PDDE por escola ainda não foi carregado para este município. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
+- **Água Branca, receitas, o que temos e o que falta:** Do total de referência, 100% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios). Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 76,4 mi; salário-educação, R$ 2,9 mi; programas do FNDE, R$ 1,2 mi; precatórios, R$ 2,9 mi; Estado, R$ 1,3 mi; rendimentos de aplicação, R$ 5,2 mi. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 60,6 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 60,6 mi). Saldo com que 2025 começou: R$ 29,4 mi de dinheiro carimbado para a educação em caixa em 31/12/2024, dos quais R$ 30,3 mi de precatórios; parte já tinha destino em contas a pagar. A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: o que foi pago em cada contrato.
+- **Água Branca, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
 - **Água Branca, gasto com educação por aluno (2025):** R$ 14.889 (total R$ 71,0 mi); mediana do estado R$ 13.677.
 - **Água Branca, Fundeb por aluno (2025):** R$ 13.955 (total R$ 66,5 mi); mediana do estado R$ 11.716.
 - **Água Branca, receita corrente por habitante (2025):** R$ 8.100 (total R$ 154,0 mi); mediana do estado R$ 8.447.
 - **Água Branca, VAAR por aluno, 2025 e 2026:** R$ 1.623; mediana do estado R$ 1.394.
 - **Água Branca, Fundeb como parte da receita corrente da prefeitura (2025):** 43%. É quanto a educação pesa no caixa do município.
 - **Água Branca, repasses do FNDE por aluno (2025):** R$ 824 (merenda, transporte, salário-educação).
-- **Água Branca, aplicado em educação, % dos impostos (2025):** 25,2%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: Siope.
-- **Água Branca, Fundeb pago aos profissionais (2025):** 70,0%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: Siope.
-- **Água Branca, Fundeb que sobrou no ano (2025):** 7,2%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: Siope.
+- **Água Branca, aplicado em educação, % dos impostos (2025):** 25,2%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Água Branca, Fundeb pago aos profissionais (2025):** 70,0%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Água Branca, Fundeb que sobrou no ano (2025):** 7,2%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Água Branca, dinheiro que entra na educação, de 2021 a 2025:** Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Fundeb: cota do município: 2021: R$ 21,9 mi · 2022: R$ 25,4 mi · 2023: R$ 27,0 mi · 2024: R$ 33,0 mi · 2025: R$ 35,9 mi.
+  - Fundeb: complementação da União: 2021: R$ 7,7 mi · 2022: R$ 12,6 mi · 2023: R$ 13,2 mi · 2024: R$ 20,5 mi · 2025: R$ 30,7 mi.
+  - Complementação VAAR do Fundeb, valor apurado: 2023: R$ 254 mil · 2024: R$ 474 mil · 2025: R$ 2,5 mi; a conferir: 2025, mais que o triplo do ano anterior.
+  - Salário-educação recebido: 2021: R$ 424 mil · 2022: R$ 502 mil · 2023: R$ 596 mil · 2024: R$ 2,5 mi · 2025: R$ 2,7 mi; a conferir: 2024, mais que o triplo do ano anterior.
+  - Merenda escolar (PNAE) recebida: 2021: R$ 521 mil · 2022: R$ 490 mil · 2023: R$ 678 mil · 2024: R$ 688 mil · 2025: R$ 703 mil.
+  - Transporte escolar (PNATE) recebido: 2021: R$ 228 mil · 2022: R$ 173 mil · 2023: R$ 48.111 · 2024: R$ 421 mil · 2025: R$ 521 mil; a conferir: 2023, menos que um terço do ano anterior; 2024, mais que o triplo do ano anterior.
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 433 mil · 2024: R$ 433 mil.
+  - Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos: 2022: R$ 49.500.
+  - Precatório do antigo Fundef: 2024: R$ 29,1 mi · 2025: R$ 2,9 mi; a conferir: 2025, menos que um terço do ano anterior.
+  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 371 mil · 2022: R$ 292 mil · 2023: R$ 213 mil · 2024: R$ 230 mil · 2025: R$ 368 mil.
+- **Água Branca, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
+  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 32,8 mi · 2023: R$ 33,8 mi · 2024: R$ 39,5 mi · 2025: R$ 44,2 mi.
+  - Receita: cota do ICMS: 2022: R$ 4,9 mi · 2023: R$ 7,0 mi · 2024: R$ 8,5 mi · 2025: R$ 8,8 mi.
+  - Receita: ISS: 2022: R$ 822 mil · 2023: R$ 1,3 mi · 2024: R$ 2,2 mi · 2025: R$ 1,1 mi.
+  - Receita: IPTU: 2022: R$ 61.536 · 2023: R$ 23.623 · 2024: R$ 30.237 · 2025: R$ 35.954.
+  - Receita: cota do IPVA: 2022: R$ 594 mil · 2023: R$ 642 mil · 2024: R$ 731 mil · 2025: R$ 889 mil.
+  - Receita: ITBI: 2023: R$ 50.940 · 2024: R$ 22.100 · 2025: R$ 45.200.
+  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 2,4 mi · 2023: R$ 3,4 mi · 2024: R$ 4,0 mi · 2025: R$ 5,5 mi.
+  - Receita: ITR: 2022: R$ 7.058 · 2023: R$ 7.408 · 2024: R$ 4.690 · 2025: R$ 9.322.
+  - Receita: cota do IPI-exportação: 2022: R$ 1.793 · 2023: R$ 3.226 · 2024: R$ 8.455 · 2025: R$ 10.372.
+  - Recebido para a educação: Fundeb: 2022: R$ 45,0 mi · 2023: R$ 47,8 mi · 2024: R$ 62,6 mi · 2025: R$ 76,4 mi.
+  - Recebido para a educação: salário-educação: 2022: R$ 502 mil · 2023: R$ 596 mil · 2024: R$ 2,5 mi · 2025: R$ 2,9 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 941 mil · 2023: R$ 726 mil · 2024: R$ 1,1 mi · 2025: R$ 1,2 mi.
+  - Recebido para a educação: precatórios do Fundef e do Fundeb: 2024: R$ 29,1 mi · 2025: R$ 2,9 mi.
+  - Recebido para a educação: verba do Estado: 2023: R$ 1,4 mi · 2024: R$ 1,5 mi · 2025: R$ 1,3 mi.
+  - Recebido para a educação: convênios com a União: 2022: R$ 1,3 mi · 2024: R$ 867 mil.
+  - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 714 mil · 2023: R$ 354 mil · 2024: R$ 1,8 mi · 2025: R$ 5,2 mi.
+  - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2022: −R$ 148 mil · 2023: −R$ 8,1 mi · 2024: R$ 29,4 mi · 2025: R$ 2,8 mi.
+  - Em caixa em 31/12: precatórios do Fundef e do Fundeb: 2024: R$ 30,3 mi · 2025: R$ 3,7 mi.
+- **Água Branca, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com fundamental: 2021: R$ 28,4 mi · 2022: R$ 32,1 mi · 2023: R$ 41,2 mi · 2024: R$ 46,7 mi · 2025: R$ 57,0 mi.
+  - Gasto com pré-escola: 2021: R$ 2,3 mi · 2022: R$ 5,1 mi · 2023: R$ 4,6 mi · 2024: R$ 5,2 mi · 2025: R$ 8,6 mi.
+  - Gasto com creche: 2021: R$ 298 mil · 2022: R$ 912 mil · 2023: R$ 374 mil · 2024: R$ 348 mil · 2025: R$ 1,8 mi; a conferir: 2022, mais que o triplo do ano anterior; 2025, mais que o triplo do ano anterior.
+  - Gasto com EJA: 2021: R$ 1,6 mi · 2022: R$ 2,9 mi · 2023: R$ 1,2 mi · 2024: R$ 1,2 mi · 2025: R$ 817 mil.
+  - Gasto com médio: 2023: R$ 1,2 mi · 2024: R$ 1,5 mi · 2025: R$ 1,1 mi.
+  - Gasto com merenda: 2021: R$ 557 mil · 2022: R$ 485 mil · 2023: R$ 695 mil · 2024: R$ 691 mil · 2025: R$ 635 mil.
+  - Gasto com transporte escolar: 2023: R$ 386 mil · 2024: R$ 419 mil · 2025: R$ 611 mil.
+- **Água Branca, despesa com educação por tipo, pela contabilidade enviada ao Tesouro, de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
+  - Despesa com educação: pessoal e encargos: 2021: R$ 23,6 mi · 2022: R$ 29,9 mi · 2023: R$ 36,0 mi · 2024: R$ 38,7 mi · 2025: R$ 47,9 mi.
+  - Despesa com educação: custeio (o dia a dia): 2021: R$ 3,8 mi · 2022: R$ 7,5 mi · 2023: R$ 10,0 mi · 2024: R$ 13,1 mi · 2025: R$ 16,1 mi.
+  - Despesa com educação: obras, equipamentos e inversões: 2021: R$ 2,9 mi · 2022: R$ 3,1 mi · 2023: R$ 4,1 mi · 2024: R$ 4,2 mi · 2025: R$ 7,0 mi.
+  - Despesa com educação: contratos por tempo determinado: 2021: R$ 2,1 mi · 2022: R$ 5,3 mi · 2023: R$ 5,6 mi · 2024: R$ 7,9 mi · 2025: R$ 10,1 mi.
+  - Despesa com educação: serviços contratados de empresas: 2021: R$ 2,5 mi · 2022: R$ 5,0 mi · 2023: R$ 5,6 mi · 2024: R$ 7,0 mi · 2025: R$ 8,6 mi.
+  - Despesa com educação: obras e instalações: 2021: R$ 168 mil · 2022: R$ 1,4 mi · 2023: R$ 2,8 mi · 2024: R$ 1,5 mi · 2025: R$ 2,0 mi.
+- **Água Branca, com que dinheiro a educação foi paga (fonte de recurso), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
+  - Despesa com educação: paga com recursos livres da prefeitura: 2022: R$ 2.731 · 2023: R$ 4,9 mi · 2024: R$ 5,1 mi · 2025: R$ 4,7 mi.
+  - Despesa com educação: paga com o Fundeb: 2022: R$ 35,0 mi · 2023: R$ 41,1 mi · 2024: R$ 47,6 mi · 2025: R$ 58,5 mi.
+  - Despesa com educação: paga com precatórios do Fundef e do Fundeb: 2025: R$ 2,5 mi.
+  - Despesa com educação: paga com o salário-educação: 2022: R$ 70.077 · 2023: R$ 1,9 mi · 2024: R$ 786 mil · 2025: R$ 2,2 mi.
+  - Despesa com educação: paga com programas do FNDE (PDDE, merenda, transporte e outros): 2022: R$ 714 mil · 2023: R$ 1,1 mi · 2024: R$ 1,1 mi · 2025: R$ 2,0 mi.
+  - Despesa com educação: paga com dinheiro do Estado (convênios e programas): 2023: R$ 1,2 mi · 2024: R$ 1,5 mi · 2025: R$ 1,1 mi.
+- **Água Branca, para comparar, de 2021 a 2025:**
+  - Mínimo que a prefeitura devia aplicar em ensino (25%): 2021: R$ 8,1 mi · 2022: R$ 10,3 mi · 2023: R$ 11,6 mi · 2024: R$ 13,8 mi · 2025: R$ 15,1 mi.
+  - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 9,5 mi · 2022: R$ 10,8 mi · 2023: R$ 12,6 mi · 2024: R$ 14,0 mi · 2025: R$ 15,3 mi.
+  - Fundeb em salários da educação (mínimo 70%): 2021: 71,3% · 2022: 75,2% · 2023: 83,8% · 2024: 70,0% · 2025: 70,0%.
+  - Parte da despesa com educação que vai para pessoal: 2021: 77,9% · 2022: 73,9% · 2023: 71,8% · 2024: 69,1% · 2025: 67,5%.
+  - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,0% · 2023: 9,8% · 2024: 9,0% · 2025: 6,6%.
+  - Gasto em educação por aluno (liquidado): 2021: R$ 6.388 · 2022: R$ 7.733 · 2023: R$ 9.526 · 2024: R$ 11.096 · 2025: R$ 14.889.
+- **Água Branca, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+- **Água Branca, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 521 mil e a rede declarou R$ 557 mil: R$ 36 mil saíram do caixa da prefeitura (6%); 2022, a União mandou R$ 490 mil e a rede declarou R$ 485 mil: a rede declarou menos do que a União mandou (a conferir); 2023, a União mandou R$ 678 mil e a rede declarou R$ 695 mil: R$ 17 mil saíram do caixa da prefeitura (2%); 2024, a União mandou R$ 688 mil e a rede declarou R$ 691 mil: R$ 2 mil saíram do caixa da prefeitura (0%); 2025, a União mandou R$ 703 mil e a rede declarou R$ 635 mil: a rede declarou menos do que a União mandou (a conferir).
+- **Água Branca, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2023, a União mandou R$ 48 mil e a rede declarou R$ 386 mil: R$ 338 mil saíram do caixa da prefeitura (88%); 2024, a União mandou R$ 421 mil e a rede declarou R$ 419 mil: a rede declarou menos do que a União mandou (a conferir); 2025, a União mandou R$ 521 mil e a rede declarou R$ 611 mil: R$ 90 mil saíram do caixa da prefeitura (15%).
+- **Água Branca, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
 ## Água Branca: oportunidades: o que faz entrar mais dinheiro
-- **Água Branca, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 1,1 milhão e R$ 1,4 milhão do VAAR em 2027. É estimativa, não promessa. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
-- **Água Branca, VAAR: aprendizado dos alunos mais vulneráveis (R$ 14 mil a R$ 15 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram entre R$ 10 mil e R$ 20 mil por ano: a regra do VAAR paga mais quando quem está atrás avança. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
-- **Água Branca, VAAR: mais alunos no aprendizado adequado (R$ 20 mil a R$ 21 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 20 mil por ano: cerca de R$ 830 por aluno que chega lá. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
-- **Água Branca, VAAR: reduzir o abandono (R$ 17 mil a R$ 18 mil por ano).** Em 2025, 14 alunos abandonaram a rede. Cada aluno que deixa de abandonar vale cerca de R$ 1.233 por ano no VAAR; levar o abandono a zero vale cerca de R$ 20 mil. Reduzir em parte já rende em parte: a conta é proporcional. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Gestão Escolar.
-- **Água Branca, VAAR: informar a situação final de cada aluno no Censo (R$ 31 mil a R$ 33 mil por ano).** 51 alunos ficaram sem situação final (aprovado, reprovado ou abandono) informada no Censo de 2025. Cada aluno registrado vale cerca de R$ 619 por ano no VAAR; registrar todos vale cerca de R$ 30 mil. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Gestão Escolar.
-- **Água Branca, ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano).** No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
-- **Água Branca, ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 70 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano. É estimativa, não promessa. Recurso do EduTrilha que ajuda: Avaliação e Tutor.
-- **Água Branca, ICMS educacional: tempo integral (R$ 31 mil a R$ 39 mil por ano).** Faltam 90 matrículas de tempo integral para o próximo degrau do ICMS educacional, o que vale entre R$ 30 mil e R$ 40 mil por ano. É estimativa, não promessa. O dinheiro maior da vaga nova vem do Fundeb.
-- **Água Branca, Fundeb: vagas de creche (R$ 90 mil a R$ 112 mil por ano).** Para atender metade das crianças de 0 a 3 anos, faltam cerca de 12 vagas (população do Censo 2022). Cada vaga traz de R$ 7.538 (parcial) a R$ 9.347 (integral) por ano do Fundeb: entre R$ 90 mil e R$ 110 mil por ano. É receita, não sobra: a vaga também tem custo. É estimativa, não promessa.
-- **Água Branca, Fundeb: vagas de pré-escola (R$ 451 mil a R$ 588 mil por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 65 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 450 mil e R$ 590 mil por ano. É receita, não sobra: a vaga também tem custo. É estimativa, não promessa.
-- **Água Branca, Fundeb: alunos em tempo integral (R$ 1,4 mi a R$ 1,7 mi por ano).** Hoje 13% dos alunos da rede estão em tempo integral. Para chegar a 25%, faltam cerca de 566 alunos. Cada aluno que passa para o integral traz de R$ 2.412 a R$ 3.015 a mais por ano do Fundeb: entre R$ 1,4 milhão e R$ 1,7 milhão por ano. É receita, não sobra: o turno a mais também tem custo. É estimativa, não promessa.
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+- **Água Branca, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 1,1 milhão e R$ 1,4 milhão do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
+- **Água Branca, VAAR: aprendizado dos alunos mais vulneráveis (R$ 14 mil a R$ 15 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram entre R$ 10 mil e R$ 20 mil por ano: a regra do VAAR paga mais quando quem está atrás avança.
+- **Água Branca, VAAR: mais alunos no aprendizado adequado (R$ 20 mil a R$ 21 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 20 mil por ano: cerca de R$ 830 por aluno que chega lá.
+- **Água Branca, VAAR: reduzir o abandono (R$ 17 mil a R$ 18 mil por ano).** Em 2025, 14 alunos abandonaram a rede. Cada aluno que deixa de abandonar vale cerca de R$ 1.233 por ano no VAAR; levar o abandono a zero vale cerca de R$ 20 mil. Reduzir em parte já rende em parte: a conta é proporcional.
+- **Água Branca, VAAR: informar a situação final de cada aluno no Censo (R$ 31 mil a R$ 33 mil por ano).** 51 alunos ficaram sem situação final (aprovado, reprovado ou abandono) informada no Censo de 2025. Cada aluno registrado vale cerca de R$ 619 por ano no VAAR; registrar todos vale cerca de R$ 30 mil.
+- **Água Branca, ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano).** No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano.
+- **Água Branca, ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 70 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano.
+- **Água Branca, ICMS educacional: tempo integral (R$ 31 mil a R$ 39 mil por ano).** Faltam 90 matrículas de tempo integral para o próximo degrau do ICMS educacional, o que vale entre R$ 30 mil e R$ 40 mil por ano. O dinheiro maior da vaga nova vem do Fundeb.
+- **Água Branca, Fundeb: vagas de creche (R$ 90 mil a R$ 112 mil por ano).** Para atender metade das crianças de 0 a 3 anos, faltam cerca de 12 vagas (população do Censo 2022). Cada vaga traz de R$ 7.538 (parcial) a R$ 9.347 (integral) por ano do Fundeb: entre R$ 90 mil e R$ 110 mil por ano. É receita, não sobra: a vaga também tem custo.
+- **Água Branca, Fundeb: vagas de pré-escola (R$ 451 mil a R$ 588 mil por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 65 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 450 mil e R$ 590 mil por ano. É receita, não sobra: a vaga também tem custo.
+- **Água Branca, Fundeb: alunos em tempo integral (R$ 1,4 mi a R$ 1,7 mi por ano).** Hoje 13% dos alunos da rede estão em tempo integral. Para chegar a 25%, faltam cerca de 566 alunos. Cada aluno que passa para o integral traz de R$ 2.412 a R$ 3.015 a mais por ano do Fundeb: entre R$ 1,4 milhão e R$ 1,7 milhão por ano. É receita, não sobra: o turno a mais também tem custo.
+- **Água Branca, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Água Branca: onde o esforço rende mais (reais por ano para cada aluno alcançado)
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700102/plano) (botão de informação de cada alavanca).
+
 1. **Água Branca, VAAR: reduzir o abandono:** R$ 1.233 por ano para cada aluno que deixa de abandonar a escola; 14 alunos a alcançar; todos: R$ 17 mil a R$ 18 mil por ano.
 2. **Água Branca, VAAR: mais alunos no aprendizado adequado:** R$ 830 por ano para cada aluno que chega ao adequado; 25 alunos a alcançar; todos: R$ 20 mil a R$ 21 mil por ano.
 3. **Água Branca, VAAR: informar a situação final de cada aluno no Censo:** R$ 619 por ano para cada aluno com a situação final informada; 51 alunos a alcançar; todos: R$ 31 mil a R$ 33 mil por ano.
@@ -97,7 +209,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Água Branca, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 5 de 8 (62%). Subiram desde 2023: 6 de 8.
 - **Água Branca, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 4 (25%). Subiram desde 2023: 3 de 4.
 
-Escolas de Água Branca pelo Saeb de 2025, em grupos pela distância do aprendizado adequado:
+Escolas de Água Branca pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **Água Branca, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Manoel Freire da Silva (5º ano matemática, faltam 1,5); Escola Municipal de Educacao Basica Maria Jose Gomes (5º ano português, faltam 3,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700102/plano) mostra as escolas por grupo.
 - **Água Branca, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal de Educacao Basica Misseno de Siqueira Torres (9º ano português, faltam 1,2); Escola Municipal de Educacao Basica Santa Ana (9º ano português, faltam 2,2; 5º ano matemática, faltam 2,5).
 - **Água Branca, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal de Educacao Basica Manoel Raimundo Gomes (5º ano matemática, faltam 7,1); Escola Municipal de Ensino Fundamental Jose Gomes Lima (9º ano português, faltam 19,2); Escola Municipal de Educacao Basica Misseno de Siqueira Torres (5º ano matemática, faltam 20,2); Escola Municipal de Educacao Basica Santa Ana (5º ano português, faltam 20,5).
@@ -105,15 +217,15 @@ Escolas de Água Branca pelo Saeb de 2025, em grupos pela distância do aprendiz
 - **Água Branca, já no adequado** (média no adequado ou acima): 7 escolas. Escola Municipal de Educacao Basica Alice Oliveira Santos (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica America Fernandes Torres (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Francisco Pereira Leite (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Manoel Freire da Silva (5º ano português); Escola Municipal de Educacao Basica Manoel Raimundo Gomes (5º ano português); Escola Municipal de Educacao Basica Maria Jose Gomes (5º ano matemática); Escola Municipal de Educacao Basica Misseno de Siqueira Torres (5º ano português).
 - **Água Branca, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700102/plano) mostra as escolas por grupo.
 
-O detalhe de cada escola (perfil, infraestrutura, Ideb ano a ano, Saeb e o que fazer) está na seção 'cada escola da rede', no fim desta ficha.
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
 ## Água Branca: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Água Branca que estão à frente de Água Branca em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
-- **Água Branca, com quem aprender em tempo integral nos anos iniciais** (Água Branca: 9%): Major Isidoro está à frente, com 100% (2.521 alunos no VAAR, renda R$ 744); Maravilha está à frente, com 100% (1.724 alunos no VAAR, renda R$ 713).
-- **Água Branca, com quem aprender em distorção idade-série no fundamental** (Água Branca: 15,3%): Pão de Açúcar está à frente, com 2,7% (3.743 alunos no VAAR, renda R$ 738); Maravilha está à frente, com 4,2% (1.724 alunos no VAAR, renda R$ 713).
-- **Água Branca, com quem aprender em aulas com formação adequada, anos finais** (Água Branca: 43%): Quebrangulo está à frente, com 84% (2.157 alunos no VAAR, renda R$ 699); Olivença está à frente, com 76% (2.064 alunos no VAAR, renda R$ 521).
-- **Água Branca, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Água Branca: 89%): Poço das Trincheiras está à frente, com 108% (2.493 alunos no VAAR, renda R$ 510); Flexeiras está à frente, com 108% (1.898 alunos no VAAR, renda R$ 656). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
+- **Água Branca, com quem aprender em tempo integral nos anos iniciais** (Água Branca: 9%): Major Isidoro está à frente, com 100% (2.521 alunos no VAAR, renda domiciliar média por pessoa R$ 744); Maravilha está à frente, com 100% (1.724 alunos no VAAR, renda domiciliar média por pessoa R$ 713).
+- **Água Branca, com quem aprender em distorção idade-série no fundamental** (Água Branca: 15,3%): Pão de Açúcar está à frente, com 2,7% (3.743 alunos no VAAR, renda domiciliar média por pessoa R$ 738); Maravilha está à frente, com 4,2% (1.724 alunos no VAAR, renda domiciliar média por pessoa R$ 713).
+- **Água Branca, com quem aprender em aulas com formação adequada, anos finais** (Água Branca: 43%): Quebrangulo está à frente, com 84% (2.157 alunos no VAAR, renda domiciliar média por pessoa R$ 699); Olivença está à frente, com 76% (2.064 alunos no VAAR, renda domiciliar média por pessoa R$ 521).
+- **Água Branca, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Água Branca: 89%): Poço das Trincheiras está à frente, com 108% (2.493 alunos no VAAR, renda domiciliar média por pessoa R$ 510); Flexeiras está à frente, com 108% (1.898 alunos no VAAR, renda domiciliar média por pessoa R$ 656). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
 ## Água Branca: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Água Branca, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Água Branca, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2700102/2709103) põe as redes lado a lado.
@@ -121,29 +233,29 @@ Redes de Alagoas com população parecida com a de Água Branca, lado a lado. Pa
 - **Taquarana, comparada com Água Branca** (3.486 alunos contados no VAAR; Água Branca tem 3.665): Ideb anos iniciais 6,0 (Água Branca: 6,2); Ideb anos finais 5,1 (Água Branca: 4,8); aprendizado adequado no 5º ano 55% (Água Branca: 52%); alunos alfabetizados no 2º ano 61% (Água Branca: 68%); gasto com educação por aluno R$ 14.998 (Água Branca: R$ 14.889); VAAR por aluno, 2025 e 2026 R$ 1.758 (Água Branca: R$ 1.623); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Água Branca: R$ 0). Lado a lado no Observatório: [Água Branca e Taquarana](https://edutrilha.com.br/observatorio/comparar/2700102/2709103).
 - **Lagoa da Canoa, comparada com Água Branca** (2.774 alunos contados no VAAR; Água Branca tem 3.665): Ideb anos iniciais 6,7 (Água Branca: 6,2); Ideb anos finais 4,7 (Água Branca: 4,8); aprendizado adequado no 5º ano 58% (Água Branca: 52%); alunos alfabetizados no 2º ano 52% (Água Branca: 68%); gasto com educação por aluno R$ 14.560 (Água Branca: R$ 14.889); VAAR por aluno, 2025 e 2026 R$ 2.162 (Água Branca: R$ 1.623); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Água Branca: R$ 0). Lado a lado no Observatório: [Água Branca e Lagoa da Canoa](https://edutrilha.com.br/observatorio/comparar/2700102/2704104).
 - **Porto Real do Colégio, comparada com Água Branca** (2.455 alunos contados no VAAR; Água Branca tem 3.665): Ideb anos iniciais 7,1 (Água Branca: 6,2); Ideb anos finais 3,8 (Água Branca: 4,8); aprendizado adequado no 5º ano 80% (Água Branca: 52%); alunos alfabetizados no 2º ano 76% (Água Branca: 68%); gasto com educação por aluno R$ 19.565 (Água Branca: R$ 14.889); VAAR por aluno, 2025 e 2026 R$ 1.543 (Água Branca: R$ 1.623); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Água Branca: R$ 0). Lado a lado no Observatório: [Água Branca e Porto Real do Colégio](https://edutrilha.com.br/observatorio/comparar/2700102/2707503).
-- **Mediana das redes municipais do estado, para comparar com Água Branca:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0.
+- **Mediana das redes municipais do estado, para comparar com Água Branca:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
 ## Água Branca: posição entre as redes municipais de Alagoas
-- **Água Branca, Ideb anos iniciais (2025):** 6,2; 50º de 102; mediana 6,2. Fonte: Inep.
-- **Água Branca, mudança do Ideb anos iniciais, 2019 a 2025:** +1,3; 37º de 101; mediana +1,1. Fonte: Inep.
-- **Água Branca, Ideb anos finais (2025):** 4,8; 61º de 101; mediana 5,0. Fonte: Inep.
-- **Água Branca, mudança do Ideb anos finais, 2019 a 2025:** +0,6; 57º de 100; mediana +0,7. Fonte: Inep.
-- **Água Branca, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 52%; 57º de 102; mediana 54%. Fonte: Saeb/Inep.
-- **Água Branca, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 24%; 51º de 102; mediana 24%. Fonte: Saeb/Inep.
+- **Água Branca, Ideb anos iniciais (2025):** 6,2; 50º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Água Branca, mudança do Ideb anos iniciais, 2019 a 2025:** +1,3; 37º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Água Branca, Ideb anos finais (2025):** 4,8; 61º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Água Branca, mudança do Ideb anos finais, 2019 a 2025:** +0,6; 57º de 100; mediana +0,7. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Água Branca, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 52%; 57º de 102; mediana 54%. Fonte: [Saeb/Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
+- **Água Branca, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 24%; 51º de 102; mediana 24%. Fonte: [Saeb/Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Água Branca, alunos alfabetizados no 2º ano:** 68%; 53º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
-- **Água Branca, distorção idade-série no fundamental:** 15,3%; 93º de 102; mediana 8,6%. Fonte: Inep.
-- **Água Branca, crianças de 0 a 3 anos na creche:** 49%; 49º de 102; mediana 46%. Fonte: Censo Escolar e IBGE.
-- **Água Branca, crianças de 4 e 5 anos na pré-escola:** 89%; 67º de 102; mediana 91%. Fonte: Censo Escolar e IBGE.
-- **Água Branca, tempo integral nos anos iniciais (rede municipal):** 9%; 94º de 102; mediana 35%. Fonte: Censo Escolar.
-- **Água Branca, aulas com formação adequada, anos iniciais:** 71%; 54º de 102; mediana 72%. Fonte: Inep.
-- **Água Branca, aulas com formação adequada, anos finais:** 43%; 71º de 102; mediana 50%. Fonte: Inep.
-- **Água Branca, VAAR por aluno, 2025 e 2026:** R$ 1.623; 34º de 102; mediana R$ 1.394. Fonte: FNDE.
-- **Água Branca, VAAR que deixou de entrar por aluno, 2025 e 2026:** R$ 0; 1º de 102; mediana R$ 0. Fonte: estimativa EduTrilha pela regra do VAAR.
-- **Água Branca, gasto com educação por aluno (2025):** R$ 14.889; 32º de 102, do maior para o menor; mediana R$ 13.677. Fonte: Tesouro/Siconfi.
+- **Água Branca, distorção idade-série no fundamental:** 15,3%; 93º de 102; mediana 8,6%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Água Branca, crianças de 0 a 3 anos na creche:** 49%; 49º de 102; mediana 46%. Fonte: [Censo Escolar e IBGE](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Água Branca, crianças de 4 e 5 anos na pré-escola:** 89%; 67º de 102; mediana 91%. Fonte: [Censo Escolar e IBGE](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Água Branca, tempo integral nos anos iniciais (rede municipal):** 9%; 94º de 102; mediana 35%. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Água Branca, aulas com formação adequada, anos iniciais:** 71%; 54º de 102; mediana 72%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Água Branca, aulas com formação adequada, anos finais:** 43%; 71º de 102; mediana 50%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Água Branca, VAAR por aluno, 2025 e 2026:** R$ 1.623; 34º de 102; mediana R$ 1.394. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **Água Branca, VAAR que deixou de entrar por aluno, 2025 e 2026:** R$ 0; 1º de 102; 50 das 102 redes perderam. Fonte: estimativa EduTrilha pela regra do VAAR.
+- **Água Branca, gasto com educação por aluno (2025):** R$ 14.889; 32º de 102, do maior para o menor; mediana R$ 13.677. Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Água Branca, Fundeb por aluno (2025):** R$ 13.955; 10º de 102, do maior para o menor; mediana R$ 11.716. Fonte: Tesouro Nacional.
-- **Água Branca, receita corrente por habitante (2025):** R$ 8.100; 63º de 102, do maior para o menor; mediana R$ 8.447. Fonte: Siconfi.
-- **Água Branca, alunos por turma:** 22,7; 35º de 102, do maior para o menor; mediana 21,5. Fonte: Censo Escolar.
-- **Água Branca, renda por habitante, por mês (2022):** R$ 625; 78º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
+- **Água Branca, receita corrente por habitante (2025):** R$ 8.100; 63º de 102, do maior para o menor; mediana R$ 8.447. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Água Branca, alunos por turma:** 22,7; 35º de 102, do maior para o menor; mediana 21,5. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Água Branca, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 625; 78º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Água Branca, pessoas no CadÚnico:** 80%; 51º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
 ## Água Branca: quem oferece a educação no município
@@ -153,9 +265,9 @@ Redes de Alagoas com população parecida com a de Água Branca, lado a lado. Pa
 
 ## Água Branca: outros indicadores (professores, trajetória dos alunos, o município)
 - **Água Branca, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 2.919; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: Siope.
-  - Gasto por aluno na pré-escola (2025): R$ 16.088; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: Siope.
-  - Gasto por aluno no fundamental (2025): R$ 20.164; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: Siope.
+  - Gasto por aluno na creche (2025): R$ 2.919; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 16.088; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 20.164; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com educação, % do PIB do município (2023): 20,4%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
 - **Água Branca, professores**
   - Salário médio de professor, 40 horas (2025): R$ 7.337; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
@@ -178,6 +290,7 @@ Redes de Alagoas com população parecida com a de Água Branca, lado a lado. Pa
   - População rural (2022): 67,8%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
 ## Água Branca: perguntas que o gestor faz
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Água Branca recebeu do VAAR?**
 R$ 6,7 mi de 2023 a 2026 (2023: R$ 254 mil · 2024: R$ 474 mil · 2025: R$ 2,5 mi · 2026: R$ 3,4 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.623 por aluno: 34º lugar entre as 102 redes do estado (mediana R$ 1.394).
 
@@ -185,7 +298,7 @@ R$ 6,7 mi de 2023 a 2026 (2023: R$ 254 mil · 2024: R$ 474 mil · 2025: R$ 2,5 m
 Pela estimativa da regra, não: a rede recebeu o que a regra permitia em 2025 e 2026.
 
 **Quanto Água Branca deve receber do VAAR em 2027?**
-Pela estimativa, a rede deve receber entre R$ 1,1 milhão e R$ 1,4 milhão do VAAR em 2027. É estimativa, não promessa. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
+Pela estimativa, a rede deve receber entre R$ 1,1 milhão e R$ 1,4 milhão do VAAR em 2027. A seção 'oportunidades' desta ficha mostra o que faz esse valor crescer nos próximos anos. Situação para 2027: habilitada ao VAAR.
 
 **O que Água Branca pode fazer para ganhar mais dinheiro para a educação?**
 As alavancas de maior valor: Fundeb: alunos em tempo integral (R$ 1,4 mi a R$ 1,7 mi por ano); Fundeb: vagas de pré-escola (R$ 451 mil a R$ 588 mil por ano); ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano). São estimativas, não promessa. Vaga nova e tempo integral também têm custo.
@@ -207,111 +320,152 @@ Nas telas de Água Branca: [Resultados](https://edutrilha.com.br/observatorio/mu
 
 
 ## Água Branca: o que não se sabe
-- Todos os indicadores desta ficha têm dado.
+- Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
+
+## Água Branca: como ler o bloco de cada escola
+Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada número diz o ano; o que falta não aparece ou diz por quê.
+- **Ideb:** índice do Inep, de 0 a 10. Ideb = aprendizagem × aprovação: a aprendizagem é a nota padronizada do Saeb (de 0 a 10, feita das médias de português e matemática) e a aprovação é o rendimento da etapa (de 0 a 100%). Cada bloco mostra as edições 2019, 2021, 2023 e 2025, com essa composição. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Edição sem nota:** "não divulgado pelo Inep por participantes insuficientes no Saeb" é o ND da legenda do Inep (há também ND*, a pedido; ND**, situação adversa na aplicação; ND***, 20% ou mais do material extraviado); "a escola não tinha a etapa" quer dizer que o Inep não tem linha da escola naquela edição; "sem nota divulgada", que o Inep não publicou nota nem motivo.
+- **Trajetória (regra do EduTrilha):** compara a primeira edição com nota desde 2019 com a última, e as duas últimas com nota. Diferença menor que 0,3: estável; queda de 0,7 ou mais: queda grande. "Pela aprendizagem" ou "pela aprovação" diz qual parte pesou mais: a mudança do Ideb é dividida em duas partes que somam a mudança toda (a da nota, com a aprovação média das duas edições, e a da aprovação, com a nota média), a mesma conta do cartão 'O que puxou o Ideb' do Observatório.
+- **Saeb e o adequado:** médias de português e matemática do Saeb, por escola (Inep). O corte do adequado é a proposta do Todos pela Educação (2006), não uma régua do Inep: 5º ano, 200 em português e 225 em matemática; 9º ano, 275 e 300. Fonte: [Todos pela Educação](https://todospelaeducacao.org.br/).
+- **Faixas (do EduTrilha):** até 5 pontos abaixo do corte, perto de chegar; de 5 a 25, no caminho; mais de 25, muito atrás.
+- **Fluxo:** dos alunos da etapa, quantos foram aprovados, reprovados ou abandonaram; a série aparece quando a aprovação dela fica 10 pontos ou mais abaixo da etapa. Fonte: [Inep, taxas de rendimento](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar).
+- **Indicadores do Inep por escola:** formação adequada (parte das aulas dadas por professor com licenciatura na área da aula); permanência dos professores (regularidade, de 0 a 5: quanto o corpo docente se manteve na escola nos últimos 5 anos); professores com esforço alto (níveis 5 e 6 do indicador de esforço: muitas turmas, escolas, etapas e alunos); distorção idade-série (alunos com 2 anos ou mais de atraso); Inse (nível socioeconômico dos alunos, de 1 a 8); complexidade de gestão (de 1 a 6: porte, turnos, etapas); horas de aula por dia e alunos por turma. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Perfil e escola:** matrículas, turmas, professores, itens do prédio, computadores, transporte, equipe, conselho e grêmio são o que a escola declarou ao Censo. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **A conferir (regra do EduTrilha):** salas declaradas acima de duas vezes as turmas mais 5, ou matrículas que dobram ou caem à metade de um ano para o outro (escolas com 30 alunos ou mais). O número é o que a escola declarou; falta conferir com ela.
 
 ## Água Branca: cada escola da rede
-11 escolas da rede municipal de Água Branca no Censo recente, em ordem de nome.
+11 escolas da rede municipal de Água Branca no Censo recente, em ordem de nome. A legenda está na seção anterior.
 
-### Creche Municipal Professora Maria das Gracas da Silva (Água Branca, Inep 27055256)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27055256).
-- **Perfil (Censo 2025):** rural; 145 alunos; 8 turmas (18,1 alunos por turma); 8 professores; matrículas por etapa: creche 145; 74 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 7,2, esporte 3,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
+### [Creche Municipal Professora Maria das Gracas da Silva](https://edutrilha.com.br/observatorio/escola/27055256) (Água Branca, Inep 27055256)
+- **Perfil (Censo 2025):** creche; rural; 145 alunos (70 em 2023); 8 turmas; 8 professores; 74 em tempo integral; educação especial: 16 alunos, 11% (rede municipal: 13,8%); complexidade de gestão (Inep) 1 de 6.
+- **Escola (Censo 2025):** falta parque infantil e biblioteca ou sala de leitura; tem banheiro infantil, sala de repouso, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, banheiro acessível, rampa e sala de atendimento especializado; transporte escolar público para 139 alunos; equipe declarada: sem psicólogo, bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
+- **A conferir com a escola:** Matrículas mais que dobraram de 2023 para 2024 (70 → 144).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Creche Municipal Profª Luciana Feitoza do Nascimento (Água Branca, Inep 27054799)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27054799).
-- **Perfil (Censo 2025):** urbana; 246 alunos; 9 turmas (27,3 alunos por turma); 9 professores; matrículas por etapa: creche 246; 198 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
+### [Creche Municipal Profª Luciana Feitoza do Nascimento](https://edutrilha.com.br/observatorio/escola/27054799) (Água Branca, Inep 27054799)
+- **Perfil (Censo 2025):** creche; urbana; 246 alunos (175 em 2023); 9 turmas; 9 professores; 198 em tempo integral; educação especial: 98 alunos, 40% (rede municipal: 13,8%); complexidade de gestão (Inep) 2 de 6.
+- **Escola (Censo 2025):** falta parque infantil, refeitório e biblioteca ou sala de leitura; tem banheiro infantil, sala de repouso, material pedagógico para a educação infantil, água potável, banheiro, cozinha, banheiro acessível, rampa e sala de atendimento especializado; transporte escolar público para 1 aluno; equipe declarada: com psicólogo e coordenador pedagógico; sem bibliotecário, assistente social e fonoaudiólogo; conselho escolar: sim.
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
-### Escola Municipal de Educacao Basica Alice Oliveira Santos (Água Branca, Inep 27046435)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046435).
-- **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 474 alunos; 23 turmas (20,6 alunos por turma); 26 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 44, pré-escola 67, anos iniciais 165, anos finais 171, EJA 27; 61 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 8,0. **Falta:** água potável, biblioteca ou sala de leitura, quadra de esportes, rampa.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 48%; nos anos finais 41%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 9,7%; nos anos finais 26,9%.
-- **Ideb dos anos iniciais:** 2019: 4,2 · 2021: 6,4 · 2023: 7,2 · 2025: 8,5.
-- **Ideb dos anos finais:** 2019: 4,8 · 2021: 5,1 · 2023: 5,8 · 2025: 6,5.
-- **Saeb 2025, 9º ano, português:** média 290; já no adequado; aprovação 97%; Ideb 6,5; 171 matrículas na etapa. A Escola Municipal de Educacao Basica Alice Oliveira Santos já está no adequado em Língua Portuguesa no 9º ano (média 290,3). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 9º ano, matemática:** média 310; já no adequado; aprovação 97%; Ideb 6,5; 171 matrículas na etapa. A Escola Municipal de Educacao Basica Alice Oliveira Santos já está no adequado em Matemática no 9º ano (média 310,1). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, português:** média 260; já no adequado; aprovação 100%; Ideb 8,5; 165 matrículas na etapa. A Escola Municipal de Educacao Basica Alice Oliveira Santos já está no adequado em Língua Portuguesa no 5º ano (média 259,5). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 304; já no adequado; aprovação 100%; Ideb 8,5; 165 matrículas na etapa. A Escola Municipal de Educacao Basica Alice Oliveira Santos já está no adequado em Matemática no 5º ano (média 303,9). O próximo passo é manter e aprofundar. Atenção: essa média está muito acima do comum para a etapa; conferir com o resultado oficial antes de usar.
+### [Escola Municipal de Educacao Basica Alice Oliveira Santos](https://edutrilha.com.br/observatorio/escola/27046435) (Água Branca, Inep 27046435)
+- **Perfil (Censo 2025):** anos iniciais e anos finais; rural; 474 alunos (620 em 2019); 23 turmas (alunos por turma: 16,6 nos anos iniciais e 28,5 nos anos finais); 26 professores; 61 em tempo integral; horas de aula por dia: 4,8 nos anos iniciais e 5,0 nos anos finais; educação especial: 74 alunos, 16% (rede municipal: 13,8%); nível socioeconômico dos alunos (Inse, Inep) 3 de 8; complexidade de gestão (Inep) 4 de 6.
+- **Ideb dos anos iniciais:** 2019: 4,2 (aprendizagem 5,00 × aprovação 83%; português 184,1; matemática 193,4) · 2021: 6,4 (aprendizagem 6,36 × aprovação 100%; português 220,8; matemática 229,5) · 2023: 7,2 (aprendizagem 7,33 × aprovação 99%; português 237,5; matemática 264,3) · 2025: 8,5 (aprendizagem 8,48 × aprovação 100%; português 259,5; matemática 303,9). Trajetória: subiu 4,3 desde 2019, pela aprendizagem; subiu 1,3 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 5º ano:** português 259,5 (adequado a partir de 200: já no adequado); matemática 303,9 (adequado a partir de 225: já no adequado).
+- **Ideb dos anos finais:** 2019: 4,8 (aprendizagem 5,29 × aprovação 91%; português 255,3; matemática 262,4) · 2021: 5,1 (aprendizagem 5,13 × aprovação 99%; português 244,5; matemática 263,1) · 2023: 5,8 (aprendizagem 6,41 × aprovação 91%; português 281,6; matemática 302,7) · 2025: 6,5 (aprendizagem 6,67 × aprovação 97%; português 290,3; matemática 310,1). Trajetória: subiu 1,7 desde 2019, pela aprendizagem; subiu 0,7 no último ciclo (2023 a 2025), pela aprovação.
+- **Saeb 2025, 9º ano:** português 290,3 (adequado a partir de 275: já no adequado); matemática 310,1 (adequado a partir de 300: já no adequado).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%; anos finais: aprovação 96,6%, reprovação 3,4%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 48% nos anos iniciais e 41% nos anos finais; professores com curso superior: 100% nos anos iniciais e 92% nos anos finais; permanência dos professores na escola (regularidade, Inep) 3,6 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 20% nos anos iniciais e 46% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 9,7% nos anos iniciais e 26,9% nos anos finais.
+- **Escola (Censo 2025):** falta água potável, refeitório, biblioteca ou sala de leitura, quadra de esportes, laboratório de informática, laboratório de ciências e rampa; tem banheiro, cozinha, internet para os alunos, banheiro acessível e sala de atendimento especializado; 5 computadores ou tablets para os alunos; transporte escolar público para 289 alunos; equipe declarada: com coordenador pedagógico; sem psicólogo, bibliotecário, assistente social e fonoaudiólogo; conselho escolar: sim; grêmio estudantil: sim.
 
-### Escola Municipal de Educacao Basica America Fernandes Torres (Água Branca, Inep 27000281)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000281).
-- **Perfil (Censo 2025):** anos iniciais; urbana; 314 alunos; 14 turmas (22,4 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 72, anos iniciais 242; 29 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 81%; regularidade dos professores 4,5 de 5; distorção idade-série nos anos iniciais 1,7%.
-- **Ideb dos anos iniciais:** 2019: 5,7 · 2021: 5,4 · 2023: 6,3 · 2025: 6,4.
-- **Saeb 2025, 5º ano, português:** média 225; já no adequado; aprovação 100%; Ideb 6,4; 242 matrículas na etapa. A Escola Municipal de Educacao Basica America Fernandes Torres já está no adequado em Língua Portuguesa no 5º ano (média 224,8). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 228; já no adequado; aprovação 100%; Ideb 6,4; 242 matrículas na etapa. A Escola Municipal de Educacao Basica America Fernandes Torres já está no adequado em Matemática no 5º ano (média 228,1). O próximo passo é manter e aprofundar.
+### [Escola Municipal de Educacao Basica America Fernandes Torres](https://edutrilha.com.br/observatorio/escola/27000281) (Água Branca, Inep 27000281)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 314 alunos (339 em 2019); 14 turmas (alunos por turma: 24,2 nos anos iniciais); 13 professores; 29 em tempo integral; horas de aula por dia: 5,0 nos anos iniciais; educação especial: 73 alunos, 23% (rede municipal: 13,8%); nível socioeconômico dos alunos (Inse, Inep) 4 de 8; complexidade de gestão (Inep) 3 de 6.
+- **Ideb dos anos iniciais:** 2019: 5,7 (aprendizagem 5,89 × aprovação 97%; português 207,4; matemática 217,5) · 2021: 5,4 (aprendizagem 5,53 × aprovação 98%; português 195,4; matemática 210,2) · 2023: 6,3 (aprendizagem 6,34 × aprovação 100%; português 218,9; matemática 230,4) · 2025: 6,4 (aprendizagem 6,40 × aprovação 100%; português 224,8; matemática 228,1). Trajetória: subiu 0,7 desde 2019, pela aprendizagem; estável no último ciclo (2023 a 2025).
+- **Saeb 2025, 5º ano:** português 224,8 (adequado a partir de 200: já no adequado); matemática 228,1 (adequado a partir de 225: já no adequado).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 81% nos anos iniciais; professores com curso superior: 89% nos anos iniciais; permanência dos professores na escola (regularidade, Inep) 4,5 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 0% nos anos iniciais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 1,7% nos anos iniciais.
+- **Escola (Censo 2025):** falta refeitório, biblioteca ou sala de leitura, quadra de esportes, laboratório de informática, laboratório de ciências, internet para os alunos, banheiro acessível e rampa; tem água potável, banheiro, cozinha e sala de atendimento especializado; 1 computador ou tablet para os alunos; transporte escolar público para 55 alunos; equipe declarada: sem psicólogo, bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim; grêmio estudantil: não.
 
-### Escola Municipal de Educacao Basica Francisco Pereira Leite (Água Branca, Inep 27049574)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27049574).
-- **Perfil (Censo 2025):** anos iniciais; rural; 659 alunos; 32 turmas (20,6 alunos por turma); 31 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: creche 111, pré-escola 104, anos iniciais 267, EJA 177; 20 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 79%; nos anos finais 0%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 4,5%.
-- **Ideb dos anos iniciais:** 2019: 4,6 · 2021: 4,6 · 2023: 6,2 · 2025: 7,5.
-- **Saeb 2025, 5º ano, português:** média 241; já no adequado; aprovação 100%; Ideb 7,5; 267 matrículas na etapa. A Escola Municipal de Educacao Basica Francisco Pereira Leite já está no adequado em Língua Portuguesa no 5º ano (média 241,4). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 270; já no adequado; aprovação 100%; Ideb 7,5; 267 matrículas na etapa. A Escola Municipal de Educacao Basica Francisco Pereira Leite já está no adequado em Matemática no 5º ano (média 270,5). O próximo passo é manter e aprofundar.
+### [Escola Municipal de Educacao Basica Francisco Pereira Leite](https://edutrilha.com.br/observatorio/escola/27049574) (Água Branca, Inep 27049574)
+- **Perfil (Censo 2025):** anos iniciais; rural; 659 alunos (552 em 2019); 32 turmas (alunos por turma: 21,3 nos anos iniciais); 31 professores; 20 em tempo integral; horas de aula por dia: 4,7 nos anos iniciais; educação especial: 30 alunos, 5% (rede municipal: 13,8%); nível socioeconômico dos alunos (Inse, Inep) 3 de 8; complexidade de gestão (Inep) 5 de 6.
+- **Ideb dos anos iniciais:** 2019: 4,6 (aprendizagem 5,02 × aprovação 91%; português 181,1; matemática 197,1) · 2021: 4,6 (aprendizagem 5,09 × aprovação 91%; português 185,5; matemática 196,9) · 2023: 6,2 (aprendizagem 6,52 × aprovação 96%; português 220,4; matemática 238,2) · 2025: 7,5 (aprendizagem 7,52 × aprovação 100%; português 241,4; matemática 270,5). Trajetória: subiu 2,9 desde 2019, pela aprendizagem; subiu 1,3 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 5º ano:** português 241,4 (adequado a partir de 200: já no adequado); matemática 270,5 (adequado a partir de 225: já no adequado).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 79% nos anos iniciais e 0% nos anos finais; professores com curso superior: 88% nos anos iniciais e 60% nos anos finais; permanência dos professores na escola (regularidade, Inep) 3,9 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 0% nos anos iniciais e 0% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 4,5% nos anos iniciais.
+- **Escola (Censo 2025):** falta refeitório, biblioteca ou sala de leitura, quadra de esportes, laboratório de informática, laboratório de ciências, internet para os alunos e banheiro acessível; tem água potável, banheiro, cozinha, rampa e sala de atendimento especializado; nenhum computador ou tablet para os alunos; transporte escolar público para 220 alunos; equipe declarada: com coordenador pedagógico; sem psicólogo, bibliotecário, assistente social e fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
 
-### Escola Municipal de Educacao Basica Manoel Freire da Silva (Água Branca, Inep 27000400)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000400).
-- **Perfil (Censo 2025):** anos iniciais; urbana; 290 alunos; 13 turmas (22,3 alunos por turma); 13 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: pré-escola 60, anos iniciais 197, EJA 33; 62 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 8,4, esporte 1,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 57%; regularidade dos professores 3,5 de 5; distorção idade-série nos anos iniciais 4,6%.
-- **Ideb dos anos iniciais:** 2019: 4,5 · 2021: 5,4 · 2023: 6,1 · 2025: 6,1.
-- **Saeb 2025, 5º ano, português:** média 213; já no adequado; aprovação 100%; Ideb 6,1; 197 matrículas na etapa. A Escola Municipal de Educacao Basica Manoel Freire da Silva já está no adequado em Língua Portuguesa no 5º ano (média 212,7). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 224; por pouco do adequado; faltam 1,5 pontos para o adequado; aprovação 100%; Ideb 6,1; 197 matrículas na etapa. A Escola Municipal de Educacao Basica Manoel Freire da Silva ficou a 1,5 ponto do adequado em Matemática no 5º ano: está entre as que mais rápido podem virar.
+### [Escola Municipal de Educacao Basica Manoel Freire da Silva](https://edutrilha.com.br/observatorio/escola/27000400) (Água Branca, Inep 27000400)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 290 alunos (267 em 2019); 13 turmas (alunos por turma: 21,9 nos anos iniciais); 13 professores; 62 em tempo integral; horas de aula por dia: 5,4 nos anos iniciais; educação especial: 67 alunos, 23% (rede municipal: 13,8%); nível socioeconômico dos alunos (Inse, Inep) 4 de 8; complexidade de gestão (Inep) 5 de 6.
+- **Ideb dos anos iniciais:** 2019: 4,5 (aprendizagem 5,07 × aprovação 89%; português 182,4; matemática 198,8) · 2021: 5,4 (aprendizagem 5,71 × aprovação 95%; português 203,9; matemática 211,7) · 2023: 6,1 (aprendizagem 6,12 × aprovação 100%; português 215,9; matemática 221,4) · 2025: 6,1 (aprendizagem 6,10 × aprovação 100%; português 212,7; matemática 223,5). Trajetória: subiu 1,6 desde 2019, pela aprendizagem; estável no último ciclo (2023 a 2025).
+- **Saeb 2025, 5º ano:** português 212,7 (adequado a partir de 200: já no adequado); matemática 223,5 (adequado a partir de 225: faltam 1,5, perto de chegar).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 57% nos anos iniciais; professores com curso superior: 67% nos anos iniciais; permanência dos professores na escola (regularidade, Inep) 3,5 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 0% nos anos iniciais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 4,6% nos anos iniciais.
+- **Escola (Censo 2025):** falta biblioteca ou sala de leitura, quadra de esportes, laboratório de informática, laboratório de ciências e internet para os alunos; tem água potável, banheiro, cozinha, refeitório, banheiro acessível, rampa e sala de atendimento especializado; 1 computador ou tablet para os alunos; transporte escolar público para 29 alunos; equipe declarada: sem psicólogo, bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim; grêmio estudantil: não.
 
-### Escola Municipal de Educacao Basica Manoel Raimundo Gomes (Água Branca, Inep 27217183)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27217183).
-- **Perfil (Censo 2025):** anos iniciais; urbana; 358 alunos; 19 turmas (18,8 alunos por turma); 19 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: creche 29, pré-escola 70, anos iniciais 182, EJA 77; 52 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 8,0. **Falta:** biblioteca ou sala de leitura, internet para os alunos.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; nos anos finais 0%; regularidade dos professores 3,3 de 5; distorção idade-série nos anos iniciais 5,5%.
-- **Ideb dos anos iniciais:** 2019: 4,0 · 2021: 4,4 · 2023: 3,8 · 2025: 6,1.
-- **Saeb 2025, 5º ano, português:** média 217; já no adequado; aprovação 100%; Ideb 6,1; 182 matrículas na etapa. A Escola Municipal de Educacao Basica Manoel Raimundo Gomes já está no adequado em Língua Portuguesa no 5º ano (média 217,3). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 218; no caminho; faltam 7,1 pontos para o adequado; aprovação 100%; Ideb 6,1; 182 matrículas na etapa. A Escola Municipal de Educacao Basica Manoel Raimundo Gomes está a 7,1 pontos do adequado em Matemática no 5º ano.
+### [Escola Municipal de Educacao Basica Manoel Raimundo Gomes](https://edutrilha.com.br/observatorio/escola/27217183) (Água Branca, Inep 27217183)
+- **Perfil (Censo 2025):** anos iniciais; urbana; 358 alunos (414 em 2019); 19 turmas (alunos por turma: 18,1 nos anos iniciais); 19 professores; 52 em tempo integral; horas de aula por dia: 5,3 nos anos iniciais; educação especial: 56 alunos, 16% (rede municipal: 13,8%); nível socioeconômico dos alunos (Inse, Inep) 4 de 8; complexidade de gestão (Inep) 5 de 6.
+- **Ideb dos anos iniciais:** 2019: 4,0 (aprendizagem 5,01 × aprovação 79%; português 180,4; matemática 197,1) · 2021: 4,4 (aprendizagem 5,42 × aprovação 81%; português 190,2; matemática 209,6) · 2023: 3,8 (aprendizagem 4,19 × aprovação 90%; português 157,2; matemática 176,4) · 2025: 6,1 (aprendizagem 6,07 × aprovação 100%; português 217,3; matemática 217,9). Trajetória: subiu 2,1 desde 2019, pela aprovação; subiu 2,3 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 5º ano:** português 217,3 (adequado a partir de 200: já no adequado); matemática 217,9 (adequado a partir de 225: faltam 7,1, no caminho).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0% (abandono em 2023: 0,6%).
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 78% nos anos iniciais e 0% nos anos finais; professores com curso superior: 78% nos anos iniciais e 100% nos anos finais; permanência dos professores na escola (regularidade, Inep) 3,3 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 0% nos anos iniciais e 0% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 5,5% nos anos iniciais.
+- **Escola (Censo 2025):** falta refeitório, biblioteca ou sala de leitura, laboratório de informática, laboratório de ciências e internet para os alunos; tem água potável, banheiro, cozinha, quadra de esportes, banheiro acessível, rampa e sala de atendimento especializado; 2 computadores ou tablets para os alunos; transporte escolar público para 68 alunos; equipe declarada: sem psicólogo, bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim; grêmio estudantil: não.
 
-### Escola Municipal de Educacao Basica Maria Jose Gomes (Água Branca, Inep 27046427)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27046427).
-- **Perfil (Censo 2025):** anos iniciais; rural; 387 alunos; 21 turmas (18,4 alunos por turma); 21 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: creche 42, pré-escola 57, anos iniciais 148, EJA 140.
-- **Infraestrutura (nota de 0 a 10):** básica 6,5, pedagógica 0,0, tecnologia 10,0, esporte 2,0, acessibilidade 4,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível, rampa.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 50%; nos anos finais 0%; regularidade dos professores 3,6 de 5; distorção idade-série nos anos iniciais 2,0%.
-- **Ideb dos anos iniciais:** 2019: 4,1 · 2021: 5,1 · 2023: 4,6 · 2025: 5,9.
-- **Saeb 2025, 5º ano, português:** média 197; por pouco do adequado; faltam 3,2 pontos para o adequado; aprovação 100%; Ideb 5,9; 148 matrículas na etapa. A Escola Municipal de Educacao Basica Maria Jose Gomes ficou a 3,2 pontos do adequado em Língua Portuguesa no 5º ano: está entre as que mais rápido podem virar.
-- **Saeb 2025, 5º ano, matemática:** média 226; já no adequado; aprovação 100%; Ideb 5,9; 148 matrículas na etapa. A Escola Municipal de Educacao Basica Maria Jose Gomes já está no adequado em Matemática no 5º ano (média 226,1). O próximo passo é manter e aprofundar.
+### [Escola Municipal de Educacao Basica Maria Jose Gomes](https://edutrilha.com.br/observatorio/escola/27046427) (Água Branca, Inep 27046427)
+- **Perfil (Censo 2025):** anos iniciais; rural; 387 alunos (506 em 2019); 21 turmas (alunos por turma: 18,3 nos anos iniciais); 21 professores; horas de aula por dia: 4,7 nos anos iniciais; educação especial: 42 alunos, 11% (rede municipal: 13,8%); nível socioeconômico dos alunos (Inse, Inep) 2 de 8; complexidade de gestão (Inep) 5 de 6.
+- **Ideb dos anos iniciais:** 2019: 4,1 (aprendizagem 4,94 × aprovação 84%; português 175,3; matemática 198,7) · 2021: 5,1 (aprendizagem 5,38 × aprovação 96%; português 184,4; matemática 212,8) · 2023: 4,6 (aprendizagem 4,66 × aprovação 99%; português 166,9; matemática 191,7) · 2025: 5,9 (aprendizagem 5,86 × aprovação 100%; português 196,8; matemática 226,1). Trajetória: subiu 1,8 desde 2019, pela aprovação; subiu 1,3 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 5º ano:** português 196,8 (adequado a partir de 200: faltam 3,2, perto de chegar); matemática 226,1 (adequado a partir de 225: já no adequado).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0% (abandono em 2023: 1,1%).
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 50% nos anos iniciais e 0% nos anos finais; professores com curso superior: 50% nos anos iniciais e 100% nos anos finais; permanência dos professores na escola (regularidade, Inep) 3,6 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 0% nos anos iniciais e 50% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 2,0% nos anos iniciais.
+- **Escola (Censo 2025):** falta refeitório, biblioteca ou sala de leitura, quadra de esportes, laboratório de informática, laboratório de ciências, internet para os alunos, banheiro acessível e rampa; tem água potável, banheiro, cozinha e sala de atendimento especializado; 3 computadores ou tablets para os alunos; transporte escolar público para 148 alunos; equipe declarada: sem psicólogo, bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim; grêmio estudantil: não.
 
-### Escola Municipal de Educacao Basica Misseno de Siqueira Torres (Água Branca, Inep 27000435)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000435).
-- **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 648 alunos; 25 turmas (25,9 alunos por turma); 29 professores; nível socioeconômico (Inse) 3 de 8; matrículas por etapa: pré-escola 51, anos iniciais 154, anos finais 310, EJA 133; 32 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 1,3, acessibilidade 10,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 88%; nos anos finais 36%; regularidade dos professores 3,9 de 5; distorção idade-série nos anos iniciais 7,8%; nos anos finais 26,1%.
-- **Ideb dos anos iniciais:** 2019: 4,5 · 2023: 4,7 · 2025: 5,7.
-- **Ideb dos anos finais:** 2021: 3,2 · 2023: 4,5 · 2025: 4,2.
-- **Saeb 2025, 9º ano, português:** média 249; por pouco do próximo nível; faltam 1,2 pontos para o nível 3; aprovação 87%; Ideb 4,2; 310 matrículas na etapa. A Escola Municipal de Educacao Basica Misseno de Siqueira Torres ficou a 1,2 ponto do nível 3 do Saeb em Língua Portuguesa no 9º ano; o adequado está a 26,2 pontos. A aprovação desta etapa está em 87%, e isso puxa o Ideb para baixo.
-- **Saeb 2025, 9º ano, matemática:** média 242; muito atrás, com muito espaço para subir; faltam 58,0 pontos para o adequado; aprovação 87%; Ideb 4,2; 310 matrículas na etapa. A Escola Municipal de Educacao Basica Misseno de Siqueira Torres está 58,0 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir. A aprovação desta etapa está em 87%, e isso puxa o Ideb para baixo.
-- **Saeb 2025, 5º ano, português:** média 210; já no adequado; aprovação 100%; Ideb 5,7; 154 matrículas na etapa. A Escola Municipal de Educacao Basica Misseno de Siqueira Torres já está no adequado em Língua Portuguesa no 5º ano (média 209,5). O próximo passo é manter e aprofundar.
-- **Saeb 2025, 5º ano, matemática:** média 205; no caminho; faltam 20,2 pontos para o adequado; aprovação 100%; Ideb 5,7; 154 matrículas na etapa. A Escola Municipal de Educacao Basica Misseno de Siqueira Torres está a 20,2 pontos do adequado em Matemática no 5º ano.
+### [Escola Municipal de Educacao Basica Misseno de Siqueira Torres](https://edutrilha.com.br/observatorio/escola/27000435) (Água Branca, Inep 27000435)
+- **Perfil (Censo 2025):** anos iniciais e anos finais; rural; 648 alunos (614 em 2019); 25 turmas (alunos por turma: 18,7 nos anos iniciais e 31,0 nos anos finais); 29 professores; 32 em tempo integral; horas de aula por dia: 4,7 nos anos iniciais e 4,5 nos anos finais; educação especial: 61 alunos, 9% (rede municipal: 13,8%); nível socioeconômico dos alunos (Inse, Inep) 3 de 8; complexidade de gestão (Inep) 6 de 6.
+- **Ideb dos anos iniciais:** 2019: 4,5 (aprendizagem 4,99 × aprovação 90%; português 184,4; matemática 192,6) · 2021: não divulgado pelo Inep por participantes insuficientes no Saeb · 2023: 4,7 (aprendizagem 4,85 × aprovação 97%; português 179,8; matemática 189,4) · 2025: 5,7 (aprendizagem 5,68 × aprovação 100%; português 209,5; matemática 204,8). Trajetória: subiu 1,2 desde 2019, pela aprendizagem; subiu 1,0 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 5º ano:** português 209,5 (adequado a partir de 200: já no adequado); matemática 204,8 (adequado a partir de 225: faltam 20,2, no caminho).
+- **Ideb dos anos finais:** 2019: não divulgado pelo Inep por participantes insuficientes no Saeb · 2021: 3,2 (aprendizagem 4,02 × aprovação 80%; português 217,7; matemática 223,5) · 2023: 4,5 (aprendizagem 4,78 × aprovação 94%; português 243,8; matemática 243,0) · 2025: 4,2 (aprendizagem 4,85 × aprovação 87%; português 248,8; matemática 242,0). Trajetória: subiu 1,0 desde 2021, pela aprendizagem; caiu 0,3 no último ciclo (2023 a 2025), pela aprovação.
+- **Saeb 2025, 9º ano:** português 248,8 (adequado a partir de 275: faltam 26,2, muito atrás); matemática 242,0 (adequado a partir de 300: faltam 58,0, muito atrás).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 100,0%, reprovação 0,0%, abandono 0,0%; anos finais: aprovação 87,4%, reprovação 10,3%, abandono 2,3% (abandono em 2023: 1,7%).
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 88% nos anos iniciais e 36% nos anos finais; professores com curso superior: 100% nos anos iniciais e 100% nos anos finais; permanência dos professores na escola (regularidade, Inep) 3,9 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 0% nos anos iniciais e 20% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 7,8% nos anos iniciais e 26,1% nos anos finais.
+- **Escola (Censo 2025):** falta biblioteca ou sala de leitura, quadra de esportes, laboratório de informática e laboratório de ciências; tem água potável, banheiro, cozinha, refeitório, internet para os alunos, banheiro acessível, rampa e sala de atendimento especializado; 1 computador ou tablet para os alunos; transporte escolar público para 406 alunos; equipe declarada: sem psicólogo, bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim; grêmio estudantil: não.
 
-### Escola Municipal de Educacao Basica Santa Ana (Água Branca, Inep 27000613)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000613).
-- **Perfil (Censo 2025):** anos iniciais, anos finais; rural; 537 alunos; 24 turmas (22,4 alunos por turma); 28 professores; nível socioeconômico (Inse) 2 de 8; matrículas por etapa: pré-escola 55, anos iniciais 188, anos finais 200, EJA 94; 16 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 8,0, pedagógica 0,0, tecnologia 10,0, esporte 6,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, banheiro acessível.
-- **Professores e trajetória:** aulas com formação adequada nos anos iniciais 78%; nos anos finais 40%; regularidade dos professores 3,7 de 5; distorção idade-série nos anos iniciais 9,0%; nos anos finais 43,5%.
-- **Ideb dos anos iniciais:** 2019: 4,1 · 2021: 4,2 · 2023: 4,8 · 2025: 4,3.
-- **Ideb dos anos finais:** 2019: 3,7 · 2021: 3,7 · 2023: 3,3 · 2025: 3,8.
-- **Saeb 2025, 9º ano, português:** média 223; por pouco do próximo nível; faltam 2,2 pontos para o nível 2; aprovação 89%; Ideb 3,8; 200 matrículas na etapa. A Escola Municipal de Educacao Basica Santa Ana ficou a 2,2 pontos do nível 2 do Saeb em Língua Portuguesa no 9º ano; o adequado está a 52,2 pontos. A aprovação desta etapa está em 89%, e isso puxa o Ideb para baixo.
-- **Saeb 2025, 9º ano, matemática:** média 234; muito atrás, com muito espaço para subir; faltam 66,4 pontos para o adequado; aprovação 89%; Ideb 3,8; 200 matrículas na etapa. A Escola Municipal de Educacao Basica Santa Ana está 66,4 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir. A aprovação desta etapa está em 89%, e isso puxa o Ideb para baixo.
-- **Saeb 2025, 5º ano, português:** média 180; no caminho; faltam 20,5 pontos para o adequado; aprovação 95%; Ideb 4,3; 188 matrículas na etapa. A Escola Municipal de Educacao Basica Santa Ana está a 20,5 pontos do adequado em Língua Portuguesa no 5º ano.
-- **Saeb 2025, 5º ano, matemática:** média 172; por pouco do próximo nível; faltam 2,5 pontos para o nível 3; aprovação 95%; Ideb 4,3; 188 matrículas na etapa. A Escola Municipal de Educacao Basica Santa Ana ficou a 2,5 pontos do nível 3 do Saeb em Matemática no 5º ano; o adequado está a 52,5 pontos.
+### [Escola Municipal de Educacao Basica Santa Ana](https://edutrilha.com.br/observatorio/escola/27000613) (Água Branca, Inep 27000613)
+- **Perfil (Censo 2025):** anos iniciais e anos finais; rural; 537 alunos (806 em 2019); 24 turmas (alunos por turma: 23,8 nos anos iniciais e 25,0 nos anos finais); 28 professores; 16 em tempo integral; horas de aula por dia: 4,5 nos anos iniciais e 4,7 nos anos finais; educação especial: 39 alunos, 7% (rede municipal: 13,8%); nível socioeconômico dos alunos (Inse, Inep) 2 de 8; complexidade de gestão (Inep) 6 de 6.
+- **Ideb dos anos iniciais:** 2019: 4,1 (aprendizagem 4,62 × aprovação 89%; português 168,6; matemática 188,1) · 2021: 4,2 (aprendizagem 4,39 × aprovação 97%; português 168,6; matemática 176,3) · 2023: 4,8 (aprendizagem 4,92 × aprovação 98%; português 178,8; matemática 194,0) · 2025: 4,3 (aprendizagem 4,52 × aprovação 95%; português 179,5; matemática 172,5). Trajetória: estável desde 2019; caiu 0,5 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 5º ano:** português 179,5 (adequado a partir de 200: faltam 20,5, no caminho); matemática 172,5 (adequado a partir de 225: faltam 52,5, muito atrás).
+- **Ideb dos anos finais:** 2019: 3,7 (aprendizagem 4,56 × aprovação 81%; português 230,4; matemática 243,3) · 2021: 3,7 (aprendizagem 4,09 × aprovação 91%; português 224,1; matemática 221,5) · 2023: 3,3 (aprendizagem 4,25 × aprovação 77%; português 230,1; matemática 225,2) · 2025: 3,8 (aprendizagem 4,27 × aprovação 89%; português 222,8; matemática 233,6). Trajetória: estável desde 2019; subiu 0,5 no último ciclo (2023 a 2025), pela aprovação.
+- **Saeb 2025, 9º ano:** português 222,8 (adequado a partir de 275: faltam 52,2, muito atrás); matemática 233,6 (adequado a partir de 300: faltam 66,4, muito atrás).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos iniciais: aprovação 95,1%, reprovação 4,3%, abandono 0,6% (abandono em 2023: 0,0%); anos finais: aprovação 89,1%, reprovação 10,4%, abandono 0,5%.
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 78% nos anos iniciais e 40% nos anos finais; professores com curso superior: 100% nos anos iniciais e 100% nos anos finais; permanência dos professores na escola (regularidade, Inep) 3,7 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 0% nos anos iniciais e 31% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 9,0% nos anos iniciais e 43,5% nos anos finais.
+- **Escola (Censo 2025):** falta refeitório, biblioteca ou sala de leitura, laboratório de informática, laboratório de ciências e banheiro acessível; tem água potável, banheiro, cozinha, quadra de esportes, internet para os alunos, rampa e sala de atendimento especializado; 7 computadores ou tablets para os alunos; transporte escolar público para 401 alunos; equipe declarada: com coordenador pedagógico; sem psicólogo, bibliotecário, assistente social e fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
 
-### Escola Municipal de Ensino Fundamental Jose Gomes Lima (Água Branca, Inep 27000478)
-- **No Observatório:** [página da escola](https://edutrilha.com.br/observatorio/escola/27000478).
-- **Perfil (Censo 2025):** anos finais; urbana; 709 alunos; 22 turmas (32,2 alunos por turma); 33 professores; nível socioeconômico (Inse) 4 de 8; matrículas por etapa: anos finais 601, EJA 108; 82 alunos em tempo integral.
-- **Infraestrutura (nota de 0 a 10):** básica 10,0, pedagógica 0,0, tecnologia 10,0, esporte 0,0, acessibilidade 6,0. **Falta:** biblioteca ou sala de leitura, quadra de esportes, internet para os alunos, banheiro acessível.
-- **Professores e trajetória:** aulas com formação adequada nos anos finais 66%; regularidade dos professores 4,3 de 5; distorção idade-série nos anos finais 22,5%.
-- **Ideb dos anos finais:** 2019: 4,2 · 2021: 4,1 · 2023: 4,6 · 2025: 4,9.
-- **Saeb 2025, 9º ano, português:** média 256; no caminho; faltam 19,2 pontos para o adequado; aprovação 94%; Ideb 4,9; 601 matrículas na etapa. A Escola Municipal de Ensino Fundamental Jose Gomes Lima está a 19,2 pontos do adequado em Língua Portuguesa no 9º ano.
-- **Saeb 2025, 9º ano, matemática:** média 255; muito atrás, com muito espaço para subir; faltam 44,6 pontos para o adequado; aprovação 94%; Ideb 4,9; 601 matrículas na etapa. A Escola Municipal de Ensino Fundamental Jose Gomes Lima está 44,6 pontos abaixo do adequado em Matemática no 9º ano: tem muito espaço para subir.
+### [Escola Municipal de Ensino Fundamental Jose Gomes Lima](https://edutrilha.com.br/observatorio/escola/27000478) (Água Branca, Inep 27000478)
+- **Perfil (Censo 2025):** anos finais; urbana; 709 alunos (903 em 2019); 22 turmas (alunos por turma: 31,6 nos anos finais); 33 professores; 82 em tempo integral; horas de aula por dia: 5,1 nos anos finais; educação especial: 101 alunos, 14% (rede municipal: 13,8%); nível socioeconômico dos alunos (Inse, Inep) 4 de 8; complexidade de gestão (Inep) 5 de 6.
+- **Ideb dos anos finais:** 2019: 4,2 (aprendizagem 5,10 × aprovação 81%; português 251,3; matemática 254,7) · 2021: 4,1 (aprendizagem 4,78 × aprovação 86%; português 243,8; matemática 242,8) · 2023: 4,6 (aprendizagem 4,81 × aprovação 95%; português 243,1; matemática 245,5) · 2025: 4,9 (aprendizagem 5,19 × aprovação 94%; português 255,8; matemática 255,4). Trajetória: subiu 0,7 desde 2019, pela aprovação; subiu 0,3 no último ciclo (2023 a 2025), pela aprendizagem.
+- **Saeb 2025, 9º ano:** português 255,8 (adequado a partir de 275: faltam 19,2, no caminho); matemática 255,4 (adequado a partir de 300: faltam 44,6, muito atrás).
+- **Fluxo em 2025 (Inep, taxas de rendimento):** anos finais: aprovação 94,1%, reprovação 5,0%, abandono 0,9% (abandono em 2023: 0,0%).
+- **Professores (Inep):** aulas dadas por professor com formação adequada: 66% nos anos finais; professores com curso superior: 97% nos anos finais; permanência dos professores na escola (regularidade, Inep) 4,3 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 53% nos anos finais.
+- **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 22,5% nos anos finais.
+- **Escola (Censo 2025):** falta refeitório, biblioteca ou sala de leitura, quadra de esportes, laboratório de informática, laboratório de ciências, internet para os alunos e banheiro acessível; tem água potável, banheiro, cozinha, rampa e sala de atendimento especializado; 5 computadores ou tablets para os alunos; transporte escolar público para 384 alunos; equipe declarada: com coordenador pedagógico; sem psicólogo, bibliotecário, assistente social e fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
 
 Escolas que já foram da rede municipal de Água Branca e não aparecem no Censo de 2024 nem no de 2025 (fecharam, mudaram de rede ou pararam de informar): Creche Municipal Sao Vicente de Paula.
+
+## Água Branca: de onde vêm os números desta ficha
+Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
+- **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
+- **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
+- **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
+- **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
+- **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
+- **Indicador Criança Alfabetizada/Inep:** quem produz o dado: Inep, com a avaliação de alfabetização do 2º ano. De onde o EduTrilha tirou: resultados publicados pelo Inep.
+- **Inep, indicadores educacionais:** quem produz o dado: Inep, com o Censo Escolar e os questionários do Saeb. De onde o EduTrilha tirou: planilhas de indicadores educacionais no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais
+- **Censo Escolar e IBGE:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; e o IBGE (população). De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE; a divisão é conta do EduTrilha. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados
+- **Censo Escolar:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep. De onde o EduTrilha tirou: microdados e resultados do Censo Escolar no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados
+- **estimativa EduTrilha pela regra do VAAR:** quem produz o dado: EduTrilha, pela regra do VAAR, com dados do Inep e do FNDE. De onde o EduTrilha tirou: conta do EduTrilha.
+- **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
+- **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
+- **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
+- **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

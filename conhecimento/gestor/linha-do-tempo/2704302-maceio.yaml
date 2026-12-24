@@ -1,0 +1,95 @@
+# Linha do tempo da rede municipal de Maceió (spec 20261224-1254, D5). Texto livre, um fato por registro.
+# Campos: data (aaaa-mm-dd ou só o ano), tema (dinheiro | gestão | programa | obra | avaliação | plano | outro), texto,
+# fonte, link (sempre que houver), certeza (confirmado | informado | indício). Sem nome de pessoa e sem CPF.
+# Para acrescentar: escreva o registro aqui e rode linha_do_tempo.py com a pasta deste arquivo.
+
+- data: 2015-04-01
+  tema: plano
+  texto: "A Secretaria de Educação nomeia a equipe técnica que vai escrever o documento-base do novo Plano Municipal de Educação, para cumprir o Plano Nacional (Lei 13.005/2014)."
+  fonte: "Diário Oficial de Maceió (Querido Diário)"
+  link: "https://data.queridodiario.ok.org.br/2704302/2015-04-01/3b063db7bc3efa27991d57baec9080c34b5439fc.pdf"
+  certeza: confirmado
+
+- data: 2015-11-10
+  tema: plano
+  texto: "O prefeito envia à Câmara o projeto de lei do Plano Municipal de Educação 2015–2025, que altera o plano anterior (Lei 6.109/2012)."
+  fonte: "Diário Oficial de Maceió (Querido Diário)"
+  link: "https://data.queridodiario.ok.org.br/2704302/2015-11-10/89a65cbb988f74f034b3c83976cbe007e9837b2d.pdf"
+  certeza: confirmado
+
+- data: 2015-11-23
+  tema: plano
+  texto: "Sancionada a Lei 6.493, que aprova o Plano Municipal de Educação de Maceió, com vigência de 2015 a 2025 (publicada no Diário Oficial de 24/11/2015)."
+  fonte: "Diário Oficial de Maceió (Querido Diário)"
+  link: "https://data.queridodiario.ok.org.br/2704302/2015-11-24/46363c9b0403c5f6a484b32ecd72ebfdf30beb95.pdf"
+  certeza: confirmado
+
+- data: 2016-10-10
+  tema: plano
+  texto: "Nomeada a equipe técnica para o monitoramento anual do Plano Municipal de Educação."
+  fonte: "Diário Oficial de Maceió (Querido Diário)"
+  link: "https://data.queridodiario.ok.org.br/2704302/2016-10-10/ef0a21fdd3a152db19645093d54020b82adab38c.pdf"
+  certeza: confirmado
+
+- data: 2016-11-09
+  tema: plano
+  texto: "Instituída a comissão coordenadora do monitoramento e da avaliação do Plano Municipal de Educação, como pede o artigo 4º da Lei 6.493/2015."
+  fonte: "Diário Oficial de Maceió (Querido Diário)"
+  link: "https://data.queridodiario.ok.org.br/2704302/2016-11-09/194fec09bd7d306adc1add809d50ad2c8d1eecce.pdf"
+  certeza: confirmado
+
+- data: 2017-06-09
+  tema: avaliação
+  texto: "Instituído o sistema de avaliação educacional da rede municipal de ensino."
+  fonte: "Diário Oficial de Maceió (Querido Diário)"
+  link: "https://data.queridodiario.ok.org.br/2704302/2017-06-09/6a16bf99c00c3ec26468c655d612141db1d38a0b.pdf"
+  certeza: confirmado
+
+- data: 2024
+  tema: gestão
+  texto: "21 escolas municipais aparecem com o repasse do PDDE suspenso por pendência na prestação de contas do caixa escolar (15 em 2025)."
+  fonte: "FNDE, PDDE Info"
+  link: "https://www.fnde.gov.br/pddeinfo/"
+  certeza: confirmado
+
+- data: 2018-05-24
+  tema: obra
+  texto: "Assinado o contrato de construção da creche e pré-escola Recanto das Orquídeas (Proinfância tipo 1), no Benedito Bentes, por cerca de R$ 2,0 mi."
+  fonte: "Diário Oficial de Maceió (Querido Diário)"
+  link: "https://data.queridodiario.ok.org.br/2704302/2018-05-24/a8f566169b15e62f64917489a020135c017650e4.pdf"
+  certeza: confirmado
+
+- data: 2020-03-24
+  tema: programa
+  texto: "Instituída comissão de estudos para atualizar a política de alfabetização da rede municipal, com base nas metas 5 e 9 dos planos nacional, estadual e municipal de educação."
+  fonte: "Diário Oficial de Maceió (Querido Diário)"
+  link: "https://data.queridodiario.ok.org.br/2704302/2020-03-24/9977ab37e9e681fde5f883de9d0f30a0fddca20a.pdf"
+  certeza: confirmado
+
+- data: 2021-10-11
+  tema: programa
+  texto: "Criado o Projeto Conquista Maceió: aulas no contraturno para os estudantes da rede municipal que fariam a prova do Saeb."
+  fonte: "Diário Oficial de Maceió (Querido Diário)"
+  link: "https://data.queridodiario.ok.org.br/2704302/2021-10-11/bcdcc6b5c9c6eb0c555f6e10de05bc7e2de4b0de.pdf"
+  certeza: confirmado
+
+- data: 2022-06-15
+  tema: programa
+  texto: "Portaria detalha o Conquista Maceió: reforço de Língua Portuguesa e Matemática nos anos finais e simulados para 2º, 5º e 9º anos, como preparação para o Saeb."
+  fonte: "Diário Oficial de Maceió (Querido Diário)"
+  link: "https://data.queridodiario.ok.org.br/2704302/2022-06-15/d4dd9770fc0a4d09a1565a0f98a75b6d36d01611.pdf"
+  certeza: confirmado
+
+- data: 2024-10-15
+  tema: dinheiro
+  texto: "O orçamento de 2025 publicado prevê R$ 7,4 mi de complementação VAAR e R$ 52,7 mi de complementação VAAF do Fundeb (valores previstos, não recebidos)."
+  fonte: "Diário Oficial de Maceió (Querido Diário)"
+  link: "https://data.queridodiario.ok.org.br/2704302/2024-10-15/16a1099aca38c2ba84432ea9667271a838bcfe45.pdf"
+  certeza: confirmado
+
+- data: 2026-10-28
+  tema: obra
+  texto: "Em licitação a construção de uma escola de tempo integral padrão FNDE (9 salas, 2 pavimentos) no Benedito Bentes, com contrato de repasse federal; o edital foi alterado após impugnação."
+  fonte: "Diário Oficial de Maceió (Querido Diário)"
+  link: "https://data.queridodiario.ok.org.br/2704302/2026-10-28/bf227fbdcf305a5273b1e699f0a572da6f27e759.pdf"
+  certeza: confirmado

@@ -1,13 +1,13 @@
 # ICMS educacional (IQEAL) em Alagoas: regras, reforma tributária e o que faz a cota crescer
 
-Contexto: Alagoas, regras vigentes em dezembro de 2026. É a parte do ICMS das prefeituras dividida pelo **índice de qualidade da educação (IQEAL)**. Os valores de cada município estão nos arquivos de receita por desempenho da rede.
+Contexto: Alagoas, regras vigentes em dezembro de 2026. Revisar ao fim da exploração dos dados de financiamento (pedido de 24/12/2026). É a parte do ICMS das prefeituras dividida pelo **índice de qualidade da educação (IQEAL)**. Os valores de cada município estão nos arquivos de receita por desempenho da rede.
 
 ## O ICMS educacional em resumo
 
 - **18% da cota do ICMS dos municípios** (cerca de 371 milhões por ano, base de 2025) é dividida pelo IQEAL. A lei federal exige no mínimo 10%.
 - **O total é fixo:** quem melhora mais que os outros ganha; quem melhora menos perde, mesmo subindo o índice.
 - **O que pesa mais é alfabetizar no 2º ano (40%).** Depois vêm o Ideb (20%), o acesso (15%) e a gestão (15%).
-- **O dinheiro é livre:** entra no caixa da prefeitura. 20% vão para o Fundeb e pelo menos 5% da cota têm de ir para o ensino, para completar os 25% de impostos.
+- **Para onde vai o dinheiro:** de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino. Somados aos 20 do Fundeb, fecham os 25% de impostos que a lei manda pôr no ensino.
 - **O resultado demora:** a prova de um ano entra no índice do ano seguinte, que divide o dinheiro do outro ano.
 
 ## Como a cota do ICMS é dividida
@@ -100,6 +100,18 @@ Contexto: Brasil, Emenda Constitucional 132/2023 e Lei Complementar 227/2026. O 
 - **Quando sai o número:** a participação de cada município deve ser publicada até **31/08/2027**.
 - **O que isso sugere (leitura nossa):** os anos de 2027 a 2032 são a janela em que melhorar o IQEAL rende mais. Depois, o peso da educação na divisão cai.
 
+## Valores de 2026 por município: de onde vêm e como ler
+
+Contexto: Alagoas, índices que valem em 2026 (Portaria Sefaz nº 1.332/2026, Diário Oficial de 13/07/2026, última republicação; a primeira foi a Portaria nº 2.589/2025). Carregados no Observatório em 24/12/2026.
+
+- **O que a tabela traz:** para cada município, a nota do IQEAL, a fatia de toda a cota municipal do ICMS que ele ganha pela nota (coluna "IQEAL (18%)") e o índice final de participação no ICMS.
+- **Como ler, sem confundir:** é a parte do ICMS que o Estado entrega à prefeitura **por causa da nota da educação**. Dizer: "de cada 100 reais de ICMS que o Estado repassa à prefeitura, tantos são ganhos pela nota".
+- **Quanto pesa:** a parte do ICMS da prefeitura ganha pela nota vai de menos de 1 em 100 reais (Maceió) a cerca de 47 em 100 (Belo Monte) em 2026. Pesa mais onde a economia é pequena.
+- **Quanto vale melhorar:** cada 0,01 a mais na nota vale cerca de R$ 77 mil por ano para qualquer município, se os outros ficarem parados (cota de 2025 × 18% × 0,01 ÷ soma das notas dos 102, perto de 48,4).
+- **Valor em reais é estimativa:** o Observatório multiplica a parte ganha pela nota pela cota do ICMS que a prefeitura recebeu em 2025 (contabilidade enviada ao Tesouro). Somando os 102, dá cerca de R$ 356 milhões.
+- **Onde aparece:** no alto da aba Financiamento do município ("Dinheiro que depende de resultado") e no começo da parte de dinheiro de cada ficha.
+- **Falta:** a série dos anos anteriores e a preliminar de 2027 (Portaria Sefaz nº 2.099/2026).
+
 ## Cuidados ao usar o ICMS educacional
 
 - **Não prometer valor.** Dizer sempre "estimativa", o ano-base e que depende dos outros municípios.
@@ -109,6 +121,7 @@ Contexto: Brasil, Emenda Constitucional 132/2023 e Lei Complementar 227/2026. O 
 
 ## Fontes do ICMS educacional
 
+- Índices de 2026 por município: [Portaria Sefaz nº 1.332/2026, Diário Oficial de Alagoas de 13/07/2026](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686).
 - Lei estadual 5.981/1997 com a Lei 9.763/2025, Instrução Normativa Conjunta Seplag/Seduc 01/2026 e Portaria Sefaz 2.099/2026: [Diário Oficial de Alagoas](https://diario.imprensaoficial.al.gov.br). A lista de pesos da Instrução Normativa foi lida do texto; a linha da fórmula tem símbolos ilegíveis no PDF.
 - Projeto de Lei 2.247/2026: [Assembleia Legislativa, votações de 16/12/2026](https://www.al.al.leg.br/comunicacao/noticias/ordem-do-dia_16-12-2026) e [Francês News, 17/12/2026](https://francesnews.com.br/post/2026/12/17/49859-projeto-muda-regras-de-distribuicao-do-icms-aos-102-municipios-de-alagoas-a-partir-de-2028).
 - [Emenda Constitucional 132/2023](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html) (art. 158, § 2º, e arts. 128 a 131 das disposições transitórias) e [Lei Complementar 227/2026](https://www.fazenda.mg.gov.br/export/sites/fazenda/empresas/legislacao_tributaria/leis/2026/lc227_2026.pdf) (arts. 114 a 116, 128 e 166).

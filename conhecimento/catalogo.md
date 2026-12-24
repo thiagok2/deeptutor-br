@@ -11,10 +11,19 @@ Gerado por `catalogo.py`. Não editar à mão. Cada indicador tem nome, conta e 
 | Demografia e contexto social | População e território | 49 | 2015 a 2024 | 49 | 44 | 0 |
 | Demografia e contexto social | Renda, pobreza e programas sociais | 34 | 2019 a 2026 | 34 | 25 | 22 |
 | Financiamento | Complementação VAAR do Fundeb | 8 | 2023 a 2027 | 8 | 0 | 3 |
-| Financiamento | Despesa e gasto por aluno | 29 | 2019 a 2025 | 24 | 22 | 26 |
-| Financiamento | Limites legais (ensino e Fundeb) | 2 | 2024 | 2 | 0 | 0 |
+| Financiamento | Despesa e gasto por aluno | 69 | 2019 a 2025 | 64 | 22 | 64 |
+| Financiamento | Dinheiro carimbado da educação e saldos | 28 | 2022 a 2025 | 28 | 0 | 28 |
+| Financiamento | Gasto por área e por aluno (SIOPE) | 30 | 2019 a 2025 | 24 | 6 | 30 |
+| Financiamento | ICMS ganho pela nota da educação (IQEAL) | 9 | 2025 a 2027 | 9 | 0 | 4 |
+| Financiamento | Limites legais (ensino e Fundeb) | 17 | 2019 a 2025 | 14 | 3 | 8 |
+| Financiamento | PDDE (dinheiro direto na escola) | 10 | 2019 a 2026 | 10 | 0 | 8 |
+| Financiamento | Receita de impostos e receita corrente | 23 | 2019 a 2025 | 23 | 0 | 22 |
+| Financiamento | Receita do Fundeb | 12 | 2019 a 2025 | 9 | 3 | 8 |
+| Financiamento | Repasses do FNDE | 18 | 2019 a 2026 | 16 | 2 | 18 |
 | Aprendizagem | Crianças alfabetizadas | 4 | 2023 a 2030 | 4 | 3 | 0 |
+| Aprendizagem | Saeb: participação e questionários (escolas públicas) | 22 | 2019 a 2023 | 22 | 0 | 0 |
 | Trajetória escolar | Distorção idade-série | 12 | 2023 a 2025 | 12 | 12 | 0 |
+| Trajetória escolar | Taxas de transição (escolas públicas) | 12 | 2018 a 2021 | 12 | 0 | 0 |
 | Profissionais da educação | Formação e vínculo dos docentes | 108 | 2019 a 2025 | 108 | 84 | 0 |
 | Profissionais da educação | Salário e vínculos (RAIS) | 83 | 2018 a 2025 | 83 | 83 | 60 |
 | Rede e oferta | Matrículas, escolas e turmas | 122 | 2019 a 2025 | 122 | 122 | 0 |
@@ -36,18 +45,37 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 | Fonte | Origem | Periodicidade | Cópia bruta (staging) | Municípios cobertos | Nota |
 |---|---|---|---|---|---|
 | IBGE | IBGE, API de agregados (Censo 2022, PIB dos municípios, Registro Civil) | Censo 2022 uma vez; PIB anual até 2023; nascimentos até 2024 | staging.ibge_municipio | 5570 de 5571 | Município e UF/Brasil direto da fonte. |
-| Inep, Sinopse Estatística da Educação Básica | Inep, Sinopse do Censo Escolar 2024 (vínculo dos docentes) | Anual | staging.inep_sinopse_vinculo | 5568 de 5571 | Só 2024. |
+| Inep, Sinopse Estatística da Educação Básica | Inep, Sinopse do Censo Escolar 2024 (vínculo dos docentes) | Anual | staging.inep_sinopse_vinculo | 5569 de 5571 | Só 2024. |
 | Inep, Sinopse Estatística da Educação Básica (matrículas) | Inep, Sinopse do Censo Escolar (matrículas, escolas, turmas, docentes, tempo integral) | Anual, 2019 a 2025 | staging.inep_sinopse_compacta, staging.inep_sinopse_abas | 5571 de 5571 | A Sinopse inteira (165 tabelas por município) está na base compacta; o contexto traz o que alimenta indicadores. |
 | Inep, Indicadores Educacionais (adequação da formação docente) | Inep, Indicadores Educacionais, AFD | Anual, 2023 a 2025 | staging.inep_formacao_docente | 5571 de 5571 | Município, UF e Brasil. |
 | Inep, Indicadores Educacionais (distorção idade-série) | Inep, Indicadores Educacionais, TDI | Anual, 2023 a 2025 | staging.inep_distorcao_municipio | 5571 de 5571 | Município, UF e Brasil. |
 | Inep, Criança Alfabetizada | Inep, Avaliação da Alfabetização (2º ano, Saeb) | 2023 a 2025; metas até 2030 | staging.inep_alfabetizacao_municipio, staging.inep_alfabetizacao_uf | 5518 de 5571 | Município: rede municipal. UF e Brasil: rede pública. |
 | RAIS e CAGED (base do NEES) | RAIS e CAGED por município e ocupação, da base soutec-dados-dev do NEES (só leitura) | Anual, 2018 a 2025 (RAIS); 2026 é cópia de 2025 e não entra | staging.rais_educacao_municipio | 5567 de 5571 | 50 ocupações da educação (grupos: professores, apoio ao estudante, pedagógico e gestão); só as publicadas em 23 indicadores. Vínculo no município do empregador. |
-| FNDE, SIOPE | FNDE, SIOPE (dados abertos, Olinda) | Anual | staging.fnde_siope_indicador, staging.fnde_siope_subfuncao | 102 de 5571 | Só 2024; os outros anos aguardam o serviço do FNDE. |
+| FNDE, SIOPE | FNDE, SIOPE (dados abertos, Olinda) | Anual | staging.fnde_siope_indicador, staging.fnde_siope_subfuncao | 102 de 5571 | Alagoas, 2019 a 2025 (financas_educacao.py). |
+| FNDE, SIOPE (gasto por área) | FNDE, SIOPE (dados abertos), despesa por área da educação | Anual | staging.fnde_siope_subfuncao | 102 de 5571 | Alagoas, 2019 a 2025. |
+| Tesouro Nacional, Siconfi (Matriz de Saldos Contábeis) | Tesouro Nacional, Siconfi, Matriz de Saldos Contábeis (MSC), API por ente: despesa liquidada da educação por grupo, item e fonte de recurso | Anual (saldo de dezembro) | staging.tesouro_msc | 102 de 5571 | Alagoas, 2019 a 2025 (por fonte, 2022 a 2025). |
+| Tesouro Nacional, Siconfi (Matriz de Saldos Contábeis, receita) | Tesouro Nacional, Siconfi, MSC classe 6: receita realizada por natureza (impostos um a um) e por fonte de recurso (dinheiro carimbado da educação) | Anual (saldo de dezembro) | staging.tesouro_msc | 102 de 5571 | Alagoas; impostos de 2022 em diante (ementário novo). |
+| Tesouro Nacional, Siconfi (Matriz de Saldos Contábeis, controle) | Tesouro Nacional, Siconfi, MSC classe 8: disponibilidade por destinação de recurso (dinheiro em caixa por fonte) | Anual (saldo de dezembro) | staging.tesouro_msc_controle | 67 de 5571 | Alagoas, 2022 em diante. Cerca de 4 em 10 municípios põem todo o caixa na fonte 500 e ficam sem saldo da educação. |
+| Tesouro Nacional, Siconfi (receita, DCA anexo I-C) | Tesouro Nacional, Siconfi, DCA anexo I-C (receita corrente e Fundeb recebido) | Anual | staging.tesouro_receita_dca | 418 de 5571 | Municípios com 100 mil habitantes ou mais e todos de Alagoas, 2019 a 2025. |
+| Sefaz-AL, Índices de Participação dos Municípios no ICMS (Anexo II) | Sefaz-AL, portarias do IPM do ICMS publicadas no Diário Oficial de Alagoas (anexo com o IQEAL) | Anual | staging.sefaz_al_ipm | 102 de 5571 | Aplicação 2025 e 2026; 2027 preliminar. O valor em reais é estimativa do EduTrilha. |
+| Inep, indicadores educacionais: taxas de transição por município | Inep, indicadores educacionais, taxas de transição (promoção, repetência, evasão, migração para a EJA) | Anual | staging.inep_taxas_transicao | 5570 de 5571 | Escolas públicas (municipais e estaduais juntas). |
+| Inep, microdados do Saeb (participação das escolas públicas, somada por município pelo EduTrilha) | Inep, microdados do Saeb: participação de cada escola, somada por município | 2019, 2021 e 2023 | staging.inep_saeb_participacao_escola | 102 de 5571 | Escolas públicas; nenhuma escola identificada. |
+| Inep, microdados do Saeb: questionários do diretor e do professor (escolas públicas, somados por município pelo EduTrilha) | Inep, microdados do Saeb: itens escolhidos dos questionários do diretor e do professor | 2019, 2021 e 2023 | staging.inep_saeb_questionario | 102 de 5571 | Escolas públicas; município com menos de 3 respostas fica sem valor. |
+| FNDE, SIOPE (mínimo em MDE) | FNDE, SIOPE, indicadores 8.1 e 8.2: valor exigido e valor aplicado em MDE | Anual | staging.fnde_siope_indicador | 103 de 5571 | Alagoas, 2020 a 2025. |
+| FNDE, liberações por programa | FNDE, liberações de recursos por programa (consulta pública de liberações) | Anual | staging.fnde_liberacao | 98 de 5571 | Alagoas, 2019 a 2026 (só a prefeitura). |
+| Portal da Transparência, repasses do FNDE (PDDE) | Portal da Transparência, repasses do FNDE, ação Dinheiro Direto na Escola | Anual | staging.fnde_repasse | 102 de 5571 | Alagoas, 2019 a 2026. |
+| FNDE, PDDE Info (por escola) | FNDE, PDDE Info: pagamentos e situação de cada escola | Anual | staging.fnde_pdde_pagamento | 25 de 5571 | Maceió, 2021 a 2025 (escolas municipais). |
+| Tesouro Nacional, Siconfi (receitas) | Tesouro Nacional, Siconfi, DCA anexo I-C | Anual | staging.tesouro_receita_dca | 102 de 5571 | Alagoas, 2019 a 2025. |
+| EduTrilha: SIOPE e Censo Escolar | Conta do EduTrilha: gasto da etapa ÷ matrículas municipais | Refeita a cada carga | — | 102 de 5571 |  |
+| EduTrilha: Siconfi e SIOPE | Conta do EduTrilha: Fundeb recebido ÷ gasto com educação | Refeita a cada carga | — | 102 de 5571 |  |
+| Portal da Transparência, repasses do FNDE | Portal da Transparência (CGU), transferências do FNDE | Mensal; guardamos a soma do ano | staging.fnde_repasse | 5568 de 5571 | Brasil, 2019 a 2025 (fnde_repasses.py). Só o pago à prefeitura. |
+| EduTrilha: repasses do FNDE e Censo Escolar | Conta do EduTrilha: repasses do FNDE ÷ matrículas municipais | Refeita a cada carga | — | 5568 de 5571 |  |
+| EduTrilha: valor do meio dos municípios | Conta do EduTrilha: mediana dos municípios por UF e Brasil | Refeita a cada carga | — | — de 5571 | Só percentuais e valores por aluno. |
 | FNDE, VAAR do Fundeb | FNDE, portaria das condicionalidades do VAAR | Anual | staging.fnde_vaar | 5569 de 5571 | Sim ou não; participação exata no Saeb não é publicada. |
 | FNDE, VAAR do Fundeb em reais | FNDE, valores do VAAR (2023–2025 apurado, 2026 previsto) | Anual | staging.fnde_vaar_valor | 4363 de 5571 |  |
 | Tesouro Nacional, Siconfi | Tesouro Nacional, Siconfi, DCA anexo I-E (API para Alagoas 2019–2022; arquivos do Finbra para 2023–2025, Brasil) | Anual | staging.tesouro_despesa_funcao | 5569 de 5571 | Brasil em 2023 a 2025 (Finbra); 2019 a 2022 só Alagoas. Gasto por aluno: Brasil só em 2024 e 2025 (matrículas), Alagoas todos os anos. |
 | MDS, dados de programas sociais por município | MDS, VIS DATA (CadÚnico, Bolsa Família, BPC) | Mensal; guardamos dezembro de cada ano | staging.mds_programas_municipio | 5571 de 5571 |  |
-| IBGE, IPCA aplicado pelo EduTrilha | IBGE, SIDRA tabela 1737 (IPCA, número-índice mensal) | Mensal; média anual de 2015 a 2025 | staging.ibge_ipca | 5571 de 5571 | Base 2025: valor × (IPCA médio de 2025 ÷ IPCA médio do ano). Campos *_corrigido_ipca ao lado dos originais. |
+| IBGE, IPCA aplicado pelo EduTrilha | IBGE, SIDRA tabela 1737 (IPCA, número-índice mensal) | Mensal; média anual de 2015 a 2025 | staging.ibge_ipca | 5572 de 5571 | Base 2025: valor × (IPCA médio de 2025 ÷ IPCA médio do ano). Campos *_corrigido_ipca ao lado dos originais. |
 | EduTrilha: soma dos municípios | Conta do EduTrilha: soma das contagens dos municípios por UF e Brasil | Refeita a cada carga | — | — de 5571 | Nunca média de percentuais. |
 | EduTrilha: contas sobre dados carregados | Conta do EduTrilha (faixas de idade, atendimento, despesa sobre o PIB, ensino médio 15 a 17) | Refeita a cada carga | — | 5570 de 5571 |  |
 | EduTrilha: MDS e Censo 2022 | Conta do EduTrilha: programas sociais sobre a população de 2022 | Refeita a cada carga | — | 5570 de 5571 |  |
@@ -137,7 +165,7 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `anos_estudo_medio_25_anos_ou_mais_preta`: Anos de estudo em média (25 anos ou mais preta) (anos)
 - `anos_estudo_medio_25_anos_ou_mais_total`: Anos de estudo em média (25 anos ou mais total) (anos)
 - `atendimento_creche_matriculas_percentual`: Matrículas na creche sobre a população da faixa (%)
-- `atendimento_pre_escola_matriculas_percentual`: Matrículas na pré escola sobre a população da faixa (%)
+- `atendimento_pre_escola_matriculas_percentual`: Matrículas na pré-escola sobre a população da faixa (%)
 - `escolarizacao_taxa_15_a_17_anos_pessoa_com_deficiencia`: Taxa de escolarização (15 a 17 anos pessoa com deficiência) (%)
 - `escolarizacao_taxa_15_a_17_anos_pessoa_sem_deficiencia`: Taxa de escolarização (15 a 17 anos pessoa sem deficiência) (%)
 - `escolarizacao_taxa_6_a_14_anos_pessoa_com_deficiencia`: Taxa de escolarização (6 a 14 anos pessoa com deficiência) (%)
@@ -274,11 +302,51 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `despesa_assistencia_empenhada_corrigido_ipca`: Despesa em assistência (empenhada) (R$ de 2025, corrigido pelo IPCA) (R$)
 - `despesa_assistencia_liquidada`: Despesa em assistência (liquidada) (R$)
 - `despesa_assistencia_liquidada_corrigido_ipca`: Despesa em assistência (liquidada) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_custeio`: Despesa com educação: custeio (o dia a dia) (R$)
+- `despesa_educacao_custeio_corrigido_ipca`: Despesa com educação: custeio (o dia a dia) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_divida`: Despesa com educação: juros e amortização de dívida (R$)
+- `despesa_educacao_divida_corrigido_ipca`: Despesa com educação: juros e amortização de dívida (R$ de 2025, corrigido pelo IPCA) (R$)
 - `despesa_educacao_empenhada`: Despesa em educação (empenhada) (R$)
 - `despesa_educacao_empenhada_corrigido_ipca`: Despesa em educação (empenhada) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_entidades`: Despesa com educação: repasses a entidades sem fins lucrativos (R$)
+- `despesa_educacao_entidades_corrigido_ipca`: Despesa com educação: repasses a entidades sem fins lucrativos (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_equipamentos`: Despesa com educação: equipamentos e material permanente (R$)
+- `despesa_educacao_equipamentos_corrigido_ipca`: Despesa com educação: equipamentos e material permanente (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_fonte_convenios_uniao`: Despesa com educação: paga com convênios com a União (R$)
+- `despesa_educacao_fonte_convenios_uniao_corrigido_ipca`: Despesa com educação: paga com convênios com a União (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_fonte_estado`: Despesa com educação: paga com dinheiro do Estado (convênios e programas) (R$)
+- `despesa_educacao_fonte_estado_corrigido_ipca`: Despesa com educação: paga com dinheiro do Estado (convênios e programas) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_fonte_fnde_programas`: Despesa com educação: paga com programas do FNDE (PDDE, merenda, transporte e outros) (R$)
+- `despesa_educacao_fonte_fnde_programas_corrigido_ipca`: Despesa com educação: paga com programas do FNDE (PDDE, merenda, transporte e outros) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_fonte_fundeb`: Despesa com educação: paga com o Fundeb (R$)
+- `despesa_educacao_fonte_fundeb_corrigido_ipca`: Despesa com educação: paga com o Fundeb (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_fonte_outras`: Despesa com educação: paga com outras fontes (R$)
+- `despesa_educacao_fonte_outras_corrigido_ipca`: Despesa com educação: paga com outras fontes (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_fonte_precatorios`: Despesa com educação: paga com precatórios do Fundef e do Fundeb (R$)
+- `despesa_educacao_fonte_precatorios_corrigido_ipca`: Despesa com educação: paga com precatórios do Fundef e do Fundeb (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_fonte_propria`: Despesa com educação: paga com recursos livres da prefeitura (R$)
+- `despesa_educacao_fonte_propria_corrigido_ipca`: Despesa com educação: paga com recursos livres da prefeitura (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_fonte_propria_percentual`: Parte da despesa com educação paga com recursos livres da prefeitura (%)
+- `despesa_educacao_fonte_salario_educacao`: Despesa com educação: paga com o salário-educação (R$)
+- `despesa_educacao_fonte_salario_educacao_corrigido_ipca`: Despesa com educação: paga com o salário-educação (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_investimento`: Despesa com educação: obras, equipamentos e inversões (R$)
+- `despesa_educacao_investimento_corrigido_ipca`: Despesa com educação: obras, equipamentos e inversões (R$ de 2025, corrigido pelo IPCA) (R$)
 - `despesa_educacao_liquidada`: Despesa em educação (liquidada) (R$)
 - `despesa_educacao_liquidada_corrigido_ipca`: Despesa em educação (liquidada) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_material`: Despesa com educação: material de consumo (R$)
+- `despesa_educacao_material_corrigido_ipca`: Despesa com educação: material de consumo (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_obras`: Despesa com educação: obras e instalações (R$)
+- `despesa_educacao_obras_corrigido_ipca`: Despesa com educação: obras e instalações (R$ de 2025, corrigido pelo IPCA) (R$)
 - `despesa_educacao_percentual_pib`: Despesa liquidada em educação sobre o PIB do município (%)
+- `despesa_educacao_pessoal`: Despesa com educação: pessoal e encargos (R$)
+- `despesa_educacao_pessoal_corrigido_ipca`: Despesa com educação: pessoal e encargos (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_pessoal_percentual`: Parte da despesa com educação que vai para pessoal (%)
+- `despesa_educacao_servicos_empresas`: Despesa com educação: serviços contratados de empresas (R$)
+- `despesa_educacao_servicos_empresas_corrigido_ipca`: Despesa com educação: serviços contratados de empresas (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_temporarios`: Despesa com educação: contratos por tempo determinado (R$)
+- `despesa_educacao_temporarios_corrigido_ipca`: Despesa com educação: contratos por tempo determinado (R$ de 2025, corrigido pelo IPCA) (R$)
+- `despesa_educacao_terceirizados`: Despesa com educação: mão de obra terceirizada (R$)
+- `despesa_educacao_terceirizados_corrigido_ipca`: Despesa com educação: mão de obra terceirizada (R$ de 2025, corrigido pelo IPCA) (R$)
 - `despesa_saude_empenhada`: Despesa em saúde (empenhada) (R$)
 - `despesa_saude_empenhada_corrigido_ipca`: Despesa em saúde (empenhada) (R$ de 2025, corrigido pelo IPCA) (R$)
 - `despesa_saude_liquidada`: Despesa em saúde (liquidada) (R$)
@@ -300,10 +368,176 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `gasto_professor_por_aluno_siope`: Despesa com professores por aluno (R$ por aluno)
 - `gasto_professor_por_aluno_siope_corrigido_ipca`: Despesa com professores por aluno (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
 
+**Dinheiro carimbado da educação e saldos**
+
+- `receita_educacao_convenios_uniao`: Recebido para a educação: convênios com a União (R$)
+- `receita_educacao_convenios_uniao_corrigido_ipca`: Recebido para a educação: convênios com a União (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_educacao_estado`: Recebido para a educação: verba do Estado (R$)
+- `receita_educacao_estado_corrigido_ipca`: Recebido para a educação: verba do Estado (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_educacao_fnde_programas`: Recebido para a educação: programas do FNDE (merenda, transporte e outros) (R$)
+- `receita_educacao_fnde_programas_corrigido_ipca`: Recebido para a educação: programas do FNDE (merenda, transporte e outros) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_educacao_fundeb`: Recebido para a educação: Fundeb (R$)
+- `receita_educacao_fundeb_corrigido_ipca`: Recebido para a educação: Fundeb (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_educacao_precatorios`: Recebido para a educação: precatórios do Fundef e do Fundeb (R$)
+- `receita_educacao_precatorios_corrigido_ipca`: Recebido para a educação: precatórios do Fundef e do Fundeb (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_educacao_rendimentos`: Recebido para a educação: rendimentos de aplicação financeira (R$)
+- `receita_educacao_rendimentos_corrigido_ipca`: Recebido para a educação: rendimentos de aplicação financeira (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_educacao_salario_educacao`: Recebido para a educação: salário-educação (R$)
+- `receita_educacao_salario_educacao_corrigido_ipca`: Recebido para a educação: salário-educação (R$ de 2025, corrigido pelo IPCA) (R$)
+- `saldo_educacao_convenios_uniao`: Em caixa em 31/12: convênios com a União (R$)
+- `saldo_educacao_convenios_uniao_corrigido_ipca`: Em caixa em 31/12: convênios com a União (R$ de 2025, corrigido pelo IPCA) (R$)
+- `saldo_educacao_estado`: Em caixa em 31/12: verba do Estado (R$)
+- `saldo_educacao_estado_corrigido_ipca`: Em caixa em 31/12: verba do Estado (R$ de 2025, corrigido pelo IPCA) (R$)
+- `saldo_educacao_fnde_programas`: Em caixa em 31/12: programas do FNDE (merenda, transporte e outros) (R$)
+- `saldo_educacao_fnde_programas_corrigido_ipca`: Em caixa em 31/12: programas do FNDE (merenda, transporte e outros) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `saldo_educacao_fundeb`: Em caixa em 31/12: Fundeb (R$)
+- `saldo_educacao_fundeb_corrigido_ipca`: Em caixa em 31/12: Fundeb (R$ de 2025, corrigido pelo IPCA) (R$)
+- `saldo_educacao_precatorios`: Em caixa em 31/12: precatórios do Fundef e do Fundeb (R$)
+- `saldo_educacao_precatorios_corrigido_ipca`: Em caixa em 31/12: precatórios do Fundef e do Fundeb (R$ de 2025, corrigido pelo IPCA) (R$)
+- `saldo_educacao_salario_educacao`: Em caixa em 31/12: salário-educação (R$)
+- `saldo_educacao_salario_educacao_corrigido_ipca`: Em caixa em 31/12: salário-educação (R$ de 2025, corrigido pelo IPCA) (R$)
+- `saldo_educacao_total`: Dinheiro da educação em caixa em 31/12 (fontes carimbadas) (R$)
+- `saldo_educacao_total_corrigido_ipca`: Dinheiro da educação em caixa em 31/12 (fontes carimbadas) (R$ de 2025, corrigido pelo IPCA) (R$)
+
+**Gasto por área e por aluno (SIOPE)**
+
+- `siope_gasto_administracao`: Gasto com administração geral da educação (R$)
+- `siope_gasto_administracao_corrigido_ipca`: Gasto com administração geral da educação (R$ de 2025, corrigido pelo IPCA) (R$)
+- `siope_gasto_aluno_creche`: Creche: gasto por criança ao ano (R$ por aluno)
+- `siope_gasto_aluno_creche_corrigido_ipca`: Creche: gasto por criança ao ano (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
+- `siope_gasto_aluno_creche_meio_municipios`: Creche: gasto por criança ao ano: valor do meio dos municípios (R$ por aluno)
+- `siope_gasto_aluno_creche_meio_municipios_corrigido_ipca`: Creche: gasto por criança ao ano: valor do meio dos municípios (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
+- `siope_gasto_aluno_fundamental`: Fundamental: gasto por aluno ao ano (R$ por aluno)
+- `siope_gasto_aluno_fundamental_corrigido_ipca`: Fundamental: gasto por aluno ao ano (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
+- `siope_gasto_aluno_fundamental_meio_municipios`: Fundamental: gasto por aluno ao ano: valor do meio dos municípios (R$ por aluno)
+- `siope_gasto_aluno_fundamental_meio_municipios_corrigido_ipca`: Fundamental: gasto por aluno ao ano: valor do meio dos municípios (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
+- `siope_gasto_aluno_pre_escola`: Pré-escola: gasto por criança ao ano (R$ por aluno)
+- `siope_gasto_aluno_pre_escola_corrigido_ipca`: Pré-escola: gasto por criança ao ano (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
+- `siope_gasto_aluno_pre_escola_meio_municipios`: Pré-escola: gasto por criança ao ano: valor do meio dos municípios (R$ por aluno)
+- `siope_gasto_aluno_pre_escola_meio_municipios_corrigido_ipca`: Pré-escola: gasto por criança ao ano: valor do meio dos municípios (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
+- `siope_gasto_creche`: Gasto com creche (R$)
+- `siope_gasto_creche_corrigido_ipca`: Gasto com creche (R$ de 2025, corrigido pelo IPCA) (R$)
+- `siope_gasto_eja`: Gasto com EJA (R$)
+- `siope_gasto_eja_corrigido_ipca`: Gasto com EJA (R$ de 2025, corrigido pelo IPCA) (R$)
+- `siope_gasto_especial`: Gasto com educação especial (R$)
+- `siope_gasto_especial_corrigido_ipca`: Gasto com educação especial (R$ de 2025, corrigido pelo IPCA) (R$)
+- `siope_gasto_fundamental`: Gasto com fundamental (R$)
+- `siope_gasto_fundamental_corrigido_ipca`: Gasto com fundamental (R$ de 2025, corrigido pelo IPCA) (R$)
+- `siope_gasto_medio`: Gasto com médio (R$)
+- `siope_gasto_medio_corrigido_ipca`: Gasto com médio (R$ de 2025, corrigido pelo IPCA) (R$)
+- `siope_gasto_merenda`: Gasto com merenda (R$)
+- `siope_gasto_merenda_corrigido_ipca`: Gasto com merenda (R$ de 2025, corrigido pelo IPCA) (R$)
+- `siope_gasto_pre_escola`: Gasto com pré-escola (R$)
+- `siope_gasto_pre_escola_corrigido_ipca`: Gasto com pré-escola (R$ de 2025, corrigido pelo IPCA) (R$)
+- `siope_gasto_transporte`: Gasto com transporte escolar (R$)
+- `siope_gasto_transporte_corrigido_ipca`: Gasto com transporte escolar (R$ de 2025, corrigido pelo IPCA) (R$)
+
+**ICMS ganho pela nota da educação (IQEAL)**
+
+- `icms_educacional_estimado`: ICMS ganho pela nota da educação (estimativa) (R$)
+- `icms_educacional_estimado_corrigido_ipca`: ICMS ganho pela nota da educação (estimativa) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `icms_educacional_parte_percentual`: Parte do ICMS da prefeitura ganha pela nota da educação (%)
+- `icms_indice_final_percentual`: Índice de participação no ICMS (todos os critérios) (%)
+- `icms_indice_preliminar`: Índice do ICMS ainda preliminar (0 ou 1)
+- `icms_iqeal`: IQEAL: nota de qualidade educacional usada no ICMS (índice)
+- `icms_iqeal_parcela_percentual`: Fatia de todo o ICMS das prefeituras de Alagoas que o município ganha pela nota da educação (%)
+- `icms_valor_de_um_centesimo_de_iqeal`: Quanto vale subir 0,01 na nota do IQEAL, por ano (R$)
+- `icms_valor_de_um_centesimo_de_iqeal_corrigido_ipca`: Quanto vale subir 0,01 na nota do IQEAL, por ano (R$ de 2025, corrigido pelo IPCA) (R$)
+
 **Limites legais (ensino e Fundeb)**
 
-- `aplicacao_mde_percentual`: Receita de impostos aplicada em ensino (mínimo 25%) (%)
-- `fundeb_remuneracao_percentual`: Fundeb usado em remuneração (mínimo 70%) (%)
+- `aplicacao_mde_percentual`: Impostos aplicados em ensino (mínimo 25%) (%)
+- `aplicacao_mde_percentual_meio_municipios`: Impostos aplicados em ensino (mínimo 25%): valor do meio dos municípios (%)
+- `fundeb_remuneracao_percentual`: Fundeb em salários da educação (mínimo 70%) (%)
+- `fundeb_sobra_percentual`: Fundeb que sobrou no ano (máximo 10%) (%)
+- `mde_acima_do_minimo`: Quanto a prefeitura aplicou acima do mínimo de 25% em ensino (R$)
+- `mde_acima_do_minimo_corrigido_ipca`: Quanto a prefeitura aplicou acima do mínimo de 25% em ensino (R$ de 2025, corrigido pelo IPCA) (R$)
+- `mde_aplicado`: Quanto a prefeitura aplicou em ensino (MDE) (R$)
+- `mde_aplicado_corrigido_ipca`: Quanto a prefeitura aplicou em ensino (MDE) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `mde_minimo_exigido`: Mínimo que a prefeitura devia aplicar em ensino (25%) (R$)
+- `mde_minimo_exigido_corrigido_ipca`: Mínimo que a prefeitura devia aplicar em ensino (25%) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_base_mde`: Receita de impostos e transferências (base dos 25% do ensino) (R$)
+- `receita_base_mde_corrigido_ipca`: Receita de impostos e transferências (base dos 25% do ensino) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `vaat_capital_percentual`: VAAT em obras e equipamentos (mínimo 15%) (%)
+- `vaat_capital_percentual_meio_municipios`: VAAT em obras e equipamentos (mínimo 15%): valor do meio dos municípios (%)
+- `vaat_infantil_minimo_percentual`: VAAT na educação infantil: mínimo da rede (%)
+- `vaat_infantil_percentual`: VAAT na educação infantil (%)
+- `vaat_infantil_percentual_meio_municipios`: VAAT na educação infantil: valor do meio dos municípios (%)
+
+**PDDE (dinheiro direto na escola)**
+
+- `pdde_escolas_com_pagamento`: Escolas municipais que receberam PDDE no ano (escolas)
+- `pdde_escolas_com_suspensao`: Escolas municipais com repasse do PDDE suspenso por prestação de contas (escolas)
+- `pdde_pago_rede_municipal`: PDDE pago às escolas municipais (soma do PDDE Info) (R$)
+- `pdde_pago_rede_municipal_corrigido_ipca`: PDDE pago às escolas municipais (soma do PDDE Info) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `pdde_repasse_caixas_escolares`: PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas) (R$)
+- `pdde_repasse_caixas_escolares_corrigido_ipca`: PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `pdde_repasse_prefeitura`: PDDE pago à prefeitura (escolas sem caixa escolar) (R$)
+- `pdde_repasse_prefeitura_corrigido_ipca`: PDDE pago à prefeitura (escolas sem caixa escolar) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `pdde_repasse_rede_municipal`: PDDE pago aos caixas escolares das escolas municipais (R$)
+- `pdde_repasse_rede_municipal_corrigido_ipca`: PDDE pago aos caixas escolares das escolas municipais (R$ de 2025, corrigido pelo IPCA) (R$)
+
+**Receita de impostos e receita corrente**
+
+- `receita_corrente`: Receita corrente do município (R$)
+- `receita_corrente_corrigido_ipca`: Receita corrente do município (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_corrente_por_habitante`: Receita corrente por habitante (R$)
+- `receita_corrente_por_habitante_corrigido_ipca`: Receita corrente por habitante (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_imposto_fpm`: Receita: FPM (Fundo de Participação dos Municípios) (R$)
+- `receita_imposto_fpm_corrigido_ipca`: Receita: FPM (Fundo de Participação dos Municípios) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_imposto_icms`: Receita: cota do ICMS (R$)
+- `receita_imposto_icms_corrigido_ipca`: Receita: cota do ICMS (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_imposto_ipi_exportacao`: Receita: cota do IPI-exportação (R$)
+- `receita_imposto_ipi_exportacao_corrigido_ipca`: Receita: cota do IPI-exportação (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_imposto_iptu`: Receita: IPTU (R$)
+- `receita_imposto_iptu_corrigido_ipca`: Receita: IPTU (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_imposto_ipva`: Receita: cota do IPVA (R$)
+- `receita_imposto_ipva_corrigido_ipca`: Receita: cota do IPVA (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_imposto_irrf`: Receita: imposto de renda retido pela prefeitura (R$)
+- `receita_imposto_irrf_corrigido_ipca`: Receita: imposto de renda retido pela prefeitura (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_imposto_iss`: Receita: ISS (R$)
+- `receita_imposto_iss_corrigido_ipca`: Receita: ISS (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_imposto_itbi`: Receita: ITBI (R$)
+- `receita_imposto_itbi_corrigido_ipca`: Receita: ITBI (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_imposto_itr`: Receita: ITR (R$)
+- `receita_imposto_itr_corrigido_ipca`: Receita: ITR (R$ de 2025, corrigido pelo IPCA) (R$)
+- `receita_impostos_sobre_base_percentual`: Impostos um a um ÷ base dos 25% (só quando não batem) (%)
+
+**Receita do Fundeb**
+
+- `fundeb_complementacao`: Fundeb: complementação da União (R$)
+- `fundeb_complementacao_corrigido_ipca`: Fundeb: complementação da União (R$ de 2025, corrigido pelo IPCA) (R$)
+- `fundeb_cota`: Fundeb: cota do município (R$)
+- `fundeb_cota_corrigido_ipca`: Fundeb: cota do município (R$ de 2025, corrigido pelo IPCA) (R$)
+- `fundeb_percentual_do_gasto`: Fundeb sobre o gasto declarado com educação (%)
+- `fundeb_percentual_do_gasto_meio_municipios`: Fundeb sobre o gasto declarado com educação: valor do meio dos municípios (%)
+- `fundeb_recebido_siconfi`: Fundeb recebido (declarado ao Siconfi) (R$)
+- `fundeb_recebido_siconfi_corrigido_ipca`: Fundeb recebido (declarado ao Siconfi) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `fundeb_remuneracao_percentual_meio_municipios`: Fundeb em salários da educação (mínimo 70%): valor do meio dos municípios (%)
+- `fundeb_sobra_percentual_meio_municipios`: Fundeb que sobrou no ano (máximo 10%): valor do meio dos municípios (%)
+- `fundef_precatorio`: Precatório do antigo Fundef (R$)
+- `fundef_precatorio_corrigido_ipca`: Precatório do antigo Fundef (R$ de 2025, corrigido pelo IPCA) (R$)
+
+**Repasses do FNDE**
+
+- `fnde_liberado_alfabetizacao`: Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos (R$)
+- `fnde_liberado_alfabetizacao_corrigido_ipca`: Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos (R$ de 2025, corrigido pelo IPCA) (R$)
+- `fnde_liberado_educacao_infantil`: Liberado pelo FNDE à prefeitura: manutenção da educação infantil (R$)
+- `fnde_liberado_educacao_infantil_corrigido_ipca`: Liberado pelo FNDE à prefeitura: manutenção da educação infantil (R$ de 2025, corrigido pelo IPCA) (R$)
+- `fnde_liberado_obras`: Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras) (R$)
+- `fnde_liberado_obras_corrigido_ipca`: Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras) (R$ de 2025, corrigido pelo IPCA) (R$)
+- `fnde_liberado_tempo_integral`: Liberado pelo FNDE à prefeitura: tempo integral (R$)
+- `fnde_liberado_tempo_integral_corrigido_ipca`: Liberado pelo FNDE à prefeitura: tempo integral (R$ de 2025, corrigido pelo IPCA) (R$)
+- `fnde_merenda`: Merenda escolar (PNAE) recebida (R$)
+- `fnde_merenda_corrigido_ipca`: Merenda escolar (PNAE) recebida (R$ de 2025, corrigido pelo IPCA) (R$)
+- `fnde_por_aluno`: Repasses do FNDE por aluno ao ano (R$ por aluno)
+- `fnde_por_aluno_corrigido_ipca`: Repasses do FNDE por aluno ao ano (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
+- `fnde_por_aluno_meio_municipios`: Repasses do FNDE por aluno ao ano: valor do meio dos municípios (R$ por aluno)
+- `fnde_por_aluno_meio_municipios_corrigido_ipca`: Repasses do FNDE por aluno ao ano: valor do meio dos municípios (R$ de 2025, corrigido pelo IPCA) (R$ por aluno)
+- `fnde_salario_educacao`: Salário-educação recebido (R$)
+- `fnde_salario_educacao_corrigido_ipca`: Salário-educação recebido (R$ de 2025, corrigido pelo IPCA) (R$)
+- `fnde_transporte`: Transporte escolar (PNATE) recebido (R$)
+- `fnde_transporte_corrigido_ipca`: Transporte escolar (PNATE) recebido (R$ de 2025, corrigido pelo IPCA) (R$)
 
 ### Aprendizagem
 
@@ -313,6 +547,31 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `alfabetizacao_meta_percentual`: Meta de crianças alfabetizadas no ano (%)
 - `alfabetizacao_nivel`: Nível Criança Alfabetizada (0 a 5)
 - `alfabetizacao_participacao_percentual`: Participação na avaliação de alfabetização (%)
+
+**Saeb: participação e questionários (escolas públicas)**
+
+- `saeb_publicas_5ef_escolas_abaixo_80`: Escolas públicas (municipais e estaduais juntas) com participação no Saeb abaixo de 80%, 5º ano (escolas)
+- `saeb_publicas_5ef_escolas_abaixo_80_percentual`: Escolas públicas (municipais e estaduais juntas) com participação no Saeb abaixo de 80%, 5º ano (%)
+- `saeb_publicas_5ef_escolas_avaliadas`: Escolas públicas (municipais e estaduais juntas) avaliadas no Saeb, 5º ano (escolas)
+- `saeb_publicas_5ef_participacao_percentual`: Participação no Saeb das escolas públicas (municipais e estaduais juntas), 5º ano (%)
+- `saeb_publicas_9ef_escolas_abaixo_80`: Escolas públicas (municipais e estaduais juntas) com participação no Saeb abaixo de 80%, 9º ano (escolas)
+- `saeb_publicas_9ef_escolas_abaixo_80_percentual`: Escolas públicas (municipais e estaduais juntas) com participação no Saeb abaixo de 80%, 9º ano (%)
+- `saeb_publicas_9ef_escolas_avaliadas`: Escolas públicas (municipais e estaduais juntas) avaliadas no Saeb, 9º ano (escolas)
+- `saeb_publicas_9ef_participacao_percentual`: Participação no Saeb das escolas públicas (municipais e estaduais juntas), 9º ano (%)
+- `saeb_publicas_conselho_escolar_percentual`: Escolas públicas (municipais e estaduais juntas) com Conselho Escolar, segundo o diretor (%)
+- `saeb_publicas_conselho_escolar_respostas`: Escolas públicas (municipais e estaduais juntas) com Conselho Escolar, segundo o diretor: respostas na conta (respostas)
+- `saeb_publicas_diretor_menos_2_anos_na_escola_percentual`: Escolas públicas (municipais e estaduais juntas) com diretor há menos de 2 anos na escola (%)
+- `saeb_publicas_diretor_menos_2_anos_na_escola_respostas`: Escolas públicas (municipais e estaduais juntas) com diretor há menos de 2 anos na escola: respostas na conta (respostas)
+- `saeb_publicas_em_escolas_abaixo_80`: Escolas públicas (municipais e estaduais juntas) com participação no Saeb abaixo de 80%, ensino médio (escolas)
+- `saeb_publicas_em_escolas_abaixo_80_percentual`: Escolas públicas (municipais e estaduais juntas) com participação no Saeb abaixo de 80%, ensino médio (%)
+- `saeb_publicas_em_escolas_avaliadas`: Escolas públicas (municipais e estaduais juntas) avaliadas no Saeb, ensino médio (escolas)
+- `saeb_publicas_em_participacao_percentual`: Participação no Saeb das escolas públicas (municipais e estaduais juntas), ensino médio (%)
+- `saeb_publicas_professor_formacao_20h_percentual`: Professores das escolas públicas (municipais e estaduais juntas) que fizeram ao menos um curso de 20 a 180 horas no ano (%)
+- `saeb_publicas_professor_formacao_20h_respostas`: Professores das escolas públicas (municipais e estaduais juntas) que fizeram ao menos um curso de 20 a 180 horas no ano: respostas na conta (respostas)
+- `saeb_publicas_professor_menos_3_anos_na_escola_percentual`: Professores das escolas públicas (municipais e estaduais juntas) há menos de 3 anos na escola (%)
+- `saeb_publicas_professor_menos_3_anos_na_escola_respostas`: Professores das escolas públicas (municipais e estaduais juntas) há menos de 3 anos na escola: respostas na conta (respostas)
+- `saeb_publicas_trafico_drogas_percentual`: Escolas públicas (municipais e estaduais juntas) em que o diretor relatou tráfico de drogas no ano (%)
+- `saeb_publicas_trafico_drogas_respostas`: Escolas públicas (municipais e estaduais juntas) em que o diretor relatou tráfico de drogas no ano: respostas na conta (respostas)
 
 ### Trajetória escolar
 
@@ -330,6 +589,21 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `distorcao_idade_serie_medio_estadual_percentual`: Distorção idade-série (médio, rede estadual) (%)
 - `distorcao_idade_serie_medio_municipal_percentual`: Distorção idade-série (médio, rede municipal) (%)
 - `distorcao_idade_serie_medio_total_percentual`: Distorção idade-série (médio, rede total) (%)
+
+**Taxas de transição (escolas públicas)**
+
+- `transicao_publicas_evasao_anos_finais_percentual`: Evasão nas escolas públicas (municipais e estaduais juntas), anos finais (%)
+- `transicao_publicas_evasao_anos_iniciais_percentual`: Evasão nas escolas públicas (municipais e estaduais juntas), anos iniciais (%)
+- `transicao_publicas_evasao_medio_percentual`: Evasão nas escolas públicas (municipais e estaduais juntas), ensino médio (%)
+- `transicao_publicas_migracao_eja_anos_finais_percentual`: Migração para a EJA nas escolas públicas (municipais e estaduais juntas), anos finais (%)
+- `transicao_publicas_migracao_eja_anos_iniciais_percentual`: Migração para a EJA nas escolas públicas (municipais e estaduais juntas), anos iniciais (%)
+- `transicao_publicas_migracao_eja_medio_percentual`: Migração para a EJA nas escolas públicas (municipais e estaduais juntas), ensino médio (%)
+- `transicao_publicas_promocao_anos_finais_percentual`: Promoção nas escolas públicas (municipais e estaduais juntas), anos finais (%)
+- `transicao_publicas_promocao_anos_iniciais_percentual`: Promoção nas escolas públicas (municipais e estaduais juntas), anos iniciais (%)
+- `transicao_publicas_promocao_medio_percentual`: Promoção nas escolas públicas (municipais e estaduais juntas), ensino médio (%)
+- `transicao_publicas_repeticao_anos_finais_percentual`: Repetência nas escolas públicas (municipais e estaduais juntas), anos finais (%)
+- `transicao_publicas_repeticao_anos_iniciais_percentual`: Repetência nas escolas públicas (municipais e estaduais juntas), anos iniciais (%)
+- `transicao_publicas_repeticao_medio_percentual`: Repetência nas escolas públicas (municipais e estaduais juntas), ensino médio (%)
 
 ### Profissionais da educação
 
@@ -359,24 +633,24 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `docentes_creche_privada`: Docentes: creche (privada) (quantidade)
 - `docentes_creche_rural`: Docentes: creche (rural) (quantidade)
 - `docentes_creche_total`: Docentes: creche (total) (quantidade)
-- `docentes_eja_estadual`: Docentes: eja (estadual) (quantidade)
-- `docentes_eja_federal`: Docentes: eja (federal) (quantidade)
-- `docentes_eja_municipal`: Docentes: eja (municipal) (quantidade)
-- `docentes_eja_privada`: Docentes: eja (privada) (quantidade)
-- `docentes_eja_rural`: Docentes: eja (rural) (quantidade)
-- `docentes_eja_total`: Docentes: eja (total) (quantidade)
+- `docentes_eja_estadual`: Docentes: EJA (estadual) (quantidade)
+- `docentes_eja_federal`: Docentes: EJA (federal) (quantidade)
+- `docentes_eja_municipal`: Docentes: EJA (municipal) (quantidade)
+- `docentes_eja_privada`: Docentes: EJA (privada) (quantidade)
+- `docentes_eja_rural`: Docentes: EJA (rural) (quantidade)
+- `docentes_eja_total`: Docentes: EJA (total) (quantidade)
 - `docentes_medio_estadual`: Docentes: médio (estadual) (quantidade)
 - `docentes_medio_federal`: Docentes: médio (federal) (quantidade)
 - `docentes_medio_municipal`: Docentes: médio (municipal) (quantidade)
 - `docentes_medio_privada`: Docentes: médio (privada) (quantidade)
 - `docentes_medio_rural`: Docentes: médio (rural) (quantidade)
 - `docentes_medio_total`: Docentes: médio (total) (quantidade)
-- `docentes_pre_escola_estadual`: Docentes: pré escola (estadual) (quantidade)
-- `docentes_pre_escola_federal`: Docentes: pré escola (federal) (quantidade)
-- `docentes_pre_escola_municipal`: Docentes: pré escola (municipal) (quantidade)
-- `docentes_pre_escola_privada`: Docentes: pré escola (privada) (quantidade)
-- `docentes_pre_escola_rural`: Docentes: pré escola (rural) (quantidade)
-- `docentes_pre_escola_total`: Docentes: pré escola (total) (quantidade)
+- `docentes_pre_escola_estadual`: Docentes: pré-escola (estadual) (quantidade)
+- `docentes_pre_escola_federal`: Docentes: pré-escola (federal) (quantidade)
+- `docentes_pre_escola_municipal`: Docentes: pré-escola (municipal) (quantidade)
+- `docentes_pre_escola_privada`: Docentes: pré-escola (privada) (quantidade)
+- `docentes_pre_escola_rural`: Docentes: pré-escola (rural) (quantidade)
+- `docentes_pre_escola_total`: Docentes: pré-escola (total) (quantidade)
 - `formacao_adequada_anos_finais_estadual_percentual`: Docências com formação adequada à disciplina (anos finais, rede estadual) (%)
 - `formacao_adequada_anos_finais_municipal_percentual`: Docências com formação adequada à disciplina (anos finais, rede municipal) (%)
 - `formacao_adequada_anos_finais_total_percentual`: Docências com formação adequada à disciplina (anos finais, rede total) (%)
@@ -386,12 +660,12 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `formacao_adequada_educacao_infantil_estadual_percentual`: Docências com formação adequada à disciplina (educação infantil, rede estadual) (%)
 - `formacao_adequada_educacao_infantil_municipal_percentual`: Docências com formação adequada à disciplina (educação infantil, rede municipal) (%)
 - `formacao_adequada_educacao_infantil_total_percentual`: Docências com formação adequada à disciplina (educação infantil, rede total) (%)
-- `formacao_adequada_eja_fundamental_estadual_percentual`: Docências com formação adequada à disciplina (eja fundamental, rede estadual) (%)
-- `formacao_adequada_eja_fundamental_municipal_percentual`: Docências com formação adequada à disciplina (eja fundamental, rede municipal) (%)
-- `formacao_adequada_eja_fundamental_total_percentual`: Docências com formação adequada à disciplina (eja fundamental, rede total) (%)
-- `formacao_adequada_eja_medio_estadual_percentual`: Docências com formação adequada à disciplina (eja médio, rede estadual) (%)
-- `formacao_adequada_eja_medio_municipal_percentual`: Docências com formação adequada à disciplina (eja médio, rede municipal) (%)
-- `formacao_adequada_eja_medio_total_percentual`: Docências com formação adequada à disciplina (eja médio, rede total) (%)
+- `formacao_adequada_eja_fundamental_estadual_percentual`: Docências com formação adequada à disciplina (EJA fundamental, rede estadual) (%)
+- `formacao_adequada_eja_fundamental_municipal_percentual`: Docências com formação adequada à disciplina (EJA fundamental, rede municipal) (%)
+- `formacao_adequada_eja_fundamental_total_percentual`: Docências com formação adequada à disciplina (EJA fundamental, rede total) (%)
+- `formacao_adequada_eja_medio_estadual_percentual`: Docências com formação adequada à disciplina (EJA médio, rede estadual) (%)
+- `formacao_adequada_eja_medio_municipal_percentual`: Docências com formação adequada à disciplina (EJA médio, rede municipal) (%)
+- `formacao_adequada_eja_medio_total_percentual`: Docências com formação adequada à disciplina (EJA médio, rede total) (%)
 - `formacao_adequada_fundamental_estadual_percentual`: Docências com formação adequada à disciplina (fundamental, rede estadual) (%)
 - `formacao_adequada_fundamental_municipal_percentual`: Docências com formação adequada à disciplina (fundamental, rede municipal) (%)
 - `formacao_adequada_fundamental_total_percentual`: Docências com formação adequada à disciplina (fundamental, rede total) (%)
@@ -407,12 +681,12 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `formacao_sem_superior_educacao_infantil_estadual_percentual`: Docências sem formação superior (educação infantil, rede estadual) (%)
 - `formacao_sem_superior_educacao_infantil_municipal_percentual`: Docências sem formação superior (educação infantil, rede municipal) (%)
 - `formacao_sem_superior_educacao_infantil_total_percentual`: Docências sem formação superior (educação infantil, rede total) (%)
-- `formacao_sem_superior_eja_fundamental_estadual_percentual`: Docências sem formação superior (eja fundamental, rede estadual) (%)
-- `formacao_sem_superior_eja_fundamental_municipal_percentual`: Docências sem formação superior (eja fundamental, rede municipal) (%)
-- `formacao_sem_superior_eja_fundamental_total_percentual`: Docências sem formação superior (eja fundamental, rede total) (%)
-- `formacao_sem_superior_eja_medio_estadual_percentual`: Docências sem formação superior (eja médio, rede estadual) (%)
-- `formacao_sem_superior_eja_medio_municipal_percentual`: Docências sem formação superior (eja médio, rede municipal) (%)
-- `formacao_sem_superior_eja_medio_total_percentual`: Docências sem formação superior (eja médio, rede total) (%)
+- `formacao_sem_superior_eja_fundamental_estadual_percentual`: Docências sem formação superior (EJA fundamental, rede estadual) (%)
+- `formacao_sem_superior_eja_fundamental_municipal_percentual`: Docências sem formação superior (EJA fundamental, rede municipal) (%)
+- `formacao_sem_superior_eja_fundamental_total_percentual`: Docências sem formação superior (EJA fundamental, rede total) (%)
+- `formacao_sem_superior_eja_medio_estadual_percentual`: Docências sem formação superior (EJA médio, rede estadual) (%)
+- `formacao_sem_superior_eja_medio_municipal_percentual`: Docências sem formação superior (EJA médio, rede municipal) (%)
+- `formacao_sem_superior_eja_medio_total_percentual`: Docências sem formação superior (EJA médio, rede total) (%)
 - `formacao_sem_superior_fundamental_estadual_percentual`: Docências sem formação superior (fundamental, rede estadual) (%)
 - `formacao_sem_superior_fundamental_municipal_percentual`: Docências sem formação superior (fundamental, rede municipal) (%)
 - `formacao_sem_superior_fundamental_total_percentual`: Docências sem formação superior (fundamental, rede total) (%)
@@ -439,10 +713,10 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `vinculo_medio_efetivo_percentual`: Professores efetivo na rede municipal (médio) (%)
 - `vinculo_medio_temporario_percentual`: Professores temporário na rede municipal (médio) (%)
 - `vinculo_medio_terceirizado_percentual`: Professores terceirizado na rede municipal (médio) (%)
-- `vinculo_pre_escola_clt_percentual`: Professores clt na rede municipal (pré escola) (%)
-- `vinculo_pre_escola_efetivo_percentual`: Professores efetivo na rede municipal (pré escola) (%)
-- `vinculo_pre_escola_temporario_percentual`: Professores temporário na rede municipal (pré escola) (%)
-- `vinculo_pre_escola_terceirizado_percentual`: Professores terceirizado na rede municipal (pré escola) (%)
+- `vinculo_pre_escola_clt_percentual`: Professores clt na rede municipal (pré-escola) (%)
+- `vinculo_pre_escola_efetivo_percentual`: Professores efetivo na rede municipal (pré-escola) (%)
+- `vinculo_pre_escola_temporario_percentual`: Professores temporário na rede municipal (pré-escola) (%)
+- `vinculo_pre_escola_terceirizado_percentual`: Professores terceirizado na rede municipal (pré-escola) (%)
 
 **Salário e vínculos (RAIS)**
 
@@ -546,12 +820,12 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `estabelecimentos_creche_privada`: Estabelecimentos: creche (privada) (quantidade)
 - `estabelecimentos_creche_rural`: Estabelecimentos: creche (rural) (quantidade)
 - `estabelecimentos_creche_total`: Estabelecimentos: creche (total) (quantidade)
-- `estabelecimentos_pre_escola_estadual`: Estabelecimentos: pré escola (estadual) (quantidade)
-- `estabelecimentos_pre_escola_federal`: Estabelecimentos: pré escola (federal) (quantidade)
-- `estabelecimentos_pre_escola_municipal`: Estabelecimentos: pré escola (municipal) (quantidade)
-- `estabelecimentos_pre_escola_privada`: Estabelecimentos: pré escola (privada) (quantidade)
-- `estabelecimentos_pre_escola_rural`: Estabelecimentos: pré escola (rural) (quantidade)
-- `estabelecimentos_pre_escola_total`: Estabelecimentos: pré escola (total) (quantidade)
+- `estabelecimentos_pre_escola_estadual`: Estabelecimentos: pré-escola (estadual) (quantidade)
+- `estabelecimentos_pre_escola_federal`: Estabelecimentos: pré-escola (federal) (quantidade)
+- `estabelecimentos_pre_escola_municipal`: Estabelecimentos: pré-escola (municipal) (quantidade)
+- `estabelecimentos_pre_escola_privada`: Estabelecimentos: pré-escola (privada) (quantidade)
+- `estabelecimentos_pre_escola_rural`: Estabelecimentos: pré-escola (rural) (quantidade)
+- `estabelecimentos_pre_escola_total`: Estabelecimentos: pré-escola (total) (quantidade)
 - `matriculas_anos_finais_estadual`: Matrículas em anos finais (estadual) (matrículas)
 - `matriculas_anos_finais_federal`: Matrículas em anos finais (federal) (matrículas)
 - `matriculas_anos_finais_municipal`: Matrículas em anos finais (municipal) (matrículas)
@@ -577,24 +851,24 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `matriculas_creche_privada`: Matrículas em creche (privada) (matrículas)
 - `matriculas_creche_rural`: Matrículas em creche (rural) (matrículas)
 - `matriculas_creche_total`: Matrículas em creche (total) (matrículas)
-- `matriculas_eja_estadual`: Matrículas em eja (estadual) (matrículas)
-- `matriculas_eja_federal`: Matrículas em eja (federal) (matrículas)
-- `matriculas_eja_municipal`: Matrículas em eja (municipal) (matrículas)
-- `matriculas_eja_privada`: Matrículas em eja (privada) (matrículas)
-- `matriculas_eja_rural`: Matrículas em eja (rural) (matrículas)
-- `matriculas_eja_total`: Matrículas em eja (total) (matrículas)
-- `matriculas_especial_classes_comuns_estadual`: Matrículas em especial classes comuns (estadual) (matrículas)
-- `matriculas_especial_classes_comuns_federal`: Matrículas em especial classes comuns (federal) (matrículas)
-- `matriculas_especial_classes_comuns_municipal`: Matrículas em especial classes comuns (municipal) (matrículas)
-- `matriculas_especial_classes_comuns_privada`: Matrículas em especial classes comuns (privada) (matrículas)
-- `matriculas_especial_classes_comuns_rural`: Matrículas em especial classes comuns (rural) (matrículas)
-- `matriculas_especial_classes_comuns_total`: Matrículas em especial classes comuns (total) (matrículas)
-- `matriculas_especial_classes_exclusivas_estadual`: Matrículas em especial classes exclusivas (estadual) (matrículas)
-- `matriculas_especial_classes_exclusivas_federal`: Matrículas em especial classes exclusivas (federal) (matrículas)
-- `matriculas_especial_classes_exclusivas_municipal`: Matrículas em especial classes exclusivas (municipal) (matrículas)
-- `matriculas_especial_classes_exclusivas_privada`: Matrículas em especial classes exclusivas (privada) (matrículas)
-- `matriculas_especial_classes_exclusivas_rural`: Matrículas em especial classes exclusivas (rural) (matrículas)
-- `matriculas_especial_classes_exclusivas_total`: Matrículas em especial classes exclusivas (total) (matrículas)
+- `matriculas_eja_estadual`: Matrículas em EJA (estadual) (matrículas)
+- `matriculas_eja_federal`: Matrículas em EJA (federal) (matrículas)
+- `matriculas_eja_municipal`: Matrículas em EJA (municipal) (matrículas)
+- `matriculas_eja_privada`: Matrículas em EJA (privada) (matrículas)
+- `matriculas_eja_rural`: Matrículas em EJA (rural) (matrículas)
+- `matriculas_eja_total`: Matrículas em EJA (total) (matrículas)
+- `matriculas_especial_classes_comuns_estadual`: Matrículas em educação especial classes comuns (estadual) (matrículas)
+- `matriculas_especial_classes_comuns_federal`: Matrículas em educação especial classes comuns (federal) (matrículas)
+- `matriculas_especial_classes_comuns_municipal`: Matrículas em educação especial classes comuns (municipal) (matrículas)
+- `matriculas_especial_classes_comuns_privada`: Matrículas em educação especial classes comuns (privada) (matrículas)
+- `matriculas_especial_classes_comuns_rural`: Matrículas em educação especial classes comuns (rural) (matrículas)
+- `matriculas_especial_classes_comuns_total`: Matrículas em educação especial classes comuns (total) (matrículas)
+- `matriculas_especial_classes_exclusivas_estadual`: Matrículas em educação especial classes exclusivas (estadual) (matrículas)
+- `matriculas_especial_classes_exclusivas_federal`: Matrículas em educação especial classes exclusivas (federal) (matrículas)
+- `matriculas_especial_classes_exclusivas_municipal`: Matrículas em educação especial classes exclusivas (municipal) (matrículas)
+- `matriculas_especial_classes_exclusivas_privada`: Matrículas em educação especial classes exclusivas (privada) (matrículas)
+- `matriculas_especial_classes_exclusivas_rural`: Matrículas em educação especial classes exclusivas (rural) (matrículas)
+- `matriculas_especial_classes_exclusivas_total`: Matrículas em educação especial classes exclusivas (total) (matrículas)
 - `matriculas_medio_estadual`: Matrículas em médio (estadual) (matrículas)
 - `matriculas_medio_federal`: Matrículas em médio (federal) (matrículas)
 - `matriculas_medio_municipal`: Matrículas em médio (municipal) (matrículas)
@@ -602,12 +876,12 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `matriculas_medio_rural`: Matrículas em médio (rural) (matrículas)
 - `matriculas_medio_total`: Matrículas em médio (total) (matrículas)
 - `matriculas_pre_escola_4_a_5_anos`: Matrículas na pré-escola de crianças de 4 a 5 anos (todas as redes) (matrículas)
-- `matriculas_pre_escola_estadual`: Matrículas em pré escola (estadual) (matrículas)
-- `matriculas_pre_escola_federal`: Matrículas em pré escola (federal) (matrículas)
-- `matriculas_pre_escola_municipal`: Matrículas em pré escola (municipal) (matrículas)
-- `matriculas_pre_escola_privada`: Matrículas em pré escola (privada) (matrículas)
-- `matriculas_pre_escola_rural`: Matrículas em pré escola (rural) (matrículas)
-- `matriculas_pre_escola_total`: Matrículas em pré escola (total) (matrículas)
+- `matriculas_pre_escola_estadual`: Matrículas em pré-escola (estadual) (matrículas)
+- `matriculas_pre_escola_federal`: Matrículas em pré-escola (federal) (matrículas)
+- `matriculas_pre_escola_municipal`: Matrículas em pré-escola (municipal) (matrículas)
+- `matriculas_pre_escola_privada`: Matrículas em pré-escola (privada) (matrículas)
+- `matriculas_pre_escola_rural`: Matrículas em pré-escola (rural) (matrículas)
+- `matriculas_pre_escola_total`: Matrículas em pré-escola (total) (matrículas)
 - `matriculas_profissional_estadual`: Matrículas em profissional (estadual) (matrículas)
 - `matriculas_profissional_federal`: Matrículas em profissional (federal) (matrículas)
 - `matriculas_profissional_municipal`: Matrículas em profissional (municipal) (matrículas)
@@ -638,24 +912,24 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `turmas_creche_privada`: Turmas: creche (privada) (quantidade)
 - `turmas_creche_rural`: Turmas: creche (rural) (quantidade)
 - `turmas_creche_total`: Turmas: creche (total) (quantidade)
-- `turmas_eja_estadual`: Turmas: eja (estadual) (quantidade)
-- `turmas_eja_federal`: Turmas: eja (federal) (quantidade)
-- `turmas_eja_municipal`: Turmas: eja (municipal) (quantidade)
-- `turmas_eja_privada`: Turmas: eja (privada) (quantidade)
-- `turmas_eja_rural`: Turmas: eja (rural) (quantidade)
-- `turmas_eja_total`: Turmas: eja (total) (quantidade)
+- `turmas_eja_estadual`: Turmas: EJA (estadual) (quantidade)
+- `turmas_eja_federal`: Turmas: EJA (federal) (quantidade)
+- `turmas_eja_municipal`: Turmas: EJA (municipal) (quantidade)
+- `turmas_eja_privada`: Turmas: EJA (privada) (quantidade)
+- `turmas_eja_rural`: Turmas: EJA (rural) (quantidade)
+- `turmas_eja_total`: Turmas: EJA (total) (quantidade)
 - `turmas_medio_estadual`: Turmas: médio (estadual) (quantidade)
 - `turmas_medio_federal`: Turmas: médio (federal) (quantidade)
 - `turmas_medio_municipal`: Turmas: médio (municipal) (quantidade)
 - `turmas_medio_privada`: Turmas: médio (privada) (quantidade)
 - `turmas_medio_rural`: Turmas: médio (rural) (quantidade)
 - `turmas_medio_total`: Turmas: médio (total) (quantidade)
-- `turmas_pre_escola_estadual`: Turmas: pré escola (estadual) (quantidade)
-- `turmas_pre_escola_federal`: Turmas: pré escola (federal) (quantidade)
-- `turmas_pre_escola_municipal`: Turmas: pré escola (municipal) (quantidade)
-- `turmas_pre_escola_privada`: Turmas: pré escola (privada) (quantidade)
-- `turmas_pre_escola_rural`: Turmas: pré escola (rural) (quantidade)
-- `turmas_pre_escola_total`: Turmas: pré escola (total) (quantidade)
+- `turmas_pre_escola_estadual`: Turmas: pré-escola (estadual) (quantidade)
+- `turmas_pre_escola_federal`: Turmas: pré-escola (federal) (quantidade)
+- `turmas_pre_escola_municipal`: Turmas: pré-escola (municipal) (quantidade)
+- `turmas_pre_escola_privada`: Turmas: pré-escola (privada) (quantidade)
+- `turmas_pre_escola_rural`: Turmas: pré-escola (rural) (quantidade)
+- `turmas_pre_escola_total`: Turmas: pré-escola (total) (quantidade)
 
 **Tempo integral**
 
@@ -729,13 +1003,13 @@ Já nas telas ou só na base, fora de `contexto_municipio`:
 - `matriculas_tempo_integral_medio_privada_percentual`: Matrículas em tempo integral sobre o total (médio, rede privada) (%)
 - `matriculas_tempo_integral_medio_total`: Matrículas em tempo integral (médio, rede total) (matrículas)
 - `matriculas_tempo_integral_medio_total_percentual`: Matrículas em tempo integral sobre o total (médio, rede total) (%)
-- `matriculas_tempo_integral_pre_escola_estadual`: Matrículas em tempo integral (pré escola, rede estadual) (matrículas)
-- `matriculas_tempo_integral_pre_escola_estadual_percentual`: Matrículas em tempo integral sobre o total (pré escola, rede estadual) (%)
-- `matriculas_tempo_integral_pre_escola_federal`: Matrículas em tempo integral (pré escola, rede federal) (matrículas)
-- `matriculas_tempo_integral_pre_escola_federal_percentual`: Matrículas em tempo integral sobre o total (pré escola, rede federal) (%)
-- `matriculas_tempo_integral_pre_escola_municipal`: Matrículas em tempo integral (pré escola, rede municipal) (matrículas)
-- `matriculas_tempo_integral_pre_escola_municipal_percentual`: Matrículas em tempo integral sobre o total (pré escola, rede municipal) (%)
-- `matriculas_tempo_integral_pre_escola_privada`: Matrículas em tempo integral (pré escola, rede privada) (matrículas)
-- `matriculas_tempo_integral_pre_escola_privada_percentual`: Matrículas em tempo integral sobre o total (pré escola, rede privada) (%)
-- `matriculas_tempo_integral_pre_escola_total`: Matrículas em tempo integral (pré escola, rede total) (matrículas)
-- `matriculas_tempo_integral_pre_escola_total_percentual`: Matrículas em tempo integral sobre o total (pré escola, rede total) (%)
+- `matriculas_tempo_integral_pre_escola_estadual`: Matrículas em tempo integral (pré-escola, rede estadual) (matrículas)
+- `matriculas_tempo_integral_pre_escola_estadual_percentual`: Matrículas em tempo integral sobre o total (pré-escola, rede estadual) (%)
+- `matriculas_tempo_integral_pre_escola_federal`: Matrículas em tempo integral (pré-escola, rede federal) (matrículas)
+- `matriculas_tempo_integral_pre_escola_federal_percentual`: Matrículas em tempo integral sobre o total (pré-escola, rede federal) (%)
+- `matriculas_tempo_integral_pre_escola_municipal`: Matrículas em tempo integral (pré-escola, rede municipal) (matrículas)
+- `matriculas_tempo_integral_pre_escola_municipal_percentual`: Matrículas em tempo integral sobre o total (pré-escola, rede municipal) (%)
+- `matriculas_tempo_integral_pre_escola_privada`: Matrículas em tempo integral (pré-escola, rede privada) (matrículas)
+- `matriculas_tempo_integral_pre_escola_privada_percentual`: Matrículas em tempo integral sobre o total (pré-escola, rede privada) (%)
+- `matriculas_tempo_integral_pre_escola_total`: Matrículas em tempo integral (pré-escola, rede total) (matrículas)
+- `matriculas_tempo_integral_pre_escola_total_percentual`: Matrículas em tempo integral sobre o total (pré-escola, rede total) (%)
