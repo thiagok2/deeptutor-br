@@ -1,0 +1,29 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; médias das coortes, matriz de quartis e vagas para as metas conferidas.
+arquivo: maceio/2704302-maceio-coortes-equidade-demanda.md
+sha256: "dc91f7432aa9395a29e2f305f6de805be4eaf69eadda0990e70b84c0562f751a"
+lido_em: 2026-12-24
+titulo: "Maceió: coortes, fluxo e aprendizagem, equidade e uso das salas"
+
+esconder: []
+  # "Uso:" aqui descreve as cinco análises para uma pessoa; as linhas "Contexto:" trazem o recorte. Nada sai.
+
+fontes_oficiais:
+  - secao: "1. Coortes: ganho do 5º ao 9º ano"
+    links: [saeb-resultados]
+
+links_extra: []
+
+alertas:
+  - trecho: "Ganho médio das coortes que terminaram o 9º ano antes da pandemia (2015→2019 e 2017→2021)"
+    nota: >-
+      A coorte 2017→2021 terminou o 9º ano em 2021, durante a pandemia. "Antes da pandemia" vale só para 2015→2019;
+      melhor "coortes mais antigas".
+  - trecho: "− Por proporção de alunos pretos e pardos entre os que declaram cor/raça (85 escolas)"
+    nota: >-
+      As linhas de equidade começam com "−" (sinal de menos) em vez de "-": na página não viram lista e se juntam num
+      parágrafo só. O mesmo nos anos finais.
+  - trecho: "| Tabuleiro | 3 | 1.341 | 44,7 |"
+    nota: >-
+      "Tabuleiro" e "Tabuleiro do Martins" aparecem como bairros diferentes; o arquivo de bairros do IBGE trata os dois
+      como o mesmo bairro. A síntese repete a separação.

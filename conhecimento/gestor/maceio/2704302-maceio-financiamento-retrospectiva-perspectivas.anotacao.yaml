@@ -1,0 +1,25 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; efeitos de matrícula, tempo integral, 8% do Fundeb e valor da creche conferidos.
+arquivo: maceio/2704302-maceio-financiamento-retrospectiva-perspectivas.md
+sha256: "c9e130d74335f8ad28e96f810e6a51d7e4863cc21bd20b349e3c00253a8be3ed"
+lido_em: 2026-12-24
+titulo: "Maceió: o dinheiro da educação, o que entrou e o que pode entrar"
+
+esconder: []
+  # As linhas "Contexto:" dizem se os valores são correntes ou de 2026: ficam.
+
+fontes_oficiais:
+  - secao: "Quanto entrou, ano a ano"
+    links: [siconfi, fnde-liberacoes]
+
+links_extra:
+  - trecho: "Aplica as regras de financiamento aos números da rede"
+    url: "https://edutrilha.com.br/observatorio/municipio/2704302/financiamento"
+
+alertas:
+  - trecho: "Contexto: Maceió/AL (IBGE 2704302), rede municipal, em 21/12/2026. A portaria do Fundeb de 2027 ainda não saiu (prazo: 31/12/2026)."
+    nota: "Fica velho quando a portaria sair; a seção inteira depende dela."
+  - trecho: "2.478 vagas novas de creche integral (5% das crianças de 0 a 3 anos) renderiam cerca de +25,5 milhões por ano"
+    nota: >-
+      A síntese integrada dá 23,2 milhões para o mesmo cenário (só Fundeb); aqui soma salário-educação e merenda. A
+      diferença é explicável, mas nenhum dos dois arquivos aponta a outra conta.

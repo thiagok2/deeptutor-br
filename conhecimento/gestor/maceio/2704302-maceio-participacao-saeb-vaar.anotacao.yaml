@@ -1,0 +1,27 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; faixa do VAAR, valor por aluno e séries da equidade conferidos.
+arquivo: maceio/2704302-maceio-participacao-saeb-vaar.md
+sha256: "c53630c57fa0912612579d65f7ff067e32d99b55e201baa3eaa482d3dcb1a1de"
+lido_em: 2026-12-24
+titulo: "Maceió: participação no Saeb e VAAR, pelos dados oficiais"
+
+esconder: []
+  # As linhas "Contexto:" trazem fonte e recorte de cada tabela: ficam.
+
+fontes_oficiais:
+  - secao: "Participação no Saeb"
+    links: [vaar-indicadores]
+  - secao: "Componentes oficiais do cálculo de 2027"
+    links: [vaar-indicadores]
+
+links_extra: []
+
+alertas:
+  - trecho: "**Faixa a usar: 13,5 a 17,7 milhões**, com margem de 10% para cada lado. São R$ 254 a R$ 271 por aluno da rede."
+    nota: >-
+      R$ 254 a R$ 271 corresponde a 15,1 e 16,0 milhões (as duas contas centrais), não à faixa de 13,5 a 17,7, que
+      daria cerca de R$ 228 a R$ 298 por aluno. Um leitor associa o valor por aluno à faixa.
+  - trecho: "o adequado subiu entre alunos de menor nível socioeconômico, de 35,5% para 39,5%"
+    nota: >-
+      O valor de 2023 aqui é 35,5%; poucas linhas acima, a queda de 2019 a 2023 termina em 35,2%. Provavelmente são
+      planilhas de exercícios diferentes do Inep, mas o texto não diz.

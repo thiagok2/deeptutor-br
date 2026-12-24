@@ -1,0 +1,18 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; valores da merenda por ano conferidos.
+arquivo: financiamento/BR-repasses-fnde-e-programas-regras.md
+sha256: "43e10908cef54601fe2e381d24a6b692265b2dbe628ce34aebd2b83b8d4b33d7"
+lido_em: 2026-12-24
+titulo: "Repasses do FNDE e programas federais: as regras"
+
+esconder: []
+
+fontes_oficiais:
+  - secao: "Salário-educação: por que quadruplicou em Alagoas"
+    links: [salario-educacao-adpf-188]
+  - secao: "Programa Nacional de Infraestrutura Escolar: o que se sabe"
+    links: [lei-pne-15388]
+
+links_extra: []
+
+alertas: []

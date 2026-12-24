@@ -1,0 +1,35 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido: cabeçalho, "Como ler", panorama inteiro, seções de escola por amostra (CMEI, anos iniciais, anos finais) e
+# conferência automática das 158 seções (salas × turmas, ressalvas, metas)
+# 24/12: "meta do Inep" de 2025 corrigido na fonte para "meta calculada pelo EduTrilha" (Thiago).
+arquivo: maceio/2704302-maceio-escolas-municipais.md
+sha256: "29dc10e16ca77c28bf871463b4a307ac0ed8ffae444dbad920022c876c3351ed"
+lido_em: 2026-12-24
+titulo: "Maceió: as escolas da rede municipal, uma a uma"
+
+esconder:
+  # Instrução de uso para o modelo; o título e o "Como ler" já apresentam o arquivo.
+  - linha_comeca: "Uso: conversar com a gestão"
+  # "Contexto:" repetido no começo da seção serve à busca; na página é ruído.
+  - linha_comeca: "Contexto: "
+    onde: secoes
+
+fontes_oficiais:
+  - secao: "Panorama da rede municipal (Ideb 2025)"
+    links: [ideb-resultados, censo-escolar-resultados]
+
+links_extra:
+  - trecho: "comparação com pares calculada pelo Observatório"
+    secao: "Como ler"
+    url: "https://edutrilha.com.br/observatorio/municipio/2704302/rede"
+
+alertas:
+  - trecho: "27 turmas, 24 docentes, 49 salas utilizadas"
+    nota: >-
+      Escola de Ensino Fundamental Nosso Lar I: 49 salas para 27 turmas, sem a ressalva de "parece erro de
+      preenchimento" que as outras duas escolas com salas muito acima das turmas recebem (Jaime Amorim Miranda,
+      Padre Brandao Lima). Conferir se o critério da ressalva deixou esta de fora.
+  - trecho: "22 turmas, 32 docentes, 78 salas utilizadas"
+    nota: >-
+      Padre Brandao Lima (e Jaime Amorim Miranda, 60 salas): a ressalva manda não usar o número, mas a
+      "Identificação" logo acima ainda o mostra. Na página isso aparece como dado; avaliar tirar da identificação.

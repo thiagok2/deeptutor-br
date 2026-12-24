@@ -1,0 +1,26 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; somas dos níveis 0 a 2 conferidas por amostra; médias da rede pública do médio comparadas com a estadual.
+arquivo: maceio/2704302-maceio-saeb-niveis.md
+sha256: "7247a8d5b53d0cbf0bab6191311f3b21919b9e1b87d7829e09c782eabc0e648a"
+lido_em: 2026-12-24
+titulo: "Maceió: alunos por nível do Saeb"
+
+esconder:
+  # "Contexto:" repetido acima de cada tabela só repete série e componente, que já estão no título ###.
+  - linha_comeca: "Contexto: Maceió/AL, Saeb, "
+    onde: secoes
+
+fontes_oficiais:
+  - secao: "Distribuição por nível"
+    links: [saeb-resultados]
+
+links_extra: []
+
+alertas:
+  - trecho: "| Pública (municipal + estadual) | 2019 | 274,2 |"
+    nota: >-
+      Na 3ª série do médio, a rede pública de 2019 tem a mesma distribuição por nível da estadual, mas média 274,2
+      contra 265,8 (em Matemática, 271,3 contra 258,5). Com a mesma distribuição, a média deveria ser igual; nos outros
+      anos é.
+  - trecho: "a taxa oficial de 2019, 2023 e 2025 de cada rede está em `…-participacao-saeb-vaar.md`"
+    nota: "Nome de arquivo cortado com reticências; o inteiro é 2704302-maceio-participacao-saeb-vaar.md."

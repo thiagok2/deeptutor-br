@@ -1,0 +1,29 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; tabela dos 5 municípios cruzada com Maceió.
+arquivo: comum/pme-repertorio-de-metas.md
+sha256: "9cda7b6cecdf9fc2cae428f3fa5fd5f2df4473bc7b803b0d9cbbdccccae5fe09"
+lido_em: 2026-12-24
+titulo: "Repertório de metas dos planos municipais de educação (2015–2025)"
+
+esconder:
+  # Instrução de leitura para a busca, com o recorte repetido; na página é ruído.
+  - linha_comeca: "Cada bloco abaixo vale por si."
+  - linha_comeca: "Contexto: PME"
+    onde: secoes
+
+fontes_oficiais:
+  - secao: "8. Como usar este repertório ao escrever o novo PME"
+    links: [lei-pne-15388]
+
+links_extra: []
+
+alertas:
+  - trecho: "| Ideb municipal, anos iniciais | 5,6 | 6,1 | 6,6 | 9,6 | 6,1 |"
+    nota: >-
+      Sobral com Ideb 9,6 nos anos iniciais e 8,0 nos finais. Pelo critério do panorama de Alagoas (8 ou mais nos
+      iniciais, 7 ou mais nos finais), seria resultado "a conferir"; aqui aparece sem ressalva, e a frase "Sobral
+      atingiu quase tudo" se apoia nele.
+  - trecho: "os objetivos 8 a 13 foram lidos"
+    nota: >-
+      A mesma frase diz depois que "o texto inteiro foi lido em 21/12/2026". As duas afirmações se contradizem;
+      provavelmente a primeira é de uma leitura anterior.

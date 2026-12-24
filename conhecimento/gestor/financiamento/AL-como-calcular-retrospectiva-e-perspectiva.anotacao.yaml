@@ -1,0 +1,20 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; exemplos refeitos.
+arquivo: financiamento/AL-como-calcular-retrospectiva-e-perspectiva.md
+sha256: "2523f3342f172f43acd68bc62e5150b4e08da7470de4c5006bfdfda31391c3ed"
+lido_em: 2026-12-24
+titulo: "Como calcular o que a rede ganhou, perdeu e pode aumentar"
+
+esconder: []
+
+fontes_oficiais:
+  - secao: "Conta do VAAR"
+    links: [lei-fundeb-14113]
+
+links_extra: []
+
+alertas:
+  - trecho: "Exemplo: 371 milhões × (0,40 ÷ 50) = 2,97 milhões."
+    nota: >-
+      A fórmula logo acima multiplica a cota por 18%, mas o exemplo usa 371 milhões, que já são os 18% de 2.063
+      milhões. Quem refizer a conta pela fórmula pode aplicar os 18% duas vezes.

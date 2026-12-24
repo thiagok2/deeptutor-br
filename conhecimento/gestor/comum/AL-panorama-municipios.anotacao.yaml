@@ -1,0 +1,18 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro.
+arquivo: comum/AL-panorama-municipios.md
+sha256: "0d0e4789d813e69c90e16a6e736061f74b7d9722169bf5f7e9c2bb8ba3673bef"
+lido_em: 2026-12-24
+titulo: "Alagoas: panorama das redes municipais"
+
+esconder: []
+
+fontes_oficiais: []
+
+links_extra: []
+
+alertas:
+  - trecho: "mediana 6,2; de 4,9 a 10,0 entre as redes (Inep)"
+    nota: >-
+      Os máximos (Ideb 10,0 nos anos iniciais, 9,2 nos finais, 100% e 98% de adequado) vêm das redes com resultado a
+      conferir, mas a ressalva só aparece no fim do arquivo. Lida sozinha, a linha apresenta 10,0 como dado.

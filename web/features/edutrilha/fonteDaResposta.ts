@@ -17,3 +17,27 @@ export function separarFonte(texto: string): { corpo: string; fonte: string | nu
     .trim();
   return { corpo: texto.slice(0, achado.index).trimEnd(), fonte };
 }
+
+export type PedacoDaFonte = { texto: string } | { arquivo: string; href: string };
+
+/**
+ * A linha da fonte em pedaços: nome de arquivo com página vira link para `/fontes/<nome>`; o resto fica texto
+ * (spec 20261224-0154-fontes-rastreaveis, R3). `temPagina` vem do índice gerado; nome sem página continua texto.
+ */
+export function pedacosDaFonte(fonte: string, temPagina: (arquivo: string) => boolean): PedacoDaFonte[] {
+  const pedacos: PedacoDaFonte[] = [];
+  let resto = "";
+  let ultimo = 0;
+  for (const m of fonte.matchAll(/[\w.-]+\.md\b/g)) {
+    const arquivo = m[0];
+    if (!temPagina(arquivo)) continue;
+    resto += fonte.slice(ultimo, m.index);
+    if (resto) pedacos.push({ texto: resto });
+    resto = "";
+    pedacos.push({ arquivo, href: `/fontes/${arquivo.replace(/\.md$/, "")}` });
+    ultimo = m.index + arquivo.length;
+  }
+  resto += fonte.slice(ultimo);
+  if (resto) pedacos.push({ texto: resto });
+  return pedacos;
+}

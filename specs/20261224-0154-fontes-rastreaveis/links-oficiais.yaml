@@ -1,0 +1,76 @@
+# Endereços oficiais que a anotação pode citar pelo nome curto (design D6). `nome` é o que aparece na página. A anotação nunca escreve URL livre:
+# usa um destes nomes ou um endereço que já esteja no próprio .md.
+# Conferidos em 24/12/2026 (curl com redirecionamento): todos com resposta 200, salvo nota.
+# Para acrescentar: conferir a resposta 200 e anotar a data.
+
+inep:
+  ideb:
+    nome: "Inep: Ideb"
+    url: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb
+  ideb-resultados:
+    nome: "Inep: resultados do Ideb"
+    url: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
+  saeb-resultados:
+    nome: "Inep: resultados do Saeb"
+    url: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
+  saeb-microdados:
+    nome: "Inep: microdados do Saeb"
+    url: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
+  censo-escolar-resultados:
+    nome: "Inep: resultados do Censo Escolar"
+    url: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados
+  censo-escolar-microdados:
+    nome: "Inep: microdados do Censo Escolar"
+    url: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-escolar
+  indicadores-educacionais:
+    nome: "Inep: indicadores educacionais"
+    url: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais
+  vaar-indicadores:
+    nome: "Inep: indicadores da complementação VAAR"
+    url: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
+
+fnde-mec:
+  fundeb:
+    nome: "FNDE: Fundeb"
+    url: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
+  siope:
+    nome: "FNDE: Siope"
+    url: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+  fnde-liberacoes:
+    nome: "FNDE: liberações de recursos"
+    url: https://www.fnde.gov.br/pls/simad/internet_fnde.LIBERACOES_01_PC
+  salario-educacao-adpf-188:
+    nome: "FNDE: salário-educação e a ADPF 188"
+    url: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/salario-educacao/efeito-da-adpf-188-stf
+  resolucao-fnde-14-2026:
+    nome: "FNDE: Resolução CD nº 14/2026"
+    url: https://www.gov.br/fnde/pt-br/acesso-a-informacao/legislacao/resolucoes/2026/resolucao-cd-fnde-no-14-de-12-de-agosto-de-2026
+  # 429 (limite de pedidos do gov.br) na conferência; o endereço já está na base e foi usado nela.
+  guia-fundeb-2026-2027:
+    nome: "MEC: guia do Fundeb 2026–2027"
+    url: https://www.gov.br/mec/pt-br/financiamento-da-educacao-basica/como-funciona-fundeb/arquivos/Guia2026_2027.pdf
+
+legislacao:
+  lei-fundeb-14113:
+    nome: "Lei nº 14.113/2020 (Fundeb)"
+    url: https://www2.camara.leg.br/legin/fed/lei/2020/lei-14113-25-dezembro-2020-790952-normaatualizada-pl.html
+  lei-pne-15388:
+    nome: "Lei nº 15.388/2026 (PNE)"
+    url: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.pdf
+  ldb-9394:
+    nome: "Lei nº 9.394/1996 (LDB)"
+    url: https://www2.camara.leg.br/legin/fed/lei/1996/lei-9394-20-dezembro-1996-362578-normaatualizada-pl.html
+
+financas-e-territorio:
+  siconfi:
+    nome: "Tesouro: Siconfi"
+    url: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+  transparencia-transferencias:
+    nome: "Portal da Transparência: transferências"
+    url: https://portaldatransparencia.gov.br/download-de-dados/transferencias
+  ibge-munic-2025:
+    nome: "IBGE: Munic 2025"
+    url: https://ftp.ibge.gov.br/Perfil_Municipios/2025/Base_de_Dados/
+  sidra-censo-10295:
+    nome: "IBGE/Sidra: tabela 10295 (Censo 2022)"
+    url: https://sidra.ibge.gov.br/tabela/10295

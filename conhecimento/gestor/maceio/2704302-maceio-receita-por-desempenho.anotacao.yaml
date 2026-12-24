@@ -1,0 +1,29 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; ICMS, faixas de acesso, valor da creche e do tempo integral conferidos.
+arquivo: maceio/2704302-maceio-receita-por-desempenho.md
+sha256: "6cb6665f2d50b4aab2607d66742b6df6998d29698c976360ffc10eac6cc0fe1e"
+lido_em: 2026-12-24
+titulo: "Maceió: receitas que crescem com o desempenho da educação"
+
+esconder: []
+  # As linhas "Contexto:" trazem fonte, ano e ressalvas de cada conta: ficam.
+
+fontes_oficiais:
+  - secao: "VAAR: receita por resultado"
+    links: [vaar-indicadores]
+  - secao: "Matrícula do Fundeb: vaga de creche e tempo integral"
+    links: [fundeb]
+
+links_extra:
+  - trecho: "Três receitas da prefeitura dependem do que acontece na escola"
+    url: "https://edutrilha.com.br/observatorio/municipio/2704302/financiamento"
+
+alertas:
+  - trecho: "Detalhe por parcela em `…-participacao-saeb-vaar.md`."
+    nota: >-
+      Nome de arquivo cortado com reticências; na página, o leitor não sabe qual é. O nome inteiro é
+      2704302-maceio-participacao-saeb-vaar.md (o mesmo corte aparece mais abaixo).
+  - trecho: "aprovado em 2º turno na Assembleia em 16/12/2026 e à espera de sanção"
+    nota: >-
+      Situação do projeto de lei e prazo de contestação do IQEAL (até cerca de 30/12/2026) vão ficar velhos em poucos
+      dias.

@@ -1,0 +1,25 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido: cabeçalho, como ler, início de cada ranking, bairros, zona, metas e estrutura; tabelas longas por amostra. Resumo das trajetórias somado.
+arquivo: maceio/2704302-maceio-rede-rankings.md
+sha256: "00a6396b2d73ab5931692af51f82e0b635c6318048828b2194a8e59290b0624d"
+lido_em: 2026-12-24
+titulo: "Maceió: rankings, altas, quedas e bairros da rede municipal"
+
+esconder: []
+  # As linhas "Contexto:" repetem o recorte, mas trazem a definição da meta e das classes: ficam.
+
+fontes_oficiais:
+  - secao: "Anos iniciais: ranking, altas e quedas"
+    links: [ideb-resultados]
+  - secao: "Anos finais: ranking, altas e quedas"
+    links: [ideb-resultados]
+
+links_extra:
+  - trecho: "Este arquivo responde perguntas de comparação dentro da rede municipal"
+    url: "https://edutrilha.com.br/observatorio/municipio/2704302/rede"
+
+alertas:
+  - trecho: "Escola Municipal Cicero Due da Silva (Cidade Univertaria)"
+    nota: >-
+      Bairro com erro de grafia ("Univertaria"), herdado do Censo; o arquivo de bairros corrige para Cidade
+      Universitária, aqui não.

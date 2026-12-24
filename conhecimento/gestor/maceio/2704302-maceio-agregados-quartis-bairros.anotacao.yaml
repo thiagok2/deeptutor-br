@@ -1,0 +1,23 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro.
+arquivo: maceio/2704302-maceio-agregados-quartis-bairros.md
+sha256: "52caff1975016ea7c83a7210982e1ded38f3bf995b6588cb9e2af421248bf7db"
+lido_em: 2026-12-24
+titulo: "Maceió: a rede municipal em médias, quartis e bairros"
+
+esconder:
+  # As linhas "Contexto:" daqui trazem números (média, mediana, escolas): ficam.
+  # Instrução de como refazer a conta com um CSV: andaime interno, não ajuda quem lê.
+  - secao: "Por setor"
+
+fontes_oficiais: []
+
+links_extra:
+  - trecho: "Abaixo dos pares em Alagoas e no Brasil de mesmo INSE ao mesmo tempo: 10 escolas."
+    url: "https://edutrilha.com.br/observatorio/municipio/2704302/rede"
+
+alertas:
+  - trecho: "Atingiram a meta calculada pelo EduTrilha: 28 de 85 escolas (33%)."
+    nota: >-
+      Aqui são 28 de 85; no arquivo de escolas são "28 de 86". Provavelmente uma escola sem meta, mas os dois arquivos
+      deveriam usar o mesmo denominador ou dizer por que diferem.

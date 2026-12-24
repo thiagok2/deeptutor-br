@@ -11,7 +11,7 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2
 
 ### Ranking do Ideb 2025, anos iniciais, escolas municipais de Maceió: posições 1 a 20 de 86
 
-Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2025. Ranking das 86 escolas municipais com Ideb divulgado em 2025 nos anos iniciais, da maior para a menor nota (empates dividem a posição). Meta = meta do Inep para 2025.
+Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2025. Ranking das 86 escolas municipais com Ideb divulgado em 2025 nos anos iniciais, da maior para a menor nota (empates dividem a posição). Meta = meta para 2025 calculada pelo EduTrilha (o Inep publicou metas só até 2021).
 
 | Pos. | Escola (INEP) | Bairro | Ideb 2025 | Aprovação 2025 | Variação 2023→2025 | Meta |
 |---|---|---|---|---|---|---|
@@ -40,7 +40,7 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2
 
 ### Ranking do Ideb 2025, anos iniciais, escolas municipais de Maceió: posições 20 a 38 de 86
 
-Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2025. Ranking das 86 escolas municipais com Ideb divulgado em 2025 nos anos iniciais, da maior para a menor nota (empates dividem a posição). Meta = meta do Inep para 2025.
+Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2025. Ranking das 86 escolas municipais com Ideb divulgado em 2025 nos anos iniciais, da maior para a menor nota (empates dividem a posição). Meta = meta para 2025 calculada pelo EduTrilha (o Inep publicou metas só até 2021).
 
 | Pos. | Escola (INEP) | Bairro | Ideb 2025 | Aprovação 2025 | Variação 2023→2025 | Meta |
 |---|---|---|---|---|---|---|
@@ -69,7 +69,7 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2
 
 ### Ranking do Ideb 2025, anos iniciais, escolas municipais de Maceió: posições 38 a 62 de 86
 
-Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2025. Ranking das 86 escolas municipais com Ideb divulgado em 2025 nos anos iniciais, da maior para a menor nota (empates dividem a posição). Meta = meta do Inep para 2025.
+Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2025. Ranking das 86 escolas municipais com Ideb divulgado em 2025 nos anos iniciais, da maior para a menor nota (empates dividem a posição). Meta = meta para 2025 calculada pelo EduTrilha (o Inep publicou metas só até 2021).
 
 | Pos. | Escola (INEP) | Bairro | Ideb 2025 | Aprovação 2025 | Variação 2023→2025 | Meta |
 |---|---|---|---|---|---|---|
@@ -98,7 +98,7 @@ Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2
 
 ### Ranking do Ideb 2025, anos iniciais, escolas municipais de Maceió: posições 62 a 86 de 86
 
-Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2025. Ranking das 86 escolas municipais com Ideb divulgado em 2025 nos anos iniciais, da maior para a menor nota (empates dividem a posição). Meta = meta do Inep para 2025.
+Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2025. Ranking das 86 escolas municipais com Ideb divulgado em 2025 nos anos iniciais, da maior para a menor nota (empates dividem a posição). Meta = meta para 2025 calculada pelo EduTrilha (o Inep publicou metas só até 2021).
 
 | Pos. | Escola (INEP) | Bairro | Ideb 2025 | Aprovação 2025 | Variação 2023→2025 | Meta |
 |---|---|---|---|---|---|---|
@@ -312,7 +312,7 @@ Resumo: alta consistente 31; alta com recuo 21; estável 14; oscilante 16; queda
 
 ### Ranking do Ideb 2025, anos finais, escolas municipais de Maceió: posições 1 a 17 de 17
 
-Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2025. Ranking das 17 escolas municipais com Ideb divulgado em 2025 nos anos finais, da maior para a menor nota (empates dividem a posição). Meta = meta do Inep para 2025.
+Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2025. Ranking das 17 escolas municipais com Ideb divulgado em 2025 nos anos finais, da maior para a menor nota (empates dividem a posição). Meta = meta para 2025 calculada pelo EduTrilha (o Inep publicou metas só até 2021).
 
 | Pos. | Escola (INEP) | Bairro | Ideb 2025 | Aprovação 2025 | Variação 2023→2025 | Meta |
 |---|---|---|---|---|---|---|
@@ -455,13 +455,13 @@ Só uma escola da rede com Ideb é rural (anos iniciais); a comparação urbana 
 
 ### Metas do Ideb 2025: quem atingiu e quem não atingiu, escolas municipais de Maceió
 
-Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2025. Meta do Inep para cada escola em 2025.
+Contexto: Maceió/AL (IBGE 2704302), rede municipal, Ideb 2025 e Censo Escolar 2025. Meta para cada escola em 2025 calculada pelo EduTrilha (o Inep publicou metas só até 2021).
 
-**Anos iniciais:** 28 atingiram e 57 não atingiram a meta (86 com Ideb; 1 sem meta divulgada).
+**Anos iniciais:** 28 atingiram e 57 não atingiram a meta (86 com Ideb; 1 sem meta calculada).
 - Atingiram: Escola Municipal Monsenhor Antonio Assuncao Araujo (Serraria) Ideb 6,8, meta 6,8; Escola Municipal Cesar Augusto de Oliveira (Santos Dumont) Ideb 6,6, meta 6,2; Escola Municipal Zaneli Caldas (Poco) Ideb 6,6, meta 6,5; Escola Municipal Dom Antonio Brandao (Tabuleiro do Martins) Ideb 6,5, meta 6,0; Escola Municipal Tereza de Jesus (Prado) Ideb 6,5, meta 6,3; Escola de Ensino Fundamental Luiz Pedro da Silva IV (Cidade Universitaria) Ideb 6,4, meta 6,2; Escola Municipal Professora Silvia Celina Nunes Lima (Cidade Universitaria) Ideb 6,4, meta 6,0; Escola Municipal Doutora Nise da Silveira (Antares) Ideb 6,2, meta 6,2; Escola Municipal Higino Belo (Farol) Ideb 6,2, meta 6,1; Escola Municipal Maria de Fatima Lyra (Benedito Bentes) Ideb 6,2, meta 5,7; Escola Municipal Doutor Denisson Luiz Cerqueira Menezes (Cidade Universitaria) Ideb 6,1, meta 5,8; Escola Municipal Lindolfo Collor (Vergel do Lago) Ideb 6,1, meta 5,8; Escola Municipal Professora Geruza Costa Lima (Jacintinho) Ideb 6,1, meta 5,6; Escola Municipal Professora Maria Jose Carrascosa (Poco) Ideb 6,1, meta 5,7; Escola Municipal Silvestre Pericles (Pontal da Barra) Ideb 6,1, meta 5,7; Escola Municipal Jose Correia Costa (Serraria) Ideb 6,0, meta 5,8; Escola Municipal Major Bonifacio Silveira (Gruta de Lourdes) Ideb 6,0, meta 6,0; Escola Municipal Joao Feitosa (Rio Novo) Ideb 5,9, meta 5,7; Escola Municipal Padre Brandao Lima (Benedito Bentes) Ideb 5,9, meta 5,8; Escola Municipal Audival Amelio da Silva (Sao Jorge) Ideb 5,8, meta 5,6; Escola Municipal Benedita da Silva Santos (Benedito Bentes) Ideb 5,8, meta 5,6; Escola Municipal Professor Aurelio Buarque de Holanda Ferreira (Benedito Bentes) Ideb 5,8, meta 5,6; Escola Municipal Radialista Edecio Lopes (Petropolis) Ideb 5,7, meta 5,1; Escola Municipal Professor Lenilto Alves Santos (Jacintinho) Ideb 5,6, meta 5,6; Escola Municipal Professor Petronio Viana (Benedito Bentes) Ideb 5,6, meta 5,2; Escola Municipal de Ensino Fundamental Santo Antonio (Benedito Bentes) Ideb 5,5, meta 5,1; Escola Municipal Herminio Cardoso (Fernao Velho) Ideb 5,5, meta 5,5; Escola Municipal Professora Eulina Ribeiro Alencar (Jacintinho) Ideb 5,4, meta 5,4.
 - Mais distantes da meta: Escola Municipal Professor Deraldo Campos (Vergel do Lago) Ideb 4,2, meta 6,3; Escola Municipal Professora Marilucia Macedo dos Santos (Jacintinho) Ideb 4,5, meta 5,9; Escola Municipal Cicero Due da Silva (Cidade Univertaria) Ideb 5,3, meta 6,7; Escola Municipal Olavo Bilac (Feitosa) Ideb 4,7, meta 6,1; Escola Municipal Yeda Oliveira dos Santos (Cidade Universitaria) Ideb 5,4, meta 6,8; Escola Municipal Dom Miguel Fenellon Camara (Petropolis) Ideb 5,5, meta 6,7; Escola Municipal Professora Claudinete Batista da Silva (Trapiche da Barra) Ideb 5,0, meta 6,2; Escola Municipal Pedro Cafe (Rio Novo) Ideb 4,5, meta 5,7; Escola Municipal Dom Helder Camara (Feitosa) Ideb 5,7, meta 6,8; Escola Municipal Professora Elma Marques Curti (Benedito Bentes) Ideb 5,6, meta 6,6; Escola Municipal Dra Elizabeth Anne Lyra Lopes de Farias (Benedito Bentes) Ideb 5,0, meta 5,9; Escola Municipal Tradutor Joao Sampaio (Conj Joao Sampaio I) Ideb 5,6, meta 6,5; Escola Municipal Antonio Semeao Lamenha Lins (Jacintinho) Ideb 5,4, meta 6,3; Escola Municipal Gastone Lucia de Carvalho Beltrao (Prado) Ideb 6,0, meta 6,8; Escola Municipal Professor Donizette Calheiros (Santa Lucia) Ideb 5,8, meta 6,6.
 
-**Anos finais:** 0 atingiram e 15 não atingiram a meta (17 com Ideb; 2 sem meta divulgada).
+**Anos finais:** 0 atingiram e 15 não atingiram a meta (17 com Ideb; 2 sem meta calculada).
 - Atingiram: nenhuma.
 - Mais distantes da meta: Escola Municipal Padre Pinho (Cruz das Almas) Ideb 3,4, meta 5,6; Escola Municipal Padre Brandao Lima (Benedito Bentes) Ideb 4,3, meta 5,5; Escola Municipal Professora Hevia Valeria Maia Amorim (Tabuleiro) Ideb 3,7, meta 4,8; Escola Municipal Zumbi dos Palmares (Clima Bom) Ideb 4,2, meta 5,3; Escola Municipal Doutor Pompeu Sarmento (Clima Bom) Ideb 4,1, meta 5,2; Escola Municipal Dra Elizabeth Anne Lyra Lopes de Farias (Benedito Bentes) Ideb 4,2, meta 5,1; Escola Municipal Katia Pimentel Assuncao (Jacintinho) Ideb 4,0, meta 4,9; Escola Municipal Tradutor Joao Sampaio (Conj Joao Sampaio I) Ideb 4,8, meta 5,4; Escola Municipal Pio X (Prado) Ideb 4,4, meta 4,9; Escola Municipal Doutor Jose Haroldo da Costa (Tabuleiro do Martins) Ideb 4,6, meta 5,1; Escola Municipal Professor Antidio Vieira (Trapiche) Ideb 4,7, meta 5,2; Escola Municipal Silvestre Pericles (Pontal da Barra) Ideb 4,5, meta 5,0; Escola Municipal Arnon Afonso Farias de Melo (Jacintinho) Ideb 5,0, meta 5,5; Escola de Ensino Fundamental Luiz Pedro da Silva I (Petropolis) Ideb 4,3, meta 4,6; Escola Municipal Jaime Amorim Miranda (Santa Lucia) Ideb 4,4, meta 4,6.
 

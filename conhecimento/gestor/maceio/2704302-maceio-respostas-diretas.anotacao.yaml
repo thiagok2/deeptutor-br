@@ -1,0 +1,28 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; respostas cruzadas com rankings, coortes, repasses e infraestrutura.
+arquivo: maceio/2704302-maceio-respostas-diretas.md
+sha256: "7e4defe439125d73597e19392b3fbda926663c7a84130084124865362e2e5324"
+lido_em: 2026-12-24
+titulo: "Maceió: respostas diretas às perguntas mais comuns do gestor"
+
+esconder: []
+  # Arquivo de perguntas e respostas para pessoas; nada é andaime.
+
+fontes_oficiais: []
+
+links_extra:
+  - trecho: "Palmeira dos Índios 6,1 (era 5,7 em 2023)"
+    url: "https://edutrilha.com.br/observatorio/comparar/2704302/2706307"
+
+alertas:
+  - trecho: "Murici 9,2 (era 6,9 em 2023)"
+    nota: >-
+      O Ideb de Murici (9,2 e 8,0) está marcado como "em confirmação", mas aparece com destaque numa página pública
+      para quem tem login. Um jornalista pode citar o número sem a ressalva. Avaliar tirar Murici desta resposta até
+      a confirmação.
+  - trecho: "O motivo não está nos dados; a hipótese principal é saldo parado na conta (ver abaixo)."
+    nota: "\"Ver abaixo\" veio do arquivo de repasses; aqui não há nada abaixo sobre o saldo."
+  - trecho: "Entre 84 escolas com nota nos dois anos, 61 subiram, 20 caíram e 3 ficaram iguais."
+    nota: >-
+      O arquivo de agregados diz, para as mesmas 84 escolas, "subiram 43, ficaram estáveis 33, caíram 8", com corte de
+      0,3 ponto. Aqui qualquer variação conta. Dois retratos da mesma pergunta sem dizer o critério.

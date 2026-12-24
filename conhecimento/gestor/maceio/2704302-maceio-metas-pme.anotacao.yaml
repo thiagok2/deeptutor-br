@@ -1,0 +1,33 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; placar, somas das matrículas e distâncias do PNE conferidos.
+arquivo: maceio/2704302-maceio-metas-pme.md
+sha256: "69ec935e51c46a2b7f3625e46dd821110772a13fe598093555cce0f07f4df775"
+lido_em: 2026-12-24
+titulo: "Maceió: o que o PME 2015–2025 prometeu e o que os dados mostram"
+
+esconder:
+  # "Contexto: Maceió, PME 2015–2025, ..." no começo de cada seção só repete o recorte para a busca.
+  - linha_comeca: "Contexto: "
+    onde: secoes
+
+fontes_oficiais:
+  - secao: "6. Subsídios para o novo PME (alinhado ao PNE 2026–2036)"
+    links: [lei-pne-15388]
+
+links_extra:
+  - trecho: "discutir com a gestão o que o plano anterior alcançou"
+    url: "https://edutrilha.com.br/observatorio/municipio/2704302/plano"
+
+alertas:
+  - trecho: "**A lei que o aprovou não aparece no documento.** Citar como \"texto preliminar de agosto de 2015\". Não afirmar o número da lei."
+    nota: >-
+      O arquivo de gestão traz a Lei 6.493/2015, declarada pela prefeitura ao IBGE (MUNIC 2021), com a ressalva de
+      conferir no Diário Oficial. Os dois arquivos poderiam se citar; hoje um diz "não afirmar" e o outro mostra o número.
+  - trecho: "enquanto o analfabetismo de pretos (10,9%) e pardos (8,4%) é o mais alto entre as capitais"
+    nota: >-
+      Na meta 9, a alfabetização é de 87,2% entre pretos e 91,2% entre pardos, o que daria analfabetismo de 12,8% e
+      8,8%. Se for outra faixa de idade, o texto não diz.
+  - trecho: "Há um salto de 7.598 (2023) para 10.432 (2024) nas matrículas de crianças de até 3 anos ainda sem explicação"
+    nota: >-
+      A série histórica explica boa parte do salto (9 unidades novas com 2.983 matrículas de creche, ligadas ao
+      Gigantinhos como hipótese). Aqui e na seção 7 o salto aparece como sem explicação.

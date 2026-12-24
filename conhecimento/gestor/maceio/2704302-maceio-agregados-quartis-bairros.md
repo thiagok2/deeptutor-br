@@ -14,7 +14,7 @@ Uso: visão agregada da rede municipal de Maceió (158 escolas com Censo 2025): 
 
 Contexto: Maceió, rede municipal, anos iniciais, 2025. **86 escolas com Ideb.** Média 5,67, mediana 5,70, mínimo 4,2, máximo 6,8, desvio-padrão 0,50. Amplitude (máx − mín): 2,6 pontos.
 
-- Atingiram a meta do Inep: 28 de 85 escolas (33%).
+- Atingiram a meta calculada pelo EduTrilha: 28 de 85 escolas (33%).
 - Abaixo dos pares em Alagoas e no Brasil de mesmo INSE ao mesmo tempo: 10 escolas.
 - Aprovação média: 96% (mediana 97%).
 - Saeb Matemática médio: 216,2 (mediana 216,9).
@@ -44,7 +44,7 @@ Contexto: Maceió, rede municipal, anos iniciais, 2025. **86 escolas com Ideb.**
 
 Contexto: Maceió, rede municipal, anos finais, 2025. **17 escolas com Ideb.** Média 4,31, mediana 4,30, mínimo 3,4, máximo 5,0, desvio-padrão 0,39. Amplitude (máx − mín): 1,6 pontos.
 
-- Atingiram a meta do Inep: 0 de 15 escolas (0%).
+- Atingiram a meta calculada pelo EduTrilha: 0 de 15 escolas (0%).
 - Abaixo dos pares em Alagoas e no Brasil de mesmo INSE ao mesmo tempo: 5 escolas.
 - Aprovação média: 90% (mediana 91%).
 - Saeb Matemática médio: 239,6 (mediana 236,7).

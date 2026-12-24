@@ -1,0 +1,32 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; números cruzados com agregados, gestão, bairros e potencial de receita.
+arquivo: maceio/2704302-maceio-sintese-integrada.md
+sha256: "f2b5de18c3e8cff54447fe0b9fc5c3ffc3c015299271fc70974f7b33b302c19b"
+lido_em: 2026-12-24
+titulo: "Maceió: síntese da rede municipal em uma leitura"
+
+esconder: []
+  # "Uso:" aqui descreve o público para uma pessoa; as linhas "Contexto:" trazem ressalvas. Nada sai.
+
+fontes_oficiais: []
+
+links_extra:
+  - trecho: "Ideb da rede: 5,4 (2019) → 5,6 (2025), +0,2."
+    url: "https://edutrilha.com.br/observatorio/municipio/2704302/rede"
+
+alertas:
+  - trecho: "Os bairros com menor desvio médio em relação ao esperado são Vergel do Lago e Petrópolis; os maiores, Serraria e Cidade Universitária."
+    nota: >-
+      "Menor desvio" pode ser lido como "mais perto do esperado" ou como "mais abaixo do esperado". Pelo arquivo de
+      agregados, Serraria tem o maior Ideb e Vergel do Lago o menor: deixar claro que é "mais abaixo" e "mais acima".
+  - trecho: "Petrópolis (45,0), Tabuleiro (44,7) e Tabuleiro do Martins (42,9)"
+    nota: >-
+      O arquivo de bairros trata "Tabuleiro" como o mesmo bairro "Tabuleiro do Martins" do IBGE. Aqui aparecem como
+      dois bairros, com números diferentes.
+  - trecho: "A diferença equivale a cerca de 145,6 milhões por ano, como referência, não meta."
+    nota: >-
+      O arquivo de potencial de receita dá outra referência para o IPTU: 151,8 milhões, pela mediana por habitante.
+      Aqui é pela mediana por imóvel. Os dois números convivem sem explicação.
+  - trecho: "O prazo de contestação vai até por volta de 30/12/2026."
+    nota: >-
+      Prazos de dezembro de 2026 (contestação do ICMS, saldo da merenda em 31/12/2026) vão ficar velhos em poucos dias.

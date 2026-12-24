@@ -1,0 +1,27 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; somas, falta da merenda, valor por matrícula e PDDE médio conferidos.
+arquivo: maceio/2704302-maceio-repasses-fnde.md
+sha256: "125b947cf96e1844172ff48b4b31534f9158cb751efb094b7a64fabc71c52e62"
+lido_em: 2026-12-24
+titulo: "Maceió: repasses do FNDE além do Fundeb"
+
+esconder: []
+  # As linhas "Contexto:" trazem fonte e método de cada tabela: ficam.
+
+fontes_oficiais:
+  - secao: "Quanto entrou por programa"
+    links: [fnde-liberacoes]
+  - secao: "Salário-educação: a receita que mais cresceu"
+    links: [salario-educacao-adpf-188]
+  - secao: "PDDE: dinheiro direto na escola"
+    links: [transparencia-transferencias]
+
+links_extra:
+  - trecho: "Dinheiro federal da educação que vem"
+    url: "https://edutrilha.com.br/observatorio/municipio/2704302/financiamento"
+
+alertas:
+  - trecho: "O Censo 2025 tem 158 escolas municipais com mais de 50 alunos"
+    nota: >-
+      158 é o total de escolas da rede municipal em outros arquivos. Ou todas têm mais de 50 alunos, ou o número é o
+      total e não o recorte; conferir, porque a lista de "sem PDDE" depende dele.

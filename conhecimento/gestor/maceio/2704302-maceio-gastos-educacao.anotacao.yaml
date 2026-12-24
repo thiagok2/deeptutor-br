@@ -1,0 +1,27 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; somas da folha e da administração conferidas.
+arquivo: maceio/2704302-maceio-gastos-educacao.md
+sha256: "9082b500ca3aa55a0502b7c84a9998b0556783071c8bca3a0c9f1146f54b4263"
+lido_em: 2026-12-24
+titulo: "Maceió: como a rede gasta o dinheiro da educação"
+
+esconder:
+  # "Contexto:" repetido no começo da seção serve à busca; na página é ruído.
+  - linha_comeca: "Contexto: "
+    onde: secoes
+
+fontes_oficiais:
+  - secao: "A rede cumpre os mínimos de gasto com educação?"
+    links: [siope]
+  - secao: "Em que conta Maceió lança o salário dos professores"
+    links: [siope]
+
+links_extra:
+  - trecho: "Quanto entra está no arquivo de financiamento, retrospectiva e perspectivas"
+    url: "https://edutrilha.com.br/observatorio/municipio/2704302/financiamento"
+
+alertas:
+  - trecho: "**Administração geral** concentra 27% do gasto declarado em 2025. O que há nessa conta está na seção sobre o salário dos professores, abaixo."
+    nota: >-
+      O percentual é de 2025, mas a seção indicada detalha a administração geral de 2024 (245,7 milhões). Quem lê pode
+      achar que os dois números são do mesmo ano.

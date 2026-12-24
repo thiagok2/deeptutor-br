@@ -1,0 +1,19 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; linha de Maceió cruzada com o plano de ganho.
+arquivo: municipios-al/AL-municipios-perdas-e-2027.md
+sha256: "8afbe7c8d5528daf271a7bafa7bfb7557599defd05bb2a7df5632699b6e6a0e2"
+lido_em: 2026-12-24
+titulo: "Alagoas: VAAR que deixou de entrar nas redes municipais e o que vem em 2027"
+
+esconder: []
+
+fontes_oficiais: []
+
+links_extra: []
+
+alertas:
+  - trecho: "**Maceió** deixou de receber R$ 1.506 por aluno (R$ 61,7 mi a R$ 78,6 mi no total) em 2025 e 2026."
+    nota: >-
+      O total de Maceió soma a parcela de aprendizagem de 2026 como "deixou de receber", supondo que a rede tivesse
+      melhorado; o arquivo de participação no Saeb diz que essa parcela não viria. Ver o alerta do plano de ganho de
+      Maceió: se a regra da conta mudar lá, muda aqui e no total de 225,2 a 286,5 milhões.

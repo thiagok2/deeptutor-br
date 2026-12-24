@@ -3,7 +3,8 @@
 import { Fragment, memo, useMemo } from "react";
 import { Printer } from "lucide-react";
 import { FiguraDaQuestao } from "@/features/edutrilha/impressao/FiguraDaQuestao";
-import { separarFonte } from "@/features/edutrilha/fonteDaResposta";
+import { pedacosDaFonte, separarFonte } from "@/features/edutrilha/fonteDaResposta";
+import { temPagina } from "@/features/edutrilha/fontes/fontes";
 import Tooltip from "@/shared/ui/Tooltip";
 
 import MarkdownRenderer from "@/components/common/MarkdownRenderer";
@@ -231,7 +232,22 @@ function AssistantResponseImpl({
                           ) : null}
                           {fonte ? (
                             <p className="et-fonte-da-resposta mt-3 font-sans text-[12px] leading-[1.5] text-[var(--muted-foreground)]">
-                              {fonte}
+                              {pedacosDaFonte(fonte, temPagina).map((p, j) =>
+                                "href" in p ? (
+                                  <a
+                                    key={j}
+                                    href={p.href}
+                                    target="_blank"
+                                    rel="noopener"
+                                    title="Abrir a fonte em outra aba"
+                                    className="underline decoration-[var(--muted-foreground)]/40 underline-offset-2 hover:text-[var(--foreground)] hover:decoration-current"
+                                  >
+                                    {p.arquivo}
+                                  </a>
+                                ) : (
+                                  <Fragment key={j}>{p.texto}</Fragment>
+                                ),
+                              )}
                             </p>
                           ) : null}
                         </Fragment>

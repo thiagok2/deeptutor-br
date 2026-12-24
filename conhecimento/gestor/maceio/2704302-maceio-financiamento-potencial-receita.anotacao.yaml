@@ -1,0 +1,31 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; saldo do Fundeb, retorno por real e parcelas da receita conferidos.
+arquivo: maceio/2704302-maceio-financiamento-potencial-receita.md
+sha256: "410887b5f03ce001f4af581ccd3c1fd15664511fde5032baf04f3f1b01474bee"
+lido_em: 2026-12-24
+titulo: "Maceió: receita, Fundeb e quanto a prefeitura poderia arrecadar a mais"
+
+esconder: []
+  # As linhas "Contexto:" trazem a definição dos pares e ressalvas: ficam.
+
+fontes_oficiais:
+  - secao: "Receita total e composição"
+    links: [siconfi]
+  - secao: "VAAR: receita que o município recebe ou deixa de receber"
+    links: [vaar-indicadores]
+
+links_extra:
+  - trecho: "**Receita realizada de 2025:**"
+    url: "https://edutrilha.com.br/observatorio/municipio/2704302/financiamento"
+
+alertas:
+  - trecho: "receita total por aluno da rede (R$ 11.554) abaixo do mínimo nacional (R$ 10.192)"
+    nota: >-
+      Contradição: R$ 11.554 não está abaixo de R$ 10.192. O VAAT é para quem fica abaixo do mínimo; a linha deveria
+      dizer que a receita está acima e por isso o município não recebe.
+  - trecho: "Decisão do FNDE: Habilitado .Cumpriu"
+    nota: "Texto copiado do FNDE com espaço e ponto trocados; na página aparece assim."
+  - trecho: "chegar à mediana, **151,8 milhões por ano**"
+    nota: >-
+      O arquivo de gestão dá 145,6 milhões para o mesmo IPTU, pela mediana por imóvel; aqui é por habitante. A síntese
+      cita o de 145,6. Dois números para a mesma pergunta.

@@ -1,0 +1,18 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; valores por peso e contas com VAAT conferidos.
+arquivo: financiamento/BR-fundeb-regras.md
+sha256: "4ffb07539a1b5584db7716a99c4d91b671b81a1a50e1540e780ddee360a874cc"
+lido_em: 2026-12-24
+titulo: "Fundeb: como o dinheiro é formado, dividido e gasto"
+
+esconder: []
+
+fontes_oficiais:
+  - secao: "Quanto vale cada matrícula no Fundeb em Alagoas"
+    links: [fundeb]
+  - secao: "No que o Fundeb pode e não pode ser gasto"
+    links: [lei-fundeb-14113, ldb-9394]
+
+links_extra: []
+
+alertas: []

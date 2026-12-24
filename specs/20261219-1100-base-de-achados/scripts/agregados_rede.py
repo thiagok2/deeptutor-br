@@ -186,7 +186,7 @@ for et, rot in ETAPAS.items():
           f"Amplitude (máx − mín): {n1(max(ide) - min(ide))} pontos.", ""]
     meta_ok = [s["et"][et]["ating"] for s in es if s["et"][et]["ating"] is not None]
     if meta_ok:
-        L.append(f"- Atingiram a meta do Inep: {sum(meta_ok)} de {len(meta_ok)} escolas ({pc(sum(meta_ok)/len(meta_ok))}).")
+        L.append(f"- Atingiram a meta calculada pelo EduTrilha: {sum(meta_ok)} de {len(meta_ok)} escolas ({pc(sum(meta_ok)/len(meta_ok))}).")
     ab = [s for s in es if s["et"][et]["uf"] and s["et"][et]["brinse"] and s["et"][et]["uf"] == "ABAIXO" and s["et"][et]["brinse"] == "ABAIXO"]
     L.append(f"- Abaixo dos pares em Alagoas e no Brasil de mesmo INSE ao mesmo tempo: {len(ab)} escolas.")
     for k, nm in (("apr", "Aprovação média"), ("mt", "Saeb Matemática médio"), ("lp", "Saeb Português médio")):

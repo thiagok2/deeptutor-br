@@ -1,0 +1,30 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; somas das perdas, contas de vaga e contagem de escolas por grupo conferidas.
+arquivo: maceio/2704302-maceio-plano-de-ganho.md
+sha256: "f8f3b0f5657b08e06e87c15c857989950d14fe8e9c8b56e4207d4e808eb379f4"
+lido_em: 2026-12-24
+titulo: "Maceió: plano de ganho, o que aumenta a receita e em quais escolas agir"
+
+esconder:
+  # Lista dos recursos do EduTrilha que o parceiro oferece: serve ao modelo, não é dado nem fonte.
+  - secao: "Como o EduTrilha ajuda"
+
+fontes_oficiais:
+  - secao: "Escolas por grupo"
+    links: [saeb-resultados]
+
+links_extra:
+  - trecho: "Receita ligada ao resultado (VAAR do Fundeb e ICMS educacional)"
+    url: "https://edutrilha.com.br/observatorio/municipio/2704302/financiamento"
+
+alertas:
+  - trecho: "a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 18,7 milhões e R$ 22,8 milhões"
+    nota: >-
+      O arquivo de participação no Saeb diz que, em 2026, a parcela de aprendizagem "não viria: o indicador caiu" e
+      conta como perda só a de atendimento (18,7 a 22,9 milhões). Aqui a aprendizagem entra como "deixou de entrar"
+      supondo que a rede tivesse melhorado, e o total de 61,7 a 78,6 milhões soma as duas. É a frase mais forte do
+      arquivo e a mais fácil de ser citada; as duas contas precisam conversar.
+  - trecho: "13 a até 5 pontos do adequado, 7 a até 5 pontos do próximo nível, 22 mais de 25 pontos abaixo do adequado"
+    nota: >-
+      Os grupos abaixo têm 13, 7, 19 ("muito atrás"), 42 ("no caminho") e 22 ("já no adequado"). O "22 mais de 25
+      pontos abaixo" do resumo não bate com os 19 do grupo "muito atrás".

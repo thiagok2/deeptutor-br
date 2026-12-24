@@ -532,7 +532,7 @@ for et, rot in ETR.items():
         continue
     acima = sum(1 for c in I25[et] if comp[c][("ideb", et)]["atingiu_meta"] == "t")
     pb = pares_baixo(et)
-    pan += ["", f"**{rot.capitalize()}: {n} escolas com Ideb em 2025.** Mediana {n1(statistics.median(I25[et].values()))}; mínimo {n1(min(I25[et].values()))}; máximo {n1(max(I25[et].values()))}. {acima} de {n} atingiram a meta do Inep.",
+    pan += ["", f"**{rot.capitalize()}: {n} escolas com Ideb em 2025.** Mediana {n1(statistics.median(I25[et].values()))}; mínimo {n1(min(I25[et].values()))}; máximo {n1(max(I25[et].values()))}. {acima} de {n} atingiram a meta calculada pelo EduTrilha.",
             f"- Cinco maiores: {lista(et, True)}.", f"- Cinco menores: {lista(et, False)}.",
             f"- Maiores altas 2023→2025 ({len(D[et])} escolas comparáveis): {listad(et, True)}.", f"- Maiores quedas 2023→2025: {listad(et, False)}.",
             f"- Escolas abaixo dos pares em todos os grupos: {len(pb)} de {n}" + (": " + "; ".join(f"{NOME[c]} (INEP {c})" for c in pb[:12]) + ("; e outras." if len(pb) > 12 else ".") if pb else ".")]
@@ -565,7 +565,7 @@ def tabela_ranking(et, rot):
     for a in range(0, n, lote):
         parte = ks[a:a + lote]
         out += [f"### Ranking do Ideb 2025, {rot}, escolas municipais de Maceió: posições {pos[parte[0]]} a {pos[parte[-1]]} de {n}", "",
-                cab_r(f"Ranking das {n} escolas municipais com Ideb divulgado em 2025 nos {rot}, da maior para a menor nota (empates dividem a posição). Meta = meta do Inep para 2025."), "",
+                cab_r(f"Ranking das {n} escolas municipais com Ideb divulgado em 2025 nos {rot}, da maior para a menor nota (empates dividem a posição). Meta = meta para 2025 calculada pelo EduTrilha (o Inep publicou metas só até 2021)."), "",
                 "| Pos. | Escola (INEP) | Bairro | Ideb 2025 | Aprovação 2025 | Variação 2023→2025 | Meta |", "|---|---|---|---|---|---|---|"]
         for c in parte:
             r = comp[c][("ideb", et)]
@@ -668,11 +668,11 @@ def bloco_zona():
 
 
 def bloco_metas():
-    out = ["### Metas do Ideb 2025: quem atingiu e quem não atingiu, escolas municipais de Maceió", "", cab_r("Meta do Inep para cada escola em 2025."), ""]
+    out = ["### Metas do Ideb 2025: quem atingiu e quem não atingiu, escolas municipais de Maceió", "", cab_r("Meta para cada escola em 2025 calculada pelo EduTrilha (o Inep publicou metas só até 2021)."), ""]
     for et, rot in ETR.items():
         ok = [c for c in I25[et] if comp[c][("ideb", et)]["atingiu_meta"] == "t"]
         no = [c for c in I25[et] if comp[c][("ideb", et)]["atingiu_meta"] == "f"]
-        out.append(f"**{rot.capitalize()}:** {len(ok)} atingiram e {len(no)} não atingiram a meta ({len(I25[et])} com Ideb" + (f"; {len(I25[et]) - len(ok) - len(no)} sem meta divulgada" if len(I25[et]) - len(ok) - len(no) else "") + ").")
+        out.append(f"**{rot.capitalize()}:** {len(ok)} atingiram e {len(no)} não atingiram a meta ({len(I25[et])} com Ideb" + (f"; {len(I25[et]) - len(ok) - len(no)} sem meta calculada" if len(I25[et]) - len(ok) - len(no) else "") + ").")
         out.append("- Atingiram: " + ("; ".join(f"{NOME[c]} ({nb(c)}) Ideb {n1(I25[et][c])}, meta {n1(f(comp[c][('ideb', et)]['meta']))}" for c in sorted(ok, key=lambda c: -I25[et][c])) or "nenhuma") + ".")
         out.append("- Mais distantes da meta: " + "; ".join(f"{NOME[c]} ({nb(c)}) Ideb {n1(I25[et][c])}, meta {n1(f(comp[c][('ideb', et)]['meta']))}" for c in sorted(no, key=lambda c: I25[et][c] - f(comp[c][('ideb', et)]['meta']) )[:15]) + ".")
         out.append("")

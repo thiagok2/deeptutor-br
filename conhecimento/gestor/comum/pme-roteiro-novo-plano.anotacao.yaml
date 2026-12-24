@@ -1,0 +1,28 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; lacunas de Maceió cruzadas com os arquivos da rede.
+arquivo: comum/pme-roteiro-novo-plano.md
+sha256: "32fdac12ebab06dbdfd5004bee89f28eb919965e3ac145db3fbe713c49e203b7"
+lido_em: 2026-12-24
+titulo: "Roteiro para elaborar o novo plano municipal de educação (2026–2036)"
+
+esconder:
+  # "Contexto:" no começo de cada seção só repete o recorte para a busca.
+  - linha_comeca: "Contexto: "
+    onde: secoes
+  # Regras de conduta do assistente: falam com o modelo, não com quem lê.
+  - secao: "6. Como o agente deve conduzir a conversa com o gestor"
+
+fontes_oficiais:
+  - secao: "1. O que a lei exige e o que não exige"
+    links: [lei-pne-15388]
+
+links_extra:
+  - trecho: "placar do PME 2015–2025"
+    url: "https://edutrilha.com.br/observatorio/municipio/2704302/plano"
+
+alertas:
+  - trecho: "3. Vínculo dos docentes (efetivos e temporários) e plano de carreira"
+    nota: >-
+      O arquivo de profissionais de Maceió já traz o vínculo da rede municipal (Censo 2024: 66,6% efetivos, 26,3%
+      temporários). A lacuna é só do plano de carreira; o vínculo pode sair da lista ou ganhar a ressalva de que um
+      professor pode ter mais de um vínculo.

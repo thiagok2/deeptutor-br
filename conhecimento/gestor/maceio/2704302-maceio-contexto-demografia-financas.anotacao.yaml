@@ -1,0 +1,24 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; fora da escola, razões de finanças e equidade conferidos.
+arquivo: maceio/2704302-maceio-contexto-demografia-financas.md
+sha256: "a778cc9302e8b6404d1f1ebb53f2111488e6090c10e5499492d52954f77c346c"
+lido_em: 2026-12-24
+titulo: "Maceió: demografia e finanças do município"
+
+esconder: []
+  # As linhas "Contexto:" trazem fonte e recorte de cada bloco: ficam.
+
+fontes_oficiais:
+  - secao: "Finanças públicas"
+    links: [siconfi, siope]
+
+links_extra:
+  - trecho: "Mesmos números das abas Demografia e Financiamento do Observatório."
+    url: "https://edutrilha.com.br/observatorio/municipio/2704302/demografia"
+
+alertas:
+  - trecho: "- PIB do município (R$ de 2025, corrigido pelo IPCA): Corrige só pela inflação média do ano (IPCA), não por mudança de população ou de regras; o campo sem o sufixo continua em R$ do próprio ano. R$ do próprio ano, sem correção pela inflação. Em milhares."
+    nota: >-
+      Os "cuidados do dicionário" juntam a nota do campo corrigido com a do campo sem correção na mesma frase: "corrigido
+      pelo IPCA" e "sem correção pela inflação" aparecem juntos (também em despesa, gasto por aluno e VAAR). Na página,
+      o leitor não sabe qual vale.

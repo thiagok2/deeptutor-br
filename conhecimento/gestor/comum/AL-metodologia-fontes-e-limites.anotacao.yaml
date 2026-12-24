@@ -1,0 +1,26 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro.
+arquivo: comum/AL-metodologia-fontes-e-limites.md
+sha256: "fb241d931450ca6a34f3f030d5c6b78c15966a8f2d84abd48bd0c150057ad668"
+lido_em: 2026-12-24
+titulo: "Alagoas: de onde vêm os dados, como foram calculados e seus limites"
+
+esconder:
+  # A linha "Uso:" daqui fala com pessoas (pesquisadores, auditores, gestores) e fica.
+  # O caminho interno do repositório não ajuda quem lê a página.
+  - linha_comeca: "Pendências internas e o modo de refazer"
+
+fontes_oficiais:
+  - secao: "1. Fontes e como cada indicador é calculado"
+    links: [ideb-resultados, censo-escolar-resultados]
+
+links_extra:
+  - trecho: "o PME de Maceió disponível"
+    secao: "3. Limites de interpretação"
+    url: "https://edutrilha.com.br/observatorio/municipio/2704302/plano"
+
+alertas:
+  - trecho: "que chega a 3% do valor oficial em Murici e a 9% em Palmeira"
+    nota: >-
+      Frase ambígua: "chega a 3% do valor oficial" pode ser lida como "é 3% do valor oficial" ou "difere 3% do valor
+      oficial". Pela frase anterior, parece ser a diferença. Reescrever na fonte.

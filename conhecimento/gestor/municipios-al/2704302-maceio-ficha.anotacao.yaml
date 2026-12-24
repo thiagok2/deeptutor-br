@@ -1,0 +1,26 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido: seções gerais inteiras (linhas 1-250) e blocos de escola por amostra; nomes conferidos por script em todos os 158 blocos.
+arquivo: municipios-al/2704302-maceio-ficha.md
+sha256: "fb9f46deccc35338e25775312baafaf5430ccf4666e9c6c9ead73b01847c76ee"
+lido_em: 2026-12-24
+titulo: "Maceió: ficha da rede municipal"
+alertas:
+  - trecho: "deixou de receber R$ 61,7 mi a R$ 78,6 mi do VAAR em 2025 e 2026"
+    nota: >-
+      O mesmo total aparece três vezes na ficha (resumo, deficiências e perguntas) e soma a parcela de aprendizagem
+      de 2026 como "deixou de receber", supondo que a rede tivesse melhorado. O arquivo de participação no Saeb diz
+      que essa parcela não viria. Ver o alerta do plano de ganho de Maceió: se a conta mudar lá, muda aqui.
+  - trecho: "- Todos os indicadores desta ficha têm dado."
+    nota: >-
+      Frase forte demais para a seção "o que não se sabe". Ter dado não quer dizer que o dado esteja certo nem
+      atual: há valores de anos diferentes (2022, 2023, 2025) e números que não batem com outros arquivos de
+      Maceió (receita por habitante, IPTU, número de escolas). Melhor dizer o que falta ou é incerto.
+  - trecho: "R$ 1.606; 1º de 102, do maior para o menor; mediana R$ 702"
+    nota: >-
+      R$ 1.606 é renda média por habitante; mais abaixo aparece a renda mediana por pessoa, R$ 837, e outros
+      arquivos usam R$ 960. São medidas diferentes, mas a ficha não diz isso, e o gestor pode achar que se
+      contradizem.
+  - trecho: "A Escola de Ensino Fundamental Luiz Pedro da Silva Ii já está"
+    nota: >-
+      Algarismo romano virou "Ii" e "Iv" nas frases das escolas Luiz Pedro da Silva II e IV (o título está certo).
+      Erro de maiúsculas no gerador.

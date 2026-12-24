@@ -1,0 +1,30 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; somas de alunos e de receita das 16 escolas e das 6 a conferir batem.
+arquivo: maceio/2704302-maceio-infraestrutura-acessibilidade.md
+sha256: "6ee54cb66f9148913f356c2ed17c0bba2f48c8b88bc8e745e17b495dcb0a174b"
+lido_em: 2026-12-24
+titulo: "Maceió: infraestrutura, acessibilidade e espaço para tempo integral"
+
+esconder: []
+  # As linhas "Contexto:" trazem critério e recorte de cada tabela: ficam.
+
+fontes_oficiais:
+  - secao: "O que falta nas escolas: Maceió (AL) contra Alagoas e o Brasil"
+    links: [censo-escolar-resultados]
+
+links_extra: []
+
+alertas:
+  - trecho: "| Escola Municipal Professora Maria Jose Carrascosa (Poco) | 181 | 19 | 55 |"
+    nota: >-
+      Na lista de "sinal firme" há escolas com muito mais salas que turmas: Maria Jose Carrascosa (55 salas para 19
+      turmas), Nosso Lar I (49 para 24), Padre Pinho (31 para 16). Jaime Amorim e Padre Brandao, com o mesmo padrão,
+      foram para "a conferir". Se o número de salas se repete nos Censos, pode ser erro antigo, não espaço real.
+  - trecho: "Para todas terem uma sala por turma, faltariam cerca de 716 salas."
+    nota: >-
+      2.424 turmas menos 1.965 salas dá 459. Os 716 devem ser a soma do que falta escola a escola (sobra numa não
+      cobre a outra), mas o texto não diz, e a conta direta dá outro número.
+  - trecho: "| Biblioteca ou sala de leitura | 59 de 158 |"
+    nota: >-
+      O arquivo de metas do PME diz "55 escolas com biblioteca" e "103 sem biblioteca"; aqui 59 escolas não têm
+      biblioteca nem sala de leitura (99 têm). São definições diferentes, mas um gestor vai ver dois números.

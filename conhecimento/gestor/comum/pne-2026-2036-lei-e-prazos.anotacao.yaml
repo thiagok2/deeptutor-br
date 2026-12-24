@@ -1,0 +1,22 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; datas calculadas e lista de escolas conferidas com o arquivo de infraestrutura.
+arquivo: comum/pne-2026-2036-lei-e-prazos.md
+sha256: "1e9399dc10fa94dcc85e5a9d6acd5ba64a299ecf80f5c54365a2f647d32f3d98"
+lido_em: 2026-12-24
+titulo: "PNE 2026–2036: prazos, dinheiro e obrigações do gestor"
+
+esconder: []
+
+fontes_oficiais:
+  - secao: "Principais metas do PNE 2026–2036, por ano"
+    links: [lei-pne-15388]
+  - secao: "Quais escolas podem ser situação crítica de infraestrutura"
+    links: [censo-escolar-resultados]
+
+links_extra: []
+
+alertas:
+  - trecho: "A distância de cada rede até as metas está nos arquivos `…-metas-pme.md` e `AL-seduc-metas-pee.md`."
+    nota: >-
+      AL-seduc-metas-pee.md não está nas bases do parceiro de Maceió, e o outro nome vem cortado com reticências. Na
+      página, nenhum dos dois leva a lugar nenhum.

@@ -1,0 +1,29 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro.
+arquivo: financiamento/BR-vaar-regras.md
+sha256: "da4468efaf0d185e0c86a655166c21545956749f63652427102716c290139e0d"
+lido_em: 2026-12-24
+titulo: "VAAR do Fundeb: as regras do dinheiro federal que depende de resultado"
+
+esconder:
+  # O primeiro "Contexto:" é a apresentação e fica; os das seções servem à busca.
+  - linha_comeca: "Contexto: "
+    onde: secoes
+
+fontes_oficiais:
+  - secao: "Quais são as cinco condicionalidades do VAAR"
+    links: [lei-fundeb-14113]
+  - secao: "Como as duas parcelas do VAAR são calculadas"
+    links: [vaar-indicadores]
+
+links_extra: []
+
+alertas:
+  - trecho: "não foi encontrada até 21/12/2026"
+    nota: >-
+      Vai envelhecer: o prazo da portaria com os valores de 2027 é 31/12/2026. Atualizar quando sair, também a
+      "notícia de 02/12/2026; falta a portaria" da seção sobre a queda do valor por aluno.
+  - trecho: "Situação de cada uma em `AL-participacao-saeb-vaar.md`."
+    nota: >-
+      Remete a um arquivo que não está nas bases do parceiro de Maceió (é da pasta alagoas/). Para o gestor de
+      Maceió a frase aponta para algo que ele não vê; na página fica sem link.

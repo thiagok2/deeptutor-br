@@ -1,0 +1,30 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro.
+arquivo: maceio/2704302-maceio-profissionais-educacao.md
+sha256: "efd78780661c7edbe1da47557004d9e17bcc9ce605f0439b76ca821dd0530ed3"
+lido_em: 2026-12-24
+titulo: "Maceió: profissionais da educação"
+
+esconder:
+  # "Contexto:" repetido no começo das subseções serve à busca; na página é ruído. O "- Contexto:" do "Como ler" fica.
+  - linha_comeca: "Contexto: "
+    onde: secoes
+
+fontes_oficiais:
+  - secao: "Quadro de docentes"
+    links: [censo-escolar-resultados]
+  - secao: "Formação e vínculo"
+    links: [indicadores-educacionais]
+
+links_extra: []
+
+alertas:
+  - trecho: "para o conjunto dos municípios de Alagoas, ver o arquivo estadual de profissionais"
+    nota: >-
+      O arquivo estadual (alagoas/AL-profissionais-educacao.md) não está nas bases do parceiro de Maceió; o modelo
+      não consegue seguir a indicação. O mesmo vale para "compare com a mediana dos municípios de Alagoas no arquivo
+      estadual" e para `dicionario.md`.
+  - trecho: "| Diretor de instituição educacional pública | 1 |"
+    nota: >-
+      Um único vínculo de diretor de escola pública na capital, com 158 escolas municipais, mostra que a ocupação na
+      RAIS não representa os diretores. Um leitor pode tomar o número ao pé da letra.

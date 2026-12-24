@@ -1,0 +1,26 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; painel de recuperação e ritmo necessário conferidos.
+arquivo: maceio/2704302-maceio-desvios-recuperacao-projecao.md
+sha256: "734e310a553a200f168a309fa5ad4d2c0babddad9d4f6c9b3080314e54fc3563"
+lido_em: 2026-12-24
+titulo: "Maceió: Ideb contra o esperado, recuperação pós-pandemia e tendências"
+
+esconder: []
+  # "Uso:" descreve as três análises para uma pessoa; as linhas "Contexto:" trazem referência e recorte. Nada sai.
+
+fontes_oficiais:
+  - secao: "2. Recuperação em relação a 2019 (antes da pandemia)"
+    links: [ideb-resultados]
+
+links_extra: []
+
+alertas:
+  - trecho: "É descrição do padrão estadual, **não prova de que a escola é boa ou ruim**"
+    nota: >-
+      A frase anterior diz que o esperado vem do padrão nacional, não do de Alagoas. "Padrão estadual" aqui contradiz;
+      deve ser "padrão nacional".
+  - trecho: "**Acima do esperado (anos finais).** Contexto: Maceió, rede municipal."
+    nota: >-
+      A tabela "Acima do esperado" dos anos finais tem 7 escolas com desvio negativo (abaixo do esperado). É a lista
+      das 8 com maior desvio, não das acima. O mesmo no desvio por bairro: Tabuleiro do Martins (−0,01) e Prado
+      (−0,03) aparecem em "Acima do esperado".

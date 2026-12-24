@@ -1,0 +1,18 @@
+# Leitura crítica (spec 20261224-0154-fontes-rastreaveis). Não vai para a busca do parceiro: só os .md são publicados.
+# Lido inteiro; exemplo do equilíbrio e pesos do IBS conferidos.
+arquivo: financiamento/AL-icms-educacional-regras.md
+sha256: "4d1bc5acd34db773cb179ab61966309bc3c40dd41568aef852cc14705b2397a5"
+lido_em: 2026-12-24
+titulo: "ICMS educacional em Alagoas: regras e reforma tributária"
+
+esconder: []
+
+fontes_oficiais: []
+
+links_extra: []
+
+alertas:
+  - trecho: "**Projeto de Lei 2.247/2026: aprovado em 2º turno na Assembleia em 16/12/2026.**"
+    nota: >-
+      Situação de dezembro de 2026 (à espera de sanção) e prazo de contestação até cerca de 30/12/2026: os dois ficam
+      velhos em poucos dias e mudam as simulações.
