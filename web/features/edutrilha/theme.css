@@ -138,3 +138,120 @@ html:root[data-ui-layout] .dt-composer-surface .dt-composer-lead {
     box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.5);
   }
 }
+
+/* Topo da página (faixa do logo e barra de navegação). Fora da conversa ele não tem cor: o azul é o do fundo
+   (BrandBackdrop). Na conversa com mensagens (a folha está na tela), ele fica por cima e as mensagens rolam por trás:
+   leva o mesmo azul de antes (o véu de BrandBackdrop sobre o tom da página), levemente translúcido, e fica abaixo da
+   camada das ondas (z 5), que continua tingindo por cima como antes (pedido de 23/12). Sem backdrop-filter: o desfoque
+   não enxerga a rolagem da conversa (ela tem máscara) e pintava o fundo por cima. A altura vem de AppShell
+   (--et-topo-altura) e a rolagem começa abaixo do topo. */
+.et-topo {
+  flex-shrink: 0;
+}
+@media (min-width: 768px) {
+  main:has(.et-folha-da-conversa) > .et-topo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 4;
+    /* Degradê vertical: azul mais forte no alto, clareando para baixo atrás do logo e da barra, e uma faixa abaixo
+       (::after) em que ele some, sem borda reta. */
+    background: linear-gradient(to bottom, rgba(191, 212, 250, 0.96), rgba(214, 227, 251, 0.9) 55%, rgba(233, 239, 251, 0.86));
+  }
+  main:has(.et-folha-da-conversa) > .et-topo::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: 40px;
+    pointer-events: none;
+    background: linear-gradient(to bottom, rgba(233, 239, 251, 0.86), rgba(233, 239, 251, 0));
+  }
+  .dark main:has(.et-folha-da-conversa) > .et-topo {
+    background: linear-gradient(to bottom, color-mix(in srgb, var(--background) 94%, #2563eb), color-mix(in srgb, var(--background) 86%, transparent));
+  }
+  .dark main:has(.et-folha-da-conversa) > .et-topo::after {
+    background: linear-gradient(to bottom, color-mix(in srgb, var(--background) 86%, transparent), transparent);
+  }
+  main:has(.et-folha-da-conversa) [data-chat-scroll-root] {
+    padding-top: calc(var(--et-topo-altura, 0px) + 24px) !important;
+  }
+}
+
+/* Topo numa linha só (pedido de 24/12). Antes eram duas faixas: o logo com o nome (36px) e a barra "Chat / título"
+   (52px no modern.css do upstream). A barra vira `display: contents` e os pedaços dela entram nesta linha flexível:
+   localização (crumb, título, meta) à esquerda, ações e nome à direita. O logo fica fixo no centro da linha (centro da
+   área de conteúdo), por cima do fluxo; para não ser coberto, o título tem largura máxima até a metade da linha menos
+   meio logo, e corta com reticências. A linha é um container: estreita, o logo perde o nome e depois some. */
+@media (min-width: 768px) {
+  .et-topo-linha {
+    container-type: inline-size;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    min-height: 48px;
+    padding: 4px 14px 4px 12px;
+  }
+  .et-topo-linha > .dt-page-bar {
+    display: contents;
+  }
+  .et-topo-linha .et-topo-logo {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: inline-flex;
+  }
+  .et-topo-linha .et-topo-nome {
+    order: 2;
+    margin-left: 6px;
+  }
+  /* Título da conversa: até a metade da linha, menos o "Chat" (~110px) e meio logo com folga (~125px). */
+  .et-topo-linha .dt-page-bar-instance {
+    max-width: calc(50cqw - 235px);
+  }
+  /* Na Home de quem tem a saudação na barra, ela já ocupa o meio. */
+  .et-topo-linha:has(.saudacao-home) .et-topo-logo {
+    display: none;
+  }
+}
+@container (max-width: 860px) {
+  .et-topo-logo-nome {
+    display: none;
+  }
+  .et-topo-linha .dt-page-bar-instance {
+    max-width: calc(50cqw - 140px);
+  }
+}
+@container (max-width: 600px) {
+  .et-topo-linha .et-topo-logo {
+    display: none;
+  }
+  .et-topo-linha .dt-page-bar-instance {
+    max-width: none;
+  }
+}
+@media (max-width: 767px) {
+  .dt-chat-head {
+    padding: 4px 16px 0 !important;
+  }
+  [data-chat-scroll-root] {
+    padding-top: 8px !important;
+  }
+}
+
+/* Fundo ilustrado mais suave durante a conversa (pedido de 24/12): as ondas, a sala e a assinatura vertical continuam,
+   como identidade, mas não disputam atenção com o texto. Na tela inicial ficam como estão. */
+.et-fundo-ondas,
+.et-fundo-assinatura {
+  transition: opacity 300ms ease;
+}
+main:has(.et-folha-da-conversa) > .et-fundo-ondas {
+  opacity: 0.45;
+}
+main:has(.et-folha-da-conversa) > .et-fundo-assinatura {
+  opacity: 0.4;
+}

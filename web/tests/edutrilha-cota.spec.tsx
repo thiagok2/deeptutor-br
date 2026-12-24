@@ -1,4 +1,4 @@
-/** Medidor de cota do professor: aparece só quando a cota está ligada e o servidor responde. */
+/** Medidor de cota do professor: aparece só quando a cota acabou (pedido de 24/12: antes disso o professor não vê limite). */
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
@@ -26,15 +26,16 @@ beforeEach(() => {
 afterEach(cleanup);
 
 describe("MedidorDeCota", () => {
-  it("mostra a porcentagem e, aberto, os dois limites sem tokens nem modelo", async () => {
-    responde(base);
-    render(<MedidorDeCota terminou={false} />);
-    const botao = await screen.findByRole("button", { name: /Seu uso do Edu/ });
-    expect(botao.textContent).toBe("40%");
-    fireEvent.click(botao);
-    expect(screen.getByText("Janela de algumas horas")).toBeTruthy();
-    expect(screen.getByText("Semana")).toBeTruthy();
-    expect(screen.queryByText(/token/i)).toBeNull();
+  it("abaixo do limite não mostra nada, nem com o aviso de 80%", async () => {
+    for (const corpo of [base, { ...base, janela_pct: 85, aviso: true }]) {
+      responde(corpo);
+      const { container, unmount } = render(<MedidorDeCota terminou={false} />);
+      await waitFor(() => expect(rede.fetch).toHaveBeenCalled());
+      expect(container.innerHTML).toBe("");
+      expect(screen.queryByRole("dialog")).toBeNull();
+      unmount();
+      rede.fetch.mockReset();
+    }
   });
 
   it("some para o admin e não chama o servidor", () => {
@@ -64,21 +65,19 @@ describe("MedidorDeCota", () => {
     expect(q.container.innerHTML).toBe("");
   });
 
-  it("80%: abre o painel uma vez; 100%: mostra o limite e o motivo", async () => {
-    responde({ ...base, janela_pct: 85, aviso: true });
-    render(<MedidorDeCota terminou={false} />);
-    expect(await screen.findByRole("dialog", { name: "Seu uso do Edu" })).toBeTruthy();
-    cleanup();
+  it("no limite: mostra o aviso e, aberto, o motivo e os dois limites sem tokens", async () => {
     responde({ ...base, janela_pct: 100, bloqueado: true, motivo: "janela", mensagem: "Você chegou ao limite." });
     render(<MedidorDeCota terminou={false} />);
     const botao = await screen.findByRole("button", { name: /Seu uso do Edu/ });
     expect(botao.textContent).toBe("Limite atingido");
     fireEvent.click(botao);
     expect(screen.getByText("Você chegou ao limite.")).toBeTruthy();
+    expect(screen.getByText("Janela de algumas horas")).toBeTruthy();
+    expect(screen.queryByText(/token/i)).toBeNull();
   });
 
   it("abre o modal 'Como usar melhor' com as dicas", async () => {
-    responde(base);
+    responde({ ...base, janela_pct: 100, bloqueado: true });
     render(<MedidorDeCota terminou={false} />);
     fireEvent.click(await screen.findByRole("button", { name: /Seu uso do Edu/ }));
     fireEvent.click(screen.getByText("Como usar melhor"));

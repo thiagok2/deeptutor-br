@@ -5,6 +5,7 @@ import {
   useCallback,
   useContext,
   useEffect,
+  useRef,
   useState,
   Suspense,
 } from "react";
@@ -18,6 +19,7 @@ import { Footer } from "@/components/branding/Footer";
 import { SHOW_UPSTREAM_LINKS } from "@/features/edutrilha/upstream-links";
 import { BrandBackdrop } from "@/features/edutrilha/brand/BrandBackdrop";
 import { FaixaVerComo } from "@/features/edutrilha/VerComo";
+import { MarcaDeDesenvolvimento } from "@/features/edutrilha/MarcaDeDesenvolvimento";
 import { useTranslation } from "react-i18next";
 import { useDevice } from "@/hooks/useDevice";
 import { ModelGoPromoCard } from "@/components/sidebar/ModelGoPromoCard";
@@ -64,6 +66,19 @@ export default function AppShell({ sidebar, pageBar, children, homeHref = "/" }:
   const pathname = usePathname();
   const { isMobile } = useDevice();
   const [drawerOpen, setDrawerOpen] = useState(false);
+  // fork (EduTrilha): a altura do topo vira a variável --et-topo-altura no <main>. Na conversa o topo fica por cima e
+  // a rolagem começa abaixo dele (theme.css, .et-topo): as mensagens passam por trás do vidro.
+  const topoRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const topo = topoRef.current;
+    const main = topo?.parentElement;
+    if (!topo || !main || typeof ResizeObserver === "undefined") return;
+    const medir = () => main.style.setProperty("--et-topo-altura", `${topo.offsetHeight}px`);
+    medir();
+    const observador = new ResizeObserver(medir);
+    observador.observe(topo);
+    return () => observador.disconnect();
+  }, []);
 
   const close = useCallback(() => setDrawerOpen(false), []);
 
@@ -137,14 +152,21 @@ export default function AppShell({ sidebar, pageBar, children, homeHref = "/" }:
               />
               <NomeDoTutor className="text-[16px]" />
             </Link>
+            <MarcaDeDesenvolvimento className="ml-auto mr-1" />
           </div>
 
           {/* The bar and the page share slots: a page header hands its
               actions up into the bar (see PageChrome). */}
           <PageChromeProvider>
-            <FaixaVerComo />
-            <CabecalhoIdentidade />
-            {pageBar}
+            {/* fork (EduTrilha): o topo como vidro (branco translúcido e desfoque), para não cortar a folha da conversa. */}
+            <div ref={topoRef} className="et-topo">
+              <FaixaVerComo />
+              {/* Uma linha só no computador: "Chat / título" à esquerda, o logo no meio, ações e nome à direita. */}
+              <div className="et-topo-linha">
+                {pageBar}
+                <CabecalhoIdentidade />
+              </div>
+            </div>
             <div className="min-h-0 flex-1 overflow-hidden">
               <Suspense fallback={<div aria-busy="true" className="h-full bg-[var(--background)]" />}>
                 {children}

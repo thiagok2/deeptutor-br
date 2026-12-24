@@ -1,6 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import { erroAmigavel } from "@/features/edutrilha/erroAmigavel"; // fork (EduTrilha)
 import { SoCompleto } from "@/features/edutrilha/SoCompleto";
 import { UsageFooter } from "@/features/edutrilha/UsageFooterGuiado"; // fork (EduTrilha): some para professor
 import { cumulativeMessageUsage, messageUsage } from "./usage-summary";
@@ -1637,7 +1638,8 @@ export const UserMessage = memo(function UserMessage({
       >
         {handedTo ? (
           <HandedToBadge kind={handedTo.kind} id={handedTo.id} agentKind={agentKinds[handedTo.id]} />
-        ) : showModeBadge ? (
+        ) : showModeBadge && msg.capability && msg.capability !== "chat" ? (
+          // fork (EduTrilha): "Chat" acima de toda mensagem era repetitivo; o rótulo só aparece em outro modo (24/12).
           <div className="flex justify-end pr-1">
             <span className="text-[10px] tracking-wide text-[var(--muted-foreground)]">
               {t(getModeBadgeLabel(msg.capability))}
@@ -2232,7 +2234,7 @@ export const ChatMessageList = memo(function ChatMessageList({
                 >
                   <AlertCircle className="h-4 w-4 shrink-0 text-[var(--destructive)]" />
                   <span className="min-w-0 flex-1 text-[12px] leading-[1.5] text-[var(--foreground)]">
-                    {orphanedFailure.error || t("The turn was interrupted.")}
+                    {erroAmigavel(orphanedFailure.error, t("The turn was interrupted."))}
                   </span>
                   {!isStreaming && rowIndex === messageRows.length - 1 &&
                     canResendLastTurn && orphanedFailure.retryable && onResendLastTurn ? (
@@ -2367,7 +2369,8 @@ export const ChatMessageList = memo(function ChatMessageList({
                 <div role="alert" className="mt-3 flex w-full max-w-[min(520px,90%)] items-center gap-2 rounded-xl border border-[var(--destructive)]/30 bg-[var(--destructive)]/5 px-3 py-2">
                   <AlertCircle className="h-4 w-4 shrink-0 text-[var(--destructive)]" />
                   <span className="min-w-0 flex-1 text-[12px] leading-[1.5] text-[var(--foreground)]">
-                    {terminalError?.content || (terminalError
+                    {/* fork (EduTrilha): erro técnico só no console; na tela, uma frase simples (erroAmigavel). */}
+                    {erroAmigavel(terminalError?.content, terminalError
                       ? t("The turn was interrupted.")
                       : t("No response was generated. Please try again."))}
                   </span>

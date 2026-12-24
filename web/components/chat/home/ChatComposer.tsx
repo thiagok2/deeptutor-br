@@ -517,6 +517,7 @@ export default memo(function ChatComposer({
   const capabilityLabel = useCapabilityLabel();
   const { value: pageCustomization } = usePageCustomization();
   const guiada = useListaGuiada(); // fork (EduTrilha): home guiada do professor
+  const veMedidores = guiada === null; // só quem vê tudo (administrador) vê o medidor de contexto
   // Na conversa ao lado (Edu) o professor também não vê Criar, Habilidades etc.
   const controls = customizable ? pageCustomization.chat.controls : guiada?.composer;
   const capabilities = customizable ? allCapabilities.filter(cap => !pageCustomization.chat.hidden_modes.includes(cap.value)) : allCapabilities;
@@ -1389,7 +1390,7 @@ export default memo(function ChatComposer({
       className={`relative ${spaceMenuOpen || personaSelectorOpen ? "z-[61]" : "z-20"} mx-auto w-full shrink-0 ${
         // Docked in a pane: the pane is the frame, so the composer keeps a
         // narrow margin instead of the page's wide gutter.
-        docked ? "px-3 pb-3 pt-1" : `px-6 pb-7 ${hasMessages ? "pt-1 max-w-[1120px]" : "max-w-[768px]"}`
+        docked ? "px-3 pb-3 pt-1" : `px-6 pb-7 ${hasMessages ? "pt-1 max-w-[1120px]" : "max-w-[928px]"}` /* fork (EduTrilha): 768 → 928 na tela inicial (24/12) */
       }`}
       style={{
         transition: "max-width 650ms cubic-bezier(0.16, 1, 0.3, 1)",
@@ -1748,7 +1749,8 @@ export default memo(function ChatComposer({
                   />
                 ) : null}
 
-                {contextBudget ? <ContextBudgetChip budget={contextBudget} /> : null}
+                {/* fork (EduTrilha): o medidor de contexto é coisa de administrador; professor e gestor não o veem (24/12). */}
+                {contextBudget && veMedidores ? <ContextBudgetChip budget={contextBudget} /> : null}
                 <MedidorDeCota terminou={isStreaming} />
 
                 {(controls?.voice !== false || recorder.state !== "idle") && <Tooltip

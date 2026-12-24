@@ -2911,8 +2911,8 @@ export default function ChatWorkspace() {
                   {homeDoGestor ? (
                     <HomeDoGestor dados={meuParceiro} />
                   ) : (
-                    // fork (EduTrilha): mesma largura útil da caixa de texto da tela inicial (768px menos o px-6), centralizado com ela.
-                    <div className="mx-auto w-full max-w-[720px]">
+                    // fork (EduTrilha): mesma largura útil da caixa de texto da tela inicial (928px menos o px-6), centralizado com ela.
+                    <div className="mx-auto w-full max-w-[880px]">
                       <SaudacaoDoProfessor />
                       <ContextoDaConversa
                         aoIniciar={(pedido) => {
@@ -3239,7 +3239,7 @@ export default function ChatWorkspace() {
                 inputPlaceholder={askHint || (homeDoGestor ? CONVITE_DO_GESTOR : undefined)}
                 inputPlaceholderCompletion={askHint}
               />
-              <SeloDeContexto />
+              <SeloDeContexto aoTrocar={hasMessages ? startNewChat : undefined} />
               {/* fork (EduTrilha): sem "Ideias para você" na tela inicial — tela mais limpa
                   (specs/20261222-2346-ajustes-tela-do-chat, requisito 4). */}
               <div

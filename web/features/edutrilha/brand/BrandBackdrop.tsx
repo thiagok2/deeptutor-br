@@ -7,6 +7,9 @@
  * tem fundo opaco, então uma camada atrás não aparecia. Multiplicar um azul
  * claro sobre branco só tinge, e o texto continua legível. Não captura clique.
  * O `main` que o recebe precisa ser `relative isolate`.
+ *
+ * Na conversa com mensagens o fundo e a assinatura vertical ficam mais suaves (theme.css, .et-fundo-ondas): a marca
+ * continua lá, sem disputar atenção com o texto (pedido de 24/12).
  */
 export function BrandBackdrop() {
   return (
@@ -17,7 +20,7 @@ export function BrandBackdrop() {
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-[5] bg-cover bg-bottom bg-no-repeat mix-blend-multiply"
+        className="et-fundo-ondas pointer-events-none absolute inset-0 z-[5] bg-cover bg-bottom bg-no-repeat mix-blend-multiply"
         style={{ backgroundImage: "url(/brand/fundo-claro.svg)" }}
       />
       <div
@@ -26,7 +29,7 @@ export function BrandBackdrop() {
       />
       <span
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-16 right-2 z-[6] hidden select-none text-[11px] font-black uppercase tracking-[0.6em] text-[#2563eb]/35 [writing-mode:vertical-rl] md:block"
+        className="et-fundo-assinatura pointer-events-none absolute bottom-16 right-2 z-[6] hidden select-none text-[11px] font-black uppercase tracking-[0.6em] text-[#2563eb]/35 [writing-mode:vertical-rl] md:block"
       >
         EduTrilha Tutor
       </span>

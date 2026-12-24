@@ -3,6 +3,8 @@
 import { Fragment, memo, useMemo } from "react";
 import { Printer } from "lucide-react";
 import { FiguraDaQuestao } from "@/features/edutrilha/impressao/FiguraDaQuestao";
+import { separarFonte } from "@/features/edutrilha/fonteDaResposta";
+import Tooltip from "@/shared/ui/Tooltip";
 
 import MarkdownRenderer from "@/components/common/MarkdownRenderer";
 import ModelThinkingCard from "@/components/common/ModelThinkingCard";
@@ -214,13 +216,27 @@ function AssistantResponseImpl({
                   trecho.figura ? (
                     <FiguraDaQuestao key={`fig-${index}-${partIndex}-${k}`} id={trecho.figura} />
                   ) : hasVisibleMarkdownContent(trecho.texto) ? (
-                    <MarkdownRenderer
-                      key={`text-${index}-${partIndex}-${k}`}
-                      content={trecho.texto}
-                      variant="prose"
-                      learningTextSize={16}
-                      className="text-[var(--foreground)]"
-                    />
+                    (() => {
+                      // EduTrilha: a linha "Fonte: ..." do fim fica menor e sem serifa, com menos destaque.
+                      const { corpo, fonte } = separarFonte(trecho.texto);
+                      return (
+                        <Fragment key={`text-${index}-${partIndex}-${k}`}>
+                          {hasVisibleMarkdownContent(corpo) ? (
+                            <MarkdownRenderer
+                              content={corpo}
+                              variant="prose"
+                              learningTextSize={16}
+                              className="text-[var(--foreground)]"
+                            />
+                          ) : null}
+                          {fonte ? (
+                            <p className="et-fonte-da-resposta mt-3 font-sans text-[12px] leading-[1.5] text-[var(--muted-foreground)]">
+                              {fonte}
+                            </p>
+                          ) : null}
+                        </Fragment>
+                      );
+                    })()
                   ) : null,
                 )
               ) : null,
@@ -231,14 +247,17 @@ function AssistantResponseImpl({
       {podeImprimir && folhas.length === 0 && (
         // Resposta sem folhas: impressão genérica, discreta (não é material de sala).
         <div className="mt-3 flex justify-end print:hidden">
-          <button
-            type="button"
-            onClick={() => abrirImpressao(respostaInteira(content))}
-            className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-[12.5px] font-medium text-[var(--muted-foreground)] transition hover:bg-[var(--muted)] hover:text-[var(--foreground)]"
-          >
-            <Printer size={14} aria-hidden />
-            Imprimir esta resposta
-          </button>
+          {/* Só o ícone (pedido de 24/12); o nome vem no Tooltip e no aria-label. */}
+          <Tooltip label="Imprimir esta resposta" side="top">
+            <button
+              type="button"
+              aria-label="Imprimir esta resposta"
+              onClick={() => abrirImpressao(respostaInteira(content))}
+              className="inline-flex h-8 w-8 items-center justify-center rounded-lg text-[var(--muted-foreground)] transition hover:bg-[var(--muted)] hover:text-[var(--foreground)]"
+            >
+              <Printer size={16} aria-hidden />
+            </button>
+          </Tooltip>
         </div>
       )}
       {podeImprimir && folhas.length > 0 && (

@@ -6,8 +6,12 @@ import { limparSelecao } from "./selecao";
 import { anoPorExtenso, rotuloComponente } from "./modelo";
 import { useContextoDaTela } from "./useContexto";
 
-/** Selo "Conversando sobre: 7º A · Matemática · estação Básico", com o "x" para remover (R4.2, R4.4). */
-export function SeloDeContexto() {
+/**
+ * Selo "Conversando sobre: 7º A · Matemática · estação Básico" (R4.2, R4.4). Antes da primeira mensagem o "x" remove
+ * o contexto. Na conversa em andamento o contexto não muda ali: o selo oferece "trocar em nova conversa", que abre uma
+ * conversa nova com os filtros na tela (pedido de 24/12: mudar de turma ou estação começa outra conversa).
+ */
+export function SeloDeContexto({ aoTrocar }: { aoTrocar?: () => void } = {}) {
   const { ativo, turma, estacao } = useContextoDaTela();
   if (!ativo || !turma) return null;
   const partes = [
@@ -16,17 +20,27 @@ export function SeloDeContexto() {
     estacao ? `estação ${estacao.nome}` : "",
   ].filter(Boolean);
   return (
-    <div className="mt-2 flex items-center justify-center">
+    <div className="mb-3 mt-2 flex items-center justify-center px-4">
       <span className="inline-flex max-w-full items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--muted)] px-3 py-1 text-[12px] text-[var(--foreground)]">
         <span className="truncate">Conversando sobre: {partes.join(" · ")}</span>
-        <button
-          type="button"
-          aria-label="Remover o contexto da conversa"
-          onClick={limparSelecao}
-          className="inline-flex size-4 shrink-0 items-center justify-center rounded-full hover:bg-[var(--background)]"
-        >
-          <X size={12} />
-        </button>
+        {aoTrocar ? (
+          <button
+            type="button"
+            onClick={aoTrocar}
+            className="ml-1 shrink-0 whitespace-nowrap rounded-full px-1.5 font-medium text-[#1e3a8a] underline underline-offset-2 hover:bg-[var(--background)] dark:text-[#93b4ff]"
+          >
+            trocar em nova conversa
+          </button>
+        ) : (
+          <button
+            type="button"
+            aria-label="Remover o contexto da conversa"
+            onClick={limparSelecao}
+            className="inline-flex size-4 shrink-0 items-center justify-center rounded-full hover:bg-[var(--background)]"
+          >
+            <X size={12} />
+          </button>
+        )}
       </span>
     </div>
   );

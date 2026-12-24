@@ -51,24 +51,34 @@ describe("ContextoDaConversa", () => {
     monta();
     render(<ContextoDaConversa />);
     fireEvent.click(await screen.findByText("7º A"));
-    expect(await screen.findAllByText(/próxima:/)).toHaveLength(2); // Insuficiente → Básico, Básico → Proficiente
-    expect(screen.getByText("Insuficiente")).toBeTruthy();
+    // A turma escolhida vira uma pílula e as outras saem; as estações ficam numa linha por componente.
+    expect(await screen.findByRole("button", { name: "7º A: trocar a turma" })).toBeTruthy();
+    expect(screen.queryByText("8º B")).toBeNull();
+    expect(screen.getByText("Matemática")).toBeTruthy();
+    expect(screen.getByText("Língua Portuguesa")).toBeTruthy();
+    expect(screen.getByRole("button", { name: "Matemática · Insuficiente · 3 alunos" })).toBeTruthy();
+    expect(screen.getByRole("button", { name: "Matemática · Básico · 7 alunos" })).toBeTruthy();
+    expect(screen.getByRole("button", { name: "Matemática · Proficiente · 5 alunos" })).toBeTruthy();
+    expect(screen.getByRole("button", { name: "Língua Portuguesa · Básico · 9 alunos" })).toBeTruthy();
     expect(screen.queryByText("Avançado")).toBeNull(); // é da outra turma
-    expect(screen.getByText("Matemática · 7 alunos")).toBeTruthy();
-    expect(screen.getByText("Língua Portuguesa · 9 alunos")).toBeTruthy();
-    expect(screen.getAllByText("estação mais avançada")).toHaveLength(2); // Proficiente (MT) e Básico (LP)
+    expect(screen.queryByText("Iniciar conversa")).toBeNull();
   });
 
-  it("trocar a turma remove a estação; escolher de novo a mesma turma desmarca", async () => {
+  it("as pílulas voltam um nível: a da estação mostra as estações, a da turma mostra as turmas", async () => {
     monta();
     render(<ContextoDaConversa />);
     fireEvent.click(await screen.findByText("7º A"));
-    fireEvent.click(await screen.findByText("Insuficiente"));
+    fireEvent.click(await screen.findByRole("button", { name: "Matemática · Insuficiente · 3 alunos" }));
     expect(lerSelecao()).toEqual({ turmaId: "ta", componente: "MT", faixa: "1" });
+    // Com a estação escolhida, as outras estações saem.
+    expect(screen.queryByRole("button", { name: "Matemática · Básico · 7 alunos" })).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Matemática · Insuficiente: trocar a estação" }));
+    expect(lerSelecao()).toEqual({ turmaId: "ta" });
+    expect(screen.getByRole("button", { name: "Matemática · Básico · 7 alunos" })).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "7º A: trocar a turma" }));
+    expect(lerSelecao()).toEqual({});
     fireEvent.click(screen.getByText("8º B"));
     expect(lerSelecao()).toEqual({ turmaId: "tb" });
-    fireEvent.click(screen.getByText("8º B"));
-    expect(lerSelecao()).toEqual({});
   });
 
   it("escolher uma estação só mostra os dados; a conversa começa no botão Iniciar conversa", async () => {
@@ -78,7 +88,7 @@ describe("ContextoDaConversa", () => {
     fireEvent.click(await screen.findByText("7º A"));
     expect(inicia).not.toHaveBeenCalled();
     expect(screen.queryByText("Iniciar conversa")).toBeNull();
-    fireEvent.click(await screen.findByText("Insuficiente"));
+    fireEvent.click(await screen.findByRole("button", { name: "Matemática · Insuficiente · 3 alunos" }));
     expect(inicia).not.toHaveBeenCalled(); // escolher não dispara
     expect(await screen.findByLabelText(/Dados da estação Insuficiente/)).toBeTruthy();
     fireEvent.click(screen.getByText("Iniciar conversa"));
@@ -91,8 +101,15 @@ describe("ContextoDaConversa", () => {
     monta();
     render(<ContextoDaConversa />);
     fireEvent.click(await screen.findByText("7º A"));
-    fireEvent.click(await screen.findByText("Matemática · 7 alunos"));
-    expect(await screen.findByText(/D15: Inferir o sentido de uma palavra\. · acerto do grupo 20%/)).toBeTruthy();
+    fireEvent.click(await screen.findByRole("button", { name: "Matemática · Básico · 7 alunos" }));
+    // O quadro começa aberto com a descrição; a seta recolhe para a linha de códigos.
+    expect(await screen.findByText(/Inferir o sentido de uma palavra\./)).toBeTruthy();
+    expect(screen.getByText(/acerto do grupo 20%/)).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "esconder detalhes" }));
+    expect(screen.queryByText(/Inferir o sentido/)).toBeNull();
+    expect(screen.getByText(/D15 20%/)).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "ver detalhes" }));
+    expect(screen.getByText(/Inferir o sentido de uma palavra\./)).toBeTruthy();
     const q = String(rede.fetch.mock.calls.find((c) => String(c[0]).includes("/contexto/estacao"))?.[0]);
     expect(q).toContain("turma_id=ta") ;
     expect(q).toContain("faixa=2");
@@ -135,7 +152,7 @@ describe("SeloDeContexto, envio e atalhos", () => {
     fireEvent.click(await screen.findByText("7º A"));
     expect(await screen.findByText("Conversando sobre: 7º A 7º ano")).toBeTruthy();
     expect(contextoParaEnvio()).toEqual({ turma_id: "ta" });
-    fireEvent.click(await screen.findByText("Matemática · 7 alunos"));
+    fireEvent.click(await screen.findByRole("button", { name: "Matemática · Básico · 7 alunos" }));
     expect(await screen.findByText(/estação Básico/)).toBeTruthy();
     expect(contextoParaEnvio()).toEqual({ turma_id: "ta", componente: "MT", faixa: "2" });
     fireEvent.click(screen.getByLabelText("Remover o contexto da conversa"));
@@ -157,9 +174,9 @@ describe("SeloDeContexto, envio e atalhos", () => {
     render(<><ContextoDaConversa /><AtalhosDoContexto onPick={pick} /></>);
     expect(screen.queryByText(/Explicar/)).toBeNull(); // sem seleção valem os atalhos genéricos
     fireEvent.click(await screen.findByText("7º A"));
-    fireEvent.click(await screen.findByText("Matemática · 7 alunos"));
+    fireEvent.click(await screen.findByRole("button", { name: "Matemática · Básico · 7 alunos" }));
     const botao = await screen.findByText("Planejar: Matemática · Básico");
-    await screen.findByText(/D15:/);
+    await screen.findByText(/Inferir o sentido/);
     fireEvent.click(botao);
     const prompt = pick.mock.calls[0][0] as string;
     expect(prompt).toContain("estação Básico em Matemática, da turma 7º A (7º ano)");
@@ -188,8 +205,21 @@ describe("Ligação no upstream", () => {
   it("o ChatWorkspace monta os widgets, o selo, os atalhos e envia só os ids (falha se um sync apagar)", async () => {
     const { readFileSync } = await import("node:fs");
     const fonte = readFileSync("features/chat/components/ChatWorkspace.tsx", "utf-8");
-    for (const marca of ["<ContextoDaConversa", "aoIniciar", "<SeloDeContexto />", "edutrilha_contexto: contextoEdu"]) {
+    for (const marca of ["<ContextoDaConversa", "aoIniciar", "<SeloDeContexto aoTrocar=", "edutrilha_contexto: contextoEdu"]) {
       expect(fonte).toContain(marca);
     }
+  });
+});
+
+describe("SeloDeContexto na conversa em andamento", () => {
+  it("troca o x por 'trocar em nova conversa'", async () => {
+    monta();
+    const trocar = vi.fn();
+    render(<><ContextoDaConversa /><SeloDeContexto aoTrocar={trocar} /></>);
+    fireEvent.click(await screen.findByText("7º A"));
+    expect(screen.queryByLabelText("Remover o contexto da conversa")).toBeNull();
+    fireEvent.click(await screen.findByText("trocar em nova conversa"));
+    expect(trocar).toHaveBeenCalledTimes(1);
+    expect(lerSelecao()).toEqual({ turmaId: "ta" }); // a seleção segue para a conversa nova
   });
 });

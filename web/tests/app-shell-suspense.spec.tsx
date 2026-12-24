@@ -3,7 +3,7 @@ import { lazy, Suspense, type ComponentType } from 'react'
 import { expect, it, vi } from 'vitest'
 import AppShell from '@/components/layout/AppShell'
 
-vi.mock('next/navigation', () => ({ usePathname: () => '/learning' }))
+vi.mock('next/navigation', () => ({ usePathname: () => '/learning', useRouter: () => ({ push: vi.fn(), replace: vi.fn(), prefetch: vi.fn() }) }))
 vi.mock('next/image', () => ({ default: () => null }))
 vi.mock('react-i18next', () => ({ useTranslation: () => ({ t: (key: string) => key }) }))
 vi.mock('@/hooks/useDevice', () => ({ useDevice: () => ({ isMobile: false }) }))

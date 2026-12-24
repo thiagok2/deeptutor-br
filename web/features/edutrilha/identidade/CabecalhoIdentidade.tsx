@@ -12,7 +12,11 @@ import { ROTULO_PERFIL, useFicha } from "./useFicha";
  * Fork (EduTrilha): só o primeiro nome, discreto, no alto da página (fica visível com o menu
  * recolhido). Clicar abre um quadro com função e escola, e dali a página-resumo da ficha: a linha
  * "nome · função · escolas" ficava longa demais (pedido de 23/12). Só aparece para conta vinculada
- * ao EduTrilha; sem ficha o quadro mostra apenas nome e função.
+ * ao EduTrilha; sem ficha o quadro mostra apenas nome e função. No celular não aparece: o logo já está na barra
+ * do menu (pedido de 24/12).
+ *
+ * Devolve o logo e o nome soltos (fragmento): no computador eles entram na mesma linha da barra "Chat / título"
+ * (AppShell, .et-topo-linha no theme.css), o logo no meio e o nome na ponta direita.
  */
 export function CabecalhoIdentidade() {
   const [quem, setQuem] = useState<{ nome: string; perfil: string } | null>(null);
@@ -35,13 +39,10 @@ export function CabecalhoIdentidade() {
   const primeiroNome = quem.nome.trim().split(/\s+/)[0] ?? quem.nome;
   const funcao = ROTULO_PERFIL[quem.perfil] ?? "Docente";
   return (
-    <div className="relative flex min-h-[44px] items-center justify-end px-4 text-[12px] text-[var(--muted-foreground)]">
-      <span
-        aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 select-none items-center gap-2.5 max-md:hidden"
-      >
-        <EduTrilhaMark size={30} className="drop-shadow-sm" />
-        <span className="text-[22px] font-black uppercase leading-none tracking-[0.22em] text-[#1e3a8a] dark:text-[#93b4ff]">
+    <>
+      <span aria-hidden="true" className="et-topo-logo pointer-events-none select-none items-center gap-2 max-md:hidden">
+        <EduTrilhaMark size={20} className="et-topo-logo-marca drop-shadow-sm" />
+        <span className="et-topo-logo-nome text-[19px] font-black uppercase leading-none tracking-[0.22em] text-[#1e3a8a] dark:text-[#93b4ff]">
           EduTrilha
         </span>
       </span>
@@ -50,7 +51,7 @@ export function CabecalhoIdentidade() {
         aria-haspopup="dialog"
         aria-label={`${primeiroNome}: ver função e escola`}
         onClick={() => setAberto(true)}
-        className="max-w-full truncate rounded px-1.5 py-0.5 hover:bg-[var(--muted)] hover:text-[var(--foreground)]"
+        className="et-topo-nome max-w-[160px] shrink-0 truncate rounded px-1.5 py-0.5 text-[12.5px] text-[var(--muted-foreground)] hover:bg-[var(--muted)] hover:text-[var(--foreground)] max-md:hidden"
       >
         {primeiroNome}
       </button>
@@ -82,6 +83,6 @@ export function CabecalhoIdentidade() {
           ) : null}
         </dl>
       </ConfirmDialog>
-    </div>
+    </>
   );
 }

@@ -81,7 +81,6 @@ export function MedidorDeCota({ terminou }: { terminou: unknown }) {
   const [aberto, setAberto] = useState(false);
   const [dicas, setDicas] = useState(false);
   const raiz = useRef<HTMLDivElement>(null);
-  const avisou = useRef(false);
 
   useEffect(() => {
     if (!aberto) return;
@@ -95,15 +94,9 @@ export function MedidorDeCota({ terminou }: { terminou: unknown }) {
     };
   }, [aberto]);
 
-  // Aviso de 80%: abre o painel uma vez por visita, sem bloquear nada.
-  useEffect(() => {
-    if (cota?.aviso && !cota.bloqueado && !avisou.current) {
-      avisou.current = true;
-      setAberto(true);
-    }
-  }, [cota]);
-
-  if (!guiada || !cota || !cota.ativa || cota.livre) return null;
+  // Fork (24/12): o professor não precisa saber que há limite enquanto não chega nele. Sem aviso de 80% e sem o
+  // percentual; o medidor só aparece quando a cota acabou, para explicar por que a mensagem não vai.
+  if (!guiada || !cota || !cota.ativa || cota.livre || !cota.bloqueado) return null;
   const maior = Math.max(cota.janela_pct ?? 0, cota.semana_pct ?? 0);
   const cor = cota.bloqueado ? "text-red-500" : maior >= 80 ? "text-amber-500" : "text-[var(--muted-foreground)]";
   return (
