@@ -190,51 +190,6 @@ def dinheiro_txt(d: dict) -> list[str]:
     return out
 
 
-PF = "pessoa física"
-
-
-def contratos(codigo: int) -> list[dict]:
-    """Resumo dos contratos da Secretaria de Educação (por ano e credor; pessoa física numa linha só). Vazio se não há carga."""
-    with cursor() as cur:
-        cur.execute("SELECT to_regclass('observatorio.contratos_resumo_da_rede') IS NOT NULL AS ha")
-        if not cur.fetchone()["ha"]:
-            return []
-        cur.execute("""SELECT ano, credor, contratos, aditivos, valor, maior_objeto FROM observatorio.contratos_resumo_da_rede
-                        WHERE codigo_ibge = %s ORDER BY ano, valor DESC NULLS LAST""", [codigo])
-        return [dict(x) for x in cur.fetchall()]
-
-
-def contratos_txt(linhas: list[dict], maiores: int = 3) -> list[str]:
-    """Por ano de assinatura: total, os maiores credores (empresas) com o objeto, e pessoa física só somada, sem nome."""
-    anos = sorted({x["ano"] for x in linhas if x["ano"] in ANOS_DINHEIRO or x["ano"] == ANOS_DINHEIRO[-1] + 1})
-    if not anos:
-        return []
-    out = ["- **Contratos da Secretaria de Educação, pelo ano de assinatura:** Fonte: Portal da Transparência de Maceió. "
-           "Valor do registro, não o que já foi pago. O portal lista também termos aditivos e apostilamentos: o valor deles pode "
-           "repetir o do contrato original, então a soma do ano pode contar o mesmo contrato mais de uma vez; num aditivo, o objeto "
-           "é o que o aditivo muda. Contratos com pessoa física aparecem só somados, sem nome."]
-    for ano in anos:
-        do_ano = [x for x in linhas if x["ano"] == ano]
-        total = sum(x["valor"] or 0 for x in do_ano)
-        n = sum(x["contratos"] for x in do_ano)
-        adit = sum(x.get("aditivos") or 0 for x in do_ano)
-        partes = [f"{n} registro{'s' if n > 1 else ''}" + (f" ({adit} deles aditivos ou apostilamentos)" if adit else "") + f", {curto(total)} no total"]
-        empresas = [x for x in do_ano if x["credor"] != PF and x["valor"]][:maiores]
-        if empresas:
-            partes.append("maiores: " + "; ".join(
-                f"{x['credor']}, {curto(x['valor'])}" + (f" ({_objeto_curto(x['maior_objeto'])})" if x["maior_objeto"] else "") for x in empresas))
-        pf = next((x for x in do_ano if x["credor"] == PF), None)
-        if pf:
-            partes.append(f"pessoa física: {pf['contratos']} contrato{'s' if pf['contratos'] > 1 else ''}, {curto(pf['valor'] or 0)}")
-        out.append(f"  - {ano}: {'; '.join(partes)}.")
-    return out
-
-
-def _objeto_curto(objeto: str, limite: int = 140) -> str:
-    t = " ".join(objeto.split()).rstrip(".")
-    return t if len(t) <= limite else t[:limite].rsplit(" ", 1)[0] + "…"
-
-
 def pdde_escolas(codigo: int) -> dict:
     from app.observatorio.listas_da_rede import pdde_escolas as ler
     return ler(codigo)

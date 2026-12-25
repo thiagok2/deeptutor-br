@@ -258,16 +258,6 @@ def test_dinheiro_por_tipo_e_por_fonte():
     assert "Com que dinheiro a educação foi paga (fonte de recurso)" in t
 
 
-def test_contratos_somam_pessoa_fisica_sem_nome():
-    linhas = [{"ano": 2024, "credor": "EMPRESA A LTDA", "contratos": 2, "aditivos": 1, "valor": 50_000_000.0, "maior_objeto": "Merenda escolar."},
-              {"ano": 2024, "credor": "pessoa física", "contratos": 5, "valor": 709_000.0, "maior_objeto": "Locação de imóvel de [pessoa física]"},
-              {"ano": 2009, "credor": "EMPRESA VELHA", "contratos": 1, "valor": 1.0, "maior_objeto": None}]
-    t = "\n".join(sr.contratos_txt(linhas))
-    assert "2024: 7 registros (1 deles aditivos ou apostilamentos), R$ 50,7 mi no total; maiores: EMPRESA A LTDA, R$ 50,0 mi (Merenda escolar); pessoa física: 5 contratos, R$ 709 mil." in t
-    assert "2009" not in t and "Locação" not in t  # ano fora da janela; objeto de pessoa física não vai para a ficha
-    assert sr.contratos_txt([]) == []
-
-
 def test_pdde_da_escola_pago_devido_saldo_e_suspensao():
     import bloco_escola as be
 

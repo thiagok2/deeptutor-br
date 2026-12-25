@@ -893,8 +893,7 @@ def ficha(r: dict, c: dict, p: dict, o: dict | None, est: Estado, data: str, uf_
     sec("professores por vínculo e taxas de transição", secoes_rede.vinculo_txt(ctx) + secoes_rede.transicao_txt(ctx))
     sec("diretor e questionários do Saeb", secoes_rede.questionarios_txt(ctx))
     sec("dinheiro da educação: quanto entra e onde vai", secoes_rede.cobertura_txt(rede.get("dinheiro") or {}) + dinheiro(r, c, p, est)
-        + secoes_rede.dinheiro_txt(rede.get("dinheiro") or {})
-        + secoes_rede.contratos_txt(rede.get("contratos") or []))
+        + secoes_rede.dinheiro_txt(rede.get("dinheiro") or {}))
     sec("quanto pode entrar a mais por ano (Governança estadual)", governanca_ficha.secao_rede(r["codigo"], r["item"], rede.get("governanca") or {}))
     sec("oportunidades: o que faz entrar mais dinheiro", oportunidades(p))
     sec("onde o esforço rende mais (reais por ano para cada aluno alcançado)", esforco(p))
@@ -1138,7 +1137,6 @@ def main():
                       escolas.get(r["codigo"], {}), censo_esc.get(r["codigo"], {}), extra_esc,
                       {"vaar": vaar.da_rede(int(r["codigo"])), "dinheiro": dinheiro_rede.montar(int(r["codigo"])),
                        "saeb": saeb_rede.montar(int(r["codigo"])), "ctx": ctx_rede.get(r["codigo"], {}),
-                       "contratos": secoes_rede.contratos(int(r["codigo"])),
                        "linha_do_tempo": secoes_rede.linha_do_tempo(int(r["codigo"])),
                        "pdde_escolas": secoes_rede.pdde_escolas(int(r["codigo"])), "governanca": gov})
         gravar(os.path.join(pasta, f"{r['codigo']}-{slug(r['nome'])}-ficha.md"), texto, conta)
