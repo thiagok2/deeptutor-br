@@ -1,51 +1,19 @@
 # Cajueiro (AL): ficha da rede municipal
 Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
-## Cajueiro: como está a rede, em poucas linhas
+## Cajueiro: Início: como está a rede, em poucas linhas
 - **Cajueiro, em uma frase:** Ideb dos anos iniciais entre os mais baixos do estado (5,6); subiu desde 2019; VAAR por aluno acima da mediana. A maior oportunidade de dinheiro estimada é ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano).
 - **Cajueiro, rede:** 4.186 matrículas na rede municipal (Censo Escolar 2025); 3.167 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 16.024 habitantes (Censo 2022).
 - **Onde Cajueiro se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); crianças de 4 e 5 anos na pré-escola, 101% (16º de 102); aulas com formação adequada, anos iniciais, 86% (20º de 102); crianças de 0 a 3 anos na creche, 59% (26º de 102).
 - **Onde Cajueiro mais precisa avançar:** distorção idade-série no fundamental (85º de 102); aprendizado adequado no 5º ano (84º de 102); Ideb anos iniciais (82º de 102). Lista completa em 'deficiências'.
-
-## Cajueiro: onde ver no Observatório EduTrilha
+- **Cajueiro, PDDE nas escolas municipais em 2025:** R$ 242 mil pagos a 20 de 20 escolas; R$ 3 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Cajueiro, parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** 2021: 82,5% · 2022: 66,5% · 2023: 67,9% · 2024: 71,5% · 2025: 64,3%. Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
 - **Telas de Cajueiro no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2701308), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701308/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701308/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701308/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701308/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701308/financiamento).
 
-## Cajueiro: deficiências: onde a rede está atrás
-- **Cajueiro, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
-  - Distorção idade-série no fundamental: 13,0%, 85º de 102; mediana 8,6%.
-  - Aprendizado adequado no 5º ano: 43%, 84º de 102; mediana 54%.
-  - Ideb anos iniciais: 5,6, 82º de 102; mediana 6,2.
-  - Mudança do Ideb anos iniciais, 2019 a 2025: +0,7, 75º de 101; mediana +1,1.
-  - Aulas com formação adequada, anos finais: 38%, 75º de 102; mediana 50%.
-  - Tempo integral nos anos iniciais: 22%, 72º de 102; mediana 35%.
-  - Aprendizado adequado no 9º ano: 21%, 65º de 102; mediana 24%.
-  - Alunos alfabetizados no 2º ano: 64%, 61º de 102; mediana 70%.
-
-## Cajueiro: o que a rede já ganhou com o resultado
-- **Cajueiro, recebeu do VAAR de 2023 a 2026:** R$ 4,5 mi (valores do FNDE; 2026 é o previsto).
-- **Cajueiro, recebeu em 2025 e 2026:** R$ 4,5 mi; por aluno, R$ 1.432.
-- **Cajueiro, por ano, isso é 4,4% do gasto com educação de 2025.**
-- **Cajueiro, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
-
-## Cajueiro: o VAAR ano a ano
-- **Cajueiro, VAAR em 2025:** entrou R$ 1,9 mi (FNDE).
-- **Cajueiro, VAAR em 2026:** entrou R$ 2,7 mi (previsto pelo FNDE).
-- **Cajueiro, VAAR em 2027:** deve entrar R$ 960 mil a R$ 1,3 mi (estimativa).
-- **Cajueiro, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,24 no indicador do Inep.
-- **Cajueiro, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,16 no indicador do Inep.
-- **Cajueiro, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,25 no indicador do Inep.
-- **Cajueiro, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
-
-## Cajueiro: o que aconteceu de 2019 a 2025
+## Cajueiro: 1.1 Como está o Ideb: a rede ao longo do tempo
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2701308/plano#ideb).
 - **Cajueiro, Ideb dos anos iniciais:** 2019: 4,9 · 2021: 4,4 · 2023: 5,0 · 2025: 5,6. De 2019 a 2025, +0,7 ponto; a mediana das redes do estado mudou +1,1.
 - **Cajueiro, Ideb dos anos finais:** 2019: 4,1 · 2021: 4,4 · 2023: 4,5 · 2025: 5,0. De 2019 a 2025, +0,9 ponto; a mediana das redes do estado mudou +0,7.
-- **Cajueiro, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 31% / 26% · 2021: 23% / 18% · 2023: 39% / 26% · 2025: 46% / 40%.
-- **Cajueiro, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 14% / 6% · 2021: 20% / 6% · 2023: 28% / 9% · 2025: 33% / 8%.
-- **Cajueiro, VAAR recebido (FNDE; 2026 é o previsto):** 2025: R$ 1,9 mi · 2026: R$ 2,7 mi.
-- **Cajueiro, gasto com educação por aluno, em reais de 2025:** R$ 6.110 em 2019 e R$ 12.178 em 2025 (+99% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Cajueiro, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 5.474 em 2019 e R$ 8.802 em 2025 (+61%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-
-## Cajueiro: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Cajueiro, matrículas na rede municipal:** 2019: 4.757 · 2020: 4.293 · 2021: 4.327 · 2022: 4.223 · 2023: 4.195 · 2024: 4.214 · 2025: 4.186.
 - **Cajueiro, matrículas nos anos iniciais (rede municipal):** 2019: 1.785 · 2020: 1.592 · 2021: 1.505 · 2022: 1.467 · 2023: 1.368 · 2024: 1.371 · 2025: 1.439.
@@ -63,7 +31,33 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Cajueiro, escolas da rede municipal:** 2019: 20 · 2020: 20 · 2021: 20 · 2022: 20 · 2023: 20 · 2024: 20 · 2025: 20.
 - **Cajueiro, turmas da rede municipal:** 2019: 172 · 2020: 160 · 2021: 167 · 2022: 170 · 2023: 161 · 2024: 164 · 2025: 158.
 
-## Cajueiro: Saeb da rede: aprendizado e participação
+## Cajueiro: 1.2 Como está o Ideb: as escolas da rede
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2701308/plano#ideb).
+- **Cajueiro, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 1 de 4 (25%). Subiram desde 2023: 4 de 4.
+- **Cajueiro, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 2 (0%). Subiram desde 2023: 2 de 2.
+
+Escolas de Cajueiro pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
+- **Cajueiro, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal de Educacao Basica Jose Febronio Ribeiro Costa (5º ano português, faltam 1,2); Escola Municipal de Educacao Basica Nossa Senhora do Livramento (9º ano português, faltam 3,6).
+- **Cajueiro, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal de Educacao Basica Cicero Cabral Toledo (5º ano matemática, faltam 7,3); Escola Municipal de Educacao Basica Sargento Aloisio Pereira (9º ano português, faltam 13,5); Escola Municipal de Educacao Basica Isaura Toledo Costa (5º ano português, faltam 20,0).
+- **Cajueiro, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Educacao Basica Isaura Toledo Costa (5º ano matemática, faltam 30,3); Escola Municipal de Educacao Basica Jose Febronio Ribeiro Costa (5º ano matemática, faltam 32,2); Escola Municipal de Educacao Basica Sargento Aloisio Pereira (9º ano matemática, faltam 42,8); Escola Municipal de Educacao Basica Nossa Senhora do Livramento (9º ano matemática, faltam 56,0).
+- **Cajueiro, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Cicero Cabral Toledo (5º ano português); Escola Municipal de Educacao Basica Manoel Toledo Costa (5º ano português; 5º ano matemática).
+- **Cajueiro, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701308/plano) mostra as escolas por grupo.
+
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
+
+## Cajueiro: 2.1 O que ajuda a explicar o Ideb: aprendizado
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2701308/plano#explica).
+- **Cajueiro, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Distorção idade-série no fundamental: 13,0%, 85º de 102; mediana 8,6%.
+  - Aprendizado adequado no 5º ano: 43%, 84º de 102; mediana 54%.
+  - Ideb anos iniciais: 5,6, 82º de 102; mediana 6,2.
+  - Mudança do Ideb anos iniciais, 2019 a 2025: +0,7, 75º de 101; mediana +1,1.
+  - Aulas com formação adequada, anos finais: 38%, 75º de 102; mediana 50%.
+  - Tempo integral nos anos iniciais: 22%, 72º de 102; mediana 35%.
+  - Aprendizado adequado no 9º ano: 21%, 65º de 102; mediana 24%.
+  - Alunos alfabetizados no 2º ano: 64%, 61º de 102; mediana 70%.
+- **Cajueiro, aprendizado adequado no 5º ano (Saeb, % dos alunos, por componente):** 2019: português 31%, matemática 26% · 2021: português 23%, matemática 18% · 2023: português 39%, matemática 26% · 2025: português 46%, matemática 40%.
+- **Cajueiro, aprendizado adequado no 9º ano (Saeb, % dos alunos, por componente):** 2019: português 14%, matemática 6% · 2021: português 20%, matemática 6% · 2023: português 28%, matemática 9% · 2025: português 33%, matemática 8%.
 - **Cajueiro, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 31% · 2021: 23% · 2023: 39% · 2025: 46%.
 - **Cajueiro, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 26% · 2021: 18% · 2023: 26% · 2025: 40%.
 - **Cajueiro, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 14% · 2021: 20% · 2023: 28% · 2025: 34%.
@@ -74,27 +68,54 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - 9º ano: 2019: 93,6% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 83,4% dos alunos, 1 de 2 escolas abaixo de 80% · 2023: 93,4% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 94,8% dos alunos, 0 de 2 escolas abaixo de 80%.
   - ensino médio: 2019: 87,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 82,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 98,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 100,6% dos alunos, 0 de 1 escolas abaixo de 80%.
 
-## Cajueiro: professores por vínculo e taxas de transição
+## Cajueiro: 2.2 O que ajuda a explicar o Ideb: aprovação e fluxo
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2701308/plano#explica).
+- **Cajueiro, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 92,4%, repetência 6,3%, evasão 1,2%, migração para a EJA 0,1% (em 2018 para 2019: promoção 86,6%, repetência 11,4%, evasão 2,0%, migração para a EJA 0,0%).
+  - anos finais: 2021 para 2022: promoção 79,6%, repetência 10,9%, evasão 8,0%, migração para a EJA 1,5% (em 2018 para 2019: promoção 71,0%, repetência 15,9%, evasão 8,1%, migração para a EJA 5,0%).
+  - ensino médio: 2021 para 2022: promoção 74,6%, repetência 11,8%, evasão 9,7%, migração para a EJA 3,9% (em 2018 para 2019: promoção 73,4%, repetência 10,0%, evasão 15,0%, migração para a EJA 1,6%).
+
+## Cajueiro: 2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2701308/plano#explica).
 - **Cajueiro, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
   - toda a educação básica: 2019: efetivos 55%, temporários 45% · 2020: efetivos 52%, temporários 48% · 2021: efetivos 48%, temporários 51% · 2022: efetivos 45%, temporários 55% · 2023: efetivos 43%, temporários 57% · 2024: efetivos 32%, temporários 68% · 2025: efetivos 32%, temporários 68%.
   - creche: 2019: efetivos 17%, temporários 83% · 2020: efetivos 12%, temporários 88% · 2021: efetivos 12%, temporários 88% · 2022: efetivos 14%, temporários 86% · 2023: efetivos 4%, temporários 96% · 2024: efetivos 0%, temporários 100% · 2025: efetivos 10%, temporários 90%.
   - pré-escola: 2019: efetivos 32%, temporários 68% · 2020: efetivos 32%, temporários 68% · 2021: efetivos 39%, temporários 61% · 2022: efetivos 38%, temporários 62% · 2023: efetivos 40%, temporários 60% · 2024: efetivos 24%, temporários 76% · 2025: efetivos 28%, temporários 72%.
   - anos iniciais: 2019: efetivos 65%, temporários 35% · 2020: efetivos 60%, temporários 40% · 2021: efetivos 63%, temporários 37% · 2022: efetivos 57%, temporários 43% · 2023: efetivos 58%, temporários 42% · 2024: efetivos 49%, temporários 51% · 2025: efetivos 31%, temporários 69%.
   - anos finais: 2019: efetivos 72%, temporários 28% · 2020: efetivos 67%, temporários 33% · 2021: efetivos 53%, temporários 45% · 2022: efetivos 50%, temporários 50% · 2023: efetivos 57%, temporários 43% · 2024: efetivos 45%, temporários 55% · 2025: efetivos 46%, temporários 54%.
-- **Cajueiro, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
-  - anos iniciais: 2021 para 2022: promoção 92,4%, repetência 6,3%, evasão 1,2%, migração para a EJA 0,1% (em 2018 para 2019: promoção 86,6%, repetência 11,4%, evasão 2,0%, migração para a EJA 0,0%).
-  - anos finais: 2021 para 2022: promoção 79,6%, repetência 10,9%, evasão 8,0%, migração para a EJA 1,5% (em 2018 para 2019: promoção 71,0%, repetência 15,9%, evasão 8,1%, migração para a EJA 5,0%).
-  - ensino médio: 2021 para 2022: promoção 74,6%, repetência 11,8%, evasão 9,7%, migração para a EJA 3,9% (em 2018 para 2019: promoção 73,4%, repetência 10,0%, evasão 15,0%, migração para a EJA 1,6%).
-
-## Cajueiro: diretor e questionários do Saeb
 - **Cajueiro, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
   - Escolas com diretor há menos de 2 anos na escola: 2019: 25% (8 respostas) · 2021: 75% (8 respostas) · 2023: 20% (5 respostas) · 2025: 0% (6 respostas).
   - Escolas com Conselho Escolar: 2019: 44% (9 respostas) · 2021: 88% (8 respostas) · 2023: 100% (5 respostas) · 2025: 83% (6 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 33% (9 respostas) · 2021: 14% (7 respostas) · 2023: 0% (5 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 67% (18 respostas) · 2021: 90% (20 respostas) · 2023: 83% (18 respostas) · 2025: 100% (5 respostas).
   - Professores há menos de 3 anos na escola: 2019: 50% (18 respostas) · 2021: 60% (20 respostas) · 2025: 0% (5 respostas).
+- **Cajueiro, dinheiro**
+  - Gasto por aluno na creche (2025): R$ 1.781; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 15.109; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 18.854; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com educação, % do PIB do município (2023): 18,8%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
+- **Cajueiro, professores**
+  - Salário médio de professor, 40 horas (2025): R$ 4.914; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Formação adequada, educação infantil (2025): 79,7%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
+  - Professores sem curso superior, anos iniciais (2025): 2,1%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
+- **Cajueiro, trajetória dos alunos**
+  - Distorção idade-série, anos iniciais (2025): 7,4%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Distorção idade-série, anos finais (2025): 20,3%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Participação na avaliação da alfabetização (2025): 98,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
+  - Crianças de 6 a 14 anos na escola (2022): 97,4%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos na escola (2022): 83,0%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos no ensino médio (2022): 45,2%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
+- **Cajueiro, o município**
+  - Renda por pessoa, mediana (2022): R$ 480; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
+  - PIB por habitante (2023): R$ 13.963; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
+  - Adultos com curso superior (2022): 10,4%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Adultos sem o fundamental completo (2022): 63,3%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Domicílios com internet (2022): 78,4%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Frequência escolar acompanhada no Bolsa Família (2026): 71,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
+  - População rural (2022): 9,6%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
-## Cajueiro: dinheiro da educação: quanto entra e onde vai
+## Cajueiro: 3.1 O impacto no dinheiro: dinheiro que depende do resultado
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2701308/plano#dinheiro).
 - **Cajueiro, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
   - Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 1,9 mi em 2025, cerca de 3 de cada 100 reais do Fundeb que ela teve no ano. É gasto como o resto do Fundeb: só na educação básica da rede.
   - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 2,8 mi em 2027 (estimativa, com o índice ainda preliminar), ou 30 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
@@ -107,15 +128,37 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Cajueiro, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 207 mil (empenhada: R$ 51,2 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 242 mil para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
 - **Cajueiro, receitas, o que temos e o que falta:** Do total de referência, 100% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios). Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 62,6 mi; salário-educação, R$ 2,4 mi; programas do FNDE, R$ 959 mil; Estado, R$ 335 mil; rendimentos de aplicação, R$ 757 mil. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 58,5 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 58,5 mi). Saldo com que 2025 começou: R$ -6,5 mi de dinheiro carimbado para a educação em caixa em 31/12/2024; parte já tinha destino em contas a pagar. A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: o que foi pago em cada contrato.
 - **Cajueiro, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
-- **Cajueiro, gasto com educação por aluno (2025):** R$ 12.178 (total R$ 51,0 mi); mediana do estado R$ 13.677.
+- **Cajueiro, recebeu do VAAR de 2023 a 2026:** R$ 4,5 mi (valores do FNDE; 2026 é o previsto).
+- **Cajueiro, recebeu em 2025 e 2026:** R$ 4,5 mi; por aluno, R$ 1.432.
+- **Cajueiro, por ano, isso é 4,4% do gasto com educação de 2025.**
+- **Cajueiro, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
+- **Cajueiro, VAAR por aluno, 2025 e 2026:** R$ 1.432; mediana do estado R$ 1.394.
+- **Cajueiro, VAAR em 2025:** entrou R$ 1,9 mi (FNDE).
+- **Cajueiro, VAAR em 2026:** entrou R$ 2,7 mi (previsto pelo FNDE).
+- **Cajueiro, VAAR em 2027:** deve entrar R$ 960 mil a R$ 1,3 mi (estimativa).
+- **Cajueiro, VAAR recebido (FNDE; 2026 é o previsto):** 2025: R$ 1,9 mi · 2026: R$ 2,7 mi.
+
+## Cajueiro: 3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2701308/plano#dinheiro).
+- **Cajueiro, PDDE nas escolas municipais em 2025:** R$ 242 mil pagos a 20 de 20 escolas; R$ 3 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Cajueiro, escolas com pendência no PDDE em 2025: prefeitura não aderiu ao PDDE no ano (20):** Creche Isaura Toledo Costa; Creche Lar Doce Lar; Creche Mae Lili; Creche Minha Casa; Creche Primeiros Passos; Educacao Infantil Casinha Da Crianca Cajueirense; Educacao Infantil Cicero Cabral Toledo; Escola Municipal De Educacao Basica Altina Ribeiro Toledo; Escola Municipal De Educacao Basica Anita Lopes Toledo; Escola Municipal De Educacao Basica Cicero Cabral Toledo; Escola Municipal De Educacao Basica Elias De Albuquerque Pontes; Escola Municipal De Educacao Basica Eustaquio Toledo Machado; Escola Municipal De Educacao Basica Isaura Toledo Costa; Escola Municipal De Educacao Basica Joao Teixeira Costa; Escola Municipal De Educacao Basica Jose Febronio Ribeiro Costa; Escola Municipal De Educacao Basica Manoel Correia Costa; Escola Municipal De Educacao Basica Manoel Toledo Costa; Escola Municipal De Educacao Basica Nossa Senhora Do Livramento; Escola Municipal De Educacao Basica Sargento Aloisio Pereira; Escola Municipal De Educacao Basica Vereador Jose Maria Gomes. Juntas receberam R$ 242 mil de R$ 245 mil previstos.
+- **Cajueiro, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
+  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
+  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
+  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
+  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
+  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
+  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
+  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
+  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
+
+## Cajueiro: 3.3 O impacto no dinheiro: quanto entra
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2701308/plano#dinheiro).
 - **Cajueiro, Fundeb por aluno (2025):** R$ 12.674 (total R$ 53,1 mi); mediana do estado R$ 11.716.
 - **Cajueiro, receita corrente por habitante (2025):** R$ 8.802 (total R$ 141,0 mi); mediana do estado R$ 8.447.
-- **Cajueiro, VAAR por aluno, 2025 e 2026:** R$ 1.432; mediana do estado R$ 1.394.
 - **Cajueiro, Fundeb como parte da receita corrente da prefeitura (2025):** 38%. É quanto a educação pesa no caixa do município.
 - **Cajueiro, repasses do FNDE por aluno (2025):** R$ 765 (merenda, transporte, salário-educação).
-- **Cajueiro, aplicado em educação, % dos impostos (2025):** 25,9%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Cajueiro, Fundeb pago aos profissionais (2025):** 73,3%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Cajueiro, Fundeb que sobrou no ano (2025):** 5,9%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Cajueiro, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 5.474 em 2019 e R$ 8.802 em 2025 (+61%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Cajueiro, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2701308/financiamento#secao-receita_msc).
 - **Cajueiro, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 19,8 mi · 2022: R$ 22,7 mi · 2023: R$ 22,9 mi · 2024: R$ 26,1 mi · 2025: R$ 29,6 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -128,6 +171,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2023: R$ 248 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 215 mil · 2022: R$ 286 mil · 2023: R$ 248 mil · 2024: R$ 229 mil · 2025: R$ 242 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Cajueiro, Fundeb que entrou em 2025:** R$ 53,1 mi (R$ 29,6 mi da cota do município mais R$ 23,4 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Cajueiro, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+
+## Cajueiro: 3.4 O impacto no dinheiro: onde vai
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2701308/plano#dinheiro).
+- **Cajueiro, gasto com educação por aluno (2025):** R$ 12.178 (total R$ 51,0 mi); mediana do estado R$ 13.677.
+- **Cajueiro, gasto com educação por aluno, em reais de 2025:** R$ 6.110 em 2019 e R$ 12.178 em 2025 (+99% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Cajueiro, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 25,7 mi · 2022: R$ 31,5 mi · 2023: R$ 35,7 mi · 2024: R$ 38,1 mi · 2025: R$ 48,0 mi.
   - Gasto com pré-escola: 2021: R$ 1,3 mi · 2022: R$ 2,5 mi · 2023: R$ 4,0 mi · 2024: R$ 5,2 mi · 2025: R$ 8,5 mi.
@@ -156,20 +205,28 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Parte da despesa com educação que paga pessoas: 2021: 82,5% · 2022: 66,5% · 2023: 67,9% · 2024: 71,5% · 2025: 64,3%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,0% · 2023: 4,4% · 2024: 5,0% · 2025: 8,8%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.472 · 2022: R$ 8.728 · 2023: R$ 10.047 · 2024: R$ 9.516 · 2025: R$ 12.178.
-- **Cajueiro, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
 - **Cajueiro, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 799 mil e a rede declarou R$ 795 mil: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 762 mil e a rede declarou R$ 1,1 mi: R$ 383 mil saíram do caixa da prefeitura (34%); 2023, a União mandou R$ 934 mil e a rede declarou R$ 1,3 mi: R$ 339 mil saíram do caixa da prefeitura (27%); 2024, a União mandou R$ 838 mil e a rede declarou R$ 1,3 mi: R$ 422 mil saíram do caixa da prefeitura (34%); 2025, a União mandou R$ 912 mil e a rede declarou R$ 934 mil: R$ 22 mil saíram do caixa da prefeitura (2%).
 - **Cajueiro, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 16 mil e a rede declarou R$ 177 mil: R$ 161 mil saíram do caixa da prefeitura (91%); 2022, a União mandou R$ 39 mil e a rede declarou R$ 279 mil: R$ 241 mil saíram do caixa da prefeitura (86%); 2023, a União mandou R$ 41 mil e a rede declarou R$ 79 mil: R$ 38 mil saíram do caixa da prefeitura (48%); 2024, a União mandou R$ 37 mil e a rede declarou R$ 534 mil: R$ 497 mil saíram do caixa da prefeitura (93%); 2025, a União mandou R$ 48 mil e a rede declarou R$ 237 mil: R$ 190 mil saíram do caixa da prefeitura (80%).
 - **Cajueiro, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
-## Cajueiro: quanto pode entrar a mais por ano (Governança estadual)
+## Cajueiro: 3.5 O impacto no dinheiro: as regras
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2701308/plano#dinheiro).
+- **Cajueiro, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,24 no indicador do Inep.
+- **Cajueiro, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,16 no indicador do Inep.
+- **Cajueiro, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,25 no indicador do Inep.
+- **Cajueiro, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
+- **Cajueiro, aplicado em educação, % dos impostos (2025):** 25,9%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Cajueiro, Fundeb pago aos profissionais (2025):** 73,3%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Cajueiro, Fundeb que sobrou no ano (2025):** 5,9%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+
+## Cajueiro: 3.6 O impacto no dinheiro: quanto dá para ganhar
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2701308/plano#dinheiro).
 - **Cajueiro, quanto pode entrar a mais por ano:** cerca de R$ 600 mil, 1,2% do que a rede gastou com educação em 2025. Partes: VAAR nada a recuperar; ICMS, se a nota chegar à média, R$ 597 mil; PDDE travado R$ 3 mil. Por quê: nota do IQEAL 0,434, abaixo da média de 0,519; 20 escolas com pendência no PDDE. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
 - **Cajueiro, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,434 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 597 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Cajueiro, saldo do resultado no mapa da Governança estadual:** ganha R$ 1,7 mi por ano (+3,3% do gasto com educação, faixa "ganha de 2% a 4%"). A conta soma o VAAR por ano (ganha R$ 2,3 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Cajueiro, PDDE travado nas escolas em 2025:** 20 de 20 escolas com pendência; R$ 3 mil previstos que não entraram. A lista das escolas e o que fazer estão na seção do PDDE desta ficha.
 - **Cajueiro, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
-
-## Cajueiro: oportunidades: o que faz entrar mais dinheiro
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **Cajueiro, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 960 mil e R$ 1,3 milhão do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
 - **Cajueiro, VAAR: aprendizado dos alunos mais vulneráveis (R$ 11 mil a R$ 12 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram cerca de R$ 10 mil por ano: a regra do VAAR paga mais quando quem está atrás avança.
 - **Cajueiro, VAAR: mais alunos no aprendizado adequado (R$ 16 mil a R$ 17 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 20 mil por ano: cerca de R$ 766 por aluno que chega lá.
@@ -177,41 +234,13 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Cajueiro, ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano).** No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano.
 - **Cajueiro, ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 70 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano.
 - **Cajueiro, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
-
-## Cajueiro: onde o esforço rende mais (reais por ano para cada aluno alcançado)
 Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701308/plano) (botão de informação de cada alavanca).
 
 1. **Cajueiro, VAAR: mais alunos no aprendizado adequado:** R$ 766 por ano para cada aluno que chega ao adequado; 21 alunos a alcançar; todos: R$ 16 mil a R$ 17 mil por ano.
 2. **Cajueiro, VAAR: informar a situação final de cada aluno no Censo:** R$ 598 por ano para cada aluno com a situação final informada; 39 alunos a alcançar; todos: R$ 23 mil a R$ 24 mil por ano.
 3. **Cajueiro, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 565 por ano para cada aluno vulnerável que chega ao adequado; 21 alunos a alcançar; todos: R$ 11 mil a R$ 12 mil por ano.
 
-## Cajueiro: escolas da rede: por onde começar
-- **Cajueiro, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 1 de 4 (25%). Subiram desde 2023: 4 de 4.
-- **Cajueiro, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 2 (0%). Subiram desde 2023: 2 de 2.
-
-Escolas de Cajueiro pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Cajueiro, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal de Educacao Basica Jose Febronio Ribeiro Costa (5º ano português, faltam 1,2); Escola Municipal de Educacao Basica Nossa Senhora do Livramento (9º ano português, faltam 3,6).
-- **Cajueiro, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal de Educacao Basica Cicero Cabral Toledo (5º ano matemática, faltam 7,3); Escola Municipal de Educacao Basica Sargento Aloisio Pereira (9º ano português, faltam 13,5); Escola Municipal de Educacao Basica Isaura Toledo Costa (5º ano português, faltam 20,0).
-- **Cajueiro, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Educacao Basica Isaura Toledo Costa (5º ano matemática, faltam 30,3); Escola Municipal de Educacao Basica Jose Febronio Ribeiro Costa (5º ano matemática, faltam 32,2); Escola Municipal de Educacao Basica Sargento Aloisio Pereira (9º ano matemática, faltam 42,8); Escola Municipal de Educacao Basica Nossa Senhora do Livramento (9º ano matemática, faltam 56,0).
-- **Cajueiro, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Cicero Cabral Toledo (5º ano português); Escola Municipal de Educacao Basica Manoel Toledo Costa (5º ano português; 5º ano matemática).
-- **Cajueiro, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701308/plano) mostra as escolas por grupo.
-
-O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
-
-## Cajueiro: PDDE nas escolas da rede
-- **Cajueiro, PDDE nas escolas municipais em 2025:** R$ 242 mil pagos a 20 de 20 escolas; R$ 3 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-- **Cajueiro, escolas com pendência no PDDE em 2025: prefeitura não aderiu ao PDDE no ano (20):** Creche Isaura Toledo Costa; Creche Lar Doce Lar; Creche Mae Lili; Creche Minha Casa; Creche Primeiros Passos; Educacao Infantil Casinha Da Crianca Cajueirense; Educacao Infantil Cicero Cabral Toledo; Escola Municipal De Educacao Basica Altina Ribeiro Toledo; Escola Municipal De Educacao Basica Anita Lopes Toledo; Escola Municipal De Educacao Basica Cicero Cabral Toledo; Escola Municipal De Educacao Basica Elias De Albuquerque Pontes; Escola Municipal De Educacao Basica Eustaquio Toledo Machado; Escola Municipal De Educacao Basica Isaura Toledo Costa; Escola Municipal De Educacao Basica Joao Teixeira Costa; Escola Municipal De Educacao Basica Jose Febronio Ribeiro Costa; Escola Municipal De Educacao Basica Manoel Correia Costa; Escola Municipal De Educacao Basica Manoel Toledo Costa; Escola Municipal De Educacao Basica Nossa Senhora Do Livramento; Escola Municipal De Educacao Basica Sargento Aloisio Pereira; Escola Municipal De Educacao Basica Vereador Jose Maria Gomes. Juntas receberam R$ 242 mil de R$ 245 mil previstos.
-- **Cajueiro, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
-  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
-  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
-  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
-  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
-  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
-  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
-  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
-  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
-
-## Cajueiro: com quem aprender (perfil parecido, resultado melhor)
+## Cajueiro: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Cajueiro que estão à frente de Cajueiro em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
 - **Cajueiro, com quem aprender em distorção idade-série no fundamental** (Cajueiro: 13,0%): Pão de Açúcar está à frente, com 2,7% (3.743 alunos no VAAR, renda domiciliar média por pessoa R$ 738); Maravilha está à frente, com 4,2% (1.724 alunos no VAAR, renda domiciliar média por pessoa R$ 713).
@@ -219,7 +248,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Cajueiro que estão
 - **Cajueiro, com quem aprender em Ideb anos iniciais** (Cajueiro: 5,6): Anadia está à frente, com 7,2 (2.188 alunos no VAAR, renda domiciliar média por pessoa R$ 686); Dois Riachos está à frente, com 7,2 (1.501 alunos no VAAR, renda domiciliar média por pessoa R$ 615).
 - **Cajueiro, com quem aprender em mudança do Ideb anos iniciais, 2019 a 2025** (Cajueiro: +0,7): Traipu está à frente, com +2,5 (3.626 alunos no VAAR, renda domiciliar média por pessoa R$ 600); Porto Real do Colégio está à frente, com +2,3 (2.455 alunos no VAAR, renda domiciliar média por pessoa R$ 571).
 
-## Cajueiro: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+## Cajueiro: para aprofundar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Cajueiro, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Cajueiro, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2701308/2706802) põe as redes lado a lado.
 
 - **Piaçabuçu, comparada com Cajueiro** (2.793 alunos contados no VAAR; Cajueiro tem 3.167): Ideb anos iniciais 5,6 (Cajueiro: 5,6); Ideb anos finais 4,5 (Cajueiro: 5,0); aprendizado adequado no 5º ano 53% (Cajueiro: 43%); alunos alfabetizados no 2º ano 71% (Cajueiro: 64%); gasto com educação por aluno R$ 10.609 (Cajueiro: R$ 12.178); VAAR por aluno, 2025 e 2026 R$ 1.444 (Cajueiro: R$ 1.432); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Cajueiro: R$ 0). Lado a lado no Observatório: [Cajueiro e Piaçabuçu](https://edutrilha.com.br/observatorio/comparar/2701308/2706802).
@@ -227,7 +256,7 @@ Redes de Alagoas com população parecida com a de Cajueiro, lado a lado. Pareci
 - **Barra de Santo Antônio, comparada com Cajueiro** (2.614 alunos contados no VAAR; Cajueiro tem 3.167): Ideb anos iniciais 5,2 (Cajueiro: 5,6); Ideb anos finais 4,0 (Cajueiro: 5,0); aprendizado adequado no 5º ano 33% (Cajueiro: 43%); alunos alfabetizados no 2º ano 50% (Cajueiro: 64%); gasto com educação por aluno R$ 14.025 (Cajueiro: R$ 12.178); VAAR por aluno, 2025 e 2026 R$ 1.037 (Cajueiro: R$ 1.432); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 429 (Cajueiro: R$ 0). Lado a lado no Observatório: [Cajueiro e Barra de Santo Antônio](https://edutrilha.com.br/observatorio/comparar/2701308/2700508).
 - **Mediana das redes municipais do estado, para comparar com Cajueiro:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
-## Cajueiro: posição entre as redes municipais de Alagoas
+## Cajueiro: para aprofundar: posição entre as redes municipais de Alagoas
 - **Cajueiro, Ideb anos iniciais (2025):** 5,6; 82º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Cajueiro, mudança do Ideb anos iniciais, 2019 a 2025:** +0,7; 75º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Cajueiro, Ideb anos finais (2025):** 5,0; 50º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
@@ -250,38 +279,12 @@ Redes de Alagoas com população parecida com a de Cajueiro, lado a lado. Pareci
 - **Cajueiro, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 736; 38º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Cajueiro, pessoas no CadÚnico:** 84%; 35º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
-## Cajueiro: quem oferece a educação no município
+## Cajueiro: para aprofundar: quem oferece a educação no município
 - **Cajueiro, matrículas (2025):** 4.904 no município; rede municipal 85%, estadual 15%, federal 0%, privada 0%.
 - **Cajueiro, escolas (2025):** 21 no município; rede municipal 95%, estadual 5%, federal 0%, privada 0%.
 - **Cajueiro, professores (2025):** 193 no município; rede municipal 85%, estadual 15%, federal 0%, privada 0%.
 
-## Cajueiro: outros indicadores (professores, trajetória dos alunos, o município)
-- **Cajueiro, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 1.781; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno na pré-escola (2025): R$ 15.109; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno no fundamental (2025): R$ 18.854; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto com educação, % do PIB do município (2023): 18,8%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
-- **Cajueiro, professores**
-  - Salário médio de professor, 40 horas (2025): R$ 4.914; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
-  - Formação adequada, educação infantil (2025): 79,7%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
-  - Professores sem curso superior, anos iniciais (2025): 2,1%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
-- **Cajueiro, trajetória dos alunos**
-  - Distorção idade-série, anos iniciais (2025): 7,4%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Distorção idade-série, anos finais (2025): 20,3%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Participação na avaliação da alfabetização (2025): 98,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
-  - Crianças de 6 a 14 anos na escola (2022): 97,4%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos na escola (2022): 83,0%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos no ensino médio (2022): 45,2%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
-- **Cajueiro, o município**
-  - Renda por pessoa, mediana (2022): R$ 480; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
-  - PIB por habitante (2023): R$ 13.963; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
-  - Adultos com curso superior (2022): 10,4%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Adultos sem o fundamental completo (2022): 63,3%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Domicílios com internet (2022): 78,4%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Frequência escolar acompanhada no Bolsa Família (2026): 71,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
-  - População rural (2022): 9,6%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
-
-## Cajueiro: perguntas que o gestor faz
+## Cajueiro: para aprofundar: perguntas que o gestor faz
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Cajueiro recebeu do VAAR?**
 R$ 4,5 mi de 2023 a 2026 (2025: R$ 1,9 mi · 2026: R$ 2,7 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.432 por aluno: 49º lugar entre as 102 redes do estado (mediana R$ 1.394).
@@ -311,7 +314,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaç
 Nas telas de Cajueiro: [Início](https://edutrilha.com.br/observatorio/municipio/2701308), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701308/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701308/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701308/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701308/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701308/financiamento).
 
 
-## Cajueiro: o que não se sabe
+## Cajueiro: para aprofundar: o que não se sabe
 - Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
 
 ## Cajueiro: como ler o bloco de cada escola
@@ -507,19 +510,25 @@ Escolas que já foram da rede municipal de Cajueiro e não aparecem no Censo de 
 
 ## Cajueiro: de onde vêm os números desta ficha
 Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
-- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
-- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
 - **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
 - **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
-- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
 - **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
 - **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
-- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
-- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
-- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
 - **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
 - **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Indicador Criança Alfabetizada/Inep:** quem produz o dado: Inep, com a avaliação de alfabetização do 2º ano. De onde o EduTrilha tirou: resultados publicados pelo Inep.
@@ -530,11 +539,5 @@ Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: 
 - **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
 - **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
 - **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
-- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
-- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
-- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
-- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
 - **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

@@ -450,8 +450,9 @@ def passado(r: dict, c: dict, p: dict, est: Estado) -> list[str]:
         anos = sorted({x["ano"] for x in lp} & {x["ano"] for x in mt})
         if anos:
             dl, dm = {x["ano"]: x["valor"] for x in lp}, {x["ano"]: x["valor"] for x in mt}
-            out.append(f"- **Aprendizado adequado no {rot} (Saeb, % dos alunos, português / matemática):** "
-                       + " · ".join(f"{a}: {pct(dl[a])} / {pct(dm[a])}" for a in anos) + ".")
+            # componente escrito em cada valor: "66% / 57%" era lido como média (perguntas-teste leves-*:2, 25/12/2026)
+            out.append(f"- **Aprendizado adequado no {rot} (Saeb, % dos alunos, por componente):** "
+                       + " · ".join(f"{a}: português {pct(dl[a])}, matemática {pct(dm[a])}" for a in anos) + ".")
     h = [x for x in p.get("historico", []) if x["ano"] <= 2026 and x["recebido"] is not None]
     if h:
         txt = serie([(x["ano"], x["recebido"]) for x in h], curto)
@@ -883,29 +884,57 @@ def ficha(r: dict, c: dict, p: dict, o: dict | None, est: Estado, data: str, uf_
             partes.extend([f"## {nome}: {t}", *topo, *([com_nome(l) for l in linhas] if nomear else linhas), ""])
     rede = rede or {}
     ctx = rede.get("ctx") or {}
-    sec("como está a rede, em poucas linhas", retrato(r, est))
-    sec("onde ver no Observatório EduTrilha", [f"- **Telas de {nome} no Observatório EduTrilha:** {telas(nome, r['codigo'])}."])
-    sec("deficiências: onde a rede está atrás", deficiencias(r, c, p, est))
-    sec("o que a rede já ganhou com o resultado", ja_ganhou(r, c, p))
-    sec("o VAAR ano a ano", vaar_ano(p) + secoes_rede.vaar_condicoes(rede.get("vaar") or {}))
-    sec("o que aconteceu de 2019 a 2025", passado(r, c, p, est))
-    sec("linha do tempo do município", secoes_rede.linha_do_tempo_txt(rede.get("linha_do_tempo") or []))
-    sec("a rede ano a ano, 2019 a 2025", ano_a_ano(series or {}))
-    sec("Saeb da rede: aprendizado e participação", secoes_rede.saeb_rede_txt(rede.get("saeb") or {}, ctx))
-    sec("professores por vínculo e taxas de transição", secoes_rede.vinculo_txt(ctx) + secoes_rede.transicao_txt(ctx))
-    sec("diretor e questionários do Saeb", secoes_rede.questionarios_txt(ctx))
-    sec("dinheiro da educação: quanto entra e onde vai", secoes_rede.cobertura_txt(rede.get("dinheiro") or {}) + dinheiro(r, c, p, est)
-        + secoes_rede.dinheiro_txt(rede.get("dinheiro") or {}, r["codigo"]))
-    sec("quanto pode entrar a mais por ano (Governança estadual)", governanca_ficha.secao_rede(r["codigo"], r["item"], rede.get("governanca") or {}))
-    sec("oportunidades: o que faz entrar mais dinheiro", oportunidades(p))
-    sec("onde o esforço rende mais (reais por ano para cada aluno alcançado)", esforco(p))
-    sec("escolas da rede: por onde começar", escolas_txt(p, c["linhas"]))
-    sec("PDDE nas escolas da rede", secoes_rede.pdde_escolas_txt(rede.get("pdde_escolas") or {}))
-    sec("o que a prefeitura compra em educação", secoes_rede.compras_txt(rede.get("compras") or {}, r["codigo"]))
-    sec("com quem aprender (perfil parecido, resultado melhor)",
-        pares_txt)
+    cod = r["codigo"]
+    din = rede.get("dinheiro") or {}
+    hist = passado(r, c, p, est)
+    so = lambda *pref: [l for l in hist if l.startswith(tuple("- **" + x for x in pref))]
+    pdin = dinheiro(r, c, p, est)
+    regras_min = [l for l in pdin if "Fonte: Siope." in l]
+    gasto = [l for l in pdin if l.startswith(f"- **{ROTULO['gasto_aluno']}")]
+    vaar_al = [l for l in pdin if l.startswith(f"- **{ROTULO['vaar_aluno']}")]
+    entra = [l for l in pdin if l not in regras_min + gasto + vaar_al]
+
+    def tela(ancora: str, rot: str) -> list[str]:
+        """Primeira linha de cada parte: o lugar exato da tela (roteiro do Panorama da rede, spec 20261225-1630)."""
+        return [f"Na tela: [Panorama da rede, {rot}]({obs(cod, '/plano')}#{ancora})."]
+
+    def parte(t, ancora, rot, linhas, nomear=True):
+        sec(t, tela(ancora, rot) + linhas if linhas else [], nomear)
+
+    # Roteiro da tela (R1 da spec 20261225-1630): Início, Panorama 1 a 4, para aprofundar, escolas.
+    # Início (R1): os números principais do último ano. O PDDE pago e a parte do gasto que paga pessoas vêm para cá também,
+    # porque a busca nem sempre traz a parte 3 (perguntas-teste leves-murici:4 e leves-palmeira:4, 25/12/2026).
+    pdde_l = [l for l in secoes_rede.pdde_escolas_txt(rede.get("pdde_escolas") or {}) if l.startswith("- **PDDE nas escolas municipais")]
+    pess_l = [l.strip()[2:] for l in secoes_rede.dinheiro_txt(din, cod, "vai") if "paga pessoas" in l]
+    sec("Início: como está a rede, em poucas linhas", retrato(r, est) + pdde_l
+        + ([f"- **Parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** {pess_l[0].split(': ', 1)[1]} "
+            "Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: Siconfi, Matriz de Saldos Contábeis."] if pess_l else [])
+        + [f"- **Telas de {nome} no Observatório EduTrilha:** {telas(nome, cod)}."])
+    parte("1.1 Como está o Ideb: a rede ao longo do tempo", "ideb", "1. Como está o Ideb", so("Ideb") + [l for l in hist if l.startswith("- Não há")] + ano_a_ano(series or {}))
+    parte("1.2 Como está o Ideb: as escolas da rede", "ideb", "1. Como está o Ideb", escolas_txt(p, c["linhas"]))
+    parte("2.1 O que ajuda a explicar o Ideb: aprendizado", "explica", "2. O que ajuda a explicar o Ideb",
+          deficiencias(r, c, p, est) + so("Aprendizado adequado") + secoes_rede.saeb_rede_txt(rede.get("saeb") or {}, ctx))
+    parte("2.2 O que ajuda a explicar o Ideb: aprovação e fluxo", "explica", "2. O que ajuda a explicar o Ideb", secoes_rede.transicao_txt(ctx))
+    parte("2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura", "explica", "2. O que ajuda a explicar o Ideb",
+          secoes_rede.vinculo_txt(ctx) + secoes_rede.questionarios_txt(ctx) + outros_txt(c, med_extras or {}))
+    parte("3.1 O impacto no dinheiro: dinheiro que depende do resultado", "dinheiro", "3. O impacto no dinheiro",
+          secoes_rede.cobertura_txt(din) + ja_ganhou(r, c, p) + vaar_al + vaar_ano(p) + so("VAAR"))
+    parte("3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola", "dinheiro", "3. O impacto no dinheiro",
+          secoes_rede.pdde_escolas_txt(rede.get("pdde_escolas") or {}))
+    parte("3.3 O impacto no dinheiro: quanto entra", "dinheiro", "3. O impacto no dinheiro",
+          entra + so("Receita corrente") + secoes_rede.dinheiro_txt(din, cod, "entra"))
+    parte("3.4 O impacto no dinheiro: onde vai", "dinheiro", "3. O impacto no dinheiro",
+          gasto + so("Gasto com educação por aluno") + secoes_rede.dinheiro_txt(din, cod, "vai"))
+    parte("3.5 O impacto no dinheiro: as regras", "dinheiro", "3. O impacto no dinheiro",
+          secoes_rede.vaar_condicoes(rede.get("vaar") or {}) + regras_min)
+    parte("3.6 O impacto no dinheiro: quanto dá para ganhar", "dinheiro", "3. O impacto no dinheiro",
+          governanca_ficha.secao_rede(cod, r["item"], rede.get("governanca") or {}) + oportunidades(p) + esforco(p))
+    parte("4. O que a prefeitura compra em educação", "agindo", "4. O que a prefeitura compra", secoes_rede.compras_txt(rede.get("compras") or {}, cod))
+    # Para aprofundar: o que a tela mostra nas abas de detalhe (Resultados, Rede e profissionais, Demografia, Financiamento).
+    sec("para aprofundar: linha do tempo do município", secoes_rede.linha_do_tempo_txt(rede.get("linha_do_tempo") or []))
+    sec("para aprofundar: com quem aprender (perfil parecido, resultado melhor)", pares_txt)
     cmp_l = comparacao(r, r["parecidos"], est)
-    sec(f"com quem comparar (população parecida em {uf_nome}; não quer dizer resultado melhor)",
+    sec(f"para aprofundar: com quem comparar (população parecida em {uf_nome}; não quer dizer resultado melhor)",
         [f"Redes de {uf_nome} com população parecida com a de {nome}, lado a lado. Parecida em tamanho não quer dizer melhor: "
          f"para saber quem está à frente de {nome}, ver 'com quem aprender'. No Observatório EduTrilha, a tela Comparar põe as redes lado a lado.", ""] + cmp_l if cmp_l else [])
     pos = []
@@ -918,11 +947,10 @@ def ficha(r: dict, c: dict, p: dict, o: dict | None, est: Estado, data: str, uf_
                      else f"{ordinal(pp[0])} de {pp[1]}{'' if d else ', do maior para o menor'}")
             ref = (f"{sum(1 for x in est.valores(k) if x > 0)} das {est.n} redes perderam" if k == "perda_aluno" else f"mediana {valor_fmt(k, med)}")
             pos.append(f"- **{rot}:** {valor_fmt(k, v)}; {lugar}; {ref}. Fonte: {fonte}.{nota_100(k, v)}{marca_conferir(r, k)}")
-    sec(f"posição entre as redes municipais de {uf_nome}", pos)
-    sec("quem oferece a educação no município", oferta_txt(o))
-    sec("outros indicadores (professores, trajetória dos alunos, o município)", outros_txt(c, med_extras or {}))
-    sec("perguntas que o gestor faz", perguntas(r, c, p, est, [(t[2], t[1]) for t in pares]), nomear=False)
-    sec("o que não se sabe", nao_se_sabe(r))
+    sec(f"para aprofundar: posição entre as redes municipais de {uf_nome}", pos)
+    sec("para aprofundar: quem oferece a educação no município", oferta_txt(o))
+    sec("para aprofundar: perguntas que o gestor faz", perguntas(r, c, p, est, [(t[2], t[1]) for t in pares]), nomear=False)
+    sec("para aprofundar: o que não se sabe", nao_se_sabe(r))
     blocos = escolas_secao(r, p, escolas or {}, censo or {}, extra_esc)
     sec("como ler o bloco de cada escola", LEGENDA_ESCOLAS if blocos else [], nomear=False)
     sec("cada escola da rede", blocos, nomear=False)

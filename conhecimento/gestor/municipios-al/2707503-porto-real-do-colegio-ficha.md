@@ -1,53 +1,19 @@
 # Porto Real do Colégio (AL): ficha da rede municipal
 Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
-## Porto Real do Colégio: como está a rede, em poucas linhas
+## Porto Real do Colégio: Início: como está a rede, em poucas linhas
 - **Porto Real do Colégio, em uma frase:** Ideb dos anos iniciais entre os mais altos do estado (7,1); subiu desde 2019; VAAR por aluno acima da mediana. A maior oportunidade de dinheiro estimada é Fundeb: vagas de pré-escola (R$ 798 mil a R$ 1,0 mi por ano).
 - **Porto Real do Colégio, rede:** 3.176 matrículas na rede municipal (Censo Escolar 2025); 2.455 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 20.082 habitantes (Censo 2022).
 - **Onde Porto Real do Colégio se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); mudança do Ideb anos iniciais, 2019 a 2025, +2,3 (11º de 101); aulas com formação adequada, anos iniciais, 88% (13º de 102); aprendizado adequado no 5º ano, 80% (18º de 102).
 - **Onde Porto Real do Colégio mais precisa avançar:** Ideb anos finais (100º de 101); distorção idade-série no fundamental (98º de 102); aprendizado adequado no 9º ano (95º de 102). Lista completa em 'deficiências'.
-
-## Porto Real do Colégio: onde ver no Observatório EduTrilha
+- **Porto Real do Colégio, PDDE nas escolas municipais em 2025:** R$ 151 mil pagos a 12 de 20 escolas; R$ 37 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Porto Real do Colégio, parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** 2022: 71,5% · 2023: 62,8% · 2024: 66,9% · 2025: 63,2%. Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
 - **Telas de Porto Real do Colégio no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2707503), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707503/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707503/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707503/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707503/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707503/financiamento).
 
-## Porto Real do Colégio: deficiências: onde a rede está atrás
-- **Porto Real do Colégio, fora do VAAR em 2027:** falta cumprir condição de habilitação; o valor fica em jogo até cumprir.
-- **Porto Real do Colégio, pré-escola, que é obrigatória:** 81% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
-- **Porto Real do Colégio, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
-  - Ideb anos finais: 3,8, 100º de 101; mediana 5,0.
-  - Distorção idade-série no fundamental: 16,8%, 98º de 102; mediana 8,6%.
-  - Aprendizado adequado no 9º ano: 13%, 95º de 102; mediana 24%.
-  - Crianças de 4 e 5 anos na pré-escola: 81%, 89º de 102; mediana 91%.
-  - Aulas com formação adequada, anos finais: 44%, 69º de 102; mediana 50%.
-  - Crianças de 0 a 3 anos na creche: 42%, 63º de 102; mediana 46%.
-  - Mudança do Ideb anos finais, 2019 a 2025: +0,6, 57º de 100; mediana +0,7.
-
-## Porto Real do Colégio: o que a rede já ganhou com o resultado
-- **Porto Real do Colégio, recebeu do VAAR de 2023 a 2026:** R$ 4,5 mi (valores do FNDE; 2026 é o previsto).
-- **Porto Real do Colégio, recebeu em 2025 e 2026:** R$ 3,8 mi; por aluno, R$ 1.543.
-- **Porto Real do Colégio, por ano, isso é 3,0% do gasto com educação de 2025.**
-- **Porto Real do Colégio, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
-
-## Porto Real do Colégio: o VAAR ano a ano
-- **Porto Real do Colégio, VAAR em 2024:** entrou R$ 726 mil (FNDE).
-- **Porto Real do Colégio, VAAR em 2025:** entrou R$ 1,5 mi (FNDE).
-- **Porto Real do Colégio, VAAR em 2026:** entrou R$ 2,3 mi (previsto pelo FNDE).
-- **Porto Real do Colégio, VAAR em 2027:** em jogo R$ 385 mil a R$ 411 mil, se cumprir a condição.
-- **Porto Real do Colégio, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 3,39 no indicador do Inep.
-- **Porto Real do Colégio, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 2,38 no indicador do Inep.
-- **Porto Real do Colégio, VAAR de 2027, condições:** zerada por uma condição, sem melhorar a aprendizagem; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem caiu 0,66 no indicador do Inep.
-- **Porto Real do Colégio, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
-
-## Porto Real do Colégio: o que aconteceu de 2019 a 2025
+## Porto Real do Colégio: 1.1 Como está o Ideb: a rede ao longo do tempo
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2707503/plano#ideb).
 - **Porto Real do Colégio, Ideb dos anos iniciais:** 2019: 4,8 · 2021: 4,7 · 2023: 7,5 · 2025: 7,1. De 2019 a 2025, +2,3 ponto; a mediana das redes do estado mudou +1,1.
 - **Porto Real do Colégio, Ideb dos anos finais:** 2019: 3,2 · 2021: 4,0 · 2023: 4,9 · 2025: 3,8. De 2019 a 2025, +0,6 ponto; a mediana das redes do estado mudou +0,7.
-- **Porto Real do Colégio, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 31% / 30% · 2021: 37% / 33% · 2023: 76% / 79% · 2025: 80% / 79%.
-- **Porto Real do Colégio, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 12% / 6% · 2021: 13% / 5% · 2023: 33% / 30% · 2025: 20% / 7%.
-- **Porto Real do Colégio, VAAR recebido (FNDE; 2026 é o previsto):** 2024: R$ 726 mil · 2025: R$ 1,5 mi · 2026: R$ 2,3 mi.
-- **Porto Real do Colégio, gasto com educação por aluno, em reais de 2025:** R$ 7.429 em 2019 e R$ 19.565 em 2025 (+163% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Porto Real do Colégio, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 3.242 em 2019 e R$ 5.663 em 2025 (+75%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-
-## Porto Real do Colégio: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Porto Real do Colégio, matrículas na rede municipal:** 2019: 3.229 · 2020: 3.103 · 2021: 3.146 · 2022: 2.919 · 2023: 3.040 · 2024: 3.085 · 2025: 3.176.
 - **Porto Real do Colégio, matrículas nos anos iniciais (rede municipal):** 2019: 1.244 · 2020: 1.187 · 2021: 1.163 · 2022: 1.169 · 2023: 1.091 · 2024: 1.085 · 2025: 1.086.
@@ -65,7 +31,34 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Porto Real do Colégio, escolas da rede municipal:** 2019: 23 · 2020: 23 · 2021: 23 · 2022: 23 · 2023: 21 · 2024: 21 · 2025: 21.
 - **Porto Real do Colégio, turmas da rede municipal:** 2019: 144 · 2020: 147 · 2021: 148 · 2022: 133 · 2023: 140 · 2024: 136 · 2025: 144.
 
-## Porto Real do Colégio: Saeb da rede: aprendizado e participação
+## Porto Real do Colégio: 1.2 Como está o Ideb: as escolas da rede
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2707503/plano#ideb).
+- **Porto Real do Colégio, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 9 de 10 (90%). Subiram desde 2023: 7 de 9.
+- **Porto Real do Colégio, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 2 (0%). Subiram desde 2023: 1 de 2.
+
+Escolas de Porto Real do Colégio pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
+- **Porto Real do Colégio, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Dep Jose de Oliveira Costa (5º ano português, faltam 4,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707503/plano) mostra as escolas por grupo.
+- **Porto Real do Colégio, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal de Educacao Basica Dep Jose de Oliveira Costa (5º ano matemática, faltam 5,2).
+- **Porto Real do Colégio, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Educacao Basica Professora Antonia Rosa (9º ano português, faltam 30,5; 9º ano matemática, faltam 50,0); Escola Municipal de Ensino Fundamental Prof Ernani de Figueiredo Magalhaes (9º ano português, faltam 49,8; 9º ano matemática, faltam 63,9).
+- **Porto Real do Colégio, já no adequado** (média no adequado ou acima): 9 escolas. Escola Municipal de Educacao Basica Aristides Farias dos Santos (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Dr Jaime Lustosa de Altavila (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Dr Julio Florencio Filho (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Maria Rosa de Jesus (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Pe Hildebrando Mendes Costa (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Presidente Tancredo de Almeida Neves (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Antonia Rosa (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Prof Ernani de Figueiredo Magalhaes (5º ano português; 5º ano matemática); Escola Municipalde Educacao Basica Jose Izidorio da Silva (5º ano português; 5º ano matemática).
+- **Porto Real do Colégio, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707503/plano) mostra as escolas por grupo.
+
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
+
+## Porto Real do Colégio: 2.1 O que ajuda a explicar o Ideb: aprendizado
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2707503/plano#explica).
+- **Porto Real do Colégio, fora do VAAR em 2027:** falta cumprir condição de habilitação; o valor fica em jogo até cumprir.
+- **Porto Real do Colégio, pré-escola, que é obrigatória:** 81% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
+- **Porto Real do Colégio, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Ideb anos finais: 3,8, 100º de 101; mediana 5,0.
+  - Distorção idade-série no fundamental: 16,8%, 98º de 102; mediana 8,6%.
+  - Aprendizado adequado no 9º ano: 13%, 95º de 102; mediana 24%.
+  - Crianças de 4 e 5 anos na pré-escola: 81%, 89º de 102; mediana 91%.
+  - Aulas com formação adequada, anos finais: 44%, 69º de 102; mediana 50%.
+  - Crianças de 0 a 3 anos na creche: 42%, 63º de 102; mediana 46%.
+  - Mudança do Ideb anos finais, 2019 a 2025: +0,6, 57º de 100; mediana +0,7.
+- **Porto Real do Colégio, aprendizado adequado no 5º ano (Saeb, % dos alunos, por componente):** 2019: português 31%, matemática 30% · 2021: português 37%, matemática 33% · 2023: português 76%, matemática 79% · 2025: português 80%, matemática 79%.
+- **Porto Real do Colégio, aprendizado adequado no 9º ano (Saeb, % dos alunos, por componente):** 2019: português 12%, matemática 6% · 2021: português 13%, matemática 5% · 2023: português 33%, matemática 30% · 2025: português 20%, matemática 7%.
 - **Porto Real do Colégio, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 30% · 2021: 37% · 2023: 76% · 2025: 80%.
 - **Porto Real do Colégio, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 30% · 2021: 33% · 2023: 79% · 2025: 79%.
 - **Porto Real do Colégio, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 12% · 2021: 13% · 2023: 33% · 2025: 20%.
@@ -76,27 +69,54 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - 9º ano: 2019: 88,8% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 91,7% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 95,3% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 95,9% dos alunos, 0 de 3 escolas abaixo de 80%.
   - ensino médio: 2019: 94,6% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 81,5% dos alunos, 1 de 2 escolas abaixo de 80% · 2023: 97,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 98,2% dos alunos, 0 de 3 escolas abaixo de 80%.
 
-## Porto Real do Colégio: professores por vínculo e taxas de transição
+## Porto Real do Colégio: 2.2 O que ajuda a explicar o Ideb: aprovação e fluxo
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2707503/plano#explica).
+- **Porto Real do Colégio, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 96,2%, repetência 1,7%, evasão 2,1%, migração para a EJA 0,0% (em 2018 para 2019: promoção 87,2%, repetência 10,9%, evasão 1,8%, migração para a EJA 0,1%).
+  - anos finais: 2021 para 2022: promoção 86,8%, repetência 5,2%, evasão 7,4%, migração para a EJA 0,6% (em 2018 para 2019: promoção 73,5%, repetência 15,7%, evasão 7,9%, migração para a EJA 2,9%).
+  - ensino médio: 2021 para 2022: promoção 82,0%, repetência 3,2%, evasão 13,1%, migração para a EJA 1,7% (em 2018 para 2019: promoção 85,4%, repetência 4,5%, evasão 8,6%, migração para a EJA 1,5%).
+
+## Porto Real do Colégio: 2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2707503/plano#explica).
 - **Porto Real do Colégio, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
   - toda a educação básica: 2019: efetivos 80%, temporários 19% · 2020: efetivos 76%, temporários 20% · 2021: efetivos 72%, temporários 20% · 2022: efetivos 69%, temporários 26% · 2023: efetivos 65%, temporários 33% · 2024: efetivos 62%, temporários 33% · 2025: efetivos 67%, temporários 26%.
   - creche: 2019: efetivos 79%, temporários 21% · 2020: efetivos 87%, temporários 13% · 2021: efetivos 64%, temporários 9% · 2022: efetivos 74%, temporários 15% · 2023: efetivos 78%, temporários 22% · 2024: efetivos 60%, temporários 24% · 2025: efetivos 55%, temporários 29%.
   - pré-escola: 2019: efetivos 85%, temporários 15% · 2020: efetivos 83%, temporários 17% · 2021: efetivos 81%, temporários 16% · 2022: efetivos 85%, temporários 11% · 2023: efetivos 63%, temporários 33% · 2024: efetivos 64%, temporários 32% · 2025: efetivos 72%, temporários 28%.
   - anos iniciais: 2019: efetivos 75%, temporários 19% · 2020: efetivos 61%, temporários 24% · 2021: efetivos 73%, temporários 16% · 2022: efetivos 59%, temporários 33% · 2023: efetivos 60%, temporários 36% · 2024: efetivos 64%, temporários 33% · 2025: efetivos 74%, temporários 19%.
   - anos finais: 2019: efetivos 84%, temporários 16% · 2020: efetivos 78%, temporários 22% · 2021: efetivos 72%, temporários 28% · 2022: efetivos 66%, temporários 34% · 2023: efetivos 63%, temporários 37% · 2024: efetivos 64%, temporários 34% · 2025: efetivos 76%, temporários 19%.
-- **Porto Real do Colégio, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
-  - anos iniciais: 2021 para 2022: promoção 96,2%, repetência 1,7%, evasão 2,1%, migração para a EJA 0,0% (em 2018 para 2019: promoção 87,2%, repetência 10,9%, evasão 1,8%, migração para a EJA 0,1%).
-  - anos finais: 2021 para 2022: promoção 86,8%, repetência 5,2%, evasão 7,4%, migração para a EJA 0,6% (em 2018 para 2019: promoção 73,5%, repetência 15,7%, evasão 7,9%, migração para a EJA 2,9%).
-  - ensino médio: 2021 para 2022: promoção 82,0%, repetência 3,2%, evasão 13,1%, migração para a EJA 1,7% (em 2018 para 2019: promoção 85,4%, repetência 4,5%, evasão 8,6%, migração para a EJA 1,5%).
-
-## Porto Real do Colégio: diretor e questionários do Saeb
 - **Porto Real do Colégio, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
   - Escolas com diretor há menos de 2 anos na escola: 2019: 10% (10 respostas) · 2021: 10% (10 respostas) · 2023: 0% (5 respostas) · 2025: 0% (11 respostas).
   - Escolas com Conselho Escolar: 2019: 80% (10 respostas) · 2021: 73% (11 respostas) · 2023: 67% (6 respostas) · 2025: 91% (11 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (10 respostas) · 2021: 0% (11 respostas) · 2023: 0% (6 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 35% (26 respostas) · 2021: 71% (24 respostas) · 2023: 50% (8 respostas) · 2025: 90% (10 respostas).
   - Professores há menos de 3 anos na escola: 2019: 19% (26 respostas) · 2021: 17% (24 respostas) · 2025: 20% (10 respostas).
+- **Porto Real do Colégio, dinheiro**
+  - Gasto por aluno na creche (2025): R$ 13.888; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 3.627; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 20.810; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com educação, % do PIB do município (2023): 10,1%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
+- **Porto Real do Colégio, professores**
+  - Salário médio de professor, 40 horas (2025): R$ 5.341; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Formação adequada, educação infantil (2025): 82,1%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
+  - Professores sem curso superior, anos iniciais (2025): 11,9%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
+- **Porto Real do Colégio, trajetória dos alunos**
+  - Distorção idade-série, anos iniciais (2025): 6,5%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Distorção idade-série, anos finais (2025): 28,8%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Participação na avaliação da alfabetização (2025): 97,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
+  - Crianças de 6 a 14 anos na escola (2022): 98,9%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos na escola (2022): 79,4%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos no ensino médio (2022): 56,2%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
+- **Porto Real do Colégio, o município**
+  - Renda por pessoa, mediana (2022): R$ 403; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
+  - PIB por habitante (2023): R$ 14.657; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
+  - Adultos com curso superior (2022): 5,8%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Adultos sem o fundamental completo (2022): 63,1%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Domicílios com internet (2022): 74,2%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Frequência escolar acompanhada no Bolsa Família (2026): 62,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
+  - População rural (2022): 53,5%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
-## Porto Real do Colégio: dinheiro da educação: quanto entra e onde vai
+## Porto Real do Colégio: 3.1 O impacto no dinheiro: dinheiro que depende do resultado
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2707503/plano#dinheiro).
 - **Porto Real do Colégio, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
   - Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 1,5 mi em 2025, cerca de 3 de cada 100 reais do Fundeb que ela teve no ano. É gasto como o resto do Fundeb: só na educação básica da rede.
   - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 4,4 mi em 2027 (estimativa, com o índice ainda preliminar), ou 38 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
@@ -107,15 +127,28 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Porto Real do Colégio, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 7,1 mi (empenhada: R$ 69,2 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 151 mil para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
 - **Porto Real do Colégio, receitas, o que temos e o que falta:** Do total de referência, 78% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios); o resto foi pago com outras fontes. Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 43,4 mi; salário-educação, R$ 1,8 mi; programas do FNDE, R$ 897 mil; Estado, R$ 180 mil; convênios com a União, R$ 90 mil; rendimentos de aplicação, R$ 1,7 mi. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 62,5 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 62,5 mi). Saldo com que 2025 começou: R$ 4,7 mi de dinheiro carimbado para a educação em caixa em 31/12/2024, dos quais R$ 9,2 mi de precatórios; parte já tinha destino em contas a pagar. A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: o que foi pago em cada contrato.
 - **Porto Real do Colégio, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
-- **Porto Real do Colégio, gasto com educação por aluno (2025):** R$ 19.565 (total R$ 62,1 mi); mediana do estado R$ 13.677.
+- **Porto Real do Colégio, recebeu do VAAR de 2023 a 2026:** R$ 4,5 mi (valores do FNDE; 2026 é o previsto).
+- **Porto Real do Colégio, recebeu em 2025 e 2026:** R$ 3,8 mi; por aluno, R$ 1.543.
+- **Porto Real do Colégio, por ano, isso é 3,0% do gasto com educação de 2025.**
+- **Porto Real do Colégio, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
+- **Porto Real do Colégio, VAAR por aluno, 2025 e 2026:** R$ 1.543; mediana do estado R$ 1.394.
+- **Porto Real do Colégio, VAAR em 2024:** entrou R$ 726 mil (FNDE).
+- **Porto Real do Colégio, VAAR em 2025:** entrou R$ 1,5 mi (FNDE).
+- **Porto Real do Colégio, VAAR em 2026:** entrou R$ 2,3 mi (previsto pelo FNDE).
+- **Porto Real do Colégio, VAAR em 2027:** em jogo R$ 385 mil a R$ 411 mil, se cumprir a condição.
+- **Porto Real do Colégio, VAAR recebido (FNDE; 2026 é o previsto):** 2024: R$ 726 mil · 2025: R$ 1,5 mi · 2026: R$ 2,3 mi.
+
+## Porto Real do Colégio: 3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2707503/plano#dinheiro).
+- **Porto Real do Colégio, PDDE nas escolas municipais em 2025:** R$ 151 mil pagos a 12 de 20 escolas; R$ 37 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+
+## Porto Real do Colégio: 3.3 O impacto no dinheiro: quanto entra
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2707503/plano#dinheiro).
 - **Porto Real do Colégio, Fundeb por aluno (2025):** R$ 13.658 (total R$ 43,4 mi); mediana do estado R$ 11.716.
 - **Porto Real do Colégio, receita corrente por habitante (2025):** R$ 5.663 (total R$ 113,7 mi); mediana do estado R$ 8.447.
-- **Porto Real do Colégio, VAAR por aluno, 2025 e 2026:** R$ 1.543; mediana do estado R$ 1.394.
 - **Porto Real do Colégio, Fundeb como parte da receita corrente da prefeitura (2025):** 38%. É quanto a educação pesa no caixa do município.
 - **Porto Real do Colégio, repasses do FNDE por aluno (2025):** R$ 799 (merenda, transporte, salário-educação).
-- **Porto Real do Colégio, aplicado em educação, % dos impostos (2025):** 25,1%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Porto Real do Colégio, Fundeb pago aos profissionais (2025):** 71,3%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Porto Real do Colégio, Fundeb que sobrou no ano (2025):** 4,8%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Porto Real do Colégio, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 3.242 em 2019 e R$ 5.663 em 2025 (+75%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Porto Real do Colégio, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2707503/financiamento#secao-receita_msc).
 - **Porto Real do Colégio, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 13,7 mi · 2022: R$ 15,5 mi · 2023: R$ 15,6 mi · 2024: R$ 20,2 mi · 2025: R$ 23,1 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -130,6 +163,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 231 mil · 2022: R$ 263 mil · 2023: R$ 193 mil · 2024: R$ 256 mil · 2025: R$ 151 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 10.140 · 2022: R$ 3.240; a conferir: 2022, menos que um terço do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Porto Real do Colégio, Fundeb que entrou em 2025:** R$ 43,4 mi (R$ 23,1 mi da cota do município mais R$ 20,3 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Porto Real do Colégio, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+
+## Porto Real do Colégio: 3.4 O impacto no dinheiro: onde vai
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2707503/plano#dinheiro).
+- **Porto Real do Colégio, gasto com educação por aluno (2025):** R$ 19.565 (total R$ 62,1 mi); mediana do estado R$ 13.677.
+- **Porto Real do Colégio, gasto com educação por aluno, em reais de 2025:** R$ 7.429 em 2019 e R$ 19.565 em 2025 (+163% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Porto Real do Colégio, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 28,9 mi · 2022: R$ 20,1 mi · 2023: R$ 23,0 mi · 2024: R$ 31,1 mi · 2025: R$ 41,9 mi.
   - Gasto com pré-escola: 2021: R$ 982 mil · 2022: R$ 1,1 mi · 2023: R$ 506 mil · 2024: R$ 1,6 mi · 2025: R$ 1,5 mi; a conferir: 2024, mais que o triplo do ano anterior.
@@ -160,19 +199,27 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Parte da despesa com educação que paga pessoas: 2022: 71,5% · 2023: 62,8% · 2024: 66,9% · 2025: 63,2%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,1% · 2023: 3,4% · 2024: 1,3% · 2025: 11,4%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.343 · 2022: R$ 8.406 · 2023: R$ 9.803 · 2024: R$ 17.882 · 2025: R$ 19.565.
-- **Porto Real do Colégio, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
 - **Porto Real do Colégio, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 315 mil e a rede declarou R$ 509 mil: R$ 194 mil saíram do caixa da prefeitura (38%); 2022, a União mandou R$ 346 mil e a rede declarou R$ 726 mil: R$ 379 mil saíram do caixa da prefeitura (52%); 2023, a União mandou R$ 478 mil e a rede declarou R$ 916 mil: R$ 438 mil saíram do caixa da prefeitura (48%); 2024, a União mandou R$ 650 mil e a rede declarou R$ 1,1 mi: R$ 486 mil saíram do caixa da prefeitura (43%); 2025, a União mandou R$ 691 mil e a rede declarou R$ 618 mil: a rede declarou menos do que a União mandou (a conferir).
 - **Porto Real do Colégio, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 131 mil e a rede declarou R$ 58 mil: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 252 mil e a rede declarou R$ 304 mil: R$ 52 mil saíram do caixa da prefeitura (17%); 2023, a União mandou R$ 189 mil e a rede declarou R$ 176 mil: a rede declarou menos do que a União mandou (a conferir); 2024, a União mandou R$ 123 mil e a rede declarou R$ 163 mil: R$ 40 mil saíram do caixa da prefeitura (24%); 2025, a União mandou R$ 206 mil e a rede declarou R$ 197 mil: a rede declarou menos do que a União mandou (a conferir).
 - **Porto Real do Colégio, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
-## Porto Real do Colégio: quanto pode entrar a mais por ano (Governança estadual)
+## Porto Real do Colégio: 3.5 O impacto no dinheiro: as regras
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2707503/plano#dinheiro).
+- **Porto Real do Colégio, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 3,39 no indicador do Inep.
+- **Porto Real do Colégio, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 2,38 no indicador do Inep.
+- **Porto Real do Colégio, VAAR de 2027, condições:** zerada por uma condição, sem melhorar a aprendizagem; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem caiu 0,66 no indicador do Inep.
+- **Porto Real do Colégio, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
+- **Porto Real do Colégio, aplicado em educação, % dos impostos (2025):** 25,1%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Porto Real do Colégio, Fundeb pago aos profissionais (2025):** 71,3%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Porto Real do Colégio, Fundeb que sobrou no ano (2025):** 4,8%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+
+## Porto Real do Colégio: 3.6 O impacto no dinheiro: quanto dá para ganhar
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2707503/plano#dinheiro).
 - **Porto Real do Colégio, quanto pode entrar a mais por ano:** cerca de R$ 398 mil, 0,6% do que a rede gastou com educação em 2025. Partes: VAAR R$ 398 mil; ICMS nada (a nota já está na média ou acima); PDDE nada travado. Por quê: fora do VAAR em 2027 (condição não cumprida). Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
 - **Porto Real do Colégio, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,602 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 584 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Porto Real do Colégio, saldo do resultado no mapa da Governança estadual:** ganha R$ 2,5 mi por ano (+4,0% do gasto com educação, faixa "ganha de 2% a 4%"). A conta soma o VAAR por ano (ganha R$ 1,9 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Porto Real do Colégio, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
-
-## Porto Real do Colégio: oportunidades: o que faz entrar mais dinheiro
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **Porto Real do Colégio, VAAR de 2027.** Em 2027, a rede ficou sem VAAR por não reduzir a desigualdade de aprendizagem (condição III). Com a condição cumprida, entrariam entre R$ 390 mil e R$ 410 mil: é o que está em jogo no próximo ciclo. Cumprir essa condição vem antes de qualquer nota, porque é ela que libera o resto.
 - **Porto Real do Colégio, ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 277 mil por ano).** No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano.
 - **Porto Real do Colégio, ICMS educacional: Ideb do 5º e do 9º ano (R$ 55 mil a R$ 69 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano.
@@ -180,23 +227,8 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Porto Real do Colégio, Fundeb: vagas de pré-escola (R$ 798 mil a R$ 1,0 mi por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 115 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 800 mil e R$ 1,0 milhão por ano. É receita, não sobra: a vaga também tem custo.
 - **Porto Real do Colégio, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor.
 
-## Porto Real do Colégio: escolas da rede: por onde começar
-- **Porto Real do Colégio, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 9 de 10 (90%). Subiram desde 2023: 7 de 9.
-- **Porto Real do Colégio, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 2 (0%). Subiram desde 2023: 1 de 2.
-
-Escolas de Porto Real do Colégio pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Porto Real do Colégio, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Dep Jose de Oliveira Costa (5º ano português, faltam 4,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707503/plano) mostra as escolas por grupo.
-- **Porto Real do Colégio, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal de Educacao Basica Dep Jose de Oliveira Costa (5º ano matemática, faltam 5,2).
-- **Porto Real do Colégio, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Educacao Basica Professora Antonia Rosa (9º ano português, faltam 30,5; 9º ano matemática, faltam 50,0); Escola Municipal de Ensino Fundamental Prof Ernani de Figueiredo Magalhaes (9º ano português, faltam 49,8; 9º ano matemática, faltam 63,9).
-- **Porto Real do Colégio, já no adequado** (média no adequado ou acima): 9 escolas. Escola Municipal de Educacao Basica Aristides Farias dos Santos (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Dr Jaime Lustosa de Altavila (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Dr Julio Florencio Filho (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Maria Rosa de Jesus (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Pe Hildebrando Mendes Costa (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Presidente Tancredo de Almeida Neves (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Antonia Rosa (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Prof Ernani de Figueiredo Magalhaes (5º ano português; 5º ano matemática); Escola Municipalde Educacao Basica Jose Izidorio da Silva (5º ano português; 5º ano matemática).
-- **Porto Real do Colégio, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707503/plano) mostra as escolas por grupo.
-
-O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
-
-## Porto Real do Colégio: PDDE nas escolas da rede
-- **Porto Real do Colégio, PDDE nas escolas municipais em 2025:** R$ 151 mil pagos a 12 de 20 escolas; R$ 37 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-
-## Porto Real do Colégio: o que a prefeitura compra em educação
+## Porto Real do Colégio: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2707503/plano#agindo).
 - **Porto Real do Colégio, compras de educação publicadas, de 2024 a 2026:** 7 compras, R$ 2,6 mi no total. Fonte: [PNCP, Portal Nacional de Contratações Públicas](https://pncp.gov.br/), onde a prefeitura publica as compras; a lista completa está no [Panorama da rede, O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2707503/plano#agindo).
   - Por tipo: software: educação, R$ 1,6 mi (2 compras); formação de professores, R$ 962 mil (2 compras); programa pedagógico, R$ 44 mil (3 compras).
 - **Porto Real do Colégio, maiores compras de educação:**
@@ -209,7 +241,7 @@ O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb,
   - 2025, programa pedagógico: R$ 6 mil, dispensa, fornecedor COMERCIAL E CONVENIENCIA BMF LTDA. Contratação de empresa para aquisição de material pedagógico para as salas de recursos multifuncionais da secretaria municipal de educação.
 - **Porto Real do Colégio, cuidado ao ler as compras:** Valor homologado ou contratado, não o que foi pago. PNCP: todas as prefeituras, de 2023 em diante (antes de 2024 a publicação não era obrigatória, então faltam compras). Maceió também pelo portal da prefeitura, desde 2019. Pessoa física aparece sem nome. Por aluno: o valor dividido pelas matrículas da rede municipal. Compra é o que foi contratado; não diz se o material chegou nem se foi usado.
 
-## Porto Real do Colégio: com quem aprender (perfil parecido, resultado melhor)
+## Porto Real do Colégio: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Porto Real do Colégio que estão à frente de Porto Real do Colégio em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
 - **Porto Real do Colégio, com quem aprender em Ideb anos finais** (Porto Real do Colégio: 3,8): Campo Grande está à frente, com 6,7 (1.244 alunos no VAAR, renda domiciliar média por pessoa R$ 550); Belo Monte está à frente, com 6,6 (1.156 alunos no VAAR, renda domiciliar média por pessoa R$ 553).
@@ -217,7 +249,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Porto Real do Colé
 - **Porto Real do Colégio, com quem aprender em aprendizado adequado no 9º ano** (Porto Real do Colégio: 13%): Campo Grande está à frente, com 75% (1.244 alunos no VAAR, renda domiciliar média por pessoa R$ 550); Belo Monte está à frente, com 68% (1.156 alunos no VAAR, renda domiciliar média por pessoa R$ 553).
 - **Porto Real do Colégio, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Porto Real do Colégio: 81%): Poço das Trincheiras está à frente, com 108% (2.493 alunos no VAAR, renda domiciliar média por pessoa R$ 510); Flexeiras está à frente, com 108% (1.898 alunos no VAAR, renda domiciliar média por pessoa R$ 656). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
-## Porto Real do Colégio: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+## Porto Real do Colégio: para aprofundar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Porto Real do Colégio, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Porto Real do Colégio, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2707503/2705705) põe as redes lado a lado.
 
 - **Olho d'Água das Flores, comparada com Porto Real do Colégio** (3.237 alunos contados no VAAR; Porto Real do Colégio tem 2.455): Ideb anos iniciais 6,2 (Porto Real do Colégio: 7,1); Ideb anos finais 4,7 (Porto Real do Colégio: 3,8); aprendizado adequado no 5º ano 51% (Porto Real do Colégio: 80%); alunos alfabetizados no 2º ano 59% (Porto Real do Colégio: 76%); gasto com educação por aluno R$ 13.007 (Porto Real do Colégio: R$ 19.565); VAAR por aluno, 2025 e 2026 R$ 1.632 (Porto Real do Colégio: R$ 1.543); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Porto Real do Colégio: R$ 0). Lado a lado no Observatório: [Porto Real do Colégio e Olho d'Água das Flores](https://edutrilha.com.br/observatorio/comparar/2707503/2705705).
@@ -225,7 +257,7 @@ Redes de Alagoas com população parecida com a de Porto Real do Colégio, lado 
 - **Boca da Mata, comparada com Porto Real do Colégio** (3.011 alunos contados no VAAR; Porto Real do Colégio tem 2.455): Ideb anos iniciais 6,2 (Porto Real do Colégio: 7,1); Ideb anos finais 5,1 (Porto Real do Colégio: 3,8); aprendizado adequado no 5º ano 57% (Porto Real do Colégio: 80%); alunos alfabetizados no 2º ano 88% (Porto Real do Colégio: 76%); gasto com educação por aluno R$ 11.291 (Porto Real do Colégio: R$ 19.565); VAAR por aluno, 2025 e 2026 R$ 2.098 (Porto Real do Colégio: R$ 1.543); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Porto Real do Colégio: R$ 0). Lado a lado no Observatório: [Porto Real do Colégio e Boca da Mata](https://edutrilha.com.br/observatorio/comparar/2707503/2701001).
 - **Mediana das redes municipais do estado, para comparar com Porto Real do Colégio:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
-## Porto Real do Colégio: posição entre as redes municipais de Alagoas
+## Porto Real do Colégio: para aprofundar: posição entre as redes municipais de Alagoas
 - **Porto Real do Colégio, Ideb anos iniciais (2025):** 7,1; 19º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Porto Real do Colégio, mudança do Ideb anos iniciais, 2019 a 2025:** +2,3; 11º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Porto Real do Colégio, Ideb anos finais (2025):** 3,8; 100º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
@@ -248,38 +280,12 @@ Redes de Alagoas com população parecida com a de Porto Real do Colégio, lado 
 - **Porto Real do Colégio, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 571; 91º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Porto Real do Colégio, pessoas no CadÚnico:** 78%; 56º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
-## Porto Real do Colégio: quem oferece a educação no município
+## Porto Real do Colégio: para aprofundar: quem oferece a educação no município
 - **Porto Real do Colégio, matrículas (2025):** 5.144 no município; rede municipal 62%, estadual 26%, federal 0%, privada 12%.
 - **Porto Real do Colégio, escolas (2025):** 26 no município; rede municipal 81%, estadual 12%, federal 0%, privada 8%.
 - **Porto Real do Colégio, professores (2025):** 273 no município; rede municipal 58%, estadual 28%, federal 0%, privada 14%.
 
-## Porto Real do Colégio: outros indicadores (professores, trajetória dos alunos, o município)
-- **Porto Real do Colégio, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 13.888; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno na pré-escola (2025): R$ 3.627; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno no fundamental (2025): R$ 20.810; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto com educação, % do PIB do município (2023): 10,1%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
-- **Porto Real do Colégio, professores**
-  - Salário médio de professor, 40 horas (2025): R$ 5.341; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
-  - Formação adequada, educação infantil (2025): 82,1%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
-  - Professores sem curso superior, anos iniciais (2025): 11,9%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
-- **Porto Real do Colégio, trajetória dos alunos**
-  - Distorção idade-série, anos iniciais (2025): 6,5%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Distorção idade-série, anos finais (2025): 28,8%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Participação na avaliação da alfabetização (2025): 97,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
-  - Crianças de 6 a 14 anos na escola (2022): 98,9%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos na escola (2022): 79,4%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos no ensino médio (2022): 56,2%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
-- **Porto Real do Colégio, o município**
-  - Renda por pessoa, mediana (2022): R$ 403; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
-  - PIB por habitante (2023): R$ 14.657; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
-  - Adultos com curso superior (2022): 5,8%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Adultos sem o fundamental completo (2022): 63,1%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Domicílios com internet (2022): 74,2%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Frequência escolar acompanhada no Bolsa Família (2026): 62,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
-  - População rural (2022): 53,5%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
-
-## Porto Real do Colégio: perguntas que o gestor faz
+## Porto Real do Colégio: para aprofundar: perguntas que o gestor faz
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Porto Real do Colégio recebeu do VAAR?**
 R$ 4,5 mi de 2023 a 2026 (2024: R$ 726 mil · 2025: R$ 1,5 mi · 2026: R$ 2,3 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.543 por aluno: 39º lugar entre as 102 redes do estado (mediana R$ 1.394).
@@ -309,7 +315,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho 
 Nas telas de Porto Real do Colégio: [Início](https://edutrilha.com.br/observatorio/municipio/2707503), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707503/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707503/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707503/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707503/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707503/financiamento).
 
 
-## Porto Real do Colégio: o que não se sabe
+## Porto Real do Colégio: para aprofundar: o que não se sabe
 - Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
 
 ## Porto Real do Colégio: como ler o bloco de cada escola
@@ -531,19 +537,25 @@ Escolas que já foram da rede municipal de Porto Real do Colégio e não aparece
 
 ## Porto Real do Colégio: de onde vêm os números desta ficha
 Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
-- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
-- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
 - **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
 - **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
-- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
 - **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
 - **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
-- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
-- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
-- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
 - **PNCP, Portal Nacional de Contratações Públicas:** quem produz o dado: A prefeitura, que publica as suas compras e o resultado no portal federal. De onde o EduTrilha tirou: PNCP, consulta de contratações e resultados.
 - **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
 - **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
@@ -555,11 +567,5 @@ Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: 
 - **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
 - **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
 - **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
-- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
-- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
-- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
-- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
 - **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

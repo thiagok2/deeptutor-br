@@ -1,8 +1,8 @@
 """Gera deeptutor/edutrilha/gestor/resumos_municipios_al.json: o resumo de cada rede municipal de Alagoas.
 
 O resumo sai da ficha da rede (conhecimento/gestor/municipios-al/<ibge>-<nome>-ficha.md): as seções
-"como está a rede, em poucas linhas", a primeira linha de "onde ver no Observatório" e "posição entre as
-redes municipais de Alagoas". Quando a pergunta cita outra rede, a busca do parceiro do gestor junta esse
+"Início: como está a rede, em poucas linhas" (com as telas) e "para aprofundar: posição entre as redes
+municipais de Alagoas" (títulos do roteiro da tela, spec 20261225-1630). Quando a pergunta cita outra rede, a busca do parceiro do gestor junta esse
 resumo aos trechos, para a comparação não depender da busca por semelhança.
 
 Uso: python3 resumos_municipios.py   (rodar de novo sempre que as fichas mudarem)
@@ -17,7 +17,7 @@ import re
 RAIZ = Path(__file__).resolve().parents[2]
 FICHAS = RAIZ / "conhecimento/gestor/municipios-al"
 SAIDA = RAIZ / "deeptutor/edutrilha/gestor/resumos_municipios_al.json"
-SECOES = ("como está a rede, em poucas linhas", "onde ver no Observatório", "posição entre as redes municipais de Alagoas")
+SECOES = ("Início: como está a rede, em poucas linhas", "para aprofundar: posição entre as redes municipais de Alagoas")
 
 
 def _secoes(texto: str) -> dict[str, str]:
@@ -40,8 +40,6 @@ def resumo(ficha: Path) -> tuple[str, str]:
         if achado is None:
             raise SystemExit(f"{ficha.name}: falta a seção '{titulo}'")
         corpo = secoes[achado]
-        if chave.startswith("onde ver"):
-            corpo = corpo.splitlines()[0]
         blocos.append(f"### {achado}\n{corpo}")
     return nome, f"Fonte: {ficha.name}\n" + "\n\n".join(blocos)
 

@@ -190,9 +190,19 @@ def test_numeros_de_murici_batem_com_a_api(murici):
     p = plano.da_rede(2705507, "Murici", "AL")
     for a in p["alavancas"]:
         assert a["fala"].replace(" " + ba.RESSALVA, "") in texto  # a ressalva vai uma vez por seção (B2)
-    for titulo in ("deficiências", "o que a rede já ganhou", "o VAAR ano a ano", "oportunidades", "cada escola da rede",
-                   "perguntas que o gestor faz", "o que não se sabe"):
-        assert f"## Murici: {titulo}" in texto
+    # roteiro da tela (spec 20261225-1630, R1): as partes na ordem do Panorama da rede, cada uma com o link da âncora
+    roteiro = ["Início: como está a rede", "1.1 Como está o Ideb", "1.2 Como está o Ideb", "2.1 O que ajuda a explicar o Ideb",
+               "3.1 O impacto no dinheiro", "3.3 O impacto no dinheiro: quanto entra", "3.4 O impacto no dinheiro: onde vai",
+               "3.5 O impacto no dinheiro: as regras", "3.6 O impacto no dinheiro: quanto dá para ganhar",
+               "para aprofundar: perguntas que o gestor faz", "para aprofundar: o que não se sabe", "cada escola da rede"]
+    lugares = [texto.find(f"## Murici: {t}") for t in roteiro]
+    assert all(x >= 0 for x in lugares), [t for t, x in zip(roteiro, lugares) if x < 0]
+    assert lugares == sorted(lugares)
+    inicio = texto[lugares[0]:lugares[1]]
+    assert "PDDE nas escolas municipais" in inicio and "paga pessoas" in inicio  # números principais do último ano (R1)
+    assert "0,0%" not in inicio.split("paga pessoas")[1].split("\n")[0]  # matriz sem pessoal é "sem dado", não zero
+    for ancora in ("ideb", "explica", "dinheiro"):
+        assert f"https://edutrilha.com.br/observatorio/municipio/2705507/plano#{ancora}" in texto
 
 
 def _escolas(texto: str) -> str:

@@ -1,77 +1,19 @@
 # Maceió (AL): ficha da rede municipal
 Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
-## Maceió: como está a rede, em poucas linhas
+## Maceió: Início: como está a rede, em poucas linhas
 - **Maceió, em uma frase:** Ideb dos anos iniciais entre os mais baixos do estado (5,6); subiu desde 2019; VAAR por aluno entre os mais baixos; deixou de receber R$ 61,7 mi a R$ 78,6 mi do VAAR em 2025 e 2026 (estimativa do EduTrilha; a conta está em 'deficiências'). A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 112,1 mi a R$ 139,0 mi por ano).
 - **Maceió, rede:** 59.315 matrículas na rede municipal (Censo Escolar 2025); 46.611 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 957.916 habitantes (Censo 2022).
 - **Onde Maceió se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos finais, 68% (10º de 102).
 - **Onde Maceió mais precisa avançar:** crianças de 4 e 5 anos na pré-escola (102º de 102); distorção idade-série no fundamental (101º de 102); crianças de 0 a 3 anos na creche (99º de 102). Lista completa em 'deficiências'.
-
-## Maceió: onde ver no Observatório EduTrilha
+- **Maceió, PDDE nas escolas municipais em 2025:** R$ 2,1 mi pagos a 129 de 156 escolas; R$ 474 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Maceió, parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** 2021: 70,4% · 2022: 66,1% · 2023: 54,7% · 2024: 56,6% · 2025: 57,0%. Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
 - **Telas de Maceió no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2704302), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704302/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2704302/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704302/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704302/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704302/financiamento).
 
-## Maceió: deficiências: onde a rede está atrás
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Maceió, VAAR que deixou de entrar em 2025 e 2026:** R$ 61,7 mi a R$ 78,6 mi (R$ 1.506 por aluno; a 12ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 24,3 milhões e R$ 32,9 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 11,4 milhões e R$ 15,5 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 12,9 milhões e R$ 17,5 milhões. Em 2026, deixaram de entrar entre R$ 37,4 milhões e R$ 45,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 18,7 milhões e R$ 22,9 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 18,7 milhões e R$ 22,8 milhões. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704302/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
-- **Maceió, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
-- **Maceió, pré-escola, que é obrigatória:** 60% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
-- **Maceió, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
-  - Crianças de 4 e 5 anos na pré-escola: 60%, 102º de 102; mediana 91%.
-  - Distorção idade-série no fundamental: 21,0%, 101º de 102; mediana 8,6%.
-  - Crianças de 0 a 3 anos na creche: 20%, 99º de 102; mediana 46%.
-  - Mudança do Ideb anos iniciais, 2019 a 2025: +0,2, 96º de 101; mediana +1,1.
-  - Mudança do Ideb anos finais, 2019 a 2025: ±0,0, 93º de 100; mediana +0,7.
-  - Alunos alfabetizados no 2º ano: 50%, 94º de 102; mediana 70%.
-  - Ideb anos finais: 4,3, 90º de 101; mediana 5,0.
-  - Tempo integral nos anos iniciais: 11%, 90º de 102; mediana 35%.
-  - VAAR por aluno, 2025 e 2026: R$ 0, 84º de 102; mediana R$ 1.394.
-  - Ideb anos iniciais: 5,6, 82º de 102; mediana 6,2.
-  - Aprendizado adequado no 9º ano: 18%, 79º de 102; mediana 24%.
-  - Aprendizado adequado no 5º ano: 49%, 67º de 102; mediana 54%.
-
-## Maceió: o que a rede já ganhou com o resultado
-- **Maceió, recebeu do VAAR de 2023 a 2026:** R$ 20,5 mi (valores do FNDE; 2026 é o previsto).
-- **Maceió, recebeu em 2025 e 2026:** nada.
-- **Maceió, partes do VAAR em 2026:** aprendizagem não recebida, permanência não recebida.
-
-## Maceió: o VAAR ano a ano
-- **Maceió, VAAR em 2023:** entrou R$ 7,3 mi (FNDE).
-- **Maceió, VAAR em 2024:** entrou R$ 13,3 mi (FNDE).
-- **Maceió, VAAR em 2025:** entrou R$ 0 (FNDE); deixou de entrar R$ 24,3 mi a R$ 32,9 mi (estimativa).
-- **Maceió, VAAR em 2026:** entrou R$ 0 (FNDE); deixou de entrar R$ 37,4 mi a R$ 45,7 mi (estimativa).
-- **Maceió, VAAR em 2027:** deve entrar R$ 13,5 mi a R$ 17,7 mi (estimativa).
-- **Maceió, VAAR de 2025, condições:** zerada por uma condição, sem melhorar a aprendizagem; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem caiu 0,36 no indicador do Inep.
-- **Maceió, VAAR de 2026, condições:** zerada por uma condição, sem melhorar a aprendizagem; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem caiu 0,38 no indicador do Inep.
-- **Maceió, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,34 no indicador do Inep.
-- **Maceió, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
-
-## Maceió: o que aconteceu de 2019 a 2025
+## Maceió: 1.1 Como está o Ideb: a rede ao longo do tempo
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2704302/plano#ideb).
 - **Maceió, Ideb dos anos iniciais:** 2019: 5,4 · 2021: 4,8 · 2023: 5,3 · 2025: 5,6. De 2019 a 2025, +0,2 ponto; a mediana das redes do estado mudou +1,1.
 - **Maceió, Ideb dos anos finais:** 2019: 4,3 · 2021: 4,4 · 2023: 4,1 · 2025: 4,3. De 2019 a 2025, ±0,0 ponto; a mediana das redes do estado mudou +0,7.
-- **Maceió, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 54% / 41% · 2021: 40% / 26% · 2023: 49% / 35% · 2025: 57% / 41%.
-- **Maceió, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 33% / 15% · 2021: 29% / 9% · 2023: 29% / 9% · 2025: 26% / 9%.
-- **Maceió, VAAR recebido (FNDE; 2026 é o previsto):** 2023: R$ 7,3 mi · 2024: R$ 13,3 mi · 2025: R$ 0 · 2026: R$ 0.
-- **Maceió, VAAR que deixou de entrar (estimativa pela regra):** 2025: R$ 24,3 mi a R$ 32,9 mi · 2026: R$ 37,4 mi a R$ 45,7 mi.
-- **Maceió, gasto com educação por aluno, em reais de 2025:** R$ 9.479 em 2019 e R$ 13.082 em 2025 (+38% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Maceió, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 3.385 em 2019 e R$ 4.833 em 2025 (+43%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-
-## Maceió: linha do tempo do município
-- **Maceió, cuidado ao ler:** Texto livre, escrito à mão a partir de diários oficiais, leis e informações de quem conhece a rede; cada fato diz a fonte e a certeza.
-- **Maceió, 01/04/2015 (plano):** A Secretaria de Educação nomeia a equipe técnica que vai escrever o documento-base do novo Plano Municipal de Educação, para cumprir o Plano Nacional (Lei 13.005/2014). Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2015-04-01/3b063db7bc3efa27991d57baec9080c34b5439fc.pdf); confirmado.
-- **Maceió, 10/11/2015 (plano):** O prefeito envia à Câmara o projeto de lei do Plano Municipal de Educação 2015–2025, que altera o plano anterior (Lei 6.109/2012). Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2015-11-10/89a65cbb988f74f034b3c83976cbe007e9837b2d.pdf); confirmado.
-- **Maceió, 23/11/2015 (plano):** Sancionada a Lei 6.493, que aprova o Plano Municipal de Educação de Maceió, com vigência de 2015 a 2025 (publicada no Diário Oficial de 24/11/2015). Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2015-11-24/46363c9b0403c5f6a484b32ecd72ebfdf30beb95.pdf); confirmado.
-- **Maceió, 10/10/2016 (plano):** Nomeada a equipe técnica para o monitoramento anual do Plano Municipal de Educação. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2016-10-10/ef0a21fdd3a152db19645093d54020b82adab38c.pdf); confirmado.
-- **Maceió, 09/11/2016 (plano):** Instituída a comissão coordenadora do monitoramento e da avaliação do Plano Municipal de Educação, como pede o artigo 4º da Lei 6.493/2015. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2016-11-09/194fec09bd7d306adc1add809d50ad2c8d1eecce.pdf); confirmado.
-- **Maceió, 09/06/2017 (avaliação):** Instituído o sistema de avaliação educacional da rede municipal de ensino. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2017-06-09/6a16bf99c00c3ec26468c655d612141db1d38a0b.pdf); confirmado.
-- **Maceió, 24/05/2018 (obra):** Assinado o contrato de construção da creche e pré-escola Recanto das Orquídeas (Proinfância tipo 1), no Benedito Bentes, por cerca de R$ 2,0 mi. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2018-05-24/a8f566169b15e62f64917489a020135c017650e4.pdf); confirmado.
-- **Maceió, 24/03/2020 (programa):** Instituída comissão de estudos para atualizar a política de alfabetização da rede municipal, com base nas metas 5 e 9 dos planos nacional, estadual e municipal de educação. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2020-03-24/9977ab37e9e681fde5f883de9d0f30a0fddca20a.pdf); confirmado.
-- **Maceió, 11/10/2021 (programa):** Criado o Projeto Conquista Maceió: aulas no contraturno para os estudantes da rede municipal que fariam a prova do Saeb. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2021-10-11/bcdcc6b5c9c6eb0c555f6e10de05bc7e2de4b0de.pdf); confirmado.
-- **Maceió, 15/06/2022 (programa):** Portaria detalha o Conquista Maceió: reforço de Língua Portuguesa e Matemática nos anos finais e simulados para 2º, 5º e 9º anos, como preparação para o Saeb. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2022-06-15/d4dd9770fc0a4d09a1565a0f98a75b6d36d01611.pdf); confirmado.
-- **Maceió, 15/10/2024 (dinheiro):** O orçamento de 2025 publicado prevê R$ 7,4 mi de complementação VAAR e R$ 52,7 mi de complementação VAAF do Fundeb (valores previstos, não recebidos). Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2024-10-15/16a1099aca38c2ba84432ea9667271a838bcfe45.pdf); confirmado.
-- **Maceió, 2024 (gestão):** 21 escolas municipais aparecem com o repasse do PDDE suspenso por pendência na prestação de contas do caixa escolar (15 em 2025). Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/); confirmado.
-- **Maceió, 28/10/2026 (obra):** Em licitação a construção de uma escola de tempo integral padrão FNDE (9 salas, 2 pavimentos) no Benedito Bentes, com contrato de repasse federal; o edital foi alterado após impugnação. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2026-10-28/bf227fbdcf305a5273b1e699f0a572da6f27e759.pdf); confirmado.
-
-## Maceió: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Maceió, matrículas na rede municipal:** 2019: 49.344 · 2020: 48.853 · 2021: 51.490 · 2022: 55.034 · 2023: 53.948 · 2024: 58.721 · 2025: 59.315.
 - **Maceió, matrículas nos anos iniciais (rede municipal):** 2019: 27.807 · 2020: 27.718 · 2021: 28.023 · 2022: 29.616 · 2023: 29.574 · 2024: 29.958 · 2025: 30.810.
@@ -89,7 +31,42 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Maceió, escolas da rede municipal:** 2019: 139 · 2020: 141 · 2021: 144 · 2022: 145 · 2023: 147 · 2024: 156 · 2025: 158.
 - **Maceió, turmas da rede municipal:** 2019: 2.279 · 2020: 2.231 · 2021: 2.240 · 2022: 2.380 · 2023: 2.480 · 2024: 2.622 · 2025: 2.655.
 
-## Maceió: Saeb da rede: aprendizado e participação
+## Maceió: 1.2 Como está o Ideb: as escolas da rede
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2704302/plano#ideb).
+- **Maceió, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 25 de 86 (29%). Subiram desde 2023: 61 de 84.
+- **Maceió, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 17 (0%). Subiram desde 2023: 7 de 12.
+
+Escolas de Maceió pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
+- **Maceió, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 13 escolas. Escola Municipal Cleto Marques Luz (5º ano matemática, faltam 0,1); Escola Municipal Professora Zilka de Oliveira Graca (5º ano português, faltam 0,2); Escola Municipal Frei Damiao (5º ano matemática, faltam 0,3); Escola Municipal Professora Natalina Costa Cavalcante (5º ano português, faltam 0,4); Escola Municipal Professora Maria Jose Carrascosa (5º ano matemática, faltam 2,0); Escola de Ensino Fundamental Nossa Senhora Aparecida (5º ano português, faltam 2,1); Escola Municipal Padre Brandao Lima (5º ano matemática, faltam 2,5); Escola Municipal Jaime de Altavilla (5º ano matemática, faltam 2,8); Escola Municipal de Ensino Fundamental Santo Antonio (5º ano português, faltam 3,4); Escola Municipal Yeda Oliveira dos Santos (5º ano matemática, faltam 3,6); Escola Municipal Major Bonifacio Silveira (5º ano matemática, faltam 3,8); Escola Municipal Marechal Floriano Peixoto (5º ano português, faltam 4,3); Escola Municipal Dom Helder Camara (5º ano matemática, faltam 4,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704302/plano) mostra as escolas por grupo.
+- **Maceió, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 7 escolas. Escola Municipal Professora Hevia Valeria Maia Amorim (9º ano matemática, faltam 0,3); Escola Municipal Dra Elizabeth Anne Lyra Lopes de Farias (5º ano matemática, faltam 0,4); Escola Municipal Cicera Lucimar de Sena Santos (5º ano matemática, faltam 3,6); Escola Municipal Doutor Pompeu Sarmento (9º ano português, faltam 3,9); Escola Municipal Professora Marilucia Macedo dos Santos (5º ano matemática, faltam 4,2); Escola Municipal Doutor Jose Haroldo da Costa (9º ano matemática, faltam 4,7); Escola Municipal Katia Pimentel Assuncao (9º ano português, faltam 5,0).
+- **Maceió, no caminho** (entre 5 e 25 pontos abaixo do adequado): 60 escolas. Escola Municipal Jose Correia Costa (5º ano matemática, faltam 5,4; 9º ano português, faltam 20,6); Escola Municipal Tradutor Joao Sampaio (5º ano português, faltam 5,4; 5º ano matemática, faltam 6,1; 9º ano português, faltam 20,2); Escola Municipal Dra Elizabeth Anne Lyra Lopes de Farias (5º ano português, faltam 5,7); Escola Municipal Professor Lenilto Alves Santos (5º ano matemática, faltam 5,8); Escola Municipal Professora Claudinete Batista da Silva (5º ano português, faltam 6,0); Escola Municipal Radialista Edecio Lopes (5º ano matemática, faltam 6,0); Escola Municipal Professora Hevia Valeria Maia Amorim (5º ano português, faltam 6,5; 5º ano matemática, faltam 16,6); Escola Municipal Professor Petronio Viana (5º ano matemática, faltam 6,7); Escola Municipal Professora Maria Jose Clemente Rocha (5º ano matemática, faltam 6,8); Escola Municipal Doutor Pompeu Sarmento (5º ano matemática, faltam 7,3); Escola Municipal Marcos Soriano (5º ano português, faltam 7,6; 5º ano matemática, faltam 20,4); Escola Municipal Gastone Lucia de Carvalho Beltrao (5º ano matemática, faltam 7,7); e mais 48.
+- **Maceió, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 22 escolas. Escola Municipal Professora Claudinete Batista da Silva (5º ano matemática, faltam 30,9); Escola Municipal Professora Neide de Freitas Franca (5º ano matemática, faltam 31,2); Escola de Ensino Fundamental Luiz Pedro da Silva I (9º ano português, faltam 32,2; 9º ano matemática, faltam 59,0); Escola Municipal Jaime Amorim Miranda (9º ano português, faltam 32,9; 9º ano matemática, faltam 63,5); Escola Municipal Professora Hevia Valeria Maia Amorim (9º ano português, faltam 32,9); Escola Municipal Dra Elizabeth Anne Lyra Lopes de Farias (9º ano português, faltam 33,4; 9º ano matemática, faltam 65,3); Escola Municipal Pedro Barbosa Junior (5º ano matemática, faltam 33,8); Escola Municipal Professor Deraldo Campos (5º ano matemática, faltam 35,6); Escola Municipal Zumbi dos Palmares (9º ano português, faltam 35,9; 9º ano matemática, faltam 70,5); Escola Municipal Selma Bandeira (5º ano matemática, faltam 36,4); Escola Municipal Padre Brandao Lima (9º ano português, faltam 38,0; 9º ano matemática, faltam 63,7); Escola Municipal Pedro Cafe (5º ano matemática, faltam 40,7); e mais 10.
+- **Maceió, já no adequado** (média no adequado ou acima): 69 escolas. Escola de Ensino Fundamental Luiz Pedro da Silva I (5º ano português); Escola de Ensino Fundamental Luiz Pedro da Silva II (5º ano português); Escola de Ensino Fundamental Luiz Pedro da Silva IV (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Nosso Lar I (5º ano português); Escola de Ensino Fundamental Sagrado Coracao de Jesus (5º ano português); Escola Municipal Almeida Leite (5º ano português); Escola Municipal Antonio Semeao Lamenha Lins (5º ano português); Escola Municipal Arnon Afonso Farias de Melo (5º ano português; 5º ano matemática); Escola Municipal Audival Amelio da Silva (5º ano português); Escola Municipal Benedita da Silva Santos (5º ano português); Escola Municipal Cesar Augusto de Oliveira (5º ano português; 5º ano matemática); Escola Municipal Cicero Due da Silva (5º ano português); e mais 57.
+- **Maceió, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704302/plano) mostra as escolas por grupo.
+
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
+
+## Maceió: 2.1 O que ajuda a explicar o Ideb: aprendizado
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2704302/plano#explica).
+- **Maceió, VAAR que deixou de entrar em 2025 e 2026:** R$ 61,7 mi a R$ 78,6 mi (R$ 1.506 por aluno; a 12ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 24,3 milhões e R$ 32,9 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 11,4 milhões e R$ 15,5 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 12,9 milhões e R$ 17,5 milhões. Em 2026, deixaram de entrar entre R$ 37,4 milhões e R$ 45,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 18,7 milhões e R$ 22,9 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 18,7 milhões e R$ 22,8 milhões. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704302/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Maceió, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
+- **Maceió, pré-escola, que é obrigatória:** 60% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
+- **Maceió, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Crianças de 4 e 5 anos na pré-escola: 60%, 102º de 102; mediana 91%.
+  - Distorção idade-série no fundamental: 21,0%, 101º de 102; mediana 8,6%.
+  - Crianças de 0 a 3 anos na creche: 20%, 99º de 102; mediana 46%.
+  - Mudança do Ideb anos iniciais, 2019 a 2025: +0,2, 96º de 101; mediana +1,1.
+  - Mudança do Ideb anos finais, 2019 a 2025: ±0,0, 93º de 100; mediana +0,7.
+  - Alunos alfabetizados no 2º ano: 50%, 94º de 102; mediana 70%.
+  - Ideb anos finais: 4,3, 90º de 101; mediana 5,0.
+  - Tempo integral nos anos iniciais: 11%, 90º de 102; mediana 35%.
+  - VAAR por aluno, 2025 e 2026: R$ 0, 84º de 102; mediana R$ 1.394.
+  - Ideb anos iniciais: 5,6, 82º de 102; mediana 6,2.
+  - Aprendizado adequado no 9º ano: 18%, 79º de 102; mediana 24%.
+  - Aprendizado adequado no 5º ano: 49%, 67º de 102; mediana 54%.
+- **Maceió, aprendizado adequado no 5º ano (Saeb, % dos alunos, por componente):** 2019: português 54%, matemática 41% · 2021: português 40%, matemática 26% · 2023: português 49%, matemática 35% · 2025: português 57%, matemática 41%.
+- **Maceió, aprendizado adequado no 9º ano (Saeb, % dos alunos, por componente):** 2019: português 33%, matemática 15% · 2021: português 29%, matemática 9% · 2023: português 29%, matemática 9% · 2025: português 26%, matemática 9%.
 - **Maceió, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 54% · 2021: 40% · 2023: 49% · 2025: 57%.
 - **Maceió, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 41% · 2021: 26% · 2023: 35% · 2025: 41%.
 - **Maceió, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 34% · 2021: 29% · 2023: 29% · 2025: 26%.
@@ -100,27 +77,54 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - 9º ano: 2019: 90,2% dos alunos, 2 de 76 escolas abaixo de 80% · 2021: 79,2% dos alunos, 29 de 74 escolas abaixo de 80% · 2023: 94,4% dos alunos, 5 de 75 escolas abaixo de 80% · 2025: 94,9% dos alunos, 3 de 74 escolas abaixo de 80%.
   - ensino médio: 2019: 77,7% dos alunos, 10 de 48 escolas abaixo de 80% · 2021: 68,0% dos alunos, 36 de 47 escolas abaixo de 80% · 2023: 84,3% dos alunos, 3 de 48 escolas abaixo de 80% · 2025: 87,9% dos alunos, 2 de 49 escolas abaixo de 80%.
 
-## Maceió: professores por vínculo e taxas de transição
+## Maceió: 2.2 O que ajuda a explicar o Ideb: aprovação e fluxo
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2704302/plano#explica).
+- **Maceió, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 88,3%, repetência 8,5%, evasão 3,0%, migração para a EJA 0,2% (em 2018 para 2019: promoção 85,6%, repetência 11,1%, evasão 2,8%, migração para a EJA 0,5%).
+  - anos finais: 2021 para 2022: promoção 84,6%, repetência 7,9%, evasão 5,1%, migração para a EJA 2,4% (em 2018 para 2019: promoção 79,2%, repetência 10,0%, evasão 6,1%, migração para a EJA 4,7%).
+  - ensino médio: 2021 para 2022: promoção 75,6%, repetência 8,5%, evasão 10,9%, migração para a EJA 5,0% (em 2018 para 2019: promoção 73,9%, repetência 9,8%, evasão 9,5%, migração para a EJA 6,8%).
+
+## Maceió: 2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2704302/plano#explica).
 - **Maceió, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
   - toda a educação básica: 2019: efetivos 86%, temporários 13% · 2020: efetivos 91%, temporários 8% · 2021: efetivos 95%, temporários 5% · 2022: efetivos 85%, temporários 15% · 2023: efetivos 83%, temporários 16% · 2024: efetivos 67%, temporários 26% · 2025: efetivos 61%, temporários 32%.
   - creche: 2019: efetivos 89%, temporários 11% · 2020: efetivos 96%, temporários 4% · 2021: efetivos 98%, temporários 2% · 2022: efetivos 95%, temporários 5% · 2023: efetivos 93%, temporários 7% · 2024: efetivos 50%, temporários 20% · 2025: efetivos 45%, temporários 27%.
   - pré-escola: 2019: efetivos 90%, temporários 10% · 2020: efetivos 95%, temporários 5% · 2021: efetivos 96%, temporários 4% · 2022: efetivos 93%, temporários 7% · 2023: efetivos 93%, temporários 7% · 2024: efetivos 73%, temporários 18% · 2025: efetivos 63%, temporários 22%.
   - anos iniciais: 2019: efetivos 87%, temporários 13% · 2020: efetivos 91%, temporários 9% · 2021: efetivos 95%, temporários 5% · 2022: efetivos 86%, temporários 14% · 2023: efetivos 85%, temporários 14% · 2024: efetivos 74%, temporários 25% · 2025: efetivos 67%, temporários 32%.
   - anos finais: 2019: efetivos 89%, temporários 11% · 2020: efetivos 91%, temporários 8% · 2021: efetivos 96%, temporários 4% · 2022: efetivos 70%, temporários 30% · 2023: efetivos 64%, temporários 35% · 2024: efetivos 54%, temporários 45% · 2025: efetivos 54%, temporários 45%.
-- **Maceió, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
-  - anos iniciais: 2021 para 2022: promoção 88,3%, repetência 8,5%, evasão 3,0%, migração para a EJA 0,2% (em 2018 para 2019: promoção 85,6%, repetência 11,1%, evasão 2,8%, migração para a EJA 0,5%).
-  - anos finais: 2021 para 2022: promoção 84,6%, repetência 7,9%, evasão 5,1%, migração para a EJA 2,4% (em 2018 para 2019: promoção 79,2%, repetência 10,0%, evasão 6,1%, migração para a EJA 4,7%).
-  - ensino médio: 2021 para 2022: promoção 75,6%, repetência 8,5%, evasão 10,9%, migração para a EJA 5,0% (em 2018 para 2019: promoção 73,9%, repetência 9,8%, evasão 9,5%, migração para a EJA 6,8%).
-
-## Maceió: diretor e questionários do Saeb
 - **Maceió, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
   - Escolas com diretor há menos de 2 anos na escola: 2019: 43% (150 respostas) · 2021: 5% (133 respostas) · 2023: 22% (156 respostas) · 2025: 10% (146 respostas).
   - Escolas com Conselho Escolar: 2019: 98% (179 respostas) · 2021: 99% (162 respostas) · 2023: 99% (159 respostas) · 2025: 100% (148 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 29% (178 respostas) · 2021: 8% (153 respostas) · 2023: 10% (160 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 52% (479 respostas) · 2021: 67% (481 respostas) · 2023: 69% (461 respostas) · 2025: 64% (189 respostas).
   - Professores há menos de 3 anos na escola: 2019: 28% (478 respostas) · 2021: 20% (480 respostas) · 2025: 31% (192 respostas).
+- **Maceió, dinheiro**
+  - Gasto por aluno na creche (2025): R$ 2.563; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 6.045; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 11.039; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com educação, % do PIB do município (2023): 1,8%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
+- **Maceió, professores**
+  - Salário médio de professor, 40 horas (2025): R$ 4.616; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Formação adequada, educação infantil (2025): 85,7%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
+  - Professores sem curso superior, anos iniciais (2025): 2,7%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
+- **Maceió, trajetória dos alunos**
+  - Distorção idade-série, anos iniciais (2025): 17,4%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Distorção idade-série, anos finais (2025): 35,4%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Participação na avaliação da alfabetização (2025): 88,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
+  - Crianças de 6 a 14 anos na escola (2022): 96,8%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos na escola (2022): 84,0%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos no ensino médio (2022): 60,4%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
+- **Maceió, o município**
+  - Renda por pessoa, mediana (2022): R$ 837; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
+  - PIB por habitante (2023): R$ 35.232; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
+  - Adultos com curso superior (2022): 22,8%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Adultos sem o fundamental completo (2022): 32,0%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Domicílios com internet (2022): 89,7%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Frequência escolar acompanhada no Bolsa Família (2026): 79,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
+  - População rural (2022): 0,0%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
-## Maceió: dinheiro da educação: quanto entra e onde vai
+## Maceió: 3.1 O impacto no dinheiro: dinheiro que depende do resultado
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2704302/plano#dinheiro).
 - **Maceió, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
   - Prêmio do Fundeb por melhorar (VAAR): a rede não recebeu em 2025 (faltou cumprir alguma das condições).
   - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 2,4 mi em 2027 (estimativa, com o índice ainda preliminar), ou menos de 1 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
@@ -134,15 +138,40 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Maceió, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 66,4 mi (empenhada: R$ 842,3 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 2,0 mi para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
 - **Maceió, receitas, o que temos e o que falta:** Do total de referência, 100% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios). Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 444,4 mi; salário-educação, R$ 33,5 mi; programas do FNDE, R$ 17,5 mi; rendimentos de aplicação, R$ 16,7 mi. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 2,74 bi, o mesmo que a base dos 25% declarada ao Siope (R$ 2,74 bi). Saldo com que 2025 começou: R$ 132,8 mi de dinheiro carimbado para a educação em caixa em 31/12/2024, dos quais R$ 73,0 mi de precatórios; parte já tinha destino em contas a pagar. A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: o que foi pago em cada contrato.
 - **Maceió, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
-- **Maceió, gasto com educação por aluno (2025):** R$ 13.082 (total R$ 776,0 mi); mediana do estado R$ 13.677.
+- **Maceió, recebeu do VAAR de 2023 a 2026:** R$ 20,5 mi (valores do FNDE; 2026 é o previsto).
+- **Maceió, recebeu em 2025 e 2026:** nada.
+- **Maceió, partes do VAAR em 2026:** aprendizagem não recebida, permanência não recebida.
+- **Maceió, VAAR por aluno, 2025 e 2026:** R$ 0; mediana do estado R$ 1.394.
+- **Maceió, VAAR em 2023:** entrou R$ 7,3 mi (FNDE).
+- **Maceió, VAAR em 2024:** entrou R$ 13,3 mi (FNDE).
+- **Maceió, VAAR em 2025:** entrou R$ 0 (FNDE); deixou de entrar R$ 24,3 mi a R$ 32,9 mi (estimativa).
+- **Maceió, VAAR em 2026:** entrou R$ 0 (FNDE); deixou de entrar R$ 37,4 mi a R$ 45,7 mi (estimativa).
+- **Maceió, VAAR em 2027:** deve entrar R$ 13,5 mi a R$ 17,7 mi (estimativa).
+- **Maceió, VAAR recebido (FNDE; 2026 é o previsto):** 2023: R$ 7,3 mi · 2024: R$ 13,3 mi · 2025: R$ 0 · 2026: R$ 0.
+- **Maceió, VAAR que deixou de entrar (estimativa pela regra):** 2025: R$ 24,3 mi a R$ 32,9 mi · 2026: R$ 37,4 mi a R$ 45,7 mi.
+
+## Maceió: 3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2704302/plano#dinheiro).
+- **Maceió, PDDE nas escolas municipais em 2025:** R$ 2,1 mi pagos a 129 de 156 escolas; R$ 474 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Maceió, escolas com pendência no PDDE em 2025: prestação de contas do caixa escolar pendente (15):** Cmei Herbert De Souza; Cmei Joao Xxiii; Cmei Jose Maria De Melo; Escola De Ensino Fundamental Sagrado Coracao De Jesus; Escola Municipal Doutora Nise Da Silveira; Escola Municipal Herminio Cardoso; Escola Municipal Katia Pimentel Assuncao; Escola Municipal Padre Pinho; Escola Municipal Professor Antidio Vieira; Escola Municipal Professor Lenilto Alves Santos; Escola Municipal Professora Claudinete Batista Da Silva; Escola Municipal Professora Hevia Valeria Maia Amorim; Escola Municipal Professora Natalina Costa Cavalcante; Escola Municipal Sergio Luiz Pessoa Braga; Escola Municipal Silvestre Pericles. Juntas receberam R$ 2 mil de R$ 336 mil previstos.
+- **Maceió, escolas com pendência no PDDE em 2025: escola sem caixa escolar cadastrado (12):** Cmei Desembargador Jose Fernando De Lima Souza; Cmei Estudante Joao Pedro Da Silva Bernardino; Cmei Jose Orlando Caje; Cmei Professora Albene Clarindo Duarte; Cmei Professora Anne Cleide Pimentel Bezerra; Cmei Professora Cleide Gomes Cordeiro Da Silva; Cmei Professora Ivaneide Maria Santana Farias; Cmei Professora Maria Elisabete Dos Santos Vasconcelos; Cmei Professora Maria Jose De Oliveira; Cmei Professora Nadir Brandao Cavalcante; Cmei Professora Simone Ferreira Simao; Cmei Professora Zaira Nascimento De Oliveira. Juntas receberam R$ 0 de R$ 122 mil previstos.
+- **Maceió, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
+  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
+  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
+  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
+  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
+  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
+  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
+  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
+  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
+
+## Maceió: 3.3 O impacto no dinheiro: quanto entra
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2704302/plano#dinheiro).
 - **Maceió, Fundeb por aluno (2025):** R$ 7.492 (total R$ 444,4 mi); mediana do estado R$ 11.716.
 - **Maceió, receita corrente por habitante (2025):** R$ 4.833 (total R$ 4,6 bi); mediana do estado R$ 8.447.
-- **Maceió, VAAR por aluno, 2025 e 2026:** R$ 0; mediana do estado R$ 1.394.
 - **Maceió, Fundeb como parte da receita corrente da prefeitura (2025):** 10%. É quanto a educação pesa no caixa do município.
 - **Maceió, repasses do FNDE por aluno (2025):** R$ 670 (merenda, transporte, salário-educação).
-- **Maceió, aplicado em educação, % dos impostos (2025):** 25,2%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Maceió, Fundeb pago aos profissionais (2025):** 80,2%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Maceió, Fundeb que sobrou no ano (2025):** 5,8%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Maceió, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 3.385 em 2019 e R$ 4.833 em 2025 (+43%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Maceió, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2704302/financiamento#secao-receita_msc).
 - **Maceió, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 204,2 mi · 2022: R$ 234,4 mi · 2023: R$ 260,9 mi · 2024: R$ 305,3 mi · 2025: R$ 357,8 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -156,6 +185,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos: 2022: R$ 97.020 · 2025: R$ 107 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 2,7 mi · 2022: R$ 2,6 mi · 2023: R$ 2,1 mi · 2024: R$ 1,7 mi · 2025: R$ 2,0 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Maceió, Fundeb que entrou em 2025:** R$ 444,4 mi (R$ 357,8 mi da cota do município mais R$ 86,6 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Maceió, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+
+## Maceió: 3.4 O impacto no dinheiro: onde vai
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2704302/plano#dinheiro).
+- **Maceió, gasto com educação por aluno (2025):** R$ 13.082 (total R$ 776,0 mi); mediana do estado R$ 13.677.
+- **Maceió, gasto com educação por aluno, em reais de 2025:** R$ 9.479 em 2019 e R$ 13.082 em 2025 (+38% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Maceió, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 208,9 mi · 2022: R$ 494,9 mi · 2023: R$ 336,1 mi · 2024: R$ 384,6 mi · 2025: R$ 426,2 mi.
   - Gasto com pré-escola: 2021: R$ 10,6 mi · 2022: R$ 13,1 mi · 2023: R$ 22,0 mi · 2024: R$ 50,2 mi · 2025: R$ 55,7 mi.
@@ -188,20 +223,28 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Parte da despesa com educação que paga pessoas: 2021: 70,4% · 2022: 66,1% · 2023: 54,7% · 2024: 56,6% · 2025: 57,0%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 37,3% · 2023: 54,0% · 2024: 50,6% · 2025: 45,4%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 7.523 · 2022: R$ 13.253 · 2023: R$ 11.529 · 2024: R$ 12.031 · 2025: R$ 13.082.
-- **Maceió, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
 - **Maceió, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 5,7 mi e a rede declarou R$ 10,6 mi: R$ 4,9 mi saíram do caixa da prefeitura (46%); 2022, a União mandou R$ 1,6 mi e a rede declarou R$ 18,0 mi: R$ 16,4 mi saíram do caixa da prefeitura (91%); 2023, a União mandou R$ 3,2 mi e a rede declarou R$ 22,0 mi: R$ 18,8 mi saíram do caixa da prefeitura (86%); 2024, a União mandou R$ 6,5 mi e a rede declarou R$ 25,6 mi: R$ 19,1 mi saíram do caixa da prefeitura (75%); 2025, a União mandou R$ 8,8 mi e a rede declarou R$ 27,4 mi: R$ 18,6 mi saíram do caixa da prefeitura (68%).
 - **Maceió, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 2 mil e a rede declarou R$ 2 mil; 2022, a União mandou R$ 13 mil e a rede declarou R$ 39,7 mi: R$ 39,7 mi saíram do caixa da prefeitura (100%); 2023, a União mandou R$ 4 mil e a rede declarou R$ 43,8 mi: R$ 43,8 mi saíram do caixa da prefeitura (100%); 2025, a União mandou R$ 35 mil e a rede declarou R$ 95,4 mi: R$ 95,4 mi saíram do caixa da prefeitura (100%).
 - **Maceió, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
-## Maceió: quanto pode entrar a mais por ano (Governança estadual)
+## Maceió: 3.5 O impacto no dinheiro: as regras
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2704302/plano#dinheiro).
+- **Maceió, VAAR de 2025, condições:** zerada por uma condição, sem melhorar a aprendizagem; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem caiu 0,36 no indicador do Inep.
+- **Maceió, VAAR de 2026, condições:** zerada por uma condição, sem melhorar a aprendizagem; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem caiu 0,38 no indicador do Inep.
+- **Maceió, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,34 no indicador do Inep.
+- **Maceió, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
+- **Maceió, aplicado em educação, % dos impostos (2025):** 25,2%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Maceió, Fundeb pago aos profissionais (2025):** 80,2%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Maceió, Fundeb que sobrou no ano (2025):** 5,8%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+
+## Maceió: 3.6 O impacto no dinheiro: quanto dá para ganhar
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2704302/plano#dinheiro).
 - **Maceió, quanto pode entrar a mais por ano:** cerca de R$ 36,6 mi, 4,7% do que a rede gastou com educação em 2025. Partes: VAAR R$ 35,1 mi; ICMS, se a nota chegar à média, R$ 1,0 mi; PDDE travado R$ 455 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,369, abaixo da média de 0,519; 27 escolas com pendência no PDDE. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
 - **Maceió, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,369 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 1,0 mi por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Maceió, saldo do resultado no mapa da Governança estadual:** perde R$ 36,1 mi por ano (−4,7% do gasto com educação, faixa "perde 4% ou mais"). A conta soma o VAAR por ano (perde R$ 35,1 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Maceió, PDDE travado nas escolas em 2025:** 27 de 156 escolas com pendência; R$ 455 mil previstos que não entraram. A lista das escolas e o que fazer estão na seção do PDDE desta ficha.
 - **Maceió, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
-
-## Maceió: oportunidades: o que faz entrar mais dinheiro
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **Maceió, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 13,5 milhões e R$ 17,7 milhões do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
 - **Maceió, VAAR: todos os alunos no Saeb (R$ 88 mil a R$ 94 mil por ano).** 94,0% dos alunos fizeram o Saeb de 2025. Cada aluno a mais na prova vale cerca de R$ 202 por ano; chegar a 100% vale cerca de R$ 90 mil.
 - **Maceió, VAAR: aprovação com aprendizagem (R$ 66 mil a R$ 71 mil por ano).** A aprovação usada pelo VAAR foi de 90,3%. Chegar a 100% vale cerca de R$ 70 mil por ano. Aprovar sem aprender não é o caminho: o que conta é recuperar quem está para trás.
@@ -219,8 +262,6 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Maceió, Fundeb: vagas de pré-escola (R$ 72,9 mi a R$ 95,0 mi por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 10.505 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 72,9 milhões e R$ 95,0 milhões por ano. É receita, não sobra: a vaga também tem custo.
 - **Maceió, Fundeb: alunos em tempo integral (R$ 10,0 mi a R$ 12,5 mi por ano).** Hoje 18% dos alunos da rede estão em tempo integral. Para chegar a 25%, faltam cerca de 4.145 alunos. Cada aluno que passa para o integral traz de R$ 2.412 a R$ 3.015 a mais por ano do Fundeb: entre R$ 10,0 milhões e R$ 12,5 milhões por ano. É receita, não sobra: o turno a mais também tem custo.
 - **Maceió, recursos do EduTrilha ligados a essas alavancas:** Gestão Escolar; Avaliação e Tutor.
-
-## Maceió: onde o esforço rende mais (reais por ano para cada aluno alcançado)
 Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704302/plano) (botão de informação de cada alavanca).
 
 1. **Maceió, VAAR: reduzir o abandono:** R$ 1.084 por ano para cada aluno que deixa de abandonar a escola; 503 alunos a alcançar; todos: R$ 528 mil a R$ 563 mil por ano.
@@ -231,35 +272,8 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 6. **Maceió, VAAR: todos os alunos no Saeb:** R$ 202 por ano para cada aluno a mais no Saeb; 451 alunos a alcançar; todos: R$ 88 mil a R$ 94 mil por ano.
 7. **Maceió, VAAR: aprovação com aprendizagem:** R$ 15 por ano para cada aluno a mais aprovado, com aprendizagem; 4.600 alunos a alcançar; todos: R$ 66 mil a R$ 71 mil por ano.
 
-## Maceió: escolas da rede: por onde começar
-- **Maceió, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 25 de 86 (29%). Subiram desde 2023: 61 de 84.
-- **Maceió, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 17 (0%). Subiram desde 2023: 7 de 12.
-
-Escolas de Maceió pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Maceió, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 13 escolas. Escola Municipal Cleto Marques Luz (5º ano matemática, faltam 0,1); Escola Municipal Professora Zilka de Oliveira Graca (5º ano português, faltam 0,2); Escola Municipal Frei Damiao (5º ano matemática, faltam 0,3); Escola Municipal Professora Natalina Costa Cavalcante (5º ano português, faltam 0,4); Escola Municipal Professora Maria Jose Carrascosa (5º ano matemática, faltam 2,0); Escola de Ensino Fundamental Nossa Senhora Aparecida (5º ano português, faltam 2,1); Escola Municipal Padre Brandao Lima (5º ano matemática, faltam 2,5); Escola Municipal Jaime de Altavilla (5º ano matemática, faltam 2,8); Escola Municipal de Ensino Fundamental Santo Antonio (5º ano português, faltam 3,4); Escola Municipal Yeda Oliveira dos Santos (5º ano matemática, faltam 3,6); Escola Municipal Major Bonifacio Silveira (5º ano matemática, faltam 3,8); Escola Municipal Marechal Floriano Peixoto (5º ano português, faltam 4,3); Escola Municipal Dom Helder Camara (5º ano matemática, faltam 4,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704302/plano) mostra as escolas por grupo.
-- **Maceió, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 7 escolas. Escola Municipal Professora Hevia Valeria Maia Amorim (9º ano matemática, faltam 0,3); Escola Municipal Dra Elizabeth Anne Lyra Lopes de Farias (5º ano matemática, faltam 0,4); Escola Municipal Cicera Lucimar de Sena Santos (5º ano matemática, faltam 3,6); Escola Municipal Doutor Pompeu Sarmento (9º ano português, faltam 3,9); Escola Municipal Professora Marilucia Macedo dos Santos (5º ano matemática, faltam 4,2); Escola Municipal Doutor Jose Haroldo da Costa (9º ano matemática, faltam 4,7); Escola Municipal Katia Pimentel Assuncao (9º ano português, faltam 5,0).
-- **Maceió, no caminho** (entre 5 e 25 pontos abaixo do adequado): 60 escolas. Escola Municipal Jose Correia Costa (5º ano matemática, faltam 5,4; 9º ano português, faltam 20,6); Escola Municipal Tradutor Joao Sampaio (5º ano português, faltam 5,4; 5º ano matemática, faltam 6,1; 9º ano português, faltam 20,2); Escola Municipal Dra Elizabeth Anne Lyra Lopes de Farias (5º ano português, faltam 5,7); Escola Municipal Professor Lenilto Alves Santos (5º ano matemática, faltam 5,8); Escola Municipal Professora Claudinete Batista da Silva (5º ano português, faltam 6,0); Escola Municipal Radialista Edecio Lopes (5º ano matemática, faltam 6,0); Escola Municipal Professora Hevia Valeria Maia Amorim (5º ano português, faltam 6,5; 5º ano matemática, faltam 16,6); Escola Municipal Professor Petronio Viana (5º ano matemática, faltam 6,7); Escola Municipal Professora Maria Jose Clemente Rocha (5º ano matemática, faltam 6,8); Escola Municipal Doutor Pompeu Sarmento (5º ano matemática, faltam 7,3); Escola Municipal Marcos Soriano (5º ano português, faltam 7,6; 5º ano matemática, faltam 20,4); Escola Municipal Gastone Lucia de Carvalho Beltrao (5º ano matemática, faltam 7,7); e mais 48.
-- **Maceió, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 22 escolas. Escola Municipal Professora Claudinete Batista da Silva (5º ano matemática, faltam 30,9); Escola Municipal Professora Neide de Freitas Franca (5º ano matemática, faltam 31,2); Escola de Ensino Fundamental Luiz Pedro da Silva I (9º ano português, faltam 32,2; 9º ano matemática, faltam 59,0); Escola Municipal Jaime Amorim Miranda (9º ano português, faltam 32,9; 9º ano matemática, faltam 63,5); Escola Municipal Professora Hevia Valeria Maia Amorim (9º ano português, faltam 32,9); Escola Municipal Dra Elizabeth Anne Lyra Lopes de Farias (9º ano português, faltam 33,4; 9º ano matemática, faltam 65,3); Escola Municipal Pedro Barbosa Junior (5º ano matemática, faltam 33,8); Escola Municipal Professor Deraldo Campos (5º ano matemática, faltam 35,6); Escola Municipal Zumbi dos Palmares (9º ano português, faltam 35,9; 9º ano matemática, faltam 70,5); Escola Municipal Selma Bandeira (5º ano matemática, faltam 36,4); Escola Municipal Padre Brandao Lima (9º ano português, faltam 38,0; 9º ano matemática, faltam 63,7); Escola Municipal Pedro Cafe (5º ano matemática, faltam 40,7); e mais 10.
-- **Maceió, já no adequado** (média no adequado ou acima): 69 escolas. Escola de Ensino Fundamental Luiz Pedro da Silva I (5º ano português); Escola de Ensino Fundamental Luiz Pedro da Silva II (5º ano português); Escola de Ensino Fundamental Luiz Pedro da Silva IV (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Nosso Lar I (5º ano português); Escola de Ensino Fundamental Sagrado Coracao de Jesus (5º ano português); Escola Municipal Almeida Leite (5º ano português); Escola Municipal Antonio Semeao Lamenha Lins (5º ano português); Escola Municipal Arnon Afonso Farias de Melo (5º ano português; 5º ano matemática); Escola Municipal Audival Amelio da Silva (5º ano português); Escola Municipal Benedita da Silva Santos (5º ano português); Escola Municipal Cesar Augusto de Oliveira (5º ano português; 5º ano matemática); Escola Municipal Cicero Due da Silva (5º ano português); e mais 57.
-- **Maceió, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704302/plano) mostra as escolas por grupo.
-
-O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
-
-## Maceió: PDDE nas escolas da rede
-- **Maceió, PDDE nas escolas municipais em 2025:** R$ 2,1 mi pagos a 129 de 156 escolas; R$ 474 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-- **Maceió, escolas com pendência no PDDE em 2025: prestação de contas do caixa escolar pendente (15):** Cmei Herbert De Souza; Cmei Joao Xxiii; Cmei Jose Maria De Melo; Escola De Ensino Fundamental Sagrado Coracao De Jesus; Escola Municipal Doutora Nise Da Silveira; Escola Municipal Herminio Cardoso; Escola Municipal Katia Pimentel Assuncao; Escola Municipal Padre Pinho; Escola Municipal Professor Antidio Vieira; Escola Municipal Professor Lenilto Alves Santos; Escola Municipal Professora Claudinete Batista Da Silva; Escola Municipal Professora Hevia Valeria Maia Amorim; Escola Municipal Professora Natalina Costa Cavalcante; Escola Municipal Sergio Luiz Pessoa Braga; Escola Municipal Silvestre Pericles. Juntas receberam R$ 2 mil de R$ 336 mil previstos.
-- **Maceió, escolas com pendência no PDDE em 2025: escola sem caixa escolar cadastrado (12):** Cmei Desembargador Jose Fernando De Lima Souza; Cmei Estudante Joao Pedro Da Silva Bernardino; Cmei Jose Orlando Caje; Cmei Professora Albene Clarindo Duarte; Cmei Professora Anne Cleide Pimentel Bezerra; Cmei Professora Cleide Gomes Cordeiro Da Silva; Cmei Professora Ivaneide Maria Santana Farias; Cmei Professora Maria Elisabete Dos Santos Vasconcelos; Cmei Professora Maria Jose De Oliveira; Cmei Professora Nadir Brandao Cavalcante; Cmei Professora Simone Ferreira Simao; Cmei Professora Zaira Nascimento De Oliveira. Juntas receberam R$ 0 de R$ 122 mil previstos.
-- **Maceió, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
-  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
-  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
-  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
-  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
-  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
-  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
-  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
-  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
-
-## Maceió: o que a prefeitura compra em educação
+## Maceió: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2704302/plano#agindo).
 - **Maceió, compras de educação publicadas, de 2022 a 2026:** 24 compras, R$ 81,0 mi no total. Fonte: [PNCP, Portal Nacional de Contratações Públicas](https://pncp.gov.br/), onde a prefeitura publica as compras; a lista completa está no [Panorama da rede, O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2704302/plano#agindo).
   - Por tipo: sistema de ensino, apostila e livro, R$ 42,9 mi (10 compras); plataforma e conteúdo digital, R$ 21,2 mi (3 compras); programa pedagógico, R$ 10,9 mi (4 compras); formação de professores, R$ 2,7 mi (2 compras); alfabetização e reforço, R$ 2,4 mi (1 compra); software: educação, R$ 838 mil (4 compras).
 - **Maceió, maiores compras de educação:**
@@ -277,7 +291,23 @@ O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb,
   - 2024, alfabetização e reforço: R$ 2,4 mi, pregão - eletrônico, fornecedor GRAFPEL IND GRAFICA LTDA. Registro de preços para contratação de empresa especializada no fornecimento de materiais de alfabetização
 - **Maceió, cuidado ao ler as compras:** Valor homologado ou contratado, não o que foi pago. PNCP: todas as prefeituras, de 2023 em diante (antes de 2024 a publicação não era obrigatória, então faltam compras). Maceió também pelo portal da prefeitura, desde 2019. Pessoa física aparece sem nome. Por aluno: o valor dividido pelas matrículas da rede municipal. Compra é o que foi contratado; não diz se o material chegou nem se foi usado.
 
-## Maceió: com quem aprender (perfil parecido, resultado melhor)
+## Maceió: para aprofundar: linha do tempo do município
+- **Maceió, cuidado ao ler:** Texto livre, escrito à mão a partir de diários oficiais, leis e informações de quem conhece a rede; cada fato diz a fonte e a certeza.
+- **Maceió, 01/04/2015 (plano):** A Secretaria de Educação nomeia a equipe técnica que vai escrever o documento-base do novo Plano Municipal de Educação, para cumprir o Plano Nacional (Lei 13.005/2014). Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2015-04-01/3b063db7bc3efa27991d57baec9080c34b5439fc.pdf); confirmado.
+- **Maceió, 10/11/2015 (plano):** O prefeito envia à Câmara o projeto de lei do Plano Municipal de Educação 2015–2025, que altera o plano anterior (Lei 6.109/2012). Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2015-11-10/89a65cbb988f74f034b3c83976cbe007e9837b2d.pdf); confirmado.
+- **Maceió, 23/11/2015 (plano):** Sancionada a Lei 6.493, que aprova o Plano Municipal de Educação de Maceió, com vigência de 2015 a 2025 (publicada no Diário Oficial de 24/11/2015). Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2015-11-24/46363c9b0403c5f6a484b32ecd72ebfdf30beb95.pdf); confirmado.
+- **Maceió, 10/10/2016 (plano):** Nomeada a equipe técnica para o monitoramento anual do Plano Municipal de Educação. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2016-10-10/ef0a21fdd3a152db19645093d54020b82adab38c.pdf); confirmado.
+- **Maceió, 09/11/2016 (plano):** Instituída a comissão coordenadora do monitoramento e da avaliação do Plano Municipal de Educação, como pede o artigo 4º da Lei 6.493/2015. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2016-11-09/194fec09bd7d306adc1add809d50ad2c8d1eecce.pdf); confirmado.
+- **Maceió, 09/06/2017 (avaliação):** Instituído o sistema de avaliação educacional da rede municipal de ensino. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2017-06-09/6a16bf99c00c3ec26468c655d612141db1d38a0b.pdf); confirmado.
+- **Maceió, 24/05/2018 (obra):** Assinado o contrato de construção da creche e pré-escola Recanto das Orquídeas (Proinfância tipo 1), no Benedito Bentes, por cerca de R$ 2,0 mi. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2018-05-24/a8f566169b15e62f64917489a020135c017650e4.pdf); confirmado.
+- **Maceió, 24/03/2020 (programa):** Instituída comissão de estudos para atualizar a política de alfabetização da rede municipal, com base nas metas 5 e 9 dos planos nacional, estadual e municipal de educação. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2020-03-24/9977ab37e9e681fde5f883de9d0f30a0fddca20a.pdf); confirmado.
+- **Maceió, 11/10/2021 (programa):** Criado o Projeto Conquista Maceió: aulas no contraturno para os estudantes da rede municipal que fariam a prova do Saeb. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2021-10-11/bcdcc6b5c9c6eb0c555f6e10de05bc7e2de4b0de.pdf); confirmado.
+- **Maceió, 15/06/2022 (programa):** Portaria detalha o Conquista Maceió: reforço de Língua Portuguesa e Matemática nos anos finais e simulados para 2º, 5º e 9º anos, como preparação para o Saeb. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2022-06-15/d4dd9770fc0a4d09a1565a0f98a75b6d36d01611.pdf); confirmado.
+- **Maceió, 15/10/2024 (dinheiro):** O orçamento de 2025 publicado prevê R$ 7,4 mi de complementação VAAR e R$ 52,7 mi de complementação VAAF do Fundeb (valores previstos, não recebidos). Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2024-10-15/16a1099aca38c2ba84432ea9667271a838bcfe45.pdf); confirmado.
+- **Maceió, 2024 (gestão):** 21 escolas municipais aparecem com o repasse do PDDE suspenso por pendência na prestação de contas do caixa escolar (15 em 2025). Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/); confirmado.
+- **Maceió, 28/10/2026 (obra):** Em licitação a construção de uma escola de tempo integral padrão FNDE (9 salas, 2 pavimentos) no Benedito Bentes, com contrato de repasse federal; o edital foi alterado após impugnação. Fonte: [Diário Oficial de Maceió (Querido Diário)](https://data.queridodiario.ok.org.br/2704302/2026-10-28/bf227fbdcf305a5273b1e699f0a572da6f27e759.pdf); confirmado.
+
+## Maceió: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Maceió que estão à frente de Maceió em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
 - **Maceió, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Maceió: 60%): Arapiraca está à frente, com 87% (27.317 alunos no VAAR, renda domiciliar média por pessoa R$ 1.080).
@@ -286,7 +316,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Maceió que estão 
 - **Maceió, com quem aprender em mudança do Ideb anos iniciais, 2019 a 2025** (Maceió: +0,2): Arapiraca está à frente, com +0,9 (27.317 alunos no VAAR, renda domiciliar média por pessoa R$ 1.080).
 - **Maceió, sem rede de porte bem parecido no estado:** só Arapiraca cabe no critério (renda até 40% diferente e de 0,4 a 2,5 vezes o número de alunos). Maceió tem 46.611 alunos contados no VAAR e Arapiraca, 27.317: a comparação ajuda, mas as redes não são do mesmo tamanho.
 
-## Maceió: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+## Maceió: para aprofundar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Maceió, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Maceió, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2704302/2700300) põe as redes lado a lado.
 
 - **Arapiraca, comparada com Maceió** (27.317 alunos contados no VAAR; Maceió tem 46.611): Ideb anos iniciais 6,3 (Maceió: 5,6); Ideb anos finais 5,4 (Maceió: 4,3); aprendizado adequado no 5º ano 56% (Maceió: 49%); alunos alfabetizados no 2º ano 63% (Maceió: 50%); gasto com educação por aluno R$ 10.184 (Maceió: R$ 13.082); VAAR por aluno, 2025 e 2026 R$ 0 (Maceió: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.423 (Maceió: R$ 1.506). Lado a lado no Observatório: [Maceió e Arapiraca](https://edutrilha.com.br/observatorio/comparar/2704302/2700300).
@@ -294,7 +324,7 @@ Redes de Alagoas com população parecida com a de Maceió, lado a lado. Parecid
 - **Palmeira dos Índios, comparada com Maceió** (7.713 alunos contados no VAAR; Maceió tem 46.611): Ideb anos iniciais 6,1 (Maceió: 5,6); Ideb anos finais 5,4 (Maceió: 4,3); aprendizado adequado no 5º ano 48% (Maceió: 49%); alunos alfabetizados no 2º ano 52% (Maceió: 50%); gasto com educação por aluno R$ 12.108 (Maceió: R$ 13.082); VAAR por aluno, 2025 e 2026 R$ 0 (Maceió: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.559 (Maceió: R$ 1.506). Lado a lado no Observatório: [Maceió e Palmeira dos Índios](https://edutrilha.com.br/observatorio/comparar/2704302/2706307).
 - **Mediana das redes municipais do estado, para comparar com Maceió:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
-## Maceió: posição entre as redes municipais de Alagoas
+## Maceió: para aprofundar: posição entre as redes municipais de Alagoas
 - **Maceió, Ideb anos iniciais (2025):** 5,6; 82º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Maceió, mudança do Ideb anos iniciais, 2019 a 2025:** +0,2; 96º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Maceió, Ideb anos finais (2025):** 4,3; 90º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
@@ -317,38 +347,12 @@ Redes de Alagoas com população parecida com a de Maceió, lado a lado. Parecid
 - **Maceió, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 1.606; 1º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Maceió, pessoas no CadÚnico:** 50%; 100º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
-## Maceió: quem oferece a educação no município
+## Maceió: para aprofundar: quem oferece a educação no município
 - **Maceió, matrículas (2025):** 185.987 no município; rede municipal 32%, estadual 29%, federal 2%, privada 37%.
 - **Maceió, escolas (2025):** 510 no município; rede municipal 31%, estadual 20%, federal 1%, privada 49%.
 - **Maceió, professores (2025):** 9.158 no município; rede municipal 29%, estadual 27%, federal 3%, privada 41%.
 
-## Maceió: outros indicadores (professores, trajetória dos alunos, o município)
-- **Maceió, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 2.563; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno na pré-escola (2025): R$ 6.045; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno no fundamental (2025): R$ 11.039; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto com educação, % do PIB do município (2023): 1,8%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
-- **Maceió, professores**
-  - Salário médio de professor, 40 horas (2025): R$ 4.616; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
-  - Formação adequada, educação infantil (2025): 85,7%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
-  - Professores sem curso superior, anos iniciais (2025): 2,7%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
-- **Maceió, trajetória dos alunos**
-  - Distorção idade-série, anos iniciais (2025): 17,4%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Distorção idade-série, anos finais (2025): 35,4%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Participação na avaliação da alfabetização (2025): 88,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
-  - Crianças de 6 a 14 anos na escola (2022): 96,8%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos na escola (2022): 84,0%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos no ensino médio (2022): 60,4%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
-- **Maceió, o município**
-  - Renda por pessoa, mediana (2022): R$ 837; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
-  - PIB por habitante (2023): R$ 35.232; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
-  - Adultos com curso superior (2022): 22,8%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Adultos sem o fundamental completo (2022): 32,0%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Domicílios com internet (2022): 89,7%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Frequência escolar acompanhada no Bolsa Família (2026): 79,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
-  - População rural (2022): 0,0%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
-
-## Maceió: perguntas que o gestor faz
+## Maceió: para aprofundar: perguntas que o gestor faz
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Maceió recebeu do VAAR?**
 R$ 20,5 mi de 2023 a 2026 (2023: R$ 7,3 mi · 2024: R$ 13,3 mi · 2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
@@ -378,7 +382,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Arapi
 Nas telas de Maceió: [Início](https://edutrilha.com.br/observatorio/municipio/2704302), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704302/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2704302/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704302/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704302/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704302/financiamento).
 
 
-## Maceió: o que não se sabe
+## Maceió: para aprofundar: o que não se sabe
 - Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
 
 ## Maceió: como ler o bloco de cada escola
@@ -1791,21 +1795,27 @@ Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada núm
 
 ## Maceió: de onde vêm os números desta ficha
 Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
-- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
-- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Diário Oficial de Maceió (Querido Diário):** quem produz o dado: Prefeitura de Maceió, no Diário Oficial. De onde o EduTrilha tirou: Querido Diário (Open Knowledge Brasil).
 - **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
 - **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
 - **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
-- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
 - **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
 - **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
-- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
-- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
 - **PNCP, Portal Nacional de Contratações Públicas:** quem produz o dado: A prefeitura, que publica as suas compras e o resultado no portal federal. De onde o EduTrilha tirou: PNCP, consulta de contratações e resultados.
+- **Diário Oficial de Maceió (Querido Diário):** quem produz o dado: Prefeitura de Maceió, no Diário Oficial. De onde o EduTrilha tirou: Querido Diário (Open Knowledge Brasil).
 - **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
 - **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Indicador Criança Alfabetizada/Inep:** quem produz o dado: Inep, com a avaliação de alfabetização do 2º ano. De onde o EduTrilha tirou: resultados publicados pelo Inep.
@@ -1816,11 +1826,5 @@ Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: 
 - **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
 - **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
 - **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
-- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
-- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
-- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
-- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
 - **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

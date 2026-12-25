@@ -1,53 +1,19 @@
 # Novo Lino (AL): ficha da rede municipal
 Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
-## Novo Lino: como está a rede, em poucas linhas
+## Novo Lino: Início: como está a rede, em poucas linhas
 - **Novo Lino, em uma frase:** Ideb dos anos iniciais abaixo da mediana do estado (5,9); subiu desde 2019; VAAR por aluno entre os mais altos. A maior oportunidade de dinheiro estimada é Fundeb: vagas de pré-escola (R$ 569 mil a R$ 742 mil por ano).
 - **Novo Lino, rede:** 3.674 matrículas na rede municipal (Censo Escolar 2025); 1.701 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 10.020 habitantes (Censo 2022).
 - **Onde Novo Lino se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); VAAR por aluno, 2025 e 2026, R$ 2.713 (2º de 102); mudança do Ideb anos finais, 2019 a 2025, +1,1 (21º de 100).
 - **Onde Novo Lino mais precisa avançar:** crianças de 4 e 5 anos na pré-escola (96º de 102); aulas com formação adequada, anos iniciais (95º de 102); aulas com formação adequada, anos finais (90º de 102). Lista completa em 'deficiências'.
-
-## Novo Lino: onde ver no Observatório EduTrilha
+- **Novo Lino, PDDE nas escolas municipais em 2025:** R$ 478 mil pagos a 14 de 14 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Novo Lino, parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** 2021: 53,2% · 2022: 62,0% · 2024: 63,0% · 2025: 67,1%. Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
 - **Telas de Novo Lino no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2705606), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705606/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705606/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705606/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705606/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705606/financiamento).
 
-## Novo Lino: deficiências: onde a rede está atrás
-- **Novo Lino, pré-escola, que é obrigatória:** 75% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
-- **Novo Lino, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
-  - Crianças de 4 e 5 anos na pré-escola: 75%, 96º de 102; mediana 91%.
-  - Aulas com formação adequada, anos iniciais: 46%, 95º de 102; mediana 72%.
-  - Aulas com formação adequada, anos finais: 30%, 90º de 102; mediana 50%.
-  - Aprendizado adequado no 5º ano: 48%, 71º de 102; mediana 54%.
-  - Ideb anos iniciais: 5,9, 63º de 102; mediana 6,2.
-  - Alunos alfabetizados no 2º ano: 68%, 53º de 102; mediana 70%.
-  - Mudança do Ideb anos iniciais, 2019 a 2025: +1,0, 52º de 101; mediana +1,1.
-
-## Novo Lino: o que a rede já ganhou com o resultado
-- **Novo Lino, recebeu do VAAR de 2023 a 2026:** R$ 5,2 mi (valores do FNDE; 2026 é o previsto).
-- **Novo Lino, recebeu em 2025 e 2026:** R$ 4,6 mi; por aluno, R$ 2.713.
-- **Novo Lino, por ano, isso é 4,5% do gasto com educação de 2025.**
-- **Novo Lino, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
-
-## Novo Lino: o VAAR ano a ano
-- **Novo Lino, VAAR em 2023:** entrou R$ 190 mil (FNDE).
-- **Novo Lino, VAAR em 2024:** entrou R$ 398 mil (FNDE).
-- **Novo Lino, VAAR em 2025:** entrou R$ 2,1 mi (FNDE).
-- **Novo Lino, VAAR em 2026:** entrou R$ 2,5 mi (previsto pelo FNDE).
-- **Novo Lino, VAAR em 2027:** deve entrar R$ 906 mil a R$ 1,2 mi (estimativa).
-- **Novo Lino, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 1,32 no indicador do Inep.
-- **Novo Lino, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,56 no indicador do Inep.
-- **Novo Lino, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,91 no indicador do Inep.
-- **Novo Lino, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
-
-## Novo Lino: o que aconteceu de 2019 a 2025
+## Novo Lino: 1.1 Como está o Ideb: a rede ao longo do tempo
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2705606/plano#ideb).
 - **Novo Lino, Ideb dos anos iniciais:** 2019: 4,9 · 2021: 5,0 · 2023: 5,9 · 2025: 5,9. De 2019 a 2025, +1,0 ponto; a mediana das redes do estado mudou +1,1.
 - **Novo Lino, Ideb dos anos finais:** 2019: 4,1 · 2021: 4,0 · 2023: 4,6 · 2025: 5,2. De 2019 a 2025, +1,1 ponto; a mediana das redes do estado mudou +0,7.
-- **Novo Lino, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 26% / 26% · 2021: 32% / 29% · 2023: 52% / 42% · 2025: 54% / 42%.
-- **Novo Lino, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 21% / 5% · 2021: 16% / 3% · 2023: 25% / 10% · 2025: 36% / 19%.
-- **Novo Lino, VAAR recebido (FNDE; 2026 é o previsto):** 2023: R$ 190 mil · 2024: R$ 398 mil · 2025: R$ 2,1 mi · 2026: R$ 2,5 mi.
-- **Novo Lino, gasto com educação por aluno, em reais de 2025:** R$ 5.977 em 2019 e R$ 14.065 em 2025 (+135% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Novo Lino, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.797 em 2019 e R$ 10.161 em 2025 (+112%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-
-## Novo Lino: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Novo Lino, matrículas na rede municipal:** 2019: 3.088 · 2020: 3.009 · 2021: 3.695 · 2022: 4.014 · 2023: 4.386 · 2024: 3.907 · 2025: 3.674.
 - **Novo Lino, matrículas nos anos iniciais (rede municipal):** 2019: 980 · 2020: 868 · 2021: 779 · 2022: 754 · 2023: 756 · 2024: 767 · 2025: 784.
@@ -65,127 +31,8 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Novo Lino, escolas da rede municipal:** 2019: 16 · 2020: 15 · 2021: 14 · 2022: 15 · 2023: 15 · 2024: 14 · 2025: 14.
 - **Novo Lino, turmas da rede municipal:** 2019: 110 · 2020: 111 · 2021: 143 · 2022: 158 · 2023: 167 · 2024: 176 · 2025: 166.
 
-## Novo Lino: Saeb da rede: aprendizado e participação
-- **Novo Lino, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 26% · 2021: 32% · 2023: 52% · 2025: 54%.
-- **Novo Lino, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 26% · 2021: 29% · 2023: 42% · 2025: 42%.
-- **Novo Lino, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 21% · 2021: 16% · 2023: 25% · 2025: 36%.
-- **Novo Lino, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 5% · 2021: 3% · 2023: 10% · 2025: 19%.
-- **Novo Lino, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
-- **Novo Lino, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 93,8% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 96,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 89,3% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 2 escolas abaixo de 80%.
-  - 9º ano: 2019: 91,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 92,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 95,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 98,1% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 86,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 83,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 93,5% dos alunos, 0 de 1 escolas abaixo de 80%.
-
-## Novo Lino: professores por vínculo e taxas de transição
-- **Novo Lino, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
-  - toda a educação básica: 2019: efetivos 67%, temporários 33% · 2020: efetivos 66%, temporários 34% · 2021: efetivos 51%, temporários 48% · 2022: efetivos 38%, temporários 62% · 2023: efetivos 36%, temporários 64% · 2024: efetivos 21%, temporários 79% · 2025: efetivos 19%, temporários 81%.
-  - creche: 2019: efetivos 91%, temporários 9% · 2020: efetivos 91%, temporários 9% · 2021: efetivos 57%, temporários 43% · 2022: efetivos 24%, temporários 71% · 2023: efetivos 26%, temporários 74% · 2024: efetivos 4%, temporários 96% · 2025: efetivos 12%, temporários 88%.
-  - pré-escola: 2019: efetivos 79%, temporários 21% · 2020: efetivos 75%, temporários 25% · 2021: efetivos 59%, temporários 41% · 2022: efetivos 47%, temporários 53% · 2023: efetivos 53%, temporários 47% · 2024: efetivos 33%, temporários 67% · 2025: efetivos 25%, temporários 75%.
-  - anos iniciais: 2019: efetivos 88%, temporários 12% · 2020: efetivos 81%, temporários 19% · 2021: efetivos 76%, temporários 24% · 2022: efetivos 74%, temporários 26% · 2023: efetivos 71%, temporários 26% · 2024: efetivos 47%, temporários 53% · 2025: efetivos 38%, temporários 62%.
-  - anos finais: 2019: efetivos 74%, temporários 26% · 2020: efetivos 73%, temporários 27% · 2021: efetivos 75%, temporários 25% · 2022: efetivos 52%, temporários 48% · 2023: efetivos 46%, temporários 54% · 2024: efetivos 28%, temporários 72% · 2025: efetivos 24%, temporários 76%.
-- **Novo Lino, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
-  - anos iniciais: 2021 para 2022: promoção 41,4%, repetência 56,8%, evasão 1,7%, migração para a EJA 0,1% (em 2018 para 2019: promoção 86,8%, repetência 10,2%, evasão 1,7%, migração para a EJA 1,3%).
-  - anos finais: 2021 para 2022: promoção 92,3%, repetência 0,3%, evasão 4,4%, migração para a EJA 3,0% (em 2018 para 2019: promoção 78,0%, repetência 8,0%, evasão 5,7%, migração para a EJA 8,3%).
-  - ensino médio: 2021 para 2022: promoção 93,1%, repetência 1,3%, evasão 4,6%, migração para a EJA 1,0% (em 2018 para 2019: promoção 78,6%, repetência 6,3%, evasão 11,6%, migração para a EJA 3,5%).
-
-## Novo Lino: diretor e questionários do Saeb
-- **Novo Lino, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 25% (4 respostas) · 2021: 33% (3 respostas) · 2023: 0% (4 respostas) · 2025: 33% (3 respostas).
-  - Escolas com Conselho Escolar: 2019: 50% (4 respostas) · 2021: 100% (3 respostas) · 2023: 75% (4 respostas) · 2025: 100% (3 respostas).
-  - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (4 respostas) · 2021: 0% (3 respostas) · 2023: 25% (4 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 20% (10 respostas) · 2021: 30% (10 respostas) · 2023: 92% (12 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 20% (10 respostas) · 2021: 20% (10 respostas).
-
-## Novo Lino: dinheiro da educação: quanto entra e onde vai
-- **Novo Lino, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
-  - Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 2,1 mi em 2025, cerca de 5 de cada 100 reais do Fundeb que ela teve no ano. É gasto como o resto do Fundeb: só na educação básica da rede.
-  - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 3,6 mi em 2027 (estimativa, com o índice ainda preliminar), ou 38 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
-  - Se a nota do IQEAL subir 0,01 (com os outros municípios parados), a prefeitura ganha cerca de R$ 70 mil a mais por ano.
-  - Como funciona: o VAAR é parte da complementação da União ao Fundeb e vai para a rede que cumpre as condições (entre elas, 80% dos alunos no Saeb) e melhora atendimento e aprendizagem medida pelo Saeb, a prova do Ideb; conta a melhora, não o nível. O ICMS educacional de Alagoas reparte 18% da cota municipal do ICMS pelo IQEAL (nota de qualidade educacional da SEPLAG e da SEDUC), comparando a nota do município com a soma dos 102. Os dois já estão dentro do Fundeb e do ICMS: melhorar não traz dinheiro à parte, aumenta essa parte.
-  - VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686).
-- **Novo Lino, atenção, o que estes números cobrem:** Total de referência: a despesa liquidada na função Educação que a prefeitura declarou ao Tesouro em 2025, R$ 51,7 mi. As porcentagens abaixo são partes desse total, não de todo o dinheiro da educação no município. Por tipo (pessoal, custeio, investimento e dívida): 100% desse total. Com que dinheiro foi pago (fonte de recurso): 100% desse total. Itens destacados (empresas, terceirizados, entidades, temporários, material, obras): mostram os maiores gastos, mas não somam o total; por isso, sem porcentagem. Por área (Siope): é o que a prefeitura declarou ao Siope, com classificação própria; não soma exatamente o total do Tesouro.
-- **Novo Lino, fica fora desse total:** O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 478 mil para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
-- **Novo Lino, receitas, o que temos e o que falta:** Do total de referência, 100% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios). Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 43,3 mi; salário-educação, R$ 2,4 mi; programas do FNDE, R$ 621 mil; Estado, R$ 529 mil; convênios com a União, R$ 469 mil; rendimentos de aplicação, R$ 247 mil. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 42,1 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 42,1 mi). A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: saldos de anos anteriores (a prefeitura não separou por fonte o dinheiro em caixa na matriz enviada ao Tesouro), o que foi pago em cada contrato.
-- **Novo Lino, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
-- **Novo Lino, gasto com educação por aluno (2025):** R$ 14.065 (total R$ 51,7 mi); mediana do estado R$ 13.677.
-- **Novo Lino, Fundeb por aluno (2025):** R$ 11.778 (total R$ 43,3 mi); mediana do estado R$ 11.716.
-- **Novo Lino, receita corrente por habitante (2025):** R$ 10.161 (total R$ 101,8 mi); mediana do estado R$ 8.447.
-- **Novo Lino, VAAR por aluno, 2025 e 2026:** R$ 2.713; mediana do estado R$ 1.394.
-- **Novo Lino, Fundeb como parte da receita corrente da prefeitura (2025):** 43%. É quanto a educação pesa no caixa do município.
-- **Novo Lino, repasses do FNDE por aluno (2025):** R$ 768 (merenda, transporte, salário-educação).
-- **Novo Lino, aplicado em educação, % dos impostos (2025):** 31,5%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Novo Lino, Fundeb pago aos profissionais (2025):** 84,3%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Novo Lino, Fundeb que sobrou no ano (2025):** 0,1%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Novo Lino, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2705606/financiamento#secao-receita_msc).
-- **Novo Lino, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
-  - Fundeb: cota do município: 2021: R$ 11,9 mi · 2022: R$ 15,7 mi · 2023: R$ 17,8 mi · 2024: R$ 24,4 mi · 2025: R$ 23,3 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-  - Fundeb: complementação da União: 2021: R$ 3,8 mi · 2022: R$ 9,3 mi · 2023: R$ 14,7 mi · 2024: R$ 20,6 mi · 2025: R$ 20,0 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-  - Complementação VAAR do Fundeb, valor apurado: 2023: R$ 190 mil · 2024: R$ 398 mil · 2025: R$ 2,1 mi; a conferir: 2025, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Salário-educação recebido: 2021: R$ 254 mil · 2022: R$ 351 mil · 2023: R$ 453 mil · 2024: R$ 2,1 mi · 2025: R$ 2,1 mi; a conferir: 2024, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Merenda escolar (PNAE) recebida: 2021: R$ 319 mil · 2022: R$ 356 mil · 2023: R$ 527 mil · 2024: R$ 577 mil · 2025: R$ 525 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Transporte escolar (PNATE) recebido: 2021: R$ 113 mil · 2022: R$ 178 mil · 2023: R$ 113 mil · 2024: R$ 160 mil · 2025: R$ 181 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 125 mil · 2024: R$ 125 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2025: R$ 469 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 160 mil · 2022: R$ 201 mil · 2023: R$ 238 mil · 2024: R$ 281 mil · 2025: R$ 478 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-- **Novo Lino, Fundeb que entrou em 2025:** R$ 43,3 mi (R$ 23,3 mi da cota do município mais R$ 20,0 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Novo Lino, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto com fundamental: 2021: R$ 16,8 mi · 2022: R$ 18,6 mi · 2023: R$ 22,6 mi · 2024: R$ 26,8 mi · 2025: R$ 30,7 mi.
-  - Gasto com pré-escola: 2021: R$ 1,1 mi · 2022: R$ 2,4 mi · 2023: R$ 5,3 mi · 2024: R$ 5,1 mi · 2025: R$ 2,9 mi.
-  - Gasto com creche: 2021: R$ 544 mil · 2022: R$ 1,7 mi · 2023: R$ 5,6 mi · 2024: R$ 4,1 mi · 2025: R$ 7,6 mi; a conferir: 2022, mais que o triplo do ano anterior; 2023, mais que o triplo do ano anterior.
-  - Gasto com EJA: 2021: R$ 2,2 mi · 2022: R$ 2,8 mi · 2023: R$ 2,9 mi · 2024: R$ 11,5 mi · 2025: R$ 5,8 mi; a conferir: 2024, mais que o triplo do ano anterior.
-  - Gasto com administração geral da educação: 2021: R$ 4,2 mi · 2022: R$ 2,5 mi · 2023: R$ 2,3 mi · 2024: R$ 3,0 mi · 2025: R$ 6,0 mi.
-  - Gasto com merenda: 2021: R$ 386 mil · 2022: R$ 440 mil · 2023: R$ 519 mil · 2024: R$ 474 mil · 2025: R$ 486 mil.
-  - Gasto com transporte escolar: 2021: R$ 155 mil · 2022: R$ 419 mil · 2023: R$ 120 mil · 2024: R$ 520 mil · 2025: R$ 161 mil; a conferir: 2023, menos que um terço do ano anterior; 2024, mais que o triplo do ano anterior; 2025, menos que um terço do ano anterior.
-- **Novo Lino, despesa com educação por tipo, pela contabilidade enviada ao Tesouro, de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Despesa com educação: pessoal e encargos: 2021: R$ 1,7 mi · 2022: R$ 17,1 mi · 2024: R$ 29,3 mi · 2025: R$ 34,7 mi.
-  - Despesa com educação: custeio (o dia a dia): 2021: R$ 1,5 mi · 2022: R$ 10,5 mi · 2023: R$ 33,9 mi · 2024: R$ 11,5 mi · 2025: R$ 13,1 mi.
-  - Despesa com educação: obras, equipamentos e inversões: 2023: R$ 3,3 mi · 2024: R$ 5,7 mi · 2025: R$ 3,8 mi.
-  - Despesa com educação: contratos por tempo determinado: 2021: R$ 978 mil · 2022: R$ 5,2 mi · 2024: R$ 12,5 mi · 2025: R$ 17,4 mi.
-  - Despesa com educação: serviços contratados de empresas: 2021: R$ 474 mil · 2022: R$ 70.039 · 2024: R$ 6,6 mi · 2025: R$ 9,2 mi.
-  - Despesa com educação: obras e instalações: 2023: R$ 3,0 mi · 2024: R$ 3,3 mi · 2025: R$ 2,1 mi.
-- **Novo Lino, com que dinheiro a educação foi paga (fonte de recurso), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Despesa com educação: paga com recursos livres da prefeitura: 2023: R$ 2,4 mi · 2024: R$ 3,0 mi · 2025: R$ 6,0 mi.
-  - Despesa com educação: paga com o Fundeb: 2022: R$ 22,5 mi · 2023: R$ 33,1 mi · 2024: R$ 40,3 mi · 2025: R$ 41,5 mi.
-  - Despesa com educação: paga com o salário-educação: 2022: R$ 328 mil · 2023: R$ 515 mil · 2024: R$ 1,8 mi · 2025: R$ 2,5 mi.
-  - Despesa com educação: paga com programas do FNDE (PDDE, merenda, transporte e outros): 2022: R$ 811 mil · 2023: R$ 708 mil · 2024: R$ 1,1 mi · 2025: R$ 1,4 mi.
-  - Despesa com educação: paga com dinheiro do Estado (convênios e programas): 2023: R$ 225 mil · 2024: R$ 327 mil · 2025: R$ 317 mil.
-- **Novo Lino, para comparar, de 2021 a 2025:**
-  - Mínimo que a prefeitura devia aplicar em ensino (25%): 2021: R$ 5,6 mi · 2022: R$ 7,0 mi · 2023: R$ 8,1 mi · 2024: R$ 9,3 mi · 2025: R$ 10,5 mi.
-  - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,6 mi · 2022: R$ 7,9 mi · 2023: R$ 8,5 mi · 2024: R$ 9,6 mi · 2025: R$ 13,3 mi; a conferir: 2021, menos que um terço do ano anterior.
-  - Fundeb em salários da educação (mínimo 70%): 2021: 72,9% · 2022: 72,9% · 2023: 75,0% · 2024: 70,1% · 2025: 84,3%.
-  - Parte da despesa com educação que vai para pessoal: 2021: 53,2% · 2022: 62,0% · 2023: 0,0% · 2024: 63,0% · 2025: 67,1%.
-  - Parte da despesa com educação que paga pessoas: 2021: 53,2% · 2022: 62,0% · 2023: 0,0% · 2024: 63,0% · 2025: 67,1%.
-  - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,0% · 2023: 6,6% · 2024: 6,5% · 2025: 11,5%.
-  - Gasto em educação por aluno (liquidado): 2021: R$ 4.624 · 2022: R$ 6.533 · 2023: R$ 8.461 · 2024: R$ 11.968 · 2025: R$ 14.065.
-- **Novo Lino, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
-- **Novo Lino, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 319 mil e a rede declarou R$ 386 mil: R$ 66 mil saíram do caixa da prefeitura (17%); 2022, a União mandou R$ 356 mil e a rede declarou R$ 440 mil: R$ 84 mil saíram do caixa da prefeitura (19%); 2023, a União mandou R$ 527 mil e a rede declarou R$ 519 mil: a rede declarou menos do que a União mandou (a conferir); 2024, a União mandou R$ 577 mil e a rede declarou R$ 474 mil: a rede declarou menos do que a União mandou (a conferir); 2025, a União mandou R$ 525 mil e a rede declarou R$ 486 mil: a rede declarou menos do que a União mandou (a conferir).
-- **Novo Lino, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 113 mil e a rede declarou R$ 155 mil: R$ 42 mil saíram do caixa da prefeitura (27%); 2022, a União mandou R$ 178 mil e a rede declarou R$ 419 mil: R$ 241 mil saíram do caixa da prefeitura (58%); 2023, a União mandou R$ 113 mil e a rede declarou R$ 120 mil: R$ 7 mil saíram do caixa da prefeitura (6%); 2024, a União mandou R$ 160 mil e a rede declarou R$ 520 mil: R$ 361 mil saíram do caixa da prefeitura (69%); 2025, a União mandou R$ 181 mil e a rede declarou R$ 161 mil: a rede declarou menos do que a União mandou (a conferir).
-- **Novo Lino, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
-
-## Novo Lino: quanto pode entrar a mais por ano (Governança estadual)
-- **Novo Lino, quanto pode entrar a mais por ano:** cerca de R$ 406 mil, 0,8% do que a rede gastou com educação em 2025. Partes: VAAR nada a recuperar; ICMS, se a nota chegar à média, R$ 406 mil; PDDE nada travado. Por quê: nota do IQEAL 0,461, abaixo da média de 0,519. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
-- **Novo Lino, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,461 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 406 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
-- **Novo Lino, saldo do resultado no mapa da Governança estadual:** ganha R$ 1,9 mi por ano (+3,7% do gasto com educação, faixa "ganha de 2% a 4%"). A conta soma o VAAR por ano (ganha R$ 2,3 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
-- **Novo Lino, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
-
-## Novo Lino: oportunidades: o que faz entrar mais dinheiro
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Novo Lino, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 910 mil e R$ 1,2 milhão do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
-- **Novo Lino, VAAR: aprendizado dos alunos mais vulneráveis (R$ 11 mil a R$ 12 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram cerca de R$ 10 mil por ano: a regra do VAAR paga mais quando quem está atrás avança.
-- **Novo Lino, VAAR: mais alunos no aprendizado adequado (R$ 18 mil a R$ 19 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 20 mil por ano: cerca de R$ 1.524 por aluno que chega lá.
-- **Novo Lino, ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano).** No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano.
-- **Novo Lino, ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 70 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano.
-- **Novo Lino, ICMS educacional: pré-escola (R$ 25 mil a R$ 31 mil por ano).** Faltam 17 matrículas de pré-escola para o próximo degrau do ICMS educacional, o que vale cerca de R$ 30 mil por ano. O dinheiro maior da vaga nova vem do Fundeb.
-- **Novo Lino, Fundeb: vagas de pré-escola (R$ 569 mil a R$ 742 mil por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 82 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 570 mil e R$ 740 mil por ano. É receita, não sobra: a vaga também tem custo.
-- **Novo Lino, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor.
-
-## Novo Lino: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705606/plano) (botão de informação de cada alavanca).
-
-1. **Novo Lino, VAAR: mais alunos no aprendizado adequado:** R$ 1.524 por ano para cada aluno que chega ao adequado; 12 alunos a alcançar; todos: R$ 18 mil a R$ 19 mil por ano.
-2. **Novo Lino, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 972 por ano para cada aluno vulnerável que chega ao adequado; 12 alunos a alcançar; todos: R$ 11 mil a R$ 12 mil por ano.
-
-## Novo Lino: escolas da rede: por onde começar
+## Novo Lino: 1.2 Como está o Ideb: as escolas da rede
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2705606/plano#ideb).
 - **Novo Lino, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 0 de 2 (0%). Subiram desde 2023: 1 de 2.
 - **Novo Lino, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
@@ -197,54 +44,50 @@ Escolas de Novo Lino pelo Saeb de 2025, em grupos pela distância do aprendizado
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
-## Novo Lino: PDDE nas escolas da rede
-- **Novo Lino, PDDE nas escolas municipais em 2025:** R$ 478 mil pagos a 14 de 14 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+## Novo Lino: 2.1 O que ajuda a explicar o Ideb: aprendizado
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2705606/plano#explica).
+- **Novo Lino, pré-escola, que é obrigatória:** 75% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
+- **Novo Lino, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Crianças de 4 e 5 anos na pré-escola: 75%, 96º de 102; mediana 91%.
+  - Aulas com formação adequada, anos iniciais: 46%, 95º de 102; mediana 72%.
+  - Aulas com formação adequada, anos finais: 30%, 90º de 102; mediana 50%.
+  - Aprendizado adequado no 5º ano: 48%, 71º de 102; mediana 54%.
+  - Ideb anos iniciais: 5,9, 63º de 102; mediana 6,2.
+  - Alunos alfabetizados no 2º ano: 68%, 53º de 102; mediana 70%.
+  - Mudança do Ideb anos iniciais, 2019 a 2025: +1,0, 52º de 101; mediana +1,1.
+- **Novo Lino, aprendizado adequado no 5º ano (Saeb, % dos alunos, por componente):** 2019: português 26%, matemática 26% · 2021: português 32%, matemática 29% · 2023: português 52%, matemática 42% · 2025: português 54%, matemática 42%.
+- **Novo Lino, aprendizado adequado no 9º ano (Saeb, % dos alunos, por componente):** 2019: português 21%, matemática 5% · 2021: português 16%, matemática 3% · 2023: português 25%, matemática 10% · 2025: português 36%, matemática 19%.
+- **Novo Lino, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 26% · 2021: 32% · 2023: 52% · 2025: 54%.
+- **Novo Lino, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 26% · 2021: 29% · 2023: 42% · 2025: 42%.
+- **Novo Lino, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 21% · 2021: 16% · 2023: 25% · 2025: 36%.
+- **Novo Lino, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 5% · 2021: 3% · 2023: 10% · 2025: 19%.
+- **Novo Lino, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
+- **Novo Lino, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
+  - 5º ano: 2019: 93,8% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 96,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 89,3% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 9º ano: 2019: 91,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 92,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 95,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 98,1% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 86,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 83,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 93,5% dos alunos, 0 de 1 escolas abaixo de 80%.
 
-## Novo Lino: com quem aprender (perfil parecido, resultado melhor)
-Redes de Alagoas com renda e número de alunos parecidos com Novo Lino que estão à frente de Novo Lino em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
+## Novo Lino: 2.2 O que ajuda a explicar o Ideb: aprovação e fluxo
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2705606/plano#explica).
+- **Novo Lino, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 41,4%, repetência 56,8%, evasão 1,7%, migração para a EJA 0,1% (em 2018 para 2019: promoção 86,8%, repetência 10,2%, evasão 1,7%, migração para a EJA 1,3%).
+  - anos finais: 2021 para 2022: promoção 92,3%, repetência 0,3%, evasão 4,4%, migração para a EJA 3,0% (em 2018 para 2019: promoção 78,0%, repetência 8,0%, evasão 5,7%, migração para a EJA 8,3%).
+  - ensino médio: 2021 para 2022: promoção 93,1%, repetência 1,3%, evasão 4,6%, migração para a EJA 1,0% (em 2018 para 2019: promoção 78,6%, repetência 6,3%, evasão 11,6%, migração para a EJA 3,5%).
 
-- **Novo Lino, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Novo Lino: 75%): Belém está à frente, com 112% (735 alunos no VAAR, renda domiciliar média por pessoa R$ 785); Flexeiras está à frente, com 108% (1.898 alunos no VAAR, renda domiciliar média por pessoa R$ 656). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
-- **Novo Lino, com quem aprender em aulas com formação adequada, anos iniciais** (Novo Lino: 46%): Flexeiras está à frente, com 100% (1.898 alunos no VAAR, renda domiciliar média por pessoa R$ 656); Roteiro está à frente, com 100% (1.317 alunos no VAAR, renda domiciliar média por pessoa R$ 665).
-- **Novo Lino, com quem aprender em aulas com formação adequada, anos finais** (Novo Lino: 30%): Quebrangulo está à frente, com 84% (2.157 alunos no VAAR, renda domiciliar média por pessoa R$ 699); Jundiá está à frente, com 76% (755 alunos no VAAR, renda domiciliar média por pessoa R$ 714).
-- **Novo Lino, com quem aprender em aprendizado adequado no 5º ano** (Novo Lino: 48%): Belo Monte está à frente, com 85% (1.156 alunos no VAAR, renda domiciliar média por pessoa R$ 553); Feliz Deserto está à frente, com 83% (815 alunos no VAAR, renda domiciliar média por pessoa R$ 731).
-
-## Novo Lino: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
-Redes de Alagoas com população parecida com a de Novo Lino, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Novo Lino, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2705606/2702504) põe as redes lado a lado.
-
-- **Dois Riachos, comparada com Novo Lino** (1.501 alunos contados no VAAR; Novo Lino tem 1.701): Ideb anos iniciais 7,2 (Novo Lino: 5,9); Ideb anos finais 5,3 (Novo Lino: 5,2); aprendizado adequado no 5º ano 76% (Novo Lino: 48%); alunos alfabetizados no 2º ano 67% (Novo Lino: 68%); gasto com educação por aluno R$ 13.973 (Novo Lino: R$ 14.065); VAAR por aluno, 2025 e 2026 R$ 2.657 (Novo Lino: R$ 2.713); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Novo Lino: R$ 0). Lado a lado no Observatório: [Novo Lino e Dois Riachos](https://edutrilha.com.br/observatorio/comparar/2705606/2702504).
-- **Flexeiras, comparada com Novo Lino** (1.898 alunos contados no VAAR; Novo Lino tem 1.701): Ideb anos iniciais 6,4 (Novo Lino: 5,9); Ideb anos finais 4,7 (Novo Lino: 5,2); aprendizado adequado no 5º ano 57% (Novo Lino: 48%); alunos alfabetizados no 2º ano 60% (Novo Lino: 68%); gasto com educação por aluno R$ 11.126 (Novo Lino: R$ 14.065); VAAR por aluno, 2025 e 2026 R$ 1.215 (Novo Lino: R$ 2.713); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Novo Lino: R$ 0). Lado a lado no Observatório: [Novo Lino e Flexeiras](https://edutrilha.com.br/observatorio/comparar/2705606/2702801).
-- **Branquinha (resultado a conferir), comparada com Novo Lino** (2.002 alunos contados no VAAR; Novo Lino tem 1.701): Ideb anos iniciais 9,7 (Novo Lino: 5,9); Ideb anos finais 8,6 (Novo Lino: 5,2); aprendizado adequado no 5º ano 99% (Novo Lino: 48%); alunos alfabetizados no 2º ano 91% (Novo Lino: 68%); gasto com educação por aluno R$ 13.939 (Novo Lino: R$ 14.065); VAAR por aluno, 2025 e 2026 R$ 2.258 (Novo Lino: R$ 2.713); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Novo Lino: R$ 0). Lado a lado no Observatório: [Novo Lino e Branquinha](https://edutrilha.com.br/observatorio/comparar/2705606/2701100).
-- **Mediana das redes municipais do estado, para comparar com Novo Lino:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
-
-## Novo Lino: posição entre as redes municipais de Alagoas
-- **Novo Lino, Ideb anos iniciais (2025):** 5,9; 63º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
-- **Novo Lino, mudança do Ideb anos iniciais, 2019 a 2025:** +1,0; 52º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
-- **Novo Lino, Ideb anos finais (2025):** 5,2; 40º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
-- **Novo Lino, mudança do Ideb anos finais, 2019 a 2025:** +1,1; 21º de 100; mediana +0,7. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
-- **Novo Lino, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 48%; 71º de 102; mediana 54%. Fonte: [Saeb/Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
-- **Novo Lino, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 27%; 42º de 102; mediana 24%. Fonte: [Saeb/Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
-- **Novo Lino, alunos alfabetizados no 2º ano:** 68%; 53º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
-- **Novo Lino, distorção idade-série no fundamental:** 8,5%; 51º de 102; mediana 8,6%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
-- **Novo Lino, crianças de 0 a 3 anos na creche:** 53%; 40º de 102; mediana 46%. Fonte: [Censo Escolar e IBGE](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
-- **Novo Lino, crianças de 4 e 5 anos na pré-escola:** 75%; 96º de 102; mediana 91%. Fonte: [Censo Escolar e IBGE](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
-- **Novo Lino, tempo integral nos anos iniciais (rede municipal):** 47%; 39º de 102; mediana 35%. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
-- **Novo Lino, aulas com formação adequada, anos iniciais:** 46%; 95º de 102; mediana 72%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
-- **Novo Lino, aulas com formação adequada, anos finais:** 30%; 90º de 102; mediana 50%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
-- **Novo Lino, VAAR por aluno, 2025 e 2026:** R$ 2.713; 2º de 102; mediana R$ 1.394. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-- **Novo Lino, VAAR que deixou de entrar por aluno, 2025 e 2026:** R$ 0; 1º de 102; 50 das 102 redes perderam. Fonte: estimativa EduTrilha pela regra do VAAR.
-- **Novo Lino, gasto com educação por aluno (2025):** R$ 14.065; 42º de 102, do maior para o menor; mediana R$ 13.677. Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Novo Lino, Fundeb por aluno (2025):** R$ 11.778; 48º de 102, do maior para o menor; mediana R$ 11.716. Fonte: Tesouro Nacional.
-- **Novo Lino, receita corrente por habitante (2025):** R$ 10.161; 18º de 102, do maior para o menor; mediana R$ 8.447. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Novo Lino, alunos por turma:** 22,1; 47º de 102, do maior para o menor; mediana 21,5. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
-- **Novo Lino, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 706; 49º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
-- **Novo Lino, pessoas no CadÚnico:** 79%; 54º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
-
-## Novo Lino: quem oferece a educação no município
-- **Novo Lino, matrículas (2025):** 4.223 no município; rede municipal 87%, estadual 13%, federal 0%, privada 0%.
-- **Novo Lino, escolas (2025):** 15 no município; rede municipal 93%, estadual 7%, federal 0%, privada 0%.
-- **Novo Lino, professores (2025):** 238 no município; rede municipal 91%, estadual 9%, federal 0%, privada 0%.
-
-## Novo Lino: outros indicadores (professores, trajetória dos alunos, o município)
+## Novo Lino: 2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2705606/plano#explica).
+- **Novo Lino, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
+  - toda a educação básica: 2019: efetivos 67%, temporários 33% · 2020: efetivos 66%, temporários 34% · 2021: efetivos 51%, temporários 48% · 2022: efetivos 38%, temporários 62% · 2023: efetivos 36%, temporários 64% · 2024: efetivos 21%, temporários 79% · 2025: efetivos 19%, temporários 81%.
+  - creche: 2019: efetivos 91%, temporários 9% · 2020: efetivos 91%, temporários 9% · 2021: efetivos 57%, temporários 43% · 2022: efetivos 24%, temporários 71% · 2023: efetivos 26%, temporários 74% · 2024: efetivos 4%, temporários 96% · 2025: efetivos 12%, temporários 88%.
+  - pré-escola: 2019: efetivos 79%, temporários 21% · 2020: efetivos 75%, temporários 25% · 2021: efetivos 59%, temporários 41% · 2022: efetivos 47%, temporários 53% · 2023: efetivos 53%, temporários 47% · 2024: efetivos 33%, temporários 67% · 2025: efetivos 25%, temporários 75%.
+  - anos iniciais: 2019: efetivos 88%, temporários 12% · 2020: efetivos 81%, temporários 19% · 2021: efetivos 76%, temporários 24% · 2022: efetivos 74%, temporários 26% · 2023: efetivos 71%, temporários 26% · 2024: efetivos 47%, temporários 53% · 2025: efetivos 38%, temporários 62%.
+  - anos finais: 2019: efetivos 74%, temporários 26% · 2020: efetivos 73%, temporários 27% · 2021: efetivos 75%, temporários 25% · 2022: efetivos 52%, temporários 48% · 2023: efetivos 46%, temporários 54% · 2024: efetivos 28%, temporários 72% · 2025: efetivos 24%, temporários 76%.
+- **Novo Lino, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 25% (4 respostas) · 2021: 33% (3 respostas) · 2023: 0% (4 respostas) · 2025: 33% (3 respostas).
+  - Escolas com Conselho Escolar: 2019: 50% (4 respostas) · 2021: 100% (3 respostas) · 2023: 75% (4 respostas) · 2025: 100% (3 respostas).
+  - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (4 respostas) · 2021: 0% (3 respostas) · 2023: 25% (4 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 20% (10 respostas) · 2021: 30% (10 respostas) · 2023: 92% (12 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 20% (10 respostas) · 2021: 20% (10 respostas).
 - **Novo Lino, dinheiro**
   - Gasto por aluno na creche (2025): R$ 22.097; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto por aluno na pré-escola (2025): R$ 10.648; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
@@ -270,7 +113,167 @@ Redes de Alagoas com população parecida com a de Novo Lino, lado a lado. Parec
   - Frequência escolar acompanhada no Bolsa Família (2026): 93,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
   - População rural (2022): 27,5%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
-## Novo Lino: perguntas que o gestor faz
+## Novo Lino: 3.1 O impacto no dinheiro: dinheiro que depende do resultado
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2705606/plano#dinheiro).
+- **Novo Lino, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
+  - Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 2,1 mi em 2025, cerca de 5 de cada 100 reais do Fundeb que ela teve no ano. É gasto como o resto do Fundeb: só na educação básica da rede.
+  - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 3,6 mi em 2027 (estimativa, com o índice ainda preliminar), ou 38 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
+  - Se a nota do IQEAL subir 0,01 (com os outros municípios parados), a prefeitura ganha cerca de R$ 70 mil a mais por ano.
+  - Como funciona: o VAAR é parte da complementação da União ao Fundeb e vai para a rede que cumpre as condições (entre elas, 80% dos alunos no Saeb) e melhora atendimento e aprendizagem medida pelo Saeb, a prova do Ideb; conta a melhora, não o nível. O ICMS educacional de Alagoas reparte 18% da cota municipal do ICMS pelo IQEAL (nota de qualidade educacional da SEPLAG e da SEDUC), comparando a nota do município com a soma dos 102. Os dois já estão dentro do Fundeb e do ICMS: melhorar não traz dinheiro à parte, aumenta essa parte.
+  - VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686).
+- **Novo Lino, atenção, o que estes números cobrem:** Total de referência: a despesa liquidada na função Educação que a prefeitura declarou ao Tesouro em 2025, R$ 51,7 mi. As porcentagens abaixo são partes desse total, não de todo o dinheiro da educação no município. Por tipo (pessoal, custeio, investimento e dívida): 100% desse total. Com que dinheiro foi pago (fonte de recurso): 100% desse total. Itens destacados (empresas, terceirizados, entidades, temporários, material, obras): mostram os maiores gastos, mas não somam o total; por isso, sem porcentagem. Por área (Siope): é o que a prefeitura declarou ao Siope, com classificação própria; não soma exatamente o total do Tesouro.
+- **Novo Lino, fica fora desse total:** O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 478 mil para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
+- **Novo Lino, receitas, o que temos e o que falta:** Do total de referência, 100% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios). Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 43,3 mi; salário-educação, R$ 2,4 mi; programas do FNDE, R$ 621 mil; Estado, R$ 529 mil; convênios com a União, R$ 469 mil; rendimentos de aplicação, R$ 247 mil. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 42,1 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 42,1 mi). A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: saldos de anos anteriores (a prefeitura não separou por fonte o dinheiro em caixa na matriz enviada ao Tesouro), o que foi pago em cada contrato.
+- **Novo Lino, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
+- **Novo Lino, recebeu do VAAR de 2023 a 2026:** R$ 5,2 mi (valores do FNDE; 2026 é o previsto).
+- **Novo Lino, recebeu em 2025 e 2026:** R$ 4,6 mi; por aluno, R$ 2.713.
+- **Novo Lino, por ano, isso é 4,5% do gasto com educação de 2025.**
+- **Novo Lino, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
+- **Novo Lino, VAAR por aluno, 2025 e 2026:** R$ 2.713; mediana do estado R$ 1.394.
+- **Novo Lino, VAAR em 2023:** entrou R$ 190 mil (FNDE).
+- **Novo Lino, VAAR em 2024:** entrou R$ 398 mil (FNDE).
+- **Novo Lino, VAAR em 2025:** entrou R$ 2,1 mi (FNDE).
+- **Novo Lino, VAAR em 2026:** entrou R$ 2,5 mi (previsto pelo FNDE).
+- **Novo Lino, VAAR em 2027:** deve entrar R$ 906 mil a R$ 1,2 mi (estimativa).
+- **Novo Lino, VAAR recebido (FNDE; 2026 é o previsto):** 2023: R$ 190 mil · 2024: R$ 398 mil · 2025: R$ 2,1 mi · 2026: R$ 2,5 mi.
+
+## Novo Lino: 3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2705606/plano#dinheiro).
+- **Novo Lino, PDDE nas escolas municipais em 2025:** R$ 478 mil pagos a 14 de 14 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+
+## Novo Lino: 3.3 O impacto no dinheiro: quanto entra
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2705606/plano#dinheiro).
+- **Novo Lino, Fundeb por aluno (2025):** R$ 11.778 (total R$ 43,3 mi); mediana do estado R$ 11.716.
+- **Novo Lino, receita corrente por habitante (2025):** R$ 10.161 (total R$ 101,8 mi); mediana do estado R$ 8.447.
+- **Novo Lino, Fundeb como parte da receita corrente da prefeitura (2025):** 43%. É quanto a educação pesa no caixa do município.
+- **Novo Lino, repasses do FNDE por aluno (2025):** R$ 768 (merenda, transporte, salário-educação).
+- **Novo Lino, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.797 em 2019 e R$ 10.161 em 2025 (+112%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Novo Lino, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2705606/financiamento#secao-receita_msc).
+- **Novo Lino, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
+  - Fundeb: cota do município: 2021: R$ 11,9 mi · 2022: R$ 15,7 mi · 2023: R$ 17,8 mi · 2024: R$ 24,4 mi · 2025: R$ 23,3 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Fundeb: complementação da União: 2021: R$ 3,8 mi · 2022: R$ 9,3 mi · 2023: R$ 14,7 mi · 2024: R$ 20,6 mi · 2025: R$ 20,0 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Complementação VAAR do Fundeb, valor apurado: 2023: R$ 190 mil · 2024: R$ 398 mil · 2025: R$ 2,1 mi; a conferir: 2025, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Salário-educação recebido: 2021: R$ 254 mil · 2022: R$ 351 mil · 2023: R$ 453 mil · 2024: R$ 2,1 mi · 2025: R$ 2,1 mi; a conferir: 2024, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Merenda escolar (PNAE) recebida: 2021: R$ 319 mil · 2022: R$ 356 mil · 2023: R$ 527 mil · 2024: R$ 577 mil · 2025: R$ 525 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Transporte escolar (PNATE) recebido: 2021: R$ 113 mil · 2022: R$ 178 mil · 2023: R$ 113 mil · 2024: R$ 160 mil · 2025: R$ 181 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 125 mil · 2024: R$ 125 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2025: R$ 469 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 160 mil · 2022: R$ 201 mil · 2023: R$ 238 mil · 2024: R$ 281 mil · 2025: R$ 478 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **Novo Lino, Fundeb que entrou em 2025:** R$ 43,3 mi (R$ 23,3 mi da cota do município mais R$ 20,0 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Novo Lino, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+
+## Novo Lino: 3.4 O impacto no dinheiro: onde vai
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2705606/plano#dinheiro).
+- **Novo Lino, gasto com educação por aluno (2025):** R$ 14.065 (total R$ 51,7 mi); mediana do estado R$ 13.677.
+- **Novo Lino, gasto com educação por aluno, em reais de 2025:** R$ 5.977 em 2019 e R$ 14.065 em 2025 (+135% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Novo Lino, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com fundamental: 2021: R$ 16,8 mi · 2022: R$ 18,6 mi · 2023: R$ 22,6 mi · 2024: R$ 26,8 mi · 2025: R$ 30,7 mi.
+  - Gasto com pré-escola: 2021: R$ 1,1 mi · 2022: R$ 2,4 mi · 2023: R$ 5,3 mi · 2024: R$ 5,1 mi · 2025: R$ 2,9 mi.
+  - Gasto com creche: 2021: R$ 544 mil · 2022: R$ 1,7 mi · 2023: R$ 5,6 mi · 2024: R$ 4,1 mi · 2025: R$ 7,6 mi; a conferir: 2022, mais que o triplo do ano anterior; 2023, mais que o triplo do ano anterior.
+  - Gasto com EJA: 2021: R$ 2,2 mi · 2022: R$ 2,8 mi · 2023: R$ 2,9 mi · 2024: R$ 11,5 mi · 2025: R$ 5,8 mi; a conferir: 2024, mais que o triplo do ano anterior.
+  - Gasto com administração geral da educação: 2021: R$ 4,2 mi · 2022: R$ 2,5 mi · 2023: R$ 2,3 mi · 2024: R$ 3,0 mi · 2025: R$ 6,0 mi.
+  - Gasto com merenda: 2021: R$ 386 mil · 2022: R$ 440 mil · 2023: R$ 519 mil · 2024: R$ 474 mil · 2025: R$ 486 mil.
+  - Gasto com transporte escolar: 2021: R$ 155 mil · 2022: R$ 419 mil · 2023: R$ 120 mil · 2024: R$ 520 mil · 2025: R$ 161 mil; a conferir: 2023, menos que um terço do ano anterior; 2024, mais que o triplo do ano anterior; 2025, menos que um terço do ano anterior.
+- **Novo Lino, despesa com educação por tipo, pela contabilidade enviada ao Tesouro, de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
+  - Despesa com educação: pessoal e encargos: 2021: R$ 1,7 mi · 2022: R$ 17,1 mi · 2024: R$ 29,3 mi · 2025: R$ 34,7 mi.
+  - Despesa com educação: custeio (o dia a dia): 2021: R$ 1,5 mi · 2022: R$ 10,5 mi · 2023: R$ 33,9 mi · 2024: R$ 11,5 mi · 2025: R$ 13,1 mi.
+  - Despesa com educação: obras, equipamentos e inversões: 2023: R$ 3,3 mi · 2024: R$ 5,7 mi · 2025: R$ 3,8 mi.
+  - Despesa com educação: contratos por tempo determinado: 2021: R$ 978 mil · 2022: R$ 5,2 mi · 2024: R$ 12,5 mi · 2025: R$ 17,4 mi.
+  - Despesa com educação: serviços contratados de empresas: 2021: R$ 474 mil · 2022: R$ 70.039 · 2024: R$ 6,6 mi · 2025: R$ 9,2 mi.
+  - Despesa com educação: obras e instalações: 2023: R$ 3,0 mi · 2024: R$ 3,3 mi · 2025: R$ 2,1 mi.
+- **Novo Lino, com que dinheiro a educação foi paga (fonte de recurso), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
+  - Despesa com educação: paga com recursos livres da prefeitura: 2023: R$ 2,4 mi · 2024: R$ 3,0 mi · 2025: R$ 6,0 mi.
+  - Despesa com educação: paga com o Fundeb: 2022: R$ 22,5 mi · 2023: R$ 33,1 mi · 2024: R$ 40,3 mi · 2025: R$ 41,5 mi.
+  - Despesa com educação: paga com o salário-educação: 2022: R$ 328 mil · 2023: R$ 515 mil · 2024: R$ 1,8 mi · 2025: R$ 2,5 mi.
+  - Despesa com educação: paga com programas do FNDE (PDDE, merenda, transporte e outros): 2022: R$ 811 mil · 2023: R$ 708 mil · 2024: R$ 1,1 mi · 2025: R$ 1,4 mi.
+  - Despesa com educação: paga com dinheiro do Estado (convênios e programas): 2023: R$ 225 mil · 2024: R$ 327 mil · 2025: R$ 317 mil.
+- **Novo Lino, para comparar, de 2021 a 2025:**
+  - Mínimo que a prefeitura devia aplicar em ensino (25%): 2021: R$ 5,6 mi · 2022: R$ 7,0 mi · 2023: R$ 8,1 mi · 2024: R$ 9,3 mi · 2025: R$ 10,5 mi.
+  - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,6 mi · 2022: R$ 7,9 mi · 2023: R$ 8,5 mi · 2024: R$ 9,6 mi · 2025: R$ 13,3 mi; a conferir: 2021, menos que um terço do ano anterior.
+  - Fundeb em salários da educação (mínimo 70%): 2021: 72,9% · 2022: 72,9% · 2023: 75,0% · 2024: 70,1% · 2025: 84,3%.
+  - Parte da despesa com educação que vai para pessoal: 2021: 53,2% · 2022: 62,0% · 2024: 63,0% · 2025: 67,1%.
+  - Parte da despesa com educação que paga pessoas: 2021: 53,2% · 2022: 62,0% · 2024: 63,0% · 2025: 67,1%.
+  - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,0% · 2024: 6,5% · 2025: 11,5%.
+  - Gasto em educação por aluno (liquidado): 2021: R$ 4.624 · 2022: R$ 6.533 · 2023: R$ 8.461 · 2024: R$ 11.968 · 2025: R$ 14.065.
+- **Novo Lino, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 319 mil e a rede declarou R$ 386 mil: R$ 66 mil saíram do caixa da prefeitura (17%); 2022, a União mandou R$ 356 mil e a rede declarou R$ 440 mil: R$ 84 mil saíram do caixa da prefeitura (19%); 2023, a União mandou R$ 527 mil e a rede declarou R$ 519 mil: a rede declarou menos do que a União mandou (a conferir); 2024, a União mandou R$ 577 mil e a rede declarou R$ 474 mil: a rede declarou menos do que a União mandou (a conferir); 2025, a União mandou R$ 525 mil e a rede declarou R$ 486 mil: a rede declarou menos do que a União mandou (a conferir).
+- **Novo Lino, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 113 mil e a rede declarou R$ 155 mil: R$ 42 mil saíram do caixa da prefeitura (27%); 2022, a União mandou R$ 178 mil e a rede declarou R$ 419 mil: R$ 241 mil saíram do caixa da prefeitura (58%); 2023, a União mandou R$ 113 mil e a rede declarou R$ 120 mil: R$ 7 mil saíram do caixa da prefeitura (6%); 2024, a União mandou R$ 160 mil e a rede declarou R$ 520 mil: R$ 361 mil saíram do caixa da prefeitura (69%); 2025, a União mandou R$ 181 mil e a rede declarou R$ 161 mil: a rede declarou menos do que a União mandou (a conferir).
+- **Novo Lino, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
+
+## Novo Lino: 3.5 O impacto no dinheiro: as regras
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2705606/plano#dinheiro).
+- **Novo Lino, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 1,32 no indicador do Inep.
+- **Novo Lino, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,56 no indicador do Inep.
+- **Novo Lino, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,91 no indicador do Inep.
+- **Novo Lino, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
+- **Novo Lino, aplicado em educação, % dos impostos (2025):** 31,5%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Novo Lino, Fundeb pago aos profissionais (2025):** 84,3%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Novo Lino, Fundeb que sobrou no ano (2025):** 0,1%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+
+## Novo Lino: 3.6 O impacto no dinheiro: quanto dá para ganhar
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2705606/plano#dinheiro).
+- **Novo Lino, quanto pode entrar a mais por ano:** cerca de R$ 406 mil, 0,8% do que a rede gastou com educação em 2025. Partes: VAAR nada a recuperar; ICMS, se a nota chegar à média, R$ 406 mil; PDDE nada travado. Por quê: nota do IQEAL 0,461, abaixo da média de 0,519. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
+- **Novo Lino, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,461 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 406 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
+- **Novo Lino, saldo do resultado no mapa da Governança estadual:** ganha R$ 1,9 mi por ano (+3,7% do gasto com educação, faixa "ganha de 2% a 4%"). A conta soma o VAAR por ano (ganha R$ 2,3 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
+- **Novo Lino, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
+- **Novo Lino, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 910 mil e R$ 1,2 milhão do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
+- **Novo Lino, VAAR: aprendizado dos alunos mais vulneráveis (R$ 11 mil a R$ 12 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram cerca de R$ 10 mil por ano: a regra do VAAR paga mais quando quem está atrás avança.
+- **Novo Lino, VAAR: mais alunos no aprendizado adequado (R$ 18 mil a R$ 19 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 20 mil por ano: cerca de R$ 1.524 por aluno que chega lá.
+- **Novo Lino, ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 278 mil por ano).** No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano.
+- **Novo Lino, ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 70 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano.
+- **Novo Lino, ICMS educacional: pré-escola (R$ 25 mil a R$ 31 mil por ano).** Faltam 17 matrículas de pré-escola para o próximo degrau do ICMS educacional, o que vale cerca de R$ 30 mil por ano. O dinheiro maior da vaga nova vem do Fundeb.
+- **Novo Lino, Fundeb: vagas de pré-escola (R$ 569 mil a R$ 742 mil por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 82 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 570 mil e R$ 740 mil por ano. É receita, não sobra: a vaga também tem custo.
+- **Novo Lino, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor.
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705606/plano) (botão de informação de cada alavanca).
+
+1. **Novo Lino, VAAR: mais alunos no aprendizado adequado:** R$ 1.524 por ano para cada aluno que chega ao adequado; 12 alunos a alcançar; todos: R$ 18 mil a R$ 19 mil por ano.
+2. **Novo Lino, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 972 por ano para cada aluno vulnerável que chega ao adequado; 12 alunos a alcançar; todos: R$ 11 mil a R$ 12 mil por ano.
+
+## Novo Lino: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
+Redes de Alagoas com renda e número de alunos parecidos com Novo Lino que estão à frente de Novo Lino em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
+
+- **Novo Lino, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Novo Lino: 75%): Belém está à frente, com 112% (735 alunos no VAAR, renda domiciliar média por pessoa R$ 785); Flexeiras está à frente, com 108% (1.898 alunos no VAAR, renda domiciliar média por pessoa R$ 656). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
+- **Novo Lino, com quem aprender em aulas com formação adequada, anos iniciais** (Novo Lino: 46%): Flexeiras está à frente, com 100% (1.898 alunos no VAAR, renda domiciliar média por pessoa R$ 656); Roteiro está à frente, com 100% (1.317 alunos no VAAR, renda domiciliar média por pessoa R$ 665).
+- **Novo Lino, com quem aprender em aulas com formação adequada, anos finais** (Novo Lino: 30%): Quebrangulo está à frente, com 84% (2.157 alunos no VAAR, renda domiciliar média por pessoa R$ 699); Jundiá está à frente, com 76% (755 alunos no VAAR, renda domiciliar média por pessoa R$ 714).
+- **Novo Lino, com quem aprender em aprendizado adequado no 5º ano** (Novo Lino: 48%): Belo Monte está à frente, com 85% (1.156 alunos no VAAR, renda domiciliar média por pessoa R$ 553); Feliz Deserto está à frente, com 83% (815 alunos no VAAR, renda domiciliar média por pessoa R$ 731).
+
+## Novo Lino: para aprofundar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+Redes de Alagoas com população parecida com a de Novo Lino, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Novo Lino, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2705606/2702504) põe as redes lado a lado.
+
+- **Dois Riachos, comparada com Novo Lino** (1.501 alunos contados no VAAR; Novo Lino tem 1.701): Ideb anos iniciais 7,2 (Novo Lino: 5,9); Ideb anos finais 5,3 (Novo Lino: 5,2); aprendizado adequado no 5º ano 76% (Novo Lino: 48%); alunos alfabetizados no 2º ano 67% (Novo Lino: 68%); gasto com educação por aluno R$ 13.973 (Novo Lino: R$ 14.065); VAAR por aluno, 2025 e 2026 R$ 2.657 (Novo Lino: R$ 2.713); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Novo Lino: R$ 0). Lado a lado no Observatório: [Novo Lino e Dois Riachos](https://edutrilha.com.br/observatorio/comparar/2705606/2702504).
+- **Flexeiras, comparada com Novo Lino** (1.898 alunos contados no VAAR; Novo Lino tem 1.701): Ideb anos iniciais 6,4 (Novo Lino: 5,9); Ideb anos finais 4,7 (Novo Lino: 5,2); aprendizado adequado no 5º ano 57% (Novo Lino: 48%); alunos alfabetizados no 2º ano 60% (Novo Lino: 68%); gasto com educação por aluno R$ 11.126 (Novo Lino: R$ 14.065); VAAR por aluno, 2025 e 2026 R$ 1.215 (Novo Lino: R$ 2.713); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 309 (Novo Lino: R$ 0). Lado a lado no Observatório: [Novo Lino e Flexeiras](https://edutrilha.com.br/observatorio/comparar/2705606/2702801).
+- **Branquinha (resultado a conferir), comparada com Novo Lino** (2.002 alunos contados no VAAR; Novo Lino tem 1.701): Ideb anos iniciais 9,7 (Novo Lino: 5,9); Ideb anos finais 8,6 (Novo Lino: 5,2); aprendizado adequado no 5º ano 99% (Novo Lino: 48%); alunos alfabetizados no 2º ano 91% (Novo Lino: 68%); gasto com educação por aluno R$ 13.939 (Novo Lino: R$ 14.065); VAAR por aluno, 2025 e 2026 R$ 2.258 (Novo Lino: R$ 2.713); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Novo Lino: R$ 0). Lado a lado no Observatório: [Novo Lino e Branquinha](https://edutrilha.com.br/observatorio/comparar/2705606/2701100).
+- **Mediana das redes municipais do estado, para comparar com Novo Lino:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
+
+## Novo Lino: para aprofundar: posição entre as redes municipais de Alagoas
+- **Novo Lino, Ideb anos iniciais (2025):** 5,9; 63º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Novo Lino, mudança do Ideb anos iniciais, 2019 a 2025:** +1,0; 52º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Novo Lino, Ideb anos finais (2025):** 5,2; 40º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Novo Lino, mudança do Ideb anos finais, 2019 a 2025:** +1,1; 21º de 100; mediana +0,7. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
+- **Novo Lino, aprendizado adequado no 5º ano (Saeb 2025, média de LP e MT):** 48%; 71º de 102; mediana 54%. Fonte: [Saeb/Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
+- **Novo Lino, aprendizado adequado no 9º ano (Saeb 2025, média de LP e MT):** 27%; 42º de 102; mediana 24%. Fonte: [Saeb/Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
+- **Novo Lino, alunos alfabetizados no 2º ano:** 68%; 53º de 102; mediana 70%. Fonte: Indicador Criança Alfabetizada/Inep.
+- **Novo Lino, distorção idade-série no fundamental:** 8,5%; 51º de 102; mediana 8,6%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Novo Lino, crianças de 0 a 3 anos na creche:** 53%; 40º de 102; mediana 46%. Fonte: [Censo Escolar e IBGE](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Novo Lino, crianças de 4 e 5 anos na pré-escola:** 75%; 96º de 102; mediana 91%. Fonte: [Censo Escolar e IBGE](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Novo Lino, tempo integral nos anos iniciais (rede municipal):** 47%; 39º de 102; mediana 35%. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Novo Lino, aulas com formação adequada, anos iniciais:** 46%; 95º de 102; mediana 72%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Novo Lino, aulas com formação adequada, anos finais:** 30%; 90º de 102; mediana 50%. Fonte: [Inep, indicadores educacionais](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais).
+- **Novo Lino, VAAR por aluno, 2025 e 2026:** R$ 2.713; 2º de 102; mediana R$ 1.394. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **Novo Lino, VAAR que deixou de entrar por aluno, 2025 e 2026:** R$ 0; 1º de 102; 50 das 102 redes perderam. Fonte: estimativa EduTrilha pela regra do VAAR.
+- **Novo Lino, gasto com educação por aluno (2025):** R$ 14.065; 42º de 102, do maior para o menor; mediana R$ 13.677. Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Novo Lino, Fundeb por aluno (2025):** R$ 11.778; 48º de 102, do maior para o menor; mediana R$ 11.716. Fonte: Tesouro Nacional.
+- **Novo Lino, receita corrente por habitante (2025):** R$ 10.161; 18º de 102, do maior para o menor; mediana R$ 8.447. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Novo Lino, alunos por turma:** 22,1; 47º de 102, do maior para o menor; mediana 21,5. Fonte: [Censo Escolar](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-escolar/resultados).
+- **Novo Lino, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 706; 49º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
+- **Novo Lino, pessoas no CadÚnico:** 79%; 54º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
+
+## Novo Lino: para aprofundar: quem oferece a educação no município
+- **Novo Lino, matrículas (2025):** 4.223 no município; rede municipal 87%, estadual 13%, federal 0%, privada 0%.
+- **Novo Lino, escolas (2025):** 15 no município; rede municipal 93%, estadual 7%, federal 0%, privada 0%.
+- **Novo Lino, professores (2025):** 238 no município; rede municipal 91%, estadual 9%, federal 0%, privada 0%.
+
+## Novo Lino: para aprofundar: perguntas que o gestor faz
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Novo Lino recebeu do VAAR?**
 R$ 5,2 mi de 2023 a 2026 (2023: R$ 190 mil · 2024: R$ 398 mil · 2025: R$ 2,1 mi · 2026: R$ 2,5 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 2.713 por aluno: 2º lugar entre as 102 redes do estado (mediana R$ 1.394).
@@ -300,7 +303,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Dois 
 Nas telas de Novo Lino: [Início](https://edutrilha.com.br/observatorio/municipio/2705606), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705606/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705606/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705606/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705606/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705606/financiamento).
 
 
-## Novo Lino: o que não se sabe
+## Novo Lino: para aprofundar: o que não se sabe
 - Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
 
 ## Novo Lino: como ler o bloco de cada escola
@@ -451,19 +454,25 @@ Escolas que já foram da rede municipal de Novo Lino e não aparecem no Censo de
 
 ## Novo Lino: de onde vêm os números desta ficha
 Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
-- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
-- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
 - **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
 - **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
-- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
 - **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
 - **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
-- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
-- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
-- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
 - **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
 - **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Indicador Criança Alfabetizada/Inep:** quem produz o dado: Inep, com a avaliação de alfabetização do 2º ano. De onde o EduTrilha tirou: resultados publicados pelo Inep.
@@ -474,11 +483,5 @@ Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: 
 - **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
 - **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
 - **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
-- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
-- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
-- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
-- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
 - **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

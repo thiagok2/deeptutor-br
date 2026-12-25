@@ -1,57 +1,18 @@
 # Batalha (AL): ficha da rede municipal
 Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
-## Batalha: como está a rede, em poucas linhas
+## Batalha: Início: como está a rede, em poucas linhas
 - **Batalha, em uma frase:** Ideb dos anos iniciais acima da mediana do estado (6,3); subiu desde 2019; VAAR por aluno entre os mais baixos; deixou de receber R$ 4,0 mi a R$ 5,1 mi do VAAR em 2025 e 2026 (estimativa do EduTrilha; a conta está em 'deficiências'). A maior oportunidade de dinheiro estimada é Fundeb: alunos em tempo integral (R$ 1,6 mi a R$ 2,0 mi por ano).
 - **Batalha, rede:** 3.761 matrículas na rede municipal (Censo Escolar 2025); 2.382 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 16.448 habitantes (Censo 2022).
 - **Onde Batalha mais precisa avançar:** VAAR que deixou de entrar por aluno, 2025 e 2026 (101º de 102); aulas com formação adequada, anos finais (97º de 102); tempo integral nos anos iniciais (87º de 102). Lista completa em 'deficiências'.
-
-## Batalha: onde ver no Observatório EduTrilha
+- **Batalha, PDDE nas escolas municipais em 2025:** R$ 470 mil pagos a 22 de 22 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Batalha, parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** 2021: 92,2% · 2022: 66,0% · 2024: 67,5%. Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
 - **Telas de Batalha no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2700706), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700706/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2700706/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700706/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700706/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700706/financiamento).
 
-## Batalha: deficiências: onde a rede está atrás
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Batalha, VAAR que deixou de entrar em 2025 e 2026:** R$ 4,0 mi a R$ 5,1 mi (R$ 1.896 por aluno; a 2ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,6 milhão e R$ 2,1 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 760 mil e R$ 1,0 milhão; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 810 mil e R$ 1,1 milhão. Em 2026, deixaram de entrar entre R$ 2,4 milhões e R$ 2,9 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,2 milhão e R$ 1,5 milhão; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,2 milhão e R$ 1,4 milhão. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700706/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
-- **Batalha, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
-- **Batalha, pré-escola, que é obrigatória:** 88% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
-- **Batalha, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
-  - Aulas com formação adequada, anos finais: 24%, 97º de 102; mediana 50%.
-  - Tempo integral nos anos iniciais: 13%, 87º de 102; mediana 35%.
-  - VAAR por aluno, 2025 e 2026: R$ 0, 84º de 102; mediana R$ 1.394.
-  - Mudança do Ideb anos finais, 2019 a 2025: +0,2, 79º de 100; mediana +0,7.
-  - Alunos alfabetizados no 2º ano: 58%, 75º de 102; mediana 70%.
-  - Aprendizado adequado no 9º ano: 20%, 71º de 102; mediana 24%.
-  - Distorção idade-série no fundamental: 10,9%, 69º de 102; mediana 8,6%.
-  - Crianças de 4 e 5 anos na pré-escola: 88%, 69º de 102; mediana 91%.
-  - Aulas com formação adequada, anos iniciais: 65%, 67º de 102; mediana 72%.
-  - Mudança do Ideb anos iniciais, 2019 a 2025: +0,8, 63º de 101; mediana +1,1.
-  - Ideb anos finais: 4,9, 57º de 101; mediana 5,0.
-
-## Batalha: o que a rede já ganhou com o resultado
-- **Batalha, recebeu do VAAR de 2023 a 2026:** R$ 0 (valores do FNDE; 2026 é o previsto).
-- **Batalha, recebeu em 2025 e 2026:** nada.
-- **Batalha, partes do VAAR em 2026:** aprendizagem não recebida, permanência não recebida.
-
-## Batalha: o VAAR ano a ano
-- **Batalha, VAAR em 2025:** entrou R$ 0 (FNDE); deixou de entrar R$ 1,6 mi a R$ 2,1 mi (estimativa).
-- **Batalha, VAAR em 2026:** entrou R$ 0 (FNDE); deixou de entrar R$ 2,4 mi a R$ 2,9 mi (estimativa).
-- **Batalha, VAAR em 2027:** deve entrar R$ 900 mil a R$ 1,2 mi (estimativa).
-- **Batalha, VAAR de 2025, condições:** melhorou a aprendizagem, mas foi zerada por uma condição; a base não diz qual condição falhou; aprendizagem subiu 0,08 no indicador do Inep.
-- **Batalha, VAAR de 2026, condições:** melhorou a aprendizagem, mas foi zerada por uma condição; a base não diz qual condição falhou; aprendizagem caiu 0,00 no indicador do Inep.
-- **Batalha, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,50 no indicador do Inep.
-- **Batalha, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
-
-## Batalha: o que aconteceu de 2019 a 2025
+## Batalha: 1.1 Como está o Ideb: a rede ao longo do tempo
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2700706/plano#ideb).
 - **Batalha, Ideb dos anos iniciais:** 2019: 5,5 · 2021: 4,8 · 2023: 6,1 · 2025: 6,3. De 2019 a 2025, +0,8 ponto; a mediana das redes do estado mudou +1,1.
 - **Batalha, Ideb dos anos finais:** 2019: 4,7 · 2021: 4,9 · 2023: 4,9 · 2025: 4,9. De 2019 a 2025, +0,2 ponto; a mediana das redes do estado mudou +0,7.
-- **Batalha, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 39% / 44% · 2021: 32% / 33% · 2023: 53% / 45% · 2025: 65% / 48%.
-- **Batalha, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 31% / 10% · 2021: 28% / 14% · 2023: 24% / 13% · 2025: 30% / 10%.
-- **Batalha, VAAR recebido (FNDE; 2026 é o previsto):** 2025: R$ 0 · 2026: R$ 0.
-- **Batalha, VAAR que deixou de entrar (estimativa pela regra):** 2025: R$ 1,6 mi a R$ 2,1 mi · 2026: R$ 2,4 mi a R$ 2,9 mi.
-- **Batalha, gasto com educação por aluno, em reais de 2025:** R$ 5.820 em 2019 e R$ 12.587 em 2025 (+116% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Batalha, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.435 em 2019 e R$ 9.275 em 2025 (+109%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-
-## Batalha: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Batalha, matrículas na rede municipal:** 2019: 5.058 · 2020: 5.008 · 2021: 5.164 · 2022: 5.032 · 2023: 4.916 · 2024: 4.363 · 2025: 3.761.
 - **Batalha, matrículas nos anos iniciais (rede municipal):** 2019: 1.232 · 2020: 1.184 · 2021: 1.203 · 2022: 1.126 · 2023: 1.071 · 2024: 1.042 · 2025: 1.073.
@@ -69,7 +30,40 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Batalha, escolas da rede municipal:** 2019: 20 · 2020: 20 · 2021: 20 · 2022: 20 · 2023: 22 · 2024: 22 · 2025: 22.
 - **Batalha, turmas da rede municipal:** 2019: 228 · 2020: 233 · 2021: 235 · 2022: 230 · 2023: 234 · 2024: 217 · 2025: 192.
 
-## Batalha: Saeb da rede: aprendizado e participação
+## Batalha: 1.2 Como está o Ideb: as escolas da rede
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2700706/plano#ideb).
+- **Batalha, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 3 de 6 (50%). Subiram desde 2023: 3 de 4.
+- **Batalha, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 2 (0%). Subiram desde 2023: 1 de 2.
+
+Escolas de Batalha pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
+- **Batalha, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola de Educacao Basica Doutor Severino A Arruda Teixeira (5º ano português, faltam 2,1); Escola Municipal de Educacao Basica Jose Francisco Nunes (5º ano matemática, faltam 3,6). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700706/plano) mostra as escolas por grupo.
+- **Batalha, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal de Ensino Fundamental Edite Macario de Melo (9º ano matemática, faltam 0,7; 9º ano português, faltam 1,0); Escola Municipal de Ensino Fundamental Antonio Rodrigues de Melo (9º ano matemática, faltam 2,7; 9º ano português, faltam 3,4).
+- **Batalha, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola de Educacao Basica Doutor Severino A Arruda Teixeira (5º ano matemática, faltam 11,7); Escola Mul de Educ Basica Ana Maria Melo Costa (5º ano matemática, faltam 15,5).
+- **Batalha, já no adequado** (média no adequado ou acima): 5 escolas. Escola Mul de Educ Bas Maria Nicacia Amorim (5º ano português; 5º ano matemática); Escola Mul de Educ Basica Ana Maria Melo Costa (5º ano português); Escola Mul de Ens Fund Luiz Pereira de Melo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Arlete Correia Madeiro (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose Francisco Nunes (5º ano português).
+- **Batalha, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700706/plano) mostra as escolas por grupo.
+
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
+
+## Batalha: 2.1 O que ajuda a explicar o Ideb: aprendizado
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2700706/plano#explica).
+- **Batalha, VAAR que deixou de entrar em 2025 e 2026:** R$ 4,0 mi a R$ 5,1 mi (R$ 1.896 por aluno; a 2ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,6 milhão e R$ 2,1 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 760 mil e R$ 1,0 milhão; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 810 mil e R$ 1,1 milhão. Em 2026, deixaram de entrar entre R$ 2,4 milhões e R$ 2,9 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,2 milhão e R$ 1,5 milhão; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,2 milhão e R$ 1,4 milhão. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700706/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Batalha, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
+- **Batalha, pré-escola, que é obrigatória:** 88% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
+- **Batalha, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Aulas com formação adequada, anos finais: 24%, 97º de 102; mediana 50%.
+  - Tempo integral nos anos iniciais: 13%, 87º de 102; mediana 35%.
+  - VAAR por aluno, 2025 e 2026: R$ 0, 84º de 102; mediana R$ 1.394.
+  - Mudança do Ideb anos finais, 2019 a 2025: +0,2, 79º de 100; mediana +0,7.
+  - Alunos alfabetizados no 2º ano: 58%, 75º de 102; mediana 70%.
+  - Aprendizado adequado no 9º ano: 20%, 71º de 102; mediana 24%.
+  - Distorção idade-série no fundamental: 10,9%, 69º de 102; mediana 8,6%.
+  - Crianças de 4 e 5 anos na pré-escola: 88%, 69º de 102; mediana 91%.
+  - Aulas com formação adequada, anos iniciais: 65%, 67º de 102; mediana 72%.
+  - Mudança do Ideb anos iniciais, 2019 a 2025: +0,8, 63º de 101; mediana +1,1.
+  - Ideb anos finais: 4,9, 57º de 101; mediana 5,0.
+- **Batalha, aprendizado adequado no 5º ano (Saeb, % dos alunos, por componente):** 2019: português 39%, matemática 44% · 2021: português 32%, matemática 33% · 2023: português 53%, matemática 45% · 2025: português 65%, matemática 48%.
+- **Batalha, aprendizado adequado no 9º ano (Saeb, % dos alunos, por componente):** 2019: português 31%, matemática 10% · 2021: português 28%, matemática 14% · 2023: português 24%, matemática 13% · 2025: português 30%, matemática 10%.
 - **Batalha, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 39% · 2021: 32% · 2023: 53% · 2025: 65%.
 - **Batalha, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 44% · 2021: 33% · 2023: 45% · 2025: 48%.
 - **Batalha, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 31% · 2021: 28% · 2023: 24% · 2025: 30%.
@@ -80,27 +74,54 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - 9º ano: 2019: 97,6% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 93,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 95,7% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 101,1% dos alunos, 0 de 2 escolas abaixo de 80%.
   - ensino médio: 2019: 95,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 73,7% dos alunos, 1 de 3 escolas abaixo de 80% · 2023: 88,5% dos alunos, 1 de 3 escolas abaixo de 80% · 2025: 93,8% dos alunos, 0 de 3 escolas abaixo de 80%.
 
-## Batalha: professores por vínculo e taxas de transição
+## Batalha: 2.2 O que ajuda a explicar o Ideb: aprovação e fluxo
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2700706/plano#explica).
+- **Batalha, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 92,8%, repetência 5,4%, evasão 1,5%, migração para a EJA 0,3% (em 2018 para 2019: promoção 88,5%, repetência 9,3%, evasão 2,0%, migração para a EJA 0,2%).
+  - anos finais: 2021 para 2022: promoção 91,0%, repetência 0,5%, evasão 5,5%, migração para a EJA 3,0% (em 2018 para 2019: promoção 74,1%, repetência 11,9%, evasão 9,1%, migração para a EJA 4,9%).
+  - ensino médio: 2021 para 2022: promoção 88,7%, repetência 3,4%, evasão 7,0%, migração para a EJA 0,9% (em 2018 para 2019: promoção 76,4%, repetência 9,3%, evasão 12,0%, migração para a EJA 2,3%).
+
+## Batalha: 2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2700706/plano#explica).
 - **Batalha, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
   - toda a educação básica: 2019: efetivos 37%, temporários 63% · 2020: efetivos 48%, temporários 52% · 2021: efetivos 39%, temporários 61% · 2022: efetivos 33%, temporários 67% · 2023: efetivos 31%, temporários 69% · 2024: efetivos 26%, temporários 74% · 2025: efetivos 20%, temporários 79%.
   - creche: 2019: efetivos 21%, temporários 74% · 2020: efetivos 75%, temporários 25% · 2021: efetivos 58%, temporários 42% · 2022: efetivos 42%, temporários 58% · 2023: efetivos 36%, temporários 64% · 2024: efetivos 33%, temporários 67% · 2025: efetivos 9%, temporários 91%.
   - pré-escola: 2019: efetivos 44%, temporários 56% · 2020: efetivos 69%, temporários 31% · 2021: efetivos 52%, temporários 48% · 2022: efetivos 48%, temporários 52% · 2023: efetivos 33%, temporários 67% · 2024: efetivos 30%, temporários 70% · 2025: efetivos 19%, temporários 81%.
   - anos iniciais: 2019: efetivos 77%, temporários 23% · 2020: efetivos 78%, temporários 22% · 2021: efetivos 65%, temporários 35% · 2022: efetivos 56%, temporários 42% · 2023: efetivos 57%, temporários 43% · 2024: efetivos 43%, temporários 57% · 2025: efetivos 24%, temporários 76%.
   - anos finais: 2019: efetivos 49%, temporários 51% · 2020: efetivos 62%, temporários 38% · 2021: efetivos 49%, temporários 51% · 2022: efetivos 42%, temporários 58% · 2023: efetivos 44%, temporários 56% · 2024: efetivos 32%, temporários 68% · 2025: efetivos 34%, temporários 66%.
-- **Batalha, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
-  - anos iniciais: 2021 para 2022: promoção 92,8%, repetência 5,4%, evasão 1,5%, migração para a EJA 0,3% (em 2018 para 2019: promoção 88,5%, repetência 9,3%, evasão 2,0%, migração para a EJA 0,2%).
-  - anos finais: 2021 para 2022: promoção 91,0%, repetência 0,5%, evasão 5,5%, migração para a EJA 3,0% (em 2018 para 2019: promoção 74,1%, repetência 11,9%, evasão 9,1%, migração para a EJA 4,9%).
-  - ensino médio: 2021 para 2022: promoção 88,7%, repetência 3,4%, evasão 7,0%, migração para a EJA 0,9% (em 2018 para 2019: promoção 76,4%, repetência 9,3%, evasão 12,0%, migração para a EJA 2,3%).
-
-## Batalha: diretor e questionários do Saeb
 - **Batalha, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
   - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (9 respostas) · 2021: 0% (7 respostas) · 2023: 25% (8 respostas) · 2025: 20% (10 respostas).
   - Escolas com Conselho Escolar: 2019: 80% (10 respostas) · 2021: 100% (9 respostas) · 2023: 62% (8 respostas) · 2025: 91% (11 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (10 respostas) · 2021: 0% (9 respostas) · 2023: 0% (8 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 60% (25 respostas) · 2021: 52% (27 respostas) · 2023: 95% (20 respostas) · 2025: 67% (15 respostas).
   - Professores há menos de 3 anos na escola: 2019: 44% (25 respostas) · 2021: 30% (27 respostas) · 2025: 36% (14 respostas).
+- **Batalha, dinheiro**
+  - Gasto por aluno na creche (2025): R$ 8.747; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 6.443; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 17.481; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com educação, % do PIB do município (2023): 16,0%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
+- **Batalha, professores**
+  - Salário médio de professor, 40 horas (2025): R$ 2.341; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Formação adequada, educação infantil (2025): 69,5%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
+  - Professores sem curso superior, anos iniciais (2025): 31,8%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
+- **Batalha, trajetória dos alunos**
+  - Distorção idade-série, anos iniciais (2025): 6,5%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Distorção idade-série, anos finais (2025): 16,3%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Participação na avaliação da alfabetização (2025): 98,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
+  - Crianças de 6 a 14 anos na escola (2022): 97,2%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos na escola (2022): 81,3%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos no ensino médio (2022): 66,9%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
+- **Batalha, o município**
+  - Renda por pessoa, mediana (2022): R$ 537; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
+  - PIB por habitante (2023): R$ 18.770; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
+  - Adultos com curso superior (2022): 10,5%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Adultos sem o fundamental completo (2022): 57,5%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Domicílios com internet (2022): 78,7%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Frequência escolar acompanhada no Bolsa Família (2026): 74,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
+  - População rural (2022): 25,8%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
-## Batalha: dinheiro da educação: quanto entra e onde vai
+## Batalha: 3.1 O impacto no dinheiro: dinheiro que depende do resultado
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2700706/plano#dinheiro).
 - **Batalha, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
   - Prêmio do Fundeb por melhorar (VAAR): a rede não recebeu em 2025 (faltou cumprir alguma das condições).
   - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 3,2 mi em 2027 (estimativa, com o índice ainda preliminar), ou 24 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
@@ -113,15 +134,37 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Batalha, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 789 mil (empenhada: R$ 48,1 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 470 mil para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
 - **Batalha, receitas, o que temos e o que falta:** Do total de referência, 98% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios); o resto foi pago com outras fontes. Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 46,6 mi; salário-educação, R$ 2,6 mi; programas do FNDE, R$ 1,4 mi; Estado, R$ 342 mil; rendimentos de aplicação, R$ 62 mil. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 64,2 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 64,4 mi). A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: saldos de anos anteriores (a prefeitura não separou por fonte o dinheiro em caixa na matriz enviada ao Tesouro), o que foi pago em cada contrato.
 - **Batalha, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
-- **Batalha, gasto com educação por aluno (2025):** R$ 12.587 (total R$ 47,3 mi); mediana do estado R$ 13.677.
+- **Batalha, recebeu do VAAR de 2023 a 2026:** R$ 0 (valores do FNDE; 2026 é o previsto).
+- **Batalha, recebeu em 2025 e 2026:** nada.
+- **Batalha, partes do VAAR em 2026:** aprendizagem não recebida, permanência não recebida.
+- **Batalha, VAAR por aluno, 2025 e 2026:** R$ 0; mediana do estado R$ 1.394.
+- **Batalha, VAAR em 2025:** entrou R$ 0 (FNDE); deixou de entrar R$ 1,6 mi a R$ 2,1 mi (estimativa).
+- **Batalha, VAAR em 2026:** entrou R$ 0 (FNDE); deixou de entrar R$ 2,4 mi a R$ 2,9 mi (estimativa).
+- **Batalha, VAAR em 2027:** deve entrar R$ 900 mil a R$ 1,2 mi (estimativa).
+- **Batalha, VAAR recebido (FNDE; 2026 é o previsto):** 2025: R$ 0 · 2026: R$ 0.
+- **Batalha, VAAR que deixou de entrar (estimativa pela regra):** 2025: R$ 1,6 mi a R$ 2,1 mi · 2026: R$ 2,4 mi a R$ 2,9 mi.
+
+## Batalha: 3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2700706/plano#dinheiro).
+- **Batalha, PDDE nas escolas municipais em 2025:** R$ 470 mil pagos a 22 de 22 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Batalha, escolas com pendência no PDDE em 2025: prefeitura não aderiu ao PDDE no ano (22):** Centro De Educ Infantil Danilo De Carvalho Houly; Creche Cria Antonielly Soares Barbosa; Creche Municipal Victor Dantas Caje Sales; Escola De Educacao Basica Doutor Severino A Arruda Teixeira; Escola De Educacao Basica Senador Rui Palmeira; Escola Mul De Educ Bas Jonas Honorio Barbosa; Escola Mul De Educ Bas Jose Pedro Leite Da Silva; Escola Mul De Educ Bas Maria Nicacia Amorim; Escola Mul De Educ Basica Ana Maria Melo Costa; Escola Mul De Ens Fund Jose Domingos Monteiro; Escola Mul De Ens Fund Luiz Pereira De Melo; Escola Mulde Ens Fund Maria Renilva T Alves; Escola Municipal De Educ Bas Joao Vieira Neto; Escola Municipal De Educacao Basica Alfredo Angelo Sobrinho; Escola Municipal De Educacao Basica Arlete Correia Madeiro; Escola Municipal De Educacao Basica Jose Francisco Nunes; Escola Municipal De Educacao Basica Jose Rodrigues De Oliveira; Escola Municipal De Educacao Basica Maria Do Socorro F Dantas; Escola Municipal De Ensino Fundamental Antonio Rodrigues De Melo; Escola Municipal De Ensino Fundamental Edite Macario De Melo; Escola Municipal De Ensino Fundamental Leda Cleia Pita Madeiro; Escola Municipal De Ensino Fundamental Maria Margarida Da Silva. Juntas receberam R$ 470 mil de R$ 470 mil previstos.
+- **Batalha, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
+  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
+  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
+  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
+  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
+  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
+  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
+  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
+  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
+
+## Batalha: 3.3 O impacto no dinheiro: quanto entra
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2700706/plano#dinheiro).
 - **Batalha, Fundeb por aluno (2025):** R$ 10.814 (total R$ 40,7 mi); mediana do estado R$ 11.716.
 - **Batalha, receita corrente por habitante (2025):** R$ 9.275 (total R$ 152,6 mi); mediana do estado R$ 8.447.
-- **Batalha, VAAR por aluno, 2025 e 2026:** R$ 0; mediana do estado R$ 1.394.
 - **Batalha, Fundeb como parte da receita corrente da prefeitura (2025):** 27%. É quanto a educação pesa no caixa do município.
 - **Batalha, repasses do FNDE por aluno (2025):** R$ 813 (merenda, transporte, salário-educação).
-- **Batalha, aplicado em educação, % dos impostos (2025):** 27,3%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Batalha, Fundeb pago aos profissionais (2025):** 73,8%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Batalha, Fundeb que sobrou no ano (2025):** 4,8%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Batalha, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.435 em 2019 e R$ 9.275 em 2025 (+109%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Batalha, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2700706/financiamento#secao-receita_msc).
 - **Batalha, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 18,8 mi · 2022: R$ 21,8 mi · 2023: R$ 22,3 mi · 2024: R$ 27,2 mi · 2025: R$ 26,1 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -136,6 +179,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Precatório do antigo Fundef: 2021: R$ 10,7 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 314 mil · 2022: R$ 375 mil · 2023: R$ 275 mil · 2024: R$ 584 mil · 2025: R$ 470 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Batalha, Fundeb que entrou em 2025:** R$ 40,7 mi (R$ 26,1 mi da cota do município mais R$ 14,5 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Batalha, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+
+## Batalha: 3.4 O impacto no dinheiro: onde vai
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2700706/plano#dinheiro).
+- **Batalha, gasto com educação por aluno (2025):** R$ 12.587 (total R$ 47,3 mi); mediana do estado R$ 13.677.
+- **Batalha, gasto com educação por aluno, em reais de 2025:** R$ 5.820 em 2019 e R$ 12.587 em 2025 (+116% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Batalha, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 11,8 mi · 2022: R$ 22,1 mi · 2023: R$ 39,8 mi · 2024: R$ 41,5 mi · 2025: R$ 33,9 mi.
   - Gasto com pré-escola: 2021: R$ 4,8 mi · 2022: R$ 3,2 mi · 2023: R$ 4,2 mi · 2024: R$ 2,3 mi · 2025: R$ 2,5 mi; a conferir: 2021, mais que o triplo do ano anterior; 2025, valor redondo, R$ 2.500.000.
@@ -163,24 +212,32 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Mínimo que a prefeitura devia aplicar em ensino (25%): 2021: R$ 9,2 mi · 2022: R$ 11,6 mi · 2023: R$ 16,5 mi · 2024: R$ 15,0 mi · 2025: R$ 16,1 mi.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 7,1 mi · 2022: R$ 11,7 mi · 2023: R$ 14,7 mi · 2024: R$ 15,8 mi · 2025: R$ 17,6 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 73,1% · 2022: 70,1% · 2023: 76,2% · 2024: 72,5% · 2025: 73,8%.
-  - Parte da despesa com educação que vai para pessoal: 2021: 92,2% · 2022: 66,0% · 2023: 0,0% · 2024: 67,5% · 2025: 0,0%.
-  - Parte da despesa com educação que paga pessoas: 2021: 92,2% · 2022: 66,0% · 2023: 0,0% · 2024: 67,5% · 2025: 0,0%.
-  - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 8,2% · 2023: 1,4% · 2024: 9,1% · 2025: 2,8%.
+  - Parte da despesa com educação que vai para pessoal: 2021: 92,2% · 2022: 66,0% · 2024: 67,5%.
+  - Parte da despesa com educação que paga pessoas: 2021: 92,2% · 2022: 66,0% · 2024: 67,5%.
+  - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 8,2% · 2024: 9,1%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 4.463 · 2022: R$ 6.195 · 2023: R$ 10.024 · 2024: R$ 12.023 · 2025: R$ 12.587.
-- **Batalha, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
 - **Batalha, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 454 mil e a rede declarou R$ 331 mil: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 403 mil e a rede declarou R$ 501 mil: R$ 98 mil saíram do caixa da prefeitura (20%); 2023, a União mandou R$ 555 mil e a rede declarou R$ 371 mil: a rede declarou menos do que a União mandou (a conferir); 2024, a União mandou R$ 585 mil e a rede declarou R$ 486 mil: a rede declarou menos do que a União mandou (a conferir); 2025, a União mandou R$ 545 mil e a rede declarou R$ 661 mil: R$ 115 mil saíram do caixa da prefeitura (17%).
 - **Batalha, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 96 mil e a rede declarou R$ 729 mil: R$ 633 mil saíram do caixa da prefeitura (87%); 2022, a União mandou R$ 125 mil e a rede declarou R$ 73 mil: a rede declarou menos do que a União mandou (a conferir); 2023, a União mandou R$ 123 mil e a rede declarou R$ 5 mil: a rede declarou menos do que a União mandou (a conferir); 2024, a União mandou R$ 19 mil e a rede declarou R$ 498 mil: R$ 479 mil saíram do caixa da prefeitura (96%); 2025, a União mandou R$ 145 mil e a rede declarou R$ 126 mil: a rede declarou menos do que a União mandou (a conferir).
 - **Batalha, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
-## Batalha: quanto pode entrar a mais por ano (Governança estadual)
+## Batalha: 3.5 O impacto no dinheiro: as regras
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2700706/plano#dinheiro).
+- **Batalha, VAAR de 2025, condições:** melhorou a aprendizagem, mas foi zerada por uma condição; a base não diz qual condição falhou; aprendizagem subiu 0,08 no indicador do Inep.
+- **Batalha, VAAR de 2026, condições:** melhorou a aprendizagem, mas foi zerada por uma condição; a base não diz qual condição falhou; aprendizagem caiu 0,00 no indicador do Inep.
+- **Batalha, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,50 no indicador do Inep.
+- **Batalha, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
+- **Batalha, aplicado em educação, % dos impostos (2025):** 27,3%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Batalha, Fundeb pago aos profissionais (2025):** 73,8%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Batalha, Fundeb que sobrou no ano (2025):** 4,8%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+
+## Batalha: 3.6 O impacto no dinheiro: quanto dá para ganhar
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2700706/plano#dinheiro).
 - **Batalha, quanto pode entrar a mais por ano:** cerca de R$ 2,6 mi, 5,5% do que a rede gastou com educação em 2025. Partes: VAAR R$ 2,3 mi; ICMS, se a nota chegar à média, R$ 360 mil; PDDE nada travado. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,468, abaixo da média de 0,519; 22 escolas com pendência no PDDE. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
 - **Batalha, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,468 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 360 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Batalha, saldo do resultado no mapa da Governança estadual:** perde R$ 2,6 mi por ano (−5,5% do gasto com educação, faixa "perde 4% ou mais"). A conta soma o VAAR por ano (perde R$ 2,3 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Batalha, PDDE travado nas escolas em 2025:** 22 de 22 escolas com pendência; R$ 0 previstos que não entraram. A lista das escolas e o que fazer estão na seção do PDDE desta ficha.
 - **Batalha, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
-
-## Batalha: oportunidades: o que faz entrar mais dinheiro
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **Batalha, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 900 mil e R$ 1,2 milhão do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
 - **Batalha, VAAR: aprendizado dos alunos mais vulneráveis (R$ 11 mil a R$ 12 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram cerca de R$ 10 mil por ano: a regra do VAAR paga mais quando quem está atrás avança.
 - **Batalha, VAAR: mais alunos no aprendizado adequado (R$ 17 mil a R$ 18 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 20 mil por ano: cerca de R$ 910 por aluno que chega lá.
@@ -191,48 +248,21 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Batalha, Fundeb: vagas de pré-escola (R$ 430 mil a R$ 561 mil por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 62 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 430 mil e R$ 560 mil por ano. É receita, não sobra: a vaga também tem custo.
 - **Batalha, Fundeb: alunos em tempo integral (R$ 1,6 mi a R$ 2,0 mi por ano).** Hoje 7% dos alunos da rede estão em tempo integral. Para chegar a 25%, faltam cerca de 662 alunos. Cada aluno que passa para o integral traz de R$ 2.412 a R$ 3.015 a mais por ano do Fundeb: entre R$ 1,6 milhão e R$ 2,0 milhões por ano. É receita, não sobra: o turno a mais também tem custo.
 - **Batalha, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
-
-## Batalha: onde o esforço rende mais (reais por ano para cada aluno alcançado)
 Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700706/plano) (botão de informação de cada alavanca).
 
 1. **Batalha, VAAR: mais alunos no aprendizado adequado:** R$ 910 por ano para cada aluno que chega ao adequado; 19 alunos a alcançar; todos: R$ 17 mil a R$ 18 mil por ano.
 2. **Batalha, VAAR: informar a situação final de cada aluno no Censo:** R$ 715 por ano para cada aluno com a situação final informada; 22 alunos a alcançar; todos: R$ 15 mil a R$ 16 mil por ano.
 3. **Batalha, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 616 por ano para cada aluno vulnerável que chega ao adequado; 19 alunos a alcançar; todos: R$ 11 mil a R$ 12 mil por ano.
 
-## Batalha: escolas da rede: por onde começar
-- **Batalha, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 3 de 6 (50%). Subiram desde 2023: 3 de 4.
-- **Batalha, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 2 (0%). Subiram desde 2023: 1 de 2.
-
-Escolas de Batalha pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Batalha, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola de Educacao Basica Doutor Severino A Arruda Teixeira (5º ano português, faltam 2,1); Escola Municipal de Educacao Basica Jose Francisco Nunes (5º ano matemática, faltam 3,6). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700706/plano) mostra as escolas por grupo.
-- **Batalha, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal de Ensino Fundamental Edite Macario de Melo (9º ano matemática, faltam 0,7; 9º ano português, faltam 1,0); Escola Municipal de Ensino Fundamental Antonio Rodrigues de Melo (9º ano matemática, faltam 2,7; 9º ano português, faltam 3,4).
-- **Batalha, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola de Educacao Basica Doutor Severino A Arruda Teixeira (5º ano matemática, faltam 11,7); Escola Mul de Educ Basica Ana Maria Melo Costa (5º ano matemática, faltam 15,5).
-- **Batalha, já no adequado** (média no adequado ou acima): 5 escolas. Escola Mul de Educ Bas Maria Nicacia Amorim (5º ano português; 5º ano matemática); Escola Mul de Educ Basica Ana Maria Melo Costa (5º ano português); Escola Mul de Ens Fund Luiz Pereira de Melo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Arlete Correia Madeiro (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose Francisco Nunes (5º ano português).
-- **Batalha, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700706/plano) mostra as escolas por grupo.
-
-O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
-
-## Batalha: PDDE nas escolas da rede
-- **Batalha, PDDE nas escolas municipais em 2025:** R$ 470 mil pagos a 22 de 22 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-- **Batalha, escolas com pendência no PDDE em 2025: prefeitura não aderiu ao PDDE no ano (22):** Centro De Educ Infantil Danilo De Carvalho Houly; Creche Cria Antonielly Soares Barbosa; Creche Municipal Victor Dantas Caje Sales; Escola De Educacao Basica Doutor Severino A Arruda Teixeira; Escola De Educacao Basica Senador Rui Palmeira; Escola Mul De Educ Bas Jonas Honorio Barbosa; Escola Mul De Educ Bas Jose Pedro Leite Da Silva; Escola Mul De Educ Bas Maria Nicacia Amorim; Escola Mul De Educ Basica Ana Maria Melo Costa; Escola Mul De Ens Fund Jose Domingos Monteiro; Escola Mul De Ens Fund Luiz Pereira De Melo; Escola Mulde Ens Fund Maria Renilva T Alves; Escola Municipal De Educ Bas Joao Vieira Neto; Escola Municipal De Educacao Basica Alfredo Angelo Sobrinho; Escola Municipal De Educacao Basica Arlete Correia Madeiro; Escola Municipal De Educacao Basica Jose Francisco Nunes; Escola Municipal De Educacao Basica Jose Rodrigues De Oliveira; Escola Municipal De Educacao Basica Maria Do Socorro F Dantas; Escola Municipal De Ensino Fundamental Antonio Rodrigues De Melo; Escola Municipal De Ensino Fundamental Edite Macario De Melo; Escola Municipal De Ensino Fundamental Leda Cleia Pita Madeiro; Escola Municipal De Ensino Fundamental Maria Margarida Da Silva. Juntas receberam R$ 470 mil de R$ 470 mil previstos.
-- **Batalha, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
-  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
-  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
-  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
-  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
-  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
-  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
-  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
-  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
-
-## Batalha: o que a prefeitura compra em educação
+## Batalha: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2700706/plano#agindo).
 - **Batalha, compras de educação publicadas, de 2026 a 2026:** 1 compras, R$ 956 mil no total. Fonte: [PNCP, Portal Nacional de Contratações Públicas](https://pncp.gov.br/), onde a prefeitura publica as compras; a lista completa está no [Panorama da rede, O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2700706/plano#agindo).
   - Por tipo: software: educação, R$ 956 mil (1 compra).
 - **Batalha, maiores compras de educação:**
   - 2026, software: educação: R$ 956 mil, pregão - eletrônico, fornecedor SMART DATACENTER LTDA. Registro de preços para contratação de plataforma digital integrada e gamificada, para ambientes desktop, notebooks e tablets, destinada ao apoio às políticas públicas educacionais…
 - **Batalha, cuidado ao ler as compras:** Valor homologado ou contratado, não o que foi pago. PNCP: todas as prefeituras, de 2023 em diante (antes de 2024 a publicação não era obrigatória, então faltam compras). Maceió também pelo portal da prefeitura, desde 2019. Pessoa física aparece sem nome. Por aluno: o valor dividido pelas matrículas da rede municipal. Compra é o que foi contratado; não diz se o material chegou nem se foi usado.
 
-## Batalha: com quem aprender (perfil parecido, resultado melhor)
+## Batalha: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Batalha que estão à frente de Batalha em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
 - **Batalha, com quem aprender em VAAR que deixou de entrar por aluno, 2025 e 2026** (Batalha: R$ 1.896): Boca da Mata está à frente, com R$ 0 (3.011 alunos no VAAR, renda domiciliar média por pessoa R$ 747); Cajueiro está à frente, com R$ 0 (3.167 alunos no VAAR, renda domiciliar média por pessoa R$ 736).
@@ -240,7 +270,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Batalha que estão 
 - **Batalha, com quem aprender em tempo integral nos anos iniciais** (Batalha: 13%): Jacaré dos Homens está à frente, com 100% (1.004 alunos no VAAR, renda domiciliar média por pessoa R$ 725); Jaramataia está à frente, com 100% (1.004 alunos no VAAR, renda domiciliar média por pessoa R$ 638).
 - **Batalha, com quem aprender em VAAR por aluno, 2025 e 2026** (Batalha: R$ 0): Novo Lino está à frente, com R$ 2.713 (1.701 alunos no VAAR, renda domiciliar média por pessoa R$ 706); Dois Riachos está à frente, com R$ 2.657 (1.501 alunos no VAAR, renda domiciliar média por pessoa R$ 615).
 
-## Batalha: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+## Batalha: para aprofundar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Batalha, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Batalha, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2700706/2700508) põe as redes lado a lado.
 
 - **Barra de Santo Antônio, comparada com Batalha** (2.614 alunos contados no VAAR; Batalha tem 2.382): Ideb anos iniciais 5,2 (Batalha: 6,3); Ideb anos finais 4,0 (Batalha: 4,9); aprendizado adequado no 5º ano 33% (Batalha: 57%); alunos alfabetizados no 2º ano 50% (Batalha: 58%); gasto com educação por aluno R$ 14.025 (Batalha: R$ 12.587); VAAR por aluno, 2025 e 2026 R$ 1.037 (Batalha: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 429 (Batalha: R$ 1.896). Lado a lado no Observatório: [Batalha e Barra de Santo Antônio](https://edutrilha.com.br/observatorio/comparar/2700706/2700508).
@@ -248,7 +278,7 @@ Redes de Alagoas com população parecida com a de Batalha, lado a lado. Parecid
 - **Piaçabuçu, comparada com Batalha** (2.793 alunos contados no VAAR; Batalha tem 2.382): Ideb anos iniciais 5,6 (Batalha: 6,3); Ideb anos finais 4,5 (Batalha: 4,9); aprendizado adequado no 5º ano 53% (Batalha: 57%); alunos alfabetizados no 2º ano 71% (Batalha: 58%); gasto com educação por aluno R$ 10.609 (Batalha: R$ 12.587); VAAR por aluno, 2025 e 2026 R$ 1.444 (Batalha: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Batalha: R$ 1.896). Lado a lado no Observatório: [Batalha e Piaçabuçu](https://edutrilha.com.br/observatorio/comparar/2700706/2706802).
 - **Mediana das redes municipais do estado, para comparar com Batalha:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
-## Batalha: posição entre as redes municipais de Alagoas
+## Batalha: para aprofundar: posição entre as redes municipais de Alagoas
 - **Batalha, Ideb anos iniciais (2025):** 6,3; 44º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Batalha, mudança do Ideb anos iniciais, 2019 a 2025:** +0,8; 63º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Batalha, Ideb anos finais (2025):** 4,9; 57º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
@@ -271,38 +301,12 @@ Redes de Alagoas com população parecida com a de Batalha, lado a lado. Parecid
 - **Batalha, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 782; 23º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Batalha, pessoas no CadÚnico:** 88%; 23º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
-## Batalha: quem oferece a educação no município
+## Batalha: para aprofundar: quem oferece a educação no município
 - **Batalha, matrículas (2025):** 5.423 no município; rede municipal 69%, estadual 13%, federal 5%, privada 12%.
 - **Batalha, escolas (2025):** 27 no município; rede municipal 81%, estadual 7%, federal 4%, privada 7%.
 - **Batalha, professores (2025):** 328 no município; rede municipal 68%, estadual 11%, federal 8%, privada 13%.
 
-## Batalha: outros indicadores (professores, trajetória dos alunos, o município)
-- **Batalha, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 8.747; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno na pré-escola (2025): R$ 6.443; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno no fundamental (2025): R$ 17.481; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto com educação, % do PIB do município (2023): 16,0%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
-- **Batalha, professores**
-  - Salário médio de professor, 40 horas (2025): R$ 2.341; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
-  - Formação adequada, educação infantil (2025): 69,5%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
-  - Professores sem curso superior, anos iniciais (2025): 31,8%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
-- **Batalha, trajetória dos alunos**
-  - Distorção idade-série, anos iniciais (2025): 6,5%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Distorção idade-série, anos finais (2025): 16,3%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Participação na avaliação da alfabetização (2025): 98,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
-  - Crianças de 6 a 14 anos na escola (2022): 97,2%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos na escola (2022): 81,3%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos no ensino médio (2022): 66,9%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
-- **Batalha, o município**
-  - Renda por pessoa, mediana (2022): R$ 537; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
-  - PIB por habitante (2023): R$ 18.770; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
-  - Adultos com curso superior (2022): 10,5%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Adultos sem o fundamental completo (2022): 57,5%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Domicílios com internet (2022): 78,7%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Frequência escolar acompanhada no Bolsa Família (2026): 74,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
-  - População rural (2022): 25,8%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
-
-## Batalha: perguntas que o gestor faz
+## Batalha: para aprofundar: perguntas que o gestor faz
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Batalha recebeu do VAAR?**
 R$ 0 de 2023 a 2026 (2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
@@ -332,7 +336,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Barra
 Nas telas de Batalha: [Início](https://edutrilha.com.br/observatorio/municipio/2700706), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700706/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2700706/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700706/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700706/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700706/financiamento).
 
 
-## Batalha: o que não se sabe
+## Batalha: para aprofundar: o que não se sabe
 - Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
 
 ## Batalha: como ler o bloco de cada escola
@@ -552,19 +556,25 @@ Escolas que já foram da rede municipal de Batalha e não aparecem no Censo de 2
 
 ## Batalha: de onde vêm os números desta ficha
 Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
-- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
-- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
 - **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
 - **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
-- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
 - **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
 - **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
-- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
-- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
-- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
 - **PNCP, Portal Nacional de Contratações Públicas:** quem produz o dado: A prefeitura, que publica as suas compras e o resultado no portal federal. De onde o EduTrilha tirou: PNCP, consulta de contratações e resultados.
 - **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
 - **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
@@ -576,11 +586,5 @@ Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: 
 - **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
 - **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
 - **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
-- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
-- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
-- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
-- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
 - **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

@@ -1,48 +1,20 @@
 # Ibateguara (AL): ficha da rede municipal
 Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
-## Ibateguara: como está a rede, em poucas linhas
+## Ibateguara: Início: como está a rede, em poucas linhas
 - **Ibateguara, em uma frase:** Ideb dos anos iniciais de 9,8, resultado a conferir, sem posição no estado até ser conferido; subiu desde 2019; VAAR por aluno entre os mais altos. A maior oportunidade de dinheiro estimada é ICMS educacional: alfabetização no 2º ano (R$ 221 mil a R$ 276 mil por ano).
 - **Ibateguara, rede:** 3.254 matrículas na rede municipal (Censo Escolar 2025); 2.307 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 13.731 habitantes (Censo 2022).
 - **Onde Ibateguara se destaca entre as 102 redes municipais do estado:** alunos alfabetizados no 2º ano, 100% (1º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); VAAR por aluno, 2025 e 2026, R$ 2.172 (10º de 102); tempo integral nos anos iniciais, 92% (13º de 102).
 - **Onde Ibateguara mais precisa avançar:** distorção idade-série no fundamental (84º de 102). Lista completa em 'deficiências'.
 - **Ibateguara, atenção:** A conferir: Ideb 9,8 nos anos iniciais e 7,5 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
-
-## Ibateguara: onde ver no Observatório EduTrilha
+- **Ibateguara, PDDE nas escolas municipais em 2025:** R$ 400 mil pagos a 20 de 20 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Ibateguara, parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** 2021: 69,9% · 2022: 68,9% · 2023: 69,4% · 2024: 65,7% · 2025: 72,7%. Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
 - **Telas de Ibateguara no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2703007), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703007/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703007/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703007/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703007/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703007/financiamento).
 
-## Ibateguara: deficiências: onde a rede está atrás
-- **Ibateguara, resultado a conferir:** Ideb 9,8 nos anos iniciais e 7,5 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
-- **Ibateguara, pré-escola, que é obrigatória:** 97% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
-- **Ibateguara, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
-  - Distorção idade-série no fundamental: 12,4%, 84º de 102; mediana 8,6%.
-  - Aulas com formação adequada, anos finais: 47%, 62º de 102; mediana 50%.
-
-## Ibateguara: o que a rede já ganhou com o resultado
-- **Ibateguara, recebeu do VAAR de 2023 a 2026:** R$ 5,0 mi (valores do FNDE; 2026 é o previsto).
-- **Ibateguara, recebeu em 2025 e 2026:** R$ 5,0 mi; por aluno, R$ 2.172.
-- **Ibateguara, por ano, isso é 5,6% do gasto com educação de 2025.**
-- **Ibateguara, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
-
-## Ibateguara: o VAAR ano a ano
-- **Ibateguara, VAAR em 2025:** entrou R$ 2,1 mi (FNDE).
-- **Ibateguara, VAAR em 2026:** entrou R$ 3,0 mi (previsto pelo FNDE).
-- **Ibateguara, VAAR em 2027:** deve entrar R$ 922 mil a R$ 1,2 mi (estimativa).
-- **Ibateguara, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 7,45 no indicador do Inep.
-- **Ibateguara, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 8,07 no indicador do Inep.
-- **Ibateguara, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,35 no indicador do Inep.
-- **Ibateguara, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
-
-## Ibateguara: o que aconteceu de 2019 a 2025
+## Ibateguara: 1.1 Como está o Ideb: a rede ao longo do tempo
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2703007/plano#ideb).
 - **Ibateguara, Ideb dos anos iniciais:** 2019: 5,0 · 2021: 8,0 · 2023: 9,6 · 2025: 9,8. De 2019 a 2025, +4,8 ponto; a mediana das redes do estado mudou +1,1.
 - **Ibateguara, Ideb dos anos finais:** 2019: 4,1 · 2021: 6,1 · 2025: 7,5. De 2019 a 2025, +3,4 ponto; a mediana das redes do estado mudou +0,7.
-- **Ibateguara, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 35% / 28% · 2021: 93% / 94% · 2023: 99% / 99% · 2025: 100% / 99%.
-- **Ibateguara, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 21% / 8% · 2021: 64% / 51% · 2023: 92% / 52% · 2025: 89% / 90%.
-- **Ibateguara, VAAR recebido (FNDE; 2026 é o previsto):** 2025: R$ 2,1 mi · 2026: R$ 3,0 mi.
-- **Ibateguara, gasto com educação por aluno, em reais de 2025:** R$ 6.789 em 2019 e R$ 13.743 em 2025 (+102% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Ibateguara, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.128 em 2019 e R$ 8.345 em 2025 (+102%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-
-## Ibateguara: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Ibateguara, matrículas na rede municipal:** 2019: 3.120 · 2020: 3.055 · 2021: 2.988 · 2022: 3.170 · 2023: 3.185 · 2024: 3.115 · 2025: 3.254.
 - **Ibateguara, matrículas nos anos iniciais (rede municipal):** 2019: 1.153 · 2020: 1.103 · 2021: 1.104 · 2022: 1.043 · 2023: 1.006 · 2024: 1.013 · 2025: 1.013.
@@ -60,7 +32,26 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Ibateguara, escolas da rede municipal:** 2019: 20 · 2020: 19 · 2021: 20 · 2022: 20 · 2023: 20 · 2024: 20 · 2025: 20.
 - **Ibateguara, turmas da rede municipal:** 2019: 127 · 2020: 118 · 2021: 123 · 2022: 130 · 2023: 141 · 2024: 127 · 2025: 140.
 
-## Ibateguara: Saeb da rede: aprendizado e participação
+## Ibateguara: 1.2 Como está o Ideb: as escolas da rede
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2703007/plano#ideb).
+- **Ibateguara, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 4 de 4 (100%). Subiram desde 2023: 3 de 4.
+- **Ibateguara, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 2 de 2 (100%). Subiram desde 2023: 1 de 1.
+
+Escolas de Ibateguara pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
+- **Ibateguara, já no adequado** (média no adequado ou acima): 5 escolas. Escola de Ensino Fund e Medio Marly Farias Lessa (5º ano português; 5º ano matemática); Escola Mul de Ens Fund Joao Francisco de Araujo (5º ano português; 5º ano matemática); Escola Mun de Ensino Fund Gov Afranio Lages (9º ano português; 9º ano matemática); Escola Municipal de Ensino Fund Pedro Veloso (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Elisa Caldas (5º ano português; 5º ano matemática).
+- **Ibateguara, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703007/plano) mostra as escolas por grupo.
+
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
+
+## Ibateguara: 2.1 O que ajuda a explicar o Ideb: aprendizado
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2703007/plano#explica).
+- **Ibateguara, resultado a conferir:** Ideb 9,8 nos anos iniciais e 7,5 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **Ibateguara, pré-escola, que é obrigatória:** 97% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
+- **Ibateguara, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Distorção idade-série no fundamental: 12,4%, 84º de 102; mediana 8,6%.
+  - Aulas com formação adequada, anos finais: 47%, 62º de 102; mediana 50%.
+- **Ibateguara, aprendizado adequado no 5º ano (Saeb, % dos alunos, por componente):** 2019: português 35%, matemática 28% · 2021: português 93%, matemática 94% · 2023: português 99%, matemática 99% · 2025: português 100%, matemática 99%.
+- **Ibateguara, aprendizado adequado no 9º ano (Saeb, % dos alunos, por componente):** 2019: português 21%, matemática 8% · 2021: português 64%, matemática 51% · 2023: português 92%, matemática 52% · 2025: português 89%, matemática 90%.
 - **Ibateguara, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 35% · 2021: 93% · 2023: 99% · 2025: 100%.
 - **Ibateguara, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 28% · 2021: 94% · 2023: 99% · 2025: 99%.
 - **Ibateguara, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 21% · 2021: 64% · 2023: 92% · 2025: 89%.
@@ -71,27 +62,54 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - 9º ano: 2019: 86,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 94,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 102,0% dos alunos, 0 de 2 escolas abaixo de 80%.
   - ensino médio: 2019: 95,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 84,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 101,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
 
-## Ibateguara: professores por vínculo e taxas de transição
+## Ibateguara: 2.2 O que ajuda a explicar o Ideb: aprovação e fluxo
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2703007/plano#explica).
+- **Ibateguara, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 97,0%, repetência 1,8%, evasão 1,1%, migração para a EJA 0,1% (em 2018 para 2019: promoção 90,2%, repetência 7,1%, evasão 2,5%, migração para a EJA 0,2%).
+  - anos finais: 2021 para 2022: promoção 90,8%, repetência 1,0%, evasão 6,9%, migração para a EJA 1,3% (em 2018 para 2019: promoção 75,2%, repetência 13,2%, evasão 8,1%, migração para a EJA 3,5%).
+  - ensino médio: 2021 para 2022: promoção 78,1%, repetência 2,0%, evasão 15,3%, migração para a EJA 4,6% (em 2018 para 2019: promoção 80,1%, repetência 5,4%, evasão 13,1%, migração para a EJA 1,4%).
+
+## Ibateguara: 2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2703007/plano#explica).
 - **Ibateguara, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
   - toda a educação básica: 2019: efetivos 89%, temporários 10% · 2020: efetivos 86%, temporários 13% · 2021: efetivos 83%, temporários 17% · 2022: efetivos 75%, temporários 25% · 2023: efetivos 66%, temporários 32% · 2024: efetivos 57%, temporários 43% · 2025: efetivos 56%, temporários 44%.
   - creche: 2019: efetivos 93%, temporários 7% · 2020: efetivos 88%, temporários 12% · 2021: efetivos 85%, temporários 15% · 2022: efetivos 55%, temporários 45% · 2023: efetivos 43%, temporários 57% · 2024: efetivos 37%, temporários 63% · 2025: efetivos 37%, temporários 63%.
   - pré-escola: 2019: efetivos 90%, temporários 10% · 2020: efetivos 94%, temporários 6% · 2021: efetivos 81%, temporários 19% · 2022: efetivos 75%, temporários 25% · 2023: efetivos 75%, temporários 19% · 2024: efetivos 42%, temporários 58% · 2025: efetivos 42%, temporários 58%.
   - anos iniciais: 2019: efetivos 89%, temporários 11% · 2020: efetivos 84%, temporários 16% · 2021: efetivos 84%, temporários 16% · 2022: efetivos 77%, temporários 23% · 2023: efetivos 60%, temporários 37% · 2024: efetivos 62%, temporários 38% · 2025: efetivos 67%, temporários 33%.
   - anos finais: 2019: efetivos 86%, temporários 11% · 2020: efetivos 89%, temporários 11% · 2021: efetivos 83%, temporários 17% · 2022: efetivos 88%, temporários 12% · 2023: efetivos 78%, temporários 20% · 2024: efetivos 76%, temporários 24% · 2025: efetivos 71%, temporários 29%.
-- **Ibateguara, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
-  - anos iniciais: 2021 para 2022: promoção 97,0%, repetência 1,8%, evasão 1,1%, migração para a EJA 0,1% (em 2018 para 2019: promoção 90,2%, repetência 7,1%, evasão 2,5%, migração para a EJA 0,2%).
-  - anos finais: 2021 para 2022: promoção 90,8%, repetência 1,0%, evasão 6,9%, migração para a EJA 1,3% (em 2018 para 2019: promoção 75,2%, repetência 13,2%, evasão 8,1%, migração para a EJA 3,5%).
-  - ensino médio: 2021 para 2022: promoção 78,1%, repetência 2,0%, evasão 15,3%, migração para a EJA 4,6% (em 2018 para 2019: promoção 80,1%, repetência 5,4%, evasão 13,1%, migração para a EJA 1,4%).
-
-## Ibateguara: diretor e questionários do Saeb
 - **Ibateguara, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
   - Escolas com diretor há menos de 2 anos na escola: 2019: 12% (8 respostas) · 2021: 40% (5 respostas) · 2023: 20% (5 respostas) · 2025: 17% (6 respostas).
   - Escolas com Conselho Escolar: 2019: 100% (8 respostas) · 2021: 100% (5 respostas) · 2023: 100% (5 respostas) · 2025: 100% (6 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (8 respostas) · 2021: 0% (5 respostas) · 2023: 0% (5 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 16% (19 respostas) · 2021: 67% (15 respostas) · 2023: 75% (8 respostas) · 2025: 100% (4 respostas).
   - Professores há menos de 3 anos na escola: 2019: 32% (19 respostas) · 2021: 7% (15 respostas) · 2025: 50% (4 respostas).
+- **Ibateguara, dinheiro**
+  - Gasto por aluno na creche (2025): R$ 11.419; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 7.642; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 17.781; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com educação, % do PIB do município (2023): 12,1%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
+- **Ibateguara, professores**
+  - Salário médio de professor, 40 horas (2025): R$ 4.227; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Formação adequada, educação infantil (2025): 64,0%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
+  - Professores sem curso superior, anos iniciais (2025): 10,5%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
+- **Ibateguara, trajetória dos alunos**
+  - Distorção idade-série, anos iniciais (2025): 9,8%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Distorção idade-série, anos finais (2025): 15,5%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Participação na avaliação da alfabetização (2025): 99,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
+  - Crianças de 6 a 14 anos na escola (2022): 99,1%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos na escola (2022): 80,4%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos no ensino médio (2022): 57,6%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
+- **Ibateguara, o município**
+  - Renda por pessoa, mediana (2022): R$ 533; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
+  - PIB por habitante (2023): R$ 16.305; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
+  - Adultos com curso superior (2022): 4,7%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Adultos sem o fundamental completo (2022): 69,9%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Domicílios com internet (2022): 73,6%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Frequência escolar acompanhada no Bolsa Família (2026): 71,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
+  - População rural (2022): 17,0%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
-## Ibateguara: dinheiro da educação: quanto entra e onde vai
+## Ibateguara: 3.1 O impacto no dinheiro: dinheiro que depende do resultado
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703007/plano#dinheiro).
 - **Ibateguara, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
   - Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 2,1 mi em 2025, cerca de 4 de cada 100 reais do Fundeb que ela teve no ano. É gasto como o resto do Fundeb: só na educação básica da rede.
   - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 5,7 mi em 2027 (estimativa, com o índice ainda preliminar), ou 49 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
@@ -102,15 +120,38 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Ibateguara, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 8,0 mi (empenhada: R$ 52,7 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 400 mil para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
 - **Ibateguara, receitas, o que temos e o que falta:** Do total de referência, 100% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios). Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 53,7 mi; salário-educação, R$ 1,8 mi; programas do FNDE, R$ 619 mil; Estado, R$ 847 mil; rendimentos de aplicação, R$ 1,6 mi. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 52,4 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 52,4 mi). Saldo com que 2025 começou: R$ 1,8 mi de dinheiro carimbado para a educação em caixa em 31/12/2024, dos quais R$ 88 mil de precatórios; parte já tinha destino em contas a pagar. A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: o que foi pago em cada contrato.
 - **Ibateguara, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
-- **Ibateguara, gasto com educação por aluno (2025):** R$ 13.743 (total R$ 44,7 mi); mediana do estado R$ 13.677.
+- **Ibateguara, recebeu do VAAR de 2023 a 2026:** R$ 5,0 mi (valores do FNDE; 2026 é o previsto).
+- **Ibateguara, recebeu em 2025 e 2026:** R$ 5,0 mi; por aluno, R$ 2.172.
+- **Ibateguara, por ano, isso é 5,6% do gasto com educação de 2025.**
+- **Ibateguara, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
+- **Ibateguara, VAAR por aluno, 2025 e 2026:** R$ 2.172; mediana do estado R$ 1.394.
+- **Ibateguara, VAAR em 2025:** entrou R$ 2,1 mi (FNDE).
+- **Ibateguara, VAAR em 2026:** entrou R$ 3,0 mi (previsto pelo FNDE).
+- **Ibateguara, VAAR em 2027:** deve entrar R$ 922 mil a R$ 1,2 mi (estimativa).
+- **Ibateguara, VAAR recebido (FNDE; 2026 é o previsto):** 2025: R$ 2,1 mi · 2026: R$ 3,0 mi.
+
+## Ibateguara: 3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703007/plano#dinheiro).
+- **Ibateguara, PDDE nas escolas municipais em 2025:** R$ 400 mil pagos a 20 de 20 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Ibateguara, escolas com pendência no PDDE em 2025: prefeitura não aderiu ao PDDE no ano (20):** Creche Adalberto Botelho; Creche Ze Biluca; Escola De Ensino Fund E Medio Marly Farias Lessa; Escola Mul De Ens Fund Bejamim Buarque De Gusmao; Escola Mul De Ens Fund Coronel Joaquim Luiz; Escola Mul De Ens Fund Joao Francisco De Araujo; Escola Mul De Ens Fund Mamedes Soares Botelho; Escola Mul Ens Fund Maj Cicero De Goes Monteiro; Escola Mun De Ensino Fund Gov Afranio Lages; Escola Municipal De Ens Fund Jose Marques De Lima; Escola Municipal De Ens Fund Nossa Srª Do Carmo; Escola Municipal De Ensino Fund Floriano Peixoto; Escola Municipal De Ensino Fund Muniz Falcao; Escola Municipal De Ensino Fund Padre Cicero; Escola Municipal De Ensino Fund Pedro Veloso; Escola Municipal De Ensino Fund Princesa Izabel; Escola Municipal De Ensino Fund Sao Sebastiao; Escola Municipal De Ensino Fund Sebastiao Henrique; Escola Municipal De Ensino Fundamental Elisa Caldas; Escola Municipal De Ensino Fundamental Joana D Arc. Juntas receberam R$ 400 mil de R$ 400 mil previstos.
+- **Ibateguara, escolas com pendência no PDDE em 2025: mandato do dirigente do caixa escolar vencido (1):** Escola Mul De Ens Fund Joao Francisco De Araujo. Juntas receberam R$ 15 mil de R$ 15 mil previstos.
+- **Ibateguara, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
+  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
+  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
+  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
+  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
+  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
+  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
+  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
+  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
+
+## Ibateguara: 3.3 O impacto no dinheiro: quanto entra
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703007/plano#dinheiro).
 - **Ibateguara, Fundeb por aluno (2025):** R$ 13.722 (total R$ 44,7 mi); mediana do estado R$ 11.716.
 - **Ibateguara, receita corrente por habitante (2025):** R$ 8.345 (total R$ 114,6 mi); mediana do estado R$ 8.447.
-- **Ibateguara, VAAR por aluno, 2025 e 2026:** R$ 2.172; mediana do estado R$ 1.394.
 - **Ibateguara, Fundeb como parte da receita corrente da prefeitura (2025):** 39%. É quanto a educação pesa no caixa do município.
 - **Ibateguara, repasses do FNDE por aluno (2025):** R$ 709 (merenda, transporte, salário-educação).
-- **Ibateguara, aplicado em educação, % dos impostos (2025):** 25,4%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Ibateguara, Fundeb pago aos profissionais (2025):** 71,4%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Ibateguara, Fundeb que sobrou no ano (2025):** 0,9%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Ibateguara, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.128 em 2019 e R$ 8.345 em 2025 (+102%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Ibateguara, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2703007/financiamento#secao-receita_msc).
 - **Ibateguara, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 12,8 mi · 2022: R$ 14,1 mi · 2023: R$ 15,5 mi · 2024: R$ 17,7 mi · 2025: R$ 23,2 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -123,6 +164,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2021: R$ 50.986 · 2023: R$ 102 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 235 mil · 2022: R$ 207 mil · 2023: R$ 261 mil · 2024: R$ 206 mil · 2025: R$ 400 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Ibateguara, Fundeb que entrou em 2025:** R$ 44,7 mi (R$ 23,2 mi da cota do município mais R$ 21,4 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Ibateguara, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+
+## Ibateguara: 3.4 O impacto no dinheiro: onde vai
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703007/plano#dinheiro).
+- **Ibateguara, gasto com educação por aluno (2025):** R$ 13.743 (total R$ 44,7 mi); mediana do estado R$ 13.677.
+- **Ibateguara, gasto com educação por aluno, em reais de 2025:** R$ 6.789 em 2019 e R$ 13.743 em 2025 (+102% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Ibateguara, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 14,7 mi · 2022: R$ 19,2 mi · 2023: R$ 21,3 mi · 2024: R$ 23,4 mi · 2025: R$ 33,4 mi.
   - Gasto com pré-escola: 2021: R$ 1,9 mi · 2022: R$ 822 mil · 2023: R$ 1,5 mi · 2024: R$ 1,7 mi · 2025: R$ 3,1 mi.
@@ -152,20 +199,28 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Parte da despesa com educação que paga pessoas: 2021: 69,9% · 2022: 68,9% · 2023: 69,4% · 2024: 65,7% · 2025: 72,7%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,5% · 2023: 9,0% · 2024: 8,7% · 2025: 5,4%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.006 · 2022: R$ 7.094 · 2023: R$ 8.523 · 2024: R$ 9.898 · 2025: R$ 13.743.
-- **Ibateguara, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
 - **Ibateguara, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 315 mil e a rede declarou R$ 328 mil: R$ 14 mil saíram do caixa da prefeitura (4%); 2022, a União mandou R$ 295 mil e a rede declarou R$ 396 mil: R$ 100 mil saíram do caixa da prefeitura (25%); 2023, a União mandou R$ 419 mil e a rede declarou R$ 637 mil: R$ 218 mil saíram do caixa da prefeitura (34%); 2024, a União mandou R$ 486 mil e a rede declarou R$ 648 mil: R$ 163 mil saíram do caixa da prefeitura (25%); 2025, a União mandou R$ 536 mil e a rede declarou R$ 546 mil: R$ 11 mil saíram do caixa da prefeitura (2%).
 - **Ibateguara, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 48 mil e a rede declarou R$ 105 mil: R$ 57 mil saíram do caixa da prefeitura (54%); 2022, a União mandou R$ 109 mil e a rede declarou R$ 518 mil: R$ 409 mil saíram do caixa da prefeitura (79%); 2023, a União mandou R$ 63 mil e a rede declarou R$ 746 mil: R$ 682 mil saíram do caixa da prefeitura (92%); 2024, a União mandou R$ 44 mil e a rede declarou R$ 554 mil: R$ 510 mil saíram do caixa da prefeitura (92%); 2025, a União mandou R$ 108 mil e a rede declarou R$ 622 mil: R$ 514 mil saíram do caixa da prefeitura (83%).
 - **Ibateguara, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
-## Ibateguara: quanto pode entrar a mais por ano (Governança estadual)
+## Ibateguara: 3.5 O impacto no dinheiro: as regras
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703007/plano#dinheiro).
+- **Ibateguara, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 7,45 no indicador do Inep.
+- **Ibateguara, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 8,07 no indicador do Inep.
+- **Ibateguara, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,35 no indicador do Inep.
+- **Ibateguara, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
+- **Ibateguara, aplicado em educação, % dos impostos (2025):** 25,4%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Ibateguara, Fundeb pago aos profissionais (2025):** 71,4%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Ibateguara, Fundeb que sobrou no ano (2025):** 0,9%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+
+## Ibateguara: 3.6 O impacto no dinheiro: quanto dá para ganhar
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703007/plano#dinheiro).
 - **Ibateguara, quanto pode entrar a mais por ano:** pelas contas do EduTrilha, nada a recuperar agora: a rede não deixou de receber VAAR, a nota do ICMS está na média ou acima e não há PDDE travado por pendência. O trabalho é manter.
 - **Ibateguara, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,820 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 2,1 mi por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Ibateguara, saldo do resultado no mapa da Governança estadual:** ganha R$ 4,6 mi por ano (+10,3% do gasto com educação, faixa "ganha 4% ou mais"). A conta soma o VAAR por ano (ganha R$ 2,5 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Ibateguara, PDDE travado nas escolas em 2025:** 20 de 20 escolas com pendência; R$ 0 previstos que não entraram. A lista das escolas e o que fazer estão na seção do PDDE desta ficha.
 - **Ibateguara, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
-
-## Ibateguara: oportunidades: o que faz entrar mais dinheiro
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **Ibateguara, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 920 mil e R$ 1,2 milhão do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
 - **Ibateguara, VAAR: aprendizado dos demais alunos (R$ 11 mil a R$ 12 mil por ano).** Se vierem só de quem não é dos mais vulneráveis, entram cerca de R$ 10 mil por ano, bem menos.
 - **Ibateguara, VAAR: aprendizado dos alunos mais vulneráveis (R$ 12 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram cerca de R$ 10 mil por ano: a regra do VAAR paga mais quando quem está atrás avança.
@@ -174,46 +229,21 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Ibateguara, ICMS educacional: Ideb do 5º e do 9º ano (R$ 55 mil a R$ 69 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano.
 - **Ibateguara, Fundeb: vagas de pré-escola (R$ 76 mil a R$ 100 mil por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 11 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 80 mil e R$ 100 mil por ano. É receita, não sobra: a vaga também tem custo.
 - **Ibateguara, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor.
-
-## Ibateguara: onde o esforço rende mais (reais por ano para cada aluno alcançado)
 Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703007/plano) (botão de informação de cada alavanca).
 
 1. **Ibateguara, VAAR: mais alunos no aprendizado adequado:** R$ 1.823 por ano para cada aluno que chega ao adequado; 13 alunos a alcançar; todos: R$ 23 mil a R$ 24 mil por ano.
 2. **Ibateguara, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 917 por ano para cada aluno vulnerável que chega ao adequado; 13 alunos a alcançar; todos: R$ 12 mil por ano.
 3. **Ibateguara, VAAR: aprendizado dos demais alunos:** R$ 860 por ano para cada aluno que chega ao adequado, fora dos mais vulneráveis; 13 alunos a alcançar; todos: R$ 11 mil a R$ 12 mil por ano.
 
-## Ibateguara: escolas da rede: por onde começar
-- **Ibateguara, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 4 de 4 (100%). Subiram desde 2023: 3 de 4.
-- **Ibateguara, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 2 de 2 (100%). Subiram desde 2023: 1 de 1.
-
-Escolas de Ibateguara pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Ibateguara, já no adequado** (média no adequado ou acima): 5 escolas. Escola de Ensino Fund e Medio Marly Farias Lessa (5º ano português; 5º ano matemática); Escola Mul de Ens Fund Joao Francisco de Araujo (5º ano português; 5º ano matemática); Escola Mun de Ensino Fund Gov Afranio Lages (9º ano português; 9º ano matemática); Escola Municipal de Ensino Fund Pedro Veloso (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Elisa Caldas (5º ano português; 5º ano matemática).
-- **Ibateguara, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703007/plano) mostra as escolas por grupo.
-
-O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
-
-## Ibateguara: PDDE nas escolas da rede
-- **Ibateguara, PDDE nas escolas municipais em 2025:** R$ 400 mil pagos a 20 de 20 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-- **Ibateguara, escolas com pendência no PDDE em 2025: prefeitura não aderiu ao PDDE no ano (20):** Creche Adalberto Botelho; Creche Ze Biluca; Escola De Ensino Fund E Medio Marly Farias Lessa; Escola Mul De Ens Fund Bejamim Buarque De Gusmao; Escola Mul De Ens Fund Coronel Joaquim Luiz; Escola Mul De Ens Fund Joao Francisco De Araujo; Escola Mul De Ens Fund Mamedes Soares Botelho; Escola Mul Ens Fund Maj Cicero De Goes Monteiro; Escola Mun De Ensino Fund Gov Afranio Lages; Escola Municipal De Ens Fund Jose Marques De Lima; Escola Municipal De Ens Fund Nossa Srª Do Carmo; Escola Municipal De Ensino Fund Floriano Peixoto; Escola Municipal De Ensino Fund Muniz Falcao; Escola Municipal De Ensino Fund Padre Cicero; Escola Municipal De Ensino Fund Pedro Veloso; Escola Municipal De Ensino Fund Princesa Izabel; Escola Municipal De Ensino Fund Sao Sebastiao; Escola Municipal De Ensino Fund Sebastiao Henrique; Escola Municipal De Ensino Fundamental Elisa Caldas; Escola Municipal De Ensino Fundamental Joana D Arc. Juntas receberam R$ 400 mil de R$ 400 mil previstos.
-- **Ibateguara, escolas com pendência no PDDE em 2025: mandato do dirigente do caixa escolar vencido (1):** Escola Mul De Ens Fund Joao Francisco De Araujo. Juntas receberam R$ 15 mil de R$ 15 mil previstos.
-- **Ibateguara, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
-  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
-  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
-  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
-  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
-  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
-  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
-  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
-  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
-
-## Ibateguara: o que a prefeitura compra em educação
+## Ibateguara: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2703007/plano#agindo).
 - **Ibateguara, compras de educação publicadas, de 2026 a 2026:** 1 compras, R$ 1,4 mi no total. Fonte: [PNCP, Portal Nacional de Contratações Públicas](https://pncp.gov.br/), onde a prefeitura publica as compras; a lista completa está no [Panorama da rede, O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2703007/plano#agindo).
   - Por tipo: sistema de ensino, apostila e livro, R$ 1,4 mi (1 compra).
 - **Ibateguara, maiores compras de educação:**
   - 2026, sistema de ensino, apostila e livro: R$ 1,4 mi, pregão - eletrônico, fornecedor PAPERMAT LTDA. Contratação de empresa especializada sob registro de preços para futura e eventual aquisição de material de expediente e didático destinados a atender as necessidades do município…
 - **Ibateguara, cuidado ao ler as compras:** Valor homologado ou contratado, não o que foi pago. PNCP: todas as prefeituras, de 2023 em diante (antes de 2024 a publicação não era obrigatória, então faltam compras). Maceió também pelo portal da prefeitura, desde 2019. Pessoa física aparece sem nome. Por aluno: o valor dividido pelas matrículas da rede municipal. Compra é o que foi contratado; não diz se o material chegou nem se foi usado.
 
-## Ibateguara: com quem aprender (perfil parecido, resultado melhor)
+## Ibateguara: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Ibateguara que estão à frente de Ibateguara em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
 - **Ibateguara, com quem aprender em distorção idade-série no fundamental** (Ibateguara: 12,4%): Jacaré dos Homens está à frente, com 0,1% (1.004 alunos no VAAR, renda domiciliar média por pessoa R$ 725); Belo Monte está à frente, com 2,3% (1.156 alunos no VAAR, renda domiciliar média por pessoa R$ 553).
@@ -221,7 +251,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Ibateguara que est�
 - **Ibateguara, com quem aprender em crianças de 0 a 3 anos na creche** (Ibateguara: 51%): Jacaré dos Homens está à frente, com 124% (1.004 alunos no VAAR, renda domiciliar média por pessoa R$ 725); Belo Monte está à frente, com 111% (1.156 alunos no VAAR, renda domiciliar média por pessoa R$ 553). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 - **Ibateguara, com quem aprender em crianças de 4 e 5 anos na pré-escola** (Ibateguara: 97%): Poço das Trincheiras está à frente, com 108% (2.493 alunos no VAAR, renda domiciliar média por pessoa R$ 510); Flexeiras está à frente, com 108% (1.898 alunos no VAAR, renda domiciliar média por pessoa R$ 656). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
-## Ibateguara: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+## Ibateguara: para aprofundar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Ibateguara, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Ibateguara, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2703007/2704807) põe as redes lado a lado.
 
 - **Maribondo, comparada com Ibateguara** (1.495 alunos contados no VAAR; Ibateguara tem 2.307): Ideb anos iniciais 5,7 (Ibateguara: 9,8); Ideb anos finais 5,2 (Ibateguara: 7,5); aprendizado adequado no 5º ano 45% (Ibateguara: 100%); alunos alfabetizados no 2º ano 69% (Ibateguara: 100%); gasto com educação por aluno R$ 14.428 (Ibateguara: R$ 13.743); VAAR por aluno, 2025 e 2026 R$ 1.106 (Ibateguara: R$ 2.172); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 500 (Ibateguara: R$ 0). Lado a lado no Observatório: [Ibateguara e Maribondo](https://edutrilha.com.br/observatorio/comparar/2703007/2704807).
@@ -229,7 +259,7 @@ Redes de Alagoas com população parecida com a de Ibateguara, lado a lado. Pare
 - **Paripueira, comparada com Ibateguara** (2.528 alunos contados no VAAR; Ibateguara tem 2.307): Ideb anos iniciais 5,1 (Ibateguara: 9,8); Ideb anos finais 4,5 (Ibateguara: 7,5); aprendizado adequado no 5º ano 32% (Ibateguara: 100%); alunos alfabetizados no 2º ano 49% (Ibateguara: 100%); gasto com educação por aluno R$ 13.709 (Ibateguara: R$ 13.743); VAAR por aluno, 2025 e 2026 R$ 0 (Ibateguara: R$ 2.172); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.322 (Ibateguara: R$ 0). Lado a lado no Observatório: [Ibateguara e Paripueira](https://edutrilha.com.br/observatorio/comparar/2703007/2706448).
 - **Mediana das redes municipais do estado, para comparar com Ibateguara:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
-## Ibateguara: posição entre as redes municipais de Alagoas
+## Ibateguara: para aprofundar: posição entre as redes municipais de Alagoas
 - **Ibateguara, Ideb anos iniciais (2025):** 9,8; sem posição no estado até ser conferido; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados). Resultado a conferir.
 - **Ibateguara, mudança do Ideb anos iniciais, 2019 a 2025:** +4,8; sem posição no estado até ser conferido; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados). Resultado a conferir.
 - **Ibateguara, Ideb anos finais (2025):** 7,5; sem posição no estado até ser conferido; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados). Resultado a conferir.
@@ -252,38 +282,12 @@ Redes de Alagoas com população parecida com a de Ibateguara, lado a lado. Pare
 - **Ibateguara, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 666; 65º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Ibateguara, pessoas no CadÚnico:** 77%; 59º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
-## Ibateguara: quem oferece a educação no município
+## Ibateguara: para aprofundar: quem oferece a educação no município
 - **Ibateguara, matrículas (2025):** 4.190 no município; rede municipal 78%, estadual 15%, federal 0%, privada 7%.
 - **Ibateguara, escolas (2025):** 23 no município; rede municipal 87%, estadual 4%, federal 0%, privada 9%.
 - **Ibateguara, professores (2025):** 195 no município; rede municipal 74%, estadual 11%, federal 0%, privada 15%.
 
-## Ibateguara: outros indicadores (professores, trajetória dos alunos, o município)
-- **Ibateguara, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 11.419; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno na pré-escola (2025): R$ 7.642; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno no fundamental (2025): R$ 17.781; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto com educação, % do PIB do município (2023): 12,1%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
-- **Ibateguara, professores**
-  - Salário médio de professor, 40 horas (2025): R$ 4.227; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
-  - Formação adequada, educação infantil (2025): 64,0%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
-  - Professores sem curso superior, anos iniciais (2025): 10,5%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
-- **Ibateguara, trajetória dos alunos**
-  - Distorção idade-série, anos iniciais (2025): 9,8%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Distorção idade-série, anos finais (2025): 15,5%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Participação na avaliação da alfabetização (2025): 99,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
-  - Crianças de 6 a 14 anos na escola (2022): 99,1%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos na escola (2022): 80,4%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos no ensino médio (2022): 57,6%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
-- **Ibateguara, o município**
-  - Renda por pessoa, mediana (2022): R$ 533; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
-  - PIB por habitante (2023): R$ 16.305; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
-  - Adultos com curso superior (2022): 4,7%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Adultos sem o fundamental completo (2022): 69,9%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Domicílios com internet (2022): 73,6%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Frequência escolar acompanhada no Bolsa Família (2026): 71,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
-  - População rural (2022): 17,0%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
-
-## Ibateguara: perguntas que o gestor faz
+## Ibateguara: para aprofundar: perguntas que o gestor faz
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Ibateguara recebeu do VAAR?**
 R$ 5,0 mi de 2023 a 2026 (2025: R$ 2,1 mi · 2026: R$ 3,0 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 2.172 por aluno: 10º lugar entre as 102 redes do estado (mediana R$ 1.394).
@@ -313,7 +317,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Marib
 Nas telas de Ibateguara: [Início](https://edutrilha.com.br/observatorio/municipio/2703007), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703007/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703007/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703007/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703007/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703007/financiamento).
 
 
-## Ibateguara: o que não se sabe
+## Ibateguara: para aprofundar: o que não se sabe
 - Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
 
 ## Ibateguara: como ler o bloco de cada escola
@@ -511,19 +515,25 @@ Escolas que já foram da rede municipal de Ibateguara e não aparecem no Censo d
 
 ## Ibateguara: de onde vêm os números desta ficha
 Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
-- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
-- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
 - **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
 - **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
-- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
 - **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
 - **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
-- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
-- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
-- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
 - **PNCP, Portal Nacional de Contratações Públicas:** quem produz o dado: A prefeitura, que publica as suas compras e o resultado no portal federal. De onde o EduTrilha tirou: PNCP, consulta de contratações e resultados.
 - **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
 - **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
@@ -535,11 +545,5 @@ Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: 
 - **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
 - **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
 - **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
-- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
-- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
-- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
-- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
 - **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

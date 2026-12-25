@@ -1,55 +1,19 @@
 # Olho d'Água das Flores (AL): ficha da rede municipal
 Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
-## Olho d'Água das Flores: como está a rede, em poucas linhas
+## Olho d'Água das Flores: Início: como está a rede, em poucas linhas
 - **Olho d'Água das Flores, em uma frase:** Ideb dos anos iniciais acima da mediana do estado (6,2); subiu desde 2019; VAAR por aluno acima da mediana. A maior oportunidade de dinheiro estimada é Fundeb: alunos em tempo integral (R$ 1,7 mi a R$ 2,1 mi por ano).
 - **Olho d'Água das Flores, rede:** 4.306 matrículas na rede municipal (Censo Escolar 2025); 3.237 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 20.695 habitantes (Censo 2022).
 - **Onde Olho d'Água das Flores se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); aulas com formação adequada, anos finais, 58% (26º de 102).
 - **Onde Olho d'Água das Flores mais precisa avançar:** aprendizado adequado no 9º ano (84º de 102); distorção idade-série no fundamental (81º de 102); tempo integral nos anos iniciais (79º de 102). Lista completa em 'deficiências'.
-
-## Olho d'Água das Flores: onde ver no Observatório EduTrilha
+- **Olho d'Água das Flores, PDDE nas escolas municipais em 2025:** R$ 247 mil pagos a 12 de 12 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Olho d'Água das Flores, parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** 2023: 60,4% · 2024: 51,6% · 2025: 61,4%. Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
 - **Telas de Olho d'Água das Flores no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2705705), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705705/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705705/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705705/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705705/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705705/financiamento).
 
-## Olho d'Água das Flores: deficiências: onde a rede está atrás
-- **Olho d'Água das Flores, pré-escola, que é obrigatória:** 94% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
-- **Olho d'Água das Flores, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
-  - Aprendizado adequado no 9º ano: 17%, 84º de 102; mediana 24%.
-  - Distorção idade-série no fundamental: 11,9%, 81º de 102; mediana 8,6%.
-  - Tempo integral nos anos iniciais: 19%, 79º de 102; mediana 35%.
-  - Aulas com formação adequada, anos iniciais: 62%, 75º de 102; mediana 72%.
-  - Alunos alfabetizados no 2º ano: 59%, 73º de 102; mediana 70%.
-  - Ideb anos finais: 4,7, 70º de 101; mediana 5,0.
-  - Aprendizado adequado no 5º ano: 51%, 61º de 102; mediana 54%.
-  - Crianças de 0 a 3 anos na creche: 43%, 57º de 102; mediana 46%.
-  - Mudança do Ideb anos finais, 2019 a 2025: +0,6, 52º de 100; mediana +0,7.
-
-## Olho d'Água das Flores: o que a rede já ganhou com o resultado
-- **Olho d'Água das Flores, recebeu do VAAR de 2023 a 2026:** R$ 6,9 mi (valores do FNDE; 2026 é o previsto).
-- **Olho d'Água das Flores, recebeu em 2025 e 2026:** R$ 5,3 mi; por aluno, R$ 1.632.
-- **Olho d'Água das Flores, por ano, isso é 4,7% do gasto com educação de 2025.**
-- **Olho d'Água das Flores, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
-
-## Olho d'Água das Flores: o VAAR ano a ano
-- **Olho d'Água das Flores, VAAR em 2023:** entrou R$ 573 mil (FNDE).
-- **Olho d'Água das Flores, VAAR em 2024:** entrou R$ 1,1 mi (FNDE).
-- **Olho d'Água das Flores, VAAR em 2025:** entrou R$ 2,3 mi (FNDE).
-- **Olho d'Água das Flores, VAAR em 2026:** entrou R$ 3,0 mi (previsto pelo FNDE).
-- **Olho d'Água das Flores, VAAR em 2027:** deve entrar R$ 1,0 mi a R$ 1,3 mi (estimativa).
-- **Olho d'Água das Flores, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,34 no indicador do Inep.
-- **Olho d'Água das Flores, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,03 no indicador do Inep.
-- **Olho d'Água das Flores, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,39 no indicador do Inep.
-- **Olho d'Água das Flores, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
-
-## Olho d'Água das Flores: o que aconteceu de 2019 a 2025
+## Olho d'Água das Flores: 1.1 Como está o Ideb: a rede ao longo do tempo
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2705705/plano#ideb).
 - **Olho d'Água das Flores, Ideb dos anos iniciais:** 2019: 5,0 · 2021: 4,8 · 2023: 4,8 · 2025: 6,2. De 2019 a 2025, +1,2 ponto; a mediana das redes do estado mudou +1,1.
 - **Olho d'Água das Flores, Ideb dos anos finais:** 2019: 4,1 · 2023: 4,9 · 2025: 4,7. De 2019 a 2025, +0,6 ponto; a mediana das redes do estado mudou +0,7.
-- **Olho d'Água das Flores, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 37% / 34% · 2021: 28% / 23% · 2023: 32% / 27% · 2025: 55% / 47%.
-- **Olho d'Água das Flores, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 28% / 9% · 2023: 28% / 14% · 2025: 24% / 9%.
-- **Olho d'Água das Flores, VAAR recebido (FNDE; 2026 é o previsto):** 2023: R$ 573 mil · 2024: R$ 1,1 mi · 2025: R$ 2,3 mi · 2026: R$ 3,0 mi.
-- **Olho d'Água das Flores, gasto com educação por aluno, em reais de 2025:** R$ 7.266 em 2019 e R$ 13.007 em 2025 (+79% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Olho d'Água das Flores, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.341 em 2019 e R$ 7.830 em 2025 (+80%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-
-## Olho d'Água das Flores: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Olho d'Água das Flores, matrículas na rede municipal:** 2019: 3.746 · 2020: 3.755 · 2021: 4.279 · 2022: 4.553 · 2023: 4.546 · 2024: 4.404 · 2025: 4.306.
 - **Olho d'Água das Flores, matrículas nos anos iniciais (rede municipal):** 2019: 1.633 · 2020: 1.648 · 2021: 1.644 · 2022: 1.534 · 2023: 1.463 · 2024: 1.395 · 2025: 1.366.
@@ -67,7 +31,36 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Olho d'Água das Flores, escolas da rede municipal:** 2019: 10 · 2020: 10 · 2021: 10 · 2022: 11 · 2023: 11 · 2024: 12 · 2025: 12.
 - **Olho d'Água das Flores, turmas da rede municipal:** 2019: 150 · 2020: 146 · 2021: 164 · 2022: 184 · 2023: 189 · 2024: 189 · 2025: 182.
 
-## Olho d'Água das Flores: Saeb da rede: aprendizado e participação
+## Olho d'Água das Flores: 1.2 Como está o Ideb: as escolas da rede
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2705705/plano#ideb).
+- **Olho d'Água das Flores, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 4 de 6 (67%). Subiram desde 2023: 5 de 6.
+- **Olho d'Água das Flores, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 3 (0%). Subiram desde 2023: 0 de 1.
+
+Escolas de Olho d'Água das Flores pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
+- **Olho d'Água das Flores, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Luiz Jose Gregorio (5º ano matemática, faltam 3,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705705/plano) mostra as escolas por grupo.
+- **Olho d'Água das Flores, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal de Educacao Basica Ponciano Machado Vilar (9º ano matemática, faltam 2,6); Escola Municipal de Educacao Basica Manoel Florencio dos Santos (5º ano matemática, faltam 4,3).
+- **Olho d'Água das Flores, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Educacao Basica Manoel Melo de Abreu (5º ano matemática, faltam 9,2); Escola Municipal de Educacao Basica Manoel Florencio dos Santos (5º ano português, faltam 17,1).
+- **Olho d'Água das Flores, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Escola Municipal de Educacao Basica Manoel Florencio dos Santos (9º ano português, faltam 32,0; 9º ano matemática, faltam 48,0); Escola Municipal de Educacao Basica Maria Augusta Silva Melo (9º ano português, faltam 32,9; 9º ano matemática, faltam 57,3); Escola Municipal de Educacao Basica Ponciano Machado Vilar (9º ano português, faltam 38,9).
+- **Olho d'Água das Flores, já no adequado** (média no adequado ou acima): 5 escolas. Escola Municipal de Educacao Basica Luiz Jose Gregorio (5º ano português); Escola Municipal de Educacao Basica Manoel Melo de Abreu (5º ano português); Escola Municipal de Educacao Basica Ponciano Machado Vilar (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Vereador Izidro Pereira Filho (5º ano português; 5º ano matemática); Escola Municipal Elisa Abreu (5º ano português; 5º ano matemática).
+- **Olho d'Água das Flores, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705705/plano) mostra as escolas por grupo.
+
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
+
+## Olho d'Água das Flores: 2.1 O que ajuda a explicar o Ideb: aprendizado
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2705705/plano#explica).
+- **Olho d'Água das Flores, pré-escola, que é obrigatória:** 94% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
+- **Olho d'Água das Flores, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Aprendizado adequado no 9º ano: 17%, 84º de 102; mediana 24%.
+  - Distorção idade-série no fundamental: 11,9%, 81º de 102; mediana 8,6%.
+  - Tempo integral nos anos iniciais: 19%, 79º de 102; mediana 35%.
+  - Aulas com formação adequada, anos iniciais: 62%, 75º de 102; mediana 72%.
+  - Alunos alfabetizados no 2º ano: 59%, 73º de 102; mediana 70%.
+  - Ideb anos finais: 4,7, 70º de 101; mediana 5,0.
+  - Aprendizado adequado no 5º ano: 51%, 61º de 102; mediana 54%.
+  - Crianças de 0 a 3 anos na creche: 43%, 57º de 102; mediana 46%.
+  - Mudança do Ideb anos finais, 2019 a 2025: +0,6, 52º de 100; mediana +0,7.
+- **Olho d'Água das Flores, aprendizado adequado no 5º ano (Saeb, % dos alunos, por componente):** 2019: português 37%, matemática 34% · 2021: português 28%, matemática 23% · 2023: português 32%, matemática 27% · 2025: português 55%, matemática 47%.
+- **Olho d'Água das Flores, aprendizado adequado no 9º ano (Saeb, % dos alunos, por componente):** 2019: português 28%, matemática 9% · 2023: português 28%, matemática 14% · 2025: português 24%, matemática 9%.
 - **Olho d'Água das Flores, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 37% · 2021: 28% · 2023: 32% · 2025: 55%.
 - **Olho d'Água das Flores, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 34% · 2021: 23% · 2023: 27% · 2025: 47%.
 - **Olho d'Água das Flores, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 28% · 2023: 28% · 2025: 24%.
@@ -78,27 +71,54 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - 9º ano: 2019: 83,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 78,7% dos alunos, 1 de 2 escolas abaixo de 80% · 2023: 98,8% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 97,7% dos alunos, 0 de 3 escolas abaixo de 80%.
   - ensino médio: 2019: 92,7% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 84,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 98,8% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 98,7% dos alunos, 0 de 2 escolas abaixo de 80%.
 
-## Olho d'Água das Flores: professores por vínculo e taxas de transição
+## Olho d'Água das Flores: 2.2 O que ajuda a explicar o Ideb: aprovação e fluxo
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2705705/plano#explica).
+- **Olho d'Água das Flores, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 97,7%, repetência 1,0%, evasão 0,8%, migração para a EJA 0,5% (em 2018 para 2019: promoção 87,0%, repetência 10,8%, evasão 1,6%, migração para a EJA 0,6%).
+  - anos finais: 2021 para 2022: promoção 84,1%, repetência 2,6%, evasão 10,4%, migração para a EJA 2,9% (em 2018 para 2019: promoção 70,0%, repetência 16,3%, evasão 10,3%, migração para a EJA 3,4%).
+  - ensino médio: 2021 para 2022: promoção 79,7%, repetência 5,8%, evasão 13,1%, migração para a EJA 1,4% (em 2018 para 2019: promoção 69,7%, repetência 14,6%, evasão 13,0%, migração para a EJA 2,7%).
+
+## Olho d'Água das Flores: 2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2705705/plano#explica).
 - **Olho d'Água das Flores, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
   - toda a educação básica: 2019: efetivos 52%, temporários 47% · 2020: efetivos 46%, temporários 54% · 2021: efetivos 44%, temporários 53% · 2022: efetivos 34%, temporários 66% · 2023: efetivos 25%, temporários 75% · 2024: efetivos 19%, temporários 77% · 2025: efetivos 99%, temporários 1%.
   - creche: 2019: efetivos 17%, temporários 83% · 2020: efetivos 5%, temporários 95% · 2021: efetivos 28%, temporários 72% · 2022: efetivos 23%, temporários 77% · 2023: efetivos 8%, temporários 92% · 2024: efetivos 7%, temporários 83% · 2025: efetivos 100%, temporários 0%.
   - pré-escola: 2019: efetivos 35%, temporários 65% · 2020: efetivos 28%, temporários 72% · 2021: efetivos 29%, temporários 71% · 2022: efetivos 12%, temporários 88% · 2023: efetivos 16%, temporários 84% · 2024: efetivos 4%, temporários 92% · 2025: efetivos 100%, temporários 0%.
   - anos iniciais: 2019: efetivos 56%, temporários 42% · 2020: efetivos 46%, temporários 54% · 2021: efetivos 48%, temporários 52% · 2022: efetivos 41%, temporários 57% · 2023: efetivos 33%, temporários 65% · 2024: efetivos 23%, temporários 73% · 2025: efetivos 100%, temporários 0%.
   - anos finais: 2019: efetivos 80%, temporários 20% · 2020: efetivos 77%, temporários 23% · 2021: efetivos 65%, temporários 26% · 2022: efetivos 57%, temporários 43% · 2023: efetivos 40%, temporários 60% · 2024: efetivos 28%, temporários 70% · 2025: efetivos 100%, temporários 0%.
-- **Olho d'Água das Flores, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
-  - anos iniciais: 2021 para 2022: promoção 97,7%, repetência 1,0%, evasão 0,8%, migração para a EJA 0,5% (em 2018 para 2019: promoção 87,0%, repetência 10,8%, evasão 1,6%, migração para a EJA 0,6%).
-  - anos finais: 2021 para 2022: promoção 84,1%, repetência 2,6%, evasão 10,4%, migração para a EJA 2,9% (em 2018 para 2019: promoção 70,0%, repetência 16,3%, evasão 10,3%, migração para a EJA 3,4%).
-  - ensino médio: 2021 para 2022: promoção 79,7%, repetência 5,8%, evasão 13,1%, migração para a EJA 1,4% (em 2018 para 2019: promoção 69,7%, repetência 14,6%, evasão 13,0%, migração para a EJA 2,7%).
-
-## Olho d'Água das Flores: diretor e questionários do Saeb
 - **Olho d'Água das Flores, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
   - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (9 respostas) · 2023: 22% (9 respostas) · 2025: 22% (9 respostas).
   - Escolas com Conselho Escolar: 2019: 56% (9 respostas) · 2021: 100% (7 respostas) · 2023: 100% (9 respostas) · 2025: 100% (9 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 11% (9 respostas) · 2021: 0% (8 respostas) · 2023: 0% (9 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 65% (26 respostas) · 2021: 52% (27 respostas) · 2023: 81% (21 respostas) · 2025: 88% (8 respostas).
   - Professores há menos de 3 anos na escola: 2019: 12% (26 respostas) · 2021: 48% (27 respostas) · 2025: 38% (8 respostas).
+- **Olho d'Água das Flores, dinheiro**
+  - Gasto por aluno na creche (2025): R$ 9.598; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 7.590; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 18.251; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com educação, % do PIB do município (2023): 12,5%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
+- **Olho d'Água das Flores, professores**
+  - Salário médio de professor, 40 horas (2025): R$ 5.171; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Formação adequada, educação infantil (2025): 87,1%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
+  - Professores sem curso superior, anos iniciais (2025): 13,8%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
+- **Olho d'Água das Flores, trajetória dos alunos**
+  - Distorção idade-série, anos iniciais (2025): 5,5%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Distorção idade-série, anos finais (2025): 18,9%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Participação na avaliação da alfabetização (2025): 100,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
+  - Crianças de 6 a 14 anos na escola (2022): 98,8%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos na escola (2022): 87,6%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos no ensino médio (2022): 52,6%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
+- **Olho d'Água das Flores, o município**
+  - Renda por pessoa, mediana (2022): R$ 500; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
+  - PIB por habitante (2023): R$ 16.579; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
+  - Adultos com curso superior (2022): 8,8%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Adultos sem o fundamental completo (2022): 58,3%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Domicílios com internet (2022): 74,5%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Frequência escolar acompanhada no Bolsa Família (2026): 91,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
+  - População rural (2022): 31,3%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
-## Olho d'Água das Flores: dinheiro da educação: quanto entra e onde vai
+## Olho d'Água das Flores: 3.1 O impacto no dinheiro: dinheiro que depende do resultado
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2705705/plano#dinheiro).
 - **Olho d'Água das Flores, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
   - Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 2,3 mi em 2025, cerca de 5 de cada 100 reais do Fundeb que ela teve no ano. É gasto como o resto do Fundeb: só na educação básica da rede.
   - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 3,2 mi em 2027 (estimativa, com o índice ainda preliminar), ou 28 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
@@ -109,15 +129,29 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Olho d'Água das Flores, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 1,6 mi (empenhada: R$ 57,7 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 247 mil para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
 - **Olho d'Água das Flores, receitas, o que temos e o que falta:** Do total de referência, 100% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios). Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 50,8 mi; salário-educação, R$ 2,6 mi; programas do FNDE, R$ 865 mil; Estado, R$ 704 mil; convênios com a União, R$ 561 mil; rendimentos de aplicação, R$ 1,3 mi. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 62,4 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 60,9 mi). A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: saldos de anos anteriores (a prefeitura não separou por fonte o dinheiro em caixa na matriz enviada ao Tesouro), o que foi pago em cada contrato.
 - **Olho d'Água das Flores, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
-- **Olho d'Água das Flores, gasto com educação por aluno (2025):** R$ 13.007 (total R$ 56,0 mi); mediana do estado R$ 13.677.
+- **Olho d'Água das Flores, recebeu do VAAR de 2023 a 2026:** R$ 6,9 mi (valores do FNDE; 2026 é o previsto).
+- **Olho d'Água das Flores, recebeu em 2025 e 2026:** R$ 5,3 mi; por aluno, R$ 1.632.
+- **Olho d'Água das Flores, por ano, isso é 4,7% do gasto com educação de 2025.**
+- **Olho d'Água das Flores, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
+- **Olho d'Água das Flores, VAAR por aluno, 2025 e 2026:** R$ 1.632; mediana do estado R$ 1.394.
+- **Olho d'Água das Flores, VAAR em 2023:** entrou R$ 573 mil (FNDE).
+- **Olho d'Água das Flores, VAAR em 2024:** entrou R$ 1,1 mi (FNDE).
+- **Olho d'Água das Flores, VAAR em 2025:** entrou R$ 2,3 mi (FNDE).
+- **Olho d'Água das Flores, VAAR em 2026:** entrou R$ 3,0 mi (previsto pelo FNDE).
+- **Olho d'Água das Flores, VAAR em 2027:** deve entrar R$ 1,0 mi a R$ 1,3 mi (estimativa).
+- **Olho d'Água das Flores, VAAR recebido (FNDE; 2026 é o previsto):** 2023: R$ 573 mil · 2024: R$ 1,1 mi · 2025: R$ 2,3 mi · 2026: R$ 3,0 mi.
+
+## Olho d'Água das Flores: 3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2705705/plano#dinheiro).
+- **Olho d'Água das Flores, PDDE nas escolas municipais em 2025:** R$ 247 mil pagos a 12 de 12 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+
+## Olho d'Água das Flores: 3.3 O impacto no dinheiro: quanto entra
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2705705/plano#dinheiro).
 - **Olho d'Água das Flores, Fundeb por aluno (2025):** R$ 11.719 (total R$ 50,5 mi); mediana do estado R$ 11.716.
 - **Olho d'Água das Flores, receita corrente por habitante (2025):** R$ 7.830 (total R$ 162,0 mi); mediana do estado R$ 8.447.
-- **Olho d'Água das Flores, VAAR por aluno, 2025 e 2026:** R$ 1.632; mediana do estado R$ 1.394.
 - **Olho d'Água das Flores, Fundeb como parte da receita corrente da prefeitura (2025):** 31%. É quanto a educação pesa no caixa do município.
 - **Olho d'Água das Flores, repasses do FNDE por aluno (2025):** R$ 755 (merenda, transporte, salário-educação).
-- **Olho d'Água das Flores, aplicado em educação, % dos impostos (2025):** 25,1%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Olho d'Água das Flores, Fundeb pago aos profissionais (2025):** 70,9%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Olho d'Água das Flores, Fundeb que sobrou no ano (2025):** 3,6%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Olho d'Água das Flores, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.341 em 2019 e R$ 7.830 em 2025 (+80%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Olho d'Água das Flores, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2705705/financiamento#secao-receita_msc).
 - **Olho d'Água das Flores, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 15,6 mi · 2022: R$ 19,6 mi · 2023: R$ 21,5 mi · 2024: R$ 26,4 mi · 2025: R$ 27,6 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -130,6 +164,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2022: R$ 1,9 mi · 2023: R$ 1,6 mi · 2024: R$ 733 mil · 2025: R$ 561 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 183 mil · 2022: R$ 252 mil · 2023: R$ 153 mil · 2024: R$ 313 mil · 2025: R$ 247 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Olho d'Água das Flores, Fundeb que entrou em 2025:** R$ 50,5 mi (R$ 27,6 mi da cota do município mais R$ 22,8 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Olho d'Água das Flores, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+
+## Olho d'Água das Flores: 3.4 O impacto no dinheiro: onde vai
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2705705/plano#dinheiro).
+- **Olho d'Água das Flores, gasto com educação por aluno (2025):** R$ 13.007 (total R$ 56,0 mi); mediana do estado R$ 13.677.
+- **Olho d'Água das Flores, gasto com educação por aluno, em reais de 2025:** R$ 7.266 em 2019 e R$ 13.007 em 2025 (+79% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Olho d'Água das Flores, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 17,9 mi · 2022: R$ 26,0 mi · 2023: R$ 32,1 mi · 2024: R$ 42,5 mi · 2025: R$ 48,0 mi.
   - Gasto com pré-escola: 2021: R$ 1,1 mi · 2022: R$ 5,5 mi · 2023: R$ 4,2 mi · 2024: R$ 4,3 mi · 2025: R$ 4,2 mi; a conferir: 2022, mais que o triplo do ano anterior.
@@ -157,23 +197,31 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Mínimo que a prefeitura devia aplicar em ensino (25%): 2021: R$ 8,5 mi · 2022: R$ 10,7 mi · 2023: R$ 12,5 mi · 2024: R$ 14,2 mi · 2025: R$ 15,2 mi.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 5,2 mi · 2022: R$ 13,4 mi · 2023: R$ 12,5 mi · 2024: R$ 14,6 mi · 2025: R$ 15,3 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,2% · 2022: 70,5% · 2023: 73,3% · 2024: 70,6% · 2025: 70,9%.
-  - Parte da despesa com educação que vai para pessoal: 2022: 0,0% · 2023: 60,4% · 2024: 51,6% · 2025: 61,4%.
-  - Parte da despesa com educação que paga pessoas: 2022: 0,0% · 2023: 60,4% · 2024: 51,6% · 2025: 61,4%.
-  - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 10,2% · 2023: 12,9% · 2024: 15,1% · 2025: 8,7%.
+  - Parte da despesa com educação que vai para pessoal: 2023: 60,4% · 2024: 51,6% · 2025: 61,4%.
+  - Parte da despesa com educação que paga pessoas: 2023: 60,4% · 2024: 51,6% · 2025: 61,4%.
+  - Parte da despesa com educação paga com recursos livres da prefeitura: 2023: 12,9% · 2024: 15,1% · 2025: 8,7%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 4.946 · 2022: R$ 7.951 · 2023: R$ 9.413 · 2024: R$ 12.751 · 2025: R$ 13.007.
-- **Olho d'Água das Flores, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
 - **Olho d'Água das Flores, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 383 mil e a rede declarou R$ 425 mil: R$ 42 mil saíram do caixa da prefeitura (10%); 2022, a União mandou R$ 380 mil e a rede declarou R$ 340 mil: a rede declarou menos do que a União mandou (a conferir); 2023, a União mandou R$ 545 mil e a rede declarou R$ 484 mil: a rede declarou menos do que a União mandou (a conferir); 2024, a União mandou R$ 591 mil e a rede declarou R$ 503 mil: a rede declarou menos do que a União mandou (a conferir); 2025, a União mandou R$ 605 mil e a rede declarou R$ 564 mil: a rede declarou menos do que a União mandou (a conferir).
 - **Olho d'Água das Flores, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 158 mil e a rede declarou R$ 145 mil: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 273 mil e a rede declarou R$ 614 mil: R$ 341 mil saíram do caixa da prefeitura (56%); 2023, a União mandou R$ 279 mil e a rede declarou R$ 654 mil: R$ 375 mil saíram do caixa da prefeitura (57%); 2024, a União mandou R$ 177 mil e a rede declarou R$ 178 mil: R$ 1 mil saíram do caixa da prefeitura (1%); 2025, a União mandou R$ 288 mil e a rede declarou R$ 263 mil: a rede declarou menos do que a União mandou (a conferir).
 - **Olho d'Água das Flores, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
-## Olho d'Água das Flores: quanto pode entrar a mais por ano (Governança estadual)
+## Olho d'Água das Flores: 3.5 O impacto no dinheiro: as regras
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2705705/plano#dinheiro).
+- **Olho d'Água das Flores, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,34 no indicador do Inep.
+- **Olho d'Água das Flores, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,03 no indicador do Inep.
+- **Olho d'Água das Flores, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,39 no indicador do Inep.
+- **Olho d'Água das Flores, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
+- **Olho d'Água das Flores, aplicado em educação, % dos impostos (2025):** 25,1%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Olho d'Água das Flores, Fundeb pago aos profissionais (2025):** 70,9%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Olho d'Água das Flores, Fundeb que sobrou no ano (2025):** 3,6%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+
+## Olho d'Água das Flores: 3.6 O impacto no dinheiro: quanto dá para ganhar
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2705705/plano#dinheiro).
 - **Olho d'Água das Flores, quanto pode entrar a mais por ano:** cerca de R$ 648 mil, 1,2% do que a rede gastou com educação em 2025. Partes: VAAR nada a recuperar; ICMS, se a nota chegar à média, R$ 648 mil; PDDE nada travado. Por quê: nota do IQEAL 0,427, abaixo da média de 0,519. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
 - **Olho d'Água das Flores, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,427 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 648 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Olho d'Água das Flores, saldo do resultado no mapa da Governança estadual:** ganha R$ 2,0 mi por ano (+3,6% do gasto com educação, faixa "ganha de 2% a 4%"). A conta soma o VAAR por ano (ganha R$ 2,6 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Olho d'Água das Flores, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
-
-## Olho d'Água das Flores: oportunidades: o que faz entrar mais dinheiro
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **Olho d'Água das Flores, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 1,0 milhão e R$ 1,3 milhão do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
 - **Olho d'Água das Flores, VAAR: aprendizado dos alunos mais vulneráveis (R$ 13 mil a R$ 14 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram cerca de R$ 10 mil por ano: a regra do VAAR paga mais quando quem está atrás avança.
 - **Olho d'Água das Flores, VAAR: mais alunos no aprendizado adequado (R$ 18 mil a R$ 19 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 20 mil por ano: cerca de R$ 691 por aluno que chega lá.
@@ -185,32 +233,14 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Olho d'Água das Flores, Fundeb: vagas de pré-escola (R$ 264 mil a R$ 344 mil por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 38 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 260 mil e R$ 340 mil por ano. É receita, não sobra: a vaga também tem custo.
 - **Olho d'Água das Flores, Fundeb: alunos em tempo integral (R$ 1,7 mi a R$ 2,1 mi por ano).** Hoje 9% dos alunos da rede estão em tempo integral. Para chegar a 25%, faltam cerca de 696 alunos. Cada aluno que passa para o integral traz de R$ 2.412 a R$ 3.015 a mais por ano do Fundeb: entre R$ 1,7 milhão e R$ 2,1 milhões por ano. É receita, não sobra: o turno a mais também tem custo.
 - **Olho d'Água das Flores, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
-
-## Olho d'Água das Flores: onde o esforço rende mais (reais por ano para cada aluno alcançado)
 Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705705/plano) (botão de informação de cada alavanca).
 
 1. **Olho d'Água das Flores, VAAR: mais alunos no aprendizado adequado:** R$ 691 por ano para cada aluno que chega ao adequado; 27 alunos a alcançar; todos: R$ 18 mil a R$ 19 mil por ano.
 2. **Olho d'Água das Flores, VAAR: informar a situação final de cada aluno no Censo:** R$ 594 por ano para cada aluno com a situação final informada; 28 alunos a alcançar; todos: R$ 16 mil a R$ 17 mil por ano.
 3. **Olho d'Água das Flores, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 495 por ano para cada aluno vulnerável que chega ao adequado; 27 alunos a alcançar; todos: R$ 13 mil a R$ 14 mil por ano.
 
-## Olho d'Água das Flores: escolas da rede: por onde começar
-- **Olho d'Água das Flores, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 4 de 6 (67%). Subiram desde 2023: 5 de 6.
-- **Olho d'Água das Flores, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 3 (0%). Subiram desde 2023: 0 de 1.
-
-Escolas de Olho d'Água das Flores pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Olho d'Água das Flores, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Luiz Jose Gregorio (5º ano matemática, faltam 3,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705705/plano) mostra as escolas por grupo.
-- **Olho d'Água das Flores, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal de Educacao Basica Ponciano Machado Vilar (9º ano matemática, faltam 2,6); Escola Municipal de Educacao Basica Manoel Florencio dos Santos (5º ano matemática, faltam 4,3).
-- **Olho d'Água das Flores, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Educacao Basica Manoel Melo de Abreu (5º ano matemática, faltam 9,2); Escola Municipal de Educacao Basica Manoel Florencio dos Santos (5º ano português, faltam 17,1).
-- **Olho d'Água das Flores, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Escola Municipal de Educacao Basica Manoel Florencio dos Santos (9º ano português, faltam 32,0; 9º ano matemática, faltam 48,0); Escola Municipal de Educacao Basica Maria Augusta Silva Melo (9º ano português, faltam 32,9; 9º ano matemática, faltam 57,3); Escola Municipal de Educacao Basica Ponciano Machado Vilar (9º ano português, faltam 38,9).
-- **Olho d'Água das Flores, já no adequado** (média no adequado ou acima): 5 escolas. Escola Municipal de Educacao Basica Luiz Jose Gregorio (5º ano português); Escola Municipal de Educacao Basica Manoel Melo de Abreu (5º ano português); Escola Municipal de Educacao Basica Ponciano Machado Vilar (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Vereador Izidro Pereira Filho (5º ano português; 5º ano matemática); Escola Municipal Elisa Abreu (5º ano português; 5º ano matemática).
-- **Olho d'Água das Flores, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705705/plano) mostra as escolas por grupo.
-
-O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
-
-## Olho d'Água das Flores: PDDE nas escolas da rede
-- **Olho d'Água das Flores, PDDE nas escolas municipais em 2025:** R$ 247 mil pagos a 12 de 12 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-
-## Olho d'Água das Flores: o que a prefeitura compra em educação
+## Olho d'Água das Flores: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2705705/plano#agindo).
 - **Olho d'Água das Flores, compras de educação publicadas, de 2025 a 2026:** 3 compras, R$ 3,6 mi no total. Fonte: [PNCP, Portal Nacional de Contratações Públicas](https://pncp.gov.br/), onde a prefeitura publica as compras; a lista completa está no [Panorama da rede, O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2705705/plano#agindo).
   - Por tipo: programa pedagógico, R$ 1,8 mi (1 compra); software: educação, R$ 992 mil (1 compra); material escolar, R$ 736 mil (1 compra).
 - **Olho d'Água das Flores, maiores compras de educação:**
@@ -219,7 +249,7 @@ O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb,
   - 2025, material escolar: R$ 736 mil, pregão - eletrônico, fornecedor E J M COMERCIO E SERVICOS LTDA. Registro de preços para futura e eventual contratação de empresa especializada no fornecimento de kits escolares destinados aos alunos matriculados na rede municipal de ensino do m…
 - **Olho d'Água das Flores, cuidado ao ler as compras:** Valor homologado ou contratado, não o que foi pago. PNCP: todas as prefeituras, de 2023 em diante (antes de 2024 a publicação não era obrigatória, então faltam compras). Maceió também pelo portal da prefeitura, desde 2019. Pessoa física aparece sem nome. Por aluno: o valor dividido pelas matrículas da rede municipal. Compra é o que foi contratado; não diz se o material chegou nem se foi usado.
 
-## Olho d'Água das Flores: com quem aprender (perfil parecido, resultado melhor)
+## Olho d'Água das Flores: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Olho d'Água das Flores que estão à frente de Olho d'Água das Flores em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
 - **Olho d'Água das Flores, com quem aprender em aprendizado adequado no 9º ano** (Olho d'Água das Flores: 17%): Quebrangulo está à frente, com 41% (2.157 alunos no VAAR, renda domiciliar média por pessoa R$ 699); Pilar está à frente, com 37% (5.965 alunos no VAAR, renda domiciliar média por pessoa R$ 820).
@@ -227,7 +257,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Olho d'Água das Fl
 - **Olho d'Água das Flores, com quem aprender em tempo integral nos anos iniciais** (Olho d'Água das Flores: 19%): Major Isidoro está à frente, com 100% (2.521 alunos no VAAR, renda domiciliar média por pessoa R$ 744); Maravilha está à frente, com 100% (1.724 alunos no VAAR, renda domiciliar média por pessoa R$ 713).
 - **Olho d'Água das Flores, com quem aprender em aulas com formação adequada, anos iniciais** (Olho d'Água das Flores: 62%): Flexeiras está à frente, com 100% (1.898 alunos no VAAR, renda domiciliar média por pessoa R$ 656); Roteiro está à frente, com 100% (1.317 alunos no VAAR, renda domiciliar média por pessoa R$ 665).
 
-## Olho d'Água das Flores: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+## Olho d'Água das Flores: para aprofundar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Olho d'Água das Flores, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Olho d'Água das Flores, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2705705/2708303) põe as redes lado a lado.
 
 - **São José da Laje (resultado a conferir), comparada com Olho d'Água das Flores** (3.082 alunos contados no VAAR; Olho d'Água das Flores tem 3.237): Ideb anos iniciais 9,7 (Olho d'Água das Flores: 6,2); Ideb anos finais 8,8 (Olho d'Água das Flores: 4,7); aprendizado adequado no 5º ano 99% (Olho d'Água das Flores: 51%); alunos alfabetizados no 2º ano 100% (Olho d'Água das Flores: 59%); gasto com educação por aluno R$ 16.145 (Olho d'Água das Flores: R$ 13.007); VAAR por aluno, 2025 e 2026 R$ 1.978 (Olho d'Água das Flores: R$ 1.632); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Olho d'Água das Flores: R$ 0). Lado a lado no Observatório: [Olho d'Água das Flores e São José da Laje](https://edutrilha.com.br/observatorio/comparar/2705705/2708303).
@@ -235,7 +265,7 @@ Redes de Alagoas com população parecida com a de Olho d'Água das Flores, lado
 - **Porto Real do Colégio, comparada com Olho d'Água das Flores** (2.455 alunos contados no VAAR; Olho d'Água das Flores tem 3.237): Ideb anos iniciais 7,1 (Olho d'Água das Flores: 6,2); Ideb anos finais 3,8 (Olho d'Água das Flores: 4,7); aprendizado adequado no 5º ano 80% (Olho d'Água das Flores: 51%); alunos alfabetizados no 2º ano 76% (Olho d'Água das Flores: 59%); gasto com educação por aluno R$ 19.565 (Olho d'Água das Flores: R$ 13.007); VAAR por aluno, 2025 e 2026 R$ 1.543 (Olho d'Água das Flores: R$ 1.632); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Olho d'Água das Flores: R$ 0). Lado a lado no Observatório: [Olho d'Água das Flores e Porto Real do Colégio](https://edutrilha.com.br/observatorio/comparar/2705705/2707503).
 - **Mediana das redes municipais do estado, para comparar com Olho d'Água das Flores:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
-## Olho d'Água das Flores: posição entre as redes municipais de Alagoas
+## Olho d'Água das Flores: para aprofundar: posição entre as redes municipais de Alagoas
 - **Olho d'Água das Flores, Ideb anos iniciais (2025):** 6,2; 50º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Olho d'Água das Flores, mudança do Ideb anos iniciais, 2019 a 2025:** +1,2; 41º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Olho d'Água das Flores, Ideb anos finais (2025):** 4,7; 70º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
@@ -258,38 +288,12 @@ Redes de Alagoas com população parecida com a de Olho d'Água das Flores, lado
 - **Olho d'Água das Flores, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 697; 54º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Olho d'Água das Flores, pessoas no CadÚnico:** 72%; 80º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
-## Olho d'Água das Flores: quem oferece a educação no município
+## Olho d'Água das Flores: para aprofundar: quem oferece a educação no município
 - **Olho d'Água das Flores, matrículas (2025):** 5.837 no município; rede municipal 74%, estadual 16%, federal 0%, privada 10%.
 - **Olho d'Água das Flores, escolas (2025):** 17 no município; rede municipal 71%, estadual 12%, federal 0%, privada 18%.
 - **Olho d'Água das Flores, professores (2025):** 267 no município; rede municipal 66%, estadual 21%, federal 0%, privada 14%.
 
-## Olho d'Água das Flores: outros indicadores (professores, trajetória dos alunos, o município)
-- **Olho d'Água das Flores, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 9.598; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno na pré-escola (2025): R$ 7.590; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno no fundamental (2025): R$ 18.251; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto com educação, % do PIB do município (2023): 12,5%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
-- **Olho d'Água das Flores, professores**
-  - Salário médio de professor, 40 horas (2025): R$ 5.171; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
-  - Formação adequada, educação infantil (2025): 87,1%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
-  - Professores sem curso superior, anos iniciais (2025): 13,8%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
-- **Olho d'Água das Flores, trajetória dos alunos**
-  - Distorção idade-série, anos iniciais (2025): 5,5%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Distorção idade-série, anos finais (2025): 18,9%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Participação na avaliação da alfabetização (2025): 100,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
-  - Crianças de 6 a 14 anos na escola (2022): 98,8%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos na escola (2022): 87,6%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos no ensino médio (2022): 52,6%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
-- **Olho d'Água das Flores, o município**
-  - Renda por pessoa, mediana (2022): R$ 500; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
-  - PIB por habitante (2023): R$ 16.579; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
-  - Adultos com curso superior (2022): 8,8%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Adultos sem o fundamental completo (2022): 58,3%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Domicílios com internet (2022): 74,5%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Frequência escolar acompanhada no Bolsa Família (2026): 91,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
-  - População rural (2022): 31,3%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
-
-## Olho d'Água das Flores: perguntas que o gestor faz
+## Olho d'Água das Flores: para aprofundar: perguntas que o gestor faz
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Olho d'Água das Flores recebeu do VAAR?**
 R$ 6,9 mi de 2023 a 2026 (2023: R$ 573 mil · 2024: R$ 1,1 mi · 2025: R$ 2,3 mi · 2026: R$ 3,0 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.632 por aluno: 32º lugar entre as 102 redes do estado (mediana R$ 1.394).
@@ -319,7 +323,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São 
 Nas telas de Olho d'Água das Flores: [Início](https://edutrilha.com.br/observatorio/municipio/2705705), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705705/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705705/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705705/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705705/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705705/financiamento).
 
 
-## Olho d'Água das Flores: o que não se sabe
+## Olho d'Água das Flores: para aprofundar: o que não se sabe
 - Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
 
 ## Olho d'Água das Flores: como ler o bloco de cada escola
@@ -446,19 +450,25 @@ Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada núm
 
 ## Olho d'Água das Flores: de onde vêm os números desta ficha
 Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
-- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
-- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
 - **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
 - **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
-- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
 - **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
 - **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
-- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
-- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
-- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
 - **PNCP, Portal Nacional de Contratações Públicas:** quem produz o dado: A prefeitura, que publica as suas compras e o resultado no portal federal. De onde o EduTrilha tirou: PNCP, consulta de contratações e resultados.
 - **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
 - **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
@@ -470,11 +480,5 @@ Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: 
 - **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
 - **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
 - **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
-- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
-- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
-- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
-- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
 - **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

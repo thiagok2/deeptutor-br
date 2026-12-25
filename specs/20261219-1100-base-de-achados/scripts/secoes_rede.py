@@ -149,12 +149,14 @@ def fundeb_total(entra: list[dict]) -> list[str]:
             "O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: Siconfi."]
 
 
-def dinheiro_txt(d: dict, codigo: str | None = None) -> list[str]:
+def dinheiro_txt(d: dict, codigo: str | None = None, parte: str | None = None) -> list[str]:
     """R6: o que entra, onde vai e, em merenda e transporte, quanto a União mandou contra o que a rede declarou.
 
-    Impostos um a um (pedido de 25/12): não dependem de resultado e não são o foco do parceiro; a ficha só aponta a tela."""
+    Impostos um a um (pedido de 25/12): não dependem de resultado e não são o foco do parceiro; a ficha só aponta a tela.
+    `parte` (spec 20261225-1630, roteiro da tela): "entra" (3.3 Quanto entra), "vai" (3.4 Onde vai) ou None (tudo)."""
     out = []
-    if d.get("de_onde") and codigo:
+    grupos = {"entra": ("entra",), "vai": ("vai", "por_tipo", "por_fonte", "outros")}.get(parte, ("entra", "vai", "por_tipo", "por_fonte", "outros"))
+    if d.get("de_onde") and codigo and parte != "vai":
         out.append("- **Impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não "
                    "dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: "
                    f"[Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/{codigo}/financiamento#secao-receita_msc).")
@@ -163,6 +165,8 @@ def dinheiro_txt(d: dict, codigo: str | None = None) -> list[str]:
                                  ("por_tipo", "Despesa com educação por tipo, pela contabilidade enviada ao Tesouro", "Siconfi, Matriz de Saldos Contábeis"),
                                  ("por_fonte", "Com que dinheiro a educação foi paga (fonte de recurso)", "Siconfi, Matriz de Saldos Contábeis"),
                                  ("outros", "Para comparar", None)):
+        if grupo not in grupos:
+            continue
         linhas = [(l, _serie_dinheiro(l)) for l in d.get(grupo) or []]
         linhas = [(l, s) for l, s in linhas if s]
         if not linhas:
@@ -173,9 +177,9 @@ def dinheiro_txt(d: dict, codigo: str | None = None) -> list[str]:
             out += fundeb_total(d.get("entra") or [])
         else:
             out += [f"  - {l['nome']}: {s}." for l, s in linhas]
-    if any(l["indicador"].startswith("pdde_") for l in d.get("entra") or []):
+    if parte != "vai" and any(l["indicador"].startswith("pdde_") for l in d.get("entra") or []):
         out.append(f"- **O que é o PDDE:** {PDDE_O_QUE}")
-    for u in d.get("uniao_rede") or []:
+    for u in (d.get("uniao_rede") or []) if parte != "entra" else []:
         anos = [a for a in u["anos"] if a["ano"] in ANOS_DINHEIRO]
         if not anos:
             continue
@@ -189,9 +193,9 @@ def dinheiro_txt(d: dict, codigo: str | None = None) -> list[str]:
                 t += ": a rede declarou menos do que a União mandou (a conferir)"
             partes.append(t)
         out.append(f"- **{nome.capitalize()}: quanto a União mandou ({u['programa']}) e quanto a rede declarou:** {'; '.join(partes)}.")
-    if d.get("falta"):
+    if d.get("falta") and parte != "entra":
         out.append(f"- **O que falta:** {d['falta']}")
-    if out and d.get("cuidado"):
+    if out and d.get("cuidado") and parte != "entra":
         out.append(f"- **Cuidado ao ler:** {d['cuidado']}")
     return out
 

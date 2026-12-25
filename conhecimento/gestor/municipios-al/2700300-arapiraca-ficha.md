@@ -1,56 +1,19 @@
 # Arapiraca (AL): ficha da rede municipal
 Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
-## Arapiraca: como está a rede, em poucas linhas
+## Arapiraca: Início: como está a rede, em poucas linhas
 - **Arapiraca, em uma frase:** Ideb dos anos iniciais acima da mediana do estado (6,3); subiu desde 2019; VAAR por aluno entre os mais baixos; deixou de receber R$ 34,2 mi a R$ 43,6 mi do VAAR em 2025 e 2026 (estimativa do EduTrilha; a conta está em 'deficiências'). A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 19,4 mi a R$ 24,0 mi por ano).
 - **Arapiraca, rede:** 32.435 matrículas na rede municipal (Censo Escolar 2025); 27.317 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 234.696 habitantes (Censo 2022).
 - **Onde Arapiraca se destaca entre as 102 redes municipais do estado:** aulas com formação adequada, anos finais, 73% (8º de 102); aulas com formação adequada, anos iniciais, 86% (21º de 102).
 - **Onde Arapiraca mais precisa avançar:** VAAR que deixou de entrar por aluno, 2025 e 2026 (88º de 102); crianças de 0 a 3 anos na creche (86º de 102); VAAR por aluno, 2025 e 2026 (84º de 102). Lista completa em 'deficiências'.
-
-## Arapiraca: onde ver no Observatório EduTrilha
+- **Arapiraca, PDDE nas escolas municipais em 2025:** R$ 1,6 mi pagos a 90 de 91 escolas; R$ 4 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Arapiraca, parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** 2021: 76,8% · 2022: 23,3% · 2023: 19,7% · 2024: 27,2% · 2025: 67,8%. Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
 - **Telas de Arapiraca no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2700300), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700300/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2700300/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700300/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700300/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700300/financiamento).
 
-## Arapiraca: deficiências: onde a rede está atrás
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Arapiraca, VAAR que deixou de entrar em 2025 e 2026:** R$ 34,2 mi a R$ 43,6 mi (R$ 1.423 por aluno; a 15ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 13,5 milhões e R$ 18,2 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 6,4 milhões e R$ 8,7 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 7,0 milhões e R$ 9,5 milhões. Em 2026, deixaram de entrar entre R$ 20,7 milhões e R$ 25,3 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 10,6 milhões e R$ 12,9 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 10,2 milhões e R$ 12,4 milhões. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700300/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
-- **Arapiraca, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
-- **Arapiraca, pré-escola, que é obrigatória:** 87% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
-- **Arapiraca, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
-  - Crianças de 0 a 3 anos na creche: 31%, 86º de 102; mediana 46%.
-  - VAAR por aluno, 2025 e 2026: R$ 0, 84º de 102; mediana R$ 1.394.
-  - Tempo integral nos anos iniciais: 20%, 76º de 102; mediana 35%.
-  - Distorção idade-série no fundamental: 11,4%, 74º de 102; mediana 8,6%.
-  - Crianças de 4 e 5 anos na pré-escola: 87%, 74º de 102; mediana 91%.
-  - Alunos alfabetizados no 2º ano: 63%, 65º de 102; mediana 70%.
-  - Mudança do Ideb anos iniciais, 2019 a 2025: +0,9, 60º de 101; mediana +1,1.
-
-## Arapiraca: o que a rede já ganhou com o resultado
-- **Arapiraca, recebeu do VAAR de 2023 a 2026:** R$ 9,9 mi (valores do FNDE; 2026 é o previsto).
-- **Arapiraca, recebeu em 2025 e 2026:** nada.
-- **Arapiraca, partes do VAAR em 2026:** aprendizagem não recebida, permanência não recebida.
-
-## Arapiraca: o VAAR ano a ano
-- **Arapiraca, VAAR em 2023:** entrou R$ 3,4 mi (FNDE).
-- **Arapiraca, VAAR em 2024:** entrou R$ 6,5 mi (FNDE).
-- **Arapiraca, VAAR em 2025:** entrou R$ 0 (FNDE); deixou de entrar R$ 13,5 mi a R$ 18,2 mi (estimativa).
-- **Arapiraca, VAAR em 2026:** entrou R$ 0 (FNDE); deixou de entrar R$ 20,7 mi a R$ 25,3 mi (estimativa).
-- **Arapiraca, VAAR em 2027:** deve entrar R$ 7,9 mi a R$ 10,3 mi (estimativa).
-- **Arapiraca, VAAR de 2025, condições:** melhorou a aprendizagem, mas foi zerada por uma condição; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem subiu 0,00 no indicador do Inep.
-- **Arapiraca, VAAR de 2026, condições:** zerada por uma condição, sem melhorar a aprendizagem; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem caiu 0,04 no indicador do Inep.
-- **Arapiraca, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,97 no indicador do Inep.
-- **Arapiraca, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
-
-## Arapiraca: o que aconteceu de 2019 a 2025
+## Arapiraca: 1.1 Como está o Ideb: a rede ao longo do tempo
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2700300/plano#ideb).
 - **Arapiraca, Ideb dos anos iniciais:** 2019: 5,4 · 2021: 5,6 · 2023: 5,5 · 2025: 6,3. De 2019 a 2025, +0,9 ponto; a mediana das redes do estado mudou +1,1.
 - **Arapiraca, Ideb dos anos finais:** 2019: 4,5 · 2021: 5,0 · 2023: 4,7 · 2025: 5,4. De 2019 a 2025, +0,9 ponto; a mediana das redes do estado mudou +0,7.
-- **Arapiraca, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 48% / 39% · 2021: 46% / 33% · 2023: 47% / 39% · 2025: 60% / 53%.
-- **Arapiraca, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 35% / 19% · 2021: 30% / 13% · 2023: 36% / 15% · 2025: 42% / 21%.
-- **Arapiraca, VAAR recebido (FNDE; 2026 é o previsto):** 2023: R$ 3,4 mi · 2024: R$ 6,5 mi · 2025: R$ 0 · 2026: R$ 0.
-- **Arapiraca, VAAR que deixou de entrar (estimativa pela regra):** 2025: R$ 13,5 mi a R$ 18,2 mi · 2026: R$ 20,7 mi a R$ 25,3 mi.
-- **Arapiraca, gasto com educação por aluno, em reais de 2025:** R$ 5.627 em 2019 e R$ 10.184 em 2025 (+81% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Arapiraca, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 3.717 em 2019 e R$ 5.401 em 2025 (+45%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-
-## Arapiraca: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Arapiraca, matrículas na rede municipal:** 2019: 30.318 · 2020: 29.954 · 2021: 29.617 · 2022: 29.722 · 2023: 30.256 · 2024: 31.356 · 2025: 32.435.
 - **Arapiraca, matrículas nos anos iniciais (rede municipal):** 2019: 14.034 · 2020: 13.938 · 2021: 13.673 · 2022: 13.575 · 2023: 13.652 · 2024: 13.580 · 2025: 14.004.
@@ -68,7 +31,37 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Arapiraca, escolas da rede municipal:** 2019: 85 · 2020: 85 · 2021: 86 · 2022: 86 · 2023: 87 · 2024: 91 · 2025: 94.
 - **Arapiraca, turmas da rede municipal:** 2019: 1.137 · 2020: 1.086 · 2021: 1.123 · 2022: 1.156 · 2023: 1.233 · 2024: 1.302 · 2025: 1.365.
 
-## Arapiraca: Saeb da rede: aprendizado e participação
+## Arapiraca: 1.2 Como está o Ideb: as escolas da rede
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2700300/plano#ideb).
+- **Arapiraca, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 33 de 50 (66%). Subiram desde 2023: 43 de 50.
+- **Arapiraca, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 4 de 26 (15%). Subiram desde 2023: 21 de 25.
+
+Escolas de Arapiraca pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
+- **Arapiraca, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 14 escolas. Escola de Ensino Fund Jose Pereira Sobrinho (5º ano matemática, faltam 0,2); Escola de Ensino Fundamental Benjamin Felisberto da Silva (5º ano português, faltam 0,2); Escola de Ensino Fundamental Domingos Lopes da Silva (5º ano matemática, faltam 0,3); Escola de Ensino Fundamental Ver Pedro Arestides da Silva (5º ano matemática, faltam 0,7); Escola de Ensino Fundamental Clodoaldo Pedro da Silva (5º ano português, faltam 0,8); Escola de Ensino Fundamental Governador Divaldo Suruagy (9º ano português, faltam 1,4); Escola de Ensino Fundamental Jesus Redentor (5º ano português, faltam 1,7); Escola de Ensino Fundamental Professor Luiz Alberto de Melo (5º ano português, faltam 1,9); Escola de Ensino Fundamental Anna Bernardes Silveira (5º ano matemática, faltam 2,8); Escola de Ensino Fundamental Otavio Lourenco de Souza (5º ano português, faltam 3,1); Escola de Ensino Fundamental Guimaraes Passos (5º ano matemática, faltam 4,1); Escola de Ensino Fundamental em Tempo Integral Professora Carmem Yolanda Alves Ferreira (5º ano português, faltam 4,4); Escola de Ensino Fundamental Djalma Matheus Santana (5º ano português, faltam 4,6); Escola de Ensino Fundamental Conego Epitacio Rodrigues (5º ano matemática, faltam 4,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700300/plano) mostra as escolas por grupo.
+- **Arapiraca, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 9 escolas. Escola de Ensino Fundamental Domingos Lopes da Silva (9º ano matemática, faltam 0,5); Escola de Ensino Fundamental Conego Epitacio Rodrigues (9º ano matemática, faltam 0,8; 9º ano português, faltam 2,8); Escola de Ensino Fundamental Ver Joao Saturnino de Almeida (9º ano matemática, faltam 0,9); Escola de Ensino Fundamental Guimaraes Passos (9º ano português, faltam 1,5); Escola de Ensino Fundamental Professor Jose Clebson dos Santos (9º ano matemática, faltam 1,6); Escola de Ensino Fundamental Pedro Correia das Gracas (9º ano matemática, faltam 1,7); Escola de Ensino Fundamental Monsenhor Jose Soares (9º ano matemática, faltam 2,1); Escola de Ensino Fund Jose Pereira Sobrinho (9º ano matemática, faltam 2,2); Escola de Ensino Fundamental Djalma Matheus Santana (9º ano matemática, faltam 4,5).
+- **Arapiraca, no caminho** (entre 5 e 25 pontos abaixo do adequado): 26 escolas. Escola de Ensino Fundamental em Tempo Integral Zelia Barbosa Rocha (5º ano matemática, faltam 5,8); Escola de Ensino Fundamental Manoel Rodrigues da Silva (9º ano português, faltam 6,2); Escola de Ensino Fundamental Professora Marieta Rodrigues Peixoto (5º ano matemática, faltam 6,6; 9º ano português, faltam 22,5); Escola de Ensino Fundamental 31 de Marco (9º ano português, faltam 6,9); Escola de Ensino Fundamental Crispiniano Ferreira de Brito (5º ano matemática, faltam 7,0; 9º ano português, faltam 11,1); Escola de Ensino Fundamental em Tempo Integral Profª Maria Cleonice Barbosa de Almeida (5º ano matemática, faltam 7,1); Escola de Ensino Fund Manoel Humberto da Costa (5º ano português, faltam 7,2; 5º ano matemática, faltam 14,3; 9º ano português, faltam 18,5); Escola de Ensino Fundamental Djalma Matheus Santana (9º ano português, faltam 7,2; 5º ano matemática, faltam 9,7); Escola de Ensino Fundamental Jesus Redentor (5º ano matemática, faltam 7,9; 9º ano português, faltam 15,7); Escola de Ensino Fundamental em Tempo Integral Jose Ursulino Malaquias (5º ano português, faltam 8,3; 5º ano matemática, faltam 12,5); Escola de Ensino Fundamental em Tempo Integral Pontes de Miranda (5º ano português, faltam 8,7; 5º ano matemática, faltam 15,2); Escola de Ensino Fundamental Clodoaldo Pedro da Silva (5º ano matemática, faltam 8,8); e mais 14.
+- **Arapiraca, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 17 escolas. Escola de Ensino Fund Jose Pereira Sobrinho (9º ano português, faltam 30,5); Escola de Ensino Fundamental Joao Batista Pereira da Silva (9º ano matemática, faltam 33,1); Escola de Ensino Fundamental em Tempo Integral Professora Carmem Yolanda Alves Ferreira (9º ano português, faltam 34,4; 9º ano matemática, faltam 58,2); Escola de Ensino Fundamental Governador Fernando Collor de Mello (9º ano matemática, faltam 34,8); Escola de Ensino Fund Ten Cel Laury Capistrano (9º ano matemática, faltam 35,4); Escola de Ensino Fundamental Germino Pedro dos Santos (9º ano matemática, faltam 35,9); Escola de Ensino Fundamental Manoel Rodrigues da Silva (9º ano matemática, faltam 36,4); Escola de Ensino Fundamental Jesus Redentor (9º ano matemática, faltam 37,1); Escola de Ensino Fundamental 31 de Marco (9º ano matemática, faltam 39,7); Escola de Ensino Fundamental Professor Luiz Alberto de Melo (9º ano matemática, faltam 40,7); Escola de Ensino Fundamental Ver Pedro Arestides da Silva (9º ano matemática, faltam 40,8); Escola de Ensino Fundamental Guimaraes Passos (9º ano matemática, faltam 43,6); e mais 5.
+- **Arapiraca, já no adequado** (média no adequado ou acima): 42 escolas. Escola de Ensino Fund Cel Pedro Suruagy (5º ano português; 5º ano matemática); Escola de Ensino Fund Deputado Jose Pereira Lucio (9º ano português; 5º ano português; 5º ano matemática); Escola de Ensino Fund em Tempo Integral Professora Claudecy Bispo dos Santos (5º ano português; 5º ano matemática); Escola de Ensino Fund Jany Camelo Lima (5º ano português; 5º ano matemática); Escola de Ensino Fund Jose Pereira Sobrinho (5º ano português); Escola de Ensino Fund Lena Castelo Branco (5º ano português; 5º ano matemática); Escola de Ensino Fundamental 31 de Marco (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Ana Rita de Cassia (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Anna Bernardes Silveira (5º ano português); Escola de Ensino Fundamental Antonio Cesario de Oliveira (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Benjamin Felisberto da Silva (5º ano matemática); Escola de Ensino Fundamental Bom Jardim (5º ano português; 5º ano matemática); e mais 30.
+- **Arapiraca, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700300/plano) mostra as escolas por grupo.
+
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
+
+## Arapiraca: 2.1 O que ajuda a explicar o Ideb: aprendizado
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2700300/plano#explica).
+- **Arapiraca, VAAR que deixou de entrar em 2025 e 2026:** R$ 34,2 mi a R$ 43,6 mi (R$ 1.423 por aluno; a 15ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 13,5 milhões e R$ 18,2 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 6,4 milhões e R$ 8,7 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 7,0 milhões e R$ 9,5 milhões. Em 2026, deixaram de entrar entre R$ 20,7 milhões e R$ 25,3 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 10,6 milhões e R$ 12,9 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 10,2 milhões e R$ 12,4 milhões. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700300/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Arapiraca, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
+- **Arapiraca, pré-escola, que é obrigatória:** 87% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
+- **Arapiraca, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Crianças de 0 a 3 anos na creche: 31%, 86º de 102; mediana 46%.
+  - VAAR por aluno, 2025 e 2026: R$ 0, 84º de 102; mediana R$ 1.394.
+  - Tempo integral nos anos iniciais: 20%, 76º de 102; mediana 35%.
+  - Distorção idade-série no fundamental: 11,4%, 74º de 102; mediana 8,6%.
+  - Crianças de 4 e 5 anos na pré-escola: 87%, 74º de 102; mediana 91%.
+  - Alunos alfabetizados no 2º ano: 63%, 65º de 102; mediana 70%.
+  - Mudança do Ideb anos iniciais, 2019 a 2025: +0,9, 60º de 101; mediana +1,1.
+- **Arapiraca, aprendizado adequado no 5º ano (Saeb, % dos alunos, por componente):** 2019: português 48%, matemática 39% · 2021: português 46%, matemática 33% · 2023: português 47%, matemática 39% · 2025: português 60%, matemática 53%.
+- **Arapiraca, aprendizado adequado no 9º ano (Saeb, % dos alunos, por componente):** 2019: português 35%, matemática 19% · 2021: português 30%, matemática 13% · 2023: português 36%, matemática 15% · 2025: português 42%, matemática 21%.
 - **Arapiraca, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 48% · 2021: 46% · 2023: 47% · 2025: 60%.
 - **Arapiraca, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 39% · 2021: 33% · 2023: 39% · 2025: 53%.
 - **Arapiraca, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 35% · 2021: 30% · 2023: 36% · 2025: 42%.
@@ -79,27 +72,54 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - 9º ano: 2019: 93,1% dos alunos, 0 de 35 escolas abaixo de 80% · 2021: 85,6% dos alunos, 5 de 34 escolas abaixo de 80% · 2023: 94,6% dos alunos, 0 de 36 escolas abaixo de 80% · 2025: 95,0% dos alunos, 1 de 36 escolas abaixo de 80%.
   - ensino médio: 2019: 85,1% dos alunos, 1 de 13 escolas abaixo de 80% · 2021: 71,6% dos alunos, 6 de 13 escolas abaixo de 80% · 2023: 94,9% dos alunos, 1 de 13 escolas abaixo de 80% · 2025: 98,8% dos alunos, 0 de 13 escolas abaixo de 80%.
 
-## Arapiraca: professores por vínculo e taxas de transição
+## Arapiraca: 2.2 O que ajuda a explicar o Ideb: aprovação e fluxo
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2700300/plano#explica).
+- **Arapiraca, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 97,7%, repetência 1,1%, evasão 1,2%, migração para a EJA 0,0% (em 2018 para 2019: promoção 90,5%, repetência 7,5%, evasão 1,7%, migração para a EJA 0,3%).
+  - anos finais: 2021 para 2022: promoção 91,0%, repetência 1,9%, evasão 5,6%, migração para a EJA 1,5% (em 2018 para 2019: promoção 75,4%, repetência 15,1%, evasão 6,1%, migração para a EJA 3,4%).
+  - ensino médio: 2021 para 2022: promoção 81,0%, repetência 5,0%, evasão 11,4%, migração para a EJA 2,6% (em 2018 para 2019: promoção 71,1%, repetência 10,9%, evasão 12,6%, migração para a EJA 5,4%).
+
+## Arapiraca: 2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2700300/plano#explica).
 - **Arapiraca, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
   - toda a educação básica: 2019: efetivos 62%, temporários 36% · 2020: efetivos 63%, temporários 35% · 2021: efetivos 58%, temporários 41% · 2022: efetivos 51%, temporários 48% · 2023: efetivos 44%, temporários 55% · 2024: efetivos 34%, temporários 62% · 2025: efetivos 30%, temporários 68%.
   - creche: 2019: efetivos 76%, temporários 22% · 2020: efetivos 70%, temporários 30% · 2021: efetivos 61%, temporários 39% · 2022: efetivos 50%, temporários 50% · 2023: efetivos 42%, temporários 54% · 2024: efetivos 28%, temporários 71% · 2025: efetivos 24%, temporários 75%.
   - pré-escola: 2019: efetivos 63%, temporários 35% · 2020: efetivos 65%, temporários 34% · 2021: efetivos 67%, temporários 30% · 2022: efetivos 56%, temporários 41% · 2023: efetivos 42%, temporários 55% · 2024: efetivos 31%, temporários 67% · 2025: efetivos 27%, temporários 71%.
   - anos iniciais: 2019: efetivos 59%, temporários 39% · 2020: efetivos 63%, temporários 36% · 2021: efetivos 56%, temporários 43% · 2022: efetivos 50%, temporários 49% · 2023: efetivos 43%, temporários 56% · 2024: efetivos 34%, temporários 59% · 2025: efetivos 29%, temporários 70%.
   - anos finais: 2019: efetivos 59%, temporários 37% · 2020: efetivos 60%, temporários 35% · 2021: efetivos 55%, temporários 45% · 2022: efetivos 50%, temporários 49% · 2023: efetivos 44%, temporários 55% · 2024: efetivos 39%, temporários 59% · 2025: efetivos 38%, temporários 62%.
-- **Arapiraca, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
-  - anos iniciais: 2021 para 2022: promoção 97,7%, repetência 1,1%, evasão 1,2%, migração para a EJA 0,0% (em 2018 para 2019: promoção 90,5%, repetência 7,5%, evasão 1,7%, migração para a EJA 0,3%).
-  - anos finais: 2021 para 2022: promoção 91,0%, repetência 1,9%, evasão 5,6%, migração para a EJA 1,5% (em 2018 para 2019: promoção 75,4%, repetência 15,1%, evasão 6,1%, migração para a EJA 3,4%).
-  - ensino médio: 2021 para 2022: promoção 81,0%, repetência 5,0%, evasão 11,4%, migração para a EJA 2,6% (em 2018 para 2019: promoção 71,1%, repetência 10,9%, evasão 12,6%, migração para a EJA 5,4%).
-
-## Arapiraca: diretor e questionários do Saeb
 - **Arapiraca, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
   - Escolas com diretor há menos de 2 anos na escola: 2019: 42% (67 respostas) · 2021: 7% (61 respostas) · 2023: 7% (71 respostas) · 2025: 10% (67 respostas).
   - Escolas com Conselho Escolar: 2019: 94% (71 respostas) · 2021: 100% (70 respostas) · 2023: 97% (70 respostas) · 2025: 100% (66 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 26% (70 respostas) · 2021: 4% (66 respostas) · 2023: 4% (71 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 60% (192 respostas) · 2021: 54% (196 respostas) · 2023: 72% (226 respostas) · 2025: 71% (114 respostas).
   - Professores há menos de 3 anos na escola: 2019: 36% (192 respostas) · 2021: 32% (196 respostas) · 2025: 42% (115 respostas).
+- **Arapiraca, dinheiro**
+  - Gasto por aluno na creche (2025): R$ 3.623; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 12.211; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 12.227; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com educação, % do PIB do município (2023): 1,1%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
+- **Arapiraca, professores**
+  - Salário médio de professor, 40 horas (2025): R$ 7.497; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Formação adequada, educação infantil (2025): 82,2%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
+  - Professores sem curso superior, anos iniciais (2025): 3,3%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
+- **Arapiraca, trajetória dos alunos**
+  - Distorção idade-série, anos iniciais (2025): 7,2%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Distorção idade-série, anos finais (2025): 18,3%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Participação na avaliação da alfabetização (2025): 94,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
+  - Crianças de 6 a 14 anos na escola (2022): 98,5%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos na escola (2022): 86,3%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos no ensino médio (2022): 60,3%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
+- **Arapiraca, o município**
+  - Renda por pessoa, mediana (2022): R$ 703; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
+  - PIB por habitante (2023): R$ 29.319; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
+  - Adultos com curso superior (2022): 15,1%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Adultos sem o fundamental completo (2022): 44,6%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Domicílios com internet (2022): 85,4%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Frequência escolar acompanhada no Bolsa Família (2026): 69,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
+  - População rural (2022): 7,8%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
-## Arapiraca: dinheiro da educação: quanto entra e onde vai
+## Arapiraca: 3.1 O impacto no dinheiro: dinheiro que depende do resultado
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2700300/plano#dinheiro).
 - **Arapiraca, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
   - Prêmio do Fundeb por melhorar (VAAR): a rede não recebeu em 2025 (faltou cumprir alguma das condições).
   - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 2,9 mi em 2027 (estimativa, com o índice ainda preliminar), ou 4 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
@@ -112,15 +132,29 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Arapiraca, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 52,4 mi (empenhada: R$ 382,7 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 1,6 mi para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
 - **Arapiraca, receitas, o que temos e o que falta:** Do total de referência, 100% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios). Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 388,5 mi; salário-educação, R$ 18,0 mi; programas do FNDE, R$ 5,8 mi; Estado, R$ 113 mil; rendimentos de aplicação, R$ 12,9 mi. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 501,0 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 501,0 mi). Saldo com que 2025 começou: R$ 70,9 mi de dinheiro carimbado para a educação em caixa em 31/12/2024, dos quais R$ 27,9 mi de precatórios; parte já tinha destino em contas a pagar. A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: o que foi pago em cada contrato.
 - **Arapiraca, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
-- **Arapiraca, gasto com educação por aluno (2025):** R$ 10.184 (total R$ 330,3 mi); mediana do estado R$ 13.677.
+- **Arapiraca, recebeu do VAAR de 2023 a 2026:** R$ 9,9 mi (valores do FNDE; 2026 é o previsto).
+- **Arapiraca, recebeu em 2025 e 2026:** nada.
+- **Arapiraca, partes do VAAR em 2026:** aprendizagem não recebida, permanência não recebida.
+- **Arapiraca, VAAR por aluno, 2025 e 2026:** R$ 0; mediana do estado R$ 1.394.
+- **Arapiraca, VAAR em 2023:** entrou R$ 3,4 mi (FNDE).
+- **Arapiraca, VAAR em 2024:** entrou R$ 6,5 mi (FNDE).
+- **Arapiraca, VAAR em 2025:** entrou R$ 0 (FNDE); deixou de entrar R$ 13,5 mi a R$ 18,2 mi (estimativa).
+- **Arapiraca, VAAR em 2026:** entrou R$ 0 (FNDE); deixou de entrar R$ 20,7 mi a R$ 25,3 mi (estimativa).
+- **Arapiraca, VAAR em 2027:** deve entrar R$ 7,9 mi a R$ 10,3 mi (estimativa).
+- **Arapiraca, VAAR recebido (FNDE; 2026 é o previsto):** 2023: R$ 3,4 mi · 2024: R$ 6,5 mi · 2025: R$ 0 · 2026: R$ 0.
+- **Arapiraca, VAAR que deixou de entrar (estimativa pela regra):** 2025: R$ 13,5 mi a R$ 18,2 mi · 2026: R$ 20,7 mi a R$ 25,3 mi.
+
+## Arapiraca: 3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2700300/plano#dinheiro).
+- **Arapiraca, PDDE nas escolas municipais em 2025:** R$ 1,6 mi pagos a 90 de 91 escolas; R$ 4 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+
+## Arapiraca: 3.3 O impacto no dinheiro: quanto entra
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2700300/plano#dinheiro).
 - **Arapiraca, Fundeb por aluno (2025):** R$ 10.032 (total R$ 325,4 mi); mediana do estado R$ 11.716.
 - **Arapiraca, receita corrente por habitante (2025):** R$ 5.401 (total R$ 1,3 bi); mediana do estado R$ 8.447.
-- **Arapiraca, VAAR por aluno, 2025 e 2026:** R$ 0; mediana do estado R$ 1.394.
 - **Arapiraca, Fundeb como parte da receita corrente da prefeitura (2025):** 26%. É quanto a educação pesa no caixa do município.
 - **Arapiraca, repasses do FNDE por aluno (2025):** R$ 673 (merenda, transporte, salário-educação).
-- **Arapiraca, aplicado em educação, % dos impostos (2025):** 25,0%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Arapiraca, Fundeb pago aos profissionais (2025):** 79,3%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Arapiraca, Fundeb que sobrou no ano (2025):** 2,5%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Arapiraca, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 3.717 em 2019 e R$ 5.401 em 2025 (+45%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Arapiraca, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2700300/financiamento#secao-receita_msc).
 - **Arapiraca, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 128,6 mi · 2022: R$ 149,0 mi · 2023: R$ 151,1 mi · 2024: R$ 178,0 mi · 2025: R$ 198,7 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -137,6 +171,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 2,0 mi · 2022: R$ 2,1 mi · 2023: R$ 1,8 mi · 2024: R$ 1,8 mi · 2025: R$ 1,6 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 2.200. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Arapiraca, Fundeb que entrou em 2025:** R$ 325,4 mi (R$ 198,7 mi da cota do município mais R$ 126,7 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Arapiraca, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+
+## Arapiraca: 3.4 O impacto no dinheiro: onde vai
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2700300/plano#dinheiro).
+- **Arapiraca, gasto com educação por aluno (2025):** R$ 10.184 (total R$ 330,3 mi); mediana do estado R$ 13.677.
+- **Arapiraca, gasto com educação por aluno, em reais de 2025:** R$ 5.627 em 2019 e R$ 10.184 em 2025 (+81% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Arapiraca, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 116,1 mi · 2022: R$ 147,8 mi · 2023: R$ 200,6 mi · 2024: R$ 244,4 mi · 2025: R$ 275,8 mi.
   - Gasto com pré-escola: 2021: R$ 7,4 mi · 2022: R$ 14,7 mi · 2023: R$ 17,1 mi · 2024: R$ 33,3 mi · 2025: R$ 59,6 mi.
@@ -169,19 +209,27 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Parte da despesa com educação que paga pessoas: 2021: 76,8% · 2022: 23,3% · 2023: 19,7% · 2024: 27,2% · 2025: 67,8%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 29,4% · 2023: 34,9% · 2024: 28,1% · 2025: 14,4%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 4.330 · 2022: R$ 2.598 · 2023: R$ 2.482 · 2024: R$ 3.682 · 2025: R$ 10.184.
-- **Arapiraca, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
 - **Arapiraca, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 3,4 mi e a rede declarou R$ 2,8 mi: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 2,8 mi e a rede declarou R$ 8,6 mi: R$ 5,7 mi saíram do caixa da prefeitura (67%); 2023, a União mandou R$ 3,9 mi e a rede declarou R$ 11,0 mi: R$ 7,2 mi saíram do caixa da prefeitura (65%); 2024, a União mandou R$ 4,3 mi e a rede declarou R$ 15,4 mi: R$ 11,1 mi saíram do caixa da prefeitura (72%); 2025, a União mandou R$ 4,4 mi e a rede declarou R$ 20,0 mi: R$ 15,6 mi saíram do caixa da prefeitura (78%).
 - **Arapiraca, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 614 mil e a rede declarou R$ 120 mil: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 643 mil e a rede declarou R$ 447 mil: a rede declarou menos do que a União mandou (a conferir); 2023, a União mandou R$ 535 mil e a rede declarou R$ 1,6 mi: R$ 1,1 mi saíram do caixa da prefeitura (67%); 2024, a União mandou R$ 381 mil e a rede declarou R$ 1,2 mi: R$ 818 mil saíram do caixa da prefeitura (68%); 2025, a União mandou R$ 807 mil e a rede declarou R$ 1,3 mi: R$ 503 mil saíram do caixa da prefeitura (38%).
 - **Arapiraca, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
-## Arapiraca: quanto pode entrar a mais por ano (Governança estadual)
+## Arapiraca: 3.5 O impacto no dinheiro: as regras
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2700300/plano#dinheiro).
+- **Arapiraca, VAAR de 2025, condições:** melhorou a aprendizagem, mas foi zerada por uma condição; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem subiu 0,00 no indicador do Inep.
+- **Arapiraca, VAAR de 2026, condições:** zerada por uma condição, sem melhorar a aprendizagem; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem caiu 0,04 no indicador do Inep.
+- **Arapiraca, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,97 no indicador do Inep.
+- **Arapiraca, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
+- **Arapiraca, aplicado em educação, % dos impostos (2025):** 25,0%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Arapiraca, Fundeb pago aos profissionais (2025):** 79,3%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Arapiraca, Fundeb que sobrou no ano (2025):** 2,5%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+
+## Arapiraca: 3.6 O impacto no dinheiro: quanto dá para ganhar
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2700300/plano#dinheiro).
 - **Arapiraca, quanto pode entrar a mais por ano:** cerca de R$ 20,0 mi, 6,1% do que a rede gastou com educação em 2025. Partes: VAAR R$ 19,4 mi; ICMS, se a nota chegar à média, R$ 576 mil; PDDE nada travado. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,437, abaixo da média de 0,519. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
 - **Arapiraca, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,437 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 576 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Arapiraca, saldo do resultado no mapa da Governança estadual:** perde R$ 20,0 mi por ano (−6,1% do gasto com educação, faixa "perde 4% ou mais"). A conta soma o VAAR por ano (perde R$ 19,4 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Arapiraca, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
-
-## Arapiraca: oportunidades: o que faz entrar mais dinheiro
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **Arapiraca, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 7,9 milhões e R$ 10,3 milhões do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
 - **Arapiraca, VAAR: todos os alunos no Saeb (R$ 23 mil a R$ 24 mil por ano).** 97,6% dos alunos fizeram o Saeb de 2025. Cada aluno a mais na prova vale cerca de R$ 221 por ano; chegar a 100% vale cerca de R$ 20 mil.
 - **Arapiraca, VAAR: aprovação com aprendizagem (R$ 15 mil a R$ 16 mil por ano).** A aprovação usada pelo VAAR foi de 96,8%. Chegar a 100% vale cerca de R$ 20 mil por ano. Aprovar sem aprender não é o caminho: o que conta é recuperar quem está para trás.
@@ -198,8 +246,6 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Arapiraca, Fundeb: vagas de pré-escola (R$ 6,1 mi a R$ 8,0 mi por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 886 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 6,1 milhões e R$ 8,0 milhões por ano. É receita, não sobra: a vaga também tem custo.
 - **Arapiraca, Fundeb: alunos em tempo integral (R$ 2,1 mi a R$ 2,6 mi por ano).** Hoje 22% dos alunos da rede estão em tempo integral. Para chegar a 25%, faltam cerca de 871 alunos. Cada aluno que passa para o integral traz de R$ 2.412 a R$ 3.015 a mais por ano do Fundeb: entre R$ 2,1 milhões e R$ 2,6 milhões por ano. É receita, não sobra: o turno a mais também tem custo.
 - **Arapiraca, recursos do EduTrilha ligados a essas alavancas:** Gestão Escolar; Avaliação e Tutor.
-
-## Arapiraca: onde o esforço rende mais (reais por ano para cada aluno alcançado)
 Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700300/plano) (botão de informação de cada alavanca).
 
 1. **Arapiraca, VAAR: reduzir o abandono:** R$ 1.035 por ano para cada aluno que deixa de abandonar a escola; 74 alunos a alcançar; todos: R$ 74 mil a R$ 79 mil por ano.
@@ -210,24 +256,8 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 6. **Arapiraca, VAAR: todos os alunos no Saeb:** R$ 221 por ano para cada aluno a mais no Saeb; 106 alunos a alcançar; todos: R$ 23 mil a R$ 24 mil por ano.
 7. **Arapiraca, VAAR: aprovação com aprendizagem:** R$ 18 por ano para cada aluno a mais aprovado, com aprendizagem; 891 alunos a alcançar; todos: R$ 15 mil a R$ 16 mil por ano.
 
-## Arapiraca: escolas da rede: por onde começar
-- **Arapiraca, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 33 de 50 (66%). Subiram desde 2023: 43 de 50.
-- **Arapiraca, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 4 de 26 (15%). Subiram desde 2023: 21 de 25.
-
-Escolas de Arapiraca pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Arapiraca, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 14 escolas. Escola de Ensino Fund Jose Pereira Sobrinho (5º ano matemática, faltam 0,2); Escola de Ensino Fundamental Benjamin Felisberto da Silva (5º ano português, faltam 0,2); Escola de Ensino Fundamental Domingos Lopes da Silva (5º ano matemática, faltam 0,3); Escola de Ensino Fundamental Ver Pedro Arestides da Silva (5º ano matemática, faltam 0,7); Escola de Ensino Fundamental Clodoaldo Pedro da Silva (5º ano português, faltam 0,8); Escola de Ensino Fundamental Governador Divaldo Suruagy (9º ano português, faltam 1,4); Escola de Ensino Fundamental Jesus Redentor (5º ano português, faltam 1,7); Escola de Ensino Fundamental Professor Luiz Alberto de Melo (5º ano português, faltam 1,9); Escola de Ensino Fundamental Anna Bernardes Silveira (5º ano matemática, faltam 2,8); Escola de Ensino Fundamental Otavio Lourenco de Souza (5º ano português, faltam 3,1); Escola de Ensino Fundamental Guimaraes Passos (5º ano matemática, faltam 4,1); Escola de Ensino Fundamental em Tempo Integral Professora Carmem Yolanda Alves Ferreira (5º ano português, faltam 4,4); Escola de Ensino Fundamental Djalma Matheus Santana (5º ano português, faltam 4,6); Escola de Ensino Fundamental Conego Epitacio Rodrigues (5º ano matemática, faltam 4,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700300/plano) mostra as escolas por grupo.
-- **Arapiraca, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 9 escolas. Escola de Ensino Fundamental Domingos Lopes da Silva (9º ano matemática, faltam 0,5); Escola de Ensino Fundamental Conego Epitacio Rodrigues (9º ano matemática, faltam 0,8; 9º ano português, faltam 2,8); Escola de Ensino Fundamental Ver Joao Saturnino de Almeida (9º ano matemática, faltam 0,9); Escola de Ensino Fundamental Guimaraes Passos (9º ano português, faltam 1,5); Escola de Ensino Fundamental Professor Jose Clebson dos Santos (9º ano matemática, faltam 1,6); Escola de Ensino Fundamental Pedro Correia das Gracas (9º ano matemática, faltam 1,7); Escola de Ensino Fundamental Monsenhor Jose Soares (9º ano matemática, faltam 2,1); Escola de Ensino Fund Jose Pereira Sobrinho (9º ano matemática, faltam 2,2); Escola de Ensino Fundamental Djalma Matheus Santana (9º ano matemática, faltam 4,5).
-- **Arapiraca, no caminho** (entre 5 e 25 pontos abaixo do adequado): 26 escolas. Escola de Ensino Fundamental em Tempo Integral Zelia Barbosa Rocha (5º ano matemática, faltam 5,8); Escola de Ensino Fundamental Manoel Rodrigues da Silva (9º ano português, faltam 6,2); Escola de Ensino Fundamental Professora Marieta Rodrigues Peixoto (5º ano matemática, faltam 6,6; 9º ano português, faltam 22,5); Escola de Ensino Fundamental 31 de Marco (9º ano português, faltam 6,9); Escola de Ensino Fundamental Crispiniano Ferreira de Brito (5º ano matemática, faltam 7,0; 9º ano português, faltam 11,1); Escola de Ensino Fundamental em Tempo Integral Profª Maria Cleonice Barbosa de Almeida (5º ano matemática, faltam 7,1); Escola de Ensino Fund Manoel Humberto da Costa (5º ano português, faltam 7,2; 5º ano matemática, faltam 14,3; 9º ano português, faltam 18,5); Escola de Ensino Fundamental Djalma Matheus Santana (9º ano português, faltam 7,2; 5º ano matemática, faltam 9,7); Escola de Ensino Fundamental Jesus Redentor (5º ano matemática, faltam 7,9; 9º ano português, faltam 15,7); Escola de Ensino Fundamental em Tempo Integral Jose Ursulino Malaquias (5º ano português, faltam 8,3; 5º ano matemática, faltam 12,5); Escola de Ensino Fundamental em Tempo Integral Pontes de Miranda (5º ano português, faltam 8,7; 5º ano matemática, faltam 15,2); Escola de Ensino Fundamental Clodoaldo Pedro da Silva (5º ano matemática, faltam 8,8); e mais 14.
-- **Arapiraca, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 17 escolas. Escola de Ensino Fund Jose Pereira Sobrinho (9º ano português, faltam 30,5); Escola de Ensino Fundamental Joao Batista Pereira da Silva (9º ano matemática, faltam 33,1); Escola de Ensino Fundamental em Tempo Integral Professora Carmem Yolanda Alves Ferreira (9º ano português, faltam 34,4; 9º ano matemática, faltam 58,2); Escola de Ensino Fundamental Governador Fernando Collor de Mello (9º ano matemática, faltam 34,8); Escola de Ensino Fund Ten Cel Laury Capistrano (9º ano matemática, faltam 35,4); Escola de Ensino Fundamental Germino Pedro dos Santos (9º ano matemática, faltam 35,9); Escola de Ensino Fundamental Manoel Rodrigues da Silva (9º ano matemática, faltam 36,4); Escola de Ensino Fundamental Jesus Redentor (9º ano matemática, faltam 37,1); Escola de Ensino Fundamental 31 de Marco (9º ano matemática, faltam 39,7); Escola de Ensino Fundamental Professor Luiz Alberto de Melo (9º ano matemática, faltam 40,7); Escola de Ensino Fundamental Ver Pedro Arestides da Silva (9º ano matemática, faltam 40,8); Escola de Ensino Fundamental Guimaraes Passos (9º ano matemática, faltam 43,6); e mais 5.
-- **Arapiraca, já no adequado** (média no adequado ou acima): 42 escolas. Escola de Ensino Fund Cel Pedro Suruagy (5º ano português; 5º ano matemática); Escola de Ensino Fund Deputado Jose Pereira Lucio (9º ano português; 5º ano português; 5º ano matemática); Escola de Ensino Fund em Tempo Integral Professora Claudecy Bispo dos Santos (5º ano português; 5º ano matemática); Escola de Ensino Fund Jany Camelo Lima (5º ano português; 5º ano matemática); Escola de Ensino Fund Jose Pereira Sobrinho (5º ano português); Escola de Ensino Fund Lena Castelo Branco (5º ano português; 5º ano matemática); Escola de Ensino Fundamental 31 de Marco (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Ana Rita de Cassia (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Anna Bernardes Silveira (5º ano português); Escola de Ensino Fundamental Antonio Cesario de Oliveira (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Benjamin Felisberto da Silva (5º ano matemática); Escola de Ensino Fundamental Bom Jardim (5º ano português; 5º ano matemática); e mais 30.
-- **Arapiraca, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700300/plano) mostra as escolas por grupo.
-
-O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
-
-## Arapiraca: PDDE nas escolas da rede
-- **Arapiraca, PDDE nas escolas municipais em 2025:** R$ 1,6 mi pagos a 90 de 91 escolas; R$ 4 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-
-## Arapiraca: o que a prefeitura compra em educação
+## Arapiraca: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2700300/plano#agindo).
 - **Arapiraca, compras de educação publicadas, de 2024 a 2026:** 8 compras, R$ 18,9 mi no total. Fonte: [PNCP, Portal Nacional de Contratações Públicas](https://pncp.gov.br/), onde a prefeitura publica as compras; a lista completa está no [Panorama da rede, O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2700300/plano#agindo).
   - Por tipo: sistema de ensino, apostila e livro, R$ 7,8 mi (3 compras); avaliação e simulado, R$ 6,0 mi (1 compra); software: educação, R$ 5,0 mi (4 compras).
 - **Arapiraca, maiores compras de educação:**
@@ -241,7 +271,7 @@ O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb,
   - 2025, software: educação: R$ 4 mil, dispensa, fornecedor IBDM MODERNIZACAO, ASSESSORIA E CONSULTORIA LTDA. Contratação de empresa especializada para prestação de serviços de manutenção, hospedagem, integração, desenvolvimento e suporte do sistema de gestão de conteúdo online do site ofi…
 - **Arapiraca, cuidado ao ler as compras:** Valor homologado ou contratado, não o que foi pago. PNCP: todas as prefeituras, de 2023 em diante (antes de 2024 a publicação não era obrigatória, então faltam compras). Maceió também pelo portal da prefeitura, desde 2019. Pessoa física aparece sem nome. Por aluno: o valor dividido pelas matrículas da rede municipal. Compra é o que foi contratado; não diz se o material chegou nem se foi usado.
 
-## Arapiraca: com quem aprender (perfil parecido, resultado melhor)
+## Arapiraca: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Arapiraca que estão à frente de Arapiraca em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
 - **Arapiraca, com quem aprender em VAAR que deixou de entrar por aluno, 2025 e 2026** (Arapiraca: R$ 1.423): Rio Largo está à frente, com R$ 0 (15.252 alunos no VAAR, renda domiciliar média por pessoa R$ 779).
@@ -249,7 +279,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Arapiraca que estã
 - **Arapiraca, com quem aprender em aulas com formação adequada, anos finais** (Arapiraca: 73%): Rio Largo está à frente, com 84% (15.252 alunos no VAAR, renda domiciliar média por pessoa R$ 779).
 - **Arapiraca, sem rede de porte bem parecido no estado:** só Rio Largo cabe no critério (renda até 40% diferente e de 0,4 a 2,5 vezes o número de alunos). Arapiraca tem 27.317 alunos contados no VAAR e Rio Largo, 15.252: a comparação ajuda, mas as redes não são do mesmo tamanho.
 
-## Arapiraca: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+## Arapiraca: para aprofundar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Arapiraca, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Arapiraca, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2700300/2707701) põe as redes lado a lado.
 
 - **Rio Largo, comparada com Arapiraca** (15.252 alunos contados no VAAR; Arapiraca tem 27.317): Ideb anos iniciais 5,7 (Arapiraca: 6,3); Ideb anos finais 4,6 (Arapiraca: 5,4); aprendizado adequado no 5º ano 44% (Arapiraca: 56%); alunos alfabetizados no 2º ano 52% (Arapiraca: 63%); gasto com educação por aluno R$ 12.249 (Arapiraca: R$ 10.184); VAAR por aluno, 2025 e 2026 R$ 1.328 (Arapiraca: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Arapiraca: R$ 1.423). Lado a lado no Observatório: [Arapiraca e Rio Largo](https://edutrilha.com.br/observatorio/comparar/2700300/2707701).
@@ -257,7 +287,7 @@ Redes de Alagoas com população parecida com a de Arapiraca, lado a lado. Parec
 - **Marechal Deodoro, comparada com Arapiraca** (10.133 alunos contados no VAAR; Arapiraca tem 27.317): Ideb anos iniciais 6,5 (Arapiraca: 6,3); Ideb anos finais 4,7 (Arapiraca: 5,4); aprendizado adequado no 5º ano 62% (Arapiraca: 56%); alunos alfabetizados no 2º ano 67% (Arapiraca: 63%); gasto com educação por aluno R$ 11.825 (Arapiraca: R$ 10.184); VAAR por aluno, 2025 e 2026 R$ 0 (Arapiraca: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.418 (Arapiraca: R$ 1.423). Lado a lado no Observatório: [Arapiraca e Marechal Deodoro](https://edutrilha.com.br/observatorio/comparar/2700300/2704708).
 - **Mediana das redes municipais do estado, para comparar com Arapiraca:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
-## Arapiraca: posição entre as redes municipais de Alagoas
+## Arapiraca: para aprofundar: posição entre as redes municipais de Alagoas
 - **Arapiraca, Ideb anos iniciais (2025):** 6,3; 44º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Arapiraca, mudança do Ideb anos iniciais, 2019 a 2025:** +0,9; 60º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Arapiraca, Ideb anos finais (2025):** 5,4; 27º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
@@ -280,38 +310,12 @@ Redes de Alagoas com população parecida com a de Arapiraca, lado a lado. Parec
 - **Arapiraca, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 1.080; 4º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Arapiraca, pessoas no CadÚnico:** 50%; 101º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
-## Arapiraca: quem oferece a educação no município
+## Arapiraca: para aprofundar: quem oferece a educação no município
 - **Arapiraca, matrículas (2025):** 58.794 no município; rede municipal 55%, estadual 19%, federal 1%, privada 24%.
 - **Arapiraca, escolas (2025):** 158 no município; rede municipal 59%, estadual 10%, federal 1%, privada 30%.
 - **Arapiraca, professores (2025):** 2.770 no município; rede municipal 51%, estadual 17%, federal 2%, privada 31%.
 
-## Arapiraca: outros indicadores (professores, trajetória dos alunos, o município)
-- **Arapiraca, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 3.623; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno na pré-escola (2025): R$ 12.211; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno no fundamental (2025): R$ 12.227; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto com educação, % do PIB do município (2023): 1,1%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
-- **Arapiraca, professores**
-  - Salário médio de professor, 40 horas (2025): R$ 7.497; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
-  - Formação adequada, educação infantil (2025): 82,2%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
-  - Professores sem curso superior, anos iniciais (2025): 3,3%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
-- **Arapiraca, trajetória dos alunos**
-  - Distorção idade-série, anos iniciais (2025): 7,2%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Distorção idade-série, anos finais (2025): 18,3%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Participação na avaliação da alfabetização (2025): 94,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
-  - Crianças de 6 a 14 anos na escola (2022): 98,5%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos na escola (2022): 86,3%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos no ensino médio (2022): 60,3%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
-- **Arapiraca, o município**
-  - Renda por pessoa, mediana (2022): R$ 703; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
-  - PIB por habitante (2023): R$ 29.319; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
-  - Adultos com curso superior (2022): 15,1%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Adultos sem o fundamental completo (2022): 44,6%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Domicílios com internet (2022): 85,4%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Frequência escolar acompanhada no Bolsa Família (2026): 69,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
-  - População rural (2022): 7,8%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
-
-## Arapiraca: perguntas que o gestor faz
+## Arapiraca: para aprofundar: perguntas que o gestor faz
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Arapiraca recebeu do VAAR?**
 R$ 9,9 mi de 2023 a 2026 (2023: R$ 3,4 mi · 2024: R$ 6,5 mi · 2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
@@ -341,7 +345,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Rio L
 Nas telas de Arapiraca: [Início](https://edutrilha.com.br/observatorio/municipio/2700300), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700300/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2700300/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700300/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700300/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700300/financiamento).
 
 
-## Arapiraca: o que não se sabe
+## Arapiraca: para aprofundar: o que não se sabe
 - Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
 
 ## Arapiraca: como ler o bloco de cada escola
@@ -1233,19 +1237,25 @@ Escolas que já foram da rede municipal de Arapiraca e não aparecem no Censo de
 
 ## Arapiraca: de onde vêm os números desta ficha
 Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
-- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
-- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
 - **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
 - **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
-- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
 - **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
 - **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
-- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
-- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
-- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
 - **PNCP, Portal Nacional de Contratações Públicas:** quem produz o dado: A prefeitura, que publica as suas compras e o resultado no portal federal. De onde o EduTrilha tirou: PNCP, consulta de contratações e resultados.
 - **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
 - **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
@@ -1257,11 +1267,5 @@ Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: 
 - **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
 - **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
 - **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
-- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
-- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
-- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
-- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
 - **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

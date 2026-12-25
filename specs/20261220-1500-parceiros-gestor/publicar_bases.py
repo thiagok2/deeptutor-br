@@ -16,10 +16,9 @@ import shutil
 import sys
 from pathlib import Path
 
-import yaml
-
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from preparar_busca import preparar  # noqa: E402
+from manifesto import carregar  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parents[2]
 GESTOR = RAIZ / "conhecimento" / "gestor"
@@ -67,7 +66,7 @@ def indice_do_parceiro(texto: str, parceiro: str) -> str:
 
 def main() -> int:
     saida = Path(sys.argv[1]) if len(sys.argv) > 1 else RAIZ / "build" / "gestor"
-    manifesto = yaml.safe_load((GESTOR / "bases.yaml").read_text(encoding="utf-8"))
+    manifesto = carregar()  # com os parceiros leves expandidos (spec 20261225-1630)
     bases, parceiros = manifesto["bases"], manifesto["parceiros"]
     if saida.exists():
         shutil.rmtree(saida)

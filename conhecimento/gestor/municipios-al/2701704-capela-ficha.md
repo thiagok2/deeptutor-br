@@ -1,58 +1,19 @@
 # Capela (AL): ficha da rede municipal
 Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
-## Capela: como está a rede, em poucas linhas
+## Capela: Início: como está a rede, em poucas linhas
 - **Capela, em uma frase:** Ideb dos anos iniciais abaixo da mediana do estado (5,8); subiu desde 2019; VAAR por aluno abaixo da mediana; deixou de receber R$ 1,2 mi a R$ 1,5 mi do VAAR em 2025 e 2026 (estimativa do EduTrilha; a conta está em 'deficiências'). A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 558 mil a R$ 692 mil por ano).
 - **Capela, rede:** 3.810 matrículas na rede municipal (Censo Escolar 2025); 2.403 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 15.032 habitantes (Censo 2022).
 - **Onde Capela se destaca entre as 102 redes municipais do estado:** crianças de 4 e 5 anos na pré-escola, 100% (18º de 102); tempo integral nos anos iniciais, 64% (18º de 102).
 - **Onde Capela mais precisa avançar:** distorção idade-série no fundamental (89º de 102); aprendizado adequado no 9º ano (85º de 102); mudança do Ideb anos iniciais, 2019 a 2025 (82º de 101). Lista completa em 'deficiências'.
-
-## Capela: onde ver no Observatório EduTrilha
+- **Capela, PDDE nas escolas municipais em 2025:** R$ 292 mil pagos a 16 de 16 escolas; R$ 3 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Capela, parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** 2024: 67,6% · 2025: 62,2%. Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
 - **Telas de Capela no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2701704), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701704/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701704/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701704/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701704/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701704/financiamento).
 
-## Capela: deficiências: onde a rede está atrás
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Capela, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,2 mi a R$ 1,5 mi (R$ 568 por aluno; a 28ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 1,2 milhão e R$ 1,5 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701704/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
-- **Capela, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
-- **Capela, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
-  - Distorção idade-série no fundamental: 13,5%, 89º de 102; mediana 8,6%.
-  - Aprendizado adequado no 9º ano: 17%, 85º de 102; mediana 24%.
-  - Mudança do Ideb anos iniciais, 2019 a 2025: +0,6, 82º de 101; mediana +1,1.
-  - Aprendizado adequado no 5º ano: 45%, 79º de 102; mediana 54%.
-  - Ideb anos finais: 4,6, 76º de 101; mediana 5,0.
-  - Ideb anos iniciais: 5,8, 73º de 102; mediana 6,2.
-  - Aulas com formação adequada, anos finais: 46%, 63º de 102; mediana 50%.
-  - Crianças de 0 a 3 anos na creche: 42%, 62º de 102; mediana 46%.
-  - Alunos alfabetizados no 2º ano: 64%, 61º de 102; mediana 70%.
-  - VAAR por aluno, 2025 e 2026: R$ 1.316, 59º de 102; mediana R$ 1.394.
-  - Mudança do Ideb anos finais, 2019 a 2025: +0,6, 57º de 100; mediana +0,7.
-
-## Capela: o que a rede já ganhou com o resultado
-- **Capela, recebeu do VAAR de 2023 a 2026:** R$ 3,2 mi (valores do FNDE; 2026 é o previsto).
-- **Capela, recebeu em 2025 e 2026:** R$ 3,2 mi; por aluno, R$ 1.316.
-- **Capela, por ano, isso é 2,9% do gasto com educação de 2025.**
-- **Capela, partes do VAAR em 2026:** aprendizagem recebida, permanência não recebida.
-
-## Capela: o VAAR ano a ano
-- **Capela, VAAR em 2025:** entrou R$ 1,9 mi (FNDE).
-- **Capela, VAAR em 2026:** entrou R$ 1,2 mi (previsto pelo FNDE); deixou de entrar R$ 1,2 mi a R$ 1,5 mi (estimativa).
-- **Capela, VAAR em 2027:** deve entrar R$ 873 mil a R$ 1,1 mi (estimativa).
-- **Capela, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,17 no indicador do Inep.
-- **Capela, VAAR de 2026, condições:** recebeu por um resultado (só a aprendizagem); aprendizagem subiu 0,20 no indicador do Inep.
-- **Capela, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,03 no indicador do Inep.
-- **Capela, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
-
-## Capela: o que aconteceu de 2019 a 2025
+## Capela: 1.1 Como está o Ideb: a rede ao longo do tempo
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2701704/plano#ideb).
 - **Capela, Ideb dos anos iniciais:** 2019: 5,2 · 2021: 5,2 · 2023: 5,6 · 2025: 5,8. De 2019 a 2025, +0,6 ponto; a mediana das redes do estado mudou +1,1.
 - **Capela, Ideb dos anos finais:** 2019: 4,0 · 2021: 3,9 · 2023: 4,6 · 2025: 4,6. De 2019 a 2025, +0,6 ponto; a mediana das redes do estado mudou +0,7.
-- **Capela, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 40% / 37% · 2021: 39% / 35% · 2023: 48% / 39% · 2025: 51% / 40%.
-- **Capela, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 20% / 6% · 2021: 18% / 4% · 2023: 33% / 11% · 2025: 26% / 8%.
-- **Capela, VAAR recebido (FNDE; 2026 é o previsto):** 2025: R$ 1,9 mi · 2026: R$ 1,2 mi.
-- **Capela, VAAR que deixou de entrar (estimativa pela regra):** 2026: R$ 1,2 mi a R$ 1,5 mi.
-- **Capela, gasto com educação por aluno, em reais de 2025:** R$ 7.655 em 2019 e R$ 14.519 em 2025 (+90% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Capela, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 5.408 em 2019 e R$ 7.990 em 2025 (+48%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-
-## Capela: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Capela, matrículas na rede municipal:** 2019: 4.589 · 2020: 4.216 · 2021: 3.808 · 2022: 3.551 · 2023: 5.146 · 2024: 3.830 · 2025: 3.810.
 - **Capela, matrículas nos anos iniciais (rede municipal):** 2019: 1.383 · 2020: 1.332 · 2021: 1.269 · 2022: 1.147 · 2023: 1.126 · 2024: 1.008 · 2025: 1.022.
@@ -70,7 +31,40 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Capela, escolas da rede municipal:** 2019: 19 · 2020: 18 · 2021: 18 · 2022: 17 · 2023: 16 · 2024: 16 · 2025: 16.
 - **Capela, turmas da rede municipal:** 2019: 192 · 2020: 174 · 2021: 162 · 2022: 156 · 2023: 205 · 2024: 170 · 2025: 173.
 
-## Capela: Saeb da rede: aprendizado e participação
+## Capela: 1.2 Como está o Ideb: as escolas da rede
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2701704/plano#ideb).
+- **Capela, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 1 de 7 (14%). Subiram desde 2023: 3 de 5.
+- **Capela, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 4 (0%). Subiram desde 2023: 3 de 3.
+
+Escolas de Capela pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
+- **Capela, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Dr Abdon de Paula Gomes (5º ano matemática, faltam 0,4). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701704/plano) mostra as escolas por grupo.
+- **Capela, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 3 escolas. Escola Municipal de Educacao Basica Dr Abdon de Paula Gomes (9º ano matemática, faltam 2,0); Escola Mul de Educacao Basica Joao de Deus (9º ano matemática, faltam 3,8); Escola Municipal de Educacao Basica Bartolomeu Ferreira de Melo (9º ano português, faltam 4,0).
+- **Capela, no caminho** (entre 5 e 25 pontos abaixo do adequado): 6 escolas. Escola Mul de Educacao Basica Joao de Deus (5º ano português, faltam 7,8); Escola Municipal de Educacao Basica Antonio Moreira (5º ano matemática, faltam 10,2); Escola Municipal de Educacao Basica Governador Geraldo Medeiros de Melo (5º ano matemática, faltam 10,3); Escola Municipal de Educacao Basica Bartolomeu Ferreira de Melo (5º ano português, faltam 10,9); Escola Municipal de Educacao Basica Dr Abdon de Paula Gomes (9º ano português, faltam 21,0); Escola Mul e Ed Basica Porfirio Moreira S Neto (5º ano português, faltam 23,4).
+- **Capela, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Educacao Basica Bartolomeu Ferreira de Melo (5º ano matemática, faltam 32,0; 9º ano matemática, faltam 61,9); Escola Mul e Ed Basica Porfirio Moreira S Neto (5º ano matemática, faltam 32,2); Escola Mul de Educacao Basica Joao de Deus (9º ano português, faltam 33,1; 5º ano matemática, faltam 36,6); Escola Mul de Educ Basica Cicero Cabral Toledo (9º ano português, faltam 39,4; 9º ano matemática, faltam 65,1).
+- **Capela, já no adequado** (média no adequado ou acima): 4 escolas. Esc Mul de Educ Bas Maria Stela Cabral de Almeida (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Antonio Moreira (5º ano português); Escola Municipal de Educacao Basica Dr Abdon de Paula Gomes (5º ano português); Escola Municipal de Educacao Basica Governador Geraldo Medeiros de Melo (5º ano português).
+- **Capela, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701704/plano) mostra as escolas por grupo.
+
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
+
+## Capela: 2.1 O que ajuda a explicar o Ideb: aprendizado
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2701704/plano#explica).
+- **Capela, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,2 mi a R$ 1,5 mi (R$ 568 por aluno; a 28ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 1,2 milhão e R$ 1,5 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701704/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Capela, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
+- **Capela, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Distorção idade-série no fundamental: 13,5%, 89º de 102; mediana 8,6%.
+  - Aprendizado adequado no 9º ano: 17%, 85º de 102; mediana 24%.
+  - Mudança do Ideb anos iniciais, 2019 a 2025: +0,6, 82º de 101; mediana +1,1.
+  - Aprendizado adequado no 5º ano: 45%, 79º de 102; mediana 54%.
+  - Ideb anos finais: 4,6, 76º de 101; mediana 5,0.
+  - Ideb anos iniciais: 5,8, 73º de 102; mediana 6,2.
+  - Aulas com formação adequada, anos finais: 46%, 63º de 102; mediana 50%.
+  - Crianças de 0 a 3 anos na creche: 42%, 62º de 102; mediana 46%.
+  - Alunos alfabetizados no 2º ano: 64%, 61º de 102; mediana 70%.
+  - VAAR por aluno, 2025 e 2026: R$ 1.316, 59º de 102; mediana R$ 1.394.
+  - Mudança do Ideb anos finais, 2019 a 2025: +0,6, 57º de 100; mediana +0,7.
+- **Capela, aprendizado adequado no 5º ano (Saeb, % dos alunos, por componente):** 2019: português 40%, matemática 37% · 2021: português 39%, matemática 35% · 2023: português 48%, matemática 39% · 2025: português 51%, matemática 40%.
+- **Capela, aprendizado adequado no 9º ano (Saeb, % dos alunos, por componente):** 2019: português 20%, matemática 6% · 2021: português 18%, matemática 4% · 2023: português 33%, matemática 11% · 2025: português 26%, matemática 8%.
 - **Capela, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 40% · 2021: 39% · 2023: 48% · 2025: 51%.
 - **Capela, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 37% · 2021: 34% · 2023: 39% · 2025: 40%.
 - **Capela, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 20% · 2021: 18% · 2023: 33% · 2025: 26%.
@@ -81,27 +75,54 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - 9º ano: 2019: 98,3% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 87,3% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 92,1% dos alunos, 1 de 4 escolas abaixo de 80% · 2025: 98,3% dos alunos, 0 de 4 escolas abaixo de 80%.
   - ensino médio: 2019: 96,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 87,8% dos alunos, 1 de 2 escolas abaixo de 80% · 2023: 98,4% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 2 escolas abaixo de 80%.
 
-## Capela: professores por vínculo e taxas de transição
+## Capela: 2.2 O que ajuda a explicar o Ideb: aprovação e fluxo
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2701704/plano#explica).
+- **Capela, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 91,8%, repetência 7,2%, evasão 0,6%, migração para a EJA 0,4% (em 2018 para 2019: promoção 88,1%, repetência 9,6%, evasão 1,6%, migração para a EJA 0,7%).
+  - anos finais: 2021 para 2022: promoção 86,0%, repetência 5,3%, evasão 6,4%, migração para a EJA 2,3% (em 2018 para 2019: promoção 73,2%, repetência 15,7%, evasão 6,0%, migração para a EJA 5,1%).
+  - ensino médio: 2021 para 2022: promoção 87,4%, repetência 2,8%, evasão 7,5%, migração para a EJA 2,3% (em 2018 para 2019: promoção 83,3%, repetência 3,2%, evasão 11,4%, migração para a EJA 2,1%).
+
+## Capela: 2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2701704/plano#explica).
 - **Capela, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
   - toda a educação básica: 2019: efetivos 48%, temporários 51% · 2020: efetivos 52%, temporários 48% · 2021: efetivos 52%, temporários 48% · 2022: efetivos 53%, temporários 47% · 2023: efetivos 48%, temporários 51% · 2024: efetivos 41%, temporários 59% · 2025: efetivos 36%, temporários 63%.
   - creche: 2019: efetivos 47%, temporários 53% · 2020: efetivos 40%, temporários 60% · 2021: efetivos 50%, temporários 50% · 2022: efetivos 44%, temporários 56% · 2023: efetivos 45%, temporários 55% · 2024: efetivos 30%, temporários 70% · 2025: efetivos 28%, temporários 72%.
   - pré-escola: 2019: efetivos 63%, temporários 37% · 2020: efetivos 65%, temporários 35% · 2021: efetivos 48%, temporários 52% · 2022: efetivos 67%, temporários 33% · 2023: efetivos 47%, temporários 53% · 2024: efetivos 52%, temporários 48% · 2025: efetivos 32%, temporários 68%.
   - anos iniciais: 2019: efetivos 55%, temporários 43% · 2020: efetivos 56%, temporários 44% · 2021: efetivos 54%, temporários 46% · 2022: efetivos 53%, temporários 47% · 2023: efetivos 44%, temporários 56% · 2024: efetivos 29%, temporários 71% · 2025: efetivos 30%, temporários 70%.
   - anos finais: 2019: efetivos 59%, temporários 41% · 2020: efetivos 66%, temporários 34% · 2021: efetivos 64%, temporários 36% · 2022: efetivos 61%, temporários 39% · 2023: efetivos 59%, temporários 41% · 2024: efetivos 60%, temporários 40% · 2025: efetivos 60%, temporários 40%.
-- **Capela, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
-  - anos iniciais: 2021 para 2022: promoção 91,8%, repetência 7,2%, evasão 0,6%, migração para a EJA 0,4% (em 2018 para 2019: promoção 88,1%, repetência 9,6%, evasão 1,6%, migração para a EJA 0,7%).
-  - anos finais: 2021 para 2022: promoção 86,0%, repetência 5,3%, evasão 6,4%, migração para a EJA 2,3% (em 2018 para 2019: promoção 73,2%, repetência 15,7%, evasão 6,0%, migração para a EJA 5,1%).
-  - ensino médio: 2021 para 2022: promoção 87,4%, repetência 2,8%, evasão 7,5%, migração para a EJA 2,3% (em 2018 para 2019: promoção 83,3%, repetência 3,2%, evasão 11,4%, migração para a EJA 2,1%).
-
-## Capela: diretor e questionários do Saeb
 - **Capela, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
   - Escolas com diretor há menos de 2 anos na escola: 2019: 40% (10 respostas) · 2021: 29% (7 respostas) · 2023: 11% (9 respostas) · 2025: 0% (8 respostas).
   - Escolas com Conselho Escolar: 2019: 100% (11 respostas) · 2021: 100% (10 respostas) · 2023: 100% (9 respostas) · 2025: 100% (8 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (11 respostas) · 2021: 0% (9 respostas) · 2023: 0% (9 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 74% (23 respostas) · 2021: 60% (25 respostas) · 2023: 81% (21 respostas) · 2025: 87% (15 respostas).
   - Professores há menos de 3 anos na escola: 2019: 39% (23 respostas) · 2021: 32% (25 respostas) · 2025: 7% (15 respostas).
+- **Capela, dinheiro**
+  - Gasto por aluno na creche (2025): R$ 12.213; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 7.917; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 23.281; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com educação, % do PIB do município (2023): 12,7%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
+- **Capela, professores**
+  - Salário médio de professor, 40 horas (2025): R$ 4.229; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Formação adequada, educação infantil (2025): 72,9%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
+  - Professores sem curso superior, anos iniciais (2025): 13,9%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
+- **Capela, trajetória dos alunos**
+  - Distorção idade-série, anos iniciais (2025): 8,5%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Distorção idade-série, anos finais (2025): 19,0%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Participação na avaliação da alfabetização (2025): 97,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
+  - Crianças de 6 a 14 anos na escola (2022): 97,0%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos na escola (2022): 82,5%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos no ensino médio (2022): 49,1%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
+- **Capela, o município**
+  - Renda por pessoa, mediana (2022): R$ 571; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
+  - PIB por habitante (2023): R$ 16.675; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
+  - Adultos com curso superior (2022): 8,2%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Adultos sem o fundamental completo (2022): 59,0%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Domicílios com internet (2022): 79,6%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Frequência escolar acompanhada no Bolsa Família (2026): 96,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
+  - População rural (2022): 20,4%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
-## Capela: dinheiro da educação: quanto entra e onde vai
+## Capela: 3.1 O impacto no dinheiro: dinheiro que depende do resultado
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2701704/plano#dinheiro).
 - **Capela, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
   - Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 1,9 mi em 2025, cerca de 4 de cada 100 reais do Fundeb que ela teve no ano. É gasto como o resto do Fundeb: só na educação básica da rede.
   - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 3,1 mi em 2027 (estimativa, com o índice ainda preliminar), ou 31 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
@@ -115,15 +136,38 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Capela, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 1,5 mi (empenhada: R$ 56,8 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 289 mil para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
 - **Capela, receitas, o que temos e o que falta:** Do total de referência, 100% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios). Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 45,3 mi; salário-educação, R$ 2,9 mi; programas do FNDE, R$ 745 mil; Estado, R$ 536 mil; rendimentos de aplicação, R$ 999 mil. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 59,1 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 57,6 mi). A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: saldos de anos anteriores (a prefeitura não separou por fonte o dinheiro em caixa na matriz enviada ao Tesouro), o que foi pago em cada contrato.
 - **Capela, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
-- **Capela, gasto com educação por aluno (2025):** R$ 14.519 (total R$ 55,3 mi); mediana do estado R$ 13.677.
+- **Capela, recebeu do VAAR de 2023 a 2026:** R$ 3,2 mi (valores do FNDE; 2026 é o previsto).
+- **Capela, recebeu em 2025 e 2026:** R$ 3,2 mi; por aluno, R$ 1.316.
+- **Capela, por ano, isso é 2,9% do gasto com educação de 2025.**
+- **Capela, partes do VAAR em 2026:** aprendizagem recebida, permanência não recebida.
+- **Capela, VAAR por aluno, 2025 e 2026:** R$ 1.316; mediana do estado R$ 1.394.
+- **Capela, VAAR em 2025:** entrou R$ 1,9 mi (FNDE).
+- **Capela, VAAR em 2026:** entrou R$ 1,2 mi (previsto pelo FNDE); deixou de entrar R$ 1,2 mi a R$ 1,5 mi (estimativa).
+- **Capela, VAAR em 2027:** deve entrar R$ 873 mil a R$ 1,1 mi (estimativa).
+- **Capela, VAAR recebido (FNDE; 2026 é o previsto):** 2025: R$ 1,9 mi · 2026: R$ 1,2 mi.
+- **Capela, VAAR que deixou de entrar (estimativa pela regra):** 2026: R$ 1,2 mi a R$ 1,5 mi.
+
+## Capela: 3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2701704/plano#dinheiro).
+- **Capela, PDDE nas escolas municipais em 2025:** R$ 292 mil pagos a 16 de 16 escolas; R$ 3 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Capela, escolas com pendência no PDDE em 2025: mandato do dirigente do caixa escolar vencido (1):** Escola Municipal De Educacao Basica Governador Geraldo Medeiros De Melo. Juntas receberam R$ 20 mil de R$ 23 mil previstos.
+- **Capela, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
+  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
+  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
+  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
+  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
+  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
+  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
+  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
+  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
+
+## Capela: 3.3 O impacto no dinheiro: quanto entra
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2701704/plano#dinheiro).
 - **Capela, Fundeb por aluno (2025):** R$ 11.878 (total R$ 45,3 mi); mediana do estado R$ 11.716.
 - **Capela, receita corrente por habitante (2025):** R$ 7.990 (total R$ 120,1 mi); mediana do estado R$ 8.447.
-- **Capela, VAAR por aluno, 2025 e 2026:** R$ 1.316; mediana do estado R$ 1.394.
 - **Capela, Fundeb como parte da receita corrente da prefeitura (2025):** 38%. É quanto a educação pesa no caixa do município.
 - **Capela, repasses do FNDE por aluno (2025):** R$ 753 (merenda, transporte, salário-educação).
-- **Capela, aplicado em educação, % dos impostos (2025):** 25,5%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Capela, Fundeb pago aos profissionais (2025):** 74,1%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Capela, Fundeb que sobrou no ano (2025):** 0,4%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Capela, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 5.408 em 2019 e R$ 7.990 em 2025 (+48%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Capela, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2701704/financiamento#secao-receita_msc).
 - **Capela, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 18,2 mi · 2022: R$ 19,0 mi · 2023: R$ 18,1 mi · 2024: R$ 24,5 mi · 2025: R$ 24,5 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -138,6 +182,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 248 mil · 2022: R$ 261 mil · 2023: R$ 234 mil · 2024: R$ 221 mil · 2025: R$ 289 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 1.920 · 2022: R$ 2.160 · 2023: R$ 1.980 · 2024: R$ 660 · 2025: R$ 3.180; a conferir: 2025, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Capela, Fundeb que entrou em 2025:** R$ 45,3 mi (R$ 24,5 mi da cota do município mais R$ 20,8 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Capela, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+
+## Capela: 3.4 O impacto no dinheiro: onde vai
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2701704/plano#dinheiro).
+- **Capela, gasto com educação por aluno (2025):** R$ 14.519 (total R$ 55,3 mi); mediana do estado R$ 13.677.
+- **Capela, gasto com educação por aluno, em reais de 2025:** R$ 7.655 em 2019 e R$ 14.519 em 2025 (+90% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Capela, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 21,6 mi · 2022: R$ 24,8 mi · 2023: R$ 28,0 mi · 2024: R$ 34,1 mi · 2025: R$ 45,0 mi.
   - Gasto com pré-escola: 2021: R$ 898 mil · 2022: R$ 1,6 mi · 2023: R$ 707 mil · 2024: R$ 1,5 mi · 2025: R$ 3,4 mi.
@@ -169,20 +219,28 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Parte da despesa com educação que paga pessoas: 2024: 67,6% · 2025: 62,2%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2024: 11,1% · 2025: 6,6%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.893 · 2022: R$ 8.681 · 2023: R$ 6.192 · 2024: R$ 10.840 · 2025: R$ 14.519.
-- **Capela, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
 - **Capela, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 611 mil e a rede declarou R$ 586 mil: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 534 mil e a rede declarou R$ 733 mil: R$ 199 mil saíram do caixa da prefeitura (27%); 2023, a União mandou R$ 576 mil e a rede declarou R$ 539 mil: a rede declarou menos do que a União mandou (a conferir); 2024, a União mandou R$ 798 mil e a rede declarou R$ 606 mil: a rede declarou menos do que a União mandou (a conferir); 2025, a União mandou R$ 649 mil e a rede declarou R$ 489 mil: a rede declarou menos do que a União mandou (a conferir).
 - **Capela, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 94 mil e a rede declarou R$ 98 mil: R$ 4 mil saíram do caixa da prefeitura (4%); 2022, a União mandou R$ 99 mil e a rede declarou R$ 127 mil: R$ 28 mil saíram do caixa da prefeitura (22%); 2023, a União mandou R$ 69 mil e a rede declarou R$ 385 mil: R$ 316 mil saíram do caixa da prefeitura (82%); 2024, a União mandou R$ 54 mil e a rede declarou R$ 379 mil: R$ 326 mil saíram do caixa da prefeitura (86%); 2025, a União mandou R$ 78 mil e a rede declarou R$ 301 mil: R$ 222 mil saíram do caixa da prefeitura (74%).
 - **Capela, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
-## Capela: quanto pode entrar a mais por ano (Governança estadual)
+## Capela: 3.5 O impacto no dinheiro: as regras
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2701704/plano#dinheiro).
+- **Capela, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,17 no indicador do Inep.
+- **Capela, VAAR de 2026, condições:** recebeu por um resultado (só a aprendizagem); aprendizagem subiu 0,20 no indicador do Inep.
+- **Capela, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,03 no indicador do Inep.
+- **Capela, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
+- **Capela, aplicado em educação, % dos impostos (2025):** 25,5%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Capela, Fundeb pago aos profissionais (2025):** 74,1%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Capela, Fundeb que sobrou no ano (2025):** 0,4%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+
+## Capela: 3.6 O impacto no dinheiro: quanto dá para ganhar
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2701704/plano#dinheiro).
 - **Capela, quanto pode entrar a mais por ano:** cerca de R$ 1,1 mi, 2,0% do que a rede gastou com educação em 2025. Partes: VAAR R$ 682 mil; ICMS, se a nota chegar à média, R$ 422 mil; PDDE travado R$ 3 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,459, abaixo da média de 0,519; 1 escola com pendência no PDDE. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
 - **Capela, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,459 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 422 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Capela, saldo do resultado no mapa da Governança estadual:** ganha R$ 477 mil por ano (+0,9% do gasto com educação, faixa "ganha até 2%"). A conta soma o VAAR por ano (ganha R$ 899 mil: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Capela, PDDE travado nas escolas em 2025:** 1 de 16 escolas com pendência; R$ 3 mil previstos que não entraram. A lista das escolas e o que fazer estão na seção do PDDE desta ficha.
 - **Capela, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
-
-## Capela: oportunidades: o que faz entrar mais dinheiro
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **Capela, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 870 mil e R$ 1,1 milhão do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
 - **Capela, VAAR: aprendizado dos alunos mais vulneráveis (R$ 10 mil a R$ 11 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram cerca de R$ 10 mil por ano: a regra do VAAR paga mais quando quem está atrás avança.
 - **Capela, VAAR: mais alunos no aprendizado adequado (R$ 14 mil a R$ 15 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram entre R$ 10 mil e R$ 20 mil por ano: cerca de R$ 621 por aluno que chega lá.
@@ -192,8 +250,6 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Capela, ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 70 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano.
 - **Capela, Fundeb: vagas de creche (R$ 558 mil a R$ 692 mil por ano).** Para atender metade das crianças de 0 a 3 anos, faltam cerca de 74 vagas (população do Censo 2022). Cada vaga traz de R$ 7.538 (parcial) a R$ 9.347 (integral) por ano do Fundeb: entre R$ 560 mil e R$ 690 mil por ano. É receita, não sobra: a vaga também tem custo.
 - **Capela, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
-
-## Capela: onde o esforço rende mais (reais por ano para cada aluno alcançado)
 Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701704/plano) (botão de informação de cada alavanca).
 
 1. **Capela, VAAR: reduzir o abandono:** R$ 1.420 por ano para cada aluno que deixa de abandonar a escola; 7 alunos a alcançar; todos: R$ 10 mil por ano.
@@ -201,34 +257,8 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 3. **Capela, VAAR: mais alunos no aprendizado adequado:** R$ 621 por ano para cada aluno que chega ao adequado; 24 alunos a alcançar; todos: R$ 14 mil a R$ 15 mil por ano.
 4. **Capela, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 452 por ano para cada aluno vulnerável que chega ao adequado; 24 alunos a alcançar; todos: R$ 10 mil a R$ 11 mil por ano.
 
-## Capela: escolas da rede: por onde começar
-- **Capela, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 1 de 7 (14%). Subiram desde 2023: 3 de 5.
-- **Capela, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 4 (0%). Subiram desde 2023: 3 de 3.
-
-Escolas de Capela pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Capela, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Dr Abdon de Paula Gomes (5º ano matemática, faltam 0,4). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701704/plano) mostra as escolas por grupo.
-- **Capela, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 3 escolas. Escola Municipal de Educacao Basica Dr Abdon de Paula Gomes (9º ano matemática, faltam 2,0); Escola Mul de Educacao Basica Joao de Deus (9º ano matemática, faltam 3,8); Escola Municipal de Educacao Basica Bartolomeu Ferreira de Melo (9º ano português, faltam 4,0).
-- **Capela, no caminho** (entre 5 e 25 pontos abaixo do adequado): 6 escolas. Escola Mul de Educacao Basica Joao de Deus (5º ano português, faltam 7,8); Escola Municipal de Educacao Basica Antonio Moreira (5º ano matemática, faltam 10,2); Escola Municipal de Educacao Basica Governador Geraldo Medeiros de Melo (5º ano matemática, faltam 10,3); Escola Municipal de Educacao Basica Bartolomeu Ferreira de Melo (5º ano português, faltam 10,9); Escola Municipal de Educacao Basica Dr Abdon de Paula Gomes (9º ano português, faltam 21,0); Escola Mul e Ed Basica Porfirio Moreira S Neto (5º ano português, faltam 23,4).
-- **Capela, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Educacao Basica Bartolomeu Ferreira de Melo (5º ano matemática, faltam 32,0; 9º ano matemática, faltam 61,9); Escola Mul e Ed Basica Porfirio Moreira S Neto (5º ano matemática, faltam 32,2); Escola Mul de Educacao Basica Joao de Deus (9º ano português, faltam 33,1; 5º ano matemática, faltam 36,6); Escola Mul de Educ Basica Cicero Cabral Toledo (9º ano português, faltam 39,4; 9º ano matemática, faltam 65,1).
-- **Capela, já no adequado** (média no adequado ou acima): 4 escolas. Esc Mul de Educ Bas Maria Stela Cabral de Almeida (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Antonio Moreira (5º ano português); Escola Municipal de Educacao Basica Dr Abdon de Paula Gomes (5º ano português); Escola Municipal de Educacao Basica Governador Geraldo Medeiros de Melo (5º ano português).
-- **Capela, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701704/plano) mostra as escolas por grupo.
-
-O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
-
-## Capela: PDDE nas escolas da rede
-- **Capela, PDDE nas escolas municipais em 2025:** R$ 292 mil pagos a 16 de 16 escolas; R$ 3 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-- **Capela, escolas com pendência no PDDE em 2025: mandato do dirigente do caixa escolar vencido (1):** Escola Municipal De Educacao Basica Governador Geraldo Medeiros De Melo. Juntas receberam R$ 20 mil de R$ 23 mil previstos.
-- **Capela, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
-  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
-  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
-  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
-  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
-  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
-  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
-  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
-  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
-
-## Capela: o que a prefeitura compra em educação
+## Capela: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2701704/plano#agindo).
 - **Capela, compras de educação publicadas, de 2024 a 2025:** 6 compras, R$ 946 mil no total. Fonte: [PNCP, Portal Nacional de Contratações Públicas](https://pncp.gov.br/), onde a prefeitura publica as compras; a lista completa está no [Panorama da rede, O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2701704/plano#agindo).
   - Por tipo: sistema de ensino, apostila e livro, R$ 946 mil (6 compras).
 - **Capela, maiores compras de educação:**
@@ -240,7 +270,7 @@ O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb,
   - 2024, sistema de ensino, apostila e livro: R$ 662, pregão - eletrônico, fornecedor TEIXEIRA DE ARRUDA LTDA. Aquisição de insumos de expediente e didáticos.
 - **Capela, cuidado ao ler as compras:** Valor homologado ou contratado, não o que foi pago. PNCP: todas as prefeituras, de 2023 em diante (antes de 2024 a publicação não era obrigatória, então faltam compras). Maceió também pelo portal da prefeitura, desde 2019. Pessoa física aparece sem nome. Por aluno: o valor dividido pelas matrículas da rede municipal. Compra é o que foi contratado; não diz se o material chegou nem se foi usado.
 
-## Capela: com quem aprender (perfil parecido, resultado melhor)
+## Capela: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Capela que estão à frente de Capela em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
 - **Capela, com quem aprender em distorção idade-série no fundamental** (Capela: 13,5%): Jacaré dos Homens está à frente, com 0,1% (1.004 alunos no VAAR, renda domiciliar média por pessoa R$ 725); Pão de Açúcar está à frente, com 2,7% (3.743 alunos no VAAR, renda domiciliar média por pessoa R$ 738).
@@ -248,7 +278,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Capela que estão �
 - **Capela, com quem aprender em mudança do Ideb anos iniciais, 2019 a 2025** (Capela: +0,6): Traipu está à frente, com +2,5 (3.626 alunos no VAAR, renda domiciliar média por pessoa R$ 600); Porto Real do Colégio está à frente, com +2,3 (2.455 alunos no VAAR, renda domiciliar média por pessoa R$ 571).
 - **Capela, com quem aprender em aprendizado adequado no 5º ano** (Capela: 45%): Anadia está à frente, com 81% (2.188 alunos no VAAR, renda domiciliar média por pessoa R$ 686); Porto Real do Colégio está à frente, com 80% (2.455 alunos no VAAR, renda domiciliar média por pessoa R$ 571).
 
-## Capela: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+## Capela: para aprofundar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Capela, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Capela, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2701704/2703304) põe as redes lado a lado.
 
 - **Inhapi, comparada com Capela** (3.276 alunos contados no VAAR; Capela tem 2.403): Ideb anos iniciais 6,6 (Capela: 5,8); Ideb anos finais 4,6 (Capela: 4,6); aprendizado adequado no 5º ano 64% (Capela: 45%); alunos alfabetizados no 2º ano 74% (Capela: 64%); gasto com educação por aluno R$ 15.893 (Capela: R$ 14.519); VAAR por aluno, 2025 e 2026 R$ 982 (Capela: R$ 1.316); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 706 (Capela: R$ 568). Lado a lado no Observatório: [Capela e Inhapi](https://edutrilha.com.br/observatorio/comparar/2701704/2703304).
@@ -256,7 +286,7 @@ Redes de Alagoas com população parecida com a de Capela, lado a lado. Parecida
 - **Estrela de Alagoas, comparada com Capela** (2.131 alunos contados no VAAR; Capela tem 2.403): Ideb anos iniciais 5,6 (Capela: 5,8); Ideb anos finais 4,5 (Capela: 4,6); aprendizado adequado no 5º ano 40% (Capela: 45%); alunos alfabetizados no 2º ano 60% (Capela: 64%); gasto com educação por aluno R$ 11.316 (Capela: R$ 14.519); VAAR por aluno, 2025 e 2026 R$ 1.834 (Capela: R$ 1.316); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Capela: R$ 568). Lado a lado no Observatório: [Capela e Estrela de Alagoas](https://edutrilha.com.br/observatorio/comparar/2701704/2702553).
 - **Mediana das redes municipais do estado, para comparar com Capela:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
-## Capela: posição entre as redes municipais de Alagoas
+## Capela: para aprofundar: posição entre as redes municipais de Alagoas
 - **Capela, Ideb anos iniciais (2025):** 5,8; 73º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Capela, mudança do Ideb anos iniciais, 2019 a 2025:** +0,6; 82º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Capela, Ideb anos finais (2025):** 4,6; 76º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
@@ -279,38 +309,12 @@ Redes de Alagoas com população parecida com a de Capela, lado a lado. Parecida
 - **Capela, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 744; 34º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Capela, pessoas no CadÚnico:** 64%; 96º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
-## Capela: quem oferece a educação no município
+## Capela: para aprofundar: quem oferece a educação no município
 - **Capela, matrículas (2025):** 4.596 no município; rede municipal 83%, estadual 13%, federal 0%, privada 4%.
 - **Capela, escolas (2025):** 19 no município; rede municipal 84%, estadual 11%, federal 0%, privada 5%.
 - **Capela, professores (2025):** 247 no município; rede municipal 77%, estadual 13%, federal 0%, privada 10%.
 
-## Capela: outros indicadores (professores, trajetória dos alunos, o município)
-- **Capela, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 12.213; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno na pré-escola (2025): R$ 7.917; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno no fundamental (2025): R$ 23.281; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto com educação, % do PIB do município (2023): 12,7%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
-- **Capela, professores**
-  - Salário médio de professor, 40 horas (2025): R$ 4.229; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
-  - Formação adequada, educação infantil (2025): 72,9%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
-  - Professores sem curso superior, anos iniciais (2025): 13,9%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
-- **Capela, trajetória dos alunos**
-  - Distorção idade-série, anos iniciais (2025): 8,5%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Distorção idade-série, anos finais (2025): 19,0%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Participação na avaliação da alfabetização (2025): 97,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
-  - Crianças de 6 a 14 anos na escola (2022): 97,0%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos na escola (2022): 82,5%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos no ensino médio (2022): 49,1%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
-- **Capela, o município**
-  - Renda por pessoa, mediana (2022): R$ 571; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
-  - PIB por habitante (2023): R$ 16.675; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
-  - Adultos com curso superior (2022): 8,2%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Adultos sem o fundamental completo (2022): 59,0%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Domicílios com internet (2022): 79,6%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Frequência escolar acompanhada no Bolsa Família (2026): 96,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
-  - População rural (2022): 20,4%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
-
-## Capela: perguntas que o gestor faz
+## Capela: para aprofundar: perguntas que o gestor faz
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Capela recebeu do VAAR?**
 R$ 3,2 mi de 2023 a 2026 (2025: R$ 1,9 mi · 2026: R$ 1,2 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.316 por aluno: 59º lugar entre as 102 redes do estado (mediana R$ 1.394).
@@ -340,7 +344,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Inhap
 Nas telas de Capela: [Início](https://edutrilha.com.br/observatorio/municipio/2701704), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701704/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701704/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701704/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701704/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701704/financiamento).
 
 
-## Capela: o que não se sabe
+## Capela: para aprofundar: o que não se sabe
 - Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
 
 ## Capela: como ler o bloco de cada escola
@@ -514,19 +518,25 @@ Escolas que já foram da rede municipal de Capela e não aparecem no Censo de 20
 
 ## Capela: de onde vêm os números desta ficha
 Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
-- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
-- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
 - **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
 - **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
-- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
 - **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
 - **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
-- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
-- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
-- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
 - **PNCP, Portal Nacional de Contratações Públicas:** quem produz o dado: A prefeitura, que publica as suas compras e o resultado no portal federal. De onde o EduTrilha tirou: PNCP, consulta de contratações e resultados.
 - **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
 - **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
@@ -538,11 +548,5 @@ Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: 
 - **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
 - **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
 - **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
-- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
-- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
-- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
-- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
 - **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

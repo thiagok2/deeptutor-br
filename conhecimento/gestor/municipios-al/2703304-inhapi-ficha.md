@@ -1,54 +1,18 @@
 # Inhapi (AL): ficha da rede municipal
 Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
-## Inhapi: como está a rede, em poucas linhas
+## Inhapi: Início: como está a rede, em poucas linhas
 - **Inhapi, em uma frase:** Ideb dos anos iniciais acima da mediana do estado (6,6); subiu desde 2019; VAAR por aluno entre os mais baixos; deixou de receber R$ 2,0 mi a R$ 2,7 mi do VAAR em 2025 e 2026 (estimativa do EduTrilha; a conta está em 'deficiências'). A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 980 mil a R$ 1,2 mi por ano).
 - **Inhapi, rede:** 4.770 matrículas na rede municipal (Censo Escolar 2025); 3.276 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 15.167 habitantes (Censo 2022).
 - **Onde Inhapi mais precisa avançar:** aulas com formação adequada, anos finais (99º de 102); aulas com formação adequada, anos iniciais (82º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026 (78º de 102). Lista completa em 'deficiências'.
-
-## Inhapi: onde ver no Observatório EduTrilha
+- **Inhapi, PDDE nas escolas municipais em 2025:** R$ 808 mil pagos a 20 de 20 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Inhapi, parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** 2022: 46,0% · 2023: 53,9% · 2024: 60,0% · 2025: 59,2%. Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
 - **Telas de Inhapi no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2703304), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703304/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703304/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703304/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703304/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703304/financiamento).
 
-## Inhapi: deficiências: onde a rede está atrás
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Inhapi, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,0 mi a R$ 2,7 mi (R$ 706 por aluno; a 25ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 2,0 milhões e R$ 2,7 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 960 mil e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,4 milhão. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703304/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
-- **Inhapi, pré-escola, que é obrigatória:** 97% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
-- **Inhapi, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
-  - Aulas com formação adequada, anos finais: 24%, 99º de 102; mediana 50%.
-  - Aulas com formação adequada, anos iniciais: 58%, 82º de 102; mediana 72%.
-  - VAAR por aluno, 2025 e 2026: R$ 982, 77º de 102; mediana R$ 1.394.
-  - Ideb anos finais: 4,6, 76º de 101; mediana 5,0.
-  - Crianças de 0 a 3 anos na creche: 37%, 74º de 102; mediana 46%.
-  - Mudança do Ideb anos finais, 2019 a 2025: +0,6, 57º de 100; mediana +0,7.
-  - Aprendizado adequado no 9º ano: 22%, 57º de 102; mediana 24%.
-  - Distorção idade-série no fundamental: 8,6%, 52º de 102; mediana 8,6%.
-
-## Inhapi: o que a rede já ganhou com o resultado
-- **Inhapi, recebeu do VAAR de 2023 a 2026:** R$ 3,2 mi (valores do FNDE; 2026 é o previsto).
-- **Inhapi, recebeu em 2025 e 2026:** R$ 3,2 mi; por aluno, R$ 982.
-- **Inhapi, por ano, isso é 2,1% do gasto com educação de 2025.**
-- **Inhapi, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
-
-## Inhapi: o VAAR ano a ano
-- **Inhapi, VAAR em 2025:** entrou R$ 0 (FNDE); deixou de entrar R$ 2,0 mi a R$ 2,7 mi (estimativa).
-- **Inhapi, VAAR em 2026:** entrou R$ 3,2 mi (previsto pelo FNDE).
-- **Inhapi, VAAR em 2027:** deve entrar R$ 1,1 mi a R$ 1,5 mi (estimativa).
-- **Inhapi, VAAR de 2025, condições:** cumpriu as condições, mas não melhorou; aprendizagem caiu 0,11 no indicador do Inep.
-- **Inhapi, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,14 no indicador do Inep.
-- **Inhapi, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,69 no indicador do Inep.
-- **Inhapi, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
-
-## Inhapi: o que aconteceu de 2019 a 2025
+## Inhapi: 1.1 Como está o Ideb: a rede ao longo do tempo
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2703304/plano#ideb).
 - **Inhapi, Ideb dos anos iniciais:** 2019: 5,3 · 2021: 5,1 · 2023: 5,9 · 2025: 6,6. De 2019 a 2025, +1,3 ponto; a mediana das redes do estado mudou +1,1.
 - **Inhapi, Ideb dos anos finais:** 2019: 4,0 · 2021: 4,3 · 2023: 4,8 · 2025: 4,6. De 2019 a 2025, +0,6 ponto; a mediana das redes do estado mudou +0,7.
-- **Inhapi, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 42% / 32% · 2021: 29% / 27% · 2023: 50% / 53% · 2025: 62% / 66%.
-- **Inhapi, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 10% / 7% · 2021: 15% / 7% · 2023: 24% / 12% · 2025: 25% / 20%.
-- **Inhapi, VAAR recebido (FNDE; 2026 é o previsto):** 2025: R$ 0 · 2026: R$ 3,2 mi.
-- **Inhapi, VAAR que deixou de entrar (estimativa pela regra):** 2025: R$ 2,0 mi a R$ 2,7 mi.
-- **Inhapi, gasto com educação por aluno, em reais de 2025:** R$ 7.868 em 2019 e R$ 15.893 em 2025 (+102% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Inhapi, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.179 em 2019 e R$ 9.321 em 2025 (+123%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-
-## Inhapi: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Inhapi, matrículas na rede municipal:** 2019: 3.339 · 2020: 3.189 · 2021: 5.152 · 2022: 5.311 · 2023: 5.429 · 2024: 5.055 · 2025: 4.770.
 - **Inhapi, matrículas nos anos iniciais (rede municipal):** 2019: 1.744 · 2020: 1.629 · 2021: 1.546 · 2022: 1.462 · 2023: 1.406 · 2024: 1.413 · 2025: 1.449.
@@ -66,7 +30,36 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Inhapi, escolas da rede municipal:** 2019: 21 · 2020: 19 · 2021: 19 · 2022: 19 · 2023: 22 · 2024: 20 · 2025: 20.
 - **Inhapi, turmas da rede municipal:** 2019: 128 · 2020: 121 · 2021: 193 · 2022: 218 · 2023: 236 · 2024: 221 · 2025: 212.
 
-## Inhapi: Saeb da rede: aprendizado e participação
+## Inhapi: 1.2 Como está o Ideb: as escolas da rede
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2703304/plano#ideb).
+- **Inhapi, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 6 de 6 (100%). Subiram desde 2023: 4 de 5.
+- **Inhapi, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 5 (20%). Subiram desde 2023: 2 de 5.
+
+Escolas de Inhapi pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
+- **Inhapi, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Educacao Basica Senador Rui Palmeira (9º ano matemática, faltam 4,5).
+- **Inhapi, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Educacao Basica Professora Maria da Silva Brandao (9º ano português, faltam 16,5; 9º ano matemática, faltam 23,4); Escola Municipal de Educacao Basica Senador Rui Palmeira (9º ano português, faltam 24,1).
+- **Inhapi, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Escola Municipal de Educacao Basica Luiz Celso Malta Brandao (9º ano português, faltam 31,3; 9º ano matemática, faltam 39,6); Escola Municipal de Educacao Basica Nossa Senhora do Rosario (9º ano português, faltam 43,1; 9º ano matemática, faltam 62,9); Escola Municipal de Educacao Basica Urbano Malta Filho (9º ano matemática, faltam 67,2; 9º ano português, faltam 72,2).
+- **Inhapi, já no adequado** (média no adequado ou acima): 6 escolas. Escola Municipal de Educacao Basica Arnon de Melo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Luiz Celso Malta Brandao (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Nossa Senhora do Rosario (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Maria da Silva Brandao (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Senador Rui Palmeira (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Urbano Malta Filho (5º ano português; 5º ano matemática).
+- **Inhapi, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703304/plano) mostra as escolas por grupo.
+
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
+
+## Inhapi: 2.1 O que ajuda a explicar o Ideb: aprendizado
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2703304/plano#explica).
+- **Inhapi, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,0 mi a R$ 2,7 mi (R$ 706 por aluno; a 25ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 2,0 milhões e R$ 2,7 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 960 mil e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,4 milhão. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703304/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Inhapi, pré-escola, que é obrigatória:** 97% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
+- **Inhapi, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Aulas com formação adequada, anos finais: 24%, 99º de 102; mediana 50%.
+  - Aulas com formação adequada, anos iniciais: 58%, 82º de 102; mediana 72%.
+  - VAAR por aluno, 2025 e 2026: R$ 982, 77º de 102; mediana R$ 1.394.
+  - Ideb anos finais: 4,6, 76º de 101; mediana 5,0.
+  - Crianças de 0 a 3 anos na creche: 37%, 74º de 102; mediana 46%.
+  - Mudança do Ideb anos finais, 2019 a 2025: +0,6, 57º de 100; mediana +0,7.
+  - Aprendizado adequado no 9º ano: 22%, 57º de 102; mediana 24%.
+  - Distorção idade-série no fundamental: 8,6%, 52º de 102; mediana 8,6%.
+- **Inhapi, aprendizado adequado no 5º ano (Saeb, % dos alunos, por componente):** 2019: português 42%, matemática 32% · 2021: português 29%, matemática 27% · 2023: português 50%, matemática 53% · 2025: português 62%, matemática 66%.
+- **Inhapi, aprendizado adequado no 9º ano (Saeb, % dos alunos, por componente):** 2019: português 10%, matemática 7% · 2021: português 15%, matemática 7% · 2023: português 24%, matemática 12% · 2025: português 25%, matemática 20%.
 - **Inhapi, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 42% · 2021: 30% · 2023: 50% · 2025: 62%.
 - **Inhapi, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 32% · 2021: 27% · 2023: 53% · 2025: 66%.
 - **Inhapi, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 10% · 2021: 15% · 2023: 24% · 2025: 24%.
@@ -77,27 +70,54 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - 9º ano: 2019: 94,5% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 94,9% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 99,4% dos alunos, 0 de 6 escolas abaixo de 80% · 2025: 98,7% dos alunos, 0 de 7 escolas abaixo de 80%.
   - ensino médio: 2019: 96,8% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 87,7% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 97,3% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 97,8% dos alunos, 0 de 3 escolas abaixo de 80%.
 
-## Inhapi: professores por vínculo e taxas de transição
+## Inhapi: 2.2 O que ajuda a explicar o Ideb: aprovação e fluxo
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2703304/plano#explica).
+- **Inhapi, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 98,3%, repetência 0,6%, evasão 0,9%, migração para a EJA 0,2% (em 2018 para 2019: promoção 90,4%, repetência 7,7%, evasão 1,6%, migração para a EJA 0,3%).
+  - anos finais: 2021 para 2022: promoção 91,3%, repetência 1,3%, evasão 5,8%, migração para a EJA 1,6% (em 2018 para 2019: promoção 81,3%, repetência 8,6%, evasão 8,7%, migração para a EJA 1,4%).
+  - ensino médio: 2021 para 2022: promoção 83,9%, repetência 1,9%, evasão 12,9%, migração para a EJA 1,3% (em 2018 para 2019: promoção 78,6%, repetência 4,1%, evasão 12,5%, migração para a EJA 4,8%).
+
+## Inhapi: 2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2703304/plano#explica).
 - **Inhapi, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
   - toda a educação básica: 2019: efetivos 85%, temporários 15% · 2020: efetivos 91%, temporários 9% · 2021: efetivos 60%, temporários 40% · 2022: efetivos 48%, temporários 52% · 2023: efetivos 37%, temporários 61% · 2024: efetivos 34%, temporários 66% · 2025: efetivos 31%, temporários 68%.
   - creche: 2019: efetivos 100%, temporários 0% · 2020: efetivos 100%, temporários 0% · 2021: efetivos 71%, temporários 29% · 2022: efetivos 45%, temporários 55% · 2023: efetivos 4%, temporários 96% · 2024: efetivos 12%, temporários 88% · 2025: efetivos 8%, temporários 92%.
   - pré-escola: 2019: efetivos 92%, temporários 8% · 2020: efetivos 100%, temporários 0% · 2021: efetivos 88%, temporários 12% · 2022: efetivos 81%, temporários 19% · 2023: efetivos 65%, temporários 35% · 2024: efetivos 48%, temporários 52% · 2025: efetivos 45%, temporários 55%.
   - anos iniciais: 2019: efetivos 94%, temporários 6% · 2020: efetivos 100%, temporários 0% · 2021: efetivos 93%, temporários 7% · 2022: efetivos 77%, temporários 23% · 2023: efetivos 72%, temporários 28% · 2024: efetivos 68%, temporários 32% · 2025: efetivos 51%, temporários 48%.
   - anos finais: 2019: efetivos 76%, temporários 24% · 2020: efetivos 81%, temporários 19% · 2021: efetivos 71%, temporários 28% · 2022: efetivos 64%, temporários 36% · 2023: efetivos 53%, temporários 44% · 2024: efetivos 37%, temporários 63% · 2025: efetivos 33%, temporários 67%.
-- **Inhapi, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
-  - anos iniciais: 2021 para 2022: promoção 98,3%, repetência 0,6%, evasão 0,9%, migração para a EJA 0,2% (em 2018 para 2019: promoção 90,4%, repetência 7,7%, evasão 1,6%, migração para a EJA 0,3%).
-  - anos finais: 2021 para 2022: promoção 91,3%, repetência 1,3%, evasão 5,8%, migração para a EJA 1,6% (em 2018 para 2019: promoção 81,3%, repetência 8,6%, evasão 8,7%, migração para a EJA 1,4%).
-  - ensino médio: 2021 para 2022: promoção 83,9%, repetência 1,9%, evasão 12,9%, migração para a EJA 1,3% (em 2018 para 2019: promoção 78,6%, repetência 4,1%, evasão 12,5%, migração para a EJA 4,8%).
-
-## Inhapi: diretor e questionários do Saeb
 - **Inhapi, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
   - Escolas com diretor há menos de 2 anos na escola: 2019: 17% (6 respostas) · 2021: 25% (4 respostas) · 2023: 38% (8 respostas) · 2025: 62% (8 respostas).
   - Escolas com Conselho Escolar: 2019: 86% (7 respostas) · 2021: 100% (7 respostas) · 2023: 88% (8 respostas) · 2025: 100% (8 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (7 respostas) · 2021: 0% (6 respostas) · 2023: 0% (8 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 33% (24 respostas) · 2021: 56% (23 respostas) · 2023: 64% (22 respostas) · 2025: 83% (6 respostas).
   - Professores há menos de 3 anos na escola: 2019: 33% (24 respostas) · 2021: 39% (23 respostas) · 2025: 0% (6 respostas).
+- **Inhapi, dinheiro**
+  - Gasto por aluno na creche (2025): R$ 18.451; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 7.456; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 22.421; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com educação, % do PIB do município (2023): 32,1%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
+- **Inhapi, professores**
+  - Salário médio de professor, 40 horas (2025): R$ 6.236; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Formação adequada, educação infantil (2025): 59,3%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
+  - Professores sem curso superior, anos iniciais (2025): 21,8%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
+- **Inhapi, trajetória dos alunos**
+  - Distorção idade-série, anos iniciais (2025): 5,0%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Distorção idade-série, anos finais (2025): 12,9%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Participação na avaliação da alfabetização (2025): 97,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
+  - Crianças de 6 a 14 anos na escola (2022): 98,5%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos na escola (2022): 90,2%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos no ensino médio (2022): 60,5%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
+- **Inhapi, o município**
+  - Renda por pessoa, mediana (2022): R$ 400; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
+  - PIB por habitante (2023): R$ 13.848; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
+  - Adultos com curso superior (2022): 5,9%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Adultos sem o fundamental completo (2022): 72,5%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Domicílios com internet (2022): 62,9%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Frequência escolar acompanhada no Bolsa Família (2026): 88,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
+  - População rural (2022): 56,6%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
-## Inhapi: dinheiro da educação: quanto entra e onde vai
+## Inhapi: 3.1 O impacto no dinheiro: dinheiro que depende do resultado
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703304/plano#dinheiro).
 - **Inhapi, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
   - Prêmio do Fundeb por melhorar (VAAR): a rede não recebeu em 2025 (não melhorou o bastante em aprendizagem nem em atendimento).
   - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 4,7 mi em 2027 (estimativa, com o índice ainda preliminar), ou 39 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
@@ -110,15 +130,38 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Inhapi, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 169 mil (empenhada: R$ 76,0 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 808 mil para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
 - **Inhapi, receitas, o que temos e o que falta:** Do total de referência, 100% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios). Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 66,9 mi; salário-educação, R$ 2,9 mi; programas do FNDE, R$ 2,0 mi; Estado, R$ 4,4 mi; convênios com a União, R$ 1,6 mi; rendimentos de aplicação, R$ 725 mil. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 60,9 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 60,9 mi). Saldo com que 2025 começou: R$ -6,4 mi de dinheiro carimbado para a educação em caixa em 31/12/2024, dos quais R$ -5,7 mi de precatórios; parte já tinha destino em contas a pagar. A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: o que foi pago em cada contrato.
 - **Inhapi, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
-- **Inhapi, gasto com educação por aluno (2025):** R$ 15.893 (total R$ 75,8 mi); mediana do estado R$ 13.677.
+- **Inhapi, recebeu do VAAR de 2023 a 2026:** R$ 3,2 mi (valores do FNDE; 2026 é o previsto).
+- **Inhapi, recebeu em 2025 e 2026:** R$ 3,2 mi; por aluno, R$ 982.
+- **Inhapi, por ano, isso é 2,1% do gasto com educação de 2025.**
+- **Inhapi, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
+- **Inhapi, VAAR por aluno, 2025 e 2026:** R$ 982; mediana do estado R$ 1.394.
+- **Inhapi, VAAR em 2025:** entrou R$ 0 (FNDE); deixou de entrar R$ 2,0 mi a R$ 2,7 mi (estimativa).
+- **Inhapi, VAAR em 2026:** entrou R$ 3,2 mi (previsto pelo FNDE).
+- **Inhapi, VAAR em 2027:** deve entrar R$ 1,1 mi a R$ 1,5 mi (estimativa).
+- **Inhapi, VAAR recebido (FNDE; 2026 é o previsto):** 2025: R$ 0 · 2026: R$ 3,2 mi.
+- **Inhapi, VAAR que deixou de entrar (estimativa pela regra):** 2025: R$ 2,0 mi a R$ 2,7 mi.
+
+## Inhapi: 3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703304/plano#dinheiro).
+- **Inhapi, PDDE nas escolas municipais em 2025:** R$ 808 mil pagos a 20 de 20 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Inhapi, escolas com pendência no PDDE em 2025: prefeitura não aderiu ao PDDE no ano (20):** Centro De Educacao Infantil Paulo Roberto Malta Brandao; Centro Educacional De Educacao Infantil Horacio Ferreira Gomes; Centro Educacional De Educacao Infantil Odaleia Daniel De Souza; Escola Municipal De Educacao Basica Antonio Florencio; Escola Municipal De Educacao Basica Antonio Vieira Barros; Escola Municipal De Educacao Basica Arnon De Melo; Escola Municipal De Educacao Basica Deusdedith Malta Brandao; Escola Municipal De Educacao Basica Graciliano Ramos; Escola Municipal De Educacao Basica Joaquim Rosendo Evangelista; Escola Municipal De Educacao Basica Joaquim Vieira Ramos; Escola Municipal De Educacao Basica Jose De Alencar; Escola Municipal De Educacao Basica Jose Florentino Vilar; Escola Municipal De Educacao Basica Luiz Celso Malta Brandao; Escola Municipal De Educacao Basica Luiz Celso Malta Brandao; Escola Municipal De Educacao Basica Nossa Senhora Do Rosario; Escola Municipal De Educacao Basica Princesa Izabel; Escola Municipal De Educacao Basica Professora Maria Da Silva Brandao; Escola Municipal De Educacao Basica Sao Vicente; Escola Municipal De Educacao Basica Senador Rui Palmeira; Escola Municipal De Educacao Basica Urbano Malta Filho. Juntas receberam R$ 808 mil de R$ 808 mil previstos.
+- **Inhapi, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
+  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
+  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
+  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
+  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
+  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
+  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
+  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
+  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
+
+## Inhapi: 3.3 O impacto no dinheiro: quanto entra
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703304/plano#dinheiro).
 - **Inhapi, Fundeb por aluno (2025):** R$ 11.905 (total R$ 56,8 mi); mediana do estado R$ 11.716.
 - **Inhapi, receita corrente por habitante (2025):** R$ 9.321 (total R$ 141,4 mi); mediana do estado R$ 8.447.
-- **Inhapi, VAAR por aluno, 2025 e 2026:** R$ 982; mediana do estado R$ 1.394.
 - **Inhapi, Fundeb como parte da receita corrente da prefeitura (2025):** 40%. É quanto a educação pesa no caixa do município.
 - **Inhapi, repasses do FNDE por aluno (2025):** R$ 733 (merenda, transporte, salário-educação).
-- **Inhapi, aplicado em educação, % dos impostos (2025):** 26,8%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Inhapi, Fundeb pago aos profissionais (2025):** 73,4%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Inhapi, Fundeb que sobrou no ano (2025):** 2,5%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Inhapi, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.179 em 2019 e R$ 9.321 em 2025 (+123%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Inhapi, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2703304/financiamento#secao-receita_msc).
 - **Inhapi, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 13,5 mi · 2022: R$ 22,4 mi · 2023: R$ 24,4 mi · 2024: R$ 30,7 mi · 2025: R$ 32,1 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -132,6 +175,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 142 mil · 2022: R$ 361 mil · 2023: R$ 267 mil · 2024: R$ 326 mil · 2025: R$ 808 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2022: R$ 9.420. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Inhapi, Fundeb que entrou em 2025:** R$ 56,8 mi (R$ 32,1 mi da cota do município mais R$ 24,7 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Inhapi, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+
+## Inhapi: 3.4 O impacto no dinheiro: onde vai
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703304/plano#dinheiro).
+- **Inhapi, gasto com educação por aluno (2025):** R$ 15.893 (total R$ 75,8 mi); mediana do estado R$ 13.677.
+- **Inhapi, gasto com educação por aluno, em reais de 2025:** R$ 7.868 em 2019 e R$ 15.893 em 2025 (+102% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Inhapi, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 18,7 mi · 2022: R$ 50,5 mi · 2023: R$ 45,5 mi · 2024: R$ 56,1 mi · 2025: R$ 59,1 mi.
   - Gasto com pré-escola: 2021: R$ 783 mil · 2022: R$ 3,8 mi · 2023: R$ 5,2 mi · 2024: R$ 4,5 mi · 2025: R$ 4,0 mi; a conferir: 2022, mais que o triplo do ano anterior.
@@ -163,20 +212,28 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Parte da despesa com educação que paga pessoas: 2022: 46,0% · 2023: 53,9% · 2024: 60,0% · 2025: 59,2%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 11,6% · 2023: 11,2% · 2024: 10,8% · 2025: 13,0%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.824 · 2022: R$ 11.359 · 2023: R$ 12.420 · 2024: R$ 15.695 · 2025: R$ 15.893.
-- **Inhapi, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
 - **Inhapi, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 279 mil e a rede declarou R$ 284 mil: R$ 4 mil saíram do caixa da prefeitura (2%); 2022, a União mandou R$ 393 mil e a rede declarou R$ 410 mil: R$ 17 mil saíram do caixa da prefeitura (4%); 2023, a União mandou R$ 583 mil e a rede declarou R$ 997 mil: R$ 414 mil saíram do caixa da prefeitura (42%); 2024, a União mandou R$ 629 mil e a rede declarou R$ 339 mil: a rede declarou menos do que a União mandou (a conferir); 2025, a União mandou R$ 336 mil e a rede declarou R$ 675 mil: R$ 339 mil saíram do caixa da prefeitura (50%).
 - **Inhapi, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 241 mil e a rede declarou R$ 1,1 mi: R$ 872 mil saíram do caixa da prefeitura (78%); 2022, a União mandou R$ 457 mil e a rede declarou R$ 151 mil: a rede declarou menos do que a União mandou (a conferir); 2023, a União mandou R$ 390 mil e a rede declarou R$ 602 mil: R$ 213 mil saíram do caixa da prefeitura (35%); 2024, a União mandou R$ 363 mil e a rede declarou R$ 495 mil: R$ 132 mil saíram do caixa da prefeitura (27%); 2025, a União mandou R$ 440 mil e a rede declarou R$ 443 mil: R$ 3 mil saíram do caixa da prefeitura (1%).
 - **Inhapi, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
-## Inhapi: quanto pode entrar a mais por ano (Governança estadual)
+## Inhapi: 3.5 O impacto no dinheiro: as regras
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703304/plano#dinheiro).
+- **Inhapi, VAAR de 2025, condições:** cumpriu as condições, mas não melhorou; aprendizagem caiu 0,11 no indicador do Inep.
+- **Inhapi, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,14 no indicador do Inep.
+- **Inhapi, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,69 no indicador do Inep.
+- **Inhapi, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
+- **Inhapi, aplicado em educação, % dos impostos (2025):** 26,8%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Inhapi, Fundeb pago aos profissionais (2025):** 73,4%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Inhapi, Fundeb que sobrou no ano (2025):** 2,5%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+
+## Inhapi: 3.6 O impacto no dinheiro: quanto dá para ganhar
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703304/plano#dinheiro).
 - **Inhapi, quanto pode entrar a mais por ano:** cerca de R$ 1,2 mi, 1,5% do que a rede gastou com educação em 2025. Partes: VAAR R$ 1,2 mi; ICMS nada (a nota já está na média ou acima); PDDE nada travado. Por quê: deixou de receber VAAR em 2025 e 2026; 20 escolas com pendência no PDDE. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
 - **Inhapi, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,587 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 475 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Inhapi, saldo do resultado no mapa da Governança estadual:** ganha R$ 926 mil por ano (+1,2% do gasto com educação, faixa "ganha até 2%"). A conta soma o VAAR por ano (ganha R$ 452 mil: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Inhapi, PDDE travado nas escolas em 2025:** 20 de 20 escolas com pendência; R$ 0 previstos que não entraram. A lista das escolas e o que fazer estão na seção do PDDE desta ficha.
 - **Inhapi, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
-
-## Inhapi: oportunidades: o que faz entrar mais dinheiro
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **Inhapi, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 1,1 milhão e R$ 1,5 milhão do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
 - **Inhapi, VAAR: aprendizado dos alunos mais vulneráveis (R$ 15 mil a R$ 16 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram entre R$ 10 mil e R$ 20 mil por ano: a regra do VAAR paga mais quando quem está atrás avança.
 - **Inhapi, VAAR: mais alunos no aprendizado adequado (R$ 22 mil a R$ 23 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 20 mil por ano: cerca de R$ 898 por aluno que chega lá.
@@ -187,41 +244,13 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Inhapi, Fundeb: vagas de creche (R$ 980 mil a R$ 1,2 mi por ano).** Para atender metade das crianças de 0 a 3 anos, faltam cerca de 130 vagas (população do Censo 2022). Cada vaga traz de R$ 7.538 (parcial) a R$ 9.347 (integral) por ano do Fundeb: entre R$ 980 mil e R$ 1,2 milhão por ano. É receita, não sobra: a vaga também tem custo.
 - **Inhapi, Fundeb: vagas de pré-escola (R$ 104 mil a R$ 136 mil por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 15 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 100 mil e R$ 140 mil por ano. É receita, não sobra: a vaga também tem custo.
 - **Inhapi, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
-
-## Inhapi: onde o esforço rende mais (reais por ano para cada aluno alcançado)
 Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703304/plano) (botão de informação de cada alavanca).
 
 1. **Inhapi, VAAR: mais alunos no aprendizado adequado:** R$ 898 por ano para cada aluno que chega ao adequado; 25 alunos a alcançar; todos: R$ 22 mil a R$ 23 mil por ano.
 2. **Inhapi, VAAR: informar a situação final de cada aluno no Censo:** R$ 661 por ano para cada aluno com a situação final informada; 43 alunos a alcançar; todos: R$ 27 mil a R$ 29 mil por ano.
 3. **Inhapi, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 613 por ano para cada aluno vulnerável que chega ao adequado; 25 alunos a alcançar; todos: R$ 15 mil a R$ 16 mil por ano.
 
-## Inhapi: escolas da rede: por onde começar
-- **Inhapi, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 6 de 6 (100%). Subiram desde 2023: 4 de 5.
-- **Inhapi, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 5 (20%). Subiram desde 2023: 2 de 5.
-
-Escolas de Inhapi pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Inhapi, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Educacao Basica Senador Rui Palmeira (9º ano matemática, faltam 4,5).
-- **Inhapi, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Educacao Basica Professora Maria da Silva Brandao (9º ano português, faltam 16,5; 9º ano matemática, faltam 23,4); Escola Municipal de Educacao Basica Senador Rui Palmeira (9º ano português, faltam 24,1).
-- **Inhapi, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Escola Municipal de Educacao Basica Luiz Celso Malta Brandao (9º ano português, faltam 31,3; 9º ano matemática, faltam 39,6); Escola Municipal de Educacao Basica Nossa Senhora do Rosario (9º ano português, faltam 43,1; 9º ano matemática, faltam 62,9); Escola Municipal de Educacao Basica Urbano Malta Filho (9º ano matemática, faltam 67,2; 9º ano português, faltam 72,2).
-- **Inhapi, já no adequado** (média no adequado ou acima): 6 escolas. Escola Municipal de Educacao Basica Arnon de Melo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Luiz Celso Malta Brandao (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Nossa Senhora do Rosario (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Maria da Silva Brandao (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Senador Rui Palmeira (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Urbano Malta Filho (5º ano português; 5º ano matemática).
-- **Inhapi, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703304/plano) mostra as escolas por grupo.
-
-O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
-
-## Inhapi: PDDE nas escolas da rede
-- **Inhapi, PDDE nas escolas municipais em 2025:** R$ 808 mil pagos a 20 de 20 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-- **Inhapi, escolas com pendência no PDDE em 2025: prefeitura não aderiu ao PDDE no ano (20):** Centro De Educacao Infantil Paulo Roberto Malta Brandao; Centro Educacional De Educacao Infantil Horacio Ferreira Gomes; Centro Educacional De Educacao Infantil Odaleia Daniel De Souza; Escola Municipal De Educacao Basica Antonio Florencio; Escola Municipal De Educacao Basica Antonio Vieira Barros; Escola Municipal De Educacao Basica Arnon De Melo; Escola Municipal De Educacao Basica Deusdedith Malta Brandao; Escola Municipal De Educacao Basica Graciliano Ramos; Escola Municipal De Educacao Basica Joaquim Rosendo Evangelista; Escola Municipal De Educacao Basica Joaquim Vieira Ramos; Escola Municipal De Educacao Basica Jose De Alencar; Escola Municipal De Educacao Basica Jose Florentino Vilar; Escola Municipal De Educacao Basica Luiz Celso Malta Brandao; Escola Municipal De Educacao Basica Luiz Celso Malta Brandao; Escola Municipal De Educacao Basica Nossa Senhora Do Rosario; Escola Municipal De Educacao Basica Princesa Izabel; Escola Municipal De Educacao Basica Professora Maria Da Silva Brandao; Escola Municipal De Educacao Basica Sao Vicente; Escola Municipal De Educacao Basica Senador Rui Palmeira; Escola Municipal De Educacao Basica Urbano Malta Filho. Juntas receberam R$ 808 mil de R$ 808 mil previstos.
-- **Inhapi, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
-  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
-  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
-  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
-  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
-  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
-  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
-  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
-  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
-
-## Inhapi: com quem aprender (perfil parecido, resultado melhor)
+## Inhapi: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Inhapi que estão à frente de Inhapi em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
 - **Inhapi, com quem aprender em aulas com formação adequada, anos finais** (Inhapi: 24%): Quebrangulo está à frente, com 84% (2.157 alunos no VAAR, renda domiciliar média por pessoa R$ 699); Olivença está à frente, com 76% (2.064 alunos no VAAR, renda domiciliar média por pessoa R$ 521).
@@ -229,7 +258,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Inhapi que estão �
 - **Inhapi, com quem aprender em VAAR que deixou de entrar por aluno, 2025 e 2026** (Inhapi: R$ 706): Atalaia está à frente, com R$ 0 (6.156 alunos no VAAR, renda domiciliar média por pessoa R$ 712); Boca da Mata está à frente, com R$ 0 (3.011 alunos no VAAR, renda domiciliar média por pessoa R$ 747).
 - **Inhapi, com quem aprender em VAAR por aluno, 2025 e 2026** (Inhapi: R$ 982): Novo Lino está à frente, com R$ 2.713 (1.701 alunos no VAAR, renda domiciliar média por pessoa R$ 706); Dois Riachos está à frente, com R$ 2.657 (1.501 alunos no VAAR, renda domiciliar média por pessoa R$ 615).
 
-## Inhapi: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+## Inhapi: para aprofundar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Inhapi, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Inhapi, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2703304/2701704) põe as redes lado a lado.
 
 - **Capela, comparada com Inhapi** (2.403 alunos contados no VAAR; Inhapi tem 3.276): Ideb anos iniciais 5,8 (Inhapi: 6,6); Ideb anos finais 4,6 (Inhapi: 4,6); aprendizado adequado no 5º ano 45% (Inhapi: 64%); alunos alfabetizados no 2º ano 64% (Inhapi: 74%); gasto com educação por aluno R$ 14.519 (Inhapi: R$ 15.893); VAAR por aluno, 2025 e 2026 R$ 1.316 (Inhapi: R$ 982); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 568 (Inhapi: R$ 706). Lado a lado no Observatório: [Inhapi e Capela](https://edutrilha.com.br/observatorio/comparar/2703304/2701704).
@@ -237,7 +266,7 @@ Redes de Alagoas com população parecida com a de Inhapi, lado a lado. Parecida
 - **Estrela de Alagoas, comparada com Inhapi** (2.131 alunos contados no VAAR; Inhapi tem 3.276): Ideb anos iniciais 5,6 (Inhapi: 6,6); Ideb anos finais 4,5 (Inhapi: 4,6); aprendizado adequado no 5º ano 40% (Inhapi: 64%); alunos alfabetizados no 2º ano 60% (Inhapi: 74%); gasto com educação por aluno R$ 11.316 (Inhapi: R$ 15.893); VAAR por aluno, 2025 e 2026 R$ 1.834 (Inhapi: R$ 982); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Inhapi: R$ 706). Lado a lado no Observatório: [Inhapi e Estrela de Alagoas](https://edutrilha.com.br/observatorio/comparar/2703304/2702553).
 - **Mediana das redes municipais do estado, para comparar com Inhapi:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
-## Inhapi: posição entre as redes municipais de Alagoas
+## Inhapi: para aprofundar: posição entre as redes municipais de Alagoas
 - **Inhapi, Ideb anos iniciais (2025):** 6,6; 29º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Inhapi, mudança do Ideb anos iniciais, 2019 a 2025:** +1,3; 37º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Inhapi, Ideb anos finais (2025):** 4,6; 76º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
@@ -260,38 +289,12 @@ Redes de Alagoas com população parecida com a de Inhapi, lado a lado. Parecida
 - **Inhapi, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 600; 87º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Inhapi, pessoas no CadÚnico:** 98%; 4º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
-## Inhapi: quem oferece a educação no município
+## Inhapi: para aprofundar: quem oferece a educação no município
 - **Inhapi, matrículas (2025):** 5.871 no município; rede municipal 81%, estadual 19%, federal 0%, privada 0%.
 - **Inhapi, escolas (2025):** 23 no município; rede municipal 87%, estadual 13%, federal 0%, privada 0%.
 - **Inhapi, professores (2025):** 327 no município; rede municipal 80%, estadual 20%, federal 0%, privada 0%.
 
-## Inhapi: outros indicadores (professores, trajetória dos alunos, o município)
-- **Inhapi, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 18.451; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno na pré-escola (2025): R$ 7.456; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno no fundamental (2025): R$ 22.421; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto com educação, % do PIB do município (2023): 32,1%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
-- **Inhapi, professores**
-  - Salário médio de professor, 40 horas (2025): R$ 6.236; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
-  - Formação adequada, educação infantil (2025): 59,3%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
-  - Professores sem curso superior, anos iniciais (2025): 21,8%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
-- **Inhapi, trajetória dos alunos**
-  - Distorção idade-série, anos iniciais (2025): 5,0%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Distorção idade-série, anos finais (2025): 12,9%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Participação na avaliação da alfabetização (2025): 97,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
-  - Crianças de 6 a 14 anos na escola (2022): 98,5%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos na escola (2022): 90,2%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos no ensino médio (2022): 60,5%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
-- **Inhapi, o município**
-  - Renda por pessoa, mediana (2022): R$ 400; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
-  - PIB por habitante (2023): R$ 13.848; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
-  - Adultos com curso superior (2022): 5,9%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Adultos sem o fundamental completo (2022): 72,5%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Domicílios com internet (2022): 62,9%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Frequência escolar acompanhada no Bolsa Família (2026): 88,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
-  - População rural (2022): 56,6%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
-
-## Inhapi: perguntas que o gestor faz
+## Inhapi: para aprofundar: perguntas que o gestor faz
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Inhapi recebeu do VAAR?**
 R$ 3,2 mi de 2023 a 2026 (2025: R$ 0 · 2026: R$ 3,2 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 982 por aluno: 77º lugar entre as 102 redes do estado (mediana R$ 1.394).
@@ -321,7 +324,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Capel
 Nas telas de Inhapi: [Início](https://edutrilha.com.br/observatorio/municipio/2703304), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703304/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703304/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703304/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703304/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703304/financiamento).
 
 
-## Inhapi: o que não se sabe
+## Inhapi: para aprofundar: o que não se sabe
 - Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
 
 ## Inhapi: como ler o bloco de cada escola
@@ -530,19 +533,25 @@ Escolas que já foram da rede municipal de Inhapi e não aparecem no Censo de 20
 
 ## Inhapi: de onde vêm os números desta ficha
 Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
-- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
-- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
 - **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
 - **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
-- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
 - **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
 - **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
-- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
-- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
-- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
 - **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
 - **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Indicador Criança Alfabetizada/Inep:** quem produz o dado: Inep, com a avaliação de alfabetização do 2º ano. De onde o EduTrilha tirou: resultados publicados pelo Inep.
@@ -553,11 +562,5 @@ Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: 
 - **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
 - **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
 - **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
-- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
-- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
-- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
-- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
 - **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

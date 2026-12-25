@@ -1,56 +1,19 @@
 # Igaci (AL): ficha da rede municipal
 Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
-## Igaci: como está a rede, em poucas linhas
+## Igaci: Início: como está a rede, em poucas linhas
 - **Igaci, em uma frase:** Ideb dos anos iniciais abaixo da mediana do estado (5,9); subiu desde 2019; VAAR por aluno abaixo da mediana. A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 1,9 mi a R$ 2,3 mi por ano).
 - **Igaci, rede:** 4.458 matrículas na rede municipal (Censo Escolar 2025); 3.735 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 23.995 habitantes (Censo 2022).
 - **Onde Igaci se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); distorção idade-série no fundamental, 5,5% (17º de 102).
 - **Onde Igaci mais precisa avançar:** tempo integral nos anos iniciais (97º de 102); mudança do Ideb anos finais, 2019 a 2025 (90º de 100); crianças de 0 a 3 anos na creche (85º de 102). Lista completa em 'deficiências'.
-
-## Igaci: onde ver no Observatório EduTrilha
+- **Igaci, PDDE nas escolas municipais em 2025:** R$ 535 mil pagos a 21 de 21 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Igaci, parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** 2021: 90,1% · 2022: 50,6% · 2024: 48,8% · 2025: 54,8%. Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
 - **Telas de Igaci no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2703106), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703106/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703106/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703106/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703106/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703106/financiamento).
 
-## Igaci: deficiências: onde a rede está atrás
-- **Igaci, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
-- **Igaci, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
-  - Tempo integral nos anos iniciais: 7%, 97º de 102; mediana 35%.
-  - Mudança do Ideb anos finais, 2019 a 2025: +0,1, 90º de 100; mediana +0,7.
-  - Crianças de 0 a 3 anos na creche: 32%, 85º de 102; mediana 46%.
-  - Aulas com formação adequada, anos iniciais: 57%, 85º de 102; mediana 72%.
-  - Ideb anos finais: 4,5, 82º de 101; mediana 5,0.
-  - Aprendizado adequado no 5º ano: 44%, 81º de 102; mediana 54%.
-  - Aprendizado adequado no 9º ano: 18%, 78º de 102; mediana 24%.
-  - Alunos alfabetizados no 2º ano: 60%, 69º de 102; mediana 70%.
-  - Ideb anos iniciais: 5,9, 63º de 102; mediana 6,2.
-  - Crianças de 4 e 5 anos na pré-escola: 89%, 61º de 102; mediana 91%.
-  - VAAR por aluno, 2025 e 2026: R$ 1.372, 54º de 102; mediana R$ 1.394.
-
-## Igaci: o que a rede já ganhou com o resultado
-- **Igaci, recebeu do VAAR de 2023 a 2026:** R$ 6,1 mi (valores do FNDE; 2026 é o previsto).
-- **Igaci, recebeu em 2025 e 2026:** R$ 5,1 mi; por aluno, R$ 1.372.
-- **Igaci, por ano, isso é 4,6% do gasto com educação de 2025.**
-- **Igaci, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
-
-## Igaci: o VAAR ano a ano
-- **Igaci, VAAR em 2024:** entrou R$ 954 mil (FNDE).
-- **Igaci, VAAR em 2025:** entrou R$ 2,2 mi (FNDE).
-- **Igaci, VAAR em 2026:** entrou R$ 2,9 mi (previsto pelo FNDE).
-- **Igaci, VAAR em 2027:** deve entrar R$ 1,0 mi a R$ 1,3 mi (estimativa).
-- **Igaci, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,42 no indicador do Inep.
-- **Igaci, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,11 no indicador do Inep.
-- **Igaci, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,24 no indicador do Inep.
-- **Igaci, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
-
-## Igaci: o que aconteceu de 2019 a 2025
+## Igaci: 1.1 Como está o Ideb: a rede ao longo do tempo
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2703106/plano#ideb).
 - **Igaci, Ideb dos anos iniciais:** 2019: 4,7 · 2021: 4,6 · 2023: 5,2 · 2025: 5,9. De 2019 a 2025, +1,2 ponto; a mediana das redes do estado mudou +1,1.
 - **Igaci, Ideb dos anos finais:** 2019: 4,4 · 2023: 4,4 · 2025: 4,5. De 2019 a 2025, +0,1 ponto; a mediana das redes do estado mudou +0,7.
-- **Igaci, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 30% / 21% · 2021: 27% / 18% · 2023: 36% / 27% · 2025: 47% / 42%.
-- **Igaci, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 23% / 13% · 2021: 21% / 11% · 2023: 24% / 8% · 2025: 26% / 10%.
-- **Igaci, VAAR recebido (FNDE; 2026 é o previsto):** 2024: R$ 954 mil · 2025: R$ 2,2 mi · 2026: R$ 2,9 mi.
-- **Igaci, gasto com educação por aluno, em reais de 2025:** R$ 7.402 em 2019 e R$ 12.536 em 2025 (+69% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Igaci, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.377 em 2019 e R$ 6.086 em 2025 (+39%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-
-## Igaci: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Igaci, matrículas na rede municipal:** 2019: 4.336 · 2020: 4.220 · 2021: 4.354 · 2022: 4.591 · 2023: 4.495 · 2024: 4.618 · 2025: 4.458.
 - **Igaci, matrículas nos anos iniciais (rede municipal):** 2019: 1.953 · 2020: 1.748 · 2021: 1.684 · 2022: 1.658 · 2023: 1.580 · 2024: 1.583 · 2025: 1.647.
@@ -68,7 +31,38 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Igaci, escolas da rede municipal:** 2019: 18 · 2020: 18 · 2021: 18 · 2022: 18 · 2023: 20 · 2024: 21 · 2025: 21.
 - **Igaci, turmas da rede municipal:** 2019: 187 · 2020: 179 · 2021: 190 · 2022: 215 · 2023: 218 · 2024: 234 · 2025: 224.
 
-## Igaci: Saeb da rede: aprendizado e participação
+## Igaci: 1.2 Como está o Ideb: as escolas da rede
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2703106/plano#ideb).
+- **Igaci, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 3 de 11 (27%). Subiram desde 2023: 8 de 10.
+- **Igaci, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 10 (10%). Subiram desde 2023: 6 de 10.
+
+Escolas de Igaci pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
+- **Igaci, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal Manoel Teotonio da Silva (5º ano matemática, faltam 0,7); Escola Municipal de Ensino Fundamental Desembargador Joao de Oliveira e Silva (5º ano matemática, faltam 1,3); Escola Municipal de Educacao Basica Padre Luis Farias Torres (5º ano matemática, faltam 4,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703106/plano) mostra as escolas por grupo.
+- **Igaci, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 7 escolas. Escola Municipal Joao Alves Pianco (9º ano matemática, faltam 1,2); Escola Municipal Cirilo Pedro da Silva (9º ano português, faltam 2,2); Escola Municipal Nossa Senhora da Saude (9º ano matemática, faltam 2,4); Escola Municipal de Ensino Fundamental Antonio Caetano de Souza (5º ano matemática, faltam 2,9); Escola Municipal de Ensino Fundamental Sao Vicente de Paula (9º ano matemática, faltam 3,4); Escola Municipal de Educacao Basica Antonio Gomes de Araujo (9º ano matemática, faltam 4,4); Escola Municipal Desembargador Benedito Barreto Accioly (9º ano matemática, faltam 4,6).
+- **Igaci, no caminho** (entre 5 e 25 pontos abaixo do adequado): 7 escolas. Escola Municipal Joao Martins da Silva (5º ano português, faltam 6,3); Escola Municipal de Educacao Basica Rui Soares Palmeira (5º ano português, faltam 7,7); Escola Municipal Joao Alves Pianco (5º ano matemática, faltam 9,1; 5º ano português, faltam 11,0; 9º ano português, faltam 23,3); Escola Municipal de Ensino Fundamental Antonio Caetano de Souza (5º ano português, faltam 11,8); Escola Municipal Desembargador Benedito Barreto Accioly (5º ano português, faltam 13,8); Escola Municipal Nossa Senhora da Saude (5º ano português, faltam 14,0; 5º ano matemática, faltam 24,0); Escola Municipal de Educacao Basica Domingos Pantaleao da Silva (5º ano português, faltam 21,2).
+- **Igaci, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 11 escolas. Escola Municipal de Educacao Basica Domingos Pantaleao da Silva (9º ano matemática, faltam 30,0; 5º ano matemática, faltam 41,4); Escola Municipal Desembargador Benedito Barreto Accioly (9º ano português, faltam 30,4; 5º ano matemática, faltam 31,9); Escola Municipal Joao Martins da Silva (5º ano matemática, faltam 30,6); Escola Municipal de Educacao Basica Rui Soares Palmeira (5º ano matemática, faltam 33,5); Escola Municipal Nossa Senhora da Saude (9º ano português, faltam 36,6); Escola Municipal Deputado Medeiros Neto (9º ano português, faltam 38,8; 9º ano matemática, faltam 64,3); Escola Municipal Cirilo Pedro da Silva (9º ano matemática, faltam 43,5); Escola Municipal de Ensino Fundamental Antonio Caetano de Souza (9º ano português, faltam 45,8; 9º ano matemática, faltam 62,6); Escola Municipal de Ensino Fundamental Desembargador Joao de Oliveira e Silva (9º ano português, faltam 45,8; 9º ano matemática, faltam 63,0); Escola Municipal de Ensino Fundamental Sao Vicente de Paula (9º ano português, faltam 47,3); Escola Municipal de Educacao Basica Antonio Gomes de Araujo (9º ano português, faltam 58,2).
+- **Igaci, já no adequado** (média no adequado ou acima): 5 escolas. Escola Municipal de Educacao Basica Antonio Gomes de Araujo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Domingos Pantaleao da Silva (9º ano português); Escola Municipal de Educacao Basica Padre Luis Farias Torres (5º ano português); Escola Municipal de Ensino Fundamental Desembargador Joao de Oliveira e Silva (5º ano português); Escola Municipal Manoel Teotonio da Silva (5º ano português).
+- **Igaci, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703106/plano) mostra as escolas por grupo.
+
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
+
+## Igaci: 2.1 O que ajuda a explicar o Ideb: aprendizado
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2703106/plano#explica).
+- **Igaci, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
+- **Igaci, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Tempo integral nos anos iniciais: 7%, 97º de 102; mediana 35%.
+  - Mudança do Ideb anos finais, 2019 a 2025: +0,1, 90º de 100; mediana +0,7.
+  - Crianças de 0 a 3 anos na creche: 32%, 85º de 102; mediana 46%.
+  - Aulas com formação adequada, anos iniciais: 57%, 85º de 102; mediana 72%.
+  - Ideb anos finais: 4,5, 82º de 101; mediana 5,0.
+  - Aprendizado adequado no 5º ano: 44%, 81º de 102; mediana 54%.
+  - Aprendizado adequado no 9º ano: 18%, 78º de 102; mediana 24%.
+  - Alunos alfabetizados no 2º ano: 60%, 69º de 102; mediana 70%.
+  - Ideb anos iniciais: 5,9, 63º de 102; mediana 6,2.
+  - Crianças de 4 e 5 anos na pré-escola: 89%, 61º de 102; mediana 91%.
+  - VAAR por aluno, 2025 e 2026: R$ 1.372, 54º de 102; mediana R$ 1.394.
+- **Igaci, aprendizado adequado no 5º ano (Saeb, % dos alunos, por componente):** 2019: português 30%, matemática 21% · 2021: português 27%, matemática 18% · 2023: português 36%, matemática 27% · 2025: português 47%, matemática 42%.
+- **Igaci, aprendizado adequado no 9º ano (Saeb, % dos alunos, por componente):** 2019: português 23%, matemática 13% · 2021: português 21%, matemática 11% · 2023: português 24%, matemática 8% · 2025: português 26%, matemática 10%.
 - **Igaci, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 30% · 2021: 27% · 2023: 36% · 2025: 47%.
 - **Igaci, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 21% · 2021: 18% · 2023: 27% · 2025: 42%.
 - **Igaci, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 23% · 2021: 21% · 2023: 24% · 2025: 26%.
@@ -79,27 +73,54 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - 9º ano: 2019: 93,2% dos alunos, 0 de 10 escolas abaixo de 80% · 2021: 83,7% dos alunos, 1 de 10 escolas abaixo de 80% · 2023: 98,6% dos alunos, 0 de 10 escolas abaixo de 80% · 2025: 100,6% dos alunos, 0 de 10 escolas abaixo de 80%.
   - ensino médio: 2019: 91,9% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 84,4% dos alunos, 1 de 3 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 103,2% dos alunos, 0 de 3 escolas abaixo de 80%.
 
-## Igaci: professores por vínculo e taxas de transição
+## Igaci: 2.2 O que ajuda a explicar o Ideb: aprovação e fluxo
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2703106/plano#explica).
+- **Igaci, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 98,4%, repetência 1,0%, evasão 0,6%, migração para a EJA 0,0% (em 2018 para 2019: promoção 94,0%, repetência 5,5%, evasão 0,5%, migração para a EJA 0,0%).
+  - anos finais: 2021 para 2022: promoção 91,8%, repetência 2,5%, evasão 4,7%, migração para a EJA 1,0% (em 2018 para 2019: promoção 79,1%, repetência 11,0%, evasão 7,0%, migração para a EJA 2,9%).
+  - ensino médio: 2021 para 2022: promoção 87,1%, repetência 2,3%, evasão 10,1%, migração para a EJA 0,5% (em 2018 para 2019: promoção 87,7%, repetência 3,4%, evasão 8,0%, migração para a EJA 0,9%).
+
+## Igaci: 2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2703106/plano#explica).
 - **Igaci, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
   - toda a educação básica: 2019: efetivos 85%, temporários 15% · 2020: efetivos 99%, temporários 1% · 2021: efetivos 83%, temporários 17% · 2022: efetivos 68%, temporários 32% · 2023: efetivos 65%, temporários 35% · 2024: efetivos 51%, temporários 48% · 2025: efetivos 42%, temporários 57%.
   - creche: 2019: efetivos 73%, temporários 27% · 2020: efetivos 100%, temporários 0% · 2021: efetivos 67%, temporários 33% · 2022: efetivos 47%, temporários 47% · 2023: efetivos 53%, temporários 47% · 2024: efetivos 25%, temporários 75% · 2025: efetivos 20%, temporários 80%.
   - pré-escola: 2019: efetivos 81%, temporários 19% · 2020: efetivos 100%, temporários 0% · 2021: efetivos 77%, temporários 23% · 2022: efetivos 62%, temporários 34% · 2023: efetivos 58%, temporários 42% · 2024: efetivos 42%, temporários 58% · 2025: efetivos 21%, temporários 79%.
   - anos iniciais: 2019: efetivos 90%, temporários 10% · 2020: efetivos 100%, temporários 0% · 2021: efetivos 89%, temporários 11% · 2022: efetivos 80%, temporários 20% · 2023: efetivos 73%, temporários 27% · 2024: efetivos 59%, temporários 40% · 2025: efetivos 49%, temporários 51%.
   - anos finais: 2019: efetivos 84%, temporários 15% · 2020: efetivos 99%, temporários 1% · 2021: efetivos 83%, temporários 17% · 2022: efetivos 74%, temporários 26% · 2023: efetivos 71%, temporários 29% · 2024: efetivos 65%, temporários 35% · 2025: efetivos 57%, temporários 42%.
-- **Igaci, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
-  - anos iniciais: 2021 para 2022: promoção 98,4%, repetência 1,0%, evasão 0,6%, migração para a EJA 0,0% (em 2018 para 2019: promoção 94,0%, repetência 5,5%, evasão 0,5%, migração para a EJA 0,0%).
-  - anos finais: 2021 para 2022: promoção 91,8%, repetência 2,5%, evasão 4,7%, migração para a EJA 1,0% (em 2018 para 2019: promoção 79,1%, repetência 11,0%, evasão 7,0%, migração para a EJA 2,9%).
-  - ensino médio: 2021 para 2022: promoção 87,1%, repetência 2,3%, evasão 10,1%, migração para a EJA 0,5% (em 2018 para 2019: promoção 87,7%, repetência 3,4%, evasão 8,0%, migração para a EJA 0,9%).
-
-## Igaci: diretor e questionários do Saeb
 - **Igaci, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
   - Escolas com diretor há menos de 2 anos na escola: 2019: 33% (15 respostas) · 2021: 13% (15 respostas) · 2023: 6% (17 respostas) · 2025: 20% (15 respostas).
   - Escolas com Conselho Escolar: 2019: 100% (17 respostas) · 2021: 100% (16 respostas) · 2023: 100% (16 respostas) · 2025: 100% (15 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 6% (16 respostas) · 2021: 0% (14 respostas) · 2023: 0% (17 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 63% (46 respostas) · 2021: 59% (44 respostas) · 2023: 68% (37 respostas) · 2025: 79% (14 respostas).
   - Professores há menos de 3 anos na escola: 2019: 26% (46 respostas) · 2021: 23% (44 respostas) · 2025: 43% (14 respostas).
+- **Igaci, dinheiro**
+  - Gasto por aluno na creche (2025): R$ 11.837; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 14.732; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 13.078; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com educação, % do PIB do município (2023): 19,9%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
+- **Igaci, professores**
+  - Salário médio de professor, 40 horas (2025): R$ 4.871; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Formação adequada, educação infantil (2025): 47,2%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
+  - Professores sem curso superior, anos iniciais (2025): 22,8%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
+- **Igaci, trajetória dos alunos**
+  - Distorção idade-série, anos iniciais (2025): 1,6%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Distorção idade-série, anos finais (2025): 10,4%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Participação na avaliação da alfabetização (2025): 96,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
+  - Crianças de 6 a 14 anos na escola (2022): 98,2%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos na escola (2022): 89,1%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos no ensino médio (2022): 65,4%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
+- **Igaci, o município**
+  - Renda por pessoa, mediana (2022): R$ 440; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
+  - PIB por habitante (2023): R$ 13.698; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
+  - Adultos com curso superior (2022): 5,0%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Adultos sem o fundamental completo (2022): 68,6%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Domicílios com internet (2022): 68,2%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Frequência escolar acompanhada no Bolsa Família (2026): 92,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
+  - População rural (2022): 74,8%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
-## Igaci: dinheiro da educação: quanto entra e onde vai
+## Igaci: 3.1 O impacto no dinheiro: dinheiro que depende do resultado
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703106/plano#dinheiro).
 - **Igaci, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
   - Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 2,2 mi em 2025, cerca de 4 de cada 100 reais do Fundeb que ela teve no ano. É gasto como o resto do Fundeb: só na educação básica da rede.
   - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 3,2 mi em 2027 (estimativa, com o índice ainda preliminar), ou 33 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
@@ -110,15 +131,38 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Igaci, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 1,8 mi (empenhada: R$ 57,7 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 535 mil para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
 - **Igaci, receitas, o que temos e o que falta:** Do total de referência, 96% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios); o resto foi pago com outras fontes. Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 52,0 mi; salário-educação, R$ 2,7 mi; programas do FNDE, R$ 1,3 mi; Estado, R$ 1,4 mi; rendimentos de aplicação, R$ 889 mil. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 67,2 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 67,2 mi). A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: saldos de anos anteriores (a prefeitura não separou por fonte o dinheiro em caixa na matriz enviada ao Tesouro), o que foi pago em cada contrato.
 - **Igaci, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
-- **Igaci, gasto com educação por aluno (2025):** R$ 12.536 (total R$ 55,9 mi); mediana do estado R$ 13.677.
+- **Igaci, recebeu do VAAR de 2023 a 2026:** R$ 6,1 mi (valores do FNDE; 2026 é o previsto).
+- **Igaci, recebeu em 2025 e 2026:** R$ 5,1 mi; por aluno, R$ 1.372.
+- **Igaci, por ano, isso é 4,6% do gasto com educação de 2025.**
+- **Igaci, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
+- **Igaci, VAAR por aluno, 2025 e 2026:** R$ 1.372; mediana do estado R$ 1.394.
+- **Igaci, VAAR em 2024:** entrou R$ 954 mil (FNDE).
+- **Igaci, VAAR em 2025:** entrou R$ 2,2 mi (FNDE).
+- **Igaci, VAAR em 2026:** entrou R$ 2,9 mi (previsto pelo FNDE).
+- **Igaci, VAAR em 2027:** deve entrar R$ 1,0 mi a R$ 1,3 mi (estimativa).
+- **Igaci, VAAR recebido (FNDE; 2026 é o previsto):** 2024: R$ 954 mil · 2025: R$ 2,2 mi · 2026: R$ 2,9 mi.
+
+## Igaci: 3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703106/plano#dinheiro).
+- **Igaci, PDDE nas escolas municipais em 2025:** R$ 535 mil pagos a 21 de 21 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Igaci, escolas com pendência no PDDE em 2025: mandato do dirigente do caixa escolar vencido (1):** Centro Educacional Infantil Maria Iolanda Ferreira. Juntas receberam R$ 3 mil de R$ 3 mil previstos.
+- **Igaci, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
+  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
+  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
+  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
+  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
+  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
+  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
+  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
+  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
+
+## Igaci: 3.3 O impacto no dinheiro: quanto entra
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703106/plano#dinheiro).
 - **Igaci, Fundeb por aluno (2025):** R$ 11.660 (total R$ 52,0 mi); mediana do estado R$ 11.716.
 - **Igaci, receita corrente por habitante (2025):** R$ 6.086 (total R$ 146,0 mi); mediana do estado R$ 8.447.
-- **Igaci, VAAR por aluno, 2025 e 2026:** R$ 1.372; mediana do estado R$ 1.394.
 - **Igaci, Fundeb como parte da receita corrente da prefeitura (2025):** 36%. É quanto a educação pesa no caixa do município.
 - **Igaci, repasses do FNDE por aluno (2025):** R$ 854 (merenda, transporte, salário-educação).
-- **Igaci, aplicado em educação, % dos impostos (2025):** 26,1%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Igaci, Fundeb pago aos profissionais (2025):** 70,4%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Igaci, Fundeb que sobrou no ano (2025):** 4,8%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Igaci, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.377 em 2019 e R$ 6.086 em 2025 (+39%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Igaci, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2703106/financiamento#secao-receita_msc).
 - **Igaci, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 23,5 mi · 2022: R$ 23,1 mi · 2023: R$ 23,0 mi · 2024: R$ 26,1 mi · 2025: R$ 29,2 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -132,6 +176,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Precatório do antigo Fundef: 2023: R$ 2,7 mi · 2024: R$ 2,8 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 359 mil · 2022: R$ 438 mil · 2023: R$ 352 mil · 2024: R$ 521 mil · 2025: R$ 535 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Igaci, Fundeb que entrou em 2025:** R$ 52,0 mi (R$ 29,2 mi da cota do município mais R$ 22,8 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Igaci, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+
+## Igaci: 3.4 O impacto no dinheiro: onde vai
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703106/plano#dinheiro).
+- **Igaci, gasto com educação por aluno (2025):** R$ 12.536 (total R$ 55,9 mi); mediana do estado R$ 13.677.
+- **Igaci, gasto com educação por aluno, em reais de 2025:** R$ 7.402 em 2019 e R$ 12.536 em 2025 (+69% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Igaci, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 19,3 mi · 2022: R$ 40,8 mi · 2023: R$ 55,9 mi · 2024: R$ 36,1 mi · 2025: R$ 39,2 mi.
   - Gasto com pré-escola: 2021: R$ 4,2 mi · 2022: R$ 1,8 mi · 2023: R$ 7,6 mi · 2024: R$ 8,8 mi · 2025: R$ 9,2 mi; a conferir: 2023, mais que o triplo do ano anterior.
@@ -158,24 +208,32 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Mínimo que a prefeitura devia aplicar em ensino (25%): 2021: R$ 9,4 mi · 2022: R$ 12,0 mi · 2023: R$ 12,9 mi · 2024: R$ 15,1 mi · 2025: R$ 16,8 mi.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 11,5 mi · 2022: R$ 12,2 mi · 2023: R$ 18,8 mi · 2024: R$ 15,1 mi · 2025: R$ 17,5 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,2% · 2022: 87,3% · 2023: 74,9% · 2024: 70,1% · 2025: 70,4%.
-  - Parte da despesa com educação que vai para pessoal: 2021: 90,1% · 2022: 50,6% · 2023: 0,0% · 2024: 48,8% · 2025: 54,8%.
-  - Parte da despesa com educação que paga pessoas: 2021: 90,1% · 2022: 50,6% · 2023: 0,0% · 2024: 48,8% · 2025: 54,8%.
-  - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 8,4% · 2023: 14,9% · 2024: 9,1% · 2025: 11,5%.
+  - Parte da despesa com educação que vai para pessoal: 2021: 90,1% · 2022: 50,6% · 2024: 48,8% · 2025: 54,8%.
+  - Parte da despesa com educação que paga pessoas: 2021: 90,1% · 2022: 50,6% · 2024: 48,8% · 2025: 54,8%.
+  - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 8,4% · 2024: 9,1% · 2025: 11,5%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.884 · 2022: R$ 10.360 · 2023: R$ 14.514 · 2024: R$ 10.821 · 2025: R$ 12.536.
-- **Igaci, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
 - **Igaci, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 396 mil e a rede declarou R$ 162 mil: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 386 mil e a rede declarou R$ 489 mil: R$ 103 mil saíram do caixa da prefeitura (21%); 2023, a União mandou R$ 548 mil e a rede declarou R$ 593 mil: R$ 45 mil saíram do caixa da prefeitura (8%); 2024, a União mandou R$ 568 mil e a rede declarou R$ 497 mil: a rede declarou menos do que a União mandou (a conferir); 2025, a União mandou R$ 607 mil e a rede declarou R$ 533 mil: a rede declarou menos do que a União mandou (a conferir).
 - **Igaci, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 413 mil e a rede declarou R$ 338 mil: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 591 mil e a rede declarou R$ 979 mil: R$ 389 mil saíram do caixa da prefeitura (40%); 2023, a União mandou R$ 694 mil e a rede declarou R$ 701 mil: R$ 6 mil saíram do caixa da prefeitura (1%); 2024, a União mandou R$ 619 mil e a rede declarou R$ 699 mil: R$ 80 mil saíram do caixa da prefeitura (11%); 2025, a União mandou R$ 750 mil e a rede declarou R$ 704 mil: a rede declarou menos do que a União mandou (a conferir).
 - **Igaci, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
-## Igaci: quanto pode entrar a mais por ano (Governança estadual)
+## Igaci: 3.5 O impacto no dinheiro: as regras
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703106/plano#dinheiro).
+- **Igaci, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,42 no indicador do Inep.
+- **Igaci, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,11 no indicador do Inep.
+- **Igaci, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,24 no indicador do Inep.
+- **Igaci, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
+- **Igaci, aplicado em educação, % dos impostos (2025):** 26,1%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Igaci, Fundeb pago aos profissionais (2025):** 70,4%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Igaci, Fundeb que sobrou no ano (2025):** 4,8%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+
+## Igaci: 3.6 O impacto no dinheiro: quanto dá para ganhar
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703106/plano#dinheiro).
 - **Igaci, quanto pode entrar a mais por ano:** cerca de R$ 141 mil, 0,3% do que a rede gastou com educação em 2025. Partes: VAAR nada a recuperar; ICMS, se a nota chegar à média, R$ 141 mil; PDDE nada travado. Por quê: nota do IQEAL 0,499, abaixo da média de 0,519; 1 escola com pendência no PDDE. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
 - **Igaci, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,499 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 141 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Igaci, saldo do resultado no mapa da Governança estadual:** ganha R$ 2,4 mi por ano (+4,3% do gasto com educação, faixa "ganha 4% ou mais"). A conta soma o VAAR por ano (ganha R$ 2,6 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Igaci, PDDE travado nas escolas em 2025:** 1 de 21 escolas com pendência; R$ 0 previstos que não entraram. A lista das escolas e o que fazer estão na seção do PDDE desta ficha.
 - **Igaci, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
-
-## Igaci: oportunidades: o que faz entrar mais dinheiro
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **Igaci, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 1,0 milhão e R$ 1,3 milhão do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
 - **Igaci, VAAR: aprendizado dos alunos mais vulneráveis (R$ 13 mil a R$ 14 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram cerca de R$ 10 mil por ano: a regra do VAAR paga mais quando quem está atrás avança.
 - **Igaci, VAAR: mais alunos no aprendizado adequado (R$ 18 mil a R$ 19 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 20 mil por ano: cerca de R$ 604 por aluno que chega lá.
@@ -188,42 +246,13 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Igaci, Fundeb: vagas de pré-escola (R$ 499 mil a R$ 651 mil por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 72 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 500 mil e R$ 650 mil por ano. É receita, não sobra: a vaga também tem custo.
 - **Igaci, Fundeb: alunos em tempo integral (R$ 878 mil a R$ 1,1 mi por ano).** Hoje 17% dos alunos da rede estão em tempo integral. Para chegar a 25%, faltam cerca de 364 alunos. Cada aluno que passa para o integral traz de R$ 2.412 a R$ 3.015 a mais por ano do Fundeb: entre R$ 880 mil e R$ 1,1 milhão por ano. É receita, não sobra: o turno a mais também tem custo.
 - **Igaci, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
-
-## Igaci: onde o esforço rende mais (reais por ano para cada aluno alcançado)
 Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703106/plano) (botão de informação de cada alavanca).
 
 1. **Igaci, VAAR: mais alunos no aprendizado adequado:** R$ 604 por ano para cada aluno que chega ao adequado; 30 alunos a alcançar; todos: R$ 18 mil a R$ 19 mil por ano.
 2. **Igaci, VAAR: informar a situação final de cada aluno no Censo:** R$ 539 por ano para cada aluno com a situação final informada; 28 alunos a alcançar; todos: R$ 15 mil a R$ 16 mil por ano.
 3. **Igaci, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 455 por ano para cada aluno vulnerável que chega ao adequado; 30 alunos a alcançar; todos: R$ 13 mil a R$ 14 mil por ano.
 
-## Igaci: escolas da rede: por onde começar
-- **Igaci, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 3 de 11 (27%). Subiram desde 2023: 8 de 10.
-- **Igaci, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 10 (10%). Subiram desde 2023: 6 de 10.
-
-Escolas de Igaci pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Igaci, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal Manoel Teotonio da Silva (5º ano matemática, faltam 0,7); Escola Municipal de Ensino Fundamental Desembargador Joao de Oliveira e Silva (5º ano matemática, faltam 1,3); Escola Municipal de Educacao Basica Padre Luis Farias Torres (5º ano matemática, faltam 4,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703106/plano) mostra as escolas por grupo.
-- **Igaci, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 7 escolas. Escola Municipal Joao Alves Pianco (9º ano matemática, faltam 1,2); Escola Municipal Cirilo Pedro da Silva (9º ano português, faltam 2,2); Escola Municipal Nossa Senhora da Saude (9º ano matemática, faltam 2,4); Escola Municipal de Ensino Fundamental Antonio Caetano de Souza (5º ano matemática, faltam 2,9); Escola Municipal de Ensino Fundamental Sao Vicente de Paula (9º ano matemática, faltam 3,4); Escola Municipal de Educacao Basica Antonio Gomes de Araujo (9º ano matemática, faltam 4,4); Escola Municipal Desembargador Benedito Barreto Accioly (9º ano matemática, faltam 4,6).
-- **Igaci, no caminho** (entre 5 e 25 pontos abaixo do adequado): 7 escolas. Escola Municipal Joao Martins da Silva (5º ano português, faltam 6,3); Escola Municipal de Educacao Basica Rui Soares Palmeira (5º ano português, faltam 7,7); Escola Municipal Joao Alves Pianco (5º ano matemática, faltam 9,1; 5º ano português, faltam 11,0; 9º ano português, faltam 23,3); Escola Municipal de Ensino Fundamental Antonio Caetano de Souza (5º ano português, faltam 11,8); Escola Municipal Desembargador Benedito Barreto Accioly (5º ano português, faltam 13,8); Escola Municipal Nossa Senhora da Saude (5º ano português, faltam 14,0; 5º ano matemática, faltam 24,0); Escola Municipal de Educacao Basica Domingos Pantaleao da Silva (5º ano português, faltam 21,2).
-- **Igaci, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 11 escolas. Escola Municipal de Educacao Basica Domingos Pantaleao da Silva (9º ano matemática, faltam 30,0; 5º ano matemática, faltam 41,4); Escola Municipal Desembargador Benedito Barreto Accioly (9º ano português, faltam 30,4; 5º ano matemática, faltam 31,9); Escola Municipal Joao Martins da Silva (5º ano matemática, faltam 30,6); Escola Municipal de Educacao Basica Rui Soares Palmeira (5º ano matemática, faltam 33,5); Escola Municipal Nossa Senhora da Saude (9º ano português, faltam 36,6); Escola Municipal Deputado Medeiros Neto (9º ano português, faltam 38,8; 9º ano matemática, faltam 64,3); Escola Municipal Cirilo Pedro da Silva (9º ano matemática, faltam 43,5); Escola Municipal de Ensino Fundamental Antonio Caetano de Souza (9º ano português, faltam 45,8; 9º ano matemática, faltam 62,6); Escola Municipal de Ensino Fundamental Desembargador Joao de Oliveira e Silva (9º ano português, faltam 45,8; 9º ano matemática, faltam 63,0); Escola Municipal de Ensino Fundamental Sao Vicente de Paula (9º ano português, faltam 47,3); Escola Municipal de Educacao Basica Antonio Gomes de Araujo (9º ano português, faltam 58,2).
-- **Igaci, já no adequado** (média no adequado ou acima): 5 escolas. Escola Municipal de Educacao Basica Antonio Gomes de Araujo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Domingos Pantaleao da Silva (9º ano português); Escola Municipal de Educacao Basica Padre Luis Farias Torres (5º ano português); Escola Municipal de Ensino Fundamental Desembargador Joao de Oliveira e Silva (5º ano português); Escola Municipal Manoel Teotonio da Silva (5º ano português).
-- **Igaci, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703106/plano) mostra as escolas por grupo.
-
-O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
-
-## Igaci: PDDE nas escolas da rede
-- **Igaci, PDDE nas escolas municipais em 2025:** R$ 535 mil pagos a 21 de 21 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-- **Igaci, escolas com pendência no PDDE em 2025: mandato do dirigente do caixa escolar vencido (1):** Centro Educacional Infantil Maria Iolanda Ferreira. Juntas receberam R$ 3 mil de R$ 3 mil previstos.
-- **Igaci, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
-  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
-  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
-  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
-  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
-  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
-  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
-  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
-  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
-
-## Igaci: com quem aprender (perfil parecido, resultado melhor)
+## Igaci: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Igaci que estão à frente de Igaci em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
 - **Igaci, com quem aprender em tempo integral nos anos iniciais** (Igaci: 7%): Major Isidoro está à frente, com 100% (2.521 alunos no VAAR, renda domiciliar média por pessoa R$ 744); Maravilha está à frente, com 100% (1.724 alunos no VAAR, renda domiciliar média por pessoa R$ 713).
@@ -231,7 +260,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Igaci que estão à
 - **Igaci, com quem aprender em crianças de 0 a 3 anos na creche** (Igaci: 32%): Porto Calvo está à frente, com 76% (3.820 alunos no VAAR, renda domiciliar média por pessoa R$ 797); Traipu está à frente, com 74% (3.626 alunos no VAAR, renda domiciliar média por pessoa R$ 600).
 - **Igaci, com quem aprender em aulas com formação adequada, anos iniciais** (Igaci: 57%): Flexeiras está à frente, com 100% (1.898 alunos no VAAR, renda domiciliar média por pessoa R$ 656); Pariconha está à frente, com 96% (1.594 alunos no VAAR, renda domiciliar média por pessoa R$ 607).
 
-## Igaci: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+## Igaci: para aprofundar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Igaci, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Igaci, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2703106/2707305) põe as redes lado a lado.
 
 - **Porto Calvo, comparada com Igaci** (3.820 alunos contados no VAAR; Igaci tem 3.735): Ideb anos iniciais 5,9 (Igaci: 5,9); Ideb anos finais 4,8 (Igaci: 4,5); aprendizado adequado no 5º ano 48% (Igaci: 44%); alunos alfabetizados no 2º ano 55% (Igaci: 60%); gasto com educação por aluno R$ 13.838 (Igaci: R$ 12.536); VAAR por aluno, 2025 e 2026 R$ 1.968 (Igaci: R$ 1.372); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Igaci: R$ 0). Lado a lado no Observatório: [Igaci e Porto Calvo](https://edutrilha.com.br/observatorio/comparar/2703106/2707305).
@@ -239,7 +268,7 @@ Redes de Alagoas com população parecida com a de Igaci, lado a lado. Parecida 
 - **Viçosa, comparada com Igaci** (3.387 alunos contados no VAAR; Igaci tem 3.735): Ideb anos iniciais 6,0 (Igaci: 5,9); Ideb anos finais 5,5 (Igaci: 4,5); aprendizado adequado no 5º ano 51% (Igaci: 44%); alunos alfabetizados no 2º ano 64% (Igaci: 60%); gasto com educação por aluno R$ 12.652 (Igaci: R$ 12.536); VAAR por aluno, 2025 e 2026 R$ 1.170 (Igaci: R$ 1.372); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 288 (Igaci: R$ 0). Lado a lado no Observatório: [Igaci e Viçosa](https://edutrilha.com.br/observatorio/comparar/2703106/2709400).
 - **Mediana das redes municipais do estado, para comparar com Igaci:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
-## Igaci: posição entre as redes municipais de Alagoas
+## Igaci: para aprofundar: posição entre as redes municipais de Alagoas
 - **Igaci, Ideb anos iniciais (2025):** 5,9; 63º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Igaci, mudança do Ideb anos iniciais, 2019 a 2025:** +1,2; 41º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Igaci, Ideb anos finais (2025):** 4,5; 82º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
@@ -262,38 +291,12 @@ Redes de Alagoas com população parecida com a de Igaci, lado a lado. Parecida 
 - **Igaci, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 646; 71º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Igaci, pessoas no CadÚnico:** 82%; 43º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
-## Igaci: quem oferece a educação no município
+## Igaci: para aprofundar: quem oferece a educação no município
 - **Igaci, matrículas (2025):** 5.713 no município; rede municipal 78%, estadual 18%, federal 0%, privada 4%.
 - **Igaci, escolas (2025):** 26 no município; rede municipal 81%, estadual 12%, federal 0%, privada 8%.
 - **Igaci, professores (2025):** 338 no município; rede municipal 80%, estadual 15%, federal 0%, privada 5%.
 
-## Igaci: outros indicadores (professores, trajetória dos alunos, o município)
-- **Igaci, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 11.837; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno na pré-escola (2025): R$ 14.732; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno no fundamental (2025): R$ 13.078; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto com educação, % do PIB do município (2023): 19,9%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
-- **Igaci, professores**
-  - Salário médio de professor, 40 horas (2025): R$ 4.871; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
-  - Formação adequada, educação infantil (2025): 47,2%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
-  - Professores sem curso superior, anos iniciais (2025): 22,8%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
-- **Igaci, trajetória dos alunos**
-  - Distorção idade-série, anos iniciais (2025): 1,6%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Distorção idade-série, anos finais (2025): 10,4%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Participação na avaliação da alfabetização (2025): 96,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
-  - Crianças de 6 a 14 anos na escola (2022): 98,2%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos na escola (2022): 89,1%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos no ensino médio (2022): 65,4%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
-- **Igaci, o município**
-  - Renda por pessoa, mediana (2022): R$ 440; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
-  - PIB por habitante (2023): R$ 13.698; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
-  - Adultos com curso superior (2022): 5,0%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Adultos sem o fundamental completo (2022): 68,6%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Domicílios com internet (2022): 68,2%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Frequência escolar acompanhada no Bolsa Família (2026): 92,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
-  - População rural (2022): 74,8%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
-
-## Igaci: perguntas que o gestor faz
+## Igaci: para aprofundar: perguntas que o gestor faz
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Igaci recebeu do VAAR?**
 R$ 6,1 mi de 2023 a 2026 (2024: R$ 954 mil · 2025: R$ 2,2 mi · 2026: R$ 2,9 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.372 por aluno: 54º lugar entre as 102 redes do estado (mediana R$ 1.394).
@@ -323,7 +326,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto
 Nas telas de Igaci: [Início](https://edutrilha.com.br/observatorio/municipio/2703106), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703106/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703106/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703106/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703106/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703106/financiamento).
 
 
-## Igaci: o que não se sabe
+## Igaci: para aprofundar: o que não se sabe
 - Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
 
 ## Igaci: como ler o bloco de cada escola
@@ -554,19 +557,25 @@ Escolas que já foram da rede municipal de Igaci e não aparecem no Censo de 202
 
 ## Igaci: de onde vêm os números desta ficha
 Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
-- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
-- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
 - **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
 - **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
-- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
 - **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
 - **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
-- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
-- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
-- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
 - **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
 - **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Indicador Criança Alfabetizada/Inep:** quem produz o dado: Inep, com a avaliação de alfabetização do 2º ano. De onde o EduTrilha tirou: resultados publicados pelo Inep.
@@ -577,11 +586,5 @@ Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: 
 - **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
 - **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
 - **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
-- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
-- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
-- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
-- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
 - **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

@@ -1,52 +1,20 @@
 # União dos Palmares (AL): ficha da rede municipal
 Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
-## União dos Palmares: como está a rede, em poucas linhas
+## União dos Palmares: Início: como está a rede, em poucas linhas
 - **União dos Palmares, em uma frase:** Ideb dos anos iniciais de 10,0, resultado a conferir, sem posição no estado até ser conferido; subiu desde 2019; VAAR por aluno entre os mais altos. A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 2,1 mi a R$ 2,7 mi por ano).
 - **União dos Palmares, rede:** 12.274 matrículas na rede municipal (Censo Escolar 2025); 9.276 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 59.280 habitantes (Censo 2022).
 - **Onde União dos Palmares se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); alunos alfabetizados no 2º ano, 98% (8º de 102); distorção idade-série no fundamental, 4,3% (9º de 102); VAAR por aluno, 2025 e 2026, R$ 2.116 (13º de 102).
 - **Onde União dos Palmares mais precisa avançar:** aulas com formação adequada, anos finais (85º de 102); aulas com formação adequada, anos iniciais (77º de 102). Lista completa em 'deficiências'.
 - **União dos Palmares, atenção:** A conferir: Ideb 10,0 nos anos iniciais e 8,5 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
-
-## União dos Palmares: onde ver no Observatório EduTrilha
+- **União dos Palmares, PDDE nas escolas municipais em 2025:** R$ 735 mil pagos a 27 de 29 escolas; R$ 13 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **União dos Palmares, parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** 2021: 80,2% · 2022: 68,2% · 2023: 69,5% · 2024: 71,2% · 2025: 75,2%. Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
 - **Telas de União dos Palmares no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2709301), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709301/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2709301/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709301/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709301/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709301/financiamento).
 
-## União dos Palmares: deficiências: onde a rede está atrás
-- **União dos Palmares, resultado a conferir:** Ideb 10,0 nos anos iniciais e 8,5 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
-- **União dos Palmares, pré-escola, que é obrigatória:** 87% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
-- **União dos Palmares, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
-  - Aulas com formação adequada, anos finais: 35%, 85º de 102; mediana 50%.
-  - Aulas com formação adequada, anos iniciais: 61%, 77º de 102; mediana 72%.
-  - Crianças de 4 e 5 anos na pré-escola: 87%, 76º de 102; mediana 91%.
-  - Crianças de 0 a 3 anos na creche: 42%, 61º de 102; mediana 46%.
-
-## União dos Palmares: o que a rede já ganhou com o resultado
-- **União dos Palmares, recebeu do VAAR de 2023 a 2026:** R$ 21,4 mi (valores do FNDE; 2026 é o previsto).
-- **União dos Palmares, recebeu em 2025 e 2026:** R$ 19,6 mi; por aluno, R$ 2.116.
-- **União dos Palmares, por ano, isso é 3,9% do gasto com educação de 2025.**
-- **União dos Palmares, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
-
-## União dos Palmares: o VAAR ano a ano
-- **União dos Palmares, VAAR em 2023:** entrou R$ 598 mil (FNDE).
-- **União dos Palmares, VAAR em 2024:** entrou R$ 1,2 mi (FNDE).
-- **União dos Palmares, VAAR em 2025:** entrou R$ 8,0 mi (FNDE).
-- **União dos Palmares, VAAR em 2026:** entrou R$ 11,7 mi (previsto pelo FNDE).
-- **União dos Palmares, VAAR em 2027:** deve entrar R$ 3,5 mi a R$ 4,6 mi (estimativa).
-- **União dos Palmares, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 6,50 no indicador do Inep.
-- **União dos Palmares, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 7,65 no indicador do Inep.
-- **União dos Palmares, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 1,06 no indicador do Inep.
-- **União dos Palmares, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
-
-## União dos Palmares: o que aconteceu de 2019 a 2025
+## União dos Palmares: 1.1 Como está o Ideb: a rede ao longo do tempo
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2709301/plano#ideb).
 - **União dos Palmares, Ideb dos anos iniciais:** 2019: 5,9 · 2021: 7,2 · 2023: 9,7 · 2025: 10,0. De 2019 a 2025, +4,1 ponto; a mediana das redes do estado mudou +1,1.
 - **União dos Palmares, Ideb dos anos finais:** 2019: 4,7 · 2021: 5,5 · 2023: 8,4 · 2025: 8,5. De 2019 a 2025, +3,8 ponto; a mediana das redes do estado mudou +0,7.
-- **União dos Palmares, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 49% / 46% · 2021: 75% / 74% · 2023: 99% / 98% · 2025: 99% / 99%.
-- **União dos Palmares, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 20% / 11% · 2021: 39% / 37% · 2023: 91% / 95% · 2025: 97% / 99%.
-- **União dos Palmares, VAAR recebido (FNDE; 2026 é o previsto):** 2023: R$ 598 mil · 2024: R$ 1,2 mi · 2025: R$ 8,0 mi · 2026: R$ 11,7 mi.
-- **União dos Palmares, gasto com educação por aluno, em reais de 2025:** R$ 6.875 em 2019 e R$ 20.461 em 2025 (+198% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **União dos Palmares, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.389 em 2019 e R$ 8.142 em 2025 (+86%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-
-## União dos Palmares: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **União dos Palmares, matrículas na rede municipal:** 2019: 12.306 · 2020: 11.895 · 2021: 11.954 · 2022: 12.078 · 2023: 12.363 · 2024: 12.157 · 2025: 12.274.
 - **União dos Palmares, matrículas nos anos iniciais (rede municipal):** 2019: 4.843 · 2020: 4.518 · 2021: 4.516 · 2022: 4.431 · 2023: 4.317 · 2024: 4.267 · 2025: 4.325.
@@ -64,7 +32,28 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **União dos Palmares, escolas da rede municipal:** 2019: 25 · 2020: 25 · 2021: 25 · 2022: 26 · 2023: 28 · 2024: 29 · 2025: 30.
 - **União dos Palmares, turmas da rede municipal:** 2019: 526 · 2020: 524 · 2021: 524 · 2022: 536 · 2023: 618 · 2024: 673 · 2025: 718.
 
-## União dos Palmares: Saeb da rede: aprendizado e participação
+## União dos Palmares: 1.2 Como está o Ideb: as escolas da rede
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2709301/plano#ideb).
+- **União dos Palmares, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 18 de 18 (100%). Subiram desde 2023: 14 de 17.
+- **União dos Palmares, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 16 de 16 (100%). Subiram desde 2023: 12 de 15.
+
+Escolas de União dos Palmares pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
+- **União dos Palmares, já no adequado** (média no adequado ou acima): 20 escolas. Escola Municipal Dr Antonio Gomes de Barros (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Dr Jose de Medeiros Sarmento (5º ano português; 5º ano matemática); Escola Municipal Dr Mario Gomes de Barros (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Edvar de Souza Santos (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Fernando Juazeiro (5º ano português; 5º ano matemática); Escola Municipal Herculano Albuquerque (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Jairo Correia Viana (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Joao Costa de Oliveira (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Joaquim Gomes de Araujo (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Jose Clarindo Paes (9º ano português; 9º ano matemática); Escola Municipal Laura Pereira da Silva (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Manoel Rosa da Paz (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); e mais 8.
+- **União dos Palmares, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709301/plano) mostra as escolas por grupo.
+
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
+
+## União dos Palmares: 2.1 O que ajuda a explicar o Ideb: aprendizado
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2709301/plano#explica).
+- **União dos Palmares, resultado a conferir:** Ideb 10,0 nos anos iniciais e 8,5 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
+- **União dos Palmares, pré-escola, que é obrigatória:** 87% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
+- **União dos Palmares, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Aulas com formação adequada, anos finais: 35%, 85º de 102; mediana 50%.
+  - Aulas com formação adequada, anos iniciais: 61%, 77º de 102; mediana 72%.
+  - Crianças de 4 e 5 anos na pré-escola: 87%, 76º de 102; mediana 91%.
+  - Crianças de 0 a 3 anos na creche: 42%, 61º de 102; mediana 46%.
+- **União dos Palmares, aprendizado adequado no 5º ano (Saeb, % dos alunos, por componente):** 2019: português 49%, matemática 46% · 2021: português 75%, matemática 74% · 2023: português 99%, matemática 98% · 2025: português 99%, matemática 99%.
+- **União dos Palmares, aprendizado adequado no 9º ano (Saeb, % dos alunos, por componente):** 2019: português 20%, matemática 11% · 2021: português 39%, matemática 37% · 2023: português 91%, matemática 95% · 2025: português 97%, matemática 99%.
 - **União dos Palmares, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 49% · 2021: 75% · 2023: 99% · 2025: 99%.
 - **União dos Palmares, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 46% · 2021: 74% · 2023: 98% · 2025: 99%.
 - **União dos Palmares, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 20% · 2021: 39% · 2023: 91% · 2025: 97%.
@@ -75,27 +64,54 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - 9º ano: 2019: 96,9% dos alunos, 1 de 14 escolas abaixo de 80% · 2021: 97,4% dos alunos, 0 de 17 escolas abaixo de 80% · 2023: 97,9% dos alunos, 1 de 18 escolas abaixo de 80% · 2025: 100,7% dos alunos, 0 de 18 escolas abaixo de 80%.
   - ensino médio: 2019: 95,9% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 90,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 99,1% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 99,7% dos alunos, 0 de 4 escolas abaixo de 80%.
 
-## União dos Palmares: professores por vínculo e taxas de transição
+## União dos Palmares: 2.2 O que ajuda a explicar o Ideb: aprovação e fluxo
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2709301/plano#explica).
+- **União dos Palmares, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 97,2%, repetência 1,9%, evasão 0,8%, migração para a EJA 0,1% (em 2018 para 2019: promoção 94,8%, repetência 3,6%, evasão 1,3%, migração para a EJA 0,3%).
+  - anos finais: 2021 para 2022: promoção 92,3%, repetência 2,2%, evasão 4,3%, migração para a EJA 1,2% (em 2018 para 2019: promoção 81,0%, repetência 7,8%, evasão 6,2%, migração para a EJA 5,0%).
+  - ensino médio: 2021 para 2022: promoção 83,1%, repetência 3,4%, evasão 11,7%, migração para a EJA 1,8% (em 2018 para 2019: promoção 79,1%, repetência 6,8%, evasão 11,2%, migração para a EJA 2,9%).
+
+## União dos Palmares: 2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2709301/plano#explica).
 - **União dos Palmares, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
   - toda a educação básica: 2019: efetivos 34%, temporários 66% · 2020: efetivos 33%, temporários 66% · 2021: efetivos 35%, temporários 65% · 2022: efetivos 29%, temporários 70% · 2023: efetivos 27%, temporários 73% · 2024: efetivos 26%, temporários 74% · 2025: efetivos 28%, temporários 72%.
   - creche: 2019: efetivos 27%, temporários 73% · 2020: efetivos 36%, temporários 64% · 2021: efetivos 41%, temporários 59% · 2022: efetivos 21%, temporários 79% · 2023: efetivos 18%, temporários 82% · 2024: efetivos 14%, temporários 86% · 2025: efetivos 16%, temporários 83%.
   - pré-escola: 2019: efetivos 29%, temporários 71% · 2020: efetivos 22%, temporários 78% · 2021: efetivos 32%, temporários 68% · 2022: efetivos 23%, temporários 76% · 2023: efetivos 19%, temporários 80% · 2024: efetivos 19%, temporários 80% · 2025: efetivos 20%, temporários 80%.
   - anos iniciais: 2019: efetivos 23%, temporários 77% · 2020: efetivos 26%, temporários 74% · 2021: efetivos 26%, temporários 74% · 2022: efetivos 24%, temporários 76% · 2023: efetivos 22%, temporários 78% · 2024: efetivos 18%, temporários 82% · 2025: efetivos 26%, temporários 74%.
   - anos finais: 2019: efetivos 41%, temporários 59% · 2020: efetivos 39%, temporários 61% · 2021: efetivos 39%, temporários 61% · 2022: efetivos 36%, temporários 64% · 2023: efetivos 35%, temporários 65% · 2024: efetivos 34%, temporários 66% · 2025: efetivos 34%, temporários 66%.
-- **União dos Palmares, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
-  - anos iniciais: 2021 para 2022: promoção 97,2%, repetência 1,9%, evasão 0,8%, migração para a EJA 0,1% (em 2018 para 2019: promoção 94,8%, repetência 3,6%, evasão 1,3%, migração para a EJA 0,3%).
-  - anos finais: 2021 para 2022: promoção 92,3%, repetência 2,2%, evasão 4,3%, migração para a EJA 1,2% (em 2018 para 2019: promoção 81,0%, repetência 7,8%, evasão 6,2%, migração para a EJA 5,0%).
-  - ensino médio: 2021 para 2022: promoção 83,1%, repetência 3,4%, evasão 11,7%, migração para a EJA 1,8% (em 2018 para 2019: promoção 79,1%, repetência 6,8%, evasão 11,2%, migração para a EJA 2,9%).
-
-## União dos Palmares: diretor e questionários do Saeb
 - **União dos Palmares, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
   - Escolas com diretor há menos de 2 anos na escola: 2019: 14% (22 respostas) · 2021: 17% (23 respostas) · 2023: 0% (23 respostas) · 2025: 0% (23 respostas).
   - Escolas com Conselho Escolar: 2019: 100% (23 respostas) · 2021: 100% (24 respostas) · 2023: 100% (24 respostas) · 2025: 100% (23 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 17% (23 respostas) · 2021: 8% (24 respostas) · 2023: 8% (24 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 74% (72 respostas) · 2021: 68% (75 respostas) · 2023: 85% (81 respostas) · 2025: 85% (46 respostas).
   - Professores há menos de 3 anos na escola: 2019: 26% (73 respostas) · 2021: 18% (76 respostas) · 2025: 15% (46 respostas).
+- **União dos Palmares, dinheiro**
+  - Gasto por aluno na creche (2025): R$ 18.852; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 2.419; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 25.882; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com educação, % do PIB do município (2023): 7,4%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
+- **União dos Palmares, professores**
+  - Salário médio de professor, 40 horas (2025): R$ 3.169; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Formação adequada, educação infantil (2025): 45,8%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
+  - Professores sem curso superior, anos iniciais (2025): 21,2%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
+- **União dos Palmares, trajetória dos alunos**
+  - Distorção idade-série, anos iniciais (2025): 2,3%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Distorção idade-série, anos finais (2025): 6,9%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Participação na avaliação da alfabetização (2025): 100,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
+  - Crianças de 6 a 14 anos na escola (2022): 98,4%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos na escola (2022): 83,4%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos no ensino médio (2022): 61,8%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
+- **União dos Palmares, o município**
+  - Renda por pessoa, mediana (2022): R$ 600; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
+  - PIB por habitante (2023): R$ 28.576; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
+  - Adultos com curso superior (2022): 8,7%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Adultos sem o fundamental completo (2022): 56,4%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Domicílios com internet (2022): 79,0%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Frequência escolar acompanhada no Bolsa Família (2026): 59,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
+  - População rural (2022): 16,7%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
-## União dos Palmares: dinheiro da educação: quanto entra e onde vai
+## União dos Palmares: 3.1 O impacto no dinheiro: dinheiro que depende do resultado
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2709301/plano#dinheiro).
 - **União dos Palmares, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
   - Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 8,0 mi em 2025, cerca de 5 de cada 100 reais do Fundeb que ela teve no ano. É gasto como o resto do Fundeb: só na educação básica da rede.
   - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 6,6 mi em 2027 (estimativa, com o índice ainda preliminar), ou 19 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
@@ -106,15 +122,29 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **União dos Palmares, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 371 mil (empenhada: R$ 251,5 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 729 mil para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
 - **União dos Palmares, receitas, o que temos e o que falta:** Do total de referência, 100% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios). Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 161,4 mi; salário-educação, R$ 7,0 mi; programas do FNDE, R$ 3,1 mi; precatórios, R$ 88,9 mi; Estado, R$ 4,7 mi; convênios com a União, R$ 250 mil; rendimentos de aplicação, R$ 4,9 mi. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 164,5 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 164,7 mi). Saldo com que 2025 começou: R$ 38,2 mi de dinheiro carimbado para a educação em caixa em 31/12/2024; parte já tinha destino em contas a pagar. A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: o que foi pago em cada contrato.
 - **União dos Palmares, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
-- **União dos Palmares, gasto com educação por aluno (2025):** R$ 20.461 (total R$ 251,1 mi); mediana do estado R$ 13.677.
+- **União dos Palmares, recebeu do VAAR de 2023 a 2026:** R$ 21,4 mi (valores do FNDE; 2026 é o previsto).
+- **União dos Palmares, recebeu em 2025 e 2026:** R$ 19,6 mi; por aluno, R$ 2.116.
+- **União dos Palmares, por ano, isso é 3,9% do gasto com educação de 2025.**
+- **União dos Palmares, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
+- **União dos Palmares, VAAR por aluno, 2025 e 2026:** R$ 2.116; mediana do estado R$ 1.394.
+- **União dos Palmares, VAAR em 2023:** entrou R$ 598 mil (FNDE).
+- **União dos Palmares, VAAR em 2024:** entrou R$ 1,2 mi (FNDE).
+- **União dos Palmares, VAAR em 2025:** entrou R$ 8,0 mi (FNDE).
+- **União dos Palmares, VAAR em 2026:** entrou R$ 11,7 mi (previsto pelo FNDE).
+- **União dos Palmares, VAAR em 2027:** deve entrar R$ 3,5 mi a R$ 4,6 mi (estimativa).
+- **União dos Palmares, VAAR recebido (FNDE; 2026 é o previsto):** 2023: R$ 598 mil · 2024: R$ 1,2 mi · 2025: R$ 8,0 mi · 2026: R$ 11,7 mi.
+
+## União dos Palmares: 3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2709301/plano#dinheiro).
+- **União dos Palmares, PDDE nas escolas municipais em 2025:** R$ 735 mil pagos a 27 de 29 escolas; R$ 13 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+
+## União dos Palmares: 3.3 O impacto no dinheiro: quanto entra
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2709301/plano#dinheiro).
 - **União dos Palmares, Fundeb por aluno (2025):** R$ 13.153 (total R$ 161,4 mi); mediana do estado R$ 11.716.
 - **União dos Palmares, receita corrente por habitante (2025):** R$ 8.142 (total R$ 482,7 mi); mediana do estado R$ 8.447.
-- **União dos Palmares, VAAR por aluno, 2025 e 2026:** R$ 2.116; mediana do estado R$ 1.394.
 - **União dos Palmares, Fundeb como parte da receita corrente da prefeitura (2025):** 33%. É quanto a educação pesa no caixa do município.
 - **União dos Palmares, repasses do FNDE por aluno (2025):** R$ 758 (merenda, transporte, salário-educação).
-- **União dos Palmares, aplicado em educação, % dos impostos (2025):** 25,6%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **União dos Palmares, Fundeb pago aos profissionais (2025):** 82,4%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **União dos Palmares, Fundeb que sobrou no ano (2025):** 0,7%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **União dos Palmares, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 4.389 em 2019 e R$ 8.142 em 2025 (+86%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **União dos Palmares, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2709301/financiamento#secao-receita_msc).
 - **União dos Palmares, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 51,9 mi · 2022: R$ 60,1 mi · 2023: R$ 62,7 mi · 2024: R$ 77,2 mi · 2025: R$ 85,6 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -129,6 +159,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Precatório do antigo Fundef: 2025: R$ 88,9 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 925 mil · 2022: R$ 650 mil · 2023: R$ 636 mil · 2024: R$ 820 mil · 2025: R$ 729 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **União dos Palmares, Fundeb que entrou em 2025:** R$ 161,4 mi (R$ 85,6 mi da cota do município mais R$ 75,9 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **União dos Palmares, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+
+## União dos Palmares: 3.4 O impacto no dinheiro: onde vai
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2709301/plano#dinheiro).
+- **União dos Palmares, gasto com educação por aluno (2025):** R$ 20.461 (total R$ 251,1 mi); mediana do estado R$ 13.677.
+- **União dos Palmares, gasto com educação por aluno, em reais de 2025:** R$ 6.875 em 2019 e R$ 20.461 em 2025 (+198% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **União dos Palmares, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 51,6 mi · 2022: R$ 76,1 mi · 2023: R$ 87,9 mi · 2024: R$ 99,9 mi · 2025: R$ 194,0 mi.
   - Gasto com pré-escola: 2021: R$ 7,9 mi · 2022: R$ 6,6 mi · 2023: R$ 10,3 mi · 2024: R$ 10,9 mi · 2025: R$ 4,0 mi.
@@ -161,19 +197,27 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Parte da despesa com educação que paga pessoas: 2021: 80,2% · 2022: 68,2% · 2023: 69,5% · 2024: 71,2% · 2025: 75,2%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 7,0% · 2023: 6,7% · 2024: 10,6% · 2025: 7,6%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.548 · 2022: R$ 9.348 · 2023: R$ 10.082 · 2024: R$ 12.589 · 2025: R$ 20.461.
-- **União dos Palmares, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
 - **União dos Palmares, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 1,5 mi e a rede declarou R$ 2,7 mi: R$ 1,2 mi saíram do caixa da prefeitura (44%); 2022, a União mandou R$ 1,6 mi e a rede declarou R$ 3,5 mi: R$ 2,0 mi saíram do caixa da prefeitura (55%); 2023, a União mandou R$ 2,0 mi e a rede declarou R$ 2,0 mi: R$ 38 mil saíram do caixa da prefeitura (2%); 2024, a União mandou R$ 2,2 mi e a rede declarou R$ 2,2 mi: a rede declarou menos do que a União mandou (a conferir); 2025, a União mandou R$ 2,2 mi e a rede declarou R$ 2,1 mi: a rede declarou menos do que a União mandou (a conferir).
 - **União dos Palmares, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 480 mil e a rede declarou R$ 471 mil: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 595 mil e a rede declarou R$ 4,6 mi: R$ 4,0 mi saíram do caixa da prefeitura (87%); 2023, a União mandou R$ 563 mil e a rede declarou R$ 569 mil: R$ 6 mil saíram do caixa da prefeitura (1%); 2024, a União mandou R$ 524 mil e a rede declarou R$ 606 mil: R$ 82 mil saíram do caixa da prefeitura (14%); 2025, a União mandou R$ 606 mil e a rede declarou R$ 5,0 mi: R$ 4,4 mi saíram do caixa da prefeitura (88%).
 - **União dos Palmares, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
-## União dos Palmares: quanto pode entrar a mais por ano (Governança estadual)
+## União dos Palmares: 3.5 O impacto no dinheiro: as regras
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2709301/plano#dinheiro).
+- **União dos Palmares, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 6,50 no indicador do Inep.
+- **União dos Palmares, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 7,65 no indicador do Inep.
+- **União dos Palmares, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 1,06 no indicador do Inep.
+- **União dos Palmares, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
+- **União dos Palmares, aplicado em educação, % dos impostos (2025):** 25,6%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **União dos Palmares, Fundeb pago aos profissionais (2025):** 82,4%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **União dos Palmares, Fundeb que sobrou no ano (2025):** 0,7%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+
+## União dos Palmares: 3.6 O impacto no dinheiro: quanto dá para ganhar
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2709301/plano#dinheiro).
 - **União dos Palmares, quanto pode entrar a mais por ano:** pelas contas do EduTrilha, nada a recuperar agora: a rede não deixou de receber VAAR, a nota do ICMS está na média ou acima e não há PDDE travado por pendência. O trabalho é manter.
 - **União dos Palmares, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,906 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 2,7 mi por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **União dos Palmares, saldo do resultado no mapa da Governança estadual:** ganha R$ 12,5 mi por ano (+5,0% do gasto com educação, faixa "ganha 4% ou mais"). A conta soma o VAAR por ano (ganha R$ 9,8 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **União dos Palmares, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
-
-## União dos Palmares: oportunidades: o que faz entrar mais dinheiro
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **União dos Palmares, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 3,5 milhões e R$ 4,6 milhões do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
 - **VAAR: manter o resultado.** União dos Palmares já está no topo das alavancas do VAAR que dá para medir: participação, aprovação, adequado e abandono. O ganho agora é manter.
 - **União dos Palmares, ICMS educacional: alfabetização no 2º ano (R$ 220 mil a R$ 276 mil por ano).** No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano.
@@ -182,27 +226,15 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **União dos Palmares, Fundeb: vagas de pré-escola (R$ 1,7 mi a R$ 2,3 mi por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 252 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 1,7 milhão e R$ 2,3 milhões por ano. É receita, não sobra: a vaga também tem custo.
 - **União dos Palmares, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor.
 
-## União dos Palmares: escolas da rede: por onde começar
-- **União dos Palmares, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 18 de 18 (100%). Subiram desde 2023: 14 de 17.
-- **União dos Palmares, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 16 de 16 (100%). Subiram desde 2023: 12 de 15.
-
-Escolas de União dos Palmares pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **União dos Palmares, já no adequado** (média no adequado ou acima): 20 escolas. Escola Municipal Dr Antonio Gomes de Barros (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Dr Jose de Medeiros Sarmento (5º ano português; 5º ano matemática); Escola Municipal Dr Mario Gomes de Barros (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Edvar de Souza Santos (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Fernando Juazeiro (5º ano português; 5º ano matemática); Escola Municipal Herculano Albuquerque (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Jairo Correia Viana (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Joao Costa de Oliveira (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Joaquim Gomes de Araujo (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Jose Clarindo Paes (9º ano português; 9º ano matemática); Escola Municipal Laura Pereira da Silva (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Manoel Rosa da Paz (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); e mais 8.
-- **União dos Palmares, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709301/plano) mostra as escolas por grupo.
-
-O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
-
-## União dos Palmares: PDDE nas escolas da rede
-- **União dos Palmares, PDDE nas escolas municipais em 2025:** R$ 735 mil pagos a 27 de 29 escolas; R$ 13 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-
-## União dos Palmares: o que a prefeitura compra em educação
+## União dos Palmares: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2709301/plano#agindo).
 - **União dos Palmares, compras de educação publicadas, de 2024 a 2024:** 1 compras, R$ 7,0 mi no total. Fonte: [PNCP, Portal Nacional de Contratações Públicas](https://pncp.gov.br/), onde a prefeitura publica as compras; a lista completa está no [Panorama da rede, O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2709301/plano#agindo).
   - Por tipo: programa pedagógico, R$ 7,0 mi (1 compra).
 - **União dos Palmares, maiores compras de educação:**
   - 2024, programa pedagógico: R$ 7,0 mi, pregão - eletrônico, fornecedor AC COMERCIO LTDA. Aquisição de material educativo e pedagógico
 - **União dos Palmares, cuidado ao ler as compras:** Valor homologado ou contratado, não o que foi pago. PNCP: todas as prefeituras, de 2023 em diante (antes de 2024 a publicação não era obrigatória, então faltam compras). Maceió também pelo portal da prefeitura, desde 2019. Pessoa física aparece sem nome. Por aluno: o valor dividido pelas matrículas da rede municipal. Compra é o que foi contratado; não diz se o material chegou nem se foi usado.
 
-## União dos Palmares: com quem aprender (perfil parecido, resultado melhor)
+## União dos Palmares: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com União dos Palmares que estão à frente de União dos Palmares em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
 - **União dos Palmares, com quem aprender em aulas com formação adequada, anos finais** (União dos Palmares: 35%): Rio Largo está à frente, com 84% (15.252 alunos no VAAR, renda domiciliar média por pessoa R$ 779); São Miguel dos Campos está à frente, com 78% (7.002 alunos no VAAR, renda domiciliar média por pessoa R$ 913).
@@ -210,7 +242,7 @@ Redes de Alagoas com renda e número de alunos parecidos com União dos Palmares
 - **União dos Palmares, com quem aprender em crianças de 4 e 5 anos na pré-escola** (União dos Palmares: 87%): Girau do Ponciano está à frente, com 99% (5.936 alunos no VAAR, renda domiciliar média por pessoa R$ 607); Santana do Ipanema está à frente, com 95% (6.216 alunos no VAAR, renda domiciliar média por pessoa R$ 721).
 - **União dos Palmares, com quem aprender em crianças de 0 a 3 anos na creche** (União dos Palmares: 42%): Porto Calvo está à frente, com 76% (3.820 alunos no VAAR, renda domiciliar média por pessoa R$ 797); Limoeiro de Anadia está à frente, com 60% (4.646 alunos no VAAR, renda domiciliar média por pessoa R$ 652).
 
-## União dos Palmares: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+## União dos Palmares: para aprofundar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de União dos Palmares, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de União dos Palmares, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2709301/2706703) põe as redes lado a lado.
 
 - **Penedo, comparada com União dos Palmares** (7.493 alunos contados no VAAR; União dos Palmares tem 9.276): Ideb anos iniciais 6,2 (União dos Palmares: 10,0); Ideb anos finais 5,1 (União dos Palmares: 8,5); aprendizado adequado no 5º ano 59% (União dos Palmares: 99%); alunos alfabetizados no 2º ano 73% (União dos Palmares: 98%); gasto com educação por aluno R$ 12.931 (União dos Palmares: R$ 20.461); VAAR por aluno, 2025 e 2026 R$ 1.665 (União dos Palmares: R$ 2.116); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (União dos Palmares: R$ 0). Lado a lado no Observatório: [União dos Palmares e Penedo](https://edutrilha.com.br/observatorio/comparar/2709301/2706703).
@@ -218,7 +250,7 @@ Redes de Alagoas com população parecida com a de União dos Palmares, lado a l
 - **São Miguel dos Campos, comparada com União dos Palmares** (7.002 alunos contados no VAAR; União dos Palmares tem 9.276): Ideb anos iniciais 6,3 (União dos Palmares: 10,0); Ideb anos finais 5,7 (União dos Palmares: 8,5); aprendizado adequado no 5º ano 56% (União dos Palmares: 99%); alunos alfabetizados no 2º ano 75% (União dos Palmares: 98%); gasto com educação por aluno R$ 16.059 (União dos Palmares: R$ 20.461); VAAR por aluno, 2025 e 2026 R$ 1.706 (União dos Palmares: R$ 2.116); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (União dos Palmares: R$ 0). Lado a lado no Observatório: [União dos Palmares e São Miguel dos Campos](https://edutrilha.com.br/observatorio/comparar/2709301/2708600).
 - **Mediana das redes municipais do estado, para comparar com União dos Palmares:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
-## União dos Palmares: posição entre as redes municipais de Alagoas
+## União dos Palmares: para aprofundar: posição entre as redes municipais de Alagoas
 - **União dos Palmares, Ideb anos iniciais (2025):** 10,0; sem posição no estado até ser conferido; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados). Resultado a conferir.
 - **União dos Palmares, mudança do Ideb anos iniciais, 2019 a 2025:** +4,1; sem posição no estado até ser conferido; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados). Resultado a conferir.
 - **União dos Palmares, Ideb anos finais (2025):** 8,5; sem posição no estado até ser conferido; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados). Resultado a conferir.
@@ -241,38 +273,12 @@ Redes de Alagoas com população parecida com a de União dos Palmares, lado a l
 - **União dos Palmares, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 769; 26º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **União dos Palmares, pessoas no CadÚnico:** 73%; 74º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
-## União dos Palmares: quem oferece a educação no município
+## União dos Palmares: para aprofundar: quem oferece a educação no município
 - **União dos Palmares, matrículas (2025):** 17.053 no município; rede municipal 72%, estadual 18%, federal 0%, privada 10%.
 - **União dos Palmares, escolas (2025):** 41 no município; rede municipal 73%, estadual 12%, federal 0%, privada 15%.
 - **União dos Palmares, professores (2025):** 812 no município; rede municipal 74%, estadual 14%, federal 0%, privada 12%.
 
-## União dos Palmares: outros indicadores (professores, trajetória dos alunos, o município)
-- **União dos Palmares, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 18.852; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno na pré-escola (2025): R$ 2.419; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno no fundamental (2025): R$ 25.882; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto com educação, % do PIB do município (2023): 7,4%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
-- **União dos Palmares, professores**
-  - Salário médio de professor, 40 horas (2025): R$ 3.169; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
-  - Formação adequada, educação infantil (2025): 45,8%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
-  - Professores sem curso superior, anos iniciais (2025): 21,2%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
-- **União dos Palmares, trajetória dos alunos**
-  - Distorção idade-série, anos iniciais (2025): 2,3%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Distorção idade-série, anos finais (2025): 6,9%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Participação na avaliação da alfabetização (2025): 100,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
-  - Crianças de 6 a 14 anos na escola (2022): 98,4%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos na escola (2022): 83,4%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos no ensino médio (2022): 61,8%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
-- **União dos Palmares, o município**
-  - Renda por pessoa, mediana (2022): R$ 600; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
-  - PIB por habitante (2023): R$ 28.576; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
-  - Adultos com curso superior (2022): 8,7%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Adultos sem o fundamental completo (2022): 56,4%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Domicílios com internet (2022): 79,0%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Frequência escolar acompanhada no Bolsa Família (2026): 59,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
-  - População rural (2022): 16,7%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
-
-## União dos Palmares: perguntas que o gestor faz
+## União dos Palmares: para aprofundar: perguntas que o gestor faz
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto União dos Palmares recebeu do VAAR?**
 R$ 21,4 mi de 2023 a 2026 (2023: R$ 598 mil · 2024: R$ 1,2 mi · 2025: R$ 8,0 mi · 2026: R$ 11,7 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 2.116 por aluno: 13º lugar entre as 102 redes do estado (mediana R$ 1.394).
@@ -302,7 +308,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pened
 Nas telas de União dos Palmares: [Início](https://edutrilha.com.br/observatorio/municipio/2709301), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709301/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2709301/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709301/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709301/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709301/financiamento).
 
 
-## União dos Palmares: o que não se sabe
+## União dos Palmares: para aprofundar: o que não se sabe
 - Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
 
 ## União dos Palmares: como ler o bloco de cada escola
@@ -618,19 +624,25 @@ Escolas que já foram da rede municipal de União dos Palmares e não aparecem n
 
 ## União dos Palmares: de onde vêm os números desta ficha
 Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
-- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
-- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
 - **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
 - **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
-- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
 - **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
 - **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
-- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
-- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
-- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
 - **PNCP, Portal Nacional de Contratações Públicas:** quem produz o dado: A prefeitura, que publica as suas compras e o resultado no portal federal. De onde o EduTrilha tirou: PNCP, consulta de contratações e resultados.
 - **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
 - **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
@@ -642,11 +654,5 @@ Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: 
 - **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
 - **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
 - **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
-- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
-- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
-- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
-- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
 - **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

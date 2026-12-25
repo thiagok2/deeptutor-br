@@ -1,59 +1,18 @@
 # Igreja Nova (AL): ficha da rede municipal
 Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
-## Igreja Nova: como está a rede, em poucas linhas
+## Igreja Nova: Início: como está a rede, em poucas linhas
 - **Igreja Nova, em uma frase:** Ideb dos anos iniciais entre os mais baixos do estado (5,3); parado desde 2019; VAAR por aluno entre os mais baixos; deixou de receber R$ 5,2 mi a R$ 6,6 mi do VAAR em 2025 e 2026 (estimativa do EduTrilha; a conta está em 'deficiências'). A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 1,3 mi a R$ 1,7 mi por ano).
 - **Igreja Nova, rede:** 4.894 matrículas na rede municipal (Censo Escolar 2025); 3.592 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 21.372 habitantes (Censo 2022).
 - **Onde Igreja Nova mais precisa avançar:** mudança do Ideb anos iniciais, 2019 a 2025 (98º de 101); VAAR que deixou de entrar por aluno, 2025 e 2026 (95º de 102); Ideb anos iniciais (93º de 102). Lista completa em 'deficiências'.
-
-## Igreja Nova: onde ver no Observatório EduTrilha
+- **Igreja Nova, PDDE nas escolas municipais em 2025:** R$ 724 mil pagos a 22 de 23 escolas; R$ 8 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Igreja Nova, parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** 2024: 68,9% · 2025: 77,5%. Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
 - **Telas de Igreja Nova no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2703205), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703205/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703205/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703205/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703205/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703205/financiamento).
 
-## Igreja Nova: deficiências: onde a rede está atrás
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Igreja Nova, VAAR que deixou de entrar em 2025 e 2026:** R$ 5,2 mi a R$ 6,6 mi (R$ 1.632 por aluno; a 8ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 2,0 milhões e R$ 2,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 980 mil e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,4 milhão. Em 2026, deixaram de entrar entre R$ 3,1 milhões e R$ 3,8 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,6 milhão e R$ 2,0 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,5 milhão e R$ 1,8 milhão. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703205/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
-- **Igreja Nova, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
-- **Igreja Nova, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
-- **Igreja Nova, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
-  - Mudança do Ideb anos iniciais, 2019 a 2025: ±0,0, 98º de 101; mediana +1,1.
-  - Ideb anos iniciais: 5,3, 93º de 102; mediana 6,2.
-  - VAAR por aluno, 2025 e 2026: R$ 0, 84º de 102; mediana R$ 1.394.
-  - Crianças de 0 a 3 anos na creche: 35%, 79º de 102; mediana 46%.
-  - Tempo integral nos anos iniciais: 20%, 77º de 102; mediana 35%.
-  - Aprendizado adequado no 9º ano: 19%, 76º de 102; mediana 24%.
-  - Crianças de 4 e 5 anos na pré-escola: 89%, 64º de 102; mediana 91%.
-  - Aulas com formação adequada, anos iniciais: 68%, 62º de 102; mediana 72%.
-  - Distorção idade-série no fundamental: 9,5%, 60º de 102; mediana 8,6%.
-  - Aprendizado adequado no 5º ano: 52%, 58º de 102; mediana 54%.
-  - Ideb anos finais: 4,9, 57º de 101; mediana 5,0.
-  - Alunos alfabetizados no 2º ano: 68%, 53º de 102; mediana 70%.
-
-## Igreja Nova: o que a rede já ganhou com o resultado
-- **Igreja Nova, recebeu do VAAR de 2023 a 2026:** R$ 498 mil (valores do FNDE; 2026 é o previsto).
-- **Igreja Nova, recebeu em 2025 e 2026:** nada.
-- **Igreja Nova, partes do VAAR em 2026:** aprendizagem não recebida, permanência não recebida.
-
-## Igreja Nova: o VAAR ano a ano
-- **Igreja Nova, VAAR em 2024:** entrou R$ 498 mil (FNDE).
-- **Igreja Nova, VAAR em 2025:** entrou R$ 0 (FNDE); deixou de entrar R$ 2,0 mi a R$ 2,7 mi (estimativa).
-- **Igreja Nova, VAAR em 2026:** entrou R$ 0 (FNDE); deixou de entrar R$ 3,1 mi a R$ 3,8 mi (estimativa).
-- **Igreja Nova, VAAR em 2027:** deve entrar R$ 1,2 mi a R$ 1,5 mi (estimativa).
-- **Igreja Nova, VAAR de 2025, condições:** zerada por uma condição, sem melhorar a aprendizagem; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem caiu 0,51 no indicador do Inep.
-- **Igreja Nova, VAAR de 2026, condições:** zerada por uma condição, sem melhorar a aprendizagem; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem caiu 0,14 no indicador do Inep.
-- **Igreja Nova, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,50 no indicador do Inep.
-- **Igreja Nova, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
-
-## Igreja Nova: o que aconteceu de 2019 a 2025
+## Igreja Nova: 1.1 Como está o Ideb: a rede ao longo do tempo
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2703205/plano#ideb).
 - **Igreja Nova, Ideb dos anos iniciais:** 2019: 5,3 · 2021: 5,0 · 2023: 5,0 · 2025: 5,3. De 2019 a 2025, ±0,0 ponto; a mediana das redes do estado mudou +1,1.
 - **Igreja Nova, Ideb dos anos finais:** 2019: 4,0 · 2021: 4,0 · 2023: 4,1 · 2025: 4,9. De 2019 a 2025, +0,9 ponto; a mediana das redes do estado mudou +0,7.
-- **Igreja Nova, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 46% / 48% · 2021: 40% / 32% · 2023: 56% / 48% · 2025: 55% / 49%.
-- **Igreja Nova, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 20% / 12% · 2021: 18% / 9% · 2023: 19% / 9% · 2025: 26% / 11%.
-- **Igreja Nova, VAAR recebido (FNDE; 2026 é o previsto):** 2024: R$ 498 mil · 2025: R$ 0 · 2026: R$ 0.
-- **Igreja Nova, VAAR que deixou de entrar (estimativa pela regra):** 2025: R$ 2,0 mi a R$ 2,7 mi · 2026: R$ 3,1 mi a R$ 3,8 mi.
-- **Igreja Nova, gasto com educação por aluno, em reais de 2025:** R$ 7.120 em 2019 e R$ 15.841 em 2025 (+122% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Igreja Nova, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 3.972 em 2019 e R$ 8.420 em 2025 (+112%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-
-## Igreja Nova: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Igreja Nova, matrículas na rede municipal:** 2019: 4.901 · 2020: 4.944 · 2021: 5.874 · 2022: 5.610 · 2023: 5.641 · 2024: 5.081 · 2025: 4.894.
 - **Igreja Nova, matrículas nos anos iniciais (rede municipal):** 2019: 1.861 · 2020: 1.796 · 2021: 1.870 · 2022: 1.814 · 2023: 1.737 · 2024: 1.731 · 2025: 1.701.
@@ -71,7 +30,42 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Igreja Nova, escolas da rede municipal:** 2019: 22 · 2020: 23 · 2021: 23 · 2022: 23 · 2023: 24 · 2024: 23 · 2025: 23.
 - **Igreja Nova, turmas da rede municipal:** 2019: 240 · 2020: 245 · 2021: 271 · 2022: 265 · 2023: 282 · 2024: 256 · 2025: 252.
 
-## Igreja Nova: Saeb da rede: aprendizado e participação
+## Igreja Nova: 1.2 Como está o Ideb: as escolas da rede
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2703205/plano#ideb).
+- **Igreja Nova, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 10 de 18 (56%). Subiram desde 2023: 10 de 17.
+- **Igreja Nova, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 3 (0%). Subiram desde 2023: 2 de 3.
+
+Escolas de Igreja Nova pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
+- **Igreja Nova, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Jose Miguel dos Santos (5º ano matemática, faltam 0,8); Escola Municipal de Educacao Basica Manoel Pinheiro Falconeri (5º ano português, faltam 2,6). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703205/plano) mostra as escolas por grupo.
+- **Igreja Nova, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Ensino Fundamental Doutor Carlos Benigno Pereira de Lyra (9º ano português, faltam 3,3).
+- **Igreja Nova, no caminho** (entre 5 e 25 pontos abaixo do adequado): 7 escolas. Escola Municipal de Educacao Basica Agricola Guerra (5º ano português, faltam 5,6; 5º ano matemática, faltam 11,7); Escola Municipal de Educacao Basica 31 de Marco (5º ano matemática, faltam 6,2); Escola Municipal de Educacao Basica Frei Henrique de Coimbra (5º ano matemática, faltam 6,5); Escola Municipal de Ensino Fundamental Doutor Carlos Benigno Pereira de Lyra (5º ano português, faltam 9,4; 5º ano matemática, faltam 14,5); Escola Municipal de Educacao Basica Professora Aurita Rocha (5º ano matemática, faltam 11,5; 9º ano português, faltam 24,7); Escola Municipal de Educacao Basica Manoel Pinheiro Falconeri (5º ano matemática, faltam 15,3); Escola Municipal de Educacao Basica General Artur da Costa e Silva (5º ano matemática, faltam 22,1).
+- **Igreja Nova, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Educacao Basica Julio Leite (5º ano português, faltam 30,2; 5º ano matemática, faltam 40,9); Escola Municipal de Ensino Fundamental Frei Arnaldo Motta e Sa (9º ano português, faltam 31,0; 9º ano matemática, faltam 46,6); Escola Municipal de Educacao Basica Professora Aurita Rocha (9º ano matemática, faltam 43,6); Escola Municipal de Ensino Fundamental Doutor Carlos Benigno Pereira de Lyra (9º ano matemática, faltam 63,8).
+- **Igreja Nova, já no adequado** (média no adequado ou acima): 14 escolas. Escola Municipal de Educacao Basica 31 de Marco (5º ano português); Escola Municipal de Educacao Basica Dermeval Raposo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Dr Oceano Carleal (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Frei Henrique de Coimbra (5º ano português); Escola Municipal de Educacao Basica General Artur da Costa e Silva (5º ano português); Escola Municipal de Educacao Basica Governador Luiz Cavalcante (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose Ladislau da Silva (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose Miguel dos Santos (5º ano português); Escola Municipal de Educacao Basica Marechal Floriano Peixoto (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Princesa Isabel (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Aurita Rocha (5º ano português); Escola Municipal de Educacao Basica Professora Maria Nazare Franca Raposo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Profª Edelvita Gloria Luz (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Profª Elza Borges Soares (5º ano português; 5º ano matemática).
+- **Igreja Nova, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703205/plano) mostra as escolas por grupo.
+
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
+
+## Igreja Nova: 2.1 O que ajuda a explicar o Ideb: aprendizado
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2703205/plano#explica).
+- **Igreja Nova, VAAR que deixou de entrar em 2025 e 2026:** R$ 5,2 mi a R$ 6,6 mi (R$ 1.632 por aluno; a 8ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 2,0 milhões e R$ 2,7 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 980 mil e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,4 milhão. Em 2026, deixaram de entrar entre R$ 3,1 milhões e R$ 3,8 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,6 milhão e R$ 2,0 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,5 milhão e R$ 1,8 milhão. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703205/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Igreja Nova, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
+- **Igreja Nova, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
+- **Igreja Nova, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Mudança do Ideb anos iniciais, 2019 a 2025: ±0,0, 98º de 101; mediana +1,1.
+  - Ideb anos iniciais: 5,3, 93º de 102; mediana 6,2.
+  - VAAR por aluno, 2025 e 2026: R$ 0, 84º de 102; mediana R$ 1.394.
+  - Crianças de 0 a 3 anos na creche: 35%, 79º de 102; mediana 46%.
+  - Tempo integral nos anos iniciais: 20%, 77º de 102; mediana 35%.
+  - Aprendizado adequado no 9º ano: 19%, 76º de 102; mediana 24%.
+  - Crianças de 4 e 5 anos na pré-escola: 89%, 64º de 102; mediana 91%.
+  - Aulas com formação adequada, anos iniciais: 68%, 62º de 102; mediana 72%.
+  - Distorção idade-série no fundamental: 9,5%, 60º de 102; mediana 8,6%.
+  - Aprendizado adequado no 5º ano: 52%, 58º de 102; mediana 54%.
+  - Ideb anos finais: 4,9, 57º de 101; mediana 5,0.
+  - Alunos alfabetizados no 2º ano: 68%, 53º de 102; mediana 70%.
+- **Igreja Nova, aprendizado adequado no 5º ano (Saeb, % dos alunos, por componente):** 2019: português 46%, matemática 48% · 2021: português 40%, matemática 32% · 2023: português 56%, matemática 48% · 2025: português 55%, matemática 49%.
+- **Igreja Nova, aprendizado adequado no 9º ano (Saeb, % dos alunos, por componente):** 2019: português 20%, matemática 12% · 2021: português 18%, matemática 9% · 2023: português 19%, matemática 9% · 2025: português 26%, matemática 11%.
 - **Igreja Nova, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 46% · 2021: 40% · 2023: 56% · 2025: 55%.
 - **Igreja Nova, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 48% · 2021: 32% · 2023: 48% · 2025: 48%.
 - **Igreja Nova, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 20% · 2021: 18% · 2023: 19% · 2025: 26%.
@@ -82,27 +76,54 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - 9º ano: 2019: 92,0% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 89,0% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 96,2% dos alunos, 0 de 4 escolas abaixo de 80% · 2025: 100,3% dos alunos, 0 de 4 escolas abaixo de 80%.
   - ensino médio: 2019: 23,9% dos alunos, 1 de 1 escolas abaixo de 80% · 2021: 77,6% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 95,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 92,7% dos alunos, 0 de 1 escolas abaixo de 80%.
 
-## Igreja Nova: professores por vínculo e taxas de transição
+## Igreja Nova: 2.2 O que ajuda a explicar o Ideb: aprovação e fluxo
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2703205/plano#explica).
+- **Igreja Nova, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 98,5%, repetência 1,0%, evasão 0,5%, migração para a EJA 0,0% (em 2018 para 2019: promoção 94,4%, repetência 4,3%, evasão 1,1%, migração para a EJA 0,2%).
+  - anos finais: 2021 para 2022: promoção 92,6%, repetência 2,7%, evasão 4,5%, migração para a EJA 0,2% (em 2018 para 2019: promoção 81,0%, repetência 10,4%, evasão 5,7%, migração para a EJA 2,9%).
+  - ensino médio: 2021 para 2022: promoção 77,2%, repetência 9,7%, evasão 11,0%, migração para a EJA 2,1% (em 2018 para 2019: promoção 81,4%, repetência 7,0%, evasão 10,5%, migração para a EJA 1,1%).
+
+## Igreja Nova: 2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2703205/plano#explica).
 - **Igreja Nova, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
   - toda a educação básica: 2019: efetivos 75%, temporários 25% · 2020: efetivos 74%, temporários 26% · 2021: efetivos 62%, temporários 38% · 2022: efetivos 57%, temporários 43% · 2023: efetivos 50%, temporários 50% · 2024: efetivos 49%, temporários 51% · 2025: efetivos 45%, temporários 55%.
   - creche: 2019: efetivos 78%, temporários 22% · 2020: efetivos 65%, temporários 35% · 2021: efetivos 57%, temporários 43% · 2022: efetivos 38%, temporários 62% · 2023: efetivos 27%, temporários 73% · 2024: efetivos 28%, temporários 72% · 2025: efetivos 22%, temporários 78%.
   - pré-escola: 2019: efetivos 80%, temporários 20% · 2020: efetivos 84%, temporários 16% · 2021: efetivos 78%, temporários 22% · 2022: efetivos 77%, temporários 23% · 2023: efetivos 64%, temporários 36% · 2024: efetivos 51%, temporários 49% · 2025: efetivos 39%, temporários 61%.
   - anos iniciais: 2019: efetivos 91%, temporários 9% · 2020: efetivos 95%, temporários 5% · 2021: efetivos 89%, temporários 11% · 2022: efetivos 80%, temporários 20% · 2023: efetivos 63%, temporários 37% · 2024: efetivos 65%, temporários 35% · 2025: efetivos 61%, temporários 39%.
   - anos finais: 2019: efetivos 91%, temporários 9% · 2020: efetivos 87%, temporários 13% · 2021: efetivos 86%, temporários 14% · 2022: efetivos 76%, temporários 24% · 2023: efetivos 77%, temporários 23% · 2024: efetivos 72%, temporários 28% · 2025: efetivos 68%, temporários 32%.
-- **Igreja Nova, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
-  - anos iniciais: 2021 para 2022: promoção 98,5%, repetência 1,0%, evasão 0,5%, migração para a EJA 0,0% (em 2018 para 2019: promoção 94,4%, repetência 4,3%, evasão 1,1%, migração para a EJA 0,2%).
-  - anos finais: 2021 para 2022: promoção 92,6%, repetência 2,7%, evasão 4,5%, migração para a EJA 0,2% (em 2018 para 2019: promoção 81,0%, repetência 10,4%, evasão 5,7%, migração para a EJA 2,9%).
-  - ensino médio: 2021 para 2022: promoção 77,2%, repetência 9,7%, evasão 11,0%, migração para a EJA 2,1% (em 2018 para 2019: promoção 81,4%, repetência 7,0%, evasão 10,5%, migração para a EJA 1,1%).
-
-## Igreja Nova: diretor e questionários do Saeb
 - **Igreja Nova, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
   - Escolas com diretor há menos de 2 anos na escola: 2019: 15% (20 respostas) · 2021: 26% (19 respostas) · 2023: 53% (15 respostas) · 2025: 40% (15 respostas).
   - Escolas com Conselho Escolar: 2019: 100% (21 respostas) · 2021: 90% (21 respostas) · 2023: 100% (16 respostas) · 2025: 93% (14 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (21 respostas) · 2021: 0% (21 respostas) · 2023: 0% (16 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 21% (34 respostas) · 2021: 44% (32 respostas) · 2023: 67% (30 respostas) · 2025: 75% (12 respostas).
   - Professores há menos de 3 anos na escola: 2019: 20% (35 respostas) · 2021: 9% (32 respostas) · 2025: 8% (13 respostas).
+- **Igreja Nova, dinheiro**
+  - Gasto por aluno na creche (2025): R$ 16.765; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 1.521; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 15.965; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com educação, % do PIB do município (2023): 8,4%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
+- **Igreja Nova, professores**
+  - Salário médio de professor, 40 horas (2025): R$ 5.400; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Formação adequada, educação infantil (2025): 64,9%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
+  - Professores sem curso superior, anos iniciais (2025): 8,8%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
+- **Igreja Nova, trajetória dos alunos**
+  - Distorção idade-série, anos iniciais (2025): 3,4%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Distorção idade-série, anos finais (2025): 17,7%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Participação na avaliação da alfabetização (2025): 97,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
+  - Crianças de 6 a 14 anos na escola (2022): 98,7%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos na escola (2022): 88,7%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos no ensino médio (2022): 61,7%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
+- **Igreja Nova, o município**
+  - Renda por pessoa, mediana (2022): R$ 404; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
+  - PIB por habitante (2023): R$ 32.640; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
+  - Adultos com curso superior (2022): 4,5%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Adultos sem o fundamental completo (2022): 67,0%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Domicílios com internet (2022): 68,6%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Frequência escolar acompanhada no Bolsa Família (2026): 97,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
+  - População rural (2022): 79,0%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
-## Igreja Nova: dinheiro da educação: quanto entra e onde vai
+## Igreja Nova: 3.1 O impacto no dinheiro: dinheiro que depende do resultado
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703205/plano#dinheiro).
 - **Igreja Nova, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
   - Prêmio do Fundeb por melhorar (VAAR): a rede não recebeu em 2025 (faltou cumprir alguma das condições).
   - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 2,7 mi em 2027 (estimativa, com o índice ainda preliminar), ou 14 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
@@ -116,15 +137,38 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Igreja Nova, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 12,3 mi (empenhada: R$ 89,8 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 724 mil para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
 - **Igreja Nova, receitas, o que temos e o que falta:** Do total de referência, 100% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios). Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 69,1 mi; salário-educação, R$ 3,0 mi; programas do FNDE, R$ 1,4 mi; precatórios, R$ 25,6 mi; Estado, R$ 1,6 mi; rendimentos de aplicação, R$ 3,2 mi. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 77,2 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 77,2 mi). Saldo com que 2025 começou: R$ 3,8 mi de dinheiro carimbado para a educação em caixa em 31/12/2024; parte já tinha destino em contas a pagar. A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: o que foi pago em cada contrato.
 - **Igreja Nova, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
-- **Igreja Nova, gasto com educação por aluno (2025):** R$ 15.841 (total R$ 77,5 mi); mediana do estado R$ 13.677.
+- **Igreja Nova, recebeu do VAAR de 2023 a 2026:** R$ 498 mil (valores do FNDE; 2026 é o previsto).
+- **Igreja Nova, recebeu em 2025 e 2026:** nada.
+- **Igreja Nova, partes do VAAR em 2026:** aprendizagem não recebida, permanência não recebida.
+- **Igreja Nova, VAAR por aluno, 2025 e 2026:** R$ 0; mediana do estado R$ 1.394.
+- **Igreja Nova, VAAR em 2024:** entrou R$ 498 mil (FNDE).
+- **Igreja Nova, VAAR em 2025:** entrou R$ 0 (FNDE); deixou de entrar R$ 2,0 mi a R$ 2,7 mi (estimativa).
+- **Igreja Nova, VAAR em 2026:** entrou R$ 0 (FNDE); deixou de entrar R$ 3,1 mi a R$ 3,8 mi (estimativa).
+- **Igreja Nova, VAAR em 2027:** deve entrar R$ 1,2 mi a R$ 1,5 mi (estimativa).
+- **Igreja Nova, VAAR recebido (FNDE; 2026 é o previsto):** 2024: R$ 498 mil · 2025: R$ 0 · 2026: R$ 0.
+- **Igreja Nova, VAAR que deixou de entrar (estimativa pela regra):** 2025: R$ 2,0 mi a R$ 2,7 mi · 2026: R$ 3,1 mi a R$ 3,8 mi.
+
+## Igreja Nova: 3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703205/plano#dinheiro).
+- **Igreja Nova, PDDE nas escolas municipais em 2025:** R$ 724 mil pagos a 22 de 23 escolas; R$ 8 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Igreja Nova, escolas com pendência no PDDE em 2025: escola sem caixa escolar cadastrado (1):** Creche Vereador Edvaldo Vasconcelos. Juntas receberam R$ 0 de R$ 8 mil previstos.
+- **Igreja Nova, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
+  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
+  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
+  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
+  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
+  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
+  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
+  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
+  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
+
+## Igreja Nova: 3.3 O impacto no dinheiro: quanto entra
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703205/plano#dinheiro).
 - **Igreja Nova, Fundeb por aluno (2025):** R$ 11.486 (total R$ 56,2 mi); mediana do estado R$ 11.716.
 - **Igreja Nova, receita corrente por habitante (2025):** R$ 8.420 (total R$ 180,0 mi); mediana do estado R$ 8.447.
-- **Igreja Nova, VAAR por aluno, 2025 e 2026:** R$ 0; mediana do estado R$ 1.394.
 - **Igreja Nova, Fundeb como parte da receita corrente da prefeitura (2025):** 31%. É quanto a educação pesa no caixa do município.
 - **Igreja Nova, repasses do FNDE por aluno (2025):** R$ 718 (merenda, transporte, salário-educação).
-- **Igreja Nova, aplicado em educação, % dos impostos (2025):** 25,4%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Igreja Nova, Fundeb pago aos profissionais (2025):** 71,1%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Igreja Nova, Fundeb que sobrou no ano (2025):** 0,1%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Igreja Nova, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 3.972 em 2019 e R$ 8.420 em 2025 (+112%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Igreja Nova, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2703205/financiamento#secao-receita_msc).
 - **Igreja Nova, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 20,8 mi · 2022: R$ 26,7 mi · 2023: R$ 27,2 mi · 2024: R$ 32,0 mi · 2025: R$ 33,7 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -138,6 +182,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Precatório do antigo Fundef: 2025: R$ 25,6 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 317 mil · 2022: R$ 338 mil · 2023: R$ 303 mil · 2024: R$ 537 mil · 2025: R$ 724 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Igreja Nova, Fundeb que entrou em 2025:** R$ 56,2 mi (R$ 33,7 mi da cota do município mais R$ 22,5 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Igreja Nova, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+
+## Igreja Nova: 3.4 O impacto no dinheiro: onde vai
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703205/plano#dinheiro).
+- **Igreja Nova, gasto com educação por aluno (2025):** R$ 15.841 (total R$ 77,5 mi); mediana do estado R$ 13.677.
+- **Igreja Nova, gasto com educação por aluno, em reais de 2025:** R$ 7.120 em 2019 e R$ 15.841 em 2025 (+122% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Igreja Nova, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 30,1 mi · 2022: R$ 28,2 mi · 2023: R$ 39,0 mi · 2024: R$ 38,1 mi · 2025: R$ 47,5 mi.
   - Gasto com pré-escola: 2021: R$ 794 mil · 2022: R$ 3,2 mi · 2023: R$ 3,5 mi · 2024: R$ 5,8 mi · 2025: R$ 960 mil; a conferir: 2022, mais que o triplo do ano anterior; 2025, menos que um terço do ano anterior.
@@ -165,24 +215,32 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Mínimo que a prefeitura devia aplicar em ensino (25%): 2021: R$ 10,7 mi · 2022: R$ 15,3 mi · 2023: R$ 14,4 mi · 2024: R$ 17,2 mi · 2025: R$ 19,3 mi.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 11,1 mi · 2022: R$ 15,8 mi · 2023: R$ 15,9 mi · 2024: R$ 17,8 mi · 2025: R$ 19,6 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 74,8% · 2022: 70,5% · 2023: 77,0% · 2024: 70,4% · 2025: 71,1%.
-  - Parte da despesa com educação que vai para pessoal: 2023: 0,0% · 2024: 68,9% · 2025: 77,5%.
-  - Parte da despesa com educação que paga pessoas: 2023: 0,0% · 2024: 68,9% · 2025: 77,5%.
-  - Parte da despesa com educação paga com recursos livres da prefeitura: 2023: 2,6% · 2024: 16,1% · 2025: 5,9%.
+  - Parte da despesa com educação que vai para pessoal: 2024: 68,9% · 2025: 77,5%.
+  - Parte da despesa com educação que paga pessoas: 2024: 68,9% · 2025: 77,5%.
+  - Parte da despesa com educação paga com recursos livres da prefeitura: 2024: 16,1% · 2025: 5,9%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.333 · 2022: R$ 7.130 · 2023: R$ 10.423 · 2024: R$ 10.149 · 2025: R$ 15.841.
-- **Igreja Nova, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
 - **Igreja Nova, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 466 mil e a rede declarou R$ 90 mil: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 258 mil e a rede declarou R$ 346 mil: R$ 88 mil saíram do caixa da prefeitura (25%); 2023, a União mandou R$ 738 mil e a rede declarou R$ 542 mil: a rede declarou menos do que a União mandou (a conferir); 2024, a União mandou R$ 758 mil e a rede declarou R$ 518 mil: a rede declarou menos do que a União mandou (a conferir); 2025, a União mandou R$ 613 mil e a rede declarou R$ 832 mil: R$ 219 mil saíram do caixa da prefeitura (26%).
 - **Igreja Nova, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 376 mil e a rede declarou R$ 381 mil: R$ 6 mil saíram do caixa da prefeitura (1%); 2022, a União mandou R$ 526 mil e a rede declarou R$ 68 mil: a rede declarou menos do que a União mandou (a conferir); 2023, a União mandou R$ 458 mil e a rede declarou R$ 608 mil: R$ 150 mil saíram do caixa da prefeitura (25%); 2024, a União mandou R$ 344 mil e a rede declarou R$ 118 mil: a rede declarou menos do que a União mandou (a conferir); 2025, a União mandou R$ 149 mil e a rede declarou R$ 2,2 mi: R$ 2,0 mi saíram do caixa da prefeitura (93%).
 - **Igreja Nova, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
-## Igreja Nova: quanto pode entrar a mais por ano (Governança estadual)
+## Igreja Nova: 3.5 O impacto no dinheiro: as regras
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703205/plano#dinheiro).
+- **Igreja Nova, VAAR de 2025, condições:** zerada por uma condição, sem melhorar a aprendizagem; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem caiu 0,51 no indicador do Inep.
+- **Igreja Nova, VAAR de 2026, condições:** zerada por uma condição, sem melhorar a aprendizagem; não cumpriu a condição III (reduzir a desigualdade de aprendizagem); aprendizagem caiu 0,14 no indicador do Inep.
+- **Igreja Nova, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,50 no indicador do Inep.
+- **Igreja Nova, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
+- **Igreja Nova, aplicado em educação, % dos impostos (2025):** 25,4%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Igreja Nova, Fundeb pago aos profissionais (2025):** 71,1%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Igreja Nova, Fundeb que sobrou no ano (2025):** 0,1%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+
+## Igreja Nova: 3.6 O impacto no dinheiro: quanto dá para ganhar
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2703205/plano#dinheiro).
 - **Igreja Nova, quanto pode entrar a mais por ano:** cerca de R$ 3,4 mi, 4,4% do que a rede gastou com educação em 2025. Partes: VAAR R$ 2,9 mi; ICMS, se a nota chegar à média, R$ 508 mil; PDDE travado R$ 8 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,447, abaixo da média de 0,519; 1 escola com pendência no PDDE. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
 - **Igreja Nova, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,447 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 508 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Igreja Nova, saldo do resultado no mapa da Governança estadual:** perde R$ 3,4 mi por ano (−4,4% do gasto com educação, faixa "perde 4% ou mais"). A conta soma o VAAR por ano (perde R$ 2,9 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Igreja Nova, PDDE travado nas escolas em 2025:** 1 de 23 escolas com pendência; R$ 8 mil previstos que não entraram. A lista das escolas e o que fazer estão na seção do PDDE desta ficha.
 - **Igreja Nova, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
-
-## Igreja Nova: oportunidades: o que faz entrar mais dinheiro
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **Igreja Nova, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 1,2 milhão e R$ 1,5 milhão do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
 - **Igreja Nova, VAAR: aprendizado dos alunos mais vulneráveis (R$ 15 mil a R$ 16 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram entre R$ 10 mil e R$ 20 mil por ano: a regra do VAAR paga mais quando quem está atrás avança.
 - **Igreja Nova, VAAR: mais alunos no aprendizado adequado (R$ 22 mil a R$ 23 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 20 mil por ano: cerca de R$ 749 por aluno que chega lá.
@@ -195,42 +253,14 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Igreja Nova, Fundeb: vagas de pré-escola (R$ 492 mil a R$ 642 mil por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 71 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 490 mil e R$ 640 mil por ano. É receita, não sobra: a vaga também tem custo.
 - **Igreja Nova, Fundeb: alunos em tempo integral (R$ 1,2 mi a R$ 1,5 mi por ano).** Hoje 15% dos alunos da rede estão em tempo integral. Para chegar a 25%, faltam cerca de 514 alunos. Cada aluno que passa para o integral traz de R$ 2.412 a R$ 3.015 a mais por ano do Fundeb: entre R$ 1,2 milhão e R$ 1,5 milhão por ano. É receita, não sobra: o turno a mais também tem custo.
 - **Igreja Nova, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
-
-## Igreja Nova: onde o esforço rende mais (reais por ano para cada aluno alcançado)
 Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703205/plano) (botão de informação de cada alavanca).
 
 1. **Igreja Nova, VAAR: mais alunos no aprendizado adequado:** R$ 749 por ano para cada aluno que chega ao adequado; 30 alunos a alcançar; todos: R$ 22 mil a R$ 23 mil por ano.
 2. **Igreja Nova, VAAR: informar a situação final de cada aluno no Censo:** R$ 596 por ano para cada aluno com a situação final informada; 46 alunos a alcançar; todos: R$ 27 mil a R$ 28 mil por ano.
 3. **Igreja Nova, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 508 por ano para cada aluno vulnerável que chega ao adequado; 30 alunos a alcançar; todos: R$ 15 mil a R$ 16 mil por ano.
 
-## Igreja Nova: escolas da rede: por onde começar
-- **Igreja Nova, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 10 de 18 (56%). Subiram desde 2023: 10 de 17.
-- **Igreja Nova, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 3 (0%). Subiram desde 2023: 2 de 3.
-
-Escolas de Igreja Nova pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Igreja Nova, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Jose Miguel dos Santos (5º ano matemática, faltam 0,8); Escola Municipal de Educacao Basica Manoel Pinheiro Falconeri (5º ano português, faltam 2,6). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703205/plano) mostra as escolas por grupo.
-- **Igreja Nova, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Ensino Fundamental Doutor Carlos Benigno Pereira de Lyra (9º ano português, faltam 3,3).
-- **Igreja Nova, no caminho** (entre 5 e 25 pontos abaixo do adequado): 7 escolas. Escola Municipal de Educacao Basica Agricola Guerra (5º ano português, faltam 5,6; 5º ano matemática, faltam 11,7); Escola Municipal de Educacao Basica 31 de Marco (5º ano matemática, faltam 6,2); Escola Municipal de Educacao Basica Frei Henrique de Coimbra (5º ano matemática, faltam 6,5); Escola Municipal de Ensino Fundamental Doutor Carlos Benigno Pereira de Lyra (5º ano português, faltam 9,4; 5º ano matemática, faltam 14,5); Escola Municipal de Educacao Basica Professora Aurita Rocha (5º ano matemática, faltam 11,5; 9º ano português, faltam 24,7); Escola Municipal de Educacao Basica Manoel Pinheiro Falconeri (5º ano matemática, faltam 15,3); Escola Municipal de Educacao Basica General Artur da Costa e Silva (5º ano matemática, faltam 22,1).
-- **Igreja Nova, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Educacao Basica Julio Leite (5º ano português, faltam 30,2; 5º ano matemática, faltam 40,9); Escola Municipal de Ensino Fundamental Frei Arnaldo Motta e Sa (9º ano português, faltam 31,0; 9º ano matemática, faltam 46,6); Escola Municipal de Educacao Basica Professora Aurita Rocha (9º ano matemática, faltam 43,6); Escola Municipal de Ensino Fundamental Doutor Carlos Benigno Pereira de Lyra (9º ano matemática, faltam 63,8).
-- **Igreja Nova, já no adequado** (média no adequado ou acima): 14 escolas. Escola Municipal de Educacao Basica 31 de Marco (5º ano português); Escola Municipal de Educacao Basica Dermeval Raposo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Dr Oceano Carleal (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Frei Henrique de Coimbra (5º ano português); Escola Municipal de Educacao Basica General Artur da Costa e Silva (5º ano português); Escola Municipal de Educacao Basica Governador Luiz Cavalcante (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose Ladislau da Silva (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose Miguel dos Santos (5º ano português); Escola Municipal de Educacao Basica Marechal Floriano Peixoto (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Princesa Isabel (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Aurita Rocha (5º ano português); Escola Municipal de Educacao Basica Professora Maria Nazare Franca Raposo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Profª Edelvita Gloria Luz (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Profª Elza Borges Soares (5º ano português; 5º ano matemática).
-- **Igreja Nova, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703205/plano) mostra as escolas por grupo.
-
-O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
-
-## Igreja Nova: PDDE nas escolas da rede
-- **Igreja Nova, PDDE nas escolas municipais em 2025:** R$ 724 mil pagos a 22 de 23 escolas; R$ 8 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-- **Igreja Nova, escolas com pendência no PDDE em 2025: escola sem caixa escolar cadastrado (1):** Creche Vereador Edvaldo Vasconcelos. Juntas receberam R$ 0 de R$ 8 mil previstos.
-- **Igreja Nova, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
-  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
-  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
-  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
-  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
-  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
-  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
-  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
-  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
-
-## Igreja Nova: o que a prefeitura compra em educação
+## Igreja Nova: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2703205/plano#agindo).
 - **Igreja Nova, compras de educação publicadas, de 2025 a 2026:** 2 compras, R$ 1,3 mi no total. Fonte: [PNCP, Portal Nacional de Contratações Públicas](https://pncp.gov.br/), onde a prefeitura publica as compras; a lista completa está no [Panorama da rede, O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2703205/plano#agindo).
   - Por tipo: sistema de ensino, apostila e livro, R$ 1,3 mi (2 compras).
 - **Igreja Nova, maiores compras de educação:**
@@ -238,7 +268,7 @@ O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb,
   - 2025, sistema de ensino, apostila e livro: R$ 294 mil, inexigibilidade, fornecedor empresa individual. Contratação de empresa (s) especializadas (s) para aquisição de material didático que aborde sobre: violência contra crianças e adolescente, das mais diversas formas- física, psico…
 - **Igreja Nova, cuidado ao ler as compras:** Valor homologado ou contratado, não o que foi pago. PNCP: todas as prefeituras, de 2023 em diante (antes de 2024 a publicação não era obrigatória, então faltam compras). Maceió também pelo portal da prefeitura, desde 2019. Pessoa física aparece sem nome. Por aluno: o valor dividido pelas matrículas da rede municipal. Compra é o que foi contratado; não diz se o material chegou nem se foi usado.
 
-## Igreja Nova: com quem aprender (perfil parecido, resultado melhor)
+## Igreja Nova: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Igreja Nova que estão à frente de Igreja Nova em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
 - **Igreja Nova, com quem aprender em mudança do Ideb anos iniciais, 2019 a 2025** (Igreja Nova: ±0,0): Traipu está à frente, com +2,5 (3.626 alunos no VAAR, renda domiciliar média por pessoa R$ 600); Porto Real do Colégio está à frente, com +2,3 (2.455 alunos no VAAR, renda domiciliar média por pessoa R$ 571).
@@ -246,7 +276,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Igreja Nova que est
 - **Igreja Nova, com quem aprender em Ideb anos iniciais** (Igreja Nova: 5,3): Dois Riachos está à frente, com 7,2 (1.501 alunos no VAAR, renda domiciliar média por pessoa R$ 615); Porto Real do Colégio está à frente, com 7,1 (2.455 alunos no VAAR, renda domiciliar média por pessoa R$ 571).
 - **Igreja Nova, com quem aprender em VAAR por aluno, 2025 e 2026** (Igreja Nova: R$ 0): Dois Riachos está à frente, com R$ 2.657 (1.501 alunos no VAAR, renda domiciliar média por pessoa R$ 615); Canapi está à frente, com R$ 2.227 (3.237 alunos no VAAR, renda domiciliar média por pessoa R$ 628).
 
-## Igreja Nova: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+## Igreja Nova: para aprofundar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Igreja Nova, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Igreja Nova, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2703205/2701001) põe as redes lado a lado.
 
 - **Boca da Mata, comparada com Igreja Nova** (3.011 alunos contados no VAAR; Igreja Nova tem 3.592): Ideb anos iniciais 6,2 (Igreja Nova: 5,3); Ideb anos finais 5,1 (Igreja Nova: 4,9); aprendizado adequado no 5º ano 57% (Igreja Nova: 52%); alunos alfabetizados no 2º ano 88% (Igreja Nova: 68%); gasto com educação por aluno R$ 11.291 (Igreja Nova: R$ 15.841); VAAR por aluno, 2025 e 2026 R$ 2.098 (Igreja Nova: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Igreja Nova: R$ 1.632). Lado a lado no Observatório: [Igreja Nova e Boca da Mata](https://edutrilha.com.br/observatorio/comparar/2703205/2701001).
@@ -254,7 +284,7 @@ Redes de Alagoas com população parecida com a de Igreja Nova, lado a lado. Par
 - **São José da Laje (resultado a conferir), comparada com Igreja Nova** (3.082 alunos contados no VAAR; Igreja Nova tem 3.592): Ideb anos iniciais 9,7 (Igreja Nova: 5,3); Ideb anos finais 8,8 (Igreja Nova: 4,9); aprendizado adequado no 5º ano 99% (Igreja Nova: 52%); alunos alfabetizados no 2º ano 100% (Igreja Nova: 68%); gasto com educação por aluno R$ 16.145 (Igreja Nova: R$ 15.841); VAAR por aluno, 2025 e 2026 R$ 1.978 (Igreja Nova: R$ 0); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Igreja Nova: R$ 1.632). Lado a lado no Observatório: [Igreja Nova e São José da Laje](https://edutrilha.com.br/observatorio/comparar/2703205/2708303).
 - **Mediana das redes municipais do estado, para comparar com Igreja Nova:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
-## Igreja Nova: posição entre as redes municipais de Alagoas
+## Igreja Nova: para aprofundar: posição entre as redes municipais de Alagoas
 - **Igreja Nova, Ideb anos iniciais (2025):** 5,3; 93º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Igreja Nova, mudança do Ideb anos iniciais, 2019 a 2025:** ±0,0; 98º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Igreja Nova, Ideb anos finais (2025):** 4,9; 57º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
@@ -277,38 +307,12 @@ Redes de Alagoas com população parecida com a de Igreja Nova, lado a lado. Par
 - **Igreja Nova, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 526; 99º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Igreja Nova, pessoas no CadÚnico:** 83%; 38º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
-## Igreja Nova: quem oferece a educação no município
+## Igreja Nova: para aprofundar: quem oferece a educação no município
 - **Igreja Nova, matrículas (2025):** 6.133 no município; rede municipal 80%, estadual 18%, federal 0%, privada 2%.
 - **Igreja Nova, escolas (2025):** 26 no município; rede municipal 88%, estadual 8%, federal 0%, privada 4%.
 - **Igreja Nova, professores (2025):** 336 no município; rede municipal 80%, estadual 18%, federal 0%, privada 2%.
 
-## Igreja Nova: outros indicadores (professores, trajetória dos alunos, o município)
-- **Igreja Nova, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 16.765; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno na pré-escola (2025): R$ 1.521; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno no fundamental (2025): R$ 15.965; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto com educação, % do PIB do município (2023): 8,4%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
-- **Igreja Nova, professores**
-  - Salário médio de professor, 40 horas (2025): R$ 5.400; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
-  - Formação adequada, educação infantil (2025): 64,9%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
-  - Professores sem curso superior, anos iniciais (2025): 8,8%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
-- **Igreja Nova, trajetória dos alunos**
-  - Distorção idade-série, anos iniciais (2025): 3,4%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Distorção idade-série, anos finais (2025): 17,7%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Participação na avaliação da alfabetização (2025): 97,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
-  - Crianças de 6 a 14 anos na escola (2022): 98,7%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos na escola (2022): 88,7%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos no ensino médio (2022): 61,7%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
-- **Igreja Nova, o município**
-  - Renda por pessoa, mediana (2022): R$ 404; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
-  - PIB por habitante (2023): R$ 32.640; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
-  - Adultos com curso superior (2022): 4,5%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Adultos sem o fundamental completo (2022): 67,0%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Domicílios com internet (2022): 68,6%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Frequência escolar acompanhada no Bolsa Família (2026): 97,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
-  - População rural (2022): 79,0%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
-
-## Igreja Nova: perguntas que o gestor faz
+## Igreja Nova: para aprofundar: perguntas que o gestor faz
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Igreja Nova recebeu do VAAR?**
 R$ 498 mil de 2023 a 2026 (2024: R$ 498 mil · 2025: R$ 0 · 2026: R$ 0; 2026 é o previsto pelo FNDE). Em 2025 e 2026 não recebeu nada: é uma das 19 redes do estado, entre 102, que não receberam (mediana R$ 1.394).
@@ -338,7 +342,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Boca 
 Nas telas de Igreja Nova: [Início](https://edutrilha.com.br/observatorio/municipio/2703205), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703205/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703205/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703205/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703205/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703205/financiamento).
 
 
-## Igreja Nova: o que não se sabe
+## Igreja Nova: para aprofundar: o que não se sabe
 - Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
 
 ## Igreja Nova: como ler o bloco de cada escola
@@ -586,19 +590,25 @@ Escolas que já foram da rede municipal de Igreja Nova e não aparecem no Censo 
 
 ## Igreja Nova: de onde vêm os números desta ficha
 Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
-- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
-- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
 - **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
 - **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
-- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
 - **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
 - **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
-- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
-- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
-- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
 - **PNCP, Portal Nacional de Contratações Públicas:** quem produz o dado: A prefeitura, que publica as suas compras e o resultado no portal federal. De onde o EduTrilha tirou: PNCP, consulta de contratações e resultados.
 - **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
 - **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
@@ -610,11 +620,5 @@ Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: 
 - **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
 - **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
 - **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
-- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
-- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
-- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
-- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
 - **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

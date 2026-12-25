@@ -1,54 +1,19 @@
 # Feliz Deserto (AL): ficha da rede municipal
 Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
-## Feliz Deserto: como está a rede, em poucas linhas
+## Feliz Deserto: Início: como está a rede, em poucas linhas
 - **Feliz Deserto, em uma frase:** Ideb dos anos iniciais entre os mais altos do estado (7,1); subiu desde 2019; VAAR por aluno abaixo da mediana; deixou de receber R$ 315 mil a R$ 385 mil do VAAR em 2025 e 2026 (estimativa do EduTrilha; a conta está em 'deficiências'). A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 256 mil a R$ 318 mil por ano).
 - **Feliz Deserto, rede:** 965 matrículas na rede municipal (Censo Escolar 2025); 815 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 3.963 habitantes (Censo 2022).
 - **Onde Feliz Deserto se destaca entre as 102 redes municipais do estado:** tempo integral nos anos iniciais, 100% (1º de 102); crianças de 4 e 5 anos na pré-escola, 105% (7º de 102); Ideb anos finais, 6,5 (14º de 101); aprendizado adequado no 5º ano, 83% (15º de 102).
 - **Onde Feliz Deserto mais precisa avançar:** aulas com formação adequada, anos finais (86º de 102); distorção idade-série no fundamental (85º de 102). Lista completa em 'deficiências'.
-
-## Feliz Deserto: onde ver no Observatório EduTrilha
+- **Feliz Deserto, PDDE nas escolas municipais em 2025:** R$ 47 mil pagos a 4 de 4 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Feliz Deserto, parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** 2021: 67,0% · 2022: 58,3% · 2023: 58,0% · 2024: 51,8% · 2025: 50,4%. Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
 - **Telas de Feliz Deserto no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2702702), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702702/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2702702/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702702/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702702/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702702/financiamento).
 
-## Feliz Deserto: deficiências: onde a rede está atrás
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Feliz Deserto, VAAR que deixou de entrar em 2025 e 2026:** R$ 315 mil a R$ 385 mil (R$ 430 por aluno; a 36ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 320 mil e R$ 390 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702702/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
-- **Feliz Deserto, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
-- **Feliz Deserto, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
-  - Aulas com formação adequada, anos finais: 34%, 86º de 102; mediana 50%.
-  - Distorção idade-série no fundamental: 13,0%, 85º de 102; mediana 8,6%.
-  - Aulas com formação adequada, anos iniciais: 61%, 76º de 102; mediana 72%.
-  - Crianças de 0 a 3 anos na creche: 37%, 73º de 102; mediana 46%.
-  - VAAR por aluno, 2025 e 2026: R$ 1.119, 68º de 102; mediana R$ 1.394.
-
-## Feliz Deserto: o que a rede já ganhou com o resultado
-- **Feliz Deserto, recebeu do VAAR de 2023 a 2026:** R$ 1,1 mi (valores do FNDE; 2026 é o previsto).
-- **Feliz Deserto, recebeu em 2025 e 2026:** R$ 912 mil; por aluno, R$ 1.119.
-- **Feliz Deserto, por ano, isso é 3,3% do gasto com educação de 2025.**
-- **Feliz Deserto, partes do VAAR em 2026:** aprendizagem recebida, permanência não recebida.
-
-## Feliz Deserto: o VAAR ano a ano
-- **Feliz Deserto, VAAR em 2023:** entrou R$ 67 mil (FNDE).
-- **Feliz Deserto, VAAR em 2024:** entrou R$ 125 mil (FNDE).
-- **Feliz Deserto, VAAR em 2025:** entrou R$ 549 mil (FNDE).
-- **Feliz Deserto, VAAR em 2026:** entrou R$ 363 mil (previsto pelo FNDE); deixou de entrar R$ 315 mil a R$ 385 mil (estimativa).
-- **Feliz Deserto, VAAR em 2027:** deve entrar R$ 252 mil a R$ 328 mil (estimativa).
-- **Feliz Deserto, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,95 no indicador do Inep.
-- **Feliz Deserto, VAAR de 2026, condições:** recebeu por um resultado (só a aprendizagem); aprendizagem subiu 1,73 no indicador do Inep.
-- **Feliz Deserto, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 1,47 no indicador do Inep.
-- **Feliz Deserto, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
-
-## Feliz Deserto: o que aconteceu de 2019 a 2025
+## Feliz Deserto: 1.1 Como está o Ideb: a rede ao longo do tempo
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2702702/plano#ideb).
 - **Feliz Deserto, Ideb dos anos iniciais:** 2019: 5,6 · 2021: 5,2 · 2023: 7,0 · 2025: 7,1. De 2019 a 2025, +1,5 ponto; a mediana das redes do estado mudou +1,1.
 - **Feliz Deserto, Ideb dos anos finais:** 2019: 5,2 · 2021: 5,0 · 2023: 5,9 · 2025: 6,5. De 2019 a 2025, +1,3 ponto; a mediana das redes do estado mudou +0,7.
-- **Feliz Deserto, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 40% / 43% · 2021: 35% / 19% · 2023: 69% / 77% · 2025: 87% / 78%.
-- **Feliz Deserto, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 36% / 28% · 2021: 31% / 12% · 2023: 47% / 37% · 2025: 63% / 48%.
-- **Feliz Deserto, VAAR recebido (FNDE; 2026 é o previsto):** 2023: R$ 67 mil · 2024: R$ 125 mil · 2025: R$ 549 mil · 2026: R$ 363 mil.
-- **Feliz Deserto, VAAR que deixou de entrar (estimativa pela regra):** 2026: R$ 315 mil a R$ 385 mil.
-- **Feliz Deserto, gasto com educação por aluno, em reais de 2025:** R$ 7.420 em 2019 e R$ 14.238 em 2025 (+92% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Feliz Deserto, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 7.157 em 2019 e R$ 13.787 em 2025 (+93%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-
-## Feliz Deserto: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Feliz Deserto, matrículas na rede municipal:** 2019: 1.078 · 2020: 1.069 · 2021: 1.024 · 2022: 996 · 2023: 1.015 · 2024: 1.014 · 2025: 965.
 - **Feliz Deserto, matrículas nos anos iniciais (rede municipal):** 2019: 433 · 2020: 391 · 2021: 372 · 2022: 346 · 2023: 338 · 2024: 339 · 2025: 340.
@@ -66,7 +31,30 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Feliz Deserto, escolas da rede municipal:** 2019: 4 · 2020: 4 · 2021: 4 · 2022: 4 · 2023: 4 · 2024: 4 · 2025: 4.
 - **Feliz Deserto, turmas da rede municipal:** 2019: 48 · 2020: 47 · 2021: 49 · 2022: 47 · 2023: 47 · 2024: 46 · 2025: 47.
 
-## Feliz Deserto: Saeb da rede: aprendizado e participação
+## Feliz Deserto: 1.2 Como está o Ideb: as escolas da rede
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2702702/plano#ideb).
+- **Feliz Deserto, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 1 de 1 (100%). Subiram desde 2023: 1 de 1.
+- **Feliz Deserto, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 1 (100%). Subiram desde 2023: 1 de 1.
+
+Escolas de Feliz Deserto pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
+- **Feliz Deserto, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Hevyton Alves Possidonio (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Joao Manuel Muniz Simoes (5º ano português; 5º ano matemática).
+- **Feliz Deserto, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702702/plano) mostra as escolas por grupo.
+
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
+
+## Feliz Deserto: 2.1 O que ajuda a explicar o Ideb: aprendizado
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2702702/plano#explica).
+- **Feliz Deserto, VAAR que deixou de entrar em 2025 e 2026:** R$ 315 mil a R$ 385 mil (R$ 430 por aluno; a 36ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 320 mil e R$ 390 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702702/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Feliz Deserto, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
+- **Feliz Deserto, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Aulas com formação adequada, anos finais: 34%, 86º de 102; mediana 50%.
+  - Distorção idade-série no fundamental: 13,0%, 85º de 102; mediana 8,6%.
+  - Aulas com formação adequada, anos iniciais: 61%, 76º de 102; mediana 72%.
+  - Crianças de 0 a 3 anos na creche: 37%, 73º de 102; mediana 46%.
+  - VAAR por aluno, 2025 e 2026: R$ 1.119, 68º de 102; mediana R$ 1.394.
+- **Feliz Deserto, aprendizado adequado no 5º ano (Saeb, % dos alunos, por componente):** 2019: português 40%, matemática 43% · 2021: português 35%, matemática 19% · 2023: português 69%, matemática 77% · 2025: português 87%, matemática 78%.
+- **Feliz Deserto, aprendizado adequado no 9º ano (Saeb, % dos alunos, por componente):** 2019: português 36%, matemática 28% · 2021: português 31%, matemática 12% · 2023: português 47%, matemática 37% · 2025: português 63%, matemática 48%.
 - **Feliz Deserto, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 40% · 2021: 35% · 2023: 69% · 2025: 87%.
 - **Feliz Deserto, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 43% · 2021: 19% · 2023: 77% · 2025: 78%.
 - **Feliz Deserto, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 36% · 2021: 31% · 2023: 47% · 2025: 63%.
@@ -77,27 +65,54 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - 9º ano: 2019: 98,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 95,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 82,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 96,4% dos alunos, 0 de 1 escolas abaixo de 80%.
   - ensino médio: 2019: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 78,0% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 102,0% dos alunos, 0 de 1 escolas abaixo de 80%.
 
-## Feliz Deserto: professores por vínculo e taxas de transição
+## Feliz Deserto: 2.2 O que ajuda a explicar o Ideb: aprovação e fluxo
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2702702/plano#explica).
+- **Feliz Deserto, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 94,1%, repetência 4,8%, evasão 0,8%, migração para a EJA 0,3% (em 2018 para 2019: promoção 90,9%, repetência 7,2%, evasão 1,0%, migração para a EJA 0,9%).
+  - anos finais: 2021 para 2022: promoção 89,5%, repetência 0,3%, evasão 2,2%, migração para a EJA 8,0% (em 2018 para 2019: promoção 80,8%, repetência 5,7%, evasão 5,0%, migração para a EJA 8,5%).
+  - ensino médio: 2021 para 2022: promoção 73,7%, repetência 6,2%, evasão 18,2%, migração para a EJA 1,9% (em 2018 para 2019: promoção 53,1%, repetência 0,6%, evasão 19,8%, migração para a EJA 26,5%).
+
+## Feliz Deserto: 2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2702702/plano#explica).
 - **Feliz Deserto, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
   - toda a educação básica: 2019: efetivos 77%, temporários 23% · 2020: efetivos 76%, temporários 22% · 2021: efetivos 75%, temporários 25% · 2022: efetivos 57%, temporários 43% · 2023: efetivos 57%, temporários 43% · 2024: efetivos 47%, temporários 53% · 2025: efetivos 47%, temporários 53%.
   - creche: 2019: efetivos 83%, temporários 17% · 2020: efetivos 91%, temporários 9% · 2021: efetivos 91%, temporários 9% · 2022: efetivos 73%, temporários 27% · 2023: efetivos 75%, temporários 25% · 2024: efetivos 75%, temporários 25% · 2025: efetivos 71%, temporários 29%.
   - pré-escola: 2019: efetivos 86%, temporários 14% · 2020: efetivos 75%, temporários 25% · 2021: efetivos 83%, temporários 17% · 2022: efetivos 75%, temporários 25% · 2023: efetivos 73%, temporários 27% · 2024: efetivos 64%, temporários 36% · 2025: efetivos 56%, temporários 44%.
   - anos iniciais: 2019: efetivos 81%, temporários 19% · 2020: efetivos 63%, temporários 37% · 2021: efetivos 65%, temporários 35% · 2022: efetivos 48%, temporários 52% · 2023: efetivos 52%, temporários 48% · 2024: efetivos 35%, temporários 65% · 2025: efetivos 35%, temporários 65%.
   - anos finais: 2019: efetivos 70%, temporários 30% · 2020: efetivos 68%, temporários 32% · 2021: efetivos 67%, temporários 33% · 2022: efetivos 43%, temporários 57% · 2023: efetivos 36%, temporários 64% · 2024: efetivos 44%, temporários 56% · 2025: efetivos 43%, temporários 57%.
-- **Feliz Deserto, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
-  - anos iniciais: 2021 para 2022: promoção 94,1%, repetência 4,8%, evasão 0,8%, migração para a EJA 0,3% (em 2018 para 2019: promoção 90,9%, repetência 7,2%, evasão 1,0%, migração para a EJA 0,9%).
-  - anos finais: 2021 para 2022: promoção 89,5%, repetência 0,3%, evasão 2,2%, migração para a EJA 8,0% (em 2018 para 2019: promoção 80,8%, repetência 5,7%, evasão 5,0%, migração para a EJA 8,5%).
-  - ensino médio: 2021 para 2022: promoção 73,7%, repetência 6,2%, evasão 18,2%, migração para a EJA 1,9% (em 2018 para 2019: promoção 53,1%, repetência 0,6%, evasão 19,8%, migração para a EJA 26,5%).
-
-## Feliz Deserto: diretor e questionários do Saeb
 - **Feliz Deserto, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
   - Escolas com diretor há menos de 2 anos na escola: 2019: 67% (3 respostas) · 2023: 0% (3 respostas).
   - Escolas com Conselho Escolar: 2019: 100% (3 respostas) · 2023: 100% (3 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (3 respostas) · 2023: 0% (3 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 67% (6 respostas) · 2021: 71% (7 respostas).
   - Professores há menos de 3 anos na escola: 2019: 20% (5 respostas) · 2021: 14% (7 respostas).
+- **Feliz Deserto, dinheiro**
+  - Gasto por aluno na creche (2025): R$ 1.786; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 6.151; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 19.367; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com educação, % do PIB do município (2023): 5,2%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
+- **Feliz Deserto, professores**
+  - Salário médio de professor, 40 horas (2025): R$ 3.414; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Formação adequada, educação infantil (2025): 56,3%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
+  - Professores sem curso superior, anos iniciais (2025): 35,9%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
+- **Feliz Deserto, trajetória dos alunos**
+  - Distorção idade-série, anos iniciais (2025): 14,4%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Distorção idade-série, anos finais (2025): 11,4%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Participação na avaliação da alfabetização (2025): 100,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
+  - Crianças de 6 a 14 anos na escola (2022): 97,8%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos na escola (2022): 84,7%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos no ensino médio (2022): 59,3%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
+- **Feliz Deserto, o município**
+  - Renda por pessoa, mediana (2022): R$ 571; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
+  - PIB por habitante (2023): R$ 55.251; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
+  - Adultos com curso superior (2022): 6,5%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Adultos sem o fundamental completo (2022): 60,3%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Domicílios com internet (2022): 80,1%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Frequência escolar acompanhada no Bolsa Família (2026): 98,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
+  - População rural (2022): 19,6%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
-## Feliz Deserto: dinheiro da educação: quanto entra e onde vai
+## Feliz Deserto: 3.1 O impacto no dinheiro: dinheiro que depende do resultado
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2702702/plano#dinheiro).
 - **Feliz Deserto, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
   - Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 549 mil em 2025, cerca de 3 de cada 100 reais do Fundeb que ela teve no ano. É gasto como o resto do Fundeb: só na educação básica da rede.
   - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 4,0 mi em 2027 (estimativa, com o índice ainda preliminar), ou 36 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
@@ -110,15 +125,40 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Feliz Deserto, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 579 mil (empenhada: R$ 14,3 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 47 mil para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
 - **Feliz Deserto, receitas, o que temos e o que falta:** Do total de referência, 100% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios). Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 17,1 mi; salário-educação, R$ 586 mil; programas do FNDE, R$ 197 mil; Estado, R$ 109 mil; rendimentos de aplicação, R$ 184 mil. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 35,0 mi, o mesmo que a base dos 25% declarada ao Siope (R$ 35,0 mi). Saldo com que 2025 começou: R$ -762 mil de dinheiro carimbado para a educação em caixa em 31/12/2024; parte já tinha destino em contas a pagar. A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: o que foi pago em cada contrato.
 - **Feliz Deserto, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
-- **Feliz Deserto, gasto com educação por aluno (2025):** R$ 14.238 (total R$ 13,7 mi); mediana do estado R$ 13.677.
+- **Feliz Deserto, recebeu do VAAR de 2023 a 2026:** R$ 1,1 mi (valores do FNDE; 2026 é o previsto).
+- **Feliz Deserto, recebeu em 2025 e 2026:** R$ 912 mil; por aluno, R$ 1.119.
+- **Feliz Deserto, por ano, isso é 3,3% do gasto com educação de 2025.**
+- **Feliz Deserto, partes do VAAR em 2026:** aprendizagem recebida, permanência não recebida.
+- **Feliz Deserto, VAAR por aluno, 2025 e 2026:** R$ 1.119; mediana do estado R$ 1.394.
+- **Feliz Deserto, VAAR em 2023:** entrou R$ 67 mil (FNDE).
+- **Feliz Deserto, VAAR em 2024:** entrou R$ 125 mil (FNDE).
+- **Feliz Deserto, VAAR em 2025:** entrou R$ 549 mil (FNDE).
+- **Feliz Deserto, VAAR em 2026:** entrou R$ 363 mil (previsto pelo FNDE); deixou de entrar R$ 315 mil a R$ 385 mil (estimativa).
+- **Feliz Deserto, VAAR em 2027:** deve entrar R$ 252 mil a R$ 328 mil (estimativa).
+- **Feliz Deserto, VAAR recebido (FNDE; 2026 é o previsto):** 2023: R$ 67 mil · 2024: R$ 125 mil · 2025: R$ 549 mil · 2026: R$ 363 mil.
+- **Feliz Deserto, VAAR que deixou de entrar (estimativa pela regra):** 2026: R$ 315 mil a R$ 385 mil.
+
+## Feliz Deserto: 3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2702702/plano#dinheiro).
+- **Feliz Deserto, PDDE nas escolas municipais em 2025:** R$ 47 mil pagos a 4 de 4 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Feliz Deserto, escolas com pendência no PDDE em 2025: prefeitura não aderiu ao PDDE no ano (4):** Escola Municipal De Educacao Basica Hevyton Alves Possidonio; Escola Municipal De Educacao Basica Joao Manuel Muniz Simoes; Escola Municipal De Educacao Basica Vereador Antonio Caetano De Melo; Escola Municipal De Educacao Infantil Vereador Luiz De Franca Nunes. Juntas receberam R$ 47 mil de R$ 47 mil previstos.
+- **Feliz Deserto, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
+  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
+  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
+  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
+  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
+  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
+  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
+  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
+  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
+
+## Feliz Deserto: 3.3 O impacto no dinheiro: quanto entra
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2702702/plano#dinheiro).
 - **Feliz Deserto, Fundeb por aluno (2025):** R$ 11.285 (total R$ 10,9 mi); mediana do estado R$ 11.716.
 - **Feliz Deserto, receita corrente por habitante (2025):** R$ 13.787 (total R$ 54,6 mi); mediana do estado R$ 8.447.
-- **Feliz Deserto, VAAR por aluno, 2025 e 2026:** R$ 1.119; mediana do estado R$ 1.394.
 - **Feliz Deserto, Fundeb como parte da receita corrente da prefeitura (2025):** 20%. É quanto a educação pesa no caixa do município.
 - **Feliz Deserto, repasses do FNDE por aluno (2025):** R$ 764 (merenda, transporte, salário-educação).
-- **Feliz Deserto, aplicado em educação, % dos impostos (2025):** 25,8%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Feliz Deserto, Fundeb pago aos profissionais (2025):** 70,2%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Feliz Deserto, Fundeb que sobrou no ano (2025):** 3,5%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Feliz Deserto, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 7.157 em 2019 e R$ 13.787 em 2025 (+93%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Feliz Deserto, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2702702/financiamento#secao-receita_msc).
 - **Feliz Deserto, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 4,5 mi · 2022: R$ 5,0 mi · 2023: R$ 5,1 mi · 2024: R$ 6,5 mi · 2025: R$ 6,9 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -131,6 +171,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos: 2022: R$ 3.960. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 65.332 · 2022: R$ 32.249 · 2023: R$ 44.215 · 2024: R$ 43.955 · 2025: R$ 46.655. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Feliz Deserto, Fundeb que entrou em 2025:** R$ 10,9 mi (R$ 6,9 mi da cota do município mais R$ 3,9 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Feliz Deserto, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+
+## Feliz Deserto: 3.4 O impacto no dinheiro: onde vai
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2702702/plano#dinheiro).
+- **Feliz Deserto, gasto com educação por aluno (2025):** R$ 14.238 (total R$ 13,7 mi); mediana do estado R$ 13.677.
+- **Feliz Deserto, gasto com educação por aluno, em reais de 2025:** R$ 7.420 em 2019 e R$ 14.238 em 2025 (+92% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Feliz Deserto, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 4,2 mi · 2022: R$ 9,3 mi · 2023: R$ 9,5 mi · 2024: R$ 10,3 mi · 2025: R$ 12,2 mi.
   - Gasto com pré-escola: 2021: R$ 736 mil · 2022: R$ 1,5 mi · 2023: R$ 1,1 mi · 2024: R$ 1,1 mi · 2025: R$ 941 mil.
@@ -159,20 +205,28 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Parte da despesa com educação que paga pessoas: 2021: 67,0% · 2022: 58,3% · 2023: 58,0% · 2024: 51,8% · 2025: 50,4%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,2% · 2023: 35,1% · 2024: 18,6% · 2025: 20,4%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.361 · 2022: R$ 11.398 · 2023: R$ 11.286 · 2024: R$ 12.162 · 2025: R$ 14.238.
-- **Feliz Deserto, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
 - **Feliz Deserto, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 131 mil e a rede declarou R$ 99 mil: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 115 mil e a rede declarou R$ 174 mil: R$ 59 mil saíram do caixa da prefeitura (34%); 2023, a União mandou R$ 175 mil e a rede declarou R$ 211 mil: R$ 36 mil saíram do caixa da prefeitura (17%); 2024, a União mandou R$ 208 mil e a rede declarou R$ 279 mil: R$ 71 mil saíram do caixa da prefeitura (25%); 2025, a União mandou R$ 197 mil e a rede declarou R$ 199 mil: R$ 3 mil saíram do caixa da prefeitura (1%).
 - **Feliz Deserto, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2022, a União mandou R$ 30 mil e a rede declarou R$ 48 mil: R$ 19 mil saíram do caixa da prefeitura (38%).
 - **Feliz Deserto, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
-## Feliz Deserto: quanto pode entrar a mais por ano (Governança estadual)
+## Feliz Deserto: 3.5 O impacto no dinheiro: as regras
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2702702/plano#dinheiro).
+- **Feliz Deserto, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,95 no indicador do Inep.
+- **Feliz Deserto, VAAR de 2026, condições:** recebeu por um resultado (só a aprendizagem); aprendizagem subiu 1,73 no indicador do Inep.
+- **Feliz Deserto, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 1,47 no indicador do Inep.
+- **Feliz Deserto, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
+- **Feliz Deserto, aplicado em educação, % dos impostos (2025):** 25,8%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Feliz Deserto, Fundeb pago aos profissionais (2025):** 70,2%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Feliz Deserto, Fundeb que sobrou no ano (2025):** 3,5%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+
+## Feliz Deserto: 3.6 O impacto no dinheiro: quanto dá para ganhar
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2702702/plano#dinheiro).
 - **Feliz Deserto, quanto pode entrar a mais por ano:** cerca de R$ 175 mil, 1,3% do que a rede gastou com educação em 2025. Partes: VAAR R$ 175 mil; ICMS nada (a nota já está na média ou acima); PDDE nada travado. Por quê: deixou de receber VAAR em 2025 e 2026; 4 escolas com pendência no PDDE. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
 - **Feliz Deserto, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,695 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 1,2 mi por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Feliz Deserto, saldo do resultado no mapa da Governança estadual:** ganha R$ 1,5 mi por ano (+11,0% do gasto com educação, faixa "ganha 4% ou mais"). A conta soma o VAAR por ano (ganha R$ 281 mil: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Feliz Deserto, PDDE travado nas escolas em 2025:** 4 de 4 escolas com pendência; R$ 0 previstos que não entraram. A lista das escolas e o que fazer estão na seção do PDDE desta ficha.
 - **Feliz Deserto, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
-
-## Feliz Deserto: oportunidades: o que faz entrar mais dinheiro
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **Feliz Deserto, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 250 mil e R$ 330 mil do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
 - **Feliz Deserto, ICMS educacional: alfabetização no 2º ano (R$ 221 mil a R$ 277 mil por ano).** No ICMS educacional, a alfabetização pesa 40%. Subir 0,10 no IQA (Saveal do 2º ano) vale entre R$ 220 mil e R$ 280 mil por ano.
 - **Feliz Deserto, ICMS educacional: Ideb do 5º e do 9º ano (R$ 55 mil a R$ 69 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano.
@@ -180,30 +234,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Feliz Deserto, Fundeb: vagas de creche (R$ 256 mil a R$ 318 mil por ano).** Para atender metade das crianças de 0 a 3 anos, faltam cerca de 34 vagas (população do Censo 2022). Cada vaga traz de R$ 7.538 (parcial) a R$ 9.347 (integral) por ano do Fundeb: entre R$ 260 mil e R$ 320 mil por ano. É receita, não sobra: a vaga também tem custo.
 - **Feliz Deserto, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor.
 
-## Feliz Deserto: escolas da rede: por onde começar
-- **Feliz Deserto, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 1 de 1 (100%). Subiram desde 2023: 1 de 1.
-- **Feliz Deserto, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 1 (100%). Subiram desde 2023: 1 de 1.
-
-Escolas de Feliz Deserto pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Feliz Deserto, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Hevyton Alves Possidonio (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Joao Manuel Muniz Simoes (5º ano português; 5º ano matemática).
-- **Feliz Deserto, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702702/plano) mostra as escolas por grupo.
-
-O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
-
-## Feliz Deserto: PDDE nas escolas da rede
-- **Feliz Deserto, PDDE nas escolas municipais em 2025:** R$ 47 mil pagos a 4 de 4 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-- **Feliz Deserto, escolas com pendência no PDDE em 2025: prefeitura não aderiu ao PDDE no ano (4):** Escola Municipal De Educacao Basica Hevyton Alves Possidonio; Escola Municipal De Educacao Basica Joao Manuel Muniz Simoes; Escola Municipal De Educacao Basica Vereador Antonio Caetano De Melo; Escola Municipal De Educacao Infantil Vereador Luiz De Franca Nunes. Juntas receberam R$ 47 mil de R$ 47 mil previstos.
-- **Feliz Deserto, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
-  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
-  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
-  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
-  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
-  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
-  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
-  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
-  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
-
-## Feliz Deserto: com quem aprender (perfil parecido, resultado melhor)
+## Feliz Deserto: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Feliz Deserto que estão à frente de Feliz Deserto em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
 - **Feliz Deserto, com quem aprender em aulas com formação adequada, anos finais** (Feliz Deserto: 34%): Jundiá está à frente, com 76% (755 alunos no VAAR, renda domiciliar média por pessoa R$ 714); Roteiro está à frente, com 65% (1.317 alunos no VAAR, renda domiciliar média por pessoa R$ 665).
@@ -211,7 +242,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Feliz Deserto que e
 - **Feliz Deserto, com quem aprender em aulas com formação adequada, anos iniciais** (Feliz Deserto: 61%): Flexeiras está à frente, com 100% (1.898 alunos no VAAR, renda domiciliar média por pessoa R$ 656); Roteiro está à frente, com 100% (1.317 alunos no VAAR, renda domiciliar média por pessoa R$ 665).
 - **Feliz Deserto, com quem aprender em crianças de 0 a 3 anos na creche** (Feliz Deserto: 37%): Jacaré dos Homens está à frente, com 124% (1.004 alunos no VAAR, renda domiciliar média por pessoa R$ 725); Belo Monte está à frente, com 111% (1.156 alunos no VAAR, renda domiciliar média por pessoa R$ 553). Acima de 100%: a rede atende crianças de fora ou a população do Censo 2022 ficou para trás.
 
-## Feliz Deserto: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+## Feliz Deserto: para aprofundar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Feliz Deserto, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Feliz Deserto, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2702702/2703908) põe as redes lado a lado.
 
 - **Jundiá, comparada com Feliz Deserto** (755 alunos contados no VAAR; Feliz Deserto tem 815): Ideb anos iniciais 6,0 (Feliz Deserto: 7,1); Ideb anos finais 5,3 (Feliz Deserto: 6,5); aprendizado adequado no 5º ano 51% (Feliz Deserto: 83%); alunos alfabetizados no 2º ano 72% (Feliz Deserto: 82%); gasto com educação por aluno R$ 18.525 (Feliz Deserto: R$ 14.238); VAAR por aluno, 2025 e 2026 R$ 2.368 (Feliz Deserto: R$ 1.119); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Feliz Deserto: R$ 430). Lado a lado no Observatório: [Feliz Deserto e Jundiá](https://edutrilha.com.br/observatorio/comparar/2702702/2703908).
@@ -219,7 +250,7 @@ Redes de Alagoas com população parecida com a de Feliz Deserto, lado a lado. P
 - **Olho d'Água Grande, comparada com Feliz Deserto** (901 alunos contados no VAAR; Feliz Deserto tem 815): Ideb anos iniciais 7,5 (Feliz Deserto: 7,1); Ideb anos finais 5,5 (Feliz Deserto: 6,5); aprendizado adequado no 5º ano 82% (Feliz Deserto: 83%); alunos alfabetizados no 2º ano 88% (Feliz Deserto: 82%); gasto com educação por aluno R$ 15.852 (Feliz Deserto: R$ 14.238); VAAR por aluno, 2025 e 2026 R$ 2.180 (Feliz Deserto: R$ 1.119); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 0 (Feliz Deserto: R$ 430). Lado a lado no Observatório: [Feliz Deserto e Olho d'Água Grande](https://edutrilha.com.br/observatorio/comparar/2702702/2705903).
 - **Mediana das redes municipais do estado, para comparar com Feliz Deserto:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
-## Feliz Deserto: posição entre as redes municipais de Alagoas
+## Feliz Deserto: para aprofundar: posição entre as redes municipais de Alagoas
 - **Feliz Deserto, Ideb anos iniciais (2025):** 7,1; 19º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Feliz Deserto, mudança do Ideb anos iniciais, 2019 a 2025:** +1,5; 25º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Feliz Deserto, Ideb anos finais (2025):** 6,5; 14º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
@@ -242,38 +273,12 @@ Redes de Alagoas com população parecida com a de Feliz Deserto, lado a lado. P
 - **Feliz Deserto, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 731; 40º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Feliz Deserto, pessoas no CadÚnico:** 73%; 73º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
-## Feliz Deserto: quem oferece a educação no município
+## Feliz Deserto: para aprofundar: quem oferece a educação no município
 - **Feliz Deserto, matrículas (2025):** 1.223 no município; rede municipal 79%, estadual 21%, federal 0%, privada 0%.
 - **Feliz Deserto, escolas (2025):** 5 no município; rede municipal 80%, estadual 20%, federal 0%, privada 0%.
 - **Feliz Deserto, professores (2025):** 80 no município; rede municipal 84%, estadual 16%, federal 0%, privada 0%.
 
-## Feliz Deserto: outros indicadores (professores, trajetória dos alunos, o município)
-- **Feliz Deserto, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 1.786; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno na pré-escola (2025): R$ 6.151; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno no fundamental (2025): R$ 19.367; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto com educação, % do PIB do município (2023): 5,2%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
-- **Feliz Deserto, professores**
-  - Salário médio de professor, 40 horas (2025): R$ 3.414; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
-  - Formação adequada, educação infantil (2025): 56,3%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
-  - Professores sem curso superior, anos iniciais (2025): 35,9%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
-- **Feliz Deserto, trajetória dos alunos**
-  - Distorção idade-série, anos iniciais (2025): 14,4%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Distorção idade-série, anos finais (2025): 11,4%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Participação na avaliação da alfabetização (2025): 100,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
-  - Crianças de 6 a 14 anos na escola (2022): 97,8%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos na escola (2022): 84,7%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos no ensino médio (2022): 59,3%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
-- **Feliz Deserto, o município**
-  - Renda por pessoa, mediana (2022): R$ 571; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
-  - PIB por habitante (2023): R$ 55.251; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
-  - Adultos com curso superior (2022): 6,5%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Adultos sem o fundamental completo (2022): 60,3%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Domicílios com internet (2022): 80,1%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Frequência escolar acompanhada no Bolsa Família (2026): 98,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
-  - População rural (2022): 19,6%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
-
-## Feliz Deserto: perguntas que o gestor faz
+## Feliz Deserto: para aprofundar: perguntas que o gestor faz
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Feliz Deserto recebeu do VAAR?**
 R$ 1,1 mi de 2023 a 2026 (2023: R$ 67 mil · 2024: R$ 125 mil · 2025: R$ 549 mil · 2026: R$ 363 mil; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.119 por aluno: 68º lugar entre as 102 redes do estado (mediana R$ 1.394).
@@ -303,7 +308,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jundi
 Nas telas de Feliz Deserto: [Início](https://edutrilha.com.br/observatorio/municipio/2702702), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702702/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2702702/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702702/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702702/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702702/financiamento).
 
 
-## Feliz Deserto: o que não se sabe
+## Feliz Deserto: para aprofundar: o que não se sabe
 - Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
 
 ## Feliz Deserto: como ler o bloco de cada escola
@@ -361,19 +366,25 @@ Escolas que já foram da rede municipal de Feliz Deserto e não aparecem no Cens
 
 ## Feliz Deserto: de onde vêm os números desta ficha
 Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
-- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
-- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
 - **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
 - **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
-- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
 - **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
 - **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
-- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
-- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
-- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
 - **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
 - **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Indicador Criança Alfabetizada/Inep:** quem produz o dado: Inep, com a avaliação de alfabetização do 2º ano. De onde o EduTrilha tirou: resultados publicados pelo Inep.
@@ -384,11 +395,5 @@ Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: 
 - **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
 - **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
 - **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
-- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
-- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
-- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
-- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
 - **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

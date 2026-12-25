@@ -4,7 +4,16 @@
   "municipal": {
     "2704302": "parceiro-do-gestor-maceio",
     "2705507": "parceiro-do-gestor-murici",
-    "2706307": "parceiro-do-gestor-palmeira-dos-indios"
+    "2706307": "parceiro-do-gestor-palmeira-dos-indios",
+    "2700300": "parceiro-do-gestor-arapiraca",
+    "2707701": "parceiro-do-gestor-rio-largo",
+    "2709152": "parceiro-do-gestor-teotonio-vilela",
+    "2702306": "parceiro-do-gestor-coruripe",
+    "2709301": "parceiro-do-gestor-uniao-dos-palmares",
+    "2704708": "parceiro-do-gestor-marechal-deodoro",
+    "2706703": "parceiro-do-gestor-penedo",
+    "2708600": "parceiro-do-gestor-sao-miguel-dos-campos",
+    "2706901": "parceiro-do-gestor-pilar"
   },
   "estadual": {
     "AL": "parceiro-do-gestor-alagoas"
@@ -34,6 +43,51 @@
       "nome": "Parceiro do Gestor · Alagoas",
       "rede": "rede estadual de Alagoas",
       "observatorio": "/uf/AL"
+    },
+    "parceiro-do-gestor-arapiraca": {
+      "nome": "Parceiro do Gestor · Arapiraca",
+      "rede": "rede municipal de Arapiraca",
+      "observatorio": "/municipio/2700300"
+    },
+    "parceiro-do-gestor-rio-largo": {
+      "nome": "Parceiro do Gestor · Rio Largo",
+      "rede": "rede municipal de Rio Largo",
+      "observatorio": "/municipio/2707701"
+    },
+    "parceiro-do-gestor-teotonio-vilela": {
+      "nome": "Parceiro do Gestor · Teotônio Vilela",
+      "rede": "rede municipal de Teotônio Vilela",
+      "observatorio": "/municipio/2709152"
+    },
+    "parceiro-do-gestor-coruripe": {
+      "nome": "Parceiro do Gestor · Coruripe",
+      "rede": "rede municipal de Coruripe",
+      "observatorio": "/municipio/2702306"
+    },
+    "parceiro-do-gestor-uniao-dos-palmares": {
+      "nome": "Parceiro do Gestor · União dos Palmares",
+      "rede": "rede municipal de União dos Palmares",
+      "observatorio": "/municipio/2709301"
+    },
+    "parceiro-do-gestor-marechal-deodoro": {
+      "nome": "Parceiro do Gestor · Marechal Deodoro",
+      "rede": "rede municipal de Marechal Deodoro",
+      "observatorio": "/municipio/2704708"
+    },
+    "parceiro-do-gestor-penedo": {
+      "nome": "Parceiro do Gestor · Penedo",
+      "rede": "rede municipal de Penedo",
+      "observatorio": "/municipio/2706703"
+    },
+    "parceiro-do-gestor-sao-miguel-dos-campos": {
+      "nome": "Parceiro do Gestor · São Miguel dos Campos",
+      "rede": "rede municipal de São Miguel dos Campos",
+      "observatorio": "/municipio/2708600"
+    },
+    "parceiro-do-gestor-pilar": {
+      "nome": "Parceiro do Gestor · Pilar",
+      "rede": "rede municipal de Pilar",
+      "observatorio": "/municipio/2706901"
     }
   },
   "conferencia": {
@@ -43,7 +97,16 @@
       "parceiro-do-gestor-maceio",
       "parceiro-do-gestor-murici",
       "parceiro-do-gestor-palmeira-dos-indios",
-      "parceiro-do-gestor-alagoas"
+      "parceiro-do-gestor-alagoas",
+      "parceiro-do-gestor-arapiraca",
+      "parceiro-do-gestor-rio-largo",
+      "parceiro-do-gestor-teotonio-vilela",
+      "parceiro-do-gestor-coruripe",
+      "parceiro-do-gestor-uniao-dos-palmares",
+      "parceiro-do-gestor-marechal-deodoro",
+      "parceiro-do-gestor-penedo",
+      "parceiro-do-gestor-sao-miguel-dos-campos",
+      "parceiro-do-gestor-pilar"
     ]
   },
   "busca": {
@@ -51,7 +114,16 @@
     "parceiro-do-gestor-maceio": "Maceió",
     "parceiro-do-gestor-murici": "Murici",
     "parceiro-do-gestor-palmeira-dos-indios": "Palmeira dos Índios",
-    "parceiro-do-gestor-alagoas": "rede estadual de Alagoas"
+    "parceiro-do-gestor-alagoas": "rede estadual de Alagoas",
+    "parceiro-do-gestor-arapiraca": "Arapiraca",
+    "parceiro-do-gestor-rio-largo": "Rio Largo",
+    "parceiro-do-gestor-teotonio-vilela": "Teotônio Vilela",
+    "parceiro-do-gestor-coruripe": "Coruripe",
+    "parceiro-do-gestor-uniao-dos-palmares": "União dos Palmares",
+    "parceiro-do-gestor-marechal-deodoro": "Marechal Deodoro",
+    "parceiro-do-gestor-penedo": "Penedo",
+    "parceiro-do-gestor-sao-miguel-dos-campos": "São Miguel dos Campos",
+    "parceiro-do-gestor-pilar": "Pilar"
   },
   "municipios_al": [
     "Anadia",

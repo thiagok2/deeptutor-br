@@ -1,53 +1,19 @@
 # Estrela de Alagoas (AL): ficha da rede municipal
 Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
-## Estrela de Alagoas: como está a rede, em poucas linhas
+## Estrela de Alagoas: Início: como está a rede, em poucas linhas
 - **Estrela de Alagoas, em uma frase:** Ideb dos anos iniciais entre os mais baixos do estado (5,6); subiu desde 2019; VAAR por aluno entre os mais altos. A maior oportunidade de dinheiro estimada é Fundeb: alunos em tempo integral (R$ 1,4 mi a R$ 1,8 mi por ano).
 - **Estrela de Alagoas, rede:** 3.530 matrículas na rede municipal (Censo Escolar 2025); 2.131 alunos contados no VAAR de 2026 (base do 'por aluno' do VAAR, FNDE), em um município de 15.429 habitantes (Censo 2022).
 - **Onde Estrela de Alagoas se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); VAAR por aluno, 2025 e 2026, R$ 1.834 (24º de 102).
 - **Onde Estrela de Alagoas mais precisa avançar:** aprendizado adequado no 9º ano (97º de 102); aprendizado adequado no 5º ano (91º de 102); Ideb anos finais (82º de 101). Lista completa em 'deficiências'.
-
-## Estrela de Alagoas: onde ver no Observatório EduTrilha
+- **Estrela de Alagoas, PDDE nas escolas municipais em 2025:** R$ 369 mil pagos a 14 de 14 escolas; R$ 3 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Estrela de Alagoas, parte do gasto da educação que paga pessoas (efetivos, temporários e por empresa):** 2021: 58,1% · 2022: 62,9% · 2023: 55,7% · 2024: 59,1% · 2025: 60,1%. Quanto entra não é quanto sobra: a maior parte paga salários. Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
 - **Telas de Estrela de Alagoas no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2702553), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702553/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2702553/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702553/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702553/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702553/financiamento).
 
-## Estrela de Alagoas: deficiências: onde a rede está atrás
-- **Estrela de Alagoas, pré-escola, que é obrigatória:** 91% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
-- **Estrela de Alagoas, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
-  - Aprendizado adequado no 9º ano: 13%, 97º de 102; mediana 24%.
-  - Aprendizado adequado no 5º ano: 40%, 91º de 102; mediana 54%.
-  - Ideb anos finais: 4,5, 82º de 101; mediana 5,0.
-  - Ideb anos iniciais: 5,6, 82º de 102; mediana 6,2.
-  - Tempo integral nos anos iniciais: 16%, 82º de 102; mediana 35%.
-  - Alunos alfabetizados no 2º ano: 60%, 69º de 102; mediana 70%.
-  - Aulas com formação adequada, anos finais: 45%, 66º de 102; mediana 50%.
-  - Mudança do Ideb anos iniciais, 2019 a 2025: +1,0, 52º de 101; mediana +1,1.
-  - Crianças de 4 e 5 anos na pré-escola: 91%, 52º de 102; mediana 91%.
-
-## Estrela de Alagoas: o que a rede já ganhou com o resultado
-- **Estrela de Alagoas, recebeu do VAAR de 2023 a 2026:** R$ 3,9 mi (valores do FNDE; 2026 é o previsto).
-- **Estrela de Alagoas, recebeu em 2025 e 2026:** R$ 3,9 mi; por aluno, R$ 1.834.
-- **Estrela de Alagoas, por ano, isso é 4,9% do gasto com educação de 2025.**
-- **Estrela de Alagoas, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
-
-## Estrela de Alagoas: o VAAR ano a ano
-- **Estrela de Alagoas, VAAR em 2025:** entrou R$ 1,6 mi (FNDE).
-- **Estrela de Alagoas, VAAR em 2026:** entrou R$ 2,3 mi (previsto pelo FNDE).
-- **Estrela de Alagoas, VAAR em 2027:** deve entrar R$ 819 mil a R$ 1,1 mi (estimativa).
-- **Estrela de Alagoas, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,40 no indicador do Inep.
-- **Estrela de Alagoas, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,11 no indicador do Inep.
-- **Estrela de Alagoas, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,07 no indicador do Inep.
-- **Estrela de Alagoas, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
-
-## Estrela de Alagoas: o que aconteceu de 2019 a 2025
+## Estrela de Alagoas: 1.1 Como está o Ideb: a rede ao longo do tempo
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2702553/plano#ideb).
 - **Estrela de Alagoas, Ideb dos anos iniciais:** 2019: 4,6 · 2021: 4,5 · 2023: 4,3 · 2025: 5,6. De 2019 a 2025, +1,0 ponto; a mediana das redes do estado mudou +1,1.
 - **Estrela de Alagoas, Ideb dos anos finais:** 2019: 3,8 · 2021: 4,2 · 2023: 4,0 · 2025: 4,5. De 2019 a 2025, +0,7 ponto; a mediana das redes do estado mudou +0,7.
-- **Estrela de Alagoas, aprendizado adequado no 5º ano (Saeb, % dos alunos, português / matemática):** 2019: 30% / 24% · 2021: 26% / 17% · 2023: 40% / 25% · 2025: 46% / 34%.
-- **Estrela de Alagoas, aprendizado adequado no 9º ano (Saeb, % dos alunos, português / matemática):** 2019: 14% / 5% · 2021: 11% / 4% · 2023: 18% / 6% · 2025: 18% / 7%.
-- **Estrela de Alagoas, VAAR recebido (FNDE; 2026 é o previsto):** 2025: R$ 1,6 mi · 2026: R$ 2,3 mi.
-- **Estrela de Alagoas, gasto com educação por aluno, em reais de 2025:** R$ 7.175 em 2019 e R$ 11.316 em 2025 (+58% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Estrela de Alagoas, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 3.999 em 2019 e R$ 6.286 em 2025 (+57%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-
-## Estrela de Alagoas: a rede ano a ano, 2019 a 2025
 Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Estrela de Alagoas, matrículas na rede municipal:** 2019: 3.672 · 2020: 3.526 · 2021: 3.596 · 2022: 3.516 · 2023: 3.406 · 2024: 3.203 · 2025: 3.530.
 - **Estrela de Alagoas, matrículas nos anos iniciais (rede municipal):** 2019: 1.186 · 2020: 1.063 · 2021: 1.013 · 2022: 942 · 2023: 915 · 2024: 963 · 2025: 931.
@@ -65,7 +31,36 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Estrela de Alagoas, escolas da rede municipal:** 2019: 15 · 2020: 14 · 2021: 14 · 2022: 14 · 2023: 14 · 2024: 14 · 2025: 15.
 - **Estrela de Alagoas, turmas da rede municipal:** 2019: 177 · 2020: 150 · 2021: 165 · 2022: 185 · 2023: 177 · 2024: 179 · 2025: 211.
 
-## Estrela de Alagoas: Saeb da rede: aprendizado e participação
+## Estrela de Alagoas: 1.2 Como está o Ideb: as escolas da rede
+Na tela: [Panorama da rede, 1. Como está o Ideb](https://edutrilha.com.br/observatorio/municipio/2702553/plano#ideb).
+- **Estrela de Alagoas, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 2 de 6 (33%). Subiram desde 2023: 4 de 5.
+- **Estrela de Alagoas, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 5 (0%). Subiram desde 2023: 3 de 5.
+
+Escolas de Estrela de Alagoas pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
+- **Estrela de Alagoas, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal Antonio Pinto de Araujo (5º ano português, faltam 1,7); Escola Municipal Joao Paulo II (5º ano português, faltam 3,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702553/plano) mostra as escolas por grupo.
+- **Estrela de Alagoas, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal Manoel Raimundo Vieira (5º ano matemática, faltam 0,5); Escola Municipal Joao Mariano Filho (9º ano matemática, faltam 4,9).
+- **Estrela de Alagoas, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal Manoel Martins dos Anjos (5º ano matemática, faltam 12,9); Escola Municipal Joao Paulo II (5º ano matemática, faltam 13,6); Escola Municipal Antonio Pinto de Araujo (5º ano matemática, faltam 14,9).
+- **Estrela de Alagoas, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 5 escolas. Escola Municipal Joao Paulo II (9º ano português, faltam 38,3; 9º ano matemática, faltam 64,1); Escola Municipal Joao Mariano Filho (9º ano português, faltam 41,0); Escola Municipal Antonio Pinto de Araujo (9º ano português, faltam 41,2; 9º ano matemática, faltam 68,4); Escola Municipal Manoel Raimundo Vieira (9º ano português, faltam 43,2; 9º ano matemática, faltam 73,8); Escola Municipal Manoel Martins dos Anjos (9º ano português, faltam 46,2; 9º ano matemática, faltam 66,7).
+- **Estrela de Alagoas, já no adequado** (média no adequado ou acima): 4 escolas. Escola Municipal Francisco de Assis (5º ano português; 5º ano matemática); Escola Municipal Joao Mariano Filho (5º ano português; 5º ano matemática); Escola Municipal Manoel Martins dos Anjos (5º ano português); Escola Municipal Manoel Raimundo Vieira (5º ano português).
+- **Estrela de Alagoas, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702553/plano) mostra as escolas por grupo.
+
+O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
+
+## Estrela de Alagoas: 2.1 O que ajuda a explicar o Ideb: aprendizado
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2702553/plano#explica).
+- **Estrela de Alagoas, pré-escola, que é obrigatória:** 91% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
+- **Estrela de Alagoas, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
+  - Aprendizado adequado no 9º ano: 13%, 97º de 102; mediana 24%.
+  - Aprendizado adequado no 5º ano: 40%, 91º de 102; mediana 54%.
+  - Ideb anos finais: 4,5, 82º de 101; mediana 5,0.
+  - Ideb anos iniciais: 5,6, 82º de 102; mediana 6,2.
+  - Tempo integral nos anos iniciais: 16%, 82º de 102; mediana 35%.
+  - Alunos alfabetizados no 2º ano: 60%, 69º de 102; mediana 70%.
+  - Aulas com formação adequada, anos finais: 45%, 66º de 102; mediana 50%.
+  - Mudança do Ideb anos iniciais, 2019 a 2025: +1,0, 52º de 101; mediana +1,1.
+  - Crianças de 4 e 5 anos na pré-escola: 91%, 52º de 102; mediana 91%.
+- **Estrela de Alagoas, aprendizado adequado no 5º ano (Saeb, % dos alunos, por componente):** 2019: português 30%, matemática 24% · 2021: português 26%, matemática 17% · 2023: português 40%, matemática 25% · 2025: português 46%, matemática 34%.
+- **Estrela de Alagoas, aprendizado adequado no 9º ano (Saeb, % dos alunos, por componente):** 2019: português 14%, matemática 5% · 2021: português 11%, matemática 4% · 2023: português 18%, matemática 6% · 2025: português 18%, matemática 7%.
 - **Estrela de Alagoas, aprendizado adequado na rede municipal, 5º ano, português (% dos alunos a partir de 200 pontos):** 2019: 30% · 2021: 26% · 2023: 40% · 2025: 46%.
 - **Estrela de Alagoas, aprendizado adequado na rede municipal, 5º ano, matemática (% dos alunos a partir de 225 pontos):** 2019: 24% · 2021: 17% · 2023: 25% · 2025: 34%.
 - **Estrela de Alagoas, aprendizado adequado na rede municipal, 9º ano, português (% dos alunos a partir de 275 pontos):** 2019: 14% · 2021: 11% · 2023: 18% · 2025: 18%.
@@ -76,27 +71,54 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - 9º ano: 2019: 92,5% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 91,4% dos alunos, 0 de 5 escolas abaixo de 80% · 2023: 96,4% dos alunos, 0 de 5 escolas abaixo de 80% · 2025: 94,4% dos alunos, 0 de 5 escolas abaixo de 80%.
   - ensino médio: 2019: 81,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 91,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 94,3% dos alunos, 0 de 1 escolas abaixo de 80%.
 
-## Estrela de Alagoas: professores por vínculo e taxas de transição
+## Estrela de Alagoas: 2.2 O que ajuda a explicar o Ideb: aprovação e fluxo
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2702553/plano#explica).
+- **Estrela de Alagoas, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
+  - anos iniciais: 2021 para 2022: promoção 98,9%, repetência 0,8%, evasão 0,3%, migração para a EJA 0,0% (em 2018 para 2019: promoção 95,3%, repetência 3,5%, evasão 1,1%, migração para a EJA 0,1%).
+  - anos finais: 2021 para 2022: promoção 91,4%, repetência 0,3%, evasão 6,1%, migração para a EJA 2,2% (em 2018 para 2019: promoção 86,4%, repetência 5,2%, evasão 7,0%, migração para a EJA 1,4%).
+  - ensino médio: 2021 para 2022: promoção 87,4%, repetência 0,6%, evasão 11,0%, migração para a EJA 1,0% (em 2018 para 2019: promoção 73,1%, repetência 6,8%, evasão 13,8%, migração para a EJA 6,3%).
+
+## Estrela de Alagoas: 2.3 O que ajuda a explicar o Ideb: quem ensina e a estrutura
+Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.com.br/observatorio/municipio/2702553/plano#explica).
 - **Estrela de Alagoas, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
   - toda a educação básica: 2019: efetivos 56%, temporários 43% · 2020: efetivos 71%, temporários 29% · 2021: efetivos 69%, temporários 31% · 2022: efetivos 52%, temporários 48% · 2023: efetivos 48%, temporários 51% · 2024: efetivos 45%, temporários 55% · 2025: efetivos 27%, temporários 73%.
   - creche: 2019: efetivos 42%, temporários 58% · 2020: efetivos 60%, temporários 40% · 2021: efetivos 90%, temporários 10% · 2022: efetivos 68%, temporários 32% · 2023: efetivos 67%, temporários 33% · 2024: efetivos 56%, temporários 44% · 2025: efetivos 28%, temporários 72%.
   - pré-escola: 2019: efetivos 67%, temporários 29% · 2020: efetivos 70%, temporários 30% · 2021: efetivos 72%, temporários 28% · 2022: efetivos 50%, temporários 50% · 2023: efetivos 50%, temporários 50% · 2024: efetivos 45%, temporários 55% · 2025: efetivos 35%, temporários 65%.
   - anos iniciais: 2019: efetivos 88%, temporários 12% · 2020: efetivos 86%, temporários 14% · 2021: efetivos 94%, temporários 6% · 2022: efetivos 77%, temporários 23% · 2023: efetivos 85%, temporários 15% · 2024: efetivos 68%, temporários 32% · 2025: efetivos 44%, temporários 56%.
   - anos finais: 2019: efetivos 72%, temporários 28% · 2020: efetivos 71%, temporários 29% · 2021: efetivos 79%, temporários 21% · 2022: efetivos 62%, temporários 38% · 2023: efetivos 48%, temporários 52% · 2024: efetivos 53%, temporários 47% · 2025: efetivos 38%, temporários 62%.
-- **Estrela de Alagoas, taxas de transição, escolas públicas municipais e estaduais juntas.** Atenção: o Inep não separa rede municipal de estadual nas taxas de transição por município: os números somam as escolas públicas das duas redes, não só as da prefeitura. Promoção: passou de ano; repetência: ficou na mesma série; evasão: saiu da escola e não voltou no ano seguinte. Fonte: [Inep, taxas de transição](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao).
-  - anos iniciais: 2021 para 2022: promoção 98,9%, repetência 0,8%, evasão 0,3%, migração para a EJA 0,0% (em 2018 para 2019: promoção 95,3%, repetência 3,5%, evasão 1,1%, migração para a EJA 0,1%).
-  - anos finais: 2021 para 2022: promoção 91,4%, repetência 0,3%, evasão 6,1%, migração para a EJA 2,2% (em 2018 para 2019: promoção 86,4%, repetência 5,2%, evasão 7,0%, migração para a EJA 1,4%).
-  - ensino médio: 2021 para 2022: promoção 87,4%, repetência 0,6%, evasão 11,0%, migração para a EJA 1,0% (em 2018 para 2019: promoção 73,1%, repetência 6,8%, evasão 13,8%, migração para a EJA 6,3%).
-
-## Estrela de Alagoas: diretor e questionários do Saeb
 - **Estrela de Alagoas, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
   - Escolas com diretor há menos de 2 anos na escola: 2019: 12% (8 respostas) · 2021: 20% (5 respostas) · 2023: 0% (6 respostas) · 2025: 67% (6 respostas).
   - Escolas com Conselho Escolar: 2019: 75% (8 respostas) · 2021: 100% (8 respostas) · 2023: 83% (6 respostas) · 2025: 100% (8 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (8 respostas) · 2021: 0% (8 respostas) · 2023: 0% (6 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 70% (23 respostas) · 2021: 23% (22 respostas) · 2023: 71% (21 respostas) · 2025: 90% (10 respostas).
   - Professores há menos de 3 anos na escola: 2019: 9% (23 respostas) · 2021: 14% (22 respostas) · 2025: 40% (10 respostas).
+- **Estrela de Alagoas, dinheiro**
+  - Gasto por aluno na creche (2025): R$ 7.325; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno na pré-escola (2025): R$ 3.589; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto por aluno no fundamental (2025): R$ 18.130; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+  - Gasto com educação, % do PIB do município (2023): 17,1%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
+- **Estrela de Alagoas, professores**
+  - Salário médio de professor, 40 horas (2025): R$ 3.698; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Formação adequada, educação infantil (2025): 55,4%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
+  - Professores sem curso superior, anos iniciais (2025): 10,4%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
+- **Estrela de Alagoas, trajetória dos alunos**
+  - Distorção idade-série, anos iniciais (2025): 3,5%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Distorção idade-série, anos finais (2025): 11,2%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
+  - Participação na avaliação da alfabetização (2025): 98,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
+  - Crianças de 6 a 14 anos na escola (2022): 98,2%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos na escola (2022): 86,9%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
+  - Jovens de 15 a 17 anos no ensino médio (2022): 49,4%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
+- **Estrela de Alagoas, o município**
+  - Renda por pessoa, mediana (2022): R$ 404; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
+  - PIB por habitante (2023): R$ 11.476; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
+  - Adultos com curso superior (2022): 3,2%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Adultos sem o fundamental completo (2022): 72,3%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
+  - Domicílios com internet (2022): 59,5%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
+  - Frequência escolar acompanhada no Bolsa Família (2026): 93,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
+  - População rural (2022): 72,7%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
 
-## Estrela de Alagoas: dinheiro da educação: quanto entra e onde vai
+## Estrela de Alagoas: 3.1 O impacto no dinheiro: dinheiro que depende do resultado
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2702553/plano#dinheiro).
 - **Estrela de Alagoas, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
   - Prêmio do Fundeb por melhorar (VAAR): a rede recebeu R$ 1,6 mi em 2025, cerca de 4 de cada 100 reais do Fundeb que ela teve no ano. É gasto como o resto do Fundeb: só na educação básica da rede.
   - ICMS ganho pela nota da educação (IQEAL): o Estado reparte parte do ICMS das prefeituras pela nota de qualidade da educação de cada uma. Por essa nota, a prefeitura deve receber cerca de R$ 2,1 mi em 2027 (estimativa, com o índice ainda preliminar), ou 26 de cada 100 reais de ICMS que o Estado repassa a ela. Funciona como o resto do ICMS: de cada 100 reais, 20 ficam no Fundeb antes de chegar (o fundo da educação de Alagoas, que devolve o dinheiro às redes pelo número de alunos). Os 80 que chegam vão para o caixa da prefeitura, e pelo menos 5 deles têm de ir para o ensino.
@@ -109,15 +131,37 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Estrela de Alagoas, fica fora desse total:** Despesa empenhada e ainda não liquidada: R$ 1,1 mi (empenhada: R$ 41,1 mi). O que a rede estadual gasta no município. O PDDE das escolas com caixa escolar: vai direto à conta da escola, fora da contabilidade da prefeitura (R$ 369 mil para as escolas municipais em 2025); aparece na seção do PDDE e na página de cada escola. Despesa intraorçamentária: pagamentos entre órgãos da própria prefeitura, como a contribuição ao instituto de previdência.
 - **Estrela de Alagoas, receitas, o que temos e o que falta:** Do total de referência, 100% foi pago com dinheiro cuja entrada aparece nos painéis (dinheiro próprio da prefeitura, Fundeb, salário-educação, FNDE, precatórios, Estado e convênios). Dinheiro que chegou carimbado para a educação em 2025: Fundeb, R$ 43,3 mi; salário-educação, R$ 1,9 mi; programas do FNDE, R$ 1,5 mi; Estado, R$ 875 mil; rendimentos de aplicação, R$ 683 mil. Impostos e transferências de impostos um a um (IPTU, ISS, ITBI, FPM, ICMS, IPVA e outros): somam R$ 55,3 mi, 106% da base dos 25% declarada ao Siope (R$ 52,3 mi); os dois números vêm de sistemas diferentes e aqui não batem, então leia os impostos com cuidado. Saldo com que 2025 começou: R$ -3,6 mi de dinheiro carimbado para a educação em caixa em 31/12/2024, dos quais R$ 1 mil de precatórios; parte já tinha destino em contas a pagar. A cota do ICMS que o Estado repassa entra no caixa geral da prefeitura e conta na base dos 25%; o ICMS ganho pela nota não aparece separado. Não estão nos painéis: o que foi pago em cada contrato.
 - **Estrela de Alagoas, o que é cada receita e como pode ser gasta, com exemplos:** ver `BR-cada-receita-como-gastar.md` na base de financiamento.
-- **Estrela de Alagoas, gasto com educação por aluno (2025):** R$ 11.316 (total R$ 39,9 mi); mediana do estado R$ 13.677.
+- **Estrela de Alagoas, recebeu do VAAR de 2023 a 2026:** R$ 3,9 mi (valores do FNDE; 2026 é o previsto).
+- **Estrela de Alagoas, recebeu em 2025 e 2026:** R$ 3,9 mi; por aluno, R$ 1.834.
+- **Estrela de Alagoas, por ano, isso é 4,9% do gasto com educação de 2025.**
+- **Estrela de Alagoas, partes do VAAR em 2026:** aprendizagem recebida, permanência recebida.
+- **Estrela de Alagoas, VAAR por aluno, 2025 e 2026:** R$ 1.834; mediana do estado R$ 1.394.
+- **Estrela de Alagoas, VAAR em 2025:** entrou R$ 1,6 mi (FNDE).
+- **Estrela de Alagoas, VAAR em 2026:** entrou R$ 2,3 mi (previsto pelo FNDE).
+- **Estrela de Alagoas, VAAR em 2027:** deve entrar R$ 819 mil a R$ 1,1 mi (estimativa).
+- **Estrela de Alagoas, VAAR recebido (FNDE; 2026 é o previsto):** 2025: R$ 1,6 mi · 2026: R$ 2,3 mi.
+
+## Estrela de Alagoas: 3.2 O impacto no dinheiro: PDDE, o dinheiro que vai direto para a escola
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2702553/plano#dinheiro).
+- **Estrela de Alagoas, PDDE nas escolas municipais em 2025:** R$ 369 mil pagos a 14 de 14 escolas; R$ 3 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Estrela de Alagoas, escolas com pendência no PDDE em 2025: prestação de contas do caixa escolar pendente (1):** Escola Municipal Joao Paulo Ii. Juntas receberam R$ 27 mil de R$ 30 mil previstos.
+- **Estrela de Alagoas, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
+  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
+  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
+  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
+  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
+  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
+  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
+  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
+  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
+
+## Estrela de Alagoas: 3.3 O impacto no dinheiro: quanto entra
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2702553/plano#dinheiro).
 - **Estrela de Alagoas, Fundeb por aluno (2025):** R$ 9.628 (total R$ 34,0 mi); mediana do estado R$ 11.716.
 - **Estrela de Alagoas, receita corrente por habitante (2025):** R$ 6.286 (total R$ 97,0 mi); mediana do estado R$ 8.447.
-- **Estrela de Alagoas, VAAR por aluno, 2025 e 2026:** R$ 1.834; mediana do estado R$ 1.394.
 - **Estrela de Alagoas, Fundeb como parte da receita corrente da prefeitura (2025):** 35%. É quanto a educação pesa no caixa do município.
 - **Estrela de Alagoas, repasses do FNDE por aluno (2025):** R$ 710 (merenda, transporte, salário-educação).
-- **Estrela de Alagoas, aplicado em educação, % dos impostos (2025):** 25,0%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Estrela de Alagoas, Fundeb pago aos profissionais (2025):** 70,3%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Estrela de Alagoas, Fundeb que sobrou no ano (2025):** 4,4%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Estrela de Alagoas, receita corrente da prefeitura por habitante, em reais de 2025:** R$ 3.999 em 2019 e R$ 6.286 em 2025 (+57%). Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Estrela de Alagoas, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2702553/financiamento#secao-receita_msc).
 - **Estrela de Alagoas, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 14,3 mi · 2022: R$ 16,6 mi · 2023: R$ 16,9 mi · 2024: R$ 19,6 mi · 2025: R$ 20,3 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -128,6 +172,12 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Transporte escolar (PNATE) recebido: 2021: R$ 417 mil · 2022: R$ 333 mil · 2023: R$ 376 mil · 2024: R$ 330 mil · 2025: R$ 368 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 208 mil · 2022: R$ 237 mil · 2023: R$ 199 mil · 2024: R$ 313 mil · 2025: R$ 369 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Estrela de Alagoas, Fundeb que entrou em 2025:** R$ 34,0 mi (R$ 20,3 mi da cota do município mais R$ 13,7 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+- **Estrela de Alagoas, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
+
+## Estrela de Alagoas: 3.4 O impacto no dinheiro: onde vai
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2702553/plano#dinheiro).
+- **Estrela de Alagoas, gasto com educação por aluno (2025):** R$ 11.316 (total R$ 39,9 mi); mediana do estado R$ 13.677.
+- **Estrela de Alagoas, gasto com educação por aluno, em reais de 2025:** R$ 7.175 em 2019 e R$ 11.316 em 2025 (+58% acima da inflação). Fonte: [Tesouro/Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Estrela de Alagoas, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 18,8 mi · 2022: R$ 19,2 mi · 2023: R$ 26,0 mi · 2024: R$ 31,5 mi · 2025: R$ 32,6 mi.
   - Gasto com pré-escola: 2021: R$ 809 mil · 2022: R$ 2,7 mi · 2023: R$ 1,4 mi · 2024: R$ 1,5 mi · 2025: R$ 1,4 mi; a conferir: 2022, mais que o triplo do ano anterior.
@@ -157,20 +207,28 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Parte da despesa com educação que paga pessoas: 2021: 58,1% · 2022: 62,9% · 2023: 55,7% · 2024: 59,1% · 2025: 60,1%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,4% · 2023: 12,5% · 2024: 11,9% · 2025: 10,4%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.102 · 2022: R$ 7.292 · 2023: R$ 8.882 · 2024: R$ 11.219 · 2025: R$ 11.316.
-- **Estrela de Alagoas, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
 - **Estrela de Alagoas, merenda: quanto a União mandou (PNAE) e quanto a rede declarou:** 2021, a União mandou R$ 352 mil e a rede declarou R$ 454 mil: R$ 102 mil saíram do caixa da prefeitura (22%); 2022, a União mandou R$ 333 mil e a rede declarou R$ 421 mil: R$ 88 mil saíram do caixa da prefeitura (21%); 2023, a União mandou R$ 429 mil e a rede declarou R$ 291 mil: a rede declarou menos do que a União mandou (a conferir); 2024, a União mandou R$ 438 mil e a rede declarou R$ 492 mil: R$ 54 mil saíram do caixa da prefeitura (11%); 2025, a União mandou R$ 417 mil e a rede declarou R$ 420 mil: R$ 3 mil saíram do caixa da prefeitura (1%).
 - **Estrela de Alagoas, transporte escolar: quanto a União mandou (PNATE) e quanto a rede declarou:** 2021, a União mandou R$ 417 mil e a rede declarou R$ 82 mil: a rede declarou menos do que a União mandou (a conferir); 2022, a União mandou R$ 333 mil e a rede declarou R$ 456 mil: R$ 124 mil saíram do caixa da prefeitura (27%); 2023, a União mandou R$ 376 mil e a rede declarou R$ 518 mil: R$ 142 mil saíram do caixa da prefeitura (27%); 2024, a União mandou R$ 330 mil e a rede declarou R$ 1,1 mi: R$ 769 mil saíram do caixa da prefeitura (70%); 2025, a União mandou R$ 368 mil e a rede declarou R$ 1,1 mi: R$ 740 mil saíram do caixa da prefeitura (67%).
 - **Estrela de Alagoas, cuidado ao ler:** Entradas: Fundeb e complementações (STN/FNDE) e repasses e liberações do FNDE. Gastos: o que a prefeitura declarou ao Siope, por área (só em Alagoas); por tipo e por fonte, a contabilidade enviada ao Tesouro (Matriz de Saldos Contábeis, onde a prefeitura a enviou), sem a intraorçamentária. O VAAR já está dentro da complementação da União e aparece à parte só para mostrar quanto dele veio. Valores em R$ do próprio ano. "A conferir" marca valor redondo demais ou salto grande de um ano para o outro: o número fica, a leitura é com cuidado.
 
-## Estrela de Alagoas: quanto pode entrar a mais por ano (Governança estadual)
+## Estrela de Alagoas: 3.5 O impacto no dinheiro: as regras
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2702553/plano#dinheiro).
+- **Estrela de Alagoas, VAAR de 2025, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,40 no indicador do Inep.
+- **Estrela de Alagoas, VAAR de 2026, condições:** recebeu pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,11 no indicador do Inep.
+- **Estrela de Alagoas, VAAR de 2027, condições:** vai receber pelos dois resultados (aprendizagem e permanência); aprendizagem subiu 0,07 no indicador do Inep.
+- **Estrela de Alagoas, as cinco condições do VAAR:** I, diretor escolhido por mérito ou com a comunidade; II, pelo menos 80% dos alunos no Saeb; III, reduzir a desigualdade de aprendizagem; IV, lei estadual do ICMS educacional; V, currículo alinhado à BNCC. Quem não cumpre uma delas fica sem o VAAR do ano, mesmo que melhore. Fonte: [Inep, indicadores do VAAR](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar).
+- **Estrela de Alagoas, aplicado em educação, % dos impostos (2025):** 25,0%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Estrela de Alagoas, Fundeb pago aos profissionais (2025):** 70,3%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Estrela de Alagoas, Fundeb que sobrou no ano (2025):** 4,4%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+
+## Estrela de Alagoas: 3.6 O impacto no dinheiro: quanto dá para ganhar
+Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
+Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/observatorio/municipio/2702553/plano#dinheiro).
 - **Estrela de Alagoas, quanto pode entrar a mais por ano:** cerca de R$ 939 mil, 2,4% do que a rede gastou com educação em 2025. Partes: VAAR nada a recuperar; ICMS, se a nota chegar à média, R$ 936 mil; PDDE travado R$ 3 mil. Por quê: nota do IQEAL 0,386, abaixo da média de 0,519; 1 escola com pendência no PDDE. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
 - **Estrela de Alagoas, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,386 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 936 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Estrela de Alagoas, saldo do resultado no mapa da Governança estadual:** ganha R$ 1,0 mi por ano (+2,5% do gasto com educação, faixa "ganha de 2% a 4%"). A conta soma o VAAR por ano (ganha R$ 2,0 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Estrela de Alagoas, PDDE travado nas escolas em 2025:** 1 de 14 escolas com pendência; R$ 3 mil previstos que não entraram. A lista das escolas e o que fazer estão na seção do PDDE desta ficha.
 - **Estrela de Alagoas, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
-
-## Estrela de Alagoas: oportunidades: o que faz entrar mais dinheiro
-Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **Estrela de Alagoas, VAAR de 2027.** Pela estimativa, a rede deve receber entre R$ 820 mil e R$ 1,1 milhão do VAAR em 2027. As alavancas abaixo mostram o que faz esse valor crescer nos próximos anos.
 - **Estrela de Alagoas, VAAR: aprendizado dos alunos mais vulneráveis (R$ 10 mil por ano).** Se esses 5 em cada 100 vierem só dos alunos mais vulneráveis, entram cerca de R$ 10 mil por ano: a regra do VAAR paga mais quando quem está atrás avança.
 - **Estrela de Alagoas, VAAR: mais alunos no aprendizado adequado (R$ 13 mil a R$ 14 mil por ano).** Se 5 em cada 100 alunos a mais chegarem ao adequado, em todos os grupos, entram cerca de R$ 10 mil por ano: cerca de R$ 741 por aluno que chega lá.
@@ -180,41 +238,12 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Estrela de Alagoas, Fundeb: vagas de pré-escola (R$ 243 mil a R$ 317 mil por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 35 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 240 mil e R$ 320 mil por ano. É receita, não sobra: a vaga também tem custo.
 - **Estrela de Alagoas, Fundeb: alunos em tempo integral (R$ 1,4 mi a R$ 1,8 mi por ano).** Hoje 8% dos alunos da rede estão em tempo integral. Para chegar a 25%, faltam cerca de 592 alunos. Cada aluno que passa para o integral traz de R$ 2.412 a R$ 3.015 a mais por ano do Fundeb: entre R$ 1,4 milhão e R$ 1,8 milhão por ano. É receita, não sobra: o turno a mais também tem custo.
 - **Estrela de Alagoas, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor.
-
-## Estrela de Alagoas: onde o esforço rende mais (reais por ano para cada aluno alcançado)
 Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702553/plano) (botão de informação de cada alavanca).
 
 1. **Estrela de Alagoas, VAAR: mais alunos no aprendizado adequado:** R$ 741 por ano para cada aluno que chega ao adequado; 18 alunos a alcançar; todos: R$ 13 mil a R$ 14 mil por ano.
 2. **Estrela de Alagoas, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 559 por ano para cada aluno vulnerável que chega ao adequado; 18 alunos a alcançar; todos: R$ 10 mil por ano.
 
-## Estrela de Alagoas: escolas da rede: por onde começar
-- **Estrela de Alagoas, escolas com Ideb 6 ou mais nos anos iniciais (2025):** 2 de 6 (33%). Subiram desde 2023: 4 de 5.
-- **Estrela de Alagoas, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 5 (0%). Subiram desde 2023: 3 de 5.
-
-Escolas de Estrela de Alagoas pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Estrela de Alagoas, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal Antonio Pinto de Araujo (5º ano português, faltam 1,7); Escola Municipal Joao Paulo II (5º ano português, faltam 3,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702553/plano) mostra as escolas por grupo.
-- **Estrela de Alagoas, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal Manoel Raimundo Vieira (5º ano matemática, faltam 0,5); Escola Municipal Joao Mariano Filho (9º ano matemática, faltam 4,9).
-- **Estrela de Alagoas, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal Manoel Martins dos Anjos (5º ano matemática, faltam 12,9); Escola Municipal Joao Paulo II (5º ano matemática, faltam 13,6); Escola Municipal Antonio Pinto de Araujo (5º ano matemática, faltam 14,9).
-- **Estrela de Alagoas, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 5 escolas. Escola Municipal Joao Paulo II (9º ano português, faltam 38,3; 9º ano matemática, faltam 64,1); Escola Municipal Joao Mariano Filho (9º ano português, faltam 41,0); Escola Municipal Antonio Pinto de Araujo (9º ano português, faltam 41,2; 9º ano matemática, faltam 68,4); Escola Municipal Manoel Raimundo Vieira (9º ano português, faltam 43,2; 9º ano matemática, faltam 73,8); Escola Municipal Manoel Martins dos Anjos (9º ano português, faltam 46,2; 9º ano matemática, faltam 66,7).
-- **Estrela de Alagoas, já no adequado** (média no adequado ou acima): 4 escolas. Escola Municipal Francisco de Assis (5º ano português; 5º ano matemática); Escola Municipal Joao Mariano Filho (5º ano português; 5º ano matemática); Escola Municipal Manoel Martins dos Anjos (5º ano português); Escola Municipal Manoel Raimundo Vieira (5º ano português).
-- **Estrela de Alagoas, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702553/plano) mostra as escolas por grupo.
-
-O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
-
-## Estrela de Alagoas: PDDE nas escolas da rede
-- **Estrela de Alagoas, PDDE nas escolas municipais em 2025:** R$ 369 mil pagos a 14 de 14 escolas; R$ 3 mil previstos e não pagos. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-- **Estrela de Alagoas, escolas com pendência no PDDE em 2025: prestação de contas do caixa escolar pendente (1):** Escola Municipal Joao Paulo Ii. Juntas receberam R$ 27 mil de R$ 30 mil previstos.
-- **Estrela de Alagoas, tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o grupo de cada escola; na prestação de contas, escreve só "há pendência", sem dizer qual dos quatro primeiros tipos:
-  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
-  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
-  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
-  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
-  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
-  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
-  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
-  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
-
-## Estrela de Alagoas: com quem aprender (perfil parecido, resultado melhor)
+## Estrela de Alagoas: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Estrela de Alagoas que estão à frente de Estrela de Alagoas em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
 - **Estrela de Alagoas, com quem aprender em aprendizado adequado no 9º ano** (Estrela de Alagoas: 13%): Campo Grande está à frente, com 75% (1.244 alunos no VAAR, renda domiciliar média por pessoa R$ 550); Belo Monte está à frente, com 68% (1.156 alunos no VAAR, renda domiciliar média por pessoa R$ 553).
@@ -222,7 +251,7 @@ Redes de Alagoas com renda e número de alunos parecidos com Estrela de Alagoas 
 - **Estrela de Alagoas, com quem aprender em Ideb anos finais** (Estrela de Alagoas: 4,5): Campo Grande está à frente, com 6,7 (1.244 alunos no VAAR, renda domiciliar média por pessoa R$ 550); Belo Monte está à frente, com 6,6 (1.156 alunos no VAAR, renda domiciliar média por pessoa R$ 553).
 - **Estrela de Alagoas, com quem aprender em Ideb anos iniciais** (Estrela de Alagoas: 5,6): Belo Monte está à frente, com 7,9 (1.156 alunos no VAAR, renda domiciliar média por pessoa R$ 553); Anadia está à frente, com 7,2 (2.188 alunos no VAAR, renda domiciliar média por pessoa R$ 686).
 
-## Estrela de Alagoas: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
+## Estrela de Alagoas: para aprofundar: com quem comparar (população parecida em Alagoas; não quer dizer resultado melhor)
 Redes de Alagoas com população parecida com a de Estrela de Alagoas, lado a lado. Parecida em tamanho não quer dizer melhor: para saber quem está à frente de Estrela de Alagoas, ver 'com quem aprender'. No Observatório EduTrilha, a tela [Comparar](https://edutrilha.com.br/observatorio/comparar/2702553/2705200) põe as redes lado a lado.
 
 - **Messias, comparada com Estrela de Alagoas** (2.784 alunos contados no VAAR; Estrela de Alagoas tem 2.131): Ideb anos iniciais 5,6 (Estrela de Alagoas: 5,6); Ideb anos finais 4,3 (Estrela de Alagoas: 4,5); aprendizado adequado no 5º ano 41% (Estrela de Alagoas: 40%); alunos alfabetizados no 2º ano 52% (Estrela de Alagoas: 60%); gasto com educação por aluno R$ 11.323 (Estrela de Alagoas: R$ 11.316); VAAR por aluno, 2025 e 2026 R$ 0 (Estrela de Alagoas: R$ 1.834); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 1.436 (Estrela de Alagoas: R$ 0). Lado a lado no Observatório: [Estrela de Alagoas e Messias](https://edutrilha.com.br/observatorio/comparar/2702553/2705200).
@@ -230,7 +259,7 @@ Redes de Alagoas com população parecida com a de Estrela de Alagoas, lado a la
 - **Inhapi, comparada com Estrela de Alagoas** (3.276 alunos contados no VAAR; Estrela de Alagoas tem 2.131): Ideb anos iniciais 6,6 (Estrela de Alagoas: 5,6); Ideb anos finais 4,6 (Estrela de Alagoas: 4,5); aprendizado adequado no 5º ano 64% (Estrela de Alagoas: 40%); alunos alfabetizados no 2º ano 74% (Estrela de Alagoas: 60%); gasto com educação por aluno R$ 15.893 (Estrela de Alagoas: R$ 11.316); VAAR por aluno, 2025 e 2026 R$ 982 (Estrela de Alagoas: R$ 1.834); VAAR que deixou de entrar por aluno, 2025 e 2026 R$ 706 (Estrela de Alagoas: R$ 0). Lado a lado no Observatório: [Estrela de Alagoas e Inhapi](https://edutrilha.com.br/observatorio/comparar/2702553/2703304).
 - **Mediana das redes municipais do estado, para comparar com Estrela de Alagoas:** Ideb anos iniciais 6,2; Ideb anos finais 5,0; aprendizado adequado no 5º ano 54%; alunos alfabetizados no 2º ano 70%; gasto com educação por aluno R$ 13.677; VAAR por aluno, 2025 e 2026 R$ 1.394; VAAR que deixou de entrar: 50 das 102 redes perderam (mais da metade não perdeu, então a mediana não diz nada).
 
-## Estrela de Alagoas: posição entre as redes municipais de Alagoas
+## Estrela de Alagoas: para aprofundar: posição entre as redes municipais de Alagoas
 - **Estrela de Alagoas, Ideb anos iniciais (2025):** 5,6; 82º de 102; mediana 6,2. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Estrela de Alagoas, mudança do Ideb anos iniciais, 2019 a 2025:** +1,0; 52º de 101; mediana +1,1. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
 - **Estrela de Alagoas, Ideb anos finais (2025):** 4,5; 82º de 101; mediana 5,0. Fonte: [Inep, Ideb](https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados).
@@ -253,38 +282,12 @@ Redes de Alagoas com população parecida com a de Estrela de Alagoas, lado a la
 - **Estrela de Alagoas, renda domiciliar média por pessoa, por mês (Censo 2022):** R$ 604; 85º de 102, do maior para o menor; mediana R$ 702. Fonte: Censo IBGE.
 - **Estrela de Alagoas, pessoas no CadÚnico:** 90%; 15º de 102, do maior para o menor; mediana 80%. Fonte: MDS.
 
-## Estrela de Alagoas: quem oferece a educação no município
+## Estrela de Alagoas: para aprofundar: quem oferece a educação no município
 - **Estrela de Alagoas, matrículas (2025):** 4.227 no município; rede municipal 84%, estadual 16%, federal 0%, privada 0%.
 - **Estrela de Alagoas, escolas (2025):** 16 no município; rede municipal 94%, estadual 6%, federal 0%, privada 0%.
 - **Estrela de Alagoas, professores (2025):** 257 no município; rede municipal 86%, estadual 14%, federal 0%, privada 0%.
 
-## Estrela de Alagoas: outros indicadores (professores, trajetória dos alunos, o município)
-- **Estrela de Alagoas, dinheiro**
-  - Gasto por aluno na creche (2025): R$ 7.325; mediana do estado R$ 9.716. Despesa com creche dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno na pré-escola (2025): R$ 3.589; mediana do estado R$ 8.719. Despesa com pré-escola dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto por aluno no fundamental (2025): R$ 18.130; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-  - Gasto com educação, % do PIB do município (2023): 17,1%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
-- **Estrela de Alagoas, professores**
-  - Salário médio de professor, 40 horas (2025): R$ 3.698; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
-  - Formação adequada, educação infantil (2025): 55,4%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
-  - Professores sem curso superior, anos iniciais (2025): 10,4%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
-- **Estrela de Alagoas, trajetória dos alunos**
-  - Distorção idade-série, anos iniciais (2025): 3,5%; mediana do estado 4,2%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Distorção idade-série, anos finais (2025): 11,2%; mediana do estado 13,6%. Alunos da rede municipal com 2 anos ou mais de atraso para a série. Fonte: Inep.
-  - Participação na avaliação da alfabetização (2025): 98,0%; mediana do estado 97,0%. Alunos do 2º ano que fizeram a avaliação usada no Indicador Criança Alfabetizada. Fonte: Inep.
-  - Crianças de 6 a 14 anos na escola (2022): 98,2%; mediana do estado 98,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos na escola (2022): 86,9%; mediana do estado 86,6%. Fonte: Censo Demográfico 2022, IBGE.
-  - Jovens de 15 a 17 anos no ensino médio (2022): 49,4%; mediana do estado 56,2%. Os que estão na série certa para a idade. Fonte: Censo Demográfico 2022, IBGE.
-- **Estrela de Alagoas, o município**
-  - Renda por pessoa, mediana (2022): R$ 404; mediana do estado R$ 531. Metade das pessoas vive com menos que isso por mês. Em reais de 2022. Fonte: Censo Demográfico 2022, IBGE.
-  - PIB por habitante (2023): R$ 11.476; mediana do estado R$ 20.277. Em reais do ano do PIB. Fonte: IBGE.
-  - Adultos com curso superior (2022): 3,2%; mediana do estado 7,1%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Adultos sem o fundamental completo (2022): 72,3%; mediana do estado 62,0%. Pessoas de 25 anos ou mais. Fonte: Censo Demográfico 2022, IBGE.
-  - Domicílios com internet (2022): 59,5%; mediana do estado 75,5%. Fonte: Censo Demográfico 2022, IBGE.
-  - Frequência escolar acompanhada no Bolsa Família (2026): 93,0%; mediana do estado 90,0%. Alunos do Bolsa Família com frequência informada pela escola. Fonte: MDS e MEC.
-  - População rural (2022): 72,7%; mediana do estado 32,2%. Fonte: Censo Demográfico 2022, IBGE.
-
-## Estrela de Alagoas: perguntas que o gestor faz
+## Estrela de Alagoas: para aprofundar: perguntas que o gestor faz
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 **Quanto Estrela de Alagoas recebeu do VAAR?**
 R$ 3,9 mi de 2023 a 2026 (2025: R$ 1,6 mi · 2026: R$ 2,3 mi; 2026 é o previsto pelo FNDE). Em 2025 e 2026, R$ 1.834 por aluno: 24º lugar entre as 102 redes do estado (mediana R$ 1.394).
@@ -314,7 +317,7 @@ Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Messi
 Nas telas de Estrela de Alagoas: [Início](https://edutrilha.com.br/observatorio/municipio/2702553), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702553/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2702553/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702553/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702553/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702553/financiamento).
 
 
-## Estrela de Alagoas: o que não se sabe
+## Estrela de Alagoas: para aprofundar: o que não se sabe
 - Os indicadores da posição entre as redes têm dado; as outras seções dizem, linha a linha, o que falta.
 
 ## Estrela de Alagoas: como ler o bloco de cada escola
@@ -480,19 +483,25 @@ Escolas que já foram da rede municipal de Estrela de Alagoas e não aparecem no
 
 ## Estrela de Alagoas: de onde vêm os números desta ficha
 Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: o Fundeb recebido é declarado pela prefeitura ao Tesouro Nacional e tirado do Siconfi.
-- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
-- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
-- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
 - **Censo Escolar, IBGE e Inep:** quem produz o dado: as próprias escolas, que respondem ao Censo Escolar do Inep; o IBGE; o Inep. De onde o EduTrilha tirou: portal do Inep e Sidra do IBGE.
 - **Inep, resultados do Saeb:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: planilhas de resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Inep, microdados do Saeb:** quem produz o dado: Inep, com a prova e os questionários do Saeb. De onde o EduTrilha tirou: microdados do Saeb no portal do Inep; as somas por município são do EduTrilha. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb
-- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
 - **Inep, taxas de transição:** quem produz o dado: Inep, com o Censo Escolar de dois anos seguidos. De onde o EduTrilha tirou: planilhas de taxas de transição no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-transicao
+- **Inep, Sinopse Estatística da Educação Básica:** quem produz o dado: Inep, com o Censo Escolar. De onde o EduTrilha tirou: arquivos da Sinopse Estatística no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica
+- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
+- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
+- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
+- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
+- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
+- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **FNDE:** quem produz o dado: FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu. De onde o EduTrilha tirou: páginas e planilhas do FNDE e Siconfi. Link: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb
 - **Sefaz-AL, Índices de Participação dos Municípios no ICMS:** quem produz o dado: Sefaz-AL, com a nota da educação calculada pela Seduc e pela Seplag de Alagoas. De onde o EduTrilha tirou: portaria da Sefaz-AL no Diário Oficial de Alagoas (Anexo II); o valor em reais é estimativa do EduTrilha. Link: https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686
-- **Siope:** quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE (FNDE). Link: https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope
-- **Siconfi, Matriz de Saldos Contábeis:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: API do Siconfi, Matriz de Saldos Contábeis de dezembro. Link: https://apidatalake.tesouro.gov.br/docs/siconfi/
-- **FNDE, PDDE Info:** quem produz o dado: FNDE, com a prestação de contas das escolas e da prefeitura. De onde o EduTrilha tirou: PDDE Info, consulta do FNDE por escola. Link: https://www.fnde.gov.br/pddeinfo/
+- **Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Tesouro/Siconfi:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional), balanço anual DCA. Link: https://siconfi.tesouro.gov.br/siconfi/index.jsf
+- **Inep, indicadores do VAAR:** quem produz o dado: Inep e FNDE (MEC), que conferem as condições do VAAR. De onde o EduTrilha tirou: planilhas dos indicadores do VAAR no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/fundeb/bases-de-dados/indicadores-da-complementacao-vaar
 - **Inep, Ideb:** quem produz o dado: Inep, com a nota do Saeb e a aprovação do Censo Escolar. De onde o EduTrilha tirou: planilhas de resultados do Ideb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados
 - **Saeb/Inep:** quem produz o dado: Inep, com a prova do Saeb aplicada nas escolas. De onde o EduTrilha tirou: resultados do Saeb no portal do Inep. Link: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados
 - **Indicador Criança Alfabetizada/Inep:** quem produz o dado: Inep, com a avaliação de alfabetização do 2º ano. De onde o EduTrilha tirou: resultados publicados pelo Inep.
@@ -503,11 +512,5 @@ Quem produz o dado e de onde o EduTrilha tirou são coisas diferentes. Exemplo: 
 - **Tesouro Nacional:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi (Tesouro Nacional).
 - **Censo IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
 - **MDS:** quem produz o dado: Ministério do Desenvolvimento Social (Cadastro Único, Bolsa Família, BPC). De onde o EduTrilha tirou: VIS DATA do MDS.
-- **Tesouro e IBGE:** quem produz o dado: a prefeitura, que declara as suas contas ao Tesouro Nacional; e o IBGE (população). De onde o EduTrilha tirou: Siconfi e Sidra do IBGE; a divisão é conta do EduTrilha.
-- **RAIS:** quem produz o dado: Ministério do Trabalho, com o que os empregadores declaram. De onde o EduTrilha tirou: cópia da RAIS na base de dados do NEES (Ufal).
-- **Inep:** quem produz o dado: Inep. De onde o EduTrilha tirou: portal do Inep (planilhas e microdados).
-- **Censo Demográfico 2022, IBGE:** quem produz o dado: IBGE, com o Censo Demográfico 2022. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **IBGE:** quem produz o dado: IBGE. De onde o EduTrilha tirou: Sidra do IBGE (API de agregados).
-- **MDS e MEC:** quem produz o dado: Ministério do Desenvolvimento Social e Ministério da Educação. De onde o EduTrilha tirou: VIS DATA do MDS e dados do MEC.
 - **Todos pela Educação:** quem produz o dado: Todos pela Educação, que define o corte de aprendizado adequado. De onde o EduTrilha tirou: publicações do Todos pela Educação. Link: https://todospelaeducacao.org.br/
 - **Inep, taxas de rendimento:** quem produz o dado: Inep, com a situação final de cada aluno informada pelas escolas. De onde o EduTrilha tirou: planilhas de taxas de rendimento no portal do Inep. Link: https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-rendimento-escolar

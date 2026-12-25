@@ -32,6 +32,7 @@ ARQ = {"maceio": P / "perguntas-teste-maceio.md", "redes": P / "perguntas-teste-
        "rastro": RAIZ / "specs" / "20261224-1254-receitas-despesas-e-planos" / "perguntas-teste-rastro-do-dinheiro.md"}
 
 
+LEVES = RAIZ / "specs" / "20261225-1630-parceiros-leves-roteiro" / "perguntas-teste-leves.md"
 MODELO_DE_TESTE = "gpt-4.1-mini"  # decisão de 24/12/2026: rodadas de teste no mini (~5x mais barato que o gpt-4.1)
 
 
@@ -66,6 +67,19 @@ def perguntas():
                 corte = t.find(" (", t.find("?") if 0 <= t.find("?") < (t.find("(esperado") if "(esperado" in t else len(t)) else 0)
                 q, esp = (t[:corte], t[corte + 1:]) if corte > 0 else (t, "")
                 out.append({"id": f"{conj}:{n}", "parceiro": destino(conj, n, sec), "pergunta": q.strip(), "esperado": esp.strip(), "armadilha": arm})
+    return out + perguntas_leves()
+
+
+def perguntas_leves():
+    """As 5 perguntas do roteiro para cada parceiro leve do manifesto: id leves-<chave>:<n> (spec 20261225-1630, R7)."""
+    out = []
+    for ch, p in _plano().items():
+        if not p.get("leve"):
+            continue
+        for ln in LEVES.read_text(encoding="utf-8").split("\n"):
+            m = re.match(r"(\d+)\. (.+?) \(esperado: (.+)\)$", ln)
+            if m:
+                out.append({"id": f"leves-{ch}:{m[1]}", "parceiro": ch, "pergunta": m[2].replace("{nome}", p["rede"]), "esperado": m[3], "armadilha": False})
     return out
 
 

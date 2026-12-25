@@ -34,6 +34,7 @@ import yaml
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 from numeros_da_rede import alma_completa  # noqa: E402
+from manifesto import carregar  # noqa: E402
 RAIZ = AQUI.parents[1]
 MANIFESTO = RAIZ / "conhecimento" / "gestor" / "bases.yaml"
 MAPA = RAIZ / "deeptutor" / "edutrilha" / "gestor" / "mapa_parceiros_gestor.json"
@@ -61,14 +62,14 @@ def _publicar(saida: Path) -> None:
 
 
 def _plano() -> dict[str, dict]:
-    parceiros = yaml.safe_load(MANIFESTO.read_text(encoding="utf-8"))["parceiros"]
+    parceiros = carregar()["parceiros"]
     mapa = json.loads(MAPA.read_text(encoding="utf-8"))
     ids_do_mapa = set(mapa["municipal"].values()) | set(mapa["estadual"].values())
     problemas = []
     for chave, p in parceiros.items():
         if p["id"] not in ids_do_mapa:
             problemas.append(f"{chave}: id {p['id']} não está em mapa_parceiros_gestor.json")
-        alma = AQUI / "almas" / f"{chave}.md"
+        alma = AQUI / "almas" / ("modelo-leve.md" if p.get("leve") else f"{chave}.md")
         if not alma.exists() or not alma.read_text(encoding="utf-8").strip():
             problemas.append(f"{chave}: alma ausente ou vazia ({alma.name})")
     if set(parceiros_ids := {p["id"] for p in parceiros.values()}) != ids_do_mapa:
@@ -80,7 +81,7 @@ def _plano() -> dict[str, dict]:
 
 def compartilhadas(p: dict) -> list[str]:
     """Chaves das bases compartilhadas (comum e municípios de Alagoas) ligadas ao parceiro."""
-    bases = yaml.safe_load(MANIFESTO.read_text(encoding="utf-8"))["bases"]
+    bases = carregar()["bases"]
     return [b for b in p["bases"] if bases[b].get("compartilhada")]
 
 
