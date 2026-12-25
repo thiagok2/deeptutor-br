@@ -1,5 +1,5 @@
 # Alagoas: redes municipais com resultado a conferir
-Dados de 24/12/2026. Regra (a mesma do Observatório): Ideb de 2025 de 8 ou mais nos anos iniciais, ou de 7 ou mais nos anos finais. Menos de 2% das redes municipais do país chegaram a esse ponto. O número é o que o Inep publicou; não é acusação. Antes de usar como exemplo, confira com a rede (participação no Saeb, situação final dos alunos, mudança na rede).
+Dados de 25/12/2026. Regra (a mesma do Observatório): Ideb de 2025 de 8 ou mais nos anos iniciais, ou de 7 ou mais nos anos finais. Menos de 2% das redes municipais do país chegaram a esse ponto. O número é o que o Inep publicou; não é acusação. Antes de usar como exemplo, confira com a rede (participação no Saeb, situação final dos alunos, mudança na rede).
 
 ## Alagoas: 13 de 102 redes municipais a conferir
 - **Branquinha, resultado a conferir:** Ideb dos anos iniciais 6,2 em 2019 e 9,7 em 2025; anos finais 4,9 em 2019 e 8,6 em 2025; aprendizado adequado no 5º ano 99% em 2025.

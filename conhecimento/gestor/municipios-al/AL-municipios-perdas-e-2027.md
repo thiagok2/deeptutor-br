@@ -1,5 +1,5 @@
 # Alagoas: VAAR que deixou de entrar nas redes municipais e o que vem em 2027
-Dados de 24/12/2026. Estimativa pela regra do VAAR; é faixa, não promessa.
+Dados de 25/12/2026. Estimativa pela regra do VAAR; é faixa, não promessa.
 
 ## Alagoas: quais redes municipais mais perderam VAAR por aluno em 2025 e 2026 (deixaram de receber)
 50 de 102 redes municipais deixaram de receber R$ 225,2 mi a R$ 286,5 mi do VAAR em 2025 e 2026, por condição não cumprida ou resultado que não melhorou. Cada Saeb perdido é mais dois anos sem esse valor. Ranking das redes que perderam VAAR, da maior perda por aluno para a menor:

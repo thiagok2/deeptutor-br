@@ -1,18 +1,18 @@
 # Alagoas: governança estadual, onde o dinheiro da educação das prefeituras pode crescer
-Dados do banco do Observatório EduTrilha de 24/12/2026. Os mesmos números da tela Governança estadual (mapa, radar, ICMS e PDDE). Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido. VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+Dados do banco do Observatório EduTrilha de 25/12/2026. Os mesmos números da tela Governança estadual (mapa, radar, ICMS e PDDE). Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido. VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
 ## Alagoas: quanto as redes municipais podem trazer a mais por ano
-- **Alagoas, soma das 102 redes municipais:** cerca de R$ 172,0 mi por ano. Do VAAR, R$ 131,2 mi; do ICMS, se cada nota abaixo da média chegar à média, R$ 39,2 mi; do PDDE travado, R$ 1,6 mi (só onde há PDDE por escola).
+- **Alagoas, soma das 102 redes municipais:** cerca de R$ 172,2 mi por ano. Do VAAR, R$ 131,2 mi; do ICMS, se cada nota abaixo da média chegar à média, R$ 39,2 mi; do PDDE travado, R$ 1,8 mi (só onde há PDDE por escola).
 - **Alagoas, quantas redes têm dinheiro a recuperar:** 88 de 102. As outras recebem o VAAR, têm nota na média ou acima e não têm PDDE travado.
 
 ## Alagoas: dinheiro a recuperar por rede municipal, em reais por ano (ordem alfabética)
 - **Anadia, pode entrar a mais por ano:** cerca de R$ 2,0 mi (4,6% do gasto com educação); VAAR R$ 2,0 mi. Por quê: deixou de receber VAAR em 2025 e 2026; 16 escolas com pendência no PDDE.
 - **Arapiraca, pode entrar a mais por ano:** cerca de R$ 20,0 mi (6,1% do gasto com educação); VAAR R$ 19,4 mi, ICMS até a média R$ 576 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,437, abaixo da média de 0,519.
 - **Barra de Santo Antônio, pode entrar a mais por ano:** cerca de R$ 1,6 mi (3,6% do gasto com educação); VAAR R$ 561 mil, ICMS até a média R$ 1,0 mi. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,372, abaixo da média de 0,519.
-- **Barra de São Miguel, pode entrar a mais por ano:** cerca de R$ 608 mil (2,5% do gasto com educação); ICMS até a média R$ 608 mil. Por quê: nota do IQEAL 0,432, abaixo da média de 0,519.
+- **Barra de São Miguel, pode entrar a mais por ano:** cerca de R$ 608 mil (2,5% do gasto com educação); ICMS até a média R$ 608 mil. Por quê: nota do IQEAL 0,432, abaixo da média de 0,519; 1 escola com pendência no PDDE.
 - **Batalha, pode entrar a mais por ano:** cerca de R$ 2,6 mi (5,5% do gasto com educação); VAAR R$ 2,3 mi, ICMS até a média R$ 360 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,468, abaixo da média de 0,519; 22 escolas com pendência no PDDE.
-- **Belém, pode entrar a mais por ano:** cerca de R$ 1,1 mi (3,9% do gasto com educação); VAAR R$ 674 mil, ICMS até a média R$ 430 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,458, abaixo da média de 0,519.
-- **Cacimbinhas, pode entrar a mais por ano:** cerca de R$ 546 mil (1,7% do gasto com educação); VAAR R$ 303 mil, ICMS até a média R$ 244 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,484, abaixo da média de 0,519.
+- **Belém, pode entrar a mais por ano:** cerca de R$ 1,1 mi (4,0% do gasto com educação); VAAR R$ 674 mil, ICMS até a média R$ 430 mil, PDDE travado R$ 39 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,458, abaixo da média de 0,519; 7 escolas com pendência no PDDE.
+- **Cacimbinhas, pode entrar a mais por ano:** cerca de R$ 555 mil (1,7% do gasto com educação); VAAR R$ 303 mil, ICMS até a média R$ 244 mil, PDDE travado R$ 9 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,484, abaixo da média de 0,519; 9 escolas com pendência no PDDE.
 - **Cajueiro, pode entrar a mais por ano:** cerca de R$ 600 mil (1,2% do gasto com educação); ICMS até a média R$ 597 mil, PDDE travado R$ 3 mil. Por quê: nota do IQEAL 0,434, abaixo da média de 0,519; 20 escolas com pendência no PDDE.
 - **Campestre, pode entrar a mais por ano:** cerca de R$ 313 mil (0,9% do gasto com educação); VAAR R$ 313 mil. Por quê: deixou de receber VAAR em 2025 e 2026.
 - **Campo Alegre, pode entrar a mais por ano:** cerca de R$ 8,0 mi (5,4% do gasto com educação); VAAR R$ 8,0 mi. Por quê: deixou de receber VAAR em 2025 e 2026; 20 escolas com pendência no PDDE.
@@ -20,7 +20,7 @@ Dados do banco do Observatório EduTrilha de 24/12/2026. Os mesmos números da t
 - **Canapi, pode entrar a mais por ano:** cerca de R$ 85 mil (0,1% do gasto com educação); PDDE travado R$ 85 mil. Por quê: 3 escolas com pendência no PDDE.
 - **Capela, pode entrar a mais por ano:** cerca de R$ 1,1 mi (2,0% do gasto com educação); VAAR R$ 682 mil, ICMS até a média R$ 422 mil, PDDE travado R$ 3 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,459, abaixo da média de 0,519; 1 escola com pendência no PDDE.
 - **Carneiros, pode entrar a mais por ano:** cerca de R$ 1,7 mi (5,6% do gasto com educação); VAAR R$ 1,4 mi, ICMS até a média R$ 368 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,467, abaixo da média de 0,519.
-- **Chã Preta, pode entrar a mais por ano:** cerca de R$ 648 mil (3,6% do gasto com educação); VAAR R$ 246 mil, ICMS até a média R$ 402 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,462, abaixo da média de 0,519.
+- **Chã Preta, pode entrar a mais por ano:** cerca de R$ 655 mil (3,6% do gasto com educação); VAAR R$ 246 mil, ICMS até a média R$ 402 mil, PDDE travado R$ 7 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,462, abaixo da média de 0,519; 8 escolas com pendência no PDDE.
 - **Coité do Nóia, pode entrar a mais por ano:** cerca de R$ 1,5 mi (3,6% do gasto com educação); VAAR R$ 1,5 mi. Por quê: deixou de receber VAAR em 2025 e 2026.
 - **Colônia Leopoldina, pode entrar a mais por ano:** cerca de R$ 44 mil (0,1% do gasto com educação); PDDE travado R$ 44 mil. Por quê: 15 escolas com pendência no PDDE.
 - **Coqueiro Seco, pode entrar a mais por ano:** cerca de R$ 1,0 mi (5,2% do gasto com educação); VAAR R$ 146 mil, ICMS até a média R$ 861 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,396, abaixo da média de 0,519.
@@ -29,17 +29,17 @@ Dados do banco do Observatório EduTrilha de 24/12/2026. Os mesmos números da t
 - **Dois Riachos, pode entrar a mais por ano:** cerca de R$ 547 mil (1,1% do gasto com educação); ICMS até a média R$ 547 mil. Por quê: nota do IQEAL 0,441, abaixo da média de 0,519.
 - **Estrela de Alagoas, pode entrar a mais por ano:** cerca de R$ 939 mil (2,4% do gasto com educação); ICMS até a média R$ 936 mil, PDDE travado R$ 3 mil. Por quê: nota do IQEAL 0,386, abaixo da média de 0,519; 1 escola com pendência no PDDE.
 - **Feira Grande, pode entrar a mais por ano:** cerca de R$ 1,6 mi (2,1% do gasto com educação); VAAR R$ 847 mil, ICMS até a média R$ 797 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,405, abaixo da média de 0,519.
-- **Feliz Deserto, pode entrar a mais por ano:** cerca de R$ 175 mil (1,3% do gasto com educação); VAAR R$ 175 mil. Por quê: deixou de receber VAAR em 2025 e 2026.
+- **Feliz Deserto, pode entrar a mais por ano:** cerca de R$ 175 mil (1,3% do gasto com educação); VAAR R$ 175 mil. Por quê: deixou de receber VAAR em 2025 e 2026; 4 escolas com pendência no PDDE.
 - **Flexeiras, pode entrar a mais por ano:** cerca de R$ 821 mil (2,9% do gasto com educação); VAAR R$ 293 mil, ICMS até a média R$ 527 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,444, abaixo da média de 0,519.
 - **Girau do Ponciano, pode entrar a mais por ano:** cerca de R$ 2,3 mi (1,4% do gasto com educação); VAAR R$ 1,9 mi, ICMS até a média R$ 424 mil, PDDE travado R$ 9 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,459, abaixo da média de 0,519; 5 escolas com pendência no PDDE.
 - **Igaci, pode entrar a mais por ano:** cerca de R$ 141 mil (0,3% do gasto com educação); ICMS até a média R$ 141 mil. Por quê: nota do IQEAL 0,499, abaixo da média de 0,519; 1 escola com pendência no PDDE.
 - **Igreja Nova, pode entrar a mais por ano:** cerca de R$ 3,4 mi (4,4% do gasto com educação); VAAR R$ 2,9 mi, ICMS até a média R$ 508 mil, PDDE travado R$ 8 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,447, abaixo da média de 0,519; 1 escola com pendência no PDDE.
 - **Inhapi, pode entrar a mais por ano:** cerca de R$ 1,2 mi (1,5% do gasto com educação); VAAR R$ 1,2 mi. Por quê: deixou de receber VAAR em 2025 e 2026; 20 escolas com pendência no PDDE.
 - **Japaratinga, pode entrar a mais por ano:** cerca de R$ 1,1 mi (4,2% do gasto com educação); VAAR R$ 368 mil, ICMS até a média R$ 756 mil, PDDE travado R$ 11 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,411, abaixo da média de 0,519; 2 escolas com pendência no PDDE.
-- **Jaramataia, pode entrar a mais por ano:** cerca de R$ 343 mil (1,5% do gasto com educação); ICMS até a média R$ 343 mil. Por quê: nota do IQEAL 0,470, abaixo da média de 0,519.
-- **Jequiá da Praia, pode entrar a mais por ano:** cerca de R$ 1,5 mi (5,3% do gasto com educação); VAAR R$ 1,5 mi. Por quê: deixou de receber VAAR em 2025 e 2026.
+- **Jaramataia, pode entrar a mais por ano:** cerca de R$ 343 mil (1,5% do gasto com educação); ICMS até a média R$ 343 mil. Por quê: nota do IQEAL 0,470, abaixo da média de 0,519; 8 escolas com pendência no PDDE.
+- **Jequiá da Praia, pode entrar a mais por ano:** cerca de R$ 1,5 mi (5,4% do gasto com educação); VAAR R$ 1,5 mi, PDDE travado R$ 32 mil. Por quê: deixou de receber VAAR em 2025 e 2026; 12 escolas com pendência no PDDE.
 - **Joaquim Gomes, pode entrar a mais por ano:** cerca de R$ 1,7 mi (4,0% do gasto com educação); VAAR R$ 640 mil, ICMS até a média R$ 1,1 mi. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,369, abaixo da média de 0,519.
-- **Jundiá, pode entrar a mais por ano:** cerca de R$ 451 mil (1,6% do gasto com educação); ICMS até a média R$ 451 mil. Por quê: nota do IQEAL 0,455, abaixo da média de 0,519.
+- **Jundiá, pode entrar a mais por ano:** cerca de R$ 504 mil (1,8% do gasto com educação); ICMS até a média R$ 451 mil, PDDE travado R$ 54 mil. Por quê: nota do IQEAL 0,455, abaixo da média de 0,519; 6 escolas com pendência no PDDE.
 - **Junqueiro, pode entrar a mais por ano:** cerca de R$ 3,0 mi (4,7% do gasto com educação); VAAR R$ 3,0 mi. Por quê: deixou de receber VAAR em 2025 e 2026; 1 escola com pendência no PDDE.
 - **Lagoa da Canoa, pode entrar a mais por ano:** cerca de R$ 773 mil (1,0% do gasto com educação); ICMS até a média R$ 733 mil, PDDE travado R$ 40 mil. Por quê: nota do IQEAL 0,415, abaixo da média de 0,519; 3 escolas com pendência no PDDE.
 - **Limoeiro de Anadia, pode entrar a mais por ano:** cerca de R$ 1,5 mi (1,4% do gasto com educação); VAAR R$ 1,4 mi, ICMS até a média R$ 154 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,497, abaixo da média de 0,519.
@@ -52,24 +52,24 @@ Dados do banco do Observatório EduTrilha de 24/12/2026. Os mesmos números da t
 - **Maribondo, pode entrar a mais por ano:** cerca de R$ 374 mil (1,3% do gasto com educação); VAAR R$ 374 mil. Por quê: deixou de receber VAAR em 2025 e 2026.
 - **Mata Grande, pode entrar a mais por ano:** cerca de R$ 1,2 mi (1,8% do gasto com educação); VAAR R$ 600 mil, PDDE travado R$ 645 mil. Por quê: deixou de receber VAAR em 2025 e 2026; 24 escolas com pendência no PDDE.
 - **Matriz de Camaragibe, pode entrar a mais por ano:** cerca de R$ 3,8 mi (6,4% do gasto com educação); VAAR R$ 2,8 mi, ICMS até a média R$ 936 mil, PDDE travado R$ 12 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,386, abaixo da média de 0,519; 14 escolas com pendência no PDDE.
-- **Messias, pode entrar a mais por ano:** cerca de R$ 2,7 mi (6,9% do gasto com educação); VAAR R$ 2,0 mi, ICMS até a média R$ 693 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,420, abaixo da média de 0,519.
-- **Minador do Negrão, pode entrar a mais por ano:** cerca de R$ 1,6 mi (7,8% do gasto com educação); VAAR R$ 681 mil, ICMS até a média R$ 877 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,394, abaixo da média de 0,519.
+- **Messias, pode entrar a mais por ano:** cerca de R$ 2,7 mi (6,9% do gasto com educação); VAAR R$ 2,0 mi, ICMS até a média R$ 693 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,420, abaixo da média de 0,519; 11 escolas com pendência no PDDE.
+- **Minador do Negrão, pode entrar a mais por ano:** cerca de R$ 1,6 mi (7,8% do gasto com educação); VAAR R$ 681 mil, ICMS até a média R$ 877 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,394, abaixo da média de 0,519; 4 escolas com pendência no PDDE.
 - **Monteirópolis, pode entrar a mais por ano:** cerca de R$ 30 mil (0,1% do gasto com educação); PDDE travado R$ 30 mil. Por quê: 12 escolas com pendência no PDDE.
 - **Murici, pode entrar a mais por ano:** cerca de R$ 769 mil (1,0% do gasto com educação); VAAR R$ 761 mil, PDDE travado R$ 8 mil. Por quê: deixou de receber VAAR em 2025 e 2026; 1 escola com pendência no PDDE.
 - **Novo Lino, pode entrar a mais por ano:** cerca de R$ 406 mil (0,8% do gasto com educação); ICMS até a média R$ 406 mil. Por quê: nota do IQEAL 0,461, abaixo da média de 0,519.
 - **Olho d'Água Grande, pode entrar a mais por ano:** cerca de R$ 8 mil (0,0% do gasto com educação); PDDE travado R$ 8 mil. Por quê: 11 escolas com pendência no PDDE.
 - **Olho d'Água das Flores, pode entrar a mais por ano:** cerca de R$ 648 mil (1,2% do gasto com educação); ICMS até a média R$ 648 mil. Por quê: nota do IQEAL 0,427, abaixo da média de 0,519.
 - **Olho d'Água do Casado, pode entrar a mais por ano:** cerca de R$ 1,3 mi (4,5% do gasto com educação); VAAR R$ 358 mil, ICMS até a média R$ 988 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,378, abaixo da média de 0,519.
-- **Olivença, pode entrar a mais por ano:** cerca de R$ 847 mil (1,9% do gasto com educação); VAAR R$ 847 mil. Por quê: fora do VAAR em 2027 (condição não cumprida).
+- **Olivença, pode entrar a mais por ano:** cerca de R$ 852 mil (1,9% do gasto com educação); VAAR R$ 847 mil, PDDE travado R$ 5 mil. Por quê: fora do VAAR em 2027 (condição não cumprida); 10 escolas com pendência no PDDE.
 - **Palestina, pode entrar a mais por ano:** cerca de R$ 564 mil (3,1% do gasto com educação); VAAR R$ 139 mil, ICMS até a média R$ 425 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,459, abaixo da média de 0,519.
 - **Palmeira dos Índios, pode entrar a mais por ano:** cerca de R$ 6,8 mi (5,5% do gasto com educação); VAAR R$ 6,0 mi, ICMS até a média R$ 750 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,412, abaixo da média de 0,519; 1 escola com pendência no PDDE.
 - **Pariconha, pode entrar a mais por ano:** cerca de R$ 675 mil (1,8% do gasto com educação); VAAR R$ 215 mil, ICMS até a média R$ 457 mil, PDDE travado R$ 2 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,454, abaixo da média de 0,519; 15 escolas com pendência no PDDE.
 - **Paripueira, pode entrar a mais por ano:** cerca de R$ 2,7 mi (6,7% do gasto com educação); VAAR R$ 1,7 mi, ICMS até a média R$ 988 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,378, abaixo da média de 0,519.
 - **Passo de Camaragibe, pode entrar a mais por ano:** cerca de R$ 915 mil (2,4% do gasto com educação); ICMS até a média R$ 915 mil. Por quê: nota do IQEAL 0,389, abaixo da média de 0,519; 17 escolas com pendência no PDDE.
-- **Paulo Jacinto, pode entrar a mais por ano:** cerca de R$ 1,1 mi (8,0% do gasto com educação); ICMS até a média R$ 1,1 mi. Por quê: nota do IQEAL 0,367, abaixo da média de 0,519.
+- **Paulo Jacinto, pode entrar a mais por ano:** cerca de R$ 1,1 mi (8,0% do gasto com educação); ICMS até a média R$ 1,1 mi. Por quê: nota do IQEAL 0,367, abaixo da média de 0,519; 8 escolas com pendência no PDDE.
 - **Penedo, pode entrar a mais por ano:** cerca de R$ 70 mil (0,1% do gasto com educação); ICMS até a média R$ 70 mil. Por quê: nota do IQEAL 0,509, abaixo da média de 0,519.
 - **Pilar, pode entrar a mais por ano:** cerca de R$ 10 mil (0,0% do gasto com educação); PDDE travado R$ 10 mil. Por quê: 25 escolas com pendência no PDDE.
-- **Pindoba, pode entrar a mais por ano:** cerca de R$ 903 mil (11,0% do gasto com educação); VAAR R$ 193 mil, ICMS até a média R$ 709 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,418, abaixo da média de 0,519.
+- **Pindoba, pode entrar a mais por ano:** cerca de R$ 909 mil (11,1% do gasto com educação); VAAR R$ 193 mil, ICMS até a média R$ 709 mil, PDDE travado R$ 6 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,418, abaixo da média de 0,519; 3 escolas com pendência no PDDE.
 - **Piranhas, pode entrar a mais por ano:** cerca de R$ 784 mil (1,3% do gasto com educação); ICMS até a média R$ 737 mil, PDDE travado R$ 47 mil. Por quê: nota do IQEAL 0,414, abaixo da média de 0,519; 16 escolas com pendência no PDDE.
 - **Porto Calvo, pode entrar a mais por ano:** cerca de R$ 188 mil (0,2% do gasto com educação); ICMS até a média R$ 188 mil. Por quê: nota do IQEAL 0,492, abaixo da média de 0,519; 14 escolas com pendência no PDDE.
 - **Porto Real do Colégio, pode entrar a mais por ano:** cerca de R$ 398 mil (0,6% do gasto com educação); VAAR R$ 398 mil. Por quê: fora do VAAR em 2027 (condição não cumprida).
@@ -82,22 +82,22 @@ Dados do banco do Observatório EduTrilha de 24/12/2026. Os mesmos números da t
 - **Santa Luzia do Norte, pode entrar a mais por ano:** cerca de R$ 550 mil (2,9% do gasto com educação); ICMS até a média R$ 550 mil. Por quê: nota do IQEAL 0,441, abaixo da média de 0,519.
 - **Santana do Ipanema, pode entrar a mais por ano:** cerca de R$ 2,1 mi (2,4% do gasto com educação); VAAR R$ 1,3 mi, ICMS até a média R$ 780 mil, PDDE travado R$ 23 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,408, abaixo da média de 0,519; 2 escolas com pendência no PDDE.
 - **Satuba, pode entrar a mais por ano:** cerca de R$ 633 mil (1,1% do gasto com educação); VAAR R$ 556 mil, ICMS até a média R$ 77 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,508, abaixo da média de 0,519.
-- **Senador Rui Palmeira, pode entrar a mais por ano:** cerca de R$ 26 mil (0,1% do gasto com educação); ICMS até a média R$ 26 mil. Por quê: nota do IQEAL 0,515, abaixo da média de 0,519.
-- **São Brás, pode entrar a mais por ano:** cerca de R$ 238 mil (1,3% do gasto com educação); VAAR R$ 238 mil. Por quê: deixou de receber VAAR em 2025 e 2026.
+- **Senador Rui Palmeira, pode entrar a mais por ano:** cerca de R$ 26 mil (0,1% do gasto com educação); ICMS até a média R$ 26 mil. Por quê: nota do IQEAL 0,515, abaixo da média de 0,519; 12 escolas com pendência no PDDE.
+- **São Brás, pode entrar a mais por ano:** cerca de R$ 238 mil (1,3% do gasto com educação); VAAR R$ 238 mil. Por quê: deixou de receber VAAR em 2025 e 2026; 3 escolas com pendência no PDDE.
 - **São José da Tapera, pode entrar a mais por ano:** cerca de R$ 4,3 mi (5,0% do gasto com educação); VAAR R$ 4,0 mi, ICMS até a média R$ 291 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,478, abaixo da média de 0,519; 2 escolas com pendência no PDDE.
 - **São Luís do Quitunde, pode entrar a mais por ano:** cerca de R$ 981 mil (1,5% do gasto com educação); ICMS até a média R$ 951 mil, PDDE travado R$ 30 mil. Por quê: nota do IQEAL 0,384, abaixo da média de 0,519; 27 escolas com pendência no PDDE.
 - **São Miguel dos Campos, pode entrar a mais por ano:** cerca de R$ 200 mil (0,1% do gasto com educação); ICMS até a média R$ 161 mil, PDDE travado R$ 39 mil. Por quê: nota do IQEAL 0,496, abaixo da média de 0,519; 23 escolas com pendência no PDDE.
-- **São Miguel dos Milagres, pode entrar a mais por ano:** cerca de R$ 965 mil (2,9% do gasto com educação); ICMS até a média R$ 965 mil. Por quê: nota do IQEAL 0,382, abaixo da média de 0,519.
-- **Tanque d'Arca, pode entrar a mais por ano:** cerca de R$ 963 mil (4,2% do gasto com educação); ICMS até a média R$ 963 mil. Por quê: nota do IQEAL 0,382, abaixo da média de 0,519.
+- **São Miguel dos Milagres, pode entrar a mais por ano:** cerca de R$ 965 mil (2,9% do gasto com educação); ICMS até a média R$ 965 mil. Por quê: nota do IQEAL 0,382, abaixo da média de 0,519; 11 escolas com pendência no PDDE.
+- **Tanque d'Arca, pode entrar a mais por ano:** cerca de R$ 963 mil (4,2% do gasto com educação); ICMS até a média R$ 963 mil. Por quê: nota do IQEAL 0,382, abaixo da média de 0,519; 2 escolas com pendência no PDDE.
 - **Taquarana, pode entrar a mais por ano:** cerca de R$ 560 mil (0,7% do gasto com educação); ICMS até a média R$ 560 mil. Por quê: nota do IQEAL 0,439, abaixo da média de 0,519.
 - **Teotônio Vilela, pode entrar a mais por ano:** cerca de R$ 2,1 mi (1,5% do gasto com educação); VAAR R$ 2,1 mi. Por quê: fora do VAAR em 2027 (condição não cumprida).
 - **Traipu, pode entrar a mais por ano:** cerca de R$ 1,8 mi (1,5% do gasto com educação); VAAR R$ 1,4 mi, ICMS até a média R$ 395 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,463, abaixo da média de 0,519; 1 escola com pendência no PDDE.
 - **Viçosa, pode entrar a mais por ano:** cerca de R$ 1,3 mi (2,4% do gasto com educação); VAAR R$ 488 mil, ICMS até a média R$ 778 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,408, abaixo da média de 0,519.
-- **Água Branca, pode entrar a mais por ano:** cerca de R$ 435 mil (0,6% do gasto com educação); ICMS até a média R$ 435 mil. Por quê: nota do IQEAL 0,457, abaixo da média de 0,519.
+- **Água Branca, pode entrar a mais por ano:** cerca de R$ 435 mil (0,6% do gasto com educação); ICMS até a média R$ 435 mil. Por quê: nota do IQEAL 0,457, abaixo da média de 0,519; 11 escolas com pendência no PDDE.
 
 ## Alagoas: onde a oportunidade é maior
 - **Maiores valores em reais por ano:** Maceió, R$ 36,6 mi; Arapiraca, R$ 20,0 mi; Campo Alegre, R$ 8,0 mi; Marechal Deodoro, R$ 7,2 mi; Palmeira dos Índios, R$ 6,8 mi; Delmiro Gouveia, R$ 6,1 mi; São José da Tapera, R$ 4,3 mi; Matriz de Camaragibe, R$ 3,8 mi; Igreja Nova, R$ 3,4 mi; Junqueiro, R$ 3,0 mi.
-- **Maiores em proporção do gasto com educação (pesa mais na rede pequena):** Pindoba, 11,0%; Paulo Jacinto, 8,0%; Minador do Negrão, 7,8%; Messias, 6,9%; Paripueira, 6,7%; Matriz de Camaragibe, 6,4%; Arapiraca, 6,1%; Quebrangulo, 6,1%; Carneiros, 5,6%; Batalha, 5,5%.
+- **Maiores em proporção do gasto com educação (pesa mais na rede pequena):** Pindoba, 11,1%; Paulo Jacinto, 8,0%; Minador do Negrão, 7,8%; Messias, 6,9%; Paripueira, 6,7%; Matriz de Camaragibe, 6,4%; Arapiraca, 6,1%; Quebrangulo, 6,1%; Carneiros, 5,6%; Batalha, 5,5%.
 
 ## Alagoas: ICMS pela nota da educação, cada prefeitura comparada com a nota média
 - **Alagoas, como funciona a comparação:** o Estado reparte uma parte fixa do ICMS das prefeituras pela nota de qualidade da educação (IQEAL). Em 2027 (índice preliminar), a nota média é 0,519 e cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo para todas. A conta: (nota da prefeitura − nota média) × 100 × o valor de 0,01. 36 prefeituras estão acima da média e 66 abaixo. O que uma ganha, outra perde.
@@ -206,52 +206,73 @@ Dados do banco do Observatório EduTrilha de 24/12/2026. Os mesmos números da t
 - **Água Branca, ICMS pela nota em 2027:** nota 0,457; perde R$ 435 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,0 mi.
 
 ## Alagoas: PDDE travado por pendência nas escolas municipais (2025)
-- **Alagoas, de onde vem:** FNDE, PDDE Info, nas 65 prefeituras com PDDE por escola carregado. Uma escola com dois motivos conta nos dois.
-- **Alagoas, motivo "prefeitura não aderiu ao PDDE no ano":** 389 escolas; R$ 253 mil previstos que não entraram.
-- **Alagoas, motivo "mandato do dirigente do caixa escolar vencido":** 56 escolas; R$ 117 mil previstos que não entraram.
+- **Alagoas, de onde vem:** FNDE, PDDE Info, nas 102 prefeituras com PDDE por escola carregado. Uma escola com dois motivos conta nos dois.
+- **Alagoas, motivo "prefeitura não aderiu ao PDDE no ano":** 535 escolas; R$ 348 mil previstos que não entraram.
+- **Alagoas, motivo "mandato do dirigente do caixa escolar vencido":** 67 escolas; R$ 117 mil previstos que não entraram.
 - **Alagoas, motivo "prestação de contas do caixa escolar pendente":** 39 escolas; R$ 969 mil previstos que não entraram.
-- **Alagoas, motivo "escola sem caixa escolar cadastrado":** 28 escolas; R$ 315 mil previstos que não entraram.
+- **Alagoas, motivo "escola sem caixa escolar cadastrado":** 33 escolas; R$ 373 mil previstos que não entraram.
 - **Anadia, PDDE em 2025:** 16 de 16 escolas com pendência; R$ 0 travados; R$ 181 mil em conta nos caixas escolares.
+- **Barra de São Miguel, PDDE em 2025:** 1 de 11 escolas com pendência; R$ 0 travados; R$ 135 mil em conta nos caixas escolares.
 - **Batalha, PDDE em 2025:** 22 de 22 escolas com pendência; R$ 0 travados; R$ 432 mil em conta nos caixas escolares.
+- **Belém, PDDE em 2025:** 7 de 7 escolas com pendência; R$ 39 mil travados; R$ 215 mil em conta nos caixas escolares.
+- **Boca da Mata, PDDE em 2025:** 11 de 12 escolas com pendência; R$ 0 travados; R$ 266 mil em conta nos caixas escolares.
+- **Cacimbinhas, PDDE em 2025:** 9 de 9 escolas com pendência; R$ 9 mil travados; R$ 155 mil em conta nos caixas escolares.
 - **Cajueiro, PDDE em 2025:** 20 de 20 escolas com pendência; R$ 3 mil travados; R$ 129 mil em conta nos caixas escolares.
 - **Campo Alegre, PDDE em 2025:** 20 de 20 escolas com pendência; R$ 0 travados; R$ 168 mil em conta nos caixas escolares.
 - **Campo Grande, PDDE em 2025:** 15 de 22 escolas com pendência; R$ 8 mil travados; R$ 468 mil em conta nos caixas escolares.
 - **Canapi, PDDE em 2025:** 3 de 32 escolas com pendência; R$ 85 mil travados; R$ 452 mil em conta nos caixas escolares.
 - **Capela, PDDE em 2025:** 1 de 16 escolas com pendência; R$ 3 mil travados; R$ 307 mil em conta nos caixas escolares.
+- **Chã Preta, PDDE em 2025:** 8 de 8 escolas com pendência; R$ 7 mil travados; R$ 132 mil em conta nos caixas escolares.
 - **Colônia Leopoldina, PDDE em 2025:** 15 de 15 escolas com pendência; R$ 44 mil travados; R$ 242 mil em conta nos caixas escolares.
 - **Craíbas, PDDE em 2025:** 26 de 26 escolas com pendência; R$ 0 travados; R$ 632 mil em conta nos caixas escolares.
 - **Delmiro Gouveia, PDDE em 2025:** 26 de 26 escolas com pendência; R$ 0 travados; R$ 457 mil em conta nos caixas escolares.
 - **Estrela de Alagoas, PDDE em 2025:** 1 de 14 escolas com pendência; R$ 3 mil travados; R$ 94 mil em conta nos caixas escolares.
+- **Feliz Deserto, PDDE em 2025:** 4 de 4 escolas com pendência; R$ 0 travados; R$ 115 mil em conta nos caixas escolares.
 - **Girau do Ponciano, PDDE em 2025:** 5 de 57 escolas com pendência; R$ 9 mil travados; R$ 1,4 mi em conta nos caixas escolares.
 - **Ibateguara, PDDE em 2025:** 20 de 20 escolas com pendência; R$ 0 travados; R$ 120 mil em conta nos caixas escolares.
 - **Igaci, PDDE em 2025:** 1 de 21 escolas com pendência; R$ 0 travados; R$ 282 mil em conta nos caixas escolares.
 - **Igreja Nova, PDDE em 2025:** 1 de 23 escolas com pendência; R$ 8 mil travados; R$ 638 mil em conta nos caixas escolares.
 - **Inhapi, PDDE em 2025:** 20 de 20 escolas com pendência; R$ 0 travados; R$ 2,1 mi em conta nos caixas escolares.
+- **Jacaré dos Homens, PDDE em 2025:** 10 de 10 escolas com pendência; R$ 0 travados; R$ 179 mil em conta nos caixas escolares.
+- **Jacuípe, PDDE em 2025:** 6 de 6 escolas com pendência; R$ 0 travados; R$ 208 mil em conta nos caixas escolares.
 - **Japaratinga, PDDE em 2025:** 2 de 14 escolas com pendência; R$ 11 mil travados; R$ 163 mil em conta nos caixas escolares.
+- **Jaramataia, PDDE em 2025:** 8 de 8 escolas com pendência; R$ 0 travados; R$ 120 mil em conta nos caixas escolares.
+- **Jequiá da Praia, PDDE em 2025:** 12 de 12 escolas com pendência; R$ 32 mil travados; R$ 160 mil em conta nos caixas escolares.
+- **Jundiá, PDDE em 2025:** 6 de 7 escolas com pendência; R$ 54 mil travados; R$ 38 mil em conta nos caixas escolares.
 - **Junqueiro, PDDE em 2025:** 1 de 22 escolas com pendência; R$ 0 travados; R$ 95 mil em conta nos caixas escolares.
 - **Lagoa da Canoa, PDDE em 2025:** 3 de 24 escolas com pendência; R$ 40 mil travados; R$ 393 mil em conta nos caixas escolares.
 - **Maceió, PDDE em 2025:** 27 de 156 escolas com pendência; R$ 455 mil travados; R$ 1,5 mi em conta nos caixas escolares.
 - **Maragogi, PDDE em 2025:** 3 de 29 escolas com pendência; R$ 44 mil travados; R$ 564 mil em conta nos caixas escolares.
 - **Mata Grande, PDDE em 2025:** 24 de 37 escolas com pendência; R$ 645 mil travados; R$ 443 mil em conta nos caixas escolares.
 - **Matriz de Camaragibe, PDDE em 2025:** 14 de 16 escolas com pendência; R$ 12 mil travados; R$ 305 mil em conta nos caixas escolares.
+- **Messias, PDDE em 2025:** 11 de 11 escolas com pendência; R$ 0 travados; R$ 145 mil em conta nos caixas escolares.
+- **Minador do Negrão, PDDE em 2025:** 4 de 4 escolas com pendência; R$ 0 travados; R$ 33 mil em conta nos caixas escolares.
 - **Monteirópolis, PDDE em 2025:** 12 de 13 escolas com pendência; R$ 30 mil travados; R$ 143 mil em conta nos caixas escolares.
 - **Murici, PDDE em 2025:** 1 de 26 escolas com pendência; R$ 8 mil travados; R$ 108 mil em conta nos caixas escolares.
 - **Olho d'Água Grande, PDDE em 2025:** 11 de 16 escolas com pendência; R$ 8 mil travados; R$ 245 mil em conta nos caixas escolares.
+- **Olivença, PDDE em 2025:** 10 de 10 escolas com pendência; R$ 5 mil travados; R$ 314 mil em conta nos caixas escolares.
 - **Ouro Branco, PDDE em 2025:** 3 de 21 escolas com pendência; R$ 0 travados; R$ 219 mil em conta nos caixas escolares.
 - **Palmeira dos Índios, PDDE em 2025:** 1 de 35 escolas com pendência; R$ 0 travados; R$ 550 mil em conta nos caixas escolares.
 - **Pariconha, PDDE em 2025:** 15 de 15 escolas com pendência; R$ 2 mil travados; R$ 127 mil em conta nos caixas escolares.
 - **Passo de Camaragibe, PDDE em 2025:** 17 de 18 escolas com pendência; R$ 0 travados; R$ 229 mil em conta nos caixas escolares.
+- **Paulo Jacinto, PDDE em 2025:** 8 de 8 escolas com pendência; R$ 0 travados; R$ 164 mil em conta nos caixas escolares.
 - **Pilar, PDDE em 2025:** 25 de 25 escolas com pendência; R$ 10 mil travados; R$ 324 mil em conta nos caixas escolares.
+- **Pindoba, PDDE em 2025:** 3 de 3 escolas com pendência; R$ 6 mil travados; R$ 8 mil em conta nos caixas escolares.
 - **Piranhas, PDDE em 2025:** 16 de 16 escolas com pendência; R$ 47 mil travados; R$ 265 mil em conta nos caixas escolares.
 - **Porto Calvo, PDDE em 2025:** 14 de 14 escolas com pendência; R$ 0 travados; R$ 374 mil em conta nos caixas escolares.
 - **Porto de Pedras, PDDE em 2025:** 13 de 13 escolas com pendência; R$ 74 mil travados; R$ 220 mil em conta nos caixas escolares.
 - **Pão de Açúcar, PDDE em 2025:** 1 de 26 escolas com pendência; R$ 0 travados; R$ 121 mil em conta nos caixas escolares.
 - **Santana do Ipanema, PDDE em 2025:** 2 de 24 escolas com pendência; R$ 23 mil travados; R$ 642 mil em conta nos caixas escolares.
+- **Senador Rui Palmeira, PDDE em 2025:** 12 de 13 escolas com pendência; R$ 0 travados; R$ 225 mil em conta nos caixas escolares.
+- **São Brás, PDDE em 2025:** 3 de 9 escolas com pendência; R$ 0 travados; R$ 161 mil em conta nos caixas escolares.
 - **São José da Tapera, PDDE em 2025:** 2 de 28 escolas com pendência; R$ 0 travados; R$ 449 mil em conta nos caixas escolares.
 - **São Luís do Quitunde, PDDE em 2025:** 27 de 27 escolas com pendência; R$ 30 mil travados; R$ 579 mil em conta nos caixas escolares.
 - **São Miguel dos Campos, PDDE em 2025:** 23 de 23 escolas com pendência; R$ 39 mil travados; R$ 222 mil em conta nos caixas escolares.
+- **São Miguel dos Milagres, PDDE em 2025:** 11 de 11 escolas com pendência; R$ 0 travados; R$ 310 mil em conta nos caixas escolares.
 - **São Sebastião, PDDE em 2025:** 30 de 31 escolas com pendência; R$ 0 travados; R$ 394 mil em conta nos caixas escolares.
+- **Tanque d'Arca, PDDE em 2025:** 2 de 7 escolas com pendência; R$ 0 travados; R$ 42 mil em conta nos caixas escolares.
 - **Traipu, PDDE em 2025:** 1 de 47 escolas com pendência; R$ 0 travados; R$ 874 mil em conta nos caixas escolares.
+- **Água Branca, PDDE em 2025:** 11 de 11 escolas com pendência; R$ 0 travados; R$ 315 mil em conta nos caixas escolares.
 - **Alagoas, o que destrava o PDDE** (regra do FNDE):
   - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
   - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.

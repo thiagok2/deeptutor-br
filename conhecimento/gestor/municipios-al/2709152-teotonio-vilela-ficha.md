@@ -1,5 +1,5 @@
 # Teotônio Vilela (AL): ficha da rede municipal
-Dados do banco do Observatório EduTrilha de 24/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
+Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## Teotônio Vilela: como está a rede, em poucas linhas
 - **Teotônio Vilela, em uma frase:** Ideb dos anos iniciais de 8,7, resultado a conferir, sem posição no estado até ser conferido; subiu desde 2019; VAAR por aluno entre os mais altos. A maior oportunidade de dinheiro estimada é ICMS educacional: alfabetização no 2º ano (R$ 222 mil a R$ 277 mil por ano).

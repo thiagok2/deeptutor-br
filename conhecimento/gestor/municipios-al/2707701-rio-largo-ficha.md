@@ -1,5 +1,5 @@
 # Rio Largo (AL): ficha da rede municipal
-Dados do banco do Observatório EduTrilha de 24/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
+Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## Rio Largo: como está a rede, em poucas linhas
 - **Rio Largo, em uma frase:** Ideb dos anos iniciais abaixo da mediana do estado (5,7); subiu desde 2019; VAAR por aluno abaixo da mediana. A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 9,7 mi a R$ 12,1 mi por ano).

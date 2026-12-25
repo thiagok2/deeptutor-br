@@ -1,5 +1,5 @@
 # São Sebastião (AL): ficha da rede municipal
-Dados do banco do Observatório EduTrilha de 24/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
+Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente para comparação entre as 102 redes municipais de Alagoas; não editar à mão. Valores em reais de 2025 quando corrigidos pela inflação. Estimativa é faixa, não promessa.
 
 ## São Sebastião: como está a rede, em poucas linhas
 - **São Sebastião, em uma frase:** Ideb dos anos iniciais acima da mediana do estado (6,6); subiu desde 2019; VAAR por aluno acima da mediana. A maior oportunidade de dinheiro estimada é Fundeb: vagas de creche (R$ 3,3 mi a R$ 4,1 mi por ano).

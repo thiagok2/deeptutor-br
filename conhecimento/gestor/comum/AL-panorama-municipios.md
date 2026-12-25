@@ -1,5 +1,5 @@
 # Alagoas: panorama das redes municipais
-Dados de 24/12/2026. Números do conjunto das 102 redes municipais de Alagoas, sem olhar uma rede em particular. Para cada rede, ver a ficha dela na base dos municípios de Alagoas.
+Dados de 25/12/2026. Números do conjunto das 102 redes municipais de Alagoas, sem olhar uma rede em particular. Para cada rede, ver a ficha dela na base dos municípios de Alagoas.
 
 ## Alagoas: tamanho e dinheiro
 - 389.993 alunos nas redes municipais que contam no VAAR.
