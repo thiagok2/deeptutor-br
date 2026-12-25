@@ -109,6 +109,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Mar Vermelho, aplicado em educação, % dos impostos (2025):** 25,1%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Mar Vermelho, Fundeb pago aos profissionais (2025):** 75,8%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Mar Vermelho, Fundeb que sobrou no ano (2025):** 3,0%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Mar Vermelho, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2704906/financiamento#secao-receita_msc).
 - **Mar Vermelho, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 3,3 mi · 2022: R$ 3,2 mi · 2023: R$ 3,3 mi · 2024: R$ 4,3 mi · 2025: R$ 4,4 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
   - Fundeb: complementação da União: 2022: R$ 775 mil · 2023: R$ 631 mil · 2024: R$ 1,3 mi · 2025: R$ 2,2 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -121,25 +122,6 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Precatório do antigo Fundef: 2025: R$ 8,1 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 42.948 · 2022: R$ 52.953 · 2023: R$ 56.191 · 2024: R$ 107 mil · 2025: R$ 47.242. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Mar Vermelho, Fundeb que entrou em 2025:** R$ 6,6 mi (R$ 4,4 mi da cota do município mais R$ 2,2 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Mar Vermelho, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 17,3 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 3,4 mi · 2023: R$ 5,9 mi · 2024: R$ 6,1 mi · 2025: R$ 6,6 mi.
-  - Receita: ISS: 2022: R$ 338 mil · 2023: R$ 534 mil · 2024: R$ 559 mil.
-  - Receita: IPTU: 2022: R$ 125 mil · 2024: R$ 79.438 · 2025: R$ 94.974.
-  - Receita: cota do IPVA: 2022: R$ 149 mil · 2023: R$ 201 mil · 2024: R$ 195 mil · 2025: R$ 211 mil.
-  - Receita: ITBI: 2022: R$ 125 mil · 2023: R$ 140 mil · 2024: R$ 225 mil · 2025: R$ 75.519.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 189 mil · 2023: R$ 97.593 · 2024: R$ 145 mil · 2025: R$ 1,2 mi.
-  - Receita: ITR: 2022: R$ 4.061 · 2023: R$ 4.649 · 2024: R$ 5.829 · 2025: R$ 5.159.
-  - Receita: cota do IPI-exportação: 2022: R$ 5.069 · 2023: R$ 2.187 · 2024: R$ 4.789 · 2025: R$ 7.769.
-  - Recebido para a educação: Fundeb: 2022: R$ 4,3 mi · 2023: R$ 4,3 mi · 2024: R$ 5,6 mi · 2025: R$ 6,6 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 69.775 · 2023: R$ 85.954 · 2024: R$ 331 mil · 2025: R$ 387 mil.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 129 mil · 2023: R$ 277 mil · 2024: R$ 527 mil · 2025: R$ 167 mil.
-  - Recebido para a educação: precatórios do Fundef e do Fundeb: 2025: R$ 8,1 mi.
-  - Recebido para a educação: verba do Estado: 2022: R$ 84.359 · 2023: R$ 489 mil · 2024: R$ 173 mil · 2025: R$ 399 mil.
-  - Recebido para a educação: convênios com a União: 2025: R$ 1,9 mi.
-  - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 127 mil · 2023: R$ 28.489 · 2024: R$ 24.795 · 2025: R$ 186 mil.
-  - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2022: R$ -59.076 · 2023: −R$ 856 mil · 2024: −R$ 555 mil · 2025: R$ 16,0 mi.
-  - Em caixa em 31/12: precatórios do Fundef e do Fundeb: 2025: R$ 7,3 mi.
 - **Mar Vermelho, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 3,2 mi · 2022: R$ 3,7 mi · 2023: R$ 5,4 mi · 2024: R$ 5,6 mi · 2025: R$ 5,6 mi.
   - Gasto com pré-escola: 2021: R$ 824 mil · 2022: R$ 189 mil · 2023: R$ 867 mil · 2024: R$ 730 mil · 2025: R$ 1,2 mi; a conferir: 2022, menos que um terço do ano anterior; 2023, mais que o triplo do ano anterior.
@@ -205,7 +187,6 @@ O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb,
 
 ## Mar Vermelho: PDDE nas escolas da rede
 - **Mar Vermelho, PDDE nas escolas municipais em 2025:** R$ 47 mil pagos a 5 de 5 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-- **Mar Vermelho, maiores valores do PDDE no ano:** Escola Municipal Profº Orlando Lins, R$ 14 mil; Escola Municipal Roldao Sampaio De Souza, R$ 12 mil; Escola Municipal Jose Bernardo Vieira, R$ 10 mil; Centro Educacional Infantil Nossa Senhora Da Conceicao, R$ 6 mil; Escola Municipal De Educacao Infantil Maria Odete Lopes De Almeida, R$ 6 mil.
 
 ## Mar Vermelho: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Mar Vermelho que estão à frente de Mar Vermelho em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
@@ -329,14 +310,14 @@ Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada núm
 - **Perfil (Censo 2025):** creche; urbana; 101 alunos (54 em 2019); 6 turmas; 6 professores; 101 em tempo integral; educação especial: 3 alunos, 3% (rede municipal: 6,1%); complexidade de gestão (Inep) 1 de 6.
 - **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 3,5 de 5.
 - **Escola (Censo 2025):** falta sala de repouso, biblioteca ou sala de leitura e sala de atendimento especializado; tem parque infantil, banheiro infantil, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, banheiro acessível e rampa; transporte escolar público para 91 alunos; equipe declarada: sem psicólogo, bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
-- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 4,5 mil previstos); 2020: não informado (R$ 6,0 mil previstos); 2021: R$ 4,9 mil; 2022: R$ 4,9 mil; 2023: R$ 5,7 mil; 2024: R$ 6,4 mil; 2025: R$ 6,3 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 9,4 mil. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 4,5 mil previstos); 2020: não informado (R$ 6,0 mil previstos); 2021: R$ 4,9 mil; 2022: R$ 4,9 mil; 2023: R$ 5,7 mil; 2024: R$ 6,4 mil; 2025: R$ 6,3 mil. Em 2025: PDDE e PDDE QUALIDADE. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### [Escola Municipal de Educacao Infantil Maria Odete Lopes de Almeida](https://edutrilha.com.br/observatorio/escola/27224902) (Mar Vermelho, Inep 27224902)
 - **Perfil (Censo 2025):** pré-escola; urbana; 61 alunos (85 em 2019); 4 turmas; 4 professores; 27 em tempo integral; educação especial: 6 alunos, 10% (rede municipal: 6,1%); complexidade de gestão (Inep) 1 de 6.
 - **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 3,8 de 5.
 - **Escola (Censo 2025):** falta parque infantil, sala de repouso, material pedagógico para a educação infantil, refeitório, biblioteca ou sala de leitura, banheiro acessível e sala de atendimento especializado; tem banheiro infantil, água potável, banheiro, cozinha e rampa; transporte escolar público para 38 alunos; equipe declarada: sem psicólogo, bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim.
-- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 5,3 mil previstos); 2020: não informado (R$ 6,9 mil previstos); 2021: R$ 5,3 mil; 2022: R$ 11,4 mil; 2023: R$ 9,8 mil; 2024: R$ 5,5 mil; 2025: R$ 5,5 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 17,6 mil. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 5,3 mil previstos); 2020: não informado (R$ 6,9 mil previstos); 2021: R$ 5,3 mil; 2022: R$ 11,4 mil; 2023: R$ 9,8 mil; 2024: R$ 5,5 mil; 2025: R$ 5,5 mil. Em 2025: PDDE e PDDE QUALIDADE. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### [Escola Municipal Jose Bernardo Vieira](https://edutrilha.com.br/observatorio/escola/27013650) (Mar Vermelho, Inep 27013650)
@@ -347,7 +328,7 @@ Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada núm
 - **Professores (Inep):** aulas dadas por professor com formação adequada: 85% nos anos iniciais; professores com curso superior: 100% nos anos iniciais; permanência dos professores na escola (regularidade, Inep) 2,3 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 17% nos anos iniciais.
 - **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 2,8% nos anos iniciais.
 - **Escola (Censo 2025):** falta biblioteca ou sala de leitura, laboratório de informática, laboratório de ciências e internet para os alunos; tem água potável, banheiro, cozinha, refeitório, quadra de esportes, banheiro acessível, rampa e sala de atendimento especializado; 2 computadores ou tablets para os alunos; transporte escolar público para 87 alunos; equipe declarada: com psicólogo; sem bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim; grêmio estudantil: não.
-- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 7,6 mil previstos); 2020: não informado (R$ 7,9 mil previstos); 2021: R$ 9,5 mil; 2022: R$ 9,1 mil; 2023: R$ 11,9 mil; 2024: R$ 29,5 mil; 2025: R$ 9,8 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 12,3 mil. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 7,6 mil previstos); 2020: não informado (R$ 7,9 mil previstos); 2021: R$ 9,5 mil; 2022: R$ 9,1 mil; 2023: R$ 11,9 mil; 2024: R$ 29,5 mil; 2025: R$ 9,8 mil. Em 2025: PDDE e PDDE QUALIDADE. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
 ### [Escola Municipal Profº Orlando Lins](https://edutrilha.com.br/observatorio/escola/27013499) (Mar Vermelho, Inep 27013499)
 - **Perfil (Censo 2025):** anos iniciais e anos finais; urbana; 307 alunos (398 em 2019); 15 turmas (alunos por turma: 17,4 nos anos iniciais e 25,6 nos anos finais); 20 professores; 124 em tempo integral; horas de aula por dia: 6,2 nos anos iniciais e 5,6 nos anos finais; educação especial: 23 alunos, 7% (rede municipal: 6,1%); nível socioeconômico dos alunos (Inse, Inep) 3 de 8; complexidade de gestão (Inep) 4 de 6.
@@ -359,7 +340,7 @@ Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada núm
 - **Professores (Inep):** aulas dadas por professor com formação adequada: 60% nos anos iniciais e 57% nos anos finais; professores com curso superior: 80% nos anos iniciais e 100% nos anos finais; permanência dos professores na escola (regularidade, Inep) 3,6 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 0% nos anos iniciais e 58% nos anos finais.
 - **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 1,1% nos anos iniciais e 7,8% nos anos finais.
 - **Escola (Censo 2025):** falta biblioteca ou sala de leitura, laboratório de informática, laboratório de ciências e sala de atendimento especializado; tem água potável, banheiro, cozinha, refeitório, quadra de esportes, internet para os alunos, banheiro acessível e rampa; nenhum computador ou tablet para os alunos; transporte escolar público para 160 alunos; equipe declarada: com psicólogo, assistente social e coordenador pedagógico; sem bibliotecário e fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
-- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 14,4 mil previstos); 2020: não informado (R$ 16,5 mil previstos); 2021: R$ 16,7 mil; 2022: R$ 18,0 mil; 2023: R$ 17,9 mil; 2024: R$ 11,9 mil; 2025: R$ 13,5 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 14,1 mil. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 14,4 mil previstos); 2020: não informado (R$ 16,5 mil previstos); 2021: R$ 16,7 mil; 2022: R$ 18,0 mil; 2023: R$ 17,9 mil; 2024: R$ 11,9 mil; 2025: R$ 13,5 mil. Em 2025: PDDE e PDDE QUALIDADE. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
 ### [Escola Municipal Roldao Sampaio de Souza](https://edutrilha.com.br/observatorio/escola/27013669) (Mar Vermelho, Inep 27013669)
 - **Perfil (Censo 2025):** anos iniciais; rural; 80 alunos (71 em 2019); 5 turmas (alunos por turma: 12,5 nos anos iniciais); 7 professores; 30 em tempo integral; horas de aula por dia: 5,1 nos anos iniciais; educação especial: 4 alunos, 5% (rede municipal: 6,1%); complexidade de gestão (Inep) 4 de 6.
@@ -368,7 +349,7 @@ Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada núm
 - **Professores (Inep):** aulas dadas por professor com formação adequada: 50% nos anos iniciais e 0% nos anos finais; professores com curso superior: 100% nos anos iniciais e 100% nos anos finais; permanência dos professores na escola (regularidade, Inep) 2,9 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 0% nos anos iniciais e 50% nos anos finais.
 - **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 9,5% nos anos iniciais.
 - **Escola (Censo 2025):** falta refeitório, biblioteca ou sala de leitura, quadra de esportes, laboratório de informática, laboratório de ciências, internet para os alunos, banheiro acessível e rampa; tem água potável, banheiro, cozinha e sala de atendimento especializado; nenhum computador ou tablet para os alunos; transporte escolar público para 44 alunos; equipe declarada: sem psicólogo, bibliotecário, assistente social, fonoaudiólogo e coordenador pedagógico; conselho escolar: sim; grêmio estudantil: não.
-- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 5,5 mil previstos); 2020: não informado (R$ 7,5 mil previstos); 2021: R$ 6,7 mil; 2022: R$ 9,6 mil; 2023: R$ 10,9 mil; 2024: R$ 33,5 mil; 2025: R$ 12,1 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 15,5 mil. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 5,5 mil previstos); 2020: não informado (R$ 7,5 mil previstos); 2021: R$ 6,7 mil; 2022: R$ 9,6 mil; 2023: R$ 10,9 mil; 2024: R$ 33,5 mil; 2025: R$ 12,1 mil. Em 2025: PDDE e PDDE QUALIDADE. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
 Escolas que já foram da rede municipal de Mar Vermelho e não aparecem no Censo de 2024 nem no de 2025 (fecharam, mudaram de rede ou pararam de informar): Escola Municipal Aurea Barbosa Cabral de Melo, Escola Municipal Guedes de Miranda, Escola Municipal Jose Guedes de Ataide.
 

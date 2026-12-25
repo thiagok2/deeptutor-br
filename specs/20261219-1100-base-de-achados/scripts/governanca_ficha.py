@@ -77,7 +77,7 @@ def secao_rede(codigo: str, item: dict | None, gov: dict) -> list[str]:
                    f"receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.")
     if pd and pd["com_pendencia"]:
         out.append(f"- **PDDE travado nas escolas em {pd['ano']}:** {pd['com_pendencia']} de {pd['escolas']} escolas com pendência; "
-                   f"{curto(pd['travado'])} previstos que não entraram. Os caixas escolares tinham {curto(pd['saldo_em_conta'])} em conta. "
+                   f"{curto(pd['travado'])} previstos que não entraram. "
                    "A lista das escolas e o que fazer estão na seção do PDDE desta ficha.")
     if out:
         out.append(f"- **De onde vêm estes números:** {FONTES} Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.")
@@ -128,8 +128,7 @@ def arquivo_estado(gov: dict, uf_nome: str, data: str) -> str:
             l.append(f"- **{uf_nome}, motivo \"{m['motivo']}\":** {m['escolas']} escola{'s' if m['escolas'] != 1 else ''}; {curto(m['travado'])} previstos que não entraram.")
         for m in pdde["municipios"]:
             if m["com_pendencia"]:
-                l.append(f"- **{m['nome']}, PDDE em {m['ano']}:** {m['com_pendencia']} de {m['escolas']} escolas com pendência; {curto(m['travado'])} travados; "
-                         f"{curto(m['saldo_em_conta'])} em conta nos caixas escolares.")
+                l.append(f"- **{m['nome']}, PDDE em {m['ano']}:** {m['com_pendencia']} de {m['escolas']} escolas com pendência; {curto(m['travado'])} travados.")
         if pdde.get("como_resolver"):
             l.append(f"- **{uf_nome}, o que destrava o PDDE** (regra do FNDE):")
             l += [f"  - {t}" for t in pdde["como_resolver"]]

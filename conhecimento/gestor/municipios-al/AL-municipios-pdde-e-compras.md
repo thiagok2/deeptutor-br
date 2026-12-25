@@ -1,0 +1,171 @@
+# Alagoas: PDDE repassado às escolas e o que as prefeituras compram em educação
+Dados de 25/12/2026. Soma das 102 redes municipais e uma linha por rede, em ordem alfabética (não é ranking). O detalhe de cada rede está na ficha dela.
+
+## Alagoas: PDDE repassado às escolas municipais (2025)
+- **Alagoas, PDDE nas escolas municipais:** R$ 42,3 mi pagos de R$ 45,1 mi previstos, a 1885 de 2008 escolas; R$ 2,8 mi previstos não entraram. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **Por que importa para a secretaria:** o PDDE cai direto na conta da escola, sem passar pelo caixa da prefeitura. Escola com pendência (prestação de contas, mandato do caixa escolar, cadastro) deixa de receber; destravar é dinheiro a mais na rede.
+- **Água Branca, PDDE em 2025:** R$ 368 mil pagos a 11 de 11 escolas.
+- **Anadia, PDDE em 2025:** R$ 365 mil pagos a 16 de 16 escolas.
+- **Arapiraca, PDDE em 2025:** R$ 1,6 mi pagos a 90 de 91 escolas; R$ 4 mil previstos não entraram.
+- **Atalaia, PDDE em 2025:** R$ 568 mil pagos a 29 de 29 escolas; R$ 26 mil previstos não entraram.
+- **Barra de Santo Antônio, PDDE em 2025:** R$ 186 mil pagos a 10 de 10 escolas.
+- **Barra de São Miguel, PDDE em 2025:** R$ 111 mil pagos a 11 de 11 escolas.
+- **Batalha, PDDE em 2025:** R$ 470 mil pagos a 22 de 22 escolas.
+- **Belém, PDDE em 2025:** R$ 78 mil pagos a 5 de 7 escolas; R$ 39 mil previstos não entraram.
+- **Belo Monte, PDDE em 2025:** R$ 165 mil pagos a 12 de 12 escolas; R$ 33 mil previstos não entraram.
+- **Boca da Mata, PDDE em 2025:** R$ 319 mil pagos a 11 de 12 escolas.
+- **Branquinha, PDDE em 2025:** R$ 478 mil pagos a 18 de 18 escolas.
+- **Cacimbinhas, PDDE em 2025:** R$ 177 mil pagos a 9 de 9 escolas; R$ 9 mil previstos não entraram.
+- **Cajueiro, PDDE em 2025:** R$ 242 mil pagos a 20 de 20 escolas; R$ 3 mil previstos não entraram.
+- **Campestre, PDDE em 2025:** R$ 68 mil pagos a 5 de 5 escolas.
+- **Campo Alegre, PDDE em 2025:** R$ 446 mil pagos a 20 de 20 escolas.
+- **Campo Grande, PDDE em 2025:** R$ 402 mil pagos a 17 de 22 escolas; R$ 53 mil previstos não entraram.
+- **Canapi, PDDE em 2025:** R$ 755 mil pagos a 30 de 32 escolas; R$ 114 mil previstos não entraram.
+- **Capela, PDDE em 2025:** R$ 292 mil pagos a 16 de 16 escolas; R$ 3 mil previstos não entraram.
+- **Carneiros, PDDE em 2025:** R$ 198 mil pagos a 8 de 8 escolas.
+- **Chã Preta, PDDE em 2025:** R$ 79 mil pagos a 8 de 8 escolas; R$ 7 mil previstos não entraram.
+- **Coité do Nóia, PDDE em 2025:** R$ 300 mil pagos a 20 de 20 escolas; R$ 2 mil previstos não entraram.
+- **Colônia Leopoldina, PDDE em 2025:** R$ 355 mil pagos a 14 de 15 escolas; R$ 44 mil previstos não entraram.
+- **Coqueiro Seco, PDDE em 2025:** R$ 104 mil pagos a 8 de 8 escolas.
+- **Coruripe, PDDE em 2025:** R$ 554 mil pagos a 22 de 22 escolas; R$ 16 mil previstos não entraram.
+- **Craíbas, PDDE em 2025:** R$ 810 mil pagos a 26 de 26 escolas.
+- **Delmiro Gouveia, PDDE em 2025:** R$ 649 mil pagos a 26 de 26 escolas.
+- **Dois Riachos, PDDE em 2025:** R$ 844 mil pagos a 27 de 27 escolas.
+- **Estrela de Alagoas, PDDE em 2025:** R$ 369 mil pagos a 14 de 14 escolas; R$ 3 mil previstos não entraram.
+- **Feira Grande, PDDE em 2025:** R$ 605 mil pagos a 16 de 17 escolas; R$ 80 mil previstos não entraram.
+- **Feliz Deserto, PDDE em 2025:** R$ 47 mil pagos a 4 de 4 escolas.
+- **Flexeiras, PDDE em 2025:** R$ 170 mil pagos a 10 de 10 escolas.
+- **Girau do Ponciano, PDDE em 2025:** R$ 1,8 mi pagos a 57 de 57 escolas; R$ 39 mil previstos não entraram.
+- **Ibateguara, PDDE em 2025:** R$ 400 mil pagos a 20 de 20 escolas.
+- **Igaci, PDDE em 2025:** R$ 535 mil pagos a 21 de 21 escolas.
+- **Igreja Nova, PDDE em 2025:** R$ 724 mil pagos a 22 de 23 escolas; R$ 8 mil previstos não entraram.
+- **Inhapi, PDDE em 2025:** R$ 808 mil pagos a 20 de 20 escolas.
+- **Jacaré dos Homens, PDDE em 2025:** R$ 129 mil pagos a 10 de 10 escolas.
+- **Jacuípe, PDDE em 2025:** R$ 110 mil pagos a 6 de 6 escolas.
+- **Japaratinga, PDDE em 2025:** R$ 234 mil pagos a 11 de 14 escolas; R$ 18 mil previstos não entraram.
+- **Jaramataia, PDDE em 2025:** R$ 165 mil pagos a 8 de 8 escolas.
+- **Jequiá da Praia, PDDE em 2025:** R$ 311 mil pagos a 12 de 12 escolas; R$ 32 mil previstos não entraram.
+- **Joaquim Gomes, PDDE em 2025:** R$ 377 mil pagos a 19 de 19 escolas.
+- **Jundiá, PDDE em 2025:** R$ 88 mil pagos a 3 de 7 escolas; R$ 77 mil previstos não entraram.
+- **Junqueiro, PDDE em 2025:** R$ 330 mil pagos a 22 de 22 escolas.
+- **Lagoa da Canoa, PDDE em 2025:** R$ 791 mil pagos a 22 de 24 escolas; R$ 40 mil previstos não entraram.
+- **Limoeiro de Anadia, PDDE em 2025:** R$ 522 mil pagos a 24 de 24 escolas; R$ 26 mil previstos não entraram.
+- **Maceió, PDDE em 2025:** R$ 2,1 mi pagos a 129 de 156 escolas; R$ 474 mil previstos não entraram.
+- **Major Isidoro, PDDE em 2025:** R$ 353 mil pagos a 15 de 15 escolas.
+- **Mar Vermelho, PDDE em 2025:** R$ 47 mil pagos a 5 de 5 escolas.
+- **Maragogi, PDDE em 2025:** R$ 513 mil pagos a 25 de 29 escolas; R$ 95 mil previstos não entraram.
+- **Maravilha, PDDE em 2025:** R$ 170 mil pagos a 7 de 7 escolas; R$ 2 mil previstos não entraram.
+- **Marechal Deodoro, PDDE em 2025:** R$ 698 mil pagos a 26 de 27 escolas; R$ 33 mil previstos não entraram.
+- **Maribondo, PDDE em 2025:** R$ 179 mil pagos a 13 de 13 escolas.
+- **Mata Grande, PDDE em 2025:** R$ 375 mil pagos a 13 de 37 escolas; R$ 673 mil previstos não entraram.
+- **Matriz de Camaragibe, PDDE em 2025:** R$ 352 mil pagos a 15 de 16 escolas; R$ 14 mil previstos não entraram.
+- **Messias, PDDE em 2025:** R$ 247 mil pagos a 11 de 11 escolas.
+- **Minador do Negrão, PDDE em 2025:** R$ 47 mil pagos a 4 de 4 escolas.
+- **Monteirópolis, PDDE em 2025:** R$ 224 mil pagos a 11 de 13 escolas; R$ 30 mil previstos não entraram.
+- **Murici, PDDE em 2025:** R$ 376 mil pagos a 15 de 26 escolas; R$ 20 mil previstos não entraram.
+- **Novo Lino, PDDE em 2025:** R$ 478 mil pagos a 14 de 14 escolas.
+- **Olho d'Água das Flores, PDDE em 2025:** R$ 247 mil pagos a 12 de 12 escolas.
+- **Olho d'Água do Casado, PDDE em 2025:** R$ 273 mil pagos a 7 de 7 escolas.
+- **Olho d'Água Grande, PDDE em 2025:** R$ 285 mil pagos a 11 de 16 escolas; R$ 22 mil previstos não entraram.
+- **Olivença, PDDE em 2025:** R$ 307 mil pagos a 9 de 10 escolas; R$ 5 mil previstos não entraram.
+- **Ouro Branco, PDDE em 2025:** R$ 252 mil pagos a 20 de 21 escolas; R$ 28 mil previstos não entraram.
+- **Palestina, PDDE em 2025:** R$ 157 mil pagos a 6 de 6 escolas.
+- **Palmeira dos Índios, PDDE em 2025:** R$ 898 mil pagos a 35 de 35 escolas; R$ 66 mil previstos não entraram.
+- **Pão de Açúcar, PDDE em 2025:** R$ 642 mil pagos a 26 de 26 escolas; R$ 223 mil previstos não entraram.
+- **Pariconha, PDDE em 2025:** R$ 447 mil pagos a 15 de 15 escolas; R$ 2 mil previstos não entraram.
+- **Paripueira, PDDE em 2025:** R$ 106 mil pagos a 6 de 6 escolas.
+- **Passo de Camaragibe, PDDE em 2025:** R$ 224 mil pagos a 17 de 18 escolas; R$ 2 mil previstos não entraram.
+- **Paulo Jacinto, PDDE em 2025:** R$ 169 mil pagos a 8 de 8 escolas.
+- **Penedo, PDDE em 2025:** R$ 579 mil pagos a 30 de 30 escolas; R$ 18 mil previstos não entraram.
+- **Piaçabuçu, PDDE em 2025:** R$ 458 mil pagos a 15 de 15 escolas.
+- **Pilar, PDDE em 2025:** R$ 552 mil pagos a 25 de 25 escolas; R$ 10 mil previstos não entraram.
+- **Pindoba, PDDE em 2025:** R$ 17 mil pagos a 2 de 3 escolas; R$ 6 mil previstos não entraram.
+- **Piranhas, PDDE em 2025:** R$ 414 mil pagos a 16 de 16 escolas; R$ 47 mil previstos não entraram.
+- **Poço das Trincheiras, PDDE em 2025:** R$ 462 mil pagos a 11 de 11 escolas; R$ 26 mil previstos não entraram.
+- **Porto Calvo, PDDE em 2025:** R$ 362 mil pagos a 14 de 14 escolas.
+- **Porto de Pedras, PDDE em 2025:** R$ 57 mil pagos a 5 de 13 escolas; R$ 74 mil previstos não entraram.
+- **Porto Real do Colégio, PDDE em 2025:** R$ 151 mil pagos a 12 de 20 escolas; R$ 37 mil previstos não entraram.
+- **Quebrangulo, PDDE em 2025:** R$ 216 mil pagos a 7 de 7 escolas.
+- **Rio Largo, PDDE em 2025:** R$ 647 mil pagos a 39 de 39 escolas.
+- **Roteiro, PDDE em 2025:** R$ 110 mil pagos a 7 de 7 escolas.
+- **Santa Luzia do Norte, PDDE em 2025:** R$ 105 mil pagos a 7 de 7 escolas.
+- **Santana do Ipanema, PDDE em 2025:** R$ 819 mil pagos a 24 de 24 escolas; R$ 23 mil previstos não entraram.
+- **Santana do Mundaú, PDDE em 2025:** R$ 447 mil pagos a 26 de 26 escolas.
+- **São Brás, PDDE em 2025:** R$ 152 mil pagos a 9 de 9 escolas.
+- **São José da Laje, PDDE em 2025:** R$ 457 mil pagos a 23 de 23 escolas.
+- **São José da Tapera, PDDE em 2025:** R$ 767 mil pagos a 28 de 28 escolas; R$ 32 mil previstos não entraram.
+- **São Luís do Quitunde, PDDE em 2025:** R$ 424 mil pagos a 27 de 27 escolas; R$ 30 mil previstos não entraram.
+- **São Miguel dos Campos, PDDE em 2025:** R$ 350 mil pagos a 21 de 23 escolas; R$ 39 mil previstos não entraram.
+- **São Miguel dos Milagres, PDDE em 2025:** R$ 254 mil pagos a 11 de 11 escolas.
+- **São Sebastião, PDDE em 2025:** R$ 583 mil pagos a 31 de 31 escolas.
+- **Satuba, PDDE em 2025:** R$ 227 mil pagos a 12 de 12 escolas.
+- **Senador Rui Palmeira, PDDE em 2025:** R$ 368 mil pagos a 12 de 13 escolas; R$ 3 mil previstos não entraram.
+- **Tanque d'Arca, PDDE em 2025:** R$ 108 mil pagos a 7 de 7 escolas.
+- **Taquarana, PDDE em 2025:** R$ 483 mil pagos a 21 de 21 escolas.
+- **Teotônio Vilela, PDDE em 2025:** R$ 703 mil pagos a 38 de 38 escolas.
+- **Traipu, PDDE em 2025:** R$ 1,2 mi pagos a 47 de 47 escolas.
+- **União dos Palmares, PDDE em 2025:** R$ 735 mil pagos a 27 de 29 escolas; R$ 13 mil previstos não entraram.
+- **Viçosa, PDDE em 2025:** R$ 521 mil pagos a 24 de 24 escolas; R$ 28 mil previstos não entraram.
+
+## Alagoas: o que as prefeituras compram em educação (PNCP)
+- **Alagoas, compras de educação publicadas:** 390 compras de 58 prefeituras, R$ 408,3 mi no total; 52% do valor sem disputa (inexigibilidade). Fonte: [PNCP, Portal Nacional de Contratações Públicas](https://pncp.gov.br/).
+  - Por tipo: sistema de ensino, apostila e livro, R$ 175,6 mi (157); programa pedagógico, R$ 74,5 mi (88); formação de professores, R$ 73,1 mi (31); plataforma e conteúdo digital, R$ 24,2 mi (10); software: educação, R$ 21,8 mi (58); material escolar, R$ 21,1 mi (22); avaliação e simulado, R$ 9,2 mi (12); robótica e tecnologia, R$ 6,4 mi (10); alfabetização e reforço, R$ 2,5 mi (2).
+- **Cuidado ao ler as compras:** valor contratado, não o que foi pago; antes de 2024 a publicação não era obrigatória, então faltam compras. Compra não diz se o material chegou nem se foi usado. Pessoa física aparece sem nome.
+- **Arapiraca, compras de educação:** 8 compras, R$ 18,9 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 7,8 mi).
+- **Barra de São Miguel, compras de educação:** 5 compras, R$ 4,7 mi; o tipo de maior valor é programa pedagógico (R$ 1,9 mi).
+- **Batalha, compras de educação:** 1 compras, R$ 956 mil; o tipo de maior valor é software: educação (R$ 956 mil).
+- **Belo Monte, compras de educação:** 5 compras, R$ 36 mil; o tipo de maior valor é programa pedagógico (R$ 25 mil).
+- **Boca da Mata, compras de educação:** 2 compras, R$ 222 mil; o tipo de maior valor é software: educação (R$ 222 mil).
+- **Cacimbinhas, compras de educação:** 4 compras, R$ 61 mil; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 61 mil).
+- **Campo Alegre, compras de educação:** 22 compras, R$ 8,5 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 4,1 mi).
+- **Canapi, compras de educação:** 17 compras, R$ 7,9 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 4,9 mi).
+- **Capela, compras de educação:** 6 compras, R$ 946 mil; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 946 mil).
+- **Chã Preta, compras de educação:** 10 compras, R$ 91 mil; o tipo de maior valor é avaliação e simulado (R$ 53 mil).
+- **Colônia Leopoldina, compras de educação:** 8 compras, R$ 10,3 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 10,1 mi).
+- **Coruripe, compras de educação:** 11 compras, R$ 21,9 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 11,5 mi).
+- **Craíbas, compras de educação:** 3 compras, R$ 4,3 mi; o tipo de maior valor é material escolar (R$ 3,3 mi).
+- **Delmiro Gouveia, compras de educação:** 12 compras, R$ 6,4 mi; o tipo de maior valor é material escolar (R$ 4,2 mi).
+- **Feira Grande, compras de educação:** 5 compras, R$ 6,3 mi; o tipo de maior valor é formação de professores (R$ 3,0 mi).
+- **Flexeiras, compras de educação:** 3 compras, R$ 1,0 mi; o tipo de maior valor é programa pedagógico (R$ 698 mil).
+- **Girau do Ponciano, compras de educação:** 10 compras, R$ 7,4 mi; o tipo de maior valor é programa pedagógico (R$ 4,1 mi).
+- **Ibateguara, compras de educação:** 1 compras, R$ 1,4 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 1,4 mi).
+- **Igreja Nova, compras de educação:** 2 compras, R$ 1,3 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 1,3 mi).
+- **Jacaré dos Homens, compras de educação:** 4 compras, R$ 695 mil; o tipo de maior valor é programa pedagógico (R$ 338 mil).
+- **Jequiá da Praia, compras de educação:** 2 compras, R$ 39 mil; o tipo de maior valor é software: educação (R$ 29 mil).
+- **Joaquim Gomes, compras de educação:** 1 compras, R$ 209 mil; o tipo de maior valor é material escolar (R$ 209 mil).
+- **Lagoa da Canoa, compras de educação:** 2 compras, R$ 2,5 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 2,5 mi).
+- **Limoeiro de Anadia, compras de educação:** 4 compras, R$ 2,7 mi; o tipo de maior valor é programa pedagógico (R$ 1,9 mi).
+- **Maceió, compras de educação:** 24 compras, R$ 81,0 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 42,9 mi).
+- **Major Isidoro, compras de educação:** 1 compras, R$ 977 mil; o tipo de maior valor é software: educação (R$ 977 mil).
+- **Maragogi, compras de educação:** 7 compras, R$ 10,8 mi; o tipo de maior valor é material escolar (R$ 7,8 mi).
+- **Marechal Deodoro, compras de educação:** 5 compras, R$ 3,9 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 2,7 mi).
+- **Maribondo, compras de educação:** 1 compras, R$ 8 mil; o tipo de maior valor é programa pedagógico (R$ 8 mil).
+- **Mata Grande, compras de educação:** 2 compras, R$ 473 mil; o tipo de maior valor é software: educação (R$ 473 mil).
+- **Murici, compras de educação:** 1 compras, R$ 1,3 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 1,3 mi).
+- **Olho d'Água das Flores, compras de educação:** 3 compras, R$ 3,6 mi; o tipo de maior valor é programa pedagógico (R$ 1,8 mi).
+- **Olho d'Água do Casado, compras de educação:** 2 compras, R$ 480 mil; o tipo de maior valor é robótica e tecnologia (R$ 480 mil).
+- **Olivença, compras de educação:** 1 compras, R$ 2,1 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 2,1 mi).
+- **Palmeira dos Índios, compras de educação:** 4 compras, R$ 426 mil; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 255 mil).
+- **Pão de Açúcar, compras de educação:** 6 compras, R$ 2,4 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 2,4 mi).
+- **Pariconha, compras de educação:** 1 compras, R$ 38 mil; o tipo de maior valor é software: educação (R$ 38 mil).
+- **Passo de Camaragibe, compras de educação:** 11 compras, R$ 237 mil; o tipo de maior valor é software: educação (R$ 153 mil).
+- **Pilar, compras de educação:** 13 compras, R$ 5,9 mi; o tipo de maior valor é programa pedagógico (R$ 4,6 mi).
+- **Piranhas, compras de educação:** 10 compras, R$ 4,5 mi; o tipo de maior valor é software: educação (R$ 2,2 mi).
+- **Porto Calvo, compras de educação:** 1 compras, R$ 500 mil; o tipo de maior valor é plataforma e conteúdo digital (R$ 500 mil).
+- **Porto Real do Colégio, compras de educação:** 7 compras, R$ 2,6 mi; o tipo de maior valor é software: educação (R$ 1,6 mi).
+- **Quebrangulo, compras de educação:** 1 compras, R$ 62 mil; o tipo de maior valor é software: educação (R$ 62 mil).
+- **Rio Largo, compras de educação:** 48 compras, R$ 79,6 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 38,0 mi).
+- **Santa Luzia do Norte, compras de educação:** 3 compras, R$ 550 mil; o tipo de maior valor é formação de professores (R$ 231 mil).
+- **Santana do Ipanema, compras de educação:** 6 compras, R$ 110 mil; o tipo de maior valor é programa pedagógico (R$ 103 mil).
+- **São Brás, compras de educação:** 1 compras, R$ 58 mil; o tipo de maior valor é software: educação (R$ 58 mil).
+- **São José da Laje, compras de educação:** 1 compras, R$ 3,3 mi; o tipo de maior valor é robótica e tecnologia (R$ 3,3 mi).
+- **São José da Tapera, compras de educação:** 2 compras, R$ 1,6 mi; o tipo de maior valor é software: educação (R$ 1,6 mi).
+- **São Luís do Quitunde, compras de educação:** 2 compras, R$ 85 mil; o tipo de maior valor é programa pedagógico (R$ 85 mil).
+- **São Miguel dos Campos, compras de educação:** 12 compras, R$ 26,8 mi; o tipo de maior valor é formação de professores (R$ 17,9 mi).
+- **São Sebastião, compras de educação:** 9 compras, R$ 11,4 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 6,2 mi).
+- **Satuba, compras de educação:** 10 compras, R$ 13,1 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 11,5 mi).
+- **Taquarana, compras de educação:** 16 compras, R$ 14,2 mi; o tipo de maior valor é formação de professores (R$ 7,2 mi).
+- **Teotônio Vilela, compras de educação:** 20 compras, R$ 16,1 mi; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 5,9 mi).
+- **Traipu, compras de educação:** 3 compras, R$ 301 mil; o tipo de maior valor é sistema de ensino, apostila e livro (R$ 301 mil).
+- **União dos Palmares, compras de educação:** 1 compras, R$ 7,0 mi; o tipo de maior valor é programa pedagógico (R$ 7,0 mi).
+- **Viçosa, compras de educação:** 7 compras, R$ 3,8 mi; o tipo de maior valor é programa pedagógico (R$ 3,1 mi).

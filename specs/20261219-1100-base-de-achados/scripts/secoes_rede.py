@@ -149,10 +149,16 @@ def fundeb_total(entra: list[dict]) -> list[str]:
             "O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: Siconfi."]
 
 
-def dinheiro_txt(d: dict) -> list[str]:
-    """R6: o que entra, onde vai e, em merenda e transporte, quanto a União mandou contra o que a rede declarou."""
+def dinheiro_txt(d: dict, codigo: str | None = None) -> list[str]:
+    """R6: o que entra, onde vai e, em merenda e transporte, quanto a União mandou contra o que a rede declarou.
+
+    Impostos um a um (pedido de 25/12): não dependem de resultado e não são o foco do parceiro; a ficha só aponta a tela."""
     out = []
-    for grupo, titulo, fonte in (("entra", "Dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE)", None), ("de_onde", "De onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb)", "Siconfi, Matriz de Saldos Contábeis"),
+    if d.get("de_onde") and codigo:
+        out.append("- **Impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não "
+                   "dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: "
+                   f"[Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/{codigo}/financiamento#secao-receita_msc).")
+    for grupo, titulo, fonte in (("entra", "Dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE)", None),
                                  ("vai", "Onde o dinheiro vai, pelo que a prefeitura declarou", "Siope"),
                                  ("por_tipo", "Despesa com educação por tipo, pela contabilidade enviada ao Tesouro", "Siconfi, Matriz de Saldos Contábeis"),
                                  ("por_fonte", "Com que dinheiro a educação foi paga (fonte de recurso)", "Siconfi, Matriz de Saldos Contábeis"),
@@ -224,8 +230,6 @@ def pdde_escolas_txt(d: dict) -> list[str]:
         out.append("- **Tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE). O PDDE Info diz o "
                    "grupo de cada escola; na prestação de contas, escreve só \"há pendência\", sem dizer qual dos quatro primeiros tipos:")
         out += [f"  - {m}" for m in motivos]
-    maiores = sorted(itens, key=lambda i: -i["pago"])[:5]
-    out.append("- **Maiores valores do PDDE no ano:** " + "; ".join(f"{i['nome'].title()}, {curto(i['pago'])}" for i in maiores if i["pago"] > 0) + ".")
     return out
 
 
@@ -349,3 +353,102 @@ def carregar_contexto(de: int, ate: int) -> dict[str, dict[str, dict[int, float]
         for l in cur.fetchall():
             saida.setdefault(l["cod"], {}).setdefault(l["indicador"], {})[l["ano"]] = l["valor"]
     return saida
+
+
+# Spec 20261225-1130 (pedido de 25/12): as compras de educação entram no parceiro. Software de outras áreas (saúde, tributos) fica fora.
+FORA_DA_EDUCACAO = "software: "
+MAXIMO_DE_COMPRAS = 12
+
+
+def compras(codigo: int) -> dict:
+    from app.observatorio.compras import do_municipio
+    return do_municipio(codigo)
+
+
+def compras_txt(d: dict, codigo: str) -> list[str]:
+    """O que a prefeitura comprou em educação (PNCP): total por tipo e as maiores compras. Pessoa física já vem sem nome."""
+    itens = [x for x in d.get("itens") or [] if not (x["categoria"].startswith(FORA_DA_EDUCACAO) and x["categoria"] != "software: educação")]
+    validos = [x for x in itens if x.get("valor") and not x.get("a_conferir")]
+    if not validos:
+        return []
+    anos = sorted({x["ano"] for x in validos})
+    total = sum(x["valor"] for x in validos)
+    por_tipo: dict[str, list[float]] = {}
+    for x in validos:
+        por_tipo.setdefault(x["categoria"], []).append(x["valor"])
+    tipos = sorted(por_tipo.items(), key=lambda t: -sum(t[1]))
+    link = f"https://edutrilha.com.br/observatorio/municipio/{codigo}/plano#agindo"
+    out = [f"- **Compras de educação publicadas, de {anos[0]} a {anos[-1]}:** {len(validos)} compras, {curto(total)} no total. "
+           "Fonte: [PNCP, Portal Nacional de Contratações Públicas](https://pncp.gov.br/), onde a prefeitura publica as compras; "
+           f"a lista completa está no [Panorama da rede, O que a prefeitura compra]({link})."]
+    out.append("  - Por tipo: " + "; ".join(f"{t}, {curto(sum(v))} ({len(v)} {'compra' if len(v) == 1 else 'compras'})" for t, v in tipos) + ".")
+    out.append("- **Maiores compras de educação:**")
+    for x in sorted(validos, key=lambda x: -x["valor"])[:MAXIMO_DE_COMPRAS]:
+        objeto = " ".join((x.get("objeto") or "").split())
+        objeto = objeto[:180].rstrip() + ("…" if len(objeto) > 180 else "")
+        modo = f", {x['modalidade'].lower()}" if x.get("modalidade") else ""
+        quem = f", fornecedor {x['fornecedor']}" if x.get("fornecedor") else ""
+        out.append(f"  - {x['ano']}, {x['categoria']}: {curto(x['valor'])}{modo}{quem}. {objeto.capitalize()}")
+    fora = [x for x in itens if x.get("a_conferir")]
+    if fora:
+        out.append(f"- **Compras com valor a conferir (fora da soma):** {len(fora)}; " + fora[0]["a_conferir"])
+    if d.get("cuidado"):
+        out.append(f"- **Cuidado ao ler as compras:** {d['cuidado']} Compra é o que foi contratado; não diz se o material chegou nem se foi usado.")
+    return out
+
+
+def _alfabetica(nome: str) -> str:
+    import unicodedata
+    return unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower()
+
+
+def estado_pdde_e_compras(redes: list[dict], uf_nome: str, data: str) -> str:
+    """Arquivo do estado (pedido de 25/12): PDDE repassado às escolas e compras de educação, somados e por rede (ordem alfabética).
+    Saldo em conta fica fora: varia muito, sobretudo no fim do ano; o repasse é o principal.
+    `redes`: [{"nome", "codigo", "pdde": pdde_escolas(), "compras": compras()}]."""
+    l = [f"# {uf_nome}: PDDE repassado às escolas e o que as prefeituras compram em educação",
+         f"Dados de {data}. Soma das {len(redes)} redes municipais e uma linha por rede, em ordem alfabética (não é ranking). "
+         "O detalhe de cada rede está na ficha dela."]
+    pdde = [(r, r["pdde"].get("itens") or [], r["pdde"].get("ano")) for r in redes if r["pdde"].get("itens") and r["pdde"].get("ano")]
+    if pdde:
+        anos = sorted({a for _, _, a in pdde})
+        todas = [i for _, its, _ in pdde for i in its]
+        pago, previsto = sum(i["pago"] for i in todas), sum(i["devido"] for i in todas)
+        falta = sum(max(0, i["devido"] - i["pago"]) for i in todas)
+        l += ["", f"## {uf_nome}: PDDE repassado às escolas municipais ({' e '.join(map(str, anos))})",
+              f"- **{uf_nome}, PDDE nas escolas municipais:** {curto(pago)} pagos de {curto(previsto)} previstos, a "
+              f"{sum(1 for i in todas if i['pago'] > 0)} de {len(todas)} escolas; {curto(falta)} previstos não entraram. Fonte: FNDE, PDDE Info.",
+              "- **Por que importa para a secretaria:** o PDDE cai direto na conta da escola, sem passar pelo caixa da prefeitura. "
+              "Escola com pendência (prestação de contas, mandato do caixa escolar, cadastro) deixa de receber; destravar é dinheiro a mais na rede."]
+        for r, its, ano in sorted(pdde, key=lambda x: _alfabetica(x[0]["nome"])):
+            p, f = sum(i["pago"] for i in its), sum(max(0, i["devido"] - i["pago"]) for i in its)
+            l.append(f"- **{r['nome']}, PDDE em {ano}:** {curto(p)} pagos a {sum(1 for i in its if i['pago'] > 0)} de {len(its)} escolas"
+                     + (f"; {curto(f)} previstos não entraram" if f >= 1 else "") + ".")
+    compras = []
+    for r in redes:
+        itens = [x for x in r["compras"].get("itens") or [] if x.get("valor") and not x.get("a_conferir")
+                 and not (x["categoria"].startswith(FORA_DA_EDUCACAO) and x["categoria"] != "software: educação")]
+        if itens:
+            compras.append((r, itens))
+    if compras:
+        todos = [x for _, its in compras for x in its]
+        por_tipo: dict[str, list[float]] = {}
+        for x in todos:
+            por_tipo.setdefault(x["categoria"], []).append(x["valor"])
+        inex = sum(x["valor"] for x in todos if (x.get("modalidade") or "").lower().startswith("inexigib"))
+        total = sum(x["valor"] for x in todos)
+        l += ["", f"## {uf_nome}: o que as prefeituras compram em educação (PNCP)",
+              f"- **{uf_nome}, compras de educação publicadas:** {len(todos)} compras de {len(compras)} prefeituras, {curto(total)} no total; "
+              f"{round(inex / total * 100)}% do valor sem disputa (inexigibilidade). "
+              "Fonte: [PNCP, Portal Nacional de Contratações Públicas](https://pncp.gov.br/).",
+              "  - Por tipo: " + "; ".join(f"{t}, {curto(sum(v))} ({len(v)})" for t, v in sorted(por_tipo.items(), key=lambda t: -sum(t[1]))) + ".",
+              "- **Cuidado ao ler as compras:** valor contratado, não o que foi pago; antes de 2024 a publicação não era obrigatória, então "
+              "faltam compras. Compra não diz se o material chegou nem se foi usado. Pessoa física aparece sem nome."]
+        for r, its in sorted(compras, key=lambda x: _alfabetica(x[0]["nome"])):
+            tipos: dict[str, float] = {}
+            for x in its:
+                tipos[x["categoria"]] = tipos.get(x["categoria"], 0) + x["valor"]
+            maior = max(tipos.items(), key=lambda t: t[1])
+            l.append(f"- **{r['nome']}, compras de educação:** {len(its)} compras, {curto(sum(x['valor'] for x in its))}; "
+                     f"o tipo de maior valor é {maior[0]} ({curto(maior[1])}).")
+    return "\n".join(l) + "\n"

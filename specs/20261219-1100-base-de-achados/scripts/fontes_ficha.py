@@ -97,6 +97,8 @@ ORIGEM_ROTULO: dict[str, tuple[str, str]] = {
     "FNDE": ("FNDE e Tesouro Nacional, que repassam o Fundeb e os programas; e a prefeitura, que declara o que recebeu", "páginas e planilhas do FNDE e Siconfi"),
     "FNDE, liberações": ("FNDE, que paga os programas federais da educação", "consulta pública de liberações do FNDE"),
     "FNDE, PDDE Info": ("FNDE, com a prestação de contas das escolas e da prefeitura", "PDDE Info, consulta do FNDE por escola"),
+    "PNCP, Portal Nacional de Contratações Públicas": ("A prefeitura, que publica as suas compras e o resultado no portal federal",
+                                                       "PNCP, consulta de contratações e resultados"),
     "Siconfi": (PREFEITURA_TESOURO, "Siconfi (Tesouro Nacional), balanço anual DCA"),
     "Tesouro/Siconfi": (PREFEITURA_TESOURO, "Siconfi (Tesouro Nacional), balanço anual DCA"),
     "Tesouro Nacional": (PREFEITURA_TESOURO, "Siconfi (Tesouro Nacional)"),

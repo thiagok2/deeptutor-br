@@ -120,6 +120,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Campestre, aplicado em educação, % dos impostos (2025):** 26,6%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Campestre, Fundeb pago aos profissionais (2025):** 71,2%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Campestre, Fundeb que sobrou no ano (2025):** 6,7%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Campestre, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2701357/financiamento#secao-receita_msc).
 - **Campestre, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 6,5 mi · 2022: R$ 8,4 mi · 2023: R$ 7,8 mi · 2024: R$ 10,5 mi · 2025: R$ 10,4 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
   - Fundeb: complementação da União: 2021: R$ 1,9 mi · 2022: R$ 1,7 mi · 2023: R$ 3,6 mi · 2024: R$ 7,6 mi · 2025: R$ 8,5 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -131,22 +132,6 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 91.650 · 2022: R$ 57.855 · 2023: R$ 84.341 · 2024: R$ 56.675 · 2025: R$ 65.697. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 1.200 · 2022: R$ 1.200. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Campestre, Fundeb que entrou em 2025:** R$ 18,9 mi (R$ 10,4 mi da cota do município mais R$ 8,5 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Campestre, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2023: R$ 31,1 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2023: R$ 11,1 mi · 2025: R$ 8,3 mi.
-  - Receita: ISS: 2023: R$ 1,2 mi · 2025: R$ 255 mil.
-  - Receita: IPTU: 2023: R$ 1.720 · 2025: R$ 33.990.
-  - Receita: cota do IPVA: 2023: R$ 1,2 mi · 2025: R$ 276 mil.
-  - Receita: ITBI: 2023: R$ 33.014.
-  - Receita: imposto de renda retido pela prefeitura: 2023: R$ 3,0 mi · 2025: R$ 429 mil.
-  - Receita: ITR: 2023: R$ 27.439 · 2025: R$ 8.607.
-  - Receita: cota do IPI-exportação: 2023: R$ 5.213 · 2025: R$ 47.162.
-  - Recebido para a educação: Fundeb: 2023: R$ 58,5 mi · 2025: R$ 18,9 mi.
-  - Recebido para a educação: salário-educação: 2023: R$ 659 mil · 2025: R$ 909 mil.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2023: R$ 2,1 mi · 2025: R$ 20.587.
-  - Recebido para a educação: precatórios do Fundef e do Fundeb: 2023: R$ 10,1 mi.
-  - Recebido para a educação: verba do Estado: 2023: R$ 1,3 mi.
-  - Recebido para a educação: rendimentos de aplicação financeira: 2023: R$ 1,2 mi · 2025: R$ 2.057.
 - **Campestre, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 8,5 mi · 2022: R$ 8,5 mi · 2023: R$ 9,0 mi · 2024: R$ 12,4 mi · 2025: R$ 15,9 mi.
   - Gasto com pré-escola: 2021: R$ 776 mil · 2022: R$ 506 mil · 2023: R$ 686 mil · 2024: R$ 1,7 mi · 2025: R$ 1,4 mi.
@@ -212,7 +197,6 @@ O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb,
 
 ## Campestre: PDDE nas escolas da rede
 - **Campestre, PDDE nas escolas municipais em 2025:** R$ 68 mil pagos a 5 de 5 escolas. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
-- **Campestre, maiores valores do PDDE no ano:** Escola De Ensino Fundamental Professor Lenildo Ferreira Da Silva, R$ 26 mil; Escola Francisca Barreto Da Silva, R$ 19 mil; Pre Escolar Julieta Odete De Barros, R$ 9 mil; Grupo Escolar Santo Antonio, R$ 7 mil; Creche Municipal Maria De Lourdes Mendes Silva, R$ 7 mil.
 
 ## Campestre: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Campestre que estão à frente de Campestre em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
@@ -335,7 +319,7 @@ Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada núm
 ### [Creche Municipal Maria de Lourdes Mendes Silva](https://edutrilha.com.br/observatorio/escola/27055396) (Campestre, Inep 27055396)
 - **Perfil (Censo 2025):** creche; urbana; 213 alunos (123 em 2024); 10 turmas; 11 professores; 213 em tempo integral; educação especial: 11 alunos, 5% (rede municipal: 4,2%); complexidade de gestão (Inep) 1 de 6.
 - **Escola (Censo 2025):** falta sala de repouso, rampa e sala de atendimento especializado; tem parque infantil, banheiro infantil, material pedagógico para a educação infantil, água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura e banheiro acessível; transporte escolar público para 32 alunos; equipe declarada: com psicólogo, assistente social e coordenador pedagógico; sem bibliotecário e fonoaudiólogo; conselho escolar: sim.
-- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2025: R$ 6,8 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 36,6 mil. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2025: R$ 6,8 mil. Em 2025: PDDE e PDDE QUALIDADE. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 ### [Escola de Ensino Fundamental Professor Lenildo Ferreira da Silva](https://edutrilha.com.br/observatorio/escola/27221865) (Campestre, Inep 27221865)
@@ -347,7 +331,7 @@ Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada núm
 - **Professores (Inep):** aulas dadas por professor com formação adequada: 33% nos anos iniciais; professores com curso superior: 57% nos anos iniciais; permanência dos professores na escola (regularidade, Inep) 2,8 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 4% nos anos iniciais.
 - **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 7,7% nos anos iniciais.
 - **Escola (Censo 2025):** falta internet para os alunos e sala de atendimento especializado; tem água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, quadra de esportes, laboratório de informática, laboratório de ciências, banheiro acessível e rampa; 12 computadores ou tablets para os alunos; transporte escolar público para 136 alunos; equipe declarada: com psicólogo, bibliotecário e coordenador pedagógico; sem assistente social e fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
-- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 28,1 mil previstos); 2020: não informado (R$ 32,9 mil previstos); 2021: R$ 45,5 mil; 2022: R$ 25,7 mil; 2023: R$ 49,3 mil; 2024: R$ 22,6 mil; 2025: R$ 26,2 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 10,9 mil. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 28,1 mil previstos); 2020: não informado (R$ 32,9 mil previstos); 2021: R$ 45,5 mil; 2022: R$ 25,7 mil; 2023: R$ 49,3 mil; 2024: R$ 22,6 mil; 2025: R$ 26,2 mil. Em 2025: PDDE e PDDE QUALIDADE. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
 ### [Escola Francisca Barreto da Silva](https://edutrilha.com.br/observatorio/escola/27225267) (Campestre, Inep 27225267)
 - **Perfil (Censo 2025):** anos finais; urbana; 539 alunos (385 em 2019); 17 turmas (alunos por turma: 34,8 nos anos finais); 26 professores; 187 em tempo integral; horas de aula por dia: 6,5 nos anos finais; educação especial: 19 alunos, 4% (rede municipal: 4,2%); nível socioeconômico dos alunos (Inse, Inep) 4 de 8; complexidade de gestão (Inep) 5 de 6.
@@ -358,7 +342,7 @@ Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada núm
 - **Professores (Inep):** aulas dadas por professor com formação adequada: 43% nos anos finais; professores com curso superior: 89% nos anos finais; permanência dos professores na escola (regularidade, Inep) 2,7 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 22% nos anos finais.
 - **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 20,1% nos anos finais.
 - **Escola (Censo 2025):** falta quadra de esportes, laboratório de ciências e sala de atendimento especializado; tem água potável, banheiro, cozinha, refeitório, biblioteca ou sala de leitura, laboratório de informática, internet para os alunos, banheiro acessível e rampa; 14 computadores ou tablets para os alunos; transporte escolar público para 49 alunos; equipe declarada: com psicólogo, bibliotecário, assistente social e coordenador pedagógico; sem fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
-- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 24,5 mil previstos); 2020: não informado (R$ 16,1 mil previstos); 2021: R$ 34,9 mil; 2022: R$ 23,9 mil; 2023: R$ 39,7 mil; 2024: R$ 20,2 mil; 2025: R$ 18,8 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 7,6 mil. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 24,5 mil previstos); 2020: não informado (R$ 16,1 mil previstos); 2021: R$ 34,9 mil; 2022: R$ 23,9 mil; 2023: R$ 39,7 mil; 2024: R$ 20,2 mil; 2025: R$ 18,8 mil. Em 2025: PDDE e PDDE QUALIDADE. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
 ### [Grupo Escolar Santo Antonio](https://edutrilha.com.br/observatorio/escola/27029360) (Campestre, Inep 27029360)
 - **Perfil (Censo 2025):** anos iniciais; rural; 28 alunos (22 em 2019); 3 turmas; 2 professores; 24 em tempo integral; horas de aula por dia: 8,0 nos anos iniciais; complexidade de gestão (Inep) 1 de 6.
@@ -366,7 +350,7 @@ Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada núm
 - **Professores (Inep):** aulas dadas por professor com formação adequada: 0% nos anos finais; professores com curso superior: 100% nos anos finais; permanência dos professores na escola (regularidade, Inep) 3,8 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 0% nos anos finais.
 - **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 20,8% nos anos iniciais.
 - **Escola (Censo 2025):** falta biblioteca ou sala de leitura, quadra de esportes, laboratório de ciências, banheiro acessível e sala de atendimento especializado; tem água potável, banheiro, cozinha, refeitório, laboratório de informática, internet para os alunos e rampa; 4 computadores ou tablets para os alunos; transporte escolar público para 26 alunos; equipe declarada: com psicólogo, assistente social e coordenador pedagógico; sem bibliotecário e fonoaudiólogo; conselho escolar: sim; grêmio estudantil: não.
-- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 1,6 mil previstos); 2020: não informado (R$ 1,3 mil previstos); 2021: R$ 1,2 mil; 2022: R$ 1,2 mil; 2023: R$ 4,1 mil (R$ 23,1 mil devidos e não pagos); 2024: R$ 6,1 mil; 2025: R$ 7,2 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 6,2 mil. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 1,6 mil previstos); 2020: não informado (R$ 1,3 mil previstos); 2021: R$ 1,2 mil; 2022: R$ 1,2 mil; 2023: R$ 4,1 mil (R$ 23,1 mil devidos e não pagos); 2024: R$ 6,1 mil; 2025: R$ 7,2 mil. Em 2025: PDDE e PDDE QUALIDADE. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb no banco.** Não se sabe o motivo: pelo Censo 2025, a escola tem 10 alunos no 5º ano e 0 no 9º, o bastante para ser avaliada.
 
 ### [Maria Joaquina da Conceicao](https://edutrilha.com.br/observatorio/escola/27230198) (Campestre, Inep 27230198)
@@ -379,7 +363,7 @@ Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada núm
 - **Perfil (Censo 2025):** pré-escola; urbana; 211 alunos (137 em 2019); 8 turmas; 8 professores; educação especial: 14 alunos, 7% (rede municipal: 4,2%); complexidade de gestão (Inep) 2 de 6.
 - **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 3,5 de 5.
 - **Escola (Censo 2025):** falta sala de repouso, refeitório, biblioteca ou sala de leitura, banheiro acessível, rampa e sala de atendimento especializado; tem parque infantil, banheiro infantil, material pedagógico para a educação infantil, água potável, banheiro e cozinha; transporte escolar público para 19 alunos; equipe declarada: com psicólogo e coordenador pedagógico; sem bibliotecário, assistente social e fonoaudiólogo; conselho escolar: sim.
-- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 6,3 mil previstos); 2020: não informado (R$ 8,3 mil previstos); 2021: R$ 6,4 mil; 2022: R$ 5,5 mil; 2023: R$ 7,4 mil; 2024: R$ 7,8 mil; 2025: R$ 9,2 mil. Em 2025: PDDE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 7,0 mil. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 6,3 mil previstos); 2020: não informado (R$ 8,3 mil previstos); 2021: R$ 6,4 mil; 2022: R$ 5,5 mil; 2023: R$ 7,4 mil; 2024: R$ 7,8 mil; 2025: R$ 9,2 mil. Em 2025: PDDE e PDDE QUALIDADE. Em 2025, nenhuma pendência apontada. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 Escolas que já foram da rede municipal de Campestre e não aparecem no Censo de 2024 nem no de 2025 (fecharam, mudaram de rede ou pararam de informar): Escola Municipal Pio XII, Escola de 1º Grau Sebastiao Lins de Melo, Grupo Escolar D Pedro II, Grupo Escolar Marechal Castelo Branco.

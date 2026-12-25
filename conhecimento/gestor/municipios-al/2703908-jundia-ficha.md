@@ -109,6 +109,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Jundiá, aplicado em educação, % dos impostos (2025):** 26,0%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Jundiá, Fundeb pago aos profissionais (2025):** 80,3%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Jundiá, Fundeb que sobrou no ano (2025):** 3,2%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
+- **Jundiá, impostos um a um e dinheiro carimbado, ano a ano (IPTU, ISS, FPM, ICMS e outros):** não entram nesta ficha, porque não dependem do resultado da rede. Para quem quiser ver, estão no Observatório EduTrilha: [Financiamento, de onde vem o dinheiro](https://edutrilha.com.br/observatorio/municipio/2703908/financiamento#secao-receita_msc).
 - **Jundiá, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
   - Fundeb: cota do município: 2021: R$ 4,2 mi · 2022: R$ 7,2 mi · 2023: R$ 8,1 mi · 2024: R$ 10,4 mi · 2025: R$ 10,2 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
   - Fundeb: complementação da União: 2021: R$ 993 mil · 2022: R$ 4,4 mi · 2023: R$ 7,9 mi · 2024: R$ 7,9 mi · 2025: R$ 7,9 mi; a conferir: 2022, mais que o triplo do ano anterior. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
@@ -121,24 +122,6 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 63.327 · 2022: R$ 57.470 · 2023: R$ 62.523 · 2024: R$ 34.135 · 2025: R$ 85.235. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 7.020 · 2022: R$ 2.820 · 2025: R$ 2.880. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Jundiá, Fundeb que entrou em 2025:** R$ 18,1 mi (R$ 10,2 mi da cota do município mais R$ 7,9 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
-- **Jundiá, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 13,4 mi · 2023: R$ 13,8 mi · 2024: R$ 16,2 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 4,1 mi · 2023: R$ 6,3 mi · 2024: R$ 7,8 mi · 2025: R$ 10,9 mi.
-  - Receita: ISS: 2022: R$ 145 mil · 2023: R$ 241 mil · 2024: R$ 655 mil · 2025: R$ 437 mil.
-  - Receita: IPTU: 2022: R$ 6.045 · 2023: R$ 6.442 · 2024: R$ 4.176 · 2025: R$ 11.763.
-  - Receita: cota do IPVA: 2022: R$ 109 mil · 2023: R$ 125 mil · 2024: R$ 134 mil · 2025: R$ 199 mil.
-  - Receita: ITBI: 2022: R$ 121 mil · 2023: R$ 64.715 · 2024: R$ 87.720 · 2025: R$ 24.618.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 324 mil · 2023: R$ 568 mil · 2024: R$ 630 mil · 2025: R$ 2,1 mi.
-  - Receita: ITR: 2022: R$ 18.862 · 2023: R$ 24.894 · 2024: R$ 33.481 · 2025: R$ 31.545.
-  - Receita: cota do IPI-exportação: 2022: R$ 8.274 · 2023: R$ 2.880 · 2024: R$ 7.701 · 2025: R$ 12.726.
-  - Recebido para a educação: Fundeb: 2022: R$ 11,5 mi · 2023: R$ 16,0 mi · 2024: R$ 18,4 mi · 2025: R$ 18,2 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 132 mil · 2023: R$ 200 mil · 2024: R$ 1,1 mi · 2025: R$ 973 mil.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 291 mil · 2023: R$ 397 mil · 2024: R$ 496 mil · 2025: R$ 315 mil.
-  - Recebido para a educação: precatórios do Fundef e do Fundeb: 2024: R$ 8,0 mi.
-  - Recebido para a educação: verba do Estado: 2022: R$ 70.314 · 2023: R$ 97.839 · 2024: R$ 106 mil · 2025: R$ 93.408.
-  - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 227 mil · 2023: R$ 159 mil · 2024: R$ 337 mil · 2025: R$ 972 mil.
-  - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2022: R$ 786 mil · 2023: R$ 1,1 mi · 2024: R$ 11,1 mi · 2025: −R$ 9,1 mi.
-  - Em caixa em 31/12: precatórios do Fundef e do Fundeb: 2024: R$ 8,1 mi · 2025: −R$ 5,6 mi.
 - **Jundiá, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com fundamental: 2021: R$ 5,1 mi · 2022: R$ 9,9 mi · 2023: R$ 12,1 mi · 2024: R$ 13,9 mi · 2025: R$ 18,7 mi.
   - Gasto com pré-escola: 2021: R$ 313 mil · 2022: R$ 1,0 mi · 2023: R$ 1,8 mi · 2024: R$ 2,1 mi · 2025: R$ 1,9 mi; a conferir: 2022, mais que o triplo do ano anterior.
@@ -178,7 +161,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Jundiá, quanto pode entrar a mais por ano:** cerca de R$ 504 mil, 1,8% do que a rede gastou com educação em 2025. Partes: VAAR nada a recuperar; ICMS, se a nota chegar à média, R$ 451 mil; PDDE travado R$ 54 mil. Por quê: nota do IQEAL 0,455, abaixo da média de 0,519; 6 escolas com pendência no PDDE. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
 - **Jundiá, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,455 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 451 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Jundiá, saldo do resultado no mapa da Governança estadual:** ganha R$ 443 mil por ano (+1,5% do gasto com educação, faixa "ganha até 2%"). A conta soma o VAAR por ano (ganha R$ 894 mil: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
-- **Jundiá, PDDE travado nas escolas em 2025:** 6 de 7 escolas com pendência; R$ 54 mil previstos que não entraram. Os caixas escolares tinham R$ 38 mil em conta. A lista das escolas e o que fazer estão na seção do PDDE desta ficha.
+- **Jundiá, PDDE travado nas escolas em 2025:** 6 de 7 escolas com pendência; R$ 54 mil previstos que não entraram. A lista das escolas e o que fazer estão na seção do PDDE desta ficha.
 - **Jundiá, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
 
 ## Jundiá: oportunidades: o que faz entrar mais dinheiro
@@ -214,7 +197,6 @@ O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb,
   - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
   - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
   - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).
-- **Jundiá, maiores valores do PDDE no ano:** E E F Pedro Suruagy, R$ 48 mil; Pre Escola Romeu Basto Silva, R$ 37 mil; E E F Maximino Buarque, R$ 3 mil.
 
 ## Jundiá: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Jundiá que estão à frente de Jundiá em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
@@ -382,7 +364,7 @@ Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada núm
 - **Professores (Inep):** aulas dadas por professor com formação adequada: 63% nos anos iniciais e 76% nos anos finais; professores com curso superior: 92% nos anos iniciais e 100% nos anos finais; permanência dos professores na escola (regularidade, Inep) 3,6 de 5; professores com esforço alto (muitas turmas, escolas ou alunos): 15% nos anos iniciais e 44% nos anos finais.
 - **Alunos com 2 anos ou mais de atraso (distorção idade-série, Inep):** 2,1% nos anos iniciais e 12,8% nos anos finais.
 - **Escola (Censo 2025):** falta refeitório, biblioteca ou sala de leitura, laboratório de informática e laboratório de ciências; tem água potável, banheiro, cozinha, quadra de esportes, internet para os alunos, banheiro acessível, rampa e sala de atendimento especializado; 10 computadores ou tablets para os alunos; transporte escolar público para 930 alunos; equipe declarada: com psicólogo, bibliotecário, assistente social e coordenador pedagógico; sem fonoaudiólogo; conselho escolar: sim; grêmio estudantil: sim.
-- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 25,6 mil previstos); 2020: não informado (R$ 24,7 mil previstos); 2021: R$ 57,6 mil; 2022: R$ 55,9 mil; 2023: R$ 56,4 mil; 2024: R$ 32,0 mil (R$ 16,9 mil devidos e não pagos); 2025: R$ 48,3 mil. Em 2025: PDDE, PDDE EQUIDADE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 44. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 25,6 mil previstos); 2020: não informado (R$ 24,7 mil previstos); 2021: R$ 57,6 mil; 2022: R$ 55,9 mil; 2023: R$ 56,4 mil; 2024: R$ 32,0 mil (R$ 16,9 mil devidos e não pagos); 2025: R$ 48,3 mil. Em 2025: PDDE, PDDE EQUIDADE e PDDE QUALIDADE. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 
 ### [E e F Senador Rui Palmeira](https://edutrilha.com.br/observatorio/escola/27029409) (Jundiá, Inep 27029409)
 - **Perfil (Censo 2025):** rural; 67 alunos (22 em 2019); 4 turmas; 5 professores; educação especial: 1 alunos, 1% (rede municipal: 3,7%); complexidade de gestão (Inep) 3 de 6.
@@ -407,7 +389,7 @@ Legenda única dos blocos das escolas (seção 'cada escola da rede'). Cada núm
 - **Perfil (Censo 2025):** pré-escola; urbana; 115 alunos (98 em 2019); 5 turmas; 11 professores; 115 em tempo integral; educação especial: 8 alunos, 7% (rede municipal: 3,7%); complexidade de gestão (Inep) 1 de 6.
 - **Professores (Inep):** permanência dos professores na escola (regularidade, Inep) 3,2 de 5.
 - **Escola (Censo 2025):** falta refeitório; tem parque infantil, banheiro infantil, sala de repouso, material pedagógico para a educação infantil, água potável, banheiro, cozinha, biblioteca ou sala de leitura, banheiro acessível, rampa e sala de atendimento especializado; transporte escolar público para 115 alunos; equipe declarada: com psicólogo, assistente social e coordenador pedagógico; sem bibliotecário e fonoaudiólogo; conselho escolar: sim.
-- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 5,9 mil previstos); 2020: não informado (R$ 7,2 mil previstos); 2021: R$ 5,7 mil; 2022: R$ 1,6 mil (R$ 5,6 mil devidos e não pagos); 2023: R$ 6,1 mil; 2024: R$ 2,1 mil (R$ 2,1 mil devidos e não pagos); 2025: R$ 36,9 mil. Em 2025: PDDE, PDDE EQUIDADE e PDDE QUALIDADE. Saldo em conta no dia da consulta: R$ 37,6 mil. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+- **PDDE (dinheiro do FNDE direto para a escola), pago por ano:** 2019: não informado (R$ 5,9 mil previstos); 2020: não informado (R$ 7,2 mil previstos); 2021: R$ 5,7 mil; 2022: R$ 1,6 mil (R$ 5,6 mil devidos e não pagos); 2023: R$ 6,1 mil; 2024: R$ 2,1 mil (R$ 2,1 mil devidos e não pagos); 2025: R$ 36,9 mil. Em 2025: PDDE, PDDE EQUIDADE e PDDE QUALIDADE. Em 2025, o PDDE Info apontava: prefeitura não aderiu ao PDDE no ano; com pendência, a escola deixa de receber até resolver. Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
 - **Sem Ideb nem Saeb:** a escola só tem educação infantil, que não faz essas avaliações. Não se aplica.
 
 Escolas que já foram da rede municipal de Jundiá e não aparecem no Censo de 2024 nem no de 2025 (fecharam, mudaram de rede ou pararam de informar): Escola de Ensino Fundamental Professora Maria Jose Viana, Escola de Ensino Fundamental Sao Jose.

@@ -211,68 +211,68 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Os mesmos números da t
 - **Alagoas, motivo "mandato do dirigente do caixa escolar vencido":** 67 escolas; R$ 117 mil previstos que não entraram.
 - **Alagoas, motivo "prestação de contas do caixa escolar pendente":** 39 escolas; R$ 969 mil previstos que não entraram.
 - **Alagoas, motivo "escola sem caixa escolar cadastrado":** 33 escolas; R$ 373 mil previstos que não entraram.
-- **Anadia, PDDE em 2025:** 16 de 16 escolas com pendência; R$ 0 travados; R$ 181 mil em conta nos caixas escolares.
-- **Barra de São Miguel, PDDE em 2025:** 1 de 11 escolas com pendência; R$ 0 travados; R$ 135 mil em conta nos caixas escolares.
-- **Batalha, PDDE em 2025:** 22 de 22 escolas com pendência; R$ 0 travados; R$ 432 mil em conta nos caixas escolares.
-- **Belém, PDDE em 2025:** 7 de 7 escolas com pendência; R$ 39 mil travados; R$ 215 mil em conta nos caixas escolares.
-- **Boca da Mata, PDDE em 2025:** 11 de 12 escolas com pendência; R$ 0 travados; R$ 266 mil em conta nos caixas escolares.
-- **Cacimbinhas, PDDE em 2025:** 9 de 9 escolas com pendência; R$ 9 mil travados; R$ 155 mil em conta nos caixas escolares.
-- **Cajueiro, PDDE em 2025:** 20 de 20 escolas com pendência; R$ 3 mil travados; R$ 129 mil em conta nos caixas escolares.
-- **Campo Alegre, PDDE em 2025:** 20 de 20 escolas com pendência; R$ 0 travados; R$ 168 mil em conta nos caixas escolares.
-- **Campo Grande, PDDE em 2025:** 15 de 22 escolas com pendência; R$ 8 mil travados; R$ 468 mil em conta nos caixas escolares.
-- **Canapi, PDDE em 2025:** 3 de 32 escolas com pendência; R$ 85 mil travados; R$ 452 mil em conta nos caixas escolares.
-- **Capela, PDDE em 2025:** 1 de 16 escolas com pendência; R$ 3 mil travados; R$ 307 mil em conta nos caixas escolares.
-- **Chã Preta, PDDE em 2025:** 8 de 8 escolas com pendência; R$ 7 mil travados; R$ 132 mil em conta nos caixas escolares.
-- **Colônia Leopoldina, PDDE em 2025:** 15 de 15 escolas com pendência; R$ 44 mil travados; R$ 242 mil em conta nos caixas escolares.
-- **Craíbas, PDDE em 2025:** 26 de 26 escolas com pendência; R$ 0 travados; R$ 632 mil em conta nos caixas escolares.
-- **Delmiro Gouveia, PDDE em 2025:** 26 de 26 escolas com pendência; R$ 0 travados; R$ 457 mil em conta nos caixas escolares.
-- **Estrela de Alagoas, PDDE em 2025:** 1 de 14 escolas com pendência; R$ 3 mil travados; R$ 94 mil em conta nos caixas escolares.
-- **Feliz Deserto, PDDE em 2025:** 4 de 4 escolas com pendência; R$ 0 travados; R$ 115 mil em conta nos caixas escolares.
-- **Girau do Ponciano, PDDE em 2025:** 5 de 57 escolas com pendência; R$ 9 mil travados; R$ 1,4 mi em conta nos caixas escolares.
-- **Ibateguara, PDDE em 2025:** 20 de 20 escolas com pendência; R$ 0 travados; R$ 120 mil em conta nos caixas escolares.
-- **Igaci, PDDE em 2025:** 1 de 21 escolas com pendência; R$ 0 travados; R$ 282 mil em conta nos caixas escolares.
-- **Igreja Nova, PDDE em 2025:** 1 de 23 escolas com pendência; R$ 8 mil travados; R$ 638 mil em conta nos caixas escolares.
-- **Inhapi, PDDE em 2025:** 20 de 20 escolas com pendência; R$ 0 travados; R$ 2,1 mi em conta nos caixas escolares.
-- **Jacaré dos Homens, PDDE em 2025:** 10 de 10 escolas com pendência; R$ 0 travados; R$ 179 mil em conta nos caixas escolares.
-- **Jacuípe, PDDE em 2025:** 6 de 6 escolas com pendência; R$ 0 travados; R$ 208 mil em conta nos caixas escolares.
-- **Japaratinga, PDDE em 2025:** 2 de 14 escolas com pendência; R$ 11 mil travados; R$ 163 mil em conta nos caixas escolares.
-- **Jaramataia, PDDE em 2025:** 8 de 8 escolas com pendência; R$ 0 travados; R$ 120 mil em conta nos caixas escolares.
-- **Jequiá da Praia, PDDE em 2025:** 12 de 12 escolas com pendência; R$ 32 mil travados; R$ 160 mil em conta nos caixas escolares.
-- **Jundiá, PDDE em 2025:** 6 de 7 escolas com pendência; R$ 54 mil travados; R$ 38 mil em conta nos caixas escolares.
-- **Junqueiro, PDDE em 2025:** 1 de 22 escolas com pendência; R$ 0 travados; R$ 95 mil em conta nos caixas escolares.
-- **Lagoa da Canoa, PDDE em 2025:** 3 de 24 escolas com pendência; R$ 40 mil travados; R$ 393 mil em conta nos caixas escolares.
-- **Maceió, PDDE em 2025:** 27 de 156 escolas com pendência; R$ 455 mil travados; R$ 1,5 mi em conta nos caixas escolares.
-- **Maragogi, PDDE em 2025:** 3 de 29 escolas com pendência; R$ 44 mil travados; R$ 564 mil em conta nos caixas escolares.
-- **Mata Grande, PDDE em 2025:** 24 de 37 escolas com pendência; R$ 645 mil travados; R$ 443 mil em conta nos caixas escolares.
-- **Matriz de Camaragibe, PDDE em 2025:** 14 de 16 escolas com pendência; R$ 12 mil travados; R$ 305 mil em conta nos caixas escolares.
-- **Messias, PDDE em 2025:** 11 de 11 escolas com pendência; R$ 0 travados; R$ 145 mil em conta nos caixas escolares.
-- **Minador do Negrão, PDDE em 2025:** 4 de 4 escolas com pendência; R$ 0 travados; R$ 33 mil em conta nos caixas escolares.
-- **Monteirópolis, PDDE em 2025:** 12 de 13 escolas com pendência; R$ 30 mil travados; R$ 143 mil em conta nos caixas escolares.
-- **Murici, PDDE em 2025:** 1 de 26 escolas com pendência; R$ 8 mil travados; R$ 108 mil em conta nos caixas escolares.
-- **Olho d'Água Grande, PDDE em 2025:** 11 de 16 escolas com pendência; R$ 8 mil travados; R$ 245 mil em conta nos caixas escolares.
-- **Olivença, PDDE em 2025:** 10 de 10 escolas com pendência; R$ 5 mil travados; R$ 314 mil em conta nos caixas escolares.
-- **Ouro Branco, PDDE em 2025:** 3 de 21 escolas com pendência; R$ 0 travados; R$ 219 mil em conta nos caixas escolares.
-- **Palmeira dos Índios, PDDE em 2025:** 1 de 35 escolas com pendência; R$ 0 travados; R$ 550 mil em conta nos caixas escolares.
-- **Pariconha, PDDE em 2025:** 15 de 15 escolas com pendência; R$ 2 mil travados; R$ 127 mil em conta nos caixas escolares.
-- **Passo de Camaragibe, PDDE em 2025:** 17 de 18 escolas com pendência; R$ 0 travados; R$ 229 mil em conta nos caixas escolares.
-- **Paulo Jacinto, PDDE em 2025:** 8 de 8 escolas com pendência; R$ 0 travados; R$ 164 mil em conta nos caixas escolares.
-- **Pilar, PDDE em 2025:** 25 de 25 escolas com pendência; R$ 10 mil travados; R$ 324 mil em conta nos caixas escolares.
-- **Pindoba, PDDE em 2025:** 3 de 3 escolas com pendência; R$ 6 mil travados; R$ 8 mil em conta nos caixas escolares.
-- **Piranhas, PDDE em 2025:** 16 de 16 escolas com pendência; R$ 47 mil travados; R$ 265 mil em conta nos caixas escolares.
-- **Porto Calvo, PDDE em 2025:** 14 de 14 escolas com pendência; R$ 0 travados; R$ 374 mil em conta nos caixas escolares.
-- **Porto de Pedras, PDDE em 2025:** 13 de 13 escolas com pendência; R$ 74 mil travados; R$ 220 mil em conta nos caixas escolares.
-- **Pão de Açúcar, PDDE em 2025:** 1 de 26 escolas com pendência; R$ 0 travados; R$ 121 mil em conta nos caixas escolares.
-- **Santana do Ipanema, PDDE em 2025:** 2 de 24 escolas com pendência; R$ 23 mil travados; R$ 642 mil em conta nos caixas escolares.
-- **Senador Rui Palmeira, PDDE em 2025:** 12 de 13 escolas com pendência; R$ 0 travados; R$ 225 mil em conta nos caixas escolares.
-- **São Brás, PDDE em 2025:** 3 de 9 escolas com pendência; R$ 0 travados; R$ 161 mil em conta nos caixas escolares.
-- **São José da Tapera, PDDE em 2025:** 2 de 28 escolas com pendência; R$ 0 travados; R$ 449 mil em conta nos caixas escolares.
-- **São Luís do Quitunde, PDDE em 2025:** 27 de 27 escolas com pendência; R$ 30 mil travados; R$ 579 mil em conta nos caixas escolares.
-- **São Miguel dos Campos, PDDE em 2025:** 23 de 23 escolas com pendência; R$ 39 mil travados; R$ 222 mil em conta nos caixas escolares.
-- **São Miguel dos Milagres, PDDE em 2025:** 11 de 11 escolas com pendência; R$ 0 travados; R$ 310 mil em conta nos caixas escolares.
-- **São Sebastião, PDDE em 2025:** 30 de 31 escolas com pendência; R$ 0 travados; R$ 394 mil em conta nos caixas escolares.
-- **Tanque d'Arca, PDDE em 2025:** 2 de 7 escolas com pendência; R$ 0 travados; R$ 42 mil em conta nos caixas escolares.
-- **Traipu, PDDE em 2025:** 1 de 47 escolas com pendência; R$ 0 travados; R$ 874 mil em conta nos caixas escolares.
-- **Água Branca, PDDE em 2025:** 11 de 11 escolas com pendência; R$ 0 travados; R$ 315 mil em conta nos caixas escolares.
+- **Anadia, PDDE em 2025:** 16 de 16 escolas com pendência; R$ 0 travados.
+- **Barra de São Miguel, PDDE em 2025:** 1 de 11 escolas com pendência; R$ 0 travados.
+- **Batalha, PDDE em 2025:** 22 de 22 escolas com pendência; R$ 0 travados.
+- **Belém, PDDE em 2025:** 7 de 7 escolas com pendência; R$ 39 mil travados.
+- **Boca da Mata, PDDE em 2025:** 11 de 12 escolas com pendência; R$ 0 travados.
+- **Cacimbinhas, PDDE em 2025:** 9 de 9 escolas com pendência; R$ 9 mil travados.
+- **Cajueiro, PDDE em 2025:** 20 de 20 escolas com pendência; R$ 3 mil travados.
+- **Campo Alegre, PDDE em 2025:** 20 de 20 escolas com pendência; R$ 0 travados.
+- **Campo Grande, PDDE em 2025:** 15 de 22 escolas com pendência; R$ 8 mil travados.
+- **Canapi, PDDE em 2025:** 3 de 32 escolas com pendência; R$ 85 mil travados.
+- **Capela, PDDE em 2025:** 1 de 16 escolas com pendência; R$ 3 mil travados.
+- **Chã Preta, PDDE em 2025:** 8 de 8 escolas com pendência; R$ 7 mil travados.
+- **Colônia Leopoldina, PDDE em 2025:** 15 de 15 escolas com pendência; R$ 44 mil travados.
+- **Craíbas, PDDE em 2025:** 26 de 26 escolas com pendência; R$ 0 travados.
+- **Delmiro Gouveia, PDDE em 2025:** 26 de 26 escolas com pendência; R$ 0 travados.
+- **Estrela de Alagoas, PDDE em 2025:** 1 de 14 escolas com pendência; R$ 3 mil travados.
+- **Feliz Deserto, PDDE em 2025:** 4 de 4 escolas com pendência; R$ 0 travados.
+- **Girau do Ponciano, PDDE em 2025:** 5 de 57 escolas com pendência; R$ 9 mil travados.
+- **Ibateguara, PDDE em 2025:** 20 de 20 escolas com pendência; R$ 0 travados.
+- **Igaci, PDDE em 2025:** 1 de 21 escolas com pendência; R$ 0 travados.
+- **Igreja Nova, PDDE em 2025:** 1 de 23 escolas com pendência; R$ 8 mil travados.
+- **Inhapi, PDDE em 2025:** 20 de 20 escolas com pendência; R$ 0 travados.
+- **Jacaré dos Homens, PDDE em 2025:** 10 de 10 escolas com pendência; R$ 0 travados.
+- **Jacuípe, PDDE em 2025:** 6 de 6 escolas com pendência; R$ 0 travados.
+- **Japaratinga, PDDE em 2025:** 2 de 14 escolas com pendência; R$ 11 mil travados.
+- **Jaramataia, PDDE em 2025:** 8 de 8 escolas com pendência; R$ 0 travados.
+- **Jequiá da Praia, PDDE em 2025:** 12 de 12 escolas com pendência; R$ 32 mil travados.
+- **Jundiá, PDDE em 2025:** 6 de 7 escolas com pendência; R$ 54 mil travados.
+- **Junqueiro, PDDE em 2025:** 1 de 22 escolas com pendência; R$ 0 travados.
+- **Lagoa da Canoa, PDDE em 2025:** 3 de 24 escolas com pendência; R$ 40 mil travados.
+- **Maceió, PDDE em 2025:** 27 de 156 escolas com pendência; R$ 455 mil travados.
+- **Maragogi, PDDE em 2025:** 3 de 29 escolas com pendência; R$ 44 mil travados.
+- **Mata Grande, PDDE em 2025:** 24 de 37 escolas com pendência; R$ 645 mil travados.
+- **Matriz de Camaragibe, PDDE em 2025:** 14 de 16 escolas com pendência; R$ 12 mil travados.
+- **Messias, PDDE em 2025:** 11 de 11 escolas com pendência; R$ 0 travados.
+- **Minador do Negrão, PDDE em 2025:** 4 de 4 escolas com pendência; R$ 0 travados.
+- **Monteirópolis, PDDE em 2025:** 12 de 13 escolas com pendência; R$ 30 mil travados.
+- **Murici, PDDE em 2025:** 1 de 26 escolas com pendência; R$ 8 mil travados.
+- **Olho d'Água Grande, PDDE em 2025:** 11 de 16 escolas com pendência; R$ 8 mil travados.
+- **Olivença, PDDE em 2025:** 10 de 10 escolas com pendência; R$ 5 mil travados.
+- **Ouro Branco, PDDE em 2025:** 3 de 21 escolas com pendência; R$ 0 travados.
+- **Palmeira dos Índios, PDDE em 2025:** 1 de 35 escolas com pendência; R$ 0 travados.
+- **Pariconha, PDDE em 2025:** 15 de 15 escolas com pendência; R$ 2 mil travados.
+- **Passo de Camaragibe, PDDE em 2025:** 17 de 18 escolas com pendência; R$ 0 travados.
+- **Paulo Jacinto, PDDE em 2025:** 8 de 8 escolas com pendência; R$ 0 travados.
+- **Pilar, PDDE em 2025:** 25 de 25 escolas com pendência; R$ 10 mil travados.
+- **Pindoba, PDDE em 2025:** 3 de 3 escolas com pendência; R$ 6 mil travados.
+- **Piranhas, PDDE em 2025:** 16 de 16 escolas com pendência; R$ 47 mil travados.
+- **Porto Calvo, PDDE em 2025:** 14 de 14 escolas com pendência; R$ 0 travados.
+- **Porto de Pedras, PDDE em 2025:** 13 de 13 escolas com pendência; R$ 74 mil travados.
+- **Pão de Açúcar, PDDE em 2025:** 1 de 26 escolas com pendência; R$ 0 travados.
+- **Santana do Ipanema, PDDE em 2025:** 2 de 24 escolas com pendência; R$ 23 mil travados.
+- **Senador Rui Palmeira, PDDE em 2025:** 12 de 13 escolas com pendência; R$ 0 travados.
+- **São Brás, PDDE em 2025:** 3 de 9 escolas com pendência; R$ 0 travados.
+- **São José da Tapera, PDDE em 2025:** 2 de 28 escolas com pendência; R$ 0 travados.
+- **São Luís do Quitunde, PDDE em 2025:** 27 de 27 escolas com pendência; R$ 30 mil travados.
+- **São Miguel dos Campos, PDDE em 2025:** 23 de 23 escolas com pendência; R$ 39 mil travados.
+- **São Miguel dos Milagres, PDDE em 2025:** 11 de 11 escolas com pendência; R$ 0 travados.
+- **São Sebastião, PDDE em 2025:** 30 de 31 escolas com pendência; R$ 0 travados.
+- **Tanque d'Arca, PDDE em 2025:** 2 de 7 escolas com pendência; R$ 0 travados.
+- **Traipu, PDDE em 2025:** 1 de 47 escolas com pendência; R$ 0 travados.
+- **Água Branca, PDDE em 2025:** 11 de 11 escolas com pendência; R$ 0 travados.
 - **Alagoas, o que destrava o PDDE** (regra do FNDE):
   - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
   - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.

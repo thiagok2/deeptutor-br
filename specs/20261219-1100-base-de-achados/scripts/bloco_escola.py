@@ -311,7 +311,7 @@ def _reais(v: float) -> str:
 
 
 def pdde_txt(pdde: dict[int, list[dict]], situacao: dict[int, dict]) -> str | None:
-    """PDDE da escola: pago por ano (programas do último ano), devido e não pago, saldo do dia da consulta e prestação de contas.
+    """PDDE da escola: pago por ano (programas do último ano), devido e não pago e prestação de contas (sem saldo em conta: varia muito).
     Pago None (antes de 2021) é "não informado" pelo PDDE Info, não zero."""
     anos = sorted(a for a, ls in pdde.items() if any((l["pago"] or 0) > 0 or (l["devido"] or 0) > 0 for l in ls))
     if not anos and not situacao:
@@ -333,9 +333,7 @@ def pdde_txt(pdde: dict[int, list[dict]], situacao: dict[int, dict]) -> str | No
         programas = sorted({l["programa"] for l in pdde[pagos[-1]] if (l["pago"] or 0) > 0})
         if programas:
             txt += f" Em {pagos[-1]}: {juntar(programas)}."
-    saldo = next((situacao[a]["saldo_em_conta"] for a in sorted(situacao, reverse=True) if situacao[a].get("saldo_em_conta")), None)
-    if saldo:
-        txt += f" Saldo em conta no dia da consulta: {_reais(saldo)}."
+    # Saldo em conta fica fora (pedido de 25/12): é o do dia da consulta e varia muito, sobretudo no fim do ano. O repasse é o principal.
     if situacao:
         ult = max(situacao)
         s = situacao[ult]
@@ -400,7 +398,7 @@ def carregar(de: int, ate: int) -> dict[str, dict]:
                             FROM observatorio.pdde_da_instituicao WHERE codigo_inep IN {escolas}""", [de, ate])
             for l in cur.fetchall():
                 saida.setdefault(l.pop("inep"), {}).setdefault("pdde", {}).setdefault(l.pop("ano"), []).append(l)
-            cur.execute(f"""SELECT codigo_inep::text AS inep, ano, saldo_em_conta::float8 AS saldo_em_conta, prestacao_suspensa, pendencias
+            cur.execute(f"""SELECT codigo_inep::text AS inep, ano, prestacao_suspensa, pendencias
                             FROM observatorio.pdde_situacao_da_instituicao WHERE codigo_inep IN {escolas}""", [de, ate])
             for l in cur.fetchall():
                 saida.setdefault(l.pop("inep"), {}).setdefault("pdde_situacao", {})[l.pop("ano")] = l

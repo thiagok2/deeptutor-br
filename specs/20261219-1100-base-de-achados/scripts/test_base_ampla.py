@@ -173,7 +173,7 @@ def murici(tmp_path_factory):
 
 def test_rodar_de_novo_nao_muda_nada(murici):
     _, primeira, segunda = murici
-    assert len(primeira) == 107 and primeira == segunda
+    assert len(primeira) == 108 and primeira == segunda  # 102 fichas + 6 do estado (caixa e compras desde 25/12)
 
 
 def test_numeros_de_murici_batem_com_a_api(murici):
@@ -258,7 +258,7 @@ def test_dinheiro_por_tipo_e_por_fonte():
     assert "Com que dinheiro a educação foi paga (fonte de recurso)" in t
 
 
-def test_pdde_da_escola_pago_devido_saldo_e_suspensao():
+def test_pdde_da_escola_pago_devido_e_suspensao_sem_saldo():
     import bloco_escola as be
 
     pdde = {2024: [{"programa": "PDDE Básico", "devido": 16_890.0, "pago": 8_445.0}],
@@ -269,7 +269,7 @@ def test_pdde_da_escola_pago_devido_saldo_e_suspensao():
     assert "2020: não informado (R$ 3,7 mil previstos)" in t
     assert "2024: R$ 16,9 mil" not in t and "2024: R$ 8,4 mil (R$ 8,4 mil devidos e não pagos); 2025: R$ 29,9 mil." in t
     assert "Em 2025: Escola das Adolescências e PDDE Básico." in t
-    assert "Saldo em conta no dia da consulta: R$ 1,0 mil." in t
+    assert "Saldo em conta" not in t  # varia muito, sobretudo no fim do ano (25/12)
     assert "Em 2025, o PDDE Info apontava: prestação de contas do caixa escolar pendente; com pendência" in t
     assert be.pdde_txt({}, {}) is None
 
@@ -309,19 +309,32 @@ def test_pdde_nas_escolas_da_rede_na_ficha():
     t = "\n".join(sr.pdde_escolas_txt(d))
     assert "PDDE nas escolas municipais em 2025:** R$ 20 mil pagos a 1 de 2 escolas; R$ 8 mil previstos e não pagos." in t
     assert "em 2025: prestação de contas do caixa escolar pendente (1):** Escola B. Juntas receberam R$ 0 de R$ 8 mil previstos." in t
-    assert "mandato do dirigente do caixa escolar vencido (1):** Escola B." in t and "Escola A, R$ 20 mil" in t
+    assert "mandato do dirigente do caixa escolar vencido (1):** Escola B." in t and "Maiores valores" not in t
     assert "Tipos de pendência que impedem a escola de receber o PDDE, e o que fazer** (regra do FNDE)" in t
     assert "\n  - prestação de contas pendente\n  - mandato vencido" in t
     assert sr.pdde_escolas_txt({}) == []
 
 
-def test_de_onde_vem_o_dinheiro_na_ficha():
+def test_impostos_um_a_um_viram_link_para_o_observatorio():
+    """Pedido de 25/12: imposto não depende de resultado; a ficha aponta a tela em vez de listar."""
     d = {"entra": [], "vai": [], "outros": [], "uniao_rede": [],
          "de_onde": [{"indicador": "receita_imposto_iss", "nome": "Receita: ISS", "unidade": "R$",
                       "valores": [{"ano": 2025, "valor": 610_300_000.0, "a_conferir": None}]}]}
-    t = "\n".join(sr.dinheiro_txt(d))
-    assert "De onde vem o dinheiro: impostos um a um e dinheiro carimbado" in t and "Fonte: Siconfi, Matriz de Saldos Contábeis." in t
-    assert "  - Receita: ISS: 2025: R$ 610,3 mi." in t
+    t = "\n".join(sr.dinheiro_txt(d, "2704302"))
+    assert "Receita: ISS" not in t
+    assert "observatorio/municipio/2704302/financiamento#secao-receita_msc" in t
+
+
+def test_compras_de_educacao_na_ficha():
+    item = lambda cat, v, **k: {"ano": 2025, "categoria": cat, "valor": v, "objeto": "AQUISIÇÃO DE LIVROS", "modalidade": "Pregão",
+                                "fornecedor": "EDITORA X LTDA", "a_conferir": None, **k}
+    d = {"itens": [item("sistema de ensino, apostila e livro", 2_000_000.0), item("software: saúde", 900_000.0),
+                   item("formação de professores", 500_000.0, a_conferir="Valor fora do comum.")], "cuidado": "Valor homologado."}
+    t = "\n".join(sr.compras_txt(d, "2702306"))
+    assert "R$ 2,0 mi no total" in t and "software: saúde" not in t
+    assert "fornecedor EDITORA X LTDA" in t and "Aquisição de livros" in t
+    assert "valor a conferir (fora da soma):** 1" in t and "2702306/plano#agindo" in t
+    assert sr.compras_txt({"itens": []}, "1") == []
 
 
 def test_dinheiro_que_depende_de_resultado_abre_a_secao():
@@ -355,7 +368,7 @@ def test_governanca_na_ficha_repete_a_conta_da_tela():
                     "itens": [{"codigo": "2799999", "nome": "Vazia", "iqeal": 0.45, "estimado": 1_000_000.0, "diferenca": -350000.0},
                               {"codigo": "2799998", "nome": "Outra", "iqeal": 0.55, "estimado": 2_000_000.0, "diferenca": 350000.0}]},
            "pdde": {"anos": [2025], "motivos": [{"motivo": "sem caixa escolar", "escolas": 1, "travado": 8000.0}], "como_resolver": ["Resolve criando o caixa."],
-                    "municipios": [{"codigo": "2799999", "nome": "Vazia", "ano": 2025, "escolas": 10, "com_pendencia": 1, "travado": 8000.0, "saldo_em_conta": 50000.0}]},
+                    "municipios": [{"codigo": "2799999", "nome": "Vazia", "ano": 2025, "escolas": 10, "com_pendencia": 1, "travado": 8000.0}]},
            "radar": [{"codigo": "2799999", "nome": "Vazia", "alunos": 1000, "gasto": 10_000_000.0, "vaar": 500000.0, "icms": 350000.0, "pdde": 8000.0,
                       "pdde_com_dado": True, "total": 858000.0, "porcento": 8.58, "evidencias": ["deixou de receber VAAR em 2025 e 2026"]},
                      {"codigo": "2799998", "nome": "Outra", "alunos": 900, "gasto": 9_000_000.0, "vaar": 0.0, "icms": 0.0, "pdde": 0.0,
@@ -368,10 +381,27 @@ def test_governanca_na_ficha_repete_a_conta_da_tela():
     assert "perde R$ 350 mil por ano em relação ao que receberia com a nota média" in texto
     # saldo do mapa: VAAR por ano = (0 + 0 − 1.000.000) / 2 = −500 mil; mais −350 mil do ICMS = −850 mil, −8,5% do gasto
     assert "perde R$ 850 mil por ano (−8,5% do gasto com educação, faixa \"perde 4% ou mais\")" in texto
-    assert "1 de 10 escolas com pendência" in texto and "R$ 50 mil em conta" in texto
+    assert "1 de 10 escolas com pendência" in texto and "em conta" not in texto
     outra = "\n".join(gf.secao_rede("2799998", None, gov))
     assert "nada a recuperar agora" in outra and "ganha R$ 350 mil" in outra
     estado = gf.arquivo_estado(gov, "Alagoas", "24/12/2026")
     assert "1 de 2" in estado and "**Vazia, pode entrar a mais por ano:**" in estado and "**Outra, pode entrar" not in estado
     assert "motivo \"sem caixa escolar\":** 1 escola;" in estado
     assert "dinheiro livre" not in estado + texto and "None" not in estado + texto and "|" not in estado + texto
+
+
+def test_arquivo_do_estado_soma_pdde_repassado_e_compras_em_ordem_alfabetica():
+    """Pedido de 25/12: o repasse é o principal; saldo em conta não entra (varia muito, sobretudo no fim do ano)."""
+    rede = lambda nome, pago, devido: {"nome": nome, "codigo": "1", "compras": {"itens": []},  # noqa: E731
+                                       "pdde": {"ano": 2025, "itens": [{"nome": "E", "pago": pago, "devido": devido, "saldo": 99_000.0}]}}
+    t = sr.estado_pdde_e_compras([rede("Zé Doca", 5_000.0, 8_000.0), rede("Água Branca", 2_000.0, 2_000.0)], "Alagoas", "25/12/2026")
+    assert t.index("Água Branca, PDDE") < t.index("Zé Doca, PDDE")
+    assert "R$ 7.000 pagos de R$ 10.000 previstos" in t or "R$ 7 mil pagos de R$ 10 mil previstos" in t
+    assert "Zé Doca, PDDE em 2025:** R$ 5" in t and "previstos não entraram" in t
+    assert "saldo" not in t.lower() and "em conta" not in t
+
+
+def test_ficha_nao_usa_saldo_em_conta_do_pdde():
+    d = {"ano": 2025, "itens": [{"nome": "ESCOLA A", "pago": 9_000.0, "devido": 9_000.0, "saldo": 34_000.0, "suspensa": False}]}
+    t = "\n".join(sr.pdde_escolas_txt(d))
+    assert "saldo" not in t.lower() and "parado" not in t
