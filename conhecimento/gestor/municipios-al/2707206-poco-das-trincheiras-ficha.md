@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Poço das Trincheiras mais precisa avançar:** Ideb anos iniciais (89º de 102); aprendizado adequado no 5º ano (85º de 102); tempo integral nos anos iniciais (78º de 102). Lista completa em 'deficiências'.
 
 ## Poço das Trincheiras: onde ver no Observatório EduTrilha
-- **Telas de Poço das Trincheiras no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707206), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707206/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707206/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707206/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707206/plano).
+- **Telas de Poço das Trincheiras no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2707206), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707206/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707206/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707206/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707206/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707206/financiamento).
 
 ## Poço das Trincheiras: deficiências: onde a rede está atrás
 - **Poço das Trincheiras, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -71,9 +71,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Poço das Trincheiras, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 10% · 2021: 12% · 2023: 14% · 2025: 15%.
 - **Poço das Trincheiras, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Poço das Trincheiras, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 93,7% dos alunos, 0 de 8 escolas abaixo de 80% · 2021: 94,6% dos alunos, 0 de 9 escolas abaixo de 80% · 2023: 96,9% dos alunos, 0 de 8 escolas abaixo de 80%.
-  - 9º ano: 2019: 90,8% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 92,8% dos alunos, 1 de 6 escolas abaixo de 80% · 2023: 97,3% dos alunos, 0 de 5 escolas abaixo de 80%.
-  - ensino médio: 2019: 84,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 72,0% dos alunos, 1 de 2 escolas abaixo de 80% · 2023: 98,0% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 5º ano: 2019: 93,7% dos alunos, 0 de 8 escolas abaixo de 80% · 2021: 94,6% dos alunos, 0 de 9 escolas abaixo de 80% · 2023: 96,9% dos alunos, 0 de 8 escolas abaixo de 80% · 2025: 96,0% dos alunos, 0 de 8 escolas abaixo de 80%.
+  - 9º ano: 2019: 90,8% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 92,8% dos alunos, 1 de 6 escolas abaixo de 80% · 2023: 97,3% dos alunos, 0 de 5 escolas abaixo de 80% · 2025: 97,4% dos alunos, 0 de 5 escolas abaixo de 80%.
+  - ensino médio: 2019: 84,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 72,0% dos alunos, 1 de 2 escolas abaixo de 80% · 2023: 98,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 96,6% dos alunos, 0 de 2 escolas abaixo de 80%.
 
 ## Poço das Trincheiras: professores por vínculo e taxas de transição
 - **Poço das Trincheiras, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -89,11 +89,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Poço das Trincheiras: diretor e questionários do Saeb
 - **Poço das Trincheiras, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 67% (9 respostas) · 2021: 62% (8 respostas) · 2023: 40% (10 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (10 respostas) · 2021: 100% (11 respostas) · 2023: 100% (10 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 67% (9 respostas) · 2021: 62% (8 respostas) · 2023: 40% (10 respostas) · 2025: 56% (9 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (10 respostas) · 2021: 100% (11 respostas) · 2023: 100% (10 respostas) · 2025: 100% (10 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (10 respostas) · 2021: 0% (11 respostas) · 2023: 0% (10 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 56% (25 respostas) · 2021: 59% (27 respostas) · 2023: 63% (27 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 44% (25 respostas) · 2021: 33% (27 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 56% (25 respostas) · 2021: 59% (27 respostas) · 2023: 63% (27 respostas) · 2025: 54% (11 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 44% (25 respostas) · 2021: 33% (27 respostas) · 2025: 33% (12 respostas).
 
 ## Poço das Trincheiras: dinheiro da educação: quanto entra e onde vai
 - **Poço das Trincheiras, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -129,18 +129,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 306 mil · 2022: R$ 248 mil · 2023: R$ 225 mil · 2024: R$ 296 mil · 2025: R$ 462 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Poço das Trincheiras, Fundeb que entrou em 2025:** R$ 44,4 mi (R$ 24,6 mi da cota do município mais R$ 19,8 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Poço das Trincheiras, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 27,3 mi · 2023: R$ 28,2 mi · 2024: R$ 32,6 mi · 2025: R$ 36,3 mi.
-  - Receita: cota do ICMS: 2022: R$ 5,4 mi · 2023: R$ 6,9 mi · 2024: R$ 8,8 mi · 2025: R$ 9,3 mi.
-  - Receita: ISS: 2022: R$ 2,4 mi · 2023: R$ 1,8 mi · 2024: R$ 2,6 mi · 2025: R$ 1,9 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 20,4 mi · 2022: R$ 27,3 mi · 2023: R$ 28,2 mi · 2024: R$ 32,6 mi · 2025: R$ 36,3 mi.
+  - Receita: cota do ICMS: 2021: R$ 5,5 mi · 2022: R$ 5,4 mi · 2023: R$ 6,9 mi · 2024: R$ 8,8 mi · 2025: R$ 9,3 mi.
+  - Receita: ISS: 2021: R$ 1,2 mi · 2022: R$ 2,4 mi · 2023: R$ 1,8 mi · 2024: R$ 2,6 mi · 2025: R$ 1,9 mi.
   - Receita: IPTU: 2023: R$ 3.808 · 2025: R$ 13.801.
-  - Receita: cota do IPVA: 2022: R$ 350 mil · 2023: R$ 402 mil · 2024: R$ 452 mil · 2025: R$ 554 mil.
+  - Receita: cota do IPVA: 2021: R$ 223 mil · 2022: R$ 350 mil · 2023: R$ 402 mil · 2024: R$ 452 mil · 2025: R$ 554 mil.
   - Receita: ITBI: 2025: R$ 1.000.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 790 mil · 2023: R$ 2,1 mi.
-  - Receita: ITR: 2022: R$ 1.370 · 2023: R$ 1.380 · 2024: R$ 1.642 · 2025: R$ 3.830.
-  - Receita: cota do IPI-exportação: 2022: R$ 16.087 · 2023: R$ 3.201 · 2024: R$ 8.730 · 2025: R$ 10.850.
-  - Recebido para a educação: Fundeb: 2022: R$ 28,8 mi · 2023: R$ 32,4 mi · 2024: R$ 47,9 mi · 2025: R$ 44,4 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 364 mil · 2023: R$ 444 mil · 2024: R$ 2,2 mi · 2025: R$ 2,2 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 801 mil · 2023: R$ 1,2 mi · 2024: R$ 1,2 mi · 2025: R$ 2,1 mi.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 405 mil · 2022: R$ 790 mil · 2023: R$ 2,1 mi.
+  - Receita: ITR: 2021: R$ 1.530 · 2022: R$ 1.370 · 2023: R$ 1.380 · 2024: R$ 1.642 · 2025: R$ 3.830.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.908 · 2022: R$ 16.087 · 2023: R$ 3.201 · 2024: R$ 8.730 · 2025: R$ 10.850.
+  - Recebido para a educação: Fundeb: 2021: R$ 13,3 mi · 2022: R$ 28,8 mi · 2023: R$ 32,4 mi · 2024: R$ 47,9 mi · 2025: R$ 44,4 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 169 mil · 2022: R$ 364 mil · 2023: R$ 444 mil · 2024: R$ 2,2 mi · 2025: R$ 2,2 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 514 mil · 2022: R$ 801 mil · 2023: R$ 1,2 mi · 2024: R$ 1,2 mi · 2025: R$ 2,1 mi.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2025: R$ 2,4 mi.
   - Recebido para a educação: verba do Estado: 2022: R$ 395 mil · 2023: R$ 580 mil · 2024: R$ 718 mil · 2025: R$ 777 mil.
   - Recebido para a educação: convênios com a União: 2023: R$ 508 mil.
@@ -172,6 +172,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 7,2 mi · 2022: R$ 10,3 mi · 2023: R$ 13,4 mi · 2024: R$ 12,5 mi · 2025: R$ 13,0 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 81,7% · 2022: 67,6% · 2023: 70,1% · 2024: 71,6% · 2025: 70,2%.
   - Parte da despesa com educação que vai para pessoal: 2021: 9,9% · 2022: 0,0% · 2023: 0,0% · 2024: 66,3% · 2025: 58,9%.
+  - Parte da despesa com educação que paga pessoas: 2021: 9,9% · 2022: 0,0% · 2023: 0,0% · 2024: 66,3% · 2025: 58,9%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 8,5% · 2023: 8,1% · 2024: 8,7% · 2025: 10,0%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.180 · 2022: R$ 8.838 · 2023: R$ 8.812 · 2024: R$ 13.513 · 2025: R$ 15.607.
 - **Poço das Trincheiras, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -199,7 +200,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Poço das Trincheiras, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Poço das Trincheiras: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707206/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707206/plano) (botão de informação de cada alavanca).
 
 1. **Poço das Trincheiras, VAAR: mais alunos no aprendizado adequado:** R$ 553 por ano para cada aluno que chega ao adequado; 21 alunos a alcançar; todos: R$ 11 mil a R$ 12 mil por ano.
 2. **Poço das Trincheiras, VAAR: informar a situação final de cada aluno no Censo:** R$ 544 por ano para cada aluno com a situação final informada; 21 alunos a alcançar; todos: R$ 11 mil a R$ 12 mil por ano.
@@ -209,12 +210,12 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Poço das Trincheiras, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 5 (0%). Subiram desde 2023: 2 de 5.
 
 Escolas de Poço das Trincheiras pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Poço das Trincheiras, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Joao Januario de Melo (5º ano português, faltam 3,0); EMEB Alexandre Fernandes Anexo da EMEB Sao Joaquim (5º ano português, faltam 4,3). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707206/plano) mostra as escolas por grupo.
+- **Poço das Trincheiras, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Joao Januario de Melo (5º ano português, faltam 3,0); EMEB Alexandre Fernandes Anexo da EMEB Sao Joaquim (5º ano português, faltam 4,3). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707206/plano) mostra as escolas por grupo.
 - **Poço das Trincheiras, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 4 escolas. Escola Municipal de Educacao Basica Sao Joaquim (9º ano português, faltam 1,2); Escola Municipal de Educacao Basica Joao Januario de Melo (9º ano matemática, faltam 3,1); EMEB Alexandre Fernandes Anexo da EMEB Sao Joaquim (9º ano matemática, faltam 3,3); EMEB Muniz Falcao Anexo da EMEF Diogenes Medeiros Wanderley (5º ano matemática, faltam 5,0).
 - **Poço das Trincheiras, no caminho** (entre 5 e 25 pontos abaixo do adequado): 6 escolas. Escola Municipal de Ensino Fundamental Diogenes Medeiros Wanderley (5º ano português, faltam 6,0; 5º ano matemática, faltam 19,0); Escola Municipal de Educacao Basica Joao Januario de Melo (5º ano matemática, faltam 7,0); Escola Municipal de Educacao Basica Sao Joaquim (5º ano português, faltam 7,0; 5º ano matemática, faltam 14,5; 9º ano matemática, faltam 22,4); Escola Municipal de Educacao Basica Leopoldo Wanderley (5º ano matemática, faltam 9,2); EMEB Muniz Falcao Anexo da EMEF Diogenes Medeiros Wanderley (5º ano português, faltam 17,1); EMEB Alexandre Fernandes Anexo da EMEB Sao Joaquim (5º ano matemática, faltam 22,2).
 - **Poço das Trincheiras, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Ensino Fundamental Diogenes Medeiros Wanderley (9º ano português, faltam 31,7; 9º ano matemática, faltam 49,0); Escola Municipal de Ensino Fundamental Irineu Tenorio (9º ano português, faltam 33,6; 9º ano matemática, faltam 35,8); Escola Municipal de Educacao Basica Joao Januario de Melo (9º ano português, faltam 47,3); EMEB Alexandre Fernandes Anexo da EMEB Sao Joaquim (9º ano português, faltam 59,0).
 - **Poço das Trincheiras, já no adequado** (média no adequado ou acima): 3 escolas. EMEB Livio Wanderley Anexo da EMEF Diogenes Medeiros Wanderley (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Leopoldo Wanderley (5º ano português); Escola Municipal de Ensino Fundamental Irineu Tenorio (5º ano português; 5º ano matemática).
-- **Poço das Trincheiras, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707206/plano) mostra as escolas por grupo.
+- **Poço das Trincheiras, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707206/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -319,7 +320,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Senador Rui Palmeira, Maribondo, Ouro Branco. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Poço das Trincheiras, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Poço das Trincheiras no Observatório EduTrilha?**
-Nas telas de Poço das Trincheiras: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707206), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707206/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707206/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707206/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707206/plano).
+Nas telas de Poço das Trincheiras: [Início](https://edutrilha.com.br/observatorio/municipio/2707206), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707206/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707206/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707206/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707206/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707206/financiamento).
 
 
 ## Poço das Trincheiras: o que não se sabe

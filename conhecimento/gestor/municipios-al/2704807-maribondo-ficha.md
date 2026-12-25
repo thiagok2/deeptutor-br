@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Maribondo mais precisa avançar:** aulas com formação adequada, anos finais (95º de 102); crianças de 4 e 5 anos na pré-escola (88º de 102); aprendizado adequado no 5º ano (80º de 102). Lista completa em 'deficiências'.
 
 ## Maribondo: onde ver no Observatório EduTrilha
-- **Telas de Maribondo no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2704807), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704807/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704807/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704807/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704807/plano).
+- **Telas de Maribondo no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2704807), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704807/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2704807/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704807/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704807/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704807/financiamento).
 
 ## Maribondo: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Maribondo, VAAR que deixou de entrar em 2025 e 2026:** R$ 673 mil a R$ 823 mil (R$ 500 por aluno; a 30ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 670 mil e R$ 820 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704807/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Maribondo, VAAR que deixou de entrar em 2025 e 2026:** R$ 673 mil a R$ 823 mil (R$ 500 por aluno; a 30ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 670 mil e R$ 820 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704807/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Maribondo, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Maribondo, pré-escola, que é obrigatória:** 82% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Maribondo, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -77,9 +77,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Maribondo, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 10% · 2021: 6% · 2023: 6% · 2025: 17%.
 - **Maribondo, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Maribondo, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 94,0% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 95,8% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 100,8% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - 9º ano: 2019: 99,3% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 92,1% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 99,1% dos alunos, 0 de 2 escolas abaixo de 80%.
-  - ensino médio: 2019: 96,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 94,0% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 95,8% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 100,8% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 101,9% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 9º ano: 2019: 99,3% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 92,1% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 99,1% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 104,6% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - ensino médio: 2019: 96,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 100,9% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Maribondo: professores por vínculo e taxas de transição
 - **Maribondo, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -95,11 +95,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Maribondo: diretor e questionários do Saeb
 - **Maribondo, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (4 respostas) · 2021: 25% (4 respostas) · 2023: 33% (3 respostas).
-  - Escolas com Conselho Escolar: 2019: 80% (5 respostas) · 2021: 100% (5 respostas) · 2023: 100% (3 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (4 respostas) · 2021: 25% (4 respostas) · 2023: 33% (3 respostas) · 2025: 20% (5 respostas).
+  - Escolas com Conselho Escolar: 2019: 80% (5 respostas) · 2021: 100% (5 respostas) · 2023: 100% (3 respostas) · 2025: 100% (5 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (5 respostas) · 2021: 0% (5 respostas) · 2023: 0% (3 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 62% (13 respostas) · 2021: 79% (14 respostas) · 2023: 50% (12 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 31% (13 respostas) · 2021: 36% (14 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 62% (13 respostas) · 2021: 79% (14 respostas) · 2023: 50% (12 respostas) · 2025: 67% (3 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 31% (13 respostas) · 2021: 36% (14 respostas) · 2025: 0% (3 respostas).
 
 ## Maribondo: dinheiro da educação: quanto entra e onde vai
 - **Maribondo, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -137,18 +137,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 234 mil · 2022: R$ 170 mil · 2023: R$ 160 mil · 2024: R$ 183 mil · 2025: R$ 179 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Maribondo, Fundeb que entrou em 2025:** R$ 24,4 mi (R$ 14,1 mi da cota do município mais R$ 10,3 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Maribondo, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 21,8 mi · 2023: R$ 25,4 mi · 2024: R$ 32,9 mi · 2025: R$ 36,8 mi.
-  - Receita: cota do ICMS: 2022: R$ 5,2 mi · 2023: R$ 6,5 mi · 2024: R$ 8,3 mi · 2025: R$ 10,0 mi.
-  - Receita: ISS: 2022: R$ 1,4 mi · 2023: R$ 1,2 mi · 2024: R$ 843 mil · 2025: R$ 978 mil.
-  - Receita: IPTU: 2022: R$ 36.115 · 2023: R$ 54.441 · 2024: R$ 56.975 · 2025: R$ 71.332.
-  - Receita: cota do IPVA: 2022: R$ 727 mil · 2023: R$ 819 mil · 2024: R$ 921 mil · 2025: R$ 1,1 mi.
-  - Receita: ITBI: 2022: R$ 112 mil · 2023: R$ 169 mil · 2024: R$ 304 mil · 2025: R$ 281 mil.
-  - Receita: imposto de renda retido pela prefeitura: 2024: R$ 2,0 mi · 2025: R$ 1,0 mi.
-  - Receita: ITR: 2022: R$ 9.633 · 2023: R$ 11.010 · 2024: R$ 12.768 · 2025: R$ 12.912.
-  - Receita: cota do IPI-exportação: 2022: R$ 1.913 · 2023: R$ 3.011 · 2024: R$ 8.211 · 2025: R$ 11.754.
-  - Recebido para a educação: Fundeb: 2022: R$ 20,0 mi · 2023: R$ 24,2 mi · 2024: R$ 27,6 mi · 2025: R$ 32,8 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 194 mil · 2023: R$ 234 mil · 2024: R$ 898 mil · 2025: R$ 1,1 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 243 mil · 2023: R$ 717 mil · 2024: R$ 1,1 mi · 2025: R$ 484 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 16,7 mi · 2022: R$ 21,8 mi · 2023: R$ 25,4 mi · 2024: R$ 32,9 mi · 2025: R$ 36,8 mi.
+  - Receita: cota do ICMS: 2021: R$ 4,3 mi · 2022: R$ 5,2 mi · 2023: R$ 6,5 mi · 2024: R$ 8,3 mi · 2025: R$ 10,0 mi.
+  - Receita: ISS: 2021: R$ 548 mil · 2022: R$ 1,4 mi · 2023: R$ 1,2 mi · 2024: R$ 843 mil · 2025: R$ 978 mil.
+  - Receita: IPTU: 2021: R$ 34.771 · 2022: R$ 36.115 · 2023: R$ 54.441 · 2024: R$ 56.975 · 2025: R$ 71.332.
+  - Receita: cota do IPVA: 2021: R$ 477 mil · 2022: R$ 727 mil · 2023: R$ 819 mil · 2024: R$ 921 mil · 2025: R$ 1,1 mi.
+  - Receita: ITBI: 2021: R$ 123 mil · 2022: R$ 112 mil · 2023: R$ 169 mil · 2024: R$ 304 mil · 2025: R$ 281 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 172 mil · 2024: R$ 2,0 mi · 2025: R$ 1,0 mi.
+  - Receita: ITR: 2021: R$ 9.348 · 2022: R$ 9.633 · 2023: R$ 11.010 · 2024: R$ 12.768 · 2025: R$ 12.912.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.988 · 2022: R$ 1.913 · 2023: R$ 3.011 · 2024: R$ 8.211 · 2025: R$ 11.754.
+  - Recebido para a educação: Fundeb: 2021: R$ 10,0 mi · 2022: R$ 20,0 mi · 2023: R$ 24,2 mi · 2024: R$ 27,6 mi · 2025: R$ 32,8 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 160 mil · 2022: R$ 194 mil · 2023: R$ 234 mil · 2024: R$ 898 mil · 2025: R$ 1,1 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 268 mil · 2022: R$ 243 mil · 2023: R$ 717 mil · 2024: R$ 1,1 mi · 2025: R$ 484 mil.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2023: R$ 5,8 mi · 2024: R$ 2,6 mi.
   - Recebido para a educação: verba do Estado: 2022: R$ 139 mil · 2023: R$ 210 mil · 2024: R$ 224 mil · 2025: R$ 167 mil.
   - Recebido para a educação: convênios com a União: 2025: R$ 478 mil.
@@ -183,6 +183,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 5,8 mi · 2022: R$ 7,6 mi · 2023: R$ 8,7 mi · 2024: R$ 10,1 mi · 2025: R$ 12,7 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 71,9% · 2022: 88,0% · 2023: 74,7% · 2024: 87,2% · 2025: 85,8%.
   - Parte da despesa com educação que vai para pessoal: 2021: 86,7% · 2022: 0,0% · 2023: 72,0% · 2024: 73,9% · 2025: 67,5%.
+  - Parte da despesa com educação que paga pessoas: 2021: 86,7% · 2022: 0,0% · 2023: 72,0% · 2024: 73,9% · 2025: 67,5%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 6,1% · 2023: 14,0% · 2024: 13,7% · 2025: 13,5%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.936 · 2022: R$ 9.467 · 2023: R$ 10.943 · 2024: R$ 15.135 · 2025: R$ 14.428.
 - **Maribondo, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -211,11 +212,11 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Maribondo, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 2 (0%). Subiram desde 2023: 2 de 2.
 
 Escolas de Maribondo pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Maribondo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Antonio Bonfim (5º ano português, faltam 3,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704807/plano) mostra as escolas por grupo.
+- **Maribondo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Antonio Bonfim (5º ano português, faltam 3,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704807/plano) mostra as escolas por grupo.
 - **Maribondo, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal de Educacao Basica Antonio Bonfim (5º ano matemática, faltam 10,4); Escola Municipal de Educacao Basica D Pedro I (5º ano matemática, faltam 12,4); Escola Municipal de Educacao Basica Nossa Senhora do Perpetuo Socorro (9º ano português, faltam 17,4).
 - **Maribondo, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Educacao Basica Profª Eurides Costa (9º ano português, faltam 39,7; 9º ano matemática, faltam 58,9); Escola Municipal de Educacao Basica Nossa Senhora do Perpetuo Socorro (9º ano matemática, faltam 43,4).
 - **Maribondo, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal de Educacao Basica D Pedro I (5º ano português).
-- **Maribondo, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704807/plano) mostra as escolas por grupo.
+- **Maribondo, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704807/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -320,7 +321,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Ibateguara, Passo de Camaragibe, Paripueira. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Maribondo, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Maribondo no Observatório EduTrilha?**
-Nas telas de Maribondo: [Resultados](https://edutrilha.com.br/observatorio/municipio/2704807), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704807/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704807/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704807/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704807/plano).
+Nas telas de Maribondo: [Início](https://edutrilha.com.br/observatorio/municipio/2704807), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704807/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2704807/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704807/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704807/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704807/financiamento).
 
 
 ## Maribondo: o que não se sabe

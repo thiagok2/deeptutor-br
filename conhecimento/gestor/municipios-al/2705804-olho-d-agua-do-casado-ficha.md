@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Olho d'Água do Casado mais precisa avançar:** Ideb anos iniciais (99º de 102); aprendizado adequado no 5º ano (97º de 102); crianças de 0 a 3 anos na creche (97º de 102). Lista completa em 'deficiências'.
 
 ## Olho d'Água do Casado: onde ver no Observatório EduTrilha
-- **Telas de Olho d'Água do Casado no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705804), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705804/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705804/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705804/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705804/plano).
+- **Telas de Olho d'Água do Casado no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2705804), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705804/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705804/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705804/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705804/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705804/financiamento).
 
 ## Olho d'Água do Casado: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Olho d'Água do Casado, VAAR que deixou de entrar em 2025 e 2026:** R$ 645 mil a R$ 788 mil (R$ 421 por aluno; a 40ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 640 mil e R$ 790 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705804/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Olho d'Água do Casado, VAAR que deixou de entrar em 2025 e 2026:** R$ 645 mil a R$ 788 mil (R$ 421 por aluno; a 40ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 640 mil e R$ 790 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705804/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Olho d'Água do Casado, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Olho d'Água do Casado, pré-escola, que é obrigatória:** 85% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Olho d'Água do Casado, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -79,9 +79,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Olho d'Água do Casado, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 4% · 2021: 3% · 2023: 8% · 2025: 10%.
 - **Olho d'Água do Casado, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Olho d'Água do Casado, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 89,2% dos alunos, 1 de 4 escolas abaixo de 80% · 2021: 99,5% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 2 escolas abaixo de 80%.
-  - 9º ano: 2019: 83,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 94,1% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 96,4% dos alunos, 0 de 2 escolas abaixo de 80%.
-  - ensino médio: 2019: 97,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 89,2% dos alunos, 1 de 4 escolas abaixo de 80% · 2021: 99,5% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 95,9% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - 9º ano: 2019: 83,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 94,1% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 96,4% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 96,2% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - ensino médio: 2019: 97,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 97,9% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Olho d'Água do Casado: professores por vínculo e taxas de transição
 - **Olho d'Água do Casado, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -97,11 +97,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Olho d'Água do Casado: diretor e questionários do Saeb
 - **Olho d'Água do Casado, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 17% (6 respostas) · 2021: 0% (4 respostas) · 2023: 0% (5 respostas).
-  - Escolas com Conselho Escolar: 2019: 83% (6 respostas) · 2021: 100% (5 respostas) · 2023: 100% (5 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 17% (6 respostas) · 2021: 0% (4 respostas) · 2023: 0% (5 respostas) · 2025: 20% (5 respostas).
+  - Escolas com Conselho Escolar: 2019: 83% (6 respostas) · 2021: 100% (5 respostas) · 2023: 100% (5 respostas) · 2025: 100% (5 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 17% (6 respostas) · 2021: 20% (5 respostas) · 2023: 20% (5 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 47% (15 respostas) · 2021: 19% (16 respostas) · 2023: 50% (14 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 40% (15 respostas) · 2021: 19% (16 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 47% (15 respostas) · 2021: 19% (16 respostas) · 2023: 50% (14 respostas) · 2025: 50% (8 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 40% (15 respostas) · 2021: 19% (16 respostas) · 2025: 25% (8 respostas).
 
 ## Olho d'Água do Casado: dinheiro da educação: quanto entra e onde vai
 - **Olho d'Água do Casado, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -139,18 +139,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 164 mil · 2022: R$ 155 mil · 2023: R$ 66.871 · 2024: R$ 210 mil · 2025: R$ 273 mil; a conferir: 2024, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Olho d'Água do Casado, Fundeb que entrou em 2025:** R$ 24,5 mi (R$ 13,3 mi da cota do município mais R$ 11,1 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Olho d'Água do Casado, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 4,1 mi · 2023: R$ 6,2 mi · 2024: R$ 6,7 mi · 2025: R$ 7,0 mi.
-  - Receita: ISS: 2022: R$ 571 mil · 2023: R$ 745 mil · 2024: R$ 835 mil · 2025: R$ 634 mil.
-  - Receita: IPTU: 2022: R$ 6.857 · 2023: R$ 48.339 · 2024: R$ 27.271 · 2025: R$ 98.016.
-  - Receita: cota do IPVA: 2023: R$ 313 mil · 2024: R$ 331 mil · 2025: R$ 407 mil.
-  - Receita: ITBI: 2022: R$ 34.892 · 2023: R$ 27.936 · 2024: R$ 28.343 · 2025: R$ 81.115.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 324 mil · 2023: R$ 337 mil · 2024: R$ 775 mil · 2025: R$ 1,6 mi.
-  - Receita: ITR: 2022: R$ 4.287 · 2023: R$ 6.258 · 2024: R$ 4.710 · 2025: R$ 9.349.
-  - Receita: cota do IPI-exportação: 2022: R$ 1.407 · 2023: R$ 2.873 · 2024: R$ 6.588 · 2025: R$ 8.249.
-  - Recebido para a educação: Fundeb: 2022: R$ 17,3 mi · 2023: R$ 18,5 mi · 2024: R$ 22,8 mi · 2025: R$ 29,9 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 13,0 mi · 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 3,4 mi · 2022: R$ 4,1 mi · 2023: R$ 6,2 mi · 2024: R$ 6,7 mi · 2025: R$ 7,0 mi.
+  - Receita: ISS: 2021: R$ 405 mil · 2022: R$ 571 mil · 2023: R$ 745 mil · 2024: R$ 835 mil · 2025: R$ 634 mil.
+  - Receita: IPTU: 2021: R$ 3.320 · 2022: R$ 6.857 · 2023: R$ 48.339 · 2024: R$ 27.271 · 2025: R$ 98.016.
+  - Receita: cota do IPVA: 2021: R$ 178 mil · 2023: R$ 313 mil · 2024: R$ 331 mil · 2025: R$ 407 mil.
+  - Receita: ITBI: 2021: R$ 11.559 · 2022: R$ 34.892 · 2023: R$ 27.936 · 2024: R$ 28.343 · 2025: R$ 81.115.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 279 mil · 2022: R$ 324 mil · 2023: R$ 337 mil · 2024: R$ 775 mil · 2025: R$ 1,6 mi.
+  - Receita: ITR: 2021: R$ 5.138 · 2022: R$ 4.287 · 2023: R$ 6.258 · 2024: R$ 4.710 · 2025: R$ 9.349.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.555 · 2022: R$ 1.407 · 2023: R$ 2.873 · 2024: R$ 6.588 · 2025: R$ 8.249.
+  - Recebido para a educação: Fundeb: 2021: R$ 9,7 mi · 2022: R$ 17,3 mi · 2023: R$ 18,5 mi · 2024: R$ 22,8 mi · 2025: R$ 29,9 mi.
   - Recebido para a educação: salário-educação: 2022: R$ 194 mil · 2023: R$ 235 mil · 2024: R$ 964 mil · 2025: R$ 1,2 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 304 mil · 2023: R$ 666 mil · 2024: R$ 640 mil · 2025: R$ 1,1 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 508 mil · 2022: R$ 304 mil · 2023: R$ 666 mil · 2024: R$ 640 mil · 2025: R$ 1,1 mi.
   - Recebido para a educação: verba do Estado: 2023: R$ 776 mil · 2024: R$ 1,3 mi · 2025: R$ 434 mil.
   - Recebido para a educação: convênios com a União: 2022: R$ 325 mil · 2024: R$ 210 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 56.134 · 2023: R$ 98.746 · 2024: R$ 108 mil · 2025: R$ 226 mil.
@@ -182,6 +182,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,7 mi · 2022: R$ 5,8 mi · 2023: R$ 6,5 mi · 2024: R$ 7,3 mi · 2025: R$ 8,1 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 71,7% · 2022: 72,0% · 2023: 80,2% · 2024: 70,1% · 2025: 70,6%.
   - Parte da despesa com educação que vai para pessoal: 2021: 72,4% · 2022: 52,9% · 2023: 63,1% · 2024: 55,1% · 2025: 58,2%.
+  - Parte da despesa com educação que paga pessoas: 2021: 72,4% · 2022: 52,9% · 2023: 63,1% · 2024: 55,1% · 2025: 58,2%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,0% · 2023: 12,9% · 2024: 9,8% · 2025: 9,2%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.576 · 2022: R$ 9.737 · 2023: R$ 9.143 · 2024: R$ 11.444 · 2025: R$ 14.713.
 - **Olho d'Água do Casado, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -215,7 +216,7 @@ Escolas de Olho d'Água do Casado pelo Saeb de 2025, em grupos pela distância d
 - **Olho d'Água do Casado, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal de Educacao Basica Jeronimo Vieira Souza (5º ano matemática, faltam 1,5); Escola Municipal de Educacao Basica Dom Pedro II (9º ano matemática, faltam 2,3; 5º ano português, faltam 4,2).
 - **Olho d'Água do Casado, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Educacao Basica Jeronimo Vieira Souza (5º ano português, faltam 7,4); Escola Municipal de Educacao Basica Amelia Martins (5º ano português, faltam 12,5).
 - **Olho d'Água do Casado, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Escola Municipal de Educacao Basica Amelia Martins (5º ano matemática, faltam 30,3); Escola Municipal de Educacao Basica Antenor Serpa (9º ano português, faltam 31,6; 9º ano matemática, faltam 58,9); Escola Municipal de Educacao Basica Dom Pedro II (5º ano matemática, faltam 43,1; 9º ano português, faltam 48,1).
-- **Olho d'Água do Casado, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705804/plano) mostra as escolas por grupo.
+- **Olho d'Água do Casado, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705804/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -320,7 +321,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São Miguel dos Milagres, Campo Grande, Barra de São Miguel. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Olho d'Água do Casado, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Olho d'Água do Casado no Observatório EduTrilha?**
-Nas telas de Olho d'Água do Casado: [Resultados](https://edutrilha.com.br/observatorio/municipio/2705804), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705804/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705804/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705804/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705804/plano).
+Nas telas de Olho d'Água do Casado: [Início](https://edutrilha.com.br/observatorio/municipio/2705804), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705804/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705804/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705804/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705804/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705804/financiamento).
 
 
 ## Olho d'Água do Casado: o que não se sabe

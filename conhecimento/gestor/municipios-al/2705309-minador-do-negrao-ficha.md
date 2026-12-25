@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Minador do Negrão mais precisa avançar:** alunos alfabetizados no 2º ano (100º de 102); mudança do Ideb anos finais, 2019 a 2025 (96º de 100); VAAR que deixou de entrar por aluno, 2025 e 2026 (90º de 102). Lista completa em 'deficiências'.
 
 ## Minador do Negrão: onde ver no Observatório EduTrilha
-- **Telas de Minador do Negrão no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705309), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705309/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705309/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705309/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705309/plano).
+- **Telas de Minador do Negrão no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2705309), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705309/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705309/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705309/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705309/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705309/financiamento).
 
 ## Minador do Negrão: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Minador do Negrão, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,2 mi a R$ 1,5 mi (R$ 1.485 por aluno; a 13ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 470 mil e R$ 640 mil do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 240 mil e R$ 330 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 230 mil e R$ 310 mil. Em 2026, deixaram de entrar entre R$ 730 mil e R$ 890 mil do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 400 mil e R$ 490 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 330 mil e R$ 400 mil. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705309/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Minador do Negrão, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,2 mi a R$ 1,5 mi (R$ 1.485 por aluno; a 13ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 470 mil e R$ 640 mil do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 240 mil e R$ 330 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 230 mil e R$ 310 mil. Em 2026, deixaram de entrar entre R$ 730 mil e R$ 890 mil do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 400 mil e R$ 490 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 330 mil e R$ 400 mil. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705309/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Minador do Negrão, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Minador do Negrão, pré-escola, que é obrigatória:** 90% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Minador do Negrão, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -78,9 +78,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Minador do Negrão, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 13% · 2021: 7% · 2023: 4% · 2025: 14%.
 - **Minador do Negrão, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Minador do Negrão, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 101,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 98,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 98,7% dos alunos, 0 de 2 escolas abaixo de 80%.
-  - 9º ano: 2019: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 96,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 92,9% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 101,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 98,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 98,7% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 96,2% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 9º ano: 2019: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 96,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 92,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 80,9% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Minador do Negrão: professores por vínculo e taxas de transição
 - **Minador do Negrão, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -96,11 +96,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Minador do Negrão: diretor e questionários do Saeb
 - **Minador do Negrão, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2021: 67% (3 respostas) · 2023: 25% (4 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (3 respostas) · 2021: 100% (3 respostas) · 2023: 100% (4 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2021: 67% (3 respostas) · 2023: 25% (4 respostas) · 2025: 25% (4 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (3 respostas) · 2021: 100% (3 respostas) · 2023: 100% (4 respostas) · 2025: 100% (4 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (3 respostas) · 2021: 0% (3 respostas) · 2023: 0% (4 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 58% (12 respostas) · 2021: 75% (8 respostas) · 2023: 75% (8 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 33% (12 respostas) · 2021: 14% (7 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 58% (12 respostas) · 2021: 75% (8 respostas) · 2023: 75% (8 respostas) · 2025: 33% (3 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 33% (12 respostas) · 2021: 14% (7 respostas) · 2025: 33% (3 respostas).
 
 ## Minador do Negrão: dinheiro da educação: quanto entra e onde vai
 - **Minador do Negrão, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -138,18 +138,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 57.923 · 2022: R$ 52.286 · 2023: R$ 44.756 · 2024: R$ 82.464 · 2025: R$ 47.236. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Minador do Negrão, Fundeb que entrou em 2025:** R$ 17,2 mi (R$ 10,1 mi da cota do município mais R$ 7,1 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Minador do Negrão, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 19,4 mi · 2023: R$ 17,0 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 6,3 mi · 2023: R$ 6,2 mi · 2024: R$ 8,2 mi · 2025: R$ 7,4 mi.
-  - Receita: ISS: 2022: R$ 244 mil · 2023: R$ 364 mil · 2024: R$ 332 mil · 2025: R$ 461 mil.
-  - Receita: IPTU: 2022: R$ 21.406 · 2023: R$ 26.505 · 2024: R$ 26.103 · 2025: R$ 56.924.
-  - Receita: cota do IPVA: 2022: R$ 483 mil · 2023: R$ 305 mil · 2024: R$ 342 mil · 2025: R$ 386 mil.
-  - Receita: ITBI: 2022: R$ 34.387 · 2023: R$ 26.756 · 2024: R$ 16.800 · 2025: R$ 14.423.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 411 mil · 2023: R$ 637 mil · 2024: R$ 855 mil · 2025: R$ 1,2 mi.
-  - Receita: ITR: 2022: R$ 6.039 · 2023: R$ 5.513 · 2024: R$ 16.425 · 2025: R$ 7.149.
-  - Receita: cota do IPI-exportação: 2022: R$ 18.371 · 2023: R$ 2.869 · 2024: R$ 8.153 · 2025: R$ 8.770.
-  - Recebido para a educação: Fundeb: 2022: R$ 10,3 mi · 2023: R$ 13,4 mi · 2024: R$ 16,9 mi · 2025: R$ 17,2 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 131 mil · 2023: R$ 161 mil · 2024: R$ 727 mil · 2025: R$ 759 mil.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 410 mil · 2023: R$ 809 mil · 2024: R$ 562 mil · 2025: R$ 704 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 12,5 mi · 2022: R$ 19,4 mi · 2023: R$ 17,0 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 3,9 mi · 2022: R$ 6,3 mi · 2023: R$ 6,2 mi · 2024: R$ 8,2 mi · 2025: R$ 7,4 mi.
+  - Receita: ISS: 2021: R$ 50.295 · 2022: R$ 244 mil · 2023: R$ 364 mil · 2024: R$ 332 mil · 2025: R$ 461 mil.
+  - Receita: IPTU: 2021: R$ 22.999 · 2022: R$ 21.406 · 2023: R$ 26.505 · 2024: R$ 26.103 · 2025: R$ 56.924.
+  - Receita: cota do IPVA: 2021: R$ 193 mil · 2022: R$ 483 mil · 2023: R$ 305 mil · 2024: R$ 342 mil · 2025: R$ 386 mil.
+  - Receita: ITBI: 2021: R$ 16.234 · 2022: R$ 34.387 · 2023: R$ 26.756 · 2024: R$ 16.800 · 2025: R$ 14.423.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 244 mil · 2022: R$ 411 mil · 2023: R$ 637 mil · 2024: R$ 855 mil · 2025: R$ 1,2 mi.
+  - Receita: ITR: 2021: R$ 5.251 · 2022: R$ 6.039 · 2023: R$ 5.513 · 2024: R$ 16.425 · 2025: R$ 7.149.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.793 · 2022: R$ 18.371 · 2023: R$ 2.869 · 2024: R$ 8.153 · 2025: R$ 8.770.
+  - Recebido para a educação: Fundeb: 2021: R$ 3,9 mi · 2022: R$ 10,3 mi · 2023: R$ 13,4 mi · 2024: R$ 16,9 mi · 2025: R$ 17,2 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 99.135 · 2022: R$ 131 mil · 2023: R$ 161 mil · 2024: R$ 727 mil · 2025: R$ 759 mil.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 306 mil · 2022: R$ 410 mil · 2023: R$ 809 mil · 2024: R$ 562 mil · 2025: R$ 704 mil.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2025: R$ 12,4 mi.
   - Recebido para a educação: verba do Estado: 2024: R$ 150 mil · 2025: R$ 261 mil.
   - Recebido para a educação: convênios com a União: 2025: R$ 808 mil.
@@ -182,6 +182,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,8 mi · 2022: R$ 5,7 mi · 2023: R$ 6,2 mi · 2024: R$ 7,7 mi · 2025: R$ 8,3 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 78,6% · 2022: 76,3% · 2023: 82,0% · 2024: 79,5% · 2025: 79,9%.
   - Parte da despesa com educação que vai para pessoal: 2021: 49,9% · 2022: 52,3% · 2023: 0,0% · 2024: 69,8% · 2025: 63,7%.
+  - Parte da despesa com educação que paga pessoas: 2021: 49,9% · 2022: 52,3% · 2023: 0,0% · 2024: 69,8% · 2025: 63,7%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 8,6% · 2023: 9,6% · 2024: 13,5% · 2025: 12,0%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.833 · 2022: R$ 9.943 · 2023: R$ 9.802 · 2024: R$ 12.835 · 2025: R$ 16.653.
 - **Minador do Negrão, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -209,12 +210,12 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Minador do Negrão, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
 Escolas de Minador do Negrão pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Minador do Negrão, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal Jose Pedro Neto (5º ano matemática, faltam 0,1); Escola Municipal Menino Jesus de Praga (5º ano português, faltam 1,3). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705309/plano) mostra as escolas por grupo.
+- **Minador do Negrão, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal Jose Pedro Neto (5º ano matemática, faltam 0,1); Escola Municipal Menino Jesus de Praga (5º ano português, faltam 1,3). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705309/plano) mostra as escolas por grupo.
 - **Minador do Negrão, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal Nossa Senhora das Gracas (9º ano matemática, faltam 3,3).
 - **Minador do Negrão, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Menino Jesus de Praga (5º ano matemática, faltam 14,0).
 - **Minador do Negrão, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Nossa Senhora das Gracas (9º ano português, faltam 31,1).
 - **Minador do Negrão, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal Jose Pedro Neto (5º ano português).
-- **Minador do Negrão, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705309/plano) mostra as escolas por grupo.
+- **Minador do Negrão, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705309/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -330,7 +331,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Belém, Jaramataia, Jacaré dos Homens. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Minador do Negrão, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Minador do Negrão no Observatório EduTrilha?**
-Nas telas de Minador do Negrão: [Resultados](https://edutrilha.com.br/observatorio/municipio/2705309), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705309/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705309/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705309/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705309/plano).
+Nas telas de Minador do Negrão: [Início](https://edutrilha.com.br/observatorio/municipio/2705309), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705309/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705309/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705309/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705309/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705309/financiamento).
 
 
 ## Minador do Negrão: o que não se sabe

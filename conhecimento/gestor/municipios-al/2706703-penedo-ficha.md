@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Penedo mais precisa avançar:** mudança do Ideb anos finais, 2019 a 2025 (90º de 100); crianças de 0 a 3 anos na creche (87º de 102). Lista completa em 'deficiências'.
 
 ## Penedo: onde ver no Observatório EduTrilha
-- **Telas de Penedo no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706703), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706703/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706703/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706703/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706703/plano).
+- **Telas de Penedo no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2706703), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706703/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2706703/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706703/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706703/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706703/financiamento).
 
 ## Penedo: deficiências: onde a rede está atrás
 - **Penedo, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -69,9 +69,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Penedo, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 11% · 2021: 6% · 2023: 14% · 2025: 16%.
 - **Penedo, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Penedo, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 91,1% dos alunos, 0 de 26 escolas abaixo de 80% · 2021: 89,8% dos alunos, 0 de 27 escolas abaixo de 80% · 2023: 93,4% dos alunos, 1 de 24 escolas abaixo de 80%.
-  - 9º ano: 2019: 92,0% dos alunos, 2 de 14 escolas abaixo de 80% · 2021: 88,9% dos alunos, 0 de 14 escolas abaixo de 80% · 2023: 94,4% dos alunos, 0 de 13 escolas abaixo de 80%.
-  - ensino médio: 2019: 82,0% dos alunos, 1 de 5 escolas abaixo de 80% · 2021: 76,8% dos alunos, 2 de 6 escolas abaixo de 80% · 2023: 94,7% dos alunos, 0 de 6 escolas abaixo de 80%.
+  - 5º ano: 2019: 91,1% dos alunos, 0 de 26 escolas abaixo de 80% · 2021: 89,8% dos alunos, 0 de 27 escolas abaixo de 80% · 2023: 93,4% dos alunos, 1 de 24 escolas abaixo de 80% · 2025: 89,6% dos alunos, 0 de 24 escolas abaixo de 80%.
+  - 9º ano: 2019: 92,0% dos alunos, 2 de 14 escolas abaixo de 80% · 2021: 88,9% dos alunos, 0 de 14 escolas abaixo de 80% · 2023: 94,4% dos alunos, 0 de 13 escolas abaixo de 80% · 2025: 94,1% dos alunos, 0 de 14 escolas abaixo de 80%.
+  - ensino médio: 2019: 82,0% dos alunos, 1 de 5 escolas abaixo de 80% · 2021: 76,8% dos alunos, 2 de 6 escolas abaixo de 80% · 2023: 94,7% dos alunos, 0 de 6 escolas abaixo de 80% · 2025: 93,2% dos alunos, 1 de 6 escolas abaixo de 80%.
 
 ## Penedo: professores por vínculo e taxas de transição
 - **Penedo, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -87,11 +87,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Penedo: diretor e questionários do Saeb
 - **Penedo, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 18% (27 respostas) · 2021: 4% (26 respostas) · 2023: 10% (21 respostas).
-  - Escolas com Conselho Escolar: 2019: 97% (29 respostas) · 2021: 93% (30 respostas) · 2023: 100% (23 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 18% (27 respostas) · 2021: 4% (26 respostas) · 2023: 10% (21 respostas) · 2025: 4% (24 respostas).
+  - Escolas com Conselho Escolar: 2019: 97% (29 respostas) · 2021: 93% (30 respostas) · 2023: 100% (23 respostas) · 2025: 96% (24 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 7% (28 respostas) · 2021: 0% (27 respostas) · 2023: 4% (23 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 71% (77 respostas) · 2021: 65% (71 respostas) · 2023: 72% (67 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 39% (77 respostas) · 2021: 51% (71 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 71% (77 respostas) · 2021: 65% (71 respostas) · 2023: 72% (67 respostas) · 2025: 87% (23 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 39% (77 respostas) · 2021: 51% (71 respostas) · 2025: 46% (24 respostas).
 
 ## Penedo: dinheiro da educação: quanto entra e onde vai
 - **Penedo, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -127,18 +127,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2024: R$ 1.320. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Penedo, Fundeb que entrou em 2025:** R$ 119,9 mi (R$ 63,4 mi da cota do município mais R$ 56,5 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Penedo, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 65,5 mi · 2023: R$ 67,6 mi · 2024: R$ 77,6 mi · 2025: R$ 85,6 mi.
-  - Receita: cota do ICMS: 2022: R$ 23,7 mi · 2023: R$ 24,0 mi · 2024: R$ 27,1 mi · 2025: R$ 26,0 mi.
-  - Receita: ISS: 2022: R$ 5,4 mi · 2023: R$ 6,5 mi · 2024: R$ 11,2 mi · 2025: R$ 13,1 mi.
-  - Receita: IPTU: 2022: R$ 810 mil · 2023: R$ 980 mil · 2024: R$ 1,1 mi · 2025: R$ 1,2 mi.
-  - Receita: cota do IPVA: 2022: R$ 4,4 mi · 2023: R$ 5,3 mi · 2024: R$ 6,0 mi · 2025: R$ 6,4 mi.
-  - Receita: ITBI: 2022: R$ 517 mil · 2023: R$ 470 mil · 2024: R$ 916 mil · 2025: R$ 900 mil.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 5,8 mi · 2023: R$ 16,9 mi · 2024: R$ 6,6 mi · 2025: R$ 8,4 mi.
-  - Receita: ITR: 2022: R$ 32.234 · 2023: R$ 34.974 · 2024: R$ 51.669 · 2025: R$ 102 mil.
-  - Receita: cota do IPI-exportação: 2022: R$ 8.749 · 2023: R$ 11.001 · 2024: R$ 27.084 · 2025: R$ 30.778.
-  - Recebido para a educação: Fundeb: 2022: R$ 63,5 mi · 2023: R$ 81,4 mi · 2024: R$ 106,2 mi · 2025: R$ 141,6 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 823 mil · 2023: R$ 895 mil · 2024: R$ 4,4 mi · 2025: R$ 5,7 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 1,1 mi · 2023: R$ 2,4 mi · 2024: R$ 1,8 mi · 2025: R$ 1,8 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 52,0 mi · 2022: R$ 65,5 mi · 2023: R$ 67,6 mi · 2024: R$ 77,6 mi · 2025: R$ 85,6 mi.
+  - Receita: cota do ICMS: 2021: R$ 23,0 mi · 2022: R$ 23,7 mi · 2023: R$ 24,0 mi · 2024: R$ 27,1 mi · 2025: R$ 26,0 mi.
+  - Receita: ISS: 2021: R$ 3,1 mi · 2022: R$ 5,4 mi · 2023: R$ 6,5 mi · 2024: R$ 11,2 mi · 2025: R$ 13,1 mi.
+  - Receita: IPTU: 2021: R$ 507 mil · 2022: R$ 810 mil · 2023: R$ 980 mil · 2024: R$ 1,1 mi · 2025: R$ 1,2 mi.
+  - Receita: cota do IPVA: 2021: R$ 3,4 mi · 2022: R$ 4,4 mi · 2023: R$ 5,3 mi · 2024: R$ 6,0 mi · 2025: R$ 6,4 mi.
+  - Receita: ITBI: 2021: R$ 852 mil · 2022: R$ 517 mil · 2023: R$ 470 mil · 2024: R$ 916 mil · 2025: R$ 900 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 1,5 mi · 2022: R$ 5,8 mi · 2023: R$ 16,9 mi · 2024: R$ 6,6 mi · 2025: R$ 8,4 mi.
+  - Receita: ITR: 2021: R$ 26.066 · 2022: R$ 32.234 · 2023: R$ 34.974 · 2024: R$ 51.669 · 2025: R$ 102 mil.
+  - Receita: cota do IPI-exportação: 2021: R$ 8.449 · 2022: R$ 8.749 · 2023: R$ 11.001 · 2024: R$ 27.084 · 2025: R$ 30.778.
+  - Recebido para a educação: Fundeb: 2021: R$ 44,5 mi · 2022: R$ 63,5 mi · 2023: R$ 81,4 mi · 2024: R$ 106,2 mi · 2025: R$ 141,6 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 392 mil · 2022: R$ 823 mil · 2023: R$ 895 mil · 2024: R$ 4,4 mi · 2025: R$ 5,7 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 920 mil · 2022: R$ 1,1 mi · 2023: R$ 2,4 mi · 2024: R$ 1,8 mi · 2025: R$ 1,8 mi.
   - Recebido para a educação: verba do Estado: 2022: R$ 2,3 mi · 2023: R$ 1,8 mi · 2024: R$ 4,8 mi · 2025: R$ 4,2 mi.
   - Recebido para a educação: convênios com a União: 2024: R$ 918 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 3,0 mi · 2023: R$ 1,7 mi · 2024: R$ 878 mil · 2025: R$ 2,0 mi.
@@ -175,6 +175,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 21,5 mi · 2022: R$ 26,3 mi · 2023: R$ 32,1 mi · 2024: R$ 32,7 mi · 2025: R$ 35,6 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 72,0% · 2022: 70,4% · 2023: 79,7% · 2024: 70,1% · 2025: 70,0%.
   - Parte da despesa com educação que vai para pessoal: 2021: 69,3% · 2022: 49,2% · 2023: 56,0% · 2024: 49,2% · 2025: 56,1%.
+  - Parte da despesa com educação que paga pessoas: 2021: 74,7% · 2022: 49,6% · 2023: 56,0% · 2024: 49,2% · 2025: 56,1%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,0% · 2023: 17,9% · 2024: 13,2% · 2025: 9,9%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.564 · 2022: R$ 8.590 · 2023: R$ 9.132 · 2024: R$ 11.172 · 2025: R$ 12.931.
 - **Penedo, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -207,7 +208,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Penedo, recursos do EduTrilha ligados a essas alavancas:** Gestão Escolar; Avaliação e Tutor.
 
 ## Penedo: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706703/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706703/plano) (botão de informação de cada alavanca).
 
 1. **Penedo, VAAR: reduzir o abandono:** R$ 1.167 por ano para cada aluno que deixa de abandonar a escola; 12 alunos a alcançar; todos: R$ 14 mil por ano.
 2. **Penedo, VAAR: mais alunos no aprendizado adequado:** R$ 760 por ano para cada aluno que chega ao adequado; 59 alunos a alcançar; todos: R$ 43 mil a R$ 46 mil por ano.
@@ -221,12 +222,12 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Penedo, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 10 (10%). Subiram desde 2023: 6 de 9.
 
 Escolas de Penedo pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Penedo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal de Educacao Basica Vereador Jose da Costa Mangabeira (5º ano matemática, faltam 0,2); Escola Municipal de Educacao Basica Professor Wilton Lisboa Lucena (5º ano matemática, faltam 1,0); Escola Municipal de Educacao Basica Vereador Manoel Soares de Melo (5º ano matemática, faltam 3,4). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706703/plano) mostra as escolas por grupo.
+- **Penedo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal de Educacao Basica Vereador Jose da Costa Mangabeira (5º ano matemática, faltam 0,2); Escola Municipal de Educacao Basica Professor Wilton Lisboa Lucena (5º ano matemática, faltam 1,0); Escola Municipal de Educacao Basica Vereador Manoel Soares de Melo (5º ano matemática, faltam 3,4). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706703/plano) mostra as escolas por grupo.
 - **Penedo, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 6 escolas. Escola Municipal de Educacao Basica Rotary (5º ano matemática); Escola Municipal de Educacao Basica Santa Luzia (9º ano português, faltam 1,1); Escola Municipal de Educacao Basica Professora Maria da Gloria Pimenteira (5º ano matemática, faltam 3,4); Escola Municipal de Educacao Basica Professor Wilton Lisboa Lucena (9º ano matemática, faltam 4,0); Escola Municipal de Educacao Basica Prof Douglas Apratto Tenorio (9º ano português, faltam 4,2); Escola Municipal de Educacao Basica Conego Teotonio Ribeiro (9º ano matemática, faltam 4,3).
 - **Penedo, no caminho** (entre 5 e 25 pontos abaixo do adequado): 7 escolas. Escola Municipal de Educacao Basica Hanna Bertholet (5º ano matemática, faltam 5,6); Escola Municipal de Educacao Basica Conego Teotonio Ribeiro (5º ano matemática, faltam 7,4; 9º ano português, faltam 23,6); Escola Municipal de Educacao Basica Irma Jolenta (5º ano matemática, faltam 10,1; 9º ano português, faltam 18,1); Escola Municipal de Educacao Basica Professor Wilton Lisboa Lucena (9º ano português, faltam 15,9); Escola Municipal de Educacao Basica Professora Maria da Gloria Pimenteira (5º ano português, faltam 16,8); Escola Municipal de Educacao Basica Vereador Jose da Costa Mangabeira (9º ano português, faltam 19,8); Escola Municipal de Educacao Basica Vereador Manoel Soares de Melo (9º ano português, faltam 21,2).
 - **Muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 8 escolas. Escola Municipal de Educacao Basica Barao de Penedo (9º ano português, faltam 30,7; 9º ano matemática, faltam 48,8); Escola Municipal de Educacao Basica Paulo VI (9º ano português, faltam 32,3; 9º ano matemática, faltam 45,3); Escola Municipal de Educacao Basica Hanna Bertholet (9º ano português, faltam 37,6; 9º ano matemática, faltam 42,1); Escola Municipal de Educacao Basica Prof Douglas Apratto Tenorio (9º ano matemática, faltam 39,9); Escola Municipal de Educacao Basica Irma Jolenta (9º ano matemática, faltam 42,6); Escola Municipal de Educacao Basica Vereador Jose da Costa Mangabeira (9º ano matemática, faltam 45,0); Escola Municipal de Educacao Basica Santa Luzia (9º ano matemática, faltam 46,7); Escola Municipal de Educacao Basica Vereador Manoel Soares de Melo (9º ano matemática, faltam 60,1).
 - **Já no adequado** (média no adequado ou acima): 22 escolas. Escola Mun de Edu Basica Sao Joao Batista (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Barao de Penedo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Conego Teotonio Ribeiro (5º ano português); Escola Municipal de Educacao Basica Dom Constantino Luers (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Engenheiro Antonio Candido Toledo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Hanna Bertholet (5º ano português); Escola Municipal de Educacao Basica Irma Jolenta (5º ano português); Escola Municipal de Educacao Basica Isabel Cristina Alves Toledo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Joao Xxiii (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Josef Bergmann (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Manoel Tavares da Silva (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Paulo VI (5º ano português; 5º ano matemática); e mais 10.
-- **Penedo, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706703/plano) mostra as escolas por grupo.
+- **Penedo, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706703/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -331,7 +332,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são União dos Palmares, Marechal Deodoro, São Miguel dos Campos. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Penedo, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Penedo no Observatório EduTrilha?**
-Nas telas de Penedo: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706703), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706703/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706703/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706703/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706703/plano).
+Nas telas de Penedo: [Início](https://edutrilha.com.br/observatorio/municipio/2706703), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706703/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2706703/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706703/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706703/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706703/financiamento).
 
 
 ## Penedo: o que não se sabe

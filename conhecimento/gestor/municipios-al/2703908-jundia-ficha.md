@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Jundiá mais precisa avançar:** aulas com formação adequada, anos iniciais (91º de 102). Lista completa em 'deficiências'.
 
 ## Jundiá: onde ver no Observatório EduTrilha
-- **Telas de Jundiá no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703908), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703908/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703908/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703908/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703908/plano).
+- **Telas de Jundiá no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2703908), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703908/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703908/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703908/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703908/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703908/financiamento).
 
 ## Jundiá: deficiências: onde a rede está atrás
 - **Jundiá, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -66,9 +66,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Jundiá, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 8% · 2021: 10% · 2023: 12% · 2025: 20%.
 - **Jundiá, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Jundiá, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 94,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 91,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 97,2% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - 9º ano: 2019: 87,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 98,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 98,5% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 97,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 94,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 91,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 97,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 103,8% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 9º ano: 2019: 87,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 98,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 98,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 98,5% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 97,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 98,4% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Jundiá: professores por vínculo e taxas de transição
 - **Jundiá, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -166,6 +166,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 5,3 mi · 2022: R$ 6,4 mi · 2023: R$ 7,1 mi · 2024: R$ 8,4 mi · 2025: R$ 9,3 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 74,8% · 2022: 70,1% · 2023: 70,9% · 2024: 71,7% · 2025: 80,3%.
   - Parte da despesa com educação que vai para pessoal: 2022: 54,6% · 2023: 53,5% · 2024: 58,3% · 2025: 62,5%.
+  - Parte da despesa com educação que paga pessoas: 2022: 54,6% · 2023: 53,5% · 2024: 58,3% · 2025: 62,5%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 16,1% · 2023: 17,1% · 2024: 15,2% · 2025: 11,5%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 3.595 · 2022: R$ 8.111 · 2023: R$ 8.007 · 2024: R$ 13.194 · 2025: R$ 18.525.
 - **Jundiá, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -192,11 +193,11 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Jundiá, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
 Escolas de Jundiá pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Jundiá, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. E e F Pedro Suruagy (5º ano português, faltam 1,6). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703908/plano) mostra as escolas por grupo.
+- **Jundiá, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. E e F Pedro Suruagy (5º ano português, faltam 1,6). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703908/plano) mostra as escolas por grupo.
 - **Jundiá, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. E e F Pedro Suruagy (9º ano português, faltam 24,2).
 - **Jundiá, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. E e F Pedro Suruagy (9º ano matemática, faltam 32,9).
 - **Jundiá, já no adequado** (média no adequado ou acima): 1 escola. E e F Pedro Suruagy (5º ano matemática).
-- **Jundiá, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703908/plano) mostra as escolas por grupo.
+- **Jundiá, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703908/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -312,7 +313,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Feliz Deserto, Palestina, Olho d'Água Grande. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Jundiá, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Jundiá no Observatório EduTrilha?**
-Nas telas de Jundiá: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703908), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703908/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703908/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703908/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703908/plano).
+Nas telas de Jundiá: [Início](https://edutrilha.com.br/observatorio/municipio/2703908), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703908/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703908/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703908/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703908/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703908/financiamento).
 
 
 ## Jundiá: o que não se sabe

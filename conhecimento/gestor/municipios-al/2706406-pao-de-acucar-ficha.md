@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Pão de Açúcar mais precisa avançar:** tempo integral nos anos iniciais (96º de 102); aprendizado adequado no 9º ano (83º de 102); Ideb anos finais (82º de 101). Lista completa em 'deficiências'.
 
 ## Pão de Açúcar: onde ver no Observatório EduTrilha
-- **Telas de Pão de Açúcar no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706406), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706406/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706406/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706406/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706406/plano).
+- **Telas de Pão de Açúcar no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2706406), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706406/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2706406/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706406/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706406/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706406/financiamento).
 
 ## Pão de Açúcar: deficiências: onde a rede está atrás
 - **Pão de Açúcar, pré-escola, que é obrigatória:** 88% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -72,9 +72,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Pão de Açúcar, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 3% · 2021: 5% · 2023: 13% · 2025: 12%.
 - **Pão de Açúcar, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Pão de Açúcar, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 97,9% dos alunos, 0 de 14 escolas abaixo de 80% · 2021: 92,1% dos alunos, 0 de 15 escolas abaixo de 80% · 2023: 99,4% dos alunos, 0 de 15 escolas abaixo de 80%.
-  - 9º ano: 2019: 99,0% dos alunos, 0 de 9 escolas abaixo de 80% · 2021: 92,4% dos alunos, 1 de 9 escolas abaixo de 80% · 2023: 100,8% dos alunos, 0 de 7 escolas abaixo de 80%.
-  - ensino médio: 2019: 74,2% dos alunos, 3 de 3 escolas abaixo de 80% · 2021: 59,1% dos alunos, 2 de 3 escolas abaixo de 80% · 2023: 90,5% dos alunos, 1 de 3 escolas abaixo de 80%.
+  - 5º ano: 2019: 97,9% dos alunos, 0 de 14 escolas abaixo de 80% · 2021: 92,1% dos alunos, 0 de 15 escolas abaixo de 80% · 2023: 99,4% dos alunos, 0 de 15 escolas abaixo de 80% · 2025: 102,1% dos alunos, 0 de 12 escolas abaixo de 80%.
+  - 9º ano: 2019: 99,0% dos alunos, 0 de 9 escolas abaixo de 80% · 2021: 92,4% dos alunos, 1 de 9 escolas abaixo de 80% · 2023: 100,8% dos alunos, 0 de 7 escolas abaixo de 80% · 2025: 101,1% dos alunos, 0 de 7 escolas abaixo de 80%.
+  - ensino médio: 2019: 74,2% dos alunos, 3 de 3 escolas abaixo de 80% · 2021: 59,1% dos alunos, 2 de 3 escolas abaixo de 80% · 2023: 90,5% dos alunos, 1 de 3 escolas abaixo de 80% · 2025: 99,6% dos alunos, 0 de 3 escolas abaixo de 80%.
 
 ## Pão de Açúcar: professores por vínculo e taxas de transição
 - **Pão de Açúcar, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -90,11 +90,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Pão de Açúcar: diretor e questionários do Saeb
 - **Pão de Açúcar, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 32% (19 respostas) · 2021: 57% (14 respostas) · 2023: 10% (21 respostas).
-  - Escolas com Conselho Escolar: 2019: 95% (20 respostas) · 2021: 86% (21 respostas) · 2023: 100% (21 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 32% (19 respostas) · 2021: 57% (14 respostas) · 2023: 10% (21 respostas) · 2025: 10% (19 respostas).
+  - Escolas com Conselho Escolar: 2019: 95% (20 respostas) · 2021: 86% (21 respostas) · 2023: 100% (21 respostas) · 2025: 100% (19 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (20 respostas) · 2021: 0% (18 respostas) · 2023: 0% (21 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 57% (44 respostas) · 2021: 50% (44 respostas) · 2023: 64% (44 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 48% (44 respostas) · 2021: 61% (44 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 57% (44 respostas) · 2021: 50% (44 respostas) · 2023: 64% (44 respostas) · 2025: 76% (21 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 48% (44 respostas) · 2021: 61% (44 respostas) · 2025: 41% (22 respostas).
 
 ## Pão de Açúcar: dinheiro da educação: quanto entra e onde vai
 - **Pão de Açúcar, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -129,18 +129,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 343 mil · 2022: R$ 422 mil · 2023: R$ 427 mil · 2024: R$ 554 mil · 2025: R$ 642 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Pão de Açúcar, Fundeb que entrou em 2025:** R$ 58,8 mi (R$ 32,9 mi da cota do município mais R$ 26,0 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Pão de Açúcar, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 38,2 mi · 2023: R$ 39,5 mi · 2024: R$ 92,2 mi · 2025: R$ 51,6 mi.
-  - Receita: cota do ICMS: 2022: R$ 9,9 mi · 2023: R$ 11,3 mi · 2024: R$ 30,0 mi · 2025: R$ 16,1 mi.
-  - Receita: ISS: 2022: R$ 1,4 mi · 2023: R$ 1,9 mi · 2024: R$ 5,3 mi · 2025: R$ 1,8 mi.
-  - Receita: IPTU: 2022: R$ 136 mil · 2023: R$ 18.704 · 2024: R$ 163 mil · 2025: R$ 267 mil.
-  - Receita: cota do IPVA: 2022: R$ 551 mil · 2023: R$ 679 mil · 2024: R$ 1,4 mi · 2025: R$ 827 mil.
-  - Receita: ITBI: 2022: R$ 125 mil · 2023: R$ 170 mil · 2024: R$ 729 mil · 2025: R$ 306 mil.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 1,4 mi · 2023: R$ 1,6 mi · 2024: R$ 3,4 mi · 2025: R$ 1,8 mi.
-  - Receita: ITR: 2022: R$ 8.668 · 2023: R$ 8.080 · 2024: R$ 19.220 · 2025: R$ 11.487.
-  - Receita: cota do IPI-exportação: 2022: R$ 3.635 · 2023: R$ 5.213 · 2024: R$ 29.406 · 2025: R$ 18.975.
-  - Recebido para a educação: Fundeb: 2023: R$ 38,7 mi · 2024: R$ 96,6 mi · 2025: R$ 58,8 mi.
-  - Recebido para a educação: salário-educação: 2023: R$ 598 mil · 2024: R$ 4,9 mi · 2025: R$ 2,8 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2023: R$ 1,3 mi · 2024: R$ 5,2 mi · 2025: R$ 2,2 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 29,3 mi · 2022: R$ 38,2 mi · 2023: R$ 39,5 mi · 2024: R$ 92,2 mi · 2025: R$ 51,6 mi.
+  - Receita: cota do ICMS: 2021: R$ 7,1 mi · 2022: R$ 9,9 mi · 2023: R$ 11,3 mi · 2024: R$ 30,0 mi · 2025: R$ 16,1 mi.
+  - Receita: ISS: 2021: R$ 1,3 mi · 2022: R$ 1,4 mi · 2023: R$ 1,9 mi · 2024: R$ 5,3 mi · 2025: R$ 1,8 mi.
+  - Receita: IPTU: 2021: R$ 122 mil · 2022: R$ 136 mil · 2023: R$ 18.704 · 2024: R$ 163 mil · 2025: R$ 267 mil.
+  - Receita: cota do IPVA: 2021: R$ 432 mil · 2022: R$ 551 mil · 2023: R$ 679 mil · 2024: R$ 1,4 mi · 2025: R$ 827 mil.
+  - Receita: ITBI: 2021: R$ 175 mil · 2022: R$ 125 mil · 2023: R$ 170 mil · 2024: R$ 729 mil · 2025: R$ 306 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 822 mil · 2022: R$ 1,4 mi · 2023: R$ 1,6 mi · 2024: R$ 3,4 mi · 2025: R$ 1,8 mi.
+  - Receita: ITR: 2021: R$ 8.567 · 2022: R$ 8.668 · 2023: R$ 8.080 · 2024: R$ 19.220 · 2025: R$ 11.487.
+  - Receita: cota do IPI-exportação: 2021: R$ 3.284 · 2022: R$ 3.635 · 2023: R$ 5.213 · 2024: R$ 29.406 · 2025: R$ 18.975.
+  - Recebido para a educação: Fundeb: 2021: R$ 30,4 mi · 2023: R$ 38,7 mi · 2024: R$ 96,6 mi · 2025: R$ 58,8 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 420 mil · 2023: R$ 598 mil · 2024: R$ 4,9 mi · 2025: R$ 2,8 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 2.285 · 2023: R$ 1,3 mi · 2024: R$ 5,2 mi · 2025: R$ 2,2 mi.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2023: R$ 23,0 mi.
   - Recebido para a educação: verba do Estado: 2023: R$ 930 mil · 2024: R$ 2,1 mi · 2025: R$ 872 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2023: R$ 2,4 mi · 2024: R$ 3,8 mi · 2025: R$ 2,4 mi.
@@ -173,6 +173,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 10,1 mi · 2022: R$ 16,1 mi · 2023: R$ 17,1 mi · 2024: R$ 16,7 mi · 2025: R$ 21,1 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,0% · 2022: 85,5% · 2023: 93,7% · 2024: 83,1% · 2025: 75,3%.
   - Parte da despesa com educação que vai para pessoal: 2021: 13,7% · 2022: 73,7% · 2023: 61,8% · 2024: 66,1% · 2025: 59,7%.
+  - Parte da despesa com educação que paga pessoas: 2021: 13,7% · 2022: 73,7% · 2023: 61,8% · 2024: 66,1% · 2025: 59,7%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 2,7% · 2023: 10,0% · 2024: 6,9% · 2025: 8,3%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.012 · 2022: R$ 8.743 · 2023: R$ 10.792 · 2024: R$ 11.398 · 2025: R$ 14.111.
 - **Pão de Açúcar, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -203,7 +204,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Pão de Açúcar, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Pão de Açúcar: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706406/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706406/plano) (botão de informação de cada alavanca).
 
 1. **Pão de Açúcar, VAAR: mais alunos no aprendizado adequado:** R$ 569 por ano para cada aluno que chega ao adequado; 35 alunos a alcançar; todos: R$ 19 mil a R$ 21 mil por ano.
 2. **Pão de Açúcar, VAAR: informar a situação final de cada aluno no Censo:** R$ 551 por ano para cada aluno com a situação final informada; 21 alunos a alcançar; todos: R$ 11 mil a R$ 12 mil por ano.
@@ -214,12 +215,12 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Pão de Açúcar, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 7 (0%). Subiram desde 2023: 3 de 7.
 
 Escolas de Pão de Açúcar pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Pão de Açúcar, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 4 escolas. Unidade Municipal de Ensino Sitio Joao Leite (5º ano português, faltam 2,2); Unidade Municipal de Ensino Monsenhor Lyra (5º ano português, faltam 2,5); Unidade Municipal de Ensino Cap Manoel Rego (5º ano português, faltam 2,6); Unidade Municipal de Ensino Ana Tereza de Jesus (5º ano português, faltam 3,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706406/plano) mostra as escolas por grupo.
+- **Pão de Açúcar, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 4 escolas. Unidade Municipal de Ensino Sitio Joao Leite (5º ano português, faltam 2,2); Unidade Municipal de Ensino Monsenhor Lyra (5º ano português, faltam 2,5); Unidade Municipal de Ensino Cap Manoel Rego (5º ano português, faltam 2,6); Unidade Municipal de Ensino Ana Tereza de Jesus (5º ano português, faltam 3,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706406/plano) mostra as escolas por grupo.
 - **Pão de Açúcar, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Unidade Municipal de Ensino Jose Tavares de Castro (9º ano matemática, faltam 2,5).
 - **Pão de Açúcar, no caminho** (entre 5 e 25 pontos abaixo do adequado): 9 escolas. Unidade Municipal Ver Antonio Machado Guimaraes (5º ano matemática, faltam 5,2); Unidade Municipal de Ensino Ana Tereza de Jesus (5º ano matemática, faltam 5,6); Unidade Municipal de Ensino Sao Miguel (5º ano matemática, faltam 6,5; 5º ano português, faltam 17,8); Unidade Municipal de Ensino Cap Manoel Rego (5º ano matemática, faltam 7,3); Unidade Municipal de Ensino Monsenhor Lyra (5º ano matemática, faltam 7,3); Unidade Municipal de Ensino Sitio Joao Leite (5º ano matemática, faltam 8,6); Unidade Municipal de Ensino Senador Rui Palmeira (5º ano matemática, faltam 10,6); Unidade Municipal de Ensino Jose Goncalves de Andrade (5º ano matemática, faltam 22,0); Unidade Municipal de Ensino Jose Tavares de Castro (9º ano português, faltam 23,4).
 - **Pão de Açúcar, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 6 escolas. Unidade Municipal de Ensino Jose Goncalves de Andrade (9º ano português, faltam 32,3; 9º ano matemática, faltam 64,9); Unidade Municipal de Ensino Ministro Augusto de Freitas Machado (9º ano português, faltam 33,7; 9º ano matemática, faltam 47,1); Unidade Municipal de Ensino Sitio Joao Leite (9º ano português, faltam 33,8; 9º ano matemática, faltam 64,3); Unidade Municipal de Ensino Professora Maria Tavares Pinto (9º ano português, faltam 43,2; 9º ano matemática, faltam 59,9); Unidade Municipal de Ensino Pedro Soares dos Prazeres (9º ano português, faltam 47,8; 9º ano matemática, faltam 58,6); Unidade Municipal de Ensino Campo Novo (9º ano matemática, faltam 72,7; 9º ano português, faltam 73,1).
 - **Pão de Açúcar, já no adequado** (média no adequado ou acima): 7 escolas. Unidade Municipal de Ensino Joaquim Fonseca (5º ano português; 5º ano matemática); Unidade Municipal de Ensino Jose Goncalves de Andrade (5º ano português); Unidade Municipal de Ensino Lindauro Costa (5º ano português; 5º ano matemática); Unidade Municipal de Ensino Pedro Soares dos Prazeres (5º ano português; 5º ano matemática); Unidade Municipal de Ensino Ronalco dos Anjos (5º ano português; 5º ano matemática); Unidade Municipal de Ensino Senador Rui Palmeira (5º ano português); Unidade Municipal Ver Antonio Machado Guimaraes (5º ano português).
-- **Pão de Açúcar, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706406/plano) mostra as escolas por grupo.
+- **Pão de Açúcar, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706406/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -334,7 +335,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Matriz de Camaragibe, Junqueiro, Igaci. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Pão de Açúcar, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Pão de Açúcar no Observatório EduTrilha?**
-Nas telas de Pão de Açúcar: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706406), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706406/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706406/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706406/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706406/plano).
+Nas telas de Pão de Açúcar: [Início](https://edutrilha.com.br/observatorio/municipio/2706406), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706406/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2706406/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706406/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706406/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706406/financiamento).
 
 
 ## Pão de Açúcar: o que não se sabe

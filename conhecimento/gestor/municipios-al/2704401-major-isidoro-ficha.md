@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Major Isidoro mais precisa avançar:** mudança do Ideb anos iniciais, 2019 a 2025 (78º de 101). Lista completa em 'deficiências'.
 
 ## Major Isidoro: onde ver no Observatório EduTrilha
-- **Telas de Major Isidoro no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2704401), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704401/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704401/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704401/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704401/plano).
+- **Telas de Major Isidoro no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2704401), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704401/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2704401/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704401/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704401/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704401/financiamento).
 
 ## Major Isidoro: deficiências: onde a rede está atrás
 - **Major Isidoro, pré-escola, que é obrigatória:** 88% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -70,9 +70,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Major Isidoro, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 13% · 2021: 11% · 2023: 13% · 2025: 14%.
 - **Major Isidoro, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Major Isidoro, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 97,3% dos alunos, 0 de 10 escolas abaixo de 80% · 2021: 95,7% dos alunos, 0 de 9 escolas abaixo de 80% · 2023: 96,4% dos alunos, 0 de 9 escolas abaixo de 80%.
-  - 9º ano: 2019: 81,0% dos alunos, 1 de 5 escolas abaixo de 80% · 2021: 96,2% dos alunos, 0 de 6 escolas abaixo de 80% · 2023: 98,5% dos alunos, 0 de 5 escolas abaixo de 80%.
-  - ensino médio: 2019: 98,1% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 98,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - 5º ano: 2019: 97,3% dos alunos, 0 de 10 escolas abaixo de 80% · 2021: 95,7% dos alunos, 0 de 9 escolas abaixo de 80% · 2023: 96,4% dos alunos, 0 de 9 escolas abaixo de 80% · 2025: 89,9% dos alunos, 1 de 8 escolas abaixo de 80%.
+  - 9º ano: 2019: 81,0% dos alunos, 1 de 5 escolas abaixo de 80% · 2021: 96,2% dos alunos, 0 de 6 escolas abaixo de 80% · 2023: 98,5% dos alunos, 0 de 5 escolas abaixo de 80% · 2025: 91,3% dos alunos, 0 de 5 escolas abaixo de 80%.
+  - ensino médio: 2019: 98,1% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 98,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 99,3% dos alunos, 0 de 3 escolas abaixo de 80%.
 
 ## Major Isidoro: professores por vínculo e taxas de transição
 - **Major Isidoro, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -88,11 +88,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Major Isidoro: diretor e questionários do Saeb
 - **Major Isidoro, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 42% (12 respostas) · 2021: 57% (7 respostas) · 2023: 0% (13 respostas).
-  - Escolas com Conselho Escolar: 2019: 83% (12 respostas) · 2021: 100% (10 respostas) · 2023: 100% (13 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 42% (12 respostas) · 2021: 57% (7 respostas) · 2023: 0% (13 respostas) · 2025: 25% (12 respostas).
+  - Escolas com Conselho Escolar: 2019: 83% (12 respostas) · 2021: 100% (10 respostas) · 2023: 100% (13 respostas) · 2025: 100% (12 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (12 respostas) · 2021: 0% (11 respostas) · 2023: 0% (13 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 43% (30 respostas) · 2021: 55% (29 respostas) · 2023: 78% (32 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 41% (29 respostas) · 2021: 48% (29 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 43% (30 respostas) · 2021: 55% (29 respostas) · 2023: 78% (32 respostas) · 2025: 90% (10 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 41% (29 respostas) · 2021: 48% (29 respostas) · 2025: 9% (11 respostas).
 
 ## Major Isidoro: dinheiro da educação: quanto entra e onde vai
 - **Major Isidoro, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -127,18 +127,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 362 mil · 2022: R$ 371 mil · 2023: R$ 351 mil · 2024: R$ 310 mil · 2025: R$ 353 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Major Isidoro, Fundeb que entrou em 2025:** R$ 61,0 mi (R$ 33,9 mi da cota do município mais R$ 27,1 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Major Isidoro, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 32,8 mi · 2023: R$ 33,9 mi · 2024: R$ 38,0 mi · 2025: R$ 40,5 mi.
-  - Receita: cota do ICMS: 2022: R$ 8,7 mi · 2023: R$ 8,9 mi · 2024: R$ 13,7 mi · 2025: R$ 17,3 mi.
-  - Receita: ISS: 2022: R$ 700 mil · 2023: R$ 1,8 mi · 2024: R$ 3,1 mi · 2025: R$ 3,8 mi.
-  - Receita: IPTU: 2022: R$ 31.409 · 2023: R$ 19.858 · 2024: R$ 28.419 · 2025: R$ 12.686.
-  - Receita: cota do IPVA: 2022: R$ 775 mil · 2023: R$ 823 mil · 2024: R$ 913 mil · 2025: R$ 1,0 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 26,0 mi · 2022: R$ 32,8 mi · 2023: R$ 33,9 mi · 2024: R$ 38,0 mi · 2025: R$ 40,5 mi.
+  - Receita: cota do ICMS: 2021: R$ 8,6 mi · 2022: R$ 8,7 mi · 2023: R$ 8,9 mi · 2024: R$ 13,7 mi · 2025: R$ 17,3 mi.
+  - Receita: ISS: 2021: R$ 464 mil · 2022: R$ 700 mil · 2023: R$ 1,8 mi · 2024: R$ 3,1 mi · 2025: R$ 3,8 mi.
+  - Receita: IPTU: 2021: R$ 39.296 · 2022: R$ 31.409 · 2023: R$ 19.858 · 2024: R$ 28.419 · 2025: R$ 12.686.
+  - Receita: cota do IPVA: 2021: R$ 658 mil · 2022: R$ 775 mil · 2023: R$ 823 mil · 2024: R$ 913 mil · 2025: R$ 1,0 mi.
   - Receita: ITBI: 2023: R$ 14.926 · 2024: R$ 14.178 · 2025: R$ 172 mil.
-  - Receita: imposto de renda retido pela prefeitura: 2025: R$ 1,5 mi.
-  - Receita: ITR: 2022: R$ 10.084 · 2023: R$ 11.152 · 2024: R$ 908 mil · 2025: R$ 14.854.
-  - Receita: cota do IPI-exportação: 2022: R$ 415 mil · 2023: R$ 4.085 · 2024: R$ 407 mil · 2025: R$ 19.984.
-  - Recebido para a educação: Fundeb: 2022: R$ 50,8 mi · 2023: R$ 42,5 mi · 2024: R$ 45,8 mi · 2025: R$ 61,0 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 524 mil · 2023: R$ 542 mil · 2024: R$ 2,2 mi · 2025: R$ 2,5 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 379 mil · 2023: R$ 1,2 mi · 2024: R$ 1,9 mi · 2025: R$ 1,2 mi.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 3,0 mi · 2025: R$ 1,5 mi.
+  - Receita: ITR: 2021: R$ 9.091 · 2022: R$ 10.084 · 2023: R$ 11.152 · 2024: R$ 908 mil · 2025: R$ 14.854.
+  - Receita: cota do IPI-exportação: 2021: R$ 3.370 · 2022: R$ 415 mil · 2023: R$ 4.085 · 2024: R$ 407 mil · 2025: R$ 19.984.
+  - Recebido para a educação: Fundeb: 2021: R$ 25,6 mi · 2022: R$ 50,8 mi · 2023: R$ 42,5 mi · 2024: R$ 45,8 mi · 2025: R$ 61,0 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 140 mil · 2022: R$ 524 mil · 2023: R$ 542 mil · 2024: R$ 2,2 mi · 2025: R$ 2,5 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 623 mil · 2022: R$ 379 mil · 2023: R$ 1,2 mi · 2024: R$ 1,9 mi · 2025: R$ 1,2 mi.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2024: R$ 5,0 mi.
   - Recebido para a educação: verba do Estado: 2023: R$ 858 mil · 2024: R$ 640 mil · 2025: R$ 615 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 1,7 mi · 2023: R$ 3,7 mi · 2024: R$ 2,6 mi · 2025: R$ 3,2 mi.
@@ -172,6 +172,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 9,8 mi · 2022: R$ 14,6 mi · 2023: R$ 12,8 mi · 2024: R$ 15,8 mi · 2025: R$ 18,3 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 72,2% · 2022: 70,0% · 2023: 81,4% · 2024: 70,9% · 2025: 70,3%.
   - Parte da despesa com educação que vai para pessoal: 2021: 0,0% · 2022: 0,0% · 2023: 0,0% · 2024: 56,5% · 2025: 63,1%.
+  - Parte da despesa com educação que paga pessoas: 2021: 0,0% · 2022: 0,0% · 2023: 0,0% · 2024: 56,5% · 2025: 63,1%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 14,5% · 2023: 5,1% · 2024: 5,8% · 2025: 9,3%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.566 · 2022: R$ 9.161 · 2023: R$ 10.787 · 2024: R$ 15.142 · 2025: R$ 17.572.
 - **Major Isidoro, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -197,7 +198,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Major Isidoro, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Major Isidoro: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704401/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704401/plano) (botão de informação de cada alavanca).
 
 1. **Major Isidoro, VAAR: mais alunos no aprendizado adequado:** R$ 823 por ano para cada aluno que chega ao adequado; 21 alunos a alcançar; todos: R$ 17 mil a R$ 18 mil por ano.
 2. **Major Isidoro, VAAR: informar a situação final de cada aluno no Censo:** R$ 695 por ano para cada aluno com a situação final informada; 25 alunos a alcançar; todos: R$ 17 mil a R$ 18 mil por ano.
@@ -208,12 +209,12 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Major Isidoro, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 5 (0%). Subiram desde 2023: 4 de 5.
 
 Escolas de Major Isidoro pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Major Isidoro, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal Jose Ferreira de Brito (5º ano matemática, faltam 1,3); Escola Municipal Rita Ferreira de Souza (5º ano português, faltam 3,3); Escola Municipal Vereador Ederlindo Rodrigues Tenorio (5º ano matemática, faltam 4,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704401/plano) mostra as escolas por grupo.
+- **Major Isidoro, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 3 escolas. Escola Municipal Jose Ferreira de Brito (5º ano matemática, faltam 1,3); Escola Municipal Rita Ferreira de Souza (5º ano português, faltam 3,3); Escola Municipal Vereador Ederlindo Rodrigues Tenorio (5º ano matemática, faltam 4,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704401/plano) mostra as escolas por grupo.
 - **Major Isidoro, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal Rita Ferreira de Souza (9º ano português, faltam 1,8).
 - **Major Isidoro, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal Paulo Leite Moraes (5º ano matemática, faltam 5,9); Centro Educacional Municipal Arnaldo Alves da Rocha (9º ano português, faltam 16,9); Escola Municipal Jose Lopes Sobrinho (9º ano português, faltam 24,8).
 - **Major Isidoro, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 5 escolas. Escola Municipal Silvio Amaral (9º ano português, faltam 32,9; 9º ano matemática, faltam 62,8); Escola Municipal Vereador Ederlindo Rodrigues Tenorio (9º ano português, faltam 35,7; 9º ano matemática, faltam 58,2); Escola Municipal Rita Ferreira de Souza (9º ano matemática, faltam 38,0); Centro Educacional Municipal Arnaldo Alves da Rocha (9º ano matemática, faltam 39,5); Escola Municipal Jose Lopes Sobrinho (9º ano matemática, faltam 45,8).
 - **Major Isidoro, já no adequado** (média no adequado ou acima): 7 escolas. Escola Municipal Jose Ferreira de Brito (5º ano português); Escola Municipal Jose Lopes Sobrinho (5º ano português; 5º ano matemática); Escola Municipal Luiz Gonzaga Alapenha do Amaral (5º ano português; 5º ano matemática); Escola Municipal Manoel Leao de Oliveira (5º ano português; 5º ano matemática); Escola Municipal Paulo Leite Moraes (5º ano português); Escola Municipal Rita Ferreira de Souza (5º ano matemática); Escola Municipal Vereador Ederlindo Rodrigues Tenorio (5º ano português).
-- **Major Isidoro, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704401/plano) mostra as escolas por grupo.
+- **Major Isidoro, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704401/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -317,7 +318,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Joaquim Gomes, Lagoa da Canoa, Água Branca. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Major Isidoro, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Major Isidoro no Observatório EduTrilha?**
-Nas telas de Major Isidoro: [Resultados](https://edutrilha.com.br/observatorio/municipio/2704401), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704401/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704401/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704401/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704401/plano).
+Nas telas de Major Isidoro: [Início](https://edutrilha.com.br/observatorio/municipio/2704401), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704401/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2704401/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704401/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704401/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704401/financiamento).
 
 
 ## Major Isidoro: o que não se sabe

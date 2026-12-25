@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde São Miguel dos Milagres mais precisa avançar:** mudança do Ideb anos finais, 2019 a 2025 (100º de 100); Ideb anos iniciais (99º de 102); tempo integral nos anos iniciais (98º de 102). Lista completa em 'deficiências'.
 
 ## São Miguel dos Milagres: onde ver no Observatório EduTrilha
-- **Telas de São Miguel dos Milagres no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708709), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708709/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708709/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708709/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708709/plano).
+- **Telas de São Miguel dos Milagres no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2708709), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708709/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2708709/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708709/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708709/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708709/financiamento).
 
 ## São Miguel dos Milagres: deficiências: onde a rede está atrás
 - **São Miguel dos Milagres, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -70,9 +70,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **São Miguel dos Milagres, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 6% · 2021: 9% · 2023: 8% · 2025: 3%.
 - **São Miguel dos Milagres, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **São Miguel dos Milagres, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 86,4% dos alunos, 1 de 5 escolas abaixo de 80% · 2021: 90,4% dos alunos, 2 de 5 escolas abaixo de 80% · 2023: 99,2% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - 9º ano: 2019: 100,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 90,3% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 96,1% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - ensino médio: 2019: 102,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 98,9% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 86,4% dos alunos, 1 de 5 escolas abaixo de 80% · 2021: 90,4% dos alunos, 2 de 5 escolas abaixo de 80% · 2023: 99,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 96,2% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - 9º ano: 2019: 100,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 90,3% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 96,1% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 98,0% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - ensino médio: 2019: 102,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 98,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 99,1% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## São Miguel dos Milagres: professores por vínculo e taxas de transição
 - **São Miguel dos Milagres, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -88,11 +88,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## São Miguel dos Milagres: diretor e questionários do Saeb
 - **São Miguel dos Milagres, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 17% (6 respostas) · 2021: 67% (6 respostas) · 2023: 33% (3 respostas).
-  - Escolas com Conselho Escolar: 2019: 83% (6 respostas) · 2021: 100% (7 respostas) · 2023: 100% (3 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 17% (6 respostas) · 2021: 67% (6 respostas) · 2023: 33% (3 respostas) · 2025: 20% (5 respostas).
+  - Escolas com Conselho Escolar: 2019: 83% (6 respostas) · 2021: 100% (7 respostas) · 2023: 100% (3 respostas) · 2025: 100% (5 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 17% (6 respostas) · 2021: 0% (7 respostas) · 2023: 0% (3 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 36% (14 respostas) · 2021: 47% (15 respostas) · 2023: 90% (10 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 14% (14 respostas) · 2021: 27% (15 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 36% (14 respostas) · 2021: 47% (15 respostas) · 2023: 90% (10 respostas) · 2025: 100% (6 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 14% (14 respostas) · 2021: 27% (15 respostas) · 2025: 50% (6 respostas).
 
 ## São Miguel dos Milagres: dinheiro da educação: quanto entra e onde vai
 - **São Miguel dos Milagres, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -127,18 +127,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 4.560. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **São Miguel dos Milagres, Fundeb que entrou em 2025:** R$ 26,3 mi (R$ 15,1 mi da cota do município mais R$ 11,1 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **São Miguel dos Milagres, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,8 mi · 2024: R$ 19,7 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 4,1 mi · 2023: R$ 5,9 mi · 2024: R$ 6,6 mi · 2025: R$ 7,2 mi.
-  - Receita: ISS: 2022: R$ 2,6 mi · 2023: R$ 3,0 mi · 2024: R$ 4,3 mi · 2025: R$ 5,5 mi.
-  - Receita: IPTU: 2022: R$ 659 mil · 2023: R$ 665 mil · 2024: R$ 677 mil · 2025: R$ 906 mil.
-  - Receita: cota do IPVA: 2022: R$ 438 mil · 2023: R$ 542 mil · 2024: R$ 654 mil · 2025: R$ 737 mil.
-  - Receita: ITBI: 2025: R$ 2,7 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 12,4 mi · 2022: R$ 16,4 mi · 2023: R$ 16,8 mi · 2024: R$ 19,7 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 3,0 mi · 2022: R$ 4,1 mi · 2023: R$ 5,9 mi · 2024: R$ 6,6 mi · 2025: R$ 7,2 mi.
+  - Receita: ISS: 2021: R$ 1,7 mi · 2022: R$ 2,6 mi · 2023: R$ 3,0 mi · 2024: R$ 4,3 mi · 2025: R$ 5,5 mi.
+  - Receita: IPTU: 2021: R$ 462 mil · 2022: R$ 659 mil · 2023: R$ 665 mil · 2024: R$ 677 mil · 2025: R$ 906 mil.
+  - Receita: cota do IPVA: 2021: R$ 625 mil · 2022: R$ 438 mil · 2023: R$ 542 mil · 2024: R$ 654 mil · 2025: R$ 737 mil.
+  - Receita: ITBI: 2021: R$ 580 mil · 2025: R$ 2,7 mi.
   - Receita: imposto de renda retido pela prefeitura: 2022: R$ 108 mil · 2023: R$ 526 mil · 2024: R$ 842 mil · 2025: R$ 1,4 mi.
-  - Receita: ITR: 2022: R$ 33.243 · 2023: R$ 160 mil · 2024: R$ 24.455 · 2025: R$ 43.996.
-  - Receita: cota do IPI-exportação: 2022: R$ 5.844 · 2023: R$ 181 mil · 2024: R$ 6.118 · 2025: R$ 8.345.
-  - Recebido para a educação: Fundeb: 2022: R$ 17,9 mi · 2023: R$ 18,9 mi · 2024: R$ 23,2 mi · 2025: R$ 26,3 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 249 mil · 2023: R$ 298 mil · 2024: R$ 1,1 mi · 2025: R$ 1,4 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 456 mil · 2023: R$ 512 mil · 2024: R$ 971 mil · 2025: R$ 913 mil.
+  - Receita: ITR: 2021: R$ 183 mil · 2022: R$ 33.243 · 2023: R$ 160 mil · 2024: R$ 24.455 · 2025: R$ 43.996.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.286 · 2022: R$ 5.844 · 2023: R$ 181 mil · 2024: R$ 6.118 · 2025: R$ 8.345.
+  - Recebido para a educação: Fundeb: 2021: R$ 10,0 mi · 2022: R$ 17,9 mi · 2023: R$ 18,9 mi · 2024: R$ 23,2 mi · 2025: R$ 26,3 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 230 mil · 2022: R$ 249 mil · 2023: R$ 298 mil · 2024: R$ 1,1 mi · 2025: R$ 1,4 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 459 mil · 2022: R$ 456 mil · 2023: R$ 512 mil · 2024: R$ 971 mil · 2025: R$ 913 mil.
   - Recebido para a educação: verba do Estado: 2023: R$ 345 mil · 2024: R$ 373 mil · 2025: R$ 333 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 354 mil · 2023: R$ 327 mil · 2024: R$ 300 mil · 2025: R$ 136 mil.
 - **São Miguel dos Milagres, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
@@ -168,6 +168,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 2,6 mi · 2022: R$ 6,7 mi · 2023: R$ 7,3 mi · 2024: R$ 10,0 mi · 2025: R$ 10,6 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 67,7% · 2022: 76,1% · 2023: 79,4% · 2024: 79,8% · 2025: 84,0%.
   - Parte da despesa com educação que vai para pessoal: 2021: 70,3% · 2022: 0,0% · 2023: 0,0% · 2024: 61,5% · 2025: 62,6%.
+  - Parte da despesa com educação que paga pessoas: 2021: 70,3% · 2022: 0,0% · 2023: 0,0% · 2024: 61,5% · 2025: 62,6%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 5,2% · 2023: 2,9% · 2024: 17,3% · 2025: 16,8%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.316 · 2022: R$ 7.102 · 2023: R$ 8.294 · 2024: R$ 12.830 · 2025: R$ 15.480.
 - **São Miguel dos Milagres, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -193,7 +194,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **São Miguel dos Milagres, recursos do EduTrilha ligados a essas alavancas:** Gestão Escolar; Avaliação e Tutor.
 
 ## São Miguel dos Milagres: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708709/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708709/plano) (botão de informação de cada alavanca).
 
 1. **São Miguel dos Milagres, VAAR: informar a situação final de cada aluno no Censo:** R$ 564 por ano para cada aluno com a situação final informada; 19 alunos a alcançar; todos: R$ 10 mil a R$ 11 mil por ano.
 
@@ -202,11 +203,11 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **São Miguel dos Milagres, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 3 (0%). Subiram desde 2023: 1 de 3.
 
 Escolas de São Miguel dos Milagres pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **São Miguel dos Milagres, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Unidade Escolar Prof Divaldo Suruagy (5º ano português, faltam 1,6). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708709/plano) mostra as escolas por grupo.
+- **São Miguel dos Milagres, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Unidade Escolar Prof Divaldo Suruagy (5º ano português, faltam 1,6). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708709/plano) mostra as escolas por grupo.
 - **São Miguel dos Milagres, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Unidade Escolar Prof Divaldo Suruagy (5º ano matemática, faltam 9,6); Escola Municipal Luiz Vercosa de Albuquerque (5º ano português, faltam 10,6); Grupo Escolar Jaime de Altavila (5º ano matemática, faltam 18,2).
 - **São Miguel dos Milagres, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Unidade Escolar Prof Divaldo Suruagy (9º ano português, faltam 32,9; 9º ano matemática, faltam 68,9); Escola Municipal Luiz Vercosa de Albuquerque (5º ano matemática, faltam 35,6; 9º ano português, faltam 43,1; 9º ano matemática, faltam 71,7); Escola Municipal Afranio Salgado Lages (9º ano português, faltam 42,9; 9º ano matemática, faltam 71,7).
 - **São Miguel dos Milagres, já no adequado** (média no adequado ou acima): 1 escola. Grupo Escolar Jaime de Altavila (5º ano português).
-- **São Miguel dos Milagres, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708709/plano) mostra as escolas por grupo.
+- **São Miguel dos Milagres, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708709/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -321,7 +322,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho d'Água do Casado, Campo Grande, Carneiros. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de São Miguel dos Milagres, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de São Miguel dos Milagres no Observatório EduTrilha?**
-Nas telas de São Miguel dos Milagres: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708709), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708709/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708709/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708709/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708709/plano).
+Nas telas de São Miguel dos Milagres: [Início](https://edutrilha.com.br/observatorio/municipio/2708709), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708709/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2708709/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708709/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708709/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708709/financiamento).
 
 
 ## São Miguel dos Milagres: o que não se sabe

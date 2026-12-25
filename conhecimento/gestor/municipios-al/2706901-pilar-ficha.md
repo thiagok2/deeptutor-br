@@ -7,7 +7,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Pilar se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); aulas com formação adequada, anos iniciais, 95% (6º de 102); aulas com formação adequada, anos finais, 75% (7º de 102); mudança do Ideb anos finais, 2019 a 2025, +1,3 (15º de 100).
 
 ## Pilar: onde ver no Observatório EduTrilha
-- **Telas de Pilar no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706901), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706901/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706901/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706901/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706901/plano).
+- **Telas de Pilar no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2706901), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706901/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2706901/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706901/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706901/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706901/financiamento).
 
 ## Pilar: deficiências: onde a rede está atrás
 - **Pilar, pré-escola, que é obrigatória:** 90% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -67,9 +67,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Pilar, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 6% · 2021: 9% · 2023: 10% · 2025: 24%.
 - **Pilar, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Pilar, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 94,7% dos alunos, 0 de 8 escolas abaixo de 80% · 2021: 95,7% dos alunos, 0 de 8 escolas abaixo de 80% · 2023: 99,2% dos alunos, 0 de 8 escolas abaixo de 80%.
-  - 9º ano: 2019: 94,0% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 84,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 96,4% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - ensino médio: 2019: 98,3% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 78,6% dos alunos, 2 de 3 escolas abaixo de 80% · 2023: 101,1% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - 5º ano: 2019: 94,7% dos alunos, 0 de 8 escolas abaixo de 80% · 2021: 95,7% dos alunos, 0 de 8 escolas abaixo de 80% · 2023: 99,2% dos alunos, 0 de 8 escolas abaixo de 80% · 2025: 99,3% dos alunos, 0 de 8 escolas abaixo de 80%.
+  - 9º ano: 2019: 94,0% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 84,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 96,4% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 96,7% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - ensino médio: 2019: 98,3% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 78,6% dos alunos, 2 de 3 escolas abaixo de 80% · 2023: 101,1% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 100,9% dos alunos, 0 de 3 escolas abaixo de 80%.
 
 ## Pilar: professores por vínculo e taxas de transição
 - **Pilar, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -85,11 +85,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Pilar: diretor e questionários do Saeb
 - **Pilar, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 27% (11 respostas) · 2021: 27% (11 respostas) · 2023: 54% (13 respostas).
-  - Escolas com Conselho Escolar: 2019: 85% (13 respostas) · 2021: 100% (12 respostas) · 2023: 100% (13 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 27% (11 respostas) · 2021: 27% (11 respostas) · 2023: 54% (13 respostas) · 2025: 9% (11 respostas).
+  - Escolas com Conselho Escolar: 2019: 85% (13 respostas) · 2021: 100% (12 respostas) · 2023: 100% (13 respostas) · 2025: 100% (11 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 23% (13 respostas) · 2021: 0% (11 respostas) · 2023: 0% (13 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 77% (26 respostas) · 2021: 58% (24 respostas) · 2023: 73% (33 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 42% (26 respostas) · 2021: 52% (25 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 77% (26 respostas) · 2021: 58% (24 respostas) · 2023: 73% (33 respostas) · 2025: 84% (19 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 42% (26 respostas) · 2021: 52% (25 respostas) · 2025: 65% (20 respostas).
 
 ## Pilar: dinheiro da educação: quanto entra e onde vai
 - **Pilar, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -126,18 +126,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 489 mil · 2022: R$ 384 mil · 2023: R$ 355 mil · 2024: R$ 387 mil · 2025: R$ 552 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Pilar, Fundeb que entrou em 2025:** R$ 102,1 mi (R$ 57,1 mi da cota do município mais R$ 44,9 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Pilar, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 43,7 mi · 2023: R$ 45,1 mi · 2024: R$ 52,7 mi · 2025: R$ 58,9 mi.
-  - Receita: cota do ICMS: 2022: R$ 110,2 mi · 2023: R$ 84,2 mi · 2024: R$ 89,8 mi · 2025: R$ 65,5 mi.
-  - Receita: ISS: 2023: R$ 13,4 mi · 2024: R$ 17,3 mi · 2025: R$ 13,7 mi.
-  - Receita: IPTU: 2022: R$ 27.303 · 2023: R$ 576 mil · 2024: R$ 387 mil · 2025: R$ 405 mil.
-  - Receita: cota do IPVA: 2022: R$ 1,8 mi · 2023: R$ 2,2 mi · 2024: R$ 2,4 mi · 2025: R$ 2,8 mi.
-  - Receita: ITBI: 2023: R$ 1,5 mi · 2024: R$ 1,0 mi · 2025: R$ 1,4 mi.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 2,5 mi · 2023: R$ 5,2 mi · 2024: R$ 3,0 mi · 2025: R$ 9,2 mi.
-  - Receita: ITR: 2022: R$ 28.803 · 2023: R$ 42.906 · 2024: R$ 41.522 · 2025: R$ 35.558.
-  - Receita: cota do IPI-exportação: 2022: R$ 40.312 · 2023: R$ 38.852 · 2024: R$ 88.963 · 2025: R$ 78.672.
-  - Recebido para a educação: Fundeb: 2022: R$ 85,5 mi · 2023: R$ 96,3 mi · 2024: R$ 118,3 mi · 2025: R$ 101,3 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 732 mil · 2023: R$ 967 mil · 2024: R$ 4,1 mi · 2025: R$ 5,1 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 876 mil · 2023: R$ 1,3 mi · 2024: R$ 2,9 mi · 2025: R$ 2,8 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 34,7 mi · 2022: R$ 43,7 mi · 2023: R$ 45,1 mi · 2024: R$ 52,7 mi · 2025: R$ 58,9 mi.
+  - Receita: cota do ICMS: 2021: R$ 101,3 mi · 2022: R$ 110,2 mi · 2023: R$ 84,2 mi · 2024: R$ 89,8 mi · 2025: R$ 65,5 mi.
+  - Receita: ISS: 2021: R$ 10,6 mi · 2023: R$ 13,4 mi · 2024: R$ 17,3 mi · 2025: R$ 13,7 mi.
+  - Receita: IPTU: 2021: R$ 120 mil · 2022: R$ 27.303 · 2023: R$ 576 mil · 2024: R$ 387 mil · 2025: R$ 405 mil.
+  - Receita: cota do IPVA: 2021: R$ 1,3 mi · 2022: R$ 1,8 mi · 2023: R$ 2,2 mi · 2024: R$ 2,4 mi · 2025: R$ 2,8 mi.
+  - Receita: ITBI: 2021: R$ 92.944 · 2023: R$ 1,5 mi · 2024: R$ 1,0 mi · 2025: R$ 1,4 mi.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 556 mil · 2022: R$ 2,5 mi · 2023: R$ 5,2 mi · 2024: R$ 3,0 mi · 2025: R$ 9,2 mi.
+  - Receita: ITR: 2021: R$ 23.535 · 2022: R$ 28.803 · 2023: R$ 42.906 · 2024: R$ 41.522 · 2025: R$ 35.558.
+  - Receita: cota do IPI-exportação: 2021: R$ 46.628 · 2022: R$ 40.312 · 2023: R$ 38.852 · 2024: R$ 88.963 · 2025: R$ 78.672.
+  - Recebido para a educação: Fundeb: 2021: R$ 34,7 mi · 2022: R$ 85,5 mi · 2023: R$ 96,3 mi · 2024: R$ 118,3 mi · 2025: R$ 101,3 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 562 mil · 2022: R$ 732 mil · 2023: R$ 967 mil · 2024: R$ 4,1 mi · 2025: R$ 5,1 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 794 mil · 2022: R$ 876 mil · 2023: R$ 1,3 mi · 2024: R$ 2,9 mi · 2025: R$ 2,8 mi.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2023: R$ 16,8 mi.
   - Recebido para a educação: verba do Estado: 2023: R$ 595 mil · 2024: R$ 511 mil · 2025: R$ 1,5 mi.
   - Recebido para a educação: convênios com a União: 2023: R$ 318 mil.
@@ -172,6 +172,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 43,1 mi · 2022: R$ 42,6 mi · 2023: R$ 39,9 mi · 2024: R$ 44,1 mi · 2025: R$ 39,6 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 71,5% · 2022: 86,7% · 2023: 70,4% · 2024: 79,9% · 2025: 87,4%.
   - Parte da despesa com educação que vai para pessoal: 2021: 8,4% · 2022: 63,7% · 2023: 46,1% · 2024: 63,1% · 2025: 69,6%.
+  - Parte da despesa com educação que paga pessoas: 2021: 8,4% · 2022: 63,7% · 2023: 46,1% · 2024: 63,1% · 2025: 69,6%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 25,9% · 2023: 19,0% · 2024: 19,1% · 2025: 13,1%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 7.600 · 2022: R$ 8.322 · 2023: R$ 11.873 · 2024: R$ 13.237 · 2025: R$ 12.744.
 - **Pilar, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -200,7 +201,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Pilar, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Pilar: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706901/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706901/plano) (botão de informação de cada alavanca).
 
 1. **Pilar, VAAR: reduzir o abandono:** R$ 1.380 por ano para cada aluno que deixa de abandonar a escola; 10 alunos a alcançar; todos: R$ 13 mil a R$ 14 mil por ano.
 2. **Pilar, VAAR: mais alunos no aprendizado adequado:** R$ 923 por ano para cada aluno que chega ao adequado; 48 alunos a alcançar; todos: R$ 43 mil a R$ 46 mil por ano.
@@ -213,12 +214,12 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Pilar, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 3 (33%). Subiram desde 2023: 3 de 3.
 
 Escolas de Pilar pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Pilar, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. E M e B Deputado Oseas Cardoso (5º ano matemática, faltam 0,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706901/plano) mostra as escolas por grupo.
+- **Pilar, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. E M e B Deputado Oseas Cardoso (5º ano matemática, faltam 0,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706901/plano) mostra as escolas por grupo.
 - **Pilar, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. E M e B Professora Jacy da Costa Ayres (5º ano matemática, faltam 1,2; 5º ano português, faltam 1,7); E M e B Professor Arthur Ramos (9º ano matemática, faltam 3,2; 9º ano português, faltam 4,0).
 - **No caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal de Educacao Basica Vereador Jose Washington Melo Maia (5º ano português, faltam 7,4; 5º ano matemática, faltam 20,9); Escola Municipal de Educacao Basica Nossa Senhora do Pilar (9º ano português, faltam 19,3); E M e B Embaixador Renato de Mendonca (9º ano matemática, faltam 19,6).
 - **Muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal de Educacao Basica Nossa Senhora do Pilar (9º ano matemática, faltam 47,1).
 - **Pilar, já no adequado** (média no adequado ou acima): 7 escolas. E M e B Deputado Oseas Cardoso (5º ano português); E M e B Embaixador Renato de Mendonca (9º ano português); E M e B Ministro Jarbas Passarinho (5º ano português; 5º ano matemática); E M e B Professor Arthur Ramos (5º ano português; 5º ano matemática); E M e B Professor Jorge Barros (5º ano português; 5º ano matemática); E M e B Professora Lourinete dos Santos Barbosa Pereira (5º ano português; 5º ano matemática); Escola Municipal Professora Sueli Cristina Santos Chagas (5º ano português; 5º ano matemática).
-- **Pilar, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706901/plano) mostra as escolas por grupo.
+- **Pilar, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706901/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -333,7 +334,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Girau do Ponciano, Atalaia, Teotônio Vilela. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Pilar, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Pilar no Observatório EduTrilha?**
-Nas telas de Pilar: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706901), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706901/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706901/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706901/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706901/plano).
+Nas telas de Pilar: [Início](https://edutrilha.com.br/observatorio/municipio/2706901), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706901/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2706901/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706901/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706901/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706901/financiamento).
 
 
 ## Pilar: o que não se sabe

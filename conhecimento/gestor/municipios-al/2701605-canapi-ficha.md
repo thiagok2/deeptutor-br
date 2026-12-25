@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Canapi mais precisa avançar:** aulas com formação adequada, anos finais (88º de 102); tempo integral nos anos iniciais (83º de 102). Lista completa em 'deficiências'.
 
 ## Canapi: onde ver no Observatório EduTrilha
-- **Telas de Canapi no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701605), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701605/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701605/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701605/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701605/plano).
+- **Telas de Canapi no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2701605), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701605/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701605/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701605/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701605/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701605/financiamento).
 
 ## Canapi: deficiências: onde a rede está atrás
 - **Canapi, pré-escola, que é obrigatória:** 97% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -67,9 +67,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Canapi, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 12% · 2021: 7% · 2023: 17% · 2025: 23%.
 - **Canapi, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Canapi, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 95,4% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 95,8% dos alunos, 0 de 10 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 6 escolas abaixo de 80%.
-  - 9º ano: 2019: 89,8% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 80,8% dos alunos, 1 de 4 escolas abaixo de 80% · 2023: 97,4% dos alunos, 0 de 5 escolas abaixo de 80%.
-  - ensino médio: 2019: 92,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 96,7% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 95,4% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 95,8% dos alunos, 0 de 10 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 6 escolas abaixo de 80% · 2025: 93,3% dos alunos, 1 de 5 escolas abaixo de 80%.
+  - 9º ano: 2019: 89,8% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 80,8% dos alunos, 1 de 4 escolas abaixo de 80% · 2023: 97,4% dos alunos, 0 de 5 escolas abaixo de 80% · 2025: 98,5% dos alunos, 0 de 5 escolas abaixo de 80%.
+  - ensino médio: 2019: 92,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 96,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 100,9% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Canapi: professores por vínculo e taxas de transição
 - **Canapi, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -85,11 +85,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Canapi: diretor e questionários do Saeb
 - **Canapi, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 17% (6 respostas) · 2021: 25% (8 respostas) · 2023: 57% (7 respostas).
-  - Escolas com Conselho Escolar: 2019: 83% (6 respostas) · 2021: 88% (8 respostas) · 2023: 86% (7 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 17% (6 respostas) · 2021: 25% (8 respostas) · 2023: 57% (7 respostas) · 2025: 0% (6 respostas).
+  - Escolas com Conselho Escolar: 2019: 83% (6 respostas) · 2021: 88% (8 respostas) · 2023: 86% (7 respostas) · 2025: 83% (6 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (6 respostas) · 2021: 0% (8 respostas) · 2023: 0% (7 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 69% (29 respostas) · 2021: 61% (28 respostas) · 2023: 72% (32 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 21% (29 respostas) · 2021: 21% (28 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 69% (29 respostas) · 2021: 61% (28 respostas) · 2023: 72% (32 respostas) · 2025: 100% (5 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 21% (29 respostas) · 2021: 21% (28 respostas) · 2025: 0% (5 respostas).
 
 ## Canapi: dinheiro da educação: quanto entra e onde vai
 - **Canapi, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -126,18 +126,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 7.680 · 2022: R$ 2.580 · 2023: R$ 3.360 · 2024: R$ 9.180 · 2025: R$ 3.360. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Canapi, Fundeb que entrou em 2025:** R$ 69,8 mi (R$ 38,7 mi da cota do município mais R$ 31,1 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Canapi, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 38,8 mi · 2023: R$ 33,8 mi · 2024: R$ 38,5 mi · 2025: R$ 42,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 9,3 mi · 2023: R$ 8,8 mi · 2024: R$ 11,4 mi · 2025: R$ 12,9 mi.
-  - Receita: ISS: 2022: R$ 382 mil · 2023: R$ 627 mil · 2024: R$ 1,8 mi · 2025: R$ 1,2 mi.
-  - Receita: IPTU: 2022: R$ 175 mil · 2023: R$ 78.666 · 2024: R$ 125 mil · 2025: R$ 195 mil.
-  - Receita: cota do IPVA: 2022: R$ 518 mil · 2023: R$ 491 mil · 2024: R$ 547 mil · 2025: R$ 611 mil.
-  - Receita: ITBI: 2022: R$ 32.960 · 2023: R$ 14.973 · 2024: R$ 8.129 · 2025: R$ 48.869.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 1,5 mi · 2023: R$ 4,1 mi · 2024: R$ 3,4 mi · 2025: R$ 2,9 mi.
-  - Receita: ITR: 2022: R$ 2.023 · 2023: R$ 2.808 · 2024: R$ 2.479 · 2025: R$ 2.513.
-  - Receita: cota do IPI-exportação: 2022: R$ 510 mil · 2023: R$ 4.052 · 2024: R$ 11.311 · 2025: R$ 15.015.
-  - Recebido para a educação: Fundeb: 2022: R$ 82,3 mi · 2023: R$ 52,3 mi · 2024: R$ 58,6 mi · 2025: R$ 69,8 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 584 mil · 2023: R$ 774 mil · 2024: R$ 3,2 mi · 2025: R$ 3,6 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 927 mil · 2023: R$ 960 mil · 2024: R$ 1,1 mi · 2025: R$ 1,9 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 25,1 mi · 2022: R$ 38,8 mi · 2023: R$ 33,8 mi · 2024: R$ 38,5 mi · 2025: R$ 42,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 7,4 mi · 2022: R$ 9,3 mi · 2023: R$ 8,8 mi · 2024: R$ 11,4 mi · 2025: R$ 12,9 mi.
+  - Receita: ISS: 2021: R$ 432 mil · 2022: R$ 382 mil · 2023: R$ 627 mil · 2024: R$ 1,8 mi · 2025: R$ 1,2 mi.
+  - Receita: IPTU: 2021: R$ 34.048 · 2022: R$ 175 mil · 2023: R$ 78.666 · 2024: R$ 125 mil · 2025: R$ 195 mil.
+  - Receita: cota do IPVA: 2021: R$ 314 mil · 2022: R$ 518 mil · 2023: R$ 491 mil · 2024: R$ 547 mil · 2025: R$ 611 mil.
+  - Receita: ITBI: 2021: R$ 9.350 · 2022: R$ 32.960 · 2023: R$ 14.973 · 2024: R$ 8.129 · 2025: R$ 48.869.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 1,1 mi · 2022: R$ 1,5 mi · 2023: R$ 4,1 mi · 2024: R$ 3,4 mi · 2025: R$ 2,9 mi.
+  - Receita: ITR: 2021: R$ 1.560 · 2022: R$ 2.023 · 2023: R$ 2.808 · 2024: R$ 2.479 · 2025: R$ 2.513.
+  - Receita: cota do IPI-exportação: 2021: R$ 3.421 · 2022: R$ 510 mil · 2023: R$ 4.052 · 2024: R$ 11.311 · 2025: R$ 15.015.
+  - Recebido para a educação: Fundeb: 2021: R$ 27,2 mi · 2022: R$ 82,3 mi · 2023: R$ 52,3 mi · 2024: R$ 58,6 mi · 2025: R$ 69,8 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 466 mil · 2022: R$ 584 mil · 2023: R$ 774 mil · 2024: R$ 3,2 mi · 2025: R$ 3,6 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 1,0 mi · 2022: R$ 927 mil · 2023: R$ 960 mil · 2024: R$ 1,1 mi · 2025: R$ 1,9 mi.
   - Recebido para a educação: verba do Estado: 2025: R$ 886 mil.
   - Recebido para a educação: convênios com a União: 2022: R$ 5,8 mi.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 388 mil · 2023: R$ 1,6 mi · 2024: R$ 628 mil · 2025: R$ 801 mil.
@@ -169,6 +169,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 9,0 mi · 2022: R$ 11,5 mi · 2023: R$ 12,9 mi · 2024: R$ 17,0 mi · 2025: R$ 18,1 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 71,0% · 2022: 71,4% · 2023: 89,7% · 2024: 85,7% · 2025: 78,9%.
   - Parte da despesa com educação que vai para pessoal: 2021: 6,6% · 2022: 60,9% · 2023: 0,0% · 2024: 71,5% · 2025: 65,4%.
+  - Parte da despesa com educação que paga pessoas: 2021: 6,6% · 2022: 60,9% · 2023: 0,0% · 2024: 71,5% · 2025: 65,4%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 7,4% · 2023: 6,2% · 2024: 14,7% · 2025: 9,9%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 3.967 · 2022: R$ 8.733 · 2023: R$ 9.349 · 2024: R$ 12.998 · 2025: R$ 12.991.
 - **Canapi, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -197,7 +198,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Canapi, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Canapi: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701605/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701605/plano) (botão de informação de cada alavanca).
 
 1. **Canapi, VAAR: mais alunos no aprendizado adequado:** R$ 1.180 por ano para cada aluno que chega ao adequado; 22 alunos a alcançar; todos: R$ 25 mil a R$ 27 mil por ano.
 2. **Canapi, VAAR: informar a situação final de cada aluno no Censo:** R$ 857 por ano para cada aluno com a situação final informada; 52 alunos a alcançar; todos: R$ 43 mil a R$ 46 mil por ano.
@@ -208,12 +209,12 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Canapi, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 5 (20%). Subiram desde 2023: 3 de 5.
 
 Escolas de Canapi pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Canapi, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Joao Vieira Maciel (9º ano português, faltam 0,8); Escola Municipal de Ensino Fundamental Ananete Cavalcante Gomes (5º ano matemática, faltam 2,1). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701605/plano) mostra as escolas por grupo.
+- **Canapi, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Joao Vieira Maciel (9º ano português, faltam 0,8); Escola Municipal de Ensino Fundamental Ananete Cavalcante Gomes (5º ano matemática, faltam 2,1). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701605/plano) mostra as escolas por grupo.
 - **Canapi, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Ensino Fundamental Divina Pastora (9º ano português, faltam 1,7).
 - **Canapi, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal de Educacao Basica Joao Vieira Maciel (9º ano matemática, faltam 8,7); Escola Municipal de Ensino Fundamental Jose Fonseca Lins (5º ano português, faltam 9,0; 5º ano matemática, faltam 13,1); Escola Municipal de Educacao Basica Presidente Tancredo de Almeida Neves (9º ano português, faltam 23,0).
 - **Canapi, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Ensino Fundamental Ananete Cavalcante Gomes (9º ano português, faltam 35,2; 9º ano matemática, faltam 41,0); Escola Municipal de Ensino Fundamental Jose Fonseca Lins (9º ano matemática, faltam 38,9; 9º ano português, faltam 40,5); Escola Municipal de Educacao Basica Presidente Tancredo de Almeida Neves (9º ano matemática, faltam 42,1); Escola Municipal de Ensino Fundamental Divina Pastora (9º ano matemática, faltam 44,8).
 - **Canapi, já no adequado** (média no adequado ou acima): 3 escolas. Escola Municipal de Educacao Basica Joao Vieira Maciel (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Presidente Tancredo de Almeida Neves (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Ananete Cavalcante Gomes (5º ano português).
-- **Canapi, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701605/plano) mostra as escolas por grupo.
+- **Canapi, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701605/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -329,7 +330,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estrela de Alagoas, Messias, Colônia Leopoldina. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Canapi, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Canapi no Observatório EduTrilha?**
-Nas telas de Canapi: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701605), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701605/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701605/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701605/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701605/plano).
+Nas telas de Canapi: [Início](https://edutrilha.com.br/observatorio/municipio/2701605), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701605/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701605/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701605/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701605/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701605/financiamento).
 
 
 ## Canapi: o que não se sabe

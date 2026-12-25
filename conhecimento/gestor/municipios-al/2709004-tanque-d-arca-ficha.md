@@ -7,7 +7,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Tanque d'Arca se destaca entre as 102 redes municipais do estado:** VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); crianças de 0 a 3 anos na creche, 74% (11º de 102); distorção idade-série no fundamental, 5,0% (11º de 102); crianças de 4 e 5 anos na pré-escola, 101% (17º de 102).
 
 ## Tanque d'Arca: onde ver no Observatório EduTrilha
-- **Telas de Tanque d'Arca no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2709004), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709004/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709004/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709004/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709004/plano).
+- **Telas de Tanque d'Arca no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2709004), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709004/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2709004/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709004/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709004/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709004/financiamento).
 
 ## Tanque d'Arca: deficiências: onde a rede está atrás
 - **Tanque d'Arca, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -67,9 +67,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Tanque d'Arca, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 8% · 2021: 5% · 2023: 10% · 2025: 14%.
 - **Tanque d'Arca, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Tanque d'Arca, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 88,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 93,8% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 82,6% dos alunos, 2 de 3 escolas abaixo de 80%.
-  - 9º ano: 2019: 104,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 98,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 83,3% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 97,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 94,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 105,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 88,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 93,8% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 82,6% dos alunos, 2 de 3 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 9º ano: 2019: 104,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 98,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 83,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 98,5% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 97,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 94,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 105,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Tanque d'Arca: professores por vínculo e taxas de transição
 - **Tanque d'Arca, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -85,8 +85,8 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Tanque d'Arca: diretor e questionários do Saeb
 - **Tanque d'Arca, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 75% (4 respostas) · 2021: 0% (3 respostas) · 2023: 25% (4 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (4 respostas) · 2021: 100% (4 respostas) · 2023: 100% (4 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 75% (4 respostas) · 2021: 0% (3 respostas) · 2023: 25% (4 respostas) · 2025: 33% (3 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (4 respostas) · 2021: 100% (4 respostas) · 2023: 100% (4 respostas) · 2025: 100% (3 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (4 respostas) · 2021: 0% (4 respostas) · 2023: 0% (4 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 56% (9 respostas) · 2021: 100% (8 respostas) · 2023: 75% (8 respostas).
   - Professores há menos de 3 anos na escola: 2019: 44% (9 respostas) · 2021: 25% (8 respostas).
@@ -124,18 +124,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 118 mil · 2022: R$ 94.645 · 2023: R$ 107 mil · 2024: R$ 129 mil · 2025: R$ 108 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Tanque d'Arca, Fundeb que entrou em 2025:** R$ 19,5 mi (R$ 11,2 mi da cota do município mais R$ 8,3 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Tanque d'Arca, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 6,4 mi · 2023: R$ 6,2 mi · 2024: R$ 6,8 mi · 2025: R$ 7,0 mi.
-  - Receita: ISS: 2022: R$ 567 mil · 2023: R$ 710 mil · 2024: R$ 807 mil · 2025: R$ 454 mil.
-  - Receita: IPTU: 2024: R$ 1.822 · 2025: R$ 11.924.
-  - Receita: cota do IPVA: 2022: R$ 220 mil · 2023: R$ 274 mil · 2024: R$ 318 mil · 2025: R$ 346 mil.
-  - Receita: ITBI: 2022: R$ 213 mil · 2023: R$ 36.927 · 2024: R$ 49.002 · 2025: R$ 29.562.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 1,8 mi · 2023: R$ 1,6 mi · 2024: R$ 949 mil · 2025: R$ 1,5 mi.
-  - Receita: ITR: 2022: R$ 7.667 · 2023: R$ 27.774 · 2024: R$ 7.294 · 2025: R$ 16.217.
-  - Receita: cota do IPI-exportação: 2022: R$ 1.739 · 2023: R$ 2.799 · 2024: R$ 6.696 · 2025: R$ 8.269.
-  - Recebido para a educação: Fundeb: 2022: R$ 18,6 mi · 2023: R$ 19,0 mi · 2024: R$ 23,2 mi · 2025: R$ 24,9 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 182 mil · 2023: R$ 221 mil · 2024: R$ 896 mil · 2025: R$ 936 mil.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2023: R$ 1,1 mi · 2024: R$ 379 mil · 2025: R$ 372 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 13,0 mi · 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 3,5 mi · 2022: R$ 6,4 mi · 2023: R$ 6,2 mi · 2024: R$ 6,8 mi · 2025: R$ 7,0 mi.
+  - Receita: ISS: 2021: R$ 180 mil · 2022: R$ 567 mil · 2023: R$ 710 mil · 2024: R$ 807 mil · 2025: R$ 454 mil.
+  - Receita: IPTU: 2021: R$ 1.886 · 2024: R$ 1.822 · 2025: R$ 11.924.
+  - Receita: cota do IPVA: 2021: R$ 146 mil · 2022: R$ 220 mil · 2023: R$ 274 mil · 2024: R$ 318 mil · 2025: R$ 346 mil.
+  - Receita: ITBI: 2021: R$ 115 mil · 2022: R$ 213 mil · 2023: R$ 36.927 · 2024: R$ 49.002 · 2025: R$ 29.562.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 313 mil · 2022: R$ 1,8 mi · 2023: R$ 1,6 mi · 2024: R$ 949 mil · 2025: R$ 1,5 mi.
+  - Receita: ITR: 2021: R$ 5.948 · 2022: R$ 7.667 · 2023: R$ 27.774 · 2024: R$ 7.294 · 2025: R$ 16.217.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.612 · 2022: R$ 1.739 · 2023: R$ 2.799 · 2024: R$ 6.696 · 2025: R$ 8.269.
+  - Recebido para a educação: Fundeb: 2021: R$ 8,7 mi · 2022: R$ 18,6 mi · 2023: R$ 19,0 mi · 2024: R$ 23,2 mi · 2025: R$ 24,9 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 136 mil · 2022: R$ 182 mil · 2023: R$ 221 mil · 2024: R$ 896 mil · 2025: R$ 936 mil.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 218 mil · 2023: R$ 1,1 mi · 2024: R$ 379 mil · 2025: R$ 372 mil.
   - Recebido para a educação: verba do Estado: 2023: R$ 240 mil · 2024: R$ 367 mil · 2025: R$ 415 mil.
   - Recebido para a educação: convênios com a União: 2024: R$ 257 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 645 mil · 2023: R$ 259 mil · 2024: R$ 213 mil · 2025: R$ 294 mil.
@@ -170,6 +170,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,4 mi · 2022: R$ 6,3 mi · 2023: R$ 6,7 mi · 2024: R$ 7,4 mi · 2025: R$ 8,0 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 71,7% · 2022: 70,2% · 2023: 71,2% · 2024: 70,0% · 2025: 80,8%.
   - Parte da despesa com educação que vai para pessoal: 2021: 69,7% · 2022: 49,5% · 2023: 56,3% · 2024: 57,4% · 2025: 64,9%.
+  - Parte da despesa com educação que paga pessoas: 2021: 69,7% · 2022: 49,5% · 2023: 56,3% · 2024: 57,4% · 2025: 64,9%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,0% · 2023: 13,0% · 2024: 12,3% · 2025: 11,0%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 4.751 · 2022: R$ 8.595 · 2023: R$ 9.660 · 2024: R$ 13.344 · 2025: R$ 18.393.
 - **Tanque d'Arca, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -196,10 +197,10 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Tanque d'Arca, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
 Escolas de Tanque d'Arca pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Tanque d'Arca, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Nossa Senhora Mae do Povo (5º ano matemática, faltam 1,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709004/plano) mostra as escolas por grupo.
+- **Tanque d'Arca, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Nossa Senhora Mae do Povo (5º ano matemática, faltam 1,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709004/plano) mostra as escolas por grupo.
 - **Tanque d'Arca, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Educacao Basica Nossa Senhora Mae do Povo (9º ano matemática, faltam 0,4; 9º ano português, faltam 4,1).
 - **Tanque d'Arca, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Nossa Senhora Mae do Povo (5º ano português); Escola Municipal de Educacao Basica Rui Barbosa (5º ano português; 5º ano matemática).
-- **Tanque d'Arca, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709004/plano) mostra as escolas por grupo.
+- **Tanque d'Arca, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709004/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -314,7 +315,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Chã Preta, Belo Monte, Coqueiro Seco. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Tanque d'Arca, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Tanque d'Arca no Observatório EduTrilha?**
-Nas telas de Tanque d'Arca: [Resultados](https://edutrilha.com.br/observatorio/municipio/2709004), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709004/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709004/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709004/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709004/plano).
+Nas telas de Tanque d'Arca: [Início](https://edutrilha.com.br/observatorio/municipio/2709004), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709004/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2709004/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709004/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709004/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709004/financiamento).
 
 
 ## Tanque d'Arca: o que não se sabe

@@ -329,13 +329,15 @@ def obs(cod: str, aba: str = "") -> str:
 
 
 def telas(nome: str, cod: str) -> str:
-    return (f"[Resultados]({obs(cod)}), [Rede e profissionais]({obs(cod, '/rede')}), [Demografia]({obs(cod, '/demografia')}), "
-            f"[Financiamento]({obs(cod, '/financiamento')}) e [Plano de ganho]({obs(cod, '/plano')})")
+    # Abas de 25/12/2026: Início (números do último ano e mapa das abas) no endereço do lugar; Resultados em /resultados;
+    # o Plano de ganho passou a se chamar Panorama da rede.
+    return (f"[Início]({obs(cod)}), [Panorama da rede]({obs(cod, '/plano')}), [Resultados]({obs(cod, '/resultados')}), "
+            f"[Rede e profissionais]({obs(cod, '/rede')}), [Demografia]({obs(cod, '/demografia')}) e [Financiamento]({obs(cod, '/financiamento')})")
 
 
 PASSO_ESCOLAS = ("**Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. "
                  "No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. "
-                 "No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.")
+                 "No Observatório EduTrilha, a tela Panorama da rede mostra as escolas por grupo.")
 
 
 def passo_vaar(falas: str) -> str:
@@ -344,7 +346,7 @@ def passo_vaar(falas: str) -> str:
     if not recs:
         return ""
     return (f" **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: {' e '.join(recs)}. "
-            "No Observatório EduTrilha, a tela Plano de ganho mostra o que entrou, o que deixou de entrar e as alavancas.")
+            "No Observatório EduTrilha, a tela Panorama da rede mostra o que entrou, o que deixou de entrar e as alavancas.")
 
 
 def deficiencias(r: dict, c: dict, p: dict, est: Estado) -> list[str]:
@@ -430,7 +432,7 @@ def esforco(p: dict) -> list[str]:
     if not ls:
         return []
     return ["Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos "
-            "que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela Plano de ganho (botão de informação de cada alavanca).", ""] + [f"{i}. **{ALAVANCAS.get(a['alavanca'], a['alavanca'])}:** {reais(v)} por ano {POR_ALUNO[a['alavanca']]}; {br(a['alunos'], 0)} alunos a alcançar; "
+            "que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela Panorama da rede (botão de informação de cada alavanca).", ""] + [f"{i}. **{ALAVANCAS.get(a['alavanca'], a['alavanca'])}:** {reais(v)} por ano {POR_ALUNO[a['alavanca']]}; {br(a['alunos'], 0)} alunos a alcançar; "
             f"todos: {faixa(a['valor_min'], a['valor_max'])} por ano." for i, (v, a) in enumerate(ls, 1)]
 
 def passado(r: dict, c: dict, p: dict, est: Estado) -> list[str]:
@@ -712,10 +714,10 @@ def escolas_txt(p: dict, linhas_c: dict) -> list[str]:
             comeco = ("começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade"
                       if "pouco_corte" in abaixo else "levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade")
             out.append(f"- **Próximo passo com essas escolas:** {comeco}. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, "
-                       "e o Tutor treina cada aluno. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.")
+                       "e o Tutor treina cada aluno. No Observatório EduTrilha, a tela Panorama da rede mostra as escolas por grupo.")
         else:
             out.append("- **Próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado "
-                       "quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Plano de ganho mostra as escolas por grupo.")
+                       "quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela Panorama da rede mostra as escolas por grupo.")
         out += ["", "O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha."]
     return out
 
@@ -926,7 +928,7 @@ def ficha(r: dict, c: dict, p: dict, o: dict | None, est: Estado, data: str, uf_
     texto = fontes_ficha.linkar("\n".join(partes).rstrip() + "\n")
     texto += "\n" + "\n".join(fontes_ficha.secao_origens(texto, f"{nome}: de onde vêm os números desta ficha"))
     # cada menção a uma tela vira link para a tela deste município (pedido do Thiago, 22/12/2026)
-    texto = texto.replace("a tela Plano de ganho", f"a tela [Plano de ganho]({obs(r['codigo'], '/plano')})")
+    texto = texto.replace("a tela Panorama da rede", f"a tela [Panorama da rede]({obs(r['codigo'], '/plano')})")
     if r["parecidos"]:
         texto = texto.replace("a tela Comparar põe", f"a tela [Comparar]({OBS}/comparar/{r['codigo']}/{r['parecidos'][0]['codigo']}) põe")
     return texto

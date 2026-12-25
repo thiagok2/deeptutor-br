@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Olivença mais precisa avançar:** aprendizado adequado no 5º ano (78º de 102). Lista completa em 'deficiências'.
 
 ## Olivença: onde ver no Observatório EduTrilha
-- **Telas de Olivença no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706000), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706000/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706000/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706000/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706000/plano).
+- **Telas de Olivença no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2706000), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706000/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2706000/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706000/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706000/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706000/financiamento).
 
 ## Olivença: deficiências: onde a rede está atrás
 - **Olivença, fora do VAAR em 2027:** falta cumprir condição de habilitação; o valor fica em jogo até cumprir.
@@ -68,9 +68,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Olivença, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 9% · 2021: 13% · 2023: 17% · 2025: 19%.
 - **Olivença, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Olivença, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 99,4% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 97,9% dos alunos, 0 de 6 escolas abaixo de 80% · 2023: 102,6% dos alunos, 0 de 5 escolas abaixo de 80%.
-  - 9º ano: 2019: 96,1% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 91,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 2 escolas abaixo de 80%.
-  - ensino médio: 2019: 86,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 86,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 99,3% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 99,4% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 97,9% dos alunos, 0 de 6 escolas abaixo de 80% · 2023: 102,6% dos alunos, 0 de 5 escolas abaixo de 80% · 2025: 102,0% dos alunos, 0 de 5 escolas abaixo de 80%.
+  - 9º ano: 2019: 96,1% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 91,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - ensino médio: 2019: 86,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 86,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 99,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 98,5% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Olivença: professores por vínculo e taxas de transição
 - **Olivença, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -86,11 +86,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Olivença: diretor e questionários do Saeb
 - **Olivença, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (7 respostas) · 2021: 60% (5 respostas) · 2023: 0% (7 respostas).
-  - Escolas com Conselho Escolar: 2019: 43% (7 respostas) · 2021: 100% (8 respostas) · 2023: 86% (7 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (7 respostas) · 2021: 60% (5 respostas) · 2023: 0% (7 respostas) · 2025: 0% (4 respostas).
+  - Escolas com Conselho Escolar: 2019: 43% (7 respostas) · 2021: 100% (8 respostas) · 2023: 86% (7 respostas) · 2025: 100% (5 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (7 respostas) · 2021: 0% (8 respostas) · 2023: 0% (7 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 75% (12 respostas) · 2021: 62% (13 respostas) · 2023: 73% (15 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 25% (12 respostas) · 2021: 38% (13 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 75% (12 respostas) · 2021: 62% (13 respostas) · 2023: 73% (15 respostas) · 2025: 80% (5 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 25% (12 respostas) · 2021: 38% (13 respostas) · 2025: 40% (5 respostas).
 
 ## Olivença: dinheiro da educação: quanto entra e onde vai
 - **Olivença, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -130,10 +130,10 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 21,9 mi · 2023: R$ 22,6 mi · 2024: R$ 26,3 mi · 2025: R$ 29,5 mi.
   - Receita: cota do ICMS: 2022: R$ 4,1 mi · 2023: R$ 5,6 mi · 2024: R$ 7,3 mi · 2025: R$ 9,8 mi.
   - Receita: ISS: 2022: R$ 667 mil · 2023: R$ 557 mil · 2024: R$ 1,2 mi · 2025: R$ 1,7 mi.
-  - Receita: IPTU: 2022: R$ 52.197 · 2023: R$ 46.455 · 2024: R$ 14.942 · 2025: R$ 24.544.
+  - Receita: IPTU: 2021: R$ 20.865 · 2022: R$ 52.197 · 2023: R$ 46.455 · 2024: R$ 14.942 · 2025: R$ 24.544.
   - Receita: cota do IPVA: 2022: R$ 387 mil · 2023: R$ 413 mil · 2024: R$ 426 mil · 2025: R$ 446 mil.
-  - Receita: ITBI: 2022: R$ 11.633 · 2023: R$ 38.472 · 2024: R$ 39.095 · 2025: R$ 53.254.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 707 mil · 2023: R$ 692 mil.
+  - Receita: ITBI: 2021: R$ 40.593 · 2022: R$ 11.633 · 2023: R$ 38.472 · 2024: R$ 39.095 · 2025: R$ 53.254.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 367 mil · 2022: R$ 707 mil · 2023: R$ 692 mil.
   - Receita: ITR: 2024: R$ 1.763 · 2025: R$ 2.055.
   - Receita: cota do IPI-exportação: 2022: R$ 1.506 · 2023: R$ 2.574 · 2024: R$ 7.304 · 2025: R$ 10.442.
   - Recebido para a educação: Fundeb: 2022: R$ 22,8 mi · 2023: R$ 24,0 mi · 2024: R$ 30,1 mi · 2025: R$ 40,3 mi.
@@ -172,6 +172,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,6 mi · 2022: R$ 7,1 mi · 2023: R$ 7,5 mi · 2024: R$ 9,4 mi · 2025: R$ 10,8 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 67,7% · 2022: 70,0% · 2023: 73,3% · 2024: 70,2% · 2025: 70,1%.
   - Parte da despesa com educação que vai para pessoal: 2021: 65,3% · 2022: 55,7% · 2023: 0,0% · 2024: 0,0% · 2025: 59,1%.
+  - Parte da despesa com educação que paga pessoas: 2021: 65,3% · 2022: 55,7% · 2023: 0,0% · 2024: 0,0% · 2025: 59,1%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 9,1% · 2023: 6,6% · 2024: 3,9% · 2025: 7,2%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.027 · 2022: R$ 7.463 · 2023: R$ 8.511 · 2024: R$ 11.375 · 2025: R$ 14.063.
 - **Olivença, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -201,11 +202,11 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Olivença, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 2 (0%). Subiram desde 2023: 1 de 2.
 
 Escolas de Olivença pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Olivença, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal Marechal Deodoro da Fonseca (5º ano matemática, faltam 0,2); Escola Municipal Joao Vieira Neto (5º ano matemática, faltam 4,9). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706000/plano) mostra as escolas por grupo.
+- **Olivença, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal Marechal Deodoro da Fonseca (5º ano matemática, faltam 0,2); Escola Municipal Joao Vieira Neto (5º ano matemática, faltam 4,9). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706000/plano) mostra as escolas por grupo.
 - **Olivença, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Professor Divaldo Suruagy (5º ano português, faltam 11,3; 9º ano português, faltam 23,2; 5º ano matemática, faltam 23,3).
 - **Olivença, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Educacao Basica Nossa Senhora do Carmo (9º ano português, faltam 31,8; 9º ano matemática, faltam 41,7); Escola Municipal Professor Divaldo Suruagy (9º ano matemática, faltam 35,4).
 - **Olivença, já no adequado** (média no adequado ou acima): 4 escolas. Escola Municipal Adeildo Nepomuceno Marques (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Nossa Senhora do Carmo (5º ano português; 5º ano matemática); Escola Municipal Joao Vieira Neto (5º ano português); Escola Municipal Marechal Deodoro da Fonseca (5º ano português).
-- **Olivença, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706000/plano) mostra as escolas por grupo.
+- **Olivença, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706000/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -320,7 +321,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coité do Nóia, Pariconha, Quebrangulo. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Olivença, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Olivença no Observatório EduTrilha?**
-Nas telas de Olivença: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706000), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706000/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706000/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706000/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706000/plano).
+Nas telas de Olivença: [Início](https://edutrilha.com.br/observatorio/municipio/2706000), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706000/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2706000/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706000/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706000/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706000/financiamento).
 
 
 ## Olivença: o que não se sabe

@@ -7,11 +7,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Mata Grande mais precisa avançar:** Ideb anos iniciais (102º de 102); aprendizado adequado no 5º ano (101º de 102); tempo integral nos anos iniciais (100º de 102). Lista completa em 'deficiências'.
 
 ## Mata Grande: onde ver no Observatório EduTrilha
-- **Telas de Mata Grande no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705002), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705002/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705002/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705002/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705002/plano).
+- **Telas de Mata Grande no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2705002), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705002/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705002/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705002/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705002/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705002/financiamento).
 
 ## Mata Grande: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Mata Grande, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,0 mi a R$ 1,4 mi (R$ 340 por aluno; a 42ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,0 milhão e R$ 1,4 milhão do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705002/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Mata Grande, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,0 mi a R$ 1,4 mi (R$ 340 por aluno; a 42ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,0 milhão e R$ 1,4 milhão do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705002/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Mata Grande, pré-escola, que é obrigatória:** 84% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Mata Grande, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Ideb anos iniciais: 4,9, 102º de 102; mediana 6,2.
@@ -75,9 +75,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Mata Grande, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 5% · 2021: 1% · 2023: 6% · 2025: 11%.
 - **Mata Grande, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Mata Grande, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 89,9% dos alunos, 1 de 6 escolas abaixo de 80% · 2021: 96,1% dos alunos, 0 de 5 escolas abaixo de 80% · 2023: 101,6% dos alunos, 0 de 9 escolas abaixo de 80%.
-  - 9º ano: 2019: 91,9% dos alunos, 0 de 7 escolas abaixo de 80% · 2021: 86,8% dos alunos, 1 de 7 escolas abaixo de 80% · 2023: 99,7% dos alunos, 0 de 7 escolas abaixo de 80%.
-  - ensino médio: 2019: 90,1% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 86,6% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 101,2% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - 5º ano: 2019: 89,9% dos alunos, 1 de 6 escolas abaixo de 80% · 2021: 96,1% dos alunos, 0 de 5 escolas abaixo de 80% · 2023: 101,6% dos alunos, 0 de 9 escolas abaixo de 80% · 2025: 98,6% dos alunos, 0 de 5 escolas abaixo de 80%.
+  - 9º ano: 2019: 91,9% dos alunos, 0 de 7 escolas abaixo de 80% · 2021: 86,8% dos alunos, 1 de 7 escolas abaixo de 80% · 2023: 99,7% dos alunos, 0 de 7 escolas abaixo de 80% · 2025: 98,0% dos alunos, 0 de 6 escolas abaixo de 80%.
+  - ensino médio: 2019: 90,1% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 86,6% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 101,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 100,7% dos alunos, 0 de 3 escolas abaixo de 80%.
 
 ## Mata Grande: professores por vínculo e taxas de transição
 - **Mata Grande, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -93,11 +93,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Mata Grande: diretor e questionários do Saeb
 - **Mata Grande, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 100% (7 respostas) · 2021: 20% (5 respostas) · 2023: 54% (11 respostas).
-  - Escolas com Conselho Escolar: 2019: 71% (7 respostas) · 2021: 86% (7 respostas) · 2023: 36% (11 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 100% (7 respostas) · 2021: 20% (5 respostas) · 2023: 54% (11 respostas) · 2025: 0% (7 respostas).
+  - Escolas com Conselho Escolar: 2019: 71% (7 respostas) · 2021: 86% (7 respostas) · 2023: 36% (11 respostas) · 2025: 86% (7 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (7 respostas) · 2021: 0% (6 respostas) · 2023: 0% (11 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 30% (30 respostas) · 2021: 54% (28 respostas) · 2023: 75% (28 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 34% (29 respostas) · 2021: 21% (28 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 30% (30 respostas) · 2021: 54% (28 respostas) · 2023: 75% (28 respostas) · 2025: 57% (7 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 34% (29 respostas) · 2021: 21% (28 respostas) · 2025: 57% (7 respostas).
 
 ## Mata Grande: dinheiro da educação: quanto entra e onde vai
 - **Mata Grande, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -135,18 +135,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 10.380 · 2022: R$ 2.940 · 2023: R$ 4.260 · 2024: R$ 4.080 · 2025: R$ 3.120; a conferir: 2022, menos que um terço do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Mata Grande, Fundeb que entrou em 2025:** R$ 57,5 mi (R$ 34,7 mi da cota do município mais R$ 22,8 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Mata Grande, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 38,2 mi · 2023: R$ 39,5 mi · 2024: R$ 45,1 mi · 2025: R$ 49,4 mi.
-  - Receita: cota do ICMS: 2022: R$ 7,4 mi · 2023: R$ 8,4 mi · 2024: R$ 11,7 mi · 2025: R$ 13,1 mi.
-  - Receita: ISS: 2022: R$ 316 mil · 2023: R$ 481 mil · 2024: R$ 764 mil · 2025: R$ 634 mil.
-  - Receita: IPTU: 2022: R$ 19.969 · 2023: R$ 15.434 · 2024: R$ 12.801 · 2025: R$ 12.130.
-  - Receita: cota do IPVA: 2022: R$ 494 mil · 2023: R$ 584 mil · 2024: R$ 627 mil · 2025: R$ 756 mil.
-  - Receita: ITBI: 2022: R$ 17.923 · 2023: R$ 50.915 · 2024: R$ 20.788 · 2025: R$ 19.843.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 869 mil · 2023: R$ 3,5 mi · 2024: R$ 1,2 mi · 2025: R$ 2,1 mi.
-  - Receita: ITR: 2022: R$ 6.121 · 2023: R$ 9.780 · 2024: R$ 7.131 · 2025: R$ 6.202.
-  - Receita: cota do IPI-exportação: 2022: R$ 407 mil · 2023: R$ 3.896 · 2024: R$ 11.545 · 2025: R$ 15.415.
-  - Recebido para a educação: Fundeb: 2022: R$ 38,5 mi · 2023: R$ 61,8 mi · 2024: R$ 63,3 mi · 2025: R$ 57,5 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 536 mil · 2023: R$ 702 mil · 2024: R$ 3,0 mi · 2025: R$ 3,1 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 977 mil · 2023: R$ 1,4 mi · 2024: R$ 1,2 mi · 2025: R$ 1,2 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 29,3 mi · 2022: R$ 38,2 mi · 2023: R$ 39,5 mi · 2024: R$ 45,1 mi · 2025: R$ 49,4 mi.
+  - Receita: cota do ICMS: 2021: R$ 6,1 mi · 2022: R$ 7,4 mi · 2023: R$ 8,4 mi · 2024: R$ 11,7 mi · 2025: R$ 13,1 mi.
+  - Receita: ISS: 2021: R$ 163 mil · 2022: R$ 316 mil · 2023: R$ 481 mil · 2024: R$ 764 mil · 2025: R$ 634 mil.
+  - Receita: IPTU: 2021: R$ 14.336 · 2022: R$ 19.969 · 2023: R$ 15.434 · 2024: R$ 12.801 · 2025: R$ 12.130.
+  - Receita: cota do IPVA: 2021: R$ 380 mil · 2022: R$ 494 mil · 2023: R$ 584 mil · 2024: R$ 627 mil · 2025: R$ 756 mil.
+  - Receita: ITBI: 2021: R$ 8.757 · 2022: R$ 17.923 · 2023: R$ 50.915 · 2024: R$ 20.788 · 2025: R$ 19.843.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 476 mil · 2022: R$ 869 mil · 2023: R$ 3,5 mi · 2024: R$ 1,2 mi · 2025: R$ 2,1 mi.
+  - Receita: ITR: 2021: R$ 6.046 · 2022: R$ 6.121 · 2023: R$ 9.780 · 2024: R$ 7.131 · 2025: R$ 6.202.
+  - Receita: cota do IPI-exportação: 2021: R$ 2.783 · 2022: R$ 407 mil · 2023: R$ 3.896 · 2024: R$ 11.545 · 2025: R$ 15.415.
+  - Recebido para a educação: Fundeb: 2021: R$ 19,1 mi · 2022: R$ 38,5 mi · 2023: R$ 61,8 mi · 2024: R$ 63,3 mi · 2025: R$ 57,5 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 356 mil · 2022: R$ 536 mil · 2023: R$ 702 mil · 2024: R$ 3,0 mi · 2025: R$ 3,1 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 276 mil · 2022: R$ 977 mil · 2023: R$ 1,4 mi · 2024: R$ 1,2 mi · 2025: R$ 1,2 mi.
   - Recebido para a educação: verba do Estado: 2023: R$ 8.703.
   - Recebido para a educação: convênios com a União: 2025: R$ 731 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 354 mil · 2023: R$ 1,1 mi · 2024: R$ 525 mil · 2025: R$ 888 mil.
@@ -177,6 +177,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 10,1 mi · 2022: R$ 9,8 mi · 2023: R$ 14,3 mi · 2024: R$ 12,3 mi · 2025: R$ 16,7 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,4% · 2022: 70,0% · 2023: 88,3% · 2024: 74,7% · 2025: 71,1%.
   - Parte da despesa com educação que vai para pessoal: 2021: 24,4% · 2022: 0,0% · 2023: 0,0% · 2024: 0,0% · 2025: 62,1%.
+  - Parte da despesa com educação que paga pessoas: 2021: 24,4% · 2022: 0,0% · 2023: 0,0% · 2024: 0,0% · 2025: 62,1%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 2,7% · 2023: 0,0% · 2024: 5,6% · 2025: 8,7%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 4.658 · 2022: R$ 6.322 · 2023: R$ 9.570 · 2024: R$ 13.710 · 2025: R$ 13.396.
 - **Mata Grande, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -205,7 +206,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Mata Grande, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Mata Grande: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705002/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705002/plano) (botão de informação de cada alavanca).
 
 1. **Mata Grande, VAAR: mais alunos no aprendizado adequado:** R$ 686 por ano para cada aluno que chega ao adequado; 26 alunos a alcançar; todos: R$ 17 mil a R$ 18 mil por ano.
 2. **Mata Grande, VAAR: informar a situação final de cada aluno no Censo:** R$ 648 por ano para cada aluno com a situação final informada; 25 alunos a alcançar; todos: R$ 16 mil a R$ 17 mil por ano.
@@ -219,7 +220,7 @@ Escolas de Mata Grande pelo Saeb de 2025, em grupos pela distância do aprendiza
 - **Mata Grande, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Educacao Basica Monsenhor Aloysio Vianna Martins (9º ano matemática, faltam 3,6).
 - **Mata Grande, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal de Educacao Basica Jose Nezeiro Gomes (5º ano português, faltam 7,2; 5º ano matemática, faltam 17,4; 9º ano português, faltam 24,4); Escola Municipal de Educacao Basica Professora Ananete Cavalcante Gomes (5º ano matemática, faltam 13,6; 5º ano português, faltam 15,3); Escola Municipal de Educacao Basica Monsenhor Aloysio Vianna Martins (5º ano português, faltam 18,5); Escola Municipal de Educacao Basica Jeoval Barbosa dos Santos (5º ano português, faltam 21,0).
 - **Mata Grande, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 5 escolas. Escola Municipal de Educacao Basica Monsenhor Aloysio Vianna Martins (9º ano português, faltam 30,6; 5º ano matemática, faltam 31,4); Escola Municipal de Educacao Basica Professora Maria Olina Soares (5º ano matemática, faltam 31,9; 5º ano português, faltam 33,8; 9º ano português, faltam 63,7; 9º ano matemática, faltam 90,5); Escola Municipal de Educacao Basica Jeoval Barbosa dos Santos (5º ano matemática, faltam 36,9; 9º ano português, faltam 58,2; 9º ano matemática, faltam 70,2); Escola Municipal de Educacao Basica Jose Nezeiro Gomes (9º ano matemática, faltam 44,5); Escola Municipal de Educacao Basica Professora Ananete Cavalcante Gomes (9º ano português, faltam 60,8; 9º ano matemática, faltam 73,3).
-- **Mata Grande, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705002/plano) mostra as escolas por grupo.
+- **Mata Grande, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705002/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -335,7 +336,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Igreja Nova, Boca da Mata, Piranhas. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Mata Grande, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Mata Grande no Observatório EduTrilha?**
-Nas telas de Mata Grande: [Resultados](https://edutrilha.com.br/observatorio/municipio/2705002), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705002/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705002/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705002/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705002/plano).
+Nas telas de Mata Grande: [Início](https://edutrilha.com.br/observatorio/municipio/2705002), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705002/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705002/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705002/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705002/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705002/financiamento).
 
 
 ## Mata Grande: o que não se sabe

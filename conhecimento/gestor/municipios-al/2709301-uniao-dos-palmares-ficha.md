@@ -9,7 +9,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **União dos Palmares, atenção:** A conferir: Ideb 10,0 nos anos iniciais e 8,5 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 ## União dos Palmares: onde ver no Observatório EduTrilha
-- **Telas de União dos Palmares no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2709301), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709301/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709301/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709301/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709301/plano).
+- **Telas de União dos Palmares no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2709301), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709301/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2709301/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709301/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709301/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709301/financiamento).
 
 ## União dos Palmares: deficiências: onde a rede está atrás
 - **União dos Palmares, resultado a conferir:** Ideb 10,0 nos anos iniciais e 8,5 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
@@ -71,9 +71,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **União dos Palmares, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 11% · 2021: 37% · 2023: 95% · 2025: 99%.
 - **União dos Palmares, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **União dos Palmares, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 90,8% dos alunos, 2 de 19 escolas abaixo de 80% · 2021: 98,1% dos alunos, 0 de 18 escolas abaixo de 80% · 2023: 96,5% dos alunos, 1 de 18 escolas abaixo de 80%.
-  - 9º ano: 2019: 96,9% dos alunos, 1 de 14 escolas abaixo de 80% · 2021: 97,4% dos alunos, 0 de 17 escolas abaixo de 80% · 2023: 97,9% dos alunos, 1 de 18 escolas abaixo de 80%.
-  - ensino médio: 2019: 95,9% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 90,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 99,1% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - 5º ano: 2019: 90,8% dos alunos, 2 de 19 escolas abaixo de 80% · 2021: 98,1% dos alunos, 0 de 18 escolas abaixo de 80% · 2023: 96,5% dos alunos, 1 de 18 escolas abaixo de 80% · 2025: 100,4% dos alunos, 0 de 18 escolas abaixo de 80%.
+  - 9º ano: 2019: 96,9% dos alunos, 1 de 14 escolas abaixo de 80% · 2021: 97,4% dos alunos, 0 de 17 escolas abaixo de 80% · 2023: 97,9% dos alunos, 1 de 18 escolas abaixo de 80% · 2025: 100,7% dos alunos, 0 de 18 escolas abaixo de 80%.
+  - ensino médio: 2019: 95,9% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 90,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 99,1% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 99,7% dos alunos, 0 de 4 escolas abaixo de 80%.
 
 ## União dos Palmares: professores por vínculo e taxas de transição
 - **União dos Palmares, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -89,11 +89,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## União dos Palmares: diretor e questionários do Saeb
 - **União dos Palmares, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 14% (22 respostas) · 2021: 17% (23 respostas) · 2023: 0% (23 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (23 respostas) · 2021: 100% (24 respostas) · 2023: 100% (24 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 14% (22 respostas) · 2021: 17% (23 respostas) · 2023: 0% (23 respostas) · 2025: 0% (23 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (23 respostas) · 2021: 100% (24 respostas) · 2023: 100% (24 respostas) · 2025: 100% (23 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 17% (23 respostas) · 2021: 8% (24 respostas) · 2023: 8% (24 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 74% (72 respostas) · 2021: 68% (75 respostas) · 2023: 85% (81 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 26% (73 respostas) · 2021: 18% (76 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 74% (72 respostas) · 2021: 68% (75 respostas) · 2023: 85% (81 respostas) · 2025: 85% (46 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 26% (73 respostas) · 2021: 18% (76 respostas) · 2025: 15% (46 respostas).
 
 ## União dos Palmares: dinheiro da educação: quanto entra e onde vai
 - **União dos Palmares, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -129,18 +129,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 925 mil · 2022: R$ 650 mil · 2023: R$ 636 mil · 2024: R$ 820 mil · 2025: R$ 729 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **União dos Palmares, Fundeb que entrou em 2025:** R$ 161,4 mi (R$ 85,6 mi da cota do município mais R$ 75,9 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **União dos Palmares, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 65,0 mi · 2023: R$ 50,5 mi · 2024: R$ 78,3 mi · 2025: R$ 85,6 mi.
-  - Receita: cota do ICMS: 2022: R$ 24,6 mi · 2023: R$ 23,5 mi · 2024: R$ 39,4 mi · 2025: R$ 35,3 mi.
-  - Receita: ISS: 2022: R$ 3,6 mi · 2023: R$ 3,6 mi · 2024: R$ 6,3 mi · 2025: R$ 5,5 mi.
-  - Receita: IPTU: 2022: R$ 690 mil · 2023: R$ 853 mil · 2024: R$ 375 mil · 2025: R$ 1,6 mi.
-  - Receita: cota do IPVA: 2022: R$ 2,8 mi · 2023: R$ 2,9 mi · 2024: R$ 4,8 mi · 2025: R$ 5,7 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 40,7 mi · 2022: R$ 65,0 mi · 2023: R$ 50,5 mi · 2024: R$ 78,3 mi · 2025: R$ 85,6 mi.
+  - Receita: cota do ICMS: 2021: R$ 14,4 mi · 2022: R$ 24,6 mi · 2023: R$ 23,5 mi · 2024: R$ 39,4 mi · 2025: R$ 35,3 mi.
+  - Receita: ISS: 2021: R$ 2,2 mi · 2022: R$ 3,6 mi · 2023: R$ 3,6 mi · 2024: R$ 6,3 mi · 2025: R$ 5,5 mi.
+  - Receita: IPTU: 2021: R$ 341 mil · 2022: R$ 690 mil · 2023: R$ 853 mil · 2024: R$ 375 mil · 2025: R$ 1,6 mi.
+  - Receita: cota do IPVA: 2021: R$ 1,8 mi · 2022: R$ 2,8 mi · 2023: R$ 2,9 mi · 2024: R$ 4,8 mi · 2025: R$ 5,7 mi.
   - Receita: ITBI: 2022: R$ 83.510 · 2023: R$ 328 mil · 2024: R$ 433 mil · 2025: R$ 310 mil.
-  - Receita: imposto de renda retido pela prefeitura: 2025: R$ 24,5 mi.
-  - Receita: ITR: 2022: R$ 19.842 · 2023: R$ 3.628 · 2024: R$ 3,7 mi · 2025: R$ 5,9 mi.
-  - Receita: cota do IPI-exportação: 2022: R$ 1,3 mi · 2023: R$ 10.706 · 2024: R$ 34.116 · 2025: R$ 41.433.
-  - Recebido para a educação: Fundeb: 2022: R$ 60,1 mi · 2023: R$ 71,5 mi · 2024: R$ 125,0 mi · 2025: R$ 161,4 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 1,2 mi · 2023: R$ 1,0 mi · 2024: R$ 5,8 mi · 2025: R$ 7,0 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 8,4 mi · 2023: R$ 2,6 mi · 2024: R$ 3,5 mi · 2025: R$ 3,1 mi.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 890 mil · 2025: R$ 24,5 mi.
+  - Receita: ITR: 2021: R$ 23.830 · 2022: R$ 19.842 · 2023: R$ 3.628 · 2024: R$ 3,7 mi · 2025: R$ 5,9 mi.
+  - Receita: cota do IPI-exportação: 2021: R$ 6.583 · 2022: R$ 1,3 mi · 2023: R$ 10.706 · 2024: R$ 34.116 · 2025: R$ 41.433.
+  - Recebido para a educação: Fundeb: 2021: R$ 35,9 mi · 2022: R$ 60,1 mi · 2023: R$ 71,5 mi · 2024: R$ 125,0 mi · 2025: R$ 161,4 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 855 mil · 2022: R$ 1,2 mi · 2023: R$ 1,0 mi · 2024: R$ 5,8 mi · 2025: R$ 7,0 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 1,6 mi · 2022: R$ 8,4 mi · 2023: R$ 2,6 mi · 2024: R$ 3,5 mi · 2025: R$ 3,1 mi.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2025: R$ 88,9 mi.
   - Recebido para a educação: verba do Estado: 2025: R$ 4,7 mi.
   - Recebido para a educação: convênios com a União: 2025: R$ 250 mil.
@@ -176,6 +176,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 22,0 mi · 2022: R$ 38,9 mi · 2023: R$ 38,5 mi · 2024: R$ 40,9 mi · 2025: R$ 42,1 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,0% · 2022: 70,9% · 2023: 72,5% · 2024: 70,0% · 2025: 82,4%.
   - Parte da despesa com educação que vai para pessoal: 2021: 80,2% · 2022: 68,2% · 2023: 69,5% · 2024: 71,2% · 2025: 75,2%.
+  - Parte da despesa com educação que paga pessoas: 2021: 80,2% · 2022: 68,2% · 2023: 69,5% · 2024: 71,2% · 2025: 75,2%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 7,0% · 2023: 6,7% · 2024: 10,6% · 2025: 7,6%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.548 · 2022: R$ 9.348 · 2023: R$ 10.082 · 2024: R$ 12.589 · 2025: R$ 20.461.
 - **União dos Palmares, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -205,7 +206,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 
 Escolas de União dos Palmares pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **União dos Palmares, já no adequado** (média no adequado ou acima): 20 escolas. Escola Municipal Dr Antonio Gomes de Barros (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Dr Jose de Medeiros Sarmento (5º ano português; 5º ano matemática); Escola Municipal Dr Mario Gomes de Barros (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Edvar de Souza Santos (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Fernando Juazeiro (5º ano português; 5º ano matemática); Escola Municipal Herculano Albuquerque (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Jairo Correia Viana (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Joao Costa de Oliveira (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Joaquim Gomes de Araujo (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Jose Clarindo Paes (9º ano português; 9º ano matemática); Escola Municipal Laura Pereira da Silva (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Manoel Rosa da Paz (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); e mais 8.
-- **União dos Palmares, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709301/plano) mostra as escolas por grupo.
+- **União dos Palmares, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709301/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -310,7 +311,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Penedo, Marechal Deodoro, São Miguel dos Campos. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de União dos Palmares, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de União dos Palmares no Observatório EduTrilha?**
-Nas telas de União dos Palmares: [Resultados](https://edutrilha.com.br/observatorio/municipio/2709301), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709301/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709301/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709301/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709301/plano).
+Nas telas de União dos Palmares: [Início](https://edutrilha.com.br/observatorio/municipio/2709301), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709301/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2709301/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709301/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709301/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709301/financiamento).
 
 
 ## União dos Palmares: o que não se sabe

@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Campestre mais precisa avançar:** aulas com formação adequada, anos iniciais (101º de 102); distorção idade-série no fundamental (90º de 102); aulas com formação adequada, anos finais (79º de 102). Lista completa em 'deficiências'.
 
 ## Campestre: onde ver no Observatório EduTrilha
-- **Telas de Campestre no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701357), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701357/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701357/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701357/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701357/plano).
+- **Telas de Campestre no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2701357), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701357/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701357/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701357/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701357/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701357/financiamento).
 
 ## Campestre: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Campestre, VAAR que deixou de entrar em 2025 e 2026:** R$ 563 mil a R$ 688 mil (R$ 549 por aluno; a 29ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 560 mil e R$ 690 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701357/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Campestre, VAAR que deixou de entrar em 2025 e 2026:** R$ 563 mil a R$ 688 mil (R$ 549 por aluno; a 29ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 560 mil e R$ 690 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701357/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Campestre, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Campestre, pré-escola, que é obrigatória:** 91% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Campestre, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -74,9 +74,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Campestre, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 18% · 2021: 7% · 2023: 14% · 2025: 29%.
 - **Campestre, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Campestre, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 90,3% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 89,8% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 88,6% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - 9º ano: 2019: 92,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 84,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 93,9% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 89,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 78,9% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 101,4% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 90,3% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 89,8% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 88,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 86,4% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 9º ano: 2019: 92,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 84,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 93,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 87,1% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 89,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 78,9% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 101,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 96,1% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Campestre: professores por vínculo e taxas de transição
 - **Campestre, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -92,11 +92,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Campestre: diretor e questionários do Saeb
 - **Campestre, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2021: 33% (3 respostas) · 2023: 33% (3 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (3 respostas) · 2023: 100% (3 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2021: 33% (3 respostas) · 2023: 33% (3 respostas) · 2025: 33% (3 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (3 respostas) · 2023: 100% (3 respostas) · 2025: 100% (3 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (3 respostas) · 2021: 0% (3 respostas) · 2023: 0% (3 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 44% (9 respostas) · 2021: 75% (8 respostas) · 2023: 50% (4 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 0% (9 respostas) · 2021: 0% (9 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 44% (9 respostas) · 2021: 75% (8 respostas) · 2023: 50% (4 respostas) · 2025: 100% (6 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 0% (9 respostas) · 2021: 0% (9 respostas) · 2025: 33% (6 respostas).
 
 ## Campestre: dinheiro da educação: quanto entra e onde vai
 - **Campestre, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -175,6 +175,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,3 mi · 2022: R$ 5,3 mi · 2023: R$ 4,2 mi · 2024: R$ 6,9 mi · 2025: R$ 9,2 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 71,3% · 2022: 73,4% · 2023: 74,1% · 2024: 70,0% · 2025: 71,2%.
   - Parte da despesa com educação que vai para pessoal: 2023: 0,0% · 2025: 57,6%.
+  - Parte da despesa com educação que paga pessoas: 2023: 0,0% · 2025: 57,6%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2023: 2,6% · 2025: 9,8%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.543 · 2022: R$ 10.683 · 2023: R$ 13.146 · 2024: R$ 14.517 · 2025: R$ 18.980.
 - **Campestre, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -202,10 +203,10 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Campestre, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 1 (100%). Subiram desde 2023: 1 de 1.
 
 Escolas de Campestre pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Campestre, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Francisca Barreto da Silva (9º ano português, faltam 4,1). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701357/plano) mostra as escolas por grupo.
+- **Campestre, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Francisca Barreto da Silva (9º ano português, faltam 4,1). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701357/plano) mostra as escolas por grupo.
 - **Campestre, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Francisca Barreto da Silva (9º ano matemática, faltam 22,4).
 - **Campestre, já no adequado** (média no adequado ou acima): 1 escola. Escola de Ensino Fundamental Professor Lenildo Ferreira da Silva (5º ano português; 5º ano matemática).
-- **Campestre, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701357/plano) mostra as escolas por grupo.
+- **Campestre, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701357/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -310,7 +311,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paulo Jacinto, São Brás, Roteiro. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Campestre, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Campestre no Observatório EduTrilha?**
-Nas telas de Campestre: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701357), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701357/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701357/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701357/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701357/plano).
+Nas telas de Campestre: [Início](https://edutrilha.com.br/observatorio/municipio/2701357), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701357/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701357/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701357/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701357/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701357/financiamento).
 
 
 ## Campestre: o que não se sabe

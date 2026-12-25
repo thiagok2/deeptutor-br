@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Traipu mais precisa avançar:** aulas com formação adequada, anos finais (102º de 102); Ideb anos finais (99º de 101); distorção idade-série no fundamental (92º de 102). Lista completa em 'deficiências'.
 
 ## Traipu: onde ver no Observatório EduTrilha
-- **Telas de Traipu no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2709202), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709202/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709202/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709202/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709202/plano).
+- **Telas de Traipu no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2709202), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709202/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2709202/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709202/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709202/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709202/financiamento).
 
 ## Traipu: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Traipu, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,5 mi a R$ 3,0 mi (R$ 754 por aluno; a 23ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 2,5 milhões e R$ 3,0 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709202/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Traipu, VAAR que deixou de entrar em 2025 e 2026:** R$ 2,5 mi a R$ 3,0 mi (R$ 754 por aluno; a 23ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 2,5 milhões e R$ 3,0 milhões do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709202/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Traipu, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Traipu, pré-escola, que é obrigatória:** 80% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Traipu, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -76,9 +76,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Traipu, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 6% · 2021: 4% · 2023: 8% · 2025: 31%.
 - **Traipu, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Traipu, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 92,0% dos alunos, 1 de 11 escolas abaixo de 80% · 2021: 93,3% dos alunos, 1 de 10 escolas abaixo de 80% · 2023: 99,6% dos alunos, 0 de 15 escolas abaixo de 80%.
-  - 9º ano: 2019: 91,5% dos alunos, 1 de 11 escolas abaixo de 80% · 2021: 85,6% dos alunos, 3 de 12 escolas abaixo de 80% · 2023: 97,2% dos alunos, 0 de 11 escolas abaixo de 80%.
-  - ensino médio: 2019: 94,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 85,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,5% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 92,0% dos alunos, 1 de 11 escolas abaixo de 80% · 2021: 93,3% dos alunos, 1 de 10 escolas abaixo de 80% · 2023: 99,6% dos alunos, 0 de 15 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 12 escolas abaixo de 80%.
+  - 9º ano: 2019: 91,5% dos alunos, 1 de 11 escolas abaixo de 80% · 2021: 85,6% dos alunos, 3 de 12 escolas abaixo de 80% · 2023: 97,2% dos alunos, 0 de 11 escolas abaixo de 80% · 2025: 97,4% dos alunos, 0 de 11 escolas abaixo de 80%.
+  - ensino médio: 2019: 94,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 85,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 101,2% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Traipu: professores por vínculo e taxas de transição
 - **Traipu, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -94,11 +94,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Traipu: diretor e questionários do Saeb
 - **Traipu, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 36% (14 respostas) · 2021: 7% (14 respostas) · 2023: 0% (18 respostas).
-  - Escolas com Conselho Escolar: 2019: 93% (15 respostas) · 2021: 89% (18 respostas) · 2023: 89% (18 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 36% (14 respostas) · 2021: 7% (14 respostas) · 2023: 0% (18 respostas) · 2025: 0% (16 respostas).
+  - Escolas com Conselho Escolar: 2019: 93% (15 respostas) · 2021: 89% (18 respostas) · 2023: 89% (18 respostas) · 2025: 100% (16 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (15 respostas) · 2021: 0% (16 respostas) · 2023: 0% (18 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 36% (45 respostas) · 2021: 70% (37 respostas) · 2023: 57% (44 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 29% (45 respostas) · 2021: 35% (37 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 36% (45 respostas) · 2021: 70% (37 respostas) · 2023: 57% (44 respostas) · 2025: 60% (15 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 29% (45 respostas) · 2021: 35% (37 respostas) · 2025: 33% (15 respostas).
 
 ## Traipu: dinheiro da educação: quanto entra e onde vai
 - **Traipu, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -135,17 +135,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 2.640 · 2022: R$ 2.700 · 2023: R$ 2.460. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Traipu, Fundeb que entrou em 2025:** R$ 112,8 mi (R$ 53,6 mi da cota do município mais R$ 59,2 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Traipu, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 38,2 mi · 2023: R$ 39,4 mi · 2025: R$ 51,6 mi.
-  - Receita: cota do ICMS: 2022: R$ 10,5 mi · 2023: R$ 11,8 mi · 2025: R$ 21,0 mi.
-  - Receita: ISS: 2022: R$ 516 mil · 2023: R$ 1,7 mi · 2025: R$ 2,6 mi.
-  - Receita: cota do IPVA: 2022: R$ 518 mil · 2023: R$ 583 mil · 2025: R$ 919 mil.
-  - Receita: ITBI: 2022: R$ 24.658 · 2023: R$ 35.480 · 2025: R$ 39.285.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 713 mil · 2023: R$ 1,7 mi · 2025: R$ 4,6 mi.
-  - Receita: ITR: 2022: R$ 19.195 · 2023: R$ 8.603 · 2025: R$ 777 mil.
-  - Receita: cota do IPI-exportação: 2022: R$ 573 mil · 2023: R$ 18.401 · 2025: R$ 24.625.
-  - Recebido para a educação: Fundeb: 2022: R$ 45,9 mi · 2023: R$ 60,8 mi · 2025: R$ 126,4 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 591 mil · 2023: R$ 318 mil · 2025: R$ 4,5 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 1,4 mi · 2023: R$ 1,6 mi · 2024: R$ 4.603 · 2025: R$ 1,6 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 30,3 mi · 2022: R$ 38,2 mi · 2023: R$ 39,4 mi · 2025: R$ 51,6 mi.
+  - Receita: cota do ICMS: 2021: R$ 10,4 mi · 2022: R$ 10,5 mi · 2023: R$ 11,8 mi · 2025: R$ 21,0 mi.
+  - Receita: ISS: 2021: R$ 137 mil · 2022: R$ 516 mil · 2023: R$ 1,7 mi · 2025: R$ 2,6 mi.
+  - Receita: IPTU: 2021: R$ 56.117.
+  - Receita: cota do IPVA: 2021: R$ 378 mil · 2022: R$ 518 mil · 2023: R$ 583 mil · 2025: R$ 919 mil.
+  - Receita: ITBI: 2021: R$ 47.035 · 2022: R$ 24.658 · 2023: R$ 35.480 · 2025: R$ 39.285.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 165 mil · 2022: R$ 713 mil · 2023: R$ 1,7 mi · 2025: R$ 4,6 mi.
+  - Receita: ITR: 2021: R$ 14.647 · 2022: R$ 19.195 · 2023: R$ 8.603 · 2025: R$ 777 mil.
+  - Receita: cota do IPI-exportação: 2021: R$ 4.778 · 2022: R$ 573 mil · 2023: R$ 18.401 · 2025: R$ 24.625.
+  - Recebido para a educação: Fundeb: 2021: R$ 30,6 mi · 2022: R$ 45,9 mi · 2023: R$ 60,8 mi · 2025: R$ 126,4 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 456 mil · 2022: R$ 591 mil · 2023: R$ 318 mil · 2025: R$ 4,5 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 316 mil · 2022: R$ 1,4 mi · 2023: R$ 1,6 mi · 2024: R$ 4.603 · 2025: R$ 1,6 mi.
   - Recebido para a educação: verba do Estado: 2023: R$ 928 mil · 2025: R$ 1,0 mi.
   - Recebido para a educação: convênios com a União: 2023: R$ 314 mil · 2024: R$ 4.845 · 2025: R$ 917 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2023: R$ 1,4 mi · 2025: R$ 2,9 mi.
@@ -176,6 +177,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 10,7 mi · 2022: R$ 12,9 mi · 2023: R$ 13,8 mi · 2024: R$ 19,1 mi · 2025: R$ 21,5 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,3% · 2022: 70,1% · 2023: 76,5% · 2024: 70,7% · 2025: 70,6%.
   - Parte da despesa com educação que vai para pessoal: 2021: 79,9% · 2022: 0,0% · 2023: 0,0% · 2024: 0,0% · 2025: 67,0%.
+  - Parte da despesa com educação que paga pessoas: 2021: 79,9% · 2022: 0,0% · 2023: 0,0% · 2024: 0,0% · 2025: 67,0%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 3,5% · 2023: 3,1% · 2024: 20,0% · 2025: 6,4%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 4.571 · 2022: R$ 7.764 · 2023: R$ 7.562 · 2024: R$ 11.816 · 2025: R$ 15.693.
 - **Traipu, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -205,7 +207,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Traipu, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Traipu: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709202/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709202/plano) (botão de informação de cada alavanca).
 
 1. **Traipu, VAAR: reduzir o abandono:** R$ 1.919 por ano para cada aluno que deixa de abandonar a escola; 19 alunos a alcançar; todos: R$ 35 mil a R$ 38 mil por ano.
 2. **Traipu, VAAR: mais alunos no aprendizado adequado:** R$ 1.452 por ano para cada aluno que chega ao adequado; 27 alunos a alcançar; todos: R$ 38 mil a R$ 40 mil por ano.
@@ -218,12 +220,12 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Traipu, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 5 de 11 (45%). Subiram desde 2023: 8 de 11.
 
 Escolas de Traipu pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Traipu, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Governador Guilherme Palmeira (5º ano matemática, faltam 4,5). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709202/plano) mostra as escolas por grupo.
+- **Traipu, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Governador Guilherme Palmeira (5º ano matemática, faltam 4,5). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709202/plano) mostra as escolas por grupo.
 - **Traipu, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 3 escolas. Escola Municipal de Educacao Basica Tiradentes (5º ano português, faltam 0,1); Escola Municipal de Educacao Basica Francisco Mangabeira (9º ano matemática, faltam 2,2; 9º ano português, faltam 3,7); Escola Municipal de Educacao Basica Rui Barbosa II (9º ano matemática, faltam 3,4).
 - **Traipu, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal de Educacao Basica Conego Ribeiro (9º ano português, faltam 6,0); Escola Municipal de Educacao Basica Ilva Ribeiro (5º ano português, faltam 6,1; 5º ano matemática, faltam 22,8); Escola Municipal de Educacao Basica Governador Guilherme Palmeira (5º ano português, faltam 7,3); Escola Municipal de Educacao Basica Jose Angelo Sobrinho (5º ano português, faltam 13,0; 9º ano português, faltam 19,5; 5º ano matemática, faltam 24,7).
 - **Traipu, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 9 escolas. Escola Municipal de Educacao Basica Artur Olimpio dos Santos (9º ano português, faltam 30,3; 9º ano matemática, faltam 59,7); Escola Municipal de Educacao Basica Professor Jose Medeiros (9º ano português, faltam 30,6); Escola Municipal de Educacao Basica Vicente Ferreira dos Santos (9º ano português, faltam 31,2; 9º ano matemática, faltam 65,0); Escola Municipal de Educacao Basica Tiradentes (5º ano matemática, faltam 35,4); Escola Municipal de Ensino Basico Professora Elza de Souza Costa (9º ano português, faltam 44,9; 9º ano matemática, faltam 59,5); Escola Municipal de Educacao Basica Coronel Neto (9º ano português, faltam 45,7; 9º ano matemática, faltam 67,9); Escola Municipal de Educacao Basica Padre Augusto de Melo (9º ano português, faltam 47,7); Escola Municipal de Educacao Basica Joaquim Gomes (9º ano português, faltam 59,2); Escola Municipal de Educacao Basica Rui Barbosa II (9º ano português, faltam 70,3).
 - **Traipu, já no adequado** (média no adequado ou acima): 11 escolas. Escola Municipal de Educacao Basica Agapito Rodrigues de Medeiros (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Artur Olimpio dos Santos (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Conego Ribeiro (9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Joaquim Gomes (9º ano matemática); Escola Municipal de Educacao Basica Jose Angelo Sobrinho (9º ano matemática); Escola Municipal de Educacao Basica Jose Carlos Santa Rita (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Luzia Bispo de Araujo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Opara (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Padre Augusto de Melo (9º ano matemática); Escola Municipal de Educacao Basica Professor Jose Medeiros (9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Vicente Ferreira dos Santos (5º ano português; 5º ano matemática).
-- **Traipu, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709202/plano) mostra as escolas por grupo.
+- **Traipu, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709202/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -338,7 +340,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Pão de Açúcar, Matriz de Camaragibe, Junqueiro. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Traipu, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Traipu no Observatório EduTrilha?**
-Nas telas de Traipu: [Resultados](https://edutrilha.com.br/observatorio/municipio/2709202), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709202/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709202/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709202/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2709202/plano).
+Nas telas de Traipu: [Início](https://edutrilha.com.br/observatorio/municipio/2709202), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2709202/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2709202/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2709202/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2709202/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2709202/financiamento).
 
 
 ## Traipu: o que não se sabe

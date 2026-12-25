@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Santa Luzia do Norte mais precisa avançar:** aprendizado adequado no 5º ano (96º de 102); Ideb anos iniciais (96º de 102); Ideb anos finais (90º de 101). Lista completa em 'deficiências'.
 
 ## Santa Luzia do Norte: onde ver no Observatório EduTrilha
-- **Telas de Santa Luzia do Norte no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707909), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707909/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707909/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707909/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707909/plano).
+- **Telas de Santa Luzia do Norte no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2707909), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707909/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707909/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707909/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707909/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707909/financiamento).
 
 ## Santa Luzia do Norte: deficiências: onde a rede está atrás
 - **Santa Luzia do Norte, pré-escola, que é obrigatória:** 88% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -73,9 +73,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Santa Luzia do Norte, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 3% · 2021: 6% · 2023: 8% · 2025: 12%.
 - **Santa Luzia do Norte, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Santa Luzia do Norte, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 88,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 91,3% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 97,6% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - 9º ano: 2019: 96,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 101,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 93,1% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 83,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 88,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 107,1% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 88,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 91,3% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 97,6% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 101,9% dos alunos, 0 de 4 escolas abaixo de 80%.
+  - 9º ano: 2019: 96,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 101,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 93,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 97,8% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 83,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 88,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 107,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 98,2% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Santa Luzia do Norte: professores por vínculo e taxas de transição
 - **Santa Luzia do Norte, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -91,11 +91,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Santa Luzia do Norte: diretor e questionários do Saeb
 - **Santa Luzia do Norte, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (3 respostas) · 2023: 0% (5 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (4 respostas) · 2023: 100% (5 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (3 respostas) · 2023: 0% (5 respostas) · 2025: 0% (6 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (4 respostas) · 2023: 100% (5 respostas) · 2025: 100% (6 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (4 respostas) · 2023: 0% (5 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 38% (8 respostas) · 2021: 33% (9 respostas) · 2023: 33% (6 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 88% (8 respostas) · 2021: 67% (9 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 38% (8 respostas) · 2021: 33% (9 respostas) · 2023: 33% (6 respostas) · 2025: 100% (8 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 88% (8 respostas) · 2021: 67% (9 respostas) · 2025: 75% (8 respostas).
 
 ## Santa Luzia do Norte: dinheiro da educação: quanto entra e onde vai
 - **Santa Luzia do Norte, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -129,18 +129,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 71.830 · 2022: R$ 59.849 · 2023: R$ 68.686 · 2024: R$ 79.644 · 2025: R$ 103 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Santa Luzia do Norte, Fundeb que entrou em 2025:** R$ 16,0 mi (R$ 10,0 mi da cota do município mais R$ 6,1 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Santa Luzia do Norte, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 5,6 mi · 2023: R$ 7,4 mi · 2024: R$ 9,0 mi · 2025: R$ 9,8 mi.
-  - Receita: ISS: 2022: R$ 1,4 mi · 2023: R$ 1,2 mi · 2024: R$ 1,6 mi · 2025: R$ 1,4 mi.
-  - Receita: IPTU: 2022: R$ 169 mil · 2023: R$ 212 mil · 2024: R$ 198 mil · 2025: R$ 118 mil.
-  - Receita: cota do IPVA: 2022: R$ 277 mil · 2023: R$ 315 mil · 2024: R$ 317 mil · 2025: R$ 406 mil.
-  - Receita: ITBI: 2022: R$ 76.614 · 2023: R$ 52.791 · 2024: R$ 16.788 · 2025: R$ 59.931.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 466 mil · 2023: R$ 448 mil · 2024: R$ 1,0 mi · 2025: R$ 625 mil.
-  - Receita: ITR: 2022: R$ 1.617 · 2023: R$ 3.672 · 2024: R$ 8.614 · 2025: R$ 5.821.
-  - Receita: cota do IPI-exportação: 2022: R$ 2.170 · 2023: R$ 3.428 · 2024: R$ 8.915 · 2025: R$ 11.510.
-  - Recebido para a educação: Fundeb: 2022: R$ 13,3 mi · 2023: R$ 15,8 mi · 2024: R$ 18,8 mi · 2025: R$ 22,0 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 137 mil · 2023: R$ 167 mil · 2024: R$ 747 mil · 2025: R$ 884 mil.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 148 mil · 2023: R$ 356 mil · 2024: R$ 247 mil · 2025: R$ 261 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 13,0 mi · 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 4,4 mi · 2022: R$ 5,6 mi · 2023: R$ 7,4 mi · 2024: R$ 9,0 mi · 2025: R$ 9,8 mi.
+  - Receita: ISS: 2021: R$ 522 mil · 2022: R$ 1,4 mi · 2023: R$ 1,2 mi · 2024: R$ 1,6 mi · 2025: R$ 1,4 mi.
+  - Receita: IPTU: 2021: R$ 106 mil · 2022: R$ 169 mil · 2023: R$ 212 mil · 2024: R$ 198 mil · 2025: R$ 118 mil.
+  - Receita: cota do IPVA: 2021: R$ 206 mil · 2022: R$ 277 mil · 2023: R$ 315 mil · 2024: R$ 317 mil · 2025: R$ 406 mil.
+  - Receita: ITBI: 2021: R$ 21.518 · 2022: R$ 76.614 · 2023: R$ 52.791 · 2024: R$ 16.788 · 2025: R$ 59.931.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 118 mil · 2022: R$ 466 mil · 2023: R$ 448 mil · 2024: R$ 1,0 mi · 2025: R$ 625 mil.
+  - Receita: ITR: 2021: R$ 7.094 · 2022: R$ 1.617 · 2023: R$ 3.672 · 2024: R$ 8.614 · 2025: R$ 5.821.
+  - Receita: cota do IPI-exportação: 2021: R$ 2.042 · 2022: R$ 2.170 · 2023: R$ 3.428 · 2024: R$ 8.915 · 2025: R$ 11.510.
+  - Recebido para a educação: Fundeb: 2021: R$ 8,1 mi · 2022: R$ 13,3 mi · 2023: R$ 15,8 mi · 2024: R$ 18,8 mi · 2025: R$ 22,0 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 122 mil · 2022: R$ 137 mil · 2023: R$ 167 mil · 2024: R$ 747 mil · 2025: R$ 884 mil.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 183 mil · 2022: R$ 148 mil · 2023: R$ 356 mil · 2024: R$ 247 mil · 2025: R$ 261 mil.
   - Recebido para a educação: verba do Estado: 2023: R$ 285 mil · 2024: R$ 229 mil · 2025: R$ 304 mil.
   - Recebido para a educação: convênios com a União: 2024: R$ 102 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 36.268 · 2023: R$ 34.060 · 2024: R$ 48.623 · 2025: R$ 85.974.
@@ -172,6 +172,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,7 mi · 2022: R$ 6,2 mi · 2023: R$ 6,8 mi · 2024: R$ 8,2 mi · 2025: R$ 8,8 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 77,0% · 2022: 77,2% · 2023: 72,8% · 2024: 74,1% · 2025: 71,1%.
   - Parte da despesa com educação que vai para pessoal: 2021: 72,1% · 2022: 57,7% · 2023: 56,7% · 2024: 45,4% · 2025: 52,0%.
+  - Parte da despesa com educação que paga pessoas: 2021: 72,1% · 2022: 57,7% · 2023: 56,7% · 2024: 45,4% · 2025: 52,0%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,6% · 2023: 15,9% · 2024: 13,7% · 2025: 14,8%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.788 · 2022: R$ 8.244 · 2023: R$ 8.782 · 2024: R$ 12.027 · 2025: R$ 12.814.
 - **Santa Luzia do Norte, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -198,11 +199,11 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Santa Luzia do Norte, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 0 de 1.
 
 Escolas de Santa Luzia do Norte pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Santa Luzia do Norte, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Dr Jose Paulino de Brito (5º ano matemática, faltam 4,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707909/plano) mostra as escolas por grupo.
+- **Santa Luzia do Norte, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Dr Jose Paulino de Brito (5º ano matemática, faltam 4,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707909/plano) mostra as escolas por grupo.
 - **Santa Luzia do Norte, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal Profª Iolanda Romeiro Lopes (5º ano português, faltam 14,1); Escola Municipal Dom Pedro I (5º ano português, faltam 16,3); Escola Municipal Professor Manoel de Barros Feitosa (5º ano português, faltam 18,9).
 - **Santa Luzia do Norte, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal Profª Iolanda Romeiro Lopes (5º ano matemática, faltam 30,2); Escola Municipal Dom Pedro I (5º ano matemática, faltam 31,4); Escola Municipal Professor Manoel de Barros Feitosa (5º ano matemática, faltam 36,5); Escola Municipal de Ensino Fundamental Santa Luzia de Siracusa (9º ano português, faltam 47,4; 9º ano matemática, faltam 63,3).
 - **Santa Luzia do Norte, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal Dr Jose Paulino de Brito (5º ano português).
-- **Santa Luzia do Norte, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707909/plano) mostra as escolas por grupo.
+- **Santa Luzia do Norte, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707909/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -307,7 +308,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campestre, Monteirópolis, Paulo Jacinto. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Santa Luzia do Norte, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Santa Luzia do Norte no Observatório EduTrilha?**
-Nas telas de Santa Luzia do Norte: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707909), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707909/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707909/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707909/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707909/plano).
+Nas telas de Santa Luzia do Norte: [Início](https://edutrilha.com.br/observatorio/municipio/2707909), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707909/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707909/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707909/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707909/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707909/financiamento).
 
 
 ## Santa Luzia do Norte: o que não se sabe

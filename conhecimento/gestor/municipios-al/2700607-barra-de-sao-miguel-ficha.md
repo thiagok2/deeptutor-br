@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Barra de São Miguel mais precisa avançar:** distorção idade-série no fundamental (91º de 102). Lista completa em 'deficiências'.
 
 ## Barra de São Miguel: onde ver no Observatório EduTrilha
-- **Telas de Barra de São Miguel no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2700607), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700607/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700607/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700607/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700607/plano).
+- **Telas de Barra de São Miguel no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2700607), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700607/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2700607/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700607/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700607/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700607/financiamento).
 
 ## Barra de São Miguel: deficiências: onde a rede está atrás
 - **Barra de São Miguel, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -72,9 +72,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Barra de São Miguel, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 10% · 2023: 7% · 2025: 10%.
 - **Barra de São Miguel, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Barra de São Miguel, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 95,5% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 95,9% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 97,7% dos alunos, 0 de 4 escolas abaixo de 80%.
-  - 9º ano: 2019: 88,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 76,6% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 95,2% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 88,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 81,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 97,9% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 95,5% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 95,9% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 97,7% dos alunos, 0 de 4 escolas abaixo de 80% · 2025: 98,8% dos alunos, 0 de 4 escolas abaixo de 80%.
+  - 9º ano: 2019: 88,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 76,6% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 95,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 99,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 88,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 81,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 97,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 91,5% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Barra de São Miguel: professores por vínculo e taxas de transição
 - **Barra de São Miguel, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -90,8 +90,8 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Barra de São Miguel: diretor e questionários do Saeb
 - **Barra de São Miguel, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 20% (5 respostas) · 2021: 17% (6 respostas) · 2023: 0% (6 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (5 respostas) · 2021: 83% (6 respostas) · 2023: 100% (6 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 20% (5 respostas) · 2021: 17% (6 respostas) · 2023: 0% (6 respostas) · 2025: 50% (6 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (5 respostas) · 2021: 83% (6 respostas) · 2023: 100% (6 respostas) · 2025: 100% (6 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (5 respostas) · 2021: 0% (6 respostas) · 2023: 0% (6 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 73% (11 respostas) · 2021: 56% (9 respostas) · 2023: 57% (7 respostas).
   - Professores há menos de 3 anos na escola: 2019: 54% (11 respostas) · 2021: 44% (9 respostas).
@@ -128,18 +128,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 130 mil · 2022: R$ 100 mil · 2023: R$ 107 mil · 2024: R$ 149 mil · 2025: R$ 106 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Barra de São Miguel, Fundeb que entrou em 2025:** R$ 19,0 mi (R$ 13,6 mi da cota do município mais R$ 5,4 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Barra de São Miguel, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 17,0 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 4,1 mi · 2023: R$ 7,2 mi · 2024: R$ 6,9 mi · 2025: R$ 6,7 mi.
-  - Receita: ISS: 2022: R$ 3,1 mi · 2023: R$ 4,1 mi · 2024: R$ 4,9 mi · 2025: R$ 6,7 mi.
-  - Receita: IPTU: 2022: R$ 10,3 mi · 2023: R$ 11,1 mi · 2024: R$ 12,4 mi · 2025: R$ 12,8 mi.
-  - Receita: cota do IPVA: 2022: R$ 595 mil · 2023: R$ 712 mil · 2024: R$ 946 mil · 2025: R$ 1,0 mi.
-  - Receita: ITBI: 2022: R$ 1,9 mi · 2023: R$ 2,0 mi · 2024: R$ 1,8 mi · 2025: R$ 2,9 mi.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 956 mil · 2023: R$ 782 mil · 2024: R$ 1,2 mi · 2025: R$ 1,5 mi.
-  - Receita: ITR: 2022: R$ 2.844 · 2023: R$ 2.937 · 2024: R$ 3.817 · 2025: R$ 5.396.
-  - Receita: cota do IPI-exportação: 2022: R$ 1.560 · 2023: R$ 3.051 · 2024: R$ 6.822 · 2025: R$ 7.897.
-  - Recebido para a educação: Fundeb: 2023: R$ 17,3 mi · 2024: R$ 19,5 mi · 2025: R$ 24,5 mi.
-  - Recebido para a educação: salário-educação: 2023: R$ 224 mil · 2024: R$ 897 mil · 2025: R$ 1,1 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2023: R$ 574 mil · 2024: R$ 487 mil · 2025: R$ 402 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 13,0 mi · 2022: R$ 16,4 mi · 2023: R$ 17,0 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 3,7 mi · 2022: R$ 4,1 mi · 2023: R$ 7,2 mi · 2024: R$ 6,9 mi · 2025: R$ 6,7 mi.
+  - Receita: ISS: 2021: R$ 1,9 mi · 2022: R$ 3,1 mi · 2023: R$ 4,1 mi · 2024: R$ 4,9 mi · 2025: R$ 6,7 mi.
+  - Receita: IPTU: 2021: R$ 9,7 mi · 2022: R$ 10,3 mi · 2023: R$ 11,1 mi · 2024: R$ 12,4 mi · 2025: R$ 12,8 mi.
+  - Receita: cota do IPVA: 2021: R$ 414 mil · 2022: R$ 595 mil · 2023: R$ 712 mil · 2024: R$ 946 mil · 2025: R$ 1,0 mi.
+  - Receita: ITBI: 2021: R$ 2,1 mi · 2022: R$ 1,9 mi · 2023: R$ 2,0 mi · 2024: R$ 1,8 mi · 2025: R$ 2,9 mi.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 409 mil · 2022: R$ 956 mil · 2023: R$ 782 mil · 2024: R$ 1,2 mi · 2025: R$ 1,5 mi.
+  - Receita: ITR: 2021: R$ 3.716 · 2022: R$ 2.844 · 2023: R$ 2.937 · 2024: R$ 3.817 · 2025: R$ 5.396.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.714 · 2022: R$ 1.560 · 2023: R$ 3.051 · 2024: R$ 6.822 · 2025: R$ 7.897.
+  - Recebido para a educação: Fundeb: 2021: R$ 9,9 mi · 2023: R$ 17,3 mi · 2024: R$ 19,5 mi · 2025: R$ 24,5 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 157 mil · 2023: R$ 224 mil · 2024: R$ 897 mil · 2025: R$ 1,1 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 310 mil · 2023: R$ 574 mil · 2024: R$ 487 mil · 2025: R$ 402 mil.
   - Recebido para a educação: verba do Estado: 2023: R$ 167 mil · 2024: R$ 17.919 · 2025: R$ 284 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2023: R$ 818 mil · 2024: R$ 853 mil · 2025: R$ 1,5 mi.
   - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2023: R$ 430 mil · 2024: R$ 214 mil · 2025: R$ 2,4 mi.
@@ -171,6 +171,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 8,2 mi · 2022: R$ 9,4 mi · 2023: R$ 11,0 mi · 2024: R$ 12,4 mi · 2025: R$ 13,4 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,0% · 2022: 93,2% · 2023: 91,9% · 2024: 93,2% · 2025: 77,5%.
   - Parte da despesa com educação que vai para pessoal: 2021: 58,1% · 2022: 69,0% · 2023: 75,8% · 2024: 69,5% · 2025: 67,9%.
+  - Parte da despesa com educação que paga pessoas: 2021: 58,1% · 2022: 69,0% · 2023: 75,8% · 2024: 69,5% · 2025: 67,9%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,0% · 2023: 26,2% · 2024: 26,4% · 2025: 26,7%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 7.176 · 2022: R$ 8.986 · 2023: R$ 9.706 · 2024: R$ 10.348 · 2025: R$ 12.464.
 - **Barra de São Miguel, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -197,11 +198,11 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Barra de São Miguel, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
 Escolas de Barra de São Miguel pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Barra de São Miguel, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Francelina Maria da Conceicao de Lira (5º ano matemática, faltam 3,7); Escola Municipal de Educacao Basica Professora Flora Soares de Araujo (5º ano matemática, faltam 4,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700607/plano) mostra as escolas por grupo.
+- **Barra de São Miguel, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 2 escolas. Escola Municipal de Educacao Basica Francelina Maria da Conceicao de Lira (5º ano matemática, faltam 3,7); Escola Municipal de Educacao Basica Professora Flora Soares de Araujo (5º ano matemática, faltam 4,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700607/plano) mostra as escolas por grupo.
 - **Barra de São Miguel, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Educacao Basica Professora Medea Cavalcanti de Albuquerque (9º ano português, faltam 2,2).
 - **Barra de São Miguel, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal de Educacao Basica Professora Medea Cavalcanti de Albuquerque (9º ano matemática, faltam 55,1).
 - **Barra de São Miguel, já no adequado** (média no adequado ou acima): 4 escolas. Escola Municipal de Educacao Basica Francelina Maria da Conceicao de Lira (5º ano português); Escola Municipal de Educacao Basica Jose Vieira de Andrade (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Flora Soares de Araujo (5º ano português); Escola Municipal de Educacao Basica Profª Marinalva Goncalves Ferreira da Silva (5º ano português; 5º ano matemática).
-- **Barra de São Miguel, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700607/plano) mostra as escolas por grupo.
+- **Barra de São Miguel, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700607/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -316,7 +317,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo Grande, Olho d'Água do Casado, São Miguel dos Milagres. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Barra de São Miguel, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Barra de São Miguel no Observatório EduTrilha?**
-Nas telas de Barra de São Miguel: [Resultados](https://edutrilha.com.br/observatorio/municipio/2700607), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700607/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700607/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700607/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700607/plano).
+Nas telas de Barra de São Miguel: [Início](https://edutrilha.com.br/observatorio/municipio/2700607), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700607/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2700607/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700607/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700607/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700607/financiamento).
 
 
 ## Barra de São Miguel: o que não se sabe

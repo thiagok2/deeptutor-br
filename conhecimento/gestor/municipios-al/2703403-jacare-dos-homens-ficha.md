@@ -7,7 +7,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Jacaré dos Homens se destaca entre as 102 redes municipais do estado:** crianças de 0 a 3 anos na creche, 124% (1º de 102); distorção idade-série no fundamental, 0,1% (1º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026, R$ 0 (1º de 102); tempo integral nos anos iniciais, 100% (1º de 102).
 
 ## Jacaré dos Homens: onde ver no Observatório EduTrilha
-- **Telas de Jacaré dos Homens no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703403), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703403/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703403/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703403/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703403/plano).
+- **Telas de Jacaré dos Homens no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2703403), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703403/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703403/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703403/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703403/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703403/financiamento).
 
 ## Jacaré dos Homens: deficiências: onde a rede está atrás
 - **Jacaré dos Homens, pré-escola, que é obrigatória:** 90% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -65,9 +65,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Jacaré dos Homens, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 7% · 2021: 7% · 2023: 10% · 2025: 27%.
 - **Jacaré dos Homens, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Jacaré dos Homens, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 95,5% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 98,8% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 103,7% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - 9º ano: 2019: 88,9% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 92,1% dos alunos, 1 de 2 escolas abaixo de 80% · 2023: 101,0% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 87,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 73,5% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 95,5% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 98,8% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 103,7% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 92,7% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 9º ano: 2019: 88,9% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 92,1% dos alunos, 1 de 2 escolas abaixo de 80% · 2023: 101,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 86,2% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 87,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 73,5% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 98,9% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Jacaré dos Homens: professores por vínculo e taxas de transição
 - **Jacaré dos Homens, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -84,7 +84,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 ## Jacaré dos Homens: diretor e questionários do Saeb
 - **Jacaré dos Homens, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
   - Escolas com diretor há menos de 2 anos na escola: 2019: 17% (6 respostas) · 2021: 0% (4 respostas) · 2023: 20% (5 respostas).
-  - Escolas com Conselho Escolar: 2019: 57% (7 respostas) · 2021: 100% (5 respostas) · 2023: 100% (5 respostas).
+  - Escolas com Conselho Escolar: 2019: 57% (7 respostas) · 2021: 100% (5 respostas) · 2023: 100% (5 respostas) · 2025: 100% (3 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (7 respostas) · 2021: 0% (5 respostas) · 2023: 0% (5 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 75% (8 respostas) · 2021: 38% (8 respostas) · 2023: 33% (3 respostas).
   - Professores há menos de 3 anos na escola: 2019: 38% (8 respostas) · 2021: 12% (8 respostas).
@@ -123,18 +123,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 130 mil · 2022: R$ 122 mil · 2023: R$ 128 mil · 2024: R$ 229 mil · 2025: R$ 129 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Jacaré dos Homens, Fundeb que entrou em 2025:** R$ 28,9 mi (R$ 15,0 mi da cota do município mais R$ 14,0 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Jacaré dos Homens, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 4,2 mi · 2023: R$ 5,6 mi · 2024: R$ 7,1 mi · 2025: R$ 7,8 mi.
-  - Receita: ISS: 2022: R$ 983 mil · 2023: R$ 713 mil · 2024: R$ 259 mil · 2025: R$ 1,3 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 13,0 mi · 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 4,0 mi · 2022: R$ 4,2 mi · 2023: R$ 5,6 mi · 2024: R$ 7,1 mi · 2025: R$ 7,8 mi.
+  - Receita: ISS: 2021: R$ 125 mil · 2022: R$ 983 mil · 2023: R$ 713 mil · 2024: R$ 259 mil · 2025: R$ 1,3 mi.
   - Receita: IPTU: 2022: R$ 16.908 · 2024: R$ 20.635 · 2025: R$ 9.715.
-  - Receita: cota do IPVA: 2022: R$ 142 mil · 2023: R$ 164 mil · 2024: R$ 185 mil · 2025: R$ 229 mil.
+  - Receita: cota do IPVA: 2021: R$ 108 mil · 2022: R$ 142 mil · 2023: R$ 164 mil · 2024: R$ 185 mil · 2025: R$ 229 mil.
   - Receita: ITBI: 2024: R$ 94.296 · 2025: R$ 61.247.
   - Receita: imposto de renda retido pela prefeitura: 2023: R$ 94.886 · 2024: R$ 364 mil · 2025: R$ 1,2 mi.
-  - Receita: ITR: 2022: R$ 2.756 · 2023: R$ 3.835 · 2024: R$ 6.866 · 2025: R$ 10.863.
-  - Receita: cota do IPI-exportação: 2022: R$ 233 mil · 2023: R$ 2.531 · 2024: R$ 7.006 · 2025: R$ 9.138.
-  - Recebido para a educação: Fundeb: 2022: R$ 19,7 mi · 2023: R$ 19,6 mi · 2024: R$ 26,2 mi · 2025: R$ 34,5 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 204 mil · 2023: R$ 228 mil · 2024: R$ 915 mil · 2025: R$ 1,0 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 430 mil · 2023: R$ 482 mil · 2024: R$ 1,9 mi · 2025: R$ 514 mil.
+  - Receita: ITR: 2021: R$ 3.328 · 2022: R$ 2.756 · 2023: R$ 3.835 · 2024: R$ 6.866 · 2025: R$ 10.863.
+  - Receita: cota do IPI-exportação: 2021: R$ 2.675 · 2022: R$ 233 mil · 2023: R$ 2.531 · 2024: R$ 7.006 · 2025: R$ 9.138.
+  - Recebido para a educação: Fundeb: 2021: R$ 10,8 mi · 2022: R$ 19,7 mi · 2023: R$ 19,6 mi · 2024: R$ 26,2 mi · 2025: R$ 34,5 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 164 mil · 2022: R$ 204 mil · 2023: R$ 228 mil · 2024: R$ 915 mil · 2025: R$ 1,0 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 326 mil · 2022: R$ 430 mil · 2023: R$ 482 mil · 2024: R$ 1,9 mi · 2025: R$ 514 mil.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2024: R$ 1,8 mi.
   - Recebido para a educação: verba do Estado: 2024: R$ 287 mil · 2025: R$ 613 mil.
   - Recebido para a educação: convênios com a União: 2023: R$ 487 mil.
@@ -168,6 +168,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 3,6 mi · 2022: R$ 7,6 mi · 2023: R$ 6,3 mi · 2024: R$ 6,9 mi · 2025: R$ 8,5 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,0% · 2022: 84,9% · 2023: 73,2% · 2024: 71,8% · 2025: 70,5%.
   - Parte da despesa com educação que vai para pessoal: 2021: 61,1% · 2022: 64,0% · 2023: 68,0% · 2024: 55,4% · 2025: 58,5%.
+  - Parte da despesa com educação que paga pessoas: 2021: 61,1% · 2022: 64,0% · 2023: 68,0% · 2024: 55,4% · 2025: 58,5%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,0% · 2023: 10,2% · 2024: 6,2% · 2025: 8,6%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.688 · 2022: R$ 8.458 · 2023: R$ 8.544 · 2024: R$ 16.076 · 2025: R$ 19.061.
 - **Jacaré dos Homens, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -198,7 +199,7 @@ Escolas de Jacaré dos Homens pelo Saeb de 2025, em grupos pela distância do ap
 - **Jacaré dos Homens, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Pedro Abilio Madeiro (9º ano português, faltam 20,6).
 - **Jacaré dos Homens, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Pedro Abilio Madeiro (9º ano matemática, faltam 31,9).
 - **Jacaré dos Homens, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal Ernani de Figueiredo Magalhaes (5º ano português; 5º ano matemática).
-- **Jacaré dos Homens, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703403/plano) mostra as escolas por grupo.
+- **Jacaré dos Homens, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703403/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -313,7 +314,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jaramataia, Minador do Negrão, Jacuípe. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Jacaré dos Homens, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Jacaré dos Homens no Observatório EduTrilha?**
-Nas telas de Jacaré dos Homens: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703403), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703403/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703403/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703403/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703403/plano).
+Nas telas de Jacaré dos Homens: [Início](https://edutrilha.com.br/observatorio/municipio/2703403), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703403/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703403/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703403/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703403/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703403/financiamento).
 
 
 ## Jacaré dos Homens: o que não se sabe

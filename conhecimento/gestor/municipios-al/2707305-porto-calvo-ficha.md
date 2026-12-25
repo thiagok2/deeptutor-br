@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Porto Calvo mais precisa avançar:** aulas com formação adequada, anos iniciais (96º de 102); tempo integral nos anos iniciais (92º de 102); alunos alfabetizados no 2º ano (82º de 102). Lista completa em 'deficiências'.
 
 ## Porto Calvo: onde ver no Observatório EduTrilha
-- **Telas de Porto Calvo no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707305), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707305/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707305/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707305/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707305/plano).
+- **Telas de Porto Calvo no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2707305), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707305/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707305/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707305/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707305/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707305/financiamento).
 
 ## Porto Calvo: deficiências: onde a rede está atrás
 - **Porto Calvo, pré-escola, que é obrigatória:** 86% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -72,9 +72,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Porto Calvo, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 9% · 2021: 5% · 2023: 5% · 2025: 12%.
 - **Porto Calvo, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Porto Calvo, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 95,7% dos alunos, 0 de 8 escolas abaixo de 80% · 2021: 97,9% dos alunos, 0 de 8 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 8 escolas abaixo de 80%.
-  - 9º ano: 2019: 88,5% dos alunos, 1 de 4 escolas abaixo de 80% · 2021: 92,4% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 94,4% dos alunos, 0 de 4 escolas abaixo de 80%.
-  - ensino médio: 2019: 87,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 83,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 100,9% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 5º ano: 2019: 95,7% dos alunos, 0 de 8 escolas abaixo de 80% · 2021: 97,9% dos alunos, 0 de 8 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 8 escolas abaixo de 80% · 2025: 98,3% dos alunos, 0 de 8 escolas abaixo de 80%.
+  - 9º ano: 2019: 88,5% dos alunos, 1 de 4 escolas abaixo de 80% · 2021: 92,4% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 94,4% dos alunos, 0 de 4 escolas abaixo de 80% · 2025: 101,4% dos alunos, 0 de 4 escolas abaixo de 80%.
+  - ensino médio: 2019: 87,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 83,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 100,9% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 93,3% dos alunos, 0 de 2 escolas abaixo de 80%.
 
 ## Porto Calvo: professores por vínculo e taxas de transição
 - **Porto Calvo, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -90,11 +90,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Porto Calvo: diretor e questionários do Saeb
 - **Porto Calvo, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 9% (11 respostas) · 2021: 100% (3 respostas) · 2023: 56% (9 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (10 respostas) · 2021: 100% (11 respostas) · 2023: 100% (9 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 9% (11 respostas) · 2021: 100% (3 respostas) · 2023: 56% (9 respostas) · 2025: 10% (10 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (10 respostas) · 2021: 100% (11 respostas) · 2023: 100% (9 respostas) · 2025: 100% (10 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 10% (10 respostas) · 2021: 0% (10 respostas) · 2023: 0% (9 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 57% (28 respostas) · 2021: 43% (30 respostas) · 2023: 88% (25 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 46% (28 respostas) · 2021: 60% (30 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 57% (28 respostas) · 2021: 43% (30 respostas) · 2023: 88% (25 respostas) · 2025: 74% (23 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 46% (28 respostas) · 2021: 60% (30 respostas) · 2025: 30% (23 respostas).
 
 ## Porto Calvo: dinheiro da educação: quanto entra e onde vai
 - **Porto Calvo, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -166,6 +166,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 16,4 mi · 2022: R$ 11,8 mi · 2023: R$ 13,8 mi · 2024: R$ 16,0 mi · 2025: R$ 18,5 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 79,4% · 2022: 80,3% · 2023: 70,8% · 2024: 70,6% · 2025: 70,2%.
   - Parte da despesa com educação que vai para pessoal: 2023: 0,0%.
+  - Parte da despesa com educação que paga pessoas: 2023: 0,0%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2023: 2,6%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.448 · 2022: R$ 7.358 · 2023: R$ 11.134 · 2024: R$ 10.859 · 2025: R$ 13.838.
 - **Porto Calvo, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -193,7 +194,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Porto Calvo, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Porto Calvo: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707305/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707305/plano) (botão de informação de cada alavanca).
 
 1. **Porto Calvo, VAAR: reduzir o abandono:** R$ 1.530 por ano para cada aluno que deixa de abandonar a escola; 14 alunos a alcançar; todos: R$ 21 mil a R$ 22 mil por ano.
 2. **Porto Calvo, VAAR: mais alunos no aprendizado adequado:** R$ 1.012 por ano para cada aluno que chega ao adequado; 29 alunos a alcançar; todos: R$ 28 mil a R$ 30 mil por ano.
@@ -205,12 +206,12 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Porto Calvo, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 4 (0%). Subiram desde 2023: 4 de 4.
 
 Escolas de Porto Calvo pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Porto Calvo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 4 escolas. EMEF Alcebiades Buarque Cavalcante (5º ano matemática, faltam 0,8); EMEF Dom Pedro I (5º ano matemática, faltam 0,8; 5º ano português, faltam 2,8); EMEF Domingos Fernandes Calabar (5º ano português, faltam 3,9); EMEF Nivaldo Nunes de Moura e Anexos (5º ano português, faltam 4,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707305/plano) mostra as escolas por grupo.
+- **Porto Calvo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 4 escolas. EMEF Alcebiades Buarque Cavalcante (5º ano matemática, faltam 0,8); EMEF Dom Pedro I (5º ano matemática, faltam 0,8; 5º ano português, faltam 2,8); EMEF Domingos Fernandes Calabar (5º ano português, faltam 3,9); EMEF Nivaldo Nunes de Moura e Anexos (5º ano português, faltam 4,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707305/plano) mostra as escolas por grupo.
 - **Porto Calvo, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. EMEF Nivaldo Nunes de Moura e Anexos (9º ano português, faltam 1,3); EMEF Deputada Ceci Cunha (9º ano português, faltam 3,0; 9º ano matemática, faltam 3,4).
 - **Porto Calvo, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. EMEF Lamenha Filho (5º ano matemática, faltam 5,3); EMEF de Canaan (5º ano português, faltam 17,6; 5º ano matemática, faltam 18,3); EMEF Domingos Fernandes Calabar (5º ano matemática, faltam 21,2); EMEF Nivaldo Nunes de Moura e Anexos (5º ano matemática, faltam 23,0).
 - **Porto Calvo, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. EMEF Domingos Fernandes Calabar (9º ano português, faltam 32,1; 9º ano matemática, faltam 63,3); EMEF Nossa Senhora da Conceicao e Anexos (9º ano português, faltam 36,9; 9º ano matemática, faltam 61,1); EMEF Nivaldo Nunes de Moura e Anexos (9º ano matemática, faltam 55,8).
 - **Porto Calvo, já no adequado** (média no adequado ou acima): 4 escolas. EMEF Alcebiades Buarque Cavalcante (5º ano português); EMEF Jose Pimentel Prado (5º ano português; 5º ano matemática); EMEF Lamenha Filho (5º ano português); EMEF Nossa Senhora da Conceicao e Anexos (5º ano português; 5º ano matemática).
-- **Porto Calvo, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707305/plano) mostra as escolas por grupo.
+- **Porto Calvo, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707305/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -325,7 +326,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viçosa, Igaci, Junqueiro. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Porto Calvo, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Porto Calvo no Observatório EduTrilha?**
-Nas telas de Porto Calvo: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707305), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707305/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707305/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707305/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707305/plano).
+Nas telas de Porto Calvo: [Início](https://edutrilha.com.br/observatorio/municipio/2707305), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707305/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707305/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707305/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707305/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707305/financiamento).
 
 
 ## Porto Calvo: o que não se sabe

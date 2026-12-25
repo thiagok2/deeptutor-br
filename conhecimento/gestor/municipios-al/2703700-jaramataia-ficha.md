@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Jaramataia mais precisa avançar:** distorção idade-série no fundamental (93º de 102); mudança do Ideb anos iniciais, 2019 a 2025 (88º de 101); aprendizado adequado no 9º ano (86º de 102). Lista completa em 'deficiências'.
 
 ## Jaramataia: onde ver no Observatório EduTrilha
-- **Telas de Jaramataia no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703700), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703700/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703700/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703700/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703700/plano).
+- **Telas de Jaramataia no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2703700), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703700/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703700/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703700/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703700/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703700/financiamento).
 
 ## Jaramataia: deficiências: onde a rede está atrás
 - **Jaramataia, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -72,9 +72,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Jaramataia, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 7% · 2021: 8% · 2023: 14% · 2025: 7%.
 - **Jaramataia, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Jaramataia, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 99,3% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 94,2% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 97,7% dos alunos, 0 de 4 escolas abaixo de 80%.
-  - 9º ano: 2019: 95,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 89,5% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 94,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 99,3% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 94,2% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 97,7% dos alunos, 0 de 4 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 4 escolas abaixo de 80%.
+  - 9º ano: 2019: 95,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 89,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 101,2% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 94,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 94,6% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Jaramataia: professores por vínculo e taxas de transição
 - **Jaramataia, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -90,11 +90,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Jaramataia: diretor e questionários do Saeb
 - **Jaramataia, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 17% (6 respostas) · 2023: 17% (6 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (6 respostas) · 2021: 100% (3 respostas) · 2023: 100% (6 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 17% (6 respostas) · 2023: 17% (6 respostas) · 2025: 0% (6 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (6 respostas) · 2021: 100% (3 respostas) · 2023: 100% (6 respostas) · 2025: 100% (6 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (6 respostas) · 2021: 0% (4 respostas) · 2023: 0% (6 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 20% (10 respostas) · 2021: 60% (10 respostas) · 2023: 73% (11 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 40% (10 respostas) · 2021: 60% (10 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 20% (10 respostas) · 2021: 60% (10 respostas) · 2023: 73% (11 respostas) · 2025: 60% (5 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 40% (10 respostas) · 2021: 60% (10 respostas) · 2025: 40% (5 respostas).
 
 ## Jaramataia: dinheiro da educação: quanto entra e onde vai
 - **Jaramataia, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -129,18 +129,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 88.677 · 2022: R$ 104 mil · 2023: R$ 107 mil · 2024: R$ 84.552 · 2025: R$ 165 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Jaramataia, Fundeb que entrou em 2025:** R$ 18,0 mi (R$ 9,5 mi da cota do município mais R$ 8,5 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Jaramataia, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 15,6 mi · 2023: R$ 17,1 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 3,4 mi · 2023: R$ 5,6 mi · 2024: R$ 6,0 mi · 2025: R$ 6,3 mi.
-  - Receita: ISS: 2022: R$ 486 mil · 2023: R$ 512 mil · 2024: R$ 417 mil · 2025: R$ 1,7 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 13,0 mi · 2022: R$ 15,6 mi · 2023: R$ 17,1 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 3,4 mi · 2022: R$ 3,4 mi · 2023: R$ 5,6 mi · 2024: R$ 6,0 mi · 2025: R$ 6,3 mi.
+  - Receita: ISS: 2021: R$ 126 mil · 2022: R$ 486 mil · 2023: R$ 512 mil · 2024: R$ 417 mil · 2025: R$ 1,7 mi.
   - Receita: IPTU: 2023: R$ 3.121 · 2024: R$ 14.293 · 2025: R$ 10.801.
-  - Receita: cota do IPVA: 2022: R$ 161 mil · 2023: R$ 182 mil · 2024: R$ 222 mil · 2025: R$ 225 mil.
-  - Receita: ITBI: 2022: R$ 18.060 · 2023: R$ 28.022 · 2024: R$ 8.705 · 2025: R$ 29.559.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 337 mil · 2023: R$ 147 mil · 2024: R$ 19.831 · 2025: R$ 279 mil.
-  - Receita: ITR: 2022: R$ 3.048 · 2023: R$ 2.481 · 2024: R$ 3.882 · 2025: R$ 4.168.
-  - Receita: cota do IPI-exportação: 2022: R$ 1.279 · 2023: R$ 2.590 · 2024: R$ 4.763 · 2025: R$ 7.088.
-  - Recebido para a educação: Fundeb: 2022: R$ 12,9 mi · 2023: R$ 11,9 mi · 2024: R$ 18,8 mi · 2025: R$ 22,4 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 132 mil · 2023: R$ 123 mil · 2024: R$ 656 mil · 2025: R$ 756 mil.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 28.330 · 2023: R$ 539 mil · 2024: R$ 785 mil · 2025: R$ 290 mil.
+  - Receita: cota do IPVA: 2021: R$ 120 mil · 2022: R$ 161 mil · 2023: R$ 182 mil · 2024: R$ 222 mil · 2025: R$ 225 mil.
+  - Receita: ITBI: 2021: R$ 8.410 · 2022: R$ 18.060 · 2023: R$ 28.022 · 2024: R$ 8.705 · 2025: R$ 29.559.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 61.122 · 2022: R$ 337 mil · 2023: R$ 147 mil · 2024: R$ 19.831 · 2025: R$ 279 mil.
+  - Receita: ITR: 2021: R$ 2.499 · 2022: R$ 3.048 · 2023: R$ 2.481 · 2024: R$ 3.882 · 2025: R$ 4.168.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.565 · 2022: R$ 1.279 · 2023: R$ 2.590 · 2024: R$ 4.763 · 2025: R$ 7.088.
+  - Recebido para a educação: Fundeb: 2021: R$ 10,3 mi · 2022: R$ 12,9 mi · 2023: R$ 11,9 mi · 2024: R$ 18,8 mi · 2025: R$ 22,4 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 122 mil · 2022: R$ 132 mil · 2023: R$ 123 mil · 2024: R$ 656 mil · 2025: R$ 756 mil.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 404 mil · 2022: R$ 28.330 · 2023: R$ 539 mil · 2024: R$ 785 mil · 2025: R$ 290 mil.
   - Recebido para a educação: verba do Estado: 2022: R$ 97.201 · 2023: R$ 167 mil · 2024: R$ 15.885 · 2025: R$ 305 mil.
   - Recebido para a educação: convênios com a União: 2022: R$ 5.922 · 2023: R$ 248 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 457 mil · 2023: R$ 492 mil · 2024: R$ 221 mil · 2025: R$ 474 mil.
@@ -174,6 +174,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 3,2 mi · 2022: R$ 6,0 mi · 2023: R$ 6,9 mi · 2024: R$ 7,5 mi · 2025: R$ 8,8 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 51,4% · 2022: 70,0% · 2023: 94,0% · 2024: 70,2% · 2025: 70,3%.
   - Parte da despesa com educação que vai para pessoal: 2021: 73,4% · 2022: 54,2% · 2023: 52,1% · 2024: 53,4% · 2025: 51,0%.
+  - Parte da despesa com educação que paga pessoas: 2021: 73,4% · 2022: 54,2% · 2023: 52,1% · 2024: 53,4% · 2025: 51,0%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 14,1% · 2023: 16,7% · 2024: 16,7% · 2025: 15,1%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.581 · 2022: R$ 9.498 · 2023: R$ 10.178 · 2024: R$ 13.305 · 2025: R$ 17.295.
 - **Jaramataia, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -197,7 +198,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Jaramataia, recursos do EduTrilha ligados a essas alavancas:** Gestão Escolar; Avaliação e Tutor.
 
 ## Jaramataia: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703700/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703700/plano) (botão de informação de cada alavanca).
 
 1. **Jaramataia, VAAR: informar a situação final de cada aluno no Censo:** R$ 590 por ano para cada aluno com a situação final informada; 19 alunos a alcançar; todos: R$ 11 mil a R$ 12 mil por ano.
 
@@ -210,7 +211,7 @@ Escolas de Jaramataia pelo Saeb de 2025, em grupos pela distância do aprendizad
 - **Jaramataia, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Mun de Educ Basica Senador Rui Palmeira (5º ano matemática, faltam 8,4); Escola Mun de Educ Basica Celina Barbosa Tavares (5º ano português, faltam 13,9).
 - **Jaramataia, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Mun de Ensino Fund Eulina Barbosa Lima (9º ano português, faltam 34,3; 9º ano matemática, faltam 55,5).
 - **Jaramataia, já no adequado** (média no adequado ou acima): 3 escolas. Escola Mun de Educ Basica Joao Barbosa de Farias (5º ano português; 5º ano matemática); Escola Mun de Educ Basica Prefeito Olavo Barbosa (5º ano português; 5º ano matemática); Escola Mun de Educ Basica Senador Rui Palmeira (5º ano português).
-- **Jaramataia, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703700/plano) mostra as escolas por grupo.
+- **Jaramataia, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703700/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -325,7 +326,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Jacaré dos Homens, Minador do Negrão, Belém. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Jaramataia, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Jaramataia no Observatório EduTrilha?**
-Nas telas de Jaramataia: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703700), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703700/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703700/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703700/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703700/plano).
+Nas telas de Jaramataia: [Início](https://edutrilha.com.br/observatorio/municipio/2703700), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703700/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703700/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703700/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703700/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703700/financiamento).
 
 
 ## Jaramataia: o que não se sabe

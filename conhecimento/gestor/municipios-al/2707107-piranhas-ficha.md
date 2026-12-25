@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Piranhas mais precisa avançar:** alunos alfabetizados no 2º ano (92º de 102); aprendizado adequado no 5º ano (87º de 102). Lista completa em 'deficiências'.
 
 ## Piranhas: onde ver no Observatório EduTrilha
-- **Telas de Piranhas no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707107), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707107/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707107/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707107/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707107/plano).
+- **Telas de Piranhas no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2707107), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707107/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707107/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707107/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707107/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707107/financiamento).
 
 ## Piranhas: deficiências: onde a rede está atrás
 - **Piranhas, pré-escola, que é obrigatória:** 92% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -72,9 +72,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Piranhas, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 13% · 2021: 7% · 2023: 8% · 2025: 13%.
 - **Piranhas, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Piranhas, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 96,2% dos alunos, 0 de 9 escolas abaixo de 80% · 2021: 94,4% dos alunos, 0 de 9 escolas abaixo de 80% · 2023: 98,3% dos alunos, 0 de 8 escolas abaixo de 80%.
-  - 9º ano: 2019: 95,4% dos alunos, 0 de 9 escolas abaixo de 80% · 2021: 94,8% dos alunos, 0 de 9 escolas abaixo de 80% · 2023: 98,3% dos alunos, 0 de 9 escolas abaixo de 80%.
-  - ensino médio: 2019: 82,0% dos alunos, 1 de 4 escolas abaixo de 80% · 2021: 53,0% dos alunos, 1 de 4 escolas abaixo de 80% · 2023: 69,6% dos alunos, 1 de 4 escolas abaixo de 80%.
+  - 5º ano: 2019: 96,2% dos alunos, 0 de 9 escolas abaixo de 80% · 2021: 94,4% dos alunos, 0 de 9 escolas abaixo de 80% · 2023: 98,3% dos alunos, 0 de 8 escolas abaixo de 80% · 2025: 100,7% dos alunos, 0 de 8 escolas abaixo de 80%.
+  - 9º ano: 2019: 95,4% dos alunos, 0 de 9 escolas abaixo de 80% · 2021: 94,8% dos alunos, 0 de 9 escolas abaixo de 80% · 2023: 98,3% dos alunos, 0 de 9 escolas abaixo de 80% · 2025: 96,5% dos alunos, 0 de 9 escolas abaixo de 80%.
+  - ensino médio: 2019: 82,0% dos alunos, 1 de 4 escolas abaixo de 80% · 2021: 53,0% dos alunos, 1 de 4 escolas abaixo de 80% · 2023: 69,6% dos alunos, 1 de 4 escolas abaixo de 80% · 2025: 87,0% dos alunos, 1 de 4 escolas abaixo de 80%.
 
 ## Piranhas: professores por vínculo e taxas de transição
 - **Piranhas, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -90,11 +90,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Piranhas: diretor e questionários do Saeb
 - **Piranhas, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 30% (10 respostas) · 2021: 57% (7 respostas) · 2023: 33% (12 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (13 respostas) · 2021: 100% (11 respostas) · 2023: 100% (12 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 30% (10 respostas) · 2021: 57% (7 respostas) · 2023: 33% (12 respostas) · 2025: 25% (12 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (13 respostas) · 2021: 100% (11 respostas) · 2023: 100% (12 respostas) · 2025: 100% (12 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 8% (13 respostas) · 2021: 0% (12 respostas) · 2023: 0% (12 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 52% (44 respostas) · 2021: 36% (39 respostas) · 2023: 55% (42 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 48% (44 respostas) · 2021: 44% (39 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 52% (44 respostas) · 2021: 36% (39 respostas) · 2023: 55% (42 respostas) · 2025: 76% (21 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 48% (44 respostas) · 2021: 44% (39 respostas) · 2025: 43% (21 respostas).
 
 ## Piranhas: dinheiro da educação: quanto entra e onde vai
 - **Piranhas, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -130,18 +130,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 327 mil · 2022: R$ 431 mil · 2023: R$ 371 mil · 2024: R$ 357 mil · 2025: R$ 414 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Piranhas, Fundeb que entrou em 2025:** R$ 55,5 mi (R$ 30,9 mi da cota do município mais R$ 24,5 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Piranhas, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 38,2 mi · 2023: R$ 39,4 mi · 2024: R$ 45,0 mi · 2025: R$ 49,4 mi.
-  - Receita: cota do ICMS: 2022: R$ 30,0 mi · 2023: R$ 35,6 mi · 2024: R$ 65,1 mi · 2025: R$ 68,3 mi.
-  - Receita: ISS: 2022: R$ 1,8 mi · 2023: R$ 1,5 mi · 2024: R$ 2,1 mi · 2025: R$ 2,5 mi.
-  - Receita: IPTU: 2022: R$ 213 mil · 2023: R$ 563 mil · 2024: R$ 362 mil · 2025: R$ 654 mil.
-  - Receita: cota do IPVA: 2022: R$ 900 mil · 2023: R$ 1,1 mi · 2024: R$ 1,2 mi · 2025: R$ 1,4 mi.
-  - Receita: ITBI: 2022: R$ 213 mil · 2023: R$ 242 mil · 2024: R$ 372 mil · 2025: R$ 440 mil.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 998 mil · 2023: R$ 1,3 mi · 2024: R$ 1,2 mi · 2025: R$ 3,1 mi.
-  - Receita: ITR: 2022: R$ 3.908 · 2023: R$ 5.503 · 2024: R$ 7.349 · 2025: R$ 5.034.
-  - Receita: cota do IPI-exportação: 2022: R$ 11.073 · 2023: R$ 16.478 · 2024: R$ 64.430 · 2025: R$ 80.114.
-  - Recebido para a educação: Fundeb: 2022: R$ 46,0 mi · 2023: R$ 47,0 mi · 2024: R$ 61,4 mi · 2025: R$ 78,3 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 458 mil · 2023: R$ 522 mil · 2024: R$ 2,1 mi · 2025: R$ 2,7 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 442 mil · 2023: R$ 907 mil · 2024: R$ 1,4 mi · 2025: R$ 983 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 30,3 mi · 2022: R$ 38,2 mi · 2023: R$ 39,4 mi · 2024: R$ 45,0 mi · 2025: R$ 49,4 mi.
+  - Receita: cota do ICMS: 2021: R$ 20,7 mi · 2022: R$ 30,0 mi · 2023: R$ 35,6 mi · 2024: R$ 65,1 mi · 2025: R$ 68,3 mi.
+  - Receita: ISS: 2021: R$ 1,1 mi · 2022: R$ 1,8 mi · 2023: R$ 1,5 mi · 2024: R$ 2,1 mi · 2025: R$ 2,5 mi.
+  - Receita: IPTU: 2021: R$ 172 mil · 2022: R$ 213 mil · 2023: R$ 563 mil · 2024: R$ 362 mil · 2025: R$ 654 mil.
+  - Receita: cota do IPVA: 2021: R$ 672 mil · 2022: R$ 900 mil · 2023: R$ 1,1 mi · 2024: R$ 1,2 mi · 2025: R$ 1,4 mi.
+  - Receita: ITBI: 2021: R$ 206 mil · 2022: R$ 213 mil · 2023: R$ 242 mil · 2024: R$ 372 mil · 2025: R$ 440 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 791 mil · 2022: R$ 998 mil · 2023: R$ 1,3 mi · 2024: R$ 1,2 mi · 2025: R$ 3,1 mi.
+  - Receita: ITR: 2021: R$ 4.754 · 2022: R$ 3.908 · 2023: R$ 5.503 · 2024: R$ 7.349 · 2025: R$ 5.034.
+  - Receita: cota do IPI-exportação: 2021: R$ 9.590 · 2022: R$ 11.073 · 2023: R$ 16.478 · 2024: R$ 64.430 · 2025: R$ 80.114.
+  - Recebido para a educação: Fundeb: 2021: R$ 26,2 mi · 2022: R$ 46,0 mi · 2023: R$ 47,0 mi · 2024: R$ 61,4 mi · 2025: R$ 78,3 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 400 mil · 2022: R$ 458 mil · 2023: R$ 522 mil · 2024: R$ 2,1 mi · 2025: R$ 2,7 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 977 mil · 2022: R$ 442 mil · 2023: R$ 907 mil · 2024: R$ 1,4 mi · 2025: R$ 983 mil.
   - Recebido para a educação: verba do Estado: 2023: R$ 991 mil · 2024: R$ 979 mil · 2025: R$ 940 mil.
   - Recebido para a educação: convênios com a União: 2023: R$ 683 mil · 2024: R$ 989 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 528 mil · 2023: R$ 349 mil · 2024: R$ 256 mil · 2025: R$ 1,0 mi.
@@ -175,6 +175,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 13,7 mi · 2022: R$ 18,7 mi · 2023: R$ 20,9 mi · 2024: R$ 29,4 mi · 2025: R$ 31,7 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,0% · 2022: 84,3% · 2023: 80,3% · 2024: 84,9% · 2025: 70,1%.
   - Parte da despesa com educação que vai para pessoal: 2021: 63,7% · 2022: 58,8% · 2023: 67,3% · 2024: 68,5% · 2025: 62,0%.
+  - Parte da despesa com educação que paga pessoas: 2021: 63,7% · 2022: 58,8% · 2023: 67,3% · 2024: 68,5% · 2025: 62,0%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 6,9% · 2023: 18,9% · 2024: 19,1% · 2025: 14,8%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.882 · 2022: R$ 9.081 · 2023: R$ 10.766 · 2024: R$ 12.194 · 2025: R$ 12.962.
 - **Piranhas, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -205,7 +206,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Piranhas, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Piranhas: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707107/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707107/plano) (botão de informação de cada alavanca).
 
 1. **Piranhas, VAAR: mais alunos no aprendizado adequado:** R$ 554 por ano para cada aluno que chega ao adequado; 35 alunos a alcançar; todos: R$ 19 mil a R$ 20 mil por ano.
 2. **Piranhas, VAAR: informar a situação final de cada aluno no Censo:** R$ 511 por ano para cada aluno com a situação final informada; 62 alunos a alcançar; todos: R$ 31 mil a R$ 33 mil por ano.
@@ -216,12 +217,12 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Piranhas, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 7 (0%). Subiram desde 2023: 6 de 7.
 
 Escolas de Piranhas pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Piranhas, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Professora Sonia Maria Nunes Cordeiro (5º ano português, faltam 4,5). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707107/plano) mostra as escolas por grupo.
+- **Piranhas, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Professora Sonia Maria Nunes Cordeiro (5º ano português, faltam 4,5). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707107/plano) mostra as escolas por grupo.
 - **Piranhas, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 3 escolas. Escola Municipal Luiz Tertuliano da Paz (5º ano matemática, faltam 0,2); Escola Municipal de Educacao Basica Dom Antonio Brandao (9º ano matemática, faltam 0,3; 5º ano português, faltam 1,9); Escola Municipal Professora Alzira Mazzoni de Almeida (9º ano português, faltam 4,2).
 - **Piranhas, no caminho** (entre 5 e 25 pontos abaixo do adequado): 7 escolas. Escola Municipal Professora Sonia Maria Nunes Cordeiro (5º ano matemática, faltam 8,3); Escola Municipal de Educacao Basica Professor Ivan Fernandes Lima (5º ano português, faltam 9,6; 5º ano matemática, faltam 19,7; 9º ano português, faltam 21,4); Escola Municipal Frei Damiao (5º ano matemática, faltam 9,6; 5º ano português, faltam 11,3); Escola Municipal Luiz Tertuliano da Paz (5º ano português, faltam 15,0); Escola Municipal de Educacao Basica Desembargador Antonio Nunes Araujo (5º ano matemática, faltam 17,3); Escola Municipal Deputado Jose Bandeira de Medeiros (5º ano português, faltam 21,3); Escola Municipal de Educacao Basica Dom Antonio Brandao (5º ano matemática, faltam 24,0).
 - **Piranhas, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 7 escolas. Escola Municipal de Educacao Basica Dom Antonio Brandao (9º ano português, faltam 30,5); Escola Municipal Luiz Tertuliano da Paz (9º ano português, faltam 37,9; 9º ano matemática, faltam 62,0); Escola Municipal Deputado Jose Bandeira de Medeiros (5º ano matemática, faltam 38,0; 9º ano português, faltam 42,3; 9º ano matemática, faltam 55,0); Escola Municipal de Educacao Basica Desembargador Antonio Nunes Araujo (9º ano português, faltam 38,1; 9º ano matemática, faltam 62,2); Escola Municipal de Educacao Basica Professor Ivan Fernandes Lima (9º ano matemática, faltam 44,9); Escola Municipal Professora Alzira Mazzoni de Almeida (9º ano matemática, faltam 46,5); Escola Municipal Frei Damiao (9º ano português, faltam 61,0; 9º ano matemática, faltam 69,7).
 - **Piranhas, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Desembargador Antonio Nunes Araujo (5º ano português); Escola Municipal Nossa Senhora da Saude (5º ano português; 5º ano matemática).
-- **Piranhas, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707107/plano) mostra as escolas por grupo.
+- **Piranhas, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707107/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -336,7 +337,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Feira Grande, Mata Grande, Traipu. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Piranhas, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Piranhas no Observatório EduTrilha?**
-Nas telas de Piranhas: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707107), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707107/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707107/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707107/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707107/plano).
+Nas telas de Piranhas: [Início](https://edutrilha.com.br/observatorio/municipio/2707107), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707107/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707107/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707107/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707107/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707107/financiamento).
 
 
 ## Piranhas: o que não se sabe

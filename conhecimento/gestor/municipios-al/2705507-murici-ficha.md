@@ -9,12 +9,12 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Murici, atenção:** A conferir: Ideb 9,2 nos anos iniciais e 8,0 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 ## Murici: onde ver no Observatório EduTrilha
-- **Telas de Murici no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705507), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705507/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705507/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705507/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705507/plano).
+- **Telas de Murici no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2705507), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705507/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705507/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705507/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705507/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705507/financiamento).
 
 ## Murici: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **Murici, resultado a conferir:** Ideb 9,2 nos anos iniciais e 8,0 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
-- **Murici, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,3 mi a R$ 1,8 mi (R$ 333 por aluno; a 43ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705507/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Murici, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,3 mi a R$ 1,8 mi (R$ 333 por aluno; a 43ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705507/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Murici, pré-escola, que é obrigatória:** 85% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Murici, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Crianças de 4 e 5 anos na pré-escola: 85%, 81º de 102; mediana 91%.
@@ -73,9 +73,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Murici, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 9% · 2021: 8% · 2023: 18% · 2025: 93%.
 - **Murici, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Murici, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 96,6% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 96,6% dos alunos, 0 de 5 escolas abaixo de 80% · 2023: 98,7% dos alunos, 0 de 5 escolas abaixo de 80%.
-  - 9º ano: 2019: 96,3% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 91,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 99,2% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - ensino médio: 2019: 79,0% dos alunos, 1 de 3 escolas abaixo de 80% · 2021: 60,1% dos alunos, 1 de 3 escolas abaixo de 80% · 2023: 90,0% dos alunos, 1 de 3 escolas abaixo de 80%.
+  - 5º ano: 2019: 96,6% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 96,6% dos alunos, 0 de 5 escolas abaixo de 80% · 2023: 98,7% dos alunos, 0 de 5 escolas abaixo de 80% · 2025: 104,5% dos alunos, 0 de 5 escolas abaixo de 80%.
+  - 9º ano: 2019: 96,3% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 91,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 99,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 100,9% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - ensino médio: 2019: 79,0% dos alunos, 1 de 3 escolas abaixo de 80% · 2021: 60,1% dos alunos, 1 de 3 escolas abaixo de 80% · 2023: 90,0% dos alunos, 1 de 3 escolas abaixo de 80% · 2025: 97,7% dos alunos, 0 de 3 escolas abaixo de 80%.
 
 ## Murici: professores por vínculo e taxas de transição
 - **Murici, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -91,11 +91,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Murici: diretor e questionários do Saeb
 - **Murici, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 22% (9 respostas) · 2021: 17% (6 respostas) · 2023: 22% (9 respostas).
-  - Escolas com Conselho Escolar: 2019: 78% (9 respostas) · 2021: 100% (8 respostas) · 2023: 78% (9 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 22% (9 respostas) · 2021: 17% (6 respostas) · 2023: 22% (9 respostas) · 2025: 12% (8 respostas).
+  - Escolas com Conselho Escolar: 2019: 78% (9 respostas) · 2021: 100% (8 respostas) · 2023: 78% (9 respostas) · 2025: 88% (8 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 22% (9 respostas) · 2021: 0% (6 respostas) · 2023: 22% (9 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 59% (29 respostas) · 2021: 59% (22 respostas) · 2023: 85% (27 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 17% (29 respostas) · 2021: 14% (22 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 59% (29 respostas) · 2021: 59% (22 respostas) · 2023: 85% (27 respostas) · 2025: 57% (7 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 17% (29 respostas) · 2021: 14% (22 respostas) · 2025: 0% (7 respostas).
 
 ## Murici: dinheiro da educação: quanto entra e onde vai
 - **Murici, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -133,18 +133,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 8.920 · 2022: R$ 15.720 · 2023: R$ 4.980 · 2024: R$ 9.000; a conferir: 2023, menos que um terço do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Murici, Fundeb que entrou em 2025:** R$ 79,7 mi (R$ 44,7 mi da cota do município mais R$ 35,0 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Murici, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2023: R$ 39,5 mi · 2024: R$ 42,5 mi · 2025: R$ 49,6 mi.
-  - Receita: cota do ICMS: 2023: R$ 21,4 mi · 2024: R$ 34,2 mi · 2025: R$ 50,4 mi.
-  - Receita: ISS: 2023: R$ 5,0 mi · 2024: R$ 6,2 mi · 2025: R$ 6,6 mi.
-  - Receita: IPTU: 2023: R$ 94.148 · 2024: R$ 186 mil · 2025: R$ 135 mil.
-  - Receita: cota do IPVA: 2023: R$ 1,1 mi · 2024: R$ 156 mil.
-  - Receita: ITBI: 2023: R$ 421 mil · 2024: R$ 2,4 mi · 2025: R$ 326 mil.
-  - Receita: imposto de renda retido pela prefeitura: 2023: R$ 3,1 mi.
-  - Receita: ITR: 2023: R$ 66.308 · 2024: R$ 137 mil · 2025: R$ 145 mil.
-  - Receita: cota do IPI-exportação: 2023: R$ 9.854 · 2024: R$ 1,3 mi · 2025: R$ 1,7 mi.
-  - Recebido para a educação: Fundeb: 2023: R$ 73,3 mi · 2024: R$ 72,0 mi · 2025: R$ 78,9 mi.
-  - Recebido para a educação: salário-educação: 2023: R$ 860 mil · 2024: R$ 3,8 mi · 2025: R$ 4,3 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2023: R$ 954 mil · 2024: R$ 2,5 mi · 2025: R$ 1,2 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 29,3 mi · 2023: R$ 39,5 mi · 2024: R$ 42,5 mi · 2025: R$ 49,6 mi.
+  - Receita: cota do ICMS: 2021: R$ 15,3 mi · 2023: R$ 21,4 mi · 2024: R$ 34,2 mi · 2025: R$ 50,4 mi.
+  - Receita: ISS: 2021: R$ 2,2 mi · 2023: R$ 5,0 mi · 2024: R$ 6,2 mi · 2025: R$ 6,6 mi.
+  - Receita: IPTU: 2021: R$ 122 mil · 2023: R$ 94.148 · 2024: R$ 186 mil · 2025: R$ 135 mil.
+  - Receita: cota do IPVA: 2021: R$ 669 mil · 2023: R$ 1,1 mi · 2024: R$ 156 mil.
+  - Receita: ITBI: 2021: R$ 531 mil · 2023: R$ 421 mil · 2024: R$ 2,4 mi · 2025: R$ 326 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 880 mil · 2023: R$ 3,1 mi.
+  - Receita: ITR: 2021: R$ 162 mil · 2023: R$ 66.308 · 2024: R$ 137 mil · 2025: R$ 145 mil.
+  - Receita: cota do IPI-exportação: 2021: R$ 6.889 · 2023: R$ 9.854 · 2024: R$ 1,3 mi · 2025: R$ 1,7 mi.
+  - Recebido para a educação: Fundeb: 2021: R$ 24,7 mi · 2023: R$ 73,3 mi · 2024: R$ 72,0 mi · 2025: R$ 78,9 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 496 mil · 2023: R$ 860 mil · 2024: R$ 3,8 mi · 2025: R$ 4,3 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 932 mil · 2023: R$ 954 mil · 2024: R$ 2,5 mi · 2025: R$ 1,2 mi.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2024: R$ 56,2 mi · 2025: R$ 4.000.
   - Recebido para a educação: verba do Estado: 2023: R$ 510 mil · 2024: R$ 583 mil · 2025: R$ 1,2 mi.
   - Recebido para a educação: rendimentos de aplicação financeira: 2023: R$ 1,0 mi · 2024: R$ 786 mil · 2025: R$ 961 mil.
@@ -177,6 +177,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 9,5 mi · 2022: R$ 17,5 mi · 2023: R$ 20,2 mi · 2024: R$ 25,7 mi · 2025: R$ 31,5 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,0% · 2022: 72,2% · 2023: 71,3% · 2024: 73,0% · 2025: 81,7%.
   - Parte da despesa com educação que vai para pessoal: 2021: 61,4% · 2023: 0,0% · 2024: 56,3% · 2025: 0,0%.
+  - Parte da despesa com educação que paga pessoas: 2021: 61,4% · 2023: 0,0% · 2024: 56,3% · 2025: 0,0%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2023: 9,7% · 2024: 0,0% · 2025: 9,7%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.258 · 2022: R$ 7.354 · 2023: R$ 8.001 · 2024: R$ 18.017 · 2025: R$ 12.384.
 - **Murici, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -206,7 +207,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 
 Escolas de Murici pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **Murici, já no adequado** (média no adequado ou acima): 6 escolas. Escola Municipal de Educacao Basica Astolfo Lopes (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Nossa Senhora das Gracas (5º ano português; 5º ano matemática); Escola Municipal de Ens Fund Pedro Tenorio Raposo (9º ano português; 9º ano matemática); Escola Municipal de Ensino Fundamental Juvenal Lopes Ferreira de Omena (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Professor Aurino Maciel (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Governador Lamenha Filho (5º ano português; 5º ano matemática).
-- **Murici, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705507/plano) mostra as escolas por grupo.
+- **Murici, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705507/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -321,7 +322,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Craíbas, Limoeiro de Anadia, Satuba. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Murici, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Murici no Observatório EduTrilha?**
-Nas telas de Murici: [Resultados](https://edutrilha.com.br/observatorio/municipio/2705507), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705507/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705507/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705507/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705507/plano).
+Nas telas de Murici: [Início](https://edutrilha.com.br/observatorio/municipio/2705507), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705507/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705507/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705507/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705507/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705507/financiamento).
 
 
 ## Murici: o que não se sabe

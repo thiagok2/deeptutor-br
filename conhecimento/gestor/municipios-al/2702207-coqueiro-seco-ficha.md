@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Coqueiro Seco mais precisa avançar:** alunos alfabetizados no 2º ano (101º de 102); aprendizado adequado no 9º ano (98º de 102); mudança do Ideb anos finais, 2019 a 2025 (96º de 100). Lista completa em 'deficiências'.
 
 ## Coqueiro Seco: onde ver no Observatório EduTrilha
-- **Telas de Coqueiro Seco no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2702207), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702207/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702207/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702207/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702207/plano).
+- **Telas de Coqueiro Seco no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2702207), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702207/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2702207/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702207/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702207/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702207/financiamento).
 
 ## Coqueiro Seco: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Coqueiro Seco, VAAR que deixou de entrar em 2025 e 2026:** R$ 249 mil a R$ 336 mil (R$ 311 por aluno; a 45ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 250 mil e R$ 340 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702207/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Coqueiro Seco, VAAR que deixou de entrar em 2025 e 2026:** R$ 249 mil a R$ 336 mil (R$ 311 por aluno; a 45ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 250 mil e R$ 340 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702207/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Coqueiro Seco, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Alunos alfabetizados no 2º ano: 47%, 101º de 102; mediana 70%.
   - Aprendizado adequado no 9º ano: 13%, 98º de 102; mediana 24%.
@@ -72,9 +72,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Coqueiro Seco, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 12% · 2021: 6% · 2023: 1% · 2025: 6%.
 - **Coqueiro Seco, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Coqueiro Seco, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 97,8% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 95,1% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 97,6% dos alunos, 0 de 4 escolas abaixo de 80%.
-  - 9º ano: 2019: 98,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 91,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 95,8% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 93,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 85,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 96,1% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 97,8% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 95,1% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 97,6% dos alunos, 0 de 4 escolas abaixo de 80% · 2025: 97,8% dos alunos, 0 de 4 escolas abaixo de 80%.
+  - 9º ano: 2019: 98,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 91,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 95,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 93,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 85,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 96,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 103,7% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Coqueiro Seco: professores por vínculo e taxas de transição
 - **Coqueiro Seco, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -90,11 +90,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Coqueiro Seco: diretor e questionários do Saeb
 - **Coqueiro Seco, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 33% (6 respostas) · 2021: 25% (4 respostas) · 2023: 17% (6 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (6 respostas) · 2021: 100% (5 respostas) · 2023: 100% (6 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 33% (6 respostas) · 2021: 25% (4 respostas) · 2023: 17% (6 respostas) · 2025: 0% (6 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (6 respostas) · 2021: 100% (5 respostas) · 2023: 100% (6 respostas) · 2025: 100% (6 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (6 respostas) · 2021: 0% (4 respostas) · 2023: 0% (6 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 62% (8 respostas) · 2021: 43% (7 respostas) · 2023: 100% (9 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 50% (8 respostas) · 2021: 12% (8 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 62% (8 respostas) · 2021: 43% (7 respostas) · 2023: 100% (9 respostas) · 2025: 100% (4 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 50% (8 respostas) · 2021: 12% (8 respostas) · 2025: 50% (4 respostas).
 
 ## Coqueiro Seco: dinheiro da educação: quanto entra e onde vai
 - **Coqueiro Seco, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -132,18 +132,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2025: R$ 920. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Coqueiro Seco, Fundeb que entrou em 2025:** R$ 9,9 mi (R$ 8,5 mi da cota do município mais R$ 1,4 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Coqueiro Seco, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 3,0 mi · 2023: R$ 6,5 mi · 2024: R$ 7,4 mi · 2025: R$ 7,0 mi.
-  - Receita: ISS: 2022: R$ 563 mil · 2023: R$ 439 mil · 2024: R$ 818 mil · 2025: R$ 413 mil.
-  - Receita: IPTU: 2022: R$ 191 mil · 2023: R$ 94.112 · 2024: R$ 153 mil · 2025: R$ 243 mil.
-  - Receita: cota do IPVA: 2022: R$ 184 mil · 2023: R$ 205 mil · 2024: R$ 237 mil · 2025: R$ 295 mil.
-  - Receita: ITBI: 2022: R$ 14.825 · 2023: R$ 30.191 · 2024: R$ 30.175 · 2025: R$ 197 mil.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 180 mil · 2023: R$ 226 mil · 2024: R$ 247 mil · 2025: R$ 1,5 mi.
-  - Receita: ITR: 2022: R$ 1.679 · 2023: R$ 1.315 · 2024: R$ 2.840 · 2025: R$ 13.586.
-  - Receita: cota do IPI-exportação: 2022: R$ 1.156 · 2023: R$ 2.978 · 2024: R$ 7.287 · 2025: R$ 8.268.
-  - Recebido para a educação: Fundeb: 2022: R$ 12,6 mi · 2023: R$ 12,4 mi · 2024: R$ 14,0 mi · 2025: R$ 9,9 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 134 mil · 2023: R$ 148 mil · 2024: R$ 609 mil · 2025: R$ 703 mil.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 163 mil · 2023: R$ 311 mil · 2024: R$ 673 mil · 2025: R$ 195 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 13,0 mi · 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 3,3 mi · 2022: R$ 3,0 mi · 2023: R$ 6,5 mi · 2024: R$ 7,4 mi · 2025: R$ 7,0 mi.
+  - Receita: ISS: 2021: R$ 242 mil · 2022: R$ 563 mil · 2023: R$ 439 mil · 2024: R$ 818 mil · 2025: R$ 413 mil.
+  - Receita: IPTU: 2021: R$ 79.709 · 2022: R$ 191 mil · 2023: R$ 94.112 · 2024: R$ 153 mil · 2025: R$ 243 mil.
+  - Receita: cota do IPVA: 2021: R$ 133 mil · 2022: R$ 184 mil · 2023: R$ 205 mil · 2024: R$ 237 mil · 2025: R$ 295 mil.
+  - Receita: ITBI: 2021: R$ 14.662 · 2022: R$ 14.825 · 2023: R$ 30.191 · 2024: R$ 30.175 · 2025: R$ 197 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 131 mil · 2022: R$ 180 mil · 2023: R$ 226 mil · 2024: R$ 247 mil · 2025: R$ 1,5 mi.
+  - Receita: ITR: 2021: R$ 1.805 · 2022: R$ 1.679 · 2023: R$ 1.315 · 2024: R$ 2.840 · 2025: R$ 13.586.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.502 · 2022: R$ 1.156 · 2023: R$ 2.978 · 2024: R$ 7.287 · 2025: R$ 8.268.
+  - Recebido para a educação: Fundeb: 2021: R$ 6,8 mi · 2022: R$ 12,6 mi · 2023: R$ 12,4 mi · 2024: R$ 14,0 mi · 2025: R$ 9,9 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 113 mil · 2022: R$ 134 mil · 2023: R$ 148 mil · 2024: R$ 609 mil · 2025: R$ 703 mil.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 170 mil · 2022: R$ 163 mil · 2023: R$ 311 mil · 2024: R$ 673 mil · 2025: R$ 195 mil.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2023: R$ 4,4 mi.
   - Recebido para a educação: verba do Estado: 2023: R$ 154 mil · 2024: R$ 119 mil · 2025: R$ 116 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 96.944 · 2023: R$ 288 mil · 2024: R$ 471 mil · 2025: R$ 658 mil.
@@ -175,6 +175,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,2 mi · 2022: R$ 6,1 mi · 2023: R$ 6,5 mi · 2024: R$ 8,8 mi · 2025: R$ 8,1 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,2% · 2022: 87,9% · 2023: 92,9% · 2024: 97,3% · 2025: 92,8%.
   - Parte da despesa com educação que vai para pessoal: 2021: 78,6% · 2022: 69,4% · 2023: 82,5% · 2024: 68,3% · 2025: 79,1%.
+  - Parte da despesa com educação que paga pessoas: 2021: 78,6% · 2022: 69,4% · 2023: 82,5% · 2024: 68,3% · 2025: 79,1%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 1,6% · 2023: 18,6% · 2024: 27,9% · 2025: 11,4%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.064 · 2022: R$ 9.558 · 2023: R$ 8.162 · 2024: R$ 11.245 · 2025: R$ 16.791.
 - **Coqueiro Seco, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -198,7 +199,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Coqueiro Seco, recursos do EduTrilha ligados a essas alavancas:** Gestão Escolar; Avaliação e Tutor.
 
 ## Coqueiro Seco: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702207/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702207/plano) (botão de informação de cada alavanca).
 
 1. **Coqueiro Seco, VAAR: informar a situação final de cada aluno no Censo:** R$ 542 por ano para cada aluno com a situação final informada; 18 alunos a alcançar; todos: R$ 9 mil a R$ 10 mil por ano.
 
@@ -207,10 +208,10 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Coqueiro Seco, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 0 de 1.
 
 Escolas de Coqueiro Seco pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Coqueiro Seco, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. EMEB Profª Celina Pedrosa Navarro (5º ano matemática, faltam 3,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702207/plano) mostra as escolas por grupo.
+- **Coqueiro Seco, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. EMEB Profª Celina Pedrosa Navarro (5º ano matemática, faltam 3,2). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702207/plano) mostra as escolas por grupo.
 - **Coqueiro Seco, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. EMEB Paulo Soares de Albuquerque (9º ano português, faltam 45,1; 9º ano matemática, faltam 64,8).
 - **Coqueiro Seco, já no adequado** (média no adequado ou acima): 4 escolas. EMEB Maria Antonia dos Reis (5º ano português; 5º ano matemática); EMEB Prof Pedro de Carvalho Pedrosa (5º ano português; 5º ano matemática); EMEB Profª Celina Pedrosa Navarro (5º ano português); EMEB Profª Mercia Silvana de Lima Almeida (5º ano português; 5º ano matemática).
-- **Coqueiro Seco, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702207/plano) mostra as escolas por grupo.
+- **Coqueiro Seco, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702207/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -315,7 +316,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Tanque d'Arca, Jacuípe, Chã Preta. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Coqueiro Seco, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Coqueiro Seco no Observatório EduTrilha?**
-Nas telas de Coqueiro Seco: [Resultados](https://edutrilha.com.br/observatorio/municipio/2702207), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702207/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702207/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702207/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702207/plano).
+Nas telas de Coqueiro Seco: [Início](https://edutrilha.com.br/observatorio/municipio/2702207), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702207/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2702207/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702207/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702207/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702207/financiamento).
 
 
 ## Coqueiro Seco: o que não se sabe

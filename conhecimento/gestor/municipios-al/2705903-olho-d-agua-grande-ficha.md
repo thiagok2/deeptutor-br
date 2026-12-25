@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Olho d'Água Grande mais precisa avançar:** distorção idade-série no fundamental (100º de 102); aulas com formação adequada, anos iniciais (100º de 102); crianças de 4 e 5 anos na pré-escola (100º de 102). Lista completa em 'deficiências'.
 
 ## Olho d'Água Grande: onde ver no Observatório EduTrilha
-- **Telas de Olho d'Água Grande no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705903), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705903/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705903/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705903/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705903/plano).
+- **Telas de Olho d'Água Grande no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2705903), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705903/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705903/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705903/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705903/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705903/financiamento).
 
 ## Olho d'Água Grande: deficiências: onde a rede está atrás
 - **Olho d'Água Grande, pré-escola, que é obrigatória:** 66% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -70,9 +70,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Olho d'Água Grande, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 38% · 2021: 13% · 2023: 72% · 2025: 62%.
 - **Olho d'Água Grande, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Olho d'Água Grande, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 86,6% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 98,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 82,5% dos alunos, 1 de 2 escolas abaixo de 80%.
-  - 9º ano: 2019: 88,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 88,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 97,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 78,1% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 86,6% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 98,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 82,5% dos alunos, 1 de 2 escolas abaixo de 80% · 2025: 101,8% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - 9º ano: 2019: 88,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 88,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 98,5% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 97,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 78,1% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 97,4% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Olho d'Água Grande: professores por vínculo e taxas de transição
 - **Olho d'Água Grande, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -88,11 +88,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Olho d'Água Grande: diretor e questionários do Saeb
 - **Olho d'Água Grande, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 33% (6 respostas) · 2023: 0% (4 respostas).
-  - Escolas com Conselho Escolar: 2019: 50% (6 respostas) · 2023: 100% (4 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 33% (6 respostas) · 2023: 0% (4 respostas) · 2025: 0% (6 respostas).
+  - Escolas com Conselho Escolar: 2019: 50% (6 respostas) · 2023: 100% (4 respostas) · 2025: 83% (6 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (6 respostas) · 2021: 0% (4 respostas) · 2023: 0% (4 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 75% (12 respostas) · 2021: 57% (7 respostas) · 2023: 50% (6 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 33% (12 respostas) · 2021: 0% (7 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 75% (12 respostas) · 2021: 57% (7 respostas) · 2023: 50% (6 respostas) · 2025: 67% (6 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 33% (12 respostas) · 2021: 0% (7 respostas) · 2025: 17% (6 respostas).
 
 ## Olho d'Água Grande: dinheiro da educação: quanto entra e onde vai
 - **Olho d'Água Grande, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -170,6 +170,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,3 mi · 2022: R$ 6,5 mi · 2023: R$ 5,9 mi · 2024: R$ 7,1 mi · 2025: R$ 10,4 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 67,5% · 2022: 70,1% · 2023: 72,9% · 2024: 70,0% · 2025: 80,8%.
   - Parte da despesa com educação que vai para pessoal: 2023: 0,0% · 2025: 77,7%.
+  - Parte da despesa com educação que paga pessoas: 2023: 0,0% · 2025: 77,7%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2023: 2,6% · 2025: 9,0%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.300 · 2022: R$ 6.144 · 2023: R$ 11.322 · 2024: R$ 13.222 · 2025: R$ 15.852.
 - **Olho d'Água Grande, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -199,7 +200,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Olho d'Água Grande, recursos do EduTrilha ligados a essas alavancas:** Gestão Escolar; Avaliação e Tutor.
 
 ## Olho d'Água Grande: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705903/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705903/plano) (botão de informação de cada alavanca).
 
 1. **Olho d'Água Grande, VAAR: reduzir o abandono:** R$ 1.510 por ano para cada aluno que deixa de abandonar a escola; 23 alunos a alcançar; todos: R$ 34 mil a R$ 36 mil por ano.
 
@@ -210,7 +211,7 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 Escolas de Olho d'Água Grande pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **Olho d'Água Grande, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Esc Mun de Ensino Fundamental Dr Euclides Boia (9º ano português, faltam 11,0).
 - **Olho d'Água Grande, já no adequado** (média no adequado ou acima): 4 escolas. Esc Mun Andre Lima (5º ano português; 5º ano matemática); Esc Mun de Ensino Fundamental Dr Euclides Boia (9º ano matemática); Esc Mun Eunice Dolores Brito (5º ano português; 5º ano matemática); Esc Mun Francisco Bezerra de Araujo (5º ano português; 5º ano matemática).
-- **Olho d'Água Grande, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705903/plano) mostra as escolas por grupo.
+- **Olho d'Água Grande, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705903/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -326,7 +327,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palestina, Jundiá, Belém. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Olho d'Água Grande, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Olho d'Água Grande no Observatório EduTrilha?**
-Nas telas de Olho d'Água Grande: [Resultados](https://edutrilha.com.br/observatorio/municipio/2705903), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705903/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705903/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705903/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705903/plano).
+Nas telas de Olho d'Água Grande: [Início](https://edutrilha.com.br/observatorio/municipio/2705903), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705903/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705903/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705903/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705903/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705903/financiamento).
 
 
 ## Olho d'Água Grande: o que não se sabe

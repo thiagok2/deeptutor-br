@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Maragogi mais precisa avançar:** crianças de 0 a 3 anos na creche (93º de 102); alunos alfabetizados no 2º ano (86º de 102); aulas com formação adequada, anos finais (78º de 102). Lista completa em 'deficiências'.
 
 ## Maragogi: onde ver no Observatório EduTrilha
-- **Telas de Maragogi no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2704500), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704500/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704500/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704500/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704500/plano).
+- **Telas de Maragogi no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2704500), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704500/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2704500/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704500/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704500/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704500/financiamento).
 
 ## Maragogi: deficiências: onde a rede está atrás
 - **Maragogi, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -74,9 +74,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Maragogi, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 3% · 2021: 4% · 2023: 8% · 2025: 16%.
 - **Maragogi, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Maragogi, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 90,5% dos alunos, 0 de 9 escolas abaixo de 80% · 2021: 100,7% dos alunos, 0 de 10 escolas abaixo de 80% · 2023: 96,9% dos alunos, 1 de 13 escolas abaixo de 80%.
-  - 9º ano: 2019: 82,1% dos alunos, 2 de 7 escolas abaixo de 80% · 2021: 95,8% dos alunos, 0 de 8 escolas abaixo de 80% · 2023: 95,6% dos alunos, 0 de 9 escolas abaixo de 80%.
-  - ensino médio: 2019: 82,9% dos alunos, 1 de 2 escolas abaixo de 80% · 2021: 33,1% dos alunos, 2 de 2 escolas abaixo de 80% · 2023: 94,0% dos alunos, 1 de 2 escolas abaixo de 80%.
+  - 5º ano: 2019: 90,5% dos alunos, 0 de 9 escolas abaixo de 80% · 2021: 100,7% dos alunos, 0 de 10 escolas abaixo de 80% · 2023: 96,9% dos alunos, 1 de 13 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 12 escolas abaixo de 80%.
+  - 9º ano: 2019: 82,1% dos alunos, 2 de 7 escolas abaixo de 80% · 2021: 95,8% dos alunos, 0 de 8 escolas abaixo de 80% · 2023: 95,6% dos alunos, 0 de 9 escolas abaixo de 80% · 2025: 100,4% dos alunos, 0 de 9 escolas abaixo de 80%.
+  - ensino médio: 2019: 82,9% dos alunos, 1 de 2 escolas abaixo de 80% · 2021: 33,1% dos alunos, 2 de 2 escolas abaixo de 80% · 2023: 94,0% dos alunos, 1 de 2 escolas abaixo de 80% · 2025: 78,2% dos alunos, 1 de 2 escolas abaixo de 80%.
 
 ## Maragogi: professores por vínculo e taxas de transição
 - **Maragogi, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -92,11 +92,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Maragogi: diretor e questionários do Saeb
 - **Maragogi, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 10% (10 respostas) · 2021: 57% (7 respostas) · 2023: 0% (12 respostas).
-  - Escolas com Conselho Escolar: 2019: 83% (12 respostas) · 2021: 82% (11 respostas) · 2023: 92% (12 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 10% (10 respostas) · 2021: 57% (7 respostas) · 2023: 0% (12 respostas) · 2025: 0% (10 respostas).
+  - Escolas com Conselho Escolar: 2019: 83% (12 respostas) · 2021: 82% (11 respostas) · 2023: 92% (12 respostas) · 2025: 100% (10 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 8% (12 respostas) · 2021: 0% (10 respostas) · 2023: 0% (12 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 65% (40 respostas) · 2021: 21% (38 respostas) · 2023: 84% (37 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 42% (40 respostas) · 2021: 37% (38 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 65% (40 respostas) · 2021: 21% (38 respostas) · 2023: 84% (37 respostas) · 2025: 92% (13 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 42% (40 respostas) · 2021: 37% (38 respostas) · 2025: 23% (13 respostas).
 
 ## Maragogi: dinheiro da educação: quanto entra e onde vai
 - **Maragogi, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -133,17 +133,17 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Maragogi, Fundeb que entrou em 2025:** R$ 60,8 mi (R$ 40,9 mi da cota do município mais R$ 19,9 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Maragogi, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
   - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 51,7 mi · 2023: R$ 36,9 mi · 2024: R$ 43,1 mi · 2025: R$ 58,9 mi.
-  - Receita: cota do ICMS: 2022: R$ 22,7 mi · 2023: R$ 15,7 mi · 2024: R$ 18,4 mi · 2025: R$ 21,2 mi.
-  - Receita: ISS: 2022: R$ 15,2 mi · 2023: R$ 17,9 mi · 2024: R$ 24,3 mi · 2025: R$ 29,3 mi.
-  - Receita: IPTU: 2022: R$ 9,0 mi · 2023: R$ 8,4 mi · 2024: R$ 9,9 mi · 2025: R$ 12,9 mi.
-  - Receita: cota do IPVA: 2022: R$ 2,8 mi · 2023: R$ 1,3 mi · 2024: R$ 1,5 mi · 2025: R$ 2,1 mi.
-  - Receita: ITBI: 2022: R$ 2,5 mi · 2023: R$ 2,0 mi · 2024: R$ 1,6 mi · 2025: R$ 2,5 mi.
+  - Receita: cota do ICMS: 2021: R$ 15,3 mi · 2022: R$ 22,7 mi · 2023: R$ 15,7 mi · 2024: R$ 18,4 mi · 2025: R$ 21,2 mi.
+  - Receita: ISS: 2021: R$ 10,7 mi · 2022: R$ 15,2 mi · 2023: R$ 17,9 mi · 2024: R$ 24,3 mi · 2025: R$ 29,3 mi.
+  - Receita: IPTU: 2021: R$ 8,3 mi · 2022: R$ 9,0 mi · 2023: R$ 8,4 mi · 2024: R$ 9,9 mi · 2025: R$ 12,9 mi.
+  - Receita: cota do IPVA: 2021: R$ 947 mil · 2022: R$ 2,8 mi · 2023: R$ 1,3 mi · 2024: R$ 1,5 mi · 2025: R$ 2,1 mi.
+  - Receita: ITBI: 2021: R$ 1,1 mi · 2022: R$ 2,5 mi · 2023: R$ 2,0 mi · 2024: R$ 1,6 mi · 2025: R$ 2,5 mi.
   - Receita: imposto de renda retido pela prefeitura: 2022: R$ 2,6 mi · 2023: R$ 3,6 mi · 2024: R$ 3,4 mi · 2025: R$ 4,0 mi.
-  - Receita: ITR: 2022: R$ 50.003 · 2023: R$ 33.050 · 2024: R$ 38.424 · 2025: R$ 49.123.
-  - Receita: cota do IPI-exportação: 2022: R$ 9.212 · 2023: R$ 7.257 · 2024: R$ 18.175 · 2025: R$ 24.982.
-  - Recebido para a educação: Fundeb: 2022: R$ 44,9 mi · 2023: R$ 53,5 mi · 2024: R$ 62,2 mi · 2025: R$ 60,8 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 673 mil · 2023: R$ 767 mil · 2024: R$ 3,1 mi · 2025: R$ 3,8 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 1,2 mi · 2023: R$ 2,0 mi · 2024: R$ 1,6 mi · 2025: R$ 1,5 mi.
+  - Receita: ITR: 2021: R$ 21.608 · 2022: R$ 50.003 · 2023: R$ 33.050 · 2024: R$ 38.424 · 2025: R$ 49.123.
+  - Receita: cota do IPI-exportação: 2021: R$ 7.852 · 2022: R$ 9.212 · 2023: R$ 7.257 · 2024: R$ 18.175 · 2025: R$ 24.982.
+  - Recebido para a educação: Fundeb: 2021: R$ 27,5 mi · 2022: R$ 44,9 mi · 2023: R$ 53,5 mi · 2024: R$ 62,2 mi · 2025: R$ 60,8 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 558 mil · 2022: R$ 673 mil · 2023: R$ 767 mil · 2024: R$ 3,1 mi · 2025: R$ 3,8 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 870 mil · 2022: R$ 1,2 mi · 2023: R$ 2,0 mi · 2024: R$ 1,6 mi · 2025: R$ 1,5 mi.
   - Recebido para a educação: verba do Estado: 2022: R$ 837 mil · 2023: R$ 1,1 mi · 2024: R$ 1,7 mi · 2025: R$ 1,6 mi.
   - Recebido para a educação: convênios com a União: 2025: R$ 808 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 1,9 mi · 2023: R$ 1,4 mi · 2024: R$ 643 mil · 2025: R$ 475 mil.
@@ -177,6 +177,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 14,5 mi · 2022: R$ 23,7 mi · 2023: R$ 25,8 mi · 2024: R$ 29,7 mi · 2025: R$ 37,7 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 62,3% · 2022: 67,8% · 2023: 70,1% · 2024: 73,0% · 2025: 84,5%.
   - Parte da despesa com educação que vai para pessoal: 2022: 0,0% · 2023: 46,4% · 2024: 45,6% · 2025: 61,1%.
+  - Parte da despesa com educação que paga pessoas: 2022: 0,0% · 2023: 46,4% · 2024: 58,7% · 2025: 61,1%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 12,1% · 2023: 19,5% · 2024: 16,8% · 2025: 23,4%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.422 · 2022: R$ 11.130 · 2023: R$ 10.730 · 2024: R$ 14.403 · 2025: R$ 12.878.
 - **Maragogi, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -205,7 +206,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Maragogi, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Maragogi: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704500/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704500/plano) (botão de informação de cada alavanca).
 
 1. **Maragogi, VAAR: mais alunos no aprendizado adequado:** R$ 605 por ano para cada aluno que chega ao adequado; 50 alunos a alcançar; todos: R$ 29 mil a R$ 31 mil por ano.
 2. **Maragogi, VAAR: informar a situação final de cada aluno no Censo:** R$ 518 por ano para cada aluno com a situação final informada; 47 alunos a alcançar; todos: R$ 24 mil a R$ 25 mil por ano.
@@ -216,12 +217,12 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Maragogi, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 1 de 9 (11%). Subiram desde 2023: 6 de 9.
 
 Escolas de Maragogi pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Maragogi, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. EMEB Dr Jose Jorge de Farias Sales (9º ano português, faltam 5,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704500/plano) mostra as escolas por grupo.
+- **Maragogi, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. EMEB Dr Jose Jorge de Farias Sales (9º ano português, faltam 5,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704500/plano) mostra as escolas por grupo.
 - **Maragogi, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 5 escolas. EMEB Manoel de Medeiros Costa (9º ano português, faltam 0,2; 5º ano matemática, faltam 4,3); Escola Municipal de Educacao Basica Eurico Acioly Wanderley (9º ano matemática, faltam 1,1); EMEB Antonio Vercosa Coelho (9º ano português, faltam 1,3); EMEB Esperidiao Francisco Nogueira (9º ano português, faltam 1,4); EMEB Dr Jose Jorge de Farias Sales (9º ano matemática, faltam 1,8).
 - **Maragogi, no caminho** (entre 5 e 25 pontos abaixo do adequado): 10 escolas. EMEB Vereador Jose Vicente Madureira (5º ano português, faltam 5,4); Escola Mun de Edu Bas Maria Candida Correia de Brito (5º ano português, faltam 5,9; 5º ano matemática, faltam 20,4); EMEB Dr Edvaldo de Melo Sena (5º ano português, faltam 11,9); Escola Municipal de Educacao Basica Arlindo Estanislau da Silva (5º ano matemática, faltam 13,9); EMEB Manoel de Medeiros Costa (5º ano português, faltam 14,1); Escola Municipal de Educacao Basica Othon Berardo (5º ano matemática, faltam 17,2); Escola Municipal de Educacao Basica Eurico Acioly Wanderley (9º ano português, faltam 17,4); Escola Municipal de Educacao Basica Ayres Pereira da Costa (5º ano matemática, faltam 20,8); Escola Mun de Edu Bas Homero da Rocha de Holanda Cavalcante (5º ano português, faltam 22,6; 5º ano matemática, faltam 24,5); EMEB Antonio Vercosa Coelho (5º ano português, faltam 24,5).
 - **Maragogi, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 9 escolas. EMEB Vereador Jose Vicente Madureira (5º ano matemática, faltam 30,1); EMEB Dr Edvaldo de Melo Sena (5º ano matemática, faltam 30,3); Escola Municipal de Ensino Fundamental Professora Yone Silvia Henzel (9º ano português, faltam 35,9; 9º ano matemática, faltam 62,9); EMEB Antonio Vercosa Coelho (5º ano matemática, faltam 39,0; 9º ano matemática, faltam 56,0); Escola Municipal de Educacao Basica Arlindo Estanislau da Silva (9º ano português, faltam 39,5; 9º ano matemática, faltam 59,5); EMEB Esperidiao Francisco Nogueira (9º ano matemática, faltam 40,0); Escola Municipal de Educacao Basica Ayres Pereira da Costa (9º ano português, faltam 42,9; 9º ano matemática, faltam 62,2); EMEB Manoel de Medeiros Costa (9º ano matemática, faltam 64,4); Escola Municipal de Educacao Basica Othon Berardo (9º ano português, faltam 90,2; 9º ano matemática, faltam 99,2).
 - **Maragogi, já no adequado** (média no adequado ou acima): 6 escolas. EMEB Dr Jose Jorge de Farias Sales (5º ano português; 5º ano matemática); EMEB Esperidiao Francisco Nogueira (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Arlindo Estanislau da Silva (5º ano português); Escola Municipal de Educacao Basica Ayres Pereira da Costa (5º ano português); Escola Municipal de Educacao Basica Eurico Acioly Wanderley (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Othon Berardo (5º ano português).
-- **Maragogi, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704500/plano) mostra as escolas por grupo.
+- **Maragogi, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704500/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -337,7 +338,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Campo Alegre, São Sebastião, São Luís do Quitunde. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Maragogi, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Maragogi no Observatório EduTrilha?**
-Nas telas de Maragogi: [Resultados](https://edutrilha.com.br/observatorio/municipio/2704500), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704500/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704500/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704500/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704500/plano).
+Nas telas de Maragogi: [Início](https://edutrilha.com.br/observatorio/municipio/2704500), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704500/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2704500/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704500/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704500/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704500/financiamento).
 
 
 ## Maragogi: o que não se sabe

@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Messias mais precisa avançar:** mudança do Ideb anos iniciais, 2019 a 2025 (101º de 101); mudança do Ideb anos finais, 2019 a 2025 (98º de 100); aprendizado adequado no 9º ano (96º de 102). Lista completa em 'deficiências'.
 
 ## Messias: onde ver no Observatório EduTrilha
-- **Telas de Messias no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2705200), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705200/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705200/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705200/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano).
+- **Telas de Messias no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2705200), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705200/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705200/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705200/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705200/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705200/financiamento).
 
 ## Messias: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Messias, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,5 mi a R$ 4,5 mi (R$ 1.436 por aluno; a 14ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 670 mil e R$ 910 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 710 mil e R$ 960 mil. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,6 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,1 milhão e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,3 milhão. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Messias, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,5 mi a R$ 4,5 mi (R$ 1.436 por aluno; a 14ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,9 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 670 mil e R$ 910 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 710 mil e R$ 960 mil. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,6 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1,1 milhão e R$ 1,3 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,3 milhão. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705200/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Messias, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Messias, pré-escola, que é obrigatória:** 93% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Messias, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -78,9 +78,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Messias, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 10% · 2021: 6% · 2023: 8% · 2025: 6%.
 - **Messias, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Messias, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 99,7% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 89,9% dos alunos, 1 de 5 escolas abaixo de 80% · 2023: 97,7% dos alunos, 0 de 5 escolas abaixo de 80%.
-  - 9º ano: 2019: 90,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 81,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 94,1% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 88,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 92,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,8% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 99,7% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 89,9% dos alunos, 1 de 5 escolas abaixo de 80% · 2023: 97,7% dos alunos, 0 de 5 escolas abaixo de 80% · 2025: 100,9% dos alunos, 0 de 5 escolas abaixo de 80%.
+  - 9º ano: 2019: 90,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 81,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 94,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 98,6% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 88,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 92,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 96,7% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Messias: professores por vínculo e taxas de transição
 - **Messias, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -96,11 +96,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Messias: diretor e questionários do Saeb
 - **Messias, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (7 respostas) · 2021: 67% (3 respostas) · 2023: 60% (5 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (7 respostas) · 2021: 86% (7 respostas) · 2023: 100% (5 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (7 respostas) · 2021: 67% (3 respostas) · 2023: 60% (5 respostas) · 2025: 43% (7 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (7 respostas) · 2021: 86% (7 respostas) · 2023: 100% (5 respostas) · 2025: 100% (7 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 14% (7 respostas) · 2021: 0% (7 respostas) · 2023: 0% (5 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 81% (16 respostas) · 2021: 81% (16 respostas) · 2023: 67% (15 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 25% (16 respostas) · 2021: 25% (16 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 81% (16 respostas) · 2021: 81% (16 respostas) · 2023: 67% (15 respostas) · 2025: 82% (11 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 25% (16 respostas) · 2021: 25% (16 respostas) · 2025: 46% (11 respostas).
 
 ## Messias: dinheiro da educação: quanto entra e onde vai
 - **Messias, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -138,18 +138,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 190 mil · 2022: R$ 167 mil · 2023: R$ 203 mil · 2024: R$ 113 mil · 2025: R$ 247 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Messias, Fundeb que entrou em 2025:** R$ 30,9 mi (R$ 20,5 mi da cota do município mais R$ 10,4 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Messias, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 32,8 mi · 2023: R$ 33,8 mi · 2024: R$ 38,5 mi · 2025: R$ 42,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 8,9 mi · 2023: R$ 9,9 mi · 2024: R$ 10,5 mi · 2025: R$ 9,4 mi.
-  - Receita: ISS: 2022: R$ 943 mil · 2023: R$ 1,5 mi · 2024: R$ 1,6 mi · 2025: R$ 2,7 mi.
-  - Receita: IPTU: 2022: R$ 44.134 · 2023: R$ 38.134 · 2024: R$ 489 mil · 2025: R$ 171 mil.
-  - Receita: cota do IPVA: 2022: R$ 571 mil · 2023: R$ 692 mil · 2024: R$ 729 mil · 2025: R$ 892 mil.
-  - Receita: ITBI: 2022: R$ 57.391 · 2023: R$ 193 mil · 2024: R$ 217 mil · 2025: R$ 428 mil.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 1,7 mi · 2023: R$ 2,0 mi · 2024: R$ 1,2 mi · 2025: R$ 1,5 mi.
-  - Receita: ITR: 2022: R$ 40.147 · 2023: R$ 132 mil · 2024: R$ 68.554 · 2025: R$ 41.579.
-  - Receita: cota do IPI-exportação: 2022: R$ 3.302 · 2023: R$ 4.562 · 2024: R$ 10.338 · 2025: R$ 11.131.
-  - Recebido para a educação: Fundeb: 2022: R$ 31,4 mi · 2023: R$ 33,6 mi · 2024: R$ 39,0 mi · 2025: R$ 40,5 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 345 mil · 2023: R$ 396 mil · 2024: R$ 1,6 mi · 2025: R$ 2,0 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 475 mil · 2023: R$ 757 mil · 2024: R$ 1,1 mi · 2025: R$ 646 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 26,0 mi · 2022: R$ 32,8 mi · 2023: R$ 33,8 mi · 2024: R$ 38,5 mi · 2025: R$ 42,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 8,5 mi · 2022: R$ 8,9 mi · 2023: R$ 9,9 mi · 2024: R$ 10,5 mi · 2025: R$ 9,4 mi.
+  - Receita: ISS: 2021: R$ 735 mil · 2022: R$ 943 mil · 2023: R$ 1,5 mi · 2024: R$ 1,6 mi · 2025: R$ 2,7 mi.
+  - Receita: IPTU: 2021: R$ 1.992 · 2022: R$ 44.134 · 2023: R$ 38.134 · 2024: R$ 489 mil · 2025: R$ 171 mil.
+  - Receita: cota do IPVA: 2021: R$ 394 mil · 2022: R$ 571 mil · 2023: R$ 692 mil · 2024: R$ 729 mil · 2025: R$ 892 mil.
+  - Receita: ITBI: 2021: R$ 242 mil · 2022: R$ 57.391 · 2023: R$ 193 mil · 2024: R$ 217 mil · 2025: R$ 428 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 247 mil · 2022: R$ 1,7 mi · 2023: R$ 2,0 mi · 2024: R$ 1,2 mi · 2025: R$ 1,5 mi.
+  - Receita: ITR: 2021: R$ 49.004 · 2022: R$ 40.147 · 2023: R$ 132 mil · 2024: R$ 68.554 · 2025: R$ 41.579.
+  - Receita: cota do IPI-exportação: 2021: R$ 3.901 · 2022: R$ 3.302 · 2023: R$ 4.562 · 2024: R$ 10.338 · 2025: R$ 11.131.
+  - Recebido para a educação: Fundeb: 2021: R$ 17,7 mi · 2022: R$ 31,4 mi · 2023: R$ 33,6 mi · 2024: R$ 39,0 mi · 2025: R$ 40,5 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 299 mil · 2022: R$ 345 mil · 2023: R$ 396 mil · 2024: R$ 1,6 mi · 2025: R$ 2,0 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 431 mil · 2022: R$ 475 mil · 2023: R$ 757 mil · 2024: R$ 1,1 mi · 2025: R$ 646 mil.
   - Recebido para a educação: verba do Estado: 2024: R$ 306 mil · 2025: R$ 547 mil.
   - Recebido para a educação: convênios com a União: 2024: R$ 316 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 179 mil · 2023: R$ 354 mil · 2024: R$ 156 mil · 2025: R$ 149 mil.
@@ -184,6 +184,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 9,1 mi · 2022: R$ 12,9 mi · 2023: R$ 12,9 mi · 2024: R$ 14,7 mi · 2025: R$ 15,0 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 74,4% · 2022: 84,4% · 2023: 81,5% · 2024: 72,3% · 2025: 73,0%.
   - Parte da despesa com educação que vai para pessoal: 2021: 81,1% · 2022: 74,0% · 2023: 85,1% · 2024: 72,5% · 2025: 72,4%.
+  - Parte da despesa com educação que paga pessoas: 2021: 81,1% · 2022: 74,0% · 2023: 85,1% · 2024: 72,5% · 2025: 72,4%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 2,1% · 2023: 15,2% · 2024: 19,7% · 2025: 14,3%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.651 · 2022: R$ 8.706 · 2023: R$ 10.263 · 2024: R$ 10.580 · 2025: R$ 11.323.
 - **Messias, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -210,7 +211,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Messias, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Messias: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705200/plano) (botão de informação de cada alavanca).
 
 1. **Messias, VAAR: mais alunos no aprendizado adequado:** R$ 603 por ano para cada aluno que chega ao adequado; 22 alunos a alcançar; todos: R$ 13 mil a R$ 14 mil por ano.
 2. **Messias, VAAR: informar a situação final de cada aluno no Censo:** R$ 537 por ano para cada aluno com a situação final informada; 47 alunos a alcançar; todos: R$ 24 mil a R$ 26 mil por ano.
@@ -220,12 +221,12 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Messias, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
 Escolas de Messias pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Messias, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Dinah Fonseca Duarte (5º ano matemática, faltam 1,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano) mostra as escolas por grupo.
+- **Messias, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Dinah Fonseca Duarte (5º ano matemática, faltam 1,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705200/plano) mostra as escolas por grupo.
 - **Messias, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Unidade Escolar de Ensino Fundamental Idelfonso Prado de Ome (5º ano matemática, faltam 1,7).
 - **Messias, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal Professora Maria Marluce Raimundo da Silva (5º ano matemática, faltam 13,7); Escola Municipal de Educacao Basica Emilio de Maia (5º ano matemática, faltam 16,7); Unidade Escolar de Ensino Fundamental Idelfonso Prado de Ome (5º ano português, faltam 17,4); Escola Sandra Lucia de Oliveira (5º ano português, faltam 20,2).
 - **Messias, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Sandra Lucia de Oliveira (5º ano matemática, faltam 38,5); Centro Educacional Municipal Luiz de Amorim Leao e Extensoes (9º ano português, faltam 40,5; 9º ano matemática, faltam 69,0).
 - **Messias, já no adequado** (média no adequado ou acima): 3 escolas. Escola Municipal de Educacao Basica Dinah Fonseca Duarte (5º ano português); Escola Municipal de Educacao Basica Emilio de Maia (5º ano português); Escola Municipal Professora Maria Marluce Raimundo da Silva (5º ano português).
-- **Messias, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano) mostra as escolas por grupo.
+- **Messias, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705200/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -340,7 +341,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Estrela de Alagoas, Canapi, Inhapi. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Messias, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Messias no Observatório EduTrilha?**
-Nas telas de Messias: [Resultados](https://edutrilha.com.br/observatorio/municipio/2705200), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705200/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705200/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705200/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2705200/plano).
+Nas telas de Messias: [Início](https://edutrilha.com.br/observatorio/municipio/2705200), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2705200/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2705200/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2705200/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2705200/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2705200/financiamento).
 
 
 ## Messias: o que não se sabe

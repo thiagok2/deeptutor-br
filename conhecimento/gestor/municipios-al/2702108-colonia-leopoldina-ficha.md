@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Colônia Leopoldina, atenção:** A conferir: Ideb 9,4 nos anos iniciais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 ## Colônia Leopoldina: onde ver no Observatório EduTrilha
-- **Telas de Colônia Leopoldina no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2702108), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702108/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702108/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702108/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702108/plano).
+- **Telas de Colônia Leopoldina no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2702108), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702108/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2702108/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702108/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702108/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702108/financiamento).
 
 ## Colônia Leopoldina: deficiências: onde a rede está atrás
 - **Colônia Leopoldina, resultado a conferir:** Ideb 9,4 nos anos iniciais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
@@ -68,9 +68,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Colônia Leopoldina, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 8% · 2021: 5% · 2023: 25% · 2025: 49%.
 - **Colônia Leopoldina, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Colônia Leopoldina, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 100,3% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 96,8% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 100,5% dos alunos, 0 de 4 escolas abaixo de 80%.
-  - 9º ano: 2019: 87,9% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 96,3% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 97,9% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - ensino médio: 2019: 92,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 90,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 99,4% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 100,3% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 96,8% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 100,5% dos alunos, 0 de 4 escolas abaixo de 80% · 2025: 103,9% dos alunos, 0 de 4 escolas abaixo de 80%.
+  - 9º ano: 2019: 87,9% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 96,3% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 97,9% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 102,2% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - ensino médio: 2019: 92,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 90,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 99,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 101,6% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Colônia Leopoldina: professores por vínculo e taxas de transição
 - **Colônia Leopoldina, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -86,11 +86,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Colônia Leopoldina: diretor e questionários do Saeb
 - **Colônia Leopoldina, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 100% (5 respostas) · 2021: 25% (4 respostas) · 2023: 29% (7 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (5 respostas) · 2021: 83% (6 respostas) · 2023: 83% (6 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 100% (5 respostas) · 2021: 25% (4 respostas) · 2023: 29% (7 respostas) · 2025: 57% (7 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (5 respostas) · 2021: 83% (6 respostas) · 2023: 83% (6 respostas) · 2025: 100% (7 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 20% (5 respostas) · 2021: 0% (5 respostas) · 2023: 0% (7 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 41% (22 respostas) · 2021: 61% (18 respostas) · 2023: 59% (17 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 41% (22 respostas) · 2021: 22% (18 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 41% (22 respostas) · 2021: 61% (18 respostas) · 2023: 59% (17 respostas) · 2025: 80% (10 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 41% (22 respostas) · 2021: 22% (18 respostas) · 2025: 20% (10 respostas).
 
 ## Colônia Leopoldina: dinheiro da educação: quanto entra e onde vai
 - **Colônia Leopoldina, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -169,6 +169,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 9,1 mi · 2022: R$ 11,3 mi · 2023: R$ 15,3 mi · 2024: R$ 15,5 mi · 2025: R$ 19,1 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 71,4% · 2022: 87,5% · 2023: 84,9% · 2024: 87,2% · 2025: 70,2%.
   - Parte da despesa com educação que vai para pessoal: 2022: 77,0% · 2023: 77,4% · 2024: 65,2% · 2025: 46,2%.
+  - Parte da despesa com educação que paga pessoas: 2022: 77,0% · 2023: 77,4% · 2024: 65,2% · 2025: 46,2%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 4,4% · 2023: 18,6% · 2024: 79,0% · 2025: 13,5%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 7.221 · 2022: R$ 6.339 · 2023: R$ 12.017 · 2024: R$ 8.662 · 2025: R$ 14.928.
 - **Colônia Leopoldina, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -195,7 +196,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Colônia Leopoldina, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor.
 
 ## Colônia Leopoldina: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702108/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702108/plano) (botão de informação de cada alavanca).
 
 1. **Colônia Leopoldina, VAAR: mais alunos no aprendizado adequado:** R$ 1.577 por ano para cada aluno que chega ao adequado; 17 alunos a alcançar; todos: R$ 26 mil a R$ 28 mil por ano.
 2. **Colônia Leopoldina, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 955 por ano para cada aluno vulnerável que chega ao adequado; 17 alunos a alcançar; todos: R$ 16 mil a R$ 17 mil por ano.
@@ -208,7 +209,7 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 Escolas de Colônia Leopoldina pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **Colônia Leopoldina, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola de Ensino Fundamental Antonio Lins da Rocha (9º ano matemática, faltam 8,8; 9º ano português, faltam 15,1).
 - **Colônia Leopoldina, já no adequado** (média no adequado ou acima): 5 escolas. Escola de Ens Fund Manoel Siqueira Campos (5º ano português; 5º ano matemática); Escola de Ensino Fund Profª Zora de Menezes Cleto Moreira (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Alfredo de Paula Cavalcante (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Joao Luiz da Silva (9º ano português; 9º ano matemática); Escola de Ensino Fundamental Joaquim Luiz da Silva (5º ano português; 5º ano matemática).
-- **Colônia Leopoldina, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702108/plano) mostra as escolas por grupo.
+- **Colônia Leopoldina, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702108/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -323,7 +324,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Piaçabuçu, Cajueiro, Canapi. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Colônia Leopoldina, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Colônia Leopoldina no Observatório EduTrilha?**
-Nas telas de Colônia Leopoldina: [Resultados](https://edutrilha.com.br/observatorio/municipio/2702108), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702108/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702108/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702108/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702108/plano).
+Nas telas de Colônia Leopoldina: [Início](https://edutrilha.com.br/observatorio/municipio/2702108), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702108/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2702108/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702108/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702108/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702108/financiamento).
 
 
 ## Colônia Leopoldina: o que não se sabe

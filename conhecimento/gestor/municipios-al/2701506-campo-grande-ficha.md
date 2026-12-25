@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Campo Grande mais precisa avançar:** crianças de 0 a 3 anos na creche (102º de 102); distorção idade-série no fundamental (102º de 102); aulas com formação adequada, anos finais (101º de 102). Lista completa em 'deficiências'.
 
 ## Campo Grande: onde ver no Observatório EduTrilha
-- **Telas de Campo Grande no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701506), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701506/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701506/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701506/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701506/plano).
+- **Telas de Campo Grande no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2701506), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701506/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701506/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701506/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701506/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701506/financiamento).
 
 ## Campo Grande: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Campo Grande, VAAR que deixou de entrar em 2025 e 2026:** R$ 829 mil a R$ 1,0 mi (R$ 740 por aluno; a 24ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 830 mil e R$ 1,0 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701506/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Campo Grande, VAAR que deixou de entrar em 2025 e 2026:** R$ 829 mil a R$ 1,0 mi (R$ 740 por aluno; a 24ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 830 mil e R$ 1,0 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701506/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Campo Grande, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Campo Grande, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Crianças de 0 a 3 anos na creche: 14%, 102º de 102; mediana 46%.
@@ -70,8 +70,8 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Campo Grande, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 6% · 2021: 6% · 2023: 30% · 2025: 70%.
 - **Campo Grande, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Campo Grande, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 84,4% dos alunos, 1 de 3 escolas abaixo de 80% · 2021: 89,9% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 102,9% dos alunos, 0 de 4 escolas abaixo de 80%.
-  - 9º ano: 2019: 96,1% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 92,9% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 98,5% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 5º ano: 2019: 84,4% dos alunos, 1 de 3 escolas abaixo de 80% · 2021: 89,9% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 102,9% dos alunos, 0 de 4 escolas abaixo de 80% · 2025: 102,8% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - 9º ano: 2019: 96,1% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 92,9% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 98,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 102,0% dos alunos, 0 de 2 escolas abaixo de 80%.
 
 ## Campo Grande: professores por vínculo e taxas de transição
 - **Campo Grande, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -86,11 +86,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Campo Grande: diretor e questionários do Saeb
 - **Campo Grande, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 25% (4 respostas) · 2021: 0% (3 respostas) · 2023: 33% (6 respostas).
-  - Escolas com Conselho Escolar: 2019: 50% (4 respostas) · 2023: 50% (6 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 25% (4 respostas) · 2021: 0% (3 respostas) · 2023: 33% (6 respostas) · 2025: 25% (4 respostas).
+  - Escolas com Conselho Escolar: 2019: 50% (4 respostas) · 2023: 50% (6 respostas) · 2025: 100% (4 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (4 respostas) · 2021: 0% (3 respostas) · 2023: 0% (6 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 50% (10 respostas) · 2021: 25% (4 respostas) · 2023: 70% (10 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 20% (10 respostas) · 2021: 0% (4 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 50% (10 respostas) · 2021: 25% (4 respostas) · 2023: 70% (10 respostas) · 2025: 83% (6 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 20% (10 respostas) · 2021: 0% (4 respostas) · 2025: 83% (6 respostas).
 
 ## Campo Grande: dinheiro da educação: quanto entra e onde vai
 - **Campo Grande, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -163,6 +163,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,9 mi · 2022: R$ 6,2 mi · 2023: R$ 7,7 mi · 2024: R$ 7,3 mi · 2025: R$ 8,9 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,2% · 2022: 70,5% · 2023: 82,1% · 2024: 71,5% · 2025: 94,8%.
   - Parte da despesa com educação que vai para pessoal: 2023: 0,0%.
+  - Parte da despesa com educação que paga pessoas: 2023: 0,0%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2023: 2,6%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.591 · 2023: R$ 10.122 · 2024: R$ 14.258 · 2025: R$ 10.606.
 - **Campo Grande, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -191,7 +192,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Campo Grande, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Campo Grande: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701506/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701506/plano) (botão de informação de cada alavanca).
 
 1. **Campo Grande, VAAR: reduzir o abandono:** R$ 1.966 por ano para cada aluno que deixa de abandonar a escola; 23 alunos a alcançar; todos: R$ 44 mil a R$ 47 mil por ano.
 2. **Campo Grande, VAAR: mais alunos no aprendizado adequado:** R$ 1.890 por ano para cada aluno que chega ao adequado; 9 alunos a alcançar; todos: R$ 16 mil a R$ 18 mil por ano.
@@ -204,7 +205,7 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 Escolas de Campo Grande pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **Campo Grande, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola de Ensino Fundamental Evanio Higino da Silva (9º ano matemática, faltam 3,7).
 - **Campo Grande, já no adequado** (média no adequado ou acima): 4 escolas. Escola de Ens Fund e Medio Prof Douglas Apratto Tenorio (9º ano português; 9º ano matemática); Escola de Ensino Fund Manoel Isidoro da Silva (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Evanio Higino da Silva (9º ano português; 5º ano português; 5º ano matemática); Escola Municipal Luis Belarmino dos Santos (5º ano português; 5º ano matemática).
-- **Campo Grande, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701506/plano) mostra as escolas por grupo.
+- **Campo Grande, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701506/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -320,7 +321,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Barra de São Miguel, Olho d'Água do Casado, São Miguel dos Milagres. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Campo Grande, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Campo Grande no Observatório EduTrilha?**
-Nas telas de Campo Grande: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701506), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701506/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701506/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701506/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701506/plano).
+Nas telas de Campo Grande: [Início](https://edutrilha.com.br/observatorio/municipio/2701506), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701506/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701506/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701506/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701506/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701506/financiamento).
 
 
 ## Campo Grande: o que não se sabe

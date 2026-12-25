@@ -9,12 +9,12 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Campo Alegre, atenção:** A conferir: Ideb 9,2 nos anos iniciais e 8,6 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 ## Campo Alegre: onde ver no Observatório EduTrilha
-- **Telas de Campo Alegre no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701407), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701407/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701407/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701407/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701407/plano).
+- **Telas de Campo Alegre no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2701407), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701407/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701407/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701407/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701407/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701407/financiamento).
 
 ## Campo Alegre: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
 - **Campo Alegre, resultado a conferir:** Ideb 9,2 nos anos iniciais e 8,6 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
-- **Campo Alegre, VAAR que deixou de entrar em 2025 e 2026:** R$ 14,1 mi a R$ 18,0 mi (R$ 2.861 por aluno; a 1ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 5,6 milhões e R$ 7,5 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,5 milhões e R$ 3,4 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 3,1 milhões e R$ 4,1 milhões. Em 2026, deixaram de entrar entre R$ 8,5 milhões e R$ 10,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 4,1 milhões e R$ 5,0 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 4,4 milhões e R$ 5,4 milhões. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701407/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Campo Alegre, VAAR que deixou de entrar em 2025 e 2026:** R$ 14,1 mi a R$ 18,0 mi (R$ 2.861 por aluno; a 1ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 5,6 milhões e R$ 7,5 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 2,5 milhões e R$ 3,4 milhões; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 3,1 milhões e R$ 4,1 milhões. Em 2026, deixaram de entrar entre R$ 8,5 milhões e R$ 10,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 4,1 milhões e R$ 5,0 milhões; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 4,4 milhões e R$ 5,4 milhões. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701407/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Campo Alegre, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Campo Alegre, pré-escola, que é obrigatória:** 89% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Campo Alegre, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -73,9 +73,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Campo Alegre, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 49% · 2021: 65% · 2023: 47% · 2025: 87%.
 - **Campo Alegre, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Campo Alegre, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 87,5% dos alunos, 1 de 7 escolas abaixo de 80% · 2021: 90,9% dos alunos, 0 de 8 escolas abaixo de 80% · 2023: 97,4% dos alunos, 0 de 7 escolas abaixo de 80%.
-  - 9º ano: 2019: 88,2% dos alunos, 1 de 5 escolas abaixo de 80% · 2021: 91,1% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 92,2% dos alunos, 0 de 4 escolas abaixo de 80%.
-  - ensino médio: 2019: 82,7% dos alunos, 1 de 2 escolas abaixo de 80% · 2021: 83,6% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 96,9% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 5º ano: 2019: 87,5% dos alunos, 1 de 7 escolas abaixo de 80% · 2021: 90,9% dos alunos, 0 de 8 escolas abaixo de 80% · 2023: 97,4% dos alunos, 0 de 7 escolas abaixo de 80% · 2025: 98,4% dos alunos, 0 de 9 escolas abaixo de 80%.
+  - 9º ano: 2019: 88,2% dos alunos, 1 de 5 escolas abaixo de 80% · 2021: 91,1% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 92,2% dos alunos, 0 de 4 escolas abaixo de 80% · 2025: 96,0% dos alunos, 0 de 4 escolas abaixo de 80%.
+  - ensino médio: 2019: 82,7% dos alunos, 1 de 2 escolas abaixo de 80% · 2021: 83,6% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 96,9% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 97,1% dos alunos, 0 de 2 escolas abaixo de 80%.
 
 ## Campo Alegre: professores por vínculo e taxas de transição
 - **Campo Alegre, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -91,11 +91,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Campo Alegre: diretor e questionários do Saeb
 - **Campo Alegre, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 21% (14 respostas) · 2021: 0% (11 respostas) · 2023: 15% (13 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (14 respostas) · 2021: 100% (13 respostas) · 2023: 100% (13 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 21% (14 respostas) · 2021: 0% (11 respostas) · 2023: 15% (13 respostas) · 2025: 33% (12 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (14 respostas) · 2021: 100% (13 respostas) · 2023: 100% (13 respostas) · 2025: 100% (13 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 21% (14 respostas) · 2021: 0% (13 respostas) · 2023: 8% (13 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 84% (45 respostas) · 2021: 54% (33 respostas) · 2023: 63% (35 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 36% (45 respostas) · 2021: 21% (33 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 84% (45 respostas) · 2021: 54% (33 respostas) · 2023: 63% (35 respostas) · 2025: 63% (19 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 36% (45 respostas) · 2021: 21% (33 respostas) · 2025: 21% (19 respostas).
 
 ## Campo Alegre: dinheiro da educação: quanto entra e onde vai
 - **Campo Alegre, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -131,18 +131,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 387 mil · 2022: R$ 606 mil · 2023: R$ 520 mil · 2024: R$ 388 mil · 2025: R$ 446 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Campo Alegre, Fundeb que entrou em 2025:** R$ 134,9 mi (R$ 76,3 mi da cota do município mais R$ 58,6 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Campo Alegre, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 60,1 mi · 2023: R$ 62,0 mi · 2024: R$ 69,8 mi · 2025: R$ 75,5 mi.
-  - Receita: cota do ICMS: 2022: R$ 22,4 mi · 2023: R$ 24,2 mi · 2024: R$ 26,4 mi · 2025: R$ 26,4 mi.
-  - Receita: ISS: 2022: R$ 2,5 mi · 2023: R$ 3,5 mi · 2024: R$ 3,4 mi · 2025: R$ 3,3 mi.
-  - Receita: IPTU: 2022: R$ 908 mil · 2023: R$ 5.693 · 2024: R$ 1,2 mi · 2025: R$ 1,4 mi.
-  - Receita: cota do IPVA: 2022: R$ 1,2 mi · 2023: R$ 1,5 mi · 2024: R$ 1,8 mi · 2025: R$ 1,9 mi.
-  - Receita: ITBI: 2022: R$ 126 mil · 2023: R$ 336 mil · 2024: R$ 253 mil · 2025: R$ 537 mil.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 4,2 mi · 2023: R$ 4,4 mi · 2024: R$ 7,2 mi · 2025: R$ 11,2 mi.
-  - Receita: ITR: 2022: R$ 64.672 · 2023: R$ 407 mil · 2024: R$ 41.631 · 2025: R$ 148 mil.
-  - Receita: cota do IPI-exportação: 2022: R$ 66.205 · 2023: R$ 11.149 · 2024: R$ 26.040 · 2025: R$ 31.049.
-  - Recebido para a educação: Fundeb: 2023: R$ 87,0 mi · 2024: R$ 99,8 mi · 2025: R$ 134,9 mi.
-  - Recebido para a educação: salário-educação: 2023: R$ 1,2 mi · 2024: R$ 5,6 mi · 2025: R$ 6,1 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2023: R$ 2,7 mi · 2024: R$ 3,0 mi · 2025: R$ 2,5 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 47,7 mi · 2022: R$ 60,1 mi · 2023: R$ 62,0 mi · 2024: R$ 69,8 mi · 2025: R$ 75,5 mi.
+  - Receita: cota do ICMS: 2021: R$ 20,3 mi · 2022: R$ 22,4 mi · 2023: R$ 24,2 mi · 2024: R$ 26,4 mi · 2025: R$ 26,4 mi.
+  - Receita: ISS: 2021: R$ 2,2 mi · 2022: R$ 2,5 mi · 2023: R$ 3,5 mi · 2024: R$ 3,4 mi · 2025: R$ 3,3 mi.
+  - Receita: IPTU: 2021: R$ 470 mil · 2022: R$ 908 mil · 2023: R$ 5.693 · 2024: R$ 1,2 mi · 2025: R$ 1,4 mi.
+  - Receita: cota do IPVA: 2021: R$ 934 mil · 2022: R$ 1,2 mi · 2023: R$ 1,5 mi · 2024: R$ 1,8 mi · 2025: R$ 1,9 mi.
+  - Receita: ITBI: 2021: R$ 99.316 · 2022: R$ 126 mil · 2023: R$ 336 mil · 2024: R$ 253 mil · 2025: R$ 537 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 4,4 mi · 2022: R$ 4,2 mi · 2023: R$ 4,4 mi · 2024: R$ 7,2 mi · 2025: R$ 11,2 mi.
+  - Receita: ITR: 2021: R$ 9.640 · 2022: R$ 64.672 · 2023: R$ 407 mil · 2024: R$ 41.631 · 2025: R$ 148 mil.
+  - Receita: cota do IPI-exportação: 2021: R$ 9.389 · 2022: R$ 66.205 · 2023: R$ 11.149 · 2024: R$ 26.040 · 2025: R$ 31.049.
+  - Recebido para a educação: Fundeb: 2021: R$ 62,6 mi · 2023: R$ 87,0 mi · 2024: R$ 99,8 mi · 2025: R$ 134,9 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 818 mil · 2023: R$ 1,2 mi · 2024: R$ 5,6 mi · 2025: R$ 6,1 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 2,2 mi · 2023: R$ 2,7 mi · 2024: R$ 3,0 mi · 2025: R$ 2,5 mi.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2024: R$ 28,1 mi.
   - Recebido para a educação: verba do Estado: 2023: R$ 1,4 mi · 2024: R$ 131 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2023: R$ 332 mil · 2024: R$ 1,2 mi · 2025: R$ 1,1 mi.
@@ -175,6 +175,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 17,1 mi · 2022: R$ 22,9 mi · 2023: R$ 27,6 mi · 2024: R$ 28,1 mi · 2025: R$ 30,4 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,2% · 2022: 73,0% · 2023: 70,0% · 2024: 70,0% · 2025: 70,3%.
   - Parte da despesa com educação que vai para pessoal: 2021: 68,2% · 2022: 67,6% · 2023: 67,5% · 2024: 60,7% · 2025: 61,8%.
+  - Parte da despesa com educação que paga pessoas: 2021: 68,2% · 2022: 67,6% · 2023: 67,5% · 2024: 60,7% · 2025: 61,8%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 1,6% · 2023: 4,6% · 2024: 10,5% · 2025: 8,0%.
   - Gasto em educação por aluno (liquidado): 2022: R$ 8.129 · 2023: R$ 7.587 · 2024: R$ 12.082 · 2025: R$ 11.891.
 - **Campo Alegre, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -204,7 +205,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Campo Alegre, recursos do EduTrilha ligados a essas alavancas:** Gestão Escolar; Avaliação e Tutor.
 
 ## Campo Alegre: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701407/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701407/plano) (botão de informação de cada alavanca).
 
 1. **Campo Alegre, VAAR: mais alunos no aprendizado adequado:** R$ 1.928 por ano para cada aluno que chega ao adequado; 50 alunos a alcançar; todos: R$ 93 mil a R$ 99 mil por ano.
 2. **Campo Alegre, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 1.080 por ano para cada aluno vulnerável que chega ao adequado; 50 alunos a alcançar; todos: R$ 52 mil a R$ 56 mil por ano.
@@ -219,7 +220,7 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 
 Escolas de Campo Alegre pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **Campo Alegre, já no adequado** (média no adequado ou acima): 13 escolas. E M e B Miguel Matias (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Cicero Mizael dos Santos (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Felizardo Souza Lima (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Helenilda Correia Araujo de Melo (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Joao Fernandes Vieira Filho (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Joao Paulo II (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Menino Jesus de Praga (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Monsenhor Hildebrando Verissimo Guimaraes (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Pedro de Oliveira Santos (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Maria Lourinete Porto Guimaraes (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Professora Zenobia Ferreira da Silva (9º ano português; 9º ano matemática); Escola Municipal de Educacao Basica Senador Rui Palmeira (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Vereador Joao Rogerio dos Santos (5º ano português; 5º ano matemática).
-- **Campo Alegre, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701407/plano) mostra as escolas por grupo.
+- **Campo Alegre, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701407/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -334,7 +335,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Maragogi, São Sebastião, São Luís do Quitunde. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Campo Alegre, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Campo Alegre no Observatório EduTrilha?**
-Nas telas de Campo Alegre: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701407), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701407/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701407/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701407/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701407/plano).
+Nas telas de Campo Alegre: [Início](https://edutrilha.com.br/observatorio/municipio/2701407), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701407/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701407/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701407/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701407/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701407/financiamento).
 
 
 ## Campo Alegre: o que não se sabe

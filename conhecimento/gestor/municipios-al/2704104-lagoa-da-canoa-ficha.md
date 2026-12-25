@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Lagoa da Canoa mais precisa avançar:** aulas com formação adequada, anos finais (95º de 102); alunos alfabetizados no 2º ano (86º de 102); aprendizado adequado no 9º ano (80º de 102). Lista completa em 'deficiências'.
 
 ## Lagoa da Canoa: onde ver no Observatório EduTrilha
-- **Telas de Lagoa da Canoa no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2704104), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704104/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704104/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704104/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704104/plano).
+- **Telas de Lagoa da Canoa no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2704104), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704104/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2704104/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704104/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704104/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704104/financiamento).
 
 ## Lagoa da Canoa: deficiências: onde a rede está atrás
 - **Lagoa da Canoa, pré-escola, que é obrigatória:** 98% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -72,9 +72,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Lagoa da Canoa, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 14% · 2021: 9% · 2023: 8% · 2025: 9%.
 - **Lagoa da Canoa, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Lagoa da Canoa, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 90,5% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 81,2% dos alunos, 1 de 5 escolas abaixo de 80% · 2023: 101,4% dos alunos, 0 de 5 escolas abaixo de 80%.
-  - 9º ano: 2019: 96,3% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 92,9% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 98,1% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - ensino médio: 2019: 94,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 84,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 98,7% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 90,5% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 81,2% dos alunos, 1 de 5 escolas abaixo de 80% · 2023: 101,4% dos alunos, 0 de 5 escolas abaixo de 80% · 2025: 90,7% dos alunos, 0 de 7 escolas abaixo de 80%.
+  - 9º ano: 2019: 96,3% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 92,9% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 98,1% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 97,7% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - ensino médio: 2019: 94,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 84,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 98,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 99,5% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Lagoa da Canoa: professores por vínculo e taxas de transição
 - **Lagoa da Canoa, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -90,11 +90,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Lagoa da Canoa: diretor e questionários do Saeb
 - **Lagoa da Canoa, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 25% (8 respostas) · 2021: 12% (8 respostas) · 2023: 29% (7 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (9 respostas) · 2021: 100% (9 respostas) · 2023: 100% (7 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 25% (8 respostas) · 2021: 12% (8 respostas) · 2023: 29% (7 respostas) · 2025: 30% (10 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (9 respostas) · 2021: 100% (9 respostas) · 2023: 100% (7 respostas) · 2025: 100% (10 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 11% (9 respostas) · 2021: 0% (9 respostas) · 2023: 0% (7 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 58% (19 respostas) · 2021: 75% (16 respostas) · 2023: 47% (15 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 21% (19 respostas) · 2021: 12% (16 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 58% (19 respostas) · 2021: 75% (16 respostas) · 2023: 47% (15 respostas) · 2025: 71% (7 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 21% (19 respostas) · 2021: 12% (16 respostas) · 2025: 57% (7 respostas).
 
 ## Lagoa da Canoa: dinheiro da educação: quanto entra e onde vai
 - **Lagoa da Canoa, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -131,18 +131,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 303 mil · 2022: R$ 254 mil · 2023: R$ 445 mil · 2024: R$ 346 mil · 2025: R$ 791 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Lagoa da Canoa, Fundeb que entrou em 2025:** R$ 71,0 mi (R$ 39,2 mi da cota do município mais R$ 31,9 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Lagoa da Canoa, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 30,9 mi · 2024: R$ 39,5 mi · 2025: R$ 44,2 mi.
-  - Receita: cota do ICMS: 2022: R$ 4,4 mi · 2024: R$ 8,1 mi · 2025: R$ 7,4 mi.
-  - Receita: ISS: 2022: R$ 528 mil · 2024: R$ 1,7 mi · 2025: R$ 1,1 mi.
-  - Receita: IPTU: 2022: R$ 1,6 mi · 2024: R$ 1,9 mi · 2025: R$ 43.442.
-  - Receita: cota do IPVA: 2022: R$ 790 mil · 2024: R$ 1,0 mi · 2025: R$ 1,3 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 26,0 mi · 2022: R$ 30,9 mi · 2024: R$ 39,5 mi · 2025: R$ 44,2 mi.
+  - Receita: cota do ICMS: 2021: R$ 3,8 mi · 2022: R$ 4,4 mi · 2024: R$ 8,1 mi · 2025: R$ 7,4 mi.
+  - Receita: ISS: 2021: R$ 358 mil · 2022: R$ 528 mil · 2024: R$ 1,7 mi · 2025: R$ 1,1 mi.
+  - Receita: IPTU: 2021: R$ 15.033 · 2022: R$ 1,6 mi · 2024: R$ 1,9 mi · 2025: R$ 43.442.
+  - Receita: cota do IPVA: 2021: R$ 588 mil · 2022: R$ 790 mil · 2024: R$ 1,0 mi · 2025: R$ 1,3 mi.
   - Receita: ITBI: 2022: R$ 14.416 · 2024: R$ 16.854 · 2025: R$ 14.769.
   - Receita: imposto de renda retido pela prefeitura: 2022: R$ 1,5 mi · 2024: R$ 4,7 mi · 2025: R$ 7,8 mi.
-  - Receita: ITR: 2022: R$ 4.216 · 2024: R$ 5.493 · 2025: R$ 4.494.
-  - Receita: cota do IPI-exportação: 2022: R$ 1.690 · 2024: R$ 7.055 · 2025: R$ 8.715.
-  - Recebido para a educação: Fundeb: 2022: R$ 43,0 mi · 2024: R$ 84,0 mi · 2025: R$ 80,7 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 508 mil · 2024: R$ 3,7 mi · 2025: R$ 3,7 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 723 mil · 2024: R$ 2,2 mi · 2025: R$ 2,0 mi.
+  - Receita: ITR: 2021: R$ 2.500 · 2022: R$ 4.216 · 2024: R$ 5.493 · 2025: R$ 4.494.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.776 · 2022: R$ 1.690 · 2024: R$ 7.055 · 2025: R$ 8.715.
+  - Recebido para a educação: Fundeb: 2021: R$ 26,6 mi · 2022: R$ 43,0 mi · 2024: R$ 84,0 mi · 2025: R$ 80,7 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 411 mil · 2022: R$ 508 mil · 2024: R$ 3,7 mi · 2025: R$ 3,7 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 588 mil · 2022: R$ 723 mil · 2024: R$ 2,2 mi · 2025: R$ 2,0 mi.
   - Recebido para a educação: verba do Estado: 2024: R$ 703 mil · 2025: R$ 698 mil.
   - Recebido para a educação: convênios com a União: 2024: R$ 142 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 301 mil · 2024: R$ 684 mil · 2025: R$ 417 mil.
@@ -174,6 +174,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 8,2 mi · 2022: R$ 10,1 mi · 2023: R$ 11,3 mi · 2024: R$ 14,3 mi · 2025: R$ 17,3 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,4% · 2022: 70,0% · 2023: 70,0% · 2024: 70,0% · 2025: 70,0%.
   - Parte da despesa com educação que vai para pessoal: 2021: 69,1% · 2022: 61,1% · 2023: 60,3% · 2024: 55,5% · 2025: 55,4%.
+  - Parte da despesa com educação que paga pessoas: 2021: 69,1% · 2022: 61,1% · 2023: 60,3% · 2024: 55,5% · 2025: 55,4%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,0% · 2023: 100,0% · 2024: 6,1% · 2025: 9,5%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.784 · 2022: R$ 6.171 · 2023: R$ 8.287 · 2024: R$ 14.046 · 2025: R$ 14.560.
 - **Lagoa da Canoa, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -202,7 +203,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Lagoa da Canoa, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Lagoa da Canoa: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704104/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704104/plano) (botão de informação de cada alavanca).
 
 1. **Lagoa da Canoa, VAAR: reduzir o abandono:** R$ 1.592 por ano para cada aluno que deixa de abandonar a escola; 36 alunos a alcançar; todos: R$ 56 mil a R$ 59 mil por ano.
 2. **Lagoa da Canoa, VAAR: mais alunos no aprendizado adequado:** R$ 1.104 por ano para cada aluno que chega ao adequado; 19 alunos a alcançar; todos: R$ 20 mil a R$ 22 mil por ano.
@@ -214,12 +215,12 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Lagoa da Canoa, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 3 (0%). Subiram desde 2023: 2 de 3.
 
 Escolas de Lagoa da Canoa pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Lagoa da Canoa, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola de Ens Fund Joao Angelino dos Santos (5º ano português, faltam 0,3). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704104/plano) mostra as escolas por grupo.
+- **Lagoa da Canoa, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola de Ens Fund Joao Angelino dos Santos (5º ano português, faltam 0,3). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704104/plano) mostra as escolas por grupo.
 - **Lagoa da Canoa, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 3 escolas. Escola de Ens Fund Professor Jose Rodrigues Filho (9º ano matemática, faltam 1,7); Escola de Ens Fund Joao Angelino dos Santos (5º ano matemática, faltam 3,1); Escola de Ensino Fundamental Deputado Jose Lucio de Melo (5º ano português, faltam 3,3).
 - **Lagoa da Canoa, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola de Ensino Fundamental Deputado Jose Lucio de Melo (5º ano matemática, faltam 15,1); Escola de Ens Fund Governador Luiz Cavalcante (9º ano português, faltam 20,3).
 - **Lagoa da Canoa, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Escola de Ens Fund Governador Luiz Cavalcante (9º ano matemática, faltam 39,4); Escola de Ens Fund Professor Jose Rodrigues Filho (9º ano português, faltam 40,0); Escola de Ensino Fundamental Deputado Jose Lucio de Melo (9º ano português, faltam 55,2; 9º ano matemática, faltam 74,6).
 - **Lagoa da Canoa, já no adequado** (média no adequado ou acima): 5 escolas. Escola de Ens Fund Presidente Emilio Garrastazu Medici (5º ano português; 5º ano matemática); Escola de Ens Fund Ulisses Lopes de Oliveira (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Deputado Manoel Pereira Filho (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Nossa Senhora Aparecida (5º ano português; 5º ano matemática); Escola de Ensino Fundamental Vereador Jose Bezerra Leite (5º ano português; 5º ano matemática).
-- **Lagoa da Canoa, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704104/plano) mostra as escolas por grupo.
+- **Lagoa da Canoa, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704104/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -335,7 +336,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Água Branca, Taquarana, Major Isidoro. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Lagoa da Canoa, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Lagoa da Canoa no Observatório EduTrilha?**
-Nas telas de Lagoa da Canoa: [Resultados](https://edutrilha.com.br/observatorio/municipio/2704104), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704104/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704104/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704104/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2704104/plano).
+Nas telas de Lagoa da Canoa: [Início](https://edutrilha.com.br/observatorio/municipio/2704104), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2704104/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2704104/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2704104/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2704104/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2704104/financiamento).
 
 
 ## Lagoa da Canoa: o que não se sabe

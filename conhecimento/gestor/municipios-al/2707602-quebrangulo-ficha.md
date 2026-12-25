@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Quebrangulo mais precisa avançar:** VAAR que deixou de entrar por aluno, 2025 e 2026 (98º de 102); VAAR por aluno, 2025 e 2026 (84º de 102); distorção idade-série no fundamental (79º de 102). Lista completa em 'deficiências'.
 
 ## Quebrangulo: onde ver no Observatório EduTrilha
-- **Telas de Quebrangulo no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707602), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707602/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707602/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707602/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707602/plano).
+- **Telas de Quebrangulo no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2707602), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707602/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707602/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707602/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707602/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707602/financiamento).
 
 ## Quebrangulo: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Quebrangulo, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,3 mi a R$ 4,2 mi (R$ 1.742 por aluno; a 5ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 610 mil e R$ 820 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 690 mil e R$ 940 mil. Em 2026, deixaram de entrar entre R$ 2,0 milhões e R$ 2,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1.000 mil e R$ 1,2 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,2 milhão. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707602/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Quebrangulo, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,3 mi a R$ 4,2 mi (R$ 1.742 por aluno; a 5ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,3 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 610 mil e R$ 820 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 690 mil e R$ 940 mil. Em 2026, deixaram de entrar entre R$ 2,0 milhões e R$ 2,4 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por não reduzir a desigualdade de aprendizagem (condição III), entre R$ 1.000 mil e R$ 1,2 milhão; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 1,0 milhão e R$ 1,2 milhão. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707602/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Quebrangulo, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Quebrangulo, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - VAAR por aluno, 2025 e 2026: R$ 0, 84º de 102; mediana R$ 1.394.
@@ -66,9 +66,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Quebrangulo, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 32% · 2021: 17% · 2023: 25% · 2025: 28%.
 - **Quebrangulo, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Quebrangulo, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 95,3% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 88,5% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 99,2% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - 9º ano: 2019: 93,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 90,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 99,4% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 93,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 92,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 101,2% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 95,3% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 88,5% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 99,2% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 92,3% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - 9º ano: 2019: 93,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 90,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 99,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 95,3% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 93,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 92,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 101,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Quebrangulo: professores por vínculo e taxas de transição
 - **Quebrangulo, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -84,11 +84,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Quebrangulo: diretor e questionários do Saeb
 - **Quebrangulo, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 14% (7 respostas) · 2021: 0% (4 respostas) · 2023: 0% (3 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (7 respostas) · 2021: 100% (5 respostas) · 2023: 100% (3 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 14% (7 respostas) · 2021: 0% (4 respostas) · 2023: 0% (3 respostas) · 2025: 0% (5 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (7 respostas) · 2021: 100% (5 respostas) · 2023: 100% (3 respostas) · 2025: 100% (5 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 14% (7 respostas) · 2021: 0% (4 respostas) · 2023: 0% (3 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 57% (14 respostas) · 2021: 50% (16 respostas) · 2023: 93% (14 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 29% (14 respostas) · 2021: 0% (16 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 57% (14 respostas) · 2021: 50% (16 respostas) · 2023: 93% (14 respostas) · 2025: 100% (3 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 29% (14 respostas) · 2021: 0% (16 respostas) · 2025: 0% (3 respostas).
 
 ## Quebrangulo: dinheiro da educação: quanto entra e onde vai
 - **Quebrangulo, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -124,18 +124,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 212 mil · 2022: R$ 211 mil · 2023: R$ 176 mil · 2024: R$ 140 mil · 2025: R$ 216 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Quebrangulo, Fundeb que entrou em 2025:** R$ 42,2 mi (R$ 23,8 mi da cota do município mais R$ 18,3 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Quebrangulo, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 21,8 mi · 2023: R$ 22,5 mi · 2024: R$ 21,6 mi · 2025: R$ 29,5 mi.
-  - Receita: cota do ICMS: 2022: R$ 13,8 mi · 2023: R$ 17,0 mi · 2024: R$ 15,1 mi · 2025: R$ 18,1 mi.
-  - Receita: ISS: 2022: R$ 653 mil · 2023: R$ 918 mil · 2024: R$ 1,1 mi · 2025: R$ 682 mil.
-  - Receita: IPTU: 2022: R$ 37.631 · 2023: R$ 26.311 · 2024: R$ 38.041 · 2025: R$ 36.638.
-  - Receita: cota do IPVA: 2022: R$ 378 mil · 2023: R$ 479 mil · 2024: R$ 489 mil · 2025: R$ 580 mil.
-  - Receita: ITBI: 2022: R$ 58.320 · 2023: R$ 81.014 · 2024: R$ 129 mil · 2025: R$ 74.571.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 1,5 mi · 2023: R$ 1,8 mi · 2024: R$ 2,3 mi · 2025: R$ 2,4 mi.
-  - Receita: ITR: 2022: R$ 16.576 · 2023: R$ 82.386 · 2024: R$ 20.530 · 2025: R$ 26.323.
-  - Receita: cota do IPI-exportação: 2022: R$ 19.776 · 2023: R$ 7.841 · 2024: R$ 14.939 · 2025: R$ 21.341.
-  - Recebido para a educação: Fundeb: 2022: R$ 33,6 mi · 2023: R$ 32,5 mi · 2024: R$ 31,9 mi · 2025: R$ 51,1 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 335 mil · 2023: R$ 385 mil · 2024: R$ 1,5 mi · 2025: R$ 1,8 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 573 mil · 2023: R$ 860 mil · 2024: R$ 1,5 mi · 2025: R$ 776 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 17,3 mi · 2022: R$ 21,8 mi · 2023: R$ 22,5 mi · 2024: R$ 21,6 mi · 2025: R$ 29,5 mi.
+  - Receita: cota do ICMS: 2021: R$ 11,8 mi · 2022: R$ 13,8 mi · 2023: R$ 17,0 mi · 2024: R$ 15,1 mi · 2025: R$ 18,1 mi.
+  - Receita: ISS: 2021: R$ 352 mil · 2022: R$ 653 mil · 2023: R$ 918 mil · 2024: R$ 1,1 mi · 2025: R$ 682 mil.
+  - Receita: IPTU: 2021: R$ 62.452 · 2022: R$ 37.631 · 2023: R$ 26.311 · 2024: R$ 38.041 · 2025: R$ 36.638.
+  - Receita: cota do IPVA: 2021: R$ 258 mil · 2022: R$ 378 mil · 2023: R$ 479 mil · 2024: R$ 489 mil · 2025: R$ 580 mil.
+  - Receita: ITBI: 2021: R$ 42.375 · 2022: R$ 58.320 · 2023: R$ 81.014 · 2024: R$ 129 mil · 2025: R$ 74.571.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 779 mil · 2022: R$ 1,5 mi · 2023: R$ 1,8 mi · 2024: R$ 2,3 mi · 2025: R$ 2,4 mi.
+  - Receita: ITR: 2021: R$ 13.823 · 2022: R$ 16.576 · 2023: R$ 82.386 · 2024: R$ 20.530 · 2025: R$ 26.323.
+  - Receita: cota do IPI-exportação: 2021: R$ 5.415 · 2022: R$ 19.776 · 2023: R$ 7.841 · 2024: R$ 14.939 · 2025: R$ 21.341.
+  - Recebido para a educação: Fundeb: 2021: R$ 22,3 mi · 2022: R$ 33,6 mi · 2023: R$ 32,5 mi · 2024: R$ 31,9 mi · 2025: R$ 51,1 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 294 mil · 2022: R$ 335 mil · 2023: R$ 385 mil · 2024: R$ 1,5 mi · 2025: R$ 1,8 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 603 mil · 2022: R$ 573 mil · 2023: R$ 860 mil · 2024: R$ 1,5 mi · 2025: R$ 776 mil.
   - Recebido para a educação: verba do Estado: 2022: R$ 606 mil · 2023: R$ 545 mil · 2024: R$ 603 mil · 2025: R$ 759 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 888 mil · 2023: R$ 699 mil · 2024: R$ 512 mil · 2025: R$ 855 mil.
   - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2022: R$ 200 mil · 2023: −R$ 4,4 mi · 2024: −R$ 7,0 mi · 2025: R$ 4,4 mi.
@@ -167,6 +167,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,4 mi · 2022: R$ 13,2 mi · 2023: R$ 11,3 mi · 2024: R$ 12,5 mi · 2025: R$ 13,0 mi; a conferir: 2022, mais que o triplo do ano anterior.
   - Fundeb em salários da educação (mínimo 70%): 2021: 50,7% · 2022: 70,0% · 2023: 71,2% · 2024: 70,0% · 2025: 70,2%.
   - Parte da despesa com educação que vai para pessoal: 2021: 67,2% · 2022: 59,7% · 2023: 56,7% · 2024: 53,1% · 2025: 62,6%.
+  - Parte da despesa com educação que paga pessoas: 2021: 67,3% · 2022: 59,7% · 2023: 56,7% · 2024: 53,1% · 2025: 62,6%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 7,2% · 2023: 10,1% · 2024: 10,2% · 2025: 10,3%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.188 · 2022: R$ 7.590 · 2023: R$ 9.557 · 2024: R$ 13.346 · 2025: R$ 11.856.
 - **Quebrangulo, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -190,7 +191,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Quebrangulo, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Quebrangulo: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707602/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707602/plano) (botão de informação de cada alavanca).
 
 1. **Quebrangulo, VAAR: reduzir o abandono:** R$ 1.238 por ano para cada aluno que deixa de abandonar a escola; 11 alunos a alcançar; todos: R$ 13 mil a R$ 14 mil por ano.
 2. **Quebrangulo, VAAR: mais alunos no aprendizado adequado:** R$ 744 por ano para cada aluno que chega ao adequado; 20 alunos a alcançar; todos: R$ 14 mil a R$ 15 mil por ano.
@@ -202,7 +203,7 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 Escolas de Quebrangulo pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **Quebrangulo, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Educacao Basica Rodrigo Jacinto Tenorio (5º ano matemática, faltam 5,2); Escola Municipal Professora Mirta Correia Costa (9º ano matemática, faltam 21,2).
 - **Quebrangulo, já no adequado** (média no adequado ou acima): 4 escolas. Escola Mul de Educ Bas Jovelina Saldanha da C Lima (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Cristino Paciente Veiga (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Rodrigo Jacinto Tenorio (5º ano português); Escola Municipal Professora Mirta Correia Costa (9º ano português).
-- **Quebrangulo, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707602/plano) mostra as escolas por grupo.
+- **Quebrangulo, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707602/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -305,7 +306,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santana do Mundaú, Olivença, Coité do Nóia. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Quebrangulo, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Quebrangulo no Observatório EduTrilha?**
-Nas telas de Quebrangulo: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707602), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707602/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707602/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707602/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707602/plano).
+Nas telas de Quebrangulo: [Início](https://edutrilha.com.br/observatorio/municipio/2707602), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707602/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707602/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707602/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707602/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707602/financiamento).
 
 
 ## Quebrangulo: o que não se sabe

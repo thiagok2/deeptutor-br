@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Santana do Mundaú, atenção:** A conferir: Ideb 10,0 nos anos iniciais e 9,2 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 ## Santana do Mundaú: onde ver no Observatório EduTrilha
-- **Telas de Santana do Mundaú no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708105), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708105/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708105/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708105/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708105/plano).
+- **Telas de Santana do Mundaú no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2708105), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708105/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2708105/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708105/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708105/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708105/financiamento).
 
 ## Santana do Mundaú: deficiências: onde a rede está atrás
 - **Santana do Mundaú, resultado a conferir:** Ideb 10,0 nos anos iniciais e 9,2 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
@@ -64,9 +64,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Santana do Mundaú, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 34% · 2021: 82% · 2023: 100% · 2025: 98%.
 - **Santana do Mundaú, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Santana do Mundaú, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 105,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 100,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 2 escolas abaixo de 80%.
-  - 9º ano: 2019: 96,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 100,9% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - ensino médio: 2019: 98,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 88,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,8% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 105,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 100,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 9º ano: 2019: 96,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 100,9% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - ensino médio: 2019: 98,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 88,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 101,3% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Santana do Mundaú: professores por vínculo e taxas de transição
 - **Santana do Mundaú, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -82,8 +82,8 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Santana do Mundaú: diretor e questionários do Saeb
 - **Santana do Mundaú, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 67% (3 respostas) · 2021: 25% (4 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (3 respostas) · 2021: 100% (4 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 67% (3 respostas) · 2021: 25% (4 respostas) · 2025: 75% (4 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (3 respostas) · 2021: 100% (4 respostas) · 2025: 100% (4 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (3 respostas) · 2021: 0% (4 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 75% (8 respostas) · 2021: 64% (11 respostas) · 2023: 100% (7 respostas).
   - Professores há menos de 3 anos na escola: 2019: 38% (8 respostas) · 2021: 27% (11 respostas).
@@ -122,18 +122,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 3.210 · 2022: R$ 8.160 · 2023: R$ 6.540 · 2024: R$ 9.360. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Santana do Mundaú, Fundeb que entrou em 2025:** R$ 48,3 mi (R$ 24,0 mi da cota do município mais R$ 24,3 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Santana do Mundaú, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 21,8 mi · 2023: R$ 22,5 mi · 2024: R$ 26,3 mi · 2025: R$ 29,5 mi.
-  - Receita: cota do ICMS: 2022: R$ 9,4 mi · 2023: R$ 12,4 mi · 2024: R$ 14,4 mi · 2025: R$ 17,0 mi.
-  - Receita: ISS: 2022: R$ 328 mil · 2023: R$ 230 mil · 2024: R$ 392 mil · 2025: R$ 327 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 12,8 mi · 2022: R$ 21,8 mi · 2023: R$ 22,5 mi · 2024: R$ 26,3 mi · 2025: R$ 29,5 mi.
+  - Receita: cota do ICMS: 2021: R$ 6,2 mi · 2022: R$ 9,4 mi · 2023: R$ 12,4 mi · 2024: R$ 14,4 mi · 2025: R$ 17,0 mi.
+  - Receita: ISS: 2021: R$ 109 mil · 2022: R$ 328 mil · 2023: R$ 230 mil · 2024: R$ 392 mil · 2025: R$ 327 mil.
   - Receita: IPTU: 2022: R$ 16.727 · 2024: R$ 13.540.
-  - Receita: cota do IPVA: 2022: R$ 448 mil · 2023: R$ 480 mil · 2024: R$ 516 mil · 2025: R$ 638 mil.
+  - Receita: cota do IPVA: 2021: R$ 302 mil · 2022: R$ 448 mil · 2023: R$ 480 mil · 2024: R$ 516 mil · 2025: R$ 638 mil.
   - Receita: ITBI: 2022: R$ 22.811 · 2023: R$ 41.603 · 2024: R$ 9.420 · 2025: R$ 30.385.
   - Receita: imposto de renda retido pela prefeitura: 2022: R$ 969 mil · 2023: R$ 707 mil · 2024: R$ 1,7 mi · 2025: R$ 1,3 mi.
-  - Receita: ITR: 2022: R$ 13.108 · 2023: R$ 13.337 · 2024: R$ 20.303 · 2025: R$ 16.359.
-  - Receita: cota do IPI-exportação: 2022: R$ 3.444 · 2023: R$ 5.692 · 2024: R$ 14.230 · 2025: R$ 20.004.
-  - Recebido para a educação: Fundeb: 2022: R$ 24,9 mi · 2023: R$ 26,7 mi · 2024: R$ 45,5 mi · 2025: R$ 48,3 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 297 mil · 2023: R$ 360 mil · 2024: R$ 1,9 mi · 2025: R$ 2,0 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 5,2 mi · 2023: R$ 1,0 mi · 2024: R$ 934 mil · 2025: R$ 1,2 mi.
+  - Receita: ITR: 2021: R$ 10.279 · 2022: R$ 13.108 · 2023: R$ 13.337 · 2024: R$ 20.303 · 2025: R$ 16.359.
+  - Receita: cota do IPI-exportação: 2021: R$ 2.864 · 2022: R$ 3.444 · 2023: R$ 5.692 · 2024: R$ 14.230 · 2025: R$ 20.004.
+  - Recebido para a educação: Fundeb: 2021: R$ 10,1 mi · 2022: R$ 24,9 mi · 2023: R$ 26,7 mi · 2024: R$ 45,5 mi · 2025: R$ 48,3 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 191 mil · 2022: R$ 297 mil · 2023: R$ 360 mil · 2024: R$ 1,9 mi · 2025: R$ 2,0 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 476 mil · 2022: R$ 5,2 mi · 2023: R$ 1,0 mi · 2024: R$ 934 mil · 2025: R$ 1,2 mi.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2025: R$ 110 mil.
   - Recebido para a educação: verba do Estado: 2024: R$ 865 mil · 2025: R$ 1,4 mi.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 397 mil · 2023: R$ 96.961 · 2024: R$ 226 mil · 2025: R$ 437 mil.
@@ -165,6 +165,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 5,6 mi · 2022: R$ 8,3 mi · 2023: R$ 12,6 mi · 2024: R$ 12,1 mi · 2025: R$ 13,4 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 71,7% · 2022: 79,4% · 2023: 93,8% · 2024: 75,2% · 2025: 82,6%.
   - Parte da despesa com educação que vai para pessoal: 2021: 32,6% · 2024: 67,9% · 2025: 68,0%.
+  - Parte da despesa com educação que paga pessoas: 2021: 32,6% · 2024: 67,9% · 2025: 68,0%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2024: 9,5% · 2025: 7,9%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 2.783 · 2022: R$ 8.573 · 2023: R$ 8.059 · 2024: R$ 14.957 · 2025: R$ 14.903.
 - **Santana do Mundaú, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -192,7 +193,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 
 Escolas de Santana do Mundaú pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **Santana do Mundaú, já no adequado** (média no adequado ou acima): 3 escolas. Esc de Ens Fund e Medio Mons Clovis Duarte de Barros (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Absolon Correia de Melo (9º ano português; 9º ano matemática); Escola Municipal de Ensino Fundamental Pequeno Principe (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática).
-- **Santana do Mundaú, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708105/plano) mostra as escolas por grupo.
+- **Santana do Mundaú, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708105/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -297,7 +298,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Ouro Branco, Quebrangulo, Olivença. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Santana do Mundaú, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Santana do Mundaú no Observatório EduTrilha?**
-Nas telas de Santana do Mundaú: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708105), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708105/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708105/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708105/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708105/plano).
+Nas telas de Santana do Mundaú: [Início](https://edutrilha.com.br/observatorio/municipio/2708105), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708105/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2708105/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708105/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708105/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708105/financiamento).
 
 
 ## Santana do Mundaú: o que não se sabe

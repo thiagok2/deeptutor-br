@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Roteiro mais precisa avançar:** alunos alfabetizados no 2º ano (98º de 102); mudança do Ideb anos iniciais, 2019 a 2025 (92º de 101); tempo integral nos anos iniciais (91º de 102). Lista completa em 'deficiências'.
 
 ## Roteiro: onde ver no Observatório EduTrilha
-- **Telas de Roteiro no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707800), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707800/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707800/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707800/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707800/plano).
+- **Telas de Roteiro no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2707800), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707800/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707800/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707800/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707800/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707800/financiamento).
 
 ## Roteiro: deficiências: onde a rede está atrás
 - **Roteiro, pré-escola, que é obrigatória:** 97% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -73,8 +73,8 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Roteiro, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 14% · 2023: 13% · 2025: 10%.
 - **Roteiro, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Roteiro, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 94,0% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 90,3% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 91,5% dos alunos, 0 de 4 escolas abaixo de 80%.
-  - 9º ano: 2019: 93,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 79,4% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 90,5% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 94,0% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 90,3% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 91,5% dos alunos, 0 de 4 escolas abaixo de 80% · 2025: 83,0% dos alunos, 1 de 4 escolas abaixo de 80%.
+  - 9º ano: 2019: 93,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 79,4% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 90,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 95,5% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Roteiro: professores por vínculo e taxas de transição
 - **Roteiro, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -89,11 +89,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Roteiro: diretor e questionários do Saeb
 - **Roteiro, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 25% (4 respostas) · 2023: 67% (3 respostas).
-  - Escolas com Conselho Escolar: 2019: 25% (4 respostas) · 2021: 75% (4 respostas) · 2023: 100% (3 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 25% (4 respostas) · 2023: 67% (3 respostas) · 2025: 0% (4 respostas).
+  - Escolas com Conselho Escolar: 2019: 25% (4 respostas) · 2021: 75% (4 respostas) · 2023: 100% (3 respostas) · 2025: 75% (4 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (4 respostas) · 2021: 0% (4 respostas) · 2023: 0% (3 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 40% (10 respostas) · 2021: 25% (12 respostas) · 2023: 43% (7 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 20% (10 respostas) · 2021: 8% (12 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 40% (10 respostas) · 2021: 25% (12 respostas) · 2023: 43% (7 respostas) · 2025: 60% (5 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 20% (10 respostas) · 2021: 8% (12 respostas) · 2025: 60% (5 respostas).
 
 ## Roteiro: dinheiro da educação: quanto entra e onde vai
 - **Roteiro, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -125,18 +125,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 99.510 · 2022: R$ 152 mil · 2023: R$ 85.664 · 2024: R$ 105 mil · 2025: R$ 110 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Roteiro, Fundeb que entrou em 2025:** R$ 15,3 mi (R$ 10,5 mi da cota do município mais R$ 4,8 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Roteiro, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 5,1 mi · 2023: R$ 6,9 mi · 2024: R$ 7,8 mi · 2025: R$ 10,8 mi.
-  - Receita: ISS: 2022: R$ 125 mil · 2023: R$ 67.800 · 2024: R$ 83.625 · 2025: R$ 897 mil.
-  - Receita: IPTU: 2022: R$ 13.833 · 2023: R$ 13.512 · 2024: R$ 8.252.
-  - Receita: cota do IPVA: 2022: R$ 223 mil · 2023: R$ 248 mil · 2024: R$ 264 mil · 2025: R$ 285 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 12,5 mi · 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 4,5 mi · 2022: R$ 5,1 mi · 2023: R$ 6,9 mi · 2024: R$ 7,8 mi · 2025: R$ 10,8 mi.
+  - Receita: ISS: 2021: R$ 192 mil · 2022: R$ 125 mil · 2023: R$ 67.800 · 2024: R$ 83.625 · 2025: R$ 897 mil.
+  - Receita: IPTU: 2021: R$ 13.208 · 2022: R$ 13.833 · 2023: R$ 13.512 · 2024: R$ 8.252.
+  - Receita: cota do IPVA: 2021: R$ 148 mil · 2022: R$ 223 mil · 2023: R$ 248 mil · 2024: R$ 264 mil · 2025: R$ 285 mil.
   - Receita: ITBI: 2022: R$ 9.056 · 2023: R$ 4.974 · 2024: R$ 1.078 · 2025: R$ 2.330.
   - Receita: imposto de renda retido pela prefeitura: 2022: R$ 389 mil · 2023: R$ 494 mil · 2024: R$ 645 mil · 2025: R$ 862 mil.
-  - Receita: ITR: 2022: R$ 10.910 · 2023: R$ 179 mil · 2024: R$ 171 mil · 2025: R$ 18.213.
-  - Receita: cota do IPI-exportação: 2022: R$ 1.861 · 2023: R$ 3.199 · 2024: R$ 7.710 · 2025: R$ 12.321.
-  - Recebido para a educação: Fundeb: 2022: R$ 20,4 mi · 2023: R$ 18,5 mi · 2024: R$ 18,9 mi · 2025: R$ 15,3 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 219 mil · 2023: R$ 235 mil · 2024: R$ 913 mil · 2025: R$ 939 mil.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 228 mil · 2023: R$ 444 mil · 2024: R$ 451 mil · 2025: R$ 252 mil.
+  - Receita: ITR: 2021: R$ 14.156 · 2022: R$ 10.910 · 2023: R$ 179 mil · 2024: R$ 171 mil · 2025: R$ 18.213.
+  - Receita: cota do IPI-exportação: 2021: R$ 2.073 · 2022: R$ 1.861 · 2023: R$ 3.199 · 2024: R$ 7.710 · 2025: R$ 12.321.
+  - Recebido para a educação: Fundeb: 2021: R$ 11,0 mi · 2022: R$ 20,4 mi · 2023: R$ 18,5 mi · 2024: R$ 18,9 mi · 2025: R$ 15,3 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 181 mil · 2022: R$ 219 mil · 2023: R$ 235 mil · 2024: R$ 913 mil · 2025: R$ 939 mil.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 230 mil · 2022: R$ 228 mil · 2023: R$ 444 mil · 2024: R$ 451 mil · 2025: R$ 252 mil.
   - Recebido para a educação: verba do Estado: 2022: R$ 27.098 · 2023: R$ 37.259 · 2024: R$ 3.387 · 2025: R$ 582 mil.
   - Recebido para a educação: convênios com a União: 2025: R$ 2.153.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 147 mil · 2023: R$ 50.219 · 2024: R$ 107 mil · 2025: R$ 307 mil.
@@ -167,6 +167,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,6 mi · 2022: R$ 5,6 mi · 2023: R$ 6,3 mi · 2024: R$ 7,5 mi · 2025: R$ 11,6 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 72,4% · 2022: 90,7% · 2023: 87,9% · 2024: 92,6% · 2025: 95,2%.
   - Parte da despesa com educação que vai para pessoal: 2021: 66,3% · 2022: 84,3% · 2023: 87,6% · 2024: 72,7% · 2025: 52,4%.
+  - Parte da despesa com educação que paga pessoas: 2021: 66,3% · 2022: 84,3% · 2023: 87,6% · 2024: 72,7% · 2025: 52,4%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 3,9% · 2023: 13,9% · 2024: 22,3% · 2025: 17,6%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.669 · 2022: R$ 8.961 · 2023: R$ 8.024 · 2024: R$ 10.436 · 2025: R$ 18.245.
 - **Roteiro, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -191,7 +192,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Roteiro, recursos do EduTrilha ligados a essas alavancas:** Gestão Escolar; Avaliação e Tutor.
 
 ## Roteiro: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707800/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707800/plano) (botão de informação de cada alavanca).
 
 1. **Roteiro, VAAR: reduzir o abandono:** R$ 1.158 por ano para cada aluno que deixa de abandonar a escola; 12 alunos a alcançar; todos: R$ 13 mil a R$ 14 mil por ano.
 2. **Roteiro, VAAR: informar a situação final de cada aluno no Censo:** R$ 578 por ano para cada aluno com a situação final informada; 21 alunos a alcançar; todos: R$ 12 mil a R$ 13 mil por ano.
@@ -201,11 +202,11 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Roteiro, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 0 de 1.
 
 Escolas de Roteiro pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Roteiro, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Francisco Sebastiao Soares Palmeira (5º ano português, faltam 4,9). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707800/plano) mostra as escolas por grupo.
+- **Roteiro, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Francisco Sebastiao Soares Palmeira (5º ano português, faltam 4,9). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707800/plano) mostra as escolas por grupo.
 - **Roteiro, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Grupo Escolar Dr Pedro Duarte (5º ano matemática, faltam 10,2); Escola Municipal Francisco Sebastiao Soares Palmeira (5º ano matemática, faltam 17,0).
 - **Roteiro, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Francisco Sebastiao Soares Palmeira (9º ano português, faltam 43,7; 9º ano matemática, faltam 64,4).
 - **Roteiro, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Ensino Fundamental Professora Carmelinda de Miranda Cesar (5º ano português; 5º ano matemática); Grupo Escolar Dr Pedro Duarte (5º ano português).
-- **Roteiro, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707800/plano) mostra as escolas por grupo.
+- **Roteiro, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707800/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -310,7 +311,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São Brás, Paulo Jacinto, Campestre. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Roteiro, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Roteiro no Observatório EduTrilha?**
-Nas telas de Roteiro: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707800), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707800/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707800/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707800/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707800/plano).
+Nas telas de Roteiro: [Início](https://edutrilha.com.br/observatorio/municipio/2707800), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707800/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707800/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707800/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707800/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707800/financiamento).
 
 
 ## Roteiro: o que não se sabe

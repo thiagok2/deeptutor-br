@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Satuba mais precisa avançar:** crianças de 0 a 3 anos na creche (101º de 102); crianças de 4 e 5 anos na pré-escola (101º de 102). Lista completa em 'deficiências'.
 
 ## Satuba: onde ver no Observatório EduTrilha
-- **Telas de Satuba no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708907), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708907/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708907/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708907/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708907/plano).
+- **Telas de Satuba no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2708907), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708907/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2708907/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708907/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708907/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708907/financiamento).
 
 ## Satuba: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Satuba, VAAR que deixou de entrar em 2025 e 2026:** R$ 945 mil a R$ 1,3 mi (R$ 309 por aluno; a 47ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 950 mil e R$ 1,3 milhão do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708907/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Satuba, VAAR que deixou de entrar em 2025 e 2026:** R$ 945 mil a R$ 1,3 mi (R$ 309 por aluno; a 47ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 950 mil e R$ 1,3 milhão do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708907/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Satuba, pré-escola, que é obrigatória:** 61% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Satuba, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Crianças de 0 a 3 anos na creche: 17%, 101º de 102; mediana 46%.
@@ -72,9 +72,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Satuba, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 16% · 2021: 13% · 2023: 15% · 2025: 25%.
 - **Satuba, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Satuba, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 98,8% dos alunos, 0 de 7 escolas abaixo de 80% · 2021: 88,7% dos alunos, 1 de 7 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 6 escolas abaixo de 80%.
-  - 9º ano: 2019: 96,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 87,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 96,4% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - ensino médio: 2019: 68,8% dos alunos, 1 de 2 escolas abaixo de 80% · 2021: 35,3% dos alunos, 2 de 2 escolas abaixo de 80% · 2023: 44,5% dos alunos, 1 de 2 escolas abaixo de 80%.
+  - 5º ano: 2019: 98,8% dos alunos, 0 de 7 escolas abaixo de 80% · 2021: 88,7% dos alunos, 1 de 7 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 6 escolas abaixo de 80% · 2025: 83,8% dos alunos, 2 de 6 escolas abaixo de 80%.
+  - 9º ano: 2019: 96,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 87,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 96,4% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 100,4% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - ensino médio: 2019: 68,8% dos alunos, 1 de 2 escolas abaixo de 80% · 2021: 35,3% dos alunos, 2 de 2 escolas abaixo de 80% · 2023: 44,5% dos alunos, 1 de 2 escolas abaixo de 80% · 2025: 94,2% dos alunos, 0 de 2 escolas abaixo de 80%.
 
 ## Satuba: professores por vínculo e taxas de transição
 - **Satuba, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -90,11 +90,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Satuba: diretor e questionários do Saeb
 - **Satuba, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 29% (7 respostas) · 2021: 80% (5 respostas) · 2023: 0% (7 respostas).
-  - Escolas com Conselho Escolar: 2019: 30% (10 respostas) · 2021: 80% (5 respostas) · 2023: 100% (7 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 29% (7 respostas) · 2021: 80% (5 respostas) · 2023: 0% (7 respostas) · 2025: 20% (10 respostas).
+  - Escolas com Conselho Escolar: 2019: 30% (10 respostas) · 2021: 80% (5 respostas) · 2023: 100% (7 respostas) · 2025: 100% (10 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 20% (10 respostas) · 2021: 0% (5 respostas) · 2023: 0% (7 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 38% (21 respostas) · 2021: 56% (16 respostas) · 2023: 73% (15 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 29% (21 respostas) · 2021: 25% (16 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 38% (21 respostas) · 2021: 56% (16 respostas) · 2023: 73% (15 respostas) · 2025: 90% (10 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 29% (21 respostas) · 2021: 25% (16 respostas) · 2025: 60% (10 respostas).
 
 ## Satuba: dinheiro da educação: quanto entra e onde vai
 - **Satuba, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -169,6 +169,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 7,4 mi · 2022: R$ 13,3 mi · 2023: R$ 6,1 mi · 2024: R$ 15,0 mi · 2025: R$ 20,6 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 72,1% · 2022: 70,9% · 2023: 71,2% · 2024: 71,1% · 2025: 74,0%.
   - Parte da despesa com educação que vai para pessoal: 2023: 0,0% · 2025: 56,9%.
+  - Parte da despesa com educação que paga pessoas: 2023: 0,0% · 2025: 56,9%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2023: 2,6% · 2025: 12,3%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 10.331 · 2022: R$ 6.809 · 2023: R$ 11.822 · 2024: R$ 14.083 · 2025: R$ 13.177.
 - **Satuba, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -198,7 +199,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Satuba, recursos do EduTrilha ligados a essas alavancas:** Gestão Escolar; Avaliação e Tutor.
 
 ## Satuba: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708907/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708907/plano) (botão de informação de cada alavanca).
 
 1. **Satuba, VAAR: reduzir o abandono:** R$ 1.014 por ano para cada aluno que deixa de abandonar a escola; 10 alunos a alcançar; todos: R$ 10 mil por ano.
 2. **Satuba, VAAR: mais alunos no aprendizado adequado:** R$ 803 por ano para cada aluno que chega ao adequado; 28 alunos a alcançar; todos: R$ 22 mil a R$ 23 mil por ano.
@@ -213,7 +214,7 @@ Escolas de Satuba pelo Saeb de 2025, em grupos pela distância do aprendizado ad
 - **Satuba, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de 1º Grau Josefa Silva Costa (9º ano matemática, faltam 2,3).
 - **Satuba, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal Heckel Tavares (9º ano matemática, faltam 15,5); Escola Municipal Professor Helio Borges de Aquino Neto (9º ano matemática, faltam 17,1); Escola Municipal de 1º Grau Josefa Silva Costa (9º ano português, faltam 19,1).
 - **Satuba, já no adequado** (média no adequado ou acima): 6 escolas. Escola Municipal Cicera Ariana Galdencio de Sauza (5º ano português; 5º ano matemática); Escola Municipal Heckel Tavares (9º ano português); Escola Municipal Higia Ramalho de C Vasconcelos (5º ano português; 5º ano matemática); Escola Municipal Professor Helio Borges de Aquino Neto (9º ano português); Escola Municipal Professora Eunice Paes de Lima (5º ano português; 5º ano matemática); Grupo Escolar Deputado Rubens Canuto (5º ano português; 5º ano matemática).
-- **Satuba, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708907/plano) mostra as escolas por grupo.
+- **Satuba, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708907/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -318,7 +319,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Viçosa, Porto Calvo, Igaci. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Satuba, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Satuba no Observatório EduTrilha?**
-Nas telas de Satuba: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708907), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708907/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708907/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708907/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708907/plano).
+Nas telas de Satuba: [Início](https://edutrilha.com.br/observatorio/municipio/2708907), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708907/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2708907/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708907/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708907/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708907/financiamento).
 
 
 ## Satuba: o que não se sabe

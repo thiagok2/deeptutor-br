@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Chã Preta mais precisa avançar:** aulas com formação adequada, anos iniciais (78º de 102). Lista completa em 'deficiências'.
 
 ## Chã Preta: onde ver no Observatório EduTrilha
-- **Telas de Chã Preta no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701902), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701902/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701902/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701902/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701902/plano).
+- **Telas de Chã Preta no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2701902), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701902/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701902/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701902/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701902/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701902/financiamento).
 
 ## Chã Preta: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Chã Preta, VAAR que deixou de entrar em 2025 e 2026:** R$ 443 mil a R$ 541 mil (R$ 432 por aluno; a 34ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 440 mil e R$ 540 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701902/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Chã Preta, VAAR que deixou de entrar em 2025 e 2026:** R$ 443 mil a R$ 541 mil (R$ 432 por aluno; a 34ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 440 mil e R$ 540 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701902/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Chã Preta, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Chã Preta, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Aulas com formação adequada, anos iniciais: 60%, 78º de 102; mediana 72%.
@@ -69,9 +69,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Chã Preta, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 8% · 2021: 4% · 2023: 15% · 2025: 23%.
 - **Chã Preta, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Chã Preta, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 101,7% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 91,5% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 92,5% dos alunos, 0 de 2 escolas abaixo de 80%.
-  - 9º ano: 2019: 95,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 90,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 90,4% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 97,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 96,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 101,7% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 91,5% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 92,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 94,2% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 9º ano: 2019: 95,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 90,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 90,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 92,9% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 97,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 96,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 98,7% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Chã Preta: professores por vínculo e taxas de transição
 - **Chã Preta, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -87,8 +87,8 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Chã Preta: diretor e questionários do Saeb
 - **Chã Preta, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 20% (5 respostas) · 2021: 60% (5 respostas) · 2023: 25% (4 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (5 respostas) · 2021: 80% (5 respostas) · 2023: 100% (4 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 20% (5 respostas) · 2021: 60% (5 respostas) · 2023: 25% (4 respostas) · 2025: 50% (4 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (5 respostas) · 2021: 80% (5 respostas) · 2023: 100% (4 respostas) · 2025: 100% (4 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (5 respostas) · 2021: 0% (5 respostas) · 2023: 0% (4 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 56% (9 respostas) · 2021: 20% (10 respostas) · 2023: 57% (7 respostas).
   - Professores há menos de 3 anos na escola: 2019: 22% (9 respostas) · 2021: 50% (10 respostas).
@@ -129,18 +129,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 3.900 · 2022: R$ 3.780 · 2023: R$ 2.760 · 2024: R$ 1.680 · 2025: R$ 1.500. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Chã Preta, Fundeb que entrou em 2025:** R$ 15,1 mi (R$ 8,8 mi da cota do município mais R$ 6,3 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Chã Preta, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 16,2 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 4,8 mi · 2023: R$ 6,2 mi · 2024: R$ 7,0 mi · 2025: R$ 10,3 mi.
-  - Receita: ISS: 2022: R$ 514 mil · 2023: R$ 538 mil · 2024: R$ 1,1 mi · 2025: R$ 724 mil.
-  - Receita: IPTU: 2022: R$ 4.895 · 2023: R$ 8.979 · 2024: R$ 11.670 · 2025: R$ 35.029.
-  - Receita: cota do IPVA: 2022: R$ 229 mil · 2023: R$ 271 mil · 2024: R$ 249 mil · 2025: R$ 342 mil.
-  - Receita: ITBI: 2022: R$ 53.457 · 2023: R$ 39.851 · 2024: R$ 44.077 · 2025: R$ 138 mil.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 287 mil · 2023: R$ 608 mil · 2024: R$ 558 mil · 2025: R$ 1,3 mi.
-  - Receita: ITR: 2022: R$ 12.608 · 2023: R$ 13.956 · 2024: R$ 15.230 · 2025: R$ 16.370.
-  - Receita: cota do IPI-exportação: 2022: R$ 4.271 · 2023: R$ 2.854 · 2024: R$ 6.543 · 2025: R$ 11.156.
-  - Recebido para a educação: Fundeb: 2022: R$ 9,8 mi · 2023: R$ 7,0 mi · 2024: R$ 12,3 mi · 2025: R$ 15,1 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 150 mil · 2023: R$ 168 mil · 2024: R$ 680 mil · 2025: R$ 817 mil.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 237 mil · 2023: R$ 413 mil · 2024: R$ 421 mil · 2025: R$ 281 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 12,5 mi · 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 16,2 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 4,4 mi · 2022: R$ 4,8 mi · 2023: R$ 6,2 mi · 2024: R$ 7,0 mi · 2025: R$ 10,3 mi.
+  - Receita: ISS: 2021: R$ 271 mil · 2022: R$ 514 mil · 2023: R$ 538 mil · 2024: R$ 1,1 mi · 2025: R$ 724 mil.
+  - Receita: IPTU: 2021: R$ 8.887 · 2022: R$ 4.895 · 2023: R$ 8.979 · 2024: R$ 11.670 · 2025: R$ 35.029.
+  - Receita: cota do IPVA: 2021: R$ 172 mil · 2022: R$ 229 mil · 2023: R$ 271 mil · 2024: R$ 249 mil · 2025: R$ 342 mil.
+  - Receita: ITBI: 2021: R$ 10.076 · 2022: R$ 53.457 · 2023: R$ 39.851 · 2024: R$ 44.077 · 2025: R$ 138 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 68.562 · 2022: R$ 287 mil · 2023: R$ 608 mil · 2024: R$ 558 mil · 2025: R$ 1,3 mi.
+  - Receita: ITR: 2021: R$ 12.811 · 2022: R$ 12.608 · 2023: R$ 13.956 · 2024: R$ 15.230 · 2025: R$ 16.370.
+  - Receita: cota do IPI-exportação: 2021: R$ 2.028 · 2022: R$ 4.271 · 2023: R$ 2.854 · 2024: R$ 6.543 · 2025: R$ 11.156.
+  - Recebido para a educação: Fundeb: 2021: R$ 4,5 mi · 2022: R$ 9,8 mi · 2023: R$ 7,0 mi · 2024: R$ 12,3 mi · 2025: R$ 15,1 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 76.648 · 2022: R$ 150 mil · 2023: R$ 168 mil · 2024: R$ 680 mil · 2025: R$ 817 mil.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 216 mil · 2022: R$ 237 mil · 2023: R$ 413 mil · 2024: R$ 421 mil · 2025: R$ 281 mil.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2022: R$ 1,9 mi.
   - Recebido para a educação: verba do Estado: 2024: R$ 281 mil · 2025: R$ 729 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 93.500 · 2023: R$ 387 mil · 2024: R$ 383 mil · 2025: R$ 504 mil.
@@ -173,6 +173,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,6 mi · 2022: R$ 5,6 mi · 2023: R$ 7,7 mi · 2024: R$ 8,0 mi · 2025: R$ 8,8 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,1% · 2022: 92,8% · 2023: 97,5% · 2024: 94,5% · 2025: 88,4%.
   - Parte da despesa com educação que vai para pessoal: 2021: 0,0% · 2022: 76,4% · 2024: 76,1% · 2025: 70,8%.
+  - Parte da despesa com educação que paga pessoas: 2021: 0,0% · 2022: 76,4% · 2024: 76,1% · 2025: 70,8%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 13,0% · 2024: 18,0% · 2025: 15,4%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.989 · 2022: R$ 6.562 · 2023: R$ 8.263 · 2024: R$ 11.066 · 2025: R$ 13.193.
 - **Chã Preta, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -202,7 +203,7 @@ Escolas de Chã Preta pelo Saeb de 2025, em grupos pela distância do aprendizad
 - **Chã Preta, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Professora Amelia Vasconcelos (9º ano português, faltam 15,0).
 - **Chã Preta, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Professora Amelia Vasconcelos (9º ano matemática, faltam 33,8).
 - **Chã Preta, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal Deputado Jose Medeiros (5º ano português; 5º ano matemática); Unidade Escolar Professor Pedro Texeira de Vasconcelos (5º ano português; 5º ano matemática).
-- **Chã Preta, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701902/plano) mostra as escolas por grupo.
+- **Chã Preta, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701902/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -317,7 +318,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Belo Monte, Tanque d'Arca, Coqueiro Seco. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Chã Preta, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Chã Preta no Observatório EduTrilha?**
-Nas telas de Chã Preta: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701902), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701902/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701902/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701902/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701902/plano).
+Nas telas de Chã Preta: [Início](https://edutrilha.com.br/observatorio/municipio/2701902), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701902/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701902/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701902/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701902/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701902/financiamento).
 
 
 ## Chã Preta: o que não se sabe

@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Ouro Branco mais precisa avançar:** crianças de 4 e 5 anos na pré-escola (77º de 102). Lista completa em 'deficiências'.
 
 ## Ouro Branco: onde ver no Observatório EduTrilha
-- **Telas de Ouro Branco no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706109), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706109/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706109/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706109/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706109/plano).
+- **Telas de Ouro Branco no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2706109), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706109/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2706109/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706109/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706109/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706109/financiamento).
 
 ## Ouro Branco: deficiências: onde a rede está atrás
 - **Ouro Branco, pré-escola, que é obrigatória:** 87% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -66,9 +66,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Ouro Branco, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 13% · 2021: 8% · 2023: 11% · 2025: 27%.
 - **Ouro Branco, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Ouro Branco, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 90,3% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 89,3% dos alunos, 1 de 4 escolas abaixo de 80% · 2023: 96,9% dos alunos, 0 de 4 escolas abaixo de 80%.
-  - 9º ano: 2019: 91,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 95,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 89,2% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 92,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 86,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 96,7% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 90,3% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 89,3% dos alunos, 1 de 4 escolas abaixo de 80% · 2023: 96,9% dos alunos, 0 de 4 escolas abaixo de 80% · 2025: 92,4% dos alunos, 0 de 5 escolas abaixo de 80%.
+  - 9º ano: 2019: 91,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 95,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 89,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 84,4% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 92,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 86,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 96,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 101,2% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Ouro Branco: professores por vínculo e taxas de transição
 - **Ouro Branco, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -84,11 +84,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Ouro Branco: diretor e questionários do Saeb
 - **Ouro Branco, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (5 respostas) · 2021: 100% (6 respostas) · 2023: 50% (6 respostas).
-  - Escolas com Conselho Escolar: 2019: 20% (5 respostas) · 2021: 67% (6 respostas) · 2023: 50% (6 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (5 respostas) · 2021: 100% (6 respostas) · 2023: 50% (6 respostas) · 2025: 0% (7 respostas).
+  - Escolas com Conselho Escolar: 2019: 20% (5 respostas) · 2021: 67% (6 respostas) · 2023: 50% (6 respostas) · 2025: 100% (7 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 20% (5 respostas) · 2021: 0% (5 respostas) · 2023: 0% (6 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 42% (12 respostas) · 2021: 67% (15 respostas) · 2023: 80% (15 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 50% (12 respostas) · 2021: 53% (15 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 42% (12 respostas) · 2021: 67% (15 respostas) · 2023: 80% (15 respostas) · 2025: 78% (9 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 50% (12 respostas) · 2021: 53% (15 respostas) · 2025: 44% (9 respostas).
 
 ## Ouro Branco: dinheiro da educação: quanto entra e onde vai
 - **Ouro Branco, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -123,18 +123,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 7.140 · 2022: R$ 1.680 · 2023: R$ 17.340 · 2024: R$ 15.420 · 2025: R$ 9.900; a conferir: 2021, menos que um terço do ano anterior; 2022, menos que um terço do ano anterior; 2023, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Ouro Branco, Fundeb que entrou em 2025:** R$ 31,8 mi (R$ 18,5 mi da cota do município mais R$ 13,3 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Ouro Branco, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 25,3 mi · 2023: R$ 22,5 mi · 2024: R$ 26,3 mi · 2025: R$ 29,5 mi.
-  - Receita: cota do ICMS: 2022: R$ 4,9 mi · 2023: R$ 5,1 mi · 2024: R$ 6,6 mi · 2025: R$ 7,1 mi.
-  - Receita: ISS: 2022: R$ 721 mil · 2023: R$ 1,4 mi · 2024: R$ 1,6 mi · 2025: R$ 888 mil.
-  - Receita: IPTU: 2022: R$ 28.476 · 2023: R$ 35.600 · 2024: R$ 40.499 · 2025: R$ 39.543.
-  - Receita: cota do IPVA: 2022: R$ 530 mil · 2023: R$ 540 mil · 2024: R$ 576 mil · 2025: R$ 737 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 16,7 mi · 2022: R$ 25,3 mi · 2023: R$ 22,5 mi · 2024: R$ 26,3 mi · 2025: R$ 29,5 mi.
+  - Receita: cota do ICMS: 2021: R$ 3,3 mi · 2022: R$ 4,9 mi · 2023: R$ 5,1 mi · 2024: R$ 6,6 mi · 2025: R$ 7,1 mi.
+  - Receita: ISS: 2021: R$ 274 mil · 2022: R$ 721 mil · 2023: R$ 1,4 mi · 2024: R$ 1,6 mi · 2025: R$ 888 mil.
+  - Receita: IPTU: 2021: R$ 17.096 · 2022: R$ 28.476 · 2023: R$ 35.600 · 2024: R$ 40.499 · 2025: R$ 39.543.
+  - Receita: cota do IPVA: 2021: R$ 314 mil · 2022: R$ 530 mil · 2023: R$ 540 mil · 2024: R$ 576 mil · 2025: R$ 737 mil.
   - Receita: ITBI: 2022: R$ 36.573 · 2023: R$ 32.748 · 2024: R$ 25.296 · 2025: R$ 36.074.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 663 mil · 2023: R$ 1,5 mi · 2024: R$ 699 mil · 2025: R$ 1,4 mi.
-  - Receita: ITR: 2022: R$ 3.865 · 2023: R$ 3.408 · 2024: R$ 3.666 · 2025: R$ 3.898.
-  - Receita: cota do IPI-exportação: 2022: R$ 6.850 · 2023: R$ 2.377 · 2024: R$ 6.557 · 2025: R$ 8.454.
-  - Recebido para a educação: Fundeb: 2022: R$ 24,3 mi · 2023: R$ 26,3 mi · 2024: R$ 32,8 mi · 2025: R$ 31,8 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 292 mil · 2023: R$ 339 mil · 2024: R$ 1,6 mi · 2025: R$ 1,8 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 667 mil · 2023: R$ 700 mil · 2024: R$ 1,6 mi · 2025: R$ 871 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 367 mil · 2022: R$ 663 mil · 2023: R$ 1,5 mi · 2024: R$ 699 mil · 2025: R$ 1,4 mi.
+  - Receita: ITR: 2021: R$ 1.353 · 2022: R$ 3.865 · 2023: R$ 3.408 · 2024: R$ 3.666 · 2025: R$ 3.898.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.330 · 2022: R$ 6.850 · 2023: R$ 2.377 · 2024: R$ 6.557 · 2025: R$ 8.454.
+  - Recebido para a educação: Fundeb: 2021: R$ 14,4 mi · 2022: R$ 24,3 mi · 2023: R$ 26,3 mi · 2024: R$ 32,8 mi · 2025: R$ 31,8 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 240 mil · 2022: R$ 292 mil · 2023: R$ 339 mil · 2024: R$ 1,6 mi · 2025: R$ 1,8 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 388 mil · 2022: R$ 667 mil · 2023: R$ 700 mil · 2024: R$ 1,6 mi · 2025: R$ 871 mil.
   - Recebido para a educação: verba do Estado: 2024: R$ 503 mil · 2025: R$ 455 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 1,2 mi · 2023: R$ 1,2 mi · 2024: R$ 1,0 mi · 2025: R$ 1,2 mi.
 - **Ouro Branco, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
@@ -164,6 +164,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 6,5 mi · 2022: R$ 9,3 mi · 2023: R$ 8,0 mi · 2024: R$ 9,3 mi · 2025: R$ 10,0 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,2% · 2022: 79,4% · 2023: 75,1% · 2024: 70,0% · 2025: 78,2%.
   - Parte da despesa com educação que vai para pessoal: 2021: 60,3% · 2022: 55,9% · 2023: 0,0% · 2024: 0,7% · 2025: 53,9%.
+  - Parte da despesa com educação que paga pessoas: 2021: 60,3% · 2022: 55,9% · 2023: 0,0% · 2024: 0,7% · 2025: 53,9%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 14,2% · 2023: 8,8% · 2024: 7,2% · 2025: 7,6%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.913 · 2022: R$ 8.035 · 2023: R$ 8.333 · 2024: R$ 13.601 · 2025: R$ 12.552.
 - **Ouro Branco, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -190,7 +191,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Ouro Branco, recursos do EduTrilha ligados a essas alavancas:** Gestão Escolar; Avaliação e Tutor.
 
 ## Ouro Branco: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706109/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706109/plano) (botão de informação de cada alavanca).
 
 1. **Ouro Branco, VAAR: mais alunos no aprendizado adequado:** R$ 931 por ano para cada aluno que chega ao adequado; 15 alunos a alcançar; todos: R$ 14 mil por ano.
 2. **Ouro Branco, VAAR: informar a situação final de cada aluno no Censo:** R$ 684 por ano para cada aluno com a situação final informada; 38 alunos a alcançar; todos: R$ 25 mil a R$ 27 mil por ano.
@@ -201,11 +202,11 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Ouro Branco, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
 Escolas de Ouro Branco pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Ouro Branco, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Padre Cicero (5º ano português, faltam 0,3). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706109/plano) mostra as escolas por grupo.
+- **Ouro Branco, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Padre Cicero (5º ano português, faltam 0,3). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706109/plano) mostra as escolas por grupo.
 - **Ouro Branco, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Educacao Basica Jose de Melo Gama (5º ano português, faltam 11,5); Escola Municipal de Educacao Basica Rui Palmeira (9º ano português, faltam 21,0).
 - **Ouro Branco, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal de Educacao Basica Rui Palmeira (9º ano matemática, faltam 31,5).
 - **Ouro Branco, já no adequado** (média no adequado ou acima): 5 escolas. Escola Municipal de Educacao Basica Antonio Xavier de Carvalho (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Augusto Alves da Graca (5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose de Melo Gama (5º ano matemática); Escola Municipal de Educacao Basica Padre Cicero (5º ano matemática); Escola Municipal de Educacao Basica Prof Valdomira Martins de Souza (5º ano português; 5º ano matemática).
-- **Ouro Branco, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706109/plano) mostra as escolas por grupo.
+- **Ouro Branco, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706109/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -320,7 +321,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Santana do Mundaú, Quebrangulo, Olivença. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Ouro Branco, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Ouro Branco no Observatório EduTrilha?**
-Nas telas de Ouro Branco: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706109), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706109/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706109/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706109/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706109/plano).
+Nas telas de Ouro Branco: [Início](https://edutrilha.com.br/observatorio/municipio/2706109), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706109/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2706109/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706109/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706109/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706109/financiamento).
 
 
 ## Ouro Branco: o que não se sabe

@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Belém mais precisa avançar:** VAAR que deixou de entrar por aluno, 2025 e 2026 (100º de 102); VAAR por aluno, 2025 e 2026 (82º de 102). Lista completa em 'deficiências'.
 
 ## Belém: onde ver no Observatório EduTrilha
-- **Telas de Belém no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2700805), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700805/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700805/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700805/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700805/plano).
+- **Telas de Belém no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2700805), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700805/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2700805/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700805/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700805/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700805/financiamento).
 
 ## Belém: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Belém, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,2 mi a R$ 1,5 mi (R$ 1.835 por aluno; a 3ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 670 mil e R$ 910 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 320 mil e R$ 430 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 350 mil e R$ 470 mil. Em 2026, deixaram de entrar entre R$ 500 mil e R$ 620 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700805/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Belém, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,2 mi a R$ 1,5 mi (R$ 1.835 por aluno; a 3ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 670 mil e R$ 910 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 320 mil e R$ 430 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 350 mil e R$ 470 mil. Em 2026, deixaram de entrar entre R$ 500 mil e R$ 620 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700805/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Belém, partes do VAAR não recebidas em 2026:** aprendizagem. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Belém, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - VAAR por aluno, 2025 e 2026: R$ 774, 82º de 102; mediana R$ 1.394.
@@ -68,9 +68,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Belém, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 20% · 2021: 10% · 2023: 11% · 2025: 41%.
 - **Belém, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Belém, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 102,2% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 100,0% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 97,4% dos alunos, 0 de 4 escolas abaixo de 80%.
-  - 9º ano: 2019: 98,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 84,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 92,4% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 96,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 95,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 97,9% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 102,2% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 100,0% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 97,4% dos alunos, 0 de 4 escolas abaixo de 80% · 2025: 104,3% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - 9º ano: 2019: 98,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 84,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 92,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 96,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 95,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 97,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 94,3% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Belém: professores por vínculo e taxas de transição
 - **Belém, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -86,11 +86,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Belém: diretor e questionários do Saeb
 - **Belém, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 20% (5 respostas) · 2021: 33% (3 respostas) · 2023: 0% (4 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (5 respostas) · 2021: 100% (4 respostas) · 2023: 100% (4 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 20% (5 respostas) · 2021: 33% (3 respostas) · 2023: 0% (4 respostas) · 2025: 0% (4 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (5 respostas) · 2021: 100% (4 respostas) · 2023: 100% (4 respostas) · 2025: 100% (4 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (5 respostas) · 2021: 0% (4 respostas) · 2023: 0% (4 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 80% (10 respostas) · 2021: 62% (8 respostas) · 2023: 88% (8 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 30% (10 respostas) · 2021: 0% (8 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 80% (10 respostas) · 2021: 62% (8 respostas) · 2023: 88% (8 respostas) · 2025: 67% (3 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 30% (10 respostas) · 2021: 0% (8 respostas) · 2025: 0% (3 respostas).
 
 ## Belém: dinheiro da educação: quanto entra e onde vai
 - **Belém, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -129,18 +129,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 3.720 · 2022: R$ 1.620 · 2023: R$ 1.740 · 2024: R$ 960 · 2025: R$ 720. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Belém, Fundeb que entrou em 2025:** R$ 20,0 mi (R$ 11,6 mi da cota do município mais R$ 8,4 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Belém, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 3,3 mi · 2023: R$ 5,9 mi · 2024: R$ 5,8 mi · 2025: R$ 6,3 mi.
-  - Receita: ISS: 2022: R$ 181 mil · 2023: R$ 204 mil · 2024: R$ 537 mil · 2025: R$ 403 mil.
-  - Receita: IPTU: 2023: R$ 41.357 · 2024: R$ 89.099 · 2025: R$ 43.164.
-  - Receita: cota do IPVA: 2022: R$ 172 mil · 2023: R$ 177 mil · 2024: R$ 240 mil · 2025: R$ 244 mil.
-  - Receita: ITBI: 2022: R$ 98.429 · 2023: R$ 48.163 · 2024: R$ 72.214 · 2025: R$ 12.687.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 243 mil · 2023: R$ 427 mil · 2024: R$ 700 mil · 2025: R$ 1,1 mi.
-  - Receita: ITR: 2022: R$ 3.689 · 2023: R$ 7.486 · 2024: R$ 6.799 · 2025: R$ 5.981.
-  - Receita: cota do IPI-exportação: 2022: R$ 4.146 · 2023: R$ 2.677 · 2024: R$ 5.775 · 2025: R$ 7.410.
-  - Recebido para a educação: Fundeb: 2022: R$ 16,6 mi · 2023: R$ 17,8 mi · 2024: R$ 22,6 mi · 2025: R$ 25,2 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 183 mil · 2023: R$ 223 mil · 2024: R$ 912 mil · 2025: R$ 975 mil.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 438 mil · 2023: R$ 367 mil · 2024: R$ 1,1 mi · 2025: R$ 557 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 13,0 mi · 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 3,0 mi · 2022: R$ 3,3 mi · 2023: R$ 5,9 mi · 2024: R$ 5,8 mi · 2025: R$ 6,3 mi.
+  - Receita: ISS: 2021: R$ 114 mil · 2022: R$ 181 mil · 2023: R$ 204 mil · 2024: R$ 537 mil · 2025: R$ 403 mil.
+  - Receita: IPTU: 2021: R$ 3.000 · 2023: R$ 41.357 · 2024: R$ 89.099 · 2025: R$ 43.164.
+  - Receita: cota do IPVA: 2021: R$ 123 mil · 2022: R$ 172 mil · 2023: R$ 177 mil · 2024: R$ 240 mil · 2025: R$ 244 mil.
+  - Receita: ITBI: 2021: R$ 59.801 · 2022: R$ 98.429 · 2023: R$ 48.163 · 2024: R$ 72.214 · 2025: R$ 12.687.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 209 mil · 2022: R$ 243 mil · 2023: R$ 427 mil · 2024: R$ 700 mil · 2025: R$ 1,1 mi.
+  - Receita: ITR: 2021: R$ 5.236 · 2022: R$ 3.689 · 2023: R$ 7.486 · 2024: R$ 6.799 · 2025: R$ 5.981.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.392 · 2022: R$ 4.146 · 2023: R$ 2.677 · 2024: R$ 5.775 · 2025: R$ 7.410.
+  - Recebido para a educação: Fundeb: 2021: R$ 8,6 mi · 2022: R$ 16,6 mi · 2023: R$ 17,8 mi · 2024: R$ 22,6 mi · 2025: R$ 25,2 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 138 mil · 2022: R$ 183 mil · 2023: R$ 223 mil · 2024: R$ 912 mil · 2025: R$ 975 mil.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 428 mil · 2022: R$ 438 mil · 2023: R$ 367 mil · 2024: R$ 1,1 mi · 2025: R$ 557 mil.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2024: R$ 21,7 mi.
   - Recebido para a educação: verba do Estado: 2023: R$ 266 mil · 2024: R$ 21.462 · 2025: R$ 413 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 249 mil · 2023: R$ 143 mil · 2024: R$ 551 mil · 2025: R$ 1,3 mi.
@@ -174,6 +174,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,2 mi · 2022: R$ 5,6 mi · 2023: R$ 6,0 mi · 2024: R$ 6,8 mi · 2025: R$ 7,7 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,7% · 2022: 70,3% · 2023: 74,8% · 2024: 70,0% · 2025: 70,0%.
   - Parte da despesa com educação que vai para pessoal: 2021: 78,0% · 2022: 60,9% · 2023: 68,4% · 2024: 60,9% · 2025: 70,0%.
+  - Parte da despesa com educação que paga pessoas: 2021: 78,0% · 2022: 60,9% · 2023: 68,4% · 2024: 60,9% · 2025: 70,0%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,0% · 2023: 12,7% · 2024: 8,9% · 2025: 6,3%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.034 · 2022: R$ 8.321 · 2023: R$ 8.478 · 2024: R$ 12.657 · 2025: R$ 17.912.
 - **Belém, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -202,7 +203,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 Escolas de Belém pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **Belém, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Educacao Basica Arizio de Vasconcelos (9º ano matemática, faltam 19,4); Escola Municipal de Educacao Basica Jose Cardoso da Silva (5º ano matemática, faltam 22,7).
 - **Belém, já no adequado** (média no adequado ou acima): 3 escolas. Escola Municipal de Educacao Basica Arizio de Vasconcelos (9º ano português; 5º ano português; 5º ano matemática); Escola Municipal de Educacao Basica Jose Cardoso da Silva (5º ano português); Escola Municipal de Educacao Basica Pedro Cicero da Silva (5º ano português; 5º ano matemática).
-- **Belém, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700805/plano) mostra as escolas por grupo.
+- **Belém, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700805/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -317,7 +318,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Minador do Negrão, Jaramataia, Jacaré dos Homens. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Belém, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Belém no Observatório EduTrilha?**
-Nas telas de Belém: [Resultados](https://edutrilha.com.br/observatorio/municipio/2700805), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700805/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700805/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700805/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700805/plano).
+Nas telas de Belém: [Início](https://edutrilha.com.br/observatorio/municipio/2700805), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700805/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2700805/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700805/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700805/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700805/financiamento).
 
 
 ## Belém: o que não se sabe

@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Rio Largo mais precisa avançar:** tempo integral nos anos iniciais (102º de 102); distorção idade-série no fundamental (96º de 102); crianças de 0 a 3 anos na creche (90º de 102). Lista completa em 'deficiências'.
 
 ## Rio Largo: onde ver no Observatório EduTrilha
-- **Telas de Rio Largo no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707701), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707701/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707701/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707701/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707701/plano).
+- **Telas de Rio Largo no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2707701), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707701/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707701/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707701/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707701/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707701/financiamento).
 
 ## Rio Largo: deficiências: onde a rede está atrás
 - **Rio Largo, pré-escola, que é obrigatória:** 81% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -77,9 +77,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Rio Largo, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 7% · 2021: 8% · 2023: 9% · 2025: 12%.
 - **Rio Largo, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Rio Largo, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 95,9% dos alunos, 0 de 23 escolas abaixo de 80% · 2021: 95,2% dos alunos, 0 de 21 escolas abaixo de 80% · 2023: 98,9% dos alunos, 0 de 22 escolas abaixo de 80%.
-  - 9º ano: 2019: 92,5% dos alunos, 0 de 13 escolas abaixo de 80% · 2021: 86,7% dos alunos, 3 de 13 escolas abaixo de 80% · 2023: 97,6% dos alunos, 0 de 12 escolas abaixo de 80%.
-  - ensino médio: 2019: 88,9% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 72,3% dos alunos, 5 de 8 escolas abaixo de 80% · 2023: 94,8% dos alunos, 0 de 8 escolas abaixo de 80%.
+  - 5º ano: 2019: 95,9% dos alunos, 0 de 23 escolas abaixo de 80% · 2021: 95,2% dos alunos, 0 de 21 escolas abaixo de 80% · 2023: 98,9% dos alunos, 0 de 22 escolas abaixo de 80% · 2025: 100,1% dos alunos, 0 de 21 escolas abaixo de 80%.
+  - 9º ano: 2019: 92,5% dos alunos, 0 de 13 escolas abaixo de 80% · 2021: 86,7% dos alunos, 3 de 13 escolas abaixo de 80% · 2023: 97,6% dos alunos, 0 de 12 escolas abaixo de 80% · 2025: 97,3% dos alunos, 0 de 10 escolas abaixo de 80%.
+  - ensino médio: 2019: 88,9% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 72,3% dos alunos, 5 de 8 escolas abaixo de 80% · 2023: 94,8% dos alunos, 0 de 8 escolas abaixo de 80% · 2025: 97,4% dos alunos, 2 de 10 escolas abaixo de 80%.
 
 ## Rio Largo: professores por vínculo e taxas de transição
 - **Rio Largo, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -95,11 +95,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Rio Largo: diretor e questionários do Saeb
 - **Rio Largo, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 20% (30 respostas) · 2021: 30% (27 respostas) · 2023: 29% (34 respostas).
-  - Escolas com Conselho Escolar: 2019: 97% (33 respostas) · 2021: 100% (35 respostas) · 2023: 100% (34 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 20% (30 respostas) · 2021: 30% (27 respostas) · 2023: 29% (34 respostas) · 2025: 34% (35 respostas).
+  - Escolas com Conselho Escolar: 2019: 97% (33 respostas) · 2021: 100% (35 respostas) · 2023: 100% (34 respostas) · 2025: 97% (35 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 12% (33 respostas) · 2021: 6% (33 respostas) · 2023: 9% (33 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 57% (72 respostas) · 2021: 80% (91 respostas) · 2023: 66% (100 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 30% (71 respostas) · 2021: 47% (91 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 57% (72 respostas) · 2021: 80% (91 respostas) · 2023: 66% (100 respostas) · 2025: 66% (55 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 30% (71 respostas) · 2021: 47% (91 respostas) · 2025: 25% (57 respostas).
 
 ## Rio Largo: dinheiro da educação: quanto entra e onde vai
 - **Rio Largo, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -134,18 +134,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 1.760. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Rio Largo, Fundeb que entrou em 2025:** R$ 183,5 mi (R$ 102,8 mi da cota do município mais R$ 80,7 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Rio Largo, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 71,0 mi · 2023: R$ 79,0 mi · 2024: R$ 98,8 mi · 2025: R$ 110,5 mi.
-  - Receita: cota do ICMS: 2022: R$ 47,5 mi · 2023: R$ 41,5 mi · 2024: R$ 44,4 mi · 2025: R$ 42,6 mi.
-  - Receita: ISS: 2022: R$ 9,9 mi · 2023: R$ 23,2 mi · 2024: R$ 17,9 mi · 2025: R$ 20,6 mi.
-  - Receita: IPTU: 2022: R$ 4,1 mi · 2023: R$ 6,9 mi · 2024: R$ 8,8 mi · 2025: R$ 9,8 mi.
-  - Receita: cota do IPVA: 2022: R$ 4,3 mi · 2023: R$ 5,2 mi · 2024: R$ 5,7 mi · 2025: R$ 6,7 mi.
-  - Receita: ITBI: 2022: R$ 1,5 mi · 2023: R$ 2,3 mi · 2024: R$ 2,5 mi · 2025: R$ 3,2 mi.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 11,5 mi · 2024: R$ 14,2 mi · 2025: R$ 13,1 mi.
-  - Receita: ITR: 2022: R$ 398 mil · 2023: R$ 259 mil · 2024: R$ 207 mil · 2025: R$ 299 mil.
-  - Receita: cota do IPI-exportação: 2022: R$ 91.173 · 2023: R$ 19.169 · 2024: R$ 43.872 · 2025: R$ 47.251.
-  - Recebido para a educação: Fundeb: 2022: R$ 114,0 mi · 2023: R$ 129,0 mi · 2024: R$ 161,9 mi · 2025: R$ 183,5 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 1,5 mi · 2023: R$ 1,9 mi · 2024: R$ 8,5 mi · 2025: R$ 10,4 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 1,4 mi · 2023: R$ 3,8 mi · 2024: R$ 3,9 mi · 2025: R$ 2,8 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 39,9 mi · 2022: R$ 71,0 mi · 2023: R$ 79,0 mi · 2024: R$ 98,8 mi · 2025: R$ 110,5 mi.
+  - Receita: cota do ICMS: 2021: R$ 28,3 mi · 2022: R$ 47,5 mi · 2023: R$ 41,5 mi · 2024: R$ 44,4 mi · 2025: R$ 42,6 mi.
+  - Receita: ISS: 2021: R$ 5,3 mi · 2022: R$ 9,9 mi · 2023: R$ 23,2 mi · 2024: R$ 17,9 mi · 2025: R$ 20,6 mi.
+  - Receita: IPTU: 2021: R$ 3,4 mi · 2022: R$ 4,1 mi · 2023: R$ 6,9 mi · 2024: R$ 8,8 mi · 2025: R$ 9,8 mi.
+  - Receita: cota do IPVA: 2021: R$ 2,6 mi · 2022: R$ 4,3 mi · 2023: R$ 5,2 mi · 2024: R$ 5,7 mi · 2025: R$ 6,7 mi.
+  - Receita: ITBI: 2021: R$ 801 mil · 2022: R$ 1,5 mi · 2023: R$ 2,3 mi · 2024: R$ 2,5 mi · 2025: R$ 3,2 mi.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 3,7 mi · 2022: R$ 11,5 mi · 2024: R$ 14,2 mi · 2025: R$ 13,1 mi.
+  - Receita: ITR: 2021: R$ 94.062 · 2022: R$ 398 mil · 2023: R$ 259 mil · 2024: R$ 207 mil · 2025: R$ 299 mil.
+  - Receita: cota do IPI-exportação: 2021: R$ 13.409 · 2022: R$ 91.173 · 2023: R$ 19.169 · 2024: R$ 43.872 · 2025: R$ 47.251.
+  - Recebido para a educação: Fundeb: 2021: R$ 62,7 mi · 2022: R$ 114,0 mi · 2023: R$ 129,0 mi · 2024: R$ 161,9 mi · 2025: R$ 183,5 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 557 mil · 2022: R$ 1,5 mi · 2023: R$ 1,9 mi · 2024: R$ 8,5 mi · 2025: R$ 10,4 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 2,3 mi · 2022: R$ 1,4 mi · 2023: R$ 3,8 mi · 2024: R$ 3,9 mi · 2025: R$ 2,8 mi.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 4,1 mi · 2023: R$ 3,5 mi · 2024: R$ 2,7 mi · 2025: R$ 4,9 mi.
   - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2022: R$ 87,1 mi · 2023: −R$ 237 mil · 2024: R$ 1,8 mi · 2025: −R$ 7,7 mi.
   - Em caixa em 31/12: precatórios do Fundef e do Fundeb: 2022: R$ 856 mil · 2023: R$ 12,1 mi · 2024: R$ 10,6 mi · 2025: R$ 759 mil.
@@ -175,6 +175,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 29,4 mi · 2022: R$ 37,8 mi · 2023: R$ 42,7 mi · 2024: R$ 48,6 mi · 2025: R$ 54,7 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,3% · 2022: 70,0% · 2023: 81,2% · 2024: 75,0% · 2025: 76,5%.
   - Parte da despesa com educação que vai para pessoal: 2021: 81,2% · 2022: 69,3% · 2023: 69,9% · 2024: 66,7% · 2025: 64,1%.
+  - Parte da despesa com educação que paga pessoas: 2021: 81,2% · 2022: 69,3% · 2023: 69,9% · 2024: 66,7% · 2025: 64,1%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 6,4% · 2023: 10,8% · 2024: 10,3% · 2025: 13,8%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.998 · 2022: R$ 6.644 · 2023: R$ 8.639 · 2024: R$ 10.313 · 2025: R$ 12.249.
 - **Rio Largo, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -206,7 +207,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Rio Largo, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Rio Largo: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707701/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707701/plano) (botão de informação de cada alavanca).
 
 1. **Rio Largo, VAAR: reduzir o abandono:** R$ 1.020 por ano para cada aluno que deixa de abandonar a escola; 105 alunos a alcançar; todos: R$ 104 mil a R$ 110 mil por ano.
 2. **Rio Largo, VAAR: mais alunos no aprendizado adequado:** R$ 571 por ano para cada aluno que chega ao adequado; 132 alunos a alcançar; todos: R$ 73 mil a R$ 78 mil por ano.
@@ -219,12 +220,12 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Rio Largo, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 9 (0%). Subiram desde 2023: 5 de 8.
 
 Escolas de Rio Largo pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Rio Largo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 7 escolas. EMEF Prefeito Antonio Lins de Souza (5º ano matemática, faltam 0,6); Escola Municipal de Ensino Fundamental Manoel Goncalves da Silva (5º ano português, faltam 2,1); EMEB Joao Paulo II (5º ano matemática, faltam 3,1); EMEB Professora Iete Melo Mathias (5º ano português, faltam 4,3); EMEB Professor Givaldo Moraes Sarmento (5º ano português, faltam 4,9); EMEF Industrial Luigi Bauducco (5º ano matemática, faltam 5,0); Escola Municipal de Ensino Fundamental Odylo Alvares de Souza (5º ano português, faltam 5,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707701/plano) mostra as escolas por grupo.
+- **Rio Largo, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 7 escolas. EMEF Prefeito Antonio Lins de Souza (5º ano matemática, faltam 0,6); Escola Municipal de Ensino Fundamental Manoel Goncalves da Silva (5º ano português, faltam 2,1); EMEB Joao Paulo II (5º ano matemática, faltam 3,1); EMEB Professora Iete Melo Mathias (5º ano português, faltam 4,3); EMEB Professor Givaldo Moraes Sarmento (5º ano português, faltam 4,9); EMEF Industrial Luigi Bauducco (5º ano matemática, faltam 5,0); Escola Municipal de Ensino Fundamental Odylo Alvares de Souza (5º ano português, faltam 5,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707701/plano) mostra as escolas por grupo.
 - **Rio Largo, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. EMEB Professora Iete Melo Mathias (5º ano matemática); EMEF Prefeito Walter Doria de Figueiredo (9º ano matemática, faltam 3,5).
 - **Rio Largo, no caminho** (entre 5 e 25 pontos abaixo do adequado): 19 escolas. EMEB Professor Jose Carlos da Silva (5º ano matemática, faltam 6,0); EMEB Professor Pompeu Sarmento (5º ano português, faltam 6,3); EMEB Teresa Cristina Lins de Souza Costa (5º ano português, faltam 6,5; 5º ano matemática, faltam 22,0); EMEB Dalmario Souza (5º ano português, faltam 7,0; 5º ano matemática, faltam 14,2); EMEF Professor Jose Edmilson de Souza (5º ano matemática, faltam 8,0); EMEB Dr Gustavo Paiva (5º ano matemática, faltam 11,1); EMEF Machado de Assis (5º ano matemática, faltam 12,0); Colegio Municipal Judith Paiva (9º ano português, faltam 13,7); EMEB Jose Bonifacio de Andrada e Silva (5º ano matemática, faltam 14,7); Escola Municipal de Ensino Fundamental Dr Gastao Oiticica (5º ano matemática, faltam 15,6); EMEB Lapis de Cor (5º ano português, faltam 15,9); EMEF Professora Emilia Milones (5º ano matemática, faltam 16,1); e mais 7.
 - **Rio Largo, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 10 escolas. EMEB Dr Gustavo Paiva (9º ano português, faltam 31,7; 9º ano matemática, faltam 59,1); EMEB Lapis de Cor (5º ano matemática, faltam 32,2); EMEB D Pedro I (9º ano português, faltam 34,4; 9º ano matemática, faltam 60,8); Colegio Municipal Judith Paiva (9º ano matemática, faltam 34,9); EMEB Professor Pompeu Sarmento (5º ano matemática, faltam 35,4); EMEB Dalmario Souza (9º ano português, faltam 35,5; 9º ano matemática, faltam 61,3); EMEB Marieta Leao (9º ano português, faltam 36,5; 5º ano matemática, faltam 44,2; 9º ano matemática, faltam 61,9); EMEF Professora Rosineide Tereza Martins da Conceicao (9º ano português, faltam 41,3; 9º ano matemática, faltam 69,1); Escola Municipal de Ensino Fundamental Professora Evanda Carneiro de Vasconcelos (9º ano matemática, faltam 62,5); Escola Municipal de Ensino Fundamental Manoel Goncalves da Silva (9º ano matemática, faltam 66,5).
 - **Rio Largo, já no adequado** (média no adequado ou acima): 12 escolas. EMEB Dr Gustavo Paiva (5º ano português); EMEB Joao Paulo II (5º ano português); EMEB Jose Bonifacio de Andrada e Silva (5º ano português); EMEB Manoel Soares de Souza (5º ano português); EMEB Professor Jose Carlos da Silva (5º ano português); EMEB Renato Jarsen de Melo (5º ano português; 5º ano matemática); EMEF Industrial Luigi Bauducco (5º ano português); EMEF Machado de Assis (5º ano português); EMEF Prefeito Antonio Lins de Souza (5º ano português); EMEF Professor Jose Edmilson de Souza (5º ano português); EMEF Professora Emilia Milones (5º ano português); Escola Municipal de Ensino Fundamental Dr Gastao Oiticica (5º ano português).
-- **Rio Largo, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707701/plano) mostra as escolas por grupo.
+- **Rio Largo, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707701/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -329,7 +330,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Palmeira dos Índios, Marechal Deodoro, União dos Palmares. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Rio Largo, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Rio Largo no Observatório EduTrilha?**
-Nas telas de Rio Largo: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707701), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707701/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707701/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707701/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707701/plano).
+Nas telas de Rio Largo: [Início](https://edutrilha.com.br/observatorio/municipio/2707701), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707701/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707701/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707701/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707701/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707701/financiamento).
 
 
 ## Rio Largo: o que não se sabe

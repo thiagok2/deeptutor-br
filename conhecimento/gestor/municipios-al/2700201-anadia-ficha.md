@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Anadia mais precisa avançar:** VAAR que deixou de entrar por aluno, 2025 e 2026 (99º de 102); VAAR por aluno, 2025 e 2026 (84º de 102); aulas com formação adequada, anos finais (82º de 102). Lista completa em 'deficiências'.
 
 ## Anadia: onde ver no Observatório EduTrilha
-- **Telas de Anadia no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2700201), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700201/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700201/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700201/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700201/plano).
+- **Telas de Anadia no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2700201), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700201/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2700201/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700201/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700201/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700201/financiamento).
 
 ## Anadia: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Anadia, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,4 mi a R$ 4,4 mi (R$ 1.783 por aluno; a 4ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 620 mil e R$ 840 mil; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 740 mil e R$ 1.000 mil. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,5 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,0 milhão e R$ 1,2 milhão; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,1 milhão e R$ 1,3 milhão. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700201/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Anadia, VAAR que deixou de entrar em 2025 e 2026:** R$ 3,4 mi a R$ 4,4 mi (R$ 1.783 por aluno; a 4ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 1,4 milhão e R$ 1,8 milhão do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 620 mil e R$ 840 mil; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 740 mil e R$ 1.000 mil. Em 2026, deixaram de entrar entre R$ 2,1 milhões e R$ 2,5 milhões do VAAR: a parte de permanência, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,0 milhão e R$ 1,2 milhão; a parte de aprendizagem, que a rede ganhou ao melhorar e perdeu por outra condição do VAAR (I, II, IV ou V), entre R$ 1,1 milhão e R$ 1,3 milhão. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700201/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Anadia, partes do VAAR não recebidas em 2026:** aprendizagem e permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Anadia, pré-escola, que é obrigatória:** 96% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Anadia, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -69,9 +69,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Anadia, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 5% · 2021: 15% · 2023: 21% · 2025: 34%.
 - **Anadia, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Anadia, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 96,0% dos alunos, 0 de 8 escolas abaixo de 80% · 2021: 95,5% dos alunos, 0 de 7 escolas abaixo de 80% · 2023: 99,5% dos alunos, 0 de 8 escolas abaixo de 80%.
-  - 9º ano: 2019: 86,6% dos alunos, 1 de 3 escolas abaixo de 80% · 2021: 87,4% dos alunos, 1 de 3 escolas abaixo de 80% · 2023: 72,9% dos alunos, 1 de 3 escolas abaixo de 80%.
-  - ensino médio: 2019: 94,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 77,6% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 96,0% dos alunos, 0 de 8 escolas abaixo de 80% · 2021: 95,5% dos alunos, 0 de 7 escolas abaixo de 80% · 2023: 99,5% dos alunos, 0 de 8 escolas abaixo de 80% · 2025: 97,4% dos alunos, 0 de 8 escolas abaixo de 80%.
+  - 9º ano: 2019: 86,6% dos alunos, 1 de 3 escolas abaixo de 80% · 2021: 87,4% dos alunos, 1 de 3 escolas abaixo de 80% · 2023: 72,9% dos alunos, 1 de 3 escolas abaixo de 80% · 2025: 100,5% dos alunos, 0 de 4 escolas abaixo de 80%.
+  - ensino médio: 2019: 94,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 77,6% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 100,6% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Anadia: professores por vínculo e taxas de transição
 - **Anadia, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -87,11 +87,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Anadia: diretor e questionários do Saeb
 - **Anadia, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 25% (8 respostas) · 2021: 0% (6 respostas) · 2023: 10% (10 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (11 respostas) · 2021: 88% (8 respostas) · 2023: 80% (10 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 25% (8 respostas) · 2021: 0% (6 respostas) · 2023: 10% (10 respostas) · 2025: 46% (11 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (11 respostas) · 2021: 88% (8 respostas) · 2023: 80% (10 respostas) · 2025: 100% (11 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 9% (11 respostas) · 2021: 0% (7 respostas) · 2023: 0% (10 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 71% (21 respostas) · 2021: 76% (17 respostas) · 2023: 71% (14 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 33% (21 respostas) · 2021: 6% (17 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 71% (21 respostas) · 2021: 76% (17 respostas) · 2023: 71% (14 respostas) · 2025: 33% (12 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 33% (21 respostas) · 2021: 6% (17 respostas) · 2025: 0% (11 respostas).
 
 ## Anadia: dinheiro da educação: quanto entra e onde vai
 - **Anadia, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -127,18 +127,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 143 mil · 2022: R$ 230 mil · 2023: R$ 262 mil · 2024: R$ 271 mil · 2025: R$ 365 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Anadia, Fundeb que entrou em 2025:** R$ 37,4 mi (R$ 21,0 mi da cota do município mais R$ 16,4 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Anadia, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 32,8 mi · 2023: R$ 33,8 mi · 2024: R$ 38,5 mi · 2025: R$ 42,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 6,1 mi · 2023: R$ 9,1 mi · 2024: R$ 10,3 mi · 2025: R$ 10,4 mi.
-  - Receita: ISS: 2022: R$ 569 mil · 2023: R$ 713 mil · 2024: R$ 832 mil · 2025: R$ 479 mil.
-  - Receita: IPTU: 2022: R$ 42.179 · 2023: R$ 54.780 · 2024: R$ 42.606 · 2025: R$ 47.555.
-  - Receita: cota do IPVA: 2022: R$ 573 mil · 2023: R$ 684 mil · 2024: R$ 800 mil · 2025: R$ 970 mil.
-  - Receita: ITBI: 2022: R$ 386 mil · 2023: R$ 95.817 · 2024: R$ 285 mil · 2025: R$ 81.036.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 1,7 mi · 2023: R$ 1,4 mi · 2024: R$ 2,0 mi · 2025: R$ 1,8 mi.
-  - Receita: ITR: 2022: R$ 21.822 · 2023: R$ 24.355 · 2024: R$ 27.303 · 2025: R$ 156 mil.
-  - Receita: cota do IPI-exportação: 2022: R$ 2.347 · 2023: R$ 4.170 · 2024: R$ 10.146 · 2025: R$ 12.817.
-  - Recebido para a educação: Fundeb: 2022: R$ 21,0 mi · 2023: R$ 20,8 mi · 2024: R$ 27,8 mi · 2025: R$ 37,4 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 294 mil · 2023: R$ 340 mil · 2024: R$ 1,4 mi · 2025: R$ 1,7 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 533 mil · 2023: R$ 773 mil · 2024: R$ 1,2 mi · 2025: R$ 697 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 25,1 mi · 2022: R$ 32,8 mi · 2023: R$ 33,8 mi · 2024: R$ 38,5 mi · 2025: R$ 42,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 5,0 mi · 2022: R$ 6,1 mi · 2023: R$ 9,1 mi · 2024: R$ 10,3 mi · 2025: R$ 10,4 mi.
+  - Receita: ISS: 2021: R$ 387 mil · 2022: R$ 569 mil · 2023: R$ 713 mil · 2024: R$ 832 mil · 2025: R$ 479 mil.
+  - Receita: IPTU: 2021: R$ 26.123 · 2022: R$ 42.179 · 2023: R$ 54.780 · 2024: R$ 42.606 · 2025: R$ 47.555.
+  - Receita: cota do IPVA: 2021: R$ 432 mil · 2022: R$ 573 mil · 2023: R$ 684 mil · 2024: R$ 800 mil · 2025: R$ 970 mil.
+  - Receita: ITBI: 2021: R$ 87.427 · 2022: R$ 386 mil · 2023: R$ 95.817 · 2024: R$ 285 mil · 2025: R$ 81.036.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 366 mil · 2022: R$ 1,7 mi · 2023: R$ 1,4 mi · 2024: R$ 2,0 mi · 2025: R$ 1,8 mi.
+  - Receita: ITR: 2021: R$ 19.094 · 2022: R$ 21.822 · 2023: R$ 24.355 · 2024: R$ 27.303 · 2025: R$ 156 mil.
+  - Receita: cota do IPI-exportação: 2021: R$ 2.317 · 2022: R$ 2.347 · 2023: R$ 4.170 · 2024: R$ 10.146 · 2025: R$ 12.817.
+  - Recebido para a educação: Fundeb: 2021: R$ 14,5 mi · 2022: R$ 21,0 mi · 2023: R$ 20,8 mi · 2024: R$ 27,8 mi · 2025: R$ 37,4 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 236 mil · 2022: R$ 294 mil · 2023: R$ 340 mil · 2024: R$ 1,4 mi · 2025: R$ 1,7 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 454 mil · 2022: R$ 533 mil · 2023: R$ 773 mil · 2024: R$ 1,2 mi · 2025: R$ 697 mil.
   - Recebido para a educação: verba do Estado: 2022: R$ 264 mil · 2023: R$ 471 mil · 2024: R$ 586 mil · 2025: R$ 1,2 mi.
   - Recebido para a educação: convênios com a União: 2023: R$ 519 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 493 mil · 2023: R$ 521 mil · 2024: R$ 360 mil · 2025: R$ 876 mil.
@@ -170,6 +170,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 6,7 mi · 2022: R$ 10,6 mi · 2023: R$ 13,9 mi · 2024: R$ 13,6 mi · 2025: R$ 14,2 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,1% · 2022: 79,0% · 2023: 90,8% · 2024: 89,3% · 2025: 75,4%.
   - Parte da despesa com educação que vai para pessoal: 2021: 63,5% · 2022: 0,0% · 2023: 0,0% · 2024: 76,4% · 2025: 70,9%.
+  - Parte da despesa com educação que paga pessoas: 2021: 63,5% · 2022: 0,0% · 2023: 0,0% · 2024: 76,4% · 2025: 70,9%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 18,6% · 2023: 21,2% · 2024: 16,6% · 2025: 8,5%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.261 · 2022: R$ 8.363 · 2023: R$ 10.773 · 2024: R$ 11.337 · 2025: R$ 13.644.
 - **Anadia, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -196,7 +197,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Anadia, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Anadia: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700201/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700201/plano) (botão de informação de cada alavanca).
 
 1. **Anadia, VAAR: mais alunos no aprendizado adequado:** R$ 873 por ano para cada aluno que chega ao adequado; 19 alunos a alcançar; todos: R$ 16 mil a R$ 17 mil por ano.
 2. **Anadia, VAAR: informar a situação final de cada aluno no Censo:** R$ 617 por ano para cada aluno com a situação final informada; 41 alunos a alcançar; todos: R$ 24 mil a R$ 26 mil por ano.
@@ -211,7 +212,7 @@ Escolas de Anadia pelo Saeb de 2025, em grupos pela distância do aprendizado ad
 - **Anadia, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal de Ensino Fundamental Imaculada Conceicao (9º ano matemática, faltam 11,8; 9º ano português, faltam 17,2); Escola Municipal Pe Jackson do Nascimento (9º ano matemática, faltam 12,9); Escola Municipal Professor Jose Medeiros (9º ano português, faltam 21,9).
 - **Anadia, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal de Ens Fund Nossa Senhora da Piedade (9º ano português, faltam 33,4; 9º ano matemática, faltam 39,5).
 - **Anadia, já no adequado** (média no adequado ou acima): 8 escolas. Escola Municipal Cicero da Rocha Sobrinho (5º ano português; 5º ano matemática); Escola Municipal Dr Francisco Mello (5º ano português; 5º ano matemática); Escola Municipal Dr Geraldo Tenorio Silveira (5º ano português; 5º ano matemática); Escola Municipal Dr Ulisses Botelho (5º ano português; 5º ano matemática); Escola Municipal Governador Divaldo Suruagy (5º ano português; 5º ano matemática); Escola Municipal Jose Tenorio de Albuquerque Lins (5º ano português; 5º ano matemática); Escola Municipal Pe Jackson do Nascimento (9º ano português; 5º ano português; 5º ano matemática); Escola Municipal Professor Jose Medeiros (5º ano português; 5º ano matemática).
-- **Anadia, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700201/plano) mostra as escolas por grupo.
+- **Anadia, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700201/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -327,7 +328,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Paripueira, Passo de Camaragibe, Ibateguara. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Anadia, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Anadia no Observatório EduTrilha?**
-Nas telas de Anadia: [Resultados](https://edutrilha.com.br/observatorio/municipio/2700201), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700201/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700201/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700201/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700201/plano).
+Nas telas de Anadia: [Início](https://edutrilha.com.br/observatorio/municipio/2700201), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700201/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2700201/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700201/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700201/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700201/financiamento).
 
 
 ## Anadia: o que não se sabe

@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Senador Rui Palmeira mais precisa avançar:** aulas com formação adequada, anos finais (89º de 102); aprendizado adequado no 9º ano (77º de 102). Lista completa em 'deficiências'.
 
 ## Senador Rui Palmeira: onde ver no Observatório EduTrilha
-- **Telas de Senador Rui Palmeira no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708956), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708956/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708956/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708956/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708956/plano).
+- **Telas de Senador Rui Palmeira no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2708956), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708956/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2708956/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708956/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708956/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708956/financiamento).
 
 ## Senador Rui Palmeira: deficiências: onde a rede está atrás
 - **Senador Rui Palmeira, pré-escola, que é obrigatória:** 97% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -70,9 +70,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Senador Rui Palmeira, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 11% · 2021: 7% · 2023: 9% · 2025: 11%.
 - **Senador Rui Palmeira, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Senador Rui Palmeira, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 98,1% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 94,9% dos alunos, 0 de 6 escolas abaixo de 80% · 2023: 99,0% dos alunos, 0 de 6 escolas abaixo de 80%.
-  - 9º ano: 2019: 92,3% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 92,9% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 97,0% dos alunos, 0 de 4 escolas abaixo de 80%.
-  - ensino médio: 2019: 75,0% dos alunos, 1 de 1 escolas abaixo de 80% · 2021: 66,7% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 96,7% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 98,1% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 94,9% dos alunos, 0 de 6 escolas abaixo de 80% · 2023: 99,0% dos alunos, 0 de 6 escolas abaixo de 80% · 2025: 95,2% dos alunos, 1 de 6 escolas abaixo de 80%.
+  - 9º ano: 2019: 92,3% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 92,9% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 97,0% dos alunos, 0 de 4 escolas abaixo de 80% · 2025: 102,1% dos alunos, 0 de 4 escolas abaixo de 80%.
+  - ensino médio: 2019: 75,0% dos alunos, 1 de 1 escolas abaixo de 80% · 2021: 66,7% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 96,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Senador Rui Palmeira: professores por vínculo e taxas de transição
 - **Senador Rui Palmeira, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -88,11 +88,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Senador Rui Palmeira: diretor e questionários do Saeb
 - **Senador Rui Palmeira, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 14% (7 respostas) · 2021: 17% (6 respostas) · 2023: 62% (8 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (7 respostas) · 2021: 100% (8 respostas) · 2023: 100% (8 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 14% (7 respostas) · 2021: 17% (6 respostas) · 2023: 62% (8 respostas) · 2025: 25% (8 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (7 respostas) · 2021: 100% (8 respostas) · 2023: 100% (8 respostas) · 2025: 100% (8 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (7 respostas) · 2021: 0% (6 respostas) · 2023: 0% (8 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 40% (20 respostas) · 2021: 32% (19 respostas) · 2023: 86% (21 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 15% (20 respostas) · 2021: 32% (19 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 40% (20 respostas) · 2021: 32% (19 respostas) · 2023: 86% (21 respostas) · 2025: 80% (5 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 15% (20 respostas) · 2021: 32% (19 respostas) · 2025: 20% (5 respostas).
 
 ## Senador Rui Palmeira: dinheiro da educação: quanto entra e onde vai
 - **Senador Rui Palmeira, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -128,18 +128,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 2.820 · 2022: R$ 2.640 · 2023: R$ 2.820 · 2024: R$ 2.700. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Senador Rui Palmeira, Fundeb que entrou em 2025:** R$ 38,7 mi (R$ 21,8 mi da cota do município mais R$ 16,9 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Senador Rui Palmeira, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 27,3 mi · 2023: R$ 28,2 mi · 2024: R$ 31,6 mi · 2025: R$ 34,8 mi.
-  - Receita: cota do ICMS: 2022: R$ 4,7 mi · 2023: R$ 5,5 mi · 2024: R$ 8,3 mi · 2025: R$ 9,6 mi.
-  - Receita: ISS: 2022: R$ 756 mil · 2023: R$ 831 mil · 2024: R$ 1,5 mi · 2025: R$ 735 mil.
-  - Receita: IPTU: 2022: R$ 84.593 · 2023: R$ 15.138 · 2024: R$ 13.299 · 2025: R$ 41.759.
-  - Receita: cota do IPVA: 2022: R$ 320 mil · 2023: R$ 339 mil · 2024: R$ 382 mil · 2025: R$ 594 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 21,7 mi · 2022: R$ 27,3 mi · 2023: R$ 28,2 mi · 2024: R$ 31,6 mi · 2025: R$ 34,8 mi.
+  - Receita: cota do ICMS: 2021: R$ 4,0 mi · 2022: R$ 4,7 mi · 2023: R$ 5,5 mi · 2024: R$ 8,3 mi · 2025: R$ 9,6 mi.
+  - Receita: ISS: 2021: R$ 362 mil · 2022: R$ 756 mil · 2023: R$ 831 mil · 2024: R$ 1,5 mi · 2025: R$ 735 mil.
+  - Receita: IPTU: 2021: R$ 14.081 · 2022: R$ 84.593 · 2023: R$ 15.138 · 2024: R$ 13.299 · 2025: R$ 41.759.
+  - Receita: cota do IPVA: 2021: R$ 249 mil · 2022: R$ 320 mil · 2023: R$ 339 mil · 2024: R$ 382 mil · 2025: R$ 594 mil.
   - Receita: ITBI: 2022: R$ 5.178 · 2024: R$ 2.537.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 870 mil · 2023: R$ 1,4 mi · 2024: R$ 2,1 mi · 2025: R$ 1,8 mi.
-  - Receita: ITR: 2022: R$ 1.428 · 2023: R$ 1.921 · 2024: R$ 1.439 · 2025: R$ 1.585.
-  - Receita: cota do IPI-exportação: 2022: R$ 1.748 · 2023: R$ 2.571 · 2024: R$ 7.196 · 2025: R$ 11.481.
-  - Recebido para a educação: Fundeb: 2022: R$ 30,0 mi · 2023: R$ 30,8 mi · 2024: R$ 38,3 mi · 2025: R$ 46,9 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 324 mil · 2023: R$ 393 mil · 2024: R$ 1,8 mi · 2025: R$ 1,9 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 1,3 mi · 2023: R$ 1,4 mi · 2024: R$ 1,2 mi · 2025: R$ 1,5 mi.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 750 mil · 2022: R$ 870 mil · 2023: R$ 1,4 mi · 2024: R$ 2,1 mi · 2025: R$ 1,8 mi.
+  - Receita: ITR: 2021: R$ 1.338 · 2022: R$ 1.428 · 2023: R$ 1.921 · 2024: R$ 1.439 · 2025: R$ 1.585.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.782 · 2022: R$ 1.748 · 2023: R$ 2.571 · 2024: R$ 7.196 · 2025: R$ 11.481.
+  - Recebido para a educação: Fundeb: 2021: R$ 18,7 mi · 2022: R$ 30,0 mi · 2023: R$ 30,8 mi · 2024: R$ 38,3 mi · 2025: R$ 46,9 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 279 mil · 2022: R$ 324 mil · 2023: R$ 393 mil · 2024: R$ 1,8 mi · 2025: R$ 1,9 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 749 mil · 2022: R$ 1,3 mi · 2023: R$ 1,4 mi · 2024: R$ 1,2 mi · 2025: R$ 1,5 mi.
   - Recebido para a educação: verba do Estado: 2023: R$ 360 mil · 2024: R$ 474 mil · 2025: R$ 1,2 mi.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 302 mil · 2023: R$ 1,1 mi · 2024: R$ 642 mil · 2025: R$ 621 mil.
   - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2022: −R$ 186 mil · 2023: −R$ 7,0 mi · 2024: −R$ 10,4 mi · 2025: −R$ 1,9 mi.
@@ -172,6 +172,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 6,8 mi · 2022: R$ 8,5 mi · 2023: R$ 9,1 mi · 2024: R$ 11,6 mi · 2025: R$ 12,1 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 83,2% · 2022: 78,3% · 2023: 70,7% · 2024: 74,7% · 2025: 70,7%.
   - Parte da despesa com educação que vai para pessoal: 2021: 77,2% · 2022: 61,4% · 2023: 51,5% · 2024: 52,4% · 2025: 69,1%.
+  - Parte da despesa com educação que paga pessoas: 2021: 77,2% · 2022: 61,4% · 2023: 51,5% · 2024: 52,4% · 2025: 69,1%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,3% · 2023: 7,2% · 2024: 8,5% · 2025: 8,4%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.784 · 2022: R$ 8.552 · 2023: R$ 9.581 · 2024: R$ 13.439 · 2025: R$ 13.824.
 - **Senador Rui Palmeira, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -197,7 +198,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Senador Rui Palmeira, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor.
 
 ## Senador Rui Palmeira: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708956/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708956/plano) (botão de informação de cada alavanca).
 
 1. **Senador Rui Palmeira, VAAR: mais alunos no aprendizado adequado:** R$ 745 por ano para cada aluno que chega ao adequado; 18 alunos a alcançar; todos: R$ 13 mil a R$ 14 mil por ano.
 
@@ -206,11 +207,11 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Senador Rui Palmeira, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 4 (0%). Subiram desde 2023: 3 de 4.
 
 Escolas de Senador Rui Palmeira pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Senador Rui Palmeira, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Antonio Emilia (5º ano português, faltam 4,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708956/plano) mostra as escolas por grupo.
+- **Senador Rui Palmeira, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Educacao Basica Antonio Emilia (5º ano português, faltam 4,7). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708956/plano) mostra as escolas por grupo.
 - **Senador Rui Palmeira, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal de Educacao Basica Enio Ricardo Gomes (5º ano matemática, faltam 5,3); Escola Municipal de Educacao Basica Emidio Januario de Melo (5º ano português, faltam 7,8; 5º ano matemática, faltam 18,2); Escola Municipal de Educacao Basica Vereador Fernando Nepomuceno (5º ano português, faltam 18,4; 9º ano português, faltam 23,7); Escola Municipal de Educacao Basica Antonio Emilia (5º ano matemática, faltam 18,6; 9º ano português, faltam 19,9).
 - **Senador Rui Palmeira, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Educacao Basica Sagrado Coracao de Jesus (9º ano português, faltam 30,1; 9º ano matemática, faltam 55,7); Escola Municipal de Educacao Basica Vereador Fernando Nepomuceno (9º ano matemática, faltam 34,1; 5º ano matemática, faltam 47,1); Escola Municipal de Educacao Basica Enio Ricardo Gomes (9º ano português, faltam 34,5; 9º ano matemática, faltam 56,5); Escola Municipal de Educacao Basica Antonio Emilia (9º ano matemática, faltam 41,3).
 - **Senador Rui Palmeira, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal de Educacao Basica Enio Ricardo Gomes (5º ano português); Escola Municipal de Educacao Basica Maria de Jesus Vieira de Carvalho (5º ano português; 5º ano matemática).
-- **Senador Rui Palmeira, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708956/plano) mostra as escolas por grupo.
+- **Senador Rui Palmeira, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708956/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -325,7 +326,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Poço das Trincheiras, Ouro Branco, Santana do Mundaú. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Senador Rui Palmeira, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Senador Rui Palmeira no Observatório EduTrilha?**
-Nas telas de Senador Rui Palmeira: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708956), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708956/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708956/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708956/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708956/plano).
+Nas telas de Senador Rui Palmeira: [Início](https://edutrilha.com.br/observatorio/municipio/2708956), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708956/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2708956/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708956/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708956/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708956/financiamento).
 
 
 ## Senador Rui Palmeira: o que não se sabe

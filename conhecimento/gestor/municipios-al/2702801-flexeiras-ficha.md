@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Flexeiras mais precisa avançar:** crianças de 0 a 3 anos na creche (77º de 102); distorção idade-série no fundamental (77º de 102). Lista completa em 'deficiências'.
 
 ## Flexeiras: onde ver no Observatório EduTrilha
-- **Telas de Flexeiras no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2702801), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702801/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702801/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702801/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702801/plano).
+- **Telas de Flexeiras no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2702801), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702801/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2702801/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702801/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702801/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702801/financiamento).
 
 ## Flexeiras: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Flexeiras, VAAR que deixou de entrar em 2025 e 2026:** R$ 499 mil a R$ 675 mil (R$ 309 por aluno; a 46ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 500 mil e R$ 670 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702801/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Flexeiras, VAAR que deixou de entrar em 2025 e 2026:** R$ 499 mil a R$ 675 mil (R$ 309 por aluno; a 46ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 500 mil e R$ 670 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702801/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Flexeiras, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
   - Crianças de 0 a 3 anos na creche: 35%, 77º de 102; mediana 46%.
   - Distorção idade-série no fundamental: 11,7%, 77º de 102; mediana 8,6%.
@@ -72,8 +72,8 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Flexeiras, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 7% · 2021: 9% · 2023: 19% · 2025: 11%.
 - **Flexeiras, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Flexeiras, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 92,6% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 93,2% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 95,8% dos alunos, 0 de 4 escolas abaixo de 80%.
-  - 9º ano: 2019: 81,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 86,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 89,5% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 92,6% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 93,2% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 95,8% dos alunos, 0 de 4 escolas abaixo de 80% · 2025: 97,6% dos alunos, 0 de 5 escolas abaixo de 80%.
+  - 9º ano: 2019: 81,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 86,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 89,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 98,2% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Flexeiras: professores por vínculo e taxas de transição
 - **Flexeiras, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -88,11 +88,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Flexeiras: diretor e questionários do Saeb
 - **Flexeiras, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 20% (5 respostas) · 2021: 20% (5 respostas) · 2023: 0% (5 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (5 respostas) · 2021: 80% (5 respostas) · 2023: 100% (5 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 20% (5 respostas) · 2021: 20% (5 respostas) · 2023: 0% (5 respostas) · 2025: 33% (6 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (5 respostas) · 2021: 80% (5 respostas) · 2023: 100% (5 respostas) · 2025: 100% (6 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (4 respostas) · 2021: 0% (4 respostas) · 2023: 0% (5 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 31% (13 respostas) · 2021: 60% (10 respostas) · 2023: 67% (9 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 0% (12 respostas) · 2021: 20% (10 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 31% (13 respostas) · 2021: 60% (10 respostas) · 2023: 67% (9 respostas) · 2025: 60% (5 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 0% (12 respostas) · 2021: 20% (10 respostas) · 2025: 20% (5 respostas).
 
 ## Flexeiras: dinheiro da educação: quanto entra e onde vai
 - **Flexeiras, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -169,6 +169,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 6,9 mi · 2022: R$ 9,5 mi · 2023: R$ 9,8 mi · 2024: R$ 10,9 mi · 2025: R$ 13,3 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,1% · 2022: 98,0% · 2023: 86,0% · 2024: 77,2% · 2025: 82,8%.
   - Parte da despesa com educação que vai para pessoal: 2022: 0,0% · 2023: 0,0% · 2024: 0,0% · 2025: 72,6%.
+  - Parte da despesa com educação que paga pessoas: 2022: 0,0% · 2023: 0,0% · 2024: 0,0% · 2025: 72,6%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 29,7% · 2023: 15,8% · 2024: 9,7% · 2025: 13,4%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 4.093 · 2022: R$ 6.754 · 2023: R$ 8.232 · 2024: R$ 10.911 · 2025: R$ 11.126.
 - **Flexeiras, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -196,7 +197,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Flexeiras, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Flexeiras: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702801/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702801/plano) (botão de informação de cada alavanca).
 
 1. **Flexeiras, VAAR: mais alunos no aprendizado adequado:** R$ 667 por ano para cada aluno que chega ao adequado; 16 alunos a alcançar; todos: R$ 10 mil a R$ 11 mil por ano.
 2. **Flexeiras, VAAR: informar a situação final de cada aluno no Censo:** R$ 561 por ano para cada aluno com a situação final informada; 31 alunos a alcançar; todos: R$ 17 mil a R$ 18 mil por ano.
@@ -206,12 +207,12 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Flexeiras, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 0 de 1.
 
 Escolas de Flexeiras pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Flexeiras, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Ensino Fundamental Delcio Vercosa de Amorim (5º ano português, faltam 2,4). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702801/plano) mostra as escolas por grupo.
+- **Flexeiras, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal de Ensino Fundamental Delcio Vercosa de Amorim (5º ano português, faltam 2,4). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702801/plano) mostra as escolas por grupo.
 - **Flexeiras, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Ensino Fundamental Guilherme Calheiros (9º ano português, faltam 3,6).
 - **Flexeiras, no caminho** (entre 5 e 25 pontos abaixo do adequado): 2 escolas. Escola Municipal de Ensino Fundamental Flora Cavalcante (5º ano português, faltam 6,1; 5º ano matemática, faltam 16,4); Escola Municipal de Ensino Fundamental Nossa Senhora da Conceicao (5º ano português, faltam 10,7).
 - **Flexeiras, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal de Ensino Fundamental Nossa Senhora da Conceicao (5º ano matemática, faltam 30,6); Escola Municipal de Ensino Fundamental Guilherme Calheiros (9º ano matemática, faltam 62,1).
 - **Flexeiras, já no adequado** (média no adequado ou acima): 3 escolas. Escola Municipal de Ensino Fundamental Delcio Vercosa de Amorim (5º ano matemática); Escola Municipal de Ensino Fundamental Dr Jarbas Maya de Omena (5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Senador Benedito de Lira (5º ano português; 5º ano matemática).
-- **Flexeiras, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702801/plano) mostra as escolas por grupo.
+- **Flexeiras, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702801/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -316,7 +317,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Branquinha, Maravilha, Jequiá da Praia. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Flexeiras, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Flexeiras no Observatório EduTrilha?**
-Nas telas de Flexeiras: [Resultados](https://edutrilha.com.br/observatorio/municipio/2702801), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702801/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702801/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702801/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702801/plano).
+Nas telas de Flexeiras: [Início](https://edutrilha.com.br/observatorio/municipio/2702801), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702801/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2702801/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702801/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702801/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702801/financiamento).
 
 
 ## Flexeiras: o que não se sabe

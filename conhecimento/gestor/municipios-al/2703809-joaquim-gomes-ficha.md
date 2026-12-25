@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Joaquim Gomes mais precisa avançar:** aprendizado adequado no 5º ano (98º de 102); aprendizado adequado no 9º ano (93º de 102); Ideb anos iniciais (93º de 102). Lista completa em 'deficiências'.
 
 ## Joaquim Gomes: onde ver no Observatório EduTrilha
-- **Telas de Joaquim Gomes no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703809), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703809/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703809/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703809/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703809/plano).
+- **Telas de Joaquim Gomes no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2703809), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703809/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703809/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703809/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703809/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703809/financiamento).
 
 ## Joaquim Gomes: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Joaquim Gomes, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,2 mi a R$ 1,4 mi (R$ 427 por aluno; a 39ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 1,2 milhão e R$ 1,4 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703809/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Joaquim Gomes, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,2 mi a R$ 1,4 mi (R$ 427 por aluno; a 39ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 1,2 milhão e R$ 1,4 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703809/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Joaquim Gomes, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Joaquim Gomes, pré-escola, que é obrigatória:** 95% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Joaquim Gomes, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -78,9 +78,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Joaquim Gomes, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 5% · 2021: 5% · 2023: 6% · 2025: 8%.
 - **Joaquim Gomes, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Joaquim Gomes, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 97,1% dos alunos, 0 de 8 escolas abaixo de 80% · 2021: 93,9% dos alunos, 1 de 7 escolas abaixo de 80% · 2023: 101,0% dos alunos, 0 de 8 escolas abaixo de 80%.
-  - 9º ano: 2019: 92,8% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 86,3% dos alunos, 0 de 6 escolas abaixo de 80% · 2023: 97,2% dos alunos, 0 de 7 escolas abaixo de 80%.
-  - ensino médio: 2019: 87,9% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 78,5% dos alunos, 1 de 2 escolas abaixo de 80% · 2023: 97,5% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 5º ano: 2019: 97,1% dos alunos, 0 de 8 escolas abaixo de 80% · 2021: 93,9% dos alunos, 1 de 7 escolas abaixo de 80% · 2023: 101,0% dos alunos, 0 de 8 escolas abaixo de 80% · 2025: 99,3% dos alunos, 0 de 6 escolas abaixo de 80%.
+  - 9º ano: 2019: 92,8% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 86,3% dos alunos, 0 de 6 escolas abaixo de 80% · 2023: 97,2% dos alunos, 0 de 7 escolas abaixo de 80% · 2025: 99,2% dos alunos, 0 de 5 escolas abaixo de 80%.
+  - ensino médio: 2019: 87,9% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 78,5% dos alunos, 1 de 2 escolas abaixo de 80% · 2023: 97,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 101,8% dos alunos, 0 de 2 escolas abaixo de 80%.
 
 ## Joaquim Gomes: professores por vínculo e taxas de transição
 - **Joaquim Gomes, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -96,11 +96,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Joaquim Gomes: diretor e questionários do Saeb
 - **Joaquim Gomes, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 50% (6 respostas) · 2021: 29% (7 respostas) · 2023: 0% (10 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (7 respostas) · 2021: 100% (8 respostas) · 2023: 100% (10 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 50% (6 respostas) · 2021: 29% (7 respostas) · 2023: 0% (10 respostas) · 2025: 11% (9 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (7 respostas) · 2021: 100% (8 respostas) · 2023: 100% (10 respostas) · 2025: 100% (9 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (7 respostas) · 2021: 0% (7 respostas) · 2023: 0% (10 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 45% (29 respostas) · 2021: 65% (23 respostas) · 2023: 76% (34 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 17% (29 respostas) · 2021: 44% (23 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 45% (29 respostas) · 2021: 65% (23 respostas) · 2023: 76% (34 respostas) · 2025: 60% (10 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 17% (29 respostas) · 2021: 44% (23 respostas) · 2025: 40% (10 respostas).
 
 ## Joaquim Gomes: dinheiro da educação: quanto entra e onde vai
 - **Joaquim Gomes, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -136,18 +136,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 334 mil · 2022: R$ 308 mil · 2023: R$ 261 mil · 2024: R$ 317 mil · 2025: R$ 377 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Joaquim Gomes, Fundeb que entrou em 2025:** R$ 32,3 mi (R$ 20,1 mi da cota do município mais R$ 12,2 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Joaquim Gomes, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 38,2 mi · 2023: R$ 39,4 mi · 2024: R$ 45,0 mi · 2025: R$ 49,4 mi.
-  - Receita: cota do ICMS: 2022: R$ 5,3 mi · 2023: R$ 8,1 mi · 2024: R$ 11,0 mi · 2025: R$ 10,0 mi.
-  - Receita: ISS: 2022: R$ 805 mil · 2023: R$ 894 mil · 2024: R$ 1,4 mi · 2025: R$ 1,2 mi.
-  - Receita: IPTU: 2022: R$ 141 mil · 2023: R$ 164 mil · 2024: R$ 88.267 · 2025: R$ 187 mil.
-  - Receita: cota do IPVA: 2022: R$ 480 mil · 2023: R$ 534 mil · 2024: R$ 561 mil · 2025: R$ 611 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 29,3 mi · 2022: R$ 38,2 mi · 2023: R$ 39,4 mi · 2024: R$ 45,0 mi · 2025: R$ 49,4 mi.
+  - Receita: cota do ICMS: 2021: R$ 4,9 mi · 2022: R$ 5,3 mi · 2023: R$ 8,1 mi · 2024: R$ 11,0 mi · 2025: R$ 10,0 mi.
+  - Receita: ISS: 2021: R$ 690 mil · 2022: R$ 805 mil · 2023: R$ 894 mil · 2024: R$ 1,4 mi · 2025: R$ 1,2 mi.
+  - Receita: IPTU: 2021: R$ 115 mil · 2022: R$ 141 mil · 2023: R$ 164 mil · 2024: R$ 88.267 · 2025: R$ 187 mil.
+  - Receita: cota do IPVA: 2021: R$ 319 mil · 2022: R$ 480 mil · 2023: R$ 534 mil · 2024: R$ 561 mil · 2025: R$ 611 mil.
   - Receita: ITBI: 2025: R$ 61.008.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 1,5 mi · 2023: R$ 800 mil · 2024: R$ 2,6 mi · 2025: R$ 1,0 mi.
-  - Receita: ITR: 2022: R$ 31.687 · 2023: R$ 26.168 · 2024: R$ 68.596 · 2025: R$ 199 mil.
-  - Receita: cota do IPI-exportação: 2022: R$ 1.982 · 2023: R$ 3.460 · 2024: R$ 10.258 · 2025: R$ 11.855.
-  - Recebido para a educação: Fundeb: 2022: R$ 22,1 mi · 2023: R$ 22,6 mi · 2024: R$ 27,5 mi · 2025: R$ 32,4 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 363 mil · 2023: R$ 414 mil · 2024: R$ 1,6 mi · 2025: R$ 1,9 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 335 mil · 2023: R$ 514 mil · 2024: R$ 1,4 mi · 2025: R$ 652 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 918 mil · 2022: R$ 1,5 mi · 2023: R$ 800 mil · 2024: R$ 2,6 mi · 2025: R$ 1,0 mi.
+  - Receita: ITR: 2021: R$ 19.153 · 2022: R$ 31.687 · 2023: R$ 26.168 · 2024: R$ 68.596 · 2025: R$ 199 mil.
+  - Receita: cota do IPI-exportação: 2021: R$ 2.150 · 2022: R$ 1.982 · 2023: R$ 3.460 · 2024: R$ 10.258 · 2025: R$ 11.855.
+  - Recebido para a educação: Fundeb: 2021: R$ 16,1 mi · 2022: R$ 22,1 mi · 2023: R$ 22,6 mi · 2024: R$ 27,5 mi · 2025: R$ 32,4 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 325 mil · 2022: R$ 363 mil · 2023: R$ 414 mil · 2024: R$ 1,6 mi · 2025: R$ 1,9 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 130 mil · 2022: R$ 335 mil · 2023: R$ 514 mil · 2024: R$ 1,4 mi · 2025: R$ 652 mil.
   - Recebido para a educação: verba do Estado: 2023: R$ 785 mil · 2024: R$ 87.250 · 2025: R$ 1,4 mi.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 238 mil · 2023: R$ 91.145 · 2024: R$ 753 mil · 2025: R$ 264 mil.
   - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2025: −R$ 5,6 mi.
@@ -181,6 +181,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 7,1 mi · 2022: R$ 11,7 mi · 2023: R$ 17,5 mi · 2024: R$ 15,5 mi · 2025: R$ 16,0 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 66,6% · 2022: 71,1% · 2023: 80,1% · 2024: 70,4% · 2025: 76,3%.
   - Parte da despesa com educação que vai para pessoal: 2021: 18,4% · 2022: 54,1% · 2023: 0,0% · 2024: 3,4% · 2025: 58,0%.
+  - Parte da despesa com educação que paga pessoas: 2021: 18,4% · 2022: 54,1% · 2023: 0,0% · 2024: 3,4% · 2025: 58,0%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 7,5% · 2023: 25,8% · 2024: 13,9% · 2025: 8,1%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.602 · 2022: R$ 8.779 · 2023: R$ 9.547 · 2024: R$ 10.464 · 2025: R$ 11.726.
 - **Joaquim Gomes, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -210,7 +211,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Joaquim Gomes, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Joaquim Gomes: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703809/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703809/plano) (botão de informação de cada alavanca).
 
 1. **Joaquim Gomes, VAAR: mais alunos no aprendizado adequado:** R$ 606 por ano para cada aluno que chega ao adequado; 22 alunos a alcançar; todos: R$ 13 mil a R$ 14 mil por ano.
 2. **Joaquim Gomes, VAAR: informar a situação final de cada aluno no Censo:** R$ 556 por ano para cada aluno com a situação final informada; 47 alunos a alcançar; todos: R$ 25 mil a R$ 27 mil por ano.
@@ -224,7 +225,7 @@ Escolas de Joaquim Gomes pelo Saeb de 2025, em grupos pela distância do aprendi
 - **Joaquim Gomes, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 1 escola. Escola Municipal de Educacao Basica Sao Jose (9º ano matemática, faltam 0,4).
 - **Joaquim Gomes, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal de Educacao Basica Profª Maria do Carmo de Oliveira Melo (5º ano português, faltam 6,7; 5º ano matemática, faltam 13,8); EMEB Cecilia Meireles (5º ano português, faltam 7,9; 5º ano matemática, faltam 20,5); Escola Municipal de Educacao Basica Nossa Senhora Rainha da Paz (5º ano português, faltam 8,1); Escola Municipal de Educacao Basico Profª Cicera Santos Marinho (5º ano português, faltam 15,1; 5º ano matemática, faltam 20,9).
 - **Joaquim Gomes, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 4 escolas. Escola Municipal de Educacao Basica Nossa Senhora Rainha da Paz (5º ano matemática, faltam 30,4); Escola Municipal de Educacao Basica Sao Jose (9º ano português, faltam 34,4); Escola Municipal de Educacao Basico Profª Cicera Santos Marinho (9º ano português, faltam 43,7; 9º ano matemática, faltam 62,3); Escola Municipal de Educacao Basica Profª Maria do Carmo de Oliveira Melo (9º ano português, faltam 50,0; 9º ano matemática, faltam 64,4).
-- **Joaquim Gomes, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703809/plano) mostra as escolas por grupo.
+- **Joaquim Gomes, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703809/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -329,7 +330,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Major Isidoro, Batalha, Barra de Santo Antônio. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Joaquim Gomes, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Joaquim Gomes no Observatório EduTrilha?**
-Nas telas de Joaquim Gomes: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703809), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703809/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703809/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703809/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703809/plano).
+Nas telas de Joaquim Gomes: [Início](https://edutrilha.com.br/observatorio/municipio/2703809), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703809/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703809/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703809/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703809/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703809/financiamento).
 
 
 ## Joaquim Gomes: o que não se sabe

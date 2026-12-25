@@ -9,7 +9,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Branquinha, atenção:** A conferir: Ideb 9,7 nos anos iniciais e 8,6 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 ## Branquinha: onde ver no Observatório EduTrilha
-- **Telas de Branquinha no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2701100), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701100/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701100/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701100/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701100/plano).
+- **Telas de Branquinha no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2701100), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701100/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701100/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701100/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701100/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701100/financiamento).
 
 ## Branquinha: deficiências: onde a rede está atrás
 - **Branquinha, resultado a conferir:** Ideb 9,7 nos anos iniciais e 8,6 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
@@ -68,9 +68,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Branquinha, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 19% · 2021: 43% · 2023: 57% · 2025: 95%.
 - **Branquinha, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Branquinha, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 92,4% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 77,9% dos alunos, 1 de 2 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 2 escolas abaixo de 80%.
-  - 9º ano: 2019: 90,3% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 98,9% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 95,2% dos alunos, 0 de 2 escolas abaixo de 80%.
-  - ensino médio: 2019: 92,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 83,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 92,4% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 77,9% dos alunos, 1 de 2 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 98,9% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 9º ano: 2019: 90,3% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 98,9% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 95,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 98,7% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - ensino médio: 2019: 92,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 83,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 96,6% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Branquinha: professores por vínculo e taxas de transição
 - **Branquinha, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -86,11 +86,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Branquinha: diretor e questionários do Saeb
 - **Branquinha, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 40% (5 respostas) · 2021: 80% (5 respostas) · 2023: 0% (5 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (5 respostas) · 2021: 100% (6 respostas) · 2023: 100% (5 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 40% (5 respostas) · 2021: 80% (5 respostas) · 2023: 0% (5 respostas) · 2025: 40% (5 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (5 respostas) · 2021: 100% (6 respostas) · 2023: 100% (5 respostas) · 2025: 100% (5 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 20% (5 respostas) · 2021: 0% (6 respostas) · 2023: 0% (5 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 36% (11 respostas) · 2021: 62% (13 respostas) · 2023: 85% (13 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 54% (11 respostas) · 2021: 69% (13 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 36% (11 respostas) · 2021: 62% (13 respostas) · 2023: 85% (13 respostas) · 2025: 100% (4 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 54% (11 respostas) · 2021: 69% (13 respostas) · 2025: 25% (4 respostas).
 
 ## Branquinha: dinheiro da educação: quanto entra e onde vai
 - **Branquinha, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -126,17 +126,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 7.260 · 2022: R$ 4.680 · 2023: R$ 8.700. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Branquinha, Fundeb que entrou em 2025:** R$ 44,0 mi (R$ 22,5 mi da cota do município mais R$ 21,5 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Branquinha, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 21,8 mi · 2023: R$ 22,5 mi · 2024: R$ 25,4 mi · 2025: R$ 29,0 mi.
-  - Receita: cota do ICMS: 2022: R$ 6,0 mi · 2023: R$ 9,0 mi · 2024: R$ 10,0 mi · 2025: R$ 11,8 mi.
-  - Receita: ISS: 2022: R$ 203 mil · 2023: R$ 391 mil · 2024: R$ 580 mil · 2025: R$ 931 mil.
-  - Receita: IPTU: 2022: R$ 1.843 · 2023: R$ 21.821 · 2024: R$ 2.842 · 2025: R$ 7.500.
-  - Receita: cota do IPVA: 2022: R$ 247 mil · 2023: R$ 248 mil · 2024: R$ 283 mil · 2025: R$ 355 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 16,7 mi · 2022: R$ 21,8 mi · 2023: R$ 22,5 mi · 2024: R$ 25,4 mi · 2025: R$ 29,0 mi.
+  - Receita: cota do ICMS: 2021: R$ 4,7 mi · 2022: R$ 6,0 mi · 2023: R$ 9,0 mi · 2024: R$ 10,0 mi · 2025: R$ 11,8 mi.
+  - Receita: ISS: 2021: R$ 168 mil · 2022: R$ 203 mil · 2023: R$ 391 mil · 2024: R$ 580 mil · 2025: R$ 931 mil.
+  - Receita: IPTU: 2021: R$ 1.399 · 2022: R$ 1.843 · 2023: R$ 21.821 · 2024: R$ 2.842 · 2025: R$ 7.500.
+  - Receita: cota do IPVA: 2021: R$ 169 mil · 2022: R$ 247 mil · 2023: R$ 248 mil · 2024: R$ 283 mil · 2025: R$ 355 mil.
   - Receita: ITBI: 2022: R$ 1.607 · 2023: R$ 38.254 · 2024: R$ 82.949 · 2025: R$ 53.783.
-  - Receita: ITR: 2022: R$ 4.284 · 2023: R$ 5.515 · 2024: R$ 19.023 · 2025: R$ 159 mil.
-  - Receita: cota do IPI-exportação: 2022: R$ 11.593 · 2023: R$ 4.099 · 2024: R$ 9.917 · 2025: R$ 13.894.
-  - Recebido para a educação: Fundeb: 2022: R$ 21,8 mi · 2023: R$ 25,2 mi · 2024: R$ 38,6 mi · 2025: R$ 44,0 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 278 mil · 2023: R$ 340 mil · 2024: R$ 1,9 mi · 2025: R$ 2,2 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 468 mil · 2023: R$ 614 mil · 2024: R$ 1,1 mi · 2025: R$ 756 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 260 mil.
+  - Receita: ITR: 2021: R$ 7.553 · 2022: R$ 4.284 · 2023: R$ 5.515 · 2024: R$ 19.023 · 2025: R$ 159 mil.
+  - Receita: cota do IPI-exportação: 2021: R$ 2.092 · 2022: R$ 11.593 · 2023: R$ 4.099 · 2024: R$ 9.917 · 2025: R$ 13.894.
+  - Recebido para a educação: Fundeb: 2021: R$ 12,5 mi · 2022: R$ 21,8 mi · 2023: R$ 25,2 mi · 2024: R$ 38,6 mi · 2025: R$ 44,0 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 214 mil · 2022: R$ 278 mil · 2023: R$ 340 mil · 2024: R$ 1,9 mi · 2025: R$ 2,2 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 367 mil · 2022: R$ 468 mil · 2023: R$ 614 mil · 2024: R$ 1,1 mi · 2025: R$ 756 mil.
   - Recebido para a educação: verba do Estado: 2023: R$ 805 mil · 2024: R$ 799 mil · 2025: R$ 935 mil.
   - Recebido para a educação: convênios com a União: 2025: R$ 648 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 473 mil · 2023: R$ 64.238 · 2024: R$ 225 mil · 2025: R$ 371 mil.
@@ -167,6 +168,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 5,2 mi · 2022: R$ 9,0 mi · 2023: R$ 11,6 mi · 2024: R$ 9,5 mi · 2025: R$ 10,7 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 81,6% · 2022: 79,2% · 2023: 80,2% · 2024: 71,6% · 2025: 76,0%.
   - Parte da despesa com educação que vai para pessoal: 2021: 86,7% · 2022: 67,6% · 2023: 0,0% · 2024: 60,3% · 2025: 62,8%.
+  - Parte da despesa com educação que paga pessoas: 2021: 86,7% · 2022: 67,6% · 2023: 0,0% · 2024: 60,3% · 2025: 62,8%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 10,6% · 2023: 17,8% · 2024: 6,0% · 2025: 6,2%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.414 · 2022: R$ 9.288 · 2023: R$ 8.125 · 2024: R$ 11.378 · 2025: R$ 13.939.
 - **Branquinha, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -193,7 +195,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 
 Escolas de Branquinha pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **Branquinha, já no adequado** (média no adequado ou acima): 4 escolas. Escola Municipal Democrito Jose (9º ano português; 9º ano matemática); Escola Municipal Diogenes Batista (5º ano português; 5º ano matemática); Escola Municipal Joselio Efigenio de Vasconcelos (5º ano português; 5º ano matemática); Escola Municipal Santo Antonio da Boa Vista (9º ano português; 9º ano matemática).
-- **Branquinha, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701100/plano) mostra as escolas por grupo.
+- **Branquinha, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701100/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -298,7 +300,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexeiras, Maravilha, Jequiá da Praia. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Branquinha, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Branquinha no Observatório EduTrilha?**
-Nas telas de Branquinha: [Resultados](https://edutrilha.com.br/observatorio/municipio/2701100), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701100/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701100/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701100/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2701100/plano).
+Nas telas de Branquinha: [Início](https://edutrilha.com.br/observatorio/municipio/2701100), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2701100/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2701100/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2701100/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2701100/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2701100/financiamento).
 
 
 ## Branquinha: o que não se sabe

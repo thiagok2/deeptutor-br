@@ -9,7 +9,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **São José da Laje, atenção:** A conferir: Ideb 9,7 nos anos iniciais e 8,8 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 ## São José da Laje: onde ver no Observatório EduTrilha
-- **Telas de São José da Laje no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708303), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708303/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708303/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708303/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708303/plano).
+- **Telas de São José da Laje no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2708303), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708303/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2708303/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708303/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708303/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708303/financiamento).
 
 ## São José da Laje: deficiências: onde a rede está atrás
 - **São José da Laje, resultado a conferir:** Ideb 9,7 nos anos iniciais e 8,8 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
@@ -68,9 +68,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **São José da Laje, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 16% · 2021: 59% · 2023: 95% · 2025: 99%.
 - **São José da Laje, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **São José da Laje, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 89,8% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 98,4% dos alunos, 0 de 5 escolas abaixo de 80% · 2023: 98,9% dos alunos, 0 de 5 escolas abaixo de 80%.
-  - 9º ano: 2019: 92,2% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 100,0% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 95,5% dos alunos, 0 de 4 escolas abaixo de 80%.
-  - ensino médio: 2019: 97,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 93,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 99,6% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 5º ano: 2019: 89,8% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 98,4% dos alunos, 0 de 5 escolas abaixo de 80% · 2023: 98,9% dos alunos, 0 de 5 escolas abaixo de 80% · 2025: 98,1% dos alunos, 0 de 5 escolas abaixo de 80%.
+  - 9º ano: 2019: 92,2% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 100,0% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 95,5% dos alunos, 0 de 4 escolas abaixo de 80% · 2025: 99,4% dos alunos, 0 de 4 escolas abaixo de 80%.
+  - ensino médio: 2019: 97,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 93,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 99,6% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 97,2% dos alunos, 0 de 2 escolas abaixo de 80%.
 
 ## São José da Laje: professores por vínculo e taxas de transição
 - **São José da Laje, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -86,11 +86,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## São José da Laje: diretor e questionários do Saeb
 - **São José da Laje, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 20% (10 respostas) · 2021: 11% (9 respostas) · 2023: 67% (9 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (10 respostas) · 2021: 100% (10 respostas) · 2023: 100% (9 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 20% (10 respostas) · 2021: 11% (9 respostas) · 2023: 67% (9 respostas) · 2025: 11% (9 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (10 respostas) · 2021: 100% (10 respostas) · 2023: 100% (9 respostas) · 2025: 100% (9 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 20% (10 respostas) · 2021: 0% (9 respostas) · 2023: 0% (9 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 68% (22 respostas) · 2021: 52% (21 respostas) · 2023: 80% (20 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 43% (21 respostas) · 2021: 10% (21 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 68% (22 respostas) · 2021: 52% (21 respostas) · 2023: 80% (20 respostas) · 2025: 75% (4 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 43% (21 respostas) · 2021: 10% (21 respostas) · 2025: 29% (7 respostas).
 
 ## São José da Laje: dinheiro da educação: quanto entra e onde vai
 - **São José da Laje, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -125,18 +125,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 308 mil · 2022: R$ 273 mil · 2023: R$ 283 mil · 2024: R$ 268 mil · 2025: R$ 457 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **São José da Laje, Fundeb que entrou em 2025:** R$ 47,5 mi (R$ 25,9 mi da cota do município mais R$ 21,5 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **São José da Laje, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 38,2 mi · 2023: R$ 39,5 mi · 2024: R$ 45,7 mi · 2025: R$ 50,8 mi.
-  - Receita: cota do ICMS: 2022: R$ 9,4 mi · 2023: R$ 15,4 mi · 2024: R$ 19,0 mi · 2025: R$ 17,8 mi.
-  - Receita: ISS: 2022: R$ 814 mil · 2023: R$ 1,4 mi · 2024: R$ 1,5 mi · 2025: R$ 1,8 mi.
-  - Receita: IPTU: 2022: R$ 38.268 · 2023: R$ 21.750 · 2024: R$ 32.589 · 2025: R$ 68.642.
-  - Receita: cota do IPVA: 2022: R$ 803 mil · 2023: R$ 981 mil · 2024: R$ 1,0 mi · 2025: R$ 1,1 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 22,4 mi · 2022: R$ 38,2 mi · 2023: R$ 39,5 mi · 2024: R$ 45,7 mi · 2025: R$ 50,8 mi.
+  - Receita: cota do ICMS: 2021: R$ 5,4 mi · 2022: R$ 9,4 mi · 2023: R$ 15,4 mi · 2024: R$ 19,0 mi · 2025: R$ 17,8 mi.
+  - Receita: ISS: 2021: R$ 341 mil · 2022: R$ 814 mil · 2023: R$ 1,4 mi · 2024: R$ 1,5 mi · 2025: R$ 1,8 mi.
+  - Receita: IPTU: 2021: R$ 14.261 · 2022: R$ 38.268 · 2023: R$ 21.750 · 2024: R$ 32.589 · 2025: R$ 68.642.
+  - Receita: cota do IPVA: 2021: R$ 588 mil · 2022: R$ 803 mil · 2023: R$ 981 mil · 2024: R$ 1,0 mi · 2025: R$ 1,1 mi.
   - Receita: ITBI: 2022: R$ 134 mil · 2023: R$ 8.200 · 2024: R$ 24.879 · 2025: R$ 64.876.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 1,4 mi · 2023: R$ 1,8 mi · 2024: R$ 2,2 mi · 2025: R$ 3,5 mi.
-  - Receita: ITR: 2022: R$ 12.097 · 2023: R$ 28.115 · 2024: R$ 11.243 · 2025: R$ 48.291.
-  - Receita: cota do IPI-exportação: 2022: R$ 22.737 · 2023: R$ 7.115 · 2024: R$ 18.824 · 2025: R$ 20.847.
-  - Recebido para a educação: Fundeb: 2022: R$ 30,0 mi · 2023: R$ 30,9 mi · 2024: R$ 40,6 mi · 2025: R$ 47,5 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 391 mil · 2024: R$ 2,0 mi · 2025: R$ 2,4 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 653 mil · 2023: R$ 1,4 mi · 2024: R$ 1,1 mi · 2025: R$ 714 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 364 mil · 2022: R$ 1,4 mi · 2023: R$ 1,8 mi · 2024: R$ 2,2 mi · 2025: R$ 3,5 mi.
+  - Receita: ITR: 2021: R$ 5.957 · 2022: R$ 12.097 · 2023: R$ 28.115 · 2024: R$ 11.243 · 2025: R$ 48.291.
+  - Receita: cota do IPI-exportação: 2021: R$ 2.544 · 2022: R$ 22.737 · 2023: R$ 7.115 · 2024: R$ 18.824 · 2025: R$ 20.847.
+  - Recebido para a educação: Fundeb: 2021: R$ 13,9 mi · 2022: R$ 30,0 mi · 2023: R$ 30,9 mi · 2024: R$ 40,6 mi · 2025: R$ 47,5 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 275 mil · 2022: R$ 391 mil · 2024: R$ 2,0 mi · 2025: R$ 2,4 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 357 mil · 2022: R$ 653 mil · 2023: R$ 1,4 mi · 2024: R$ 1,1 mi · 2025: R$ 714 mil.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2023: R$ 4,8 mi · 2025: R$ 16,6 mi.
   - Recebido para a educação: verba do Estado: 2024: R$ 609 mil · 2025: R$ 1,2 mi.
   - Recebido para a educação: convênios com a União: 2023: R$ 71.198 · 2025: R$ 377 mil.
@@ -170,6 +170,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 9,2 mi · 2022: R$ 13,1 mi · 2023: R$ 15,9 mi · 2024: R$ 17,4 mi · 2025: R$ 19,0 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 71,1% · 2022: 79,9% · 2023: 83,7% · 2024: 77,4% · 2025: 80,0%.
   - Parte da despesa com educação que vai para pessoal: 2021: 26,7% · 2024: 62,5% · 2025: 59,8%.
+  - Parte da despesa com educação que paga pessoas: 2021: 26,7% · 2024: 62,5% · 2025: 59,8%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2024: 6,3% · 2025: 6,6%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.124 · 2022: R$ 7.188 · 2023: R$ 8.817 · 2024: R$ 10.712 · 2025: R$ 16.145.
 - **São José da Laje, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -198,7 +199,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 
 Escolas de São José da Laje pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **São José da Laje, já no adequado** (média no adequado ou acima): 8 escolas. Centro Educacional Professora Maria de Lourdes Rocha (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal Prefeito Jose Nunes de Arruda (5º ano português; 5º ano matemática); Escola Municipal Professor Benicio Barbosa (9º ano português; 9º ano matemática); Escola Municipal Professor Francisco de Assis Pereira (9º ano português; 9º ano matemática); Escola Municipal Professora Maria da Conceicao Rodrigues da Silva (5º ano português; 5º ano matemática); Escola Municipal Professora Maria do Rosario Cavalcante Silva (9º ano português; 9º ano matemática); Escola Municipal Professora Vanda Paiva (5º ano português; 5º ano matemática); Escola Municipal Profª Hosana Araujo Vasconcelos (5º ano português; 5º ano matemática).
-- **São José da Laje, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708303/plano) mostra as escolas por grupo.
+- **São José da Laje, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708303/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -303,7 +304,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Olho d'Água das Flores, Boca da Mata, Igreja Nova. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de São José da Laje, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de São José da Laje no Observatório EduTrilha?**
-Nas telas de São José da Laje: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708303), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708303/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708303/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708303/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708303/plano).
+Nas telas de São José da Laje: [Início](https://edutrilha.com.br/observatorio/municipio/2708303), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708303/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2708303/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708303/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708303/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708303/financiamento).
 
 
 ## São José da Laje: o que não se sabe

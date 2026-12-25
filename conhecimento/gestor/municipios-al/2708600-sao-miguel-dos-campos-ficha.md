@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde São Miguel dos Campos mais precisa avançar:** mudança do Ideb anos iniciais, 2019 a 2025 (84º de 101); crianças de 4 e 5 anos na pré-escola (78º de 102). Lista completa em 'deficiências'.
 
 ## São Miguel dos Campos: onde ver no Observatório EduTrilha
-- **Telas de São Miguel dos Campos no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2708600), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708600/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708600/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708600/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708600/plano).
+- **Telas de São Miguel dos Campos no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2708600), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708600/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2708600/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708600/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708600/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708600/financiamento).
 
 ## São Miguel dos Campos: deficiências: onde a rede está atrás
 - **São Miguel dos Campos, pré-escola, que é obrigatória:** 86% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -69,9 +69,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **São Miguel dos Campos, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 20% · 2021: 16% · 2023: 24% · 2025: 25%.
 - **São Miguel dos Campos, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **São Miguel dos Campos, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 85,6% dos alunos, 2 de 9 escolas abaixo de 80% · 2021: 95,7% dos alunos, 0 de 9 escolas abaixo de 80% · 2023: 85,0% dos alunos, 1 de 8 escolas abaixo de 80%.
-  - 9º ano: 2019: 90,1% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 89,1% dos alunos, 2 de 6 escolas abaixo de 80% · 2023: 81,2% dos alunos, 2 de 5 escolas abaixo de 80%.
-  - ensino médio: 2019: 87,4% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 80,2% dos alunos, 2 de 3 escolas abaixo de 80% · 2023: 96,7% dos alunos, 1 de 4 escolas abaixo de 80%.
+  - 5º ano: 2019: 85,6% dos alunos, 2 de 9 escolas abaixo de 80% · 2021: 95,7% dos alunos, 0 de 9 escolas abaixo de 80% · 2023: 85,0% dos alunos, 1 de 8 escolas abaixo de 80% · 2025: 94,0% dos alunos, 0 de 8 escolas abaixo de 80%.
+  - 9º ano: 2019: 90,1% dos alunos, 0 de 5 escolas abaixo de 80% · 2021: 89,1% dos alunos, 2 de 6 escolas abaixo de 80% · 2023: 81,2% dos alunos, 2 de 5 escolas abaixo de 80% · 2025: 93,7% dos alunos, 0 de 4 escolas abaixo de 80%.
+  - ensino médio: 2019: 87,4% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 80,2% dos alunos, 2 de 3 escolas abaixo de 80% · 2023: 96,7% dos alunos, 1 de 4 escolas abaixo de 80% · 2025: 98,3% dos alunos, 0 de 4 escolas abaixo de 80%.
 
 ## São Miguel dos Campos: professores por vínculo e taxas de transição
 - **São Miguel dos Campos, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -87,11 +87,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## São Miguel dos Campos: diretor e questionários do Saeb
 - **São Miguel dos Campos, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 7% (14 respostas) · 2021: 62% (8 respostas) · 2023: 13% (15 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (14 respostas) · 2021: 100% (15 respostas) · 2023: 100% (15 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 7% (14 respostas) · 2021: 62% (8 respostas) · 2023: 13% (15 respostas) · 2025: 9% (11 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (14 respostas) · 2021: 100% (15 respostas) · 2023: 100% (15 respostas) · 2025: 100% (11 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 29% (14 respostas) · 2021: 23% (13 respostas) · 2023: 27% (15 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 67% (39 respostas) · 2021: 60% (45 respostas) · 2023: 79% (43 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 41% (39 respostas) · 2021: 56% (45 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 67% (39 respostas) · 2021: 60% (45 respostas) · 2023: 79% (43 respostas) · 2025: 75% (12 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 41% (39 respostas) · 2021: 56% (45 respostas) · 2025: 67% (12 respostas).
 
 ## São Miguel dos Campos: dinheiro da educação: quanto entra e onde vai
 - **São Miguel dos Campos, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -130,18 +130,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2022: R$ 1.960 · 2025: R$ 1.800. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **São Miguel dos Campos, Fundeb que entrou em 2025:** R$ 110,5 mi (R$ 62,2 mi da cota do município mais R$ 48,3 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **São Miguel dos Campos, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 65,5 mi · 2023: R$ 67,6 mi · 2024: R$ 77,6 mi · 2025: R$ 85,6 mi.
-  - Receita: cota do ICMS: 2022: R$ 32,7 mi · 2023: R$ 33,2 mi · 2024: R$ 40,7 mi · 2025: R$ 45,0 mi.
-  - Receita: ISS: 2022: R$ 9,9 mi · 2023: R$ 11,7 mi · 2024: R$ 18,2 mi · 2025: R$ 19,0 mi.
-  - Receita: IPTU: 2022: R$ 1,4 mi · 2023: R$ 1,5 mi · 2024: R$ 1,7 mi · 2025: R$ 2,8 mi.
-  - Receita: cota do IPVA: 2022: R$ 6,6 mi · 2023: R$ 6,1 mi · 2024: R$ 5,3 mi · 2025: R$ 5,2 mi.
-  - Receita: ITBI: 2022: R$ 474 mil · 2023: R$ 399 mil · 2024: R$ 317 mil · 2025: R$ 323 mil.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 2,7 mi · 2023: R$ 3,9 mi · 2024: R$ 6,2 mi · 2025: R$ 7,4 mi.
-  - Receita: ITR: 2022: R$ 62.596 · 2023: R$ 113 mil · 2024: R$ 117 mil · 2025: R$ 134 mil.
-  - Receita: cota do IPI-exportação: 2022: R$ 13.292 · 2023: R$ 16.286 · 2024: R$ 40.820 · 2025: R$ 52.950.
-  - Recebido para a educação: Fundeb: 2023: R$ 93,9 mi · 2024: R$ 119,8 mi · 2025: R$ 135,8 mi.
-  - Recebido para a educação: salário-educação: 2023: R$ 1,1 mi · 2024: R$ 4,6 mi · 2025: R$ 5,6 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2023: R$ 2,6 mi · 2024: R$ 2,4 mi · 2025: R$ 1,7 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 52,0 mi · 2022: R$ 65,5 mi · 2023: R$ 67,6 mi · 2024: R$ 77,6 mi · 2025: R$ 85,6 mi.
+  - Receita: cota do ICMS: 2021: R$ 29,4 mi · 2022: R$ 32,7 mi · 2023: R$ 33,2 mi · 2024: R$ 40,7 mi · 2025: R$ 45,0 mi.
+  - Receita: ISS: 2021: R$ 8,1 mi · 2022: R$ 9,9 mi · 2023: R$ 11,7 mi · 2024: R$ 18,2 mi · 2025: R$ 19,0 mi.
+  - Receita: IPTU: 2021: R$ 1,3 mi · 2022: R$ 1,4 mi · 2023: R$ 1,5 mi · 2024: R$ 1,7 mi · 2025: R$ 2,8 mi.
+  - Receita: cota do IPVA: 2021: R$ 6,2 mi · 2022: R$ 6,6 mi · 2023: R$ 6,1 mi · 2024: R$ 5,3 mi · 2025: R$ 5,2 mi.
+  - Receita: ITBI: 2021: R$ 578 mil · 2022: R$ 474 mil · 2023: R$ 399 mil · 2024: R$ 317 mil · 2025: R$ 323 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 3,0 mi · 2022: R$ 2,7 mi · 2023: R$ 3,9 mi · 2024: R$ 6,2 mi · 2025: R$ 7,4 mi.
+  - Receita: ITR: 2021: R$ 37.694 · 2022: R$ 62.596 · 2023: R$ 113 mil · 2024: R$ 117 mil · 2025: R$ 134 mil.
+  - Receita: cota do IPI-exportação: 2021: R$ 15.107 · 2022: R$ 13.292 · 2023: R$ 16.286 · 2024: R$ 40.820 · 2025: R$ 52.950.
+  - Recebido para a educação: Fundeb: 2021: R$ 46,9 mi · 2023: R$ 93,9 mi · 2024: R$ 119,8 mi · 2025: R$ 135,8 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 767 mil · 2023: R$ 1,1 mi · 2024: R$ 4,6 mi · 2025: R$ 5,6 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 1,0 mi · 2023: R$ 2,6 mi · 2024: R$ 2,4 mi · 2025: R$ 1,7 mi.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2024: R$ 20,8 mi · 2025: R$ 1,7 mi.
   - Recebido para a educação: verba do Estado: 2023: R$ 2,3 mi · 2024: R$ 2,4 mi · 2025: R$ 2,3 mi.
   - Recebido para a educação: convênios com a União: 2025: R$ 469 mil.
@@ -177,6 +177,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 26,9 mi · 2022: R$ 36,5 mi · 2023: R$ 36,8 mi · 2024: R$ 37,6 mi · 2025: R$ 44,6 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 74,7% · 2022: 73,6% · 2023: 89,8% · 2024: 73,8% · 2025: 70,2%.
   - Parte da despesa com educação que vai para pessoal: 2021: 82,4% · 2022: 68,1% · 2023: 45,1% · 2024: 60,0% · 2025: 52,7%.
+  - Parte da despesa com educação que paga pessoas: 2021: 82,4% · 2022: 68,1% · 2023: 45,1% · 2024: 60,0% · 2025: 52,7%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,0% · 2023: 26,5% · 2024: 14,3% · 2025: 14,1%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.621 · 2022: R$ 9.810 · 2023: R$ 12.421 · 2024: R$ 13.157 · 2025: R$ 16.059.
 - **São Miguel dos Campos, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -206,7 +207,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **São Miguel dos Campos, recursos do EduTrilha ligados a essas alavancas:** Gestão Escolar; Avaliação e Tutor.
 
 ## São Miguel dos Campos: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708600/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708600/plano) (botão de informação de cada alavanca).
 
 1. **São Miguel dos Campos, VAAR: reduzir o abandono:** R$ 1.211 por ano para cada aluno que deixa de abandonar a escola; 9 alunos a alcançar; todos: R$ 11 mil por ano.
 2. **São Miguel dos Campos, VAAR: mais alunos no aprendizado adequado:** R$ 821 por ano para cada aluno que chega ao adequado; 52 alunos a alcançar; todos: R$ 41 mil a R$ 44 mil por ano.
@@ -220,12 +221,12 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **São Miguel dos Campos, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 4 de 4 (100%). Subiram desde 2023: 1 de 2.
 
 Escolas de São Miguel dos Campos pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **São Miguel dos Campos, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Colegio Municipal Esther Soares Torres (5º ano português, faltam 2,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708600/plano) mostra as escolas por grupo.
+- **São Miguel dos Campos, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Colegio Municipal Esther Soares Torres (5º ano português, faltam 2,8). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708600/plano) mostra as escolas por grupo.
 - **São Miguel dos Campos, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Escola Municipal Dr Iramilton Leite (9º ano matemática); Escola Municipal Professora Ana Neri Malheiro de Oliveira (9º ano matemática, faltam 4,9).
 - **São Miguel dos Campos, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal Luzinete e Lindalva Jatoba (9º ano português, faltam 6,3); Escola Municipal Dr Iramilton Leite (9º ano português, faltam 7,0); Escola Municipal Jose Marcos da Rocha (9º ano português, faltam 12,1; 9º ano matemática, faltam 14,8); Colegio Municipal Esther Soares Torres (5º ano matemática, faltam 18,2).
 - **São Miguel dos Campos, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Luzinete e Lindalva Jatoba (9º ano matemática, faltam 31,4).
 - **São Miguel dos Campos, já no adequado** (média no adequado ou acima): 8 escolas. Escola Municipal Desembargador Jose Fernando Lima Souza (5º ano português; 5º ano matemática); Escola Municipal Dr Iramilton Leite (5º ano português; 5º ano matemática); Escola Municipal Jose Marcos da Rocha (5º ano português; 5º ano matemática); Escola Municipal Professora Ana Neri Malheiro de Oliveira (9º ano português); Escola Municipal Professora Ineide Nogueira Rocha (5º ano português; 5º ano matemática); Escola Municipal Professora Maria Rosa (5º ano português; 5º ano matemática); Escola Municipal Professora Noemia Bastos (5º ano português; 5º ano matemática); Escola Municipal Rui Palmeira (5º ano português; 5º ano matemática).
-- **São Miguel dos Campos, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708600/plano) mostra as escolas por grupo.
+- **São Miguel dos Campos, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708600/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -341,7 +342,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Delmiro Gouveia, Coruripe, Santana do Ipanema. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de São Miguel dos Campos, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de São Miguel dos Campos no Observatório EduTrilha?**
-Nas telas de São Miguel dos Campos: [Resultados](https://edutrilha.com.br/observatorio/municipio/2708600), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708600/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708600/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708600/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2708600/plano).
+Nas telas de São Miguel dos Campos: [Início](https://edutrilha.com.br/observatorio/municipio/2708600), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2708600/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2708600/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2708600/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2708600/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2708600/financiamento).
 
 
 ## São Miguel dos Campos: o que não se sabe

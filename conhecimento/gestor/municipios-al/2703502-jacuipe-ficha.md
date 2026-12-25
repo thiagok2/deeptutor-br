@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Jacuípe mais precisa avançar:** aulas com formação adequada, anos iniciais (86º de 102); mudança do Ideb anos iniciais, 2019 a 2025 (78º de 101). Lista completa em 'deficiências'.
 
 ## Jacuípe: onde ver no Observatório EduTrilha
-- **Telas de Jacuípe no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703502), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703502/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703502/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703502/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703502/plano).
+- **Telas de Jacuípe no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2703502), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703502/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703502/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703502/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703502/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703502/financiamento).
 
 ## Jacuípe: deficiências: onde a rede está atrás
 - **Jacuípe, pré-escola, que é obrigatória:** 92% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -70,9 +70,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Jacuípe, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 4% · 2021: 9% · 2023: 26% · 2025: 10%.
 - **Jacuípe, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Jacuípe, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 92,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 97,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 2 escolas abaixo de 80%.
-  - 9º ano: 2019: 94,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 89,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 96,4% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 92,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 97,2% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2025: 94,7% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 9º ano: 2019: 94,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 89,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 96,4% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 96,6% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 93,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Jacuípe: professores por vínculo e taxas de transição
 - **Jacuípe, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -88,8 +88,8 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Jacuípe: diretor e questionários do Saeb
 - **Jacuípe, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (3 respostas) · 2023: 33% (3 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (3 respostas) · 2021: 100% (3 respostas) · 2023: 100% (3 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (3 respostas) · 2023: 33% (3 respostas) · 2025: 0% (3 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (3 respostas) · 2021: 100% (3 respostas) · 2023: 100% (3 respostas) · 2025: 100% (3 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (3 respostas) · 2021: 0% (3 respostas) · 2023: 0% (3 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 33% (6 respostas) · 2021: 78% (9 respostas) · 2023: 78% (9 respostas).
   - Professores há menos de 3 anos na escola: 2019: 17% (6 respostas) · 2021: 0% (9 respostas).
@@ -126,18 +126,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 91.812 · 2022: R$ 105 mil · 2023: R$ 62.259 · 2024: R$ 97.181 · 2025: R$ 110 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Jacuípe, Fundeb que entrou em 2025:** R$ 13,8 mi (R$ 10,1 mi da cota do município mais R$ 3,7 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Jacuípe, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 6,2 mi · 2023: R$ 8,5 mi · 2024: R$ 11,1 mi · 2025: R$ 12,4 mi.
-  - Receita: ISS: 2022: R$ 146 mil · 2023: R$ 180 mil · 2024: R$ 243 mil · 2025: R$ 970 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 13,0 mi · 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 5,0 mi · 2022: R$ 6,2 mi · 2023: R$ 8,5 mi · 2024: R$ 11,1 mi · 2025: R$ 12,4 mi.
+  - Receita: ISS: 2021: R$ 231 mil · 2022: R$ 146 mil · 2023: R$ 180 mil · 2024: R$ 243 mil · 2025: R$ 970 mil.
   - Receita: IPTU: 2025: R$ 3.612.
-  - Receita: cota do IPVA: 2022: R$ 121 mil · 2023: R$ 152 mil · 2024: R$ 160 mil · 2025: R$ 187 mil.
-  - Receita: ITBI: 2022: R$ 1.614 · 2023: R$ 60.233 · 2024: R$ 16.724 · 2025: R$ 6.700.
+  - Receita: cota do IPVA: 2021: R$ 84.041 · 2022: R$ 121 mil · 2023: R$ 152 mil · 2024: R$ 160 mil · 2025: R$ 187 mil.
+  - Receita: ITBI: 2021: R$ 3.099 · 2022: R$ 1.614 · 2023: R$ 60.233 · 2024: R$ 16.724 · 2025: R$ 6.700.
   - Receita: imposto de renda retido pela prefeitura: 2022: R$ 517 mil · 2023: R$ 727 mil · 2024: R$ 376 mil · 2025: R$ 759 mil.
-  - Receita: ITR: 2022: R$ 23.226 · 2023: R$ 26.864 · 2024: R$ 55.694 · 2025: R$ 49.674.
-  - Receita: cota do IPI-exportação: 2022: R$ 2.109 · 2023: R$ 3.938 · 2024: R$ 10.986 · 2025: R$ 14.578.
-  - Recebido para a educação: Fundeb: 2022: R$ 15,1 mi · 2023: R$ 14,5 mi · 2024: R$ 13,8 mi · 2025: R$ 13,8 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 209 mil · 2023: R$ 262 mil · 2024: R$ 906 mil · 2025: R$ 920 mil.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 257 mil · 2023: R$ 337 mil · 2024: R$ 682 mil · 2025: R$ 821 mil.
+  - Receita: ITR: 2021: R$ 18.713 · 2022: R$ 23.226 · 2023: R$ 26.864 · 2024: R$ 55.694 · 2025: R$ 49.674.
+  - Receita: cota do IPI-exportação: 2021: R$ 2.339 · 2022: R$ 2.109 · 2023: R$ 3.938 · 2024: R$ 10.986 · 2025: R$ 14.578.
+  - Recebido para a educação: Fundeb: 2021: R$ 11,0 mi · 2022: R$ 15,1 mi · 2023: R$ 14,5 mi · 2024: R$ 13,8 mi · 2025: R$ 13,8 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 198 mil · 2022: R$ 209 mil · 2023: R$ 262 mil · 2024: R$ 906 mil · 2025: R$ 920 mil.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 305 mil · 2022: R$ 257 mil · 2023: R$ 337 mil · 2024: R$ 682 mil · 2025: R$ 821 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 110 mil · 2023: R$ 74.958 · 2024: R$ 44.532 · 2025: R$ 130 mil.
   - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2022: R$ 469 mil · 2023: R$ 416 mil · 2024: R$ 988 mil · 2025: R$ 840 mil.
 - **Jacuípe, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
@@ -166,6 +166,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 5,3 mi · 2022: R$ 5,8 mi · 2023: R$ 7,6 mi · 2024: R$ 9,4 mi · 2025: R$ 9,9 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,0% · 2022: 71,5% · 2023: 79,8% · 2024: 86,9% · 2025: 96,8%.
   - Parte da despesa com educação que vai para pessoal: 2021: 68,5% · 2022: 66,1% · 2023: 66,9% · 2024: 66,8% · 2025: 72,2%.
+  - Parte da despesa com educação que paga pessoas: 2021: 68,5% · 2022: 66,1% · 2023: 66,9% · 2024: 66,8% · 2025: 72,2%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 6,8% · 2023: 15,8% · 2024: 20,6% · 2025: 18,1%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 5.613 · 2022: R$ 6.991 · 2023: R$ 9.827 · 2024: R$ 12.510 · 2025: R$ 13.019.
 - **Jacuípe, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -196,7 +197,7 @@ Escolas de Jacuípe pelo Saeb de 2025, em grupos pela distância do aprendizado 
 - **Jacuípe, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola de 1º Grau Mario Acioly Wanderley (9º ano português, faltam 22,2).
 - **Jacuípe, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola de 1º Grau Mario Acioly Wanderley (9º ano matemática, faltam 47,7).
 - **Jacuípe, já no adequado** (média no adequado ou acima): 2 escolas. Grupo Municipal Doutor Julio Uchoa (5º ano português; 5º ano matemática); Grupo Municipal Dr Edson Gama Peixoto (5º ano português; 5º ano matemática).
-- **Jacuípe, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703502/plano) mostra as escolas por grupo.
+- **Jacuípe, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703502/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -312,7 +313,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Coqueiro Seco, Jacaré dos Homens, Jaramataia. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Jacuípe, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Jacuípe no Observatório EduTrilha?**
-Nas telas de Jacuípe: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703502), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703502/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703502/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703502/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703502/plano).
+Nas telas de Jacuípe: [Início](https://edutrilha.com.br/observatorio/municipio/2703502), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703502/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703502/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703502/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703502/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703502/financiamento).
 
 
 ## Jacuípe: o que não se sabe

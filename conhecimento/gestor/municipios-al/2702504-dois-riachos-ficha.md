@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Dois Riachos mais precisa avançar:** aulas com formação adequada, anos finais (100º de 102); aulas com formação adequada, anos iniciais (99º de 102); crianças de 4 e 5 anos na pré-escola (91º de 102). Lista completa em 'deficiências'.
 
 ## Dois Riachos: onde ver no Observatório EduTrilha
-- **Telas de Dois Riachos no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2702504), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702504/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702504/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702504/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702504/plano).
+- **Telas de Dois Riachos no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2702504), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702504/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2702504/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702504/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702504/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702504/financiamento).
 
 ## Dois Riachos: deficiências: onde a rede está atrás
 - **Dois Riachos, pré-escola, que é obrigatória:** 81% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -70,9 +70,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Dois Riachos, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 5% · 2021: 12% · 2023: 11% · 2025: 24%.
 - **Dois Riachos, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Dois Riachos, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 88,0% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 97,9% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 105,0% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - 9º ano: 2019: 91,0% dos alunos, 1 de 3 escolas abaixo de 80% · 2021: 93,5% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 97,6% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - ensino médio: 2019: 94,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 83,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 98,8% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 88,0% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 97,9% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 105,0% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - 9º ano: 2019: 91,0% dos alunos, 1 de 3 escolas abaixo de 80% · 2021: 93,5% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 97,6% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 94,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 83,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 98,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 101,3% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Dois Riachos: professores por vínculo e taxas de transição
 - **Dois Riachos, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -88,8 +88,8 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Dois Riachos: diretor e questionários do Saeb
 - **Dois Riachos, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 67% (6 respostas) · 2021: 0% (5 respostas) · 2023: 0% (3 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (6 respostas) · 2021: 100% (6 respostas) · 2023: 100% (4 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 67% (6 respostas) · 2021: 0% (5 respostas) · 2023: 0% (3 respostas) · 2025: 25% (4 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (6 respostas) · 2021: 100% (6 respostas) · 2023: 100% (4 respostas) · 2025: 100% (3 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (6 respostas) · 2021: 0% (6 respostas) · 2023: 0% (4 respostas).
   - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 43% (14 respostas) · 2021: 64% (11 respostas) · 2023: 71% (7 respostas).
   - Professores há menos de 3 anos na escola: 2019: 36% (14 respostas) · 2021: 18% (11 respostas).
@@ -127,18 +127,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 112 mil · 2022: R$ 309 mil · 2023: R$ 230 mil · 2024: R$ 309 mil · 2025: R$ 842 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Dois Riachos, Fundeb que entrou em 2025:** R$ 41,3 mi (R$ 22,1 mi da cota do município mais R$ 19,2 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Dois Riachos, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 21,8 mi · 2023: R$ 22,3 mi · 2024: R$ 25,4 mi · 2025: R$ 27,6 mi.
-  - Receita: cota do ICMS: 2022: R$ 7,6 mi · 2023: R$ 8,2 mi · 2024: R$ 10,5 mi · 2025: R$ 10,8 mi.
-  - Receita: ISS: 2022: R$ 1,5 mi · 2023: R$ 646 mil · 2024: R$ 1,5 mi · 2025: R$ 803 mil.
-  - Receita: IPTU: 2022: R$ 6.309 · 2023: R$ 17.987 · 2024: R$ 10.959 · 2025: R$ 14.590.
-  - Receita: cota do IPVA: 2022: R$ 453 mil · 2023: R$ 503 mil · 2024: R$ 626 mil · 2025: R$ 682 mil.
-  - Receita: ITBI: 2022: R$ 17.248 · 2023: R$ 24.877 · 2024: R$ 26.123 · 2025: R$ 36.000.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 1,0 mi · 2023: R$ 866 mil · 2024: R$ 1,2 mi · 2025: R$ 1,5 mi.
-  - Receita: ITR: 2023: R$ 1.065 · 2024: R$ 5.085 · 2025: R$ 3.577.
-  - Receita: cota do IPI-exportação: 2022: R$ 209 mil · 2023: R$ 3.578 · 2024: R$ 9.981 · 2025: R$ 12.704.
-  - Recebido para a educação: Fundeb: 2022: R$ 28,2 mi · 2023: R$ 26,6 mi · 2024: R$ 40,3 mi · 2025: R$ 41,3 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 380 mil · 2023: R$ 440 mil · 2024: R$ 1,9 mi · 2025: R$ 2,2 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 386 mil · 2023: R$ 963 mil · 2024: R$ 919 mil · 2025: R$ 1,1 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 17,3 mi · 2022: R$ 21,8 mi · 2023: R$ 22,3 mi · 2024: R$ 25,4 mi · 2025: R$ 27,6 mi.
+  - Receita: cota do ICMS: 2021: R$ 7,4 mi · 2022: R$ 7,6 mi · 2023: R$ 8,2 mi · 2024: R$ 10,5 mi · 2025: R$ 10,8 mi.
+  - Receita: ISS: 2021: R$ 830 mil · 2022: R$ 1,5 mi · 2023: R$ 646 mil · 2024: R$ 1,5 mi · 2025: R$ 803 mil.
+  - Receita: IPTU: 2021: R$ 4.436 · 2022: R$ 6.309 · 2023: R$ 17.987 · 2024: R$ 10.959 · 2025: R$ 14.590.
+  - Receita: cota do IPVA: 2021: R$ 438 mil · 2022: R$ 453 mil · 2023: R$ 503 mil · 2024: R$ 626 mil · 2025: R$ 682 mil.
+  - Receita: ITBI: 2021: R$ 7.703 · 2022: R$ 17.248 · 2023: R$ 24.877 · 2024: R$ 26.123 · 2025: R$ 36.000.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 753 mil · 2022: R$ 1,0 mi · 2023: R$ 866 mil · 2024: R$ 1,2 mi · 2025: R$ 1,5 mi.
+  - Receita: ITR: 2021: R$ 1.291 · 2023: R$ 1.065 · 2024: R$ 5.085 · 2025: R$ 3.577.
+  - Receita: cota do IPI-exportação: 2021: R$ 3.417 · 2022: R$ 209 mil · 2023: R$ 3.578 · 2024: R$ 9.981 · 2025: R$ 12.704.
+  - Recebido para a educação: Fundeb: 2021: R$ 17,7 mi · 2022: R$ 28,2 mi · 2023: R$ 26,6 mi · 2024: R$ 40,3 mi · 2025: R$ 41,3 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 395 mil · 2022: R$ 380 mil · 2023: R$ 440 mil · 2024: R$ 1,9 mi · 2025: R$ 2,2 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 402 mil · 2022: R$ 386 mil · 2023: R$ 963 mil · 2024: R$ 919 mil · 2025: R$ 1,1 mi.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2023: R$ 553 mil.
   - Recebido para a educação: verba do Estado: 2023: R$ 346 mil · 2024: R$ 296 mil · 2025: R$ 299 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 387 mil · 2023: R$ 126 mil · 2024: R$ 399 mil · 2025: R$ 577 mil.
@@ -171,6 +171,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 5,8 mi · 2022: R$ 9,3 mi · 2023: R$ 8,5 mi · 2024: R$ 10,0 mi · 2025: R$ 10,6 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 76,0% · 2022: 74,6% · 2023: 88,8% · 2024: 77,8% · 2025: 77,3%.
   - Parte da despesa com educação que vai para pessoal: 2021: 69,4% · 2022: 76,1% · 2023: 74,6% · 2024: 71,9% · 2025: 71,5%.
+  - Parte da despesa com educação que paga pessoas: 2021: 69,4% · 2022: 76,1% · 2023: 74,6% · 2024: 71,9% · 2025: 71,5%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,1% · 2023: 11,5% · 2024: 7,9% · 2025: 7,2%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 4.512 · 2022: R$ 6.740 · 2023: R$ 7.441 · 2025: R$ 13.973.
 - **Dois Riachos, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -200,7 +201,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Dois Riachos, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Dois Riachos: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702504/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702504/plano) (botão de informação de cada alavanca).
 
 1. **Dois Riachos, VAAR: mais alunos no aprendizado adequado:** R$ 2.791 por ano para cada aluno que chega ao adequado; 7 alunos a alcançar; todos: R$ 19 mil a R$ 20 mil por ano.
 2. **Dois Riachos, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 1.805 por ano para cada aluno vulnerável que chega ao adequado; 7 alunos a alcançar; todos: R$ 12 mil a R$ 13 mil por ano.
@@ -211,11 +212,11 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 - **Dois Riachos, escolas com Ideb 5,5 ou mais nos anos finais (2025):** 0 de 1 (0%). Subiram desde 2023: 1 de 1.
 
 Escolas de Dois Riachos pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
-- **Dois Riachos, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Capitao Domingos Vieira Melo (5º ano matemática, faltam 5,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702504/plano) mostra as escolas por grupo.
+- **Dois Riachos, por pouco do adequado** (até 5 pontos abaixo do corte de adequado do Saeb: são as que mais rápido mudam o indicador): 1 escola. Escola Municipal Capitao Domingos Vieira Melo (5º ano matemática, faltam 5,0). **Próximo passo:** começar por estas escolas, que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702504/plano) mostra as escolas por grupo.
 - **Dois Riachos, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal Sao Sebastiao (9º ano português, faltam 11,3).
 - **Dois Riachos, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal Sao Sebastiao (9º ano matemática, faltam 39,4).
 - **Dois Riachos, já no adequado** (média no adequado ou acima): 2 escolas. Escola Municipal Capitao Domingos Vieira Melo (5º ano português); Escola Municipal Miguel Vieira de Novais (5º ano português; 5º ano matemática).
-- **Dois Riachos, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702504/plano) mostra as escolas por grupo.
+- **Dois Riachos, próximo passo com essas escolas:** começar pelas 'por pouco do adequado', que mudam o indicador mais rápido, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702504/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -320,7 +321,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Flexeiras, Branquinha, Novo Lino. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Dois Riachos, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Dois Riachos no Observatório EduTrilha?**
-Nas telas de Dois Riachos: [Resultados](https://edutrilha.com.br/observatorio/municipio/2702504), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702504/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702504/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702504/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2702504/plano).
+Nas telas de Dois Riachos: [Início](https://edutrilha.com.br/observatorio/municipio/2702504), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2702504/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2702504/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2702504/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2702504/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2702504/financiamento).
 
 
 ## Dois Riachos: o que não se sabe

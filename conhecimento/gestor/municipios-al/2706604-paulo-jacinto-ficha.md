@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Paulo Jacinto mais precisa avançar:** crianças de 4 e 5 anos na pré-escola (98º de 102); aulas com formação adequada, anos iniciais (97º de 102); aulas com formação adequada, anos finais (94º de 102). Lista completa em 'deficiências'.
 
 ## Paulo Jacinto: onde ver no Observatório EduTrilha
-- **Telas de Paulo Jacinto no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706604), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706604/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706604/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706604/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706604/plano).
+- **Telas de Paulo Jacinto no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2706604), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706604/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2706604/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706604/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706604/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706604/financiamento).
 
 ## Paulo Jacinto: deficiências: onde a rede está atrás
 - **Paulo Jacinto, pré-escola, que é obrigatória:** 74% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
@@ -72,9 +72,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Paulo Jacinto, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 14% · 2021: 8% · 2023: 16% · 2025: 13%.
 - **Paulo Jacinto, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Paulo Jacinto, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 92,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 101,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 98,9% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - 9º ano: 2019: 90,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 91,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 90,1% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 96,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 87,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 92,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 101,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 98,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 101,4% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 9º ano: 2019: 90,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 91,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 90,1% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 101,3% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 96,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 87,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 101,4% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Paulo Jacinto: professores por vínculo e taxas de transição
 - **Paulo Jacinto, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -128,18 +128,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 91.300 · 2022: R$ 120 mil · 2023: R$ 111 mil · 2024: R$ 84.339 · 2025: R$ 169 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Paulo Jacinto, Fundeb que entrou em 2025:** R$ 11,8 mi (R$ 7,4 mi da cota do município mais R$ 4,4 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Paulo Jacinto, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,3 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 4,0 mi · 2023: R$ 5,3 mi · 2024: R$ 6,2 mi · 2025: R$ 6,5 mi.
-  - Receita: ISS: 2022: R$ 318 mil · 2023: R$ 576 mil · 2024: R$ 356 mil · 2025: R$ 406 mil.
-  - Receita: IPTU: 2022: R$ 16.162 · 2023: R$ 23.723 · 2024: R$ 11.018 · 2025: R$ 23.459.
-  - Receita: cota do IPVA: 2022: R$ 228 mil · 2023: R$ 254 mil · 2024: R$ 261 mil · 2025: R$ 304 mil.
-  - Receita: ITBI: 2022: R$ 111 mil · 2023: R$ 27.718 · 2024: R$ 69.843 · 2025: R$ 33.356.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 192 mil · 2023: R$ 487 mil · 2024: R$ 555 mil · 2025: R$ 621 mil.
-  - Receita: ITR: 2022: R$ 11.939 · 2023: R$ 6.933 · 2024: R$ 8.827 · 2025: R$ 7.889.
-  - Receita: cota do IPI-exportação: 2022: R$ 1.459 · 2023: R$ 2.428 · 2024: R$ 6.164 · 2025: R$ 7.673.
-  - Recebido para a educação: Fundeb: 2022: R$ 12,7 mi · 2023: R$ 12,3 mi · 2024: R$ 13,7 mi · 2025: R$ 17,1 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 134 mil · 2023: R$ 148 mil · 2024: R$ 576 mil · 2025: R$ 711 mil.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 439 mil · 2023: R$ 462 mil · 2024: R$ 992 mil · 2025: R$ 216 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 13,0 mi · 2022: R$ 16,3 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 3,4 mi · 2022: R$ 4,0 mi · 2023: R$ 5,3 mi · 2024: R$ 6,2 mi · 2025: R$ 6,5 mi.
+  - Receita: ISS: 2021: R$ 240 mil · 2022: R$ 318 mil · 2023: R$ 576 mil · 2024: R$ 356 mil · 2025: R$ 406 mil.
+  - Receita: IPTU: 2021: R$ 7.801 · 2022: R$ 16.162 · 2023: R$ 23.723 · 2024: R$ 11.018 · 2025: R$ 23.459.
+  - Receita: cota do IPVA: 2021: R$ 154 mil · 2022: R$ 228 mil · 2023: R$ 254 mil · 2024: R$ 261 mil · 2025: R$ 304 mil.
+  - Receita: ITBI: 2021: R$ 32.306 · 2022: R$ 111 mil · 2023: R$ 27.718 · 2024: R$ 69.843 · 2025: R$ 33.356.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 329 mil · 2022: R$ 192 mil · 2023: R$ 487 mil · 2024: R$ 555 mil · 2025: R$ 621 mil.
+  - Receita: ITR: 2021: R$ 7.725 · 2022: R$ 11.939 · 2023: R$ 6.933 · 2024: R$ 8.827 · 2025: R$ 7.889.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.555 · 2022: R$ 1.459 · 2023: R$ 2.428 · 2024: R$ 6.164 · 2025: R$ 7.673.
+  - Recebido para a educação: Fundeb: 2021: R$ 7,1 mi · 2022: R$ 12,7 mi · 2023: R$ 12,3 mi · 2024: R$ 13,7 mi · 2025: R$ 17,1 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 119 mil · 2022: R$ 134 mil · 2023: R$ 148 mil · 2024: R$ 576 mil · 2025: R$ 711 mil.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 169 mil · 2022: R$ 439 mil · 2023: R$ 462 mil · 2024: R$ 992 mil · 2025: R$ 216 mil.
   - Recebido para a educação: verba do Estado: 2023: R$ 359 mil · 2024: R$ 413 mil · 2025: R$ 439 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 31.230 · 2023: R$ 26.151 · 2024: R$ 34.984 · 2025: R$ 44.354.
   - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2022: −R$ 414 mil · 2023: R$ 50.307 · 2024: R$ 893 mil · 2025: −R$ 1,3 mi.
@@ -170,6 +170,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,7 mi · 2022: R$ 5,6 mi · 2023: R$ 7,3 mi · 2024: R$ 8,1 mi · 2025: R$ 7,6 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 82,8% · 2022: 79,7% · 2023: 77,5% · 2024: 77,4% · 2025: 77,4%.
   - Parte da despesa com educação que vai para pessoal: 2021: 77,9% · 2022: 66,6% · 2023: 67,7% · 2024: 68,4% · 2025: 61,8%.
+  - Parte da despesa com educação que paga pessoas: 2021: 77,9% · 2022: 66,6% · 2023: 67,7% · 2024: 68,4% · 2025: 61,8%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,7% · 2023: 31,0% · 2024: 32,7% · 2025: 15,0%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.506 · 2022: R$ 9.011 · 2023: R$ 10.300 · 2024: R$ 11.854 · 2025: R$ 11.048.
 - **Paulo Jacinto, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -204,7 +205,7 @@ Escolas de Paulo Jacinto pelo Saeb de 2025, em grupos pela distância do aprendi
 - **Paulo Jacinto, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola de 1º e 2º G Mul Souza Barbosa (9º ano português, faltam 22,4).
 - **Paulo Jacinto, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola de 1º e 2º G Mul Souza Barbosa (9º ano matemática, faltam 46,1).
 - **Paulo Jacinto, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal 2 de Dezembro (5º ano português; 5º ano matemática).
-- **Paulo Jacinto, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706604/plano) mostra as escolas por grupo.
+- **Paulo Jacinto, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706604/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -319,7 +320,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são São Brás, Campestre, Roteiro. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Paulo Jacinto, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Paulo Jacinto no Observatório EduTrilha?**
-Nas telas de Paulo Jacinto: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706604), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706604/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706604/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706604/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706604/plano).
+Nas telas de Paulo Jacinto: [Início](https://edutrilha.com.br/observatorio/municipio/2706604), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706604/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2706604/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706604/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706604/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706604/financiamento).
 
 
 ## Paulo Jacinto: o que não se sabe

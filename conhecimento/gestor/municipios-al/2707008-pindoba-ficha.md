@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Pindoba mais precisa avançar:** VAAR por aluno, 2025 e 2026 (83º de 102); VAAR que deixou de entrar por aluno, 2025 e 2026 (82º de 102); aulas com formação adequada, anos finais (81º de 102). Lista completa em 'deficiências'.
 
 ## Pindoba: onde ver no Observatório EduTrilha
-- **Telas de Pindoba no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2707008), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707008/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707008/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707008/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707008/plano).
+- **Telas de Pindoba no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2707008), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707008/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707008/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707008/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707008/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707008/financiamento).
 
 ## Pindoba: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Pindoba, VAAR que deixou de entrar em 2025 e 2026:** R$ 337 mil a R$ 437 mil (R$ 1.093 por aluno; a 21ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 200 mil e R$ 260 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 100 mil e R$ 130 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 100 mil e R$ 130 mil. Em 2026, deixaram de entrar entre R$ 140 mil e R$ 170 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707008/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Pindoba, VAAR que deixou de entrar em 2025 e 2026:** R$ 337 mil a R$ 437 mil (R$ 1.093 por aluno; a 21ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2025, deixaram de entrar entre R$ 200 mil e R$ 260 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado, entre R$ 100 mil e R$ 130 mil; a parte de aprendizagem, porque a rede não melhorou esse resultado, entre R$ 100 mil e R$ 130 mil. Em 2026, deixaram de entrar entre R$ 140 mil e R$ 170 mil do VAAR: a parte de aprendizagem, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência) e Avaliação e Tutor (achar e treinar as habilidades que faltam, a começar pelos alunos mais atrás). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707008/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Pindoba, partes do VAAR não recebidas em 2026:** aprendizagem. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Pindoba, pré-escola, que é obrigatória:** 87% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Pindoba, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -73,9 +73,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Pindoba, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 16% · 2021: 21% · 2023: 25% · 2025: 22%.
 - **Pindoba, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Pindoba, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 82,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - 9º ano: 2019: 97,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 91,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 95,0% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 95,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 79,5% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 82,2% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 94,4% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 9º ano: 2019: 97,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 91,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 95,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - ensino médio: 2019: 95,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 79,5% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Pindoba: professores por vínculo e taxas de transição
 - **Pindoba, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -128,18 +128,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 660. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Pindoba, Fundeb que entrou em 2025:** R$ 4,4 mi (R$ 3,4 mi da cota do município mais R$ 1,0 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Pindoba, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 16,2 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 3,5 mi · 2023: R$ 5,2 mi · 2024: R$ 5,1 mi · 2025: R$ 6,7 mi.
-  - Receita: ISS: 2022: R$ 483 mil · 2023: R$ 638 mil · 2024: R$ 372 mil · 2025: R$ 175 mil.
-  - Receita: IPTU: 2022: R$ 12.007 · 2023: R$ 7.322 · 2024: R$ 6.713 · 2025: R$ 6.674.
-  - Receita: cota do IPVA: 2022: R$ 78.891 · 2023: R$ 86.982 · 2024: R$ 69.416 · 2025: R$ 107 mil.
-  - Receita: ITBI: 2022: R$ 60.247 · 2023: R$ 6.710 · 2024: R$ 30.195 · 2025: R$ 28.017.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 212 mil · 2023: R$ 192 mil · 2024: R$ 265 mil · 2025: R$ 326 mil.
-  - Receita: ITR: 2022: R$ 6.632 · 2023: R$ 10.091 · 2024: R$ 6.368 · 2025: R$ 9.936.
-  - Receita: cota do IPI-exportação: 2022: R$ 10.509 · 2023: R$ 2.410 · 2024: R$ 5.066 · 2025: R$ 7.919.
-  - Recebido para a educação: Fundeb: 2022: R$ 7,1 mi · 2023: R$ 7,8 mi · 2024: R$ 4,8 mi · 2025: R$ 4,4 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 50.511 · 2023: R$ 60.343 · 2024: R$ 262 mil · 2025: R$ 282 mil.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 98.729 · 2023: R$ 241 mil · 2024: R$ 245 mil · 2025: R$ 133 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 13,0 mi · 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 16,2 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 2,8 mi · 2022: R$ 3,5 mi · 2023: R$ 5,2 mi · 2024: R$ 5,1 mi · 2025: R$ 6,7 mi.
+  - Receita: ISS: 2021: R$ 88.581 · 2022: R$ 483 mil · 2023: R$ 638 mil · 2024: R$ 372 mil · 2025: R$ 175 mil.
+  - Receita: IPTU: 2021: R$ 11.250 · 2022: R$ 12.007 · 2023: R$ 7.322 · 2024: R$ 6.713 · 2025: R$ 6.674.
+  - Receita: cota do IPVA: 2021: R$ 62.370 · 2022: R$ 78.891 · 2023: R$ 86.982 · 2024: R$ 69.416 · 2025: R$ 107 mil.
+  - Receita: ITBI: 2021: R$ 35.274 · 2022: R$ 60.247 · 2023: R$ 6.710 · 2024: R$ 30.195 · 2025: R$ 28.017.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 149 mil · 2022: R$ 212 mil · 2023: R$ 192 mil · 2024: R$ 265 mil · 2025: R$ 326 mil.
+  - Receita: ITR: 2021: R$ 6.114 · 2022: R$ 6.632 · 2023: R$ 10.091 · 2024: R$ 6.368 · 2025: R$ 9.936.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.310 · 2022: R$ 10.509 · 2023: R$ 2.410 · 2024: R$ 5.066 · 2025: R$ 7.919.
+  - Recebido para a educação: Fundeb: 2021: R$ 2,6 mi · 2022: R$ 7,1 mi · 2023: R$ 7,8 mi · 2024: R$ 4,8 mi · 2025: R$ 4,4 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 44.815 · 2022: R$ 50.511 · 2023: R$ 60.343 · 2024: R$ 262 mil · 2025: R$ 282 mil.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 90.567 · 2022: R$ 98.729 · 2023: R$ 241 mil · 2024: R$ 245 mil · 2025: R$ 133 mil.
   - Recebido para a educação: verba do Estado: 2022: R$ 47.654 · 2023: R$ 57.115 · 2024: R$ 67.742 · 2025: R$ 50.707.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 34.459 · 2023: R$ 250 mil · 2024: R$ 208 mil · 2025: R$ 309 mil.
   - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2022: −R$ 251 mil · 2023: −R$ 944 mil · 2024: R$ 296 mil · 2025: −R$ 950 mil.
@@ -173,6 +173,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 4,3 mi · 2022: R$ 6,0 mi · 2023: R$ 6,7 mi · 2024: R$ 6,8 mi · 2025: R$ 7,6 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,0% · 2022: 71,3% · 2023: 70,9% · 2024: 75,2% · 2025: 73,8%.
   - Parte da despesa com educação que vai para pessoal: 2021: 67,2% · 2022: 47,5% · 2023: 41,2% · 2024: 61,5% · 2025: 42,6%.
+  - Parte da despesa com educação que paga pessoas: 2021: 67,2% · 2022: 61,1% · 2023: 62,3% · 2024: 69,6% · 2025: 42,6%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 3,0% · 2023: 28,1% · 2024: 28,9% · 2025: 30,9%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 7.859 · 2022: R$ 11.836 · 2023: R$ 13.242 · 2024: R$ 14.087 · 2025: R$ 16.717.
 - **Pindoba, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -202,7 +203,7 @@ Escolas de Pindoba pelo Saeb de 2025, em grupos pela distância do aprendizado a
 - **Pindoba, no caminho** (entre 5 e 25 pontos abaixo do adequado): 1 escola. Escola Municipal de Ensino Fundamental Santa Clara (9º ano português, faltam 23,7).
 - **Pindoba, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 1 escola. Escola Municipal de Ensino Fundamental Santa Clara (9º ano matemática, faltam 46,5).
 - **Pindoba, já no adequado** (média no adequado ou acima): 1 escola. Escola Municipal de Ensino Fundamental Santa Clara (5º ano português; 5º ano matemática).
-- **Pindoba, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707008/plano) mostra as escolas por grupo.
+- **Pindoba, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707008/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -318,7 +319,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Mar Vermelho, Feliz Deserto, Jundiá. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Pindoba, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Pindoba no Observatório EduTrilha?**
-Nas telas de Pindoba: [Resultados](https://edutrilha.com.br/observatorio/municipio/2707008), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707008/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707008/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707008/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2707008/plano).
+Nas telas de Pindoba: [Início](https://edutrilha.com.br/observatorio/municipio/2707008), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2707008/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2707008/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2707008/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2707008/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2707008/financiamento).
 
 
 ## Pindoba: o que não se sabe

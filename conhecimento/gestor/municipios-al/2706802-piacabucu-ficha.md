@@ -8,7 +8,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Piaçabuçu mais precisa avançar:** tempo integral nos anos iniciais (101º de 102); aprendizado adequado no 9º ano (92º de 102); Ideb anos finais (82º de 101). Lista completa em 'deficiências'.
 
 ## Piaçabuçu: onde ver no Observatório EduTrilha
-- **Telas de Piaçabuçu no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2706802), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706802/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706802/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706802/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706802/plano).
+- **Telas de Piaçabuçu no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2706802), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706802/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2706802/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706802/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706802/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706802/financiamento).
 
 ## Piaçabuçu: deficiências: onde a rede está atrás
 - **Piaçabuçu, aplicado em educação, % dos impostos fora da lei (2025):** 5,6%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição.
@@ -73,9 +73,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Piaçabuçu, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 7% · 2021: 6% · 2023: 12% · 2025: 9%.
 - **Piaçabuçu, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Piaçabuçu, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 90,7% dos alunos, 0 de 9 escolas abaixo de 80% · 2021: 98,2% dos alunos, 0 de 9 escolas abaixo de 80% · 2023: 95,4% dos alunos, 0 de 7 escolas abaixo de 80%.
-  - 9º ano: 2019: 90,5% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 93,1% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 92,4% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - ensino médio: 2019: 93,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 69,1% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 82,8% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 90,7% dos alunos, 0 de 9 escolas abaixo de 80% · 2021: 98,2% dos alunos, 0 de 9 escolas abaixo de 80% · 2023: 95,4% dos alunos, 0 de 7 escolas abaixo de 80% · 2025: 100,4% dos alunos, 0 de 8 escolas abaixo de 80%.
+  - 9º ano: 2019: 90,5% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 93,1% dos alunos, 0 de 3 escolas abaixo de 80% · 2023: 92,4% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 101,5% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - ensino médio: 2019: 93,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 69,1% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 82,8% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 96,8% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Piaçabuçu: professores por vínculo e taxas de transição
 - **Piaçabuçu, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -91,11 +91,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Piaçabuçu: diretor e questionários do Saeb
 - **Piaçabuçu, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 20% (10 respostas) · 2021: 17% (12 respostas) · 2023: 29% (7 respostas).
-  - Escolas com Conselho Escolar: 2019: 33% (12 respostas) · 2021: 100% (11 respostas) · 2023: 100% (7 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 20% (10 respostas) · 2021: 17% (12 respostas) · 2023: 29% (7 respostas) · 2025: 43% (7 respostas).
+  - Escolas com Conselho Escolar: 2019: 33% (12 respostas) · 2021: 100% (11 respostas) · 2023: 100% (7 respostas) · 2025: 100% (7 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 15% (13 respostas) · 2021: 9% (11 respostas) · 2023: 0% (7 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 56% (23 respostas) · 2021: 57% (21 respostas) · 2023: 71% (14 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 22% (23 respostas) · 2021: 24% (21 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 56% (23 respostas) · 2021: 57% (21 respostas) · 2023: 71% (14 respostas) · 2025: 80% (10 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 22% (23 respostas) · 2021: 24% (21 respostas) · 2025: 40% (10 respostas).
 
 ## Piaçabuçu: dinheiro da educação: quanto entra e onde vai
 - **Piaçabuçu, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -130,18 +130,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 1.960. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Piaçabuçu, Fundeb que entrou em 2025:** R$ 42,3 mi (R$ 23,5 mi da cota do município mais R$ 18,8 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Piaçabuçu, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 32,8 mi · 2023: R$ 33,8 mi · 2024: R$ 38,5 mi · 2025: R$ 42,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 8,6 mi · 2023: R$ 9,6 mi · 2024: R$ 10,8 mi · 2025: R$ 11,1 mi.
-  - Receita: ISS: 2022: R$ 862 mil · 2023: R$ 915 mil · 2024: R$ 731 mil · 2025: R$ 804 mil.
-  - Receita: IPTU: 2022: R$ 1,0 mi · 2023: R$ 117 mil · 2024: R$ 128 mil · 2025: R$ 158 mil.
-  - Receita: cota do IPVA: 2022: R$ 715 mil · 2023: R$ 665 mil · 2024: R$ 694 mil · 2025: R$ 826 mil.
-  - Receita: ITBI: 2022: R$ 47.227 · 2023: R$ 14.634 · 2024: R$ 39.243 · 2025: R$ 46.580.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 249 mil · 2023: R$ 2,3 mi · 2024: R$ 1,6 mi · 2025: R$ 343 mil.
-  - Receita: ITR: 2022: R$ 24.247 · 2023: R$ 5.933 · 2024: R$ 7.052 · 2025: R$ 5.724.
-  - Receita: cota do IPI-exportação: 2022: R$ 3.119 · 2023: R$ 4.446 · 2024: R$ 10.718 · 2025: R$ 13.063.
-  - Recebido para a educação: Fundeb: 2022: R$ 29,6 mi · 2023: R$ 31,6 mi · 2024: R$ 41,6 mi · 2025: R$ 52,2 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 310 mil · 2023: R$ 345 mil · 2024: R$ 1,9 mi · 2025: R$ 1,9 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 245 mil · 2023: R$ 1,2 mi · 2024: R$ 968 mil · 2025: R$ 584 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 26,0 mi · 2022: R$ 32,8 mi · 2023: R$ 33,8 mi · 2024: R$ 38,5 mi · 2025: R$ 42,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 7,4 mi · 2022: R$ 8,6 mi · 2023: R$ 9,6 mi · 2024: R$ 10,8 mi · 2025: R$ 11,1 mi.
+  - Receita: ISS: 2021: R$ 364 mil · 2022: R$ 862 mil · 2023: R$ 915 mil · 2024: R$ 731 mil · 2025: R$ 804 mil.
+  - Receita: IPTU: 2021: R$ 87.228 · 2022: R$ 1,0 mi · 2023: R$ 117 mil · 2024: R$ 128 mil · 2025: R$ 158 mil.
+  - Receita: cota do IPVA: 2021: R$ 462 mil · 2022: R$ 715 mil · 2023: R$ 665 mil · 2024: R$ 694 mil · 2025: R$ 826 mil.
+  - Receita: ITBI: 2021: R$ 40.904 · 2022: R$ 47.227 · 2023: R$ 14.634 · 2024: R$ 39.243 · 2025: R$ 46.580.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 226 mil · 2022: R$ 249 mil · 2023: R$ 2,3 mi · 2024: R$ 1,6 mi · 2025: R$ 343 mil.
+  - Receita: ITR: 2021: R$ 6.078 · 2022: R$ 24.247 · 2023: R$ 5.933 · 2024: R$ 7.052 · 2025: R$ 5.724.
+  - Receita: cota do IPI-exportação: 2021: R$ 3.416 · 2022: R$ 3.119 · 2023: R$ 4.446 · 2024: R$ 10.718 · 2025: R$ 13.063.
+  - Recebido para a educação: Fundeb: 2021: R$ 16,5 mi · 2022: R$ 29,6 mi · 2023: R$ 31,6 mi · 2024: R$ 41,6 mi · 2025: R$ 52,2 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 266 mil · 2022: R$ 310 mil · 2023: R$ 345 mil · 2024: R$ 1,9 mi · 2025: R$ 1,9 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 195 mil · 2022: R$ 245 mil · 2023: R$ 1,2 mi · 2024: R$ 968 mil · 2025: R$ 584 mil.
   - Recebido para a educação: convênios com a União: 2023: R$ 740 mil · 2024: R$ 927 mil · 2025: R$ 647 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 46.424 · 2023: R$ 116 mil · 2024: R$ 65.886 · 2025: R$ 246 mil.
   - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2022: R$ 22,3 mi · 2023: R$ -59.333 · 2024: R$ 8,8 mi · 2025: R$ 3,3 mi.
@@ -170,6 +170,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 8,7 mi · 2022: R$ 14,8 mi · 2023: R$ 12,2 mi · 2024: R$ 13,2 mi · 2025: R$ 3,1 mi; a conferir: 2025, menos que um terço do ano anterior.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,4% · 2022: 70,9% · 2023: 81,8% · 2024: 70,2% · 2025: 48,5%.
   - Parte da despesa com educação que vai para pessoal: 2021: 51,7% · 2022: 54,9% · 2023: 66,4% · 2024: 69,0% · 2025: 57,3%.
+  - Parte da despesa com educação que paga pessoas: 2021: 51,7% · 2022: 54,9% · 2023: 66,4% · 2024: 69,0% · 2025: 57,3%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 8,8% · 2023: 10,7% · 2024: 9,1% · 2025: 16,6%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 7.397 · 2022: R$ 8.390 · 2023: R$ 7.606 · 2024: R$ 8.646 · 2025: R$ 10.609.
 - **Piaçabuçu, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -199,7 +200,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Piaçabuçu, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Piaçabuçu: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706802/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706802/plano) (botão de informação de cada alavanca).
 
 1. **Piaçabuçu, VAAR: mais alunos no aprendizado adequado:** R$ 705 por ano para cada aluno que chega ao adequado; 22 alunos a alcançar; todos: R$ 15 mil a R$ 16 mil por ano.
 2. **Piaçabuçu, VAAR: informar a situação final de cada aluno no Censo:** R$ 545 por ano para cada aluno com a situação final informada; 38 alunos a alcançar; todos: R$ 20 mil a R$ 21 mil por ano.
@@ -214,7 +215,7 @@ Escolas de Piaçabuçu pelo Saeb de 2025, em grupos pela distância do aprendiza
 - **Piaçabuçu, no caminho** (entre 5 e 25 pontos abaixo do adequado): 4 escolas. Escola Municipal Deputado Joao Beltrao Siqueira (5º ano matemática, faltam 10,6; 9º ano português, faltam 17,1); Grupo Escolar Municipal Dr Moacir Lopes Andrade (5º ano matemática, faltam 12,4); Escola Municipal Profª Enecila Acioli Gama (5º ano matemática, faltam 14,6); Escola Municipal Professor Uilson Ferreira Costa (5º ano matemática, faltam 16,7).
 - **Piaçabuçu, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 2 escolas. Escola Municipal Padre Luis Barbosa Leite (9º ano português, faltam 38,4; 9º ano matemática, faltam 56,1); Grupo Escolar Municipal Jose Goncalves (9º ano português, faltam 38,4).
 - **Piaçabuçu, já no adequado** (média no adequado ou acima): 8 escolas. Escola Municipal Deputado Joao Beltrao Siqueira (5º ano português); Escola Municipal Deraldo Campos (5º ano português; 5º ano matemática); Escola Municipal Professor Uilson Ferreira Costa (5º ano português); Escola Municipal Profª Enecila Acioli Gama (5º ano português); Escola Municipal Santa Cruz (5º ano português; 5º ano matemática); Grupo Escolar Municipal Dr Genildo Capitulino Lessa Santos (5º ano português; 5º ano matemática); Grupo Escolar Municipal Dr Moacir Lopes Andrade (5º ano português); Grupo Escolar Municipal Serapiao Walter dos Santos (5º ano português; 5º ano matemática).
-- **Piaçabuçu, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706802/plano) mostra as escolas por grupo.
+- **Piaçabuçu, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706802/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -319,7 +320,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Colônia Leopoldina, Cajueiro, Canapi. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Piaçabuçu, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Piaçabuçu no Observatório EduTrilha?**
-Nas telas de Piaçabuçu: [Resultados](https://edutrilha.com.br/observatorio/municipio/2706802), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706802/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706802/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706802/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2706802/plano).
+Nas telas de Piaçabuçu: [Início](https://edutrilha.com.br/observatorio/municipio/2706802), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2706802/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2706802/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2706802/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2706802/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2706802/financiamento).
 
 
 ## Piaçabuçu: o que não se sabe

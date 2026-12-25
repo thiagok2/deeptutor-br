@@ -7,11 +7,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Japaratinga mais precisa avançar:** aprendizado adequado no 5º ano (102º de 102); aprendizado adequado no 9º ano (102º de 102); alunos alfabetizados no 2º ano (102º de 102). Lista completa em 'deficiências'.
 
 ## Japaratinga: onde ver no Observatório EduTrilha
-- **Telas de Japaratinga no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703601), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703601/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703601/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703601/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703601/plano).
+- **Telas de Japaratinga no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2703601), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703601/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703601/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703601/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703601/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703601/financiamento).
 
 ## Japaratinga: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Japaratinga, VAAR que deixou de entrar em 2025 e 2026:** R$ 662 mil a R$ 809 mil (R$ 427 por aluno; a 38ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 660 mil e R$ 810 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703601/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Japaratinga, VAAR que deixou de entrar em 2025 e 2026:** R$ 662 mil a R$ 809 mil (R$ 427 por aluno; a 38ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 660 mil e R$ 810 mil do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703601/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Japaratinga, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Japaratinga, pré-escola, que é obrigatória:** 93% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Japaratinga, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -80,9 +80,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Japaratinga, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 3% · 2021: 3% · 2023: 4% · 2025: 3%.
 - **Japaratinga, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Japaratinga, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 94,2% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 92,2% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 101,5% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - 9º ano: 2019: 86,4% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 77,6% dos alunos, 1 de 3 escolas abaixo de 80% · 2023: 103,0% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - ensino médio: 2019: 96,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 88,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 94,2% dos alunos, 0 de 4 escolas abaixo de 80% · 2021: 92,2% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 101,5% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 102,9% dos alunos, 0 de 4 escolas abaixo de 80%.
+  - 9º ano: 2019: 86,4% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 77,6% dos alunos, 1 de 3 escolas abaixo de 80% · 2023: 103,0% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 98,4% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - ensino médio: 2019: 96,3% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 88,7% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 107,9% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Japaratinga: professores por vínculo e taxas de transição
 - **Japaratinga, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -98,11 +98,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Japaratinga: diretor e questionários do Saeb
 - **Japaratinga, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (8 respostas) · 2021: 100% (5 respostas) · 2023: 17% (6 respostas).
-  - Escolas com Conselho Escolar: 2019: 88% (8 respostas) · 2021: 100% (7 respostas) · 2023: 100% (6 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 0% (8 respostas) · 2021: 100% (5 respostas) · 2023: 17% (6 respostas) · 2025: 0% (8 respostas).
+  - Escolas com Conselho Escolar: 2019: 88% (8 respostas) · 2021: 100% (7 respostas) · 2023: 100% (6 respostas) · 2025: 88% (8 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (8 respostas) · 2021: 0% (5 respostas) · 2023: 0% (6 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 58% (12 respostas) · 2021: 64% (14 respostas) · 2023: 78% (9 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 67% (12 respostas) · 2021: 20% (15 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 58% (12 respostas) · 2021: 64% (14 respostas) · 2023: 78% (9 respostas) · 2025: 67% (6 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 67% (12 respostas) · 2021: 20% (15 respostas) · 2025: 67% (6 respostas).
 
 ## Japaratinga: dinheiro da educação: quanto entra e onde vai
 - **Japaratinga, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -142,18 +142,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 2.100 · 2023: R$ 2.820 · 2024: R$ 4.560 · 2025: R$ 3.300. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Japaratinga, Fundeb que entrou em 2025:** R$ 24,3 mi (R$ 14,4 mi da cota do município mais R$ 10,0 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Japaratinga, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
-  - Receita: cota do ICMS: 2022: R$ 3,8 mi · 2023: R$ 4,2 mi · 2024: R$ 6,1 mi · 2025: R$ 6,0 mi.
-  - Receita: ISS: 2022: R$ 4,1 mi · 2023: R$ 6,7 mi · 2024: R$ 11,0 mi · 2025: R$ 12,4 mi.
-  - Receita: IPTU: 2022: R$ 465 mil · 2023: R$ 851 mil · 2024: R$ 1,5 mi · 2025: R$ 2,1 mi.
-  - Receita: cota do IPVA: 2022: R$ 471 mil · 2023: R$ 430 mil · 2024: R$ 540 mil · 2025: R$ 669 mil.
-  - Receita: ITBI: 2022: R$ 877 mil · 2023: R$ 922 mil · 2024: R$ 1,1 mi · 2025: R$ 911 mil.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 570 mil · 2023: R$ 1,5 mi · 2024: R$ 740 mil · 2025: R$ 789 mil.
-  - Receita: ITR: 2022: R$ 23.273 · 2023: R$ 28.506 · 2024: R$ 22.041 · 2025: R$ 10.444.
-  - Receita: cota do IPI-exportação: 2022: R$ 124 mil · 2023: R$ 1.882 · 2024: R$ 6.061 · 2025: R$ 13.048.
-  - Recebido para a educação: Fundeb: 2023: R$ 17,8 mi · 2024: R$ 23,9 mi · 2025: R$ 29,6 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 204 mil · 2023: R$ 232 mil · 2024: R$ 968 mil · 2025: R$ 1,2 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 435 mil · 2023: R$ 649 mil · 2024: R$ 1,9 mi · 2025: R$ 677 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 13,0 mi · 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
+  - Receita: cota do ICMS: 2021: R$ 4,2 mi · 2022: R$ 3,8 mi · 2023: R$ 4,2 mi · 2024: R$ 6,1 mi · 2025: R$ 6,0 mi.
+  - Receita: ISS: 2021: R$ 2,7 mi · 2022: R$ 4,1 mi · 2023: R$ 6,7 mi · 2024: R$ 11,0 mi · 2025: R$ 12,4 mi.
+  - Receita: IPTU: 2021: R$ 480 mil · 2022: R$ 465 mil · 2023: R$ 851 mil · 2024: R$ 1,5 mi · 2025: R$ 2,1 mi.
+  - Receita: cota do IPVA: 2021: R$ 257 mil · 2022: R$ 471 mil · 2023: R$ 430 mil · 2024: R$ 540 mil · 2025: R$ 669 mil.
+  - Receita: ITBI: 2021: R$ 347 mil · 2022: R$ 877 mil · 2023: R$ 922 mil · 2024: R$ 1,1 mi · 2025: R$ 911 mil.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 287 mil · 2022: R$ 570 mil · 2023: R$ 1,5 mi · 2024: R$ 740 mil · 2025: R$ 789 mil.
+  - Receita: ITR: 2021: R$ 10.081 · 2022: R$ 23.273 · 2023: R$ 28.506 · 2024: R$ 22.041 · 2025: R$ 10.444.
+  - Receita: cota do IPI-exportação: 2021: R$ 1.497 · 2022: R$ 124 mil · 2023: R$ 1.882 · 2024: R$ 6.061 · 2025: R$ 13.048.
+  - Recebido para a educação: Fundeb: 2021: R$ 11,5 mi · 2023: R$ 17,8 mi · 2024: R$ 23,9 mi · 2025: R$ 29,6 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 180 mil · 2022: R$ 204 mil · 2023: R$ 232 mil · 2024: R$ 968 mil · 2025: R$ 1,2 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 494 mil · 2022: R$ 435 mil · 2023: R$ 649 mil · 2024: R$ 1,9 mi · 2025: R$ 677 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 17.728 · 2023: R$ 154 mil · 2024: R$ 125 mil · 2025: R$ 291 mil.
   - Dinheiro da educação em caixa em 31/12 (fontes carimbadas): 2022: R$ 2,3 mi · 2023: R$ 528 mil · 2024: R$ 2,0 mi · 2025: R$ 1,9 mi.
 - **Japaratinga, onde o dinheiro vai, pelo que a prefeitura declarou, de 2021 a 2025:** Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
@@ -182,6 +182,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 3,7 mi · 2022: R$ 7,0 mi · 2023: R$ 7,9 mi · 2024: R$ 10,2 mi · 2025: R$ 11,3 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 71,7% · 2022: 70,0% · 2023: 96,9% · 2024: 80,1% · 2025: 79,7%.
   - Parte da despesa com educação que vai para pessoal: 2021: 79,2% · 2022: 67,7% · 2023: 67,5% · 2024: 62,8% · 2025: 67,0%.
+  - Parte da despesa com educação que paga pessoas: 2021: 79,2% · 2022: 67,7% · 2023: 67,5% · 2024: 62,8% · 2025: 67,0%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 14,9% · 2023: 18,8% · 2024: 17,7% · 2025: 16,1%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 4.423 · 2022: R$ 8.214 · 2023: R$ 10.139 · 2024: R$ 11.364 · 2025: R$ 13.407.
 - **Japaratinga, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -209,7 +210,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Japaratinga, recursos do EduTrilha ligados a essas alavancas:** Gestão Escolar; Avaliação e Tutor.
 
 ## Japaratinga: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703601/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703601/plano) (botão de informação de cada alavanca).
 
 1. **Japaratinga, VAAR: reduzir o abandono:** R$ 1.006 por ano para cada aluno que deixa de abandonar a escola; 15 alunos a alcançar; todos: R$ 15 mil a R$ 16 mil por ano.
 2. **Japaratinga, VAAR: informar a situação final de cada aluno no Censo:** R$ 502 por ano para cada aluno com a situação final informada; 20 alunos a alcançar; todos: R$ 10 mil por ano.
@@ -222,7 +223,7 @@ Escolas de Japaratinga pelo Saeb de 2025, em grupos pela distância do aprendiza
 - **Japaratinga, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 4 escolas. Colegio Municipal Napoleao Rodrigues da Silva (9º ano português, faltam 1,7); Escola Municipal Presidente Tancredo Neves (5º ano matemática, faltam 2,2); Escola Municipal Norma Vasconcelos Saldanha Cedrim (9º ano matemática, faltam 2,3); Escola Municipal de 1º Grau Antonio Buarque Bandeira (9º ano matemática, faltam 3,9).
 - **Japaratinga, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Escola Municipal Marechal Arthur Costa e Silva (5º ano português, faltam 8,9); Escola Municipal Estacio Buarque Bandeira (5º ano português, faltam 18,8); Escola Municipal Presidente Tancredo Neves (5º ano português, faltam 21,8).
 - **Japaratinga, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 6 escolas. Escola Municipal Marechal Arthur Costa e Silva (5º ano matemática, faltam 37,3); Escola Municipal Norma Vasconcelos Saldanha Cedrim (9º ano português, faltam 40,7); Escola de 1º Grau Padre Sizenando (5º ano português, faltam 42,4; 5º ano matemática, faltam 72,9); Escola Municipal Estacio Buarque Bandeira (5º ano matemática, faltam 46,2); Escola Municipal de 1º Grau Antonio Buarque Bandeira (9º ano português, faltam 56,4); Colegio Municipal Napoleao Rodrigues da Silva (9º ano matemática, faltam 74,6).
-- **Japaratinga, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703601/plano) mostra as escolas por grupo.
+- **Japaratinga, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703601/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -337,7 +338,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Porto de Pedras, Carneiros, Jequiá da Praia. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Japaratinga, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Japaratinga no Observatório EduTrilha?**
-Nas telas de Japaratinga: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703601), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703601/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703601/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703601/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703601/plano).
+Nas telas de Japaratinga: [Início](https://edutrilha.com.br/observatorio/municipio/2703601), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703601/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703601/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703601/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703601/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703601/financiamento).
 
 
 ## Japaratinga: o que não se sabe

@@ -9,7 +9,7 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Ibateguara, atenção:** A conferir: Ideb 9,8 nos anos iniciais e 7,5 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
 
 ## Ibateguara: onde ver no Observatório EduTrilha
-- **Telas de Ibateguara no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2703007), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703007/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703007/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703007/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703007/plano).
+- **Telas de Ibateguara no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2703007), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703007/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703007/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703007/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703007/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703007/financiamento).
 
 ## Ibateguara: deficiências: onde a rede está atrás
 - **Ibateguara, resultado a conferir:** Ideb 9,8 nos anos iniciais e 7,5 nos anos finais em 2025. É um número fora do padrão (menos de 2% das redes municipais do país chegam a ele) e pode ter erro: não é prova de qualidade, não diz se a rede é melhor ou pior que as outras e não entra em ranking. É o que o Inep publicou e precisa ser conferido com o Inep e com a rede antes de usar.
@@ -67,9 +67,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Ibateguara, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 8% · 2021: 51% · 2023: 52% · 2025: 90%.
 - **Ibateguara, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Ibateguara, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 97,5% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 96,5% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 108,2% dos alunos, 0 de 4 escolas abaixo de 80%.
-  - 9º ano: 2019: 86,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 94,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
-  - ensino médio: 2019: 95,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 84,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 101,9% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 97,5% dos alunos, 0 de 6 escolas abaixo de 80% · 2021: 96,5% dos alunos, 0 de 4 escolas abaixo de 80% · 2023: 108,2% dos alunos, 0 de 4 escolas abaixo de 80% · 2025: 103,7% dos alunos, 0 de 4 escolas abaixo de 80%.
+  - 9º ano: 2019: 86,0% dos alunos, 0 de 2 escolas abaixo de 80% · 2021: 94,5% dos alunos, 0 de 2 escolas abaixo de 80% · 2023: 100,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 102,0% dos alunos, 0 de 2 escolas abaixo de 80%.
+  - ensino médio: 2019: 95,0% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 84,6% dos alunos, 0 de 1 escolas abaixo de 80% · 2023: 101,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 100,0% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Ibateguara: professores por vínculo e taxas de transição
 - **Ibateguara, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -85,11 +85,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Ibateguara: diretor e questionários do Saeb
 - **Ibateguara, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 12% (8 respostas) · 2021: 40% (5 respostas) · 2023: 20% (5 respostas).
-  - Escolas com Conselho Escolar: 2019: 100% (8 respostas) · 2021: 100% (5 respostas) · 2023: 100% (5 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 12% (8 respostas) · 2021: 40% (5 respostas) · 2023: 20% (5 respostas) · 2025: 17% (6 respostas).
+  - Escolas com Conselho Escolar: 2019: 100% (8 respostas) · 2021: 100% (5 respostas) · 2023: 100% (5 respostas) · 2025: 100% (6 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 0% (8 respostas) · 2021: 0% (5 respostas) · 2023: 0% (5 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 16% (19 respostas) · 2021: 67% (15 respostas) · 2023: 75% (8 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 32% (19 respostas) · 2021: 7% (15 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 16% (19 respostas) · 2021: 67% (15 respostas) · 2023: 75% (8 respostas) · 2025: 100% (4 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 32% (19 respostas) · 2021: 7% (15 respostas) · 2025: 50% (4 respostas).
 
 ## Ibateguara: dinheiro da educação: quanto entra e onde vai
 - **Ibateguara, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -123,18 +123,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 235 mil · 2022: R$ 207 mil · 2023: R$ 261 mil · 2024: R$ 206 mil · 2025: R$ 400 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Ibateguara, Fundeb que entrou em 2025:** R$ 44,7 mi (R$ 23,2 mi da cota do município mais R$ 21,4 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Ibateguara, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 27,3 mi · 2023: R$ 28,2 mi · 2024: R$ 32,9 mi · 2025: R$ 36,8 mi.
-  - Receita: cota do ICMS: 2022: R$ 6,2 mi · 2023: R$ 8,5 mi · 2024: R$ 9,5 mi · 2025: R$ 11,8 mi.
-  - Receita: ISS: 2022: R$ 517 mil · 2023: R$ 626 mil · 2024: R$ 920 mil · 2025: R$ 1,2 mi.
-  - Receita: IPTU: 2022: R$ 175 mil · 2023: R$ 141 mil · 2024: R$ 187 mil · 2025: R$ 256 mil.
-  - Receita: cota do IPVA: 2022: R$ 396 mil · 2023: R$ 435 mil · 2024: R$ 461 mil · 2025: R$ 583 mil.
-  - Receita: ITBI: 2022: R$ 66.791 · 2023: R$ 39.320 · 2024: R$ 52.760 · 2025: R$ 20.609.
-  - Receita: imposto de renda retido pela prefeitura: 2022: R$ 512 mil · 2023: R$ 950 mil · 2024: R$ 964 mil · 2025: R$ 1,7 mi.
-  - Receita: ITR: 2022: R$ 13.785 · 2023: R$ 21.278 · 2024: R$ 26.694 · 2025: R$ 32.790.
-  - Receita: cota do IPI-exportação: 2022: R$ 2.211 · 2023: R$ 3.921 · 2024: R$ 9.340 · 2025: R$ 13.836.
-  - Recebido para a educação: Fundeb: 2022: R$ 26,8 mi · 2023: R$ 29,9 mi · 2024: R$ 35,3 mi · 2025: R$ 53,7 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 291 mil · 2023: R$ 359 mil · 2024: R$ 1,5 mi · 2025: R$ 1,8 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 404 mil · 2023: R$ 821 mil · 2024: R$ 530 mil · 2025: R$ 619 mil.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 21,7 mi · 2022: R$ 27,3 mi · 2023: R$ 28,2 mi · 2024: R$ 32,9 mi · 2025: R$ 36,8 mi.
+  - Receita: cota do ICMS: 2021: R$ 5,3 mi · 2022: R$ 6,2 mi · 2023: R$ 8,5 mi · 2024: R$ 9,5 mi · 2025: R$ 11,8 mi.
+  - Receita: ISS: 2021: R$ 370 mil · 2022: R$ 517 mil · 2023: R$ 626 mil · 2024: R$ 920 mil · 2025: R$ 1,2 mi.
+  - Receita: IPTU: 2021: R$ 249 mil · 2022: R$ 175 mil · 2023: R$ 141 mil · 2024: R$ 187 mil · 2025: R$ 256 mil.
+  - Receita: cota do IPVA: 2021: R$ 287 mil · 2022: R$ 396 mil · 2023: R$ 435 mil · 2024: R$ 461 mil · 2025: R$ 583 mil.
+  - Receita: ITBI: 2021: R$ 12.880 · 2022: R$ 66.791 · 2023: R$ 39.320 · 2024: R$ 52.760 · 2025: R$ 20.609.
+  - Receita: imposto de renda retido pela prefeitura: 2021: R$ 368 mil · 2022: R$ 512 mil · 2023: R$ 950 mil · 2024: R$ 964 mil · 2025: R$ 1,7 mi.
+  - Receita: ITR: 2021: R$ 4,5 mi · 2022: R$ 13.785 · 2023: R$ 21.278 · 2024: R$ 26.694 · 2025: R$ 32.790.
+  - Receita: cota do IPI-exportação: 2021: R$ 2.462 · 2022: R$ 2.211 · 2023: R$ 3.921 · 2024: R$ 9.340 · 2025: R$ 13.836.
+  - Recebido para a educação: Fundeb: 2021: R$ 12,8 mi · 2022: R$ 26,8 mi · 2023: R$ 29,9 mi · 2024: R$ 35,3 mi · 2025: R$ 53,7 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 258 mil · 2022: R$ 291 mil · 2023: R$ 359 mil · 2024: R$ 1,5 mi · 2025: R$ 1,8 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 362 mil · 2022: R$ 404 mil · 2023: R$ 821 mil · 2024: R$ 530 mil · 2025: R$ 619 mil.
   - Recebido para a educação: verba do Estado: 2023: R$ 600 mil · 2024: R$ 490 mil · 2025: R$ 847 mil.
   - Recebido para a educação: convênios com a União: 2024: R$ 237 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 654 mil · 2023: R$ 903 mil · 2024: R$ 764 mil · 2025: R$ 1,6 mi.
@@ -166,6 +166,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 7,1 mi · 2022: R$ 9,4 mi · 2023: R$ 10,1 mi · 2024: R$ 11,6 mi · 2025: R$ 13,3 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 70,9% · 2022: 71,0% · 2023: 76,2% · 2024: 71,0% · 2025: 71,4%.
   - Parte da despesa com educação que vai para pessoal: 2021: 69,9% · 2022: 68,9% · 2023: 69,4% · 2024: 65,7% · 2025: 72,7%.
+  - Parte da despesa com educação que paga pessoas: 2021: 69,9% · 2022: 68,9% · 2023: 69,4% · 2024: 65,7% · 2025: 72,7%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 0,5% · 2023: 9,0% · 2024: 8,7% · 2025: 5,4%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.006 · 2022: R$ 7.094 · 2023: R$ 8.523 · 2024: R$ 9.898 · 2025: R$ 13.743.
 - **Ibateguara, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -192,7 +193,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Ibateguara, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor.
 
 ## Ibateguara: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703007/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703007/plano) (botão de informação de cada alavanca).
 
 1. **Ibateguara, VAAR: mais alunos no aprendizado adequado:** R$ 1.823 por ano para cada aluno que chega ao adequado; 13 alunos a alcançar; todos: R$ 23 mil a R$ 24 mil por ano.
 2. **Ibateguara, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 917 por ano para cada aluno vulnerável que chega ao adequado; 13 alunos a alcançar; todos: R$ 12 mil por ano.
@@ -204,7 +205,7 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 
 Escolas de Ibateguara pelo Saeb de 2025, em grupos pela distância do aprendizado adequado. Uma escola pode estar em mais de um grupo, uma vez por etapa e componente curricular: por isso os grupos somam mais que o total de escolas.
 - **Ibateguara, já no adequado** (média no adequado ou acima): 5 escolas. Escola de Ensino Fund e Medio Marly Farias Lessa (5º ano português; 5º ano matemática); Escola Mul de Ens Fund Joao Francisco de Araujo (5º ano português; 5º ano matemática); Escola Mun de Ensino Fund Gov Afranio Lages (9º ano português; 9º ano matemática); Escola Municipal de Ensino Fund Pedro Veloso (9º ano português; 9º ano matemática; 5º ano português; 5º ano matemática); Escola Municipal de Ensino Fundamental Elisa Caldas (5º ano português; 5º ano matemática).
-- **Ibateguara, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703007/plano) mostra as escolas por grupo.
+- **Ibateguara, próximo passo com essas escolas:** todas as que têm Saeb de 2025 já estão no adequado; o caminho é manter, conferir o resultado quando ele estiver muito acima do comum e acompanhar as escolas sem Saeb. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703007/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -320,7 +321,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Maribondo, Passo de Camaragibe, Paripueira. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Ibateguara, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Ibateguara no Observatório EduTrilha?**
-Nas telas de Ibateguara: [Resultados](https://edutrilha.com.br/observatorio/municipio/2703007), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703007/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703007/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703007/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2703007/plano).
+Nas telas de Ibateguara: [Início](https://edutrilha.com.br/observatorio/municipio/2703007), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2703007/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2703007/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2703007/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2703007/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2703007/financiamento).
 
 
 ## Ibateguara: o que não se sabe

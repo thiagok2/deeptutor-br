@@ -8,11 +8,11 @@ Dados do banco do Observatório EduTrilha de 25/12/2026. Gerado automaticamente 
 - **Onde Barra de Santo Antônio mais precisa avançar:** aprendizado adequado no 9º ano (101º de 102); aprendizado adequado no 5º ano (99º de 102); Ideb anos finais (98º de 101). Lista completa em 'deficiências'.
 
 ## Barra de Santo Antônio: onde ver no Observatório EduTrilha
-- **Telas de Barra de Santo Antônio no Observatório EduTrilha:** [Resultados](https://edutrilha.com.br/observatorio/municipio/2700508), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700508/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700508/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700508/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700508/plano).
+- **Telas de Barra de Santo Antônio no Observatório EduTrilha:** [Início](https://edutrilha.com.br/observatorio/municipio/2700508), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700508/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2700508/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700508/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700508/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700508/financiamento).
 
 ## Barra de Santo Antônio: deficiências: onde a rede está atrás
 Os valores em reais desta seção são estimativas do EduTrilha pela regra de cada programa. É estimativa, não promessa.
-- **Barra de Santo Antônio, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,0 mi a R$ 1,2 mi (R$ 429 por aluno; a 37ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 1,0 milhão e R$ 1,2 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700508/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
+- **Barra de Santo Antônio, VAAR que deixou de entrar em 2025 e 2026:** R$ 1,0 mi a R$ 1,2 mi (R$ 429 por aluno; a 37ª maior perda por aluno entre as 50 redes do estado que perderam). Em 2026, deixaram de entrar entre R$ 1,0 milhão e R$ 1,2 milhão do VAAR: a parte de permanência, porque a rede não melhorou esse resultado. **Próximo passo:** agir na parte que não melhorou, para não perder de novo. No EduTrilha Tutor: Gestão Escolar (frequência, abandono e a situação final de cada aluno no Censo, que contam na permanência). No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700508/plano) mostra o que entrou, o que deixou de entrar e as alavancas. Como a estimativa é feita (EduTrilha, pela regra do VAAR): o que entraria se a rede tivesse cumprido as condições e melhorado os dois resultados; inclui a parte de aprendizagem de 2026, que só viria se o indicador de aprendizagem tivesse subido.
 - **Barra de Santo Antônio, partes do VAAR não recebidas em 2026:** permanência. O VAAR paga duas metades, uma pela aprendizagem e outra pela permanência.
 - **Barra de Santo Antônio, pré-escola, que é obrigatória:** 76% das crianças de 4 e 5 anos matriculadas (todas as redes, 2025).
 - **Barra de Santo Antônio, indicadores na metade de baixo das 102 redes do estado** (do mais atrás para o menos):
@@ -80,9 +80,9 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Barra de Santo Antônio, aprendizado adequado na rede municipal, 9º ano, matemática (% dos alunos a partir de 300 pontos):** 2019: 7% · 2021: 5% · 2023: 7% · 2025: 4%.
 - **Barra de Santo Antônio, de onde vem:** distribuição dos alunos por nível do Saeb, só da rede municipal (planilhas de resultados do Inep); o corte do adequado é o do Todos pela Educação. Fonte: [Inep, resultados do Saeb](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/resultados).
 - **Barra de Santo Antônio, participação no Saeb, escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. A condição II do VAAR pede 80% dos alunos. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - 5º ano: 2019: 96,4% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 80,0% dos alunos, 1 de 3 escolas abaixo de 80% · 2023: 89,8% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - 9º ano: 2019: 90,6% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 81,8% dos alunos, 1 de 3 escolas abaixo de 80% · 2023: 96,0% dos alunos, 0 de 3 escolas abaixo de 80%.
-  - ensino médio: 2019: 80,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 75,5% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 101,5% dos alunos, 0 de 1 escolas abaixo de 80%.
+  - 5º ano: 2019: 96,4% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 80,0% dos alunos, 1 de 3 escolas abaixo de 80% · 2023: 89,8% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 95,1% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - 9º ano: 2019: 90,6% dos alunos, 0 de 3 escolas abaixo de 80% · 2021: 81,8% dos alunos, 1 de 3 escolas abaixo de 80% · 2023: 96,0% dos alunos, 0 de 3 escolas abaixo de 80% · 2025: 97,5% dos alunos, 0 de 3 escolas abaixo de 80%.
+  - ensino médio: 2019: 80,9% dos alunos, 0 de 1 escolas abaixo de 80% · 2021: 75,5% dos alunos, 1 de 1 escolas abaixo de 80% · 2023: 101,5% dos alunos, 0 de 1 escolas abaixo de 80% · 2025: 103,1% dos alunos, 0 de 1 escolas abaixo de 80%.
 
 ## Barra de Santo Antônio: professores por vínculo e taxas de transição
 - **Barra de Santo Antônio, professores da rede municipal por vínculo (% dos professores):** um professor pode ter mais de um vínculo, então efetivos e temporários podem somar mais de 100%. Fonte: [Inep, Sinopse Estatística da Educação Básica](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-basica).
@@ -98,11 +98,11 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Barra de Santo Antônio: diretor e questionários do Saeb
 - **Barra de Santo Antônio, questionários do Saeb (respostas do diretor e dos professores), escolas públicas municipais e estaduais juntas.** Atenção: o Saeb não separa rede municipal de estadual: os números somam as escolas públicas das duas redes no município, não só as da prefeitura. É o que quem respondeu declarou; com poucas respostas, uma escola muda muito o percentual. Fonte: [Inep, microdados do Saeb](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/saeb).
-  - Escolas com diretor há menos de 2 anos na escola: 2019: 75% (4 respostas) · 2021: 75% (4 respostas) · 2023: 25% (4 respostas).
-  - Escolas com Conselho Escolar: 2019: 25% (4 respostas) · 2021: 25% (4 respostas) · 2023: 25% (4 respostas).
+  - Escolas com diretor há menos de 2 anos na escola: 2019: 75% (4 respostas) · 2021: 75% (4 respostas) · 2023: 25% (4 respostas) · 2025: 100% (4 respostas).
+  - Escolas com Conselho Escolar: 2019: 25% (4 respostas) · 2021: 25% (4 respostas) · 2023: 25% (4 respostas) · 2025: 50% (4 respostas).
   - Escolas em que o diretor relatou tráfico de drogas no ano: 2019: 25% (4 respostas) · 2021: 25% (4 respostas) · 2023: 0% (4 respostas).
-  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 21% (14 respostas) · 2021: 31% (16 respostas) · 2023: 80% (15 respostas).
-  - Professores há menos de 3 anos na escola: 2019: 43% (14 respostas) · 2021: 50% (16 respostas).
+  - Professores que fizeram ao menos um curso de 20 a 180 horas no ano: 2019: 21% (14 respostas) · 2021: 31% (16 respostas) · 2023: 80% (15 respostas) · 2025: 100% (3 respostas).
+  - Professores há menos de 3 anos na escola: 2019: 43% (14 respostas) · 2021: 50% (16 respostas) · 2025: 0% (3 respostas).
 
 ## Barra de Santo Antônio: dinheiro da educação: quanto entra e onde vai
 - **Barra de Santo Antônio, dinheiro que depende de resultado** (já está dentro do Fundeb e do ICMS, não é dinheiro a mais):
@@ -140,18 +140,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 226 mil · 2022: R$ 269 mil · 2023: R$ 188 mil · 2024: R$ 118 mil · 2025: R$ 186 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
 - **Barra de Santo Antônio, Fundeb que entrou em 2025:** R$ 39,2 mi (R$ 23,3 mi da cota do município mais R$ 15,8 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Barra de Santo Antônio, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
-  - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 27,3 mi · 2023: R$ 28,2 mi · 2024: R$ 32,9 mi · 2025: R$ 36,8 mi.
-  - Receita: cota do ICMS: 2022: R$ 5,3 mi · 2023: R$ 5,8 mi · 2024: R$ 6,5 mi · 2025: R$ 6,3 mi.
+  - Receita: FPM (Fundo de Participação dos Municípios): 2021: R$ 20,9 mi · 2022: R$ 27,3 mi · 2023: R$ 28,2 mi · 2024: R$ 32,9 mi · 2025: R$ 36,8 mi.
+  - Receita: cota do ICMS: 2021: R$ 5,8 mi · 2022: R$ 5,3 mi · 2023: R$ 5,8 mi · 2024: R$ 6,5 mi · 2025: R$ 6,3 mi.
   - Receita: ISS: 2022: R$ 3,9 mi · 2023: R$ 5,9 mi · 2024: R$ 4,9 mi · 2025: R$ 4,1 mi.
   - Receita: IPTU: 2022: R$ 115 mil · 2023: R$ 525 mil · 2024: R$ 784 mil · 2025: R$ 731 mil.
-  - Receita: cota do IPVA: 2022: R$ 481 mil · 2023: R$ 594 mil · 2024: R$ 696 mil · 2025: R$ 819 mil.
+  - Receita: cota do IPVA: 2021: R$ 342 mil · 2022: R$ 481 mil · 2023: R$ 594 mil · 2024: R$ 696 mil · 2025: R$ 819 mil.
   - Receita: ITBI: 2022: R$ 54.077 · 2023: R$ 117 mil · 2024: R$ 79.542 · 2025: R$ 99.714.
   - Receita: imposto de renda retido pela prefeitura: 2022: R$ 617 mil · 2023: R$ 1,4 mi · 2024: R$ 350 mil · 2025: R$ 4,7 mi.
-  - Receita: ITR: 2022: R$ 14.136 · 2023: R$ 8.163 · 2024: R$ 37.531 · 2025: R$ 17.667.
-  - Receita: cota do IPI-exportação: 2022: R$ 1.924 · 2023: R$ 2.677 · 2024: R$ 5.592 · 2025: R$ 7.501.
-  - Recebido para a educação: Fundeb: 2022: R$ 31,7 mi · 2023: R$ 34,4 mi · 2024: R$ 38,7 mi · 2025: R$ 39,2 mi.
-  - Recebido para a educação: salário-educação: 2022: R$ 343 mil · 2023: R$ 395 mil · 2024: R$ 1,6 mi · 2025: R$ 1,9 mi.
-  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2022: R$ 549 mil · 2023: R$ 666 mil · 2024: R$ 1,4 mi · 2025: R$ 1,2 mi.
+  - Receita: ITR: 2021: R$ 18.063 · 2022: R$ 14.136 · 2023: R$ 8.163 · 2024: R$ 37.531 · 2025: R$ 17.667.
+  - Receita: cota do IPI-exportação: 2021: R$ 2.685 · 2022: R$ 1.924 · 2023: R$ 2.677 · 2024: R$ 5.592 · 2025: R$ 7.501.
+  - Recebido para a educação: Fundeb: 2021: R$ 13,9 mi · 2022: R$ 31,7 mi · 2023: R$ 34,4 mi · 2024: R$ 38,7 mi · 2025: R$ 39,2 mi.
+  - Recebido para a educação: salário-educação: 2021: R$ 285 mil · 2022: R$ 343 mil · 2023: R$ 395 mil · 2024: R$ 1,6 mi · 2025: R$ 1,9 mi.
+  - Recebido para a educação: programas do FNDE (merenda, transporte e outros): 2021: R$ 488 mil · 2022: R$ 549 mil · 2023: R$ 666 mil · 2024: R$ 1,4 mi · 2025: R$ 1,2 mi.
   - Recebido para a educação: precatórios do Fundef e do Fundeb: 2025: R$ 8.476.
   - Recebido para a educação: verba do Estado: 2022: R$ 2,9 mi · 2023: R$ 717 mil · 2024: R$ 943 mil · 2025: R$ 763 mil.
   - Recebido para a educação: rendimentos de aplicação financeira: 2022: R$ 1,3 mi · 2023: R$ 806 mil · 2024: R$ 150 mil · 2025: R$ 141 mil.
@@ -183,6 +183,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
   - Quanto a prefeitura aplicou em ensino (MDE): 2021: R$ 7,7 mi · 2022: R$ 9,8 mi · 2023: R$ 12,8 mi · 2024: R$ 14,9 mi · 2025: R$ 13,5 mi.
   - Fundeb em salários da educação (mínimo 70%): 2021: 64,5% · 2022: 80,8% · 2023: 82,8% · 2024: 78,0% · 2025: 75,1%.
   - Parte da despesa com educação que vai para pessoal: 2021: 96,9% · 2022: 0,0% · 2023: 66,4% · 2024: 64,7% · 2025: 62,9%.
+  - Parte da despesa com educação que paga pessoas: 2021: 96,9% · 2022: 0,0% · 2023: 66,4% · 2024: 64,7% · 2025: 62,9%.
   - Parte da despesa com educação paga com recursos livres da prefeitura: 2022: 5,7% · 2023: 14,0% · 2024: 17,1% · 2025: 11,5%.
   - Gasto em educação por aluno (liquidado): 2021: R$ 6.322 · 2022: R$ 10.712 · 2023: R$ 12.287 · 2024: R$ 13.153 · 2025: R$ 14.025.
 - **Barra de Santo Antônio, o que é o PDDE:** Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na conta do caixa escolar, para a escola decidir com a comunidade (pequenos reparos, material, equipamentos). O valor básico depende do número de alunos no Censo Escolar do ano anterior, com uma parte fixa por escola e uma parte por aluno (Resolução CD/FNDE nº 15/2021 e atualizações); há ainda ações com finalidade própria, como Educação Conectada, tempo integral, sala de recursos e escola acessível. Para receber, a escola precisa ter caixa escolar (escola pequena pode receber pela prefeitura) e prestar contas em dia: pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.
@@ -211,7 +212,7 @@ Os valores em reais desta seção são estimativas do EduTrilha pela regra de ca
 - **Barra de Santo Antônio, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor; Gestão Escolar.
 
 ## Barra de Santo Antônio: onde o esforço rende mais (reais por ano para cada aluno alcançado)
-Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700508/plano) (botão de informação de cada alavanca).
+Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode trazer pela regra do VAAR, dividido pelos alunos que ela precisa alcançar. Não é valor oficial do FNDE; a conta está na tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700508/plano) (botão de informação de cada alavanca).
 
 1. **Barra de Santo Antônio, VAAR: reduzir o abandono:** R$ 1.098 por ano para cada aluno que deixa de abandonar a escola; 16 alunos a alcançar; todos: R$ 17 mil a R$ 18 mil por ano.
 2. **Barra de Santo Antônio, VAAR: informar a situação final de cada aluno no Censo:** R$ 550 por ano para cada aluno com a situação final informada; 42 alunos a alcançar; todos: R$ 22 mil a R$ 24 mil por ano.
@@ -225,7 +226,7 @@ Escolas de Barra de Santo Antônio pelo Saeb de 2025, em grupos pela distância 
 - **Barra de Santo Antônio, por pouco do próximo nível** (até 5 pontos abaixo do próximo nível do Saeb): 2 escolas. Grupo Escolar Municipal Ana Joaquina de Mendonca (5º ano matemática, faltam 3,6); Grupo Escolar Edjackson Leocadio dos Santos (9º ano matemática, faltam 3,9).
 - **Barra de Santo Antônio, no caminho** (entre 5 e 25 pontos abaixo do adequado): 3 escolas. Grupo Escolar Municipal Ana Joaquina de Mendonca (5º ano português, faltam 5,6); Escola Municipal de Ensino Fundamental Major Nelson Augusto do Nascimento (5º ano português, faltam 17,4); Escola Municipal de Ensino Fundamental 7 de Setembro (5º ano português, faltam 23,9).
 - **Barra de Santo Antônio, muito atrás, com muito espaço para subir** (mais de 25 pontos abaixo do adequado: é onde o VAAR mede a desigualdade): 3 escolas. Escola Municipal de Ensino Fundamental Major Nelson Augusto do Nascimento (5º ano matemática, faltam 30,7; 9º ano português, faltam 45,3; 9º ano matemática, faltam 69,3); Escola Municipal de Ensino Fundamental 7 de Setembro (5º ano matemática, faltam 33,4; 9º ano português, faltam 70,5; 9º ano matemática, faltam 91,8); Grupo Escolar Edjackson Leocadio dos Santos (9º ano português, faltam 42,5).
-- **Barra de Santo Antônio, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700508/plano) mostra as escolas por grupo.
+- **Barra de Santo Antônio, próximo passo com essas escolas:** levar as que estão abaixo do adequado, a começar pelas mais perto, sem deixar as 'muito atrás' sem apoio, porque o VAAR mede a desigualdade. No EduTrilha Tutor, a Avaliação acha as habilidades que faltam em cada escola e turma, e o Tutor treina cada aluno. No Observatório EduTrilha, a tela [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700508/plano) mostra as escolas por grupo.
 
 O detalhe de cada escola (perfil, Ideb com a composição e a trajetória, Saeb, fluxo, professores e itens do Censo) está na seção 'cada escola da rede', no fim desta ficha.
 
@@ -330,7 +331,7 @@ Com redes de Alagoas de renda e número de alunos parecidos que estão à frente
 Pelo tamanho da população (Censo 2022), os mais parecidos no estado são Batalha, Cajueiro, Piaçabuçu. Parecido em tamanho não quer dizer melhor: para saber quem está à frente de Barra de Santo Antônio, ver 'com quem aprender'. A seção 'com quem comparar' desta ficha põe os números lado a lado.
 
 **Onde vejo os dados de Barra de Santo Antônio no Observatório EduTrilha?**
-Nas telas de Barra de Santo Antônio: [Resultados](https://edutrilha.com.br/observatorio/municipio/2700508), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700508/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700508/demografia), [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700508/financiamento) e [Plano de ganho](https://edutrilha.com.br/observatorio/municipio/2700508/plano).
+Nas telas de Barra de Santo Antônio: [Início](https://edutrilha.com.br/observatorio/municipio/2700508), [Panorama da rede](https://edutrilha.com.br/observatorio/municipio/2700508/plano), [Resultados](https://edutrilha.com.br/observatorio/municipio/2700508/resultados), [Rede e profissionais](https://edutrilha.com.br/observatorio/municipio/2700508/rede), [Demografia](https://edutrilha.com.br/observatorio/municipio/2700508/demografia) e [Financiamento](https://edutrilha.com.br/observatorio/municipio/2700508/financiamento).
 
 
 ## Barra de Santo Antônio: o que não se sabe
