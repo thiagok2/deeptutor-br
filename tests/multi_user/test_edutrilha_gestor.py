@@ -23,7 +23,7 @@ def test_rede_estadual_vai_ao_parceiro_de_alagoas_e_gestor_de_escola_conta_igual
 
 
 def test_rede_sem_parceiro_ou_sem_codigo_nao_tem_parceiro():
-    assert parceiros_do_gestor([_rede(ibge="2700409")]) == []  # Atalaia, fora dos lotes
+    assert parceiros_do_gestor([_rede(ibge="2700102")]) == []  # Água Branca, fora dos lotes
     assert parceiros_do_gestor([_rede(ibge="2707701")]) == ["parceiro-do-gestor-rio-largo"]  # leve, lote 1
     assert parceiros_do_gestor([_rede(ibge="")]) == []  # nunca por nome
     assert parceiros_do_gestor([_rede(esfera="ESTADUAL", uf="SP", ibge="")]) == []

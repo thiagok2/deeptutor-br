@@ -31,6 +31,11 @@ bases:
     pasta: financiamento
   maceio:
     pasta: maceio
+    # spec 20261225-1630 (D5, ok do Thiago em 25/12/2026): só o que é de Maceió e não está na ficha. Os outros arquivos da
+    # pasta (plano de ganho, rankings, repasses, gastos, escolas, sínteses, respostas diretas...) ficam no Git, fora da busca.
+    so: [2704302-maceio-censo-bairros-vagas.md, 2704302-maceio-agregados-quartis-bairros.md, 2704302-maceio-coortes-equidade-demanda.md,
+         2704302-maceio-desvios-recuperacao-projecao.md, 2704302-maceio-metas-pme.md, 2704302-maceio-infraestrutura-acessibilidade.md,
+         2704302-maceio-gestao-desigualdade.md, 2704302-maceio-saeb-niveis.md, 2704302-maceio-contexto-demografia-financas.md]
   # murici e palmeira (pastas de 21 e 22 arquivos de 20/12) saíram da busca em 25/12/2026: viraram parceiros leves (spec 20261225-1630).
   # As pastas ficam no Git; o parceiro do estado ainda leva a síntese integrada de cada uma (extras abaixo).
   alagoas:
@@ -45,6 +50,8 @@ parceiros:
     descricao: "Evidências da rede municipal de Maceió para quem gere a educação: o que os dados mostram, o que é hipótese e o que não se sabe."
     bases: [comum, maceio, ficha-maceio]
     escopo_banco: {municipios: [2704302]}
+    # o melhor parceiro roda num modelo mais forte que os leves (pedido do Thiago, 25/12/2026); os testes seguem no gpt-4.1-mini
+    modelo: gpt-4.1
   alagoas:
     id: parceiro-do-gestor-alagoas
     nome: "Parceiro do Gestor · Alagoas"
@@ -67,3 +74,14 @@ leves:
   penedo: {codigo: 2706703, nome: Penedo}
   sao-miguel-dos-campos: {codigo: 2708600, nome: São Miguel dos Campos}
   pilar: {codigo: 2706901, nome: Pilar}
+  # lote 2 (25/12/2026): as 10 redes seguintes por número de alunos (de 12,5 mil a 6,7 mil)
+  campo-alegre: {codigo: 2701407, nome: Campo Alegre}
+  girau-do-ponciano: {codigo: 2702900, nome: Girau do Ponciano}
+  delmiro-gouveia: {codigo: 2702405, nome: Delmiro Gouveia}
+  atalaia: {codigo: 2700409, nome: Atalaia}
+  traipu: {codigo: 2709202, nome: Traipu}
+  limoeiro-de-anadia: {codigo: 2704203, nome: Limoeiro de Anadia}
+  craibas: {codigo: 2702355, nome: Craíbas}
+  santana-do-ipanema: {codigo: 2708006, nome: Santana do Ipanema}
+  sao-sebastiao: {codigo: 2708808, nome: São Sebastião}
+  sao-jose-da-tapera: {codigo: 2708402, nome: São José da Tapera}

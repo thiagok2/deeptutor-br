@@ -29,7 +29,8 @@ P = RAIZ / "specs" / "20261219-1100-base-de-achados"
 ARQ = {"maceio": P / "perguntas-teste-maceio.md", "redes": P / "perguntas-teste-murici-palmeira-estado.md", "receita": P / "perguntas-teste-receita-desempenho.md", "outras": P / "perguntas-teste-reformuladas.md",
        "ampla": RAIZ / "specs" / "20261222-1313-base-ampla-municipios" / "perguntas-teste-base-ampla.md",
        "plano": AQUI / "perguntas-teste-plano.md",
-       "rastro": RAIZ / "specs" / "20261224-1254-receitas-despesas-e-planos" / "perguntas-teste-rastro-do-dinheiro.md"}
+       "rastro": RAIZ / "specs" / "20261224-1254-receitas-despesas-e-planos" / "perguntas-teste-rastro-do-dinheiro.md",
+       "maceio30": RAIZ / "specs" / "20261225-1630-parceiros-leves-roteiro" / "perguntas-teste-maceio.md"}
 
 
 LEVES = RAIZ / "specs" / "20261225-1630-parceiros-leves-roteiro" / "perguntas-teste-leves.md"
@@ -37,7 +38,7 @@ MODELO_DE_TESTE = "gpt-4.1-mini"  # decisão de 24/12/2026: rodadas de teste no 
 
 
 def destino(conj, n, sec):
-    if conj == "maceio":
+    if conj in ("maceio", "maceio30"):
         return "maceio"
     if conj == "rastro":
         return {"A": "maceio", "B": "murici", "C": "palmeira", "D": "alagoas"}[sec]

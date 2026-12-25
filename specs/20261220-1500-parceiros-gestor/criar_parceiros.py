@@ -169,6 +169,8 @@ def main() -> int:
     for chave, p in plano.items():
         n = len(list((saida / chave).glob("*.md")))
         print(f"- {p['nome']} ({p['id']}): base gestor-{chave} com {n} arquivos, mais {', '.join('gestor-' + b for b in compartilhadas(p))}; ferramentas {BUILTIN}; sem internet")
+        if p.get("modelo"):  # modelo do parceiro no manifesto (Maceió, spec 20261225-1630): gravar depois de criar
+            print(f"  modelo do manifesto: {p['modelo']} (rodar_perguntas.py modelo --modelo {p['modelo']} --chaves {chave})")
     if not args.executar:
         print(f"\nNada foi enviado. Para criar: DEEPTUTOR_TOKEN=... {programa} --executar --url <servidor>")
         return 0

@@ -1,6 +1,6 @@
 # Tarefas: parceiros leves no roteiro da tela
 
-Status (25/12/2026): etapas 1 a 4 feitas no local (11 parceiros leves); etapa 5 (Maceió) aguarda o ok da lista da tarefa 13.
+Status (25/12/2026): etapas 1 a 5 feitas no local; Maceió aprovado nas armadilhas no gpt-4.1 (o modelo dele em uso).
 
 ## Etapa 1. Ficha no roteiro (D1)
 1. [x] Reordenar `ficha()` em `base_ampla.py` nas partes do roteiro, com títulos iguais aos da tela e link da âncora em cada parte.
@@ -28,9 +28,15 @@ Status (25/12/2026): etapas 1 a 4 feitas no local (11 parceiros leves); etapa 5 
     Correção: a linha do Saeb diz o componente em cada valor ("português 66%, matemática 57%"); reindexados os 11. Reteste (gpt-4.1-mini): as 4 perguntas do Saeb certas (Palmeira 48/28, Marechal 62/22, Penedo 59/24, São Miguel 56/38).
 
 ## Etapa 5. Maceió (D5)
-13. [ ] Lista dos arquivos que ficam e saem da base `maceio` (mostrar ao Thiago antes de tirar da busca).
-14. [ ] Regerar e conferir os que ficam; alma de Maceió; `modelo` por parceiro no manifesto.
-15. [ ] 30 perguntas em lotes de 10; parar se o primeiro lote passar de 2 erros.
+13. [x] Lista dos arquivos que ficam e saem da base `maceio` (mostrar ao Thiago antes de tirar da busca).
+14. [x] Regerar e conferir os que ficam; alma de Maceió; `modelo` por parceiro no manifesto.
+15. [x] 30 perguntas em lotes de 10; parar se o primeiro lote passar de 2 erros.
+    Base `maceio` com 9 arquivos (`so:` no manifesto; 145 mil → 32 mil palavras), conferidos contra a ficha (Ideb e % adequado iguais).
+    Alma de Maceió = modelo leve + base própria + parceiro do plano; bloco fixo sem respostas diretas; modelo gpt-4.1 gravado.
+    Lote 1 (roteiro): 10/10. Lote 2 (só Maceió): 10/10. Lote 3 (armadilhas): 4 erros (causa listada, ranking de escolas,
+    "parado na conta", salário da RAIS). Correção: bloco "quatro perguntas que pedem cuidado" nas almas e rótulo da RAIS na
+    ficha. Reteste no mini: conta parada certa, causa melhor; ranking e RAIS ainda falham no mini.
+    No gpt-4.1 (ok do Thiago, 25/12/2026), as 4 armadilhas (21, 22, 24, 28): 4/4 certas, cada uma começando pela frase da alma.
 
 ## Depois, com ok
 - Commit, push, publicar bases e parceiros em produção.

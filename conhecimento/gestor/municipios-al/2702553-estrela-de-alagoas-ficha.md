@@ -98,7 +98,7 @@ Na tela: [Panorama da rede, 2. O que ajuda a explicar o Ideb](https://edutrilha.
   - Gasto por aluno no fundamental (2025): R$ 18.130; mediana do estado R$ 17.840. Despesa com ensino fundamental dividida pelas matrículas, em reais de 2025. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
   - Gasto com educação, % do PIB do município (2023): 17,1%; mediana do estado 12,4%. Despesa municipal com educação dividida pelo PIB do município. Fonte: Tesouro e IBGE.
 - **Estrela de Alagoas, professores**
-  - Salário médio de professor, 40 horas (2025): R$ 3.698; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
+  - Salário médio de professor, 40 horas, no município, todas as redes públicas e privadas (RAIS; não é o salário da rede municipal) (2025): R$ 3.698; mediana do estado R$ 4.903. Média dos professores com carteira ou vínculo público no município, todas as redes, levada para 40 horas por semana, em reais de 2025. Fonte: RAIS.
   - Formação adequada, educação infantil (2025): 55,4%; mediana do estado 66,6%. De cada 100 aulas da rede municipal, quantas são dadas por professor com a formação certa. Fonte: Inep.
   - Professores sem curso superior, anos iniciais (2025): 10,4%; mediana do estado 15,6%. Aulas dos anos iniciais da rede municipal dadas por professor sem graduação. Fonte: Inep.
 - **Estrela de Alagoas, trajetória dos alunos**

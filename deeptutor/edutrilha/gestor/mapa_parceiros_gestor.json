@@ -13,7 +13,17 @@
     "2704708": "parceiro-do-gestor-marechal-deodoro",
     "2706703": "parceiro-do-gestor-penedo",
     "2708600": "parceiro-do-gestor-sao-miguel-dos-campos",
-    "2706901": "parceiro-do-gestor-pilar"
+    "2706901": "parceiro-do-gestor-pilar",
+    "2701407": "parceiro-do-gestor-campo-alegre",
+    "2702900": "parceiro-do-gestor-girau-do-ponciano",
+    "2702405": "parceiro-do-gestor-delmiro-gouveia",
+    "2700409": "parceiro-do-gestor-atalaia",
+    "2709202": "parceiro-do-gestor-traipu",
+    "2704203": "parceiro-do-gestor-limoeiro-de-anadia",
+    "2702355": "parceiro-do-gestor-craibas",
+    "2708006": "parceiro-do-gestor-santana-do-ipanema",
+    "2708808": "parceiro-do-gestor-sao-sebastiao",
+    "2708402": "parceiro-do-gestor-sao-jose-da-tapera"
   },
   "estadual": {
     "AL": "parceiro-do-gestor-alagoas"
@@ -88,6 +98,56 @@
       "nome": "Parceiro do Gestor · Pilar",
       "rede": "rede municipal de Pilar",
       "observatorio": "/municipio/2706901"
+    },
+    "parceiro-do-gestor-campo-alegre": {
+      "nome": "Parceiro do Gestor · Campo Alegre",
+      "rede": "rede municipal de Campo Alegre",
+      "observatorio": "/municipio/2701407"
+    },
+    "parceiro-do-gestor-girau-do-ponciano": {
+      "nome": "Parceiro do Gestor · Girau do Ponciano",
+      "rede": "rede municipal de Girau do Ponciano",
+      "observatorio": "/municipio/2702900"
+    },
+    "parceiro-do-gestor-delmiro-gouveia": {
+      "nome": "Parceiro do Gestor · Delmiro Gouveia",
+      "rede": "rede municipal de Delmiro Gouveia",
+      "observatorio": "/municipio/2702405"
+    },
+    "parceiro-do-gestor-atalaia": {
+      "nome": "Parceiro do Gestor · Atalaia",
+      "rede": "rede municipal de Atalaia",
+      "observatorio": "/municipio/2700409"
+    },
+    "parceiro-do-gestor-traipu": {
+      "nome": "Parceiro do Gestor · Traipu",
+      "rede": "rede municipal de Traipu",
+      "observatorio": "/municipio/2709202"
+    },
+    "parceiro-do-gestor-limoeiro-de-anadia": {
+      "nome": "Parceiro do Gestor · Limoeiro de Anadia",
+      "rede": "rede municipal de Limoeiro de Anadia",
+      "observatorio": "/municipio/2704203"
+    },
+    "parceiro-do-gestor-craibas": {
+      "nome": "Parceiro do Gestor · Craíbas",
+      "rede": "rede municipal de Craíbas",
+      "observatorio": "/municipio/2702355"
+    },
+    "parceiro-do-gestor-santana-do-ipanema": {
+      "nome": "Parceiro do Gestor · Santana do Ipanema",
+      "rede": "rede municipal de Santana do Ipanema",
+      "observatorio": "/municipio/2708006"
+    },
+    "parceiro-do-gestor-sao-sebastiao": {
+      "nome": "Parceiro do Gestor · São Sebastião",
+      "rede": "rede municipal de São Sebastião",
+      "observatorio": "/municipio/2708808"
+    },
+    "parceiro-do-gestor-sao-jose-da-tapera": {
+      "nome": "Parceiro do Gestor · São José da Tapera",
+      "rede": "rede municipal de São José da Tapera",
+      "observatorio": "/municipio/2708402"
     }
   },
   "conferencia": {
@@ -106,7 +166,17 @@
       "parceiro-do-gestor-marechal-deodoro",
       "parceiro-do-gestor-penedo",
       "parceiro-do-gestor-sao-miguel-dos-campos",
-      "parceiro-do-gestor-pilar"
+      "parceiro-do-gestor-pilar",
+      "parceiro-do-gestor-campo-alegre",
+      "parceiro-do-gestor-girau-do-ponciano",
+      "parceiro-do-gestor-delmiro-gouveia",
+      "parceiro-do-gestor-atalaia",
+      "parceiro-do-gestor-traipu",
+      "parceiro-do-gestor-limoeiro-de-anadia",
+      "parceiro-do-gestor-craibas",
+      "parceiro-do-gestor-santana-do-ipanema",
+      "parceiro-do-gestor-sao-sebastiao",
+      "parceiro-do-gestor-sao-jose-da-tapera"
     ]
   },
   "busca": {
@@ -123,7 +193,17 @@
     "parceiro-do-gestor-marechal-deodoro": "Marechal Deodoro",
     "parceiro-do-gestor-penedo": "Penedo",
     "parceiro-do-gestor-sao-miguel-dos-campos": "São Miguel dos Campos",
-    "parceiro-do-gestor-pilar": "Pilar"
+    "parceiro-do-gestor-pilar": "Pilar",
+    "parceiro-do-gestor-campo-alegre": "Campo Alegre",
+    "parceiro-do-gestor-girau-do-ponciano": "Girau do Ponciano",
+    "parceiro-do-gestor-delmiro-gouveia": "Delmiro Gouveia",
+    "parceiro-do-gestor-atalaia": "Atalaia",
+    "parceiro-do-gestor-traipu": "Traipu",
+    "parceiro-do-gestor-limoeiro-de-anadia": "Limoeiro de Anadia",
+    "parceiro-do-gestor-craibas": "Craíbas",
+    "parceiro-do-gestor-santana-do-ipanema": "Santana do Ipanema",
+    "parceiro-do-gestor-sao-sebastiao": "São Sebastião",
+    "parceiro-do-gestor-sao-jose-da-tapera": "São José da Tapera"
   },
   "municipios_al": [
     "Anadia",

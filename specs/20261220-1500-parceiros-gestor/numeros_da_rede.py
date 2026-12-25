@@ -60,28 +60,23 @@ def _leve(chave: str) -> dict | None:
 
 def bloco(chave: str) -> str:
     leve = _leve(chave)
-    if leve:  # parceiro leve (spec 20261225-1630): só a ficha da rede, sem pasta própria nem placar do PME
-        arq = next((G / "municipios-al").glob(f"{leve['codigo']}-*-ficha.md"))
+    if leve or chave in FICHA:  # leves e Maceió (spec 20261225-1630): recorte da ficha no roteiro da tela
+        arq = next((G / "municipios-al").glob(f"{leve['codigo'] if leve else FICHA[chave].split('-')[0]}-*-ficha.md"))
         texto = arq.read_text(encoding="utf-8")
+        rede = leve["rede"] if leve else NOME[chave]
         partes = secoes(texto, SECOES_FICHA)
         # o % adequado do Saeb por etapa e componente (parte 2.1) fica fixo: a busca trouxe outro número (leves-murici:2, 25/12/2026)
-        adeq = [l for l in texto.splitlines() if re.match(rf"- \*\*{re.escape(leve['rede'])}, aprendizado adequado no [59]º ano \(Saeb", l)]
+        adeq = [l for l in texto.splitlines() if re.match(rf"- \*\*{re.escape(rede)}, aprendizado adequado no [59]º ano \(Saeb", l)]
         if adeq:
-            partes.append(f"### {leve['rede']}: 2.1 aprendizado adequado no Saeb (resumo)\n" + "\n".join(adeq))
+            partes.append(f"### {rede}: 2.1 aprendizado adequado no Saeb (resumo)\n" + "\n".join(adeq))
+        if not leve:  # Maceió tem o placar do PME na base própria
+            partes += [re.sub(r"^### 2\. Resumo do placar", f"### {rede}: resumo do placar do PME 2015–2025", x)
+                       for x in secoes((G / chave / f"{FICHA[chave]}-metas-pme.md").read_text(encoding="utf-8"), ("Resumo do placar",))]
     elif chave == "alagoas":
         partes = [LINKS_ESTADO]
         for arq, nomes in ESTADO:
             partes += [re.sub(r"^### 2\. Resumo do placar", "### Alagoas: resumo do placar do PEE 2016–2026", x)
                        for x in secoes((G / arq).read_text(encoding="utf-8"), nomes)]
-    else:
-        pre = FICHA[chave]
-        ficha = (G / "municipios-al" / f"{pre}-ficha.md").read_text(encoding="utf-8")
-        partes = secoes(ficha, SECOES_FICHA)
-        pasta = chave
-        # piores escolas por etapa e o adequado ano a ano: a busca nem sempre os traz (rodada v7, perguntas 2 e 7)
-        partes += secoes((G / pasta / f"{pre}-respostas-diretas.md").read_text(encoding="utf-8"), SECOES_RESPOSTAS)
-        partes += [re.sub(r"^### 2\. Resumo do placar", f"### {NOME[chave]}: resumo do placar do PME 2015–2025", x)
-                   for x in secoes((G / pasta / f"{pre}-metas-pme.md").read_text(encoding="utf-8"), ("Resumo do placar",))]
     return CABECALHO + "\n" + "\n\n".join(partes) + "\n"
 
 

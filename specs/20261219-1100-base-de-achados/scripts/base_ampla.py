@@ -830,7 +830,10 @@ def outros_txt(c: dict, med_extras: dict) -> list[str]:
             out.append(f"- **{grupo}**")
         fmt = (lambda v: reais(v)) if e["formato"] == "reais" else (lambda v: pct(v, 1)) if e["formato"] == "pct" else (lambda v: br(v, 1))
         med = med_extras.get(e["chave"])
-        out.append(f"  - {e['rotulo']} ({e['ano']}): {fmt(e['valor'])}" + (f"; mediana do estado {fmt(med)}" if med is not None else "") + f". {e['explica']}")
+        rot = e["rotulo"]
+        if e["chave"].startswith("rais_"):  # o aviso no próprio rótulo: o parceiro lia como salário da rede (pergunta-teste maceio30:28)
+            rot = f"{rot}, no município, todas as redes públicas e privadas (RAIS; não é o salário da rede municipal)"
+        out.append(f"  - {rot} ({e['ano']}): {fmt(e['valor'])}" + (f"; mediana do estado {fmt(med)}" if med is not None else "") + f". {e['explica']}")
     faltam = [e["rotulo"] for e in c.get("extras", []) if e["valor"] is None]
     if faltam:
         out.append(f"- Sem dado: {'; '.join(minusc(f) for f in faltam)}.")

@@ -30,6 +30,11 @@ NOME = {"maceio": "Maceió", "murici": "Murici", "palmeira": "Palmeira dos Índi
 def arquivos_da_base(base: dict) -> list[Path]:
     pastas = base.get("pastas") or [base["pasta"]]
     achados = sorted(a for p in pastas for a in (GESTOR / p).glob(base.get("padrao", "*.md")))  # padrao: só parte da pasta
+    if base.get("so"):  # so: lista fechada de arquivos da pasta (Maceió, spec 20261225-1630)
+        faltam = set(base["so"]) - {a.name for a in achados}
+        if faltam:
+            raise SystemExit(f"arquivos de 'so' que não existem: {sorted(faltam)}")
+        achados = [a for a in achados if a.name in base["so"]]
     achados += [(GESTOR / e).resolve() for e in base.get("extras", [])]
     return achados
 
