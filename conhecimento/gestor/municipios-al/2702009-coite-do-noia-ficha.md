@@ -119,19 +119,20 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Coité do Nóia, aplicado em educação, % dos impostos (2025):** 25,2%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Coité do Nóia, Fundeb pago aos profissionais (2025):** 70,1%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Coité do Nóia, Fundeb que sobrou no ano (2025):** 2,3%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Coité do Nóia, dinheiro que entra na educação, de 2021 a 2025:** Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Fundeb: cota do município: 2021: R$ 9,4 mi · 2022: R$ 11,4 mi · 2023: R$ 11,7 mi · 2024: R$ 15,4 mi · 2025: R$ 16,7 mi.
-  - Fundeb: complementação da União: 2021: R$ 2,5 mi · 2022: R$ 5,2 mi · 2023: R$ 5,5 mi · 2024: R$ 9,2 mi · 2025: R$ 13,4 mi.
-  - Complementação VAAR do Fundeb, valor apurado: 2024: R$ 241 mil.
-  - Salário-educação recebido: 2021: R$ 196 mil · 2022: R$ 239 mil · 2023: R$ 276 mil · 2024: R$ 1,2 mi · 2025: R$ 1,3 mi; a conferir: 2024, mais que o triplo do ano anterior.
-  - Merenda escolar (PNAE) recebida: 2021: R$ 210 mil · 2022: R$ 206 mil · 2023: R$ 289 mil · 2024: R$ 419 mil · 2025: R$ 422 mil.
-  - Transporte escolar (PNATE) recebido: 2021: R$ 283 mil · 2022: R$ 310 mil · 2023: R$ 234 mil · 2024: R$ 210 mil · 2025: R$ 244 mil.
-  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 33.864 · 2024: R$ 400 mil; a conferir: 2024, mais que o triplo do ano anterior.
-  - Liberado pelo FNDE à prefeitura: manutenção da educação infantil: 2024: R$ 827 mil · 2025: R$ 287 mil.
-  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2024: R$ 469 mil.
-  - Precatório do antigo Fundef: 2023: R$ 4,8 mi · 2024: R$ 2,0 mi · 2025: R$ 1,3 mi.
-  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 200 mil · 2022: R$ 229 mil · 2023: R$ 179 mil · 2024: R$ 254 mil · 2025: R$ 300 mil.
-  - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 4.320 · 2022: R$ 4.020.
+- **Coité do Nóia, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
+  - Fundeb: cota do município: 2021: R$ 9,4 mi · 2022: R$ 11,4 mi · 2023: R$ 11,7 mi · 2024: R$ 15,4 mi · 2025: R$ 16,7 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Fundeb: complementação da União: 2021: R$ 2,5 mi · 2022: R$ 5,2 mi · 2023: R$ 5,5 mi · 2024: R$ 9,2 mi · 2025: R$ 13,4 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Complementação VAAR do Fundeb, valor apurado: 2024: R$ 241 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Salário-educação recebido: 2021: R$ 196 mil · 2022: R$ 239 mil · 2023: R$ 276 mil · 2024: R$ 1,2 mi · 2025: R$ 1,3 mi; a conferir: 2024, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Merenda escolar (PNAE) recebida: 2021: R$ 210 mil · 2022: R$ 206 mil · 2023: R$ 289 mil · 2024: R$ 419 mil · 2025: R$ 422 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Transporte escolar (PNATE) recebido: 2021: R$ 283 mil · 2022: R$ 310 mil · 2023: R$ 234 mil · 2024: R$ 210 mil · 2025: R$ 244 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 33.864 · 2024: R$ 400 mil; a conferir: 2024, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: manutenção da educação infantil: 2024: R$ 827 mil · 2025: R$ 287 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2024: R$ 469 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Precatório do antigo Fundef: 2023: R$ 4,8 mi · 2024: R$ 2,0 mi · 2025: R$ 1,3 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 200 mil · 2022: R$ 229 mil · 2023: R$ 179 mil · 2024: R$ 254 mil · 2025: R$ 300 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 4.320 · 2022: R$ 4.020. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **Coité do Nóia, Fundeb que entrou em 2025:** R$ 30,1 mi (R$ 16,7 mi da cota do município mais R$ 13,4 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Coité do Nóia, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
   - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 21,8 mi · 2023: R$ 22,5 mi · 2024: R$ 26,3 mi · 2025: R$ 29,5 mi.
   - Receita: cota do ICMS: 2022: R$ 4,2 mi · 2023: R$ 7,2 mi · 2024: R$ 7,8 mi · 2025: R$ 9,7 mi.
@@ -188,7 +189,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Coité do Nóia: quanto pode entrar a mais por ano (Governança estadual)
 - **Coité do Nóia, quanto pode entrar a mais por ano:** cerca de R$ 1,5 mi, 3,6% do que a rede gastou com educação em 2025. Partes: VAAR R$ 1,5 mi; ICMS nada (a nota já está na média ou acima); PDDE sem dado por escola. Por quê: deixou de receber VAAR em 2025 e 2026. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
-- **Coité do Nóia, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,642 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 861 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras.
+- **Coité do Nóia, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,642 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 861 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Coité do Nóia, saldo do resultado no mapa da Governança estadual:** perde R$ 597 mil por ano (−1,5% do gasto com educação, faixa "perde até 2%"). A conta soma o VAAR por ano (perde R$ 1,5 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Coité do Nóia, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
 

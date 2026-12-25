@@ -111,17 +111,18 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Coruripe, aplicado em educação, % dos impostos (2025):** 25,8%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Coruripe, Fundeb pago aos profissionais (2025):** 70,7%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Coruripe, Fundeb que sobrou no ano (2025):** 5,0%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Coruripe, dinheiro que entra na educação, de 2021 a 2025:** Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Fundeb: cota do município: 2021: R$ 54,1 mi · 2022: R$ 66,5 mi · 2023: R$ 65,6 mi · 2024: R$ 76,7 mi · 2025: R$ 84,5 mi.
-  - Fundeb: complementação da União: 2021: R$ 20,6 mi · 2022: R$ 39,4 mi · 2023: R$ 37,4 mi · 2024: R$ 34,4 mi · 2025: R$ 64,4 mi.
-  - Complementação VAAR do Fundeb, valor apurado: 2023: R$ 639 mil · 2024: R$ 1,3 mi · 2025: R$ 7,8 mi; a conferir: 2025, mais que o triplo do ano anterior.
-  - Salário-educação recebido: 2021: R$ 1,1 mi · 2022: R$ 1,3 mi · 2023: R$ 1,4 mi · 2024: R$ 6,2 mi · 2025: R$ 7,0 mi; a conferir: 2024, mais que o triplo do ano anterior.
-  - Merenda escolar (PNAE) recebida: 2021: R$ 776 mil · 2022: R$ 2,0 mi · 2023: R$ 2,2 mi · 2024: R$ 1,8 mi · 2025: R$ 1,8 mi.
-  - Transporte escolar (PNATE) recebido: 2021: R$ 1,2 mi · 2022: R$ 942 mil · 2023: R$ 1,0 mi · 2024: R$ 527 mil · 2025: R$ 1,1 mi.
-  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 454 mil · 2024: R$ 454 mil.
-  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2021: R$ 93.904 · 2022: R$ 245 mil · 2023: R$ 104 mil.
-  - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 805 mil · 2022: R$ 538 mil · 2023: R$ 559 mil · 2024: R$ 710 mil · 2025: R$ 552 mil.
-  - PDDE pago à prefeitura (escolas sem caixa escolar): 2025: R$ 2.000.
+- **Coruripe, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
+  - Fundeb: cota do município: 2021: R$ 54,1 mi · 2022: R$ 66,5 mi · 2023: R$ 65,6 mi · 2024: R$ 76,7 mi · 2025: R$ 84,5 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Fundeb: complementação da União: 2021: R$ 20,6 mi · 2022: R$ 39,4 mi · 2023: R$ 37,4 mi · 2024: R$ 34,4 mi · 2025: R$ 64,4 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Complementação VAAR do Fundeb, valor apurado: 2023: R$ 639 mil · 2024: R$ 1,3 mi · 2025: R$ 7,8 mi; a conferir: 2025, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Salário-educação recebido: 2021: R$ 1,1 mi · 2022: R$ 1,3 mi · 2023: R$ 1,4 mi · 2024: R$ 6,2 mi · 2025: R$ 7,0 mi; a conferir: 2024, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Merenda escolar (PNAE) recebida: 2021: R$ 776 mil · 2022: R$ 2,0 mi · 2023: R$ 2,2 mi · 2024: R$ 1,8 mi · 2025: R$ 1,8 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Transporte escolar (PNATE) recebido: 2021: R$ 1,2 mi · 2022: R$ 942 mil · 2023: R$ 1,0 mi · 2024: R$ 527 mil · 2025: R$ 1,1 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 454 mil · 2024: R$ 454 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2021: R$ 93.904 · 2022: R$ 245 mil · 2023: R$ 104 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 805 mil · 2022: R$ 538 mil · 2023: R$ 559 mil · 2024: R$ 710 mil · 2025: R$ 552 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago à prefeitura (escolas sem caixa escolar): 2025: R$ 2.000. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **Coruripe, Fundeb que entrou em 2025:** R$ 148,9 mi (R$ 84,5 mi da cota do município mais R$ 64,4 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Coruripe, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
   - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 60,1 mi · 2023: R$ 62,0 mi · 2024: R$ 71,1 mi · 2025: R$ 81,0 mi.
   - Receita: cota do ICMS: 2022: R$ 46,4 mi · 2023: R$ 46,7 mi · 2024: R$ 50,9 mi · 2025: R$ 53,3 mi.
@@ -178,7 +179,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Coruripe: quanto pode entrar a mais por ano (Governança estadual)
 - **Coruripe, quanto pode entrar a mais por ano:** pelas contas do EduTrilha, nada a recuperar agora: a rede não deixou de receber VAAR, a nota do ICMS está na média ou acima e não há PDDE travado por pendência. O trabalho é manter.
-- **Coruripe, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,901 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 2,7 mi por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras.
+- **Coruripe, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,901 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 2,7 mi por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Coruripe, saldo do resultado no mapa da Governança estadual:** ganha R$ 12,3 mi por ano (+7,2% do gasto com educação, faixa "ganha 4% ou mais"). A conta soma o VAAR por ano (ganha R$ 9,6 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Coruripe, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
 

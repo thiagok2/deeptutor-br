@@ -109,18 +109,19 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Jacaré dos Homens, aplicado em educação, % dos impostos (2025):** 26,6%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Jacaré dos Homens, Fundeb pago aos profissionais (2025):** 70,5%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Jacaré dos Homens, Fundeb que sobrou no ano (2025):** 0,2%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Jacaré dos Homens, dinheiro que entra na educação, de 2021 a 2025:** Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Fundeb: cota do município: 2021: R$ 8,2 mi · 2022: R$ 10,1 mi · 2023: R$ 9,0 mi · 2024: R$ 13,1 mi · 2025: R$ 15,0 mi.
-  - Fundeb: complementação da União: 2021: R$ 2,6 mi · 2022: R$ 5,7 mi · 2023: R$ 5,0 mi · 2024: R$ 8,1 mi · 2025: R$ 14,0 mi.
-  - Complementação VAAR do Fundeb, valor apurado: 2023: R$ 257 mil · 2024: R$ 465 mil · 2025: R$ 1,0 mi.
-  - Salário-educação recebido: 2021: R$ 164 mil · 2022: R$ 204 mil · 2023: R$ 228 mil · 2024: R$ 915 mil · 2025: R$ 960 mil; a conferir: 2024, mais que o triplo do ano anterior.
-  - Merenda escolar (PNAE) recebida: 2021: R$ 219 mil · 2022: R$ 309 mil · 2023: R$ 379 mil · 2024: R$ 441 mil · 2025: R$ 425 mil.
-  - Transporte escolar (PNATE) recebido: 2021: R$ 107 mil · 2022: R$ 121 mil · 2023: R$ 100 mil · 2024: R$ 102 mil · 2025: R$ 104 mil.
-  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 102 mil · 2024: R$ 102 mil.
-  - Liberado pelo FNDE à prefeitura: manutenção da educação infantil: 2024: R$ 654 mil.
-  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2024: R$ 469 mil.
-  - Precatório do antigo Fundef: 2024: R$ 1,8 mi.
-  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 139 mil · 2022: R$ 131 mil · 2023: R$ 134 mil · 2024: R$ 233 mil · 2025: R$ 129 mil.
+- **Jacaré dos Homens, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
+  - Fundeb: cota do município: 2021: R$ 8,2 mi · 2022: R$ 10,1 mi · 2023: R$ 9,0 mi · 2024: R$ 13,1 mi · 2025: R$ 15,0 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Fundeb: complementação da União: 2021: R$ 2,6 mi · 2022: R$ 5,7 mi · 2023: R$ 5,0 mi · 2024: R$ 8,1 mi · 2025: R$ 14,0 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Complementação VAAR do Fundeb, valor apurado: 2023: R$ 257 mil · 2024: R$ 465 mil · 2025: R$ 1,0 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Salário-educação recebido: 2021: R$ 164 mil · 2022: R$ 204 mil · 2023: R$ 228 mil · 2024: R$ 915 mil · 2025: R$ 960 mil; a conferir: 2024, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Merenda escolar (PNAE) recebida: 2021: R$ 219 mil · 2022: R$ 309 mil · 2023: R$ 379 mil · 2024: R$ 441 mil · 2025: R$ 425 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Transporte escolar (PNATE) recebido: 2021: R$ 107 mil · 2022: R$ 121 mil · 2023: R$ 100 mil · 2024: R$ 102 mil · 2025: R$ 104 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 102 mil · 2024: R$ 102 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: manutenção da educação infantil: 2024: R$ 654 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2024: R$ 469 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Precatório do antigo Fundef: 2024: R$ 1,8 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 139 mil · 2022: R$ 131 mil · 2023: R$ 134 mil · 2024: R$ 233 mil · 2025: R$ 129 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **Jacaré dos Homens, Fundeb que entrou em 2025:** R$ 28,9 mi (R$ 15,0 mi da cota do município mais R$ 14,0 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Jacaré dos Homens, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
   - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
   - Receita: cota do ICMS: 2022: R$ 4,2 mi · 2023: R$ 5,6 mi · 2024: R$ 7,1 mi · 2025: R$ 7,8 mi.
@@ -176,7 +177,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Jacaré dos Homens: quanto pode entrar a mais por ano (Governança estadual)
 - **Jacaré dos Homens, quanto pode entrar a mais por ano:** pelas contas do EduTrilha, nada a recuperar agora: a rede não deixou de receber VAAR, a nota do ICMS está na média ou acima e não há PDDE travado por pendência. O trabalho é manter.
-- **Jacaré dos Homens, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,538 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 134 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras.
+- **Jacaré dos Homens, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,538 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 134 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Jacaré dos Homens, saldo do resultado no mapa da Governança estadual:** ganha R$ 1,3 mi por ano (+3,7% do gasto com educação, faixa "ganha de 2% a 4%"). A conta soma o VAAR por ano (ganha R$ 1,1 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Jacaré dos Homens, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
 

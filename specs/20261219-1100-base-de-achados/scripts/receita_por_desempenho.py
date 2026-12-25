@@ -206,7 +206,7 @@ def municipio(ibge, nome, saida):
     if not alvos:
         R.append("| já é o maior | — | — | — |")
     un = ganho(D, c, I[2027][c] + 0.01)
-    R += ["", f"Cada **0,01 a mais no IQEAL vale cerca de {fmt(un, 0, rs=True)} por ano** para {nome} (se os outros ficarem parados).", "",
+    R += ["", f"Cada **0,01 a mais no IQEAL vale cerca de {fmt(un, 0, rs=True)} por ano** para {nome} (se os outros ficarem parados). É o mesmo valor para todos os municípios de Alagoas, não importa o tamanho da rede.", "",
           "### Quanto vale cada alavanca do índice", "", f"Contexto: {ctx}. Pesos da Instrução Normativa Conjunta Seplag/Seduc 01/2026 (apuração 2026, aplicação 2027). Ganho bruto por ano, uma mudança por vez.", "",
           "| Alavanca | Peso | Mudança simulada | Ganho no índice | Ganho por ano |", "|---|---|---|---|---|"]
     for r, p, mud, d in (("Alfabetização, 2º ano, Saveal (IQA)", "40%", "+0,10 no IQA (escala de 0 a 1)", 0.04), ("Ideb municipal, 5º e 9º ano (IQF)", "20%", "+0,5 ponto no Ideb das duas etapas", 0.01),

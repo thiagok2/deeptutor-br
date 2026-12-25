@@ -135,10 +135,24 @@ PDDE_O_QUE = ("Programa Dinheiro Direto na Escola: dinheiro do FNDE que cai na c
              "pendência suspende o repasse. Não passa pela contabilidade da prefeitura, por isso não está na despesa declarada ao Tesouro.")
 
 
+def fundeb_total(entra: list[dict]) -> list[str]:
+    """Quanto de Fundeb entrou no último ano (cota mais complementação da União), com quem produz e de onde tiramos."""
+    por = {l["indicador"]: {v["ano"]: v["valor"] for v in l.get("valores") or [] if v.get("valor") is not None} for l in entra}
+    cota, comp = por.get("fundeb_cota") or {}, por.get("fundeb_complementacao") or {}
+    anos = [a for a in ANOS_DINHEIRO if a in cota]
+    if not anos:
+        return []
+    a = anos[-1]
+    c, u = cota[a], comp.get(a) or 0.0
+    return [f"- **Fundeb que entrou em {a}:** {curto(c + u)}" + (f" ({curto(c)} da cota do município mais {curto(u)} de complementação da União)" if u else "")
+            + ". Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. "
+            "O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: Siconfi."]
+
+
 def dinheiro_txt(d: dict) -> list[str]:
     """R6: o que entra, onde vai e, em merenda e transporte, quanto a União mandou contra o que a rede declarou."""
     out = []
-    for grupo, titulo, fonte in (("entra", "Dinheiro que entra na educação", "FNDE"), ("de_onde", "De onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb)", "Siconfi, Matriz de Saldos Contábeis"),
+    for grupo, titulo, fonte in (("entra", "Dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE)", None), ("de_onde", "De onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb)", "Siconfi, Matriz de Saldos Contábeis"),
                                  ("vai", "Onde o dinheiro vai, pelo que a prefeitura declarou", "Siope"),
                                  ("por_tipo", "Despesa com educação por tipo, pela contabilidade enviada ao Tesouro", "Siconfi, Matriz de Saldos Contábeis"),
                                  ("por_fonte", "Com que dinheiro a educação foi paga (fonte de recurso)", "Siconfi, Matriz de Saldos Contábeis"),
@@ -148,7 +162,11 @@ def dinheiro_txt(d: dict) -> list[str]:
         if not linhas:
             continue
         out.append(f"- **{titulo}, de {ANOS_DINHEIRO[0]} a {ANOS_DINHEIRO[-1]}:**" + (f" Fonte: {fonte}." if fonte else ""))
-        out += [f"  - {l['nome']}: {s}." for l, s in linhas]
+        if grupo == "entra":  # cada linha com a sua fonte: o Fundeb recebido vem do Siconfi, não do FNDE (pergunta-teste rastro:12)
+            out += [f"  - {l['nome']}: {s}. Fonte: {'Siconfi' if l['indicador'].startswith('fundeb_') else 'FNDE'}." for l, s in linhas]
+            out += fundeb_total(d.get("entra") or [])
+        else:
+            out += [f"  - {l['nome']}: {s}." for l, s in linhas]
     if any(l["indicador"].startswith("pdde_") for l in d.get("entra") or []):
         out.append(f"- **O que é o PDDE:** {PDDE_O_QUE}")
     for u in d.get("uniao_rede") or []:

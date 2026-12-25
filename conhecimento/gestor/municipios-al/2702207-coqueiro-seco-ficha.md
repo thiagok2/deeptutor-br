@@ -118,18 +118,19 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Coqueiro Seco, aplicado em educação, % dos impostos (2025):** 25,5%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Coqueiro Seco, Fundeb pago aos profissionais (2025):** 92,8%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Coqueiro Seco, Fundeb que sobrou no ano (2025):** 2,2%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Coqueiro Seco, dinheiro que entra na educação, de 2021 a 2025:** Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Fundeb: cota do município: 2021: R$ 5,5 mi · 2022: R$ 6,3 mi · 2023: R$ 6,2 mi · 2024: R$ 7,3 mi · 2025: R$ 8,5 mi.
-  - Fundeb: complementação da União: 2021: R$ 1,4 mi · 2022: R$ 2,6 mi · 2023: R$ 1,7 mi · 2024: R$ 1,6 mi · 2025: R$ 1,4 mi.
-  - Complementação VAAR do Fundeb, valor apurado: 2024: R$ 296 mil · 2025: R$ 341 mil.
-  - Salário-educação recebido: 2021: R$ 113 mil · 2022: R$ 134 mil · 2023: R$ 148 mil · 2024: R$ 609 mil · 2025: R$ 649 mil; a conferir: 2024, mais que o triplo do ano anterior.
-  - Merenda escolar (PNAE) recebida: 2021: R$ 142 mil · 2022: R$ 133 mil · 2023: R$ 172 mil · 2024: R$ 181 mil · 2025: R$ 173 mil.
-  - Transporte escolar (PNATE) recebido: 2021: R$ 27.912 · 2022: R$ 30.508 · 2023: R$ 23.424 · 2024: R$ 21.176 · 2025: R$ 22.483.
-  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 115 mil · 2024: R$ 115 mil.
-  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2024: R$ 355 mil.
-  - Precatório do antigo Fundef: 2023: R$ 4,4 mi.
-  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 77.679 · 2022: R$ 97.935 · 2023: R$ 91.361 · 2024: R$ 73.501 · 2025: R$ 101 mil.
-  - PDDE pago à prefeitura (escolas sem caixa escolar): 2025: R$ 920.
+- **Coqueiro Seco, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
+  - Fundeb: cota do município: 2021: R$ 5,5 mi · 2022: R$ 6,3 mi · 2023: R$ 6,2 mi · 2024: R$ 7,3 mi · 2025: R$ 8,5 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Fundeb: complementação da União: 2021: R$ 1,4 mi · 2022: R$ 2,6 mi · 2023: R$ 1,7 mi · 2024: R$ 1,6 mi · 2025: R$ 1,4 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Complementação VAAR do Fundeb, valor apurado: 2024: R$ 296 mil · 2025: R$ 341 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Salário-educação recebido: 2021: R$ 113 mil · 2022: R$ 134 mil · 2023: R$ 148 mil · 2024: R$ 609 mil · 2025: R$ 649 mil; a conferir: 2024, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Merenda escolar (PNAE) recebida: 2021: R$ 142 mil · 2022: R$ 133 mil · 2023: R$ 172 mil · 2024: R$ 181 mil · 2025: R$ 173 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Transporte escolar (PNATE) recebido: 2021: R$ 27.912 · 2022: R$ 30.508 · 2023: R$ 23.424 · 2024: R$ 21.176 · 2025: R$ 22.483. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 115 mil · 2024: R$ 115 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2024: R$ 355 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Precatório do antigo Fundef: 2023: R$ 4,4 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 77.679 · 2022: R$ 97.935 · 2023: R$ 91.361 · 2024: R$ 73.501 · 2025: R$ 101 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago à prefeitura (escolas sem caixa escolar): 2025: R$ 920. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **Coqueiro Seco, Fundeb que entrou em 2025:** R$ 9,9 mi (R$ 8,5 mi da cota do município mais R$ 1,4 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Coqueiro Seco, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
   - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
   - Receita: cota do ICMS: 2022: R$ 3,0 mi · 2023: R$ 6,5 mi · 2024: R$ 7,4 mi · 2025: R$ 7,0 mi.
@@ -183,7 +184,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Coqueiro Seco: quanto pode entrar a mais por ano (Governança estadual)
 - **Coqueiro Seco, quanto pode entrar a mais por ano:** cerca de R$ 1,0 mi, 5,2% do que a rede gastou com educação em 2025. Partes: VAAR R$ 146 mil; ICMS, se a nota chegar à média, R$ 861 mil; PDDE sem dado por escola. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,396, abaixo da média de 0,519. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
-- **Coqueiro Seco, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,396 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 861 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras.
+- **Coqueiro Seco, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,396 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 861 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Coqueiro Seco, saldo do resultado no mapa da Governança estadual:** perde R$ 448 mil por ano (−2,3% do gasto com educação, faixa "perde de 2% a 4%"). A conta soma o VAAR por ano (ganha R$ 414 mil: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Coqueiro Seco, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
 

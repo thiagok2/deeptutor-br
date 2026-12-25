@@ -106,9 +106,9 @@ Contexto: Murici/AL (IBGE 2705507), rede municipal. Pago ao conselho de cada esc
 - O Censo 2025 tem 18 escolas municipais com mais de 50 alunos, que precisam de conselho próprio para receber. Em 2026 receberam 15, em média R$ 15.500 por escola.
 - **Básico** é o recurso regular; os outros (Educação Conectada, sala de recursos, Escola e Comunidade, anos finais) dependem de adesão ou seleção.
 
-### Escolas municipais sem PDDE encontrado em 2025 e 2026: a conferir
+### Escolas municipais cujo nome não aparece nos pagamentos do PDDE de 2025 e 2026 (comparação de nomes, a conferir)
 
-Contexto: Murici/AL (IBGE 2705507), rede municipal. Comparação do nome do conselho escolar com o nome da escola. **Pode haver erro de nome**, conselho que atende mais de uma escola ou escola nova. Matrículas do Censo 2025.
+Contexto: Murici/AL (IBGE 2705507), rede municipal. Comparação do nome do conselho escolar com o nome da escola. **Pode haver erro de nome**, conselho que atende mais de uma escola ou escola nova. Matrículas do Censo 2025. Não é a conta das escolas com pendência no PDDE: essa vem do PDDE Info do FNDE, escola por escola, e está na ficha do município, na seção do PDDE. Para dizer quantas escolas deixaram de receber por pendência e quanto não entrou, vale a ficha.
 
 | Escola | Matrículas | Último ano com PDDE (desde 2019) | Média por ano em que recebeu |
 |---|---|---|---|

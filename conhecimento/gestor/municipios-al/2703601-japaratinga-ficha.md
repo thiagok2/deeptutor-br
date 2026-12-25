@@ -126,19 +126,20 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Japaratinga, aplicado em educação, % dos impostos (2025):** 25,3%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Japaratinga, Fundeb pago aos profissionais (2025):** 79,7%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Japaratinga, Fundeb que sobrou no ano (2025):** 3,6%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Japaratinga, dinheiro que entra na educação, de 2021 a 2025:** Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Fundeb: cota do município: 2021: R$ 8,7 mi · 2022: R$ 10,0 mi · 2023: R$ 10,4 mi · 2024: R$ 12,9 mi · 2025: R$ 14,4 mi.
-  - Fundeb: complementação da União: 2021: R$ 2,8 mi · 2022: R$ 3,7 mi · 2023: R$ 3,3 mi · 2024: R$ 6,1 mi · 2025: R$ 10,0 mi.
-  - Complementação VAAR do Fundeb, valor apurado: 2024: R$ 476 mil · 2025: R$ 1,0 mi.
-  - Salário-educação recebido: 2021: R$ 180 mil · 2022: R$ 203 mil · 2023: R$ 232 mil · 2024: R$ 968 mil · 2025: R$ 1,1 mi; a conferir: 2024, mais que o triplo do ano anterior.
-  - Merenda escolar (PNAE) recebida: 2021: R$ 189 mil · 2022: R$ 218 mil · 2023: R$ 289 mil · 2024: R$ 364 mil · 2025: R$ 333 mil.
-  - Transporte escolar (PNATE) recebido: 2021: R$ 305 mil · 2022: R$ 216 mil · 2023: R$ 207 mil · 2024: R$ 197 mil · 2025: R$ 289 mil.
-  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 146 mil · 2024: R$ 146 mil.
-  - Liberado pelo FNDE à prefeitura: manutenção da educação infantil: 2024: R$ 652 mil.
-  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2024: R$ 469 mil.
-  - Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos: 2025: R$ 2.000.
-  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 114 mil · 2022: R$ 310 mil · 2023: R$ 217 mil · 2024: R$ 88.898 · 2025: R$ 231 mil.
-  - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 2.100 · 2023: R$ 2.820 · 2024: R$ 4.560 · 2025: R$ 3.300.
+- **Japaratinga, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
+  - Fundeb: cota do município: 2021: R$ 8,7 mi · 2022: R$ 10,0 mi · 2023: R$ 10,4 mi · 2024: R$ 12,9 mi · 2025: R$ 14,4 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Fundeb: complementação da União: 2021: R$ 2,8 mi · 2022: R$ 3,7 mi · 2023: R$ 3,3 mi · 2024: R$ 6,1 mi · 2025: R$ 10,0 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Complementação VAAR do Fundeb, valor apurado: 2024: R$ 476 mil · 2025: R$ 1,0 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Salário-educação recebido: 2021: R$ 180 mil · 2022: R$ 203 mil · 2023: R$ 232 mil · 2024: R$ 968 mil · 2025: R$ 1,1 mi; a conferir: 2024, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Merenda escolar (PNAE) recebida: 2021: R$ 189 mil · 2022: R$ 218 mil · 2023: R$ 289 mil · 2024: R$ 364 mil · 2025: R$ 333 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Transporte escolar (PNATE) recebido: 2021: R$ 305 mil · 2022: R$ 216 mil · 2023: R$ 207 mil · 2024: R$ 197 mil · 2025: R$ 289 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 146 mil · 2024: R$ 146 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: manutenção da educação infantil: 2024: R$ 652 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2024: R$ 469 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos: 2025: R$ 2.000. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 114 mil · 2022: R$ 310 mil · 2023: R$ 217 mil · 2024: R$ 88.898 · 2025: R$ 231 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 2.100 · 2023: R$ 2.820 · 2024: R$ 4.560 · 2025: R$ 3.300. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **Japaratinga, Fundeb que entrou em 2025:** R$ 24,3 mi (R$ 14,4 mi da cota do município mais R$ 10,0 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Japaratinga, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
   - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
   - Receita: cota do ICMS: 2022: R$ 3,8 mi · 2023: R$ 4,2 mi · 2024: R$ 6,1 mi · 2025: R$ 6,0 mi.
@@ -189,7 +190,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Japaratinga: quanto pode entrar a mais por ano (Governança estadual)
 - **Japaratinga, quanto pode entrar a mais por ano:** cerca de R$ 1,1 mi, 4,1% do que a rede gastou com educação em 2025. Partes: VAAR R$ 368 mil; ICMS, se a nota chegar à média, R$ 756 mil; PDDE sem dado por escola. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,411, abaixo da média de 0,519. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
-- **Japaratinga, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,411 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 756 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras.
+- **Japaratinga, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,411 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 756 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Japaratinga, saldo do resultado no mapa da Governança estadual:** perde R$ 274 mil por ano (−1,0% do gasto com educação, faixa "perde até 2%"). A conta soma o VAAR por ano (ganha R$ 482 mil: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Japaratinga, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
 

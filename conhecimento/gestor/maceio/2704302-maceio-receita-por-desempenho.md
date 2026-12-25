@@ -28,13 +28,13 @@ Contexto: Maceió/AL (IBGE 2704302). Por lei estadual, 18% da cota do ICMS dos m
 
 **Em reais:** a cota do ICMS dos 102 municípios somou 2.063 milhões em 2025 (Siconfi); 18% são 371 milhões. Com o índice de 2027, a parte de Maceió seria de cerca de **2,59 milhões por ano** (R$ 44 por aluno da rede). **Não é valor publicado**: é a conta índice × bolo de 2025, bruta, antes dos 20% do Fundeb.
 
-| Se o IQEAL chegasse a | Índice | Ganho bruto por ano (milhões) | Livre dos 20% do Fundeb (milhões) |
+| Se o IQEAL chegasse a | Índice | Ganho bruto por ano (milhões) | Sem os 20% que vão ao Fundeb (milhões) |
 |---|---|---|---|
 | mediana de Alagoas | 0,4688 | +0,69 | +0,55 |
 | 3º quartil de Alagoas | 0,5906 | +1,53 | +1,23 |
 | maior de Alagoas (Santana do Mundaú) | 0,9431 | +3,95 | +3,16 |
 
-Cada **0,01 a mais no IQEAL vale cerca de R$ 69.638 por ano** para Maceió (se os outros ficarem parados).
+Cada **0,01 a mais no IQEAL vale cerca de R$ 69.638 por ano** para Maceió (se os outros ficarem parados). É o mesmo valor para todos os municípios de Alagoas, não importa o tamanho da rede.
 
 ### Quanto vale cada alavanca do índice
 

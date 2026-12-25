@@ -124,18 +124,19 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Messias, aplicado em educação, % dos impostos (2025):** 26,2%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Messias, Fundeb pago aos profissionais (2025):** 73,0%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Messias, Fundeb que sobrou no ano (2025):** 9,3%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Messias, dinheiro que entra na educação, de 2021 a 2025:** Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Fundeb: cota do município: 2021: R$ 17,7 mi · 2022: R$ 16,5 mi · 2023: R$ 17,3 mi · 2024: R$ 20,4 mi · 2025: R$ 20,5 mi.
-  - Fundeb: complementação da União: 2022: R$ 7,3 mi · 2023: R$ 8,0 mi · 2024: R$ 9,1 mi · 2025: R$ 10,4 mi.
-  - Complementação VAAR do Fundeb, valor apurado: 2024: R$ 328 mil.
-  - Salário-educação recebido: 2021: R$ 299 mil · 2022: R$ 345 mil · 2023: R$ 396 mil · 2024: R$ 1,6 mi · 2025: R$ 1,8 mi; a conferir: 2024, mais que o triplo do ano anterior.
-  - Merenda escolar (PNAE) recebida: 2021: R$ 347 mil · 2022: R$ 324 mil · 2023: R$ 503 mil · 2024: R$ 515 mil · 2025: R$ 463 mil.
-  - Transporte escolar (PNATE) recebido: 2021: R$ 84.239 · 2022: R$ 131 mil · 2023: R$ 73.689 · 2024: R$ 69.748 · 2025: R$ 82.299.
-  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 179 mil · 2024: R$ 179 mil.
-  - Liberado pelo FNDE à prefeitura: manutenção da educação infantil: 2024: R$ 137 mil · 2025: R$ 114 mil.
-  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2024: R$ 469 mil.
-  - Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos: 2022: R$ 19.800.
-  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 190 mil · 2022: R$ 167 mil · 2023: R$ 203 mil · 2024: R$ 126 mil · 2025: R$ 247 mil.
+- **Messias, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
+  - Fundeb: cota do município: 2021: R$ 17,7 mi · 2022: R$ 16,5 mi · 2023: R$ 17,3 mi · 2024: R$ 20,4 mi · 2025: R$ 20,5 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Fundeb: complementação da União: 2022: R$ 7,3 mi · 2023: R$ 8,0 mi · 2024: R$ 9,1 mi · 2025: R$ 10,4 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Complementação VAAR do Fundeb, valor apurado: 2024: R$ 328 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Salário-educação recebido: 2021: R$ 299 mil · 2022: R$ 345 mil · 2023: R$ 396 mil · 2024: R$ 1,6 mi · 2025: R$ 1,8 mi; a conferir: 2024, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Merenda escolar (PNAE) recebida: 2021: R$ 347 mil · 2022: R$ 324 mil · 2023: R$ 503 mil · 2024: R$ 515 mil · 2025: R$ 463 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Transporte escolar (PNATE) recebido: 2021: R$ 84.239 · 2022: R$ 131 mil · 2023: R$ 73.689 · 2024: R$ 69.748 · 2025: R$ 82.299. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 179 mil · 2024: R$ 179 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: manutenção da educação infantil: 2024: R$ 137 mil · 2025: R$ 114 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2024: R$ 469 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos: 2022: R$ 19.800. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 190 mil · 2022: R$ 167 mil · 2023: R$ 203 mil · 2024: R$ 126 mil · 2025: R$ 247 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **Messias, Fundeb que entrou em 2025:** R$ 30,9 mi (R$ 20,5 mi da cota do município mais R$ 10,4 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Messias, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
   - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 32,8 mi · 2023: R$ 33,8 mi · 2024: R$ 38,5 mi · 2025: R$ 42,1 mi.
   - Receita: cota do ICMS: 2022: R$ 8,9 mi · 2023: R$ 9,9 mi · 2024: R$ 10,5 mi · 2025: R$ 9,4 mi.
@@ -192,7 +193,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Messias: quanto pode entrar a mais por ano (Governança estadual)
 - **Messias, quanto pode entrar a mais por ano:** cerca de R$ 2,7 mi, 6,9% do que a rede gastou com educação em 2025. Partes: VAAR R$ 2,0 mi; ICMS, se a nota chegar à média, R$ 693 mil; PDDE sem dado por escola. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,420, abaixo da média de 0,519. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
-- **Messias, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,420 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 693 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras.
+- **Messias, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,420 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 693 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Messias, saldo do resultado no mapa da Governança estadual:** perde R$ 2,7 mi por ano (−6,9% do gasto com educação, faixa "perde 4% ou mais"). A conta soma o VAAR por ano (perde R$ 2,0 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Messias, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
 

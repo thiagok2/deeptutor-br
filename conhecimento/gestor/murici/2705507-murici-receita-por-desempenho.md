@@ -28,11 +28,11 @@ Contexto: Murici/AL (IBGE 2705507). Por lei estadual, 18% da cota do ICMS dos mu
 
 **Em reais:** a cota do ICMS dos 102 municípios somou 2.063 milhões em 2025 (Siconfi); 18% são 371 milhões. Com o índice de 2027, a parte de Murici seria de cerca de **5,16 milhões por ano** (R$ 801 por aluno da rede). **Não é valor publicado**: é a conta índice × bolo de 2025, bruta, antes dos 20% do Fundeb.
 
-| Se o IQEAL chegasse a | Índice | Ganho bruto por ano (milhões) | Livre dos 20% do Fundeb (milhões) |
+| Se o IQEAL chegasse a | Índice | Ganho bruto por ano (milhões) | Sem os 20% que vão ao Fundeb (milhões) |
 |---|---|---|---|
 | maior de Alagoas (Santana do Mundaú) | 0,9431 | +1,43 | +1,14 |
 
-Cada **0,01 a mais no IQEAL vale cerca de R$ 69.152 por ano** para Murici (se os outros ficarem parados).
+Cada **0,01 a mais no IQEAL vale cerca de R$ 69.152 por ano** para Murici (se os outros ficarem parados). É o mesmo valor para todos os municípios de Alagoas, não importa o tamanho da rede.
 
 ### Quanto vale cada alavanca do índice
 

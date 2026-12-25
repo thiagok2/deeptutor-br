@@ -121,19 +121,20 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Junqueiro, aplicado em educação, % dos impostos (2025):** 26,9%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Junqueiro, Fundeb pago aos profissionais (2025):** 79,5%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Junqueiro, Fundeb que sobrou no ano (2025):** 0,2%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Junqueiro, dinheiro que entra na educação, de 2021 a 2025:** Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Fundeb: cota do município: 2021: R$ 22,2 mi · 2022: R$ 26,9 mi · 2023: R$ 26,9 mi · 2024: R$ 31,2 mi · 2025: R$ 33,0 mi.
-  - Fundeb: complementação da União: 2021: R$ 5,2 mi · 2022: R$ 12,9 mi · 2023: R$ 14,7 mi · 2024: R$ 15,0 mi · 2025: R$ 20,8 mi.
-  - Complementação VAAR do Fundeb, valor apurado: 2023: R$ 273 mil · 2024: R$ 524 mil.
-  - Salário-educação recebido: 2021: R$ 425 mil · 2022: R$ 538 mil · 2023: R$ 610 mil · 2024: R$ 2,5 mi · 2025: R$ 2,6 mi; a conferir: 2024, mais que o triplo do ano anterior.
-  - Merenda escolar (PNAE) recebida: 2021: R$ 577 mil · 2022: R$ 556 mil · 2023: R$ 752 mil · 2024: R$ 808 mil · 2025: R$ 757 mil.
-  - Transporte escolar (PNATE) recebido: 2021: R$ 314 mil · 2022: R$ 627 mil · 2023: R$ 502 mil · 2024: R$ 476 mil · 2025: R$ 656 mil.
-  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 315 mil · 2024: R$ 315 mil.
-  - Liberado pelo FNDE à prefeitura: manutenção da educação infantil: 2024: R$ 880 mil.
-  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2024: R$ 398 mil.
-  - Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos: 2022: R$ 15.840.
-  - Precatório do antigo Fundef: 2023: R$ 57,7 mi · 2024: R$ 14,9 mi; a conferir: 2024, menos que um terço do ano anterior.
-  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 384 mil · 2022: R$ 476 mil · 2023: R$ 302 mil · 2024: R$ 750 mil · 2025: R$ 350 mil.
+- **Junqueiro, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
+  - Fundeb: cota do município: 2021: R$ 22,2 mi · 2022: R$ 26,9 mi · 2023: R$ 26,9 mi · 2024: R$ 31,2 mi · 2025: R$ 33,0 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Fundeb: complementação da União: 2021: R$ 5,2 mi · 2022: R$ 12,9 mi · 2023: R$ 14,7 mi · 2024: R$ 15,0 mi · 2025: R$ 20,8 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Complementação VAAR do Fundeb, valor apurado: 2023: R$ 273 mil · 2024: R$ 524 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Salário-educação recebido: 2021: R$ 425 mil · 2022: R$ 538 mil · 2023: R$ 610 mil · 2024: R$ 2,5 mi · 2025: R$ 2,6 mi; a conferir: 2024, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Merenda escolar (PNAE) recebida: 2021: R$ 577 mil · 2022: R$ 556 mil · 2023: R$ 752 mil · 2024: R$ 808 mil · 2025: R$ 757 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Transporte escolar (PNATE) recebido: 2021: R$ 314 mil · 2022: R$ 627 mil · 2023: R$ 502 mil · 2024: R$ 476 mil · 2025: R$ 656 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 315 mil · 2024: R$ 315 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: manutenção da educação infantil: 2024: R$ 880 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2024: R$ 398 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos: 2022: R$ 15.840. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Precatório do antigo Fundef: 2023: R$ 57,7 mi · 2024: R$ 14,9 mi; a conferir: 2024, menos que um terço do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 384 mil · 2022: R$ 476 mil · 2023: R$ 302 mil · 2024: R$ 750 mil · 2025: R$ 350 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **Junqueiro, Fundeb que entrou em 2025:** R$ 53,8 mi (R$ 33,0 mi da cota do município mais R$ 20,8 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Junqueiro, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
   - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 38,2 mi · 2023: R$ 39,4 mi · 2024: R$ 46,1 mi · 2025: R$ 51,5 mi.
   - Receita: cota do ICMS: 2022: R$ 8,3 mi · 2023: R$ 9,9 mi · 2024: R$ 11,9 mi · 2025: R$ 11,4 mi.
@@ -186,7 +187,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Junqueiro: quanto pode entrar a mais por ano (Governança estadual)
 - **Junqueiro, quanto pode entrar a mais por ano:** cerca de R$ 3,0 mi, 4,7% do que a rede gastou com educação em 2025. Partes: VAAR R$ 3,0 mi; ICMS nada (a nota já está na média ou acima); PDDE sem dado por escola. Por quê: deixou de receber VAAR em 2025 e 2026. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
-- **Junqueiro, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,564 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 317 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras.
+- **Junqueiro, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,564 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 317 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Junqueiro, saldo do resultado no mapa da Governança estadual:** perde R$ 2,7 mi por ano (−4,2% do gasto com educação, faixa "perde 4% ou mais"). A conta soma o VAAR por ano (perde R$ 3,0 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Junqueiro, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
 

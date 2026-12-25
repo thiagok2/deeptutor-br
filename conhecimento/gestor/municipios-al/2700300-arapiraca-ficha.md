@@ -121,20 +121,21 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Arapiraca, aplicado em educação, % dos impostos (2025):** 25,0%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Arapiraca, Fundeb pago aos profissionais (2025):** 79,3%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Arapiraca, Fundeb que sobrou no ano (2025):** 2,5%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Arapiraca, dinheiro que entra na educação, de 2021 a 2025:** Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Fundeb: cota do município: 2021: R$ 128,6 mi · 2022: R$ 149,0 mi · 2023: R$ 151,1 mi · 2024: R$ 178,0 mi · 2025: R$ 198,7 mi.
-  - Fundeb: complementação da União: 2021: R$ 38,3 mi · 2022: R$ 61,6 mi · 2023: R$ 53,9 mi · 2024: R$ 72,2 mi · 2025: R$ 126,7 mi.
-  - Complementação VAAR do Fundeb, valor apurado: 2023: R$ 3,4 mi · 2024: R$ 6,5 mi.
-  - Salário-educação recebido: 2021: R$ 2,5 mi · 2022: R$ 2,9 mi · 2023: R$ 3,4 mi · 2024: R$ 14,2 mi · 2025: R$ 16,6 mi; a conferir: 2024, mais que o triplo do ano anterior.
-  - Merenda escolar (PNAE) recebida: 2021: R$ 3,4 mi · 2022: R$ 2,8 mi · 2023: R$ 3,9 mi · 2024: R$ 4,3 mi · 2025: R$ 4,4 mi.
-  - Transporte escolar (PNATE) recebido: 2021: R$ 614 mil · 2022: R$ 643 mil · 2023: R$ 535 mil · 2024: R$ 381 mil · 2025: R$ 807 mil.
-  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 2,6 mi · 2024: R$ 2,6 mi.
-  - Liberado pelo FNDE à prefeitura: manutenção da educação infantil: 2024: R$ 214 mil · 2025: R$ 615 mil.
-  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2023: R$ 731 mil.
-  - Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos: 2022: R$ 55.440 · 2025: R$ 9.300.
-  - Precatório do antigo Fundef: 2024: R$ 912 mil.
-  - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 2,0 mi · 2022: R$ 2,1 mi · 2023: R$ 1,8 mi · 2024: R$ 1,8 mi · 2025: R$ 1,6 mi.
-  - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 2.200.
+- **Arapiraca, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
+  - Fundeb: cota do município: 2021: R$ 128,6 mi · 2022: R$ 149,0 mi · 2023: R$ 151,1 mi · 2024: R$ 178,0 mi · 2025: R$ 198,7 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Fundeb: complementação da União: 2021: R$ 38,3 mi · 2022: R$ 61,6 mi · 2023: R$ 53,9 mi · 2024: R$ 72,2 mi · 2025: R$ 126,7 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Complementação VAAR do Fundeb, valor apurado: 2023: R$ 3,4 mi · 2024: R$ 6,5 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Salário-educação recebido: 2021: R$ 2,5 mi · 2022: R$ 2,9 mi · 2023: R$ 3,4 mi · 2024: R$ 14,2 mi · 2025: R$ 16,6 mi; a conferir: 2024, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Merenda escolar (PNAE) recebida: 2021: R$ 3,4 mi · 2022: R$ 2,8 mi · 2023: R$ 3,9 mi · 2024: R$ 4,3 mi · 2025: R$ 4,4 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Transporte escolar (PNATE) recebido: 2021: R$ 614 mil · 2022: R$ 643 mil · 2023: R$ 535 mil · 2024: R$ 381 mil · 2025: R$ 807 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 2,6 mi · 2024: R$ 2,6 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: manutenção da educação infantil: 2024: R$ 214 mil · 2025: R$ 615 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2023: R$ 731 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos: 2022: R$ 55.440 · 2025: R$ 9.300. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Precatório do antigo Fundef: 2024: R$ 912 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 2,0 mi · 2022: R$ 2,1 mi · 2023: R$ 1,8 mi · 2024: R$ 1,8 mi · 2025: R$ 1,6 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 2.200. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **Arapiraca, Fundeb que entrou em 2025:** R$ 325,4 mi (R$ 198,7 mi da cota do município mais R$ 126,7 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Arapiraca, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
   - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 175,3 mi · 2023: R$ 179,5 mi · 2024: R$ 205,1 mi · 2025: R$ 226,3 mi.
   - Receita: cota do ICMS: 2022: R$ 66,7 mi · 2023: R$ 63,3 mi · 2024: R$ 69,3 mi · 2025: R$ 70,3 mi.
@@ -191,7 +192,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Arapiraca: quanto pode entrar a mais por ano (Governança estadual)
 - **Arapiraca, quanto pode entrar a mais por ano:** cerca de R$ 20,0 mi, 6,1% do que a rede gastou com educação em 2025. Partes: VAAR R$ 19,4 mi; ICMS, se a nota chegar à média, R$ 576 mil; PDDE nada travado. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,437, abaixo da média de 0,519. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
-- **Arapiraca, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,437 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 576 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras.
+- **Arapiraca, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,437 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 576 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Arapiraca, saldo do resultado no mapa da Governança estadual:** perde R$ 20,0 mi por ano (−6,1% do gasto com educação, faixa "perde 4% ou mais"). A conta soma o VAAR por ano (perde R$ 19,4 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Arapiraca, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
 

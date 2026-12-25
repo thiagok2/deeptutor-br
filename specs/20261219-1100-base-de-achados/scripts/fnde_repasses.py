@@ -254,7 +254,7 @@ def municipio(c, nome, saida):
     o.append(f"- O Censo 2025 tem {pd['grandes']} escolas municipais com mais de 50 alunos, que precisam de conselho próprio para receber. Em 2026 receberam {an[2026]['n']}, em média {rs(round(med, -2))} por escola.")
     o.append("- **Básico** é o recurso regular; os outros (Educação Conectada, sala de recursos, Escola e Comunidade, anos finais) dependem de adesão ou seleção.")
     if pd["falta"]:
-        o += ["", f"### Escolas municipais sem PDDE encontrado em 2025 e 2026: a conferir\n", f"{ctx} Comparação do nome do conselho escolar com o nome da escola. **Pode haver erro de nome**, conselho que atende mais de uma escola ou escola nova. Matrículas do Censo 2025.\n"]
+        o += ["", f"### Escolas municipais cujo nome não aparece nos pagamentos do PDDE de 2025 e 2026 (comparação de nomes, a conferir)\n", f"{ctx} Comparação do nome do conselho escolar com o nome da escola. **Pode haver erro de nome**, conselho que atende mais de uma escola ou escola nova. Matrículas do Censo 2025. Não é a conta das escolas com pendência no PDDE: essa vem do PDDE Info do FNDE, escola por escola, e está na ficha do município, na seção do PDDE. Para dizer quantas escolas deixaram de receber por pendência e quanto não entrou, vale a ficha.\n"]
         o.append(tab(["Escola", "Matrículas", "Último ano com PDDE (desde 2019)", "Média por ano em que recebeu"], [[s[0], fmt(s[1]), s[2] or "nenhum encontrado", rs(s[3])] for s in sorted(pd["falta"], key=lambda s: (-int(s[2] or 0), -s[1]))]))
         par = [s for s in pd["falta"] if s[2]]
         if par:

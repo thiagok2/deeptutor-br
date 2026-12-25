@@ -115,18 +115,19 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **União dos Palmares, aplicado em educação, % dos impostos (2025):** 25,6%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **União dos Palmares, Fundeb pago aos profissionais (2025):** 82,4%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **União dos Palmares, Fundeb que sobrou no ano (2025):** 0,7%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **União dos Palmares, dinheiro que entra na educação, de 2021 a 2025:** Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Fundeb: cota do município: 2021: R$ 51,9 mi · 2022: R$ 60,1 mi · 2023: R$ 62,7 mi · 2024: R$ 77,2 mi · 2025: R$ 85,6 mi.
-  - Fundeb: complementação da União: 2023: R$ 34,0 mi · 2024: R$ 47,8 mi · 2025: R$ 75,9 mi.
-  - Complementação VAAR do Fundeb, valor apurado: 2023: R$ 598 mil · 2024: R$ 1,2 mi · 2025: R$ 8,0 mi; a conferir: 2025, mais que o triplo do ano anterior.
-  - Salário-educação recebido: 2021: R$ 1,0 mi · 2022: R$ 1,2 mi · 2023: R$ 1,4 mi · 2024: R$ 5,8 mi · 2025: R$ 6,5 mi; a conferir: 2024, mais que o triplo do ano anterior.
-  - Merenda escolar (PNAE) recebida: 2021: R$ 1,5 mi · 2022: R$ 1,6 mi · 2023: R$ 2,0 mi · 2024: R$ 2,2 mi · 2025: R$ 2,2 mi.
-  - Transporte escolar (PNATE) recebido: 2021: R$ 480 mil · 2022: R$ 595 mil · 2023: R$ 563 mil · 2024: R$ 524 mil · 2025: R$ 606 mil.
-  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 542 mil · 2024: R$ 542 mil.
-  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2022: R$ 7,5 mi · 2023: R$ 1,4 mi · 2025: R$ 250 mil; a conferir: 2023, menos que um terço do ano anterior.
-  - Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos: 2025: R$ 5.000.
-  - Precatório do antigo Fundef: 2025: R$ 88,9 mi.
-  - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 925 mil · 2022: R$ 650 mil · 2023: R$ 636 mil · 2024: R$ 820 mil · 2025: R$ 729 mil.
+- **União dos Palmares, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
+  - Fundeb: cota do município: 2021: R$ 51,9 mi · 2022: R$ 60,1 mi · 2023: R$ 62,7 mi · 2024: R$ 77,2 mi · 2025: R$ 85,6 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Fundeb: complementação da União: 2023: R$ 34,0 mi · 2024: R$ 47,8 mi · 2025: R$ 75,9 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Complementação VAAR do Fundeb, valor apurado: 2023: R$ 598 mil · 2024: R$ 1,2 mi · 2025: R$ 8,0 mi; a conferir: 2025, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Salário-educação recebido: 2021: R$ 1,0 mi · 2022: R$ 1,2 mi · 2023: R$ 1,4 mi · 2024: R$ 5,8 mi · 2025: R$ 6,5 mi; a conferir: 2024, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Merenda escolar (PNAE) recebida: 2021: R$ 1,5 mi · 2022: R$ 1,6 mi · 2023: R$ 2,0 mi · 2024: R$ 2,2 mi · 2025: R$ 2,2 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Transporte escolar (PNATE) recebido: 2021: R$ 480 mil · 2022: R$ 595 mil · 2023: R$ 563 mil · 2024: R$ 524 mil · 2025: R$ 606 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 542 mil · 2024: R$ 542 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2022: R$ 7,5 mi · 2023: R$ 1,4 mi · 2025: R$ 250 mil; a conferir: 2023, menos que um terço do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: alfabetização de jovens e adultos: 2025: R$ 5.000. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Precatório do antigo Fundef: 2025: R$ 88,9 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago aos caixas escolares das escolas municipais: 2021: R$ 925 mil · 2022: R$ 650 mil · 2023: R$ 636 mil · 2024: R$ 820 mil · 2025: R$ 729 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **União dos Palmares, Fundeb que entrou em 2025:** R$ 161,4 mi (R$ 85,6 mi da cota do município mais R$ 75,9 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **União dos Palmares, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
   - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 65,0 mi · 2023: R$ 50,5 mi · 2024: R$ 78,3 mi · 2025: R$ 85,6 mi.
   - Receita: cota do ICMS: 2022: R$ 24,6 mi · 2023: R$ 23,5 mi · 2024: R$ 39,4 mi · 2025: R$ 35,3 mi.
@@ -184,7 +185,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## União dos Palmares: quanto pode entrar a mais por ano (Governança estadual)
 - **União dos Palmares, quanto pode entrar a mais por ano:** pelas contas do EduTrilha, nada a recuperar agora: a rede não deixou de receber VAAR, a nota do ICMS está na média ou acima e não há PDDE travado por pendência. O trabalho é manter.
-- **União dos Palmares, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,906 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 2,7 mi por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras.
+- **União dos Palmares, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,906 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 2,7 mi por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **União dos Palmares, saldo do resultado no mapa da Governança estadual:** ganha R$ 12,5 mi por ano (+5,0% do gasto com educação, faixa "ganha 4% ou mais"). A conta soma o VAAR por ano (ganha R$ 9,8 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **União dos Palmares, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
 

@@ -68,7 +68,7 @@ def secao_rede(codigo: str, item: dict | None, gov: dict) -> list[str]:
                    + (" (índice preliminar, ainda pode mudar)" if g.get("preliminar") else "")
                    + f"; a média das prefeituras é {nota(g['media'])}. Com essa nota, a prefeitura {_ganha(ic['diferenca'])} por ano em relação ao que "
                    f"receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de "
-                   f"{curto(g['valor_de_um_centesimo'])} por ano, o mesmo valor para todas as prefeituras.")
+                   f"{curto(g['valor_de_um_centesimo'])} por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.")
     s = saldo(item, ic["diferenca"] if ic else 0.0)
     if s:
         tot, vaar, p = s

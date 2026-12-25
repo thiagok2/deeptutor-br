@@ -114,18 +114,19 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Belém, aplicado em educação, % dos impostos (2025):** 25,6%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Belém, Fundeb pago aos profissionais (2025):** 70,0%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Belém, Fundeb que sobrou no ano (2025):** 0,2%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Belém, dinheiro que entra na educação, de 2021 a 2025:** Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Fundeb: cota do município: 2021: R$ 6,9 mi · 2022: R$ 8,6 mi · 2023: R$ 8,8 mi · 2024: R$ 11,3 mi · 2025: R$ 11,6 mi.
-  - Fundeb: complementação da União: 2021: R$ 1,6 mi · 2022: R$ 4,3 mi · 2023: R$ 4,6 mi · 2024: R$ 6,5 mi · 2025: R$ 8,4 mi.
-  - Complementação VAAR do Fundeb, valor apurado: 2024: R$ 183 mil.
-  - Salário-educação recebido: 2021: R$ 138 mil · 2022: R$ 183 mil · 2023: R$ 223 mil · 2024: R$ 912 mil · 2025: R$ 901 mil; a conferir: 2024, mais que o triplo do ano anterior.
-  - Merenda escolar (PNAE) recebida: 2021: R$ 279 mil · 2022: R$ 227 mil · 2023: R$ 269 mil · 2024: R$ 276 mil · 2025: R$ 251 mil.
-  - Transporte escolar (PNATE) recebido: 2021: R$ 94.103 · 2022: R$ 209 mil · 2023: R$ 101 mil · 2024: R$ 103 mil · 2025: R$ 116 mil.
-  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 102 mil · 2024: R$ 102 mil.
-  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2024: R$ 469 mil.
-  - Precatório do antigo Fundef: 2024: R$ 21,7 mi.
-  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 66.861 · 2022: R$ 76.418 · 2023: R$ 111 mil · 2024: R$ 115 mil · 2025: R$ 79.861.
-  - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 3.720 · 2022: R$ 1.620 · 2023: R$ 1.740 · 2024: R$ 960 · 2025: R$ 720.
+- **Belém, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
+  - Fundeb: cota do município: 2021: R$ 6,9 mi · 2022: R$ 8,6 mi · 2023: R$ 8,8 mi · 2024: R$ 11,3 mi · 2025: R$ 11,6 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Fundeb: complementação da União: 2021: R$ 1,6 mi · 2022: R$ 4,3 mi · 2023: R$ 4,6 mi · 2024: R$ 6,5 mi · 2025: R$ 8,4 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Complementação VAAR do Fundeb, valor apurado: 2024: R$ 183 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Salário-educação recebido: 2021: R$ 138 mil · 2022: R$ 183 mil · 2023: R$ 223 mil · 2024: R$ 912 mil · 2025: R$ 901 mil; a conferir: 2024, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Merenda escolar (PNAE) recebida: 2021: R$ 279 mil · 2022: R$ 227 mil · 2023: R$ 269 mil · 2024: R$ 276 mil · 2025: R$ 251 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Transporte escolar (PNATE) recebido: 2021: R$ 94.103 · 2022: R$ 209 mil · 2023: R$ 101 mil · 2024: R$ 103 mil · 2025: R$ 116 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 102 mil · 2024: R$ 102 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: obras (PAR, creches do Proinfância, quadras): 2024: R$ 469 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Precatório do antigo Fundef: 2024: R$ 21,7 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 66.861 · 2022: R$ 76.418 · 2023: R$ 111 mil · 2024: R$ 115 mil · 2025: R$ 79.861. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 3.720 · 2022: R$ 1.620 · 2023: R$ 1.740 · 2024: R$ 960 · 2025: R$ 720. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **Belém, Fundeb que entrou em 2025:** R$ 20,0 mi (R$ 11,6 mi da cota do município mais R$ 8,4 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Belém, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
   - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
   - Receita: cota do ICMS: 2022: R$ 3,3 mi · 2023: R$ 5,9 mi · 2024: R$ 5,8 mi · 2025: R$ 6,3 mi.
@@ -181,7 +182,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Belém: quanto pode entrar a mais por ano (Governança estadual)
 - **Belém, quanto pode entrar a mais por ano:** cerca de R$ 1,1 mi, 3,9% do que a rede gastou com educação em 2025. Partes: VAAR R$ 674 mil; ICMS, se a nota chegar à média, R$ 430 mil; PDDE sem dado por escola. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,458, abaixo da média de 0,519. Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido.
-- **Belém, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,458 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 430 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras.
+- **Belém, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,458 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura perde R$ 430 mil por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Belém, saldo do resultado no mapa da Governança estadual:** perde R$ 820 mil por ano (−2,9% do gasto com educação, faixa "perde de 2% a 4%"). A conta soma o VAAR por ano (perde R$ 390 mil: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Belém, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
 

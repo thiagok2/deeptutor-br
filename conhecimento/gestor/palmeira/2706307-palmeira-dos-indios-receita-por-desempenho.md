@@ -28,13 +28,13 @@ Contexto: Palmeira dos Índios/AL (IBGE 2706307). Por lei estadual, 18% da cota 
 
 **Em reais:** a cota do ICMS dos 102 municípios somou 2.063 milhões em 2025 (Siconfi); 18% são 371 milhões. Com o índice de 2027, a parte de Palmeira dos Índios seria de cerca de **2,89 milhões por ano** (R$ 284 por aluno da rede). **Não é valor publicado**: é a conta índice × bolo de 2025, bruta, antes dos 20% do Fundeb.
 
-| Se o IQEAL chegasse a | Índice | Ganho bruto por ano (milhões) | Livre dos 20% do Fundeb (milhões) |
+| Se o IQEAL chegasse a | Índice | Ganho bruto por ano (milhões) | Sem os 20% que vão ao Fundeb (milhões) |
 |---|---|---|---|
 | mediana de Alagoas | 0,4688 | +0,39 | +0,31 |
 | 3º quartil de Alagoas | 0,5906 | +1,24 | +0,99 |
 | maior de Alagoas (Santana do Mundaú) | 0,9431 | +3,66 | +2,93 |
 
-Cada **0,01 a mais no IQEAL vale cerca de R$ 69.581 por ano** para Palmeira dos Índios (se os outros ficarem parados).
+Cada **0,01 a mais no IQEAL vale cerca de R$ 69.581 por ano** para Palmeira dos Índios (se os outros ficarem parados). É o mesmo valor para todos os municípios de Alagoas, não importa o tamanho da rede.
 
 ### Quanto vale cada alavanca do índice
 

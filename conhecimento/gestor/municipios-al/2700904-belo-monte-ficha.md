@@ -106,18 +106,19 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 - **Belo Monte, aplicado em educação, % dos impostos (2025):** 25,4%; mínimo de 25% em MDE (manutenção e desenvolvimento do ensino) exigido pela Constituição: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Belo Monte, Fundeb pago aos profissionais (2025):** 72,5%; mínimo de 70% do Fundeb no salário dos profissionais da educação, exigido pela lei do Fundeb: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
 - **Belo Monte, Fundeb que sobrou no ano (2025):** 1,0%; a lei permite deixar até 10% para o ano seguinte: cumpre. Fonte: [Siope](https://www.gov.br/fnde/pt-br/assuntos/sistemas/siope).
-- **Belo Monte, dinheiro que entra na educação, de 2021 a 2025:** Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
-  - Fundeb: cota do município: 2021: R$ 7,5 mi · 2022: R$ 8,4 mi · 2023: R$ 10,0 mi · 2024: R$ 12,0 mi · 2025: R$ 14,3 mi.
-  - Fundeb: complementação da União: 2021: R$ 2,8 mi · 2022: R$ 4,7 mi · 2023: R$ 6,6 mi · 2024: R$ 8,8 mi · 2025: R$ 13,0 mi.
-  - Complementação VAAR do Fundeb, valor apurado: 2024: R$ 168 mil · 2025: R$ 1,0 mi; a conferir: 2025, mais que o triplo do ano anterior.
-  - Salário-educação recebido: 2021: R$ 152 mil · 2022: R$ 177 mil · 2023: R$ 233 mil · 2024: R$ 1,0 mi · 2025: R$ 1,0 mi; a conferir: 2024, mais que o triplo do ano anterior.
-  - Merenda escolar (PNAE) recebida: 2021: R$ 182 mil · 2022: R$ 169 mil · 2023: R$ 289 mil · 2024: R$ 357 mil · 2025: R$ 340 mil.
-  - Transporte escolar (PNATE) recebido: 2021: R$ 174 mil · 2022: R$ 169 mil · 2023: R$ 153 mil · 2024: R$ 197 mil · 2025: R$ 216 mil.
-  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 122 mil · 2024: R$ 122 mil.
-  - Liberado pelo FNDE à prefeitura: manutenção da educação infantil: 2024: R$ 363 mil.
-  - Precatório do antigo Fundef: 2021: R$ 12,5 mi · 2024: R$ 2,3 mi · 2025: R$ 1,9 mi.
-  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 118 mil · 2022: R$ 141 mil · 2023: R$ 192 mil · 2024: R$ 245 mil · 2025: R$ 160 mil.
-  - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 10.780 · 2022: R$ 9.920 · 2023: R$ 3.900 · 2024: R$ 2.520 · 2025: R$ 5.160.
+- **Belo Monte, dinheiro que entra na educação (o Fundeb pela contabilidade da prefeitura; o resto, pelos repasses do FNDE), de 2021 a 2025:**
+  - Fundeb: cota do município: 2021: R$ 7,5 mi · 2022: R$ 8,4 mi · 2023: R$ 10,0 mi · 2024: R$ 12,0 mi · 2025: R$ 14,3 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Fundeb: complementação da União: 2021: R$ 2,8 mi · 2022: R$ 4,7 mi · 2023: R$ 6,6 mi · 2024: R$ 8,8 mi · 2025: R$ 13,0 mi. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
+  - Complementação VAAR do Fundeb, valor apurado: 2024: R$ 168 mil · 2025: R$ 1,0 mi; a conferir: 2025, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Salário-educação recebido: 2021: R$ 152 mil · 2022: R$ 177 mil · 2023: R$ 233 mil · 2024: R$ 1,0 mi · 2025: R$ 1,0 mi; a conferir: 2024, mais que o triplo do ano anterior. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Merenda escolar (PNAE) recebida: 2021: R$ 182 mil · 2022: R$ 169 mil · 2023: R$ 289 mil · 2024: R$ 357 mil · 2025: R$ 340 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Transporte escolar (PNATE) recebido: 2021: R$ 174 mil · 2022: R$ 169 mil · 2023: R$ 153 mil · 2024: R$ 197 mil · 2025: R$ 216 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: tempo integral: 2023: R$ 122 mil · 2024: R$ 122 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Liberado pelo FNDE à prefeitura: manutenção da educação infantil: 2024: R$ 363 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - Precatório do antigo Fundef: 2021: R$ 12,5 mi · 2024: R$ 2,3 mi · 2025: R$ 1,9 mi. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago aos caixas escolares das escolas públicas do município (municipais e estaduais juntas): 2021: R$ 118 mil · 2022: R$ 141 mil · 2023: R$ 192 mil · 2024: R$ 245 mil · 2025: R$ 160 mil. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+  - PDDE pago à prefeitura (escolas sem caixa escolar): 2021: R$ 10.780 · 2022: R$ 9.920 · 2023: R$ 3.900 · 2024: R$ 2.520 · 2025: R$ 5.160. Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb).
+- **Belo Monte, Fundeb que entrou em 2025:** R$ 27,2 mi (R$ 14,3 mi da cota do município mais R$ 13,0 mi de complementação da União). Quem produz o dado: a prefeitura, que declara as contas ao Tesouro Nacional. De onde o EduTrilha tirou: Siconfi. O FNDE calcula e o Tesouro repassa o Fundeb, mas o total recebido que aparece aqui é o que a prefeitura declarou. Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf).
 - **Belo Monte, de onde vem o dinheiro: impostos um a um e dinheiro carimbado para a educação (valor bruto, antes dos 20% do Fundeb), de 2021 a 2025:** Fonte: [Siconfi, Matriz de Saldos Contábeis](https://apidatalake.tesouro.gov.br/docs/siconfi/).
   - Receita: FPM (Fundo de Participação dos Municípios): 2022: R$ 16,4 mi · 2023: R$ 16,9 mi · 2024: R$ 19,8 mi · 2025: R$ 22,1 mi.
   - Receita: cota do ICMS: 2022: R$ 6,1 mi · 2023: R$ 8,1 mi · 2024: R$ 10,7 mi · 2025: R$ 12,2 mi.
@@ -175,7 +176,7 @@ Fonte: Censo Escolar, IBGE e Inep. Ano que falta: sem dado.
 
 ## Belo Monte: quanto pode entrar a mais por ano (Governança estadual)
 - **Belo Monte, quanto pode entrar a mais por ano:** pelas contas do EduTrilha, nada a recuperar agora: a rede não deixou de receber VAAR, a nota do ICMS está na média ou acima e não há PDDE travado por pendência. O trabalho é manter.
-- **Belo Monte, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,844 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 2,3 mi por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras.
+- **Belo Monte, ICMS pela nota, comparado com a média de Alagoas:** nota do IQEAL 0,844 em 2027 (índice preliminar, ainda pode mudar); a média das prefeituras é 0,519. Com essa nota, a prefeitura ganha R$ 2,3 mi por ano em relação ao que receberia com a nota média. O bolo é fixo: o que uma prefeitura ganha, outra perde. Cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo valor para todas as prefeituras, não importa o tamanho da rede nem da cidade.
 - **Belo Monte, saldo do resultado no mapa da Governança estadual:** ganha R$ 3,5 mi por ano (+10,4% do gasto com educação, faixa "ganha 4% ou mais"). A conta soma o VAAR por ano (ganha R$ 1,2 mi: o que recebeu menos o que deixou de receber em 2025 e 2026) e o ICMS contra a nota média. No mapa, azul é quem ganha com o resultado e vermelho, quem perde.
 - **Belo Monte, de onde vêm estes números:** VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/). Na tela Governança estadual do Observatório EduTrilha, os mesmos números aparecem no mapa e no radar.
 
