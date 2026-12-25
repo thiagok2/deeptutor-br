@@ -19,12 +19,13 @@ import statistics
 import sys
 import unicodedata
 
-from app.observatorio import comparar, contexto, db, dinheiro as dinheiro_rede, plano, saeb_rede, vaar
+from app.observatorio import comparar, contexto, db, dinheiro as dinheiro_rede, governanca, plano, saeb_rede, vaar
 from app.observatorio.a_conferir import EDICAO, LIMITES  # a regra do "a conferir" mora no backend
 from app.observatorio.db import cursor
 
 import bloco_escola
 import fontes_ficha
+import governanca_ficha
 import secoes_rede
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
@@ -894,6 +895,7 @@ def ficha(r: dict, c: dict, p: dict, o: dict | None, est: Estado, data: str, uf_
     sec("dinheiro da educação: quanto entra e onde vai", secoes_rede.cobertura_txt(rede.get("dinheiro") or {}) + dinheiro(r, c, p, est)
         + secoes_rede.dinheiro_txt(rede.get("dinheiro") or {})
         + secoes_rede.contratos_txt(rede.get("contratos") or []))
+    sec("quanto pode entrar a mais por ano (Governança estadual)", governanca_ficha.secao_rede(r["codigo"], r["item"], rede.get("governanca") or {}))
     sec("oportunidades: o que faz entrar mais dinheiro", oportunidades(p))
     sec("onde o esforço rende mais (reais por ano para cada aluno alcançado)", esforco(p))
     sec("escolas da rede: por onde começar", escolas_txt(p, c["linhas"]))
@@ -1059,6 +1061,7 @@ def main():
         cur.execute("SELECT codigo_ibge, nome, uf FROM observatorio.municipios WHERE uf = %s ORDER BY codigo_ibge", [a.uf])
         municipios = cur.fetchall()
     est_api = plano.municipais_do_estado({"codigo_ibge": cod_uf, "sigla": a.uf, "nome": uf_nome})
+    gov = governanca.do_estado({"codigo_ibge": cod_uf, "sigla": a.uf, "nome": uf_nome})  # a mesma conta da tela Governança estadual
     itens = {i["codigo"]: i for i in est_api.get("itens", [])}
     redes, extra = [], {}
     for m in municipios:
@@ -1137,13 +1140,14 @@ def main():
                        "saeb": saeb_rede.montar(int(r["codigo"])), "ctx": ctx_rede.get(r["codigo"], {}),
                        "contratos": secoes_rede.contratos(int(r["codigo"])),
                        "linha_do_tempo": secoes_rede.linha_do_tempo(int(r["codigo"])),
-                       "pdde_escolas": secoes_rede.pdde_escolas(int(r["codigo"]))})
+                       "pdde_escolas": secoes_rede.pdde_escolas(int(r["codigo"])), "governanca": gov})
         gravar(os.path.join(pasta, f"{r['codigo']}-{slug(r['nome'])}-ficha.md"), texto, conta)
     if not a.so:
         resumo = est_api.get("resumo", {})
         gravar(os.path.join(pasta, f"{a.uf}-municipios-ranking-do-ganho.md"), ranking_estado(est, a.uf, uf_nome, data), conta)
         gravar(os.path.join(pasta, f"{a.uf}-municipios-perdas-e-2027.md"), perdas_estado(est, resumo, uf_nome, data), conta)
         gravar(os.path.join(pasta, f"{a.uf}-municipios-a-conferir.md"), a_conferir_estado(est, uf_nome, data), conta)
+        gravar(os.path.join(pasta, f"{a.uf}-governanca-estadual.md"), fontes_ficha.linkar(governanca_ficha.arquivo_estado(gov, uf_nome, data)), conta)
         gravar(os.path.join(a.saida, "comum", f"{a.uf}-panorama-municipios.md"), panorama(est, resumo, uf_nome, a.uf, data), conta)
     print(f"{a.uf}: {len(redes)} redes; arquivos criados {conta['criados']}, mudados {conta['mudados']}, mantidos {conta['mantidos']}.", file=sys.stderr)
 

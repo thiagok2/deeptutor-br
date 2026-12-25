@@ -126,5 +126,7 @@
       84 de 102 redes. Falta (depois): acesso só do administrador; matrículas que trariam Fundeb e salário-educação.
 - [x] 27. Home e Sobre: "três trilhas" (estudante, escola, dinheiro), "o rastro do dinheiro" no Sobre; contagem de
       fontes da home de 13 para 17 (liberações do FNDE, PDDE Info, Sefaz-AL, RAIS; Saeb e transição agora contados).
-- [ ] 16. Commit, só com ok
-- [ ] 17. Produção (cargas, deploy do sis2tea, republicação das bases), só com ok
+- [x] 28. Governança estadual nas fichas (caminho do dado): `scripts/governanca_ficha.py` usa `governanca.do_estado`; seção "quanto pode
+  entrar a mais por ano" em cada ficha (radar, ICMS contra a média, saldo do mapa, PDDE travado) e `AL-governanca-estadual.md`.
+- [x] 16. Commit (ok em 24/12): backend ec220d4, frontend d5a64b8, deeptutor-br 6191c71ee e o da tarefa 28
+- [~] 17. Produção: 6 tabelas do observatorio carregadas em 24/12 (reserva em `observatorio_anterior_20261224`); falta deploy do sis2tea e republicação das bases

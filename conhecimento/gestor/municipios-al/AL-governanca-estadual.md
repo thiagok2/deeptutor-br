@@ -1,0 +1,232 @@
+# Alagoas: governança estadual, onde o dinheiro da educação das prefeituras pode crescer
+Dados do banco do Observatório EduTrilha de 24/12/2026. Os mesmos números da tela Governança estadual (mapa, radar, ICMS e PDDE). Tudo é estimativa do EduTrilha, por ano, contando como se a rede mudasse sozinha: é o tamanho da oportunidade, não valor garantido. VAAR, Fonte: [FNDE](https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb). ICMS pela nota, Fonte: [Sefaz-AL, Índices de Participação dos Municípios no ICMS](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/51686). ICMS do último ano fechado, declarado pela prefeitura ao Tesouro Nacional, Fonte: [Siconfi](https://siconfi.tesouro.gov.br/siconfi/index.jsf). PDDE, Fonte: [FNDE, PDDE Info](https://www.fnde.gov.br/pddeinfo/).
+
+## Alagoas: quanto as redes municipais podem trazer a mais por ano
+- **Alagoas, soma das 102 redes municipais:** cerca de R$ 171,0 mi por ano. Do VAAR, R$ 131,2 mi; do ICMS, se cada nota abaixo da média chegar à média, R$ 39,2 mi; do PDDE travado, R$ 617 mil (só onde há PDDE por escola).
+- **Alagoas, quantas redes têm dinheiro a recuperar:** 84 de 102. As outras recebem o VAAR, têm nota na média ou acima e não têm PDDE travado.
+
+## Alagoas: dinheiro a recuperar por rede municipal, em reais por ano (ordem alfabética)
+- **Anadia, pode entrar a mais por ano:** cerca de R$ 2,0 mi (4,6% do gasto com educação); VAAR R$ 2,0 mi. Por quê: deixou de receber VAAR em 2025 e 2026.
+- **Arapiraca, pode entrar a mais por ano:** cerca de R$ 20,0 mi (6,1% do gasto com educação); VAAR R$ 19,4 mi, ICMS até a média R$ 576 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,437, abaixo da média de 0,519.
+- **Barra de Santo Antônio, pode entrar a mais por ano:** cerca de R$ 1,6 mi (3,6% do gasto com educação); VAAR R$ 561 mil, ICMS até a média R$ 1,0 mi. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,372, abaixo da média de 0,519.
+- **Barra de São Miguel, pode entrar a mais por ano:** cerca de R$ 608 mil (2,5% do gasto com educação); ICMS até a média R$ 608 mil. Por quê: nota do IQEAL 0,432, abaixo da média de 0,519.
+- **Batalha, pode entrar a mais por ano:** cerca de R$ 2,6 mi (5,5% do gasto com educação); VAAR R$ 2,3 mi, ICMS até a média R$ 360 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,468, abaixo da média de 0,519.
+- **Belém, pode entrar a mais por ano:** cerca de R$ 1,1 mi (3,9% do gasto com educação); VAAR R$ 674 mil, ICMS até a média R$ 430 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,458, abaixo da média de 0,519.
+- **Cacimbinhas, pode entrar a mais por ano:** cerca de R$ 546 mil (1,7% do gasto com educação); VAAR R$ 303 mil, ICMS até a média R$ 244 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,484, abaixo da média de 0,519.
+- **Cajueiro, pode entrar a mais por ano:** cerca de R$ 597 mil (1,2% do gasto com educação); ICMS até a média R$ 597 mil. Por quê: nota do IQEAL 0,434, abaixo da média de 0,519.
+- **Campestre, pode entrar a mais por ano:** cerca de R$ 313 mil (0,9% do gasto com educação); VAAR R$ 313 mil. Por quê: deixou de receber VAAR em 2025 e 2026.
+- **Campo Alegre, pode entrar a mais por ano:** cerca de R$ 8,0 mi (5,4% do gasto com educação); VAAR R$ 8,0 mi. Por quê: deixou de receber VAAR em 2025 e 2026; 20 escolas com pendência no PDDE.
+- **Campo Grande, pode entrar a mais por ano:** cerca de R$ 679 mil (2,4% do gasto com educação); VAAR R$ 460 mil, ICMS até a média R$ 219 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,488, abaixo da média de 0,519.
+- **Capela, pode entrar a mais por ano:** cerca de R$ 1,1 mi (2,0% do gasto com educação); VAAR R$ 682 mil, ICMS até a média R$ 422 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,459, abaixo da média de 0,519.
+- **Carneiros, pode entrar a mais por ano:** cerca de R$ 1,7 mi (5,6% do gasto com educação); VAAR R$ 1,4 mi, ICMS até a média R$ 368 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,467, abaixo da média de 0,519.
+- **Chã Preta, pode entrar a mais por ano:** cerca de R$ 648 mil (3,6% do gasto com educação); VAAR R$ 246 mil, ICMS até a média R$ 402 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,462, abaixo da média de 0,519.
+- **Coité do Nóia, pode entrar a mais por ano:** cerca de R$ 1,5 mi (3,6% do gasto com educação); VAAR R$ 1,5 mi. Por quê: deixou de receber VAAR em 2025 e 2026.
+- **Coqueiro Seco, pode entrar a mais por ano:** cerca de R$ 1,0 mi (5,2% do gasto com educação); VAAR R$ 146 mil, ICMS até a média R$ 861 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,396, abaixo da média de 0,519.
+- **Craíbas, pode entrar a mais por ano:** cerca de R$ 2,8 mi (3,1% do gasto com educação); VAAR R$ 2,2 mi, ICMS até a média R$ 625 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,430, abaixo da média de 0,519; 26 escolas com pendência no PDDE.
+- **Delmiro Gouveia, pode entrar a mais por ano:** cerca de R$ 6,1 mi (5,4% do gasto com educação); VAAR R$ 5,1 mi, ICMS até a média R$ 962 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,382, abaixo da média de 0,519; 26 escolas com pendência no PDDE.
+- **Dois Riachos, pode entrar a mais por ano:** cerca de R$ 547 mil (1,1% do gasto com educação); ICMS até a média R$ 547 mil. Por quê: nota do IQEAL 0,441, abaixo da média de 0,519.
+- **Estrela de Alagoas, pode entrar a mais por ano:** cerca de R$ 936 mil (2,3% do gasto com educação); ICMS até a média R$ 936 mil. Por quê: nota do IQEAL 0,386, abaixo da média de 0,519.
+- **Feira Grande, pode entrar a mais por ano:** cerca de R$ 1,6 mi (2,1% do gasto com educação); VAAR R$ 847 mil, ICMS até a média R$ 797 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,405, abaixo da média de 0,519.
+- **Feliz Deserto, pode entrar a mais por ano:** cerca de R$ 175 mil (1,3% do gasto com educação); VAAR R$ 175 mil. Por quê: deixou de receber VAAR em 2025 e 2026.
+- **Flexeiras, pode entrar a mais por ano:** cerca de R$ 821 mil (2,9% do gasto com educação); VAAR R$ 293 mil, ICMS até a média R$ 527 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,444, abaixo da média de 0,519.
+- **Girau do Ponciano, pode entrar a mais por ano:** cerca de R$ 2,3 mi (1,4% do gasto com educação); VAAR R$ 1,9 mi, ICMS até a média R$ 424 mil, PDDE travado R$ 9 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,459, abaixo da média de 0,519; 5 escolas com pendência no PDDE.
+- **Igaci, pode entrar a mais por ano:** cerca de R$ 141 mil (0,3% do gasto com educação); ICMS até a média R$ 141 mil. Por quê: nota do IQEAL 0,499, abaixo da média de 0,519.
+- **Igreja Nova, pode entrar a mais por ano:** cerca de R$ 3,4 mi (4,4% do gasto com educação); VAAR R$ 2,9 mi, ICMS até a média R$ 508 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,447, abaixo da média de 0,519.
+- **Inhapi, pode entrar a mais por ano:** cerca de R$ 1,2 mi (1,5% do gasto com educação); VAAR R$ 1,2 mi. Por quê: deixou de receber VAAR em 2025 e 2026.
+- **Japaratinga, pode entrar a mais por ano:** cerca de R$ 1,1 mi (4,1% do gasto com educação); VAAR R$ 368 mil, ICMS até a média R$ 756 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,411, abaixo da média de 0,519.
+- **Jaramataia, pode entrar a mais por ano:** cerca de R$ 343 mil (1,5% do gasto com educação); ICMS até a média R$ 343 mil. Por quê: nota do IQEAL 0,470, abaixo da média de 0,519.
+- **Jequiá da Praia, pode entrar a mais por ano:** cerca de R$ 1,5 mi (5,3% do gasto com educação); VAAR R$ 1,5 mi. Por quê: deixou de receber VAAR em 2025 e 2026.
+- **Joaquim Gomes, pode entrar a mais por ano:** cerca de R$ 1,7 mi (4,0% do gasto com educação); VAAR R$ 640 mil, ICMS até a média R$ 1,1 mi. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,369, abaixo da média de 0,519.
+- **Jundiá, pode entrar a mais por ano:** cerca de R$ 451 mil (1,6% do gasto com educação); ICMS até a média R$ 451 mil. Por quê: nota do IQEAL 0,455, abaixo da média de 0,519.
+- **Junqueiro, pode entrar a mais por ano:** cerca de R$ 3,0 mi (4,7% do gasto com educação); VAAR R$ 3,0 mi. Por quê: deixou de receber VAAR em 2025 e 2026.
+- **Lagoa da Canoa, pode entrar a mais por ano:** cerca de R$ 733 mil (1,0% do gasto com educação); ICMS até a média R$ 733 mil. Por quê: nota do IQEAL 0,415, abaixo da média de 0,519.
+- **Limoeiro de Anadia, pode entrar a mais por ano:** cerca de R$ 1,5 mi (1,4% do gasto com educação); VAAR R$ 1,4 mi, ICMS até a média R$ 154 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,497, abaixo da média de 0,519.
+- **Maceió, pode entrar a mais por ano:** cerca de R$ 36,6 mi (4,7% do gasto com educação); VAAR R$ 35,1 mi, ICMS até a média R$ 1,0 mi, PDDE travado R$ 455 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,369, abaixo da média de 0,519; 27 escolas com pendência no PDDE.
+- **Major Isidoro, pode entrar a mais por ano:** cerca de R$ 346 mil (0,5% do gasto com educação); ICMS até a média R$ 346 mil. Por quê: nota do IQEAL 0,470, abaixo da média de 0,519.
+- **Mar Vermelho, pode entrar a mais por ano:** cerca de R$ 257 mil (1,9% do gasto com educação); ICMS até a média R$ 257 mil. Por quê: nota do IQEAL 0,482, abaixo da média de 0,519.
+- **Maragogi, pode entrar a mais por ano:** cerca de R$ 912 mil (1,1% do gasto com educação); ICMS até a média R$ 868 mil, PDDE travado R$ 44 mil. Por quê: nota do IQEAL 0,395, abaixo da média de 0,519; 3 escolas com pendência no PDDE.
+- **Maravilha, pode entrar a mais por ano:** cerca de R$ 373 mil (0,9% do gasto com educação); VAAR R$ 373 mil. Por quê: deixou de receber VAAR em 2025 e 2026.
+- **Marechal Deodoro, pode entrar a mais por ano:** cerca de R$ 7,2 mi (5,0% do gasto com educação); VAAR R$ 7,2 mi. Por quê: deixou de receber VAAR em 2025 e 2026.
+- **Maribondo, pode entrar a mais por ano:** cerca de R$ 374 mil (1,3% do gasto com educação); VAAR R$ 374 mil. Por quê: deixou de receber VAAR em 2025 e 2026.
+- **Mata Grande, pode entrar a mais por ano:** cerca de R$ 600 mil (0,9% do gasto com educação); VAAR R$ 600 mil. Por quê: deixou de receber VAAR em 2025 e 2026.
+- **Matriz de Camaragibe, pode entrar a mais por ano:** cerca de R$ 3,8 mi (6,4% do gasto com educação); VAAR R$ 2,8 mi, ICMS até a média R$ 936 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,386, abaixo da média de 0,519.
+- **Messias, pode entrar a mais por ano:** cerca de R$ 2,7 mi (6,9% do gasto com educação); VAAR R$ 2,0 mi, ICMS até a média R$ 693 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,420, abaixo da média de 0,519.
+- **Minador do Negrão, pode entrar a mais por ano:** cerca de R$ 1,6 mi (7,8% do gasto com educação); VAAR R$ 681 mil, ICMS até a média R$ 877 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,394, abaixo da média de 0,519.
+- **Murici, pode entrar a mais por ano:** cerca de R$ 769 mil (1,0% do gasto com educação); VAAR R$ 761 mil, PDDE travado R$ 8 mil. Por quê: deixou de receber VAAR em 2025 e 2026; 1 escola com pendência no PDDE.
+- **Novo Lino, pode entrar a mais por ano:** cerca de R$ 406 mil (0,8% do gasto com educação); ICMS até a média R$ 406 mil. Por quê: nota do IQEAL 0,461, abaixo da média de 0,519.
+- **Olho d'Água das Flores, pode entrar a mais por ano:** cerca de R$ 648 mil (1,2% do gasto com educação); ICMS até a média R$ 648 mil. Por quê: nota do IQEAL 0,427, abaixo da média de 0,519.
+- **Olho d'Água do Casado, pode entrar a mais por ano:** cerca de R$ 1,3 mi (4,5% do gasto com educação); VAAR R$ 358 mil, ICMS até a média R$ 988 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,378, abaixo da média de 0,519.
+- **Olivença, pode entrar a mais por ano:** cerca de R$ 847 mil (1,9% do gasto com educação); VAAR R$ 847 mil. Por quê: fora do VAAR em 2027 (condição não cumprida).
+- **Palestina, pode entrar a mais por ano:** cerca de R$ 564 mil (3,1% do gasto com educação); VAAR R$ 139 mil, ICMS até a média R$ 425 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,459, abaixo da média de 0,519.
+- **Palmeira dos Índios, pode entrar a mais por ano:** cerca de R$ 6,8 mi (5,5% do gasto com educação); VAAR R$ 6,0 mi, ICMS até a média R$ 750 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,412, abaixo da média de 0,519; 1 escola com pendência no PDDE.
+- **Pariconha, pode entrar a mais por ano:** cerca de R$ 672 mil (1,8% do gasto com educação); VAAR R$ 215 mil, ICMS até a média R$ 457 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,454, abaixo da média de 0,519.
+- **Paripueira, pode entrar a mais por ano:** cerca de R$ 2,7 mi (6,7% do gasto com educação); VAAR R$ 1,7 mi, ICMS até a média R$ 988 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,378, abaixo da média de 0,519.
+- **Passo de Camaragibe, pode entrar a mais por ano:** cerca de R$ 915 mil (2,4% do gasto com educação); ICMS até a média R$ 915 mil. Por quê: nota do IQEAL 0,389, abaixo da média de 0,519.
+- **Paulo Jacinto, pode entrar a mais por ano:** cerca de R$ 1,1 mi (8,0% do gasto com educação); ICMS até a média R$ 1,1 mi. Por quê: nota do IQEAL 0,367, abaixo da média de 0,519.
+- **Penedo, pode entrar a mais por ano:** cerca de R$ 70 mil (0,1% do gasto com educação); ICMS até a média R$ 70 mil. Por quê: nota do IQEAL 0,509, abaixo da média de 0,519.
+- **Pilar, pode entrar a mais por ano:** cerca de R$ 10 mil (0,0% do gasto com educação); PDDE travado R$ 10 mil. Por quê: 25 escolas com pendência no PDDE.
+- **Pindoba, pode entrar a mais por ano:** cerca de R$ 903 mil (11,0% do gasto com educação); VAAR R$ 193 mil, ICMS até a média R$ 709 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,418, abaixo da média de 0,519.
+- **Piranhas, pode entrar a mais por ano:** cerca de R$ 737 mil (1,2% do gasto com educação); ICMS até a média R$ 737 mil. Por quê: nota do IQEAL 0,414, abaixo da média de 0,519.
+- **Porto Calvo, pode entrar a mais por ano:** cerca de R$ 188 mil (0,2% do gasto com educação); ICMS até a média R$ 188 mil. Por quê: nota do IQEAL 0,492, abaixo da média de 0,519.
+- **Porto Real do Colégio, pode entrar a mais por ano:** cerca de R$ 398 mil (0,6% do gasto com educação); VAAR R$ 398 mil. Por quê: fora do VAAR em 2027 (condição não cumprida).
+- **Porto de Pedras, pode entrar a mais por ano:** cerca de R$ 1,5 mi (5,2% do gasto com educação); VAAR R$ 249 mil, ICMS até a média R$ 1,3 mi. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,337, abaixo da média de 0,519.
+- **Poço das Trincheiras, pode entrar a mais por ano:** cerca de R$ 585 mil (1,3% do gasto com educação); ICMS até a média R$ 585 mil. Por quê: nota do IQEAL 0,436, abaixo da média de 0,519.
+- **Pão de Açúcar, pode entrar a mais por ano:** cerca de R$ 42 mil (0,1% do gasto com educação); ICMS até a média R$ 42 mil. Por quê: nota do IQEAL 0,513, abaixo da média de 0,519.
+- **Quebrangulo, pode entrar a mais por ano:** cerca de R$ 2,2 mi (6,1% do gasto com educação); VAAR R$ 1,9 mi, ICMS até a média R$ 294 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,477, abaixo da média de 0,519.
+- **Rio Largo, pode entrar a mais por ano:** cerca de R$ 883 mil (0,4% do gasto com educação); ICMS até a média R$ 883 mil. Por quê: nota do IQEAL 0,393, abaixo da média de 0,519.
+- **Roteiro, pode entrar a mais por ano:** cerca de R$ 705 mil (2,2% do gasto com educação); ICMS até a média R$ 705 mil. Por quê: nota do IQEAL 0,419, abaixo da média de 0,519.
+- **Santa Luzia do Norte, pode entrar a mais por ano:** cerca de R$ 550 mil (2,9% do gasto com educação); ICMS até a média R$ 550 mil. Por quê: nota do IQEAL 0,441, abaixo da média de 0,519.
+- **Santana do Ipanema, pode entrar a mais por ano:** cerca de R$ 2,1 mi (2,4% do gasto com educação); VAAR R$ 1,3 mi, ICMS até a média R$ 780 mil, PDDE travado R$ 23 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,408, abaixo da média de 0,519; 2 escolas com pendência no PDDE.
+- **Satuba, pode entrar a mais por ano:** cerca de R$ 633 mil (1,1% do gasto com educação); VAAR R$ 556 mil, ICMS até a média R$ 77 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,508, abaixo da média de 0,519.
+- **Senador Rui Palmeira, pode entrar a mais por ano:** cerca de R$ 26 mil (0,1% do gasto com educação); ICMS até a média R$ 26 mil. Por quê: nota do IQEAL 0,515, abaixo da média de 0,519.
+- **São Brás, pode entrar a mais por ano:** cerca de R$ 238 mil (1,3% do gasto com educação); VAAR R$ 238 mil. Por quê: deixou de receber VAAR em 2025 e 2026.
+- **São José da Tapera, pode entrar a mais por ano:** cerca de R$ 4,3 mi (5,0% do gasto com educação); VAAR R$ 4,0 mi, ICMS até a média R$ 291 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,478, abaixo da média de 0,519; 2 escolas com pendência no PDDE.
+- **São Luís do Quitunde, pode entrar a mais por ano:** cerca de R$ 981 mil (1,5% do gasto com educação); ICMS até a média R$ 951 mil, PDDE travado R$ 30 mil. Por quê: nota do IQEAL 0,384, abaixo da média de 0,519; 27 escolas com pendência no PDDE.
+- **São Miguel dos Campos, pode entrar a mais por ano:** cerca de R$ 200 mil (0,1% do gasto com educação); ICMS até a média R$ 161 mil, PDDE travado R$ 39 mil. Por quê: nota do IQEAL 0,496, abaixo da média de 0,519; 23 escolas com pendência no PDDE.
+- **São Miguel dos Milagres, pode entrar a mais por ano:** cerca de R$ 965 mil (2,9% do gasto com educação); ICMS até a média R$ 965 mil. Por quê: nota do IQEAL 0,382, abaixo da média de 0,519.
+- **Tanque d'Arca, pode entrar a mais por ano:** cerca de R$ 963 mil (4,2% do gasto com educação); ICMS até a média R$ 963 mil. Por quê: nota do IQEAL 0,382, abaixo da média de 0,519.
+- **Taquarana, pode entrar a mais por ano:** cerca de R$ 560 mil (0,7% do gasto com educação); ICMS até a média R$ 560 mil. Por quê: nota do IQEAL 0,439, abaixo da média de 0,519.
+- **Teotônio Vilela, pode entrar a mais por ano:** cerca de R$ 2,1 mi (1,5% do gasto com educação); VAAR R$ 2,1 mi. Por quê: fora do VAAR em 2027 (condição não cumprida).
+- **Traipu, pode entrar a mais por ano:** cerca de R$ 1,8 mi (1,5% do gasto com educação); VAAR R$ 1,4 mi, ICMS até a média R$ 395 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,463, abaixo da média de 0,519.
+- **Viçosa, pode entrar a mais por ano:** cerca de R$ 1,3 mi (2,4% do gasto com educação); VAAR R$ 488 mil, ICMS até a média R$ 778 mil. Por quê: deixou de receber VAAR em 2025 e 2026; nota do IQEAL 0,408, abaixo da média de 0,519.
+- **Água Branca, pode entrar a mais por ano:** cerca de R$ 435 mil (0,6% do gasto com educação); ICMS até a média R$ 435 mil. Por quê: nota do IQEAL 0,457, abaixo da média de 0,519.
+
+## Alagoas: onde a oportunidade é maior
+- **Maiores valores em reais por ano:** Maceió, R$ 36,6 mi; Arapiraca, R$ 20,0 mi; Campo Alegre, R$ 8,0 mi; Marechal Deodoro, R$ 7,2 mi; Palmeira dos Índios, R$ 6,8 mi; Delmiro Gouveia, R$ 6,1 mi; São José da Tapera, R$ 4,3 mi; Matriz de Camaragibe, R$ 3,8 mi; Igreja Nova, R$ 3,4 mi; Junqueiro, R$ 3,0 mi.
+- **Maiores em proporção do gasto com educação (pesa mais na rede pequena):** Pindoba, 11,0%; Paulo Jacinto, 8,0%; Minador do Negrão, 7,8%; Messias, 6,9%; Paripueira, 6,7%; Matriz de Camaragibe, 6,4%; Arapiraca, 6,1%; Quebrangulo, 6,1%; Carneiros, 5,6%; Batalha, 5,5%.
+
+## Alagoas: ICMS pela nota da educação, cada prefeitura comparada com a nota média
+- **Alagoas, como funciona a comparação:** o Estado reparte uma parte fixa do ICMS das prefeituras pela nota de qualidade da educação (IQEAL). Em 2027 (índice preliminar), a nota média é 0,519 e cada 0,01 de nota vale cerca de R$ 70 mil por ano, o mesmo para todas. A conta: (nota da prefeitura − nota média) × 100 × o valor de 0,01. 36 prefeituras estão acima da média e 66 abaixo. O que uma ganha, outra perde.
+
+- **Anadia, ICMS pela nota em 2027:** nota 0,545; ganha R$ 181 mil por ano em relação à nota média; recebe pela nota cerca de R$ 4,1 mi.
+- **Arapiraca, ICMS pela nota em 2027:** nota 0,437; perde R$ 576 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,9 mi.
+- **Atalaia, ICMS pela nota em 2027:** nota 0,554; ganha R$ 242 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,9 mi.
+- **Barra de Santo Antônio, ICMS pela nota em 2027:** nota 0,372; perde R$ 1,0 mi por ano em relação à nota média; recebe pela nota cerca de R$ 2,5 mi.
+- **Barra de São Miguel, ICMS pela nota em 2027:** nota 0,432; perde R$ 608 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,7 mi.
+- **Batalha, ICMS pela nota em 2027:** nota 0,468; perde R$ 360 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,2 mi.
+- **Belo Monte, ICMS pela nota em 2027:** nota 0,844; ganha R$ 2,3 mi por ano em relação à nota média; recebe pela nota cerca de R$ 5,5 mi.
+- **Belém, ICMS pela nota em 2027:** nota 0,458; perde R$ 430 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,0 mi.
+- **Boca da Mata, ICMS pela nota em 2027:** nota 0,704; ganha R$ 1,3 mi por ano em relação à nota média; recebe pela nota cerca de R$ 5,0 mi.
+- **Branquinha, ICMS pela nota em 2027:** nota 0,709; ganha R$ 1,3 mi por ano em relação à nota média; recebe pela nota cerca de R$ 4,8 mi.
+- **Cacimbinhas, ICMS pela nota em 2027:** nota 0,484; perde R$ 244 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,4 mi.
+- **Cajueiro, ICMS pela nota em 2027:** nota 0,434; perde R$ 597 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,8 mi.
+- **Campestre, ICMS pela nota em 2027:** nota 0,624; ganha R$ 737 mil por ano em relação à nota média; recebe pela nota cerca de R$ 4,6 mi.
+- **Campo Alegre, ICMS pela nota em 2027:** nota 0,602; ganha R$ 585 mil por ano em relação à nota média; recebe pela nota cerca de R$ 4,6 mi.
+- **Campo Grande, ICMS pela nota em 2027:** nota 0,488; perde R$ 219 mil por ano em relação à nota média.
+- **Canapi, ICMS pela nota em 2027:** nota 0,531; ganha R$ 83 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,3 mi.
+- **Capela, ICMS pela nota em 2027:** nota 0,459; perde R$ 422 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,1 mi.
+- **Carneiros, ICMS pela nota em 2027:** nota 0,467; perde R$ 368 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,7 mi.
+- **Chã Preta, ICMS pela nota em 2027:** nota 0,462; perde R$ 402 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,2 mi.
+- **Coité do Nóia, ICMS pela nota em 2027:** nota 0,642; ganha R$ 861 mil por ano em relação à nota média; recebe pela nota cerca de R$ 4,9 mi.
+- **Colônia Leopoldina, ICMS pela nota em 2027:** nota 0,832; ganha R$ 2,2 mi por ano em relação à nota média; recebe pela nota cerca de R$ 5,7 mi.
+- **Coqueiro Seco, ICMS pela nota em 2027:** nota 0,396; perde R$ 861 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,8 mi.
+- **Coruripe, ICMS pela nota em 2027:** nota 0,901; ganha R$ 2,7 mi por ano em relação à nota média; recebe pela nota cerca de R$ 5,8 mi.
+- **Craíbas, ICMS pela nota em 2027:** nota 0,430; perde R$ 625 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,4 mi.
+- **Delmiro Gouveia, ICMS pela nota em 2027:** nota 0,382; perde R$ 962 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,4 mi.
+- **Dois Riachos, ICMS pela nota em 2027:** nota 0,441; perde R$ 547 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,4 mi.
+- **Estrela de Alagoas, ICMS pela nota em 2027:** nota 0,386; perde R$ 936 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,1 mi.
+- **Feira Grande, ICMS pela nota em 2027:** nota 0,405; perde R$ 797 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,2 mi.
+- **Feliz Deserto, ICMS pela nota em 2027:** nota 0,695; ganha R$ 1,2 mi por ano em relação à nota média; recebe pela nota cerca de R$ 4,0 mi.
+- **Flexeiras, ICMS pela nota em 2027:** nota 0,444; perde R$ 527 mil por ano em relação à nota média; recebe pela nota cerca de R$ 5,0 mi.
+- **Girau do Ponciano, ICMS pela nota em 2027:** nota 0,459; perde R$ 424 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,3 mi.
+- **Ibateguara, ICMS pela nota em 2027:** nota 0,820; ganha R$ 2,1 mi por ano em relação à nota média; recebe pela nota cerca de R$ 5,7 mi.
+- **Igaci, ICMS pela nota em 2027:** nota 0,499; perde R$ 141 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,2 mi.
+- **Igreja Nova, ICMS pela nota em 2027:** nota 0,447; perde R$ 508 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,7 mi.
+- **Inhapi, ICMS pela nota em 2027:** nota 0,587; ganha R$ 475 mil por ano em relação à nota média; recebe pela nota cerca de R$ 4,7 mi.
+- **Jacaré dos Homens, ICMS pela nota em 2027:** nota 0,538; ganha R$ 134 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,5 mi.
+- **Jacuípe, ICMS pela nota em 2027:** nota 0,692; ganha R$ 1,2 mi por ano em relação à nota média; recebe pela nota cerca de R$ 4,5 mi.
+- **Japaratinga, ICMS pela nota em 2027:** nota 0,411; perde R$ 756 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,7 mi.
+- **Jaramataia, ICMS pela nota em 2027:** nota 0,470; perde R$ 343 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,0 mi.
+- **Jequiá da Praia, ICMS pela nota em 2027:** nota 0,694; ganha R$ 1,2 mi por ano em relação à nota média; recebe pela nota cerca de R$ 4,9 mi.
+- **Joaquim Gomes, ICMS pela nota em 2027:** nota 0,369; perde R$ 1,1 mi por ano em relação à nota média; recebe pela nota cerca de R$ 2,5 mi.
+- **Jundiá, ICMS pela nota em 2027:** nota 0,455; perde R$ 451 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,5 mi.
+- **Junqueiro, ICMS pela nota em 2027:** nota 0,564; ganha R$ 317 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,7 mi.
+- **Lagoa da Canoa, ICMS pela nota em 2027:** nota 0,415; perde R$ 733 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,3 mi.
+- **Limoeiro de Anadia, ICMS pela nota em 2027:** nota 0,497; perde R$ 154 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,6 mi.
+- **Maceió, ICMS pela nota em 2027:** nota 0,369; perde R$ 1,0 mi por ano em relação à nota média; recebe pela nota cerca de R$ 2,4 mi.
+- **Major Isidoro, ICMS pela nota em 2027:** nota 0,470; perde R$ 346 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,5 mi.
+- **Mar Vermelho, ICMS pela nota em 2027:** nota 0,482; perde R$ 257 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,4 mi.
+- **Maragogi, ICMS pela nota em 2027:** nota 0,395; perde R$ 868 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,8 mi.
+- **Maravilha, ICMS pela nota em 2027:** nota 0,788; ganha R$ 1,9 mi por ano em relação à nota média; recebe pela nota cerca de R$ 5,4 mi.
+- **Marechal Deodoro, ICMS pela nota em 2027:** nota 0,520; ganha R$ 7 mil por ano em relação à nota média; recebe pela nota cerca de R$ 4,7 mi.
+- **Maribondo, ICMS pela nota em 2027:** nota 0,564; ganha R$ 313 mil por ano em relação à nota média; recebe pela nota cerca de R$ 4,0 mi.
+- **Mata Grande, ICMS pela nota em 2027:** nota 0,631; ganha R$ 789 mil por ano em relação à nota média; recebe pela nota cerca de R$ 4,1 mi.
+- **Matriz de Camaragibe, ICMS pela nota em 2027:** nota 0,386; perde R$ 936 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,5 mi.
+- **Messias, ICMS pela nota em 2027:** nota 0,420; perde R$ 693 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,1 mi.
+- **Minador do Negrão, ICMS pela nota em 2027:** nota 0,394; perde R$ 877 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,7 mi.
+- **Monteirópolis, ICMS pela nota em 2027:** nota 0,578; ganha R$ 415 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,6 mi.
+- **Murici, ICMS pela nota em 2027:** nota 0,736; ganha R$ 1,5 mi por ano em relação à nota média; recebe pela nota cerca de R$ 3,7 mi.
+- **Novo Lino, ICMS pela nota em 2027:** nota 0,461; perde R$ 406 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,6 mi.
+- **Olho d'Água Grande, ICMS pela nota em 2027:** nota 0,686; ganha R$ 1,2 mi por ano em relação à nota média; recebe pela nota cerca de R$ 4,9 mi.
+- **Olho d'Água das Flores, ICMS pela nota em 2027:** nota 0,427; perde R$ 648 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,2 mi.
+- **Olho d'Água do Casado, ICMS pela nota em 2027:** nota 0,378; perde R$ 988 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,5 mi.
+- **Olivença, ICMS pela nota em 2027:** nota 0,750; ganha R$ 1,6 mi por ano em relação à nota média; recebe pela nota cerca de R$ 3,9 mi.
+- **Ouro Branco, ICMS pela nota em 2027:** nota 0,524; ganha R$ 35 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,1 mi.
+- **Palestina, ICMS pela nota em 2027:** nota 0,459; perde R$ 425 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,0 mi.
+- **Palmeira dos Índios, ICMS pela nota em 2027:** nota 0,412; perde R$ 750 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,0 mi.
+- **Pariconha, ICMS pela nota em 2027:** nota 0,454; perde R$ 457 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,8 mi.
+- **Paripueira, ICMS pela nota em 2027:** nota 0,378; perde R$ 988 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,7 mi.
+- **Passo de Camaragibe, ICMS pela nota em 2027:** nota 0,389; perde R$ 915 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,8 mi.
+- **Paulo Jacinto, ICMS pela nota em 2027:** nota 0,367; perde R$ 1,1 mi por ano em relação à nota média; recebe pela nota cerca de R$ 2,5 mi.
+- **Penedo, ICMS pela nota em 2027:** nota 0,509; perde R$ 70 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,7 mi.
+- **Piaçabuçu, ICMS pela nota em 2027:** nota 0,557; ganha R$ 268 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,3 mi.
+- **Pilar, ICMS pela nota em 2027:** nota 0,604; ganha R$ 598 mil por ano em relação à nota média; recebe pela nota cerca de R$ 4,9 mi.
+- **Pindoba, ICMS pela nota em 2027:** nota 0,418; perde R$ 709 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,8 mi.
+- **Piranhas, ICMS pela nota em 2027:** nota 0,414; perde R$ 737 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,9 mi.
+- **Porto Calvo, ICMS pela nota em 2027:** nota 0,492; perde R$ 188 mil por ano em relação à nota média.
+- **Porto Real do Colégio, ICMS pela nota em 2027:** nota 0,602; ganha R$ 584 mil por ano em relação à nota média; recebe pela nota cerca de R$ 4,4 mi.
+- **Porto de Pedras, ICMS pela nota em 2027:** nota 0,337; perde R$ 1,3 mi por ano em relação à nota média; recebe pela nota cerca de R$ 2,3 mi.
+- **Poço das Trincheiras, ICMS pela nota em 2027:** nota 0,436; perde R$ 585 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,4 mi.
+- **Pão de Açúcar, ICMS pela nota em 2027:** nota 0,513; perde R$ 42 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,8 mi.
+- **Quebrangulo, ICMS pela nota em 2027:** nota 0,477; perde R$ 294 mil por ano em relação à nota média; recebe pela nota cerca de R$ 5,4 mi.
+- **Rio Largo, ICMS pela nota em 2027:** nota 0,393; perde R$ 883 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,8 mi.
+- **Roteiro, ICMS pela nota em 2027:** nota 0,419; perde R$ 705 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,7 mi.
+- **Santa Luzia do Norte, ICMS pela nota em 2027:** nota 0,441; perde R$ 550 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,0 mi.
+- **Santana do Ipanema, ICMS pela nota em 2027:** nota 0,408; perde R$ 780 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,0 mi.
+- **Santana do Mundaú, ICMS pela nota em 2027:** nota 0,943; ganha R$ 3,0 mi por ano em relação à nota média; recebe pela nota cerca de R$ 6,6 mi.
+- **Satuba, ICMS pela nota em 2027:** nota 0,508; perde R$ 77 mil por ano em relação à nota média.
+- **Senador Rui Palmeira, ICMS pela nota em 2027:** nota 0,515; perde R$ 26 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,9 mi.
+- **São Brás, ICMS pela nota em 2027:** nota 0,667; ganha R$ 1,0 mi por ano em relação à nota média; recebe pela nota cerca de R$ 5,2 mi.
+- **São José da Laje, ICMS pela nota em 2027:** nota 0,883; ganha R$ 2,6 mi por ano em relação à nota média; recebe pela nota cerca de R$ 4,8 mi.
+- **São José da Tapera, ICMS pela nota em 2027:** nota 0,478; perde R$ 291 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,5 mi.
+- **São Luís do Quitunde, ICMS pela nota em 2027:** nota 0,384; perde R$ 951 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,5 mi.
+- **São Miguel dos Campos, ICMS pela nota em 2027:** nota 0,496; perde R$ 161 mil por ano em relação à nota média; recebe pela nota cerca de R$ 4,2 mi.
+- **São Miguel dos Milagres, ICMS pela nota em 2027:** nota 0,382; perde R$ 965 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,8 mi.
+- **São Sebastião, ICMS pela nota em 2027:** nota 0,609; ganha R$ 629 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,6 mi.
+- **Tanque d'Arca, ICMS pela nota em 2027:** nota 0,382; perde R$ 963 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,7 mi.
+- **Taquarana, ICMS pela nota em 2027:** nota 0,439; perde R$ 560 mil por ano em relação à nota média; recebe pela nota cerca de R$ 2,9 mi.
+- **Teotônio Vilela, ICMS pela nota em 2027:** nota 0,641; ganha R$ 853 mil por ano em relação à nota média; recebe pela nota cerca de R$ 4,5 mi.
+- **Traipu, ICMS pela nota em 2027:** nota 0,463; perde R$ 395 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,7 mi.
+- **União dos Palmares, ICMS pela nota em 2027:** nota 0,906; ganha R$ 2,7 mi por ano em relação à nota média; recebe pela nota cerca de R$ 6,6 mi.
+- **Viçosa, ICMS pela nota em 2027:** nota 0,408; perde R$ 778 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,1 mi.
+- **Água Branca, ICMS pela nota em 2027:** nota 0,457; perde R$ 435 mil por ano em relação à nota média; recebe pela nota cerca de R$ 3,0 mi.
+
+## Alagoas: PDDE travado por pendência nas escolas municipais (2025)
+- **Alagoas, de onde vem:** FNDE, PDDE Info, nas 25 prefeituras com PDDE por escola carregado. Uma escola com dois motivos conta nos dois.
+- **Alagoas, motivo "prefeitura não aderiu ao PDDE no ano":** 177 escolas; R$ 78 mil previstos que não entraram.
+- **Alagoas, motivo "mandato do dirigente do caixa escolar vencido":** 16 escolas; R$ 32 mil previstos que não entraram.
+- **Alagoas, motivo "prestação de contas do caixa escolar pendente":** 16 escolas; R$ 337 mil previstos que não entraram.
+- **Alagoas, motivo "escola sem caixa escolar cadastrado":** 15 escolas; R$ 170 mil previstos que não entraram.
+- **Campo Alegre, PDDE em 2025:** 20 de 20 escolas com pendência; R$ 0 travados; R$ 168 mil em conta nos caixas escolares.
+- **Craíbas, PDDE em 2025:** 26 de 26 escolas com pendência; R$ 0 travados; R$ 632 mil em conta nos caixas escolares.
+- **Delmiro Gouveia, PDDE em 2025:** 26 de 26 escolas com pendência; R$ 0 travados; R$ 457 mil em conta nos caixas escolares.
+- **Girau do Ponciano, PDDE em 2025:** 5 de 57 escolas com pendência; R$ 9 mil travados; R$ 1,4 mi em conta nos caixas escolares.
+- **Maceió, PDDE em 2025:** 27 de 156 escolas com pendência; R$ 455 mil travados; R$ 1,5 mi em conta nos caixas escolares.
+- **Maragogi, PDDE em 2025:** 3 de 29 escolas com pendência; R$ 44 mil travados; R$ 564 mil em conta nos caixas escolares.
+- **Murici, PDDE em 2025:** 1 de 26 escolas com pendência; R$ 8 mil travados; R$ 108 mil em conta nos caixas escolares.
+- **Palmeira dos Índios, PDDE em 2025:** 1 de 35 escolas com pendência; R$ 0 travados; R$ 550 mil em conta nos caixas escolares.
+- **Pilar, PDDE em 2025:** 25 de 25 escolas com pendência; R$ 10 mil travados; R$ 324 mil em conta nos caixas escolares.
+- **Santana do Ipanema, PDDE em 2025:** 2 de 24 escolas com pendência; R$ 23 mil travados; R$ 642 mil em conta nos caixas escolares.
+- **São José da Tapera, PDDE em 2025:** 2 de 28 escolas com pendência; R$ 0 travados; R$ 449 mil em conta nos caixas escolares.
+- **São Luís do Quitunde, PDDE em 2025:** 27 de 27 escolas com pendência; R$ 30 mil travados; R$ 579 mil em conta nos caixas escolares.
+- **São Miguel dos Campos, PDDE em 2025:** 23 de 23 escolas com pendência; R$ 39 mil travados; R$ 222 mil em conta nos caixas escolares.
+- **São Sebastião, PDDE em 2025:** 30 de 31 escolas com pendência; R$ 0 travados; R$ 394 mil em conta nos caixas escolares.
+- **Alagoas, o que destrava o PDDE** (regra do FNDE):
+  - Prestação de contas não entregue: o caixa escolar não entregou à prefeitura, no prazo, as notas, os extratos e a ata do que gastou. Resolve entregando a prestação completa.
+  - Prestação de contas reprovada ou com débito: houve gasto fora das regras ou sem comprovante. Resolve corrigindo ou devolvendo o valor ao FNDE.
+  - Prestação de contas com pedido de documento sem resposta (diligência): a prefeitura ou o FNDE pediu um papel e o caixa escolar não respondeu. Resolve respondendo ao pedido.
+  - Prestação de contas entregue, mas ainda não analisada ou não registrada pela prefeitura no sistema do FNDE: a pendência é da prefeitura. Resolve a Secretaria de Educação analisando e registrando.
+  - Mandato do dirigente do caixa escolar vencido ou cadastro desatualizado no PDDEweb. Resolve com nova eleição, ata registrada e cadastro atualizado.
+  - Escola sem caixa escolar cadastrado. Escola com mais de 50 alunos precisa do seu; a menor pode receber pela prefeitura ou por um caixa escolar que reúna várias escolas.
+  - Prefeitura sem adesão ao PDDE no ano ou com a sua própria prestação de contas pendente: trava as escolas que recebem por ela.
+  - CNPJ do caixa escolar irregular na Receita Federal (o PDDE Info mostra só 'indisponível para consulta' para todas as escolas).

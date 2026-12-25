@@ -173,7 +173,7 @@ def murici(tmp_path_factory):
 
 def test_rodar_de_novo_nao_muda_nada(murici):
     _, primeira, segunda = murici
-    assert len(primeira) == 106 and primeira == segunda
+    assert len(primeira) == 107 and primeira == segunda
 
 
 def test_numeros_de_murici_batem_com_a_api(murici):
@@ -356,3 +356,32 @@ def test_r13_toda_fonte_da_ficha_diz_quem_produz_e_de_onde_tiramos(murici):
         assert sem == [], (caminho, sem)
         fim = texto.split(": de onde vêm os números desta ficha\n", 1)[1]
         assert "quem produz o dado: a prefeitura, que declara os gastos com educação ao FNDE. De onde o EduTrilha tirou: dados abertos do SIOPE" in fim
+
+
+def test_governanca_na_ficha_repete_a_conta_da_tela():
+    """Spec 20261224-1254, R12 e caminho do dado: radar, ICMS contra a média, saldo do mapa e PDDE travado, como na tela."""
+    import governanca_ficha as gf
+    gov = {"icms": {"ano": 2027, "preliminar": True, "media": 0.5, "valor_de_um_centesimo": 70000.0,
+                    "itens": [{"codigo": "2799999", "nome": "Vazia", "iqeal": 0.45, "estimado": 1_000_000.0, "diferenca": -350000.0},
+                              {"codigo": "2799998", "nome": "Outra", "iqeal": 0.55, "estimado": 2_000_000.0, "diferenca": 350000.0}]},
+           "pdde": {"anos": [2025], "motivos": [{"motivo": "sem caixa escolar", "escolas": 1, "travado": 8000.0}], "como_resolver": ["Resolve criando o caixa."],
+                    "municipios": [{"codigo": "2799999", "nome": "Vazia", "ano": 2025, "escolas": 10, "com_pendencia": 1, "travado": 8000.0, "saldo_em_conta": 50000.0}]},
+           "radar": [{"codigo": "2799999", "nome": "Vazia", "alunos": 1000, "gasto": 10_000_000.0, "vaar": 500000.0, "icms": 350000.0, "pdde": 8000.0,
+                      "pdde_com_dado": True, "total": 858000.0, "porcento": 8.58, "evidencias": ["deixou de receber VAAR em 2025 e 2026"]},
+                     {"codigo": "2799998", "nome": "Outra", "alunos": 900, "gasto": 9_000_000.0, "vaar": 0.0, "icms": 0.0, "pdde": 0.0,
+                      "pdde_com_dado": False, "total": 0.0, "porcento": 0.0, "evidencias": []}]}
+    item = {"alunos": 1000, "gasto": 10_000_000.0, "recebido_2025": 0.0, "recebido_2026": 0.0, "perda_min": 800_000.0, "perda_max": 1_200_000.0}
+    linhas = gf.secao_rede("2799999", item, gov)
+    texto = "\n".join(linhas)
+    assert all(l.startswith("- **") for l in linhas)
+    assert "cerca de R$ 858 mil, 8,6% do que a rede gastou" in texto
+    assert "perde R$ 350 mil por ano em relação ao que receberia com a nota média" in texto
+    # saldo do mapa: VAAR por ano = (0 + 0 − 1.000.000) / 2 = −500 mil; mais −350 mil do ICMS = −850 mil, −8,5% do gasto
+    assert "perde R$ 850 mil por ano (−8,5% do gasto com educação, faixa \"perde 4% ou mais\")" in texto
+    assert "1 de 10 escolas com pendência" in texto and "R$ 50 mil em conta" in texto
+    outra = "\n".join(gf.secao_rede("2799998", None, gov))
+    assert "nada a recuperar agora" in outra and "ganha R$ 350 mil" in outra
+    estado = gf.arquivo_estado(gov, "Alagoas", "24/12/2026")
+    assert "1 de 2" in estado and "**Vazia, pode entrar a mais por ano:**" in estado and "**Outra, pode entrar" not in estado
+    assert "motivo \"sem caixa escolar\":** 1 escola;" in estado
+    assert "dinheiro livre" not in estado + texto and "None" not in estado + texto and "|" not in estado + texto
