@@ -91,7 +91,7 @@ Use o primeiro nível que resolver:
 | `web/components/sidebar/SidebarShell.tsx` | ícone "Professores" (`/professores`) dentro do `<SoAdmin>` | identidade e boas-vindas |
 | `web/app/(admin)/admin/users/page.tsx` | link "Professores (EduTrilha)" ao lado de "Add user" | identidade e boas-vindas |
 | `deeptutor/modules/manifests/server.json` | rotas `/api/edutrilha/{ficha,usuarios}` (gestor de rede só vê a própria rede) | ficha do professor · `tests/multi_user/test_edutrilha_ficha_api.py` |
-| `web/components/partners/PartnerAvatar.tsx` | iniciais do nome curto (`iniciais(nomeCurto(name))`), fonte menor com duas letras | [parceiros legíveis](../20261226-1738-parceiros-mais-legiveis/design.md) · `web/tests/edutrilha-parceiros-nome.spec.tsx` |
+| `web/components/partners/PartnerAvatar.tsx` | iniciais do nome curto (`iniciais(nomeCurto(name))`), fonte menor com duas letras; cor pelo nome (`indiceDeCor`) quando o parceiro não tem cor | [parceiros legíveis](../20261226-1738-parceiros-mais-legiveis/design.md) · `web/tests/edutrilha-parceiros-nome.spec.tsx` |
 | `web/components/sidebar/PartnerRoster.tsx` | nome curto na faixa e `title` com o nome completo | [parceiros legíveis](../20261226-1738-parceiros-mais-legiveis/design.md) · `web/tests/edutrilha-parceiros-nome.spec.tsx` |
 | `web/components/chat/home/AnswerModeMenu.tsx` | `AnswerList` e `PartnerLinkList`: parceiros em blocos Professor/Gestor da rede (`ParceirosAgrupados`), nome curto (também no botão), busca por nome e descrição | [parceiros legíveis](../20261226-1738-parceiros-mais-legiveis/design.md) |
 | `web/components/chat/home/ResponderList.tsx` | rótulo com o nome curto | [parceiros legíveis](../20261226-1738-parceiros-mais-legiveis/design.md) |

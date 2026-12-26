@@ -45,7 +45,8 @@ Status (26/12/2026): commitado em develop (feat(parceiros): nome curto…); falt
 20. [x] `PartnerLinkList`: nome curto, blocos e busca; teste em `edutrilha-parceiros-nome.spec.tsx`.
 21. [x] `theme.css`: menu lateral 64 px, 2 linhas no nome, 2 fileiras com 9+; seletor 420 px.
 22. [x] Atalho "Parceiros" no rodapé do menu (e na barra recolhida), só para admin (`SoAdmin`), pedido de 26/12.
-23. [ ] Conferência na tela de novo.
+23. [x] Cor da bolinha pelo nome curto (`indiceDeCor`, estável), para parceiro sem cor escolhida; pedido de 26/12.
+24. [ ] Conferência na tela de novo.
 
 ## Depois, com ok
 - Commit (mensagem curta, ex.: `feat(parceiros): nome curto, status e desligar ocioso`), push e deploy.

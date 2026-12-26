@@ -1,7 +1,7 @@
 "use client";
 
 // EduTrilha (spec 20261226-1738): iniciais do nome curto ("Tr" para "Parceiro do Gestor · Traipu").
-import { iniciais, nomeCurto } from "@/features/edutrilha/parceiros/nome";
+import { indiceDeCor, iniciais, nomeCurto } from "@/features/edutrilha/parceiros/nome";
 
 /**
  * Round partner avatar. Precedence: uploaded image (data URL) → emoji on a
@@ -52,7 +52,7 @@ export default function PartnerAvatar({
   const initial = iniciais(nomeCurto(name));
   // Emoji discs default to a soft neutral so an un-colored emoji keeps the
   // familiar look; a chosen color becomes the disc behind the emoji.
-  const background = color || (emoji ? "var(--muted)" : PARTNER_COLORS[0]);
+  const background = color || (emoji ? "var(--muted)" : PARTNER_COLORS[indiceDeCor(name, PARTNER_COLORS.length)]);
   return (
     <span
       aria-hidden

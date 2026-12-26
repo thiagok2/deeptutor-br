@@ -4,7 +4,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 
 import PartnerAvatar from "@/components/partners/PartnerAvatar";
 import { PartnerRoster } from "@/components/sidebar/PartnerRoster";
-import { grupoDoParceiro, iniciais, nomeCurto } from "@/features/edutrilha/parceiros/nome";
+import { grupoDoParceiro, indiceDeCor, iniciais, nomeCurto } from "@/features/edutrilha/parceiros/nome";
 
 afterEach(cleanup);
 
@@ -24,6 +24,12 @@ describe("regra do nome", () => {
     expect(iniciais("União dos Palmares")).toBe("UP");
     expect(iniciais("São Sebastião")).toBe("SS");
     expect(iniciais("")).toBe("?");
+  });
+
+  it("dá cor estável pelo nome curto e espalha as cores", () => {
+    expect(indiceDeCor("Parceiro do Gestor · Traipu", 8)).toBe(indiceDeCor("Traipu", 8));
+    const cidades = ["Traipu", "Pilar", "Penedo", "Murici", "Atalaia", "Craíbas", "Coruripe", "Maceió", "Arapiraca", "Rio Largo"];
+    expect(new Set(cidades.map((c) => indiceDeCor(c, 8))).size).toBeGreaterThanOrEqual(5);
   });
 
   it("separa gestor e professor pelo nome", () => {

@@ -36,3 +36,23 @@ export function grupoDoParceiro(parceiro: { name: string }): GrupoDoParceiro {
     ? "gestor"
     : "professor";
 }
+
+/**
+ * Índice de cor estável a partir do nome curto: parece sorteado, mas cada parceiro mantém sempre a mesma cor
+ * (pedido de 26/12). Só vale para parceiro sem cor escolhida.
+ */
+export function indiceDeCor(nome: string, total: number): number {
+  const texto = nomeCurto(nome).toLocaleLowerCase("pt-BR");
+  let h = 2166136261;
+  for (let i = 0; i < texto.length; i++) {
+    h ^= texto.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  // Mistura final: nomes parecidos ("São José…", "São Sebastião") caem em cores diferentes.
+  h ^= h >>> 16;
+  h = Math.imul(h, 0x85ebca6b);
+  h ^= h >>> 13;
+  h = Math.imul(h, 0xc2b2ae35);
+  h ^= h >>> 16;
+  return total > 0 ? (h >>> 0) % total : 0;
+}
