@@ -21,6 +21,8 @@ export interface CotaDaConta {
   ultima_resposta_pct?: number | null;
   mensagem?: string;
   erro?: boolean;
+  /** Spec 20261224-1643: a partir daqui a tela sugere conversa nova (sem o campo: 20 mil). */
+  conversa_longa_tokens?: number;
 }
 
 const A_CADA_MS = 60_000;

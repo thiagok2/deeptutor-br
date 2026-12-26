@@ -13,6 +13,10 @@ logger = logging.getLogger(__name__)
 
 PESOS_PADRAO = {"entrada": 1.0, "cache": 0.1, "saida": 4.0}
 PERFIL_PADRAO = {"janela_uu": 400_000.0, "semana_uu": 3_000_000.0}
+# Gestor: mesma lógica do professor, só ampliada (2×; spec 20261224-1643-custo-por-pergunta).
+PERFIS_PADRAO = {"padrao": dict(PERFIL_PADRAO), "gestor": {"janela_uu": 800_000.0, "semana_uu": 6_000_000.0}}
+FUNCAO_PADRAO = {"GESTOR_REDE": "gestor", "GESTOR_ESCOLAR": "gestor"}
+CONVERSA_LONGA_TOKENS = 20_000.0
 CACHE_SEGUNDOS = 30.0
 
 
@@ -24,12 +28,16 @@ class Config:
     pesos: dict[str, float] = field(default_factory=lambda: dict(PESOS_PADRAO))
     por_mensagem_max_uu: float = 60_000.0
     media_inicial_uu: float = 10_000.0
-    perfis: dict[str, dict[str, float]] = field(default_factory=lambda: {"padrao": dict(PERFIL_PADRAO)})
-    perfil_por_funcao: dict[str, str] = field(default_factory=dict)
+    perfis: dict[str, dict[str, float]] = field(default_factory=lambda: {k: dict(v) for k, v in PERFIS_PADRAO.items()})
+    perfil_por_funcao: dict[str, str] = field(default_factory=lambda: dict(FUNCAO_PADRAO))
+    conversa_longa_tokens: float = CONVERSA_LONGA_TOKENS  # a tela sugere conversa nova a partir daqui
 
     def perfil_da_funcao(self, funcao: str | None) -> dict[str, float]:
+        """Limites da função. Nenhum fica abaixo do ``padrao`` (o do professor): a cota de outro perfil só amplia."""
+        base = self.perfis.get("padrao") or dict(PERFIL_PADRAO)
         nome = self.perfil_por_funcao.get(funcao or "", "padrao")
-        return self.perfis.get(nome) or self.perfis.get("padrao") or dict(PERFIL_PADRAO)
+        perfil = self.perfis.get(nome) or base
+        return {k: max(perfil.get(k, v), v) for k, v in base.items()}
 
 
 def _numero(valor: Any, padrao: float, *, minimo: float = 0.0) -> float:
@@ -45,14 +53,16 @@ def interpretar(bruto: Any) -> Config:
     if not isinstance(bruto, dict):
         return Config()
     pesos = {k: _numero((bruto.get("pesos") or {}).get(k), v) for k, v in PESOS_PADRAO.items()}
-    perfis: dict[str, dict[str, float]] = {}
-    for nome, valores in (bruto.get("perfis") or {"padrao": {}}).items():
+    perfis: dict[str, dict[str, float]] = {k: dict(v) for k, v in PERFIS_PADRAO.items()}  # o arquivo sobrepõe
+    for nome, valores in (bruto.get("perfis") or {}).items():
         if isinstance(valores, dict):
+            antes = perfis.get(str(nome), PERFIL_PADRAO)
             perfis[str(nome)] = {
-                "janela_uu": _numero(valores.get("janela_uu"), PERFIL_PADRAO["janela_uu"], minimo=1.0),
-                "semana_uu": _numero(valores.get("semana_uu"), PERFIL_PADRAO["semana_uu"], minimo=1.0),
+                "janela_uu": _numero(valores.get("janela_uu"), antes["janela_uu"], minimo=1.0),
+                "semana_uu": _numero(valores.get("semana_uu"), antes["semana_uu"], minimo=1.0),
             }
-    perfis.setdefault("padrao", dict(PERFIL_PADRAO))
+    funcoes = dict(FUNCAO_PADRAO)
+    funcoes.update({str(k): str(v) for k, v in (bruto.get("perfil_por_funcao") or {}).items()})
     return Config(
         ativa=True,  # sem interruptor
         fuso=str(bruto.get("fuso") or "America/Maceio"),
@@ -61,7 +71,8 @@ def interpretar(bruto: Any) -> Config:
         por_mensagem_max_uu=_numero(bruto.get("por_mensagem_max_uu"), 60_000.0),
         media_inicial_uu=_numero(bruto.get("media_inicial_uu"), 10_000.0, minimo=1.0),
         perfis=perfis,
-        perfil_por_funcao={str(k): str(v) for k, v in (bruto.get("perfil_por_funcao") or {}).items()},
+        perfil_por_funcao=funcoes,
+        conversa_longa_tokens=_numero(bruto.get("conversa_longa_tokens"), CONVERSA_LONGA_TOKENS, minimo=1.0),
     )
 
 

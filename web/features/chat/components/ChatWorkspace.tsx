@@ -6,6 +6,7 @@ import { ContextoDaConversa } from "@/features/edutrilha/contexto/ContextoDaConv
 import { SeloDeContexto } from "@/features/edutrilha/contexto/SeloDeContexto";
 import { contextoParaEnvio } from "@/features/edutrilha/contexto/selecao";
 import { CONVITE_DO_GESTOR, HomeDoGestor, TrocaDeModo } from "@/features/edutrilha/gestor/HomeDoGestor";
+import { AvisoDeConversaLonga } from "@/features/edutrilha/cota/AvisoDeConversaLonga"; // fork (EduTrilha)
 import { eGestor, modoParaEnvio, useMeuParceiro, useModoDoGestor } from "@/features/edutrilha/gestor/meuParceiro";
 import { COMMAND_CONFIRMATION_FAILED } from "@/features/chat/transport/command-delivery";
 
@@ -13,7 +14,7 @@ import { useChatPartnerChoice } from "@/features/chat/controllers/useChatPartner
 import { ResourceReuseContext, useResourceReusePolicy } from "@/components/chat/home/ResourceReuse";
 import { retainedKnowledgeBases } from "@/lib/resource-reuse";
 import { knowledgeBaseRef } from "@/lib/knowledge-helpers";
-import { navigateTask, scopedUrl } from "@/lib/workspace-scope";
+import { activeWorkspaceId, navigateTask, scopedUrl } from "@/lib/workspace-scope";
 import { watchingRoute } from "@/lib/learning-routes";
 
 import { useChatWorkspaces } from "@/hooks/useChatWorkspaces";
@@ -3094,6 +3095,16 @@ export default function ChatWorkspace() {
                   </div>
                 </div>
               ) : null}
+              {/* fork (EduTrilha): conversa longa custa mais; sugere conversa nova (spec 20261224-1643). */}
+              <AvisoDeConversaLonga
+                mensagens={state.messages}
+                sessionId={state.sessionId}
+                terminou={state.isStreaming}
+                onNova={() => {
+                  newSession({ workspaceId: activeWorkspaceId() || null });
+                  navigateTask("/chat", router.push);
+                }}
+              />
               <ChatComposer
                 customizable
                 composerRef={composerRef}

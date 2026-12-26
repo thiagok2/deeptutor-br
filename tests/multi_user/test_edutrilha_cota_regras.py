@@ -224,3 +224,33 @@ def test_a_configuracao_vem_da_pasta_do_sistema_e_nao_da_do_professor(tmp_path, 
     )
     cfgmod._cache.clear()
     assert cfgmod.carregar().ativa is True
+
+
+# --- spec 20261224-1643-custo-por-pergunta: cota do gestor (2× o professor) e conversa longa ---
+
+
+def test_gestor_sem_cota_json_tem_o_dobro_do_professor():
+    cfg = interpretar({})
+    assert cfg.perfil_da_funcao("DOCENTE") == {"janela_uu": 400_000.0, "semana_uu": 3_000_000.0}
+    for funcao in ("GESTOR_REDE", "GESTOR_ESCOLAR"):
+        assert cfg.perfil_da_funcao(funcao) == {"janela_uu": 800_000.0, "semana_uu": 6_000_000.0}
+    assert interpretar(None).perfil_da_funcao("GESTOR_REDE")["janela_uu"] == 800_000.0  # arquivo quebrado
+
+
+def test_cota_json_ajusta_o_gestor_mas_nunca_abaixo_do_professor():
+    cfg = interpretar({"perfis": {"gestor": {"janela_uu": 1_000_000, "semana_uu": 100}}})
+    assert cfg.perfil_da_funcao("GESTOR_REDE") == {"janela_uu": 1_000_000.0, "semana_uu": 3_000_000.0}
+    # professor maior que o gestor no arquivo: o gestor acompanha o professor
+    cfg = interpretar({"perfis": {"padrao": {"janela_uu": 900_000, "semana_uu": 9_000_000}}})
+    assert cfg.perfil_da_funcao("GESTOR_REDE") == {"janela_uu": 900_000.0, "semana_uu": 9_000_000.0}
+
+
+def test_cota_json_mantem_o_de_para_do_gestor_ao_acrescentar_outro():
+    cfg = interpretar({"perfil_por_funcao": {"DOCENTE": "padrao"}})
+    assert cfg.perfil_da_funcao("GESTOR_REDE")["janela_uu"] == 800_000.0
+
+
+def test_limite_de_conversa_longa_padrao_e_ajustavel():
+    assert interpretar({}).conversa_longa_tokens == 20_000.0
+    assert interpretar({"conversa_longa_tokens": 30000}).conversa_longa_tokens == 30_000.0
+    assert interpretar({"conversa_longa_tokens": "x"}).conversa_longa_tokens == 20_000.0

@@ -150,6 +150,7 @@ def estado_da_conta(
             "perguntas_semana": e.perguntas_semana,
             "aviso": e.aviso,
             "mensagem": mensagem_de_bloqueio(e, cfg.fuso) if e.bloqueado else "",
+            "conversa_longa_tokens": cfg.conversa_longa_tokens,
         }
     except Exception:
         logger.warning("cota: não consegui montar o estado de %s", user_id, exc_info=True)

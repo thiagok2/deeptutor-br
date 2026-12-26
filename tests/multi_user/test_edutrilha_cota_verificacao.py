@@ -131,3 +131,23 @@ def test_uso_le_o_registro_real_e_respeita_a_zeragem(monkeypatch, tmp_path):
     assert v._uso(conta, agora, cfg) == (3 * por_chamada, 3 * por_chamada)
     zerada = {**conta, "zerado_janela_em": agora - 400, "zerado_semana_em": agora - 400}
     assert v._uso(zerada, agora, cfg) == (2 * por_chamada, 2 * por_chamada)  # só o que veio depois da marca
+
+
+def test_gestor_usa_o_limite_maior_e_o_consumo_registrado_nao_muda(monkeypatch, tmp_path):
+    """Spec 20261224-1643: mesmo uso, mesma medida; só o limite do gestor é maior."""
+    from deeptutor.services.llm import usage_ledger as led
+
+    caminho = tmp_path / "usage.sqlite3"
+    monkeypatch.setattr(led, "ledger_path", lambda: caminho)
+    agora = 2_000_000.0
+    chamada = {"call_id": "c0", "prompt_tokens": 1000, "completion_tokens": 100, "cache_read_input_tokens": 0, "estimated": False}
+    led.record_call(caminho, chamada, started_at=agora - 10)
+    cfg = interpretar({"ativa": True, "perfis": {"padrao": {"janela_uu": 7000, "semana_uu": 70000}}})
+    monkeypatch.setattr(cfgmod, "carregar", lambda *a, **k: cfg)
+    monkeypatch.setattr(v.estado_mod, "ler", lambda uid, **k: {"janela_inicio": agora - 700})
+    prof = v.estado_da_conta("u1", "DOCENTE", agora=agora)
+    gestor = v.estado_da_conta("u1", "GESTOR_REDE", agora=agora)
+    assert v._uso({"janela_inicio": agora - 700}, agora, cfg) == (1400.0, 1400.0)
+    assert prof["janela_pct"] == 20  # 1400 de 7000
+    assert gestor["janela_pct"] == 0  # 1400 de 800 mil
+    assert prof["conversa_longa_tokens"] == gestor["conversa_longa_tokens"] == 20_000.0
