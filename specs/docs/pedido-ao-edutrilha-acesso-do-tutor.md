@@ -1,31 +1,85 @@
-# Pedidos do Tutor à equipe do EduTrilha (lista única)
+# Pedidos do Tutor (lista única): à equipe do EduTrilha e a quem tem dados
 
-> Rascunho de 10/12/2026 para o Thiago encaminhar. **Este é o documento único dos pedidos**: toda nova necessidade do Tutor em relação ao EduTrilha entra aqui, na tabela abaixo. O SQL é **proposta**: foi escrito contra as colunas reais do banco (consulta somente leitura), mas **não foi executado**. Cabe à equipe do EduTrilha revisar, ajustar e aplicar.
+> **Documento único dos pedidos.** Toda necessidade nova entra aqui. Revisado em 24/12/2026: o estado de cada pedido
+> foi conferido no banco de produção (só leitura).
 
-> **SQL pronto para aplicar (pedidos 1 e 2):** [`views_tutor_leitura.sql`](../20261210-1200-ficha-do-professor/views_tutor_leitura.sql), gerado das mesmas consultas que o Tutor executa e coberto por teste. O bloco de SQL mais abaixo é o rascunho histórico; vale o arquivo.
+## Resumo para quem não acompanhou (24/12/2026)
+
+Há dois tipos de pedido:
+
+1. **À equipe técnica do EduTrilha** (tabela "Índice de pedidos", 1 a 16). Os que bloqueavam já foram atendidos
+   na produção: papel `tutor_app`, views de professor, escola, turma e estação, e leitura dos esquemas `identidade`,
+   `pedagogico` e `trilhas` (pedidos 1, 2, 6, 12, 14, 15 e 16). Sobram perguntas e melhorias que não bloqueiam
+   nada; a mensagem pronta está logo abaixo.
+2. **A pessoas e órgãos que têm dados** (tabela "Pedidos de dados", 17 em diante). Cada um tem mensagem pronta para
+   copiar, quem recebe e quem pode levar. Respostas que não couberem em tabela entram na linha do tempo do município
+   (spec `20261224-1254-receitas-despesas-e-planos`, R4): resposta vaga também serve.
+
+**Como enviar sem esforço:** copie a mensagem pronta do pedido, cole no WhatsApp ou no e-mail de quem recebe (ou de
+quem leva, quando você não conhece quem recebe) e marque aqui a data em "Estado". Uma mensagem por destinatário.
+
+### Mensagem pronta para a equipe técnica do EduTrilha
+
+> Oi! Sobre o EduTrilha Tutor: as views e as permissões que pedimos já estão na produção, obrigado. Ficaram algumas
+> perguntas, sem pressa e sem bloquear nada: (1) quem mantém o servidor do banco, o TLS e a cópia de segurança?
+> (2) a formação do professor fica em campo novo ou usamos `cargo`/`especialidade`? (3) onde está a ligação entre
+> habilidade e faixa de estação? (4) as estações guardam só a rodada atual ou também o histórico? (5) resultado
+> `EM_CONFERENCIA` pode ser mostrado ao professor? (6) existe uma lista oficial dos recursos do EduTrilha (título e
+> uma frase) que possamos ler? (7) quem tem acesso ao Oracle Cloud do Tutor para liberar a porta 80? Pode responder
+> em texto curto, item por item.
 
 ## Índice de pedidos
 
 | # | Pedido | Para quê (spec) | Prioridade | Estado |
 |---|---|---|---|---|
-| 1 | Papel `tutor_app`, esquema `tutor`, esquema `tutor_leitura` com views | ficha, cota no banco ([ficha](../20261210-1200-ficha-do-professor/design.md), [cota](../20261210-1130-cota-de-uso/design.md)) | Bloqueia a Ficha | SQL pronto |
-| 2 | Escola **e rede** do professor na view (`escola_nome`, `rede_nome`) | cabeçalho, saudação e tela de usuários ([identidade](../20261210-1530-identidade-e-boas-vindas/requirements.md) Req. 1 e 5) | Bloqueia a Ficha | SQL pronto |
+| 1 | Papel `tutor_app`, esquema `tutor`, esquema `tutor_leitura` com views | ficha, cota no banco ([ficha](../20261210-1200-ficha-do-professor/design.md), [cota](../20261210-1130-cota-de-uso/design.md)) | Bloqueia a Ficha | **Atendido** (conferido em produção, 24/12) |
+| 2 | Escola **e rede** do professor na view (`escola_nome`, `rede_nome`) | cabeçalho, saudação e tela de usuários ([identidade](../20261210-1530-identidade-e-boas-vindas/requirements.md) Req. 1 e 5) | Bloqueia a Ficha | **Atendido** (24/12) |
 | 3 | **Entrada única**: abrir o EduTrilha já logado a partir do Tutor | link do rodapé ([identidade](../20261210-1530-identidade-e-boas-vindas/requirements.md) Req. 4) | Desejável | a pedir |
 | 4 | Campo de **formação** do professor | ficha, tom das respostas | Importante | a decidir |
 | 5 | Ligação **habilidade ↔ faixa de estação** | sugestão de conteúdo na saudação | Importante | a decidir |
-| 6 | View com **id e nome dos alunos** (só para a máscara e a tela) | máscara reversível da ficha | Importante | coberto pelo pedido 15 (`turma_estudantes`) |
+| 6 | View com **id e nome dos alunos** (só para a máscara e a tela) | máscara reversível da ficha | Importante | **Atendido** pelo pedido 15 (`turma_estudantes`) |
 | 7 | Estações: **rodada vigente** x histórico; linhas repetidas do 9º ano | ficha, saudação | Importante | a confirmar |
 | 8 | **Conteúdos por etapa** (para sugerir atividades na saudação) | saudação com turma e conteúdo ([identidade](../20261210-1530-identidade-e-boas-vindas/requirements.md) Req. 2) | Desejável | a perguntar |
 | 9 | **Lista de recursos do EduTrilha** mantida por vocês (texto/JSON) | tooltip do link no rodapé | Desejável | a pedir |
 | 10 | Operação do banco: TLS, cópia de segurança, quem mantém o servidor | produção | Importante | a perguntar |
 | 11 | Infra do Tutor: recuperar acesso ao Oracle Cloud e **liberar TCP 80** (certificado Let's Encrypt) | HTTPS confiável ([registro de falhas](registro-de-falhas.md)) | Importante | a resolver |
-| 12 | View **"PEI pedagógico"** por aluno: objetivos, estratégias (comunicação, rotina, sensorial), avaliação adaptada, materiais, o que evitar, data da revisão. **Sem** laudo, CID, saúde, anamnese nem texto livre clínico | o Tutor se adapta ao PEI ([especialistas](../20261210-1700-especialistas/requirements.md), Req. PEI) | Importante | a pedir (spec 052) |
+| 12 | View **"PEI pedagógico"** por aluno: objetivos, estratégias (comunicação, rotina, sensorial), avaliação adaptada, materiais, o que evitar, data da revisão. **Sem** laudo, CID, saúde, anamnese nem texto livre clínico | o Tutor se adapta ao PEI ([especialistas](../20261210-1700-especialistas/requirements.md), Req. PEI) | Importante | **Coberto** pelo pedido 16: o `tutor_app` já pode ler `pedagogico.peis_do_estudante`; a view fina deixou de ser necessária |
 | 13 | ~~Atividades aplicadas por turma e estação~~ | **Retirado** (10/12/2026): o EduTrilha ainda não é usado de fato (aulas e atividades do banco são carga de teste, criadas em 3 dias). O histórico fica no caderno de encontros do Tutor | n/a | Retirado |
-| 14 | Views **`estacao_resultados`** (aluno por estação com proficiência, nível, acertos e acertos por descritor, **sem nome**) e **`descritores`** (texto) | contexto da conversa: ao escolher a estação, o Edu conhece a avaliação de cada aluno ([contexto](../20261211-1000-contexto-da-conversa/design.md) §2) | Bloqueia a produção da frente | SQL pronto ([`views_estacao.sql`](../20261211-1000-contexto-da-conversa/views_estacao.sql)); testado só por leitura no desenvolvimento |
-| 15 | Views da **página da turma**: `turma_detalhes`, `turma_estudantes` (só nome de exibição; nome social respeitado; sem CPF, nascimento, matrícula, laudo ou tags), `estacao_objetivos` (texto oficial dos níveis da faixa) e `turma_periodos` (período letivo: turma, escola com períodos, rede, base). **Atende também o pedido 6** (nomes dos alunos). Peço confirmar a regra do período letivo | página da turma ([contexto](../20261211-1000-contexto-da-conversa/design.md) §10) | Bloqueia a produção da frente | SQL pronto ([`views_turma.sql`](../20261211-1000-contexto-da-conversa/views_turma.sql)); testado só por leitura no desenvolvimento |
-| 16 | **Liberar o `tutor_app`** (leitura em `identidade`, `pedagogico`, `trilhas`, `tutor_leitura`, inclusive tabelas futuras; escrita só no esquema `tutor`), para o Tutor ler direto o histórico de avaliações do aluno, o PEI e o que mais precisar, sem pedido novo a cada tela. Hoje `tutor_app` lê 6 de 26 tabelas de `trilhas` e **nenhuma** de `pedagogico` e `identidade`. **Peço também** definir se resultado `EM_CONFERENCIA` pode ser mostrado ao professor | página do aluno ([página da estação](../20261214-1830-pagina-da-estacao/requirements.md), Req. 10) e PEI do aluno | Bloqueia a produção da frente | SQL pronto ([`liberar_tutor_app.sql`](../20261214-1830-pagina-da-estacao/liberar_tutor_app.sql)); quem tem acesso admin executa |
+| 14 | Views **`estacao_resultados`** (aluno por estação com proficiência, nível, acertos e acertos por descritor, **sem nome**) e **`descritores`** (texto) | contexto da conversa: ao escolher a estação, o Edu conhece a avaliação de cada aluno ([contexto](../20261211-1000-contexto-da-conversa/design.md) §2) | Bloqueia a produção da frente | **Atendido** (conferido em produção, 24/12) |
+| 15 | Views da **página da turma**: `turma_detalhes`, `turma_estudantes` (só nome de exibição; nome social respeitado; sem CPF, nascimento, matrícula, laudo ou tags), `estacao_objetivos` (texto oficial dos níveis da faixa) e `turma_periodos` (período letivo: turma, escola com períodos, rede, base). **Atende também o pedido 6** (nomes dos alunos). Peço confirmar a regra do período letivo | página da turma ([contexto](../20261211-1000-contexto-da-conversa/design.md) §10) | Bloqueia a produção da frente | **Atendido** (conferido em produção, 24/12) |
+| 16 | **Liberar o `tutor_app`** (leitura em `identidade`, `pedagogico`, `trilhas`, `tutor_leitura`, inclusive tabelas futuras; escrita só no esquema `tutor`), para o Tutor ler direto o histórico de avaliações do aluno, o PEI e o que mais precisar, sem pedido novo a cada tela. Hoje `tutor_app` lê 6 de 26 tabelas de `trilhas` e **nenhuma** de `pedagogico` e `identidade`. **Peço também** definir se resultado `EM_CONFERENCIA` pode ser mostrado ao professor | página do aluno ([página da estação](../20261214-1830-pagina-da-estacao/requirements.md), Req. 10) e PEI do aluno | Bloqueia a produção da frente | **Atendido** (conferido em produção, 24/12) |
 
 Como ler: **Bloqueia** = sem isso a frente não sai; **Importante** = melhora muito e tem alternativa provisória; **Desejável** = pode esperar.
+
+## Pedidos de dados a pessoas e órgãos
+
+| # | O que buscar | Quem recebe (sugestão) | Quem pode levar | Para quê | Prioridade | Estado |
+|---|---|---|---|---|---|---|
+| 17 | **ICMS educacional de Alagoas:** a lei estadual que reparte parte do ICMS entre os municípios conforme o resultado na educação (obrigatória desde a EC 108/2020), o índice de cada município e o valor por ano, 2021 a 2026 | Sefaz-AL (cota-parte do ICMS) ou TCE-AL; pela Lei de Acesso à Informação, se ninguém responder | Alguém da Seduc-AL ou da Undime-AL | É dinheiro que depende de resultado, como o VAAR; entra em "Quanto entra" e nas oportunidades | Alta | a enviar |
+| 18 | **Repasses da Seduc-AL às prefeituras para educação:** programas estaduais, convênios, transporte de alunos da rede estadual feito pela prefeitura, por município e ano, 2019 a 2025 | Seduc-AL (planejamento ou financeiro) | Alguém da Seduc-AL ou da Undime-AL | Completa as receitas da rede; hoje só vemos União e Fundeb | Média | a enviar; para Maceió, o portal da transparência tem a aba "receitas do Estado" (spec 20261224-1254, D4) |
+| 19 | **Conferir valores "a conferir"** com a prefeitura: valores redondos demais declarados ao Siope. Maceió: creche 2024 com R$ 7.500.000 e EJA 2025 com R$ 10.000.000 | Semed de cada município (financeiro ou contador da educação) | O contato da rede no EduTrilha | Saber se é despesa apurada ou lançamento estimado | Média | a enviar (Maceió primeiro) |
+| 20 | **Dados da Semed de Maceió para o novo PME** (12 itens e 6 perguntas) | Semed Maceió | Contato da Semed | Base do novo PME | Alta | item 1 em parte resolvido (Lei 6.493/2015 achada no Diário Oficial, 24/12); rascunho pronto: [pedido-de-dados-semed-maceio.md](../20261219-1100-base-de-achados/pedido-de-dados-semed-maceio.md) |
+
+### Mensagem pronta, pedido 17 (ICMS educacional)
+
+> Olá! Estamos montando um painel público sobre o financiamento da educação nos municípios de Alagoas. Precisamos
+> entender a parte do ICMS que o Estado reparte conforme o resultado na educação: (1) qual é a lei estadual e o
+> decreto que regulamenta; (2) o índice de cada município em cada ano, de 2021 a 2026; (3) o valor repassado por
+> município e ano, se houver. Uma planilha ou o link da publicação já resolve. Se não existir, dizer que não existe
+> também ajuda.
+
+### Mensagem pronta, pedido 18 (repasses da Seduc-AL)
+
+> Olá! Estamos completando as receitas da educação de cada prefeitura de Alagoas. A Seduc-AL repassa dinheiro às
+> prefeituras para educação (programas estaduais, convênios, transporte de alunos da rede estadual)? Se sim, há uma
+> planilha por município e ano, de 2019 a 2025, com o programa e o valor? Uma resposta aproximada, mesmo sem
+> planilha, também serve: registramos como informação da Seduc, com a data.
+
+### Mensagem pronta, pedido 19 (valores a conferir)
+
+> Olá! No que a prefeitura declarou ao Siope aparecem dois valores muito redondos: creche em 2024, R$ 7.500.000, e
+> EJA em 2025, R$ 10.000.000. É a despesa apurada ou um valor estimado lançado no sistema? Se houver o valor
+> apurado, pode nos mandar? Só para o número ser lido com o cuidado certo no painel.
 
 ## Contexto
 

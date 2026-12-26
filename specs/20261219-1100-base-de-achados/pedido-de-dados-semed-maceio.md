@@ -4,7 +4,7 @@ Para: equipe técnica da Semed (planejamento, estatística e gestão de pessoas)
 
 | # | Dado | Recorte e período | Para que serve |
 |---|---|---|---|
-| 1 ★ | Lei (número e data) que aprovou o PME 2015–2025, eventuais prorrogações e relatórios de monitoramento | Documento | Hoje temos só o texto preliminar de agosto de 2015; não dá para dizer o que foi aprovado |
+| 1 ★ | Relatórios de monitoramento do PME e eventuais prorrogações (a lei já achamos: Lei nº 6.493, de 23/11/2015, pelo Diário Oficial) | Documento | Saber o que foi acompanhado e se o plano foi prorrogado |
 | 2 ★ | Lista de espera de creche e pré-escola (demanda manifesta) | Por unidade e por bairro; 2022 a 2026 | O PNE 2026 mede a meta de creche pela demanda manifesta; hoje só temos matrículas sobre população |
 | 3 ★ | Lista das unidades do programa Gigantinhos, com código INEP, bairro, data de abertura, capacidade e matrículas | Todas as unidades, 2024 a 2026 | Confirmar a ligação entre as 9 unidades novas de 2024 e o programa; hoje é só indício |
 | 4 | Servidores do magistério por vínculo (efetivo, temporário, contratado) | Por etapa e por escola; 2019 a 2026 | Meta do PNE 2026: no máximo 30% do magistério sem cargo efetivo |
