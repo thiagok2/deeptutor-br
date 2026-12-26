@@ -186,6 +186,13 @@ async def _ensure_running_partner(
     *,
     allow_stopped: bool = False,
 ) -> PartnerInstance:
+    # EduTrilha (spec 20261226-1738): marca o uso para o vigia de parceiros parados.
+    try:
+        from deeptutor.edutrilha.parceiros.ocioso import marcar_uso
+
+        marcar_uso(partner_id)
+    except Exception:
+        logger.debug("marcar_uso indisponível", exc_info=True)
     mgr = get_partner_manager()
     instance = mgr.get_partner(partner_id)
     if instance and instance.running:

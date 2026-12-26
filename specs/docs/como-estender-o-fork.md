@@ -91,6 +91,15 @@ Use o primeiro nível que resolver:
 | `web/components/sidebar/SidebarShell.tsx` | ícone "Professores" (`/professores`) dentro do `<SoAdmin>` | identidade e boas-vindas |
 | `web/app/(admin)/admin/users/page.tsx` | link "Professores (EduTrilha)" ao lado de "Add user" | identidade e boas-vindas |
 | `deeptutor/modules/manifests/server.json` | rotas `/api/edutrilha/{ficha,usuarios}` (gestor de rede só vê a própria rede) | ficha do professor · `tests/multi_user/test_edutrilha_ficha_api.py` |
+| `web/components/partners/PartnerAvatar.tsx` | iniciais do nome curto (`iniciais(nomeCurto(name))`), fonte menor com duas letras | [parceiros legíveis](../20261226-1738-parceiros-mais-legiveis/design.md) · `web/tests/edutrilha-parceiros-nome.spec.tsx` |
+| `web/components/sidebar/PartnerRoster.tsx` | nome curto na faixa e `title` com o nome completo | [parceiros legíveis](../20261226-1738-parceiros-mais-legiveis/design.md) · `web/tests/edutrilha-parceiros-nome.spec.tsx` |
+| `web/components/chat/home/AnswerModeMenu.tsx` | `AnswerList` e `PartnerLinkList`: parceiros em blocos Professor/Gestor da rede (`ParceirosAgrupados`), nome curto (também no botão), busca por nome e descrição | [parceiros legíveis](../20261226-1738-parceiros-mais-legiveis/design.md) |
+| `web/components/chat/home/ResponderList.tsx` | rótulo com o nome curto | [parceiros legíveis](../20261226-1738-parceiros-mais-legiveis/design.md) |
+| `web/app/(workspace)/partners/page.tsx` | `ListaDeParceiros` (dois blocos), `StatusDoParceiro` e `BotaoLigar` no card | [parceiros legíveis](../20261226-1738-parceiros-mais-legiveis/design.md) · `web/tests/edutrilha-parceiros-lista.spec.tsx` |
+| `web/app/(workspace)/partners/[partnerId]/page.tsx` | status "Ativo"/"Disponível" (`StatusDoParceiro`) | [parceiros legíveis](../20261226-1738-parceiros-mais-legiveis/design.md) |
+| `deeptutor/api/routers/partners.py` (`_ensure_running_partner`) | `marcar_uso(partner_id)` com import protegido | [parceiros legíveis](../20261226-1738-parceiros-mais-legiveis/design.md) · `tests/multi_user/test_edutrilha_parceiro_ocioso.py` |
+| `deeptutor/api/main.py` (lifespan) | tarefa `vigiar` (descarrega parceiro parado, `EDUTRILHA_PARCEIRO_OCIOSO_MIN`), cancelada no `cleanup` | [parceiros legíveis](../20261226-1738-parceiros-mais-legiveis/design.md) · `tests/multi_user/test_edutrilha_parceiro_ocioso.py` |
+| `web/components/sidebar/SidebarShell.tsx` (parceiros) | atalho "Parceiros" (`/partners`) dentro do `<SoAdmin>`, no rodapé e na barra recolhida | [parceiros legíveis](../20261226-1738-parceiros-mais-legiveis/tasks.md) |
 
 O fork já tem customizações anteriores a esta lista (marca, perfil, tradução).
 Elas entram conforme forem revisitadas. O roteiro de atualização está em

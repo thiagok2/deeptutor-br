@@ -3107,5 +3107,15 @@
   "A conversation with Dito beside the main one. Nothing asked here is added to it.": "Uma conversa com o Edu ao lado da principal. Nada do que for perguntado aqui será adicionado a ela.",
   "Memória da conversa": "Memória da conversa",
   "Esta conversa já está bem longa. Para melhores respostas, comece uma conversa nova.": "Esta conversa já está bem longa. Para melhores respostas, comece uma conversa nova.",
-  "É o quanto desta conversa o Edu consegue lembrar. Quando encher, comece uma conversa nova.": "É o quanto desta conversa o Edu consegue lembrar. Quando encher, comece uma conversa nova."
+  "É o quanto desta conversa o Edu consegue lembrar. Quando encher, comece uma conversa nova.": "É o quanto desta conversa o Edu consegue lembrar. Quando encher, comece uma conversa nova.",
+  "Teacher partners": "Professor",
+  "Network manager partners": "Gestor da rede",
+  "Partner active": "Ativo",
+  "Partner available": "Disponível",
+  "Loaded now; turns itself off after {{minutes}} minutes without a conversation": "Carregado agora; desliga sozinho depois de {{minutes}} minutos sem conversa",
+  "Answers normally: it turns on when a conversation opens": "Responde normalmente: liga ao abrir a conversa",
+  "Turn off partner": "Desligar",
+  "Turn on partner": "Ligar",
+  "Could not change the partner": "Não foi possível mudar o parceiro",
+  "Search partners": "Buscar parceiro ou município"
 }

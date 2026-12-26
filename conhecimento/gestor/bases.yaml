@@ -47,7 +47,7 @@ parceiros:
   maceio:
     id: parceiro-do-gestor-maceio
     nome: "Parceiro do Gestor · Maceió"
-    descricao: "Evidências da rede municipal de Maceió para quem gere a educação: o que os dados mostram, o que é hipótese e o que não se sabe."
+    descricao: "Rede municipal · AL · o que os dados mostram, hipóteses e o que não se sabe"
     bases: [comum, maceio, ficha-maceio]
     escopo_banco: {municipios: [2704302]}
     # o melhor parceiro roda num modelo mais forte que os leves (pedido do Thiago, 25/12/2026); os testes seguem no gpt-4.1-mini
@@ -55,7 +55,7 @@ parceiros:
   alagoas:
     id: parceiro-do-gestor-alagoas
     nome: "Parceiro do Gestor · Alagoas"
-    descricao: "Evidências da rede estadual de Alagoas (Seduc) e comparação entre redes para o PEE."
+    descricao: "Rede estadual · AL · comparação entre redes e PEE"
     bases: [comum, alagoas, municipios-al]
     escopo_banco: {uf: 27, municipios: todos}
 # Parceiros leves (spec 20261225-1630-parceiros-leves-roteiro): uma linha por rede municipal. manifesto.py expande cada uma em

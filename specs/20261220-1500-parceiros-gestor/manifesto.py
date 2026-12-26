@@ -48,7 +48,7 @@ def carregar() -> dict:
         m["parceiros"][chave] = {
             "id": l.get("id") or f"parceiro-do-gestor-{slug(l['nome'])}",
             "nome": f"Parceiro do Gestor · {l['nome']}",
-            "descricao": f"Evidências da rede municipal de {l['nome']} para a secretaria de educação, na ordem do Panorama da rede.",
+            "descricao": "Rede municipal · AL · Panorama da rede",  # curta: o título já diz o município (spec 20261226-1738)
             "bases": ["comum", chave],
             "escopo_banco": {"municipios": [l["codigo"]]},
             "leve": True, "codigo": l["codigo"], "rede": l["nome"],

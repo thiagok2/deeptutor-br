@@ -13,6 +13,8 @@ import { Bot, MessagesSquare, UsersRound } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { agentGlyph } from "@/components/agents/agent-icons";
 import PartnerAvatar from "@/components/partners/PartnerAvatar";
+// EduTrilha (spec 20261226-1738): nome curto na lista.
+import { nomeCurto } from "@/features/edutrilha/parceiros/nome";
 import { usePartnerGroups } from "@/hooks/usePartnerGroups";
 import { usePartnerRoster } from "@/hooks/usePartnerRoster";
 import { DITO, type SideChatResponder } from "@/lib/side-chat";
@@ -102,7 +104,7 @@ export default function ResponderList({
                   className="shrink-0"
                 />
               }
-              label={partner.name}
+              label={nomeCurto(partner.name)}
               onClick={() =>
                 onPick({
                   kind: "partner",

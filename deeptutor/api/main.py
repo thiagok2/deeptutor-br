@@ -315,6 +315,25 @@ async def _start_api_services(app, application_container, cleanup, progress_port
     cleanup.push_async_callback(_stop_resource, "background leader", background_supervisor.close)
     await background_supervisor.start()
 
+    # EduTrilha (spec 20261226-1738): descarrega parceiros parados há 30 min.
+    try:
+        if module_enabled("partners"):
+            from deeptutor.edutrilha.parceiros.ocioso import vigiar
+            from deeptutor.services.partners import get_partner_manager
+
+            vigia_de_parceiros = asyncio.create_task(vigiar(get_partner_manager()))
+
+            async def _parar_vigia() -> None:
+                vigia_de_parceiros.cancel()
+                try:
+                    await vigia_de_parceiros
+                except asyncio.CancelledError:
+                    pass
+
+            cleanup.push_async_callback(_parar_vigia)
+    except Exception:
+        logger.exception("Failed to start the idle partner watcher")
+
     # Ping PocketBase if configured — logs a warning (not an error) if unreachable
     try:
         from deeptutor.services.pocketbase_client import ping_pocketbase

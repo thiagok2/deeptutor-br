@@ -48,6 +48,8 @@ import {
   persistPartnerSessionKey,
 } from "@/lib/partner-session";
 import PartnerAvatar from "@/components/partners/PartnerAvatar";
+// EduTrilha (spec 20261226-1738): status "Ativo"/"Disponível".
+import { StatusDoParceiro } from "@/features/edutrilha/parceiros/StatusDoParceiro";
 import PartnerChat from "@/components/partners/PartnerChat";
 import PartnerChannels from "@/components/partners/PartnerChannels";
 import PartnerConfigure from "@/components/partners/PartnerConfigure";
@@ -615,7 +617,7 @@ function PartnerDetail() {
               trail={
                 <span
                   role="img"
-                  aria-label={partner.running ? t("Running") : t("Stopped")}
+                  aria-label={partner.running ? t("Partner active") : t("Partner available")}
                   className={`h-1.5 w-1.5 shrink-0 rounded-full ${
                     partner.running ? "bg-emerald-500" : "bg-[var(--border)]"
                   }`}
@@ -678,15 +680,7 @@ function PartnerDetail() {
                 <span className="truncate text-[14px] font-medium text-[var(--foreground)]">
                   {partner.name}
                 </span>
-                <span className="inline-flex shrink-0 items-center gap-1 text-[10px] text-[var(--muted-foreground)]">
-                  <span
-                    aria-hidden
-                    className={`h-1.5 w-1.5 rounded-full ${
-                      partner.running ? "bg-emerald-500" : "bg-[var(--border)]"
-                    }`}
-                  />
-                  {partner.running ? t("Running") : t("Stopped")}
-                </span>
+                <StatusDoParceiro running={partner.running} />
               </div>
               {partner.description ? (
                 <p className="truncate text-[11.5px] text-[var(--muted-foreground)]">

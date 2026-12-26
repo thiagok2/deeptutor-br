@@ -3,6 +3,8 @@
 import Link from 'next/link'
 import { useCallback, useEffect, useLayoutEffect, useRef } from 'react'
 import PartnerAvatar from '@/components/partners/PartnerAvatar'
+// EduTrilha (spec 20261226-1738): nome curto na faixa, completo na dica.
+import { nomeCurto } from '@/features/edutrilha/parceiros/nome'
 import type { PartnerNavigationData } from '@/hooks/usePartnerNavigation'
 import { rosterFade, rosterLens } from './roster-lens'
 
@@ -158,6 +160,7 @@ export function PartnerRoster({
             prefetch={false}
             draggable={false}
             aria-label={partner.name}
+            title={partner.name}
             className="dt-partner-roster-item"
             aria-current={activeHref === href ? 'page' : undefined}
             onFocus={event => bringForward(event.currentTarget, 'smooth')}
@@ -175,7 +178,7 @@ export function PartnerRoster({
               color={partner.color}
               size={32}
             />
-            <span>{partner.name}</span>
+            <span>{nomeCurto(partner.name)}</span>
           </Link>
         )
       })}

@@ -255,3 +255,32 @@ main:has(.et-folha-da-conversa) > .et-fundo-ondas {
 main:has(.et-folha-da-conversa) > .et-fundo-assinatura {
   opacity: 0.4;
 }
+
+/* Parceiros mais legíveis (spec 20261226-1738, pedido de 26/12): nomes de município são longos.
+   1) Menu lateral: itens mais largos, nome em até duas linhas e, com 9 ou mais parceiros, duas fileiras. */
+.dt-partner-roster-item {
+  flex-basis: 64px;
+}
+.dt-partner-roster-item > span:last-child {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  white-space: normal;
+  text-align: center;
+  font-size: 10.5px;
+  line-height: 13px;
+  min-height: 26px;
+  overflow-wrap: break-word;
+}
+.dt-partner-roster:has(> .dt-partner-roster-item:nth-child(9)) {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(2, auto);
+  grid-auto-columns: 64px;
+  row-gap: 4px;
+}
+
+/* 2) Seletores com parceiros (avatar redondo): mais largos, para o nome do município caber. */
+.dt-tray-popover:has(.dt-tray-lead > .rounded-full) {
+  width: min(420px, calc(100vw - 32px));
+}

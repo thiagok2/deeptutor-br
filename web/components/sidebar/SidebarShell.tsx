@@ -17,7 +17,7 @@ import {
   type CSSProperties,
 } from "react";
 import { useAppShell } from "@/context/AppShellContext";
-import { ChevronsLeft, ChevronsRight, PanelLeftClose, Search, Settings, SquarePen, GraduationCap } from "lucide-react";
+import { ChevronsLeft, ChevronsRight, PanelLeftClose, Search, Settings, SquarePen, GraduationCap, MessageCircle } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useChatWorkspaces } from "@/hooks/useChatWorkspaces";
 
@@ -349,6 +349,11 @@ export function SidebarShell({
               </Link>
             </Tooltip>
             <SoAdmin>
+            <Tooltip label={t("Partners")} side="right">
+              <Link prefetch={false} href="/partners" onClick={() => drawer?.close()} aria-label={t("Partners")} className="dt-nav-icon">
+                <MessageCircle size={17} strokeWidth={1.6} />
+              </Link>
+            </Tooltip>
             <Tooltip label={t("Settings")} side="right">
               <Link prefetch={false} href="/settings" onClick={() => drawer?.close()} aria-label={t("Settings")} className="dt-nav-icon">
                 <Settings size={17} strokeWidth={1.6} />
@@ -434,6 +439,12 @@ export function SidebarShell({
             </Link>
           </Tooltip>
           <SoAdmin>
+          {/* fork (EduTrilha, spec 20261226-1738): atalho para a listagem de parceiros, muito usada pelo admin */}
+          <Tooltip label={t("Partners")} side="top">
+            <Link prefetch={false} href="/partners" onClick={() => drawer?.close()} aria-label={t("Partners")} className="dt-sidebar-settings">
+              <MessageCircle size={17} strokeWidth={1.65} />
+            </Link>
+          </Tooltip>
           <Tooltip label="Professores" side="top">
             <Link prefetch={false} href="/professores" onClick={() => drawer?.close()} aria-label="Professores" className="dt-sidebar-settings">
               <GraduationCap size={17} strokeWidth={1.65} />

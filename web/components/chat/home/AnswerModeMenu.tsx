@@ -6,6 +6,9 @@ import { ArrowUpRight, Bot, MessageCircle, Minus, Plus, UserRound, Users } from 
 import { useTranslation } from "react-i18next";
 import { agentGlyph, agentKindLabel } from "@/components/agents/agent-icons";
 import PartnerAvatar from "@/components/partners/PartnerAvatar";
+// EduTrilha (spec 20261226-1738): nome curto e parceiros em dois blocos.
+import { nomeCurto } from "@/features/edutrilha/parceiros/nome";
+import { ParceirosAgrupados } from "@/features/edutrilha/parceiros/ParceirosAgrupados";
 import { listPersonas, type PersonaInfo } from "@/lib/personas-api";
 import type { PartnerInfo } from "@/lib/partners-api";
 import type { PartnerGroup } from "@/lib/partner-groups-api";
@@ -159,7 +162,7 @@ function AnswerList({
   const matches = (...text: (string | undefined)[]) =>
     !needle || text.join(" ").toLocaleLowerCase().includes(needle);
   const styleRows = personas.filter((item) => matches(item.name, item.description));
-  const partnerRows = answerers?.partners.filter((item) => matches(item.name)) ?? [];
+  const partnerRows = answerers?.partners.filter((item) => matches(item.name, nomeCurto(item.name), item.description)) ?? [];
   const agentRows = answerers?.agents.filter((item) => matches(item.name)) ?? [];
   const total = personas.length + (answerers?.partners.length ?? 0) + (answerers?.agents.length ?? 0);
   const pick = (value: string | null) => {
@@ -214,16 +217,18 @@ function AnswerList({
                 meta={t("composer.tray.deeptutorAnswers")}
               />
             )}
-            {partnerRows.map((item) => (
-              <TrayOption
-                key={`partner:${item.partner_id}`}
-                selected={answerers.value === `partner:${item.partner_id}`}
-                onSelect={() => pick(`partner:${item.partner_id}`)}
-                leading={<PartnerFace partner={item} size={24} />}
-                title={item.name}
-                meta={item.description || undefined}
-              />
-            ))}
+            <ParceirosAgrupados
+              itens={partnerRows}
+              linha={(item) => (
+                <TrayOption
+                  selected={answerers.value === `partner:${item.partner_id}`}
+                  onSelect={() => pick(`partner:${item.partner_id}`)}
+                  leading={<PartnerFace partner={item} size={24} />}
+                  title={nomeCurto(item.name)}
+                  meta={item.description || undefined}
+                />
+              )}
+            />
             {agentRows.map((item) => (
               <TrayOption
                 key={`subagent:${item.name}`}
@@ -282,7 +287,7 @@ export function PartnerLinkMenu({
   let value = "";
   if (partners?.selected) {
     icon = partner ? <PartnerFace partner={partner} size={16} /> : icon;
-    value = partner?.name ?? partners.selected;
+    value = partner ? nomeCurto(partner.name) : partners.selected;
   } else if (groups?.selected) {
     value = group?.name ?? groups.selected;
   } else if (agents?.selected) {
@@ -310,6 +315,15 @@ function PartnerLinkList({
   close,
 }: PartnerLinkProps & { close: () => void }) {
   const { t } = useTranslation();
+  // EduTrilha (spec 20261226-1738): busca, blocos e nome curto para listas longas.
+  const [query, setQuery] = useState("");
+  const needle = query.trim().toLocaleLowerCase();
+  const partnerRows =
+    partners?.options.filter(
+      (item) =>
+        !needle ||
+        [item.name, item.description].join(" ").toLocaleLowerCase().includes(needle),
+    ) ?? [];
   const reuse: ResourceKind[] = [
     ...(partners ? (["partner"] as const) : []),
     ...(groups ? (["partner_group"] as const) : []),
@@ -320,25 +334,30 @@ function PartnerLinkList({
   const failed = Boolean(partners?.error || groups?.error);
   return (
     <>
+      {(partners?.options.length ?? 0) >= SEARCH_FROM && (
+        <TraySearch value={query} onChange={setQuery} placeholder={t("Search partners")} />
+      )}
       <TrayList label={t("Partners")}>
         {partners && partners.options.length > 0 && (
           <TraySection title={t("Ask partner")} hint={t("composer.tray.askPartnerHint")}>
-            {partners.options.map((item) => {
-              const chosen = partners.selected === item.partner_id;
-              return (
-                <TrayOption
-                  key={item.partner_id}
-                  selected={chosen}
-                  onSelect={() => {
-                    partners.onSelect(chosen ? null : item.partner_id);
-                    close();
-                  }}
-                  leading={<PartnerFace partner={item} size={24} />}
-                  title={item.name}
-                  meta={item.description || undefined}
-                />
-              );
-            })}
+            <ParceirosAgrupados
+              itens={partnerRows}
+              linha={(item) => {
+                const chosen = partners.selected === item.partner_id;
+                return (
+                  <TrayOption
+                    selected={chosen}
+                    onSelect={() => {
+                      partners.onSelect(chosen ? null : item.partner_id);
+                      close();
+                    }}
+                    leading={<PartnerFace partner={item} size={24} />}
+                    title={nomeCurto(item.name)}
+                    meta={item.description || undefined}
+                  />
+                );
+              }}
+            />
           </TraySection>
         )}
         {groups && groups.options.length > 0 && (

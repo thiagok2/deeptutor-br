@@ -19,6 +19,9 @@ import { formatRelativeTime } from "@/lib/relative-time";
 import ChannelIcon from "@/components/partners/ChannelIcon";
 import { useDiscussionModeLabel } from "@/components/partners/group/DiscussionModePicker";
 import PartnerAvatar from "@/components/partners/PartnerAvatar";
+// EduTrilha (spec 20261226-1738): blocos Professor/Gestor da rede, status Ativo/Disponível e botão de ligar.
+import { ListaDeParceiros } from "@/features/edutrilha/parceiros/ListaDeParceiros";
+import { BotaoLigar, StatusDoParceiro } from "@/features/edutrilha/parceiros/StatusDoParceiro";
 
 function channelNames(partner: PartnerInfo): string[] {
   if (Array.isArray(partner.channels)) {
@@ -42,6 +45,10 @@ export default function PartnersPage() {
   // A group needs at least two members, so the entry point stays inert until
   // there is something to convene.
   const canFormGroup = partners.length >= 2;
+  const setRunning = (partnerId: string, running: boolean) =>
+    setPartners((list) =>
+      list.map((item) => (item.partner_id === partnerId ? { ...item, running } : item)),
+    );
 
   useEffect(() => {
     let cancelled = false;
@@ -120,8 +127,10 @@ export default function PartnersPage() {
           </Link>
         </div>
       ) : (
-        <div className={pageGridClass(2)}>
-          {partners.map((partner) => {
+        <ListaDeParceiros
+          partners={partners}
+          onRunningChange={setRunning}
+          cardDoProfessor={(partner) => {
             const channels = channelNames(partner);
             return (
               <Link
@@ -141,15 +150,7 @@ export default function PartnersPage() {
                     <span className="truncate text-[14px] font-medium text-[var(--foreground)]">
                       {partner.name}
                     </span>
-                    <span className="inline-flex shrink-0 items-center gap-1 text-[10px] text-[var(--muted-foreground)]">
-                      <span
-                        aria-hidden
-                        className={`h-1.5 w-1.5 rounded-full ${
-                          partner.running ? "bg-emerald-500" : "bg-[var(--border)]"
-                        }`}
-                      />
-                      {partner.running ? t("Running") : t("Stopped")}
-                    </span>
+                    <StatusDoParceiro running={partner.running} />
                     {partner.can_manage === false ? (
                       <span className="shrink-0 rounded-full bg-[var(--muted)] px-1.5 py-0.5 text-[10.5px] text-[var(--muted-foreground)]">
                         {t("Shared with you")}
@@ -179,10 +180,16 @@ export default function PartnersPage() {
                     )}
                   </div>
                 </div>
+                <BotaoLigar
+                  partnerId={partner.partner_id}
+                  running={partner.running}
+                  canManage={partner.can_manage}
+                  onChange={(running) => setRunning(partner.partner_id, running)}
+                />
               </Link>
             );
-          })}
-        </div>
+          }}
+        />
       )}
 
       {!loading && partners.length > 0 ? (
