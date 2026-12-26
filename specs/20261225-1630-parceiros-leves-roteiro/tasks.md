@@ -38,5 +38,13 @@ Status (25/12/2026): etapas 1 a 5 feitas no local; Maceió aprovado nas armadilh
     ficha. Reteste no mini: conta parada certa, causa melhor; ranking e RAIS ainda falham no mini.
     No gpt-4.1 (ok do Thiago, 25/12/2026), as 4 armadilhas (21, 22, 24, 28): 4/4 certas, cada uma começando pela frase da alma.
 
+## Etapa 6. Lote 2 (pedido do Thiago, 25/12/2026: "pode ampliar")
+16. [x] As 10 redes seguintes por número de alunos: Campo Alegre, Girau do Ponciano, Delmiro Gouveia, Atalaia, Traipu, Limoeiro
+    de Anadia, Craíbas, Santana do Ipanema, São Sebastião, São José da Tapera. Criadas e indexadas no local.
+17. [x] 50 perguntas em dois lotes (C e D): nenhuma rede falhou; 1 erro (Atalaia, sem compras publicadas, respondeu com a despesa
+    por tipo). Correção: a parte 4 diz "nenhuma compra publicada" quando for o caso (44 fichas).
+    Achado no dado: São José da Tapera, dois contratos de videomonitoramento e segurança (R$ 1,6 mi) classificados como
+    "software: educação" nas compras do PNCP; corrigir na classificação, não na ficha.
+
 ## Depois, com ok
 - Commit, push, publicar bases e parceiros em produção.

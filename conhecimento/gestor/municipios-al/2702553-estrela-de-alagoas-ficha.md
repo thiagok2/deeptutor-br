@@ -243,6 +243,10 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 1. **Estrela de Alagoas, VAAR: mais alunos no aprendizado adequado:** R$ 741 por ano para cada aluno que chega ao adequado; 18 alunos a alcançar; todos: R$ 13 mil a R$ 14 mil por ano.
 2. **Estrela de Alagoas, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 559 por ano para cada aluno vulnerável que chega ao adequado; 18 alunos a alcançar; todos: R$ 10 mil por ano.
 
+## Estrela de Alagoas: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2702553/plano#agindo).
+- **Estrela de Alagoas, compras de educação publicadas:** nenhuma no PNCP (Portal Nacional de Contratações Públicas). Não quer dizer que a prefeitura não comprou: antes de 2024 a publicação não era obrigatória, e uma compra pode estar descrita de outro jeito. A despesa por tipo (3.4 Onde vai) não é lista de compras.
+
 ## Estrela de Alagoas: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Estrela de Alagoas que estão à frente de Estrela de Alagoas em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 

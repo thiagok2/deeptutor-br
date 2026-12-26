@@ -233,6 +233,10 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 2. **Atalaia, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 690 por ano para cada aluno vulnerável que chega ao adequado; 45 alunos a alcançar; todos: R$ 30 mil a R$ 32 mil por ano.
 3. **Atalaia, VAAR: aprendizado dos demais alunos:** R$ 328 por ano para cada aluno que chega ao adequado, fora dos mais vulneráveis; 45 alunos a alcançar; todos: R$ 14 mil a R$ 15 mil por ano.
 
+## Atalaia: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2700409/plano#agindo).
+- **Atalaia, compras de educação publicadas:** nenhuma no PNCP (Portal Nacional de Contratações Públicas). Não quer dizer que a prefeitura não comprou: antes de 2024 a publicação não era obrigatória, e uma compra pode estar descrita de outro jeito. A despesa por tipo (3.4 Onde vai) não é lista de compras.
+
 ## Atalaia: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Atalaia que estão à frente de Atalaia em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 

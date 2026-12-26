@@ -252,6 +252,10 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 2. **Igaci, VAAR: informar a situação final de cada aluno no Censo:** R$ 539 por ano para cada aluno com a situação final informada; 28 alunos a alcançar; todos: R$ 15 mil a R$ 16 mil por ano.
 3. **Igaci, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 455 por ano para cada aluno vulnerável que chega ao adequado; 30 alunos a alcançar; todos: R$ 13 mil a R$ 14 mil por ano.
 
+## Igaci: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2703106/plano#agindo).
+- **Igaci, compras de educação publicadas:** nenhuma no PNCP (Portal Nacional de Contratações Públicas). Não quer dizer que a prefeitura não comprou: antes de 2024 a publicação não era obrigatória, e uma compra pode estar descrita de outro jeito. A despesa por tipo (3.4 Onde vai) não é lista de compras.
+
 ## Igaci: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Igaci que estão à frente de Igaci em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 

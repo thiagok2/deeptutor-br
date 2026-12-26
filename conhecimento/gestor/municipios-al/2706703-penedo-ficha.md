@@ -246,6 +246,10 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 5. **Penedo, VAAR: aprendizado dos demais alunos:** R$ 230 por ano para cada aluno que chega ao adequado, fora dos mais vulneráveis; 59 alunos a alcançar; todos: R$ 13 mil a R$ 14 mil por ano.
 6. **Penedo, VAAR: todos os alunos no Saeb:** R$ 208 por ano para cada aluno a mais no Saeb; 124 alunos a alcançar; todos: R$ 25 mil a R$ 27 mil por ano.
 
+## Penedo: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2706703/plano#agindo).
+- **Penedo, compras de educação publicadas:** nenhuma no PNCP (Portal Nacional de Contratações Públicas). Não quer dizer que a prefeitura não comprou: antes de 2024 a publicação não era obrigatória, e uma compra pode estar descrita de outro jeito. A despesa por tipo (3.4 Onde vai) não é lista de compras.
+
 ## Penedo: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Penedo que estão à frente de Penedo em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 

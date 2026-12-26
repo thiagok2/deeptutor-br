@@ -932,7 +932,12 @@ def ficha(r: dict, c: dict, p: dict, o: dict | None, est: Estado, data: str, uf_
           secoes_rede.vaar_condicoes(rede.get("vaar") or {}) + regras_min)
     parte("3.6 O impacto no dinheiro: quanto dá para ganhar", "dinheiro", "3. O impacto no dinheiro",
           governanca_ficha.secao_rede(cod, r["item"], rede.get("governanca") or {}) + oportunidades(p) + esforco(p))
-    parte("4. O que a prefeitura compra em educação", "agindo", "4. O que a prefeitura compra", secoes_rede.compras_txt(rede.get("compras") or {}, cod))
+    compras_l = secoes_rede.compras_txt(rede.get("compras") or {}, cod) or [
+        # sem a parte, o parceiro respondia com a despesa por tipo como se fosse compra (pergunta-teste leves-atalaia:5)
+        f"- **{nome}, compras de educação publicadas:** nenhuma no PNCP (Portal Nacional de Contratações Públicas). Não quer dizer que "
+        "a prefeitura não comprou: antes de 2024 a publicação não era obrigatória, e uma compra pode estar descrita de outro jeito. "
+        "A despesa por tipo (3.4 Onde vai) não é lista de compras."]
+    parte("4. O que a prefeitura compra em educação", "agindo", "4. O que a prefeitura compra", compras_l)
     # Para aprofundar: o que a tela mostra nas abas de detalhe (Resultados, Rede e profissionais, Demografia, Financiamento).
     sec("para aprofundar: linha do tempo do município", secoes_rede.linha_do_tempo_txt(rede.get("linha_do_tempo") or []))
     sec("para aprofundar: com quem aprender (perfil parecido, resultado melhor)", pares_txt)

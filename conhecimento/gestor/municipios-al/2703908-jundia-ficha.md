@@ -229,6 +229,10 @@ Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/o
 - **Jundiá, ICMS educacional: Ideb do 5º e do 9º ano (R$ 56 mil a R$ 70 mil por ano).** No ICMS educacional, +0,5 ponto no Ideb do 5º e do 9º ano vale entre R$ 60 mil e R$ 70 mil por ano.
 - **Jundiá, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor.
 
+## Jundiá: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2703908/plano#agindo).
+- **Jundiá, compras de educação publicadas:** nenhuma no PNCP (Portal Nacional de Contratações Públicas). Não quer dizer que a prefeitura não comprou: antes de 2024 a publicação não era obrigatória, e uma compra pode estar descrita de outro jeito. A despesa por tipo (3.4 Onde vai) não é lista de compras.
+
 ## Jundiá: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Jundiá que estão à frente de Jundiá em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 

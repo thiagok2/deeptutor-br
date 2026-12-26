@@ -234,6 +234,10 @@ Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/o
 - **Feliz Deserto, Fundeb: vagas de creche (R$ 256 mil a R$ 318 mil por ano).** Para atender metade das crianças de 0 a 3 anos, faltam cerca de 34 vagas (população do Censo 2022). Cada vaga traz de R$ 7.538 (parcial) a R$ 9.347 (integral) por ano do Fundeb: entre R$ 260 mil e R$ 320 mil por ano. É receita, não sobra: a vaga também tem custo.
 - **Feliz Deserto, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor.
 
+## Feliz Deserto: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2702702/plano#agindo).
+- **Feliz Deserto, compras de educação publicadas:** nenhuma no PNCP (Portal Nacional de Contratações Públicas). Não quer dizer que a prefeitura não comprou: antes de 2024 a publicação não era obrigatória, e uma compra pode estar descrita de outro jeito. A despesa por tipo (3.4 Onde vai) não é lista de compras.
+
 ## Feliz Deserto: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Feliz Deserto que estão à frente de Feliz Deserto em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 

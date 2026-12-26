@@ -229,6 +229,10 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 1. **Novo Lino, VAAR: mais alunos no aprendizado adequado:** R$ 1.524 por ano para cada aluno que chega ao adequado; 12 alunos a alcançar; todos: R$ 18 mil a R$ 19 mil por ano.
 2. **Novo Lino, VAAR: aprendizado dos alunos mais vulneráveis:** R$ 972 por ano para cada aluno vulnerável que chega ao adequado; 12 alunos a alcançar; todos: R$ 11 mil a R$ 12 mil por ano.
 
+## Novo Lino: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2705606/plano#agindo).
+- **Novo Lino, compras de educação publicadas:** nenhuma no PNCP (Portal Nacional de Contratações Públicas). Não quer dizer que a prefeitura não comprou: antes de 2024 a publicação não era obrigatória, e uma compra pode estar descrita de outro jeito. A despesa por tipo (3.4 Onde vai) não é lista de compras.
+
 ## Novo Lino: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Novo Lino que estão à frente de Novo Lino em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 

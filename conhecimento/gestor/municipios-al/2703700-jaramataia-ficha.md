@@ -240,6 +240,10 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 
 1. **Jaramataia, VAAR: informar a situação final de cada aluno no Censo:** R$ 590 por ano para cada aluno com a situação final informada; 19 alunos a alcançar; todos: R$ 11 mil a R$ 12 mil por ano.
 
+## Jaramataia: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2703700/plano#agindo).
+- **Jaramataia, compras de educação publicadas:** nenhuma no PNCP (Portal Nacional de Contratações Públicas). Não quer dizer que a prefeitura não comprou: antes de 2024 a publicação não era obrigatória, e uma compra pode estar descrita de outro jeito. A despesa por tipo (3.4 Onde vai) não é lista de compras.
+
 ## Jaramataia: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Jaramataia que estão à frente de Jaramataia em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 

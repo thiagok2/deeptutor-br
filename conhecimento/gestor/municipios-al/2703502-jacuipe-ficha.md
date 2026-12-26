@@ -232,6 +232,10 @@ Na tela: [Panorama da rede, 3. O impacto no dinheiro](https://edutrilha.com.br/o
 - **Jacuípe, Fundeb: vagas de pré-escola (R$ 83 mil a R$ 109 mil por ano).** Para atender todas as crianças de 4 e 5 anos (a pré-escola é obrigatória), faltam cerca de 12 vagas (população do Censo 2022). Cada vaga traz de R$ 6.935 (parcial) a R$ 9.046 (integral) por ano do Fundeb: entre R$ 80 mil e R$ 110 mil por ano. É receita, não sobra: a vaga também tem custo.
 - **Jacuípe, recursos do EduTrilha ligados a essas alavancas:** Avaliação e Tutor.
 
+## Jacuípe: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2703502/plano#agindo).
+- **Jacuípe, compras de educação publicadas:** nenhuma no PNCP (Portal Nacional de Contratações Públicas). Não quer dizer que a prefeitura não comprou: antes de 2024 a publicação não era obrigatória, e uma compra pode estar descrita de outro jeito. A despesa por tipo (3.4 Onde vai) não é lista de compras.
+
 ## Jacuípe: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Jacuípe que estão à frente de Jacuípe em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 

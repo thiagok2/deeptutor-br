@@ -255,6 +255,10 @@ Como calculamos (estimativa do EduTrilha): o valor por ano que a alavanca pode t
 1. **Japaratinga, VAAR: reduzir o abandono:** R$ 1.006 por ano para cada aluno que deixa de abandonar a escola; 15 alunos a alcançar; todos: R$ 15 mil a R$ 16 mil por ano.
 2. **Japaratinga, VAAR: informar a situação final de cada aluno no Censo:** R$ 502 por ano para cada aluno com a situação final informada; 20 alunos a alcançar; todos: R$ 10 mil por ano.
 
+## Japaratinga: 4. O que a prefeitura compra em educação
+Na tela: [Panorama da rede, 4. O que a prefeitura compra](https://edutrilha.com.br/observatorio/municipio/2703601/plano#agindo).
+- **Japaratinga, compras de educação publicadas:** nenhuma no PNCP (Portal Nacional de Contratações Públicas). Não quer dizer que a prefeitura não comprou: antes de 2024 a publicação não era obrigatória, e uma compra pode estar descrita de outro jeito. A despesa por tipo (3.4 Onde vai) não é lista de compras.
+
 ## Japaratinga: para aprofundar: com quem aprender (perfil parecido, resultado melhor)
 Redes de Alagoas com renda e número de alunos parecidos com Japaratinga que estão à frente de Japaratinga em cada indicador abaixo. Uma rede pode estar à frente num indicador e atrás em outro: vale só o indicador da linha.
 
