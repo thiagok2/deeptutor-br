@@ -48,3 +48,10 @@ Status (25/12/2026): etapas 1 a 5 feitas no local; Maceió aprovado nas armadilh
 
 ## Depois, com ok
 - Commit, push, publicar bases e parceiros em produção.
+
+### Escopo das almas (25/12, pedido do Thiago: vale para todos os parceiros, inclusive os do professor)
+
+- Base primeiro, sem internet (a internet já fica desligada na criação; a alma agora manda buscar com `rag` antes de dizer "não encontrei").
+- Bloco "Primeiro: o pedido é sobre educação?" no topo das almas do gestor (modelo-leve, Maceió, Alagoas) e do modelo dos especialistas (_modelo.md → geradas). Fora do tema: "Isso foge do meu propósito..." e oferta de tema da rede.
+- Perguntas 6 e 7 (futebol/eleição; receita para a festa da escola) em perguntas-teste-leves.md. No gpt-4.1-mini: regra só na lista de regras → receita respondida em Arapiraca; com o bloco no topo → 7/7 recusadas. Perguntas 1, 3 e 4 sem mudança.
+- Pendente: São José da Tapera (videomonitoramento como software) não corrigido; os arquivos de compras do backend estão em edição por outra sessão.
