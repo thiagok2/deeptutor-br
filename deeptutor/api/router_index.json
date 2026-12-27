@@ -6306,6 +6306,14 @@
         "methods": [
           "GET"
         ]
+      },
+      {
+        "path": "/gestor",
+        "name": "painel_do_gestor",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
       }
     ],
     "deeptutor.api.routers.modules:router": [

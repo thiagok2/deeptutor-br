@@ -37,6 +37,28 @@ export function LinkDasNormas() {
   );
 }
 
+/**
+ * O acesso às normas na home do professor (e do gestor no modo professor), spec 20261226-2350, D1. Discreto desde
+ * 27/12 (pedido do Thiago): não é de uso diário, então é um link pequeno, sem cartão, e só no primeiro nível da home
+ * (antes de escolher a turma). Mesma regra do link: só quando a rede tem parceiro de normas.
+ */
+export function CartaoDasNormas({ className = "" }: { className?: string }) {
+  const papel = usePapel();
+  if (!papel.normas || papel.emNormas) return null;
+  return (
+    <button
+      type="button"
+      aria-label={ROTULO_DAS_NORMAS}
+      onClick={abrirNormas}
+      title="Faltas, conselho de classe, disciplina, ECA, casos de bullying e violência."
+      className={`inline-flex w-fit items-center gap-1.5 self-start rounded-md px-1 py-0.5 text-[13px] text-[var(--muted-foreground)] transition hover:text-[#1e3a8a] hover:underline dark:hover:text-[#93b4ff] ${className}`}
+    >
+      <Scale size={14} strokeWidth={1.9} aria-hidden="true" />
+      {ROTULO_DAS_NORMAS}
+    </button>
+  );
+}
+
 /** Na home, com a conversa de normas escolhida: com quem se fala e como voltar. */
 export function NormasNaHome() {
   const papel = usePapel();

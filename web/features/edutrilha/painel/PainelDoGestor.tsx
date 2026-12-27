@@ -1,0 +1,259 @@
+"use client";
+
+/**
+ * fork (EduTrilha): o Painel do gestor, da rede ou da escola (specs/20261226-2350-painel-do-gestor, D6).
+ * Totais dos últimos 7 dias do alcance (rede ou escola) e do geral, e as ações que o perfil pode usar.
+ * Só totais: a rota nunca manda nome nem número de uma pessoa.
+ */
+
+import { useRouter } from "next/navigation";
+import { Info, Landmark, School, X } from "lucide-react";
+import { useEffect, useState } from "react";
+
+import { apiFetch, apiUrl } from "@/lib/api";
+
+import { PAINEL_DA_PAGINA } from "../brand/painel";
+import { definirModoDoGestor } from "../gestor/meuParceiro";
+import { abrirNormas } from "../papel/Normas";
+import { TELA_DO_CHAT } from "./inicio";
+import {
+  acoesVisiveis,
+  ROTULO_DO_TODO,
+  WIDGETS_DO_GESTOR,
+  type AcaoDoGestor,
+  type AcoesPermitidas,
+  type AlcanceDoGestor,
+  type TotaisDoUso,
+  type WidgetDoGestor,
+} from "./itens";
+
+export interface DadosDoPainelDoGestor {
+  dias: number;
+  alcance: AlcanceDoGestor | null;
+  geral: TotaisDoUso | null;
+  acoes: AcoesPermitidas;
+}
+
+/** Os dados do Painel; `null` enquanto carrega, `false` se o servidor não respondeu (ou não é gestor). */
+export function useDadosDoPainelDoGestor(): DadosDoPainelDoGestor | null | false {
+  const [dados, setDados] = useState<DadosDoPainelDoGestor | null | false>(null);
+  useEffect(() => {
+    let vivo = true;
+    (async () => {
+      try {
+        const r = await apiFetch(apiUrl("/api/edutrilha/painel/gestor"), { skipAuthRedirect: true });
+        const corpo = r.ok ? ((await r.json()) as DadosDoPainelDoGestor) : false;
+        if (vivo) setDados(corpo);
+      } catch {
+        if (vivo) setDados(false);
+      }
+    })();
+    return () => {
+      vivo = false;
+    };
+  }, []);
+  return dados;
+}
+
+/** O número na tela: "…" carregando, "—" sem dado, "≈" na frente quando alguma conta não pôde ser lida. */
+export function mostrar(totais: TotaisDoUso | null | undefined, widget: WidgetDoGestor, carregando: boolean): string {
+  if (carregando) return "…";
+  if (!totais) return "—";
+  const v = totais[widget.chave];
+  if (typeof v !== "number") return "—";
+  return `${totais.parcial ? "≈ " : ""}${widget.formato(v)}`;
+}
+
+function QuadroDoGestor({
+  widget,
+  alcance,
+  geral,
+  carregando,
+  onInfo,
+}: {
+  widget: WidgetDoGestor;
+  alcance: TotaisDoUso | null | undefined;
+  geral: TotaisDoUso | null | undefined;
+  carregando: boolean;
+  onInfo: () => void;
+}) {
+  const Icone = widget.icone;
+  return (
+    <section
+      aria-label={widget.rotulo}
+      className="relative flex min-h-[132px] flex-col gap-1.5 rounded-2xl bg-gradient-to-br from-[#1e3a8a] to-[#2563eb] px-5 py-4 text-white shadow-[0_10px_28px_-12px_rgba(30,58,138,0.6)]"
+    >
+      <span className="flex items-center gap-2 pr-8 text-[13px] font-medium text-white/85">
+        <Icone size={17} strokeWidth={1.9} aria-hidden="true" />
+        {widget.rotulo}
+      </span>
+      <button
+        type="button"
+        onClick={onInfo}
+        aria-label={`O que é ${widget.rotulo}`}
+        className="absolute right-3 top-3 rounded-full p-1.5 text-white/75 transition hover:bg-white/15 hover:text-white"
+      >
+        <Info size={17} strokeWidth={2} aria-hidden="true" />
+      </button>
+      <span className="text-[34px] font-bold leading-tight tabular-nums text-white">{mostrar(alcance, widget, carregando)}</span>
+      <span className="text-[12px] leading-snug text-white/80">
+        {ROTULO_DO_TODO}: {mostrar(geral, widget, carregando)}
+      </span>
+    </section>
+  );
+}
+
+/** O modal do botão de informação: o que o número conta, o recorte e a comparação com todo o Tutor. */
+function DetalheDoQuadro({
+  widget,
+  alcance,
+  geral,
+  dias,
+  onFechar,
+}: {
+  widget: WidgetDoGestor;
+  alcance: AlcanceDoGestor | null | undefined;
+  geral: TotaisDoUso | null | undefined;
+  dias: number;
+  onFechar: () => void;
+}) {
+  useEffect(() => {
+    const tecla = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onFechar();
+    };
+    window.addEventListener("keydown", tecla);
+    return () => window.removeEventListener("keydown", tecla);
+  }, [onFechar]);
+  const onde = alcance?.nome ? (alcance.tipo === "escola" ? `a escola ${alcance.nome}` : alcance.nome) : "sua rede";
+  return (
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[var(--overlay)] px-4"
+      role="dialog"
+      aria-modal="true"
+      aria-label={widget.rotulo}
+      onClick={onFechar}
+    >
+      <div
+        onClick={(e) => e.stopPropagation()}
+        className="w-full max-w-md rounded-2xl border border-[var(--border)] bg-[var(--card)] p-6 shadow-xl"
+      >
+        <div className="mb-3 flex items-center justify-between">
+          <h2 className="text-lg font-semibold text-[#1e3a8a] dark:text-[#bfd3ff]">{widget.rotulo}</h2>
+          <button
+            type="button"
+            onClick={onFechar}
+            aria-label="Fechar"
+            className="rounded-md p-1 text-[var(--muted-foreground)] hover:bg-[var(--background)] hover:text-[var(--foreground)]"
+          >
+            <X size={18} />
+          </button>
+        </div>
+        <p className="text-[14px] leading-relaxed text-[var(--foreground)]">{widget.explicacao}</p>
+        <dl className="mt-4 grid grid-cols-[1fr_auto] gap-x-4 gap-y-2 rounded-xl bg-[var(--background)] p-4 text-[14px]">
+          <dt className="text-[var(--muted-foreground)]">{onde}</dt>
+          <dd className="text-right font-semibold tabular-nums">{mostrar(alcance, widget, false)}</dd>
+          <dt className="text-[var(--muted-foreground)]">Todo o Tutor (todas as redes)</dt>
+          <dd className="text-right font-semibold tabular-nums">{mostrar(geral, widget, false)}</dd>
+        </dl>
+        <p className="mt-3 text-[12.5px] leading-snug text-[var(--muted-foreground)]">
+          Últimos {dias} dias. &ldquo;Todo o Tutor&rdquo; soma todas as contas de professores e gestores, de todas as redes,
+          para você comparar. Só totais: nenhum nome aparece aqui.
+          {alcance?.parcial || geral?.parcial ? " O sinal ≈ indica que o uso de alguma conta não pôde ser lido agora." : ""}
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function CartaoDoGestor({ acao, onClick }: { acao: AcaoDoGestor; onClick: () => void }) {
+  const Icone = acao.icone;
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      className="flex min-h-[112px] items-center gap-4 rounded-2xl border-2 border-[#2563eb]/25 bg-gradient-to-br from-[#eff4ff] to-[#dbe6ff] px-6 py-5 text-left transition hover:-translate-y-0.5 hover:border-[#2563eb]/60 hover:shadow-[0_12px_30px_-14px_rgba(37,99,235,0.6)] dark:from-[#1e3a8a]/30 dark:to-[#1e3a8a]/10"
+    >
+      <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-[#1e3a8a] to-[#2563eb] text-white shadow-md">
+        <Icone size={28} strokeWidth={1.8} aria-hidden="true" />
+      </span>
+      <span className="flex min-w-0 flex-col gap-1">
+        <span className="text-[17px] font-semibold text-[#1e3a8a] dark:text-[#bfd3ff]">{acao.rotulo}</span>
+        <span className="text-[13.5px] leading-snug text-[var(--muted-foreground)]">{acao.explicacao}</span>
+      </span>
+    </button>
+  );
+}
+
+function nomeDoAlcance(alcance: AlcanceDoGestor | null | undefined): string {
+  if (!alcance?.nome) return "Sua rede";
+  return alcance.tipo === "escola" ? `Escola: ${alcance.nome}` : alcance.nome;
+}
+
+function linhaDoAlcance(alcance: AlcanceDoGestor | null | undefined): string {
+  if (!alcance) return "";
+  const partes = [`${alcance.professores.toLocaleString("pt-BR")} professores com conta`];
+  if (typeof alcance.turmas === "number") partes.push(`${alcance.turmas.toLocaleString("pt-BR")} turmas`);
+  partes.push(`${alcance.cadastrados.toLocaleString("pt-BR")} contas no total`);
+  return partes.join(" · ");
+}
+
+export function PainelDoGestor() {
+  const router = useRouter();
+  const dados = useDadosDoPainelDoGestor();
+  const carregando = dados === null;
+  const alcance = dados ? dados.alcance : null;
+  const geral = dados ? dados.geral : null;
+  const dias = dados ? dados.dias : 7;
+  const [detalhe, setDetalhe] = useState<WidgetDoGestor | null>(null);
+  const IconeDoAlcance = alcance?.tipo === "escola" ? School : Landmark;
+
+  const agir = (acao: AcaoDoGestor) => {
+    if (acao.chave === "equipe") return router.push("/professores");
+    if (acao.chave === "normas") abrirNormas();
+    else definirModoDoGestor(acao.chave === "professor" ? "professor" : "gestor");
+    router.push(TELA_DO_CHAT);
+  };
+
+  return (
+    <div className="h-full overflow-y-auto">
+      <div className={`mx-auto max-w-6xl ${PAINEL_DA_PAGINA}`}>
+        <h1 className="text-2xl font-bold text-[#1e3a8a] dark:text-[#bfd3ff]">Painel</h1>
+        <div className="mt-3 flex flex-wrap items-center gap-3">
+          <span className="inline-flex items-center gap-2 rounded-full bg-[#1e3a8a]/10 px-4 py-1.5 text-[17px] font-semibold text-[#1e3a8a] dark:bg-[#bfd3ff]/10 dark:text-[#bfd3ff]">
+            <IconeDoAlcance size={19} strokeWidth={1.9} aria-hidden="true" />
+            {nomeDoAlcance(alcance)}
+          </span>
+          <span className="text-[14px] text-[var(--muted-foreground)]">últimos {dias} dias</span>
+        </div>
+        {dados === false ? (
+          <p role="alert" className="mt-4 rounded-md bg-amber-500/10 p-3 text-[13px]">
+            Os números não chegaram agora. As conversas continuam disponíveis.
+          </p>
+        ) : null}
+        <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          {WIDGETS_DO_GESTOR.map((w) => (
+            <QuadroDoGestor
+              key={w.chave}
+              widget={w}
+              alcance={alcance}
+              geral={geral}
+              carregando={carregando}
+              onInfo={() => setDetalhe(w)}
+            />
+          ))}
+        </div>
+        {linhaDoAlcance(alcance) ? (
+          <p className="mt-3 text-[13px] text-[var(--muted-foreground)]">{linhaDoAlcance(alcance)}</p>
+        ) : null}
+        <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
+          {acoesVisiveis(dados ? dados.acoes : null).map((a) => (
+            <CartaoDoGestor key={a.chave} acao={a} onClick={() => agir(a)} />
+          ))}
+        </div>
+      </div>
+      {detalhe ? (
+        <DetalheDoQuadro widget={detalhe} alcance={alcance} geral={geral} dias={dias} onFechar={() => setDetalhe(null)} />
+      ) : null}
+    </div>
+  );
+}

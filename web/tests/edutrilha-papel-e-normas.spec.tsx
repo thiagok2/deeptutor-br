@@ -62,10 +62,13 @@ describe("parceiro de normas da rede", () => {
     monta("DOCENTE", meuDocente(true));
     render(<ContextoDaConversa />);
     expect(await screen.findByText("5º A")).toBeTruthy();
+    // Com a turma escolhida o link some (só no primeiro nível da home, ajuste de 27/12).
+    act(() => alternarTurma("t1"));
+    await waitFor(() => expect(screen.queryByRole("button", { name: "Normas e regras da rede" })).toBeNull());
     act(() => alternarTurma("t1"));
     fireEvent.click(await screen.findByRole("button", { name: "Normas e regras da rede" }));
     expect(modoParaEnvio()).toBe("normas");
-    expect(lerSelecao()).toEqual({}); // a turma sai
+    expect(lerSelecao()).toEqual({});
     expect(await screen.findByRole("region", { name: "Normas e regras da rede" })).toBeTruthy();
     expect(screen.queryByText("5º A")).toBeNull();
     fireEvent.click(screen.getByRole("button", { name: /Voltar ao início/ }));

@@ -29,3 +29,30 @@ def painel() -> dict[str, Any]:
         logger.warning("painel: lista de parceiros indisponível", exc_info=True)
         existentes = []
     return {**numeros.resumo(), "parceiros_existentes": existentes}
+
+
+@router.get("/gestor")
+def painel_do_gestor() -> dict[str, Any]:
+    """O Painel do gestor (specs/20261226-2350-painel-do-gestor, D5): só totais do alcance e do geral, e as ações."""
+    from deeptutor.edutrilha import catalogo
+    from deeptutor.edutrilha.painel import gestor
+    from deeptutor.edutrilha.papel import GESTOR_REDE, papel_da_tela, pode_modo_professor
+
+    papel = papel_da_tela()
+    if not papel.e_gestor:
+        raise HTTPException(status_code=403, detail="Só o gestor vê este painel.")
+
+    def _ou_falso(ler) -> bool:
+        try:
+            return bool(ler())
+        except Exception:
+            logger.warning("painel do gestor: ação indisponível", exc_info=False)
+            return False
+
+    acoes = {
+        "normas": _ou_falso(lambda: catalogo.normas_da_rede(papel) is not None),
+        "modo_professor": _ou_falso(lambda: pode_modo_professor(papel)),
+        # A tela de equipe e cota: gestor da rede (e o administrador como gestor da rede), como em cota/api.py.
+        "equipe": papel.tipo == GESTOR_REDE,
+    }
+    return {**gestor.resumo(papel), "acoes": acoes}

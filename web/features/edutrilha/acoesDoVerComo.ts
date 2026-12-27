@@ -12,6 +12,8 @@
 
 import { apiFetch, apiUrl } from "@/lib/api";
 
+import { TELA_DO_PAINEL_DO_GESTOR } from "./painel/inicio";
+
 export type GrupoParaSortear = "professor" | "gestor";
 
 /** Os sorteios do "ver como", no menu do usuário e no Painel. */
@@ -70,7 +72,9 @@ export const sortearVerComo = (grupo: GrupoParaSortear) => pedir("POST", "/sorte
 /** Volta à tela do administrador: o Painel (specs/20261226-2200-painel-do-administrador). */
 export const encerrarVerComo = () => pedir("DELETE", "", undefined, "/painel");
 /** Usa o papel de gestor da rede escolhida (encerra o "ver como pessoa", se houver). */
-export const usarComoGestorDaRede = (redeId: string) => pedir("POST", "/rede", { rede_id: redeId }, TELA_INICIAL);
+// Spec 20261226-2350 (R2.2): o administrador "como gestor da rede" começa no Painel do gestor daquela rede.
+export const usarComoGestorDaRede = (redeId: string) =>
+  pedir("POST", "/rede", { rede_id: redeId }, TELA_DO_PAINEL_DO_GESTOR);
 
 /** As redes com turma; `null` se o servidor não respondeu. */
 export async function lerRedes(): Promise<{ redes: RedeComTurma[]; disponivel: boolean } | null> {

@@ -3,8 +3,9 @@
 /**
  * fork (EduTrilha): onde começa cada conta (specs/20261226-2200-painel-do-administrador, D1).
  *
- * O administrador começa no Painel: depois do login e ao clicar em "Início". Os outros, e o administrador
- * "vendo como" (uma pessoa ou uma rede), começam no chat, como no upstream. "Nova conversa" não passa por aqui.
+ * O administrador começa no Painel: depois do login e ao clicar em "Início". O gestor (da rede ou da escola) e o
+ * administrador "como gestor da rede" começam no Painel do gestor (specs/20261226-2350-painel-do-gestor, D2).
+ * Os outros, e o administrador vendo uma pessoa, começam no chat, como no upstream. "Nova conversa" não passa por aqui.
  */
 
 import { useEffect, useState } from "react";
@@ -13,10 +14,22 @@ import { fetchAuthStatus, type AuthStatus } from "@/lib/auth";
 
 export const TELA_DO_PAINEL = "/painel";
 export const TELA_DO_CHAT = "/chat";
+export const TELA_DO_PAINEL_DO_GESTOR = "/painel-do-gestor";
 
-/** O início da conta: o Painel para o administrador na própria tela; o chat para os outros. */
+const PERFIS_DE_GESTOR = new Set(["GESTOR_ESCOLAR", "GESTOR_REDE"]);
+
+/** Gestor na tela: a conta é de gestor, ou o administrador está "como gestor da rede" (sem pessoa). */
+export function eGestorNoStatus(status: AuthStatus | null | undefined): boolean {
+  if (!status) return false;
+  if (status.is_admin) return Boolean(status.ver_como && !status.ver_como.conta_id && status.ver_como.perfil === "GESTOR_REDE");
+  return PERFIS_DE_GESTOR.has(String(status.perfil ?? ""));
+}
+
+/** O início da conta: o Painel do administrador na própria tela, o do gestor para o gestor; o chat para os outros. */
 export function inicioDaConta(status: AuthStatus | null | undefined): string {
-  return status?.is_admin && !status.ver_como ? TELA_DO_PAINEL : TELA_DO_CHAT;
+  if (status?.is_admin && !status.ver_como) return TELA_DO_PAINEL;
+  if (eGestorNoStatus(status)) return TELA_DO_PAINEL_DO_GESTOR;
+  return TELA_DO_CHAT;
 }
 
 /**

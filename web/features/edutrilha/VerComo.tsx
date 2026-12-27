@@ -19,7 +19,7 @@ import { Eye, EyeOff, LayoutDashboard, Landmark, Shuffle } from "lucide-react";
 import { fetchAuthStatus, type AuthStatus } from "@/lib/auth";
 
 import { ROTULO_PERFIL } from "./identidade/useFicha";
-import { TELA_DO_PAINEL } from "./painel/inicio";
+import { eGestorNoStatus, TELA_DO_PAINEL, TELA_DO_PAINEL_DO_GESTOR } from "./painel/inicio";
 import {
   encerrarVerComo,
   SORTEIOS,
@@ -52,17 +52,30 @@ const ITEM =
   "flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-[13.5px] text-[var(--muted-foreground)] transition-colors hover:bg-[var(--background)]/50 hover:text-[var(--foreground)]";
 
 
-/** Item do menu do usuário: só o administrador vê. */
+/** O item "Painel" do gestor (e do administrador "como gestor da rede"), spec 20261226-2350 D2. */
+function ItemPainelDoGestor() {
+  return (
+    <Link href={TELA_DO_PAINEL_DO_GESTOR} prefetch={false} className={ITEM}>
+      <LayoutDashboard size={16} strokeWidth={1.7} />
+      <span className="truncate">Painel</span>
+    </Link>
+  );
+}
+
+/** Itens do menu do usuário: os do administrador; para o gestor, só o "Painel". */
 export function MenuVerComo() {
   const status = useStatus();
   const [erro, agir] = useAcao();
-  if (!status?.is_admin) return null;
+  if (!status?.is_admin) return eGestorNoStatus(status) ? <ItemPainelDoGestor /> : null;
   if (status.ver_como) {
     return (
-      <button type="button" onClick={() => agir(encerrarVerComo)} className={ITEM}>
-        <EyeOff size={16} strokeWidth={1.7} />
-        <span className="truncate">Voltar à minha tela</span>
-      </button>
+      <>
+        {eGestorNoStatus(status) ? <ItemPainelDoGestor /> : null}
+        <button type="button" onClick={() => agir(encerrarVerComo)} className={ITEM}>
+          <EyeOff size={16} strokeWidth={1.7} />
+          <span className="truncate">Voltar à minha tela</span>
+        </button>
+      </>
     );
   }
   return (

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ChevronDown, ChevronRight, Info, Search } from "lucide-react";
 import { useState } from "react";
 
-import { LinkDasNormas, NormasNaHome } from "../papel/Normas";
+import { CartaoDasNormas, NormasNaHome } from "../papel/Normas";
 import { usePapel } from "../papel/usePapel";
 import { BotaoVoltarAoInicio } from "../papel/VoltarAoInicio";
 import { alternarEscola, alternarEstacao, alternarTurma, useSelecao } from "./selecao";
@@ -83,9 +83,10 @@ export function ContextoDaConversa({ aoIniciar }: { aoIniciar?: (pedido: string)
   const resumo = useResumoDaEstacao(ctx.turma?.id, ctx.estacao?.componente, ctx.estacao?.faixa);
   const papel = usePapel();
   if (papel.emNormas) return <NormasNaHome />;
-  // O link das normas vale para o docente e para o gestor no modo professor (no modo gestor, ele está na home do gestor).
-  const normas = papel.docente || papel.modoProfessor ? <LinkDasNormas /> : null;
-  if (!ctx.ativo) return normas;
+  // O link das normas vale para o docente e para o gestor no modo professor (no modo gestor, ele está na home do
+  // gestor). Discreto e só no primeiro nível, antes de escolher a turma (spec 20261226-2350, D1; ajuste de 27/12).
+  const normas = (papel.docente || papel.modoProfessor) && !ctx.turma ? <CartaoDasNormas /> : null;
+  if (!ctx.ativo) return papel.docente || papel.modoProfessor ? <CartaoDasNormas className="mt-4" /> : null;
 
   const turma = ctx.turma;
   const estacao = ctx.estacao;
