@@ -21,6 +21,17 @@ export interface ParceiroDoGestor {
   observatorio_url: string;
 }
 
+/** O papel da tela, como o servidor o decide (`edutrilha/papel.py`, spec 20261226-1810 D8). */
+export interface PapelDaTela {
+  tipo: "docente" | "gestor_escolar" | "gestor_rede";
+  /** O administrador usando o papel de gestor de uma rede (sem pessoa). */
+  como_rede: boolean;
+  rede_id: string | null;
+  pode_modo_professor: boolean;
+  /** A rede tem parceiro de normas (o link "Normas e regras da rede"). */
+  normas: boolean;
+}
+
 export interface MeuParceiro {
   perfil: string | null;
   parceiro: ParceiroDoGestor | null;
@@ -28,6 +39,12 @@ export interface MeuParceiro {
   padrao: boolean;
   /** Gestor com turmas: pode usar o modo professor. */
   da_aula: boolean;
+  /** Gestor que alcança turmas da escola ou da rede (spec 20261226-1810); mesmo valor de `da_aula`. */
+  alcanca_turmas?: boolean;
+  /** A conta da tela (ou "rede:<id>" no "como gestor da rede"): o modo é guardado por ela. */
+  conta?: string | null;
+  /** `null` para administrador e conta sem vínculo. Servidor antigo: ausente (a tela usa o perfil do status). */
+  papel?: PapelDaTela | null;
 }
 
 let pedido: Promise<MeuParceiro | null> | null = null;
@@ -38,6 +55,7 @@ function buscar(): Promise<MeuParceiro | null> {
     .catch(() => null)
     .then((dados) => {
       if (dados === null) pedido = null; // falhou: tenta de novo na próxima abertura
+      else definirContaDoModo(dados.conta ?? null);
       return dados;
     });
   return pedido;
@@ -64,22 +82,48 @@ export function eGestor(dados: MeuParceiro | null | undefined): boolean {
 
 // --- modo do gestor que dá aula -------------------------------------------------
 
-export type ModoDoGestor = "gestor" | "professor";
+/**
+ * O modo pedido na tela inicial: "gestor" é o início (nada pedido; para o docente, a tela de sempre); "professor" é o
+ * gestor com turmas; "normas" é a conversa com o parceiro de normas da rede (spec 20261226-1810, R12). O servidor confere.
+ */
+export type ModoDoGestor = "gestor" | "professor" | "normas";
+const MODOS_GUARDADOS = new Set<ModoDoGestor>(["professor", "normas"]);
 const CHAVE = "edutrilha:modo-do-gestor";
 const ouvintes = new Set<() => void>();
+/** A conta da tela (de `/meu-parceiro`). Sem ela o modo é "gestor": o pedido nunca passa de uma conta para outra. */
+let contaDoModo: string | null = null;
+
+function chave(): string | null {
+  return contaDoModo ? `${CHAVE}:${contaDoModo}` : null;
+}
+
+export function definirContaDoModo(conta: string | null): void {
+  if (conta === contaDoModo) return;
+  contaDoModo = conta;
+  try {
+    window.localStorage.removeItem(CHAVE); // chave antiga, sem conta (spec 20261226-1810, R10)
+  } catch {
+    /* nada */
+  }
+  ouvintes.forEach((f) => f());
+}
 
 function lerModo(): ModoDoGestor {
+  const k = chave();
+  if (!k) return "gestor";
   try {
-    return window.localStorage.getItem(CHAVE) === "professor" ? "professor" : "gestor";
+    const guardado = window.localStorage.getItem(k) as ModoDoGestor | null;
+    return guardado && MODOS_GUARDADOS.has(guardado) ? guardado : "gestor";
   } catch {
     return "gestor";
   }
 }
 
 export function definirModoDoGestor(modo: ModoDoGestor): void {
+  const k = chave();
   try {
-    if (modo === "professor") window.localStorage.setItem(CHAVE, "professor");
-    else window.localStorage.removeItem(CHAVE);
+    if (k && MODOS_GUARDADOS.has(modo)) window.localStorage.setItem(k, modo);
+    else if (k) window.localStorage.removeItem(k);
   } catch {
     /* sem armazenamento: vale só nesta tela */
   }
@@ -95,7 +139,15 @@ export function useModoDoGestor(): ModoDoGestor {
   return useSyncExternalStore(assinar, lerModo, () => "gestor");
 }
 
-/** O que vai em `config.edutrilha_modo` no turno: só o pedido do modo professor; o servidor decide. */
-export function modoParaEnvio(): "professor" | undefined {
-  return lerModo() === "professor" ? "professor" : undefined;
+/** O que vai em `config.edutrilha_modo` no turno: só o pedido ("professor" ou "normas"); o servidor decide. */
+export function modoParaEnvio(): "professor" | "normas" | undefined {
+  const modo = lerModo();
+  return modo === "gestor" ? undefined : modo;
+}
+
+/** Só para testes. */
+export function __reiniciarMeuParceiro(): void {
+  pedido = null;
+  contaDoModo = null;
+  ouvintes.clear();
 }

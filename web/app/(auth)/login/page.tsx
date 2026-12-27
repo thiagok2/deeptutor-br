@@ -6,6 +6,7 @@ import { useTranslation } from "react-i18next";
 import { login, fetchAuthStatus, checkIsFirstUser } from "@/lib/auth";
 import { EduTrilhaMark } from "@/features/edutrilha/brand/EduTrilhaMark";
 import { EntrandoNoAmbiente } from "@/features/edutrilha/EntrandoNoAmbiente";
+import { destinoDoLogin } from "@/features/edutrilha/painel/inicio";
 import {
   inheritLoginHash,
   normalizeInternalReturnPath,
@@ -40,7 +41,7 @@ function LoginPageContent() {
     // If already authenticated, skip login
     fetchAuthStatus().then((status) => {
       if (status?.authenticated) {
-        router.replace(resolvedNext());
+        router.replace(destinoDoLogin(resolvedNext(), status)); // fork (EduTrilha): o admin começa no Painel
         return;
       }
       // No users registered yet — send straight to the registration page
@@ -60,8 +61,8 @@ function LoginPageContent() {
     if (result.ok) {
       // A password an admin assigned is temporary by definition — send the
       // owner straight to the form rather than letting them settle in with it.
-      const to = result.mustChangePassword ? "/profile?change=1" : resolvedNext();
       const status = await fetchAuthStatus();
+      const to = result.mustChangePassword ? "/profile?change=1" : destinoDoLogin(resolvedNext(), status); // fork (EduTrilha): o admin começa no Painel
       router.prefetch(to);
       setEntering({ to, name: status?.display_name ?? status?.username });
     } else {

@@ -250,32 +250,39 @@ def entrada_no_edutrilha() -> dict[str, str]:
 
 @router.get("/meu-parceiro")
 def meu_parceiro() -> dict[str, Any]:
-    """Como a home se apresenta a quem entrou (spec 20261223-0859-acesso-por-perfil).
+    """Como a home se apresenta a quem está na tela (specs 20261223-0859-acesso-por-perfil e 20261226-1810).
 
-    ``parceiro``: o parceiro do gestor concedido no login (nome, rede, página no Observatório), ou ``None``.
-    ``padrao``: o gestor não tem parceiro próprio e quem atende é o padrão (Alagoas). ``da_aula``: gestor com
-    turmas, que pode usar o modo professor. Vale para a conta da tela (``ver_como``); administrador sem pessoa vista: vazio.
+    ``papel``: o papel da tela (``edutrilha/papel.py``): tipo, se é o administrador como gestor da rede, se pode o
+    modo professor e se há parceiro de normas da rede. ``parceiro``: o parceiro do gestor (nome, rede, página no
+    Observatório), ou ``None``. ``padrao``: o gestor não tem parceiro próprio e quem atende é o padrão (Alagoas).
+    ``da_aula`` e ``alcanca_turmas``: o mesmo que ``papel.pode_modo_professor``, mantidos para a tela de antes
+    (``ChatWorkspace`` lê ``da_aula``). ``conta``: a chave do modo guardado no navegador (a rede, no "como rede").
     """
-    from deeptutor.edutrilha.contexto.ligacao import gestor_da_aula
+    from deeptutor.edutrilha import catalogo
     from deeptutor.edutrilha.gestor import acesso
-    from deeptutor.edutrilha.politica_docente import perfil_da_conta
+    from deeptutor.edutrilha.papel import ADMIN, OUTRO, papel_da_tela, para_a_tela
 
-    from deeptutor.edutrilha.ver_como import conta_da_tela
-
-    conta = conta_da_tela()
-    vazio: dict[str, Any] = {"perfil": None, "parceiro": None, "padrao": False, "da_aula": False}
-    if conta is None:
+    papel = papel_da_tela()
+    vazio: dict[str, Any] = {
+        "perfil": None, "parceiro": None, "padrao": False, "da_aula": False, "alcanca_turmas": False, "conta": None,
+        "papel": None,
+    }
+    if papel.tipo in (ADMIN, OUTRO):
         return vazio
-    perfil = perfil_da_conta(conta)
-    if not acesso.e_gestor(conta):
-        return {**vazio, "perfil": perfil}
-    pid = acesso.parceiro_do_turno(conta)
-    padrao = bool(pid) and pid == acesso.parceiro_padrao() and pid not in acesso.parceiros_proprios(conta)
+    tela = para_a_tela(papel)
+    resposta = {**vazio, "perfil": papel.perfil, "conta": papel.chave, "papel": tela}
+    if not papel.e_gestor:
+        return resposta
+    pid = catalogo.parceiro_do_gestor(papel)
+    proprios = [] if papel.como_rede else acesso.parceiros_proprios(str(papel.conta))
+    padrao = bool(pid) and pid == acesso.parceiro_padrao() and pid not in proprios and not papel.como_rede
+    pode = tela["pode_modo_professor"]
     return {
-        "perfil": perfil,
+        **resposta,
         "parceiro": acesso.apresentacao(pid) if pid else None,
         "padrao": padrao,
-        "da_aula": gestor_da_aula(conta),
+        "da_aula": pode,
+        "alcanca_turmas": pode,
     }
 
 
@@ -295,7 +302,13 @@ def ver_como_atual() -> dict[str, Any]:
     from deeptutor.edutrilha import ver_como
 
     user = get_current_user()
-    return {"pessoa": ver_como.resumo(ver_como.pessoa_vista(user.id)) if user.is_admin else None}
+    if not user.is_admin:
+        return {"pessoa": None, "rede": None}
+    rede = ver_como.rede_vista(user.id)
+    return {
+        "pessoa": ver_como.resumo(ver_como.pessoa_vista(user.id)),
+        "rede": ver_como.resumo_da_rede(rede) if rede else None,
+    }
 
 
 @router.post("/ver-como")
@@ -324,9 +337,32 @@ def ver_como_sortear(corpo: dict[str, Any]) -> dict[str, Any]:
     return {"pessoa": pessoa}
 
 
+@router.get("/ver-como/redes")
+def ver_como_redes() -> dict[str, Any]:
+    """Redes com turma, para o administrador usar como gestor de uma delas (spec 20261226-1810, D9)."""
+    from deeptutor.edutrilha import ver_como
+
+    _administrador()
+    redes = ver_como.redes_com_turma()
+    return {"redes": redes or [], "disponivel": redes is not None}
+
+
+@router.post("/ver-como/rede")
+def ver_como_rede(corpo: dict[str, Any]) -> dict[str, Any]:
+    """Começa a usar o papel de gestor da rede escolhida; encerra o "ver como pessoa", se houver."""
+    from deeptutor.edutrilha import ver_como
+
+    admin = _administrador()
+    try:
+        return {"rede": ver_como.iniciar_rede(admin.id, str(corpo.get("rede_id") or ""))}
+    except ver_como.VerComoRecusado as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
 @router.delete("/ver-como")
 def ver_como_encerrar() -> dict[str, Any]:
+    """Encerra o "ver como" (pessoa ou rede)."""
     from deeptutor.edutrilha import ver_como
 
     ver_como.encerrar(_administrador().id)
-    return {"pessoa": None}
+    return {"pessoa": None, "rede": None}

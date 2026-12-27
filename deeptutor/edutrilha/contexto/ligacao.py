@@ -2,7 +2,7 @@
 
 Dois passos, cada um chamado por uma linha do upstream:
 
-* ``aplicar``  (``apply_learning_policy``): só para o docente; valida a seleção que veio em ``config.edutrilha_contexto`` e a
+* ``aplicar``  (``apply_learning_policy``): decide pelo papel da tela (``edutrilha/papel.py``); valida a seleção que veio em ``config.edutrilha_contexto`` e a
   guarda como ``edutrilha_selecao`` (só identificadores). Todo valor vindo do cliente com o nome do
   bloco é descartado: o texto nunca vem do navegador (P1).
 * ``juntar``   (``executor``): monta o texto na hora, a partir da Ficha do servidor, e o junta ao
@@ -14,9 +14,20 @@ from __future__ import annotations
 import logging
 from typing import Any
 
+from deeptutor.edutrilha import catalogo
 from deeptutor.edutrilha.contexto.avaliacao import ler_estacao
 from deeptutor.edutrilha.contexto.bloco import montar_bloco
 from deeptutor.edutrilha.contexto.selecao import Selecao
+from deeptutor.edutrilha.papel import (  # noqa: F401  (MODO_*: nomes usados pela tela e pelos testes)
+    MODO_CHAVE,
+    MODO_NORMAS,
+    MODO_PROFESSOR,
+    Papel,
+    alcance,
+    modo_pedido,
+    papel_da_tela,
+    usa_contexto,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -28,66 +39,41 @@ def _selecao_para_dict(s: Selecao) -> dict[str, str]:
     return {k: v for k, v in (("turma_id", s.turma_id), ("componente", s.componente), ("faixa", s.faixa)) if v}
 
 
-PERFIS_COM_CONTEXTO = frozenset({"DOCENTE"})  # o recurso é do docente; o gestor que dá aula o usa pelo modo professor
-# O gestor que também dá aula escolhe na tela "Como professor"; o turno chega com este valor em ``config``.
-MODO_CHAVE = "edutrilha_modo"
-MODO_PROFESSOR = "professor"
+def destino(papel: Papel, payload: dict[str, Any]) -> tuple[str | None, Selecao | None]:
+    """Para onde o turno vai: ``(parceiro, seleção)``. A seleção é ``None`` quando o turno não leva turma.
 
-
-def e_docente() -> bool:
-    from deeptutor.edutrilha.politica_docente import perfil_da_conta
-    from deeptutor.edutrilha.ver_como import conta_da_tela
-
-    conta = conta_da_tela()
-    return conta is not None and perfil_da_conta(conta) in PERFIS_COM_CONTEXTO
-
-
-def gestor_da_aula(user_id: str) -> bool:
-    """Gestor com turmas na Ficha (dá aula também): pode usar o modo professor. Erro: ``False``."""
-    try:
-        from deeptutor.edutrilha.gestor.acesso import e_gestor
-
-        if not e_gestor(user_id):
-            return False
-        ficha = ficha_da_conta(user_id)
-        return bool(ficha is not None and ficha.turmas)
-    except Exception:
-        logger.warning("contexto: não foi possível saber se o gestor dá aula", exc_info=False)
-        return False
-
-
-def ve_turmas() -> bool:
-    """Quem lê as turmas pela API do contexto: o docente e o gestor que dá aula (só as turmas da sua Ficha)."""
-    from deeptutor.edutrilha.ver_como import conta_da_tela
-
-    conta = conta_da_tela()
-    return conta is not None and (e_docente() or gestor_da_aula(conta))
-
-
-def _como_professor(payload: dict[str, Any]) -> bool:
-    """O gestor pediu o modo professor e de fato dá aula (conferido no servidor, nunca só pelo navegador)."""
-    from deeptutor.edutrilha.ver_como import conta_da_tela
-
-    if (payload.get("config") or {}).get(MODO_CHAVE) != MODO_PROFESSOR:
-        return False
-    conta = conta_da_tela()
-    return conta is not None and gestor_da_aula(conta)
+    Um lugar só, usado pelo turno (``aplicar``) e pela tela (``/contexto/parceiro``), para que o parceiro mostrado
+    seja sempre o que responde (spec 20261226-1810). Normas da rede, se pedidas e se a rede tem; senão turma e
+    estação (docente, ou gestor no modo professor); senão o parceiro do gestor.
+    """
+    if modo_pedido(payload) == MODO_NORMAS:
+        normas = catalogo.normas_da_rede(papel)
+        if normas:
+            return normas, None
+    if not usa_contexto(papel, payload):
+        return catalogo.parceiro_do_gestor(papel), None
+    selecao = Selecao.de_dict((payload.get("config") or {}).get("edutrilha_contexto"))
+    return _parceiro_da_turma(papel, selecao), selecao
 
 
 def aplicar(policy: dict[str, Any] | None, payload: dict[str, Any]) -> dict[str, Any]:
+    """Decide o destino do turno pelo papel da tela (spec 20261226-1810, D8). O navegador só pede; o servidor decide."""
     limpo = {k: v for k, v in payload.items() if k not in CHAVES_PROIBIDAS}
     try:
         if not (policy and policy.get("guiada")):
             return limpo
-        if not e_docente() and not _como_professor(payload):
-            return _rota_do_gestor(limpo)
-        bruto = (payload.get("config") or {}).get("edutrilha_contexto")
-        selecao = Selecao.de_dict(bruto)
+        papel = papel_da_tela()
+        parceiro, selecao = destino(papel, payload)
+        if selecao is None:
+            # Sem turma: só o parceiro (do gestor ou de normas); sem parceiro, o turno segue como está.
+            return {**limpo, "consult_partner_id": parceiro, "partner_discussion_group_id": None} if parceiro else limpo
+        if selecao.tem_turma and papel.e_gestor:
+            registrar_consulta_do_gestor(papel, selecao.turma_id)
         # O parceiro vem do de/para pela turma, nunca do navegador: o valor do cliente é descartado.
         return {
             **limpo,
             CHAVE: _selecao_para_dict(selecao),
-            "consult_partner_id": _parceiro_da_turma(selecao),
+            "consult_partner_id": parceiro,
             "partner_discussion_group_id": None,
         }
     except Exception:
@@ -95,28 +81,43 @@ def aplicar(policy: dict[str, Any] | None, payload: dict[str, Any]) -> dict[str,
         return limpo
 
 
-def _rota_do_gestor(limpo: dict[str, Any]) -> dict[str, Any]:
-    """Gestor: a conversa vai direto ao parceiro da sua rede (concedido no login); sem parceiro, segue como está."""
-    from deeptutor.edutrilha.gestor.acesso import parceiro_do_turno
-    from deeptutor.edutrilha.ver_como import conta_da_tela
-
-    conta = conta_da_tela()
-    pid = parceiro_do_turno(conta) if conta else None
-    if not pid:
-        return limpo
-    return {**limpo, "consult_partner_id": pid, "partner_discussion_group_id": None}
+_consultas_registradas: set[tuple[str, str, str]] = set()
 
 
-def _parceiro_da_turma(selecao: Selecao) -> str | None:
-    """Parceiro do de/para para a seleção; ``None`` em qualquer dúvida (o chat segue sem especialista)."""
+def registrar_consulta_do_gestor(papel: Papel, turma_id: str) -> None:
+    """Registra a turma que um gestor usou no modo professor (spec 20261226-1810, R7).
+
+    Uma vez por papel, turma e dia (memória do processo), e só turma do alcance. O gestor vai para o log de auditoria
+    (``log_usage``); o administrador como gestor da rede, que ``log_usage`` não grava, vai para o log do servidor.
+    Erro nunca derruba o turno.
+    """
+    try:
+        from datetime import date
+
+        chave = (str(papel.chave), turma_id, date.today().isoformat())
+        if not papel.chave or chave in _consultas_registradas:
+            return
+        ficha = alcance(papel)
+        turma = next((t for t in (ficha.turmas if ficha else ()) if t.turma_id == turma_id), None)
+        if turma is None:
+            return
+        _consultas_registradas.add(chave)
+        if papel.como_rede:
+            logger.info("contexto: administrador como gestor da rede %s consultou a turma %s", papel.rede_id, turma_id)
+            return
+        from deeptutor.multi_user.audit import log_usage
+
+        log_usage("edutrilha_turma", turma_id, "consulta_do_gestor", {"escola_id": turma.escola_id})
+    except Exception:
+        logger.warning("contexto: não consegui registrar a consulta do gestor", exc_info=False)
+
+
+def _parceiro_da_turma(papel: Papel, selecao: Selecao) -> str | None:
+    """Especialista do catálogo para a seleção; ``None`` em qualquer dúvida (o chat segue sem especialista)."""
     try:
         if not selecao.tem_turma:
             return None
-        from deeptutor.edutrilha.contexto.parceiro import parceiro_da_selecao
-        from deeptutor.edutrilha.ver_como import conta_da_tela
-
-        conta = conta_da_tela()
-        pid = parceiro_da_selecao(ficha_da_conta(conta) if conta else None, selecao)
+        pid = catalogo.especialista_da_turma(alcance(papel), selecao)
         if not pid:
             return None
         # O parceiro precisa existir e estar atribuído a quem pergunta; senão o chat
@@ -147,18 +148,20 @@ def ficha_da_conta(user_id: str):
 
 
 def texto_do_contexto(
-    user_id: str, selecao_bruta: dict[str, Any], mensagem: str = "", autor_id: str | None = None
+    papel: Papel, selecao_bruta: dict[str, Any], mensagem: str = "", autor_id: str | None = None
 ) -> str:
-    """O bloco do contexto: lê a Ficha de ``user_id`` (a conta da tela); o caderno criado fica com ``autor_id``.
+    """O bloco do contexto: lê o alcance do papel da tela; o caderno criado fica com ``autor_id`` (a conta real).
 
-    ``autor_id`` é a conta real; difere de ``user_id`` quando o administrador vê como alguém (o caderno fica com ele).
+    ``autor_id`` difere da conta do papel quando o administrador vê como alguém (o caderno fica com ele).
     """
-    from deeptutor.edutrilha.politica_docente import perfil_da_conta
+    from deeptutor.edutrilha.contexto.alcance import recortar
 
-    ficha = ficha_da_conta(user_id)
+    ficha = alcance(papel)
     selecao = Selecao.de_dict(selecao_bruta)
     dados = ler_estacao(ficha, selecao) if selecao.tem_estacao else None
-    bloco = montar_bloco(ficha, selecao, dados, perfil_da_conta(user_id) or "DOCENTE")
+    # Gestor: o bloco fala só da turma escolhida e da escola dela (D3); o docente segue com a Ficha inteira.
+    ficha_do_bloco = recortar(ficha, selecao.turma_id) if papel.e_gestor else ficha
+    bloco = montar_bloco(ficha_do_bloco, selecao, dados, papel.perfil or "DOCENTE")
     # Aluno citado pelo nome na mensagem: o PEI dele (só a parte pedagógica) entra no contexto.
     from deeptutor.edutrilha.contexto.pei import ler_pei_dos_citados
 
@@ -169,7 +172,7 @@ def texto_do_contexto(
     from deeptutor.edutrilha.banco_questoes import pedido as pedido_mod
     from deeptutor.edutrilha.banco_questoes.pedido import bloco_do_pedido
 
-    caderno = bloco_do_pedido(user_id=autor_id or user_id, mensagem=mensagem, selecao=selecao, dados=dados, ficha=ficha)
+    caderno = bloco_do_pedido(user_id=autor_id or papel.conta or "", mensagem=mensagem, selecao=selecao, dados=dados, ficha=ficha)
     if caderno:
         bloco = f"{bloco}\n\n{caderno}" if bloco else caderno
     else:
@@ -188,14 +191,13 @@ def juntar(atual: str, payload: dict[str, Any]) -> str:
     try:
         if CHAVE not in payload:
             return atual
-        from deeptutor.edutrilha.ver_como import conta_da_tela
         from deeptutor.multi_user.context import get_current_user
 
-        conta = conta_da_tela()
-        if conta is None:
+        papel = papel_da_tela()
+        if not (papel.e_docente or papel.e_gestor):
             return atual
         mensagem = str(payload.get("content") or payload.get("message") or "")
-        texto = texto_do_contexto(conta, payload.get(CHAVE) or {}, mensagem, autor_id=get_current_user().id)
+        texto = texto_do_contexto(papel, payload.get(CHAVE) or {}, mensagem, autor_id=get_current_user().id)
         if not texto:
             return atual
         return f"{atual}\n\n{texto}" if atual else texto

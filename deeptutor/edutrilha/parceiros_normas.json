@@ -1,0 +1,7 @@
+{
+  "versao": 1,
+  "descricao": "Parceiro de normas da rede (spec 20261226-1810, R12): especialista em educação e nas normas do Conselho da rede, para professor e gestor dessa rede. municipal: código IBGE -> parceiro; estadual: UF -> parceiro. Vazio até existir o primeiro (ex.: coordenação pedagógica de Maceió).",
+  "papeis": ["docente", "gestor_escolar", "gestor_rede"],
+  "municipal": {},
+  "estadual": {}
+}

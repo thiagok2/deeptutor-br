@@ -22,6 +22,7 @@ MIN_ALUNOS_NO_DESCRITOR = 2
 
 COMPONENTES = {"LP": "Língua Portuguesa", "MT": "Matemática"}
 PERFIS = {"DOCENTE": "docente", "GESTOR_ESCOLAR": "gestor escolar", "GESTOR_REDE": "gestor de rede"}
+GESTORES_NO_MODO_PROFESSOR = frozenset({"GESTOR_ESCOLAR", "GESTOR_REDE"})
 
 INSTRUCAO = (
     "Use este contexto para ajustar a resposta, sem repeti-lo ao professor e sem inventar dado que não "
@@ -107,6 +108,9 @@ def _anos(turmas: tuple[Turma, ...]) -> str:
 
 def _implicito(ficha: Ficha, perfil: str) -> list[str]:
     linhas = [f"Perfil: {PERFIS.get(perfil, 'docente')}."]
+    if perfil in GESTORES_NO_MODO_PROFESSOR:
+        # spec 20261226-1810 (D3): o gestor escolhe uma turma da escola ou da rede e conversa no lugar do professor.
+        linhas = [f"Perfil: {PERFIS[perfil]}, consultando a turma no lugar do professor."]
     escola = ficha.escola_principal
     if escola and escola.nome:
         rede = f" (rede {_limpo(escola.rede_nome, 60)})" if escola.rede_nome else ""

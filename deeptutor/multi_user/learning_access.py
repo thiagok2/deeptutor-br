@@ -12,11 +12,11 @@ from .grants import load_grant
 def learning_policy_for_user(user_id: str, *, is_admin: bool = False) -> dict[str, Any] | None:
     """Return the sanitized public policy for an account."""
     if is_admin:
-        # fork (EduTrilha): o administrador que vê como alguém segue a política dessa pessoa (edutrilha/ver_como.py)
-        from deeptutor.edutrilha.ver_como import pessoa_vista
+        # fork (EduTrilha): o administrador que vê como alguém (ou como gestor de uma rede) segue a política dessa
+        # tela (edutrilha/ver_como.py)
+        from deeptutor.edutrilha.ver_como import politica_vista
 
-        vista = pessoa_vista(user_id)
-        return learning_policy_for_user(vista) if vista else None
+        return politica_vista(user_id)
     # fork (EduTrilha): política do professor e dos gestores, ver edutrilha/politica_docente.py
     from deeptutor.edutrilha.politica_docente import politica_da_conta
 

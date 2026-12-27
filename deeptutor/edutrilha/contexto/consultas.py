@@ -96,14 +96,51 @@ FILTROS = {
 }
 FILTRO_POR_TURMA = "turma_id = %s::uuid"
 FILTRO_POR_TURMAS = "turma_id = ANY(%s::uuid[])"
+# Alcance do gestor (spec 20261226-1810): as turmas das escolas que ele alcança, pela mesma view da página da turma.
+FILTRO_POR_ESCOLAS = "escola_id = ANY(%s::uuid[])"
+
+# Escolas ativas de uma ou mais redes, direto em ``identidade`` (mesma permissão da consulta das redes do gestor,
+# pedido 16). Só ids: o nome da escola vem da view ``turma_detalhes``.
+ESCOLAS_DAS_REDES = """
+SELECT e.id AS escola_id
+FROM identidade.escolas e
+WHERE e.deleted_at IS NULL AND e.rede_id = ANY(%s::uuid[])"""
 
 
 def sql_das_views(corpos: dict[str, str], schema: str = "tutor_leitura") -> str:
     return "\n\n".join(f"CREATE OR REPLACE VIEW {schema}.{n} AS{c};" for n, c in corpos.items())
 
 
-def montar(nome: str, modo: str = "views", schema: str = "tutor_leitura", *, por_turma: bool = False, por_turmas: bool = False) -> str:
-    filtro = FILTRO_POR_TURMAS if por_turmas else FILTRO_POR_TURMA if por_turma else FILTROS[nome]
+def redes_com_turma(modo: str = "views", schema: str = "tutor_leitura") -> str:
+    """Redes ativas com pelo menos uma turma, com o número de escolas e turmas (spec 20261226-1810, D9).
+
+    As turmas vêm da view ``turma_detalhes`` (como o alcance); escolas e redes, de ``identidade`` (pedido 16).
+    """
+    fonte = f"({CORPOS_TURMA['turma_detalhes']})" if modo == "cru" else f"{schema}.turma_detalhes"
+    return f"""SELECT r.id AS rede_id, r.nome AS rede_nome, r.uf, r.municipio, r.esfera::text AS esfera,
+       count(DISTINCT t.escola_id) AS escolas, count(*) AS turmas
+FROM {fonte} t
+JOIN identidade.escolas e ON e.id = t.escola_id AND e.deleted_at IS NULL
+JOIN identidade.redes r ON r.id = e.rede_id AND r.deleted_at IS NULL AND r.ativa
+GROUP BY r.id, r.nome, r.uf, r.municipio, r.esfera
+ORDER BY r.nome"""
+
+
+def montar(
+    nome: str,
+    modo: str = "views",
+    schema: str = "tutor_leitura",
+    *,
+    por_turma: bool = False,
+    por_turmas: bool = False,
+    por_escolas: bool = False,
+) -> str:
+    filtro = (
+        FILTRO_POR_ESCOLAS if por_escolas
+        else FILTRO_POR_TURMAS if por_turmas
+        else FILTRO_POR_TURMA if por_turma
+        else FILTROS[nome]
+    )
     corpo = {**CORPOS, **CORPOS_TURMA, **CORPOS_PEI}[nome]
     if modo == "cru":
         return f"WITH {nome} AS ({corpo}) SELECT * FROM {nome} WHERE {filtro}"

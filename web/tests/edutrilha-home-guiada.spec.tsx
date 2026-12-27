@@ -209,14 +209,14 @@ describe("ver como (administrador)", () => {
     auth.status.mockResolvedValue(docente);
     const prof = render(<><MenuVerComo /><FaixaVerComo /></>);
     await act(async () => {});
-    expect(prof.queryByText("Ver como professor")).toBeNull();
+    expect(prof.queryByText("Ver como professor sorteado")).toBeNull();
     prof.unmount();
 
     auth.status.mockResolvedValue(admin);
     const adm = render(<><MenuVerComo /><FaixaVerComo /></>);
-    expect(await adm.findByText("Ver como gestor")).toBeInTheDocument();
+    expect(await adm.findByText("Ver como gestor sorteado")).toBeInTheDocument();
     expect(adm.queryByRole("status")).toBeNull();
-    fireEvent.click(adm.getByText("Ver como professor"));
+    fireEvent.click(adm.getByText("Ver como professor sorteado"));
     await waitFor(() => expect(assign).toHaveBeenCalledWith("/"));
     expect(reload).not.toHaveBeenCalled();
     const [url, init] = api.apiFetch.mock.calls.at(-1)!;
@@ -232,14 +232,14 @@ describe("ver como (administrador)", () => {
     await waitFor(() => expect(api.apiFetch).toHaveBeenCalledWith("/api/edutrilha/ver-como/sortear", expect.objectContaining({ body: JSON.stringify({ grupo: "professor" }) })));
     fireEvent.click(tela.getAllByRole("button", { name: "Voltar à minha tela" })[0]);
     await waitFor(() => expect(api.apiFetch).toHaveBeenCalledWith("/api/edutrilha/ver-como", expect.objectContaining({ method: "DELETE" })));
-    await waitFor(() => expect(reload).toHaveBeenCalled());
+    await waitFor(() => expect(assign).toHaveBeenCalledWith("/painel")); // spec 20261226-2200: a tela do admin é o Painel
   });
 
   it("sem ninguém para sortear, a mensagem do servidor aparece e a página não recarrega", async () => {
     auth.status.mockResolvedValue(admin);
     api.apiFetch.mockResolvedValue({ ok: false, json: async () => ({ detail: "Não há ninguém deste grupo para sortear." }) });
     const adm = render(<MenuVerComo />);
-    fireEvent.click(await adm.findByText("Ver como gestor"));
+    fireEvent.click(await adm.findByText("Ver como gestor sorteado"));
     expect(await adm.findByRole("alert")).toHaveTextContent("Não há ninguém deste grupo para sortear.");
     expect(reload).not.toHaveBeenCalled();
     expect(assign).not.toHaveBeenCalled();

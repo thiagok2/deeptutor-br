@@ -4,15 +4,22 @@ import { useEffect, useMemo, useState } from "react";
 
 import { apiFetch, apiUrl } from "@/lib/api";
 
-import { eGestor, useMeuParceiro, useModoDoGestor } from "../gestor/meuParceiro";
-import { useFicha, type FichaTurma } from "../identidade/useFicha";
-import { useListaGuiada } from "../useListaGuiada";
+import { useFicha, type FichaDados, type FichaEscola, type FichaTurma } from "../identidade/useFicha";
+import { usePapel } from "../papel/usePapel";
 import { estacoesDaTurma, type EstacaoDaTurma, type ResumoDaEstacao } from "./modelo";
 import { useSelecao } from "./selecao";
 
 export interface ContextoDaTela {
   /** Só o perfil Docente (e a prévia do administrador) vê o recurso; sem turmas, também não. */
   ativo: boolean;
+  /** Gestor no modo professor (spec 20261226-1810): mostra "Voltar ao início". */
+  gestor: boolean;
+  /** Escolas com turma, quando há mais de uma (o passo da escola, para gestor e docente); senão vazio. */
+  escolas: FichaEscola[];
+  escola: FichaEscola | null;
+  /** Quantas turmas cada escola tem no alcance (para o passo da escola). */
+  turmasPorEscola: Map<string, number>;
+  /** As turmas do passo atual (as da escola escolhida, quando há o passo da escola). */
   turmas: FichaTurma[];
   turma: FichaTurma | null;
   estacoes: EstacaoDaTurma[];
@@ -21,22 +28,73 @@ export interface ContextoDaTela {
   reserva: boolean;
 }
 
+let pedidoDoAlcance: Promise<FichaDados | null> | null = null;
+
+/** As turmas que o gestor alcança (escola ou rede), lidas uma vez por sessão; `undefined` enquanto carrega. */
+function useTurmasDoAlcance(ligado: boolean): FichaDados | null | undefined {
+  const [dados, setDados] = useState<FichaDados | null | undefined>(undefined);
+  useEffect(() => {
+    if (!ligado) return;
+    let vivo = true;
+    pedidoDoAlcance ??= apiFetch(apiUrl("/api/edutrilha/contexto/turmas"), { skipAuthRedirect: true })
+      .then((r) => (r.ok ? (r.json() as Promise<{ ficha: FichaDados | null }>) : { ficha: null }))
+      .then((corpo) => corpo.ficha ?? null)
+      .catch(() => null)
+      .then((ficha) => {
+        if (ficha === null) pedidoDoAlcance = null; // tenta de novo na próxima abertura
+        return ficha;
+      });
+    void pedidoDoAlcance.then((ficha) => {
+      if (vivo) setDados(ficha);
+    });
+    return () => {
+      vivo = false;
+    };
+  }, [ligado]);
+  return ligado ? dados : undefined;
+}
+
 export function useContextoDaTela(): ContextoDaTela {
-  const lista = useListaGuiada();
-  const meu = useMeuParceiro();
-  const modo = useModoDoGestor();
-  // O docente sempre; o gestor que dá aula, no modo professor (spec 20261223-0859-acesso-por-perfil, D2).
-  const permitido = Boolean(lista?.contexto) || (eGestor(meu) && Boolean(meu?.da_aula) && modo === "professor");
-  const dados = useFicha(undefined, permitido);
+  const papel = usePapel();
+  // O docente sempre; o gestor que alcança turmas (escola ou rede), no modo professor (spec 20261226-1810, D8).
+  // Na conversa com o parceiro de normas, nada de turma.
+  const docente = papel.docente && !papel.emNormas;
+  const gestor = papel.modoProfessor;
+  const dados = useFicha(undefined, docente);
+  const alcance = useTurmasDoAlcance(gestor);
   const selecao = useSelecao();
   return useMemo(() => {
-    const turmas = permitido ? (dados?.ficha?.turmas ?? []) : [];
-    const turma = turmas.find((t) => t.id === selecao.turmaId) ?? null;
+    const ficha = docente ? dados?.ficha : gestor ? alcance : null;
+    const todas = ficha?.turmas ?? [];
+    const turmasPorEscola = new Map<string, number>();
+    for (const t of todas) turmasPorEscola.set(t.escola_id, (turmasPorEscola.get(t.escola_id) ?? 0) + 1);
+    const escolasComTurma = (ficha?.escolas ?? []).filter((e) => turmasPorEscola.has(e.id));
+    // Com turmas em mais de uma escola, escolhe-se a escola antes (gestor e docente).
+    const escolas = escolasComTurma.length > 1 ? escolasComTurma : [];
+    const escola = escolas.find((e) => e.id === selecao.escolaId) ?? null;
+    const turmas = escolas.length && escola ? todas.filter((t) => t.escola_id === escola.id) : escolas.length ? [] : todas;
+    const turma = todas.find((t) => t.id === selecao.turmaId) ?? null;
     const estacoes = turma ? estacoesDaTurma(turma) : [];
     const estacao =
       estacoes.find((e) => e.componente === selecao.componente && e.faixa === selecao.faixa) ?? null;
-    return { ativo: permitido && turmas.length > 0, turmas, turma, estacoes, estacao, reserva: dados?.ficha?.atual === false };
-  }, [permitido, dados, selecao]);
+    return {
+      ativo: (docente || gestor) && todas.length > 0,
+      gestor,
+      escolas,
+      escola,
+      turmasPorEscola,
+      turmas,
+      turma,
+      estacoes,
+      estacao,
+      reserva: ficha?.atual === false,
+    };
+  }, [docente, gestor, dados, alcance, selecao]);
+}
+
+/** Só para testes. */
+export function __reiniciarAlcance(): void {
+  pedidoDoAlcance = null;
 }
 
 /** Resumo do grupo da estação selecionada (descritores mais frágeis). Só busca com estação. */

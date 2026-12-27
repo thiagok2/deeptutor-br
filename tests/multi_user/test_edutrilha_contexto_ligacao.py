@@ -7,6 +7,7 @@ import sys
 from types import SimpleNamespace
 
 import pytest
+from tests.multi_user.edutrilha_papel import ADMIN, DOCENTE, GESTOR_REDE, na_tela
 from tests.multi_user.test_edutrilha_home_do_docente import _professor
 from tests.multi_user.test_edutrilha_login import _ok, _sign_in, tutor  # noqa: F401
 from tests.multi_user.test_edutrilha_politica_docente import catalogo  # noqa: F401
@@ -44,24 +45,29 @@ def _limpa():
 @pytest.fixture
 def ligado(monkeypatch):
     """Conta de docente (o contexto é do docente)."""
-    monkeypatch.setattr(ligacao, "e_docente", lambda: True)
+    na_tela(monkeypatch, DOCENTE)
 
 
 def test_so_o_docente_recebe_a_selecao(monkeypatch):
     payload = {"content": "oi", "config": {"edutrilha_contexto": SEL}}
-    monkeypatch.setattr(ligacao, "e_docente", lambda: False)  # gestor, admin ou conta sem perfil
+    na_tela(monkeypatch, ADMIN)  # admin, ou conta sem perfil
     assert ligacao.aplicar(GUIADA, payload) == payload
     assert ligacao.juntar("perfil", payload) == "perfil"
 
 
-def test_e_docente_olha_o_perfil_da_conta(monkeypatch):
+def test_papel_da_tela_olha_o_perfil_da_conta(monkeypatch):
+    from deeptutor.edutrilha import papel
+
     monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: SimpleNamespace(id="u", is_admin=False))
-    for perfil, esperado in (("DOCENTE", True), ("GESTOR_ESCOLAR", False), ("GESTOR_REDE", False), (None, False)):
+    esperados = (("DOCENTE", "docente"), ("GESTOR_ESCOLAR", "gestor_escolar"), ("GESTOR_REDE", "gestor_rede"), (None, "outro"))
+    for perfil, tipo in esperados:
         monkeypatch.setattr("deeptutor.edutrilha.politica_docente.perfil_da_conta", lambda uid, p=perfil: p)
-        assert ligacao.e_docente() is esperado
+        assert papel.papel_da_tela().tipo == tipo
     monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: SimpleNamespace(id="a", is_admin=True))
     monkeypatch.setattr("deeptutor.edutrilha.politica_docente.perfil_da_conta", lambda uid: "DOCENTE")
-    assert ligacao.e_docente() is False
+    monkeypatch.setattr("deeptutor.edutrilha.ver_como.pessoa_vista", lambda uid: None)
+    monkeypatch.setattr("deeptutor.edutrilha.ver_como.rede_vista", lambda uid: None)
+    assert papel.papel_da_tela().tipo == "admin"
 
 
 def test_so_a_conta_guiada_recebe_a_selecao(ligado):
@@ -97,6 +103,7 @@ def test_juntar_monta_o_bloco_da_ficha_do_servidor_sem_vazar(monkeypatch):
 
 def test_juntar_sem_selecao_leva_so_o_contexto_implicito(monkeypatch):
     monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: SimpleNamespace(id="u1", is_admin=False))
+    monkeypatch.setattr("deeptutor.edutrilha.politica_docente.perfil_da_conta", lambda uid: "DOCENTE")
     monkeypatch.setattr(ligacao, "ficha_da_conta", lambda uid: _ficha())
     texto = ligacao.juntar("", {ligacao.CHAVE: {}})
     assert texto.startswith("[Contexto do professor]") and "Turma selecionada" not in texto
@@ -138,12 +145,12 @@ def test_guardas_de_sync_no_upstream():
     from deeptutor.services.session.turns import executor, request_preparer
 
     assert 'raw_config.pop("edutrilha_contexto"' in inspect.getsource(request_preparer)
+    assert 'raw_config.pop("edutrilha_modo"' in inspect.getsource(request_preparer)  # senão: "Extra inputs are not permitted"
     assert "juntar_contexto" in inspect.getsource(executor)
 
 
 def test_rotas_estacao_e_nomes(tutor, catalogo, monkeypatch):  # noqa: F811
-    monkeypatch.setattr(api_mod, "ve_turmas", lambda: True)
-    monkeypatch.setattr(api_mod, "ficha_da_conta", lambda uid: _ficha())
+    monkeypatch.setattr(api_mod, "turmas_da_tela", lambda: _ficha())
     monkeypatch.setattr(avaliacao, "_consultar", lambda s: _dados())
     prof = _professor(tutor)
     r = prof.get("/api/edutrilha/contexto/estacao", params=SEL).json()
@@ -161,7 +168,7 @@ def test_rotas_estacao_e_nomes(tutor, catalogo, monkeypatch):  # noqa: F811
 
 
 def test_rotas_nao_entregam_dados_a_quem_nao_e_docente(tutor, catalogo, monkeypatch):  # noqa: F811
-    monkeypatch.setattr(api_mod, "ve_turmas", lambda: False)
+    monkeypatch.setattr(api_mod, "turmas_da_tela", lambda: None)
     prof = _professor(tutor)
     assert prof.get("/api/edutrilha/contexto/estacao", params=SEL).json() == {"disponivel": False}
     assert prof.get(f"/api/edutrilha/contexto/nomes?codigos={codigo_do_aluno('x')}").json() == {"nomes": {}}
@@ -194,11 +201,10 @@ def gestor(monkeypatch):
     from deeptutor.edutrilha.gestor import acesso
 
     monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: SimpleNamespace(id="g1", is_admin=False))
-    monkeypatch.setattr(ligacao, "e_docente", lambda: False)
-    monkeypatch.setattr(acesso, "e_gestor", lambda uid: True)
+    na_tela(monkeypatch, GESTOR_REDE)
     monkeypatch.setattr(acesso, "parceiro_do_turno", lambda uid: "parceiro-do-gestor-maceio")
-    monkeypatch.setattr(ligacao, "ficha_da_conta", lambda uid: _ficha())
-    monkeypatch.setattr(ligacao, "_parceiro_da_turma", lambda selecao: "parceiro-de-matem-tica-9-ano")
+    monkeypatch.setattr("deeptutor.edutrilha.contexto.alcance.alcance_do_papel", lambda papel, agora=None: _ficha())
+    monkeypatch.setattr(ligacao, "_parceiro_da_turma", lambda papel, selecao: "parceiro-de-matem-tica-9-ano")
 
 
 def test_gestor_sem_pedir_o_modo_professor_vai_ao_parceiro_da_rede(gestor):
@@ -215,26 +221,35 @@ def test_gestor_que_da_aula_no_modo_professor_conversa_sobre_a_turma(gestor):
 
 
 def test_gestor_sem_turmas_nao_entra_no_modo_professor_mesmo_pedindo(gestor, monkeypatch):
-    monkeypatch.setattr(ligacao, "ficha_da_conta", lambda uid: Ficha("p1", "X", escolas=(), turmas=()))
+    monkeypatch.setattr(
+        "deeptutor.edutrilha.contexto.alcance.alcance_do_papel", lambda papel, agora=None: Ficha("p1", "X", escolas=(), turmas=())
+    )
     payload = {"content": "oi", "config": {"edutrilha_contexto": SEL, ligacao.MODO_CHAVE: ligacao.MODO_PROFESSOR}}
     saida = ligacao.aplicar(GUIADA, payload)
     assert saida["consult_partner_id"] == "parceiro-do-gestor-maceio" and ligacao.CHAVE not in saida
 
 
 def test_quem_nao_e_gestor_nao_usa_o_modo_professor(gestor, monkeypatch):
-    from deeptutor.edutrilha.gestor import acesso
+    from deeptutor.edutrilha.papel import NENHUM
 
-    monkeypatch.setattr(acesso, "e_gestor", lambda uid: False)  # conta sem perfil ou com perfil desconhecido
-    monkeypatch.setattr(acesso, "parceiro_do_turno", lambda uid: None)
+    na_tela(monkeypatch, NENHUM)  # conta sem perfil ou com perfil desconhecido
     payload = {"content": "oi", "config": {"edutrilha_contexto": SEL, ligacao.MODO_CHAVE: ligacao.MODO_PROFESSOR}}
     assert ligacao.CHAVE not in ligacao.aplicar(GUIADA, payload)
 
 
-def test_turmas_pela_api_docente_e_gestor_que_da_aula(gestor, monkeypatch):
-    assert ligacao.ve_turmas() is True
-    monkeypatch.setattr(ligacao, "ficha_da_conta", lambda uid: None)
-    assert ligacao.ve_turmas() is False
-    monkeypatch.setattr(ligacao, "e_docente", lambda: True)
-    assert ligacao.ve_turmas() is True
-    monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: SimpleNamespace(id="a", is_admin=True))
-    assert ligacao.ve_turmas() is False
+def test_quem_ve_turmas_docente_e_gestor_que_alcanca(gestor, monkeypatch):
+    from deeptutor.edutrilha import papel
+
+    assert papel.ve_turmas(GESTOR_REDE) is True
+    monkeypatch.setattr("deeptutor.edutrilha.contexto.alcance.alcance_do_papel", lambda p, agora=None: None)
+    assert papel.ve_turmas(GESTOR_REDE) is False
+    assert papel.ve_turmas(DOCENTE) is True
+    assert papel.ve_turmas(ADMIN) is False
+
+
+def test_juntar_conta_sem_perfil_nao_recebe_contexto(monkeypatch):
+    """Só docente e gestor montam o bloco, mesmo que a chave chegue ao turno (spec 20261226-1810, D8)."""
+    monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: SimpleNamespace(id="u1", is_admin=False))
+    monkeypatch.setattr("deeptutor.edutrilha.politica_docente.perfil_da_conta", lambda uid: None)
+    monkeypatch.setattr(ligacao, "ficha_da_conta", lambda uid: _ficha())
+    assert ligacao.juntar("x", {ligacao.CHAVE: {}}) == "x"

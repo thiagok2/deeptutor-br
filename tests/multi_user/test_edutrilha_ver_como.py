@@ -123,7 +123,7 @@ def test_rotas_so_para_administrador_e_a_ficha_da_tela(contas, monkeypatch):
     assert cliente.post("/api/edutrilha/ver-como", json={"conta_id": contas.helena}).status_code == 403
     assert cliente.post("/api/edutrilha/ver-como/sortear", json={"grupo": "professor"}).status_code == 403
     assert cliente.delete("/api/edutrilha/ver-como").status_code == 403
-    assert cliente.get("/api/edutrilha/ver-como").json() == {"pessoa": None}
+    assert cliente.get("/api/edutrilha/ver-como").json() == {"pessoa": None, "rede": None}
 
     admin = SimpleNamespace(id=ADMIN, username="admin", role="admin", is_admin=True)
     monkeypatch.setattr(ficha_api, "get_current_user", lambda: admin)
@@ -134,7 +134,7 @@ def test_rotas_so_para_administrador_e_a_ficha_da_tela(contas, monkeypatch):
     assert cliente.get("/api/edutrilha/ver-como").json()["pessoa"]["conta_id"] == contas.helena
     # a Ficha da tela é a da pessoa vista
     assert cliente.get("/api/edutrilha/ficha").json()["conta"]["id"] == contas.helena
-    assert cliente.delete("/api/edutrilha/ver-como").json() == {"pessoa": None}
+    assert cliente.delete("/api/edutrilha/ver-como").json() == {"pessoa": None, "rede": None}
     assert cliente.get("/api/edutrilha/ficha").json()["conta"]["id"] == ADMIN
 
 
@@ -142,19 +142,21 @@ def test_o_caderno_criado_durante_o_ver_como_fica_com_o_administrador(contas, mo
     from deeptutor.edutrilha.contexto import ligacao
 
     vistos = {}
-    monkeypatch.setattr(ligacao, "texto_do_contexto", lambda conta, sel, msg, autor_id=None: vistos.update(conta=conta, autor=autor_id) or "x")
+    monkeypatch.setattr(ligacao, "texto_do_contexto", lambda papel, sel, msg, autor_id=None: vistos.update(conta=papel.conta, autor=autor_id) or "x")
     _como(monkeypatch, ADMIN, is_admin=True)
     ver_como.iniciar(ADMIN, contas.helena)
     ligacao.juntar("", {ligacao.CHAVE: {"turma_id": "t1"}, "content": "questões"})
     assert vistos == {"conta": contas.helena, "autor": ADMIN}
 
 
-def test_leituras_do_edutrilha_passam_pela_conta_da_tela():
-    """Guarda: quem lê Ficha, perfil ou parceiro para a tela usa ``conta_da_tela``, não a conta real."""
+def test_leituras_do_edutrilha_passam_pelo_papel_da_tela():
+    """Guarda: quem lê Ficha, perfil ou parceiro para a tela usa o papel da tela (``papel.py``, que olha o ver como),
+    não a conta real."""
     raiz = Path(__file__).resolve().parents[2] / "deeptutor"
+    assert "pessoa_vista" in (raiz / "edutrilha/papel.py").read_text(encoding="utf-8")
     for arquivo in ("edutrilha/contexto/ligacao.py", "edutrilha/contexto/api.py", "edutrilha/ficha/api.py"):
         texto = (raiz / arquivo).read_text(encoding="utf-8")
-        assert "conta_da_tela" in texto, arquivo
+        assert "papel_da_tela" in texto or "turmas_da_tela" in texto, arquivo
         assert "ficha_da_conta(user.id)" not in texto and "ficha_da_conta(get_current_user().id)" not in texto, arquivo
 
 

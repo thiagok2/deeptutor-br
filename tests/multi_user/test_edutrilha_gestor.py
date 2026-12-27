@@ -70,6 +70,8 @@ from deeptutor.edutrilha.gestor import acesso  # noqa: E402
 from deeptutor.multi_user.grants import load_grant  # noqa: E402
 
 MACEIO = [_rede(funcao="GESTOR_REDE", ibge="2704302")]
+# spec 20261226-1810 (D4): toda conta ligada recebe, no login, os especialistas do mapa, depois dos do gestor.
+ESP = ["parceiro-de-matem-tica-9-ano", "parceiro-de-l-ngua-portuguesa-9-ano"]
 
 
 def _partners(user_id):
@@ -81,7 +83,7 @@ def test_gestor_recebe_o_parceiro_da_rede_no_login(tutor, catalogo, monkeypatch)
     client, connect = tutor
     connect(_ok(["GESTOR_REDE"]))
     uid = _sign_in(client).json()["user_id"]
-    assert _partners(uid) == ["parceiro-do-gestor-maceio"]
+    assert _partners(uid) == ["parceiro-do-gestor-maceio", *ESP]
     assert acesso.parceiro_do_turno(uid) == "parceiro-do-gestor-maceio"
 
 
@@ -91,7 +93,7 @@ def test_o_proximo_login_refaz_a_concessao_sem_apagar(tutor, catalogo, monkeypat
     connect(_ok(["GESTOR_ESCOLAR"], sub="2e8f6a52-6f6b-4f0e-9c3a-0d6e3f1b2a11"))
     uid = _sign_in(client).json()["user_id"]
     _sign_in(client)
-    assert _partners(uid) == ["parceiro-do-gestor-maceio"]
+    assert _partners(uid) == ["parceiro-do-gestor-maceio", *ESP]
 
 
 def test_docente_nunca_recebe_parceiro_do_gestor(tutor, catalogo, monkeypatch):  # noqa: F811
@@ -99,7 +101,7 @@ def test_docente_nunca_recebe_parceiro_do_gestor(tutor, catalogo, monkeypatch): 
     client, connect = tutor
     connect(_ok(["DOCENTE"]))
     uid = _sign_in(client).json()["user_id"]
-    assert _partners(uid) == []
+    assert _partners(uid) == ESP  # só os especialistas; nenhum parceiro do gestor
     assert acesso.parceiro_do_turno(uid) is None
 
 
@@ -109,7 +111,7 @@ def test_gestor_sem_rede_ou_com_banco_fora_vai_ao_parceiro_de_alagoas_e_o_login_
     monkeypatch.setattr(acesso, "redes_do_gestor", lambda pessoa: [])
     connect(_ok(["GESTOR_REDE"]))
     uid = _sign_in(client).json()["user_id"]
-    assert _partners(uid) == ["parceiro-do-gestor-alagoas"]
+    assert _partners(uid) == ["parceiro-do-gestor-alagoas", *ESP]
     assert acesso.parceiro_do_turno(uid) == "parceiro-do-gestor-alagoas"
 
     def quebra(pessoa):
@@ -118,7 +120,7 @@ def test_gestor_sem_rede_ou_com_banco_fora_vai_ao_parceiro_de_alagoas_e_o_login_
     monkeypatch.setattr(acesso, "redes_do_gestor", quebra)
     connect(_ok(["GESTOR_REDE"]))
     assert _sign_in(client).status_code == 200
-    assert _partners(uid) == ["parceiro-do-gestor-alagoas"]
+    assert _partners(uid) == ["parceiro-do-gestor-alagoas", *ESP]
 
 
 def test_docente_nunca_recebe_o_parceiro_padrao_do_gestor(tutor, catalogo, monkeypatch):  # noqa: F811
@@ -126,7 +128,7 @@ def test_docente_nunca_recebe_o_parceiro_padrao_do_gestor(tutor, catalogo, monke
     monkeypatch.setattr(acesso, "redes_do_gestor", lambda pessoa: [])
     connect(_ok(["DOCENTE"]))
     uid = _sign_in(client).json()["user_id"]
-    assert _partners(uid) == [] and acesso.parceiro_do_turno(uid) is None
+    assert _partners(uid) == ESP and acesso.parceiro_do_turno(uid) is None
 
 
 def test_especialista_atribuido_pelo_administrador_sobrevive_ao_login(tutor, catalogo, monkeypatch):  # noqa: F811
@@ -143,12 +145,12 @@ def test_especialista_atribuido_pelo_administrador_sobrevive_ao_login(tutor, cat
     save_grant(uid, g)
     _sign_in(client)
     # o especialista fica; o parceiro do gestor que não vem do vínculo (docente não tem) sai
-    assert _partners(uid) == ["parceiro-de-matem-tica-9-ano"]
+    assert _partners(uid) == ESP
 
     connect(_ok(["GESTOR_REDE"], sub=sub))
     _sign_in(client)
     # gestor: o da rede primeiro (é o destino da conversa), o especialista atribuído depois
-    assert _partners(uid) == ["parceiro-do-gestor-maceio", "parceiro-de-matem-tica-9-ano"]
+    assert _partners(uid) == ["parceiro-do-gestor-maceio", *ESP]
     assert acesso.parceiro_do_turno(uid) == "parceiro-do-gestor-maceio"
 
 
@@ -230,4 +232,8 @@ def test_meu_parceiro_apresenta_o_parceiro_do_gestor_e_nada_ao_docente(tutor, ca
     conta["uid"] = _sign_in(client).json()["user_id"]
     assert ficha_api.meu_parceiro() == {
         "perfil": "DOCENTE", "parceiro": None, "padrao": False, "da_aula": False,
+        # spec 20261226-1810: o alcance e a conta da tela (para guardar o modo por conta)
+        "alcanca_turmas": False, "conta": conta["uid"],
+        # spec 20261226-1810 (D8): o papel da tela
+        "papel": {"tipo": "docente", "como_rede": False, "rede_id": None, "pode_modo_professor": False, "normas": False},
     }

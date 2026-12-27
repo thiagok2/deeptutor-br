@@ -1,13 +1,16 @@
 """Rotas do contexto: ``/api/edutrilha/contexto``. Registradas em ``modules/manifests/server.json``.
 
+* ``GET /turmas``   escolas e turmas que a conta alcança (gestor no modo professor, spec 20261226-1810);
 * ``GET /estacao``  resumo do grupo da estação (sem alunos), para o widget;
+* ``GET /parceiro``  quem responde o próximo turno (a mesma decisão do turno), para a tela mostrar;
 * ``GET /nomes``    nomes dos identificadores ``ALUNO_...`` que a tela encontrou numa resposta (só para a tela);
 * ``GET /figura/{questao_id}.svg``  figura (SVG validado) de uma questão do banco, para a impressão;
 * ``GET /folhas-do-banco``  folhas aluno/professor refeitas do banco pelos [ID], para a impressão;
 * ``GET /turma/{id}/pei/{codigo}``  PEI inteiro, só para o professor da turma, só para a tela (nunca vai ao modelo);
 * ``GET /turma/{id}``  página da turma: detalhes, período letivo, estações e alunos pelo nome.
 
-Só leitura; a turma é conferida contra a Ficha do próprio professor. Falha vira resposta vazia.
+Só leitura; a turma é conferida contra o alcance do papel da tela (``papel.turmas_da_tela``: a Ficha do professor,
+ou as turmas da escola/rede do gestor, spec 20261226-1810). Falha vira resposta vazia.
 """
 
 from __future__ import annotations
@@ -19,11 +22,14 @@ from fastapi import APIRouter, HTTPException, Query, Response
 
 from deeptutor.edutrilha.contexto import codigos as cod
 from deeptutor.edutrilha.contexto.avaliacao import ler_estacao
-from deeptutor.edutrilha.contexto.bloco import descritores_frageis_do_grupo, estacoes_da_turma, proxima_estacao
-from deeptutor.edutrilha.contexto.ligacao import ficha_da_conta, ve_turmas
+from deeptutor.edutrilha.contexto.bloco import (
+    descritores_frageis_do_grupo,
+    estacoes_da_turma,
+    proxima_estacao,
+)
 from deeptutor.edutrilha.contexto.selecao import Selecao
 from deeptutor.edutrilha.contexto.turma import ler_turma, nomes_dos_codigos
-from deeptutor.edutrilha.ver_como import conta_da_tela
+from deeptutor.edutrilha.papel import turmas_da_tela
 
 logger = logging.getLogger(__name__)
 router = APIRouter()
@@ -31,11 +37,26 @@ MAX_CODIGOS = 60
 
 
 def _dados(turma_id: str, componente: str, faixa: str):
-    if not ve_turmas():
+    ficha = turmas_da_tela()
+    if ficha is None:
         return None, None, Selecao()
     selecao = Selecao.de_dict({"turma_id": turma_id, "componente": componente, "faixa": faixa})
-    ficha = ficha_da_conta(conta_da_tela())
     return ficha, (ler_estacao(ficha, selecao) if selecao.tem_estacao else None), selecao
+
+
+@router.get("/turmas")
+async def turmas_do_alcance():
+    """Escolas e turmas do alcance, no formato da Ficha da tela. Só para quem vê turmas; senão vazio."""
+    import asyncio
+
+    from deeptutor.edutrilha.ficha.api import _ficha_dict
+
+    try:
+        ficha = await asyncio.to_thread(turmas_da_tela)
+        return {"ficha": _ficha_dict(ficha) if ficha is not None else None}
+    except Exception:
+        logger.warning("contexto: erro nas turmas do alcance", exc_info=True)
+        return {"ficha": None}
 
 
 @router.get("/estacao")
@@ -72,15 +93,49 @@ async def estacao(turma_id: str = Query(...), componente: str = Query(...), faix
         return {"disponivel": False}
 
 
+@router.get("/parceiro")
+async def parceiro_da_tela(
+    turma_id: str = Query("", max_length=40),
+    componente: str = Query("", max_length=8),
+    faixa: str = Query("", max_length=8),
+    modo: str = Query("", max_length=16),
+):
+    """Quem vai responder o próximo turno, para a tela mostrar abaixo da caixa de texto (spec 20261226-1810).
+
+    Passa pela mesma decisão do turno (``ligacao.destino``), com a seleção e o modo da tela. ``{"parceiro": null}``
+    quando o turno não vai a um parceiro.
+    """
+    import asyncio
+
+    from deeptutor.edutrilha.contexto.ligacao import destino
+    from deeptutor.edutrilha.papel import MODO_CHAVE, papel_da_tela
+    from deeptutor.multi_user.partner_access import visible_partner_cards
+
+    def ler() -> dict | None:
+        selecao = {k: v for k, v in (("turma_id", turma_id), ("componente", componente), ("faixa", faixa)) if v}
+        config = {"edutrilha_contexto": selecao, **({MODO_CHAVE: modo} if modo else {})}
+        pid, _ = destino(papel_da_tela(), {"config": config})
+        if not pid:
+            return None
+        cartao = next((p for p in visible_partner_cards() if p.get("partner_id") == pid), None)
+        return {"id": pid, "nome": str((cartao or {}).get("name") or pid)}
+
+    try:
+        return {"parceiro": await asyncio.to_thread(ler)}
+    except Exception:
+        logger.warning("contexto: erro ao saber o parceiro da tela", exc_info=True)
+        return {"parceiro": None}
+
+
 @router.get("/nomes")
 async def nomes(codigos: str = Query("", max_length=1500)):
     """Nome de cada identificador pedido, só dos alunos das turmas da própria Ficha. O modelo nunca recebe isto."""
     try:
-        conta = conta_da_tela()
         pedidos = [c for c in dict.fromkeys(codigos.split(",")) if cod.PADRAO.fullmatch(c)][:MAX_CODIGOS]
-        if conta is None or not pedidos:
+        ficha = turmas_da_tela() if pedidos else None
+        if ficha is None:
             return {"nomes": {}}
-        return {"nomes": nomes_dos_codigos(ficha_da_conta(conta), pedidos) or {}}
+        return {"nomes": nomes_dos_codigos(ficha, pedidos) or {}}
     except Exception:
         logger.warning("contexto: erro nos nomes dos alunos", exc_info=True)
         return {"nomes": {}}
@@ -90,11 +145,11 @@ async def nomes(codigos: str = Query("", max_length=1500)):
 async def turma(turma_id: str):
     """Página da turma. Só para turma da Ficha da própria conta; senão ``{"disponivel": false}``."""
     try:
-        conta = conta_da_tela()
         selecao = Selecao.de_dict({"turma_id": turma_id})
-        if conta is None or not selecao.tem_turma:
+        ficha = turmas_da_tela() if selecao.tem_turma else None
+        if ficha is None:
             return {"disponivel": False}
-        pagina = ler_turma(ficha_da_conta(conta), selecao.turma_id)
+        pagina = ler_turma(ficha, selecao.turma_id)
         return pagina or {"disponivel": False}
     except Exception:
         logger.warning("contexto: erro na página da turma", exc_info=True)
@@ -173,9 +228,9 @@ async def pei_do_aluno(turma_id: str, codigo: str):
 
     from deeptutor.edutrilha.contexto.pei import ler_pei_completo
 
-    if not ve_turmas():
+    ficha = turmas_da_tela()
+    if ficha is None:
         raise HTTPException(status_code=403, detail="Só para professores")
-    ficha = ficha_da_conta(conta_da_tela())
     try:
         dados = await asyncio.to_thread(ler_pei_completo, ficha, turma_id, codigo)
     except Exception:

@@ -114,7 +114,7 @@ def test_sql_da_turma_esta_em_dia_e_sem_dado_pessoal():
 
 
 def test_rota_da_turma_so_entrega_a_turma_da_ficha(tutor, catalogo, monkeypatch):  # noqa: F811
-    monkeypatch.setattr(api_mod, "ficha_da_conta", lambda uid: _ficha())
+    monkeypatch.setattr(api_mod, "turmas_da_tela", lambda: _ficha())
     chamadas = []
 
     def falso(ficha, tid):

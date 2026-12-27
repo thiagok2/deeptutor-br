@@ -1,5 +1,5 @@
 {
-  "fingerprint": "78ecc1ae95bdc9f913a2053a269feb3ce31734a39cb9495372c4840cfcda7dc6",
+  "fingerprint": "54d00943269f22d3f21c5ccff85e653a1b9e251184f70976c78accc3cc4bee18",
   "routers": {
     "deeptutor.api.routers.auth:router": [
       {
@@ -6208,6 +6208,22 @@
         ]
       },
       {
+        "path": "/ver-como/redes",
+        "name": "ver_como_redes",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/ver-como/rede",
+        "name": "ver_como_rede",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
         "path": "/ver-como",
         "name": "ver_como_encerrar",
         "kind": "http",
@@ -6218,8 +6234,24 @@
     ],
     "deeptutor.edutrilha.contexto.api:router": [
       {
+        "path": "/turmas",
+        "name": "turmas_do_alcance",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
         "path": "/estacao",
         "name": "estacao",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/parceiro",
+        "name": "parceiro_da_tela",
         "kind": "http",
         "methods": [
           "GET"
@@ -6260,6 +6292,16 @@
       {
         "path": "/turma/{turma_id}/pei/{codigo}",
         "name": "pei_do_aluno",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      }
+    ],
+    "deeptutor.edutrilha.painel.api:router": [
+      {
+        "path": "",
+        "name": "painel",
         "kind": "http",
         "methods": [
           "GET"

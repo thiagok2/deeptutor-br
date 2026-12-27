@@ -20,6 +20,7 @@ import { categoryForPath, type NavigationCategory } from '@/lib/navigation'
 import { navVisibleUnderPolicy } from './nav-entries'
 import { useAuthStatus } from '@/hooks/useAuthStatus'
 import { useListaGuiada } from '@/features/edutrilha/useListaGuiada'
+import { useInicio } from '@/features/edutrilha/painel/inicio'
 import { navigateTask } from '@/lib/workspace-scope'
 import { NavigationRow, OverviewRow, Section } from './NavigationPrimitives'
 import { SHORTCUTS } from '@/lib/shortcuts'
@@ -106,9 +107,11 @@ export function CategoryTabs({
   const id = useId()
   const reduced = useReducedMotion()
   const [peek, setPeek] = useState(false)
+  const inicio = useInicio() // fork (EduTrilha): o "Início" do administrador é o Painel
   const select = (category: (typeof CATEGORIES)[number]) => {
     nav.select(category.id)
-    if (collapsed) navigateTask(category.href, router.push)
+    if (category.id === 'home' && inicio !== category.href) navigateTask(inicio, router.push) // fork (EduTrilha)
+    else if (collapsed) navigateTask(category.href, router.push)
   }
   const workspace = nav.categories.filter(item => !item.account)
   const account = nav.categories.filter(item => item.account)

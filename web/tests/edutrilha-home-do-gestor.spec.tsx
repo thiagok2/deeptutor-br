@@ -5,7 +5,12 @@ import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 
 import { HomeDoGestor, TrocaDeModo } from "@/features/edutrilha/gestor/HomeDoGestor";
-import { definirModoDoGestor, modoParaEnvio, type MeuParceiro } from "@/features/edutrilha/gestor/meuParceiro";
+import {
+  definirContaDoModo,
+  definirModoDoGestor,
+  modoParaEnvio,
+  type MeuParceiro,
+} from "@/features/edutrilha/gestor/meuParceiro";
 
 const MACEIO: MeuParceiro = {
   perfil: "GESTOR_ESCOLAR",
@@ -59,6 +64,7 @@ describe("home do gestor", () => {
 
 describe("modo do gestor que dá aula", () => {
   it("a troca grava o pedido do modo professor, que vai no turno", () => {
+    definirContaDoModo("g1"); // o modo é guardado por conta (spec 20261226-1810, R10)
     expect(modoParaEnvio()).toBeUndefined();
     const { rerender } = render(<TrocaDeModo modo="gestor" />);
     fireEvent.click(screen.getByRole("radio", { name: "Como professor" }));

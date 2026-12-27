@@ -83,11 +83,13 @@ class SubagentCapability(KnowledgeCapability):
         # arquivos do espaço do professor por conta própria (o parceiro é quem
         # trabalha e grava). Sem isso, o modelo do chat criava uma nota e dizia
         # "salvo com sucesso" antes de consultar o parceiro.
+        # Também sem ``ask_user``: o chat ia perguntar ("que tipo de rede?") em vez de consultar o parceiro, que tem a
+        # base e pede esclarecimento ele mesmo (spec 20261226-1810).
         conn = connection_for_turn(context)
         if conn and conn.get("kind") == "partner":
             from deeptutor.agents._shared.tool_composition import WORKSPACE_BASELINE_TOOLS
 
-            return (*WORKSPACE_BASELINE_TOOLS, "workspace_export")
+            return (*WORKSPACE_BASELINE_TOOLS, "workspace_export", "ask_user")
         return ()
 
     def owned_kbs(self, context: UnifiedContext) -> set[str]:

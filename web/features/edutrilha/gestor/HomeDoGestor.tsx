@@ -7,6 +7,8 @@
  * Docente, administrador e conta sem resposta do servidor: nada aparece.
  */
 
+import { LinkDasNormas, NormasNaHome } from "../papel/Normas";
+import { usePapel } from "../papel/usePapel";
 import { definirModoDoGestor, eGestor, type MeuParceiro, type ModoDoGestor } from "./meuParceiro";
 
 export const CONVITE_DO_GESTOR = "Pergunte sobre os indicadores, o financiamento ou as metas da sua rede";
@@ -37,9 +39,12 @@ export function TrocaDeModo({ modo }: { modo: ModoDoGestor }) {
 }
 
 export function HomeDoGestor({ dados }: { dados: MeuParceiro | null | undefined }) {
+  const papel = usePapel();
   if (!eGestor(dados) || !dados) return null;
+  if (papel.emNormas) return <NormasNaHome />;
   const { parceiro, padrao } = dados;
   return (
+    <>
     <section
       aria-labelledby="home-do-gestor-titulo"
       className="mx-auto mt-3 w-full max-w-[640px] rounded-2xl border border-[var(--border)] bg-[var(--card)] px-5 py-4 text-center shadow-[0_8px_24px_-18px_rgba(30,58,138,0.5)]"
@@ -92,5 +97,9 @@ export function HomeDoGestor({ dados }: { dados: MeuParceiro | null | undefined 
         </>
       )}
     </section>
+    <div className="flex justify-center">
+      <LinkDasNormas />
+    </div>
+    </>
   );
 }

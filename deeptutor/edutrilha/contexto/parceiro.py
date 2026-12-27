@@ -68,3 +68,8 @@ def parceiro_da_selecao(ficha: Ficha | None, selecao: Selecao) -> str | None:
     if componente is None:
         return None
     return _mapa().get((componente, ano_chave(turma.ano_escolar)))
+
+
+def todos_os_especialistas() -> list[str]:
+    """Ids de todos os especialistas do mapa, na ordem do arquivo (concedidos no login, spec 20261226-1810 D4)."""
+    return list(dict.fromkeys(_mapa().values()))

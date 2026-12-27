@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import pytest
 
+from tests.multi_user.edutrilha_papel import DOCENTE, na_tela
+
 from deeptutor.edutrilha.contexto import ligacao, parceiro
 from deeptutor.edutrilha.contexto.selecao import Selecao
 from deeptutor.edutrilha.ficha.modelos import Escola, Faixa, Ficha, Turma
@@ -54,7 +56,7 @@ def test_sem_par_no_mapa_ou_sem_turma():
 
 @pytest.fixture
 def docente(monkeypatch):
-    monkeypatch.setattr(ligacao, "e_docente", lambda: True)
+    na_tela(monkeypatch, DOCENTE)
     monkeypatch.setattr("deeptutor.multi_user.context.get_current_user", lambda: type("U", (), {"id": "u", "is_admin": False})())
     monkeypatch.setattr(ligacao, "ficha_da_conta", lambda uid: _ficha())
     monkeypatch.setattr(

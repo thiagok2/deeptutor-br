@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "descricao": "De/para (componente, ano da turma) -> parceiro (especialista). Quem anexa bases e atribui o parceiro ao docente é o administrador; aqui só se escolhe qual atende. Ver spec 20261212-1400-roteamento-parceiro.",
+  "descricao": "De/para (componente, ano da turma) -> parceiro (especialista). Quem anexa bases é o administrador; aqui só se escolhe qual atende. Desde a spec 20261226-1810, todo parceiro desta lista é concedido no login a toda conta ligada ao EduTrilha (docente e gestores). Ver spec 20261212-1400-roteamento-parceiro.",
   "parceiros": [
     {"componente": "MT", "ano": "9", "parceiro": "parceiro-de-matem-tica-9-ano"},
     {"componente": "LP", "ano": "9", "parceiro": "parceiro-de-l-ngua-portuguesa-9-ano"}

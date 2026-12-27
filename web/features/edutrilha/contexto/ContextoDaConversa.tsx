@@ -1,14 +1,54 @@
 "use client";
 
 import Link from "next/link";
-import { ChevronDown, ChevronRight, Info } from "lucide-react";
+import { ChevronDown, ChevronRight, Info, Search } from "lucide-react";
 import { useState } from "react";
 
-import { alternarEstacao, alternarTurma, useSelecao } from "./selecao";
+import { LinkDasNormas, NormasNaHome } from "../papel/Normas";
+import { usePapel } from "../papel/usePapel";
+import { BotaoVoltarAoInicio } from "../papel/VoltarAoInicio";
+import { alternarEscola, alternarEstacao, alternarTurma, useSelecao } from "./selecao";
 import { anoPorExtenso, boasVindas, rotuloComponente, totalDeAlunos, type EstacaoDaTurma } from "./modelo";
 import { useContextoDaTela, useResumoDaEstacao } from "./useContexto";
 
 const MAX_TURMAS_VISIVEIS = 6;
+/** Acima disto, o passo da escola ganha uma busca (spec 20261226-1810, D6). */
+const BUSCA_DE_ESCOLA_A_PARTIR = 12;
+
+function PassoDaEscola({ escolas, contagem }: { escolas: { id: string; nome: string }[]; contagem: Map<string, number> }) {
+  const [busca, setBusca] = useState("");
+  const termo = busca.trim().toLocaleLowerCase("pt-BR");
+  const lista = termo ? escolas.filter((e) => e.nome.toLocaleLowerCase("pt-BR").includes(termo)) : escolas;
+  return (
+    <div className="flex flex-col gap-2.5">
+      <p className="text-[13px] font-semibold text-[#1e3a8a] dark:text-[#93b4ff]">Escolha a escola</p>
+      {escolas.length > BUSCA_DE_ESCOLA_A_PARTIR ? (
+        <label className="flex items-center gap-2 rounded-xl border border-[#1e3a8a]/25 bg-white px-3 py-2 text-[13px]">
+          <Search size={14} aria-hidden="true" className="text-[var(--muted-foreground)]" />
+          <input
+            type="search"
+            value={busca}
+            onChange={(e) => setBusca(e.target.value)}
+            placeholder="Buscar escola"
+            aria-label="Buscar escola"
+            className="min-w-0 flex-1 bg-transparent outline-none"
+          />
+        </label>
+      ) : null}
+      <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+        {lista.map((e) => (
+          <button key={e.id} type="button" onClick={() => alternarEscola(e.id)} className={`${cartao} ${comum} flex flex-col gap-0.5`}>
+            <span className="text-[14.5px] font-semibold text-[var(--foreground)]">{e.nome}</span>
+            <span className="text-[12.5px] text-[var(--muted-foreground)]">
+              {contagem.get(e.id) ?? 0} {(contagem.get(e.id) ?? 0) === 1 ? "turma" : "turmas"}
+            </span>
+          </button>
+        ))}
+        {lista.length === 0 ? <p className="text-[12.5px] text-[var(--muted-foreground)]">Nenhuma escola com esse nome.</p> : null}
+      </div>
+    </div>
+  );
+}
 
 const cartao =
   "rounded-2xl border px-4 py-3 text-left text-[13px] shadow-sm backdrop-blur-sm transition duration-150 hover:-translate-y-0.5 hover:shadow-md focus-visible:outline focus-visible:outline-2";
@@ -41,15 +81,37 @@ export function ContextoDaConversa({ aoIniciar }: { aoIniciar?: (pedido: string)
   const [todas, setTodas] = useState(false);
   const [detalhes, setDetalhes] = useState(true);
   const resumo = useResumoDaEstacao(ctx.turma?.id, ctx.estacao?.componente, ctx.estacao?.faixa);
-  if (!ctx.ativo) return null;
+  const papel = usePapel();
+  if (papel.emNormas) return <NormasNaHome />;
+  // O link das normas vale para o docente e para o gestor no modo professor (no modo gestor, ele está na home do gestor).
+  const normas = papel.docente || papel.modoProfessor ? <LinkDasNormas /> : null;
+  if (!ctx.ativo) return normas;
 
   const turma = ctx.turma;
   const estacao = ctx.estacao;
   const visiveis = todas ? ctx.turmas : ctx.turmas.slice(0, MAX_TURMAS_VISIVEIS);
+  // Gestor com turmas em mais de uma escola: primeiro a escola (spec 20261226-1810, R2).
+  const passoDaEscola = ctx.escolas.length > 0 && !ctx.escola && !turma;
 
   return (
     <section aria-label="Contexto da conversa" className="mt-5 flex flex-col gap-3">
-      {!turma ? (
+      {ctx.escola ? (
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            aria-pressed="true"
+            aria-label={`${ctx.escola.nome}: trocar a escola`}
+            onClick={() => alternarEscola(ctx.escola!.id)}
+            className={pilula}
+          >
+            <span className="truncate">{ctx.escola.nome}</span>
+            <ChevronDown size={15} strokeWidth={2} aria-hidden="true" className="shrink-0 opacity-80" />
+          </button>
+        </div>
+      ) : null}
+      {passoDaEscola ? (
+        <PassoDaEscola escolas={ctx.escolas} contagem={ctx.turmasPorEscola} />
+      ) : !turma ? (
         // Nível 1: as turmas, em grade, na largura da caixa de texto.
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
           {visiveis.map((t) => {
@@ -214,6 +276,8 @@ export function ContextoDaConversa({ aoIniciar }: { aoIniciar?: (pedido: string)
           ) : null}
         </>
       )}
+      {normas}
+      {ctx.gestor ? <BotaoVoltarAoInicio /> : null}
       {ctx.reserva ? (
         <p className="text-[11px] text-[var(--muted-foreground)]">
           Usando os dados guardados da última vez; o EduTrilha não respondeu agora.

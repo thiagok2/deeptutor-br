@@ -32,23 +32,24 @@ def _mapa() -> dict[str, Any]:
     return json.loads(_MAPA.read_text(encoding="utf-8"))
 
 
-def parceiros_do_gestor(redes: list[RedeDoGestor] | tuple[RedeDoGestor, ...]) -> list[str]:
-    """Ids dos parceiros que o vínculo indica, sem repetir e na ordem dos vínculos.
+def parceiro_por_rede(mapa: dict[str, Any], rede: RedeDoGestor) -> str | None:
+    """O parceiro que um mapa (``municipal`` por IBGE, ``estadual`` por UF) indica para a rede; ``None`` se nenhum.
 
     Rede municipal: pelo ``codigo_ibge`` (nunca pelo nome). Rede estadual: pela UF.
-    Rede sem código, fora das quatro ou de outra função: nada.
     """
+    if rede.esfera == "MUNICIPAL":
+        return (mapa.get("municipal") or {}).get(rede.codigo_ibge or "") or None
+    if rede.esfera == "ESTADUAL":
+        return (mapa.get("estadual") or {}).get(rede.uf or "") or None
+    return None
+
+
+def parceiros_do_gestor(redes: list[RedeDoGestor] | tuple[RedeDoGestor, ...]) -> list[str]:
+    """Ids dos parceiros que o vínculo indica, sem repetir e na ordem dos vínculos (só vínculos de gestor)."""
     mapa = _mapa()
     achados: list[str] = []
     for r in redes:
-        if r.funcao not in PERFIS_GESTOR:
-            continue
-        if r.esfera == "MUNICIPAL":
-            parceiro = mapa["municipal"].get(r.codigo_ibge or "")
-        elif r.esfera == "ESTADUAL":
-            parceiro = mapa["estadual"].get(r.uf or "")
-        else:
-            parceiro = None
+        parceiro = parceiro_por_rede(mapa, r) if r.funcao in PERFIS_GESTOR else None
         if parceiro and parceiro not in achados:
             achados.append(parceiro)
     return achados
@@ -67,28 +68,29 @@ def _de_linha(linha: dict[str, Any]) -> RedeDoGestor:
     )
 
 
-def redes_do_gestor(pessoa_id: str) -> list[RedeDoGestor]:
-    """Vínculos do gestor com redes, lidos do banco do EduTrilha (somente leitura, prazo curto).
+def _ler(sql: str, ids: list[str]) -> list[RedeDoGestor]:
+    """Lê redes do banco do EduTrilha. Sem conexão, sem ids ou com erro: ``[]`` (nega, não derruba o login).
 
     Lê as tabelas ``identidade`` direto (como o PEI), sem visões: o papel de leitura do Tutor precisa de
-    ``SELECT`` nelas (pedido 16). Sem conexão ou com erro: ``[]``.
+    ``SELECT`` nelas (pedido 16).
     """
     from deeptutor.edutrilha.ficha import fonte
 
-    destino = fonte.conexao()
-    if not destino or not pessoa_id:
-        return []
-    try:
-        import psycopg
+    ids = [i for i in ids if i]
+    linhas = fonte.consultar(sql, (ids,)) if ids else None
+    return [_de_linha(linha) for linha in linhas or []]
 
-        argumentos = destino if isinstance(destino, dict) else {"conninfo": destino}
-        with psycopg.connect(**argumentos, connect_timeout=fonte.PRAZO_SEGUNDOS, autocommit=True) as conn:
-            conn.read_only = True
-            with conn.cursor() as cur:
-                cur.execute(f"SET statement_timeout = {fonte.PRAZO_SEGUNDOS * 1000}")
-                cur.execute(consultas.GESTOR_REDES, ([pessoa_id],))
-                colunas = [c.name for c in cur.description]
-                return [_de_linha(dict(zip(colunas, r, strict=True))) for r in cur.fetchall()]
-    except Exception:  # sem banco, sem permissão ou prazo: nega, não derruba o login
-        logger.warning("Não foi possível ler as redes do gestor", exc_info=False)
-        return []
+
+def redes_do_gestor(pessoa_id: str) -> list[RedeDoGestor]:
+    """Vínculos do gestor com redes."""
+    return _ler(consultas.GESTOR_REDES, [pessoa_id])
+
+
+def redes_por_id(rede_ids: list[str]) -> list[RedeDoGestor]:
+    """As redes pedidas (administrador "como gestor da rede")."""
+    return _ler(consultas.REDES_POR_ID, rede_ids)
+
+
+def redes_das_escolas(escola_ids: list[str]) -> list[RedeDoGestor]:
+    """As redes das escolas (a rede do docente)."""
+    return _ler(consultas.REDES_DAS_ESCOLAS, escola_ids)

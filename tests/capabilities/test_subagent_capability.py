@@ -411,6 +411,8 @@ def test_partner_answer_is_published_verbatim_after_consult(monkeypatch):
     cap = SubagentCapability()
     assert cap.buffers_visible_output_for(context)
     assert "workspace_export" in cap.suppressed_tools_for(context)
+    # EduTrilha (spec 20261226-1810): com parceiro, o chat não pergunta ao usuário antes de consultá-lo
+    assert "ask_user" in cap.suppressed_tools_for(context)
     # antes da consulta não há o que publicar
     assert cap.final_text_override(context, "") is None
     spec = cap.augment_kwargs("consult_subagent", {}, context)["_subagent"]

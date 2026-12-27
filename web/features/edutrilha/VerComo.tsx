@@ -3,20 +3,32 @@
 /**
  * fork (EduTrilha): as três peças de tela do "ver como" (specs/20261223-1021-ver-como-pessoa).
  *
- * - `MenuVerComo`: no menu do usuário, "Ver como professor" e "Ver como gestor" (sorteiam), ou "Voltar à minha tela".
- * - `FaixaVerComo`: no alto, "Vendo como Helena · Docente", com "Sortear outro" e "Voltar".
+ * - `MenuVerComo`: no menu do usuário, "Ver como professor" e "Ver como gestor" (sorteiam), "Acessar como gestor da
+ *   rede" (abre a escolha da rede, spec 20261226-1810 D9), ou "Voltar à minha tela".
+ * - `FaixaVerComo`: no alto, "Vendo como Helena · Docente", com "Sortear outro" e "Voltar"; ou "Como gestor da rede ·
+ *   Maceió", com "Trocar a rede" e "Voltar".
  * - `BotaoVerComo`: na lista de usuários do administrador, para escolher a pessoa.
  *
  * Quem está sendo visto vem só do status de login (`ver_como`); as ações estão em `acoesDoVerComo.ts`.
  */
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
-import { Eye, EyeOff, Shuffle } from "lucide-react";
+import { Eye, EyeOff, LayoutDashboard, Landmark, Shuffle } from "lucide-react";
 
 import { fetchAuthStatus, type AuthStatus } from "@/lib/auth";
 
 import { ROTULO_PERFIL } from "./identidade/useFicha";
-import { encerrarVerComo, sortearVerComo, verComo, type GrupoParaSortear } from "./acoesDoVerComo";
+import { TELA_DO_PAINEL } from "./painel/inicio";
+import {
+  encerrarVerComo,
+  SORTEIOS,
+  sortearVerComo,
+  TELA_DA_REDE,
+  verComo,
+  type GrupoParaSortear,
+  type VistoNaTela,
+} from "./acoesDoVerComo";
 
 function useStatus(): AuthStatus | null {
   const [status, setStatus] = useState<AuthStatus | null>(null);
@@ -39,10 +51,6 @@ function useAcao(): [string | null, (acao: () => Promise<string | null>) => void
 const ITEM =
   "flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-[13.5px] text-[var(--muted-foreground)] transition-colors hover:bg-[var(--background)]/50 hover:text-[var(--foreground)]";
 
-const SORTEIOS: { grupo: GrupoParaSortear; rotulo: string }[] = [
-  { grupo: "professor", rotulo: "Ver como professor" },
-  { grupo: "gestor", rotulo: "Ver como gestor" },
-];
 
 /** Item do menu do usuário: só o administrador vê. */
 export function MenuVerComo() {
@@ -59,12 +67,20 @@ export function MenuVerComo() {
   }
   return (
     <>
+      <Link href={TELA_DO_PAINEL} prefetch={false} className={ITEM}>
+        <LayoutDashboard size={16} strokeWidth={1.7} />
+        <span className="truncate">Painel</span>
+      </Link>
       {SORTEIOS.map(({ grupo, rotulo }) => (
         <button key={grupo} type="button" onClick={() => agir(() => sortearVerComo(grupo))} className={ITEM}>
           <Eye size={16} strokeWidth={1.7} />
           <span className="truncate">{rotulo}</span>
         </button>
       ))}
+      <Link href={TELA_DA_REDE} prefetch={false} className={ITEM}>
+        <Landmark size={16} strokeWidth={1.7} />
+        <span className="truncate">Acessar como gestor de uma rede</span>
+      </Link>
       {erro && <p role="alert" className="px-3 pb-1 text-[12px] text-red-600">{erro}</p>}
     </>
   );
@@ -74,8 +90,27 @@ export function MenuVerComo() {
 export function FaixaVerComo() {
   const status = useStatus();
   const [erro, agir] = useAcao();
-  const pessoa = status?.is_admin ? status.ver_como : null;
+  const pessoa = (status?.is_admin ? status.ver_como : null) as VistoNaTela | null;
   if (!pessoa) return null;
+  if (pessoa.rede) {
+    return (
+      <div
+        role="status"
+        className="flex flex-wrap items-center justify-center gap-x-3 gap-y-0.5 bg-[var(--accent)] px-3 py-1 text-[12.5px] text-[var(--accent-foreground)]"
+      >
+        <span>
+          Como gestor da rede · <strong className="font-semibold">{pessoa.rede.nome}</strong>
+        </span>
+        <Link href={TELA_DA_REDE} prefetch={false} className="underline">
+          Trocar a rede
+        </Link>
+        <button type="button" onClick={() => agir(encerrarVerComo)} className="font-semibold underline">
+          Voltar à minha tela
+        </button>
+        {erro && <span role="alert">{erro}</span>}
+      </div>
+    );
+  }
   const grupo: GrupoParaSortear = pessoa.perfil === "DOCENTE" ? "professor" : "gestor";
   return (
     <div

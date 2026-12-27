@@ -51,6 +51,30 @@ def modo() -> str:
     return "views"
 
 
+def consultar(sql: str, argumentos: tuple[Any, ...] = ()) -> list[dict[str, Any]] | None:
+    """Uma consulta de leitura, com prazo curto; ``None`` sem conexão ou em erro (nunca levanta).
+
+    O erro é logado sem ``exc_info``: o erro de conexão pode repetir o URL (e a senha).
+    """
+    destino = conexao()
+    if not destino:
+        return None
+    try:
+        import psycopg
+
+        partes = destino if isinstance(destino, dict) else {"conninfo": destino}
+        with psycopg.connect(**partes, connect_timeout=PRAZO_SEGUNDOS, autocommit=True) as conn:
+            conn.read_only = True
+            with conn.cursor() as cur:
+                cur.execute(f"SET statement_timeout = {PRAZO_SEGUNDOS * 1000}")
+                cur.execute(sql, argumentos)
+                colunas = [c.name for c in cur.description]
+                return [dict(zip(colunas, linha, strict=True)) for linha in cur.fetchall()]
+    except Exception as exc:
+        logger.warning("banco do EduTrilha: consulta falhou (%s)", type(exc).__name__)
+        return None
+
+
 def _linhas(cur, nome: str, valores: list[str]) -> list[dict[str, Any]]:
     cur.execute(consultas.montar(nome, modo()), (valores,))
     colunas = [c.name for c in cur.description]

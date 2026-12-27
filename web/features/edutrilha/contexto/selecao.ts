@@ -7,6 +7,8 @@ import { useSyncExternalStore } from "react";
  * R4). Fica em memória e em `sessionStorage` (sobrevive a recarregar a página). Só identificadores.
  */
 export interface SelecaoDeContexto {
+  /** Só para o gestor com turmas de mais de uma escola (spec 20261226-1810): o primeiro passo. Não vai ao turno. */
+  escolaId?: string;
   turmaId?: string;
   componente?: string;
   faixa?: string;
@@ -18,8 +20,10 @@ const VAZIA: SelecaoDeContexto = Object.freeze({});
 function ler(): SelecaoDeContexto {
   try {
     const bruto = JSON.parse(window.sessionStorage.getItem(CHAVE) ?? "null");
+    const escola: SelecaoDeContexto = bruto && typeof bruto.escolaId === "string" ? { escolaId: bruto.escolaId } : {};
+    if (bruto && typeof bruto.turmaId !== "string" && escola.escolaId) return escola;
     if (bruto && typeof bruto.turmaId === "string") {
-      const base: SelecaoDeContexto = { turmaId: bruto.turmaId };
+      const base: SelecaoDeContexto = { ...escola, turmaId: bruto.turmaId };
       if (typeof bruto.componente === "string" && typeof bruto.faixa === "string") {
         base.componente = bruto.componente;
         base.faixa = bruto.faixa;
@@ -51,9 +55,19 @@ function definir(proxima: SelecaoDeContexto): void {
   ouvintes.forEach((f) => f());
 }
 
-/** Escolher a turma (de novo a mesma desmarca). Trocar de turma remove a estação (R4.3). */
+function comEscola(s: SelecaoDeContexto): SelecaoDeContexto {
+  return s.escolaId ? { escolaId: s.escolaId } : {};
+}
+
+/** Escolher a escola (de novo a mesma desmarca). Trocar de escola limpa turma e estação. */
+export function alternarEscola(escolaId: string): void {
+  definir(lerSelecao().escolaId === escolaId ? {} : { escolaId });
+}
+
+/** Escolher a turma (de novo a mesma desmarca). Trocar de turma remove a estação (R4.3). A escola fica. */
 export function alternarTurma(turmaId: string): void {
-  definir(lerSelecao().turmaId === turmaId ? {} : { turmaId });
+  const s = lerSelecao();
+  definir(s.turmaId === turmaId ? comEscola(s) : { ...comEscola(s), turmaId });
 }
 
 /** Escolher a estação da turma já selecionada (de novo a mesma desmarca só a estação). */
@@ -61,7 +75,8 @@ export function alternarEstacao(componente: string, faixa: string): void {
   const s = lerSelecao();
   if (!s.turmaId) return;
   const igual = s.componente === componente && s.faixa === faixa;
-  definir(igual ? { turmaId: s.turmaId } : { turmaId: s.turmaId, componente, faixa });
+  const base = { ...comEscola(s), turmaId: s.turmaId };
+  definir(igual ? base : { ...base, componente, faixa });
 }
 
 export function limparSelecao(): void {

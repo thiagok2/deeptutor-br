@@ -109,18 +109,22 @@ def conceder_modelo(user_id: str) -> bool:
     if not profile_id or not model_id:
         logger.warning("Sem modelo ativo do Administrador: o professor ficará sem modelo")
         return False
-    from deeptutor.edutrilha.gestor.acesso import parceiros_da_conta, todos_os_parceiros_do_gestor
+    from deeptutor.edutrilha.catalogo import parceiros_para_conceder, refeitos_no_login
     from deeptutor.multi_user.grants import load_grant
 
-    # Os especialistas que o Administrador atribuiu (Matemática, Português) ficam; antes o login os apagava
-    # (spec 20261223-0859-acesso-por-perfil). Os do gestor são refeitos a cada login, pelo vínculo de hoje.
-    do_gestor = todos_os_parceiros_do_gestor()
+    # Os especialistas que o Administrador atribuiu à mão ficam; antes o login os apagava
+    # (spec 20261223-0859-acesso-por-perfil). Os do catálogo (do gestor, especialistas, normas da rede) são refeitos
+    # a cada login, pelo vínculo de hoje (spec 20261226-1810, D10).
+    refeitos = refeitos_no_login()
     atribuidos = [
         pid
         for item in (load_grant(user_id).get("partners") or [])
-        if (pid := str(item.get("partner_id") or item.get("id") or "").strip()) and pid not in do_gestor
+        if (pid := str(item.get("partner_id") or item.get("id") or "").strip()) and pid not in refeitos
     ]
-    parceiros = [*parceiros_da_conta(user_id), *atribuidos]
+    do_catalogo = parceiros_para_conceder(user_id)
+    # O do gestor vem primeiro (é o que a conversa dele usa); depois os atribuídos e o resto do catálogo.
+    do_gestor = [pid for pid in do_catalogo if pid in refeitos.do_gestor]
+    parceiros = [*do_gestor, *atribuidos, *do_catalogo]
     save_grant(
         user_id,
         {

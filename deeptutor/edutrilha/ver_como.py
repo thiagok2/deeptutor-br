@@ -8,6 +8,9 @@ turmas e parceiro. Todo o código do EduTrilha que lê esses dados pergunta uma 
 Escrita (histórico, memória, cadernos, cota) continua com a conta real (``get_current_user()``).
 
 A escolha fica no servidor, por administrador, e vale por ``VALIDADE``. Início, sorteio e fim vão para a auditoria.
+
+Há uma segunda forma, exclusiva com a primeira (spec 20261226-1810, D9): **como gestor da rede**. O administrador
+escolhe uma rede, sem pessoa, e a tela passa a ter o papel de gestor dela (``rede_vista``; ver ``edutrilha/papel.py``).
 """
 
 from __future__ import annotations
@@ -58,20 +61,30 @@ def _registrar(acao: str, conta_id: str | None, **extra: Any) -> None:
 # --- a pergunta que o resto do código faz -----------------------------------------------------
 
 
-def pessoa_vista(admin_id: str) -> str | None:
-    """A conta que o administrador está vendo, ou ``None`` (sem escolha, vencida ou conta que não vale mais)."""
+def _escolha(admin_id: str) -> dict[str, Any] | None:
+    """A escolha guardada e ainda válida (``conta`` ou ``rede``), ou ``None``."""
     try:
         dados = json.loads(_arquivo(admin_id).read_text(encoding="utf-8"))
         desde = datetime.fromisoformat(str(dados["desde"]))
-        conta_id = str(dados["conta"])
     except FileNotFoundError:
         return None
     except Exception:
         logger.warning("ver como: escolha ilegível; volta à tela do administrador", exc_info=False)
         return None
-    if datetime.now(timezone.utc) - desde > VALIDADE or _conta(conta_id) is None:
+    if datetime.now(timezone.utc) - desde > VALIDADE:
         return None
-    return conta_id
+    return dados
+
+
+def pessoa_vista(admin_id: str) -> str | None:
+    """A conta que o administrador está vendo, ou ``None`` (sem escolha, vencida ou conta que não vale mais)."""
+    conta_id = str((_escolha(admin_id) or {}).get("conta") or "")
+    return conta_id if conta_id and _conta(conta_id) is not None else None
+
+
+def rede_vista(admin_id: str) -> str | None:
+    """A rede que o administrador escolheu para usar como gestor dela, ou ``None``."""
+    return str((_escolha(admin_id) or {}).get("rede") or "") or None
 
 
 def conta_da_tela() -> str | None:
@@ -82,14 +95,40 @@ def conta_da_tela() -> str | None:
     return pessoa_vista(user.id) if user.is_admin else user.id
 
 
+def politica_vista(admin_id: str) -> dict[str, Any] | None:
+    """A política da tela do administrador: a da pessoa vista, a do gestor da rede escolhida, ou ``None`` (tudo).
+
+    Chamada por ``multi_user/learning_access.learning_policy_for_user`` (uma linha do fork no upstream).
+    """
+    from deeptutor.multi_user.learning_access import learning_policy_for_user
+
+    vista = pessoa_vista(admin_id)
+    if vista:
+        return learning_policy_for_user(vista)
+    if rede_vista(admin_id):
+        from copy import deepcopy
+
+        from deeptutor.edutrilha.politica_docente import POLITICA_POR_PERFIL
+
+        return deepcopy(POLITICA_POR_PERFIL["GESTOR_REDE"])
+    return None
+
+
 def para_o_status(user_id: str, is_admin: bool) -> tuple[str | None, dict[str, Any] | None]:
-    """Perfil da tela e a pessoa vista, para o status de login (que não passa pelo contexto da requisição)."""
+    """Perfil da tela e quem é visto (pessoa ou rede), para o status de login (fora do contexto da requisição)."""
     from deeptutor.edutrilha.politica_docente import perfil_da_conta
 
-    vista = pessoa_vista(user_id) if is_admin else None
-    if is_admin and vista is None:
+    if not is_admin:
         return perfil_da_conta(user_id), None
-    return perfil_da_conta(vista or user_id), resumo(vista)
+    vista = pessoa_vista(user_id)
+    if vista is not None:
+        return perfil_da_conta(vista), resumo(vista)
+    rede = rede_vista(user_id)
+    if rede is not None:
+        dados = resumo_da_rede(rede)
+        # Mesmo formato da pessoa vista (a faixa e a home já o leem), com a rede junto e sem conta.
+        return "GESTOR_REDE", {"conta_id": None, "nome": dados["nome"] if dados else "", "perfil": "GESTOR_REDE", "rede": dados}
+    return perfil_da_conta(user_id), None
 
 
 # --- iniciar, sortear, encerrar (só administrador; as rotas conferem) ----------------------------
@@ -99,20 +138,36 @@ def iniciar(admin_id: str, conta_id: str) -> dict[str, Any]:
     conta = _conta(conta_id)
     if conta is None:
         raise VerComoRecusado("Esta conta não pode ser vista: precisa estar ligada ao EduTrilha e ativa.")
-    arquivo = _arquivo(admin_id)
-    arquivo.parent.mkdir(parents=True, exist_ok=True)
-    arquivo.write_text(
-        json.dumps({"conta": conta_id, "desde": datetime.now(timezone.utc).isoformat()}), encoding="utf-8"
-    )
+    _gravar(admin_id, {"conta": conta_id})
     _registrar("inicio", conta_id)
     return resumo(conta_id)
 
 
-def encerrar(admin_id: str) -> None:
+def _gravar(admin_id: str, escolha: dict[str, str]) -> None:
+    """Grava a escolha; uma só por administrador (pessoa ou rede), então uma substitui a outra."""
     arquivo = _arquivo(admin_id)
+    arquivo.parent.mkdir(parents=True, exist_ok=True)
+    arquivo.write_text(json.dumps({**escolha, "desde": datetime.now(timezone.utc).isoformat()}), encoding="utf-8")
+
+
+def iniciar_rede(admin_id: str, rede_id: str) -> dict[str, Any]:
+    """Começa a usar o papel de gestor da rede (sem pessoa). Só rede ativa com turma."""
+    rede = resumo_da_rede(rede_id)
+    if rede is None or not rede.get("turmas"):
+        raise VerComoRecusado("Esta rede não pode ser usada: precisa estar ativa e ter turmas.")
+    _gravar(admin_id, {"rede": rede_id})
+    _registrar("inicio_rede", None, rede=rede_id)
+    return rede
+
+
+def encerrar(admin_id: str) -> None:
     conta = pessoa_vista(admin_id)
-    arquivo.unlink(missing_ok=True)
-    _registrar("fim", conta)
+    rede = rede_vista(admin_id)
+    _arquivo(admin_id).unlink(missing_ok=True)
+    if rede:
+        _registrar("fim_rede", None, rede=rede)
+    else:
+        _registrar("fim", conta)
 
 
 def _candidatos(grupo: str, atual: str | None) -> list[str]:
@@ -161,3 +216,18 @@ def resumo(conta_id: str | None) -> dict[str, Any] | None:
         "nome": str(conta.get("full_name") or conta["username"]),
         "perfil": str(conta.get("edutrilha_role") or "DOCENTE"),
     }
+
+
+# --- redes para o "como gestor da rede" (D9) -----------------------------------------------------
+
+
+def redes_com_turma() -> list[dict[str, Any]] | None:
+    """As redes ativas com turma, para a escolha (nome, UF, município, escolas e turmas). ``None``: banco fora."""
+    from deeptutor.edutrilha.contexto.alcance import redes_com_turma as ler
+
+    return ler()
+
+
+def resumo_da_rede(rede_id: str) -> dict[str, Any] | None:
+    """O que a faixa do alto mostra da rede escolhida; ``None`` se a rede não existe ou o banco não responde."""
+    return next((r for r in (redes_com_turma() or []) if r["rede_id"] == rede_id), None)

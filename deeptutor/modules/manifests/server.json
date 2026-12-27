@@ -383,6 +383,17 @@
       },
       "auth": "authenticated",
       "order": 848
+    },
+    {
+      "reference": "deeptutor.edutrilha.painel.api:router",
+      "options": {
+        "prefix": "/api/edutrilha/painel",
+        "tags": [
+          "edutrilha-painel"
+        ]
+      },
+      "auth": "authenticated",
+      "order": 849
     }
   ],
   "commands": [],
