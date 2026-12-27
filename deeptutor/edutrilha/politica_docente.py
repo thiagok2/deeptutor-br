@@ -31,12 +31,27 @@ POLITICA_DOCENTE: dict[str, Any] = {
     "reading": {"allow_upload": True, "material_ids": [], "extensions": []},
 }
 
+# Aluno da Prática (specs/20261227-0037-pratica-do-aluno, D1 e D2): nenhum modo de IA e nenhuma superfície do
+# upstream. Cuidado: o upstream lê ``allowed_surfaces or ["chat", "reading"]``, então lista VAZIA libera chat e leitura.
+# Por isso a lista tem só uma superfície que nenhuma rota do upstream usa.
+PERFIL_ALUNO = "ALUNO"
+SUPERFICIE_DO_ALUNO = "pratica"
+POLITICA_ALUNO: dict[str, Any] = {
+    "age_band": "",
+    "locked_persona": "",
+    "allowed_capabilities": [],  # todo turno de chat é recusado (``apply_learning_policy``)
+    "default_capability": "",
+    "allowed_surfaces": [SUPERFICIE_DO_ALUNO],
+    "reading": {"allow_upload": False, "material_ids": [], "extensions": []},
+}
+
 POLITICA_POR_PERFIL: dict[str, dict[str, Any]] = {
     "DOCENTE": POLITICA_DOCENTE,
     "GESTOR_ESCOLAR": POLITICA_DOCENTE,  # hoje igual ao docente
     "GESTOR_REDE": POLITICA_DOCENTE,  # hoje igual ao docente
+    PERFIL_ALUNO: POLITICA_ALUNO,
 }
-PERFIL_PADRAO = "DOCENTE"  # o mais restrito; vale para conta sem perfil gravado
+PERFIL_PADRAO = "DOCENTE"  # o mais restrito entre os professores; vale para conta sem perfil gravado (nunca para aluno)
 
 
 def perfil_da_conta(user_id: str) -> str | None:
@@ -50,6 +65,8 @@ def perfil_da_conta(user_id: str) -> str | None:
     if not record.get("edutrilha_id"):
         return None
     perfil = str(record.get("edutrilha_role") or "")
+    if perfil == PERFIL_ALUNO:
+        return PERFIL_ALUNO  # nunca cai no padrão DOCENTE: isso daria o chat ao aluno
     return perfil if perfil in ROLE_PRIORITY else PERFIL_PADRAO
 
 

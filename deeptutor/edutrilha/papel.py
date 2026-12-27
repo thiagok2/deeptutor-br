@@ -6,6 +6,7 @@
 | ``gestor_escolar`` | gestor da escola                                           | as da escola, no modo professor |
 | ``gestor_rede``  | gestor da rede (e o administrador "como gestor da rede")     | as da rede, no modo professor  |
 | ``admin``        | administrador na própria tela: tudo como no DeepTutor        | nenhuma                        |
+| ``aluno``        | aluno da Prática (só questões, sem IA; spec 20261227-0037)  | nenhuma                        |
 | ``outro``        | conta sem vínculo com o EduTrilha, ou erro                   | nenhuma                        |
 
 O resto do código pergunta só aqui: ``papel_da_tela()`` e as funções abaixo. Falha nega (``outro``).
@@ -27,8 +28,9 @@ GESTOR_ESCOLAR = "gestor_escolar"
 GESTOR_REDE = "gestor_rede"
 ADMIN = "admin"
 OUTRO = "outro"
+ALUNO = "aluno"  # aluno da Prática: só resolve questões, sem IA (specs/20261227-0037-pratica-do-aluno, D1)
 GESTORES = frozenset({GESTOR_ESCOLAR, GESTOR_REDE})
-_POR_PERFIL = {"DOCENTE": DOCENTE, "GESTOR_ESCOLAR": GESTOR_ESCOLAR, "GESTOR_REDE": GESTOR_REDE}
+_POR_PERFIL = {"DOCENTE": DOCENTE, "GESTOR_ESCOLAR": GESTOR_ESCOLAR, "GESTOR_REDE": GESTOR_REDE, "ALUNO": ALUNO}
 
 # O turno pede um modo em ``config.edutrilha_modo``; o servidor confere aqui se pode.
 MODO_CHAVE = "edutrilha_modo"
@@ -46,6 +48,10 @@ class Papel:
     @property
     def e_docente(self) -> bool:
         return self.tipo == DOCENTE
+
+    @property
+    def e_aluno(self) -> bool:
+        return self.tipo == ALUNO
 
     @property
     def e_gestor(self) -> bool:

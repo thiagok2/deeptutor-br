@@ -405,6 +405,28 @@
       },
       "auth": "authenticated",
       "order": 850
+    },
+    {
+      "reference": "deeptutor.edutrilha.pratica.api_professor:router",
+      "options": {
+        "prefix": "/api/edutrilha/pratica",
+        "tags": [
+          "edutrilha-pratica"
+        ]
+      },
+      "auth": "authenticated",
+      "order": 851
+    },
+    {
+      "reference": "deeptutor.edutrilha.pratica.api_aluno:router",
+      "options": {
+        "prefix": "/api/edutrilha/aluno",
+        "tags": [
+          "edutrilha-aluno"
+        ]
+      },
+      "auth": "public",
+      "order": 852
     }
   ],
   "commands": [],

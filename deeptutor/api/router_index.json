@@ -6326,6 +6326,122 @@
         ]
       }
     ],
+    "deeptutor.edutrilha.pratica.api_professor:router": [
+      {
+        "path": "/turmas/{turma_id}",
+        "name": "turma",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/turmas/{turma_id}/codigo",
+        "name": "gerar_codigo",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/turmas/{turma_id}/codigo",
+        "name": "desativar_codigo",
+        "kind": "http",
+        "methods": [
+          "DELETE"
+        ]
+      },
+      {
+        "path": "/turmas/{turma_id}/liberacoes",
+        "name": "liberar",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/turmas/{turma_id}/liberacoes/{liberacao_id}",
+        "name": "retirar",
+        "kind": "http",
+        "methods": [
+          "DELETE"
+        ]
+      },
+      {
+        "path": "/descritores",
+        "name": "descritores",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      }
+    ],
+    "deeptutor.edutrilha.pratica.api_aluno:router": [
+      {
+        "path": "/entrar",
+        "name": "entrar",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/entrar/escolher",
+        "name": "escolher",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/sair",
+        "name": "sair",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/inicio",
+        "name": "inicio",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/descritores",
+        "name": "descritores",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/proxima",
+        "name": "proxima",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/responder",
+        "name": "responder",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/figura/{chave}.svg",
+        "name": "figura",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      }
+    ],
     "deeptutor.api.routers.modules:router": [
       {
         "path": "",

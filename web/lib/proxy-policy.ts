@@ -56,6 +56,9 @@ export function isAuthExempt(pathname: string): boolean {
     pathname.startsWith("/register") ||
     // fork (EduTrilha): a página Sobre é pública e indexável, com o sitemap (spec 20261223-0815, requisito 5).
     pathname === "/sobre" ||
+    // fork (EduTrilha): a Prática do aluno tem sessão própria, sem conta do DeepTutor (spec 20261227-0037, D9).
+    pathname === "/aluno" ||
+    pathname.startsWith("/aluno/") ||
     pathname === "/sitemap.xml" ||
     pathname === HANDOFF_PATH ||
     pathname.startsWith("/_next") ||
