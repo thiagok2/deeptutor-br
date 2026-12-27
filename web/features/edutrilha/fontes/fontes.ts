@@ -13,7 +13,7 @@ export interface PaginaDaFonte {
   corpo: string;
   observatorio: string | null;
   atualizado_em: string | null;
-  situacao: "ok" | "sem anotação" | "anotação velha";
+  situacao: "ok" | "sem anotação" | "anotação velha" | "sem revisão";
 }
 
 const INDICE = indice as Record<string, string>;
@@ -21,8 +21,14 @@ const INDICE = indice as Record<string, string>;
 /** Nome do arquivo sem `.md`, como vai no endereço `/fontes/<nome>`. */
 export const nomeDaPagina = (arquivo: string) => arquivo.replace(/\.md$/, "");
 
-/** O arquivo citado tem página? */
-export const temPagina = (arquivo: string) => Object.prototype.hasOwnProperty.call(INDICE, arquivo);
+/** O arquivo tem página revisada (estática, do piloto de Maceió)? */
+export const temPaginaEstatica = (arquivo: string) => Object.prototype.hasOwnProperty.call(INDICE, arquivo);
+
+/**
+ * O arquivo citado tem página? Desde a spec 20261226-2359, todo `.md` da base tem: a revisada (estática) ou a lida na
+ * hora pelo servidor (`/api/edutrilha/fontes/<arquivo>`). Só nome de arquivo simples, sem caminho.
+ */
+export const temPagina = (arquivo: string) => /^[\w.-]+\.md$/.test(arquivo);
 
 export const arquivosComPagina = () => Object.keys(INDICE);
 

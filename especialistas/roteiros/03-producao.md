@@ -29,7 +29,7 @@ Em **Knowledge bases** > **Create knowledge base** > **Create new**, motor **Lla
 | `comum` | os 4 de `especialistas/base/comum/` |
 | `lingua-portuguesa-9ano` | os 8 de `especialistas/base/lingua-portuguesa-9ano/` |
 
-Envie os arquivos **desta versão do repositório** (a `04a-sequencia-a.md` foi corrigida: a folha do aluno não leva gabarito). A base de Matemática do ambiente local foi indexada com o texto antigo; não vale copiar de lá.
+Envie os arquivos **desta versão do repositório** (a `MAT9-04a-sequencia-a.md` foi corrigida: a folha do aluno não leva gabarito). A base de Matemática do ambiente local foi indexada com o texto antigo; não vale copiar de lá.
 
 - Antes: conferir o **modelo de embeddings** e a **chave do provedor** em Settings > Embedding (a indexação falha sem ela). A chave fica só nas configurações de produção, nunca em arquivo versionado.
 - Esperar o selo de status ficar pronto nas duas.

@@ -282,6 +282,44 @@ async def test_partner_answer_streams_only_the_long_round(monkeypatch) -> None:
     assert state["_live"]["text"] == longo
 
 
+class _FakePartnerComFontes(_FakePartner):
+    def __init__(self, rounds, fontes):
+        super().__init__(rounds)
+        self.fontes = fontes
+
+    async def consult(self, question, *, on_event, cwd, session_id, config, images=None, partner_id=None):
+        res = await super().consult(question, on_event=on_event, cwd=cwd, session_id=session_id, config=config)
+        res.fontes = list(self.fontes)
+        return res
+
+
+@pytest.mark.asyncio
+async def test_partner_fonte_line_is_checked_and_shown_once(monkeypatch) -> None:
+    """EduTrilha (spec 20261226-2359): a linha "Fonte:" só aparece no fim, conferida; a resposta sai uma vez só."""
+    corpo = "Resposta do especialista.\n" * 12
+    texto = corpo + "\nFonte: inventado.md"
+    rounds = [("text:r1", texto[:230]), ("text:r1", texto[:len(corpo) + 4]), ("text:r1", texto)]
+    monkeypatch.setattr(
+        "deeptutor.services.subagent.partner.PartnerBackend",
+        lambda: _FakePartnerComFontes(rounds, ["BR-ldb.md", "BR-eca.md", "BR-ldb.md"]),
+    )
+    monkeypatch.setattr("deeptutor.edutrilha.cota.especialista.atribuir_ao_professor", lambda *a, **k: 0)
+    state: dict = {"count": 0, "session_id": None, "name": "Panda"}
+    deltas: list[str] = []
+
+    async def sink(event_type, message, metadata=None):
+        if event_type == "answer_delta":
+            deltas.append(message)
+
+    spec = {**_spec(state), "kind": "partner", "partner_id": "panda", "name": "Panda", "budget": 1}
+    res = await ConsultSubagentTool().execute(question="Q", _subagent=spec, event_sink=sink)
+    final = corpo.rstrip() + "\n\nFonte: BR-ldb.md, BR-eca.md"
+    assert res.success and state["answer"] == final
+    assert "inventado.md" not in "".join(deltas)  # a linha do modelo nunca foi para a tela
+    assert "".join(deltas).strip() == final.strip()  # a tela tem a resposta inteira, uma vez
+    assert state["_live"]["text"] == final  # o override vê igual e não publica de novo
+
+
 @pytest.mark.asyncio
 async def test_consult_budget_is_authoritative(monkeypatch) -> None:
     backend = _FakeBackend()

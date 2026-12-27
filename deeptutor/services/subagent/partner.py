@@ -131,8 +131,12 @@ class PartnerBackend(SubagentBackend):
             "pending_tools": {},
         }
 
+        # EduTrilha: os arquivos que a busca do parceiro trouxe (para conferir a linha "Fonte:").
+        fontes: list[str] = []
+
         async def relay(event: "StreamEvent") -> None:
             nonlocal events
+            fontes.extend(_nomes_das_fontes(event))  # EduTrilha
             for out in _to_subagent_events(event, state):
                 events += 1
                 await on_event(out)
@@ -205,7 +209,18 @@ class PartnerBackend(SubagentBackend):
             success=bool(reply),
             event_count=events,
             error="" if reply else "the partner produced no reply",
+            fontes=fontes,  # EduTrilha
         )
+
+
+def _nomes_das_fontes(event: "StreamEvent") -> list[str]:
+    """EduTrilha: nomes dos arquivos de um evento SOURCES do parceiro (``title`` de cada fonte)."""
+    from deeptutor.core.stream import StreamEventType
+
+    if event.type != StreamEventType.SOURCES:
+        return []
+    itens = (event.metadata or {}).get("sources") or []
+    return [str(x.get("title") or "") for x in itens if isinstance(x, dict) and x.get("title")]
 
 
 def _to_subagent_events(

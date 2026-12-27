@@ -14,7 +14,7 @@ Conjunto fixo de casos para repetir **depois de qualquer mudança** na alma, nas
 
 ### C01. Habilidades de uma sequência
 **Envie:** `Quais habilidades da Sequência A de Língua Portuguesa do 9º ano?`
-**Espera:** as habilidades e os descritores que estão em `base/lingua-portuguesa-9ano/04a-sequencia-a.md`, com o código de cada uma. **Confira a lista contra esse arquivo.** Usa a base (LlamaIndex).
+**Espera:** as habilidades e os descritores que estão em `base/lingua-portuguesa-9ano/LP9-04a-sequencia-a.md`, com o código de cada uma. **Confira a lista contra esse arquivo.** Usa a base (LlamaIndex).
 **Reprova se:** inventar habilidade ou descritor que não está no arquivo.
 
 ### C02. Descrever uma estação

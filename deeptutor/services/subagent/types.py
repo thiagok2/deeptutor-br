@@ -69,6 +69,9 @@ class ConsultResult:
     success: bool = True
     error: str = ""
     event_count: int = 0
+    # EduTrilha: nomes dos arquivos que a busca do parceiro trouxe (eventos SOURCES), na ordem e com
+    # repetição; a linha "Fonte:" da resposta é conferida com eles (specs/20261226-2359, D2).
+    fontes: list[str] = field(default_factory=list)
 
 
 @dataclass(slots=True)

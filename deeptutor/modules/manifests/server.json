@@ -394,6 +394,17 @@
       },
       "auth": "authenticated",
       "order": 849
+    },
+    {
+      "reference": "deeptutor.edutrilha.fontes.api:router",
+      "options": {
+        "prefix": "/api/edutrilha/fontes",
+        "tags": [
+          "edutrilha-fontes"
+        ]
+      },
+      "auth": "authenticated",
+      "order": 850
     }
   ],
   "commands": [],

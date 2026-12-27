@@ -181,6 +181,11 @@ class ConsultSubagentTool(BaseTool):
             if round_id != live["round"]:
                 live["dead"] = True
                 return
+            # EduTrilha: a linha "Fonte:" (e o que vier depois) só sai no fim, já conferida
+            # (specs/20261226-2359-fonte-em-todas-as-respostas, D2).
+            from deeptutor.edutrilha.fontes.conferir import ate_a_fonte
+
+            running = ate_a_fonte(running)
             delta = running[live["sent"] :]
             if delta:
                 live["sent"] = len(running)
@@ -272,9 +277,10 @@ class ConsultSubagentTool(BaseTool):
             )
 
         # EduTrilha: guarda a resposta inteira do parceiro; a capability a publica
-        # como a resposta do turno (final_text_override), sem reescrita.
+        # como a resposta do turno (final_text_override), sem reescrita do texto. Só a linha
+        # "Fonte:" do fim é conferida com os arquivos que a busca trouxe (spec 20261226-2359, D2).
         if spec.get("kind") == "partner" and result.success:
-            state["answer"] = result.final_text
+            state["answer"] = await _fechar_com_a_fonte(result, live, event_sink)
 
         budget_note = (
             f"\n\n[{remaining} consult(s) left with {name} this turn.]"
@@ -286,6 +292,45 @@ class ConsultSubagentTool(BaseTool):
             success=result.success,
             metadata=metadata,
         )
+
+
+async def _fechar_com_a_fonte(result: Any, live: dict[str, Any], event_sink: Any) -> str:
+    """EduTrilha: a resposta do parceiro com a linha da fonte conferida, e o que falta mostrar ao vivo.
+
+    O texto ao vivo parou antes da linha "Fonte:"; aqui sai o resto (a linha conferida) num último
+    ``answer_delta``, e ``live["text"]`` fica igual à resposta, para ela não ser publicada duas vezes.
+    Qualquer falha devolve a resposta como veio.
+    """
+    texto = result.final_text
+    try:
+        from deeptutor.edutrilha.fontes.conferir import conferir
+
+        final = conferir(texto, list(getattr(result, "fontes", None) or []))
+    except Exception:
+        logger.warning("fonte: conferência falhou; resposta segue como veio", exc_info=True)
+        final = texto
+    if live.get("round") is None or live.get("dead") or event_sink is None:
+        return final  # nada foi mostrado ao vivo (ou a rodada morreu): a capability publica inteira
+    mostrado = str(live.get("text") or "")
+    for prefixo in dict.fromkeys((mostrado, mostrado.rstrip())):
+        if final.startswith(prefixo):
+            resto = final[len(prefixo) :]
+            if resto:
+                try:
+                    await event_sink("answer_delta", resto, {})
+                except Exception:
+                    logger.warning("fonte: não consegui mostrar a linha da fonte", exc_info=True)
+                    return final
+            live["sent"] = len(final)
+            live["text"] = final
+            return final
+    # O que foi mostrado não é começo da resposta conferida: fica a do parceiro, como antes.
+    if mostrado and texto.startswith(mostrado.rstrip()):
+        resto = texto[len(mostrado) :] if texto.startswith(mostrado) else texto[len(mostrado.rstrip()) :]
+        if resto:
+            await event_sink("answer_delta", resto, {})
+        live["text"] = texto
+    return texto
 
 
 def _stage_images(images: list[Any]) -> tuple[str | None, list[str]]:

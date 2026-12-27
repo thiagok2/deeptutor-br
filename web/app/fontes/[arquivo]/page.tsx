@@ -6,17 +6,19 @@ import path from "node:path";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
+import { PaginaDaBase } from "@/features/edutrilha/fontes/PaginaDaBase";
 import { PaginaDaFonteView } from "@/features/edutrilha/fontes/PaginaDaFonteView";
-import { arquivosComPagina, nomeDaPagina, temPagina, type PaginaDaFonte } from "@/features/edutrilha/fontes/fontes";
+import { arquivosComPagina, nomeDaPagina, temPaginaEstatica, type PaginaDaFonte } from "@/features/edutrilha/fontes/fontes";
 
-export const dynamicParams = false;
+// Spec 20261226-2359: arquivo sem página revisada é lido na hora pelo servidor (PaginaDaBase).
+export const dynamicParams = true;
 
 export function generateStaticParams() {
   return arquivosComPagina().map((arquivo) => ({ arquivo: nomeDaPagina(arquivo) }));
 }
 
 function ler(nome: string): PaginaDaFonte | null {
-  if (!/^[\w.-]+$/.test(nome) || !temPagina(`${nome}.md`)) return null;
+  if (!/^[\w.-]+$/.test(nome) || !temPaginaEstatica(`${nome}.md`)) return null;
   const caminho = path.join(process.cwd(), "features", "edutrilha", "fontes", "geradas", `${nome}.json`);
   return JSON.parse(readFileSync(caminho, "utf-8")) as PaginaDaFonte;
 }
@@ -30,7 +32,8 @@ export async function generateMetadata({ params }: { params: Promise<{ arquivo: 
 }
 
 export default async function FontePage({ params }: { params: Promise<{ arquivo: string }> }) {
-  const pagina = ler((await params).arquivo);
-  if (!pagina) notFound();
-  return <PaginaDaFonteView pagina={pagina} />;
+  const nome = (await params).arquivo;
+  if (!/^[\w.-]+$/.test(nome)) notFound();
+  const pagina = ler(nome);
+  return pagina ? <PaginaDaFonteView pagina={pagina} /> : <PaginaDaBase arquivo={`${nome}.md`} />;
 }

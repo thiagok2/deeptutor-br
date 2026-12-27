@@ -25,7 +25,7 @@ export function PaginaDaFonteView({ pagina }: { pagina: PaginaDaFonte }) {
           <Image src="/brand/color-logo.png" alt="" width={18} height={18} className="h-[18px] w-[18px]" />
           <span className="font-semibold text-[#1e3a8a] dark:text-[#93b4ff]">EduTrilha Tutor</span>
           <span aria-hidden="true">·</span>
-          <span>Fonte usada pelo parceiro do gestor</span>
+          <span>Fonte usada pelo parceiro</span>
           <button
             type="button"
             onClick={() => window.print()}
@@ -58,6 +58,12 @@ export function PaginaDaFonteView({ pagina }: { pagina: PaginaDaFonte }) {
             </>
           ) : null}
         </p>
+
+        {pagina.situacao === "sem revisão" ? (
+          <p role="note" className="mt-4 rounded-xl border border-[var(--border)] bg-[var(--muted)]/50 px-4 py-2.5 text-[13px] text-[var(--muted-foreground)]">
+            Texto da base, sem revisão: é o mesmo arquivo que o parceiro leu.
+          </p>
+        ) : null}
 
         {pagina.situacao === "anotação velha" ? (
           <p role="note" className="mt-4 rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-[13px] text-[var(--foreground)]">

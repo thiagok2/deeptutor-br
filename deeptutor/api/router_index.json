@@ -6316,6 +6316,16 @@
         ]
       }
     ],
+    "deeptutor.edutrilha.fontes.api:router": [
+      {
+        "path": "/{arquivo}",
+        "name": "fonte",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      }
+    ],
     "deeptutor.api.routers.modules:router": [
       {
         "path": "",

@@ -22,7 +22,8 @@ export type PedacoDaFonte = { texto: string } | { arquivo: string; href: string 
 
 /**
  * A linha da fonte em pedaços: nome de arquivo com página vira link para `/fontes/<nome>`; o resto fica texto
- * (spec 20261224-0154-fontes-rastreaveis, R3). `temPagina` vem do índice gerado; nome sem página continua texto.
+ * (spec 20261224-0154-fontes-rastreaveis, R3). Desde a spec 20261226-2359, `temPagina` aceita todo `.md` (a página
+ * revisada ou a lida na hora pelo servidor).
  */
 export function pedacosDaFonte(fonte: string, temPagina: (arquivo: string) => boolean): PedacoDaFonte[] {
   const pedacos: PedacoDaFonte[] = [];

@@ -2,7 +2,7 @@
 import { describe, expect, it } from "vitest";
 
 import { pedacosDaFonte, separarFonte } from "@/features/edutrilha/fonteDaResposta";
-import { temPagina } from "@/features/edutrilha/fontes/fontes";
+import { temPagina, temPaginaEstatica } from "@/features/edutrilha/fontes/fontes";
 
 describe("separarFonte", () => {
   it("tira a fonte do fim, com ou sem negrito", () => {
@@ -37,12 +37,15 @@ describe("pedacosDaFonte", () => {
     expect(pedacosDaFonte("Fonte: b.md", comPagina)).toEqual([{ texto: "Fonte: b.md" }]);
   });
 
-  it("usa o índice gerado: arquivo do escopo tem página, nome inventado não", () => {
-    expect(temPagina("2704302-maceio-ficha.md")).toBe(true);
-    expect(temPagina("nao-existe.md")).toBe(false);
-    const pedacos = pedacosDaFonte("Fonte: 2704302-maceio-ficha.md, nao-existe.md", temPagina);
+  it("spec 20261226-2359: todo .md da linha vira link; a página revisada continua no índice", () => {
+    expect(temPaginaEstatica("2704302-maceio-ficha.md")).toBe(true);
+    expect(temPaginaEstatica("BR-ldb.md")).toBe(false);
+    expect(temPagina("BR-ldb.md")).toBe(true);
+    expect(temPagina("../x.md")).toBe(false);
+    const pedacos = pedacosDaFonte("Fonte: 2704302-maceio-ficha.md, BR-ldb.md; Censo Escolar", temPagina);
     expect(pedacos.filter((p) => "href" in p)).toEqual([
       { arquivo: "2704302-maceio-ficha.md", href: "/fontes/2704302-maceio-ficha" },
+      { arquivo: "BR-ldb.md", href: "/fontes/BR-ldb" },
     ]);
   });
 });

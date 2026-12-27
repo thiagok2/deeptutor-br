@@ -10,6 +10,8 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent / "especialistas"
+# Nome de arquivo único entre todas as bases (spec 20261226-2359: a página /fontes/<nome> acha o arquivo pelo nome).
+PREFIXO = {"matematica-9ano": "MAT9-", "lingua-portuguesa-9ano": "LP9-"}
 DROP = re.compile(
     r"^>?\s*\*{0,2}(Sua posição|Sua resposta|Para o Igor|Respostas do Igor)", re.I
 )
@@ -56,6 +58,7 @@ def main(ident: str, titulo: str) -> None:
     out.mkdir(parents=True, exist_ok=True)
 
     def grava(nome: str, h1: str, corpo: str) -> None:
+        nome = PREFIXO.get(ident, ident.upper() + "-") + nome
         (out / nome).write_text(f"# {titulo}: {h1}\n\n{corpo.strip()}\n", encoding="utf-8")
         print("ok", nome)
 
