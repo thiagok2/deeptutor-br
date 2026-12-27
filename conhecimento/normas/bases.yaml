@@ -1,0 +1,35 @@
+# Manifesto das bases do parceiro de normas da rede (spec 20261226-2234-parceiro-de-normas, D1). 26/12/2026.
+# Mesmo formato de conhecimento/gestor/bases.yaml. Na publicação a base é plana: os nomes já são únicos (BR-, CASO-, ROTINA-,
+# AL-, 2704302-). O DeepTutor junta no máximo 3 bases por parceiro: cada parceiro de normas usa nacional + casos + a da rede.
+# Casos e rotina ficam numa base própria para não perderem vaga na busca para artigo de lei.
+# A base nacional é gerada: python3 specs/20261226-2234-parceiro-de-normas/scripts/baixar_normas.py --cache <pasta> (não editar à mão;
+# a linha "Na escola" fica em scripts/na_escola.py). AL-estatuto-magisterio.md e AL-lei-placa-ideb.md: scripts/normas_alagoas.py.
+bases:
+  normas-nacional:
+    # 17 normas federais, artigos literais (texto atualizado da Câmara dos Deputados) + linha "Na escola"
+    pasta: nacional
+    compartilhada: true
+  normas-casos:
+    # 8 roteiros de caso (CASO-*) e 6 de rotina (ROTINA-*), escritos à mão a partir da base nacional
+    pasta: casos
+    compartilhada: true
+  normas-maceio:
+    # rede municipal de Maceió (COMED/SEMED): quase nada publicado; o arquivo diz o que falta. A lei estadual da placa do Ideb
+    # vale também para escola municipal, por isso entra como extra.
+    pasta: maceio
+    extras: [alagoas/AL-lei-placa-ideb.md]
+  normas-alagoas:
+    # rede estadual de Alagoas (CEE-AL/SEDUC): estatuto do magistério, lei da placa do Ideb, índice do que existe e a prática
+    # dos regimentos de escolas (senso comum, não norma; D4b)
+    pasta: alagoas
+parceiros:
+  normas-maceio:
+    nome: "Normas e regras da rede · Maceió"
+    alma: specs/20261226-2234-parceiro-de-normas/almas/normas-maceio.md
+    bases: [normas-nacional, normas-casos, normas-maceio]
+    catalogo: {municipal: "2704302"}
+  normas-alagoas:
+    nome: "Normas e regras da rede · Alagoas"
+    alma: specs/20261226-2234-parceiro-de-normas/almas/normas-alagoas.md
+    bases: [normas-nacional, normas-casos, normas-alagoas]
+    catalogo: {estadual: "AL"}

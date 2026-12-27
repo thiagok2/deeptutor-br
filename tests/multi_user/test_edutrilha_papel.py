@@ -187,6 +187,7 @@ def test_meu_parceiro_do_administrador_como_rede(monkeypatch):
     na_tela(monkeypatch, ADMIN_COMO_REDE)
     _redes_do_papel(monkeypatch, [MACEIO])
     monkeypatch.setattr(alcance, "alcance_do_papel", lambda p, agora=None: _ficha())
+    monkeypatch.setattr(catalogo, "_mapa_normas", lambda: {})  # sem parceiro de normas neste teste
     r = ficha_api.meu_parceiro()
     assert r["perfil"] == "GESTOR_REDE" and r["conta"] == "rede:r1" and r["da_aula"] is True
     assert r["parceiro"]["nome"] == "Parceiro do Gestor · Maceió" and r["padrao"] is False
@@ -200,8 +201,14 @@ def test_meu_parceiro_do_administrador_como_rede(monkeypatch):
 
 def test_sem_parceiro_de_normas_nao_consulta_o_banco(monkeypatch):
     monkeypatch.setattr(catalogo, "redes_do_papel", lambda p, agora=None: pytest.fail("sem normas, sem banco"))
+    monkeypatch.setattr(catalogo, "_mapa_normas", lambda: {"papeis": ["docente"], "municipal": {}, "estadual": {}})
     assert catalogo.normas_da_rede(DOCENTE) is None
-    assert json.loads(catalogo._NORMAS.read_text(encoding="utf-8"))["municipal"] == {}  # nenhum real nesta rodada
+
+
+def test_mapa_real_tem_maceio_e_alagoas():
+    """Spec 20261226-2234: os parceiros de normas de Maceió (municipal) e Alagoas (estadual)."""
+    mapa = json.loads(catalogo._NORMAS.read_text(encoding="utf-8"))
+    assert mapa["municipal"] == {"2704302": "normas-maceio"} and mapa["estadual"] == {"AL": "normas-alagoas"}
 
 
 def test_normas_so_para_a_rede_e_os_papeis_do_mapa(monkeypatch):
