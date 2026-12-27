@@ -166,6 +166,15 @@ export function ContextoDaConversa({ aoIniciar }: { aoIniciar?: (pedido: string)
             >
               <Info size={15} strokeWidth={2} aria-hidden="true" />
             </Link>
+            {turma.pratica ? (
+              <Link
+                href={`/turma/${turma.id}?aba=pratica&ver=quizzes`}
+                prefetch={false}
+                className="rounded-full border border-[var(--border)] px-3 py-1 text-[13px] font-medium text-[var(--foreground)] transition hover:border-[var(--primary)] hover:text-[var(--primary)]"
+              >
+                🎯 Quizzes da turma
+              </Link>
+            ) : null}
             {estacao ? (
               <>
                 <ChevronRight size={16} aria-hidden="true" className="text-[var(--muted-foreground)]" />

@@ -16,6 +16,8 @@ export interface FichaTurma {
   nome: string;
   etapa: string;
   ano: string;
+  /** O ano tem prática (spec 20261227-1608, D1): decidido no servidor. */
+  pratica?: boolean;
   escola_id: string;
   vinculo: string;
   faixas: FichaFaixa[];

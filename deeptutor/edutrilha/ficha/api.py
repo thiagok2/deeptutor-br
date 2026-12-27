@@ -89,6 +89,8 @@ def _escola_dict(e) -> dict:
 
 
 def _ficha_dict(ficha) -> dict | None:
+    from deeptutor.edutrilha.pratica.anos import ano_tem_pratica
+
     if ficha is None:
         return None
     return {
@@ -104,6 +106,7 @@ def _ficha_dict(ficha) -> dict | None:
                 "nome": t.nome,
                 "etapa": t.etapa,
                 "ano": t.ano_escolar,
+                "pratica": ano_tem_pratica(t.ano_escolar),  # spec 20261227-1608 (D1): a Home não testa o ano
                 "escola_id": t.escola_id,
                 "vinculo": t.tipo_vinculo,
                 "faixas": [

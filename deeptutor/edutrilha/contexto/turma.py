@@ -16,6 +16,7 @@ from deeptutor.edutrilha.contexto.codigos import codigo_do_aluno
 from deeptutor.edutrilha.contexto.bloco import estacoes_da_turma, proxima_estacao, rotulo_ano, rotulo_componente
 from deeptutor.edutrilha.ficha import fonte
 from deeptutor.edutrilha.ficha.modelos import Ficha
+from deeptutor.edutrilha.pratica.anos import ano_tem_pratica
 
 logger = logging.getLogger(__name__)
 
@@ -129,6 +130,8 @@ def montar_pagina(
             "nome": turma.nome,
             "etapa": str(det.get("etapa") or turma.etapa or ""),
             "ano": rotulo_ano(str(det.get("ano_escolar") or turma.ano_escolar or "")),
+            # spec 20261227-1608 (D1): a tela não testa o ano; a lista dos anos com prática fica em pratica/anos.py.
+            "pratica": ano_tem_pratica(str(det.get("ano_escolar") or turma.ano_escolar or "")),
             "turno": str(det.get("turno") or ""),
             "demonstracao": bool(det.get("demonstracao") or turma.demonstracao),
             "escola": str(det.get("escola_nome") or (escola.nome if escola else "")),

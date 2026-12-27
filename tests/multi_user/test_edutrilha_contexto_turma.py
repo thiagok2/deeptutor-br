@@ -50,7 +50,7 @@ def _pagina(**kw):
 
 def test_pagina_traz_turma_escola_periodo_estacoes_e_alunos_pelo_nome():
     p = _pagina()
-    assert p["turma"] == {"id": TURMA, "nome": "7º A", "etapa": "EF", "ano": "9º ano", "turno": "Matutino", "demonstracao": True,
+    assert p["turma"] == {"id": TURMA, "nome": "7º A", "etapa": "EF", "ano": "9º ano", "pratica": True, "turno": "Matutino", "demonstracao": True,
                           "escola": "EMEF Alencar", "rede": "Rede Municipal"}
     assert p["periodo_letivo"]["ano"] == 2026
     assert [(x["rotulo"], x["atual"]) for x in p["periodo_letivo"]["periodos"]] == [("1º Bimestre", False), ("2º Bimestre", True)]
