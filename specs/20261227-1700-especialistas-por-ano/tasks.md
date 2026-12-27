@@ -1,0 +1,153 @@
+# Tasks: especialistas para todos os anos e banco de questões do 5º ano
+
+v1 (27/12/2026). Requirements e design aprovados em 27/12 (D8 ajustado: criar e avaliar questões com IA na sessão do
+Claude Code, sem API). Tarefas aprovadas em 27/12.
+
+Status (27/12): **Entrega 1 feita** (tarefas 1–9), nada commitado. pytest EduTrilha 529 ok; tsc ok; vitest 2065 ok e 3
+falhas de testes do upstream (sidebar-lazy-history, chat-messages), sem relação com esta entrega. `uso_ddl.sql` e as turmas
+de demonstração (`turmas_demo_local.sql`) só no banco LOCAL. Próximo: Entrega 2 (tarefa 10).
+Acréscimo pedido em 27/12: buscar na internet questões públicas (itens liberados do Saeb/Inep, redes estaduais) como
+sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
+
+## Regras de caminho
+
+- **Só código do fork:** `deeptutor/edutrilha/`, `web/features/edutrilha/`, `especialistas/`, `scripts/`, `specs/`. Nenhum
+  arquivo do upstream.
+- **Sem chamada à API de IA** para criar ou avaliar questões e conteúdo. A IA é a desta sessão (eu e os subagentes).
+- **DDL só no banco local** (`edutrilha`) até o ok. Turmas de demonstração só no local.
+- **Testes de parceiro** (conversa) sempre no gpt-4.1-mini, com poucas perguntas.
+- **Lotes de questões:** depois do 1º lote de cada componente, paro para o Thiago conferir uma amostra.
+- **Commit** só com ok do Thiago, mensagem curta e sem atribuição. Um commit por entrega.
+
+## Entrega 1: a fundação (todos os anos)
+
+- [x] 1. `pratica/anos.py`: `TIPO_DO_ANO` e `tipo_do_ano()`. `ANOS_COM_PRATICA` continua `("9",)` até a tarefa 17. Testes.
+  - _Requirements: R3, R5; Design: D1_
+- [x] 2. A Ficha manda `tipo` por turma (`ficha/api.py: _ficha_dict`). Na tela, o tipo entra em `contexto-professor.ts`.
+  - _Requirements: R7; Design: D1_
+- [x] 3. Filtro por ano na Prática e no quiz (o texto das dicas dos descritores por ano fica para a tarefa 19):
+  - `BANCO` indexado por (componente, ano);
+  - `quizzes.sortear(ano=, niveis=)`;
+  - `api_aluno.proxima()` com o ano da turma;
+  - `GET /descritores` pelo ano da turma;
+  - `api_professor` sem o "só de 9º ano" (usa `ano_tem_pratica`).
+  Testes da propriedade P2: turma do ano X nunca recebe questão de outro ano.
+  - _Requirements: R3, R8; Design: D2_
+- [x] 4. `banco_questoes/pedido.py`: `BANDA` por (componente, ano), com as bandas do 5º, e `montar()` com o ano da turma.
+  Testes.
+  - _Requirements: R1, R8; Design: D2_
+- [x] 5. Componente sem estação:
+  - `selecao.de_dict()` aceita componente sem faixa;
+  - na tela, turma sem faixas mostra os botões "Matemática" e "Língua Portuguesa".
+  Testes: pytest para a seleção, vitest para `selecao.ts`.
+  - _Requirements: R7; Design: D3_
+- [x] 6. Turmas de demonstração locais (3º, 4º, 6º, 7º, 8º, 1º e 2º), por script idempotente com `demonstracao = true`, no
+  banco local. Uma turma por ano, ligada ao professor de teste.
+  - _Requirements: R7; Design: D3_
+- [x] 7. `uso_ddl.sql` (`tutor.uso_professor`): aplicar **só no local**.
+  - _Requirements: R6; Design: D7_
+- [x] 8. `uso/registrar.py` (falha aberta), ligado em quatro pontos:
+  - conversa, no máximo 1 por dia, em `ligacao.py`;
+  - folha, em `cadernos.criar`;
+  - quiz, em `criar_quiz`;
+  - Prática, em `liberar`.
+  Testes P5.
+  - _Requirements: R6; Design: D7_
+- [x] 9. Bloco "Uso por ano" no painel do admin e no painel do gestor (dentro do alcance). Backend e tela, com testes.
+  - _Requirements: R6; Design: D7_
+
+## Entrega 2: especialista do 5º ano (R1)
+
+- [ ] 10. Escrever `especialistas/fontes/matematica-5ano-metodos.md` e `lingua-portuguesa-5ano-metodos.md` na sessão, seguindo
+  a metodologia do Igor (oficina, estação por aluno, mini-simulado de 10 itens, estimar antes de calcular).
+  - _Requirements: R1; Design: D4_
+- [ ] 11. Generalizar `montar_documento_especialista.py` por ano e gerar `pacote-igor/04-matematica-5ano.md` e
+  `05-lingua-portuguesa-5ano.md` (banco + ReCAL + fontes).
+  - _Requirements: R1; Design: D4_
+- [ ] 12. `montar_base.py` com `MAT5-` e `LP5-`. Gerar `base/matematica-5ano/` e `base/lingua-portuguesa-5ano/` com o aviso
+  "versão preliminar".
+  - _Requirements: R1; Design: D4_
+- [ ] 13. `parametros.json` com as duas entradas do 5º. Gerar as almas (`montar_alma.py`) e aplicar o bloco de fonte.
+  `mapa_parceiros.json` com MT 5 e LP 5.
+  - _Requirements: R1, R7; Design: D3, D4_
+- [ ] 14. Criar os parceiros e as bases do 5º **pela tela** (roteiros 01 e 02), junto com o Thiago. Testar 5 perguntas por
+  parceiro no gpt-4.1-mini.
+  - _Requirements: R1, R10; Design: D4_
+
+## Entrega 3: banco de questões do 5º ano (R8)
+
+- [ ] 15. Ferramentas da carga, sem API:
+  - `multiplicador.portao_local()`, extraído sem mudar `portao()`;
+  - `CRITERIOS` com o ano como parâmetro;
+  - `scripts/lote_cego.py`, que gera o lote sem gabarito;
+  - `scripts/carregar_questoes.py`, que exige portão local, resolução cega concordante e aprovação do juiz.
+  Testes P6, P8 e P9.
+  - _Requirements: R8; Design: D8_
+- [ ] 16. Importar as 104 sementes do 5º no local (`importar_sementes.py --ano "5º ano"`).
+  - _Requirements: R8; Design: D8_
+- [ ] 17. **Lote 1** (10 sementes de MT e 10 de LP):
+  - eu escrevo as variantes;
+  - um subagente resolve sem gabarito;
+  - outro subagente julga;
+  - o script carrega o que passou;
+  - relatório: aprovadas, reprovadas e motivo.
+  **Para conferência da amostra pelo Thiago.**
+  - _Requirements: R8; Design: D8_
+- [ ] 18. Lotes seguintes até cobrir as 104 sementes (meta: cerca de 5 variantes por semente, aceitando menos quando a
+  qualidade cair). Questões com figura recebem SVG.
+  - _Requirements: R8; Design: D8_
+- [ ] 19. Abrir o 5º ano na Prática (`ANOS_COM_PRATICA` com "5") e testar quiz e Prática com uma turma de 5º local.
+  - _Requirements: R3, R8; Design: D1, D2_
+
+## Entrega 4: sugestão da quinzena (R3, R5)
+
+- [ ] 20. Formato `especialistas/quinzenas/<parceiro>.json` e script que gera o JSON a partir de `-05-quinzenas.md`, com
+  teste de que os dois ficam iguais.
+  - _Requirements: R3; Design: D6_
+- [ ] 21. `GET /api/edutrilha/quinzena` e `POST /api/edutrilha/quinzena/caderno`, só para docente e só para turma do próprio
+  professor. Cálculo da quinzena (`anos_letivos`, ou 1º de fevereiro). Testes P4 e P7.
+  - _Requirements: R3, R5, R10; Design: D6_
+- [ ] 22. Cartão "Sugestão da quinzena" na Home, com os botões:
+  - ver atividades;
+  - imprimir;
+  - criar quiz;
+  - enviar à Prática;
+  - conversar.
+  O registro de uso "conteudo" é feito ao abrir as atividades. Vitest.
+  - _Requirements: R3, R5, R6; Design: D6, D7_
+
+## Entrega 5: anos leves (R2, R4, R9)
+
+- [ ] 23. `pratica/nivel_leve.py` (função pura), ligado a `proxima()`, a `sortear()` e à contagem por nível na página da
+  turma. Testes P3.
+  - _Requirements: R4; Design: D5_
+- [ ] 24. `almas/_modelo_leve.md` e o campo `modelo` em `parametros.json` e `montar_alma.py`.
+  - _Requirements: R2; Design: D4_
+- [ ] 25. Para cada ano leve (4º, 3º, 8º, 7º, 6º, nessa ordem), Mat e LP:
+  - escrever as 5 partes da base, com 20 quinzenas;
+  - gerar a alma e a entrada no mapa;
+  - gerar o JSON das quinzenas.
+  Paro para conferência depois do 4º ano.
+  - _Requirements: R2, R3, R7; Design: D4, D6_
+- [ ] 26. Questões de cada ano leve: 30 por componente (10 por nível), `TUTOR_NOVO` com código BNCC. Mesmo fluxo da tarefa 17
+  (eu escrevo, um subagente resolve, outro julga, o script carrega). Depois de cada ano, o ano entra em `ANOS_COM_PRATICA`
+  e as quinzenas recebem os ids.
+  - _Requirements: R9, R3; Design: D8, D6_
+- [ ] 27. Criar os parceiros leves pela tela e testar 3 perguntas por parceiro no gpt-4.1-mini.
+  - _Requirements: R2, R10_
+
+## Entrega 6: anos de conteúdo (R5)
+
+- [ ] 28. `almas/_modelo_conteudo.md`. Bases de 1º e 2º ano (Mat e LP, 3 partes cada, com 20 quinzenas sem questões). Almas
+  e entradas no mapa.
+  - _Requirements: R5, R7; Design: D4, D6_
+- [ ] 29. Criar os parceiros pela tela e conferir que a turma de 1º ou 2º ano não tem Prática nem quiz (P4).
+  - _Requirements: R5_
+
+## Fechamento
+
+- [ ] 30. Pacote para o Igor: 5º ano completo e anos leves, no formato ✅/✏️/❌.
+  - _Requirements: R1, R2 (resposta 3)_
+- [ ] 31. Conferência na tela por você (uma turma de cada tipo) e rodada completa de pytest, vitest e tsc.
+- [ ] 32. Commits por entrega (com ok). DDL de produção (`uso_ddl.sql`), sementes, questões, bases e parceiros em produção:
+  só com ok, depois do deploy.

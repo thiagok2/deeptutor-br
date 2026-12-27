@@ -165,9 +165,17 @@ def numeros_do_alcance(papel: Papel, agora: float) -> dict[str, Any] | None:
         except Exception:
             logger.warning("painel do gestor: turmas indisponíveis", exc_info=False)
             turmas = None
+        try:  # spec 20261227-1700 (R6): uso por ano, só das contas do alcance
+            from deeptutor.edutrilha.uso import por_ano
+
+            uso_por_ano = por_ano.ler([c for c, _ in alc.contas])
+        except Exception:
+            logger.warning("painel do gestor: uso por ano indisponível", exc_info=False)
+            uso_por_ano = None
         return {
             "tipo": alc.tipo,
             "nome": alc.nome,
+            "uso_por_ano": uso_por_ano,
             "professores": sum(1 for _, p in alc.contas if p == "DOCENTE"),
             "turmas": turmas,
             **somado,

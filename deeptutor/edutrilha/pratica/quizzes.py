@@ -16,6 +16,7 @@ import time
 from typing import Any
 
 from deeptutor.edutrilha.pratica import banco, jogo
+from deeptutor.edutrilha.pratica.anos import numero_do_ano
 from deeptutor.edutrilha.pratica.questoes import BANCO
 
 MIN_QUESTOES = 5
@@ -111,6 +112,13 @@ def tem_respostas(quiz_id: str) -> bool:
 # --- sorteio ------------------------------------------------------------------------------------------------------
 
 
+def _ano_da_turma(turma_id: str) -> str:
+    """O ano da turma; vazio (nenhuma questão) se a turma não for achada (P2)."""
+    from deeptutor.edutrilha.pratica import repositorio
+
+    return str((repositorio.turma(turma_id) or {}).get("ano_escolar") or "")
+
+
 def _feitas_pela_turma(turma_id: str) -> dict[str, int]:
     with banco.cursor() as cur:
         cur.execute(
@@ -127,13 +135,15 @@ def sortear(
     *,
     evitar: set[str] | None = None,
     semente: str | None = None,
+    ano: str | None = None,
 ) -> list[str]:
     """Escolhe ``quantidade`` questões: assuntos em rodízio (divisão igual) e, dentro de cada assunto, primeiro as
-    que a turma ainda não fez, depois as menos feitas; empate por sorteio. Função pura (o banco vem da memória)."""
+    que a turma ainda não fez, depois as menos feitas; empate por sorteio. Função pura (o banco vem da memória).
+    Com ``ano``, só questões desse ano (spec 20261227-1700, D2)."""
     acaso = random.Random(semente)
     evitar = evitar or set()
     por_descritor: dict[str, list[str]] = {}
-    for item in BANCO.todos():
+    for item in BANCO.todos(ano):
         q = item.questao
         if q.componente != componente or q.id in evitar:
             continue
@@ -189,13 +199,15 @@ def criar(
             item = BANCO.pelo_id(qid)
             if item is None or item.questao.componente != componente:
                 raise Recusa("Há questão marcada de outro componente ou fora do banco.")
+            if numero_do_ano(item.questao.ano_avaliado) != numero_do_ano(_ano_da_turma(turma_id)):
+                raise Recusa("Há questão marcada de outro ano.")
             if qid not in ids:
                 ids.append(qid)
         quantidade = len(ids)
         _validar(nome, componente, quantidade, abre_em, fecha_em)
     else:
         _validar(nome, componente, quantidade, abre_em, fecha_em)
-        ids = sortear(componente, descritores, quantidade, _feitas_pela_turma(turma_id))
+        ids = sortear(componente, descritores, quantidade, _feitas_pela_turma(turma_id), ano=_ano_da_turma(turma_id))
         if len(ids) < MIN_QUESTOES:
             raise Recusa("Não há questões suficientes desses assuntos no banco.")
     with banco.transacao() as cur:
@@ -228,7 +240,7 @@ def trocar(quiz: Quiz, posicao: int) -> str:
     velha = BANCO.pelo_id(atuais[posicao - 1])
     descritor = velha.questao.descritor_codigo if velha else None
     nova = sortear(quiz.componente, [descritor] if descritor else quiz.descritores, 1,
-                   _feitas_pela_turma(quiz.turma_id), evitar=set(atuais))
+                   _feitas_pela_turma(quiz.turma_id), evitar=set(atuais), ano=_ano_da_turma(quiz.turma_id))
     if not nova:
         raise Recusa("Não há outra questão deste assunto no banco.")
     with banco.cursor() as cur:
@@ -242,7 +254,8 @@ def trocar(quiz: Quiz, posicao: int) -> str:
 def sortear_de_novo(quiz: Quiz) -> list[str]:
     _sem_respostas(quiz)
     quantidade = len(questoes_do_quiz(quiz.id))
-    ids = sortear(quiz.componente, quiz.descritores, quantidade, _feitas_pela_turma(quiz.turma_id))
+    ids = sortear(quiz.componente, quiz.descritores, quantidade, _feitas_pela_turma(quiz.turma_id),
+                  ano=_ano_da_turma(quiz.turma_id))
     if len(ids) < MIN_QUESTOES:
         raise Recusa("Não há questões suficientes desses assuntos no banco.")
     with banco.transacao() as cur:

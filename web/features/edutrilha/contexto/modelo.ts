@@ -84,6 +84,24 @@ export function pedidoDoContexto(
 }
 
 /** Primeira mensagem ao escolher uma estação: pede ao modelo as boas-vindas e um rumo (nenhum dado de aluno aqui). */
+/** Componentes que a turma sem estação pode escolher (spec 20261227-1700, D3). */
+export const COMPONENTES_SEM_ESTACAO = ["MT", "LP"] as const;
+
+/** Boas-vindas da turma sem estação (anos leves e de conteúdo): turma e componente, sem dados de estação. */
+export function boasVindasDoComponente(turma: FichaTurma, componente: string): string {
+  const onde = `${turma.nome}${turma.ano ? ` (${anoPorExtenso(turma.ano)})` : ""}`;
+  const leve = turma.tipo === "leve";
+  return (
+    `Escolhi ${rotuloComponente(componente)} da turma ${onde}. ` +
+    "Dê as boas-vindas: diga em poucas linhas o que este ano trabalha e o que ele prepara para os próximos anos, " +
+    (leve
+      ? "proponha a atividade desta quinzena para cada nível da turma (precisa de apoio, no caminho, avançando) "
+      : "proponha uma atividade desta quinzena para a turma toda ") +
+    "e termine com uma pergunta para eu escolher o caminho." +
+    (leve ? " Quando eu escolher, entregue a Folha do aluno e a Folha do professor, prontas para imprimir." : "")
+  );
+}
+
 export function boasVindas(turma: FichaTurma, estacao: EstacaoDaTurma): string {
   const onde = `${turma.nome}${turma.ano ? ` (${anoPorExtenso(turma.ano)})` : ""}`;
   return (

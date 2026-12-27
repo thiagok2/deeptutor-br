@@ -16,6 +16,7 @@ import { PAINEL_DA_PAGINA } from "../brand/painel";
 import { definirModoDoGestor } from "../gestor/meuParceiro";
 import { abrirNormas } from "../papel/Normas";
 import { TELA_DO_CHAT } from "./inicio";
+import { UsoPorAno } from "./UsoPorAno";
 import {
   acoesVisiveis,
   ROTULO_DO_TODO,
@@ -245,6 +246,7 @@ export function PainelDoGestor() {
         {linhaDoAlcance(alcance) ? (
           <p className="mt-3 text-[13px] text-[var(--muted-foreground)]">{linhaDoAlcance(alcance)}</p>
         ) : null}
+        <UsoPorAno uso={alcance?.uso_por_ano} carregando={carregando} />
         <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
           {acoesVisiveis(dados ? dados.acoes : null).map((a) => (
             <CartaoDoGestor key={a.chave} acao={a} onClick={() => agir(a)} />

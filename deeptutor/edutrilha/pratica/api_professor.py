@@ -28,10 +28,15 @@ from deeptutor.edutrilha.pratica import (
 )
 from deeptutor.edutrilha.pratica.api_aluno import COMPONENTES
 from deeptutor.edutrilha.pratica.banco import BancoIndisponivel
+from deeptutor.edutrilha.pratica.anos import ano_avaliado
+from deeptutor.edutrilha.uso.registrar import registrar as registrar_uso
 from deeptutor.edutrilha.pratica.questoes import BANCO
 
 logger = logging.getLogger(__name__)
 router = APIRouter()
+
+# Quem diz quais anos têm prática é pratica/anos.py (spec 20261227-1700, D1); a frase não cita ano.
+SEM_PRATICA = "Por enquanto a Prática ainda não tem questões para o ano desta turma."
 
 
 def _conta() -> str:
@@ -91,7 +96,7 @@ async def turma(turma_id: str):
         return {
             "turma": dados,
             "pode": pode,
-            "motivo": None if pode else "Por enquanto a Prática tem questões só de 9º ano.",
+            "motivo": None if pode else SEM_PRATICA,
             "codigo": _codigo_dict(codigos.da_turma(turma_id)) if pode else None,
             "liberacoes": repositorio.liberacoes(turma_id, cache=False) if pode else [],
             "duplicadas": _duplicadas(turma_id) if pode else [],
@@ -122,7 +127,7 @@ async def resumo_da_pratica(turma_id: str):
 async def gerar_codigo(turma_id: str):
     def gerar():
         if not repositorio.tem_pratica(_turma_do_alcance(turma_id)):
-            raise HTTPException(status_code=400, detail="Por enquanto a Prática tem questões só de 9º ano.")
+            raise HTTPException(status_code=400, detail=SEM_PRATICA)
         return {"codigo": _codigo_dict(codigos.gerar(turma_id, _conta()))}
 
     return await _rodar(gerar)
@@ -154,9 +159,10 @@ async def liberar(turma_id: str, pedido: PedidoLiberar):
     def criar():
         dados = _turma_do_alcance(turma_id)
         if not repositorio.tem_pratica(dados):
-            raise HTTPException(status_code=400, detail="Por enquanto a Prática tem questões só de 9º ano.")
+            raise HTTPException(status_code=400, detail=SEM_PRATICA)
         nome_da_turma = str(dados.get("nome") or "")
-        no_banco = {i.questao.descritor_codigo for i in BANCO.todos() if i.questao.componente == pedido.componente}
+        no_banco = {i.questao.descritor_codigo for i in BANCO.todos(str(dados.get("ano_escolar") or ""))
+                    if i.questao.componente == pedido.componente}
         if varios:
             fora = [d for d in varios if d not in no_banco]
             if fora:
@@ -170,10 +176,13 @@ async def liberar(turma_id: str, pedido: PedidoLiberar):
             if novos:  # spec 20261227-1608 (R3.4): a prática liberada vai ao calendário do professor
                 calendario.liberado(_conta(), turma_id, nome_da_turma,
                                     calendario.texto_da_liberacao(pedido.componente, novos))
+                registrar_uso("pratica", conta=_conta(), turma_id=turma_id,
+                              ano_escolar=str(dados.get("ano_escolar") or ""))
             return {"ids": ids, "liberados": novos, "ja_estavam": [d for d in varios if d in ja]}
         if descritor and descritor not in no_banco:
             raise HTTPException(status_code=400, detail="Não há questões desse descritor no banco.")
         novo_id = repositorio.liberar(turma_id, pedido.componente, descritor, _conta())
+        registrar_uso("pratica", conta=_conta(), turma_id=turma_id, ano_escolar=str(dados.get("ano_escolar") or ""))
         calendario.liberado(_conta(), turma_id, nome_da_turma,
                             calendario.texto_da_liberacao(pedido.componente, [descritor] if descritor else None))
         return {"id": novo_id}
@@ -193,7 +202,12 @@ async def retirar(turma_id: str, liberacao_id: str):
 
 
 @router.get("/descritores")
-async def descritores(componente: str = Query(...), ano: str = Query("9º ano", max_length=20), todos: bool = False):
+async def descritores(
+    componente: str = Query(...),
+    ano: str = Query("9º ano", max_length=20),
+    todos: bool = False,
+    turma_id: str | None = Query(None, max_length=64),
+):
     """Descritores do componente com a descrição e as questões no banco.
 
     Sem ``todos``: só os que têm questão (para liberar e montar quiz). Com ``todos``: também os que só existem no
@@ -203,11 +217,13 @@ async def descritores(componente: str = Query(...), ano: str = Query("9º ano", 
 
     def montar():
         _alcance()
+        # Com a turma, vale o ano dela (spec 20261227-1700, D2); o ``ano`` solto fica para quem não tem turma.
+        rotulo = ano_avaliado(_turma_do_alcance(turma_id).get("ano_escolar")) if turma_id else ano_avaliado(ano)
         contagem: dict[str, int] = {}
-        for item in BANCO.todos():
-            if item.questao.componente == componente and item.questao.ano_avaliado == ano:
+        for item in BANCO.todos(rotulo):
+            if item.questao.componente == componente:
                 contagem[item.questao.descritor_codigo] = contagem.get(item.questao.descritor_codigo, 0) + 1
-        nomes = repositorio.descritores(componente, ano)
+        nomes = repositorio.descritores(componente, rotulo)
         codigos_ = set(contagem) | (set(nomes) if todos else set())
         return {
             "descritores": [
@@ -453,13 +469,14 @@ async def criar_quiz(turma_id: str, pedido: PedidoQuiz):
     def criar():
         dados = _turma_do_alcance(turma_id)
         if not repositorio.tem_pratica(dados):
-            raise HTTPException(status_code=400, detail="Por enquanto a Prática tem questões só de 9º ano.")
+            raise HTTPException(status_code=400, detail=SEM_PRATICA)
         abre = pedido.abre_em or datetime.now(timezone.utc)
         quiz = quizzes.criar(turma_id, pedido.nome, pedido.componente, pedido.descritores, pedido.quantidade, abre,
                              pedido.fecha_em, _conta(), pedido.questoes, modo_jogo=pedido.modo_jogo,
                              ranking_para_alunos=pedido.ranking_para_alunos)
         n = len(pedido.questoes) if pedido.questoes else pedido.quantidade
         calendario.quiz_criado(_conta(), quiz, str(dados.get("nome") or ""), n)  # spec 20261227-1608 (R3.2)
+        registrar_uso("quiz", conta=_conta(), turma_id=turma_id, ano_escolar=str(dados.get("ano_escolar") or ""))
         return {"quiz": quiz.para_tela()}
 
     return await _rodar(criar)

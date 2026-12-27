@@ -18,6 +18,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from pydantic import BaseModel, Field
 
 from deeptutor.edutrilha.login import client_origin
+from deeptutor.edutrilha.pratica.anos import ano_avaliado
 from deeptutor.edutrilha.pratica import codigos, jogo, ordem, quizzes, ranking, repositorio, sessao, sessoes
 from deeptutor.edutrilha.pratica.banco import BancoIndisponivel, cursor, linhas
 from deeptutor.edutrilha.pratica.questoes import BANCO, LETRAS, descricao_do_descritor, publica, resolucao
@@ -134,11 +135,16 @@ def _nomes_dos_descritores(componente: str, ano: str = "9º ano") -> dict[str, s
     return repositorio.descritores(componente, ano)
 
 
+def _ano_da_turma(turma_id: str) -> str:
+    """O ano da turma do aluno; sem ele, nenhuma questão (P2: turma do ano X só vê questão do ano X)."""
+    return str((repositorio.turma(turma_id) or {}).get("ano_escolar") or "")
+
+
 def _candidatas(aluno: Aluno, componente: str | None, descritor: str | None):
     lib = repositorio.liberacoes(aluno.turma_id)
     return [
         item
-        for item in BANCO.todos()
+        for item in BANCO.todos(_ano_da_turma(aluno.turma_id))
         if repositorio.liberada(lib, item.questao.componente, item.questao.descritor_codigo)
         and (componente is None or item.questao.componente == componente)
         and (descritor is None or item.questao.descritor_codigo == descritor)
@@ -155,7 +161,7 @@ def _inicio(aluno: Aluno) -> dict[str, Any]:
     componentes = []
     for sigla, nome in COMPONENTES.items():
         liberadas = sum(
-            1 for item in BANCO.todos()
+            1 for item in BANCO.todos(turma.get("ano_escolar") or "")
             if item.questao.componente == sigla
             and repositorio.liberada(lib, sigla, item.questao.descritor_codigo)
         )
@@ -191,7 +197,7 @@ async def descritores(componente: str = Query(...), aluno: Aluno = Depends(aluno
             {item.questao.descritor_codigo for item in _candidatas(aluno, comp, None)},
             key=lambda c: (len(c), c),
         )
-        nomes = _nomes_dos_descritores(comp)
+        nomes = _nomes_dos_descritores(comp, ano_avaliado(_ano_da_turma(aluno.turma_id)))
         return {"descritores": [{"codigo": c, "descricao": nomes.get(c, "")} for c in codigos_liberados]}
 
     return await _rodar(montar)

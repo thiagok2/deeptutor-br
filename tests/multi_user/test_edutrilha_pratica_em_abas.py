@@ -31,3 +31,12 @@ def test_a_turma_da_home_traz_o_campo_pratica():
                             turmas=[turma("t9", "9º ano"), turma("t7", "7º ano")])
     dados = _ficha_dict(ficha)
     assert [(t["id"], t["pratica"]) for t in dados["turmas"]] == [("t9", True), ("t7", False)]
+
+
+def test_tipo_do_ano_spec_1700():
+    # spec 20261227-1700 D1: prova (5º, 9º), leve (3º, 4º, 6º–8º), conteudo (1º, 2º); médio e vazio → None
+    assert anos.tipo_do_ano("5º ano") == "prova" and anos.tipo_do_ano("9º Ano A") == "prova"
+    assert [anos.tipo_do_ano(f"{n}º ano") for n in (3, 4, 6, 7, 8)] == ["leve"] * 5
+    assert anos.tipo_do_ano("1º ano") == "conteudo" and anos.tipo_do_ano("2") == "conteudo"
+    assert anos.tipo_do_ano("3ª série") is None and anos.tipo_do_ano("") is None and anos.tipo_do_ano(None) is None
+    assert anos.tipo_do_ano("10º ano") is None

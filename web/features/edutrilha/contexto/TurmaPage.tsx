@@ -17,7 +17,7 @@ import {
 
 export interface PaginaDaTurma {
   disponivel: boolean;
-  turma?: { id: string; nome: string; etapa: string; ano: string; pratica?: boolean; turno: string; demonstracao: boolean; escola: string; rede: string };
+  turma?: { id: string; nome: string; etapa: string; ano: string; pratica?: boolean; tipo?: "prova" | "leve" | "conteudo" | null; turno: string; demonstracao: boolean; escola: string; rede: string };
   periodo_letivo?: { ano: number | null; escopo: string; periodos: { numero: number | null; rotulo: string; inicio: string | null; fim: string | null; atual: boolean }[] } | null;
   total_alunos?: number;
   estacoes?: {

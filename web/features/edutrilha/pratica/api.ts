@@ -203,9 +203,11 @@ export const professor = {
     chamar<{ ok: boolean }>(`${PROF}/turmas/${encodeURIComponent(id)}/liberacoes/${encodeURIComponent(liberacao)}`, {
       method: "DELETE",
     }),
-  descritores: (componente: string) =>
+  /** Com a turma, o servidor usa o ano dela (spec 20261227-1700, D2). */
+  descritores: (componente: string, turmaId?: string) =>
     chamar<{ descritores: { codigo: string; descricao: string; questoes: number }[] }>(
-      `${PROF}/descritores?componente=${encodeURIComponent(componente)}`,
+      `${PROF}/descritores?componente=${encodeURIComponent(componente)}` +
+        (turmaId ? `&turma_id=${encodeURIComponent(turmaId)}` : ""),
     ),
   /** Todos os descritores do componente, também os sem questão no banco (detalhe do descritor). */
   descritoresTodos: (componente: string) =>

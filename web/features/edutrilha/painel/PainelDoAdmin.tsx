@@ -15,9 +15,10 @@ import { SORTEIOS, sortearVerComo } from "../acoesDoVerComo";
 import { PAINEL_DA_PAGINA } from "../brand/painel";
 import { ProtegeRotaDeAdmin } from "../SoAdmin";
 import { ACOES, destinoDaAcao, WIDGETS, type Acao, type Contagens, type Widget } from "./itens";
+import { UsoPorAno, type UsoPorAnoDados } from "./UsoPorAno";
 
 export interface DadosDoPainel {
-  numeros: Record<string, Contagens>;
+  numeros: Record<string, Contagens> & { uso_por_ano?: UsoPorAnoDados | null };
   parceiros_existentes: string[];
 }
 
@@ -126,6 +127,7 @@ export function PainelDoAdmin() {
               <QuadroDoNumero key={w.chave} widget={w} contagens={numeros[w.chave]} carregando={carregando} />
             ))}
           </div>
+          <UsoPorAno uso={dados ? dados.numeros.uso_por_ano : null} carregando={carregando} />
           <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
             {ACOES.map((a) => (
               <CartaoDaAcao key={a.rotulo} acao={a} destino={carregando && a.parceiro ? null : destinoDaAcao(a, existentes)} />

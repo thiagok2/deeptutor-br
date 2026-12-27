@@ -1,4 +1,5 @@
-"""A seleção do professor: no máximo uma turma e, dentro dela, uma estação (R4.1, R4.3)."""
+"""A seleção do professor: no máximo uma turma e, dentro dela, uma estação (R4.1, R4.3) ou só o componente
+(turma sem estação, spec 20261227-1700 D3)."""
 
 from __future__ import annotations
 
@@ -36,8 +37,12 @@ class Selecao:
         componente = bruto.get("componente")
         faixa = bruto.get("faixa")
         faixa = None if faixa is None else str(faixa)
-        if isinstance(componente, str) and _COMPONENTE.match(componente) and faixa and _FAIXA.match(faixa):
+        comp_ok = isinstance(componente, str) and bool(_COMPONENTE.match(componente))
+        if comp_ok and faixa and _FAIXA.match(faixa):
             return cls(turma, componente.upper(), faixa)
+        if comp_ok and faixa is None:
+            # Turma sem estação (anos leves e de conteúdo): só o componente (spec 20261227-1700, D3).
+            return cls(turma, componente.upper())
         return cls(turma)
 
 

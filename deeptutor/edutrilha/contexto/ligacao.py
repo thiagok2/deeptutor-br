@@ -186,6 +186,16 @@ def texto_do_contexto(
     return bloco
 
 
+def _registrar_conversa(conta: str, selecao_bruta: Any) -> None:
+    """Uso do professor (spec 20261227-1700, D7): a conversa com turma conta uma vez por dia. Falha aberta."""
+    selecao = Selecao.de_dict(selecao_bruta)
+    if not selecao.tem_turma:
+        return
+    from deeptutor.edutrilha.uso.registrar import registrar
+
+    registrar("conversa", conta=conta, turma_id=selecao.turma_id)
+
+
 def juntar(atual: str, payload: dict[str, Any]) -> str:
     """``atual`` + o bloco do contexto, ou ``atual`` sem mudança em qualquer dúvida. Síncrona (pode ler o banco)."""
     try:
@@ -198,6 +208,7 @@ def juntar(atual: str, payload: dict[str, Any]) -> str:
             return atual
         mensagem = str(payload.get("content") or payload.get("message") or "")
         texto = texto_do_contexto(papel, payload.get(CHAVE) or {}, mensagem, autor_id=get_current_user().id)
+        _registrar_conversa(get_current_user().id, payload.get(CHAVE) or {})
         if not texto:
             return atual
         return f"{atual}\n\n{texto}" if atual else texto

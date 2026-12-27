@@ -11,6 +11,8 @@ export interface FichaFaixa {
   nivel: number | null;
   quantidade: number;
 }
+export type TipoDoAno = "prova" | "leve" | "conteudo";
+
 export interface FichaTurma {
   id: string;
   nome: string;
@@ -18,6 +20,8 @@ export interface FichaTurma {
   ano: string;
   /** O ano tem prática (spec 20261227-1608, D1): decidido no servidor. */
   pratica?: boolean;
+  /** Tipo do ano (spec 20261227-1700, D1): prova (5º/9º), leve (3º,4º,6º–8º), conteudo (1º/2º). Decidido no servidor. */
+  tipo?: TipoDoAno | null;
   escola_id: string;
   vinculo: string;
   faixas: FichaFaixa[];

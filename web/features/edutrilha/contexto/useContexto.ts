@@ -24,6 +24,8 @@ export interface ContextoDaTela {
   turma: FichaTurma | null;
   estacoes: EstacaoDaTurma[];
   estacao: EstacaoDaTurma | null;
+  /** Turma sem estação (spec 20261227-1700, D3): o componente escolhido ("MT", "LP"), ou null. */
+  componente: string | null;
   /** A ficha é a cópia de reserva (o banco não respondeu). */
   reserva: boolean;
 }
@@ -77,6 +79,8 @@ export function useContextoDaTela(): ContextoDaTela {
     const estacoes = turma ? estacoesDaTurma(turma) : [];
     const estacao =
       estacoes.find((e) => e.componente === selecao.componente && e.faixa === selecao.faixa) ?? null;
+    // Turma sem estação (spec 20261227-1700, D3): vale só o componente.
+    const componente = turma && estacoes.length === 0 && selecao.componente && !selecao.faixa ? selecao.componente : null;
     return {
       ativo: (docente || gestor) && todas.length > 0,
       gestor,
@@ -87,6 +91,7 @@ export function useContextoDaTela(): ContextoDaTela {
       turma,
       estacoes,
       estacao,
+      componente,
       reserva: ficha?.atual === false,
     };
   }, [docente, gestor, dados, alcance, selecao]);

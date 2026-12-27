@@ -171,6 +171,8 @@ def montar_bloco(
         escola_da_turma = next((e for e in ficha.escolas if e.escola_id == turma.escola_id), None)
         onde = f", na escola {_limpo(escola_da_turma.nome, 80)}" if escola_da_turma and escola_da_turma != ficha.escola_principal else ""
         opcional.append(cab + (" (demonstração)" if turma.demonstracao else "") + onde + ".")
+        if selecao.componente and not selecao.faixa:  # turma sem estação: só o componente (spec 20261227-1700, D3)
+            opcional.append(f"Componente escolhido: {rotulo_componente(selecao.componente)}.")
         distribuicao = _distribuicao(turma, selecao.componente if com_estacao else None)
         if distribuicao:
             opcional.append("Alunos por estação:")

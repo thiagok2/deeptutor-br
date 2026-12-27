@@ -33,10 +33,10 @@ export function PraticaDaTurma({ turmaId }: { turmaId: string }) {
 
   useEffect(() => {
     professor
-      .descritores(componente)
+      .descritores(componente, turmaId)
       .then((r) => setDescritores(r.descritores))
       .catch(() => setDescritores([]));
-  }, [componente]);
+  }, [componente, turmaId]);
 
   const trocarComponente = (c: string) => {
     setComponente(c);

@@ -42,6 +42,9 @@ def criar(professor_id: str, titulo: str, ids: list[str], turma_id: str | None =
         for ordem, q in enumerate(ordenados, start=1):
             cur.execute("insert into tutor.cadernos_questoes (caderno_id, questao_id, ordem) values (%s,%s,%s)", (cid, q.id, ordem))
             cur.execute("update tutor.questoes set usos = usos + 1, atualizado_em = now() where id = %s", (q.id,))
+    from deeptutor.edutrilha.uso.registrar import registrar  # spec 20261227-1700 (D7): folha conta como uso
+
+    registrar("folha", professor_id=professor_id, turma_id=turma_id)
     return cid, ordenados, faltam
 
 

@@ -39,12 +39,20 @@ OUTRA_COISA = re.compile(
 QUANTIDADE = re.compile(r"\b(\d{1,2})\s*(quest|exerc|itens?\b)", re.I)
 PADRAO = 10
 MAXIMO = 30
-# Faixa de níveis de cada estação (escala do Saeb, 9º ano), numeradas de 1 (a mais baixa) a 4.
+# Faixa de níveis de cada estação (escala do Saeb), por ano, numeradas de 1 (a mais baixa) a 4.
 # Estrito: as questões saem só do nível da estação da turma, sem subir.
-BANDA = {
-    "MT": {1: (0, 1), 2: (2, 4), 3: (5, 6), 4: (7, 9)},
-    "LP": {1: (0, 0), 2: (1, 3), 3: (4, 5), 4: (6, 8)},
+# 5º ano (spec 20261227-1700, D2): lidas de tutor_leitura.estacao_resultados em 27/12/2026 (dados de demonstração).
+BANDAS = {
+    "9º ano": {
+        "MT": {1: (0, 1), 2: (2, 4), 3: (5, 6), 4: (7, 9)},
+        "LP": {1: (0, 0), 2: (1, 3), 3: (4, 5), 4: (6, 8)},
+    },
+    "5º ano": {
+        "MT": {1: (1, 2), 2: (3, 4), 3: (5, 6), 4: (7, 9)},
+        "LP": {1: (1, 1), 2: (2, 3), 3: (4, 5), 4: (6, 9)},
+    },
 }
+BANDA = BANDAS["9º ano"]  # compatibilidade
 
 _recentes: dict[tuple[str, str], tuple[float, str]] = {}
 _PRAZO = 600.0
@@ -246,9 +254,10 @@ def montar(
     from deeptutor.edutrilha.banco_questoes import cadernos, repositorio
 
     componente = componente.upper()
-    if componente not in BANDA or not faixa.isdigit() or int(faixa) not in BANDA[componente]:
-        return ""  # sem estação reconhecida não há como respeitar o nível: o modelo segue como antes
-    nivel_min, nivel_max = BANDA[componente][int(faixa)]
+    banda = BANDAS.get(ano, {}).get(componente, {})
+    if not faixa.isdigit() or int(faixa) not in banda:
+        return ""  # sem estação (ou ano sem banda) não há como respeitar o nível: o modelo segue como antes
+    nivel_min, nivel_max = banda[int(faixa)]
     quantidade = quantidade_pedida(mensagem)
     descritores = [d.upper() for d in frageis][:5]
     candidatas = repositorio.candidatas(
@@ -309,9 +318,13 @@ def bloco_do_pedido(*, user_id: str, mensagem: str, selecao: Any, dados: Any, fi
         frageis = [c for c, _ in descritores_frageis_do_grupo(com)]
         achou = get_user_by_id(user_id)
         professor_id = (achou[1].get("edutrilha_id") if achou else None) or None
+        from deeptutor.edutrilha.pratica.anos import ano_avaliado
+
+        turma = next((t for t in getattr(ficha, "turmas", ()) if t.turma_id == selecao.turma_id), None)
         texto = montar(
             professor_id=professor_id, turma_id=selecao.turma_id, componente=selecao.componente,
             faixa=selecao.faixa, frageis=frageis, mensagem=mensagem,
+            ano=ano_avaliado(getattr(turma, "ano_escolar", None)),
         )
         _recentes[chave] = (agora, texto)
         return texto

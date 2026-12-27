@@ -27,6 +27,8 @@ function ler(): SelecaoDeContexto {
       if (typeof bruto.componente === "string" && typeof bruto.faixa === "string") {
         base.componente = bruto.componente;
         base.faixa = bruto.faixa;
+      } else if (typeof bruto.componente === "string") {
+        base.componente = bruto.componente; // turma sem estação (spec 20261227-1700, D3)
       }
       return base;
     }
@@ -79,6 +81,14 @@ export function alternarEstacao(componente: string, faixa: string): void {
   definir(igual ? base : { ...base, componente, faixa });
 }
 
+/** Turma sem estação: escolher só o componente (de novo o mesmo desmarca). Spec 20261227-1700, D3. */
+export function alternarComponente(componente: string): void {
+  const s = lerSelecao();
+  if (!s.turmaId) return;
+  const base = { ...comEscola(s), turmaId: s.turmaId };
+  definir(s.componente === componente && !s.faixa ? base : { ...base, componente });
+}
+
 export function limparSelecao(): void {
   definir({});
 }
@@ -98,9 +108,8 @@ export function contextoParaEnvio():
   | undefined {
   const s = lerSelecao();
   if (!s.turmaId) return undefined;
-  return s.componente && s.faixa
-    ? { turma_id: s.turmaId, componente: s.componente, faixa: s.faixa }
-    : { turma_id: s.turmaId };
+  if (s.componente && s.faixa) return { turma_id: s.turmaId, componente: s.componente, faixa: s.faixa };
+  return s.componente ? { turma_id: s.turmaId, componente: s.componente } : { turma_id: s.turmaId };
 }
 
 /** Só para testes. */

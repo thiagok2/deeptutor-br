@@ -125,12 +125,20 @@ def parceiros(agora: float) -> dict[str, int]:
     }
 
 
+def uso_por_ano(agora: float) -> dict[str, Any] | None:
+    """Uso do professor por ano nos últimos 30 dias (spec 20261227-1700, R6)."""
+    from deeptutor.edutrilha.uso import por_ano
+
+    return por_ano.ler()
+
+
 CONTAGENS: dict[str, Callable[[float], Any]] = {
     "usuarios": usuarios,
     "ativos": ativos,
     "bases": bases,
     "questoes": questoes,
     "parceiros": parceiros,
+    "uso_por_ano": uso_por_ano,
 }
 
 _cache: dict[str, Any] = {}

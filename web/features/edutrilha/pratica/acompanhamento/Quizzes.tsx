@@ -67,11 +67,11 @@ function NovoQuiz({ turmaId, marcadas, aoCriar, aoCancelar }: { turmaId: string;
 
   useEffect(() => {
     professor
-      .descritores(componente)
+      .descritores(componente, turmaId)
       .then((r) => setOpcoes(r.descritores))
       .catch(() => setOpcoes([]));
     setDescritores([]);
-  }, [componente]);
+  }, [componente, turmaId]);
 
   async function criar(e: React.FormEvent) {
     e.preventDefault();

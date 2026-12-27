@@ -7,8 +7,16 @@ import { useState } from "react";
 import { CartaoDasNormas, NormasNaHome } from "../papel/Normas";
 import { usePapel } from "../papel/usePapel";
 import { BotaoVoltarAoInicio } from "../papel/VoltarAoInicio";
-import { alternarEscola, alternarEstacao, alternarTurma, useSelecao } from "./selecao";
-import { anoPorExtenso, boasVindas, rotuloComponente, totalDeAlunos, type EstacaoDaTurma } from "./modelo";
+import { alternarComponente, alternarEscola, alternarEstacao, alternarTurma, useSelecao } from "./selecao";
+import {
+  anoPorExtenso,
+  boasVindas,
+  boasVindasDoComponente,
+  COMPONENTES_SEM_ESTACAO,
+  rotuloComponente,
+  totalDeAlunos,
+  type EstacaoDaTurma,
+} from "./modelo";
 import { useContextoDaTela, useResumoDaEstacao } from "./useContexto";
 
 const MAX_TURMAS_VISIVEIS = 6;
@@ -199,7 +207,47 @@ export function ContextoDaConversa({ aoIniciar }: { aoIniciar?: (pedido: string)
                 </button>
               </>
             ) : null}
+            {ctx.componente ? (
+              <>
+                <ChevronRight size={16} aria-hidden="true" className="text-[var(--muted-foreground)]" />
+                <button
+                  type="button"
+                  aria-pressed="true"
+                  aria-label={`${rotuloComponente(ctx.componente)}: trocar o componente`}
+                  onClick={() => alternarComponente(ctx.componente!)}
+                  className={pilula}
+                >
+                  <span className="truncate">{rotuloComponente(ctx.componente)}</span>
+                  <ChevronDown size={15} strokeWidth={2} aria-hidden="true" className="shrink-0 opacity-80" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => aoIniciar?.(boasVindasDoComponente(turma, ctx.componente!))}
+                  className="ml-auto rounded-xl bg-[#1e3a8a] px-4 py-2 text-[13.5px] font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-[#1e40af] hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1e3a8a]"
+                >
+                  Iniciar conversa
+                </button>
+              </>
+            ) : null}
           </div>
+
+          {!ctx.componente && ctx.estacoes.length === 0 ? (
+            // Turma sem estação (anos leves e de conteúdo, spec 20261227-1700 D3): escolhe-se só o componente.
+            <div className="flex flex-wrap items-center gap-2.5">
+              <span className="w-[150px] shrink-0 text-[13.5px] font-semibold text-[#1e3a8a] max-sm:w-full">Componente</span>
+              {COMPONENTES_SEM_ESTACAO.map((c) => (
+                <button
+                  key={c}
+                  type="button"
+                  aria-pressed="false"
+                  onClick={() => alternarComponente(c)}
+                  className={opcao}
+                >
+                  <span className="text-[14.5px] font-semibold text-[var(--foreground)]">{rotuloComponente(c)}</span>
+                </button>
+              ))}
+            </div>
+          ) : null}
 
           {!estacao && ctx.estacoes.length > 0 ? (
             // Nível 2: as estações da turma, uma linha por componente.

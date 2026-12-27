@@ -120,6 +120,8 @@ export interface TotaisDoUso {
 }
 
 export interface AlcanceDoGestor extends TotaisDoUso {
+  /** Uso do professor por ano (spec 20261227-1700, R6). */
+  uso_por_ano?: import("./UsoPorAno").UsoPorAnoDados | null;
   tipo: "rede" | "escola";
   nome: string;
   professores: number;

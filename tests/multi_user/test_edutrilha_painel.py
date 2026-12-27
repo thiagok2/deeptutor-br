@@ -106,18 +106,23 @@ def test_resumo_so_tem_contagens(contas, monkeypatch):
     monkeypatch.setitem(numeros.CONTAGENS, "bases", lambda agora: {"total": 3})
     monkeypatch.setitem(numeros.CONTAGENS, "questoes", lambda agora: {"total": 9})
     monkeypatch.setitem(numeros.CONTAGENS, "parceiros", lambda agora: {"total": 2})
+    # Uso por ano (spec 20261227-1700): só totais por ano, sem conta.
+    monkeypatch.setitem(numeros.CONTAGENS, "uso_por_ano", lambda agora: {"dias": 30, "professores": 1, "anos": [
+        {"ano": "4º ano", "tipo": "leve", "professores": 1, "conversa": 1, "conteudo": 0, "folha": 0, "quiz": 0,
+         "pratica": 0}]})
     texto = json.dumps(numeros.resumo(AGORA)["numeros"])
     for conta in CONTAS:
         assert f'"{conta["id"]}"' not in texto
     assert "p1@x.br" not in texto
-    for grupo in numeros.resumo(AGORA)["numeros"].values():
-        assert all(isinstance(v, int) for v in grupo.values())
+    for chave, grupo in numeros.resumo(AGORA)["numeros"].items():
+        if chave != "uso_por_ano":
+            assert all(isinstance(v, int) for v in grupo.values())
 
 
 def test_resumo_guarda_por_60_segundos(contas, monkeypatch):
     chamadas = []
     monkeypatch.setitem(numeros.CONTAGENS, "bases", lambda agora: chamadas.append(agora) or {"total": 1})
-    for chave in ("ativos", "questoes", "parceiros"):
+    for chave in ("ativos", "questoes", "parceiros", "uso_por_ano"):
         monkeypatch.setitem(numeros.CONTAGENS, chave, lambda agora: None)
     numeros.resumo(AGORA)
     numeros.resumo(AGORA + 30)

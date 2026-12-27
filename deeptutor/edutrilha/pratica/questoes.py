@@ -18,6 +18,7 @@ from typing import Any
 
 from deeptutor.edutrilha.banco_questoes.modelo import Questao
 from deeptutor.edutrilha.pratica import banco
+from deeptutor.edutrilha.pratica.anos import numero_do_ano
 
 logger = logging.getLogger(__name__)
 
@@ -99,10 +100,15 @@ class Banco:
             with self._lock:
                 self._lido_em = time.monotonic()  # tenta de novo só na próxima janela
 
-    def todos(self) -> list[Item]:
+    def todos(self, ano: str | None = None) -> list[Item]:
+        """Todas as questões; com ``ano`` ("5º ano", "5"), só as desse ano (spec 20261227-1700, D2)."""
         self._garantir()
         with self._lock:
-            return list(self._itens.values())
+            itens = list(self._itens.values())
+        if ano is None:
+            return itens
+        numero = numero_do_ano(ano)
+        return [i for i in itens if numero is not None and numero_do_ano(i.questao.ano_avaliado) == numero]
 
     def pela_chave(self, chave: str) -> Item | None:
         self._garantir()
