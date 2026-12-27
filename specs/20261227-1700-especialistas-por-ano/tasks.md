@@ -6,7 +6,9 @@ Claude Code, sem API). Tarefas aprovadas em 27/12.
 Status (27/12): **Entrega 1 feita** (tarefas 1–9), nada commitado. pytest EduTrilha 529 ok; tsc ok; vitest 2065 ok e 3
 falhas de testes do upstream (sidebar-lazy-history, chat-messages), sem relação com esta entrega. `uso_ddl.sql` e as turmas
 de demonstração (`turmas_demo_local.sql`) só no banco LOCAL. Entrega 1 commitada em 27/12 (ffd11be82).
-**Entrega 2: tarefas 10–13 feitas** (27/12), falta a 14 (Thiago cria pela tela, roteiro 5). Nada commitado da Entrega 2.
+**Entrega 2: tarefas 10–13 feitas** (27/12), falta a 14 (Thiago cria pela tela, roteiro 5). Entrega 2 commitada (c0ed646ad).
+**Entrega 3: tarefas 15–16 feitas** (27/12): ferramentas da carga na sessão e 104 sementes do 5º no banco local; nada
+commitado da Entrega 3.
 Atenção ao deploy: o mapa já tem MT 5 e LP 5; em produção, criar os dois parceiros antes ou junto do deploy.
 Melhoria futura: `montar_base.py` agora tira a linha "Em cada bloco há uma caixa…" (instrução de revisão); as bases do 9º
 não foram geradas de novo para não mudar o que está publicado.
@@ -80,14 +82,14 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
 
 ## Entrega 3: banco de questões do 5º ano (R8)
 
-- [ ] 15. Ferramentas da carga, sem API:
+- [x] 15. Ferramentas da carga, sem API:
   - `multiplicador.portao_local()`, extraído sem mudar `portao()`;
   - `CRITERIOS` com o ano como parâmetro;
   - `scripts/lote_cego.py`, que gera o lote sem gabarito;
   - `scripts/carregar_questoes.py`, que exige portão local, resolução cega concordante e aprovação do juiz.
   Testes P6, P8 e P9.
   - _Requirements: R8; Design: D8_
-- [ ] 16. Importar as 104 sementes do 5º no local (`importar_sementes.py --ano "5º ano"`).
+- [x] 16. Importar as 104 sementes do 5º no local (`importar_sementes.py --ano "5º ano"`).
   - _Requirements: R8; Design: D8_
 - [ ] 17. **Lote 1** (10 sementes de MT e 10 de LP):
   - eu escrevo as variantes;

@@ -151,35 +151,57 @@ def _corpo(texto_base: str | None, enunciado: str, alternativas: list[str] | Non
     return f"{texto_base or ''} {enunciado} {' '.join(alternativas or [])} {figura or ''}"
 
 
-async def portao(s: Questao, v: dict, anteriores: list[Questao], completar: Completar) -> tuple[bool, str, dict]:
-    """Portão de qualidade, na ordem. Devolve (aprovou, motivo, detalhes)."""
+def criterios(ano_avaliado: str | None = "9º ano") -> tuple[str, ...]:
+    """Os critérios do juiz com o ano como parâmetro (spec 20261227-1700, D8): "5º ano" → ``adequado_5ano``."""
+    achado = re.match(r"\s*(\d{1,2})", str(ano_avaliado or ""))
+    return CRITERIOS[:-1] + (f"adequado_{achado.group(1) if achado else '9'}ano",)
+
+
+def portao_local(
+    s: Questao | None, v: dict, anteriores: list[Questao], *, renderizar: bool = True
+) -> tuple[bool, str, dict, bytes | None]:
+    """Os passos do portão que não usam IA: esquema, figura e SVG, similaridade e renderização (spec 20261227-1700, D8).
+
+    Sem semente (questão nova dos anos leves), a figura é exigida só quando a própria questão traz uma, e a
+    similaridade é medida só contra as ``anteriores``. Devolve (aprovou, motivo, detalhes, png da figura).
+    """
     info: dict[str, Any] = {}
     alt = v.get("alternativas")
     if not (
         isinstance(alt, list) and len(alt) == 4 and all(isinstance(x, str) and x.strip() for x in alt)
         and len({x.strip().lower() for x in alt}) == 4
     ):
-        return False, "esquema: alternativas", info
+        return False, "esquema: alternativas", info, None
     if v.get("gabarito") not in ("A", "B", "C", "D") or not v.get("enunciado"):
-        return False, "esquema: gabarito/enunciado", info
-    if s.figura_svg:
+        return False, "esquema: gabarito/enunciado", info, None
+    precisa_figura = bool(s.figura_svg) if s is not None else bool(v.get("figura_svg"))
+    if precisa_figura:
         if not v.get("figura_svg") or not v.get("figura_descricao"):
-            return False, "figura ausente", info
+            return False, "figura ausente", info, None
         erro = svg_invalido(v["figura_svg"])
         if erro:
-            return False, erro, info
+            return False, erro, info, None
     corpo = _corpo(v.get("texto_base"), v["enunciado"], alt, v.get("figura_descricao"))
-    info["sim_semente"] = round(similaridade(corpo, _corpo(s.texto_base, s.enunciado, s.alternativas, s.figura_descricao)), 2)
-    if info["sim_semente"] > SIMILARIDADE_MAXIMA:
-        return False, "cópia da semente", info
+    if s is not None:
+        info["sim_semente"] = round(similaridade(corpo, _corpo(s.texto_base, s.enunciado, s.alternativas, s.figura_descricao)), 2)
+        if info["sim_semente"] > SIMILARIDADE_MAXIMA:
+            return False, "cópia da semente", info, None
     for a in anteriores:
         if similaridade(corpo, _corpo(a.texto_base, a.enunciado, a.alternativas, a.figura_descricao)) > SIMILARIDADE_MAXIMA:
-            return False, "cópia de variante aceita", info
+            return False, "cópia de variante aceita", info, None
     imagem = None
-    if s.figura_svg:
+    if precisa_figura and renderizar:
         imagem = renderizar_png(v["figura_svg"])
         if imagem is None:
-            return False, "figura não renderiza", info
+            return False, "figura não renderiza", info, None
+    return True, "ok", info, imagem
+
+
+async def portao(s: Questao, v: dict, anteriores: list[Questao], completar: Completar) -> tuple[bool, str, dict]:
+    """Portão de qualidade, na ordem. Devolve (aprovou, motivo, detalhes)."""
+    ok, motivo, info, imagem = portao_local(s, v, anteriores)
+    if not ok:
+        return False, motivo, info
     r = json_de(await completar(prompt_resolver(v, imagem is not None), SIST_VERIF, 0.0, 3000, imagem=imagem))
     info["resolver"] = r
     if not r:
