@@ -6,7 +6,7 @@ set -u
 BACK=/Users/thiagooliveira/desenv/workspace/deeptutor-br/edutrilha-web/sis2tea/repos/sis2tea-backend
 F=/Users/thiagooliveira/desenv/workspace/deeptutor-br/fontes/pncp
 PY=$BACK/.venv/bin/python
-while kill -0 ${ESPERAR:-0} 2>/dev/null; do sleep 300; done
+[ -n "${ESPERAR:-}" ] && while kill -0 $ESPERAR 2>/dev/null; do sleep 300; done
 echo "== $(date '+%d/%m %H:%M') AL: começo"
 mkdir -p $F/lista_AL_antiga && find $F/cache/lista -maxdepth 1 -name 'AL_*' -exec mv {} $F/lista_AL_antiga/ \;
 cd $BACK/scripts/observatorio/contexto

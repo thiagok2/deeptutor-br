@@ -48,6 +48,8 @@ import {
   type PartnerPendingAttachment,
 } from "@/components/partners/PartnerComposer";
 import PartnerAvatar from "@/components/partners/PartnerAvatar";
+// fork (EduTrilha): abertura própria do especialista em mercado.
+import { BoasVindasDoMercado, PARCEIRO_DE_MERCADO } from "@/features/edutrilha/mercado/BoasVindasDoMercado";
 
 const AssistantResponse = dynamic(
   () => import("@/components/common/AssistantResponse"),
@@ -1265,7 +1267,9 @@ export default function PartnerChat({
             </button>
           </div>
         ) : null}
-        {messages.length === 0 && !draft ? (
+        {messages.length === 0 && !draft && partnerId === PARCEIRO_DE_MERCADO ? (
+          <BoasVindasDoMercado onPerguntar={(pergunta) => void handleSend(pergunta, [])} />
+        ) : messages.length === 0 && !draft ? (
           <div className="flex h-full flex-col items-center justify-center gap-3 text-center">
             <PartnerAvatar
               name={partnerName}

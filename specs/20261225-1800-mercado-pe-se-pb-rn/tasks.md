@@ -11,6 +11,20 @@ D1 ampliado para todos os municípios dos 4 estados (650). Feitas 1 a 5 e 7 a 14
 sem as compras. Rodando: 3b (PNCP, `fontes/pncp/busca_4ufs.log`), previsão 5h–7h de 26/12. Quando terminar: 6 (carregar
 compras), notas de novo, limpar a lista do PNCP, 16 (conferir na tela). Nada commitado.
 
+## Status (26/12, 11:35)
+Produção: banco carregado (hash igual ao local), tutor com bases e almas novas, sis2tea na main (merge de
+`feat/entrada-pelo-tutor` nos três repositórios) para o deploy do Carlos. Pedido de 26/12 ("BA, MA, PI e outro do NE... e o
+Brasil todo"): `scripts/rodar_ufs.sh` roda recorte + balanço + MSC de BA, CE, MA, PI (log `fontes/ufs_ne.log`) e depois das
+outras 18 UFs e DF (`fontes/ufs_brasil.log`), com consolidação no fim de cada bloco; PNCP de BA, CE, MA, PI na fila depois
+da nova coleta de AL (`scripts/rodar_pncp_ufs.sh`, log `fontes/pncp/busca_ne.log`). Falta: ICMS educacional de BA, CE, MA, PI
+(pesquisa por estado); staging fica só no local; produção recebe só o `observatorio`, com ok.
+
+## Status (26/12, noite): especialista em oportunidade
+`scripts/especialista_mercado.py --uf PE` gera `conhecimento/mercado/PE.md` (+ `README.md`): compras do PNCP filtradas (só
+educação, camadas contadas), concorrentes, preço por produto, VAAR 2023–2027, ICMS, lista de oportunidade com faixa de preço.
+Também `PE-contratos.md` (cada contrato por fornecedor e por rede). **Parceiro `especialista-em-mercado` criado local (spec 20261226-2355-parceiro-de-mercado), com PE e PB; AL entra quando o v2 chegar; caminho para produção na tarefa 9 de lá.** AL espera `compras_educacao_AL_v2.jsonl` (o script recusa o arquivo antigo, sem esfera); SE/PB/RN depois da coleta. Nada
+commitado.
+
 ## A. Base (antes das cargas)
 - [x] 1. Foto de Alagoas antes da revisão: salvar as respostas da API (Maceió, Murici, Palmeira dos Índios, Governança
       AL, rede estadual AL) em `fixtures/antes/` para a conferência de regressão (§6.1).

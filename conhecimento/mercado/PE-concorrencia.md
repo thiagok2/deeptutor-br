@@ -1,0 +1,9 @@
+# Concorrência em Pernambuco (PE)
+
+Rankings, quem domina cada tipo de solução e a ficha de cada fornecedor: arquivos trechos/PE-*.md (um trecho por arquivo).
+
+## Sobre esta página (Pernambuco)
+
+> Base interna da equipe do EduTrilha. Fonte: PNCP, compras de educação de 2023 a 2026 (valor homologado ou contratado, não o pago), mesmo filtro de [PE.md](PE.md). Contratos um a um: [PE-contratos.md](PE-contratos.md). Gerado em 27/12/2026 por `specs/20261226-2355-parceiro-de-mercado/concorrencia.py --uf PE`.
+
+**Fato (PE)**: 829 fornecedores venderam educação às redes de Pernambuco; 173 venderam para 2 redes ou mais; 674 têm a maior parte das vendas em formação, material didático, avaliação, plataforma ou programa pedagógico (concorrência direta do EduTrilha).

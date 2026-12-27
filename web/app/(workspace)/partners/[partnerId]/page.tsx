@@ -17,6 +17,7 @@ import {
   Link2,
   Loader2,
   MessageCircle,
+  MessageSquarePlus,
   MonitorSmartphone,
   Play,
   Radio,
@@ -512,19 +513,21 @@ function PartnerDetail() {
       {(activeTab === "chat" || activeTab === "archive") && (
         <>
           {activeTab === "chat" ? (
-            <Tooltip label={t("Archive")}>
+            // fork (EduTrilha): "Nova conversa" visível no lugar do ícone de arquivar (a atual vai para o Histórico).
+            <Tooltip label="A conversa atual fica guardada no Histórico">
               <button
                 type="button"
                 onClick={() => void handleArchiveConversation()}
                 disabled={!chatMessages.length || archiveBusy || switchingSession || chatBusy}
-                aria-label={t("Archive")}
-                className="rounded-md p-1.5 text-[var(--muted-foreground)] hover:bg-[var(--muted)] hover:text-[var(--foreground)] disabled:cursor-not-allowed disabled:opacity-40"
+                aria-label="Nova conversa"
+                className="inline-flex items-center gap-1.5 rounded-full border border-[#2563eb]/30 bg-[#eff4ff] px-3 py-1.5 text-[13px] font-medium text-[#1e3a8a] transition hover:bg-[#dbe6ff] disabled:cursor-not-allowed disabled:opacity-40 dark:bg-[#1e3a8a]/20 dark:text-[#bfd3ff]"
               >
                 {archiveBusy ? (
                   <Loader2 className="h-4 w-4 animate-spin" />
                 ) : (
-                  <Archive className="h-4 w-4" />
+                  <MessageSquarePlus className="h-4 w-4" />
                 )}
+                Nova conversa
               </button>
             </Tooltip>
           ) : null}
