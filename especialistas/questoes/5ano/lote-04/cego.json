@@ -1,0 +1,50 @@
+[
+ {
+  "chave": "mt22b",
+  "texto_base": "A professora Lúcia desenhou esta reta numérica no quadro. Entre dois números naturais seguidos, a reta está dividida em 10 partes iguais.",
+  "enunciado": "Qual letra marca o número 6,8?",
+  "alternativas": [
+   "P",
+   "Q",
+   "R",
+   "S"
+  ],
+  "figura": "figura-mt22b.png"
+ },
+ {
+  "chave": "mt4b",
+  "texto_base": "Na malha quadriculada, Caíque desenhou quatro quadriláteros, com os vértices nos cruzamentos das linhas.",
+  "enunciado": "Qual quadrilátero tem os quatro lados com a mesma medida e os lados vizinhos perpendiculares?",
+  "alternativas": [
+   "Quadrilátero I",
+   "Quadrilátero II",
+   "Quadrilátero III",
+   "Quadrilátero IV"
+  ],
+  "figura": "figura-mt4b.png"
+ },
+ {
+  "chave": "lp5d",
+  "texto_base": "Leia o cartaz.",
+  "enunciado": "Segundo o cartaz, que brinquedo a pessoa deve levar para participar da campanha?",
+  "alternativas": [
+   "Um brinquedo comprado na loja, ainda na caixa.",
+   "Um brinquedo usado, sem quebrar e com todas as peças.",
+   "Um brinquedo quebrado, para a creche consertar.",
+   "Dois brinquedos, novos ou usados."
+  ],
+  "figura": "figura-lp5d.png"
+ },
+ {
+  "chave": "mt2b",
+  "texto_base": "A professora Rosa mostrou à turma quatro moldes de papel. Cada molde, recortado e dobrado nas linhas, forma um sólido diferente.",
+  "enunciado": "Qual molde forma uma pirâmide de base triangular?",
+  "alternativas": [
+   "Molde I",
+   "Molde II",
+   "Molde III",
+   "Molde IV"
+  ],
+  "figura": "figura-mt2b.png"
+ }
+]

@@ -1,0 +1,362 @@
+{
+ "mt13a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt13b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt17a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt17b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt18a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt18b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": false,
+  "dificuldade_parecida": false,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Gabarito é o próprio quociente (8): quem só divide acerta sem interpretar o resto, ao contrário da semente (quociente + 1); item fica mais fácil e menos analítico."
+ },
+ "mt20a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt20b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt21a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt21b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt23a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt23b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt26a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": false,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Troca 25% (quarta parte de 240) por 50% de 80 (metade), cálculo mais fácil que o da semente."
+ },
+ "mt26b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt27a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt27b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt7a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt7b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt8a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "mt8b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp1a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": false,
+  "distratores_ok": false,
+  "adequado_5ano": true,
+  "motivo": "Pergunta \"quando\", mas A e D são lugares; só duas alternativas são tempos (quinta/sexta), distratores fracos e item mais fácil que a semente."
+ },
+ "lp1b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp3a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp3b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp4a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp4b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp6a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp6b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp8a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp8b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp9a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp9b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp11a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp11b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp12a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp12b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp14a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp14b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp15a": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ },
+ "lp15b": {
+  "mesmo_descritor": true,
+  "mesmo_nivel": true,
+  "mesmo_bloom": true,
+  "dificuldade_parecida": true,
+  "distratores_ok": true,
+  "adequado_5ano": true,
+  "motivo": "Ok: contas e nota conferidas."
+ }
+}

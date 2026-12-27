@@ -7,8 +7,10 @@ Status (27/12): **Entrega 1 feita** (tarefas 1–9), nada commitado. pytest EduT
 falhas de testes do upstream (sidebar-lazy-history, chat-messages), sem relação com esta entrega. `uso_ddl.sql` e as turmas
 de demonstração (`turmas_demo_local.sql`) só no banco LOCAL. Entrega 1 commitada em 27/12 (ffd11be82).
 **Entrega 2: tarefas 10–13 feitas** (27/12), falta a 14 (Thiago cria pela tela, roteiro 5). Entrega 2 commitada (c0ed646ad).
-**Entrega 3: tarefas 15–16 feitas** (27/12): ferramentas da carga na sessão e 104 sementes do 5º no banco local; nada
-commitado da Entrega 3.
+**Entrega 3: tarefas 15–16 commitadas** (28f2fdf25). **17 e 19 feitas, 18 na 1ª rodada** (27/12): lotes 1–4 em
+`especialistas/questoes/5ano/`, 80+ variantes no banco LOCAL (só local; produção depois, com ok). As 104 sementes são 52
+itens distintos (o EduTrilha guarda cada um como ATIVO e como rascunho `P-…`); o sorteio do quiz agora não repete texto
+igual (vale também para o 9º). Fontes da internet: só referência, nunca item copiado (proposta aceita em 27/12).
 Atenção ao deploy: o mapa já tem MT 5 e LP 5; em produção, criar os dois parceiros antes ou junto do deploy.
 Melhoria futura: `montar_base.py` agora tira a linha "Em cada bloco há uma caixa…" (instrução de revisão); as bases do 9º
 não foram geradas de novo para não mudar o que está publicado.
@@ -91,7 +93,7 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
   - _Requirements: R8; Design: D8_
 - [x] 16. Importar as 104 sementes do 5º no local (`importar_sementes.py --ano "5º ano"`).
   - _Requirements: R8; Design: D8_
-- [ ] 17. **Lote 1** (10 sementes de MT e 10 de LP):
+- [x] 17. **Lote 1** (10 sementes de MT e 10 de LP):
   - eu escrevo as variantes;
   - um subagente resolve sem gabarito;
   - outro subagente julga;
@@ -101,9 +103,12 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
   - _Requirements: R8; Design: D8_
 - [ ] 18. Lotes seguintes até cobrir as 104 sementes (meta: cerca de 5 variantes por semente, aceitando menos quando a
   qualidade cair). Questões com figura recebem SVG.
+  - 1ª rodada feita (lotes 2–4): toda semente distinta com ao menos 1 variante; faltam as rodadas até ~5 por semente.
   - _Requirements: R8; Design: D8_
-- [ ] 19. Abrir o 5º ano na Prática (`ANOS_COM_PRATICA` com "5") e testar quiz e Prática com uma turma de 5º local.
+- [x] 19. Abrir o 5º ano na Prática (`ANOS_COM_PRATICA` com "5") e testar quiz e Prática com uma turma de 5º local.
   - _Requirements: R3, R8; Design: D1, D2_
+  - Feito: `ANOS_COM_PRATICA = ("5", "9")`; a sigla do descritor (modal e tooltip) usa o ano da turma ou o da questão
+    (`DescritoresDaTurma`); quiz do 5º sorteado no serviço sem repetir texto. Falta a volta na tela com uma turma de 5º.
 
 ## Entrega 4: sugestão da quinzena (R3, R5)
 

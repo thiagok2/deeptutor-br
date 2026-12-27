@@ -210,9 +210,10 @@ export const professor = {
         (turmaId ? `&turma_id=${encodeURIComponent(turmaId)}` : ""),
     ),
   /** Todos os descritores do componente, também os sem questão no banco (detalhe do descritor). */
-  descritoresTodos: (componente: string) =>
+  descritoresTodos: (componente: string, de: { turmaId?: string; ano?: string } = {}) =>
     chamar<{ descritores: { codigo: string; descricao: string; questoes: number }[] }>(
-      `${PROF}/descritores?componente=${encodeURIComponent(componente)}&todos=true`,
+      `${PROF}/descritores?componente=${encodeURIComponent(componente)}&todos=true` +
+        (de.ano ? `&ano=${encodeURIComponent(de.ano)}` : de.turmaId ? `&turma_id=${encodeURIComponent(de.turmaId)}` : ""),
     ),
 };
 

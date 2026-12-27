@@ -139,10 +139,14 @@ def sortear(
 ) -> list[str]:
     """Escolhe ``quantidade`` questões: assuntos em rodízio (divisão igual) e, dentro de cada assunto, primeiro as
     que a turma ainda não fez, depois as menos feitas; empate por sorteio. Função pura (o banco vem da memória).
-    Com ``ano``, só questões desse ano (spec 20261227-1700, D2)."""
+    Com ``ano``, só questões desse ano (spec 20261227-1700, D2).
+
+    O EduTrilha guarda alguns itens duas vezes, com o mesmo texto (o ATIVO e o rascunho ``P-…``): o quiz nunca leva
+    duas questões de texto igual."""
     acaso = random.Random(semente)
     evitar = evitar or set()
     por_descritor: dict[str, list[str]] = {}
+    texto: dict[str, str] = {}
     for item in BANCO.todos(ano):
         q = item.questao
         if q.componente != componente or q.id in evitar:
@@ -150,6 +154,7 @@ def sortear(
         if descritores and q.descritor_codigo not in descritores:
             continue
         por_descritor.setdefault(q.descritor_codigo, []).append(q.id)
+        texto[q.id] = f"{(q.texto_base or '').strip()}|{q.enunciado.strip()}"
     filas = []
     for d in sorted(por_descritor, key=lambda d: (len(d), d)):
         ids = por_descritor[d]
@@ -157,10 +162,15 @@ def sortear(
         filas.append(sorted(ids, key=lambda i: feitas.get(i, 0)))
     acaso.shuffle(filas)
     escolhidas: list[str] = []
+    vistos: set[str] = set()
     while len(escolhidas) < quantidade and any(filas):
         for fila in filas:
+            while fila and texto[fila[0]] in vistos:
+                fila.pop(0)
             if fila and len(escolhidas) < quantidade:
-                escolhidas.append(fila.pop(0))
+                qid = fila.pop(0)
+                vistos.add(texto[qid])
+                escolhidas.append(qid)
     return escolhidas
 
 

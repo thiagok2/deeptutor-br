@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import pytest
+from dataclasses import replace
 
 from deeptutor.edutrilha.banco_questoes.modelo import Questao
 from deeptutor.edutrilha.pratica import anos, api_aluno, questoes, quizzes, repositorio
@@ -36,6 +37,18 @@ def test_banco_por_ano(dois_anos):
 def test_sorteio_so_do_ano(dois_anos):
     ids = quizzes.sortear("MT", [], 20, {}, ano="5º ano")
     assert len(ids) == 6 and all(i.startswith("T-5-") for i in ids)
+
+
+def test_sorteio_nao_repete_texto_igual():
+    """O EduTrilha guarda itens em dobro (ATIVO e rascunho P-…): o quiz não leva os dois."""
+    gemeas = [_q(1, "5º ano"), replace(_q(1, "5º ano"), id="P-MT5-01"), _q(2, "5º ano")]
+    questoes.BANCO.carregar(gemeas)
+    try:
+        for semente in ("a", "b", "c", "d"):
+            ids = quizzes.sortear("MT", [], 10, {}, ano="5º ano", semente=semente)
+            assert len(ids) == 2 and "T-5-MT-D1-2" in ids
+    finally:
+        questoes.BANCO.esquecer()
 
 
 def test_candidatas_do_aluno_so_do_ano_da_turma(dois_anos, monkeypatch):

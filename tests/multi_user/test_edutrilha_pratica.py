@@ -243,8 +243,8 @@ def test_codigo_errado_recusa_igual_e_limita_tentativas(api, escola):
     assert api.post("/api/edutrilha/aluno/entrar", json={"codigo": "K7MP2Q"}).status_code == 429
 
 
-def test_turma_que_nao_e_de_nono_ano_nao_entra(api, escola, monkeypatch):
-    monkeypatch.setattr(repositorio, "turma", lambda tid: {"turma_id": tid, "nome": "5º A", "ano_escolar": "5º ano",
+def test_turma_de_ano_sem_pratica_nao_entra(api, escola, monkeypatch):
+    monkeypatch.setattr(repositorio, "turma", lambda tid: {"turma_id": tid, "nome": "7º A", "ano_escolar": "7º ano",
                                                          "escola": "X"})
     assert api.post("/api/edutrilha/aluno/entrar", json={"codigo": "K7MP2Q"}).status_code == 400
 

@@ -1,0 +1,272 @@
+{
+  "mt18r": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "mt20r": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "mt26r": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp1r": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp1n2a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp1n2b": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp10a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp10b": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp11n9a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp11n9b": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp12n9a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp12n9b": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp13a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": false,
+    "distratores_ok": false,
+    "adequado_5ano": true,
+    "motivo": "Gabarito B é três vezes mais longo e já traz a explicação, denunciando a resposta; distratores A e D são fracos."
+  },
+  "lp13b": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp14n7a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp14n7b": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp2n4a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp2n4b": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": false,
+    "distratores_ok": false,
+    "adequado_5ano": true,
+    "motivo": "Nota errada: a tia aparece na 1ª frase (não 'só depois') e a palavra feminina mais próxima de 'ela' é 'tartaruga', não 'couve'; gabarito é o nome imediatamente anterior, mais fácil que a semente."
+  },
+  "lp2n1a": {
+    "mesmo_descritor": false,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": false,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": "Texto diz 'Bela fez um castelo' direto; não exige retomar referente ('a menina' → Joana) como a semente, vira localização literal."
+  },
+  "lp2n1b": {
+    "mesmo_descritor": false,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": false,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": "Texto diz 'Ana colou os cartazes na biblioteca' direto; não exige retomar referente como a semente, vira localização literal."
+  },
+  "lp4n6a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp4n6b": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp7n1a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp7n1b": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp7n8a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp7n8b": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": false,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": "Pergunta o problema, explícito na 1ª frase, em vez do começo da solução; bem mais fácil que a semente e distratores A/D fracos."
+  },
+  "lp8n8a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp8n8b": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp9n6a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp9n6b": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  }
+}

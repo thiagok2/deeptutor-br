@@ -1,0 +1,6 @@
+{
+  "mt22b": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "dificuldade_parecida": true, "distratores_ok": true, "adequado_5ano": true, "motivo": ""},
+  "mt4b": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "dificuldade_parecida": true, "distratores_ok": true, "adequado_5ano": true, "motivo": ""},
+  "lp5d": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "dificuldade_parecida": true, "distratores_ok": false, "adequado_5ano": true, "motivo": "O cartaz pede só '1 brinquedo em bom estado' e não diz 'usado' (a semente dizia 'livro usado'); um brinquedo novo na caixa também estaria em bom estado, então A não é claramente errada e o gabarito B acrescenta 'usado', que não está no cartaz (a caixa de presente desenhada ainda reforça A). Sugestão: escrever 'Traga 1 brinquedo usado, em bom estado' no cartaz."},
+  "mt2b": {"mesmo_descritor": true, "mesmo_nivel": true, "mesmo_bloom": true, "dificuldade_parecida": false, "distratores_ok": true, "adequado_5ano": true, "motivo": "Mais difícil que a semente: o molde correto (triângulo dividido em 4) é pouco reconhecível como sólido e o distrator I também é uma pirâmide (base quadrada), enquanto na semente a única pirâmide era o molde canônico em estrela e os distratores eram cubo, prisma e cone."}
+}

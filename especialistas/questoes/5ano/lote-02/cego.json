@@ -1,0 +1,332 @@
+[
+ {
+  "chave": "mt18r",
+  "texto_base": "A biblioteca da escola vai guardar 100 livros novos em caixas. Em cada caixa cabem, no máximo, 12 livros.",
+  "enunciado": "Qual é o menor número de caixas para guardar todos os livros?",
+  "alternativas": [
+   "4 caixas",
+   "8 caixas",
+   "9 caixas",
+   "88 caixas"
+  ]
+ },
+ {
+  "chave": "mt20r",
+  "texto_base": "Na lanchonete da praça, há 4 tipos de pão (francês, de milho, integral e de leite) e 5 tipos de recheio.",
+  "enunciado": "Lucas vai escolher 1 tipo de pão e 1 tipo de recheio para o seu sanduíche. Quantos sanduíches diferentes ele pode montar?",
+  "alternativas": [
+   "5 sanduíches",
+   "9 sanduíches",
+   "20 sanduíches",
+   "40 sanduíches"
+  ]
+ },
+ {
+  "chave": "mt26r",
+  "texto_base": "A Escola Municipal Mar Azul tem 280 estudantes. Uma pesquisa mostrou que 25% deles vão para a escola de bicicleta.",
+  "enunciado": "Quantos estudantes vão para a escola de bicicleta?",
+  "alternativas": [
+   "70 estudantes",
+   "140 estudantes",
+   "255 estudantes",
+   "1.120 estudantes"
+  ]
+ },
+ {
+  "chave": "lp1r",
+  "texto_base": "ENCONTREI UM CACHORRINHO\n\nEncontrei um cachorrinho marrom na terça-feira à tarde, perto do posto de saúde.\nEle usa uma coleira vermelha e está bem cuidado na minha casa, na Rua do Cajueiro, número 8.\nO dono pode buscá-lo a qualquer hora com Seu Nelson.",
+  "enunciado": "Segundo o aviso, onde o cachorrinho foi encontrado?",
+  "alternativas": [
+   "Na casa de Seu Nelson.",
+   "Na Rua do Cajueiro.",
+   "Perto do posto de saúde.",
+   "Perto da escola do bairro."
+  ]
+ },
+ {
+  "chave": "lp1n2a",
+  "texto_base": "O bolo de vó Sinhá\n\nTodo domingo, vó Sinhá acordava cedo para fazer bolo de milho para os netos. Antes, passava na padaria da esquina para comprar pão para o café. Em casa, ralava o milho verde, misturava com leite de coco e açúcar e assava a massa no forno de lenha do quintal.\nQuando o bolo ficava pronto, ela sempre levava um pedaço para Dona Neném, a vizinha. Os netos diziam que o cheiro chegava até a rua de baixo.",
+  "enunciado": "No conto, onde vó Sinhá assava o bolo de milho?",
+  "alternativas": [
+   "Na padaria da esquina.",
+   "Na casa de Dona Neném.",
+   "No forno de lenha do quintal.",
+   "No fogão da cozinha."
+  ]
+ },
+ {
+  "chave": "lp1n2b",
+  "texto_base": "O barco de Seu Tonho\n\nSeu Tonho era pescador em Coruripe. Toda madrugada, saía da Praia do Pontal no barco Estrela do Mar, com o filho Juca e a cadelinha Maré, que latia para as gaivotas. Eles levavam rede, lanterna e uma garrafa de café.\nNa volta, vendiam os peixes na beira da praia, e Juca contava para os fregueses as aventuras da noite.",
+  "enunciado": "Qual era o nome do barco de Seu Tonho?",
+  "alternativas": [
+   "Maré.",
+   "Pontal.",
+   "Juca.",
+   "Estrela do Mar."
+  ]
+ },
+ {
+  "chave": "lp10a",
+  "texto_base": "Maceió, 12 de setembro.\n\nSenhor Secretário de Educação,\n\nVenho, por meio desta, solicitar a reforma da quadra de esportes da Escola Municipal Jangada das Letras. Quando chove, a quadra fica alagada, e os estudantes ficam sem aula de Educação Física.\nAgradeço desde já a atenção.\n\nAtenciosamente,\nBruna Lima, representante do 5º ano",
+  "enunciado": "As expressões “Venho, por meio desta, solicitar” e “Atenciosamente” mostram que essa carta foi escrita",
+  "alternativas": [
+   "para uma autoridade, numa linguagem formal.",
+   "entre amigos, numa linguagem informal.",
+   "por um adulto para uma criança pequena.",
+   "por alguém que estava zangado com o secretário."
+  ]
+ },
+ {
+  "chave": "lp10b",
+  "texto_base": "Oi, Lara!\n\nTô morrendo de saudade! Aqui em Arapiraca tá um calorão. Mainha disse que nas férias a gente vai praí. Bora tomar banho de rio de novo? Guarda aquela boia de pneu pra mim, beleza?\n\nBeijão,\nTati",
+  "enunciado": "Pelo jeito de escrever, pode-se concluir que essa mensagem foi escrita",
+  "alternativas": [
+   "por uma pessoa que não conhece Lara.",
+   "para ser publicada no jornal da cidade.",
+   "por alguém próximo de Lara, de modo informal.",
+   "para pedir um favor a uma autoridade."
+  ]
+ },
+ {
+  "chave": "lp11n9a",
+  "texto_base": "O sabiá e o bem-te-vi\n\nNo alto do cajueiro, o bem-te-vi cantava o dia inteiro para mostrar que era o dono da árvore. O sabiá, que tinha chegado de outra mata, construiu seu ninho num galho baixo, sem fazer barulho.\nQuando veio a ventania, o ninho do bem-te-vi, feito às pressas no galho mais alto, caiu. O sabiá ofereceu abrigo ao vizinho até a tempestade passar. Que bonito gesto do sabiá, que não guardou mágoa nenhuma!",
+  "enunciado": "Em qual trecho o narrador dá a sua opinião?",
+  "alternativas": [
+   "“No alto do cajueiro, o bem-te-vi cantava o dia inteiro.”",
+   "“O sabiá ofereceu abrigo ao vizinho até a tempestade passar.”",
+   "“Que bonito gesto do sabiá, que não guardou mágoa nenhuma!”",
+   "“Quando veio a ventania, o ninho do bem-te-vi […] caiu.”"
+  ]
+ },
+ {
+  "chave": "lp11n9b",
+  "texto_base": "Os dois jumentos\n\nNa feira de Santana do Ipanema, Seu Lino dividiu a carga entre seus dois jumentos, Pimpão e Malhado. No caminho, Pimpão fingiu mancar, e o dono passou o saco de farinha dele para Malhado.\nNa subida da serra, Malhado ficou exausto, e Seu Lino teve de colocar toda a carga em Pimpão, que subiu o resto do caminho bufando. Pimpão, como se vê, recebeu exatamente o que merecia.",
+  "enunciado": "Em qual trecho o narrador dá a sua opinião?",
+  "alternativas": [
+   "“Seu Lino dividiu a carga entre seus dois jumentos.”",
+   "“Pimpão, como se vê, recebeu exatamente o que merecia.”",
+   "“No caminho, Pimpão fingiu mancar.”",
+   "“Na subida da serra, Malhado ficou exausto.”"
+  ]
+ },
+ {
+  "chave": "lp12n9a",
+  "texto_base": "Carta do leitor\n\nAdorei a reportagem sobre as hortas escolares publicada na última edição do jornal Gazetinha. Felizmente, a minha escola também ganhou uma horta este ano, e já colhemos coentro e alface.\nSó senti falta de dicas para cuidar das plantas nas férias. Talvez vocês possam publicar isso em breve.\n\nPedro Henrique, 11 anos, Rio Largo (AL)",
+  "enunciado": "Na carta, a palavra “Felizmente” mostra que Pedro Henrique",
+  "alternativas": [
+   "conta um fato que aconteceu de repente na escola.",
+   "fica contente por sua escola também ter uma horta.",
+   "tem dúvida se a horta da escola vai dar certo.",
+   "achou a reportagem do jornal difícil de entender."
+  ]
+ },
+ {
+  "chave": "lp12n9b",
+  "texto_base": "Carta do leitor\n\nSou leitora da revista Siri Curioso desde o ano passado. A matéria sobre os animais que viveram no Sertão há milhares de anos foi a melhor que já li.\nTalvez a próxima edição possa mostrar onde esses fósseis estão guardados hoje. Muitas crianças da minha turma iam gostar de visitar esses lugares.\n\nMarina, 10 anos, Delmiro Gouveia (AL)",
+  "enunciado": "Na carta, a palavra “Talvez” indica",
+  "alternativas": [
+   "uma possibilidade, algo que pode acontecer.",
+   "uma certeza de que a revista vai fazer a matéria.",
+   "o tempo em que os animais viveram no Sertão.",
+   "o lugar onde os fósseis estão guardados."
+  ]
+ },
+ {
+  "chave": "lp13a",
+  "texto_base": "A mãe estava estendendo roupa no quintal e pediu:\n— Filho, olha o leite no fogão!\nQuando ela voltou, o leite tinha derramado pelo fogão inteiro.\n— Mas, mãe, eu olhei o tempo todo!",
+  "enunciado": "O humor dessa piada está no fato de o filho",
+  "alternativas": [
+   "não gostar de tomar leite.",
+   "entender “olhar” como só ficar vendo, e não como cuidar para não derramar.",
+   "ter esquecido o leite no fogão.",
+   "saber desligar o fogão sozinho."
+  ]
+ },
+ {
+  "chave": "lp13b",
+  "texto_base": "No ponto de ônibus, uma senhora perguntou a Bia:\n— Menina, esse ônibus vai para o Centro?\nBia olhou para o ônibus, que estava parado no engarrafamento havia meia hora, e respondeu:\n— Vai, sim, senhora. Mas, se a senhora for andando, chega antes dele!",
+  "enunciado": "O humor dessa piada está no fato de Bia",
+  "alternativas": [
+   "não saber para onde o ônibus vai.",
+   "achar que a senhora pegou o ônibus errado.",
+   "sugerir que o ônibus está tão lento que a pé se chega antes.",
+   "querer ir andando junto com a senhora."
+  ]
+ },
+ {
+  "chave": "lp14n7a",
+  "texto_base": "Gibiteca abre as portas no Jacintinho\n\nUma sala da associação de moradores do Jacintinho, em Maceió, virou uma gibiteca (biblioteca de revistas em quadrinhos). O espaço empresta mais de 500 gibis, e as crianças podem levar dois por semana.\nNas tardes de sábado, voluntários ensinam a desenhar tirinhas. Quem aparece também pode participar de oficinas de cordel (poesia popular impressa em folhetos).",
+  "enunciado": "Na reportagem, as palavras entre parênteses servem para",
+  "alternativas": [
+   "explicar o significado da palavra que vem antes delas.",
+   "mostrar a fala de um morador entrevistado.",
+   "indicar o título de um gibi da gibiteca.",
+   "dar a opinião do jornalista sobre a gibiteca."
+  ]
+ },
+ {
+  "chave": "lp14n7b",
+  "texto_base": "Sarau no pátio encanta famílias\n\nNa última sexta-feira, o pátio da Escola Estadual Rio São Francisco, em Penedo, virou palco de um sarau. Estudantes do 5º ano declamaram poemas e cantaram emboladas para pais e vizinhos.\nA professora Célia, que organizou o encontro, explicou a ideia: “Quem lê em voz alta descobre que a poesia também é música”. A mãe de uma estudante gostou tanto que pediu um sarau por mês.",
+  "enunciado": "Na reportagem, o trecho “Quem lê em voz alta descobre que a poesia também é música” aparece entre aspas porque",
+  "alternativas": [
+   "é o nome de um dos poemas declamados no sarau.",
+   "foi tirado de um livro de poesia da biblioteca.",
+   "mostra uma ideia com a qual o jornalista não concorda.",
+   "reproduz as palavras exatas da professora Célia."
+  ]
+ },
+ {
+  "chave": "lp2n4a",
+  "texto_base": "O caranguejo e a gaivota\n\nNa beira do mangue, um caranguejo juntava folhas para forrar a toca. Uma gaivota pousou perto e perguntou se podia descansar ali. O caranguejo deixou, e ela dormiu na sombra de uma árvore até o sol baixar.\nQuando acordou, a gaivota agradeceu e levou para ele um peixinho que tinha achado na praia.",
+  "enunciado": "No trecho “a gaivota agradeceu e levou para ele um peixinho”, a palavra “ele” está no lugar de",
+  "alternativas": [
+   "o peixinho.",
+   "o caranguejo.",
+   "o mangue.",
+   "o sol."
+  ]
+ },
+ {
+  "chave": "lp2n4b",
+  "texto_base": "A tartaruga de Marina\n\nMarina ganhou da tia uma tartaruga pequena, de casco listrado. Todo dia, depois da escola, Marina dava folhas de couve para a tartaruga e conversava com ela no quintal.\nUm dia, a tia veio visitar e trouxe uma surpresa: uma casinha de madeira para o animal dormir. Marina pintou a casinha de azul.",
+  "enunciado": "No trecho “conversava com ela no quintal”, a palavra “ela” está no lugar de",
+  "alternativas": [
+   "a tia.",
+   "a couve.",
+   "a tartaruga.",
+   "a casinha."
+  ]
+ },
+ {
+  "chave": "lp2n1a",
+  "texto_base": "No sábado, Lucas, a irmã Bela e o pai foram à praia de Pajuçara. O pai armou o guarda-sol. Bela fez um castelo de areia. Lucas catou conchas coloridas. No fim da tarde, os três tomaram água de coco.",
+  "enunciado": "Na história, quem fez o castelo de areia?",
+  "alternativas": [
+   "Lucas.",
+   "O pai.",
+   "Bela.",
+   "Os três juntos."
+  ]
+ },
+ {
+  "chave": "lp2n1b",
+  "texto_base": "Na véspera da festa do livro, Tiago, Ana e a professora Lia arrumaram a escola. Tiago pendurou as bandeirinhas no pátio. Ana colou os cartazes na biblioteca. A professora Lia organizou os livros na sala de leitura.",
+  "enunciado": "Na história, onde Ana colou os cartazes?",
+  "alternativas": [
+   "No pátio.",
+   "Na biblioteca.",
+   "Na sala de leitura.",
+   "Na sala dos professores."
+  ]
+ },
+ {
+  "chave": "lp4n6a",
+  "texto_base": "O pavão e o urubu\n\nNa festa da mata, o pavão abriu a cauda colorida e disse que só os bichos bonitos podiam entrar no baile. O urubu, todo preto, ficou do lado de fora, olhando.\nNo meio da festa, a fogueira apagou, e ninguém achava lenha seca. Foi o urubu, que voa alto e enxerga longe, quem avistou gravetos secos do outro lado do rio e trouxe um feixe no bico. A fogueira voltou a brilhar, e a bicharada chamou o urubu para dançar no meio da roda.",
+  "enunciado": "Qual ensinamento essa fábula transmite?",
+  "alternativas": [
+   "Os mais bonitos merecem os melhores lugares.",
+   "Quem voa alto sempre ganha as festas.",
+   "Não se deve julgar alguém pela aparência.",
+   "É perigoso fazer fogueira no meio da mata."
+  ]
+ },
+ {
+  "chave": "lp4n6b",
+  "texto_base": "A folha na porta\n\nNuma manhã de vento, uma folha grande caiu bem na entrada do formigueiro e tapou a passagem. Uma formiga tentou empurrá-la sozinha e não conseguiu. Chamou outra, depois mais outra, e a folha nem se mexeu.\nEntão, todas as formigas do formigueiro saíram, seguraram a folha pelas bordas e a carregaram para longe. Naquela tarde, a fila de formigas voltou a passar, levando comida para dentro.",
+  "enunciado": "Qual ensinamento essa fábula transmite?",
+  "alternativas": [
+   "Quem trabalha sozinho chega mais longe.",
+   "Folhas grandes são perigosas para os animais.",
+   "Não devemos pedir ajuda a ninguém.",
+   "Juntos, conseguimos o que sozinhos não conseguimos."
+  ]
+ },
+ {
+  "chave": "lp7n1a",
+  "texto_base": "Na segunda-feira, Mariana levou para a escola a muda de girassol que tinha plantado com a mãe. A professora pôs o vaso perto da janela.\nTodo dia, Mariana regava a planta e media quanto ela tinha crescido. No fim do mês, o girassol abriu, e a turma bateu palmas para Mariana.",
+  "enunciado": "Quem é o personagem principal dessa história?",
+  "alternativas": [
+   "A professora.",
+   "Mariana.",
+   "A mãe de Mariana.",
+   "A turma."
+  ]
+ },
+ {
+  "chave": "lp7n1b",
+  "texto_base": "Pipoca era um cachorro caramelo que vivia na praça. Toda manhã, ele acompanhava as crianças até o portão da escola, e o porteiro, Seu Didi, guardava um pouco de ração para ele.\nUm dia, Pipoca latiu sem parar na porta da cantina. Seu Didi foi ver e encontrou uma panela esquecida no fogo, já soltando fumaça. Depois disso, Pipoca virou o mascote da escola.",
+  "enunciado": "Quem é o personagem principal dessa história?",
+  "alternativas": [
+   "Seu Didi, o porteiro.",
+   "As crianças da escola.",
+   "A cantina da escola.",
+   "O cachorro Pipoca."
+  ]
+ },
+ {
+  "chave": "lp7n8a",
+  "texto_base": "Os livros que tomaram banho\n\nNa quinta-feira, uma goteira molhou a estante da sala do 5º ano. Muitos livros ficaram encharcados, e a professora Rita ficou triste: a feira de leitura seria na segunda-feira.\nFoi Murilo quem teve a ideia:\n— E se a gente pendurar os livros no varal, como roupa?\nA turma esticou barbantes no pátio e prendeu os livros abertos com prendedores. O sol de sábado fez o resto. Na segunda-feira, a feira aconteceu, e os livros enrugados viraram a atração: todo mundo queria ler os livros que tomaram banho.",
+  "enunciado": "Nessa história, qual fato marca o começo da solução do problema dos livros?",
+  "alternativas": [
+   "A goteira que molhou a estante da sala.",
+   "A ideia de Murilo de pendurar os livros no varal.",
+   "A feira de leitura que aconteceu na segunda-feira.",
+   "O interesse de todos pelos livros enrugados."
+  ]
+ },
+ {
+  "chave": "lp7n8b",
+  "texto_base": "A bola de meia\n\nO time de futebol da rua tinha jogo marcado contra a turma do bairro vizinho, mas a única bola furou num espinho de mandacaru. Sem dinheiro para comprar outra, os meninos sentaram na calçada, desanimados.\nLaura juntou meias velhas, enrolou tudo bem apertado e costurou: estava pronta uma bola de meia. O jogo aconteceu, terminou empatado, e a bola de meia ficou guardada como troféu.",
+  "enunciado": "Qual é o problema que os personagens dessa história precisam resolver?",
+  "alternativas": [
+   "O jogo terminou empatado.",
+   "Laura sabia costurar meias velhas.",
+   "A única bola do time furou antes do jogo.",
+   "A bola de meia virou troféu."
+  ]
+ },
+ {
+  "chave": "lp8n8a",
+  "texto_base": "Faixa e semáforo trazem segurança na saída da escola\n\nNa avenida em frente à Escola Municipal Sol Nascente, os carros passavam depressa, e as crianças demoravam a conseguir atravessar. Muitas famílias tinham medo de deixar os filhos voltarem sozinhos.\nEm março, a prefeitura pintou uma faixa de pedestres e instalou um semáforo. Agora, os carros param no sinal vermelho, e as crianças atravessam com calma. “Hoje meu filho volta sozinho, e eu fico tranquila”, conta a mãe de um estudante.",
+  "enunciado": "De acordo com a reportagem, o que mudou depois que a faixa e o semáforo foram instalados?",
+  "alternativas": [
+   "Os carros passaram a andar mais depressa.",
+   "As crianças passaram a atravessar com segurança.",
+   "A escola mudou para outra rua.",
+   "As famílias passaram a ter mais medo."
+  ]
+ },
+ {
+  "chave": "lp8n8b",
+  "texto_base": "Lagoa mais limpa traz o sururu de volta\n\nDurante anos, o esgoto de algumas casas de uma cidade do litoral era jogado direto na lagoa, e o sururu quase desapareceu. Muitas famílias de marisqueiras perderam parte do sustento.\nHá dois anos, essas casas foram ligadas à rede de esgoto. Aos poucos, a água ficou mais limpa, e o sururu voltou a aparecer. “Hoje, a gente volta da lagoa com a lata cheia”, comemora a marisqueira Dona Zélia.",
+  "enunciado": "De acordo com a reportagem, por que o sururu quase desapareceu da lagoa?",
+  "alternativas": [
+   "Porque as marisqueiras passaram a voltar com a lata cheia.",
+   "Porque as casas foram ligadas à rede de esgoto.",
+   "Porque o esgoto das casas era jogado na lagoa.",
+   "Porque a água da lagoa ficou mais limpa."
+  ]
+ },
+ {
+  "chave": "lp9n6a",
+  "texto_base": "MANDACARU\n\nPlanta da família dos cactos, muito comum na Caatinga. Tem caule verde, grosso e cheio de espinhos, que guarda água para os períodos de seca. Suas flores são grandes e brancas e se abrem à noite. Os frutos, de cor vermelha por fora, servem de alimento para aves e outros animais do Sertão.",
+  "enunciado": "Esse texto foi escrito com a finalidade de",
+  "alternativas": [
+   "contar uma lenda sobre o mandacaru.",
+   "convencer o leitor a plantar cactos em casa.",
+   "dar a opinião do autor sobre a Caatinga.",
+   "explicar o que é e como é essa planta."
+  ]
+ },
+ {
+  "chave": "lp9n6b",
+  "texto_base": "O calango e a sombra\n\nAo meio-dia, um calango achou uma pedra fresca à sombra de um juazeiro. Outros calangos chegaram, com calor, e pediram um cantinho. Ele respondeu que a sombra era só dele e os mandou embora.\nÀ tarde, o sol mudou de lugar, e a sombra passou para o outro lado da árvore, bem em cima dos calangos que ele tinha expulsado. O calango ficou sozinho, ardendo no sol.\n\nMoral: quem não divide pode acabar sem nada.",
+  "enunciado": "Esse texto foi escrito principalmente para",
+  "alternativas": [
+   "informar como vivem os calangos na Caatinga.",
+   "transmitir um ensinamento por meio de uma história com animais.",
+   "ensinar o leitor a plantar um juazeiro.",
+   "noticiar um fato que aconteceu ao meio-dia."
+  ]
+ }
+]

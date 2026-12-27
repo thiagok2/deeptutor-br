@@ -1,0 +1,442 @@
+[
+ {
+  "chave": "mt13a",
+  "texto_base": "A biblioteca da escola recebeu 1.860 lápis para distribuir nas turmas. Os lápis chegam em caixas com 10 lápis cada uma.",
+  "enunciado": "Quantas caixas de 10 lápis a biblioteca recebeu?",
+  "alternativas": [
+   "6 caixas",
+   "186 caixas",
+   "1.860 caixas",
+   "18.600 caixas"
+  ]
+ },
+ {
+  "chave": "mt13b",
+  "texto_base": "Na gincana do 5º ano, a turma juntou 3.570 tampinhas de garrafa. As tampinhas foram guardadas em saquinhos com 10 tampinhas em cada um, e todos os saquinhos ficaram cheios.",
+  "enunciado": "Quantos saquinhos a turma encheu?",
+  "alternativas": [
+   "357 saquinhos",
+   "7 saquinhos",
+   "3.570 saquinhos",
+   "35.700 saquinhos"
+  ]
+ },
+ {
+  "chave": "mt17a",
+  "texto_base": "A biblioteca municipal anotou quantos livros emprestou em três meses:\n\nMarço: 1.367 livros\nAbril: 2.458 livros\nMaio: 785 livros",
+  "enunciado": "Quantos livros a biblioteca emprestou nos três meses juntos?",
+  "alternativas": [
+   "3.490 livros",
+   "3.610 livros",
+   "3.825 livros",
+   "4.610 livros"
+  ]
+ },
+ {
+  "chave": "mt17b",
+  "texto_base": "Três escolas de Arapiraca fizeram uma campanha de doação de livros. A Escola Girassol arrecadou 2.186 livros, a Escola Ipê arrecadou 1.547 e a Escola Juazeiro arrecadou 938.",
+  "enunciado": "Quantos livros as três escolas arrecadaram ao todo?",
+  "alternativas": [
+   "3.551 livros",
+   "3.671 livros",
+   "3.733 livros",
+   "4.671 livros"
+  ]
+ },
+ {
+  "chave": "mt18a",
+  "texto_base": "No almoço da festa da escola, 130 pessoas vão sentar em mesas com 8 lugares cada uma.",
+  "enunciado": "Qual é o menor número de mesas para que todas as pessoas fiquem sentadas?",
+  "alternativas": [
+   "2 mesas",
+   "16 mesas",
+   "17 mesas",
+   "122 mesas"
+  ]
+ },
+ {
+  "chave": "mt18b",
+  "texto_base": "Dona Cícera fez 100 cocadas para vender na feira de Marechal Deodoro. Ela vai guardar as cocadas em potes com 12 cocadas cada um.",
+  "enunciado": "Quantos potes ficarão completamente cheios?",
+  "alternativas": [
+   "4 potes",
+   "8 potes",
+   "9 potes",
+   "88 potes"
+  ]
+ },
+ {
+  "chave": "mt20a",
+  "texto_base": "O time de futsal da escola tem 3 camisetas diferentes (azul, branca e amarela) e 5 bermudas diferentes para os jogos.",
+  "enunciado": "Cada jogador usa 1 camiseta e 1 bermuda. Quantos uniformes diferentes podem ser montados?",
+  "alternativas": [
+   "5 uniformes",
+   "8 uniformes",
+   "15 uniformes",
+   "30 uniformes"
+  ]
+ },
+ {
+  "chave": "mt20b",
+  "texto_base": "Na quadrilha junina do 5º ano, há 4 meninas e 5 meninos que ainda não têm par. Cada par será formado por uma menina e um menino.",
+  "enunciado": "Quantos pares diferentes podem ser formados?",
+  "alternativas": [
+   "4 pares",
+   "5 pares",
+   "9 pares",
+   "20 pares"
+  ]
+ },
+ {
+  "chave": "mt21a",
+  "texto_base": "Na corrida da escola, Bruno correu 1/2 km. No quadro, o professor escreveu essa distância usando vírgula.",
+  "enunciado": "Qual número o professor escreveu no quadro?",
+  "alternativas": [
+   "0,5 km",
+   "0,2 km",
+   "0,12 km",
+   "1,2 km"
+  ]
+ },
+ {
+  "chave": "mt21b",
+  "texto_base": "Um pacote de farinha de mandioca tem 1/2 quilograma. Na etiqueta do pacote, a massa aparece escrita com vírgula.",
+  "enunciado": "Que número está escrito na etiqueta?",
+  "alternativas": [
+   "0,2 kg",
+   "0,5 kg",
+   "1,2 kg",
+   "2,0 kg"
+  ]
+ },
+ {
+  "chave": "mt23a",
+  "texto_base": "Preços da cantina da escola:\n\nPipoca: R$ 1,50\nPicolé: R$ 2,50\nCachorro-quente: R$ 4,00",
+  "enunciado": "Bia comprou um picolé e um cachorro-quente. Quanto ela gastou?",
+  "alternativas": [
+   "R$ 1,50",
+   "R$ 6,00",
+   "R$ 6,50",
+   "R$ 8,00"
+  ]
+ },
+ {
+  "chave": "mt23b",
+  "texto_base": "Na papelaria perto da escola, os preços estão num cartaz:\n\nCaneta: R$ 2,00\nRégua: R$ 1,50\nCola: R$ 3,00",
+  "enunciado": "João comprou uma régua e uma cola. Quanto ele pagou?",
+  "alternativas": [
+   "R$ 4,50",
+   "R$ 1,50",
+   "R$ 4,00",
+   "R$ 6,50"
+  ]
+ },
+ {
+  "chave": "mt26a",
+  "texto_base": "Para a festa de encerramento do ano, a turma encheu 80 balões. Desses balões, 50% são azuis.",
+  "enunciado": "Quantos balões azuis a turma encheu?",
+  "alternativas": [
+   "20 balões",
+   "30 balões",
+   "40 balões",
+   "160 balões"
+  ]
+ },
+ {
+  "chave": "mt26b",
+  "texto_base": "Caio tinha 320 figurinhas do álbum da Copa. Ele deu 25% das figurinhas para o irmão mais novo.",
+  "enunciado": "Quantas figurinhas Caio deu para o irmão?",
+  "alternativas": [
+   "80 figurinhas",
+   "160 figurinhas",
+   "295 figurinhas",
+   "1.280 figurinhas"
+  ]
+ },
+ {
+  "chave": "mt27a",
+  "texto_base": "No projeto de leitura, a coordenadora anotou quantos livros cada turma do 5º ano leu no semestre.\n\nLivros lidos por turma\nTurma | Livros\n5º A | 27\n5º B | 19\n5º C | 34\n5º D | 22",
+  "enunciado": "Qual turma leu menos livros?",
+  "alternativas": [
+   "5º C",
+   "5º A",
+   "5º D",
+   "5º B"
+  ]
+ },
+ {
+  "chave": "mt27b",
+  "texto_base": "Os estudantes votaram na fruta preferida para o suco da merenda. O resultado foi este:\n\nFruta preferida\nFruta | Votos\nManga | 42\nCaju | 39\nPitanga | 51\nAcerola | 47",
+  "enunciado": "Qual fruta recebeu mais votos?",
+  "alternativas": [
+   "Manga",
+   "Acerola",
+   "Pitanga",
+   "Caju"
+  ]
+ },
+ {
+  "chave": "mt7a",
+  "texto_base": "Rafael mediu o estojo novo com uma régua. O estojo tem 2 decímetros e 5 centímetros de comprimento.",
+  "enunciado": "Quantos milímetros de comprimento tem o estojo de Rafael?",
+  "alternativas": [
+   "25 mm",
+   "250 mm",
+   "2.050 mm",
+   "2.500 mm"
+  ]
+ },
+ {
+  "chave": "mt7b",
+  "texto_base": "Na aula de Ciências, a turma mediu uma folha de bananeira. Ela tinha 4 decímetros e 6 centímetros de comprimento.",
+  "enunciado": "Qual é o comprimento dessa folha em milímetros?",
+  "alternativas": [
+   "46 mm",
+   "406 mm",
+   "460 mm",
+   "4.060 mm"
+  ]
+ },
+ {
+  "chave": "mt8a",
+  "texto_base": "No sábado, a turma assistiu a um filme no cinema do shopping. O filme durou 150 minutos.",
+  "enunciado": "Quanto tempo durou o filme, em horas e minutos?",
+  "alternativas": [
+   "1 hora e 50 minutos",
+   "2 horas e 30 minutos",
+   "2 horas e 50 minutos",
+   "15 horas"
+  ]
+ },
+ {
+  "chave": "mt8b",
+  "texto_base": "O projeto da horta da escola começou em janeiro e durou 30 meses.",
+  "enunciado": "Quanto tempo durou o projeto, em anos e meses?",
+  "alternativas": [
+   "1 ano e 18 meses",
+   "2 anos e 5 meses",
+   "2 anos e 6 meses",
+   "3 anos"
+  ]
+ },
+ {
+  "chave": "lp1a",
+  "texto_base": "PERDI MINHA MOCHILA\n\nPerdi minha mochila verde na quinta-feira, na saída da escola.\nDentro dela tem um estojo vermelho e o meu caderno de desenho.\nQuem achar, por favor, entregue na secretaria da escola ou ligue para Caio, no telefone 3321-4567.\nObrigado!",
+  "enunciado": "Segundo o aviso, quando Caio perdeu a mochila?",
+  "alternativas": [
+   "Na saída da escola.",
+   "Na quinta-feira.",
+   "Na sexta-feira.",
+   "Na secretaria da escola."
+  ]
+ },
+ {
+  "chave": "lp1b",
+  "texto_base": "DOAM-SE FILHOTES\n\nDoamos três filhotes de cachorro, com dois meses de vida.\nEles nasceram no quintal da nossa casa, perto da feira, e já estão vacinados.\nOs interessados devem procurar Dona Rosa na mercearia da Rua do Sol, de segunda a sexta, à tarde.",
+  "enunciado": "Segundo o anúncio, onde os interessados devem procurar Dona Rosa?",
+  "alternativas": [
+   "Na escola da Rua do Sol.",
+   "No quintal, perto da feira.",
+   "Na mercearia da Rua do Sol.",
+   "Na casa de Dona Rosa."
+  ]
+ },
+ {
+  "chave": "lp3a",
+  "texto_base": "Penedo, 3 de junho.\n\nOi, vovó!\n\nHoje a professora me chamou três vezes e eu nem ouvi. Eu estava com a cabeça nas nuvens: olhava pela janela e só pensava no jogo de futebol da tarde. Ela riu e disse que, se eu prestasse atenção na aula, ia jogar ainda melhor.\nNo domingo eu conto como foi o jogo!\n\nBeijos,\nPedro",
+  "enunciado": "Na carta, a expressão “estar com a cabeça nas nuvens” quer dizer que Pedro estava",
+  "alternativas": [
+   "olhando o céu para ver se ia chover.",
+   "distraído, pensando em outra coisa.",
+   "com dor de cabeça na hora da aula.",
+   "animado para responder à professora."
+  ]
+ },
+ {
+  "chave": "lp3b",
+  "texto_base": "A noite da tempestade\n\nChovia forte em Maceió quando, de repente, a luz da casa apagou. Lucas ficou de cabelo em pé: agarrou a mão da irmã e não quis sair do lugar. Só se acalmou quando a mãe chegou com uma vela acesa e disse:\n— Calma, filho. Foi só um apagão. Logo a luz volta.",
+  "enunciado": "No texto, a expressão “ficar de cabelo em pé” quer dizer que Lucas ficou",
+  "alternativas": [
+   "com o cabelo despenteado pelo vento.",
+   "com raiva da irmã.",
+   "com muito medo.",
+   "com sono, querendo dormir."
+  ]
+ },
+ {
+  "chave": "lp4a",
+  "texto_base": "O galo e o sol\n\nTodo dia, bem cedinho, o galo cantava e dizia aos bichos do terreiro:\n— Se não fosse o meu canto, o sol não nascia!\nCerta manhã, o galo dormiu demais e não cantou. Mesmo assim, o sol apareceu, brilhante como sempre. Os bichos riram, e o galo passou o dia inteiro calado.",
+  "enunciado": "Pelas atitudes do galo no começo da fábula, pode-se dizer que ele era",
+  "alternativas": [
+   "medroso.",
+   "trabalhador.",
+   "convencido.",
+   "generoso."
+  ]
+ },
+ {
+  "chave": "lp4b",
+  "texto_base": "O jabuti e a festa da serra\n\nO jabuti queria muito ir à festa no alto da serra. Os outros bichos riram:\n— Você é lento demais, nunca vai chegar!\nO jabuti não respondeu. Saiu de madrugada, subiu devagar, descansou um pouco à sombra de um juazeiro e continuou a subir. Quando a música começou, lá estava ele, no meio da festa.",
+  "enunciado": "Pelas atitudes do jabuti na fábula, pode-se dizer que ele é",
+  "alternativas": [
+   "persistente.",
+   "preguiçoso.",
+   "zangado.",
+   "apressado."
+  ]
+ },
+ {
+  "chave": "lp6a",
+  "texto_base": "A mandioca\n\nA mandioca é uma raiz muito plantada no Nordeste. Dela se faz a farinha, que acompanha o feijão em muitas casas. Também se fazem a tapioca, o beiju e o bolo de macaxeira. Em algumas regiões, a mandioca é chamada de macaxeira ou de aipim.",
+  "enunciado": "Qual é o tema desse texto?",
+  "alternativas": [
+   "O jeito de plantar mandioca no quintal.",
+   "A mandioca e os alimentos feitos com ela.",
+   "Os nomes das regiões do Brasil.",
+   "A receita do bolo de macaxeira."
+  ]
+ },
+ {
+  "chave": "lp6b",
+  "texto_base": "O peixe-boi\n\nO peixe-boi-marinho vive em águas calmas e rasas do litoral, inclusive em Alagoas. Apesar do nome, ele não é peixe: é um mamífero, sobe à superfície para respirar e amamenta os filhotes. Ele se alimenta de capim-agulha e de outras plantas do mar. Hoje restam poucos peixes-boi, por isso é proibido caçá-los.",
+  "enunciado": "Qual é o tema desse texto?",
+  "alternativas": [
+   "As plantas que crescem no fundo do mar.",
+   "Os peixes que vivem no litoral de Alagoas.",
+   "As leis que proíbem a pesca no Brasil.",
+   "O peixe-boi e o seu modo de vida."
+  ]
+ },
+ {
+  "chave": "lp8a",
+  "texto_base": "A pipa\n\nVentou forte lá na praia,\na pipa subiu ligeiro;\no menino deu risada\ne correu pelo terreiro.\n\nMas a linha arrebentou,\ne a pipa foi para o mar;\no menino ficou triste,\nsem ter com que brincar.",
+  "enunciado": "No poema, o menino ficou triste porque",
+  "alternativas": [
+   "o vento parou de soprar na praia.",
+   "a linha arrebentou e a pipa foi embora.",
+   "ele correu muito pelo terreiro.",
+   "a pipa subiu ligeiro com o vento."
+  ]
+ },
+ {
+  "chave": "lp8b",
+  "texto_base": "A cabra Mimosa\n\nNaquela manhã, Joana esqueceu de fechar o portão do quintal. A cabra Mimosa saiu, entrou na horta da vizinha e comeu todas as couves. Dona Lourdes, a vizinha, apareceu reclamando. Joana pediu desculpas e, à tarde, ajudou a plantar couve nova.",
+  "enunciado": "No conto, a cabra comeu as couves da vizinha porque",
+  "alternativas": [
+   "Dona Lourdes apareceu reclamando.",
+   "Joana ajudou a plantar couve nova.",
+   "Joana esqueceu o portão do quintal aberto.",
+   "Joana pediu desculpas à vizinha."
+  ]
+ },
+ {
+  "chave": "lp9a",
+  "texto_base": "SUCO DE ACEROLA\n\nIngredientes:\n- 2 copos de acerola\n- 1 litro de água gelada\n- açúcar a gosto\n\nModo de fazer:\n1. Lave bem as acerolas.\n2. Bata as acerolas com a água no liquidificador.\n3. Coe e adoce a gosto.\n4. Sirva logo, para não perder o sabor.",
+  "enunciado": "Esse texto serve para",
+  "alternativas": [
+   "contar a história da acerola no Nordeste.",
+   "ensinar a preparar um suco de acerola.",
+   "vender acerolas na feira do bairro.",
+   "convidar os leitores para uma festa."
+  ]
+ },
+ {
+  "chave": "lp9b",
+  "texto_base": "COMO USAR O BEBEDOURO DA ESCOLA\n\n1. Aperte o botão devagar.\n2. Não encoste a boca na torneira.\n3. Use o seu copo ou a sua garrafinha.\n4. Se a água vazar, avise um funcionário.",
+  "enunciado": "Esse texto foi escrito para",
+  "alternativas": [
+   "explicar como a água fica gelada dentro do bebedouro.",
+   "convidar os estudantes para beber mais água.",
+   "contar o que aconteceu quando o bebedouro quebrou.",
+   "orientar os estudantes sobre o uso correto do bebedouro."
+  ]
+ },
+ {
+  "chave": "lp11a",
+  "texto_base": "Biblioteca sobre rodas chega à comunidade\n\nUm ônibus transformado em biblioteca começou a visitar o bairro de Ipioca, em Maceió, toda quinta-feira. O veículo leva cerca de 800 livros e tem cadeiras para leitura. Na primeira visita, 120 crianças fizeram a carteirinha.\nPara a leitora Helena, de 9 anos, a biblioteca no ônibus é a melhor novidade do ano. O motorista, Seu Antônio, estaciona o ônibus em frente à igreja, perto da escola.",
+  "enunciado": "Qual trecho da reportagem apresenta uma opinião?",
+  "alternativas": [
+   "“O veículo leva cerca de 800 livros e tem cadeiras para leitura.”",
+   "“Na primeira visita, 120 crianças fizeram a carteirinha.”",
+   "“O motorista, Seu Antônio, estaciona o ônibus em frente à igreja, perto da escola.”",
+   "“Para a leitora Helena, de 9 anos, a biblioteca no ônibus é a melhor novidade do ano.”"
+  ]
+ },
+ {
+  "chave": "lp11b",
+  "texto_base": "Feira de ciências movimenta escola em Penedo\n\nA Escola Estadual Rio São Francisco, em Penedo, fez sua feira de ciências na última sexta-feira. Os estudantes apresentaram 18 trabalhos. O mais visitado foi um filtro de água feito com garrafa PET, areia e carvão.\nPara a diretora Marlene, foi a feira mais criativa que a escola já teve. Na opinião do estudante Davi, ciências é a matéria mais divertida. Muitos pais acharam os trabalhos incríveis.",
+  "enunciado": "Qual trecho da reportagem apresenta um fato?",
+  "alternativas": [
+   "“Para a diretora Marlene, foi a feira mais criativa que a escola já teve.”",
+   "“Muitos pais acharam os trabalhos incríveis.”",
+   "“Os estudantes apresentaram 18 trabalhos.”",
+   "“Na opinião do estudante Davi, ciências é a matéria mais divertida.”"
+  ]
+ },
+ {
+  "chave": "lp12a",
+  "texto_base": "A Iara\n\nContam os pescadores que, nos rios do Brasil, vive a Iara, uma moça de cabelos longos que canta à beira da água ao entardecer. Seu canto é tão bonito que os pescadores param de remar para ouvir. Por isso, muitos esquecem o caminho de volta para casa.\nOs mais velhos ensinam que, para passar pelo rio sem perigo, é preciso remar cantando uma música alegre, bem alto.",
+  "enunciado": "No trecho “Por isso, muitos esquecem o caminho de volta para casa”, a expressão “Por isso” indica",
+  "alternativas": [
+   "uma consequência de os pescadores pararem para ouvir o canto.",
+   "uma oposição ao que os mais velhos ensinam.",
+   "o momento do dia em que a Iara canta.",
+   "uma comparação entre a Iara e os pescadores."
+  ]
+ },
+ {
+  "chave": "lp12b",
+  "texto_base": "A lenda da vitória-régia\n\nNaiá, uma jovem indígena, admirava a Lua todas as noites. Queria tanto tocá-la que, certa noite, viu o reflexo da Lua no lago e se inclinou para alcançá-lo. Naiá caiu na água e desapareceu.\nComovida, a Lua transformou a jovem numa planta de folhas enormes e flores perfumadas: a vitória-régia. Desde então, a flor se abre à noite, quando a Lua aparece no céu.",
+  "enunciado": "Na frase “a flor se abre à noite, quando a Lua aparece no céu”, a palavra “quando” indica",
+  "alternativas": [
+   "a causa de Naiá ter caído no lago.",
+   "o tempo em que a flor se abre.",
+   "uma oposição entre a flor e a Lua.",
+   "o lugar onde a vitória-régia nasce."
+  ]
+ },
+ {
+  "chave": "lp14a",
+  "texto_base": "A surpresa\n\nQuando Rafa abriu a porta da sala, a turma toda gritou:\n— Surpresa!\nEle olhou o bolo de chocolate, os balões coloridos e os amigos sorrindo. Levou as mãos ao rosto e disse:\n— Para mim?! Vocês lembraram do meu aniversário?!",
+  "enunciado": "Na fala “Para mim?! Vocês lembraram do meu aniversário?!”, a pontuação mostra que Rafa estava",
+  "alternativas": [
+   "espantado e alegre com a surpresa.",
+   "com raiva dos amigos da turma.",
+   "com medo dos balões coloridos.",
+   "triste porque ninguém lembrou dele."
+  ]
+ },
+ {
+  "chave": "lp14b",
+  "texto_base": "O boletim\n\nLia chegou em casa com o boletim na mão. A mãe perguntou:\n— E então, filha?\nLia demorou a responder:\n— Bom... matemática... matemática foi...\n— Foi o quê, Lia?\n— Foi DEZ! Eu tirei dez!",
+  "enunciado": "Na fala “Bom... matemática... matemática foi...”, as reticências mostram que Lia estava",
+  "alternativas": [
+   "triste por ter tirado nota baixa.",
+   "zangada com a pergunta da mãe.",
+   "fazendo suspense antes de contar a novidade.",
+   "com pressa para ir brincar na rua."
+  ]
+ },
+ {
+  "chave": "lp15a",
+  "texto_base": "Texto 1\n\nMoradores plantam 300 mudas às margens de riacho\n\nNo último domingo, moradores de Arapiraca plantaram 300 mudas de ipê e de pau-brasil às margens do riacho Piauí. A ação foi organizada pela associação de moradores e durou toda a manhã. Segundo os organizadores, as árvores vão ajudar a proteger as margens do riacho.\n\nTexto 2\n\nVENHA PLANTAR COM A GENTE!\nDomingo, às 8h, às margens do riacho Piauí.\nTraga seu boné e sua garrafinha de água.\nUma árvore hoje, sombra para sempre!",
+  "enunciado": "Os dois textos falam do plantio de árvores. Qual é a diferença entre eles?",
+  "alternativas": [
+   "O texto 1 relata um fato acontecido; o texto 2 convida o leitor a participar.",
+   "O texto 1 é um poema com rimas; o texto 2 é uma notícia de jornal.",
+   "O texto 1 dá ordens ao leitor; o texto 2 conta uma história inventada.",
+   "Os dois textos são notícias e trazem os mesmos dados."
+  ]
+ },
+ {
+  "chave": "lp15b",
+  "texto_base": "Texto 1\n\nNo São João, a casa da minha avó, em Palmeira dos Índios, ficava cheia. Ela passava a tarde mexendo a panela de canjica, e eu ficava do lado, esperando a hora de raspar a colher. Até hoje, quando sinto o cheiro de canela, lembro daquelas noites de fogueira.\n\nTexto 2\n\nCANJICA\nIngredientes: 2 xícaras de milho verde ralado, 1 litro de leite, 1 xícara de açúcar, canela em pó.\nModo de fazer: misture o milho, o leite e o açúcar numa panela. Mexa em fogo baixo até engrossar. Coloque num prato e polvilhe canela.",
+  "enunciado": "Os dois textos falam de canjica. Qual é a diferença entre eles?",
+  "alternativas": [
+   "O texto 1 ensina a preparar a canjica; o texto 2 lembra uma festa de família.",
+   "O texto 1 é uma notícia com dados; o texto 2 é um poema.",
+   "O texto 1 conta uma lembrança de família; o texto 2 ensina a preparar a canjica.",
+   "Os dois textos ensinam, passo a passo, a preparar a canjica."
+  ]
+ }
+]

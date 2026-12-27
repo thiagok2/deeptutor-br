@@ -13,13 +13,13 @@ import { COMPONENTES, ErroDaPratica, quizProfessor, type VisaoDoQuiz } from "../
 import { QuestaoAberta } from "../banco/QuestaoAberta";
 import { CONQUISTAS } from "../jogo/mensagens";
 import { BarraDeAcerto, Caminho, Cartao, FaixaDeNumeros, Numero, PainelSolido, pct, SeloDeAcerto } from "./visual";
-import { Descritor } from "../Descritor";
+import { Descritor, DescritoresDaTurma } from "../Descritor";
 import { LinkDoQuiz } from "./LinkDoQuiz";
 
 const SITUACAO: Record<string, string> = { terminou: "Terminou", em_andamento: "Em andamento", nao_comecou: "Não começou" };
 const botao = "rounded-lg border border-slate-300 bg-white px-2.5 py-1 text-[12.5px] text-slate-700 hover:bg-slate-50 disabled:opacity-50";
 
-export function PaginaDoQuiz({ turmaId, quizId }: { turmaId: string; quizId: string }) {
+function PaginaDoQuizDaTurma({ turmaId, quizId }: { turmaId: string; quizId: string }) {
   const router = useRouter();
   const [v, setV] = useState<VisaoDoQuiz | "erro" | null>(null);
   const [aberta, setAberta] = useState<string | null>(null);
@@ -329,5 +329,14 @@ export function PaginaDoQuiz({ turmaId, quizId }: { turmaId: string; quizId: str
         </div>
       </Cartao>
     </PainelSolido>
+  );
+}
+
+/** As siglas da página usam o ano da turma (spec 20261227-1700, tarefa 19). */
+export function PaginaDoQuiz({ turmaId, quizId }: { turmaId: string; quizId: string }) {
+  return (
+    <DescritoresDaTurma.Provider value={turmaId}>
+      <PaginaDoQuizDaTurma turmaId={turmaId} quizId={quizId} />
+    </DescritoresDaTurma.Provider>
   );
 }

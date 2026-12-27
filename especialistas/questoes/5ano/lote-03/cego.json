@@ -1,0 +1,285 @@
+[
+ {
+  "chave": "lp13r",
+  "texto_base": "A mãe estava estendendo roupa no quintal e pediu:\n— Filho, olha o leite no fogão!\nQuando ela voltou, o leite tinha derramado pelo fogão inteiro.\n— Mas, mãe, eu olhei o tempo todo!",
+  "enunciado": "O humor dessa piada está no fato de o filho",
+  "alternativas": [
+   "não gostar de tomar leite quente.",
+   "entender o pedido da mãe ao pé da letra.",
+   "achar que a mãe esqueceu o fogão ligado.",
+   "ter comprado um leite estragado."
+  ]
+ },
+ {
+  "chave": "lp2n4r",
+  "texto_base": "A tartaruga fujona\n\nA tartaruga de Marina fugiu do quintal. A menina e a vizinha, Dona Lia, procuraram pela rua inteira, olharam embaixo dos carros e deram uma volta na praça. Só no fim da tarde ela apareceu, escondida debaixo da cama de Marina.",
+  "enunciado": "No trecho “Só no fim da tarde ela apareceu”, a palavra “ela” está no lugar de",
+  "alternativas": [
+   "a menina.",
+   "a vizinha.",
+   "a praça.",
+   "a tartaruga."
+  ]
+ },
+ {
+  "chave": "lp2n1r",
+  "texto_base": "No domingo, Lucas e a irmã, Bela, foram à praia de Pajuçara com o pai. A menina fez um castelo de areia. O menino catou conchas coloridas. O pai armou o guarda-sol. No fim da tarde, os três tomaram água de coco.",
+  "enunciado": "Na história, quem fez o castelo de areia?",
+  "alternativas": [
+   "Lucas.",
+   "O pai.",
+   "Bela.",
+   "Os três juntos."
+  ]
+ },
+ {
+  "chave": "lp2n1s",
+  "texto_base": "Na véspera da festa do livro, Tiago, Ana e a professora Lia arrumaram a escola. O menino pendurou as bandeirinhas no pátio. A menina colou os cartazes na biblioteca. A professora organizou os livros na sala de leitura.",
+  "enunciado": "Na história, onde Ana colou os cartazes?",
+  "alternativas": [
+   "No pátio.",
+   "Na biblioteca.",
+   "Na sala de leitura.",
+   "Na sala dos professores."
+  ]
+ },
+ {
+  "chave": "lp7n8r",
+  "texto_base": "A bola de meia\n\nO time de futebol da rua tinha jogo marcado contra a turma do bairro vizinho, mas a única bola furou num espinho de mandacaru. Sem dinheiro para comprar outra, os meninos sentaram na calçada, desanimados.\nLaura juntou meias velhas, enrolou tudo bem apertado e costurou: estava pronta uma bola de meia. O jogo aconteceu, terminou empatado, e a bola de meia ficou guardada como troféu.",
+  "enunciado": "Nessa história, qual fato marca o começo da solução do problema do time?",
+  "alternativas": [
+   "A bola que furou num espinho de mandacaru.",
+   "Os meninos sentados na calçada, desanimados.",
+   "Laura juntando meias velhas para fazer uma bola.",
+   "O empate no jogo contra o bairro vizinho."
+  ]
+ },
+ {
+  "chave": "mt1a",
+  "texto_base": "O desenho mostra o parquinho da escola numa malha quadriculada. Para achar um brinquedo, use a letra da coluna e o número da linha.",
+  "enunciado": "O que está na coluna C, linha 3?",
+  "alternativas": [
+   "Gangorra",
+   "Balanço",
+   "Horta",
+   "Banco"
+  ],
+  "figura": "figura-mt1a.png"
+ },
+ {
+  "chave": "mt10a",
+  "texto_base": "Bruna tem uma cédula de R$ 5,00 e quer trocá-la por moedas, sem ganhar nem perder dinheiro.",
+  "enunciado": "Qual grupo de moedas vale o mesmo que a cédula de R$ 5,00?",
+  "alternativas": [
+   "Grupo I",
+   "Grupo II",
+   "Grupo III",
+   "Grupo IV"
+  ],
+  "figura": "figura-mt10a.png"
+ },
+ {
+  "chave": "mt11a",
+  "texto_base": "A escola vai cercar a quadra de areia, que é retangular, para o vôlei de praia. A quadra está desenhada na malha, com as medidas dos lados.",
+  "enunciado": "Quantos metros de cerca serão usados para contornar toda a quadra?",
+  "alternativas": [
+   "8 metros",
+   "13 metros",
+   "15 metros",
+   "16 metros"
+  ],
+  "figura": "figura-mt11a.png"
+ },
+ {
+  "chave": "mt12a",
+  "texto_base": "Seu Zé vai cobrir o piso da varanda com lajotas quadradas, todas do mesmo tamanho. Na malha, cada quadradinho cinza é uma lajota.",
+  "enunciado": "Quantas lajotas Seu Zé vai usar?",
+  "alternativas": [
+   "8 lajotas",
+   "10 lajotas",
+   "12 lajotas",
+   "16 lajotas"
+  ],
+  "figura": "figura-mt12a.png"
+ },
+ {
+  "chave": "mt12b",
+  "texto_base": "A turma do 5º ano desenhou numa malha quadriculada o espaço onde vai montar a horta de temperos. A horta é a parte pintada de cinza.",
+  "enunciado": "Qual é a área da horta, em quadradinhos?",
+  "alternativas": [
+   "5 quadradinhos",
+   "6 quadradinhos",
+   "7 quadradinhos",
+   "15 quadradinhos"
+  ],
+  "figura": "figura-mt12b.png"
+ },
+ {
+  "chave": "mt12c",
+  "texto_base": "Na feira de ciências, cada grupo do 5º ano desenhou a planta da sua horta. Cada quadradinho cinza é um metro quadrado de terra plantada.",
+  "enunciado": "Qual grupo vai ter mais terra plantada?",
+  "alternativas": [
+   "Horta A",
+   "Horta B",
+   "Horta C",
+   "Horta D"
+  ],
+  "figura": "figura-mt12c.png"
+ },
+ {
+  "chave": "mt14a",
+  "texto_base": "Observe a reta numérica. Entre dois números escritos, há uma marquinha bem no meio.",
+  "enunciado": "Qual número está no lugar da letra P?",
+  "alternativas": [
+   "2.001",
+   "2.050",
+   "2.250",
+   "2.500"
+  ],
+  "figura": "figura-mt14a.png"
+ },
+ {
+  "chave": "mt2a",
+  "texto_base": "O professor Ivo recortou o molde de papel desenhado abaixo. Depois, dobrou o molde nas linhas e colou as pontas, formando um sólido.",
+  "enunciado": "Que sólido o professor formou com esse molde?",
+  "alternativas": [
+   "Cubo",
+   "Pirâmide de base quadrada",
+   "Cone",
+   "Prisma de base triangular"
+  ],
+  "figura": "figura-mt2a.png"
+ },
+ {
+  "chave": "mt22a",
+  "texto_base": "A professora Lúcia desenhou esta reta numérica no quadro. Entre dois números naturais seguidos, a reta está dividida em 10 partes iguais.",
+  "enunciado": "Qual letra marca o número 6,8?",
+  "alternativas": [
+   "P",
+   "Q",
+   "R",
+   "S"
+  ],
+  "figura": "figura-mt22a.png"
+ },
+ {
+  "chave": "mt24a",
+  "texto_base": "Caio ganhou uma barra de chocolate dividida em pedaços iguais. Os pedaços pintados de cinza são os que ele já comeu.",
+  "enunciado": "Que fração da barra Caio já comeu?",
+  "alternativas": [
+   "3/7",
+   "7/10",
+   "3/10",
+   "10/3"
+  ],
+  "figura": "figura-mt24a.png"
+ },
+ {
+  "chave": "mt28a",
+  "texto_base": "A turma do 5º ano votou na brincadeira preferida para o recreio. O gráfico mostra o resultado da votação.",
+  "enunciado": "Qual brincadeira recebeu mais votos?",
+  "alternativas": [
+   "Pega-pega",
+   "Pular corda",
+   "Queimado",
+   "Amarelinha"
+  ],
+  "figura": "figura-mt28a.png"
+ },
+ {
+  "chave": "mt3a",
+  "texto_base": "A professora Lúcia desenhou quatro figuras no quadro.",
+  "enunciado": "Qual figura tem o maior número de ângulos?",
+  "alternativas": [
+   "Figura I",
+   "Figura II",
+   "Figura III",
+   "Figura IV"
+  ],
+  "figura": "figura-mt3a.png"
+ },
+ {
+  "chave": "mt4a",
+  "texto_base": "Na malha quadriculada, Caíque desenhou quatro quadriláteros, com os vértices nos cruzamentos das linhas.",
+  "enunciado": "Qual quadrilátero tem os quatro lados com a mesma medida e os lados vizinhos perpendiculares?",
+  "alternativas": [
+   "Quadrilátero I",
+   "Quadrilátero II",
+   "Quadrilátero III",
+   "Quadrilátero IV"
+  ],
+  "figura": "figura-mt4a.png"
+ },
+ {
+  "chave": "mt5a",
+  "texto_base": "Luna desenhou a figura I na malha quadriculada. Depois, fez uma ampliação dela, com todos os lados duas vezes maiores: a figura II.",
+  "enunciado": "Qual é a área da figura II, em quadradinhos?",
+  "alternativas": [
+   "4 quadradinhos",
+   "8 quadradinhos",
+   "16 quadradinhos",
+   "20 quadradinhos"
+  ],
+  "figura": "figura-mt5a.png"
+ },
+ {
+  "chave": "mt6a",
+  "texto_base": "Na aula de Ciências, Davi mediu a altura de uma garrafinha de água com uma régua graduada em centímetros.",
+  "enunciado": "De acordo com a régua, qual é a altura da garrafinha?",
+  "alternativas": [
+   "3 cm",
+   "10 cm",
+   "13 cm",
+   "15 cm"
+  ],
+  "figura": "figura-mt6a.png"
+ },
+ {
+  "chave": "mt9a",
+  "texto_base": "Seu Raimundo abriu a barraca de tapioca na hora mostrada no relógio da praça.",
+  "enunciado": "Que horas o relógio está marcando?",
+  "alternativas": [
+   "6h45",
+   "9h06",
+   "9h30",
+   "10h30"
+  ],
+  "figura": "figura-mt9a.png"
+ },
+ {
+  "chave": "lp5a",
+  "texto_base": "Leia a tirinha. O menino se chama Téo, e a menina é Nina, amiga dele.",
+  "enunciado": "Comparando o primeiro e o último quadrinho, o que se percebe sobre Téo?",
+  "alternativas": [
+   "Ele desistiu da pipa e foi embora.",
+   "Ele ficou bravo com a ajuda de Nina.",
+   "Ele ficou alegre porque a pipa voltou a voar.",
+   "Ele continuou triste com a pipa presa."
+  ],
+  "figura": "figura-lp5a.png"
+ },
+ {
+  "chave": "lp5b",
+  "texto_base": "Leia o cartaz.",
+  "enunciado": "Segundo o cartaz, onde as pessoas devem entregar os brinquedos?",
+  "alternativas": [
+   "Na creche Pingo de Gente.",
+   "No pátio da escola, no recreio.",
+   "Na secretaria da Escola Municipal Sol Nascente.",
+   "Na praça, no Dia das Crianças."
+  ],
+  "figura": "figura-lp5b.png"
+ },
+ {
+  "chave": "lp5c",
+  "texto_base": "Turma do 5º ano A escolhe o passeio de fim de ano\n\nOs 28 estudantes do 5º ano A da Escola Municipal Sol Nascente votaram no lugar do passeio de fim de ano. Cada estudante votou em um único lugar, e o resultado virou o gráfico abaixo, que ficou exposto na sala.\nComo o ônibus da escola só pode sair em dois sábados de dezembro, a turma combinou que vai visitar os dois lugares mais votados.",
+  "enunciado": "De acordo com a reportagem e o gráfico, quais lugares a turma vai visitar?",
+  "alternativas": [
+   "Praia e museu.",
+   "Fazenda e praia.",
+   "Cinema e parque.",
+   "Museu e fazenda."
+  ],
+  "figura": "figura-lp5c.png"
+ }
+]

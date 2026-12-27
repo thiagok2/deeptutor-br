@@ -207,7 +207,7 @@ export function BancoDeQuestoes() {
                   <div className="min-w-0 flex-1">
                     <span className="flex flex-wrap items-center gap-1.5 text-[11.5px]">
                       <span className="font-mono font-semibold text-slate-700">{q.id}</span>
-                      <Descritor codigo={q.descritor} componente={q.componente} />
+                      <Descritor codigo={q.descritor} componente={q.componente} ano={q.ano} />
                       {q.nivel !== null ? <span className="text-slate-500">nível {q.nivel}</span> : null}
                       {q.tem_figura ? <span className="text-slate-500">· figura</span> : null}
                       <span className="text-slate-400">· {ORIGEM_DA_QUESTAO[q.origem] ?? q.origem}</span>

@@ -1,0 +1,218 @@
+{
+  "lp13r": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp2n4r": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp2n1r": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp2n1s": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": false,
+    "dificuldade_parecida": false,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": "A pergunta já cita a ação (colar cartazes); basta achar a palavra 'cartazes' no texto, sem ligar 'a menina' a Ana, como exige a semente. Fica mais fácil e mais perto de LEMBRAR."
+  },
+  "lp7n8r": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "mt1a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "mt10a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "mt11a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "mt12a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "mt12b": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "mt12c": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "mt14a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "mt2a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": false,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": false,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": "Inverte a tarefa: dá um único molde e pede o nome do sólido, em vez de reconhecer a planificação da pirâmide dentre um conjunto (nível 4); o distrator 'Cubo' é fraco diante de um molde com triângulos."
+  },
+  "mt22a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": false,
+    "adequado_5ano": true,
+    "motivo": "Contas e figura conferem, mas a nota não explica o erro que leva a Q (6,5), só dá o valor; a ordem das letras na reta (P, Q, S, R) também pode confundir."
+  },
+  "mt24a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "mt28a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "mt3a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "mt4a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": false,
+    "adequado_5ano": true,
+    "motivo": "Figura e gabarito conferem, mas a nota diz que o paralelogramo IV não tem 'lados iguais', o que é falso (os lados opostos são iguais); devia dizer 'nem os quatro lados iguais'."
+  },
+  "mt5a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "mt6a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "mt9a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp5a": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  },
+  "lp5b": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": false,
+    "distratores_ok": false,
+    "adequado_5ano": true,
+    "motivo": "A resposta está direto após 'Onde:', sem juntar duas informações como na semente; B (pátio/recreio) e D (praça) não têm apoio no cartaz e são pouco plausíveis."
+  },
+  "lp5c": {
+    "mesmo_descritor": true,
+    "mesmo_nivel": true,
+    "mesmo_bloom": true,
+    "dificuldade_parecida": true,
+    "distratores_ok": true,
+    "adequado_5ano": true,
+    "motivo": ""
+  }
+}

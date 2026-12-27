@@ -1,0 +1,26 @@
+{
+  "mt22b": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "comentario": "Contando as marcas a partir do 6: P=6,2, Q=6,7, R=6,8, S=7,8. Q e R ficam em marcas vizinhas e as letras ficam bem juntas, mas dá para distinguir."
+  },
+  "mt4b": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "comentario": "III é um quadrado inclinado: os lados são deslocamentos 3x1 e 1x3 na malha, iguais e perpendiculares. I é retângulo 3x2, II é losango, IV é paralelogramo. O aluno precisa perceber o quadrado girado."
+  },
+  "lp5d": {
+    "resposta": "B",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "comentario": "O cartaz pede 1 brinquedo 'em bom estado' e recusa os 'quebrados ou sem peças'. Detalhe: o cartaz não exige que seja usado, mas B é a única alternativa compatível."
+  },
+  "mt2b": {
+    "resposta": "C",
+    "ambiguo": false,
+    "outras_corretas": [],
+    "comentario": "III (4 triângulos) forma o tetraedro. I forma a pirâmide de base quadrada, II o cubo e IV o prisma triangular. Figura clara."
+  }
+}

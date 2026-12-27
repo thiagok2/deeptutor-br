@@ -22,10 +22,10 @@ import {
   rotuloDoPeriodo,
   SeletorDePeriodo,
 } from "./visual";
-import { Descritor } from "../Descritor";
+import { Descritor, DescritoresDaTurma } from "../Descritor";
 import { AvaliacaoXPratica, NoEduTrilha } from "./NoEduTrilha";
 
-export function PaginaDoAluno({ turmaId, codigo }: { turmaId: string; codigo: string }) {
+function PaginaDoAlunoDaTurma({ turmaId, codigo }: { turmaId: string; codigo: string }) {
   const [periodo, setPeriodo] = useState("tudo");
   const [pagina, setPagina] = useState(1);
   const [dados, setDados] = useState<{ chave: string; v: Dados } | "erro" | null>(null);
@@ -189,5 +189,14 @@ export function PaginaDoAluno({ turmaId, codigo }: { turmaId: string; codigo: st
         ) : null}
       </Cartao>
     </PainelSolido>
+  );
+}
+
+/** As siglas da página usam o ano da turma (spec 20261227-1700, tarefa 19). */
+export function PaginaDoAluno({ turmaId, codigo }: { turmaId: string; codigo: string }) {
+  return (
+    <DescritoresDaTurma.Provider value={turmaId}>
+      <PaginaDoAlunoDaTurma turmaId={turmaId} codigo={codigo} />
+    </DescritoresDaTurma.Provider>
   );
 }

@@ -1,0 +1,422 @@
+[
+ {
+  "chave": "mt18r",
+  "semente": "MT5-559E80",
+  "texto_base": "A biblioteca da escola vai guardar 100 livros novos em caixas. Em cada caixa cabem, no máximo, 12 livros.",
+  "enunciado": "Qual é o menor número de caixas para guardar todos os livros?",
+  "alternativas": [
+   "4 caixas",
+   "8 caixas",
+   "9 caixas",
+   "88 caixas"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Nível 8 da escala: Resolver problemas envolvendo divisão de números naturais com resto.\n\n100 ÷ 12 dá 8 e sobram 4 livros (8 × 12 = 96). Esses 4 livros também precisam ser guardados, então é preciso mais uma caixa: 9 caixas (C). A: deu o resto da divisão (4). B: ficou só com o quociente (8) e deixou 4 livros de fora. D: subtraiu 12 de 100 em vez de dividir (88)."
+ },
+ {
+  "chave": "mt20r",
+  "semente": "MT5-57BFC0",
+  "texto_base": "Na lanchonete da praça, há 4 tipos de pão (francês, de milho, integral e de leite) e 5 tipos de recheio.",
+  "enunciado": "Lucas vai escolher 1 tipo de pão e 1 tipo de recheio para o seu sanduíche. Quantos sanduíches diferentes ele pode montar?",
+  "alternativas": [
+   "5 sanduíches",
+   "9 sanduíches",
+   "20 sanduíches",
+   "40 sanduíches"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Nível 9 da escala: Resolver problemas envolvendo multiplicação com significado de combinatória.\n\nCada um dos 4 pães pode ir com cada um dos 5 recheios: 4 × 5 = 20 sanduíches (C). A: contou só os recheios (5). B: somou pães e recheios (4 + 5 = 9), em vez de combinar. D: contou cada par duas vezes, como se \"pão francês com queijo\" e \"queijo com pão francês\" fossem sanduíches diferentes (40)."
+ },
+ {
+  "chave": "mt26r",
+  "semente": "MT5-6E7892",
+  "texto_base": "A Escola Municipal Mar Azul tem 280 estudantes. Uma pesquisa mostrou que 25% deles vão para a escola de bicicleta.",
+  "enunciado": "Quantos estudantes vão para a escola de bicicleta?",
+  "alternativas": [
+   "70 estudantes",
+   "140 estudantes",
+   "255 estudantes",
+   "1.120 estudantes"
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Nível 6 da escala: Determinar porcentagens simples (25%, 50%).\n\n25% é a quarta parte do total: 280 ÷ 4 = 70 estudantes (A). B: calculou 50%, a metade (140). C: tirou 25 de 280, tratando a porcentagem como quantidade de estudantes (255). D: multiplicou 280 por 4 em vez de dividir (1.120)."
+ },
+ {
+  "chave": "lp1r",
+  "semente": "LP5-AB8A48",
+  "texto_base": "ENCONTREI UM CACHORRINHO\n\nEncontrei um cachorrinho marrom na terça-feira à tarde, perto do posto de saúde.\nEle usa uma coleira vermelha e está bem cuidado na minha casa, na Rua do Cajueiro, número 8.\nO dono pode buscá-lo a qualquer hora com Seu Nelson.",
+  "enunciado": "Segundo o aviso, onde o cachorrinho foi encontrado?",
+  "alternativas": [
+   "Na casa de Seu Nelson.",
+   "Na Rua do Cajueiro.",
+   "Perto do posto de saúde.",
+   "Perto da escola do bairro."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Nível 1 da escala: Localizar informações explícitas em textos narrativos curtos, informativos e anúncios.\n\nC: o aviso diz, com todas as letras, que o cachorrinho foi encontrado \"perto do posto de saúde\". A: confunde o lugar onde o cachorro está agora com o lugar onde foi encontrado. B: pega a rua do endereço de Seu Nelson, no fim do aviso. D: troca o posto de saúde por um lugar que o texto não cita; é o erro de quem lê depressa."
+ },
+ {
+  "chave": "lp1n2a",
+  "semente": "LP5-88D745",
+  "texto_base": "O bolo de vó Sinhá\n\nTodo domingo, vó Sinhá acordava cedo para fazer bolo de milho para os netos. Antes, passava na padaria da esquina para comprar pão para o café. Em casa, ralava o milho verde, misturava com leite de coco e açúcar e assava a massa no forno de lenha do quintal.\nQuando o bolo ficava pronto, ela sempre levava um pedaço para Dona Neném, a vizinha. Os netos diziam que o cheiro chegava até a rua de baixo.",
+  "enunciado": "No conto, onde vó Sinhá assava o bolo de milho?",
+  "alternativas": [
+   "Na padaria da esquina.",
+   "Na casa de Dona Neném.",
+   "No forno de lenha do quintal.",
+   "No fogão da cozinha."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Nível 2 da escala: Localizar informações explícitas em contos.\n\nC: o conto diz que vó Sinhá \"assava a massa no forno de lenha do quintal\". A: a padaria aparece, mas é onde ela comprava pão. B: a casa da vizinha é para onde ela levava um pedaço de bolo. D: o texto não fala de fogão; atrai quem responde pelo que é comum, e não pelo que está escrito."
+ },
+ {
+  "chave": "lp1n2b",
+  "semente": "LP5-88D745",
+  "texto_base": "O barco de Seu Tonho\n\nSeu Tonho era pescador em Coruripe. Toda madrugada, saía da Praia do Pontal no barco Estrela do Mar, com o filho Juca e a cadelinha Maré, que latia para as gaivotas. Eles levavam rede, lanterna e uma garrafa de café.\nNa volta, vendiam os peixes na beira da praia, e Juca contava para os fregueses as aventuras da noite.",
+  "enunciado": "Qual era o nome do barco de Seu Tonho?",
+  "alternativas": [
+   "Maré.",
+   "Pontal.",
+   "Juca.",
+   "Estrela do Mar."
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Nível 2 da escala: Localizar informações explícitas em contos.\n\nD: o conto diz que Seu Tonho saía \"no barco Estrela do Mar\". A: Maré é o nome da cadelinha. B: Pontal é o nome da praia. C: Juca é o filho do pescador. Os distratores são nomes do próprio texto, e só a leitura atenta separa um do outro."
+ },
+ {
+  "chave": "lp10a",
+  "semente": "LP5-5DA6A3",
+  "texto_base": "Maceió, 12 de setembro.\n\nSenhor Secretário de Educação,\n\nVenho, por meio desta, solicitar a reforma da quadra de esportes da Escola Municipal Jangada das Letras. Quando chove, a quadra fica alagada, e os estudantes ficam sem aula de Educação Física.\nAgradeço desde já a atenção.\n\nAtenciosamente,\nBruna Lima, representante do 5º ano",
+  "enunciado": "As expressões “Venho, por meio desta, solicitar” e “Atenciosamente” mostram que essa carta foi escrita",
+  "alternativas": [
+   "para uma autoridade, numa linguagem formal.",
+   "entre amigos, numa linguagem informal.",
+   "por um adulto para uma criança pequena.",
+   "por alguém que estava zangado com o secretário."
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Nível 5 da escala: Inferir informação em poemas, reportagens e cartas.\n\nA: a carta é dirigida ao \"Senhor Secretário\" e usa expressões próprias da linguagem formal, como \"Venho, por meio desta\" e \"Atenciosamente\". B: troca formal por informal; não há gírias nem intimidade. C: quem escreve é uma estudante, e o destinatário é um adulto. D: a carta faz um pedido com educação e agradece; não mostra raiva."
+ },
+ {
+  "chave": "lp10b",
+  "semente": "LP5-5DA6A3",
+  "texto_base": "Oi, Lara!\n\nTô morrendo de saudade! Aqui em Arapiraca tá um calorão. Mainha disse que nas férias a gente vai praí. Bora tomar banho de rio de novo? Guarda aquela boia de pneu pra mim, beleza?\n\nBeijão,\nTati",
+  "enunciado": "Pelo jeito de escrever, pode-se concluir que essa mensagem foi escrita",
+  "alternativas": [
+   "por uma pessoa que não conhece Lara.",
+   "para ser publicada no jornal da cidade.",
+   "por alguém próximo de Lara, de modo informal.",
+   "para pedir um favor a uma autoridade."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Nível 5 da escala: Inferir informação em poemas, reportagens e cartas.\n\nC: palavras como \"Tô\", \"tá\", \"praí\", \"Bora\", \"beleza\" e \"Beijão\" mostram uma conversa informal entre pessoas próximas. A: a mensagem fala de lembranças em comum (o banho de rio, a boia), então elas se conhecem. B: o assunto é pessoal e não serve para jornal. D: o pedido (guardar a boia) é feito a uma amiga, sem linguagem formal."
+ },
+ {
+  "chave": "lp11n9a",
+  "semente": "LP5-546153",
+  "texto_base": "O sabiá e o bem-te-vi\n\nNo alto do cajueiro, o bem-te-vi cantava o dia inteiro para mostrar que era o dono da árvore. O sabiá, que tinha chegado de outra mata, construiu seu ninho num galho baixo, sem fazer barulho.\nQuando veio a ventania, o ninho do bem-te-vi, feito às pressas no galho mais alto, caiu. O sabiá ofereceu abrigo ao vizinho até a tempestade passar. Que bonito gesto do sabiá, que não guardou mágoa nenhuma!",
+  "enunciado": "Em qual trecho o narrador dá a sua opinião?",
+  "alternativas": [
+   "“No alto do cajueiro, o bem-te-vi cantava o dia inteiro.”",
+   "“O sabiá ofereceu abrigo ao vizinho até a tempestade passar.”",
+   "“Que bonito gesto do sabiá, que não guardou mágoa nenhuma!”",
+   "“Quando veio a ventania, o ninho do bem-te-vi […] caiu.”"
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Nível 9 da escala: Identificar opinião em fábulas e reconhecer sentido de advérbios em cartas do leitor.\n\nC: chamar o gesto de \"bonito\" é um julgamento do narrador sobre a atitude do sabiá. A: conta o que o bem-te-vi fazia, um fato da história. B: relata a ação do sabiá, sem avaliá-la; atrai quem confunde uma boa ação com uma opinião. D: narra a queda do ninho, outro fato da história."
+ },
+ {
+  "chave": "lp11n9b",
+  "semente": "LP5-546153",
+  "texto_base": "Os dois jumentos\n\nNa feira de Santana do Ipanema, Seu Lino dividiu a carga entre seus dois jumentos, Pimpão e Malhado. No caminho, Pimpão fingiu mancar, e o dono passou o saco de farinha dele para Malhado.\nNa subida da serra, Malhado ficou exausto, e Seu Lino teve de colocar toda a carga em Pimpão, que subiu o resto do caminho bufando. Pimpão, como se vê, recebeu exatamente o que merecia.",
+  "enunciado": "Em qual trecho o narrador dá a sua opinião?",
+  "alternativas": [
+   "“Seu Lino dividiu a carga entre seus dois jumentos.”",
+   "“Pimpão, como se vê, recebeu exatamente o que merecia.”",
+   "“No caminho, Pimpão fingiu mancar.”",
+   "“Na subida da serra, Malhado ficou exausto.”"
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Nível 9 da escala: Identificar opinião em fábulas e reconhecer sentido de advérbios em cartas do leitor.\n\nB: dizer que Pimpão \"recebeu exatamente o que merecia\" é um julgamento do narrador sobre o castigo do jumento. A, C e D: contam acontecimentos da história (a divisão da carga, o fingimento, o cansaço), sem avaliá-los; C atrai quem confunde uma atitude errada do personagem com a opinião de quem conta."
+ },
+ {
+  "chave": "lp12n9a",
+  "semente": "LP5-0A54C3",
+  "texto_base": "Carta do leitor\n\nAdorei a reportagem sobre as hortas escolares publicada na última edição do jornal Gazetinha. Felizmente, a minha escola também ganhou uma horta este ano, e já colhemos coentro e alface.\nSó senti falta de dicas para cuidar das plantas nas férias. Talvez vocês possam publicar isso em breve.\n\nPedro Henrique, 11 anos, Rio Largo (AL)",
+  "enunciado": "Na carta, a palavra “Felizmente” mostra que Pedro Henrique",
+  "alternativas": [
+   "conta um fato que aconteceu de repente na escola.",
+   "fica contente por sua escola também ter uma horta.",
+   "tem dúvida se a horta da escola vai dar certo.",
+   "achou a reportagem do jornal difícil de entender."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Nível 9 da escala: Identificar opinião em fábulas e reconhecer sentido de advérbios em cartas do leitor.\n\nB: \"Felizmente\" mostra a satisfação de quem escreve com o fato de sua escola ter uma horta. A: o advérbio não indica rapidez. C: confunde \"Felizmente\" com \"Talvez\", que aparece depois e indica possibilidade. D: o leitor diz que adorou a reportagem."
+ },
+ {
+  "chave": "lp12n9b",
+  "semente": "LP5-0A54C3",
+  "texto_base": "Carta do leitor\n\nSou leitora da revista Siri Curioso desde o ano passado. A matéria sobre os animais que viveram no Sertão há milhares de anos foi a melhor que já li.\nTalvez a próxima edição possa mostrar onde esses fósseis estão guardados hoje. Muitas crianças da minha turma iam gostar de visitar esses lugares.\n\nMarina, 10 anos, Delmiro Gouveia (AL)",
+  "enunciado": "Na carta, a palavra “Talvez” indica",
+  "alternativas": [
+   "uma possibilidade, algo que pode acontecer.",
+   "uma certeza de que a revista vai fazer a matéria.",
+   "o tempo em que os animais viveram no Sertão.",
+   "o lugar onde os fósseis estão guardados."
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Nível 9 da escala: Identificar opinião em fábulas e reconhecer sentido de advérbios em cartas do leitor.\n\nA: \"Talvez\" apresenta a sugestão de Marina como algo possível, que a revista pode ou não fazer. B: é o contrário: o advérbio indica dúvida, e não certeza. C: o tempo é marcado por \"há milhares de anos\". D: confunde o sentido do advérbio com o assunto da sugestão."
+ },
+ {
+  "chave": "lp13a",
+  "semente": "LP5-07C8CD",
+  "texto_base": "A mãe estava estendendo roupa no quintal e pediu:\n— Filho, olha o leite no fogão!\nQuando ela voltou, o leite tinha derramado pelo fogão inteiro.\n— Mas, mãe, eu olhei o tempo todo!",
+  "enunciado": "O humor dessa piada está no fato de o filho",
+  "alternativas": [
+   "não gostar de tomar leite.",
+   "entender “olhar” como só ficar vendo, e não como cuidar para não derramar.",
+   "ter esquecido o leite no fogão.",
+   "saber desligar o fogão sozinho."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Nível 4 da escala: Identificar o efeito de humor em piadas.\n\nB: a mãe pediu que ele vigiasse o leite para não derramar, mas o menino entendeu o pedido ao pé da letra: ficou só olhando o leite derramar. A: o texto não fala do gosto do menino. C: quem pôs o leite no fogão foi a mãe, e ele não esqueceu, apenas olhou. D: contradiz a piada, pois o leite derramou."
+ },
+ {
+  "chave": "lp13b",
+  "semente": "LP5-07C8CD",
+  "texto_base": "No ponto de ônibus, uma senhora perguntou a Bia:\n— Menina, esse ônibus vai para o Centro?\nBia olhou para o ônibus, que estava parado no engarrafamento havia meia hora, e respondeu:\n— Vai, sim, senhora. Mas, se a senhora for andando, chega antes dele!",
+  "enunciado": "O humor dessa piada está no fato de Bia",
+  "alternativas": [
+   "não saber para onde o ônibus vai.",
+   "achar que a senhora pegou o ônibus errado.",
+   "sugerir que o ônibus está tão lento que a pé se chega antes.",
+   "querer ir andando junto com a senhora."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Nível 4 da escala: Identificar o efeito de humor em piadas.\n\nC: a graça está no exagero da resposta: o ônibus está tão parado no engarrafamento que andar seria mais rápido. A: Bia sabe, pois responde que o ônibus vai para o Centro. B: a senhora ainda nem entrou no ônibus. D: Bia não diz que vai junto; ela só comenta a lentidão do ônibus."
+ },
+ {
+  "chave": "lp14n7a",
+  "semente": "LP5-7266CF",
+  "texto_base": "Gibiteca abre as portas no Jacintinho\n\nUma sala da associação de moradores do Jacintinho, em Maceió, virou uma gibiteca (biblioteca de revistas em quadrinhos). O espaço empresta mais de 500 gibis, e as crianças podem levar dois por semana.\nNas tardes de sábado, voluntários ensinam a desenhar tirinhas. Quem aparece também pode participar de oficinas de cordel (poesia popular impressa em folhetos).",
+  "enunciado": "Na reportagem, as palavras entre parênteses servem para",
+  "alternativas": [
+   "explicar o significado da palavra que vem antes delas.",
+   "mostrar a fala de um morador entrevistado.",
+   "indicar o título de um gibi da gibiteca.",
+   "dar a opinião do jornalista sobre a gibiteca."
+  ],
+  "gabarito": "A",
+  "nota_pedagogica": "Nível 7 da escala: Inferir informação e efeito de sentido decorrente do uso de sinais gráficos em reportagens e em letras de música.\n\nA: os parênteses explicam palavras que o leitor pode não conhecer: o que é \"gibiteca\" e o que é \"cordel\". B: as falas, numa reportagem, aparecem entre aspas ou depois de travessão, e não há fala de morador no texto. C: nenhum título de gibi aparece. D: os trechos entre parênteses informam, sem julgar."
+ },
+ {
+  "chave": "lp14n7b",
+  "semente": "LP5-7266CF",
+  "texto_base": "Sarau no pátio encanta famílias\n\nNa última sexta-feira, o pátio da Escola Estadual Rio São Francisco, em Penedo, virou palco de um sarau. Estudantes do 5º ano declamaram poemas e cantaram emboladas para pais e vizinhos.\nA professora Célia, que organizou o encontro, explicou a ideia: “Quem lê em voz alta descobre que a poesia também é música”. A mãe de uma estudante gostou tanto que pediu um sarau por mês.",
+  "enunciado": "Na reportagem, o trecho “Quem lê em voz alta descobre que a poesia também é música” aparece entre aspas porque",
+  "alternativas": [
+   "é o nome de um dos poemas declamados no sarau.",
+   "foi tirado de um livro de poesia da biblioteca.",
+   "mostra uma ideia com a qual o jornalista não concorda.",
+   "reproduz as palavras exatas da professora Célia."
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Nível 7 da escala: Inferir informação e efeito de sentido decorrente do uso de sinais gráficos em reportagens e em letras de música.\n\nD: as aspas marcam a fala da professora, reproduzida exatamente como ela disse; o verbo \"explicou\" e os dois-pontos anunciam a fala. A: o texto não dá nomes de poemas. B: nada indica que a frase venha de um livro. C: o jornalista não discorda; ele apenas registra a fala."
+ },
+ {
+  "chave": "lp2n4a",
+  "semente": "LP5-C8851A",
+  "texto_base": "O caranguejo e a gaivota\n\nNa beira do mangue, um caranguejo juntava folhas para forrar a toca. Uma gaivota pousou perto e perguntou se podia descansar ali. O caranguejo deixou, e ela dormiu na sombra de uma árvore até o sol baixar.\nQuando acordou, a gaivota agradeceu e levou para ele um peixinho que tinha achado na praia.",
+  "enunciado": "No trecho “a gaivota agradeceu e levou para ele um peixinho”, a palavra “ele” está no lugar de",
+  "alternativas": [
+   "o peixinho.",
+   "o caranguejo.",
+   "o mangue.",
+   "o sol."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Nível 4 da escala: Reconhecer relação de causa e consequência e relação entre pronomes e seus referentes em fábulas, poemas, contos e tirinhas.\n\nB: a gaivota leva o peixinho para o caranguejo, que a deixou descansar; \"ele\" retoma o caranguejo. A: o peixinho é o presente, e não quem recebe. C e D: \"mangue\" e \"sol\" são palavras masculinas que aparecem no texto, mas não recebem nada; atraem quem liga o pronome à palavra mais próxima ou só pelo gênero."
+ },
+ {
+  "chave": "lp2n4b",
+  "semente": "LP5-C8851A",
+  "texto_base": "A tartaruga de Marina\n\nMarina ganhou da tia uma tartaruga pequena, de casco listrado. Todo dia, depois da escola, Marina dava folhas de couve para a tartaruga e conversava com ela no quintal.\nUm dia, a tia veio visitar e trouxe uma surpresa: uma casinha de madeira para o animal dormir. Marina pintou a casinha de azul.",
+  "enunciado": "No trecho “conversava com ela no quintal”, a palavra “ela” está no lugar de",
+  "alternativas": [
+   "a tia.",
+   "a couve.",
+   "a tartaruga.",
+   "a casinha."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Nível 4 da escala: Reconhecer relação de causa e consequência e relação entre pronomes e seus referentes em fábulas, poemas, contos e tirinhas.\n\nC: Marina dava couve para a tartaruga e conversava com ela; \"ela\" retoma a tartaruga. A: a tia só aparece depois e não está no quintal nesse momento. B: \"couve\" é a palavra feminina mais próxima do pronome, mas não faz sentido conversar com a couve. D: a casinha só aparece no parágrafo seguinte."
+ },
+ {
+  "chave": "lp2n1a",
+  "semente": "LP5-EB96CF",
+  "texto_base": "No sábado, Lucas, a irmã Bela e o pai foram à praia de Pajuçara. O pai armou o guarda-sol. Bela fez um castelo de areia. Lucas catou conchas coloridas. No fim da tarde, os três tomaram água de coco.",
+  "enunciado": "Na história, quem fez o castelo de areia?",
+  "alternativas": [
+   "Lucas.",
+   "O pai.",
+   "Bela.",
+   "Os três juntos."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Nível 1 da escala: Estabelecer relação entre partes do texto: personagem e ação; ação e tempo; ação e lugar.\n\nC: o texto diz que \"Bela fez um castelo de areia\". A: Lucas catou conchas. B: o pai armou o guarda-sol. D: os três juntos só tomaram água de coco, no fim da tarde."
+ },
+ {
+  "chave": "lp2n1b",
+  "semente": "LP5-EB96CF",
+  "texto_base": "Na véspera da festa do livro, Tiago, Ana e a professora Lia arrumaram a escola. Tiago pendurou as bandeirinhas no pátio. Ana colou os cartazes na biblioteca. A professora Lia organizou os livros na sala de leitura.",
+  "enunciado": "Na história, onde Ana colou os cartazes?",
+  "alternativas": [
+   "No pátio.",
+   "Na biblioteca.",
+   "Na sala de leitura.",
+   "Na sala dos professores."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Nível 1 da escala: Estabelecer relação entre partes do texto: personagem e ação; ação e tempo; ação e lugar.\n\nB: o texto diz que \"Ana colou os cartazes na biblioteca\". A: o pátio é onde Tiago pendurou as bandeirinhas. C: a sala de leitura é onde a professora organizou os livros. D: o texto não cita a sala dos professores."
+ },
+ {
+  "chave": "lp4n6a",
+  "semente": "LP5-8336A1",
+  "texto_base": "O pavão e o urubu\n\nNa festa da mata, o pavão abriu a cauda colorida e disse que só os bichos bonitos podiam entrar no baile. O urubu, todo preto, ficou do lado de fora, olhando.\nNo meio da festa, a fogueira apagou, e ninguém achava lenha seca. Foi o urubu, que voa alto e enxerga longe, quem avistou gravetos secos do outro lado do rio e trouxe um feixe no bico. A fogueira voltou a brilhar, e a bicharada chamou o urubu para dançar no meio da roda.",
+  "enunciado": "Qual ensinamento essa fábula transmite?",
+  "alternativas": [
+   "Os mais bonitos merecem os melhores lugares.",
+   "Quem voa alto sempre ganha as festas.",
+   "Não se deve julgar alguém pela aparência.",
+   "É perigoso fazer fogueira no meio da mata."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Nível 6 da escala: Inferir efeito de humor e moral em piadas e fábulas.\n\nC: o urubu foi deixado de fora por causa da aparência, mas foi ele quem salvou a festa; a moral não está escrita e é inferida pelo desfecho. A: é a ideia do pavão, que a fábula mostra estar errada. B: generaliza um detalhe (o urubu voa alto) como se fosse o ensinamento. D: toma um elemento da história (a fogueira) pelo sentido dela."
+ },
+ {
+  "chave": "lp4n6b",
+  "semente": "LP5-8336A1",
+  "texto_base": "A folha na porta\n\nNuma manhã de vento, uma folha grande caiu bem na entrada do formigueiro e tapou a passagem. Uma formiga tentou empurrá-la sozinha e não conseguiu. Chamou outra, depois mais outra, e a folha nem se mexeu.\nEntão, todas as formigas do formigueiro saíram, seguraram a folha pelas bordas e a carregaram para longe. Naquela tarde, a fila de formigas voltou a passar, levando comida para dentro.",
+  "enunciado": "Qual ensinamento essa fábula transmite?",
+  "alternativas": [
+   "Quem trabalha sozinho chega mais longe.",
+   "Folhas grandes são perigosas para os animais.",
+   "Não devemos pedir ajuda a ninguém.",
+   "Juntos, conseguimos o que sozinhos não conseguimos."
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Nível 6 da escala: Inferir efeito de humor e moral em piadas e fábulas.\n\nD: uma formiga sozinha, e mesmo poucas, não moveram a folha; só todas juntas conseguiram. A: é o contrário do que a fábula mostra. B: toma um detalhe da história pelo ensinamento. C: também contraria a história, em que pedir ajuda resolve o problema."
+ },
+ {
+  "chave": "lp7n1a",
+  "semente": "LP5-B88CA7",
+  "texto_base": "Na segunda-feira, Mariana levou para a escola a muda de girassol que tinha plantado com a mãe. A professora pôs o vaso perto da janela.\nTodo dia, Mariana regava a planta e media quanto ela tinha crescido. No fim do mês, o girassol abriu, e a turma bateu palmas para Mariana.",
+  "enunciado": "Quem é o personagem principal dessa história?",
+  "alternativas": [
+   "A professora.",
+   "Mariana.",
+   "A mãe de Mariana.",
+   "A turma."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Nível 1 da escala: Localizar elementos como o personagem principal.\n\nB: a história gira em torno de Mariana: ela leva a muda, cuida dela todo dia e recebe os aplausos. A: a professora só coloca o vaso na janela. C: a mãe aparece de passagem, no começo. D: a turma só aparece no fim, aplaudindo."
+ },
+ {
+  "chave": "lp7n1b",
+  "semente": "LP5-B88CA7",
+  "texto_base": "Pipoca era um cachorro caramelo que vivia na praça. Toda manhã, ele acompanhava as crianças até o portão da escola, e o porteiro, Seu Didi, guardava um pouco de ração para ele.\nUm dia, Pipoca latiu sem parar na porta da cantina. Seu Didi foi ver e encontrou uma panela esquecida no fogo, já soltando fumaça. Depois disso, Pipoca virou o mascote da escola.",
+  "enunciado": "Quem é o personagem principal dessa história?",
+  "alternativas": [
+   "Seu Didi, o porteiro.",
+   "As crianças da escola.",
+   "A cantina da escola.",
+   "O cachorro Pipoca."
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Nível 1 da escala: Localizar elementos como o personagem principal.\n\nD: a história é sobre Pipoca: como ele vive, o que faz e como vira o mascote da escola. A: Seu Didi ajuda, mas não é o centro da história. B: as crianças aparecem só no começo. C: a cantina é um lugar, e não um personagem."
+ },
+ {
+  "chave": "lp7n8a",
+  "semente": "LP5-B2D88E",
+  "texto_base": "Os livros que tomaram banho\n\nNa quinta-feira, uma goteira molhou a estante da sala do 5º ano. Muitos livros ficaram encharcados, e a professora Rita ficou triste: a feira de leitura seria na segunda-feira.\nFoi Murilo quem teve a ideia:\n— E se a gente pendurar os livros no varal, como roupa?\nA turma esticou barbantes no pátio e prendeu os livros abertos com prendedores. O sol de sábado fez o resto. Na segunda-feira, a feira aconteceu, e os livros enrugados viraram a atração: todo mundo queria ler os livros que tomaram banho.",
+  "enunciado": "Nessa história, qual fato marca o começo da solução do problema dos livros?",
+  "alternativas": [
+   "A goteira que molhou a estante da sala.",
+   "A ideia de Murilo de pendurar os livros no varal.",
+   "A feira de leitura que aconteceu na segunda-feira.",
+   "O interesse de todos pelos livros enrugados."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Nível 8 da escala: Reconhecer sentido de locução adverbial e elementos da narrativa em fábulas e contos.\n\nB: a pergunta de Murilo inicia a solução: a partir dela, a turma seca os livros no varal. A: a goteira é o que cria o problema. C: a feira acontecendo é o desfecho, quando o problema já foi resolvido. D: o interesse pelos livros enrugados é o final da história."
+ },
+ {
+  "chave": "lp7n8b",
+  "semente": "LP5-B2D88E",
+  "texto_base": "A bola de meia\n\nO time de futebol da rua tinha jogo marcado contra a turma do bairro vizinho, mas a única bola furou num espinho de mandacaru. Sem dinheiro para comprar outra, os meninos sentaram na calçada, desanimados.\nLaura juntou meias velhas, enrolou tudo bem apertado e costurou: estava pronta uma bola de meia. O jogo aconteceu, terminou empatado, e a bola de meia ficou guardada como troféu.",
+  "enunciado": "Qual é o problema que os personagens dessa história precisam resolver?",
+  "alternativas": [
+   "O jogo terminou empatado.",
+   "Laura sabia costurar meias velhas.",
+   "A única bola do time furou antes do jogo.",
+   "A bola de meia virou troféu."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Nível 8 da escala: Reconhecer sentido de locução adverbial e elementos da narrativa em fábulas e contos.\n\nC: o conflito da história é ficar sem bola às vésperas do jogo. A: o empate é parte do desfecho. B: a habilidade de Laura é o que permite a solução, e não o problema. D: o troféu é o final da história."
+ },
+ {
+  "chave": "lp8n8a",
+  "semente": "LP5-FA9FC3",
+  "texto_base": "Faixa e semáforo trazem segurança na saída da escola\n\nNa avenida em frente à Escola Municipal Sol Nascente, os carros passavam depressa, e as crianças demoravam a conseguir atravessar. Muitas famílias tinham medo de deixar os filhos voltarem sozinhos.\nEm março, a prefeitura pintou uma faixa de pedestres e instalou um semáforo. Agora, os carros param no sinal vermelho, e as crianças atravessam com calma. “Hoje meu filho volta sozinho, e eu fico tranquila”, conta a mãe de um estudante.",
+  "enunciado": "De acordo com a reportagem, o que mudou depois que a faixa e o semáforo foram instalados?",
+  "alternativas": [
+   "Os carros passaram a andar mais depressa.",
+   "As crianças passaram a atravessar com segurança.",
+   "A escola mudou para outra rua.",
+   "As famílias passaram a ter mais medo."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Nível 8 da escala: Reconhecer relação de causa e consequência e relação entre pronomes e seus referentes em fábulas e reportagens.\n\nB: a consequência da faixa e do semáforo é que os carros param e as crianças atravessam com calma. A: é o problema de antes, e não o que mudou. C: o texto não fala em mudança de endereço. D: inverte a consequência: o medo era antes, e agora a mãe fica tranquila."
+ },
+ {
+  "chave": "lp8n8b",
+  "semente": "LP5-FA9FC3",
+  "texto_base": "Lagoa mais limpa traz o sururu de volta\n\nDurante anos, o esgoto de algumas casas de uma cidade do litoral era jogado direto na lagoa, e o sururu quase desapareceu. Muitas famílias de marisqueiras perderam parte do sustento.\nHá dois anos, essas casas foram ligadas à rede de esgoto. Aos poucos, a água ficou mais limpa, e o sururu voltou a aparecer. “Hoje, a gente volta da lagoa com a lata cheia”, comemora a marisqueira Dona Zélia.",
+  "enunciado": "De acordo com a reportagem, por que o sururu quase desapareceu da lagoa?",
+  "alternativas": [
+   "Porque as marisqueiras passaram a voltar com a lata cheia.",
+   "Porque as casas foram ligadas à rede de esgoto.",
+   "Porque o esgoto das casas era jogado na lagoa.",
+   "Porque a água da lagoa ficou mais limpa."
+  ],
+  "gabarito": "C",
+  "nota_pedagogica": "Nível 8 da escala: Reconhecer relação de causa e consequência e relação entre pronomes e seus referentes em fábulas e reportagens.\n\nC: a reportagem liga o sumiço do sururu ao esgoto jogado direto na lagoa. A: a lata cheia é consequência da volta do sururu, e não causa do sumiço. B e D: ligar as casas ao esgoto e a água mais limpa são as causas da volta do sururu; atraem quem confunde o problema com a solução."
+ },
+ {
+  "chave": "lp9n6a",
+  "semente": "LP5-F2AFC9",
+  "texto_base": "MANDACARU\n\nPlanta da família dos cactos, muito comum na Caatinga. Tem caule verde, grosso e cheio de espinhos, que guarda água para os períodos de seca. Suas flores são grandes e brancas e se abrem à noite. Os frutos, de cor vermelha por fora, servem de alimento para aves e outros animais do Sertão.",
+  "enunciado": "Esse texto foi escrito com a finalidade de",
+  "alternativas": [
+   "contar uma lenda sobre o mandacaru.",
+   "convencer o leitor a plantar cactos em casa.",
+   "dar a opinião do autor sobre a Caatinga.",
+   "explicar o que é e como é essa planta."
+  ],
+  "gabarito": "D",
+  "nota_pedagogica": "Nível 6 da escala: Reconhecer a finalidade de verbetes, fábulas, charges e reportagens.\n\nD: o verbete define o mandacaru e descreve suas partes (caule, flores, frutos), para informar o leitor. A: não há história nem personagens. B: o texto não pede nada ao leitor. C: o texto descreve a planta, sem julgamentos do autor."
+ },
+ {
+  "chave": "lp9n6b",
+  "semente": "LP5-F2AFC9",
+  "texto_base": "O calango e a sombra\n\nAo meio-dia, um calango achou uma pedra fresca à sombra de um juazeiro. Outros calangos chegaram, com calor, e pediram um cantinho. Ele respondeu que a sombra era só dele e os mandou embora.\nÀ tarde, o sol mudou de lugar, e a sombra passou para o outro lado da árvore, bem em cima dos calangos que ele tinha expulsado. O calango ficou sozinho, ardendo no sol.\n\nMoral: quem não divide pode acabar sem nada.",
+  "enunciado": "Esse texto foi escrito principalmente para",
+  "alternativas": [
+   "informar como vivem os calangos na Caatinga.",
+   "transmitir um ensinamento por meio de uma história com animais.",
+   "ensinar o leitor a plantar um juazeiro.",
+   "noticiar um fato que aconteceu ao meio-dia."
+  ],
+  "gabarito": "B",
+  "nota_pedagogica": "Nível 6 da escala: Reconhecer a finalidade de verbetes, fábulas, charges e reportagens.\n\nB: é uma fábula: animais agem como pessoas, e a história termina com uma moral. A: confunde a fábula com um texto informativo, por causa dos calangos. C: o juazeiro só aparece como lugar da história. D: confunde a fábula com uma notícia, só porque o texto cita uma hora do dia."
+ }
+]

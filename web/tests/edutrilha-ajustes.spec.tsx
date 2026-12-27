@@ -108,6 +108,29 @@ describe("descritor com detalhe", () => {
     expect(screen.getByRole("dialog").textContent).toContain("Sem descrição no EduTrilha");
     expect(screen.queryByText("Ver no banco de questões")).toBeNull();
   });
+
+  it("a sigla usa o ano da turma ou o da questão: D1 do 5º não é o D1 do 9º (spec 20261227-1700)", async () => {
+    // Sem limpar o cache: as chaves (LP por turma, por ano e sem ano) são só deste teste.
+    const { Descritor, DescritoresDaTurma } = await import("@/features/edutrilha/pratica/Descritor");
+    rotas({
+      "turma_id=t5": { descritores: [{ codigo: "D1", descricao: "Do 5º pela turma.", questoes: 2 }] },
+      "ano=5": { descritores: [{ codigo: "D1", descricao: "Do 5º pelo banco.", questoes: 2 }] },
+      "todos=true": { descritores: [{ codigo: "D1", descricao: "Do 9º.", questoes: 9 }] },
+    });
+    render(
+      <>
+        <DescritoresDaTurma.Provider value="t5">
+          <Descritor codigo="D1" componente="LP" />
+        </DescritoresDaTurma.Provider>
+        <Descritor codigo="D1" componente="LP" ano="5º ano" />
+        <Descritor codigo="D1" componente="LP" />
+      </>,
+    );
+    expect(await screen.findByTitle("Do 5º pela turma.")).toBeTruthy();
+    expect(await screen.findByTitle("Do 5º pelo banco.")).toBeTruthy();
+    expect(await screen.findByTitle("Do 9º.")).toBeTruthy();
+    expect(rede.fetch).toHaveBeenCalledTimes(3);
+  });
 });
 
 describe("EduTrilha na página do aluno", () => {

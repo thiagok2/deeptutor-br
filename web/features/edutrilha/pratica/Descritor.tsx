@@ -7,7 +7,7 @@
  */
 
 import Link from "next/link";
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { createContext, useContext, useEffect, useRef, useState, useSyncExternalStore } from "react";
 
 import { COMPONENTES, professor } from "./api";
 
@@ -21,17 +21,31 @@ function avisar() {
   ouvintes.forEach((f) => f());
 }
 
-function carregar(componente: string) {
-  if (lojas.has(componente)) return;
-  lojas.set(componente, "carregando");
+/**
+ * De que ano são as siglas (spec 20261227-1700, tarefa 19): "D1" do 5º não é o "D1" do 9º. Dentro de uma turma, vale o
+ * ano dela (o servidor descobre pela `turmaId`); a propriedade `ano` da sigla, quando vem, tem a preferência.
+ * Sem nada, o servidor usa o 9º ano, como antes.
+ */
+export const DescritoresDaTurma = createContext<string | undefined>(undefined);
+
+export type OrigemDoAno = { turmaId?: string; ano?: string };
+
+function chaveDa(componente: string, o: OrigemDoAno) {
+  return o.ano ? `${componente}|ano:${o.ano}` : o.turmaId ? `${componente}|turma:${o.turmaId}` : componente;
+}
+
+function carregar(componente: string, o: OrigemDoAno) {
+  const chave = chaveDa(componente, o);
+  if (lojas.has(chave)) return;
+  lojas.set(chave, "carregando");
   professor
-    .descritoresTodos(componente)
+    .descritoresTodos(componente, o)
     .then((r) => {
-      lojas.set(componente, Object.fromEntries(r.descritores.map((d) => [d.codigo, { descricao: d.descricao, questoes: d.questoes }])));
+      lojas.set(chave, Object.fromEntries(r.descritores.map((d) => [d.codigo, { descricao: d.descricao, questoes: d.questoes }])));
       avisar();
     })
     .catch(() => {
-      lojas.set(componente, "erro");
+      lojas.set(chave, "erro");
       avisar();
     });
 }
@@ -46,15 +60,18 @@ function assinar(f: () => void) {
   return () => ouvintes.delete(f);
 }
 
-export function useDescritor(componente: string, codigo: string): Info | null | "carregando" {
+export function useDescritor(componente: string, codigo: string, ano?: string): Info | null | "carregando" {
+  const turmaId = useContext(DescritoresDaTurma);
+  const origem: OrigemDoAno = ano ? { ano } : { turmaId };
+  const chave = chaveDa(componente, origem);
   const estado = useSyncExternalStore(
     assinar,
-    () => lojas.get(componente),
+    () => lojas.get(chave),
     () => undefined,
   );
   useEffect(() => {
-    if (componente) carregar(componente);
-  }, [componente]);
+    if (componente) carregar(componente, ano ? { ano } : { turmaId });
+  }, [componente, ano, turmaId]);
   if (estado === undefined || estado === "carregando") return "carregando";
   if (estado === "erro") return null;
   return estado[codigo] ?? null;
@@ -94,15 +111,18 @@ export function Descritor({
   componente,
   contexto,
   avaliacao,
+  ano,
   className = "",
 }: {
   codigo: string;
   componente: string;
+  /** O ano da questão ("5º ano"), quando a tela não é de uma turma (banco de questões). */
+  ano?: string;
   contexto?: AcertoNoContexto;
   avaliacao?: AcertoNoContexto;
   className?: string;
 }) {
-  const info = useDescritor(componente, codigo);
+  const info = useDescritor(componente, codigo, ano);
   const [aberto, setAberto] = useState(false);
   const botao = useRef<HTMLButtonElement>(null);
   const fechar = useRef<HTMLButtonElement>(null);

@@ -7,6 +7,7 @@ import { Fragment, useEffect, useRef, useState } from "react";
 
 import MarkdownRenderer from "@/components/common/MarkdownRenderer";
 import { apiFetch, apiUrl } from "@/lib/api";
+import { DescritoresDaTurma } from "@/features/edutrilha/pratica/Descritor";
 import { PraticaDaTurma } from "@/features/edutrilha/pratica/PraticaDaTurma";
 import { professor } from "@/features/edutrilha/pratica/api";
 import {
@@ -398,6 +399,7 @@ export function TurmaPage({ turmaId }: { turmaId: string }) {
                   {conteudoDaTurma}
                 </div>
               ) : (
+                <DescritoresDaTurma.Provider value={turmaId}>
                 <div role="tabpanel" id="painel-pratica" aria-labelledby="aba-pratica" className="space-y-5">
                   <PraticaDaTurma turmaId={turmaId} />
                   <Acompanhamento
@@ -408,6 +410,7 @@ export function TurmaPage({ turmaId }: { turmaId: string }) {
                     estacoes={(pagina.alunos ?? []).map((a) => ({ codigo: a.codigo, estacoes: a.estacoes }))}
                   />
                 </div>
+                </DescritoresDaTurma.Provider>
               )}
             </>
           ) : (
