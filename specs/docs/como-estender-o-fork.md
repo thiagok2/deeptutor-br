@@ -24,6 +24,10 @@ Use o primeiro nível que resolver:
 5. **Arquivos gerados** (`router_index.json`, `web/contracts/`) são refeitos com os scripts, não mesclados à mão.
 6. **Texto de tela** vai para `web/overlays/pt-BR.json`.
 7. Antes de construir, conferir se o upstream já não fez.
+8. **Página fora do AppShell tem a própria área de rolagem** (`h-dvh overflow-y-auto` na página, ou `h-full
+   overflow-y-auto` dentro de um layout). O `globals.css` do upstream põe `overflow: hidden` no `html` e no `body`:
+   sem essa área, o que passa da altura da tela fica inacessível. Foi o defeito da prática do aluno em 27/12
+   ([quiz em primeiro lugar](../20261227-1638-quiz-em-primeiro-lugar/design.md), D1).
 
 ## Arquivos do upstream alterados
 
