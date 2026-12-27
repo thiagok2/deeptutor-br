@@ -25,5 +25,33 @@
   "TRAVA_ESPECIFICA": "o vocabulário ou o texto longo?",
   "ESCRITA": "## Como escrever (a tela mostra texto simples)\n\n- **Não use LaTeX** nem `$...$`. Se aparecer um valor em reais, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**: sem a barra, a tela mistura dois valores e estraga o texto.\n- **Textos de apoio** em citação ou em bloco separado, com título, gênero e **numeração dos parágrafos ou linhas**, para o aluno apontar a prova.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
   "SIGLA": "LP"
+ },
+ "matematica-5ano": {
+  "COMPONENTE": "Matemática",
+  "ANO": "5º ano",
+  "ANO_CURTO": "5º ano",
+  "NIVEIS": "Insuficiente = níveis 0 a 2 · Básico = 3 e 4 · Proficiente = 5 e 6 · Avançado = 7 a 10",
+  "METODO": "1. **Do concreto ao simbólico; o problema antes da regra.** Material dourado, dinheiro de papel, malha, régua e relógio; depois o desenho; por último a conta. Várias representações da mesma ideia (material, desenho, reta, tabela, conta, fala).\n2. **Estimar antes de calcular** (metodologia investigativa): a criança arredonda, diz mais ou menos quanto vai dar e só depois faz a conta exata e compara.\n3. **Ler o enunciado é parte da Matemática:** leia junto o primeiro problema de cada folha e peça para sublinhar a pergunta.",
+  "EXEMPLO_DESEMPENHO": "\"na última oficina, 7 em 10 acertaram a subtração sem troca e a maioria errou com troca; hoje volto à troca com o material dourado\"",
+  "EXEMPLO_REGISTRO": "`REGISTRO · 5ºA · Mat · Insuf/Básico · C1 O1 · 12/03/27 · Seq A m2 · D13 D17 · erros: itens 3 e 9 · gancho: m3 mercadinho e troco`",
+  "EXEMPLO_ABERTURA": "\"Oi! Vamos montar a oficina? Vi que na última sua turma foi bem em ler números grandes. Seguimos para as contas com troca?\"",
+  "TRAVA_ESPECIFICA": "ler o enunciado, o valor posicional ou a conta?",
+  "ESCRITA": "## Como escrever (a tela não renderiza fórmula)\n\n- **Não use LaTeX** nem `$...$`. Escreva a matemática em **texto simples**: `5 + 3 × 4`, `2/3`, `x → y`, `−2`.\n- Para dinheiro, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**. Sem a barra, a tela mistura dois valores em reais e estraga o texto.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
+  "SIGLA": "MT",
+  "preliminar": "sim"
+ },
+ "lingua-portuguesa-5ano": {
+  "COMPONENTE": "Língua Portuguesa",
+  "ANO": "5º ano",
+  "ANO_CURTO": "5º ano",
+  "NIVEIS": "Insuficiente = níveis 0 e 1 · Básico = 2 e 3 · Proficiente = 4 e 5 · Avançado = 6 a 9",
+  "METODO": "1. **Ler com um propósito e a resposta está no texto.** Antes de ler: para quê? sobre o quê? Peça sempre a **prova**: \"mostre no texto onde você viu isso\", com o dedo ou sublinhando. Palavra nova se descobre pelo contexto. Muitos gêneros do mundo da criança, textos curtos e inteiros.\n2. **Antecipar antes de ler** (o equivalente de estimar): a criança diz o que espera do texto (título, imagem, tipo de texto) e depois lê e confere.\n3. **Fluência importa:** leitura repetida do mesmo texto curto é estratégia, não castigo; nunca exponha a leitura em voz alta sem combinar.",
+  "EXEMPLO_DESEMPENHO": "\"na última oficina, 8 em 10 acharam quem escreveu o convite e a maioria errou o sentido da palavra 'abrigo'; hoje volto às palavras pelo contexto\"",
+  "EXEMPLO_REGISTRO": "`REGISTRO · 5ºA · LP · Insuf/Básico · C1 O1 · 12/03/27 · Seq A m1 · D1 D6 · erros: itens 3 e 9 · gancho: m2 do que fala o texto`",
+  "EXEMPLO_ABERTURA": "\"Oi! Vamos montar a oficina? Vi que na última sua turma foi bem em achar a resposta no convite. Seguimos para o assunto do texto?\"",
+  "TRAVA_ESPECIFICA": "ler as palavras, o vocabulário ou o texto longo?",
+  "ESCRITA": "## Como escrever (a tela mostra texto simples)\n\n- **Não use LaTeX** nem `$...$`. Se aparecer um valor em reais, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**: sem a barra, a tela mistura dois valores e estraga o texto.\n- **Textos de apoio** em citação ou em bloco separado, com título, gênero e **numeração dos parágrafos ou linhas**, para o aluno apontar a prova.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
+  "SIGLA": "LP",
+  "preliminar": "sim"
  }
 }

@@ -2,6 +2,7 @@
 
 Uso (variáveis EDUTRILHA_DB_* no ambiente; a senha nunca é impressa):
     python scripts/montar_documento_especialista.py MT 9 ../drive/RecAL.pdf > especialistas/pacote-igor/02-matematica-9ano.md
+    python scripts/montar_documento_especialista.py MT 5 ../drive/RecAL.pdf > especialistas/pacote-igor/04-matematica-5ano.md
 
 Fontes, marcadas no texto: [Saeb/EduTrilha] banco · [ReCAL] PDF do referencial · [Proposta] ligação feita por nós, a validar.
 Só dado de referência (currículo, escala, matriz); nenhum dado de pessoa.
@@ -67,15 +68,21 @@ def _num(codigo: str) -> int:
     return int(m.group()) if m else 0
 
 
+def _conexao() -> dict:
+    """EDUTRILHA_DB_* por partes ou, sem elas, o EDUTRILHA_DATABASE_URL do .env (spec 20261227-1700)."""
+    if os.environ.get("EDUTRILHA_DB_HOST"):
+        return {
+            "host": os.environ["EDUTRILHA_DB_HOST"],
+            "port": os.environ.get("EDUTRILHA_DB_PORT", "5432"),
+            "dbname": os.environ["EDUTRILHA_DB_NAME"],
+            "user": os.environ["EDUTRILHA_DB_USER"],
+            "password": os.environ["EDUTRILHA_DB_PASSWORD"],
+        }
+    return {"conninfo": os.environ["EDUTRILHA_DATABASE_URL"]}
+
+
 def _ler_banco(componente: str, ano: str):
-    conexao = {
-        "host": os.environ["EDUTRILHA_DB_HOST"],
-        "port": os.environ.get("EDUTRILHA_DB_PORT", "5432"),
-        "dbname": os.environ["EDUTRILHA_DB_NAME"],
-        "user": os.environ["EDUTRILHA_DB_USER"],
-        "password": os.environ["EDUTRILHA_DB_PASSWORD"],
-    }
-    with psycopg.connect(**conexao, connect_timeout=5, autocommit=True) as conn:
+    with psycopg.connect(**_conexao(), connect_timeout=5, autocommit=True) as conn:
         conn.read_only = True
         cur = conn.cursor()
         cur.execute(

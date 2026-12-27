@@ -11,9 +11,19 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent / "especialistas"
 # Nome de arquivo único entre todas as bases (spec 20261226-2359: a página /fontes/<nome> acha o arquivo pelo nome).
-PREFIXO = {"matematica-9ano": "MAT9-", "lingua-portuguesa-9ano": "LP9-"}
+PREFIXO = {
+    "matematica-9ano": "MAT9-",
+    "lingua-portuguesa-9ano": "LP9-",
+    "matematica-5ano": "MAT5-",
+    "lingua-portuguesa-5ano": "LP5-",
+}
+# Bases ainda sem a validação do especialista pedagógico (spec 20261227-1700, resposta 3): todo arquivo abre com o aviso.
+PRELIMINAR = {"matematica-5ano", "lingua-portuguesa-5ano"}
+AVISO_PRELIMINAR = "> Versão preliminar, ainda não validada pelo especialista pedagógico.\n\n"
 DROP = re.compile(
-    r"^>?\s*\*{0,2}(Sua posição|Sua resposta|Para o Igor|Respostas do Igor)", re.I
+    r"^>?\s*\*{0,2}(Sua posição|Sua resposta|Para o Igor|Respostas do Igor|Versão preliminar, ainda não validada"
+    r"|Igor \(oficina, estação|Em cada bloco há uma caixa)",
+    re.I,
 )
 
 
@@ -59,7 +69,8 @@ def main(ident: str, titulo: str) -> None:
 
     def grava(nome: str, h1: str, corpo: str) -> None:
         nome = PREFIXO.get(ident, ident.upper() + "-") + nome
-        (out / nome).write_text(f"# {titulo}: {h1}\n\n{corpo.strip()}\n", encoding="utf-8")
+        aviso = AVISO_PRELIMINAR if ident in PRELIMINAR else ""
+        (out / nome).write_text(f"# {titulo}: {h1}\n\n{aviso}{corpo.strip()}\n", encoding="utf-8")
         print("ok", nome)
 
     p = por_parte

@@ -180,3 +180,20 @@ def test_uso_por_ano_monta_uma_linha_por_ano_na_ordem_dos_tipos():
     assert [a["ano"] for a in feito["anos"]] == ["5º ano", "4º ano", "sem turma"]
     assert feito["anos"][0]["folha"] == 5 and feito["anos"][1]["quiz"] == 2 and feito["anos"][1]["folha"] == 0
     assert por_ano.montar([]) == {"dias": 30, "professores": 0, "anos": []}
+
+
+def test_mapa_tem_o_5_ano_e_as_almas_geradas_existem():
+    """R1/R7: MT e LP do 5º no de/para; almas geradas com o aviso de versão preliminar."""
+    from pathlib import Path
+
+    from deeptutor.edutrilha.contexto import parceiro
+
+    parceiro._mapa.cache_clear()
+    mapa = parceiro._mapa()
+    assert mapa[("MT", "5")] == "parceiro-de-matem-tica-5-ano"
+    assert mapa[("LP", "5")] == "parceiro-de-l-ngua-portuguesa-5-ano"
+    raiz = Path(__file__).resolve().parents[2] / "especialistas" / "almas" / "geradas"
+    for nome in ("matematica-5ano.md", "lingua-portuguesa-5ano.md"):
+        texto = (raiz / nome).read_text(encoding="utf-8")
+        assert "Versão preliminar, ainda não validada" in texto and "{{" not in texto and "5º ano" in texto
+        assert "9º" not in texto

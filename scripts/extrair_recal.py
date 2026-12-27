@@ -15,6 +15,9 @@ import fitz  # PyMuPDF
 
 NOMES = {"MA": "Matemática", "LP": "Língua Portuguesa"}
 ESPERADAS = {
+    # 5º ano (spec 20261227-1700): só as do próprio ano; as EF35LP/EF15LP aparecem quando o ReCAL as traz.
+    ("MA", 5): {f"EF05MA{n:02d}" for n in range(1, 26)},
+    ("LP", 5): {f"EF05LP{n:02d}" for n in range(1, 29)},
     ("MA", 9): {f"EF09MA{n:02d}" for n in range(1, 24)},
     ("LP", 9): {f"EF09LP{n:02d}" for n in range(1, 13)}
     | {f"EF69LP{n:02d}" for n in range(1, 57)}
@@ -27,6 +30,13 @@ UNIDADE_MA_9 = (
     [(1, 5, "Números"), (6, 9, "Álgebra"), (10, 17, "Geometria"), (18, 19, "Grandezas e medidas")]
     + [(20, 23, "Probabilidade e estatística")]
 )
+UNIDADE_MA_5 = (
+    [(1, 9, "Números"), (10, 13, "Álgebra"), (14, 18, "Geometria"), (19, 21, "Grandezas e medidas")]
+    + [(22, 25, "Probabilidade e estatística")]
+)
+UNIDADE_MA = {"09": UNIDADE_MA_9, "05": UNIDADE_MA_5}
+# LP: além das do próprio ano, os blocos de anos que o ReCAL junta (6º–9º: EF69 e EF89; 3º–5º: EF35; 1º–5º: EF15)
+BLOCOS_LP = {"09": "09|69|89", "05": "05|35|15"}
 COD = re.compile(r"\((EF\d{2}(?:MA|LP)\d{2})\)")
 
 
@@ -36,7 +46,7 @@ def limpa(texto: str) -> str:
 
 
 def extrair(pdf: str, sigla: str, ano: str) -> list[dict]:
-    alvo = re.compile(rf"EF(?:{ano}|69|89)?{sigla}\d{{2}}" if sigla == "LP" else rf"EF{ano}{sigla}\d{{2}}")
+    alvo = re.compile(rf"EF(?:{BLOCOS_LP.get(ano, ano)}){sigla}\d{{2}}" if sigla == "LP" else rf"EF{ano}{sigla}\d{{2}}")
     doc = fitz.open(pdf)
     achados: list[dict] = []
     ultima_unidade = ""
@@ -78,9 +88,9 @@ def extrair(pdf: str, sigla: str, ano: str) -> list[dict]:
             achou = (UNIDADES_LP if sigla == "LP" else UNIDADES_MA).search(rotulos + " " + antes)
             if achou:
                 ultima_unidade = achou.group(1).capitalize()
-            if sigla == "MA" and ano == "09":
+            if sigla == "MA" and ano in UNIDADE_MA:
                 n = int(m.group(1)[-2:])
-                ultima_unidade = next((u for a, b, u in UNIDADE_MA_9 if a <= n <= b), ultima_unidade)
+                ultima_unidade = next((u for a, b, u in UNIDADE_MA[ano] if a <= n <= b), ultima_unidade)
             objeto = objeto.replace("etas paralelas", "Retas paralelas") if objeto.startswith("etas") else objeto
             achados.append(
                 {

@@ -208,7 +208,10 @@ def test_texto_do_contexto_do_gestor_usa_o_recorte(gestor_da_rede, monkeypatch):
 def test_login_concede_os_especialistas_do_mapa(monkeypatch):
     from deeptutor.edutrilha.contexto.parceiro import todos_os_especialistas
 
-    assert todos_os_especialistas() == ["parceiro-de-matem-tica-9-ano", "parceiro-de-l-ngua-portuguesa-9-ano"]
+    assert todos_os_especialistas() == [
+        "parceiro-de-matem-tica-9-ano", "parceiro-de-l-ngua-portuguesa-9-ano",
+        "parceiro-de-matem-tica-5-ano", "parceiro-de-l-ngua-portuguesa-5-ano",  # spec 20261227-1700
+    ]
 
 
 def test_registro_uma_vez_por_turma_e_dia_e_so_do_alcance(gestor_da_rede, monkeypatch):

@@ -5,7 +5,11 @@ Claude Code, sem API). Tarefas aprovadas em 27/12.
 
 Status (27/12): **Entrega 1 feita** (tarefas 1–9), nada commitado. pytest EduTrilha 529 ok; tsc ok; vitest 2065 ok e 3
 falhas de testes do upstream (sidebar-lazy-history, chat-messages), sem relação com esta entrega. `uso_ddl.sql` e as turmas
-de demonstração (`turmas_demo_local.sql`) só no banco LOCAL. Próximo: Entrega 2 (tarefa 10).
+de demonstração (`turmas_demo_local.sql`) só no banco LOCAL. Entrega 1 commitada em 27/12 (ffd11be82).
+**Entrega 2: tarefas 10–13 feitas** (27/12), falta a 14 (Thiago cria pela tela, roteiro 5). Nada commitado da Entrega 2.
+Atenção ao deploy: o mapa já tem MT 5 e LP 5; em produção, criar os dois parceiros antes ou junto do deploy.
+Melhoria futura: `montar_base.py` agora tira a linha "Em cada bloco há uma caixa…" (instrução de revisão); as bases do 9º
+não foram geradas de novo para não mudar o que está publicado.
 Acréscimo pedido em 27/12: buscar na internet questões públicas (itens liberados do Saeb/Inep, redes estaduais) como
 sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
 
@@ -58,16 +62,16 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
 
 ## Entrega 2: especialista do 5º ano (R1)
 
-- [ ] 10. Escrever `especialistas/fontes/matematica-5ano-metodos.md` e `lingua-portuguesa-5ano-metodos.md` na sessão, seguindo
+- [x] 10. Escrever `especialistas/fontes/matematica-5ano-metodos.md` e `lingua-portuguesa-5ano-metodos.md` na sessão, seguindo
   a metodologia do Igor (oficina, estação por aluno, mini-simulado de 10 itens, estimar antes de calcular).
   - _Requirements: R1; Design: D4_
-- [ ] 11. Generalizar `montar_documento_especialista.py` por ano e gerar `pacote-igor/04-matematica-5ano.md` e
+- [x] 11. Generalizar `montar_documento_especialista.py` por ano e gerar `pacote-igor/04-matematica-5ano.md` e
   `05-lingua-portuguesa-5ano.md` (banco + ReCAL + fontes).
   - _Requirements: R1; Design: D4_
-- [ ] 12. `montar_base.py` com `MAT5-` e `LP5-`. Gerar `base/matematica-5ano/` e `base/lingua-portuguesa-5ano/` com o aviso
+- [x] 12. `montar_base.py` com `MAT5-` e `LP5-`. Gerar `base/matematica-5ano/` e `base/lingua-portuguesa-5ano/` com o aviso
   "versão preliminar".
   - _Requirements: R1; Design: D4_
-- [ ] 13. `parametros.json` com as duas entradas do 5º. Gerar as almas (`montar_alma.py`) e aplicar o bloco de fonte.
+- [x] 13. `parametros.json` com as duas entradas do 5º. Gerar as almas (`montar_alma.py`) e aplicar o bloco de fonte.
   `mapa_parceiros.json` com MT 5 e LP 5.
   - _Requirements: R1, R7; Design: D3, D4_
 - [ ] 14. Criar os parceiros e as bases do 5º **pela tela** (roteiros 01 e 02), junto com o Thiago. Testar 5 perguntas por

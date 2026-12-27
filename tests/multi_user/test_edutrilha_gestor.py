@@ -71,7 +71,11 @@ from deeptutor.multi_user.grants import load_grant  # noqa: E402
 
 MACEIO = [_rede(funcao="GESTOR_REDE", ibge="2704302")]
 # spec 20261226-1810 (D4): toda conta ligada recebe, no login, os especialistas do mapa, depois dos do gestor.
-ESP = ["parceiro-de-matem-tica-9-ano", "parceiro-de-l-ngua-portuguesa-9-ano"]
+# Os especialistas do mapa, na ordem do arquivo (o 5º ano entrou na spec 20261227-1700).
+ESP = [
+    "parceiro-de-matem-tica-9-ano", "parceiro-de-l-ngua-portuguesa-9-ano",
+    "parceiro-de-matem-tica-5-ano", "parceiro-de-l-ngua-portuguesa-5-ano",
+]
 
 
 def _partners(user_id):
