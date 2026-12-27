@@ -1,6 +1,6 @@
 # Tasks: Painel do administrador
 
-Status: 1–11 feitas (26/12); falta a 12, conferência na tela. Nada commitado.
+Status: concluída; commit f0052413c (develop, 26/12). Falta push e deploy.
 
 ## Servidor
 
@@ -21,4 +21,4 @@ Status: 1–11 feitas (26/12); falta a 12, conferência na tela. Nada commitado.
 ## Fechamento
 
 - [x] 11. Rodar pytest (edutrilha), vitest (edutrilha), tsc; reiniciar backend.
-- [ ] 12. Conferência na tela pelo Thiago (login como admin, Início, Nova conversa, Iniciar conversa, ver como, como gestor de uma rede).
+- [x] 12. Conferência na tela pelo Thiago (login como admin, Início, Nova conversa, Iniciar conversa, ver como, como gestor de uma rede).
