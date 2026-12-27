@@ -864,9 +864,9 @@ Gerado por `publicar.py`. Não editar à mão. Vazio quer dizer sem dado, nunca 
 | contexto_municipio | 2020 | 5571 | 1870961 |
 | contexto_municipio | 2021 | 5571 | 1868132 |
 | contexto_municipio | 2022 | 5571 | 2592292 |
-| contexto_municipio | 2023 | 5571 | 2108484 |
-| contexto_municipio | 2024 | 5572 | 2086162 |
-| contexto_municipio | 2025 | 5572 | 2097430 |
+| contexto_municipio | 2023 | 5571 | 2399564 |
+| contexto_municipio | 2024 | 5572 | 2380922 |
+| contexto_municipio | 2025 | 5572 | 2398994 |
 | contexto_municipio | 2026 | 5571 | 90248 |
 | contexto_municipio | 2027 | 5569 | 34739 |
 | contexto_municipio | 2028 | 5518 | 5518 |
@@ -880,9 +880,9 @@ Gerado por `publicar.py`. Não editar à mão. Vazio quer dizer sem dado, nunca 
 | contexto_uf | 2020 | 28 | 9984 |
 | contexto_uf | 2021 | 28 | 9989 |
 | contexto_uf | 2022 | 28 | 13776 |
-| contexto_uf | 2023 | 28 | 11603 |
-| contexto_uf | 2024 | 28 | 11548 |
-| contexto_uf | 2025 | 28 | 11563 |
+| contexto_uf | 2023 | 28 | 12481 |
+| contexto_uf | 2024 | 28 | 12436 |
+| contexto_uf | 2025 | 28 | 12449 |
 | contexto_uf | 2026 | 28 | 222 |
 | contexto_uf | 2027 | 26 | 26 |
 | contexto_uf | 2028 | 26 | 26 |
