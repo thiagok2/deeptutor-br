@@ -7,7 +7,7 @@ Status (27/12): **Entrega 1 feita** (tarefas 1–9), nada commitado. pytest EduT
 falhas de testes do upstream (sidebar-lazy-history, chat-messages), sem relação com esta entrega. `uso_ddl.sql` e as turmas
 de demonstração (`turmas_demo_local.sql`) só no banco LOCAL. Entrega 1 commitada em 27/12 (ffd11be82).
 **Entrega 2: tarefas 10–13 feitas** (27/12), falta a 14 (Thiago cria pela tela, roteiro 5). Entrega 2 commitada (c0ed646ad).
-**Entrega 3: tarefas 15–16 commitadas** (28f2fdf25). **17 e 19 feitas, 18 na 1ª rodada** (27/12): lotes 1–4 em
+**Entrega 4 feita** (tarefas 20–22, 27/12, local, sem commit). **Entrega 3: tarefas 15–16 commitadas** (28f2fdf25). **17 e 19 feitas, 18 na 1ª rodada** (27/12): lotes 1–4 em
 `especialistas/questoes/5ano/`, 80+ variantes no banco LOCAL (só local; produção depois, com ok). As 104 sementes são 52
 itens distintos (o EduTrilha guarda cada um como ATIVO e como rascunho `P-…`); o sorteio do quiz agora não repete texto
 igual (vale também para o 9º). Fontes da internet: só referência, nunca item copiado (proposta aceita em 27/12).
@@ -112,13 +112,17 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
 
 ## Entrega 4: sugestão da quinzena (R3, R5)
 
-- [ ] 20. Formato `especialistas/quinzenas/<parceiro>.json` e script que gera o JSON a partir de `-05-quinzenas.md`, com
+- [x] 20. Formato `especialistas/quinzenas/<parceiro>.json` e script que gera o JSON a partir de `-05-quinzenas.md`, com
   teste de que os dois ficam iguais.
   - _Requirements: R3; Design: D6_
-- [ ] 21. `GET /api/edutrilha/quinzena` e `POST /api/edutrilha/quinzena/caderno`, só para docente e só para turma do próprio
+  - Feito: o JSON fica em `deeptutor/edutrilha/quinzena/dados/<pasta>.json` (a pasta `especialistas/` não vai para a
+    imagem), gerado por `scripts/montar_quinzenas.py` (`--conferir` só confere). Formato do texto em `quinzena/modelo.py`.
+- [x] 21. `GET /api/edutrilha/quinzena` e `POST /api/edutrilha/quinzena/caderno`, só para docente e só para turma do próprio
   professor. Cálculo da quinzena (`anos_letivos`, ou 1º de fevereiro). Testes P4 e P7.
   - _Requirements: R3, R5, R10; Design: D6_
-- [ ] 22. Cartão "Sugestão da quinzena" na Home, com os botões:
+  - Feito: mais `POST /quinzena/conteudo` (uso "conteudo"). O alcance é o mesmo da Prática (`turmas_da_tela`: docente e
+    gestor no modo professor); aluno recebe 403. Sem quinzena escrita para o número da vez, vale a última escrita.
+- [x] 22. Cartão "Sugestão da quinzena" na Home, com os botões:
   - ver atividades;
   - imprimir;
   - criar quiz;
@@ -126,6 +130,8 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
   - conversar.
   O registro de uso "conteudo" é feito ao abrir as atividades. Vitest.
   - _Requirements: R3, R5, R6; Design: D6, D7_
+  - Feito: `quinzena/SugestaoDaQuinzena.tsx`, abaixo do componente escolhido em `ContextoDaConversa`. Quiz e Prática só
+    quando o ano já está em `ANOS_COM_PRATICA`. Na tela só aparece quando houver base do ano (tarefa 25).
 
 ## Entrega 5: anos leves (R2, R4, R9)
 
@@ -140,7 +146,8 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
   - gerar o JSON das quinzenas.
   Paro para conferência depois do 4º ano.
   - _Requirements: R2, R3, R7; Design: D4, D6_
-- [ ] 26. Questões de cada ano leve: 30 por componente (10 por nível), `TUTOR_NOVO` com código BNCC. Mesmo fluxo da tarefa 17
+- [ ] 26. Questões de cada ano leve: cerca de 100 por componente (5 por quinzena, nos 3 níveis; pedido de 27/12: 30 era
+  pouco), `TUTOR_NOVO` com código BNCC. Em rodadas: a 1ª cobre as 20 quinzenas, as seguintes aumentam. Mesmo fluxo da tarefa 17
   (eu escrevo, um subagente resolve, outro julga, o script carrega). Depois de cada ano, o ano entra em `ANOS_COM_PRATICA`
   e as quinzenas recebem os ids.
   - _Requirements: R9, R3; Design: D8, D6_

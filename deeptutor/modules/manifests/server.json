@@ -427,6 +427,17 @@
       },
       "auth": "public",
       "order": 852
+    },
+    {
+      "reference": "deeptutor.edutrilha.quinzena.api:router",
+      "options": {
+        "prefix": "/api/edutrilha/quinzena",
+        "tags": [
+          "edutrilha-quinzena"
+        ]
+      },
+      "auth": "authenticated",
+      "order": 853
     }
   ],
   "commands": [],

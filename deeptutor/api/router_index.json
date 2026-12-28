@@ -6336,6 +6336,14 @@
         ]
       },
       {
+        "path": "/turmas/{turma_id}/resumo-da-pratica",
+        "name": "resumo_da_pratica",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
         "path": "/turmas/{turma_id}/codigo",
         "name": "gerar_codigo",
         "kind": "http",
@@ -6370,6 +6378,150 @@
       {
         "path": "/descritores",
         "name": "descritores",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/questoes",
+        "name": "banco",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/questoes/{questao_id}",
+        "name": "uma_questao",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/questoes/{questao_id}/figura.svg",
+        "name": "figura_da_questao",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/turmas/{turma_id}/acompanhamento",
+        "name": "acompanhamento",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/turmas/{turma_id}/questoes",
+        "name": "questoes_da_turma",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/alcance/questoes",
+        "name": "questoes_do_alcance",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/turmas/{turma_id}/alunos/{codigo}",
+        "name": "pagina_do_aluno",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/turmas/{turma_id}/quizzes",
+        "name": "quizzes_da_turma",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/turmas/{turma_id}/quizzes",
+        "name": "criar_quiz",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/quizzes/{quiz_id}",
+        "name": "visao_do_quiz",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/quizzes/{quiz_id}/trocar",
+        "name": "trocar_questao",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/quizzes/{quiz_id}/sortear",
+        "name": "sortear_de_novo",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/quizzes/{quiz_id}/encerrar",
+        "name": "encerrar_quiz",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/quizzes/{quiz_id}/reabrir",
+        "name": "reabrir_quiz",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/quizzes/{quiz_id}",
+        "name": "apagar_quiz",
+        "kind": "http",
+        "methods": [
+          "DELETE"
+        ]
+      },
+      {
+        "path": "/quizzes/{quiz_id}/podio",
+        "name": "podio_do_quiz",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/quizzes/{quiz_id}/ranking",
+        "name": "ranking_para_alunos",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/quizzes/{quiz_id}/qr.svg",
+        "name": "qr_do_quiz",
         "kind": "http",
         "methods": [
           "GET"
@@ -6439,6 +6591,72 @@
         "kind": "http",
         "methods": [
           "GET"
+        ]
+      },
+      {
+        "path": "/quizzes",
+        "name": "meus_quizzes",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/quizzes/{quiz_id}/proxima",
+        "name": "proxima_do_quiz",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/quizzes/{quiz_id}/responder",
+        "name": "responder_no_quiz",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/quizzes/{quiz_id}/resultado",
+        "name": "resultado_do_quiz",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/quizzes/{quiz_id}/posicao",
+        "name": "posicao_no_quiz",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      }
+    ],
+    "deeptutor.edutrilha.quinzena.api:router": [
+      {
+        "path": "",
+        "name": "quinzena",
+        "kind": "http",
+        "methods": [
+          "GET"
+        ]
+      },
+      {
+        "path": "/conteudo",
+        "name": "abriu_o_conteudo",
+        "kind": "http",
+        "methods": [
+          "POST"
+        ]
+      },
+      {
+        "path": "/caderno",
+        "name": "caderno_da_quinzena",
+        "kind": "http",
+        "methods": [
+          "POST"
         ]
       }
     ],

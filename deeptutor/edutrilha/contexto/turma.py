@@ -223,3 +223,27 @@ def resolver_codigos(linhas: list[dict], codigos: list[str]) -> dict[str, str]:
         if ids and len(ids) == 1:
             saida[c] = nomes[next(iter(ids))]
     return saida
+
+
+def inicio_do_ano_letivo(turma_id: str) -> date | None:
+    """Primeiro dia do ano letivo da turma (o menor início dos períodos), para a quinzena (spec 20261227-1700, D6).
+
+    Quem chama já conferiu o alcance. Sem dado ou banco fora: ``None`` (a quinzena usa 1º de fevereiro).
+    """
+    destino = fonte.conexao()
+    if not destino:
+        return None
+    try:
+        import psycopg
+
+        argumentos = destino if isinstance(destino, dict) else {"conninfo": destino}
+        with psycopg.connect(**argumentos, connect_timeout=fonte.PRAZO_SEGUNDOS, autocommit=True) as conn:
+            conn.read_only = True
+            with conn.cursor() as cur:
+                cur.execute(f"SET statement_timeout = {fonte.PRAZO_SEGUNDOS * 1000}")
+                periodos = _linhas(cur, "turma_periodos", turma_id)
+        inicios = [d for d in (_data(r.get("inicio")) for r in periodos) if d]
+        return date.fromisoformat(min(i[:10] for i in inicios)) if inicios else None
+    except Exception as exc:
+        logger.warning("contexto: não consegui ler o ano letivo (%s)", type(exc).__name__)
+        return None

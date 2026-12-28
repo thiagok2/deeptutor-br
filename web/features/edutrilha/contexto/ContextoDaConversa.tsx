@@ -18,6 +18,7 @@ import {
   type EstacaoDaTurma,
 } from "./modelo";
 import { useContextoDaTela, useResumoDaEstacao } from "./useContexto";
+import { SugestaoDaQuinzena } from "../quinzena/SugestaoDaQuinzena";
 
 const MAX_TURMAS_VISIVEIS = 6;
 /** Acima disto, o passo da escola ganha uma busca (spec 20261226-1810, D6). */
@@ -247,6 +248,16 @@ export function ContextoDaConversa({ aoIniciar }: { aoIniciar?: (pedido: string)
                 </button>
               ))}
             </div>
+          ) : null}
+
+          {ctx.componente && (turma.tipo === "leve" || turma.tipo === "conteudo") ? (
+            // Ano leve ou de conteúdo: a sugestão da quinzena (spec 20261227-1700, D6).
+            <SugestaoDaQuinzena
+              turmaId={turma.id}
+              nomeDaTurma={turma.nome}
+              componente={ctx.componente}
+              aoConversar={aoIniciar}
+            />
           ) : null}
 
           {!estacao && ctx.estacoes.length > 0 ? (
