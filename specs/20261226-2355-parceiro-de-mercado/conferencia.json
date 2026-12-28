@@ -1,0 +1,256 @@
+[
+ {
+  "uf": "PE",
+  "tipo": "fornecedor",
+  "nome": "ELLOELLA DISTRIBUIDORA LTDA"
+ },
+ {
+  "uf": "PE",
+  "tipo": "fornecedor",
+  "nome": "EDUCATIO SOLUCOES E SERVICOS EM EDUCACAO LTDA"
+ },
+ {
+  "uf": "PE",
+  "tipo": "fornecedor",
+  "nome": "ELEVA CAPACITACAO E REPRESENTACAO EDUCACIONAL LTDA"
+ },
+ {
+  "uf": "PE",
+  "tipo": "fornecedor",
+  "nome": "APRENDER MAIS DISTRIBUIDORA DE LIVROS LTDA"
+ },
+ {
+  "uf": "PE",
+  "tipo": "rede",
+  "nome": "GRAFICA FONSECA LTDA",
+  "rede": "Belo Jardim"
+ },
+ {
+  "uf": "PE",
+  "tipo": "domina",
+  "grupo": "formação de professores"
+ },
+ {
+  "uf": "PE",
+  "tipo": "produto",
+  "nome": "ELEVA CAPACITACAO E REPRESENTACAO EDUCACIONAL LTDA"
+ },
+ {
+  "uf": "PE",
+  "tipo": "relacao",
+  "nome": "INSTITUTO DE APOIO A FUNDACAO UNIVERSIDADE DE PERNAMBUCO - IAUPE"
+ },
+ {
+  "uf": "PE",
+  "tipo": "estados",
+  "nome": "ELEVA CAPACITACAO E REPRESENTACAO EDUCACIONAL LTDA"
+ },
+ {
+  "uf": "PB",
+  "tipo": "fornecedor",
+  "nome": "FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI"
+ },
+ {
+  "uf": "PB",
+  "tipo": "fornecedor",
+  "nome": "CIP SOLUCOES LTDA"
+ },
+ {
+  "uf": "PB",
+  "tipo": "fornecedor",
+  "nome": "UNIVERSIDADE FEDERAL DE JUIZ DE FORA UFJF"
+ },
+ {
+  "uf": "PB",
+  "tipo": "fornecedor",
+  "nome": "FUNDACAO CULTURAL E DE FOMENTO A PESQUISA, ENSINO, EXTENSAO E INOVACAO - FADEX"
+ },
+ {
+  "uf": "PB",
+  "tipo": "rede",
+  "nome": "CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA",
+  "rede": "Santa Luzia"
+ },
+ {
+  "uf": "PB",
+  "tipo": "domina",
+  "grupo": "formação de professores"
+ },
+ {
+  "uf": "PB",
+  "tipo": "produto",
+  "nome": "CIP SOLUCOES LTDA"
+ },
+ {
+  "uf": "PB",
+  "tipo": "relacao",
+  "nome": "VAGGON ACELERADORA PROFISSIONAL LTDA"
+ },
+ {
+  "uf": "PB",
+  "tipo": "estados",
+  "nome": "UNIVERSIDADE FEDERAL DE JUIZ DE FORA UFJF"
+ },
+ {
+  "uf": "AL",
+  "tipo": "fornecedor",
+  "nome": "LEARNING SET LTDA"
+ },
+ {
+  "uf": "AL",
+  "tipo": "fornecedor",
+  "nome": "THEP - INOVACAO SUSTENTAVEL LTDA"
+ },
+ {
+  "uf": "AL",
+  "tipo": "fornecedor",
+  "nome": "IMEPH INST META DE EDUC PESQUISA E FORMACAO DE RECURSOS HUMANOS LTDA"
+ },
+ {
+  "uf": "AL",
+  "tipo": "fornecedor",
+  "nome": "SEJA + EDITORA"
+ },
+ {
+  "uf": "AL",
+  "tipo": "rede",
+  "nome": "ESPIRAL EDITORA E DISTRIBUIDORA DE LIVROS UNIPESSOAL LTDA",
+  "rede": "Colônia Leopoldina"
+ },
+ {
+  "uf": "AL",
+  "tipo": "domina",
+  "grupo": "formação de professores"
+ },
+ {
+  "uf": "AL",
+  "tipo": "produto",
+  "nome": "LEARNING SET LTDA"
+ },
+ {
+  "uf": "AL",
+  "tipo": "relacao",
+  "nome": "ASSOCIAÇÃO A2F SOCIAL E CONSULTORIA-INSTITUTO SUPERAR"
+ },
+ {
+  "uf": "AL",
+  "tipo": "estados",
+  "nome": "LEARNING SET LTDA"
+ },
+ {
+  "uf": "RN",
+  "tipo": "fornecedor",
+  "nome": "SIG SOFTWARE  CONSULTORIA EM TECNOLOGIA DA INFORMACAO LTDA"
+ },
+ {
+  "uf": "RN",
+  "tipo": "fornecedor",
+  "nome": "Pronai - Comércio de Livros - Ltda ME"
+ },
+ {
+  "uf": "RN",
+  "tipo": "fornecedor",
+  "nome": "FUNDACAO GETULIO VARGAS"
+ },
+ {
+  "uf": "RN",
+  "tipo": "fornecedor",
+  "nome": "FEELING COMERCIO E SERVICOS LTDA"
+ },
+ {
+  "uf": "RN",
+  "tipo": "rede",
+  "nome": "TOP DOWN Consultoria ltda",
+  "rede": "Bom Jesus"
+ },
+ {
+  "uf": "RN",
+  "tipo": "domina",
+  "grupo": "formação de professores"
+ },
+ {
+  "uf": "RN",
+  "tipo": "produto",
+  "nome": "FUNDACAO GETULIO VARGAS"
+ },
+ {
+  "uf": "RN",
+  "tipo": "relacao",
+  "nome": "EDITORA CONTEUDO DIGITAL LTDA"
+ },
+ {
+  "uf": "RN",
+  "tipo": "estados",
+  "nome": "FUNDACAO GETULIO VARGAS"
+ },
+ {
+  "uf": "SE",
+  "tipo": "fornecedor",
+  "nome": "ACS EMPREENDIMENTOS LTDA"
+ },
+ {
+  "uf": "SE",
+  "tipo": "fornecedor",
+  "nome": "ELLOELLA DISTRIBUIDORA LTDA"
+ },
+ {
+  "uf": "SE",
+  "tipo": "fornecedor",
+  "nome": "FUNDACAO GETULIO VARGAS"
+ },
+ {
+  "uf": "SE",
+  "tipo": "fornecedor",
+  "nome": "TEC SOLUCOES E INOVACOES LTDA"
+ },
+ {
+  "uf": "SE",
+  "tipo": "rede",
+  "nome": "GR DISTRIBUIDORA LTDA",
+  "rede": "Laranjeiras"
+ },
+ {
+  "uf": "SE",
+  "tipo": "domina",
+  "grupo": "formação de professores"
+ },
+ {
+  "uf": "SE",
+  "tipo": "produto",
+  "nome": "FUNDACAO GETULIO VARGAS"
+ },
+ {
+  "uf": "SE",
+  "tipo": "relacao",
+  "nome": "NEXON TECNOLOGIA LTDA"
+ },
+ {
+  "uf": "SE",
+  "tipo": "estados",
+  "nome": "FUNDACAO GETULIO VARGAS"
+ },
+ {
+  "uf": "NE",
+  "tipo": "ne_valor"
+ },
+ {
+  "uf": "NE",
+  "tipo": "ne_lider",
+  "grupo": "formação e acompanhamento"
+ },
+ {
+  "uf": "NE",
+  "tipo": "ne_lider",
+  "grupo": "avaliação, simulado e questões"
+ },
+ {
+  "uf": "NE",
+  "tipo": "ne_top_estado",
+  "estado": "PE"
+ },
+ {
+  "uf": "NE",
+  "tipo": "ne_lider",
+  "grupo": "material didático e sistema de ensino"
+ }
+]

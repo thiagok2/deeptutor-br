@@ -1,6 +1,6 @@
 # Tarefas: parceiro especialista em mercado
 
-Status (27/12 10h): criado LOCAL, base `mercado` com PE, PB (completo) e AL (coleta v2), refeita inteira. Empresa individual numerada por UF (AL-1, AL-2…); entes públicos (universidade, federal, municipal…) deixaram de cair em "empresa individual" (UFJF/CAEd na PB). Faltam RN, SE (fila PNCP) e BA, CE, MA, PI.
+Status (27/12 10h): criado LOCAL, base `mercado` com PE, PB (completo) e AL (coleta v2), refeita inteira. Empresa individual numerada por UF (AL-1, AL-2…); entes públicos (universidade, federal, municipal…) deixaram de cair em "empresa individual" (UFJF/CAEd na PB). RN e SE anexados 27/12 (16h–17h). Faltam BA, CE, MA, PI (fila PNCP, BA começou 16:40). Limpeza 27/12 18h: "assessoria, mentoria e cursos" sem serviço administrativo (contábil, licitação, RH, convênios, engenharia, energia); cursos para alunos (profissionalizante, preparatório) em grupo à parte; alma exige os 10 do ranking. Revisão Learning Set 27/12 22h: fornecedor unido por CNPJ ou nome; "pessoa jurídica" deixou de ser lido como serviço jurídico (RN +116 compras); ficha com "Contratos por rede (todos)"; contratos.md com fornecedor e rede em toda linha; alma: contratos de um fornecedor só da ficha dele. Conferência fixa (conferencia.py, 30 perguntas) 27/12 22h14: 30 de 30 (2 falhas eram do conferidor, corrigido).
 Produção: depois, com ok e token (`publicar.py`).
 
 1. [x] Requisitos, design e tarefas.

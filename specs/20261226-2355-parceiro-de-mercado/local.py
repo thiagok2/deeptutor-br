@@ -58,7 +58,7 @@ def alma_completa() -> str:
         return base + "\n"
     return (base + "\n\n## Panorama da concorrência por estado (fixo; detalhe na base)\n\n"
             "**Pergunta de \"quem domina\", \"quem lidera\", \"maiores\" ou \"ranking\" (de um estado ou de um tipo de solução): a resposta "
-            "vem deste panorama, na ordem dele, com os 5 maiores do tipo e o total do segmento, sem chamar a busca (`rag`): a busca "
+            "vem deste panorama, na ordem dele, com os 5 maiores do tipo e o total do segmento; \"presentes em mais redes\" lista os 10 do panorama, todos, numerados de 1 a 10, nunca menos, sem chamar a busca (`rag`): a busca "
             "devolve um resumo de poucos trechos e erra o ranking. Uma ficha é de um fornecedor só e não muda quem lidera.** Para ficha de um fornecedor, contratos ou outro recorte, busco na base. "
             "[D] = concorrente direto do EduTrilha; [A] = distribuidor ou adjacente.\n\n"
             + "\n\n".join(pan) + "\n")
@@ -103,23 +103,17 @@ async def criar() -> None:
 
 
 def anexar(uf: str) -> None:
+    """Estado novo: concorrência do estado, depois regional.py (que muda o panorama NE e as fichas dos outros estados com a
+    linha "em outros estados"); por isso a base é refeita inteira (spec 20261228-0845, D9)."""
     py_sis2tea = RAIZ.parent / "edutrilha-web" / "sis2tea" / "repos" / "sis2tea-backend" / ".venv" / "bin" / "python"
     subprocess.run([str(py_sis2tea), str(AQUI / "concorrencia.py"), "--uf", uf], check=True)
-    novos = [PASTA / f"{uf}.md", PASTA / f"{uf}-contratos.md", PASTA / f"{uf}-concorrencia.md", *sorted((PASTA / "trechos").glob(f"{uf}-*.md"))]
+    novos = [PASTA / f"{uf}.md", PASTA / f"{uf}-contratos.md", PASTA / f"{uf}-concorrencia.md"]
     faltam = [f.name for f in novos if not f.exists()]
     if faltam:
         raise SystemExit(f"Faltam: {', '.join(faltam)} (rode especialista_mercado.py --uf {uf})")
-    ja = {p.name for p in (RAIZ / "data" / "knowledge_bases" / BASE / "raw").glob("*.md")}
-    if any(f.name in ja for f in novos):
-        raise SystemExit(f"{uf} já está na base: use refazer")
-    args = ["add", BASE]
-    for f in novos:
-        args += ["--doc", str(f)]
-    _kb(*args)
-    _trocar_copia()
-    from deeptutor.services.partners.workspace import write_soul
-    write_soul(PID, _alma())
-    print(f"{uf} anexado (só os {len(novos)} arquivos novos indexados) e cópia do parceiro trocada")
+    subprocess.run([sys.executable, str(AQUI / "regional.py")], check=True)
+    refazer()
+    print(f"{uf} anexado (base refeita com o regional)")
 
 
 def refazer() -> None:
@@ -132,7 +126,7 @@ def refazer() -> None:
     print(f"base {BASE} refeita e cópia do parceiro trocada")
 
 
-async def perguntar(perguntas: list[str], modelo: str = "gpt-4.1-mini") -> None:
+async def perguntar(perguntas: list[str], modelo: str = "gpt-4.1-mini", mostrar: bool = True) -> list[str]:
     """Cada pergunta em conversa nova, sem gravar histórico; o modelo vale só nesta rodada (config.yaml devolvido)."""
     import json
     import uuid
@@ -154,16 +148,20 @@ async def perguntar(perguntas: list[str], modelo: str = "gpt-4.1-mini") -> None:
     await m.start_partner(PID)
     cat = json.loads((RAIZ / "data" / "user" / "settings" / "model_catalog.json").read_text(encoding="utf-8"))["services"]["llm"]
     m._partners[PID].config.llm_selection = {"profile_id": cat["active_profile_id"], "model_id": cat["active_model_id"]}
+    respostas = []
     try:
         for q in perguntas:
             s = uuid.uuid4().hex[:10]
             r = await asyncio.wait_for(m._partners[PID].runner.process_message(
                 InboundMessage(channel="web", sender_id="web", chat_id=s, content=q, session_key_override=f"teste-{s}"),
                 options=PartnerTurnOptions(persist=False, allow_commands=False)), 240)
-            print(f"\n### {q}\n{r}\n", flush=True)
+            respostas.append(str(r))
+            if mostrar:
+                print(f"\n### {q}\n{r}\n", flush=True)
     finally:
         await m.stop_partner(PID, preserve_auto_start=True)
         cfg_arq.write_bytes(guardado)
+    return respostas
 
 
 def main() -> int:

@@ -92,7 +92,17 @@ HOSPEDAGEM_TI = re.compile(r"servidor|sistema|software|nuvem|tecnol[óo]g|plataf
 OBJETO_FORA = re.compile(r"hotel|hospedagem|hotelaria|coffee|buffet|lanche|refei[çc]|aliment|profissionais da sa[úu]de|agentes comunit|"
                          r"loca[çc][ãa]o d[eo]s? (im[óo]v|espa[çc]o|[áa]rea|audit[óo]rio|centro de conven|sal[ãa]o)|espet[áa]culo|show|"
                          r"banda|atra[çc][ãa]o art|transporte|ve[íi]cul|fardamento|uniforme|camis|tribut[áa]ri|medidas judici|precat[óo]rio|"
-                         r"recupera[çc][ãa]o de (cr[ée]dit|receit|valores)|compensa[çc][ãa]o previd|advoca|advogad|jur[íi]dic", re.I)
+                         r"recupera[çc][ãa]o de (cr[ée]dit|receit|valores)|compensa[çc][ãa]o previd|advoca|advogad|jur[íi]dic|energia el[ée]trica", re.I)
+# Achado 27/12 em "assessoria, mentoria e cursos": serviço administrativo ou de outra área com verba da educação.
+OBJETO_ADMIN = re.compile(r"fotovolt|energia solar|engenharia|veterin|leishman|terreno|inc[êe]ndio|v[íi]deo ?monitora|ornamenta|"
+                          r"programa de est[áa]gio|est[áa]gio no munic|agente de integra|processo seletivo simplificado|\bpss\b|cont[áa]be(is|l)|licitat[óo]ri|recursos humanos|"
+                          r"e-?social|dctf|reinf|conv[êe]nios|transferegov|simec|programas (educacionais )?federais|presta[çc][ãa]o de contas|"
+                          r"execu[çc][ãa]o or[çc]ament|receitas da educa|sustentabilidade econ[ôo]mico|trabalho t[ée]cnico social|gest[ãa]o de seguran[çc]a|"
+                          r"pronunciamentos administrativos|pessoa idosa|velhice", re.I)
+# Cursos para os alunos (profissionalizante, preparatório, idioma): educação, mas não formação de professor; grupo à parte.
+CURSO_ALUNO = re.compile(r"profissionaliz|qualifica[çc][ãa]o profissional|aperfei[çc]oamento profissional para (os )?alunos|capacita[çc][ãa]o profissional|"
+                         r"pr[ée]-?vestibular|preparat[óo]rio|prepara[çc][ãa]o para exame|curso t[ée]cnico|forma[çc][ãa]o inicial e continuada|\bfic\b|"
+                         r"idioma|interc[âa]mbio|cursos? t[ée]cnicos", re.I)
 EDU_OBJETO = re.compile(r"escol|ensino|educa|aluno|estudante|professor|docente|pedag|did[áa]tic|alfabetiza|aprendiza|creche|turma", re.I)
 
 # Agrupamento do mercado para o EduTrilha (plataforma com tutor e banco de questões, formação, material, acompanhamento).
@@ -237,9 +247,12 @@ def classificar(c, mat) -> str:
     u = c.get("unidade") or ""
     if not UNIDADE_EDU.search(u) and (UNIDADE_SAUDE.search(u) or (UNIDADE_OUTRA.search(u) and not PARA_A_REDE.search(obj))):
         return "comprado por unidade de outra área (saúde, assistência, cultura…)"
-    fora = OBJETO_FORA.search(obj) or OBJETO_FORA.search(c.get("fornecedor") or "")
+    # "pessoa jurídica" no objeto não é serviço jurídico (Pilar/AL, jornada pedagógica, 27/12)
+    fora = OBJETO_FORA.search(re.sub(r"pessoas? jur[íi]dicas?", " ", obj, flags=re.I)) or OBJETO_FORA.search(c.get("fornecedor") or "")
     if fora and not (fora.group(0).lower().startswith("hospedagem") and HOSPEDAGEM_TI.search(obj)):
         return "objeto não é solução educacional (show, hotel, buffet, aluguel, serviço jurídico)"
+    if cat == "assessoria, mentoria e cursos" and OBJETO_ADMIN.search(obj):
+        return "serviço administrativo ou de outra área (contábil, licitação, RH, convênios, engenharia, energia)"
     if not UNIDADE_EDU.search(un) and not EDU_OBJETO.search(obj):
         return "unidade genérica e objeto sem menção à educação"
     if c.get("valor") is None:
@@ -271,6 +284,8 @@ def gerar(d, compras, sigla, arquivo) -> str:
     for c in compras:
         c["filtro"] = classificar(c, mat)
         c["grupo"] = GRUPO.get(c.get("categoria"), c.get("categoria"))
+        if c.get("categoria") == "assessoria, mentoria e cursos" and CURSO_ALUNO.search(c.get("objeto") or ""):
+            c["grupo"] = "cursos para alunos (profissionalizante, preparatório)"
         c["pub"] = fornecedor_publico(c.get("fornecedor"))
         c["quem"] = "Secretaria estadual" if c.get("esfera") == "estadual" else nomes.get(c["codigo_ibge"], c.get("municipio"))
     ok = [c for c in compras if c["filtro"] == "ok" and c.get("ano") in ANOS]
@@ -733,7 +748,8 @@ def contratos(d, compras, sigla) -> str:
         P.append(f"### {nome}{cnpj}\n")
         P.append(f"{len(redes)} {'rede' if len(redes) == 1 else 'redes'} ({', '.join(redes)}); {len(cs)} contratos; {reais(sum(c['valor'] for c in cs))}; "
                  f"vende: {'; '.join(f'{g} {reais(v)}' for g, v in tipos.most_common())}.\n")
-        P.append(tabela(["Rede"] + cab, [linha(c, c["quem"]) for c in sorted(cs, key=lambda c: (c["quem"], c["ano"], -c["valor"]))]))
+        # Fornecedor e rede em toda linha: um pedaço da tabela recortado pela busca não perde de quem é o contrato (27/12).
+        P.append(tabela(["Fornecedor em rede"] + cab, [linha(c, f"{nome} em {c['quem']}") for c in sorted(cs, key=lambda c: (c["quem"], c["ano"], -c["valor"]))]))
 
     P.append("## Por rede\n")
     rede = defaultdict(list)
@@ -745,7 +761,7 @@ def contratos(d, compras, sigla) -> str:
         P.append(f"### {r}\n")
         P.append(f"{len(cs)} contratos, {reais(sum(c['valor'] for c in cs))}" + (f", {num(m)} matrículas na rede municipal" if m else "") +
                  f"; {len({c['pub'] for c in cs})} fornecedores.\n")
-        P.append(tabela(["Fornecedor"] + cab, [linha(c, c["pub"] or "—") for c in sorted(cs, key=lambda c: (c["ano"], -c["valor"]))]))
+        P.append(tabela(["Fornecedor em rede"] + cab, [linha(c, f"{c['pub'] or '—'} em {r}") for c in sorted(cs, key=lambda c: (c["ano"], -c["valor"]))]))
     return "\n".join(P)
 
 
