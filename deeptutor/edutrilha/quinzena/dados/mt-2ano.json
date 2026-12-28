@@ -1,0 +1,186 @@
+{
+ "versao": 1,
+ "fonte": "especialistas/base/mt-2ano/MT2-03-quinzenas.md",
+ "quinzenas": [
+  {
+   "numero": 1,
+   "titulo": "Números até 999",
+   "habilidade": "EF02MA01. Comparar e ordenar números até as centenas, entendendo o valor posicional e a função do zero. Com EF01MA01.",
+   "atividade_por_nivel": {
+    "turma": "fichas sobrepostas (100, 200…, 10, 20…, 1 a 9). Cada dupla monta o número ditado e confere com a turma. Depois, comparar 105 e 150: \"por que são diferentes, se têm os mesmos algarismos?\". Na roda, lembrar que o número também diz a ordem (o 1º da fila) ou é só um código (o número da camisa). (Ajuda: números até 99 com palitos. Desafio: com 3, 0 e 8, formar o maior e o menor número de três algarismos.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 2,
+   "titulo": "Quantos tem no pote?",
+   "habilidade": "EF02MA02. Estimar quantidades de coleções e registrar a contagem, até 1 000.",
+   "atividade_por_nivel": {
+    "turma": "um pote grande de feijões ou tampinhas. Cada criança registra seu chute; depois a turma conta em montinhos de 10 e de 100 e compara com os chutes. (Ajuda: pote com até 50 e montinhos de 10. Desafio: dizer quantos faltam para 1 000.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 3,
+   "titulo": "Quantos a mais? Quantos a menos?",
+   "habilidade": "EF02MA03. Comparar quantidades de dois conjuntos e dizer quantos a mais ou a menos.",
+   "atividade_por_nivel": {
+    "turma": "duas filas de cubos (ou dois montes de figurinhas) lado a lado. A turma faz pares e vê o que sobra: \"quantos a mais tem a fila maior?\". (Ajuda: quantidades até 10, pareando um a um. Desafio: comparar sem parear, usando a conta.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 4,
+   "titulo": "Montar e desmontar centenas",
+   "habilidade": "EF02MA04. Compor e decompor números de até três ordens com diferentes adições, usando material concreto.",
+   "atividade_por_nivel": {
+    "turma": "material dourado: cada grupo recebe um número (como 347) e mostra de dois jeitos: 300 + 40 + 7 e 200 + 140 + 7. (Ajuda: números de duas ordens. Desafio: achar três jeitos diferentes e escrever as adições.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 5,
+   "titulo": "Fatos da adição e da subtração",
+   "habilidade": "EF02MA05. Construir os fatos básicos da adição e da subtração e usá-los no cálculo mental.",
+   "atividade_por_nivel": {
+    "turma": "jogo \"quanto falta para 10\" com cartas, depois \"quanto falta para 20\". No fechamento, cartaz de atalhos: dobros (7 + 7), quase dobros (7 + 8) e \"passar pelo 10\" (8 + 5 = 8 + 2 + 3). (Ajuda: só até 10. Desafio: inventar um atalho e explicar para a turma.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 6,
+   "titulo": "Problemas de adição e subtração",
+   "habilidade": "EF02MA06. Resolver e criar problemas de adição e subtração com números de até três ordens.",
+   "atividade_por_nivel": {
+    "turma": "problemas tirados da vida da escola (livros da biblioteca, cadeiras do pátio). Cada dupla resolve de um jeito (desenho, decomposição ou conta armada) e a turma compara as estratégias. (Ajuda: números até 100 e problema encenado. Desafio: problema de duas etapas e criar uma pergunta nova.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 7,
+   "titulo": "Grupos iguais",
+   "habilidade": "EF02MA07. Resolver e criar problemas de multiplicação por 2, 3, 4 e 5 com a ideia de parcelas iguais.",
+   "atividade_por_nivel": {
+    "turma": "caça aos grupos iguais na escola (rodas de bicicleta, pés de cadeira, dedos da mão). Cada grupo desenha a situação e escreve a adição de parcelas iguais (4 + 4 + 4). (Ajuda: grupos de 2 com objetos na mão. Desafio: escrever também \"3 vezes 4\" e comparar com \"4 vezes 3\".)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 8,
+   "titulo": "Dobro e metade, triplo e terça parte",
+   "habilidade": "EF02MA08. Resolver e criar problemas de dobro, metade, triplo e terça parte, com imagens ou material.",
+   "atividade_por_nivel": {
+    "turma": "receita de massinha para a turma: \"a receita é para 4 crianças; para 8, quanto de cada coisa?\". Depois, repartir uma tira de papel em metades e terços. (Ajuda: só dobro e metade com objetos. Desafio: triplo e terça parte com números maiores.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 9,
+   "titulo": "Sequências que sobem e descem",
+   "habilidade": "EF02MA09. Construir sequências crescentes ou decrescentes a partir de um número, com uma regra.",
+   "atividade_por_nivel": {
+    "turma": "na reta numérica do chão, uma criança começa num número e a turma diz a regra (\"de 5 em 5 para frente\"). Depois, contagem regressiva de 10 em 10. (Ajuda: de 2 em 2 a partir do zero. Desafio: começar em 47 e pular de 10 em 10 para trás.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 10,
+   "titulo": "Qual é a regra? O que falta?",
+   "habilidade": "EF02MA10. Descrever o padrão de sequências repetitivas e recursivas. Com EF02MA11.",
+   "atividade_por_nivel": {
+    "turma": "cada grupo inventa uma sequência (de figuras ou de números), esconde dois elementos e troca com outro grupo, que descobre o que falta e diz a regra com palavras. (Ajuda: sequências repetitivas de cores. Desafio: sequências de números que crescem de 3 em 3 ou de 4 em 4.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 11,
+   "titulo": "Caminhos na escola",
+   "habilidade": "EF02MA12. Registrar localização e deslocamentos com mais de um ponto de referência e mudanças de direção.",
+   "atividade_por_nivel": {
+    "turma": "em grupo, escrever as instruções do caminho da sala até a biblioteca (\"saia pela porta, vire à direita, passe pela cantina…\"). Outro grupo segue as instruções para conferir. (Ajuda: caminho curto com três passos. Desafio: instruções para chegar a um lugar escondido, sem dizer qual é.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 12,
+   "titulo": "A planta da sala",
+   "habilidade": "EF02MA13. Esboçar roteiros e plantas de ambientes conhecidos, com entradas, saídas e pontos de referência.",
+   "atividade_por_nivel": {
+    "turma": "olhar objetos de cima (estojo, caderno) e desenhar a forma vista de cima. Depois, em grupo, desenhar a planta da sala com a porta, as janelas e o quadro. (Ajuda: desenhar só a porta e a mesa do professor. Desafio: marcar na planta um caminho até a lixeira.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 13,
+   "titulo": "Sólidos",
+   "habilidade": "EF02MA14. Reconhecer, nomear e comparar cubo, bloco retangular, pirâmide, cone, cilindro e esfera. Com EF01MA09.",
+   "atividade_por_nivel": {
+    "turma": "sucata na mesa e um saco surpresa: a criança apalpa um sólido sem ver e descreve (\"tem pontas, tem faces retas\"); a turma adivinha qual é. (Ajuda: só cubo, esfera e cilindro. Desafio: comparar cubo e bloco retangular: o que têm de igual e de diferente?)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 14,
+   "titulo": "Figuras planas",
+   "habilidade": "EF02MA15. Reconhecer, comparar e nomear círculo, quadrado, retângulo e triângulo por suas características. Com EF01MA09.",
+   "atividade_por_nivel": {
+    "turma": "geoplano ou papel quadriculado: montar as figuras e contar lados e cantos. Depois, desmontar uma caixa e achar as figuras planas nas faces. (Ajuda: nomear as figuras. Desafio: explicar por que o quadrado também é um retângulo de lados iguais.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 15,
+   "titulo": "Medir comprimentos",
+   "habilidade": "EF02MA16. Estimar, medir e comparar comprimentos com unidades não padronizadas e padronizadas.",
+   "atividade_por_nivel": {
+    "turma": "medir a sala em passos e comparar os resultados (\"por que deu diferente?\"). Depois, medir com a fita métrica e com a régua (a carteira, o lápis). (Ajuda: medir com palmos e tiras de papel. Desafio: estimar antes, em centímetros, e comparar com a medida.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 16,
+   "titulo": "Capacidade e massa",
+   "habilidade": "EF02MA17. Estimar, medir e comparar capacidade e massa com litro, mililitro, grama e quilograma.",
+   "atividade_por_nivel": {
+    "turma": "rótulos de embalagens (leite, arroz, sabonete) para separar \"é litro\" e \"é quilo\"; encher uma garrafa de 1 litro com copos. (Ajuda: só comparar mais pesado e mais leve, cabe mais e cabe menos. Desafio: quantos copos de 200 mL enchem 1 litro?)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 17,
+   "titulo": "O calendário da turma",
+   "habilidade": "EF02MA18. Indicar a duração de intervalos entre datas usando o calendário, para planejar.",
+   "atividade_por_nivel": {
+    "turma": "marcar no calendário os eventos do mês (festa, passeio, aniversários) e contar quantos dias faltam para cada um. (Ajuda: contar os dias de um a um no calendário. Desafio: contar por semanas: \"faltam 2 semanas e 3 dias\".)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 18,
+   "titulo": "O relógio digital",
+   "habilidade": "EF02MA19. Medir a duração de um intervalo com relógio digital, registrando início e fim.",
+   "atividade_por_nivel": {
+    "turma": "registrar no quadro o horário de início e de fim de cada atividade do dia e calcular quanto tempo durou. (Ajuda: só ler a hora cheia. Desafio: durações que passam da hora, como de 9:40 até 10:10.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 19,
+   "titulo": "Pagar e receber troco",
+   "habilidade": "EF02MA20. Estabelecer equivalências entre moedas e cédulas do real para resolver situações do cotidiano.",
+   "atividade_por_nivel": {
+    "turma": "mercadinho da sala: cada grupo descobre de quantos jeitos dá para pagar 10 reais e confere o troco das compras. (Ajuda: só cédulas de 2 e de 5 reais. Desafio: pagar com o menor número de cédulas e moedas.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 20,
+   "titulo": "A pesquisa da turma",
+   "habilidade": "EF02MA22. Comparar informações em tabelas de dupla entrada e gráficos. Com EF02MA23 e EF02MA21.",
+   "atividade_por_nivel": {
+    "turma": "pesquisa sobre como as crianças chegam à escola, organizada pela turma numa tabela e num gráfico de colunas no papel pardo. Na roda, perguntas sobre o gráfico. No fechamento, sorteio de bolinhas coloridas: \"é muito provável ou pouco provável sair vermelha?\". (Ajuda: ler o gráfico e contar as colunas. Desafio: tabela de dupla entrada com duas perguntas.)"
+   },
+   "questoes": []
+  }
+ ]
+}

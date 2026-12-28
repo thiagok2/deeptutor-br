@@ -306,3 +306,28 @@ def test_anos_leves_tem_alma_leve_mapa_e_20_quinzenas():
         assert [q["numero"] for q in qs] == list(range(1, 21))
         assert all(set(q["atividade_por_nivel"]) == {"apoio", "caminho", "avancando"} for q in qs)
         assert all(q["habilidade"].startswith(f"EF") for q in qs)
+
+
+def test_anos_de_conteudo_tem_alma_de_conteudo_mapa_e_20_quinzenas_so_da_turma():
+    """Tarefa 28 (1º e 2º ano, R5): alma do modelo de conteúdo, entrada no mapa e 20 quinzenas só com 'Turma', sem questões."""
+    from pathlib import Path
+
+    from deeptutor.edutrilha.contexto import parceiro
+    from deeptutor.edutrilha.quinzena import modelo
+
+    parceiro._mapa.cache_clear()
+    mapa = parceiro._mapa()
+    for ano in ("1", "2"):
+        assert mapa[("MT", ano)] == f"parceiro-de-matem-tica-{ano}-ano"
+        assert mapa[("LP", ano)] == f"parceiro-de-l-ngua-portuguesa-{ano}-ano"
+    raiz = Path(__file__).resolve().parents[2] / "especialistas" / "almas" / "geradas"
+    for nome in ("mt-1ano", "lp-1ano", "mt-2ano", "lp-2ano"):
+        texto = (raiz / f"{nome}.md").read_text(encoding="utf-8")
+        assert "Versão preliminar, ainda não validada" in texto and "{{" not in texto
+        assert "ano de conteúdo" in texto and "Não anexe a ferramenta `banco_questoes`" in texto
+        assert "<!-- bloco:fonte" in texto and "## Folha do aluno" in texto
+        assert "Precisa de apoio" not in texto  # sem os níveis do ano leve
+        qs = modelo.carregar(nome)
+        assert [q["numero"] for q in qs] == list(range(1, 21))
+        assert all(set(q["atividade_por_nivel"]) == {"turma"} and q["questoes"] == [] for q in qs)
+        assert all(q["habilidade"].startswith("EF") for q in qs)

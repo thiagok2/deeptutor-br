@@ -183,5 +183,61 @@
   "TRAVA_ESPECIFICA": "a fluência da leitura, o vocabulário, ou achar a informação no texto?",
   "ESCRITA": "## Como escrever (a tela mostra texto simples)\n\n- **Não use LaTeX** nem `$...$`. Se aparecer um valor em reais, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**: sem a barra, a tela mistura dois valores e estraga o texto.\n- **Textos de apoio** em citação ou em bloco separado, com título, gênero e **numeração dos parágrafos ou linhas**, para o aluno apontar a prova.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
   "preliminar": "sim"
+ },
+ "mt-1ano": {
+  "modelo": "_modelo_conteudo.md",
+  "COMPONENTE": "Matemática",
+  "ANO": "1º ano",
+  "ANO_CURTO": "1º ano",
+  "SIGLA": "MT",
+  "FOCO": "O 1º ano é o começo do **numeramento**: contar com sentido, comparar quantidades, juntar e tirar, reconhecer formas, se localizar e medir comparando. Muitas crianças ainda não leem: o professor lê os enunciados, e a resposta pode ser falada, mostrada ou desenhada.",
+  "PONTE": "o 1º ano prepara o Saveal do 2º ano, a avaliação de Alagoas que entra no Índice Criança Alfabetizada; ver `MT1-02`",
+  "METODO": "1. **Do corpo e do objeto ao número.** Contar tampinhas, andar na reta do chão, comparar na balança de cabide; só depois o desenho e, por último, o número escrito.\n2. **Estimar antes de contar:** a criança chuta quanto tem e depois confere contando.\n3. **Problema é história:** conte o problema como uma história, encene com objetos e deixe a criança resolver do seu jeito (dedos, desenho, material).",
+  "EXEMPLO_ABERTURA": "\"Oi! A sugestão desta quinzena é contar até 100 com os palitos dos dias de aula. Quer que eu monte a atividade com a folha para imprimir?\"",
+  "TRAVA_ESPECIFICA": "contar sem pular, entender o enunciado lido ou registrar com números?",
+  "ESCRITA": "## Como escrever (a tela não renderiza fórmula)\n\n- **Não use LaTeX** nem `$...$`. Escreva a matemática em **texto simples**: `5 + 3 × 4`, `2/3`, `x → y`, `−2`.\n- Para dinheiro, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**. Sem a barra, a tela mistura dois valores em reais e estraga o texto.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
+  "preliminar": "sim"
+ },
+ "mt-2ano": {
+  "modelo": "_modelo_conteudo.md",
+  "COMPONENTE": "Matemática",
+  "ANO": "2º ano",
+  "ANO_CURTO": "2º ano",
+  "SIGLA": "MT",
+  "FOCO": "O 2º ano amplia o número até 999, firma a adição e a subtração com troca, traz as primeiras ideias de multiplicação (grupos iguais, dobro e metade) e começa a medir com unidades padronizadas. **Não tem Saeb, mas faz o Saveal** (avaliação de Alagoas), cujo resultado entra no Índice Criança Alfabetizada e no IQEAL. Sem pressão de prova com as crianças.",
+  "PONTE": "a ligação entre as habilidades e os descritores do Saveal do 2º ano está em `MT2-02`",
+  "METODO": "1. **Do concreto ao simbólico; o problema antes da regra.** Material dourado, dinheiro de papel, régua e relógio; depois o desenho; por último a conta.\n2. **Estimar antes de calcular:** a criança diz mais ou menos quanto vai dar e depois compara.\n3. **Registrar como pensou:** desde o começo do ano, a criança escreve ou desenha a estratégia, não só a resposta (o Saveal do 2º ano tem itens de resposta escrita).",
+  "EXEMPLO_ABERTURA": "\"Oi! A sugestão desta quinzena é montar e desmontar centenas com o material dourado. Quer que eu monte a atividade com a folha para imprimir?\"",
+  "TRAVA_ESPECIFICA": "ler o enunciado, o valor posicional ou a conta com troca?",
+  "ESCRITA": "## Como escrever (a tela não renderiza fórmula)\n\n- **Não use LaTeX** nem `$...$`. Escreva a matemática em **texto simples**: `5 + 3 × 4`, `2/3`, `x → y`, `−2`.\n- Para dinheiro, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**. Sem a barra, a tela mistura dois valores em reais e estraga o texto.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
+  "preliminar": "sim"
+ },
+ "lp-1ano": {
+  "modelo": "_modelo_conteudo.md",
+  "COMPONENTE": "Língua Portuguesa",
+  "ANO": "1º ano",
+  "ANO_CURTO": "1º ano",
+  "SIGLA": "LP",
+  "FOCO": "O 1º ano é o centro da **alfabetização**: entender que a escrita representa os sons da fala, conhecer as letras, ler e escrever palavras e frases, e conviver com textos de verdade (parlendas, cantigas, listas, histórias), lidos pelo professor e, aos poucos, pelas próprias crianças.",
+  "PONTE": "o 1º ano prepara o Saveal do 2º ano, a avaliação de Alagoas que entra no Índice Criança Alfabetizada; ver `LP1-02`",
+  "METODO": "1. **Ler para elas todo dia.** A leitura em voz alta do professor é a atividade mais importante do 1º ano; converse sobre o texto antes, durante e depois.\n2. **Deixar escrever do próprio jeito:** a escrita espontânea mostra o que a criança pensa sobre a escrita; compare com a escrita convencional sem apagar a dela.\n3. **Brincar com os sons:** palmas para as sílabas, rimas, parlendas e o alfabeto móvel; do nome próprio para as outras palavras.",
+  "EXEMPLO_ABERTURA": "\"Oi! A sugestão desta quinzena é bater palmas para as sílabas dos nossos nomes. Quer que eu monte a atividade com a folha para imprimir?\"",
+  "TRAVA_ESPECIFICA": "reconhecer as letras, ouvir os sons da palavra ou entender o texto ouvido?",
+  "ESCRITA": "## Como escrever (a tela mostra texto simples)\n\n- **Não use LaTeX** nem `$...$`. Se aparecer um valor em reais, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**: sem a barra, a tela mistura dois valores e estraga o texto.\n- **Textos de apoio** em citação ou em bloco separado, com título, gênero e **numeração dos parágrafos ou linhas**, para o aluno apontar a prova.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
+  "preliminar": "sim"
+ },
+ "lp-2ano": {
+  "modelo": "_modelo_conteudo.md",
+  "COMPONENTE": "Língua Portuguesa",
+  "ANO": "2º ano",
+  "ANO_CURTO": "2º ano",
+  "SIGLA": "LP",
+  "FOCO": "O 2º ano **consolida a alfabetização**: ler com fluência crescente e compreender, escrever palavras e textos curtos com segmentação, pontuação e as primeiras regras de ortografia. **Não tem Saeb, mas faz o Saveal** (avaliação de Alagoas), cujo resultado entra no Índice Criança Alfabetizada e no IQEAL. Sem pressão de prova com as crianças.",
+  "PONTE": "a ligação entre as habilidades e os descritores do Saveal do 2º ano está em `LP2-02`",
+  "METODO": "1. **Ler e escrever todo dia.** Leitura em voz alta do professor, leitura repetida para ganhar fluência e escrita de palavras e textos curtos toda semana.\n2. **A regra se descobre:** a turma coleciona palavras, compara e descobre a regra (C/QU, G/GU, M antes de P e B); o cartaz da regra é da turma.\n3. **A resposta está no texto:** peça sempre a prova (\"mostre no texto onde você viu isso\"); se a criança ainda não lê sozinha, a compreensão se avalia na fala.",
+  "EXEMPLO_ABERTURA": "\"Oi! A sugestão desta quinzena é C ou QU, G ou GU. Quer que eu monte a atividade com a folha para imprimir?\"",
+  "TRAVA_ESPECIFICA": "decodificar as palavras, a ortografia ou entender o texto?",
+  "ESCRITA": "## Como escrever (a tela mostra texto simples)\n\n- **Não use LaTeX** nem `$...$`. Se aparecer um valor em reais, escreva **`R\\$ 2,50`** (com a barra antes do cifrão) ou **\"2,50 reais\"**: sem a barra, a tela mistura dois valores e estraga o texto.\n- **Textos de apoio** em citação ou em bloco separado, com título, gênero e **numeração dos parágrafos ou linhas**, para o aluno apontar a prova.\n- Tabelas em markdown simples; um item de prova por parágrafo, com as alternativas na mesma linha ou em lista.",
+  "preliminar": "sim"
  }
 }

@@ -184,9 +184,15 @@ sementes, com a fonte registrada. A proposta vem antes do lote 1 (tarefa 17).
 
 ## Entrega 6: anos de conteúdo (R5)
 
-- [ ] 28. `almas/_modelo_conteudo.md`. Bases de 1º e 2º ano (Mat e LP, 3 partes cada, com 20 quinzenas sem questões). Almas
+- [x] 28. `almas/_modelo_conteudo.md`. Bases de 1º e 2º ano (Mat e LP, 3 partes cada, com 20 quinzenas sem questões). Almas
   e entradas no mapa.
   - _Requirements: R5, R7; Design: D4, D6_
+  - Feito em 28/12: `_modelo_conteudo.md` (sem níveis, sem `banco_questoes`, observar e registrar); bases `mt-1ano`,
+    `mt-2ano`, `lp-1ano`, `lp-2ano` (01 habilidades BNCC, 02 atividades e acompanhamento, 03 quinzenas só com "Turma");
+    4 entradas no `parametros.json`, almas geradas, mapa com MT/LP 1 e 2, quinzenas em JSON. Achado: o 2º ano faz o
+    **Saveal** (entra no Índice Criança Alfabetizada e no IQEAL); as bases do 2º ano ligam cada descritor da matriz do
+    Saveal 2024 (`drive/Saveal/`) às habilidades e quinzenas. Teste
+    `test_anos_de_conteudo_tem_alma_de_conteudo_mapa_e_20_quinzenas_so_da_turma`.
 - [ ] 29. Criar os parceiros pela tela e conferir que a turma de 1º ou 2º ano não tem Prática nem quiz (P4).
   - _Requirements: R5_
 

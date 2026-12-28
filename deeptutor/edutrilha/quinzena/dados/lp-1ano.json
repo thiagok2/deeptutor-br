@@ -1,0 +1,186 @@
+{
+ "versao": 1,
+ "fonte": "especialistas/base/lp-1ano/LP1-03-quinzenas.md",
+ "quinzenas": [
+  {
+   "numero": 1,
+   "titulo": "Para que serve ler e escrever",
+   "habilidade": "EF15LP01. Reconhecer para que servem os textos do dia a dia. Com EF01LP01.",
+   "atividade_por_nivel": {
+    "turma": "caixa de textos de verdade (embalagem, convite, bilhete, receita, livro, calendário). Na roda, cada um pega um e a turma descobre para que serve. O professor lê alguns apontando com o dedo, da esquerda para a direita. (Ajuda: começar pelas embalagens conhecidas. Desafio: separar os textos em \"para informar\", \"para convidar\" e \"para contar história\".)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 2,
+   "titulo": "Letras, números e desenhos",
+   "habilidade": "EF01LP04. Distinguir as letras de outros sinais gráficos.",
+   "atividade_por_nivel": {
+    "turma": "cartões misturados com letras, números, desenhos e símbolos (setas, coração). Em grupo, separar em três montes e explicar a escolha. Depois, caçar letras nos crachás da turma. (Ajuda: só letras e desenhos. Desafio: achar no crachá as letras do próprio nome que aparecem no nome de um colega.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 3,
+   "titulo": "O alfabeto e os nossos nomes",
+   "habilidade": "EF01LP10. Nomear as letras do alfabeto e recitá-lo na ordem.",
+   "atividade_por_nivel": {
+    "turma": "música do alfabeto e a \"chamada pela letra\": o professor mostra uma letra e quem tem nome começando com ela se levanta. Montar o cartaz da turma em ordem alfabética. (Ajuda: começar pela letra inicial do próprio nome. Desafio: pôr cinco crachás em ordem alfabética.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 4,
+   "titulo": "Bater palmas para as sílabas",
+   "habilidade": "EF01LP06. Segmentar palavras em sílabas, na fala.",
+   "atividade_por_nivel": {
+    "turma": "cada criança bate palmas para os pedaços do próprio nome; a turma descobre quem tem o nome mais comprido. Depois, objetos numa caixa: separar os de 2, 3 e 4 palmas. (Ajuda: palavras de 2 sílabas. Desafio: achar uma palavra com 5 palmas.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 5,
+   "titulo": "Como começa?",
+   "habilidade": "EF01LP09. Comparar palavras pelos sons das sílabas iniciais.",
+   "atividade_por_nivel": {
+    "turma": "jogo \"mala da viagem\": \"vou levar na mala BOLA, BOTA, BONECA…\": só vale o que começa como a palavra sorteada. Depois, ligar figuras que começam igual. (Ajuda: o professor diz as palavras devagar, alongando o começo. Desafio: achar na parede a escrita das palavras que começam igual e comparar as letras.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 6,
+   "titulo": "Como termina?",
+   "habilidade": "EF01LP13. Comparar palavras pelos sons das sílabas do meio e do final.",
+   "atividade_por_nivel": {
+    "turma": "parlenda com rimas lida no cartaz; a turma completa a palavra que falta (\"Hoje é domingo, pé de…\"). Depois, jogo da memória de figuras que rimam. (Ajuda: rimas com final igual bem marcado. Desafio: inventar uma rima com o nome de um colega.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 7,
+   "titulo": "Parlendas e cantigas",
+   "habilidade": "EF01LP16. Ler e compreender, com colegas e professor, parlendas, quadras, quadrinhas e trava-línguas. Com EF01LP19 e EF12LP07.",
+   "atividade_por_nivel": {
+    "turma": "escolher uma parlenda, aprender de cor e \"ler\" no cartaz apontando cada palavra. Depois, localizar palavras no cartaz (\"onde está escrito GALINHA?\"). (Ajuda: achar palavras pela letra inicial. Desafio: montar a parlenda com tiras de papel embaralhadas.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 8,
+   "titulo": "Brincar com rimas",
+   "habilidade": "EF12LP07. Identificar e reproduzir rimas, aliterações e ritmo em cantigas e parlendas.",
+   "atividade_por_nivel": {
+    "turma": "trava-línguas em coro, cada vez mais rápido, e \"fábrica de rimas\": o professor diz uma palavra e os grupos procuram rimas. Montar um livrinho de rimas da turma. (Ajuda: escolher a rima entre duas figuras. Desafio: escrever, do seu jeito, a dupla de palavras que rimam.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 9,
+   "titulo": "Falar e escrever",
+   "habilidade": "EF01LP05. Reconhecer o sistema de escrita alfabética como representação dos sons da fala.",
+   "atividade_por_nivel": {
+    "turma": "comparar palavras de coisas grandes e pequenas (BOI e FORMIGA, TREM e MINHOCA): \"a escrita tem a ver com o tamanho da coisa ou com o tamanho da palavra falada?\". Contar palmas e letras. (Ajuda: só contar as palmas. Desafio: achar duas palavras com o mesmo número de palmas e número de letras diferente, como GATO e CHAVE.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 10,
+   "titulo": "Sons e letras",
+   "habilidade": "EF01LP07. Identificar fonemas e sua representação por letras.",
+   "atividade_por_nivel": {
+    "turma": "\"o som escondido\": o professor alonga o primeiro som (\"mmmmacaco\") e a turma diz o som e mostra a letra no alfabeto. Depois, achar objetos que começam com o mesmo som. (Ajuda: sons que podem ser alongados, como M, S, F, V. Desafio: sons do meio da palavra.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 11,
+   "titulo": "Montar palavras",
+   "habilidade": "EF01LP08. Relacionar sílabas, fonemas e partes de palavras com a sua escrita.",
+   "atividade_por_nivel": {
+    "turma": "alfabeto móvel em duplas: montar o nome de figuras (GATO, PATO, SAPO), trocar uma letra e ver a palavra nova (GATO → PATO → MATO). (Ajuda: o professor dá as letras certas, a criança ordena. Desafio: descobrir quantas palavras novas sai de uma, trocando só uma letra.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 12,
+   "titulo": "Escrever do meu jeito",
+   "habilidade": "EF01LP02. Escrever palavras e frases de forma alfabética, sozinha ou por ditado. Com EF01LP03.",
+   "atividade_por_nivel": {
+    "turma": "lista de brinquedos para a festa da turma, escrita por cada um do seu jeito. Depois, comparar com a lista escrita pelo professor: \"o que ficou igual? o que falta?\". (Ajuda: escrever com alfabeto móvel e palavras curtas. Desafio: escrever uma frase sobre cada brinquedo.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 13,
+   "titulo": "O espaço entre as palavras",
+   "habilidade": "EF01LP12. Reconhecer o espaço em branco entre as palavras.",
+   "atividade_por_nivel": {
+    "turma": "frase da semana no cartaz: a turma conta as palavras batendo palmas e confere no papel. Depois, uma frase \"toda junta\" (OGATOPULOU) para a turma separar com tracinhos. (Ajuda: frases de 3 palavras. Desafio: escrever uma frase sua com os espaços e pedir ao colega para contar as palavras.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 14,
+   "titulo": "Letras de imprensa e cursiva",
+   "habilidade": "EF01LP11. Conhecer e relacionar letras de imprensa e cursiva, maiúsculas e minúsculas.",
+   "atividade_por_nivel": {
+    "turma": "crachá novo com o nome em maiúscula e minúscula; bingo das letras com cartelas em uma forma e sorteio na outra. (Ajuda: maiúscula e minúscula de imprensa. Desafio: ligar o nome escrito na cursiva ao mesmo nome em imprensa.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 15,
+   "titulo": "Ler palavras",
+   "habilidade": "EF12LP01. Ler palavras novas decodificando e ler de cara as palavras de uso frequente.",
+   "atividade_por_nivel": {
+    "turma": "banco de palavras da turma na parede (nomes, dias da semana, palavras da rotina). Todo dia, jogo de \"leitura relâmpago\" e pistas: \"começa com CA e termina com O\". (Ajuda: ler as palavras com apoio de figura. Desafio: ler palavras novas sem figura e frases curtas.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 16,
+   "titulo": "Listas e agendas",
+   "habilidade": "EF01LP17. Planejar e produzir, com colegas e professor, listas, agendas, calendários e avisos. Com EF01LP20.",
+   "atividade_por_nivel": {
+    "turma": "planejar o piquenique da turma: a lista do que levar, escrita em grupo, e o aviso para as famílias, com o professor de escriba. Comparar o formato da lista e do aviso. (Ajuda: copiar a lista do cartaz. Desafio: escrever o aviso com a data e o horário.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 17,
+   "titulo": "Achar no texto",
+   "habilidade": "EF15LP03. Localizar informações explícitas em textos.",
+   "atividade_por_nivel": {
+    "turma": "convite de festa, lido junto. A turma procura: \"quem convida? que dia? onde?\" e marca com cores diferentes no cartaz. (Ajuda: o professor relê o trecho e a criança aponta. Desafio: fazer uma pergunta sobre o texto para o colega achar.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 18,
+   "titulo": "O texto e as imagens",
+   "habilidade": "EF15LP18. Relacionar o texto com as ilustrações.",
+   "atividade_por_nivel": {
+    "turma": "livro ilustrado lido em voz alta; depois, ver de novo só as imagens: \"o que o desenho conta que o texto não conta?\". Cada criança desenha uma parte e o grupo escreve uma legenda. (Ajuda: a legenda é uma palavra. Desafio: a legenda é uma frase.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 19,
+   "titulo": "Recontar a história",
+   "habilidade": "EF01LP25. Produzir recontagens de histórias com o professor como escriba. Com EF15LP19.",
+   "atividade_por_nivel": {
+    "turma": "depois de ouvir um conto, a turma reconta na roda com as figuras da história em ordem. Depois, a turma dita e o professor escreve o reconto no papel pardo, relendo junto a cada parte. (Ajuda: pôr as figuras em ordem. Desafio: escrever sozinho o fim da história.)"
+   },
+   "questoes": []
+  },
+  {
+   "numero": 20,
+   "titulo": "Perguntar, afirmar, exclamar",
+   "habilidade": "EF01LP14. Identificar a pontuação e o efeito dela na entonação.",
+   "atividade_por_nivel": {
+    "turma": "a mesma frase lida de três jeitos (\"O gato fugiu.\" \"O gato fugiu?\" \"O gato fugiu!\"): a turma descobre o que muda. Depois, cada grupo lê uma tirinha com a entonação certa. (Ajuda: reconhecer o ponto de interrogação. Desafio: escrever uma pergunta e uma exclamação sobre a história da quinzena anterior.)"
+   },
+   "questoes": []
+  }
+ ]
+}

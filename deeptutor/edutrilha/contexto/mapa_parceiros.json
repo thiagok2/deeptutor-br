@@ -15,6 +15,10 @@
     {"componente": "MT", "ano": "7", "parceiro": "parceiro-de-matem-tica-7-ano"},
     {"componente": "LP", "ano": "7", "parceiro": "parceiro-de-l-ngua-portuguesa-7-ano"},
     {"componente": "MT", "ano": "6", "parceiro": "parceiro-de-matem-tica-6-ano"},
-    {"componente": "LP", "ano": "6", "parceiro": "parceiro-de-l-ngua-portuguesa-6-ano"}
+    {"componente": "LP", "ano": "6", "parceiro": "parceiro-de-l-ngua-portuguesa-6-ano"},
+    {"componente": "MT", "ano": "2", "parceiro": "parceiro-de-matem-tica-2-ano"},
+    {"componente": "LP", "ano": "2", "parceiro": "parceiro-de-l-ngua-portuguesa-2-ano"},
+    {"componente": "MT", "ano": "1", "parceiro": "parceiro-de-matem-tica-1-ano"},
+    {"componente": "LP", "ano": "1", "parceiro": "parceiro-de-l-ngua-portuguesa-1-ano"}
   ]
 }
