@@ -6660,6 +6660,16 @@
         ]
       }
     ],
+    "deeptutor.edutrilha.livros.api:router": [
+      {
+        "path": "/{book_id}/ficha",
+        "name": "salvar_ficha",
+        "kind": "http",
+        "methods": [
+          "PUT"
+        ]
+      }
+    ],
     "deeptutor.api.routers.modules:router": [
       {
         "path": "",

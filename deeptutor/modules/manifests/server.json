@@ -438,6 +438,17 @@
       },
       "auth": "authenticated",
       "order": 853
+    },
+    {
+      "reference": "deeptutor.edutrilha.livros.api:router",
+      "options": {
+        "prefix": "/api/edutrilha/livros",
+        "tags": [
+          "edutrilha-livros"
+        ]
+      },
+      "auth": "authenticated",
+      "order": 854
     }
   ],
   "commands": [],

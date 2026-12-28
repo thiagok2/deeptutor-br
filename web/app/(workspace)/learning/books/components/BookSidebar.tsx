@@ -17,6 +17,7 @@ import { ActivityMark } from "@/components/activity";
 import type { ActivityState, MarkTone } from "@/components/activity";
 import type { Book, Page } from "@/lib/book-types";
 import Tooltip from "@/shared/ui/Tooltip";
+import { FichaNoLivro } from "@/features/edutrilha/livros/FichaNoLivro";
 
 const STATUS_LABEL: Record<string, string> = {
   pending: "Queued",
@@ -171,6 +172,9 @@ export default function BookSidebar({
           </div>
         </div>
       )}
+
+      {/* fork (EduTrilha): autor e revisão do livro; botão da ficha só para o admin (specs/20261228-1540-vitrine-dos-livros). */}
+      {book && <FichaNoLivro book={book} />}
 
       {book && (
         <a

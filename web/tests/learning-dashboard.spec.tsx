@@ -6,6 +6,8 @@ import { LearningDashboard } from '@/components/learning/LearningDashboard'
 
 vi.mock('next/navigation', () => ({ usePathname: () => '/learning', useRouter: () => ({ push: vi.fn() }), useSearchParams: () => new URLSearchParams() }))
 vi.mock('@/hooks/useAuthStatus', () => ({ useAuthStatus: () => ({ learningPolicy: null }) }))
+// fork (EduTrilha): o cartão da vitrine pergunta se a pessoa vê tudo (botão da ficha); aqui, admin (specs/20261228-1540-vitrine-dos-livros).
+vi.mock('@/features/edutrilha/useListaGuiada', () => ({ useListaGuiada: () => null }))
 
 const mock = vi.hoisted(() => ({
   books: vi.fn(),

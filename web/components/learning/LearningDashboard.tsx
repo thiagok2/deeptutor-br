@@ -26,7 +26,9 @@ import {
   LearningErrorState,
   LearningSkeleton,
 } from './LearningShell'
-import { LearningCard } from './LearningCard'
+// fork (EduTrilha): cartões no padrão do Painel, capa e ficha dos livros (specs/20261228-1540-vitrine-dos-livros).
+import { CartaoDaAprendizagem } from '@/features/edutrilha/livros/CartaoDaAprendizagem'
+import { NumerosDosLivros } from '@/features/edutrilha/livros/NumerosDosLivros'
 import { LearningWays } from './LearningWays'
 import { LEARNING_SURFACES, learningSurface } from './surfaces'
 
@@ -48,6 +50,7 @@ export function LearningDashboard() {
       subtitle={t('navigation.learningDescription')}
       action={<LearningCreateMenu />}
     >
+      <NumerosDosLivros livros={sources.books} />
       <div className="mb-6 flex flex-wrap items-center gap-2">
         <div className="flex flex-wrap gap-1" role="group" aria-label={t('navigation.learningFilter')}>
           {[{ kind: 'all', title: 'navigation.allLearning' }, ...LEARNING_SURFACES].map(surface => <button key={surface.kind} type="button" aria-pressed={kind === surface.kind} onClick={() => { setKind(surface.kind as LearningKind | 'all'); setLimit(24) }} className={`rounded-full px-3 py-1.5 text-xs transition-colors ${kind === surface.kind ? 'bg-muted text-foreground' : 'text-muted-foreground hover:bg-muted/60'}`}>{t(surface.title)}</button>)}
@@ -76,7 +79,7 @@ export function LearningDashboard() {
               </h2>
               <div className={pageGridClass(2)}>
                 {todos.reviews.map(topic => (
-                  <LearningCard
+                  <CartaoDaAprendizagem
                     key={`${topic.content_workspace_id}:${topic.path_id}`}
                     href={scopedUrl(masterySessionRoute(topic.path_id, 'review', topic.content_workspace_id || ''), topic.content_workspace_id || '')}
                     title={topic.name || topic.metadata.goal}
@@ -98,10 +101,11 @@ export function LearningDashboard() {
                   />
                 ))}
                 {todos.books.map(book => (
-                  <LearningCard
+                  <CartaoDaAprendizagem
                     key={`${book.content_workspace_id}:${book.id}`}
                     href={scopedUrl(bookRoute(book.id, null, ""), book.content_workspace_id || "")}
                     title={book.title}
+                    livro={book}
                     icon={<BookOpen size={19} />}
                     subtitle={
                       <>
@@ -125,7 +129,7 @@ export function LearningDashboard() {
                 {recent.slice(0, limit).map(item => {
                   const surface = learningSurface(item.kind)
                   return (
-                    <LearningCard
+                    <CartaoDaAprendizagem
                       key={item.key}
                       href={item.href}
                       title={item.title}
@@ -133,6 +137,8 @@ export function LearningDashboard() {
                       progress={item.progress}
                       subtitle={t(surface.title)}
                       icon={<surface.icon size={19} />}
+                      livros={sources.books}
+                      chave={item.key}
                     />
                   )
                 })}
