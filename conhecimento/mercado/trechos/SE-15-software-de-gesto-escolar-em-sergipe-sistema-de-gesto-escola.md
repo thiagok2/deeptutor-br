@@ -7,7 +7,7 @@
 5. **DELL COMPUTADORES DO BRASIL LTDA**: R$ 2,0 mi, 1 rede, sem disputa 100%
 6. **SOGO TECNOLOGIA E SERVICOS S/A**: R$ 2,0 mi, 1 rede, sem disputa 0%
 7. **SISTEMA DE AVALIACAO MONITORAMENTO E INTERVENCAO LTDA**: R$ 1,6 mi, 1 rede, sem disputa 71%
-8. **empresa individual SE-7**: R$ 1,1 mi, 2 redes, sem disputa 0%
+8. **empresa individual SE-6**: R$ 1,1 mi, 2 redes, sem disputa 0%
 9. **FAHIS CONSULTORIA LTDA**: R$ 647 mil, 1 rede, sem disputa 100%
 10. **empresa individual SE-10**: R$ 613 mil, 3 redes, sem disputa 0%
 

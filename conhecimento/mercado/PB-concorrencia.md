@@ -6,4 +6,4 @@ Rankings, quem domina cada tipo de solução e a ficha de cada fornecedor: arqui
 
 > Base interna da equipe do EduTrilha. Fonte: PNCP, compras de educação de 2023 a 2026 (valor homologado ou contratado, não o pago), mesmo filtro de [PB.md](PB.md). Contratos um a um: [PB-contratos.md](PB-contratos.md). Gerado em 28/12/2026 por `specs/20261226-2355-parceiro-de-mercado/concorrencia.py --uf PB`.
 
-**Fato (PB)**: 560 fornecedores venderam educação às redes de Paraíba; 124 venderam para 2 redes ou mais; 448 têm a maior parte das vendas em formação, material didático, avaliação, plataforma ou programa pedagógico (concorrência direta do EduTrilha).
+**Fato (PB)**: 558 fornecedores venderam educação às redes de Paraíba; 123 venderam para 2 redes ou mais; 446 têm a maior parte das vendas em formação, material didático, avaliação, plataforma ou programa pedagógico (concorrência direta do EduTrilha).

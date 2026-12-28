@@ -1,10 +1,10 @@
 # Contratos de educação: Sergipe (SE)
 
-> **Base interna da equipe do EduTrilha.** Cada contrato que entrou nas contas de [SE.md](SE.md) (mesmo filtro do que é educação, mesma regra de pessoa física). Gerado em 27/12/2026 por `especialista_mercado.py --uf SE`.
+> **Base interna da equipe do EduTrilha.** Cada contrato que entrou nas contas de [SE.md](SE.md) (mesmo filtro do que é educação, mesma regra de pessoa física). Gerado em 28/12/2026 por `especialista_mercado.py --uf SE`.
 
 Valor é o homologado ou contratado (não o pago), por fornecedor dentro da compra. R$ por aluno = valor ÷ matrículas da rede municipal (só prefeituras). Item principal = o item de maior valor da compra, com quantidade × preço unitário homologado. Ata = registro de preço ou adesão a ata de outro ente.
 
-Total: 615 contratos, R$ 384,2 mi.
+Total: 563 contratos, R$ 374,0 mi.
 
 ## Por fornecedor
 
@@ -93,34 +93,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Ribeirópolis | 2025 | R$ 9 mil | R$ 5,56 | material escolar (consumo) | 1.738 unidade × R$ 2,45: outro item (+2 itens) | Pregão - Eletrônico | sim | [LICITANET] - AQUISIÇÃO DE MATERIAIS PARA COMPOSIÇÃO DE KITS ESCOLARES DESTINADOS A DISTRIBUIÇÃO AOS ALUNOS DA REDE MUNICIPAL DE ENSINO DO MUNICÍPIO DE RIBEIRÓPOLIS – SE | https://pncp.gov.br/app/editais/13104427000181/2025/6 |
 | empresa individual em Tomar do Geru | 2026 | R$ 552 mil | R$ 243,55 | material didático e sistema de ensino | 244 outra × R$ 175,55: equipamento ou consumo (+234 itens) | Pregão - Eletrônico | sim | [LICITANET] - SISTEMA DE REGISTRO DE PREÇOS para eventual aquisição de material de expediente, didático e esportivo, visando atender as demandas das Secretarias e Prefeitura Municipal de Tomar do Geru, tendo como partíci… | https://pncp.gov.br/app/editais/13099205000118/2026/32 |
 
-### ELLOELLA DISTRIBUIDORA LTDA, CNPJ 53571459000101
-
-7 redes (Aracaju, Itaporanga d'Ajuda, Laranjeiras, Malhador, Pinhão, Porto da Folha, Ribeirópolis); 8 contratos; R$ 190 mil; vende: material didático e sistema de ensino R$ 84 mil; programa pedagógico (projetos, kits) R$ 55 mil; material escolar (consumo) R$ 40 mil; formação e acompanhamento R$ 10 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| ELLOELLA DISTRIBUIDORA LTDA em Aracaju | 2025 | R$ 45 mil | R$ 1,32 | programa pedagógico (projetos, kits) | 60 unidade × R$ 249,82: outro item (+7 itens) | Pregão - Eletrônico | sim | AQUISIÇÃO DE MATERIAL PEDAGÓGICO - ESPORTIVO PARA ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DA EDUCAÇÃO, CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTABELECIDAS NESTE INSTRUMENTO, SOB A FORMA DE REGISTRO DE PREÇ… | https://pncp.gov.br/app/editais/13128780004431/2025/111 |
-| ELLOELLA DISTRIBUIDORA LTDA em Itaporanga d'Ajuda | 2026 | R$ 6 mil | R$ 1,03 | programa pedagógico (projetos, kits) | 3 unidade × R$ 2 mil: outro item | Pregão - Eletrônico | sim | Registro de Preços visando a futura e eventual contratação de empresa especializada no fornecimento de brinquedos pedagógicos e equipamentos de parquinho, a fim de atender às necessidades da Secretaria Municipal de Educa… | https://pncp.gov.br/app/editais/13128889000139/2026/11 |
-| ELLOELLA DISTRIBUIDORA LTDA em Laranjeiras | 2025 | R$ 44 mil | R$ 5,64 | material didático e sistema de ensino | 40 unidade × R$ 519,36: outro item (+3 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-| ELLOELLA DISTRIBUIDORA LTDA em Laranjeiras | 2025 | R$ 5 mil | R$ 0,59 | programa pedagógico (projetos, kits) | 42 unidade × R$ 83,93: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material permanente para a prática pedagógica das salas de atendimento educacional especializado das Escolas da Rede Municipal de Ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/55 |
-| ELLOELLA DISTRIBUIDORA LTDA em Malhador | 2025 | R$ 10 mil | R$ 5,73 | formação e acompanhamento | 15 unidade × R$ 280,00: outro item (+2 itens) | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
-| ELLOELLA DISTRIBUIDORA LTDA em Pinhão | 2025 | R$ 40 mil | R$ 49,67 | material didático e sistema de ensino | 600 outra × R$ 9,57: outro item (+31 itens) | Pregão - Eletrônico | sim | [LICITANET] - REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE E DIDÁTICO QUE VISAM ATENDER AS DEMANDAS DA PREFEITURA, FUNDOS MUNICIPAIS DE SAÚDE E DE ASSITÊNCIA SOCIAL DO MUNICÍPIO DE PINHÃO – SERGIPE | https://pncp.gov.br/app/editais/13100680000167/2025/11 |
-| ELLOELLA DISTRIBUIDORA LTDA em Porto da Folha | 2026 | R$ 9 mil | R$ 2,37 | material escolar (consumo) | 1.850 unidade × R$ 2,40: outro item (+2 itens) | Pregão - Eletrônico | — | [LICITANET] - Aquisição de material escolar, destinado aos alunos regularmente matriculados na rede pública municipal de ensino do Município de Porto da Folha/SE, com a finalidade de assegurar condições adequadas de aces… | https://pncp.gov.br/app/editais/13131982000100/2026/6 |
-| ELLOELLA DISTRIBUIDORA LTDA em Ribeirópolis | 2025 | R$ 31 mil | R$ 18,58 | material escolar (consumo) | 841 unidade × R$ 21,90: outro item (+6 itens) | Pregão - Eletrônico | sim | [LICITANET] - AQUISIÇÃO DE MATERIAIS PARA COMPOSIÇÃO DE KITS ESCOLARES DESTINADOS A DISTRIBUIÇÃO AOS ALUNOS DA REDE MUNICIPAL DE ENSINO DO MUNICÍPIO DE RIBEIRÓPOLIS – SE | https://pncp.gov.br/app/editais/13104427000181/2025/6 |
-
-### GR DISTRIBUIDORA LTDA, CNPJ 52902127000108
-
-6 redes (Barra dos Coqueiros, Itaporanga d'Ajuda, Laranjeiras, Nossa Senhora da Glória, Poço Verde, Salgado); 6 contratos; R$ 509 mil; vende: material didático e sistema de ensino R$ 289 mil; formação e acompanhamento R$ 131 mil; programa pedagógico (projetos, kits) R$ 84 mil; robótica e equipamento R$ 6 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| GR DISTRIBUIDORA LTDA em Barra dos Coqueiros | 2025 | R$ 25 mil | R$ 5,57 | programa pedagógico (projetos, kits) | 29 unidade × R$ 852,00: outro item | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| GR DISTRIBUIDORA LTDA em Itaporanga d'Ajuda | 2026 | R$ 59 mil | R$ 10,66 | programa pedagógico (projetos, kits) | 3 unidade × R$ 7 mil: outro item (+4 itens) | Pregão - Eletrônico | sim | Registro de Preços visando a futura e eventual contratação de empresa especializada no fornecimento de brinquedos pedagógicos e equipamentos de parquinho, a fim de atender às necessidades da Secretaria Municipal de Educa… | https://pncp.gov.br/app/editais/13128889000139/2026/11 |
-| GR DISTRIBUIDORA LTDA em Laranjeiras | 2025 | R$ 289 mil | R$ 37,35 | material didático e sistema de ensino | 263 unidade × R$ 390,00: outro item (+7 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-| GR DISTRIBUIDORA LTDA em Nossa Senhora da Glória | 2026 | R$ 6 mil | R$ 0,92 | robótica e equipamento | 16 unidade × R$ 360,00: equipamento ou consumo | Pregão - Eletrônico | sim | Registro de preços para futura e eventual aquisição de mobiliário adequado para a implantação e/ou estruturação de salas de robótica na rede municipal de ensino de Nossa Senhora da Glória, Estado de Sergipe, conforme esp… | https://pncp.gov.br/app/editais/13113626000156/2026/63 |
-| GR DISTRIBUIDORA LTDA em Poço Verde | 2024 | R$ 103 mil | R$ 43,28 | formação e acompanhamento | 130 unidade × R$ 284,89: outro item (+3 itens) | Pregão - Eletrônico | sim | Contratação de empresas especializadas em fornecimento de produtos para o plano de aplicação de o Programa Alfabetizar Pra Valer (Lei 8.597 de 07 de novembro de 2019 e alterações) para atender o Fundo Municipal de Educaç… | https://pncp.gov.br/app/editais/17467454000170/2024/8 |
-| GR DISTRIBUIDORA LTDA em Salgado | 2024 | R$ 28 mil | R$ 12,00 | formação e acompanhamento | 60 unidade × R$ 139,90: outro item (+4 itens) | Pregão - Eletrônico | — | [LICITANET] - AQUISIÇÃO DE MATERIAL PERMANENTE DESTINADO A SECRETARIA MUNICIPAL DE EDUCAÇÃO ATRAVÉS DO PLANO DE APLICAÇÃO PROGRAMA ALFABETIZAR PRA VALER INSTITUIDO PELA LEI Nº. 8.597 DE 07 DE NOVEMBRO DE 2019, de acordo … | https://pncp.gov.br/app/editais/13107453000163/2024/31 |
-
 ### empresa individual
 
 6 redes (Aracaju, Feira Nova, General Maynard, Laranjeiras, Neópolis, Pinhão); 6 contratos; R$ 197 mil; vende: programa pedagógico (projetos, kits) R$ 111 mil; material didático e sistema de ensino R$ 86 mil.
@@ -133,6 +105,19 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Laranjeiras | 2025 | R$ 272,00 | R$ 0,04 | material didático e sistema de ensino | 10 outra × R$ 12,80: equipamento ou consumo (+2 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material didático/pedagógico para atendimento às metas do Programa Escola em Tempo Integra do município de Laranjeiras-SE, conforme espec… | https://pncp.gov.br/app/editais/13120613000104/2025/54 |
 | empresa individual em Neópolis | 2024 | R$ 9 mil | R$ 4,08 | material didático e sistema de ensino | 1.000 unidade × R$ 4,10: outro item (+2 itens) | Pregão - Eletrônico | sim | [LICITANET] - REGISTRO DE PREÇOS PARA A EVENTUAL E FUTURA AQUISIÇÃO EXPEDIENTE E DIDÁTICOS PARA ATENDER AS NECESSIDADES DAS SECRETARIAS VINCULADAS A PREFEITURA DO MUNICÍPIO DE NEÓPOLIS E FUNDO MUNICIPAL DE SAÚDE/SE. POR … | https://pncp.gov.br/app/editais/13111679000138/2024/43 |
 | empresa individual em Pinhão | 2025 | R$ 10 mil | R$ 12,03 | material didático e sistema de ensino | 580 outra × R$ 10,50: outro item (+3 itens) | Pregão - Eletrônico | sim | [LICITANET] - REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE E DIDÁTICO QUE VISAM ATENDER AS DEMANDAS DA PREFEITURA, FUNDOS MUNICIPAIS DE SAÚDE E DE ASSITÊNCIA SOCIAL DO MUNICÍPIO DE PINHÃO – SERGIPE | https://pncp.gov.br/app/editais/13100680000167/2025/11 |
+
+### ELLOELLA DISTRIBUIDORA LTDA, CNPJ 53571459000101
+
+6 redes (Aracaju, Itaporanga d'Ajuda, Laranjeiras, Pinhão, Porto da Folha, Ribeirópolis); 6 contratos; R$ 135 mil; vende: programa pedagógico (projetos, kits) R$ 55 mil; material didático e sistema de ensino R$ 40 mil; material escolar (consumo) R$ 40 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| ELLOELLA DISTRIBUIDORA LTDA em Aracaju | 2025 | R$ 45 mil | R$ 1,32 | programa pedagógico (projetos, kits) | 60 unidade × R$ 249,82: outro item (+7 itens) | Pregão - Eletrônico | sim | AQUISIÇÃO DE MATERIAL PEDAGÓGICO - ESPORTIVO PARA ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DA EDUCAÇÃO, CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTABELECIDAS NESTE INSTRUMENTO, SOB A FORMA DE REGISTRO DE PREÇ… | https://pncp.gov.br/app/editais/13128780004431/2025/111 |
+| ELLOELLA DISTRIBUIDORA LTDA em Itaporanga d'Ajuda | 2026 | R$ 6 mil | R$ 1,03 | programa pedagógico (projetos, kits) | 3 unidade × R$ 2 mil: outro item | Pregão - Eletrônico | sim | Registro de Preços visando a futura e eventual contratação de empresa especializada no fornecimento de brinquedos pedagógicos e equipamentos de parquinho, a fim de atender às necessidades da Secretaria Municipal de Educa… | https://pncp.gov.br/app/editais/13128889000139/2026/11 |
+| ELLOELLA DISTRIBUIDORA LTDA em Laranjeiras | 2025 | R$ 5 mil | R$ 0,59 | programa pedagógico (projetos, kits) | 42 unidade × R$ 83,93: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material permanente para a prática pedagógica das salas de atendimento educacional especializado das Escolas da Rede Municipal de Ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/55 |
+| ELLOELLA DISTRIBUIDORA LTDA em Pinhão | 2025 | R$ 40 mil | R$ 49,67 | material didático e sistema de ensino | 600 outra × R$ 9,57: outro item (+31 itens) | Pregão - Eletrônico | sim | [LICITANET] - REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE E DIDÁTICO QUE VISAM ATENDER AS DEMANDAS DA PREFEITURA, FUNDOS MUNICIPAIS DE SAÚDE E DE ASSITÊNCIA SOCIAL DO MUNICÍPIO DE PINHÃO – SERGIPE | https://pncp.gov.br/app/editais/13100680000167/2025/11 |
+| ELLOELLA DISTRIBUIDORA LTDA em Porto da Folha | 2026 | R$ 9 mil | R$ 2,37 | material escolar (consumo) | 1.850 unidade × R$ 2,40: outro item (+2 itens) | Pregão - Eletrônico | — | [LICITANET] - Aquisição de material escolar, destinado aos alunos regularmente matriculados na rede pública municipal de ensino do Município de Porto da Folha/SE, com a finalidade de assegurar condições adequadas de aces… | https://pncp.gov.br/app/editais/13131982000100/2026/6 |
+| ELLOELLA DISTRIBUIDORA LTDA em Ribeirópolis | 2025 | R$ 31 mil | R$ 18,58 | material escolar (consumo) | 841 unidade × R$ 21,90: outro item (+6 itens) | Pregão - Eletrônico | sim | [LICITANET] - AQUISIÇÃO DE MATERIAIS PARA COMPOSIÇÃO DE KITS ESCOLARES DESTINADOS A DISTRIBUIÇÃO AOS ALUNOS DA REDE MUNICIPAL DE ENSINO DO MUNICÍPIO DE RIBEIRÓPOLIS – SE | https://pncp.gov.br/app/editais/13104427000181/2025/6 |
 
 ### ARAUJO & FILHA LTDA, CNPJ 01411301000170
 
@@ -159,18 +144,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | DIONAL DISTRIBUIDORA DE PRODUTOS LTDA em Nossa Senhora da Glória | 2024 | R$ 187 mil | R$ 29,79 | material escolar (consumo) | 1.725 kit × R$ 33,28: outro item (+5 itens) | Pregão - Eletrônico | — | Aquisição de kits escolares personalizados para atender a demanda da Secretaria Municipal de Educação e Cultura do Município de Nossa Senhora da Glória/SE, conforme condições, quantidades e exigências estabelecidas neste… | https://pncp.gov.br/app/editais/13113626000156/2024/113 |
 | DIONAL DISTRIBUIDORA DE PRODUTOS LTDA em Poço Verde | 2024 | R$ 203 mil | R$ 85,45 | formação e acompanhamento | 18 unidade × R$ 4 mil: outro item (+5 itens) | Pregão - Eletrônico | sim | Contratação de empresas especializadas em fornecimento de produtos para o plano de aplicação de o Programa Alfabetizar Pra Valer (Lei 8.597 de 07 de novembro de 2019 e alterações) para atender o Fundo Municipal de Educaç… | https://pncp.gov.br/app/editais/17467454000170/2024/8 |
 | DIONAL DISTRIBUIDORA DE PRODUTOS LTDA em Riachuelo | 2024 | R$ 900,00 | R$ 0,53 | material escolar (consumo) | 1.800 unidade × R$ 0,50: equipamento ou consumo | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para aquisição de material escolar para distribuição gratuita | https://pncp.gov.br/app/editais/13128897000185/2024/2 |
-
-### MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA, CNPJ 35628379000163
-
-4 redes (Aracaju, Barra dos Coqueiros, Laranjeiras, Poço Verde); 5 contratos; R$ 7,7 mi; vende: plataforma e conteúdo digital R$ 7,4 mi; programa pedagógico (projetos, kits) R$ 109 mil; material didático e sistema de ensino R$ 87 mil; formação e acompanhamento R$ 61 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA em Aracaju | 2025 | R$ 7,4 mi | R$ 219,40 | plataforma e conteúdo digital | 6.537 unidade × R$ 130,93: outro item (+158 itens) | Dispensa | — | CONTRATAÇÃO DIRETA, POR MEIO DE DISPENSA ELETRÔNICA EMERGENCIAL, COM FULCRO NO ART. 75, VIII, DA LEI 14.133/2021, DE EMPRESA ESPECIALIZADA EM FORNECIMENTO DE MOCHILAS E KITS ESCOLARES DESTINADOS A ESTUDANTES DA EDUCAÇÃO … | https://pncp.gov.br/app/editais/13128780003389/2025/4 |
-| MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA em Barra dos Coqueiros | 2025 | R$ 109 mil | R$ 24,50 | programa pedagógico (projetos, kits) | 287 unidade × R$ 379,00: outro item | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA em Laranjeiras | 2025 | R$ 83 mil | R$ 10,75 | material didático e sistema de ensino | 7.568 outra × R$ 11,00: equipamento ou consumo | Pregão - Eletrônico | sim | Sistema de Registro de Preços para futuro e eventual fornecimento de material de expediente e didático, visando atender as demandas da Prefeitura Municipal (Secretarias) e demais órgãos participantes, conforme especifica… | https://pncp.gov.br/app/editais/13120613000104/2025/35 |
-| MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA em Laranjeiras | 2025 | R$ 4 mil | R$ 0,52 | material didático e sistema de ensino | 32 unidade × R$ 52,00: outro item (+2 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de brinquedos didático-pedagógicos para as creches e pré-escolas do município de Laranjeiras-SE, conforme especificações e detalhamentos con… | https://pncp.gov.br/app/editais/13120613000104/2025/53 |
-| MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA em Poço Verde | 2024 | R$ 61 mil | R$ 25,46 | formação e acompanhamento | 60 unidade × R$ 953,20: outro item (+1 itens) | Pregão - Eletrônico | sim | Contratação de empresas especializadas em fornecimento de produtos para o plano de aplicação de o Programa Alfabetizar Pra Valer (Lei 8.597 de 07 de novembro de 2019 e alterações) para atender o Fundo Municipal de Educaç… | https://pncp.gov.br/app/editais/17467454000170/2024/8 |
 
 ### MAX SOLUCOES EDUCACIONAIS INTEGRADAS LTDA, CNPJ 35067012000118
 
@@ -206,6 +179,17 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Nossa Senhora da Glória | 2026 | R$ 14 mil | R$ 2,16 | robótica e equipamento | 72 unidade × R$ 188,25: outro item | Pregão - Eletrônico | sim | Registro de preços para futura e eventual aquisição de mobiliário adequado para a implantação e/ou estruturação de salas de robótica na rede municipal de ensino de Nossa Senhora da Glória, Estado de Sergipe, conforme esp… | https://pncp.gov.br/app/editais/13113626000156/2026/63 |
 | DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Porto da Folha | 2026 | R$ 6 mil | R$ 1,52 | material didático e sistema de ensino | 810 unidade × R$ 5,90: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - REGISTRO DE PREÇOS VISANDO O FORNECIMENTO PARCELADO DE MATERIAIS DE EXPEDIENTE E DIDÁTICO PARA AS SECRETARIAS DA PREFEITURA MUNICIPAL DE PORTO DA FOLHA – SE, bem como para os FUNDOS MUNICIPAIS DE SAÚDE E AS… | https://pncp.gov.br/app/editais/13131982000100/2026/24 |
 
+### GR DISTRIBUIDORA LTDA, CNPJ 52902127000108
+
+4 redes (Itaporanga d'Ajuda, Nossa Senhora da Glória, Poço Verde, Salgado); 4 contratos; R$ 195 mil; vende: formação e acompanhamento R$ 131 mil; programa pedagógico (projetos, kits) R$ 59 mil; robótica e equipamento R$ 6 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| GR DISTRIBUIDORA LTDA em Itaporanga d'Ajuda | 2026 | R$ 59 mil | R$ 10,66 | programa pedagógico (projetos, kits) | 3 unidade × R$ 7 mil: outro item (+4 itens) | Pregão - Eletrônico | sim | Registro de Preços visando a futura e eventual contratação de empresa especializada no fornecimento de brinquedos pedagógicos e equipamentos de parquinho, a fim de atender às necessidades da Secretaria Municipal de Educa… | https://pncp.gov.br/app/editais/13128889000139/2026/11 |
+| GR DISTRIBUIDORA LTDA em Nossa Senhora da Glória | 2026 | R$ 6 mil | R$ 0,92 | robótica e equipamento | 16 unidade × R$ 360,00: equipamento ou consumo | Pregão - Eletrônico | sim | Registro de preços para futura e eventual aquisição de mobiliário adequado para a implantação e/ou estruturação de salas de robótica na rede municipal de ensino de Nossa Senhora da Glória, Estado de Sergipe, conforme esp… | https://pncp.gov.br/app/editais/13113626000156/2026/63 |
+| GR DISTRIBUIDORA LTDA em Poço Verde | 2024 | R$ 103 mil | R$ 43,28 | formação e acompanhamento | 130 unidade × R$ 284,89: outro item (+3 itens) | Pregão - Eletrônico | sim | Contratação de empresas especializadas em fornecimento de produtos para o plano de aplicação de o Programa Alfabetizar Pra Valer (Lei 8.597 de 07 de novembro de 2019 e alterações) para atender o Fundo Municipal de Educaç… | https://pncp.gov.br/app/editais/17467454000170/2024/8 |
+| GR DISTRIBUIDORA LTDA em Salgado | 2024 | R$ 28 mil | R$ 12,00 | formação e acompanhamento | 60 unidade × R$ 139,90: outro item (+4 itens) | Pregão - Eletrônico | — | [LICITANET] - AQUISIÇÃO DE MATERIAL PERMANENTE DESTINADO A SECRETARIA MUNICIPAL DE EDUCAÇÃO ATRAVÉS DO PLANO DE APLICAÇÃO PROGRAMA ALFABETIZAR PRA VALER INSTITUIDO PELA LEI Nº. 8.597 DE 07 DE NOVEMBRO DE 2019, de acordo … | https://pncp.gov.br/app/editais/13107453000163/2024/31 |
+
 ### RAMOS BRASIL DISTRIBUIDORA LTDA, CNPJ 40668817000157
 
 3 redes (Barra dos Coqueiros, Nossa Senhora do Socorro, Secretaria estadual); 7 contratos; R$ 28,9 mi; vende: material didático e sistema de ensino R$ 15,8 mi; software de gestão escolar R$ 13,2 mi.
@@ -220,6 +204,17 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | RAMOS BRASIL DISTRIBUIDORA LTDA em Nossa Senhora do Socorro | 2026 | R$ 6,0 mi | R$ 328,63 | material didático e sistema de ensino | 2.219 unidade × R$ 868,00: livro didático, apostila e sistema de ensino (+3 itens) | Inexigibilidade | — | Aquisição de sistema de ensino composto por material didático e recursos pedagógicos destinados à Educação Infantil e aos Anos Iniciais do Ensino Fundamental, com foco na alfabetização, para atendimento da Rede Municipal… | https://pncp.gov.br/app/editais/13128814001049/2026/12 |
 | RAMOS BRASIL DISTRIBUIDORA LTDA em Secretaria estadual | 2025 | R$ 13,2 mi | — | software de gestão escolar | 27.886 unidade × R$ 168,86: livro paradidático e literatura (+2 itens) | Inexigibilidade | sim | SOLICITAÇÃO DE AQUISIÇÃO DE LIVROS ESPANHOL DESTINADOS AO ENSINO MÉDIO | https://pncp.gov.br/app/editais/34841195000114/2025/70 |
 
+### MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA, CNPJ 35628379000163
+
+3 redes (Aracaju, Laranjeiras, Poço Verde); 4 contratos; R$ 7,6 mi; vende: plataforma e conteúdo digital R$ 7,4 mi; material didático e sistema de ensino R$ 87 mil; formação e acompanhamento R$ 61 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA em Aracaju | 2025 | R$ 7,4 mi | R$ 219,40 | plataforma e conteúdo digital | 6.537 unidade × R$ 130,93: outro item (+158 itens) | Dispensa | — | CONTRATAÇÃO DIRETA, POR MEIO DE DISPENSA ELETRÔNICA EMERGENCIAL, COM FULCRO NO ART. 75, VIII, DA LEI 14.133/2021, DE EMPRESA ESPECIALIZADA EM FORNECIMENTO DE MOCHILAS E KITS ESCOLARES DESTINADOS A ESTUDANTES DA EDUCAÇÃO … | https://pncp.gov.br/app/editais/13128780003389/2025/4 |
+| MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA em Laranjeiras | 2025 | R$ 83 mil | R$ 10,75 | material didático e sistema de ensino | 7.568 outra × R$ 11,00: equipamento ou consumo | Pregão - Eletrônico | sim | Sistema de Registro de Preços para futuro e eventual fornecimento de material de expediente e didático, visando atender as demandas da Prefeitura Municipal (Secretarias) e demais órgãos participantes, conforme especifica… | https://pncp.gov.br/app/editais/13120613000104/2025/35 |
+| MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA em Laranjeiras | 2025 | R$ 4 mil | R$ 0,52 | material didático e sistema de ensino | 32 unidade × R$ 52,00: outro item (+2 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de brinquedos didático-pedagógicos para as creches e pré-escolas do município de Laranjeiras-SE, conforme especificações e detalhamentos con… | https://pncp.gov.br/app/editais/13120613000104/2025/53 |
+| MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA em Poço Verde | 2024 | R$ 61 mil | R$ 25,46 | formação e acompanhamento | 60 unidade × R$ 953,20: outro item (+1 itens) | Pregão - Eletrônico | sim | Contratação de empresas especializadas em fornecimento de produtos para o plano de aplicação de o Programa Alfabetizar Pra Valer (Lei 8.597 de 07 de novembro de 2019 e alterações) para atender o Fundo Municipal de Educaç… | https://pncp.gov.br/app/editais/17467454000170/2024/8 |
+
 ### COMERCIO E SERVICO GRAFICO SAO PEDRO LTDA, CNPJ 38084187000121
 
 3 redes (Malhador, Neópolis, Ribeirópolis); 3 contratos; R$ 3,2 mi; vende: material escolar (consumo) R$ 3,2 mi; material didático e sistema de ensino R$ 4 mil.
@@ -229,16 +224,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | COMERCIO E SERVICO GRAFICO SAO PEDRO LTDA em Malhador | 2025 | R$ 3,2 mi | R$ 2 mil | material escolar (consumo) | 3.200 kit × R$ 521,88: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - O presente Pregão Eletrônico tem por objeto o Registro de Preços para futura e eventual aquisição de kits escolares, destinados à doação aos alunos da rede municipal de ensino, visando ao atendimento das ne… | https://pncp.gov.br/app/editais/13104757000177/2025/16 |
 | COMERCIO E SERVICO GRAFICO SAO PEDRO LTDA em Neópolis | 2024 | R$ 4 mil | R$ 1,70 | material didático e sistema de ensino | 200 unidade × R$ 15,84: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - REGISTRO DE PREÇOS PARA A EVENTUAL E FUTURA AQUISIÇÃO EXPEDIENTE E DIDÁTICOS PARA ATENDER AS NECESSIDADES DAS SECRETARIAS VINCULADAS A PREFEITURA DO MUNICÍPIO DE NEÓPOLIS E FUNDO MUNICIPAL DE SAÚDE/SE. POR … | https://pncp.gov.br/app/editais/13111679000138/2024/43 |
 | COMERCIO E SERVICO GRAFICO SAO PEDRO LTDA em Ribeirópolis | 2025 | R$ 5 mil | R$ 2,74 | material escolar (consumo) | 897 outra × R$ 5,09: equipamento ou consumo | Pregão - Eletrônico | sim | [LICITANET] - AQUISIÇÃO DE MATERIAIS PARA COMPOSIÇÃO DE KITS ESCOLARES DESTINADOS A DISTRIBUIÇÃO AOS ALUNOS DA REDE MUNICIPAL DE ENSINO DO MUNICÍPIO DE RIBEIRÓPOLIS – SE | https://pncp.gov.br/app/editais/13104427000181/2025/6 |
-
-### MOVEPLAST INDUSTRIA DE MOVEIS LTDA, CNPJ 30231212000140
-
-3 redes (Laranjeiras, Poço Verde, Salgado); 3 contratos; R$ 2,6 mi; vende: material didático e sistema de ensino R$ 2,4 mi; formação e acompanhamento R$ 144 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| MOVEPLAST INDUSTRIA DE MOVEIS LTDA em Laranjeiras | 2025 | R$ 2,4 mi | R$ 313,21 | material didático e sistema de ensino | 2.250 unidade × R$ 238,18: equipamento ou consumo (+9 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-| MOVEPLAST INDUSTRIA DE MOVEIS LTDA em Poço Verde | 2024 | R$ 94 mil | R$ 39,66 | formação e acompanhamento | 220 unidade × R$ 349,00: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | Contratação de empresas especializadas em fornecimento de produtos para o plano de aplicação de o Programa Alfabetizar Pra Valer (Lei 8.597 de 07 de novembro de 2019 e alterações) para atender o Fundo Municipal de Educaç… | https://pncp.gov.br/app/editais/17467454000170/2024/8 |
-| MOVEPLAST INDUSTRIA DE MOVEIS LTDA em Salgado | 2024 | R$ 50 mil | R$ 21,40 | formação e acompanhamento | 180 unidade × R$ 275,00: equipamento ou consumo | Pregão - Eletrônico | — | [LICITANET] - AQUISIÇÃO DE MATERIAL PERMANENTE DESTINADO A SECRETARIA MUNICIPAL DE EDUCAÇÃO ATRAVÉS DO PLANO DE APLICAÇÃO PROGRAMA ALFABETIZAR PRA VALER INSTITUIDO PELA LEI Nº. 8.597 DE 07 DE NOVEMBRO DE 2019, de acordo … | https://pncp.gov.br/app/editais/13107453000163/2024/31 |
 
 ### empresa individual
 
@@ -259,26 +244,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | SA ESPORTES & FOR MEN LTDA em Divina Pastora | 2026 | R$ 184 mil | R$ 175,21 | material escolar (consumo) | 500 unidade × R$ 78,00: equipamento ou consumo (+4 itens) | Pregão - Eletrônico | sim | ADESÃO REFERENTE AQUISIÇÃO DE MOCHILAS ESCOLARES PARA OS ALUNOS DA REDE MUNICIPAL DE ENSINO. REFÊRENCIA: ATA DE REGISTRO DE PREÇOS N° 011/2025, ORIUNDA DO PREGÃO ELETRÔNICO N° 011/2025 DO MUNICÍPIO DE NOSSA SENHORA APARE… | https://pncp.gov.br/app/editais/13108733000196/2026/25 |
 | SA ESPORTES & FOR MEN LTDA em Gracho Cardoso | 2025 | R$ 102 mil | R$ 95,13 | material didático e sistema de ensino | 1.032 unidade × R$ 24,60: equipamento ou consumo (+16 itens) | Pregão - Eletrônico | sim | [LICITANET] - Registro de preços para futura aquisição de materiais didáticos em forma de kit, para atender às necessidades da Secretaria de Educação deste Município | https://pncp.gov.br/app/editais/13112875000127/2025/4 |
 | SA ESPORTES & FOR MEN LTDA em Pinhão | 2025 | R$ 192 mil | R$ 235,50 | material escolar (consumo) | 1.130 unidade × R$ 67,00: equipamento ou consumo (+2 itens) | Pregão - Eletrônico | sim | [LICITANET] - REGISTRO DE PREÇOS, PARA AQUISIÇÃO DE MOCHILA E ESTOJOS ESCOLARES PARA DISTRIBUIÇÃO AOS ALUNOS DA REDE MUNICIPAL DE ENSINO DO MUNICÍPIO DE PINHÃO – SE | https://pncp.gov.br/app/editais/13100680000167/2025/4 |
-
-### MMC MOVEIS CORPORATIVO LTDA, CNPJ 55807421000110
-
-3 redes (Barra dos Coqueiros, General Maynard, Laranjeiras); 3 contratos; R$ 433 mil; vende: programa pedagógico (projetos, kits) R$ 297 mil; material didático e sistema de ensino R$ 135 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| MMC MOVEIS CORPORATIVO LTDA em Barra dos Coqueiros | 2025 | R$ 294 mil | R$ 66,21 | programa pedagógico (projetos, kits) | 106 unidade × R$ 350,00: outro item (+11 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| MMC MOVEIS CORPORATIVO LTDA em General Maynard | 2026 | R$ 4 mil | R$ 6,28 | programa pedagógico (projetos, kits) | 10 unidade × R$ 350,00: equipamento ou consumo | Dispensa | — | [LICITANET] - Aquisição de mesas-rack para computadores, contendo suporte para teclado e mouse, destinadas à Secretaria Municipal de Educação do Município de General Maynard/SE, visando atender às necessidades da unidade… | https://pncp.gov.br/app/editais/13108899000102/2026/8 |
-| MMC MOVEIS CORPORATIVO LTDA em Laranjeiras | 2025 | R$ 135 mil | R$ 17,49 | material didático e sistema de ensino | 50 unidade × R$ 895,00: equipamento ou consumo (+5 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-
-### ARAGAO COMERCIO DE MOVEIS LTDA, CNPJ 17023842000161
-
-3 redes (Barra dos Coqueiros, Laranjeiras, Malhador); 3 contratos; R$ 412 mil; vende: material didático e sistema de ensino R$ 294 mil; formação e acompanhamento R$ 103 mil; programa pedagógico (projetos, kits) R$ 15 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| ARAGAO COMERCIO DE MOVEIS LTDA em Barra dos Coqueiros | 2025 | R$ 15 mil | R$ 3,34 | programa pedagógico (projetos, kits) | 37 unidade × R$ 400,65: equipamento ou consumo | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| ARAGAO COMERCIO DE MOVEIS LTDA em Laranjeiras | 2025 | R$ 294 mil | R$ 37,99 | material didático e sistema de ensino | 750 unidade × R$ 220,00: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-| ARAGAO COMERCIO DE MOVEIS LTDA em Malhador | 2025 | R$ 103 mil | R$ 56,34 | formação e acompanhamento | 225 unidade × R$ 195,00: livro paradidático e literatura (+4 itens) | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
 
 ### SOLUCAO CONSULTORIA E TREINAMENTOS LTDA, CNPJ 45301851000102
 
@@ -309,16 +274,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | CAVALCANTE SOUTO ARTIGOS DE PAPELARIA LTDA em Nossa Senhora da Glória | 2024 | R$ 57 mil | R$ 9,05 | material escolar (consumo) | 1.875 kit × R$ 22,70: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | — | Aquisição de kits escolares personalizados para atender a demanda da Secretaria Municipal de Educação e Cultura do Município de Nossa Senhora da Glória/SE, conforme condições, quantidades e exigências estabelecidas neste… | https://pncp.gov.br/app/editais/13113626000156/2024/113 |
 | CAVALCANTE SOUTO ARTIGOS DE PAPELARIA LTDA em Porto da Folha | 2026 | R$ 24 mil | R$ 6,37 | material escolar (consumo) | 950 unidade × R$ 8,50: outro item (+4 itens) | Pregão - Eletrônico | — | [LICITANET] - Aquisição de material escolar, destinado aos alunos regularmente matriculados na rede pública municipal de ensino do Município de Porto da Folha/SE, com a finalidade de assegurar condições adequadas de aces… | https://pncp.gov.br/app/editais/13131982000100/2026/6 |
 | CAVALCANTE SOUTO ARTIGOS DE PAPELARIA LTDA em São Domingos | 2025 | R$ 117 mil | R$ 73,61 | material escolar (consumo) | 600 kit × R$ 70,00: equipamento ou consumo (+2 itens) | Pregão - Eletrônico | sim | A aquisição de kits de material escolar tem como finalidade promover a igualdade de condições de aprendizagem e o apoio às famílias em situação de vulnerabilidade socioeconômica, garantindo que todos os estudantes tenham… | https://pncp.gov.br/app/editais/13104732000173/2025/29 |
-
-### SOUL DISTRIBUIDORA DE PRODUTOS E EQUIPAMENTOS INDUSTRIAIS LTDA, CNPJ 51659136000149
-
-3 redes (Barra dos Coqueiros, Laranjeiras, Malhador); 3 contratos; R$ 114 mil; vende: formação e acompanhamento R$ 86 mil; material didático e sistema de ensino R$ 18 mil; programa pedagógico (projetos, kits) R$ 11 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| SOUL DISTRIBUIDORA DE PRODUTOS E EQUIPAMENTOS INDUSTRIAIS LTDA em Barra dos Coqueiros | 2025 | R$ 11 mil | R$ 2,37 | programa pedagógico (projetos, kits) | 8 unidade × R$ 700,00: outro item (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| SOUL DISTRIBUIDORA DE PRODUTOS E EQUIPAMENTOS INDUSTRIAIS LTDA em Laranjeiras | 2025 | R$ 18 mil | R$ 2,26 | material didático e sistema de ensino | 20 unidade × R$ 877,00: outro item | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-| SOUL DISTRIBUIDORA DE PRODUTOS E EQUIPAMENTOS INDUSTRIAIS LTDA em Malhador | 2025 | R$ 86 mil | R$ 46,72 | formação e acompanhamento | 15 unidade × R$ 5 mil: outro item (+1 itens) | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
 
 ### empresa individual
 
@@ -360,18 +315,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | UNIVERSIDADE FEDERAL DE JUIZ DE FORA UFJF em Aracaju | 2025 | R$ 717 mil | R$ 21,13 | avaliação, simulado e questões | 3 outra × R$ 217 mil: outro item (+1 itens) | Inexigibilidade | — | CONTRATAÇÃO DE INSTITUIÇÃO ESPECIALIZADA (CENTRO DE POLÍTICAS PÚBLICAS E AVALIAÇÃO DA EDUCAÇÃO – CAED/UFJF) PARA A REALIZAÇÃO DO SERVIÇO DE 03 (TRÊS) AVALIAÇÕES FORMATIVAS PARA A REDE PÚBLICA MUNICIPAL DE ENSINO DE ARACA… | https://pncp.gov.br/app/editais/13128780003389/2025/20 |
 | UNIVERSIDADE FEDERAL DE JUIZ DE FORA UFJF em Secretaria estadual | 2024 | R$ 30,0 mi | — | avaliação, simulado e questões | 4 ano × R$ 7,5 mi: banco de questões, simulado e avaliação | Dispensa | — | CONTRATAÇÃO DE INSTITUIÇÃO COM RECONHECIDA EXPERIÊNCIA EM AVALIAÇÃO DE LARGA ESCALA, COM QUADRO DE PESSOAL ESPECIALIZADO E COM EXPERIÊNCIAS EXITOSAS PARA EXECUTAR O SISTEMA DE AVALIAÇÃO DA EDUCAÇÃO BÁSICA DE SERGIPE – SA… | https://pncp.gov.br/app/editais/34841195000114/2024/38 |
 | UNIVERSIDADE FEDERAL DE JUIZ DE FORA UFJF em Secretaria estadual | 2025 | R$ 478 mil | — | avaliação, simulado e questões | 1 unidade × R$ 478 mil: outro item | Dispensa | — | CONTRATAÇÃO DE INSTITUIÇÃO ESPECIALIZADA PARA REALIZAR AS AVALIAÇÕES DE FLUÊNCIA LEITORA - DIAGNÓSTICA E SOMATIVA NAS REDES PÚBLICAS DE ENSINO DO ESTADO DE SERGIPE, COM OPERACIONALIZAÇÃO DE TODOS OS PROCEDIMENTOS, PARA A… | https://pncp.gov.br/app/editais/34841195000114/2025/55 |
-
-### PAPER & CO DORES LTDA, CNPJ 12381584000171
-
-2 redes (Capela, Nossa Senhora das Dores); 5 contratos; R$ 5,9 mi; vende: material escolar (consumo) R$ 3,3 mi; material didático e sistema de ensino R$ 1,8 mi; programa pedagógico (projetos, kits) R$ 720 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| PAPER & CO DORES LTDA em Capela | 2025 | R$ 1,7 mi | R$ 307,09 | material escolar (consumo) | 9.000 unidade × R$ 70,00: equipamento ou consumo (+26 itens) | Pregão - Eletrônico | sim | [LICITANET] - SISTEMA DE REGISTRO DE PREÇOS, visando a contratação futura e eventual de empresa para aquisição de material escolar visando formulação de Kits, para os alunos matriculados na rede municipal de ensino de Ca… | https://pncp.gov.br/app/editais/13119961000161/2025/31 |
-| PAPER & CO DORES LTDA em Capela | 2025 | R$ 1,7 mi | R$ 307,09 | material escolar (consumo) | 9.000 unidade × R$ 70,00: equipamento ou consumo (+26 itens) | Pregão - Eletrônico | sim | SISTEMA DE REGISTRO DE PREÇOS, visando a contratação futura e eventual de empresa para aquisição de material escolar visando formulação de Kits, para os alunos matriculados na rede municipal de ensino de Capela/SE, visan… | https://pncp.gov.br/app/editais/13119961000161/2025/70 |
-| PAPER & CO DORES LTDA em Capela | 2025 | R$ 783 mil | R$ 145,23 | material didático e sistema de ensino | 2.700 outra × R$ 27,00: outro item (+52 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços visando à futura e eventual contratação de empresa para o fornecimento parcelado de materiais didáticos, de expediente e de armarinho, destinados ao atendimento da Prefeitura M… | https://pncp.gov.br/app/editais/13119961000161/2025/124 |
-| PAPER & CO DORES LTDA em Nossa Senhora das Dores | 2024 | R$ 1,1 mi | R$ 304,79 | material didático e sistema de ensino | 11.500 outra × R$ 22,03: equipamento ou consumo (+101 itens) | Pregão - Eletrônico | sim | Registro de preços para futura e eventual aquisição de materiais do tipo didático e de expediente, para atender às necessidades deste Município | https://pncp.gov.br/app/editais/13094446000174/2024/26 |
-| PAPER & CO DORES LTDA em Nossa Senhora das Dores | 2025 | R$ 720 mil | R$ 205,95 | programa pedagógico (projetos, kits) | 3.190 unidade × R$ 115,00: equipamento ou consumo (+14 itens) | Pregão - Eletrônico | sim | AQUISIÇÃO DE KIT ESCOLAR DESTINADO AOS ALUNOS DA REDE MUNICIPAL DE ENSINO NO ANO LETIVO 2025. | https://pncp.gov.br/app/editais/13094446000174/2025/13 |
 
 ### empresa individual
 
@@ -416,6 +359,17 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | VEREDAS DISTRIBUIDORA E REPRESENTACAO LTDA em Barra dos Coqueiros | 2026 | R$ 656 mil | R$ 147,83 | material didático e sistema de ensino | 460 kit × R$ 612,00: livro didático, apostila e sistema de ensino (+2 itens) | Inexigibilidade | — | ADQUIRIR LIVROS DIDÁTICOS PARA EDUCAÇÃO INFANTIL , PARA DESENVOLVER UM PROJETO PEDAGÓGICO NA REDE MUNICIPAL DE ENSINO DE BARRA DOS COQUEIROS/SE, COM ALUNOS DO ENSINO INFANTIL 3 ANOS, COM O OBJETIVO DE AMPLIAR AOS CONHECI… | https://pncp.gov.br/app/editais/13128863000190/2026/39 |
 | VEREDAS DISTRIBUIDORA E REPRESENTACAO LTDA em Nossa Senhora do Socorro | 2026 | R$ 4,1 mi | R$ 225,64 | material didático e sistema de ensino | 2.021 kit × R$ 424,00: livro paradidático e literatura (+9 itens) | Inexigibilidade | — | Aquisição da Coleção Aprendendo Mais e Mais, destinada aos estudantes e professores dos Anos Iniciais do Ensino Fundamental (1º ao 5º ano) da Rede Municipal de Ensino de Nossa Senhora do Socorro/SE, composta por kits dos… | https://pncp.gov.br/app/editais/13128814001049/2026/26 |
+
+### PAPER & CO DORES LTDA, CNPJ 12381584000171
+
+2 redes (Capela, Nossa Senhora das Dores); 4 contratos; R$ 4,2 mi; vende: material didático e sistema de ensino R$ 1,8 mi; material escolar (consumo) R$ 1,7 mi; programa pedagógico (projetos, kits) R$ 720 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| PAPER & CO DORES LTDA em Capela | 2025 | R$ 1,7 mi | R$ 307,09 | material escolar (consumo) | 9.000 unidade × R$ 70,00: equipamento ou consumo (+26 itens) | Pregão - Eletrônico | sim | [LICITANET] - SISTEMA DE REGISTRO DE PREÇOS, visando a contratação futura e eventual de empresa para aquisição de material escolar visando formulação de Kits, para os alunos matriculados na rede municipal de ensino de Ca… | https://pncp.gov.br/app/editais/13119961000161/2025/31 |
+| PAPER & CO DORES LTDA em Capela | 2025 | R$ 783 mil | R$ 145,23 | material didático e sistema de ensino | 2.700 outra × R$ 27,00: outro item (+52 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços visando à futura e eventual contratação de empresa para o fornecimento parcelado de materiais didáticos, de expediente e de armarinho, destinados ao atendimento da Prefeitura M… | https://pncp.gov.br/app/editais/13119961000161/2025/124 |
+| PAPER & CO DORES LTDA em Nossa Senhora das Dores | 2024 | R$ 1,1 mi | R$ 304,79 | material didático e sistema de ensino | 11.500 outra × R$ 22,03: equipamento ou consumo (+101 itens) | Pregão - Eletrônico | sim | Registro de preços para futura e eventual aquisição de materiais do tipo didático e de expediente, para atender às necessidades deste Município | https://pncp.gov.br/app/editais/13094446000174/2024/26 |
+| PAPER & CO DORES LTDA em Nossa Senhora das Dores | 2025 | R$ 720 mil | R$ 205,95 | programa pedagógico (projetos, kits) | 3.190 unidade × R$ 115,00: equipamento ou consumo (+14 itens) | Pregão - Eletrônico | sim | AQUISIÇÃO DE KIT ESCOLAR DESTINADO AOS ALUNOS DA REDE MUNICIPAL DE ENSINO NO ANO LETIVO 2025. | https://pncp.gov.br/app/editais/13094446000174/2025/13 |
 
 ### LEARNING SET LTDA, CNPJ 36223628000101
 
@@ -527,33 +481,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | GLOBALIZAR ASSESSORIA E CONSULTORIA EDUCACIONAL LTDA em Carira | 2026 | R$ 336 mil | R$ 92,97 | formação e acompanhamento | 1 outra × R$ 336 mil: outro item | Inexigibilidade | — | [LICITANET] - Contratação de empresa especializada para prestação de serviços de Formação Profissional em Serviço com foco na formação de toda comunidade escolar e saúde para compreensão da função do Centro de Atendiment… | https://pncp.gov.br/app/editais/13099882000136/2026/63 |
 | GLOBALIZAR ASSESSORIA E CONSULTORIA EDUCACIONAL LTDA em Laranjeiras | 2025 | R$ 20 mil | R$ 2,58 | programa pedagógico (projetos, kits) | 1 unidade × R$ 20 mil: outro item | Inexigibilidade | — | Contratação de empresa para prestação de serviço de consultoria, planejamento, organização e desenvolvimento da Jornada Pedagógica de 17 a 19 de fevereiro de 2025, com coordenação e realização de todas as palestras, dinâ… | https://pncp.gov.br/app/editais/13120613000295/2025/18 |
 
-### PEROLA MOVEIS FABRICACAO DE MOVEIS LTDA, CNPJ 36580941000199
-
-2 redes (Barra dos Coqueiros, Laranjeiras); 2 contratos; R$ 327 mil; vende: material didático e sistema de ensino R$ 230 mil; programa pedagógico (projetos, kits) R$ 97 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| PEROLA MOVEIS FABRICACAO DE MOVEIS LTDA em Barra dos Coqueiros | 2025 | R$ 97 mil | R$ 21,90 | programa pedagógico (projetos, kits) | 200 unidade × R$ 300,00: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| PEROLA MOVEIS FABRICACAO DE MOVEIS LTDA em Laranjeiras | 2025 | R$ 230 mil | R$ 29,69 | material didático e sistema de ensino | 150 unidade × R$ 849,99: equipamento ou consumo (+3 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-
-### TECH MOVEIS E EQUIPAMENTOS PARA ESCRITORIO E ESCOLA EIRELI, CNPJ 32300172000177
-
-2 redes (Laranjeiras, Salgado); 2 contratos; R$ 288 mil; vende: material didático e sistema de ensino R$ 240 mil; formação e acompanhamento R$ 48 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| TECH MOVEIS E EQUIPAMENTOS PARA ESCRITORIO E ESCOLA EIRELI em Laranjeiras | 2025 | R$ 240 mil | R$ 30,92 | material didático e sistema de ensino | 60 unidade × R$ 3 mil: equipamento ou consumo (+4 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-| TECH MOVEIS E EQUIPAMENTOS PARA ESCRITORIO E ESCOLA EIRELI em Salgado | 2024 | R$ 48 mil | R$ 20,91 | formação e acompanhamento | 20 unidade × R$ 1 mil: equipamento ou consumo (+3 itens) | Pregão - Eletrônico | — | [LICITANET] - AQUISIÇÃO DE MATERIAL PERMANENTE DESTINADO A SECRETARIA MUNICIPAL DE EDUCAÇÃO ATRAVÉS DO PLANO DE APLICAÇÃO PROGRAMA ALFABETIZAR PRA VALER INSTITUIDO PELA LEI Nº. 8.597 DE 07 DE NOVEMBRO DE 2019, de acordo … | https://pncp.gov.br/app/editais/13107453000163/2024/31 |
-
-### PROSPERITY COMERCIO E SERVICOS LTDA, CNPJ 09442524000107
-
-2 redes (Barra dos Coqueiros, Laranjeiras); 2 contratos; R$ 256 mil; vende: programa pedagógico (projetos, kits) R$ 168 mil; material didático e sistema de ensino R$ 88 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| PROSPERITY COMERCIO E SERVICOS LTDA em Barra dos Coqueiros | 2025 | R$ 168 mil | R$ 37,92 | programa pedagógico (projetos, kits) | 279 outra × R$ 249,00: equipamento ou consumo (+4 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| PROSPERITY COMERCIO E SERVICOS LTDA em Laranjeiras | 2025 | R$ 88 mil | R$ 11,38 | material didático e sistema de ensino | 46 unidade × R$ 977,60: outro item (+2 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-
 ### JS COMERCIO LTDA, CNPJ 40211692000131
 
 2 redes (Capela, Nossa Senhora das Dores); 2 contratos; R$ 240 mil; vende: material didático e sistema de ensino R$ 240 mil.
@@ -636,6 +563,15 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Pinhão | 2025 | R$ 142 mil | R$ 175,06 | material didático e sistema de ensino | 469 outra × R$ 228,00: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE E DIDÁTICO QUE VISAM ATENDER AS DEMANDAS DA PREFEITURA, FUNDOS MUNICIPAIS DE SAÚDE E DE ASSITÊNCIA SOCIAL DO MUNICÍPIO DE PINHÃO – SERGIPE | https://pncp.gov.br/app/editais/13100680000167/2025/11 |
 | empresa individual em Santa Rosa de Lima | 2026 | R$ 3 mil | R$ 3,38 | programa pedagógico (projetos, kits) | 80 unidade × R$ 35,92: outro item | Dispensa | — | [LICITANET] - Contratação de empresa para Aquisição de material permanente para atender as unidades escolares vinculadas a secretaria municipal de educação, visando ao atendimento das necessidades pedagógicas e ao adequa… | https://pncp.gov.br/app/editais/13109954000189/2026/4 |
+
+### MOVEPLAST INDUSTRIA DE MOVEIS LTDA, CNPJ 30231212000140
+
+2 redes (Poço Verde, Salgado); 2 contratos; R$ 144 mil; vende: formação e acompanhamento R$ 144 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| MOVEPLAST INDUSTRIA DE MOVEIS LTDA em Poço Verde | 2024 | R$ 94 mil | R$ 39,66 | formação e acompanhamento | 220 unidade × R$ 349,00: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | Contratação de empresas especializadas em fornecimento de produtos para o plano de aplicação de o Programa Alfabetizar Pra Valer (Lei 8.597 de 07 de novembro de 2019 e alterações) para atender o Fundo Municipal de Educaç… | https://pncp.gov.br/app/editais/17467454000170/2024/8 |
+| MOVEPLAST INDUSTRIA DE MOVEIS LTDA em Salgado | 2024 | R$ 50 mil | R$ 21,40 | formação e acompanhamento | 180 unidade × R$ 275,00: equipamento ou consumo | Pregão - Eletrônico | — | [LICITANET] - AQUISIÇÃO DE MATERIAL PERMANENTE DESTINADO A SECRETARIA MUNICIPAL DE EDUCAÇÃO ATRAVÉS DO PLANO DE APLICAÇÃO PROGRAMA ALFABETIZAR PRA VALER INSTITUIDO PELA LEI Nº. 8.597 DE 07 DE NOVEMBRO DE 2019, de acordo … | https://pncp.gov.br/app/editais/13107453000163/2024/31 |
 
 ### empresa individual
 
@@ -728,15 +664,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | GADITA COMERCIO DE PRODUTOS PERMANENTES E DE CONSUMOS LTDA em Aracaju | 2025 | R$ 1 mil | R$ 0,04 | formação e acompanhamento | 2 unidade × R$ 450,00: outro item (+1 itens) | Dispensa | — | [LICITANET] - AQUISIÇÃO DE QUIPAMENTO DE VÍDEO E ÁUDIO (FONE HEADSET ADEQUADO PARA EDIÇÃO DE VÍDEOS, MICROFONE LAPELA MARCA SUGERIDA HOLLYLAND OU SIMILAR- SEM FIO PARA IPHONE (2 - LIGHTNING E 1 TIPO C), BASTÃO ILUMINADOR… | https://pncp.gov.br/app/editais/13128780003389/2025/11 |
 | GADITA COMERCIO DE PRODUTOS PERMANENTES E DE CONSUMOS LTDA em Laranjeiras | 2025 | R$ 58 mil | R$ 7,44 | programa pedagógico (projetos, kits) | 50 unidade × R$ 880,00: outro item (+3 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material permanente para a prática pedagógica das salas de atendimento educacional especializado das Escolas da Rede Municipal de Ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/55 |
 
-### empresa individual
-
-2 redes (Laranjeiras, Malhador); 2 contratos; R$ 50 mil; vende: material didático e sistema de ensino R$ 31 mil; formação e acompanhamento R$ 18 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Laranjeiras | 2025 | R$ 31 mil | R$ 4,05 | material didático e sistema de ensino | 40 unidade × R$ 645,00: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-| empresa individual em Malhador | 2025 | R$ 18 mil | R$ 10,05 | formação e acompanhamento | 10 unidade × R$ 1 mil: equipamento ou consumo (+2 itens) | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
-
 ### MAIS ESPORTE COMÉRCIO DE ARTIGOS ESPORTIVOS LTDA, CNPJ 47484691000100
 
 2 redes (Aracaju, Porto da Folha); 2 contratos; R$ 44 mil; vende: programa pedagógico (projetos, kits) R$ 39 mil; material didático e sistema de ensino R$ 5 mil.
@@ -755,15 +682,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Lagarto | 2025 | R$ 2 mil | R$ 0,15 | programa pedagógico (projetos, kits) | 6 unidade × R$ 320,54: outro item | Pregão - Eletrônico | sim | REGISTRO DE PREÇO PARA FUTURA E EVENTUAL AQUISIÇÃO DE BRINQUEDOS PEDAGÓGICOS, COM O OBJETIVO DE ATENDER ÀS DEMANDAS DA SECRETARIA MUNICIPAL DE DESENVOLVIMENTO SOCIAL E TRABALHO DO E A SECRETARIA MUNICIPAL DE EDUCAÇÃO DE … | https://pncp.gov.br/app/editais/13124052000111/2025/178 |
 | empresa individual em Laranjeiras | 2025 | R$ 38 mil | R$ 4,97 | programa pedagógico (projetos, kits) | 10 unidade × R$ 3 mil: outro item (+1 itens) | Dispensa | — | [LICITANET] - Sistema de Registro de Preços para aquisição de material pedagógico para atender às necessidades da Secretaria Municipal de Educação do município de Laranjeiras, Estado de Sergipe, conforme anexo I – Termo … | https://pncp.gov.br/app/editais/13120613000104/2025/27 |
 
-### PUBLIX EMPREENDIMENTOS COMERCIAIS LTDA, CNPJ 57059013000153
-
-2 redes (Barra dos Coqueiros, Itaporanga d'Ajuda); 2 contratos; R$ 37 mil; vende: programa pedagógico (projetos, kits) R$ 37 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| PUBLIX EMPREENDIMENTOS COMERCIAIS LTDA em Barra dos Coqueiros | 2025 | R$ 16 mil | R$ 3,57 | programa pedagógico (projetos, kits) | 7 unidade × R$ 2 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| PUBLIX EMPREENDIMENTOS COMERCIAIS LTDA em Itaporanga d'Ajuda | 2026 | R$ 21 mil | R$ 3,79 | programa pedagógico (projetos, kits) | 50 unidade × R$ 100,00: outro item (+6 itens) | Pregão - Eletrônico | sim | Registro de Preços visando a futura e eventual contratação de empresa especializada no fornecimento de brinquedos pedagógicos e equipamentos de parquinho, a fim de atender às necessidades da Secretaria Municipal de Educa… | https://pncp.gov.br/app/editais/13128889000139/2026/11 |
-
 ### BLUE CONNECT COMÉRCIO E SERVIÇOS LTDA, CNPJ 50821325000103
 
 2 redes (Areia Branca, Propriá); 2 contratos; R$ 31 mil; vende: programa pedagógico (projetos, kits) R$ 31 mil.
@@ -781,15 +699,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | PAPELARIA ARCO IRIS LTDA em Pinhão | 2025 | R$ 18 mil | R$ 21,95 | material didático e sistema de ensino | 2.800 unidade × R$ 2,34: outro item (+4 itens) | Pregão - Eletrônico | sim | [LICITANET] - REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE E DIDÁTICO QUE VISAM ATENDER AS DEMANDAS DA PREFEITURA, FUNDOS MUNICIPAIS DE SAÚDE E DE ASSITÊNCIA SOCIAL DO MUNICÍPIO DE PINHÃO – SERGIPE | https://pncp.gov.br/app/editais/13100680000167/2025/11 |
 | PAPELARIA ARCO IRIS LTDA em Porto da Folha | 2026 | R$ 8 mil | R$ 2,22 | material didático e sistema de ensino | 1.150 unidade × R$ 2,25: equipamento ou consumo (+8 itens) | Pregão - Eletrônico | sim | [LICITANET] - REGISTRO DE PREÇOS VISANDO O FORNECIMENTO PARCELADO DE MATERIAIS DE EXPEDIENTE E DIDÁTICO PARA AS SECRETARIAS DA PREFEITURA MUNICIPAL DE PORTO DA FOLHA – SE, bem como para os FUNDOS MUNICIPAIS DE SAÚDE E AS… | https://pncp.gov.br/app/editais/13131982000100/2026/24 |
-
-### ORTHOVIDA COMERCIO E PRODUCAO INDUSTRIAL LTDA, CNPJ 55690054000118
-
-2 redes (Barra dos Coqueiros, Laranjeiras); 2 contratos; R$ 26 mil; vende: material didático e sistema de ensino R$ 14 mil; programa pedagógico (projetos, kits) R$ 12 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| ORTHOVIDA COMERCIO E PRODUCAO INDUSTRIAL LTDA em Barra dos Coqueiros | 2025 | R$ 12 mil | R$ 2,60 | programa pedagógico (projetos, kits) | 10 unidade × R$ 578,00: outro item (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| ORTHOVIDA COMERCIO E PRODUCAO INDUSTRIAL LTDA em Laranjeiras | 2025 | R$ 14 mil | R$ 1,86 | material didático e sistema de ensino | 200 unidade × R$ 40,00: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
 
 ### MAGAZINE E PAPELARIA SAO JOAO LTDA, CNPJ 03502274000177
 
@@ -817,15 +726,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | LIMA COMUNICACOES LTDA em Boquim | 2026 | R$ 3 mil | R$ 0,96 | material didático e sistema de ensino | 500 outra × R$ 5,94: livro didático, apostila e sistema de ensino | Dispensa | — | [LICITANET] - O objeto do presente procedimento é a escolha da proposta mais vantajosa para a contratação de empresa especializada para aquisição de material didático-pedagógico na forma de apostilas impressas, destinada… | https://pncp.gov.br/app/editais/13097068000182/2026/41 |
 | LIMA COMUNICACOES LTDA em Itabaianinha | 2025 | R$ 12 mil | R$ 1,74 | material didático e sistema de ensino | 1.461 unidade × R$ 8,55: equipamento ou consumo | Dispensa | — | AQUISIÇÃO DE MATERIAL GRÁFICO TIPO APOSTILAS A SEREM UTIIZADAS NAS ATIVIDADES ESCOLARES DOS DISCENTES DA EDUAÇÃO INFANTIL, RELACIONADAS AO PLANEJAMENTO DO 2º SEMESTRE LETIVO DO ANO DE 2025. | https://pncp.gov.br/app/editais/13098181000182/2025/170 |
-
-### SJ MOVEIS PLANEJADOS E MÃO DE OBRA ESPECIALIZADA LTDA, CNPJ 49410406000131
-
-2 redes (Barra dos Coqueiros, Estância); 2 contratos; R$ 13 mil; vende: programa pedagógico (projetos, kits) R$ 12 mil; robótica e equipamento R$ 2 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| SJ MOVEIS PLANEJADOS E MÃO DE OBRA ESPECIALIZADA LTDA em Barra dos Coqueiros | 2025 | R$ 12 mil | R$ 2,69 | programa pedagógico (projetos, kits) | 23 unidade × R$ 405,00: outro item (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| SJ MOVEIS PLANEJADOS E MÃO DE OBRA ESPECIALIZADA LTDA em Estância | 2025 | R$ 2 mil | R$ 0,17 | robótica e equipamento | 14 outra × R$ 107,99: outro item | Dispensa | — | [LICITANET] - AQUISIÇÃO DE MATERIAIS PARA KIT DE ROBÓTICA, visando o desenvolvimento das atividades pedagógicas da Secretaria Municipal da Educação. | https://pncp.gov.br/app/editais/13097050001152/2025/3 |
 
 ### FC PLANETA PAPEL COMERCIO LTDA, CNPJ 29956046000160
 
@@ -1077,14 +977,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | INSTITUTO SOCIAL MICAEL em Secretaria estadual | 2025 | R$ 1,8 mi | — | material didático e sistema de ensino | 24 mês × R$ 53 mil: outro item (+6 itens) | Inexigibilidade | — | CONTRATAÇÃO DIRETA POR INEXIGIBILIDADE DE INSTITUIÇÃO PARA FORMAÇÃO CONTINUADA DOS SEMEADORES E DEMAIS PROFISSIONAIS QUE ATUARÃO NAS CRECHES DO PROGRAMA AMEEI | https://pncp.gov.br/app/editais/34841195000114/2025/57 |
 
-### MV MOVEIS LTDA, CNPJ 59532211000118
-
-1 rede (Barra dos Coqueiros); 1 contratos; R$ 1,8 mi; vende: programa pedagógico (projetos, kits) R$ 1,8 mi.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| MV MOVEIS LTDA em Barra dos Coqueiros | 2025 | R$ 1,8 mi | R$ 406,07 | programa pedagógico (projetos, kits) | 600 unidade × R$ 215,00: equipamento ou consumo (+42 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-
 ### APRENDER MAIS DISTRIBUIDORA DE LIVROS LTDA, CNPJ 28664584000119
 
 1 rede (Laranjeiras); 2 contratos; R$ 1,7 mi; vende: material didático e sistema de ensino R$ 1,7 mi.
@@ -1093,16 +985,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | APRENDER MAIS DISTRIBUIDORA DE LIVROS LTDA em Laranjeiras | 2024 | R$ 1,2 mi | R$ 155,39 | material didático e sistema de ensino | 257 kit × R$ 544,73: livro paradidático e literatura (+29 itens) | Pregão - Eletrônico | — | [LICITANET] - Sistema de Registro de preço para futura aquisição de Livros e Kits de materiais pedagógicos para professores e alunos da Educação Infantil e Fundamental da Rede Municipal de Ensino da Secretaria Municipal … | https://pncp.gov.br/app/editais/13120613000104/2024/10 |
 | APRENDER MAIS DISTRIBUIDORA DE LIVROS LTDA em Laranjeiras | 2026 | R$ 466 mil | R$ 60,14 | material didático e sistema de ensino | 330 kit × R$ 477,00: livro paradidático e literatura (+5 itens) | Inexigibilidade | — | Contratação de empresa especializada para a aquisição de materiais didáticos estruturados voltados para crianças e professores da Educação Infantil (Creche e Pré-Escola) e formações para os docentes de Rede municipal de … | https://pncp.gov.br/app/editais/13120613000295/2026/23 |
-
-### empresa individual
-
-1 rede (Canhoba); 3 contratos; R$ 1,6 mi; vende: material didático e sistema de ensino R$ 1,5 mi; material escolar (consumo) R$ 100 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Canhoba | 2026 | R$ 734 mil | R$ 890,49 | material didático e sistema de ensino | 100 outra × R$ 296,00: outro item (+171 itens) | Pregão - Eletrônico | sim | AQUISIÇÃO DE MATERIAL DIDÁTICO PEDAGÓGICO DESTINADO PARA ATENDER A DEMANDA DESTE MUNICÍPIO. | https://pncp.gov.br/app/editais/13115381000104/2026/3 |
-| empresa individual em Canhoba | 2026 | R$ 734 mil | R$ 890,49 | material didático e sistema de ensino | 100 outra × R$ 296,00: outro item (+171 itens) | Pregão - Eletrônico | sim | [LICITANET] - AQUISIÇÃO DE MATERIAL DIDÁTICO PEDAGÓGICO DESTINADO PARA ATENDER A DEMANDA DESTE MUNICÍPIO. | https://pncp.gov.br/app/editais/13115381000104/2026/6 |
-| empresa individual em Canhoba | 2026 | R$ 100 mil | R$ 121,66 | material escolar (consumo) | 840 unidade × R$ 22,00: equipamento ou consumo (+14 itens) | Pregão - Eletrônico | sim | AQUISIÇÃO DE MATERIAL ESCOLAR PARA DISTRIBUIÇÃO AOS EDUCANDOS DA REDE MUNICIPAL DE ENSINO, CONFORME ESPECIFICAÇÕES DESCRITAS NO TERMO DE REFERÊNCIA. | https://pncp.gov.br/app/editais/13115381000104/2026/5 |
 
 ### GCS COMERCIO E SERVICOS EM GERAL LTDA, CNPJ 14168104000114
 
@@ -1187,6 +1069,15 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | VIZU EDITORA E DISTRIBUIDORA DE LIVROS LTDA em Arauá | 2025 | R$ 853 mil | R$ 458,11 | material didático e sistema de ensino | 10 unidade × R$ 13 mil: livro paradidático e literatura (+10 itens) | Pregão - Eletrônico | sim | [LICITANET] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO PARCELADA DE CONJUNTOS DE LIVROS LITERÁRIOS PARA IMPLANTAÇÃO DO PROJETO DE LEITURA ENTRE PÁGINAS E SONHOS JUNTO À REDE PÚBLICA MUNICIPAL DE ENSINO DE ARAU… | https://pncp.gov.br/app/editais/13095260000130/2025/21 |
+
+### empresa individual
+
+1 rede (Canhoba); 2 contratos; R$ 834 mil; vende: material didático e sistema de ensino R$ 734 mil; material escolar (consumo) R$ 100 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| empresa individual em Canhoba | 2026 | R$ 734 mil | R$ 890,49 | material didático e sistema de ensino | 100 outra × R$ 296,00: outro item (+171 itens) | Pregão - Eletrônico | sim | AQUISIÇÃO DE MATERIAL DIDÁTICO PEDAGÓGICO DESTINADO PARA ATENDER A DEMANDA DESTE MUNICÍPIO. | https://pncp.gov.br/app/editais/13115381000104/2026/3 |
+| empresa individual em Canhoba | 2026 | R$ 100 mil | R$ 121,66 | material escolar (consumo) | 840 unidade × R$ 22,00: equipamento ou consumo (+14 itens) | Pregão - Eletrônico | sim | AQUISIÇÃO DE MATERIAL ESCOLAR PARA DISTRIBUIÇÃO AOS EDUCANDOS DA REDE MUNICIPAL DE ENSINO, CONFORME ESPECIFICAÇÕES DESCRITAS NO TERMO DE REFERÊNCIA. | https://pncp.gov.br/app/editais/13115381000104/2026/5 |
 
 ### SUPERMERCADO F ANDRADE LTDA, CNPJ 13100060000128
 
@@ -1378,14 +1269,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | SERVICO AUTONOMO DE AGUA E ESGOTO - SAAE em Secretaria estadual | 2025 | R$ 277 mil | — | programa pedagógico (projetos, kits) | 5 ano × R$ 55 mil: outro item | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE ÁGUA POTÁVEL DESTINADA ÀS UNIDADES VINCULADAS À SECRETARIA DE ESTADO DA EDUCAÇÃO (SEED), LOCALIZADAS NO MUNICÍPIO DE CARMÓPOLIS, COM ABASTECIMENTO REALIZADO PEL… | https://pncp.gov.br/app/editais/34841195000114/2025/76 |
 
-### TRIATIVA COMERCIO SERVICOS E CONSULTORIA LTDA, CNPJ 62938665000106
-
-1 rede (Barra dos Coqueiros); 1 contratos; R$ 275 mil; vende: programa pedagógico (projetos, kits) R$ 275 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| TRIATIVA COMERCIO SERVICOS E CONSULTORIA LTDA em Barra dos Coqueiros | 2025 | R$ 275 mil | R$ 61,86 | programa pedagógico (projetos, kits) | 32 unidade × R$ 2 mil: livro paradidático e literatura (+8 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-
 ### VARIEDADES SAO LUCAS LTDA, CNPJ 02555319000109
 
 1 rede (Porto da Folha); 2 contratos; R$ 268 mil; vende: material didático e sistema de ensino R$ 179 mil; material escolar (consumo) R$ 88 mil.
@@ -1550,15 +1433,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | SOFTDELL COMERCIO E SERVIÇO LTDA em Santa Rosa de Lima | 2026 | R$ 85 mil | R$ 100,09 | programa pedagógico (projetos, kits) | 600 unidade × R$ 35,00: outro item (+47 itens) | Pregão - Eletrônico | sim | [LICITANET] - Registro de preços para futura e eventual aquisição, de forma parcelada, de materiais de artesanato, insumos pedagógicos, itens de ornamentação e apoio a eventos escolares, destinados a atender às necessida… | https://pncp.gov.br/app/editais/13109954000189/2026/7 |
 | SOFTDELL COMERCIO E SERVIÇO LTDA em Santa Rosa de Lima | 2026 | R$ 62 mil | R$ 73,44 | programa pedagógico (projetos, kits) | 600 unidade × R$ 52,62: equipamento ou consumo (+2 itens) | Dispensa | — | [LICITANET] - Contratação de empresa para Aquisição de kits escolares destinados aos alunos regularmente matriculados na Rede de Ensino Pública Municipal de Santa Rosa de Lima/SE, visando ao atendimento das necessidades … | https://pncp.gov.br/app/editais/13109954000189/2026/3 |
 
-### CH3 ELETRO E ELETRONICOS LTDA, CNPJ 39581101000139
-
-1 rede (Laranjeiras); 2 contratos; R$ 148 mil; vende: material didático e sistema de ensino R$ 92 mil; programa pedagógico (projetos, kits) R$ 56 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| CH3 ELETRO E ELETRONICOS LTDA em Laranjeiras | 2025 | R$ 92 mil | R$ 11,83 | material didático e sistema de ensino | 29 unidade × R$ 2 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-| CH3 ELETRO E ELETRONICOS LTDA em Laranjeiras | 2025 | R$ 56 mil | R$ 7,23 | programa pedagógico (projetos, kits) | 15 unidade × R$ 3 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material permanente para a prática pedagógica das salas de atendimento educacional especializado das Escolas da Rede Municipal de Ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/55 |
-
 ### empresa individual
 
 1 rede (Itaporanga d'Ajuda); 1 contratos; R$ 145 mil; vende: programa pedagógico (projetos, kits) R$ 145 mil.
@@ -1615,14 +1489,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Poço Verde | 2026 | R$ 115 mil | R$ 48,26 | material escolar (consumo) | 700 outra × R$ 105,71: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | Registro de Preços visando a contratação de empresa especializada para aquisição de KITS ESCOLARES, completos, organizados e acondicionados, destinados à distribuição aos alunos da Rede Municipal de Ensino de Poço Verde/… | https://pncp.gov.br/app/editais/17467454000170/2026/6 |
 
-### ANDHEUS COMERCIO DE EQUIPAMENTOS LTDA, CNPJ 54051187000181
-
-1 rede (Barra dos Coqueiros); 1 contratos; R$ 111 mil; vende: programa pedagógico (projetos, kits) R$ 111 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| ANDHEUS COMERCIO DE EQUIPAMENTOS LTDA em Barra dos Coqueiros | 2025 | R$ 111 mil | R$ 25,07 | programa pedagógico (projetos, kits) | 12 unidade × R$ 7 mil: outro item (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-
 ### BRAVO GRAFICA E COMUNICACAO VISUAL LTDA - MATRIZ, CNPJ 54569760000143
 
 1 rede (Laranjeiras); 1 contratos; R$ 110 mil; vende: material didático e sistema de ensino R$ 110 mil.
@@ -1630,14 +1496,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | BRAVO GRAFICA E COMUNICACAO VISUAL LTDA - MATRIZ em Laranjeiras | 2026 | R$ 110 mil | R$ 14,20 | material didático e sistema de ensino | 3.026 outra × R$ 23,00: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | Sistema de Registro de Preços para futuro e eventual fornecimento de material de expediente, didático e correlatos, visando atender as demandas da Prefeitura Municipal (Secretarias) e demais órgãos participantes, conform… | https://pncp.gov.br/app/editais/13120613000104/2026/26 |
-
-### MARFLEX MOBILIARIOS CORPORATIVOS LTDA, CNPJ 37972334000137
-
-1 rede (Barra dos Coqueiros); 1 contratos; R$ 104 mil; vende: programa pedagógico (projetos, kits) R$ 104 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| MARFLEX MOBILIARIOS CORPORATIVOS LTDA em Barra dos Coqueiros | 2025 | R$ 104 mil | R$ 23,34 | programa pedagógico (projetos, kits) | 200 unidade × R$ 277,00: equipamento ou consumo (+2 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
 
 ### JLM SERVCOM LTDA, CNPJ 59425533000168
 
@@ -1705,14 +1563,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | KRATOS KLIO DIFUSAO DO CONHECIMENTO LTDA em Secretaria estadual | 2025 | R$ 78 mil | — | formação e acompanhamento | 1 unidade × R$ 78 mil: outro item | Inexigibilidade | — | CONTRATAÇÃO DE PALESTRANTE PARA ATENDER AS NECESSIDADES DE FORMAÇÃO DE PROFESSORES QUE COMPORÃO AS EQUIPES DIRETIVAS DAS UNIDADES ESCOLARES. O PALESTRANTE POSSUI METODOLOGIA E A HABILIDADE DE TORNAR CONCEITOS FILOSÓFICOS… | https://pncp.gov.br/app/editais/34841195000114/2025/3 |
 
-### PLAYRIO PARQUES INFANTIL LTDA, CNPJ 33492887000131
-
-1 rede (Barra dos Coqueiros); 1 contratos; R$ 72 mil; vende: programa pedagógico (projetos, kits) R$ 72 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| PLAYRIO PARQUES INFANTIL LTDA em Barra dos Coqueiros | 2025 | R$ 72 mil | R$ 16,22 | programa pedagógico (projetos, kits) | 78 unidade × R$ 600,00: outro item (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-
 ### INSERTE CONSULT LTDA, CNPJ 28983379000116
 
 1 rede (Carmópolis); 1 contratos; R$ 72 mil; vende: formação e acompanhamento R$ 72 mil.
@@ -1738,14 +1588,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | CCLF CAPACITACAO E TREINAMENTO LTDA em Pedrinhas | 2024 | R$ 68 mil | R$ 44,36 | formação e acompanhamento | 1 outra × R$ 68 mil: outro item | Inexigibilidade | — | Este termo tem por objeto a contratação de serviços especializados em capacitação na área profissional de cursos e palestras para servidores da Educação de PEDRINHAS/SE a se realizar nos dia 29/02/2024 a 01/03/2024, este… | https://pncp.gov.br/app/editais/13098736000196/2024/48 |
 
-### M & J REFRIGERACAO LTDA, CNPJ 54638483000183
-
-1 rede (Laranjeiras); 1 contratos; R$ 67 mil; vende: material didático e sistema de ensino R$ 67 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| M & J REFRIGERACAO LTDA em Laranjeiras | 2025 | R$ 67 mil | R$ 8,68 | material didático e sistema de ensino | 27 unidade × R$ 2 mil: outro item (+2 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-
 ### ADONAI SOLUCOES EDUCACIONAIS LTDA, CNPJ 03579204000117
 
 1 rede (Pedrinhas); 1 contratos; R$ 66 mil; vende: material didático e sistema de ensino R$ 66 mil.
@@ -1753,14 +1595,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | ADONAI SOLUCOES EDUCACIONAIS LTDA em Pedrinhas | 2025 | R$ 66 mil | R$ 43,24 | material didático e sistema de ensino | 30 unidade × R$ 900,00: plataforma e licença digital (+3 itens) | Inexigibilidade | — | O Presente Contratação de Empresa Especializada para a fornecimento de mesas interativas ludopedagógicas multidisciplinares e sistema operacional para atender as demandas didático-pedagógicas das unidades de educação inf… | https://pncp.gov.br/app/editais/13098736000196/2025/117 |
-
-### empresa individual
-
-1 rede (Barra dos Coqueiros); 1 contratos; R$ 65 mil; vende: programa pedagógico (projetos, kits) R$ 65 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Barra dos Coqueiros | 2025 | R$ 65 mil | R$ 14,68 | programa pedagógico (projetos, kits) | 38 unidade × R$ 680,00: outro item (+5 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
 
 ### TAVARES CONTABILIDADE LTDA, CNPJ 00362695000151
 
@@ -1834,14 +1668,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | JORGINA HONORATO ROSA em Canhoba | 2025 | R$ 61 mil | R$ 74,05 | plataforma e conteúdo digital | 24 mês × R$ 3 mil: equipamento ou consumo | Dispensa | — | LOCAÇÃO DE MÁQUINA COPIADORA DIGITAL PARA ATENDER AS DEMANDAS ADMINISTRATIVAS DA SECRETARIA DE EDUCAÇÃO | https://pncp.gov.br/app/editais/13115381000104/2025/49 |
 
-### SENA E PRATES LTDA, CNPJ 47536916000124
-
-1 rede (Laranjeiras); 1 contratos; R$ 60 mil; vende: material didático e sistema de ensino R$ 60 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| SENA E PRATES LTDA em Laranjeiras | 2025 | R$ 60 mil | R$ 7,78 | material didático e sistema de ensino | 50 unidade × R$ 780,00: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-
 ### PETRAPRIME SOLUCOES LTDA, CNPJ 23345161000112
 
 1 rede (Aracaju); 1 contratos; R$ 60 mil; vende: plataforma e conteúdo digital R$ 60 mil.
@@ -1873,6 +1699,14 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | INCCOP SERVICOS LTDA - ME em Pedrinhas | 2024 | R$ 56 mil | R$ 36,73 | formação e acompanhamento | 1 outra × R$ 56 mil: outro item | Inexigibilidade | — | Este termo tem por objeto a contratação de serviços especializados em capacitação na área profissional de cursos e palestras para servidores da Educação de PEDRINHAS/SE a se realizar nos dia 29/02/2024 a 01/03/2024, este… | https://pncp.gov.br/app/editais/13098736000196/2024/47 |
+
+### CH3 ELETRO E ELETRONICOS LTDA, CNPJ 39581101000139
+
+1 rede (Laranjeiras); 1 contratos; R$ 56 mil; vende: programa pedagógico (projetos, kits) R$ 56 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| CH3 ELETRO E ELETRONICOS LTDA em Laranjeiras | 2025 | R$ 56 mil | R$ 7,23 | programa pedagógico (projetos, kits) | 15 unidade × R$ 3 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material permanente para a prática pedagógica das salas de atendimento educacional especializado das Escolas da Rede Municipal de Ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/55 |
 
 ### ISABELLA ARRUDA E CIA LTDA, CNPJ 42217097000139
 
@@ -1914,14 +1748,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | LICITAINFO LTDA em Salgado | 2024 | R$ 53 mil | R$ 23,06 | formação e acompanhamento | 9 unidade × R$ 4 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | — | [LICITANET] - AQUISIÇÃO DE MATERIAL PERMANENTE DESTINADO A SECRETARIA MUNICIPAL DE EDUCAÇÃO ATRAVÉS DO PLANO DE APLICAÇÃO PROGRAMA ALFABETIZAR PRA VALER INSTITUIDO PELA LEI Nº. 8.597 DE 07 DE NOVEMBRO DE 2019, de acordo … | https://pncp.gov.br/app/editais/13107453000163/2024/31 |
 
-### VIA NACIONAL COMERCIO DE BRINQUEDOS EIRELI, CNPJ 36063652000112
-
-1 rede (Barra dos Coqueiros); 1 contratos; R$ 53 mil; vende: programa pedagógico (projetos, kits) R$ 53 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| VIA NACIONAL COMERCIO DE BRINQUEDOS EIRELI em Barra dos Coqueiros | 2025 | R$ 53 mil | R$ 11,99 | programa pedagógico (projetos, kits) | 10 unidade × R$ 3 mil: outro item (+2 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-
 ### GRUPO CENTRUM CONSULTORIA CAPACITACAO E EVENTOS LTDA, CNPJ 12622988000100
 
 1 rede (Secretaria estadual); 1 contratos; R$ 52 mil; vende: plataforma e conteúdo digital R$ 52 mil.
@@ -1937,14 +1763,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | ALEA COMERCIAL LTDA em Itaporanga d'Ajuda | 2025 | R$ 51 mil | R$ 9,30 | programa pedagógico (projetos, kits) | 900 kit × R$ 57,11: equipamento ou consumo | Pregão - Eletrônico | sim | CORRESPONDENTE DESPESAS COM AQUISIÇÃO DE KITS ESCOLARES DESTINADOS AOS ALUNOS DA REDE PÚBLICA MUNICIPAL DE ENSINO, VISANDO O FORNECIMENTO DE MATERIAIS BÁSICOS E ESSENCIAIS PARA A REALIZAÇÃO DAS ATIVIDADES PEDAGÓGICAS NO … | https://pncp.gov.br/app/editais/13128889000139/2025/95 |
-
-### AM MOREIRA GONÇALVES E CIA LTDA, CNPJ 27679382000188
-
-1 rede (Barra dos Coqueiros); 1 contratos; R$ 50 mil; vende: programa pedagógico (projetos, kits) R$ 50 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| AM MOREIRA GONÇALVES E CIA LTDA em Barra dos Coqueiros | 2025 | R$ 50 mil | R$ 11,35 | programa pedagógico (projetos, kits) | 7 unidade × R$ 7 mil: outro item | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
 
 ### VRR DE SOUZA DISTRIBUIDORA DE ARTIGOS DE ESCRITORIO L, CNPJ 35458953000182
 
@@ -1962,21 +1780,13 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | MJM PRODUCOES ARTISTICAS LTDA em Aracaju | 2025 | R$ 50 mil | R$ 1,47 | plataforma e conteúdo digital | 1 unidade × R$ 50 mil: outro item | Inexigibilidade | — | CONTRATAÇÃO DE MJM PRODUCOES ARTISTICAS LTDA INSCRITO NO CNPJ SOB O N.º 55.429.413/0001-88,, VISANDO REALIZAÇÃO DE APRESENTAÇÃO ARTÍSTICA DE FRANQUINHO VAQUEIRO, NO VALOR TOTAL DE R$ 50.000,00 (CINQUENTA MIL REAIS), NO D… | https://pncp.gov.br/app/editais/19432705000106/2025/28 |
 
-### ROKA ASSISTANCE COMERCIO E SERVICOS LTDA, CNPJ 22665775000119
+### TECH MOVEIS E EQUIPAMENTOS PARA ESCRITORIO E ESCOLA EIRELI, CNPJ 32300172000177
 
-1 rede (Malhador); 1 contratos; R$ 50 mil; vende: formação e acompanhamento R$ 50 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| ROKA ASSISTANCE COMERCIO E SERVICOS LTDA em Malhador | 2025 | R$ 50 mil | R$ 27,03 | formação e acompanhamento | 15 unidade × R$ 3 mil: outro item | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
-
-### AM TECNOLOGIA COMERCIO E SERVICOS LTDA, CNPJ 22881920000107
-
-1 rede (Barra dos Coqueiros); 1 contratos; R$ 48 mil; vende: programa pedagógico (projetos, kits) R$ 48 mil.
+1 rede (Salgado); 1 contratos; R$ 48 mil; vende: formação e acompanhamento R$ 48 mil.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
-| AM TECNOLOGIA COMERCIO E SERVICOS LTDA em Barra dos Coqueiros | 2025 | R$ 48 mil | R$ 10,88 | programa pedagógico (projetos, kits) | 34 unidade × R$ 1 mil: outro item | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
+| TECH MOVEIS E EQUIPAMENTOS PARA ESCRITORIO E ESCOLA EIRELI em Salgado | 2024 | R$ 48 mil | R$ 20,91 | formação e acompanhamento | 20 unidade × R$ 1 mil: equipamento ou consumo (+3 itens) | Pregão - Eletrônico | — | [LICITANET] - AQUISIÇÃO DE MATERIAL PERMANENTE DESTINADO A SECRETARIA MUNICIPAL DE EDUCAÇÃO ATRAVÉS DO PLANO DE APLICAÇÃO PROGRAMA ALFABETIZAR PRA VALER INSTITUIDO PELA LEI Nº. 8.597 DE 07 DE NOVEMBRO DE 2019, de acordo … | https://pncp.gov.br/app/editais/13107453000163/2024/31 |
 
 ### empresa individual
 
@@ -2001,14 +1811,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | SERESTA LTDA em São Cristóvão | 2026 | R$ 47 mil | R$ 5,50 | material didático e sistema de ensino | 18 unidade × R$ 700,00: outro item (+8 itens) | Pregão - Eletrônico | sim | A AQUISIÇÃO DE INSTRUMENTOS MUSICAIS DESTINADOS A ESCOLA E GALERIA DE ARTES VESTA VIANA PARA ATENDER REDE MUNICIPAL DE ENSINO DE SÃO CRISTÓVÃO-SE | https://pncp.gov.br/app/editais/12151993000181/2026/6 |
-
-### ALLOY COMERCIO DE MAQUINAS E EQUIPAMENTOS LTDA, CNPJ 11488758000137
-
-1 rede (Barra dos Coqueiros); 1 contratos; R$ 47 mil; vende: programa pedagógico (projetos, kits) R$ 47 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| ALLOY COMERCIO DE MAQUINAS E EQUIPAMENTOS LTDA em Barra dos Coqueiros | 2025 | R$ 47 mil | R$ 10,54 | programa pedagógico (projetos, kits) | 24 unidade × R$ 2 mil: outro item | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
 
 ### FACULDADE DE DIREITO 8 DE JULHO LTDA, CNPJ 24126320000150
 
@@ -2082,14 +1884,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Campo do Brito | 2026 | R$ 40 mil | R$ 22,33 | material didático e sistema de ensino | 2.400 unidade × R$ 6,18: equipamento ou consumo (+10 itens) | Pregão - Eletrônico | — | AQUISIÇÃO COM ENTREGA IMEDIATA DE MATERIAIS DE EXPEDIENTE (DIDÁTICOS) PARA FORMAÇÃO DE KITS ESCOLARES DESTINADOS AO ATENDIMENTO DOS ALUNOS DA REDE MUNICIPAL DE ENSINO, DURANTE O EXERCÍCIO DE 2026. | https://pncp.gov.br/app/editais/13134614000108/2026/4 |
 
-### ECOMERCIO AR CONDICIONADOS LTDA., CNPJ 61474811000119
-
-1 rede (Malhador); 1 contratos; R$ 40 mil; vende: formação e acompanhamento R$ 40 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| ECOMERCIO AR CONDICIONADOS LTDA. em Malhador | 2025 | R$ 40 mil | R$ 21,79 | formação e acompanhamento | 5 unidade × R$ 5 mil: outro item (+1 itens) | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
-
 ### MASTER DISTRIBUIDORA E SERVICOS LTDA, CNPJ 55076740000101
 
 1 rede (Capela); 1 contratos; R$ 40 mil; vende: material didático e sistema de ensino R$ 40 mil.
@@ -2121,14 +1915,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | ARMARINHO CARVALHO & SOUZA LTDA em Laranjeiras | 2025 | R$ 38 mil | R$ 4,94 | material didático e sistema de ensino | 100 unidade × R$ 83,66: outro item (+18 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material didático/pedagógico para atendimento às metas do Programa Escola em Tempo Integra do município de Laranjeiras-SE, conforme espec… | https://pncp.gov.br/app/editais/13120613000104/2025/54 |
-
-### COSTA PEREIRA EMPREENDIMENTOS LTDA, CNPJ 40394327000100
-
-1 rede (Malhador); 1 contratos; R$ 36 mil; vende: formação e acompanhamento R$ 36 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| COSTA PEREIRA EMPREENDIMENTOS LTDA em Malhador | 2025 | R$ 36 mil | R$ 19,66 | formação e acompanhamento | 20 unidade × R$ 2 mil: equipamento ou consumo | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
 
 ### INSTITUTO NEGOCIOS PUBLICOS DO BRASIL - ESTUDOS E PESQUISAS NA ADMNIISTRACAO PUBLICA - INP - LTDA, CNPJ 10498974000281
 
@@ -2186,14 +1972,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Ribeirópolis | 2025 | R$ 30 mil | R$ 18,21 | material escolar (consumo) | 1.738 unidade × R$ 9,99: outro item (+2 itens) | Pregão - Eletrônico | sim | [LICITANET] - AQUISIÇÃO DE MATERIAIS PARA COMPOSIÇÃO DE KITS ESCOLARES DESTINADOS A DISTRIBUIÇÃO AOS ALUNOS DA REDE MUNICIPAL DE ENSINO DO MUNICÍPIO DE RIBEIRÓPOLIS – SE | https://pncp.gov.br/app/editais/13104427000181/2025/6 |
-
-### GLOBAL COMERCIO DE VARIEDADES LTDA, CNPJ 42376992000104
-
-1 rede (Barra dos Coqueiros); 1 contratos; R$ 30 mil; vende: programa pedagógico (projetos, kits) R$ 30 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| GLOBAL COMERCIO DE VARIEDADES LTDA em Barra dos Coqueiros | 2025 | R$ 30 mil | R$ 6,77 | programa pedagógico (projetos, kits) | 15 unidade × R$ 2 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
 
 ### UNIAO DOS DIRIGENTES MUNICIPAIS DE EDUCACAO DO ESTADO DE SERGIPE, CNPJ 03433577000185
 
@@ -2324,14 +2102,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | CONECTA INFORMATICA E SERVICOS em Aracaju | 2025 | R$ 24 mil | R$ 0,70 | programa pedagógico (projetos, kits) | 1 outra × R$ 24 mil: outro item | Inexigibilidade | — | CONTRATAÇÃO DE SERVIÇOS TÉCNICOS DE FORMAÇÃO DE PESSOAL, ATRAVÉS DE INEXIGIBILIDADE DE LICITAÇÃO, PARA FORMAÇÃO SOBRE AÇÕES INTERDISCIPLINARES E METODOLOGIAS ATIVAS PARA POTENCIALIZAR AS HABILIDADES FRÁGEIS DO IDEB, QUE … | https://pncp.gov.br/app/editais/13128780003389/2025/17 |
 
-### G & J REPRESENTACAO LTDA, CNPJ 55017923000148
-
-1 rede (Barra dos Coqueiros); 1 contratos; R$ 24 mil; vende: programa pedagógico (projetos, kits) R$ 24 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| G & J REPRESENTACAO LTDA em Barra dos Coqueiros | 2025 | R$ 24 mil | R$ 5,33 | programa pedagógico (projetos, kits) | 30 unidade × R$ 480,00: outro item (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-
 ### MCLO MANUTENCAO E SERVICOS ADMINISTATIVOS LTDA, CNPJ 42795061000132
 
 1 rede (Secretaria estadual); 1 contratos; R$ 23 mil; vende: material escolar (consumo) R$ 23 mil.
@@ -2380,6 +2150,14 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | KNERD DISTRIBUIDORA LTDA em Laranjeiras | 2025 | R$ 22 mil | R$ 2,79 | programa pedagógico (projetos, kits) | 27 unidade × R$ 800,00: equipamento ou consumo | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material permanente para a prática pedagógica das salas de atendimento educacional especializado das Escolas da Rede Municipal de Ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/55 |
+
+### PUBLIX EMPREENDIMENTOS COMERCIAIS LTDA, CNPJ 57059013000153
+
+1 rede (Itaporanga d'Ajuda); 1 contratos; R$ 21 mil; vende: programa pedagógico (projetos, kits) R$ 21 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| PUBLIX EMPREENDIMENTOS COMERCIAIS LTDA em Itaporanga d'Ajuda | 2026 | R$ 21 mil | R$ 3,79 | programa pedagógico (projetos, kits) | 50 unidade × R$ 100,00: outro item (+6 itens) | Pregão - Eletrônico | sim | Registro de Preços visando a futura e eventual contratação de empresa especializada no fornecimento de brinquedos pedagógicos e equipamentos de parquinho, a fim de atender às necessidades da Secretaria Municipal de Educa… | https://pncp.gov.br/app/editais/13128889000139/2026/11 |
 
 ### NEUROCONECTE SERVIÇOS E PRODUTOS DIDÁTICOS LTDA, CNPJ 27446151000124
 
@@ -2510,14 +2288,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | DIALOGO CONSULTORES ASSOCIADOS LTDA em Porto da Folha | 2025 | R$ 15 mil | R$ 3,95 | formação e acompanhamento | 1 unidade × R$ 15 mil: outro item | Dispensa | — | [LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA REALIZAÇÃO DO PROCESSO DE ESCOLHA DOS CANDIDATOS A GESTORES ESCOLARES E CAPACITAÇÃO DA EQUIPE DA SECRETARIA MUNICIPAL DE EDUCAÇÃO DE PORTO DA FOLHA/SE | https://pncp.gov.br/app/editais/13131982000100/2025/43 |
 
-### TEM DE TUDO COMÉRCIO EM GERAL LTDA, CNPJ 28164557000187
-
-1 rede (Laranjeiras); 1 contratos; R$ 15 mil; vende: material didático e sistema de ensino R$ 15 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| TEM DE TUDO COMÉRCIO EM GERAL LTDA em Laranjeiras | 2025 | R$ 15 mil | R$ 1,88 | material didático e sistema de ensino | 50 unidade × R$ 160,00: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-
 ### ESCOLA DA LICITACAO LTDA, CNPJ 44667828000173
 
 1 rede (Barra dos Coqueiros); 1 contratos; R$ 14 mil; vende: formação e acompanhamento R$ 14 mil.
@@ -2598,14 +2368,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | PROSER-INSTITUTO PARA O DESENVOLVIMENTO INTEGRAL DO SER LTDA em Simão Dias | 2026 | R$ 13 mil | R$ 2,78 | programa pedagógico (projetos, kits) | 1 outra × R$ 13 mil: outro item | Inexigibilidade | — | PRESTAÇÃO DE SERVIÇO NA REALIZAÇÃO DE PALESTRA MAGNA, COM O PROFISSIONAL CARLOS ALBERTO MASCARENHAS, ABORDANDO O TEMA: “EDUCAÇÃO QUE PROTEGE E TRANSFORMA: CUIDAR, INCLUIR E GARANTIR APRENDIZAGENS”, NO EVENTO JORNADA PEDA… | https://pncp.gov.br/app/editais/13108089000156/2026/21 |
 
-### RYJO PLASTIC DO BRASIL INDUSTRIA E COMERCIO PRODUTOS PLASTICOS LTDA, CNPJ 00425569000107
-
-1 rede (Barra dos Coqueiros); 1 contratos; R$ 13 mil; vende: programa pedagógico (projetos, kits) R$ 13 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| RYJO PLASTIC DO BRASIL INDUSTRIA E COMERCIO PRODUTOS PLASTICOS LTDA em Barra dos Coqueiros | 2025 | R$ 13 mil | R$ 2,93 | programa pedagógico (projetos, kits) | 10 unidade × R$ 1 mil: outro item (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-
 ### GALAXY BRINDES E SERVICOS LTDA, CNPJ 26824426000153
 
 1 rede (Porto da Folha); 1 contratos; R$ 13 mil; vende: material escolar (consumo) R$ 13 mil.
@@ -2629,14 +2391,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | GTMAX TECNOLOGIA EM ELETRONICA LTDA em Nossa Senhora das Dores | 2024 | R$ 13 mil | R$ 3,62 | robótica e equipamento | 6 unidade × R$ 2 mil: equipamento ou consumo (+6 itens) | Dispensa | — | Aquisição de equipamentos e materiais de consumo para serem utilizados na montagem do laboratório de robótica que será utilizado no sistema de contraturno do ensino fundamental deste Município | https://pncp.gov.br/app/editais/13094446000174/2024/15 |
-
-### ITABAIANA MADEIRA PREMIUM LTDA, CNPJ 15300652000119
-
-1 rede (Laranjeiras); 1 contratos; R$ 12 mil; vende: material didático e sistema de ensino R$ 12 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| ITABAIANA MADEIRA PREMIUM LTDA em Laranjeiras | 2025 | R$ 12 mil | R$ 1,58 | material didático e sistema de ensino | 30 unidade × R$ 409,00: outro item | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
 
 ### NP TECNOLOGIA E GESTAO DE DADOS LTDA, CNPJ 07797967000195
 
@@ -2744,14 +2498,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | DISTRIBUIDORA PERES & ARAUJO LTDA em Cumbe | 2026 | R$ 9 mil | R$ 22,81 | programa pedagógico (projetos, kits) | 3 unidade × R$ 3 mil: outro item | Dispensa | — | [LICITANET] - AQUISIÇÃO DE MATERIAIS PERMANENTES, DESTINADO ÀS UNIDADES ESCOLARES DA REDE MUNICIPAL DE ENSINO, COM OBJETIVO DE ATENDER ÀS NECESSIDADES DE INFRAESTRUTURA E SUPORTE ÀS ATIVIDADES PEDAGÓGICAS E ADMINISTRATIV… | https://pncp.gov.br/app/editais/13112289000182/2026/3 |
 
-### AK INOVACOES LTDA, CNPJ 53696164000161
-
-1 rede (Barra dos Coqueiros); 1 contratos; R$ 9 mil; vende: programa pedagógico (projetos, kits) R$ 9 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| AK INOVACOES LTDA em Barra dos Coqueiros | 2025 | R$ 9 mil | R$ 1,93 | programa pedagógico (projetos, kits) | 5 unidade × R$ 2 mil: outro item | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-
 ### empresa individual
 
 1 rede (Itabaianinha); 1 contratos; R$ 9 mil; vende: programa pedagógico (projetos, kits) R$ 9 mil.
@@ -2759,14 +2505,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Itabaianinha | 2025 | R$ 9 mil | R$ 1,19 | programa pedagógico (projetos, kits) | 1 unidade × R$ 9 mil: outro item | Dispensa | — | Aquisição de fantasia de Mascote institucional, representativo da Rede Pública Municipal de Ensino de Itabaianinha, em menção às propostas de inovação, publicidade de imagens referentes a todo acervo de produções pedagóg… | https://pncp.gov.br/app/editais/13098181000182/2025/102 |
-
-### FISIOLIFE SOLUCOES MEDICAS E HOSPITALARES LTDA, CNPJ 51097433000148
-
-1 rede (Laranjeiras); 1 contratos; R$ 8 mil; vende: material didático e sistema de ensino R$ 8 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| FISIOLIFE SOLUCOES MEDICAS E HOSPITALARES LTDA em Laranjeiras | 2025 | R$ 8 mil | R$ 1,08 | material didático e sistema de ensino | 8 unidade × R$ 1 mil: outro item | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
 
 ### AI.BRAZIL TECHNOLOGIES & DATACENTER LTDA, CNPJ 45908107000170
 
@@ -2834,14 +2572,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | CPL BRASIL-CURSOS, CONSULTORIA E REPRESENTACAO LICITACAO LTDA em Divina Pastora | 2026 | R$ 4 mil | R$ 3,79 | formação e acompanhamento | 2 unidade × R$ 2 mil: outro item | Inexigibilidade | — | Participação de servidores municipais no 4° Congresso de Contratações Públicas do Nordeste, promovido pela CPL Brasil - Cursos, Consultoria e Representação em Licitação Ltda. (WAP Educação), a ser realizado nos dias 11, … | https://pncp.gov.br/app/editais/13108733000196/2026/58 |
 | CPL BRASIL-CURSOS, CONSULTORIA E REPRESENTACAO LICITACAO LTDA em Divina Pastora | 2026 | R$ 2 mil | R$ 1,90 | formação e acompanhamento | 1 unidade × R$ 2 mil: outro item | Inexigibilidade | — | Participação de servidores municipais no 4° Congresso de Contratações Públicas do Nordeste. promovido pela CPL Brasil - Cursos, Consultoria e Representação em Licitação Ltda. (WAP Educação), a ser realizado nos dias 11, … | https://pncp.gov.br/app/editais/13108733000196/2026/59 |
 | CPL BRASIL-CURSOS, CONSULTORIA E REPRESENTACAO LICITACAO LTDA em Divina Pastora | 2026 | R$ 2 mil | R$ 1,90 | formação e acompanhamento | 1 unidade × R$ 2 mil: outro item | Inexigibilidade | — | Participação de servidores municipais no 4° Congresso de Contratações Públicas do Nordeste, promovido pela CPL Brasil - Cursos, Consultoria e Representação em Licitação Ltda. (WAP Educação), a ser realizado nos dias 11 ,… | https://pncp.gov.br/app/editais/13108733000196/2026/60 |
-
-### MICROFORT INFORMATICA LTDA, CNPJ 24675507000103
-
-1 rede (Malhador); 1 contratos; R$ 7 mil; vende: formação e acompanhamento R$ 7 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| MICROFORT INFORMATICA LTDA em Malhador | 2025 | R$ 7 mil | R$ 3,60 | formação e acompanhamento | 1 unidade × R$ 7 mil: outro item | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
 
 ### SABER CONSULTORIA E FORMACAO LTDA, CNPJ 30870308000159
 
@@ -2914,14 +2644,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | LAGUNA ESPORTE LTDA em Porto da Folha | 2025 | R$ 6 mil | R$ 1,46 | material didático e sistema de ensino | 44 outra × R$ 25,99: outro item (+17 itens) | Pregão - Eletrônico | sim | [LICITANET] - REGISTRO DE PREÇOS VISANDO O FORNECIMENTO PARCELADO DE MATERIAIS DE EXPEDIENTE E DIDÁTICO PARA AS SECRETARIAS DA PREFEITURA MUNICIPAL DE PORTO DA FOLHA – SE, bem como para os FUNDOS MUNICIPAIS DE SAÚDE E AS… | https://pncp.gov.br/app/editais/13131982000100/2025/11 |
-
-### empresa individual
-
-1 rede (Malhador); 1 contratos; R$ 5 mil; vende: formação e acompanhamento R$ 5 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Malhador | 2025 | R$ 5 mil | R$ 2,95 | formação e acompanhamento | 2 unidade × R$ 3 mil: outro item | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
 
 ### BIOPULSE BRASIL LTDA, CNPJ 22408118000196
 
@@ -3002,6 +2724,14 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | MASCATE PERCUSSAO - INDUSTRIA E COMERCIO DE INSTRUMENTOS MUSICAIS LTDA em Feira Nova | 2026 | R$ 4 mil | R$ 4,74 | material didático e sistema de ensino | 15 unidade × R$ 82,19: outro item (+4 itens) | Pregão - Eletrônico | sim | [LICITANET] - Registro de Preços para futura e eventual aquisição de materiais de expediente, didáticos e pedagógicos, destinados a atender às necessidades das Secretarias Municipais e demais órgãos integrantes da Admini… | https://pncp.gov.br/app/editais/13112511000147/2026/7 |
+
+### MMC MOVEIS CORPORATIVO LTDA, CNPJ 55807421000110
+
+1 rede (General Maynard); 1 contratos; R$ 4 mil; vende: programa pedagógico (projetos, kits) R$ 4 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| MMC MOVEIS CORPORATIVO LTDA em General Maynard | 2026 | R$ 4 mil | R$ 6,28 | programa pedagógico (projetos, kits) | 10 unidade × R$ 350,00: equipamento ou consumo | Dispensa | — | [LICITANET] - Aquisição de mesas-rack para computadores, contendo suporte para teclado e mouse, destinadas à Secretaria Municipal de Educação do Município de General Maynard/SE, visando atender às necessidades da unidade… | https://pncp.gov.br/app/editais/13108899000102/2026/8 |
 
 ### empresa individual
 
@@ -3107,6 +2837,14 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Laranjeiras | 2025 | R$ 2 mil | R$ 0,20 | material didático e sistema de ensino | 40 unidade × R$ 39,00: outro item | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de brinquedos didático-pedagógicos para as creches e pré-escolas do município de Laranjeiras-SE, conforme especificações e detalhamentos con… | https://pncp.gov.br/app/editais/13120613000104/2025/53 |
+
+### SJ MOVEIS PLANEJADOS E MÃO DE OBRA ESPECIALIZADA LTDA, CNPJ 49410406000131
+
+1 rede (Estância); 1 contratos; R$ 2 mil; vende: robótica e equipamento R$ 2 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| SJ MOVEIS PLANEJADOS E MÃO DE OBRA ESPECIALIZADA LTDA em Estância | 2025 | R$ 2 mil | R$ 0,17 | robótica e equipamento | 14 outra × R$ 107,99: outro item | Dispensa | — | [LICITANET] - AQUISIÇÃO DE MATERIAIS PARA KIT DE ROBÓTICA, visando o desenvolvimento das atividades pedagógicas da Secretaria Municipal da Educação. | https://pncp.gov.br/app/editais/13097050001152/2025/3 |
 
 ### ASSOCIACAO BRASILEIRA DE NUTRICAO, CNPJ 00718288000134
 
@@ -3283,37 +3021,13 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Barra dos Coqueiros
 
-36 contratos, R$ 7,4 mi, 4.439 matrículas na rede municipal; 32 fornecedores.
+12 contratos, R$ 4,0 mi, 4.439 matrículas na rede municipal; 9 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | ESCOLA DA LICITACAO LTDA em Barra dos Coqueiros | 2024 | R$ 14 mil | R$ 3,24 | formação e acompanhamento | 24 hora × R$ 600,00: outro item | Inexigibilidade | — | CONTRATAÇÃO DE SERVIÇO TÉCNICO ESPECIALIZADO EM APERFEIÇOAMENTO PESSOAL, NOS TERMOS DO ART. 74, INC. III, ALÍNEA “F” DA LEI Nº 14.133/2021, A SER REALIZADO POR MEIO DE INSCRIÇÃO EM CURSO PRESENCIAL, PROMOVIDO PELA ESCOLA… | https://pncp.gov.br/app/editais/13128863000190/2024/13 |
 | empresa individual em Barra dos Coqueiros | 2024 | R$ 13 mil | R$ 2,97 | formação e acompanhamento | 10 unidade × R$ 1 mil: outro item | Inexigibilidade | — | CONTRATAÇÃO DE SERVIÇO TÉCNICO ESPECIALIZADO EM APERFEIÇOAMENTO PESSOAL, NOS TERMOS DO ART. 74, INC. III, ALÍNEA “F” DA LEI Nº 14.133/2021, A SER REALIZADO POR MEIO DE INSCRIÇÃO EM CURSO PRESENCIAL, PROMOVIDO PELA EMPRES… | https://pncp.gov.br/app/editais/13128863000190/2024/100 |
-| MV MOVEIS LTDA em Barra dos Coqueiros | 2025 | R$ 1,8 mi | R$ 406,07 | programa pedagógico (projetos, kits) | 600 unidade × R$ 215,00: equipamento ou consumo (+42 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
 | RAMOS BRASIL DISTRIBUIDORA LTDA em Barra dos Coqueiros | 2025 | R$ 1,5 mi | R$ 334,35 | material didático e sistema de ensino | 406 kit × R$ 480,00: livro didático, apostila e sistema de ensino (+8 itens) | Inexigibilidade | — | a aquisição de kit de livros didáticos para apoio educacional com o objeto de melhorar o desempenho educacional dos estudantes dos 1° aos 9° anos do ensino fundamental da rede municipal de educação do município de Barra … | https://pncp.gov.br/app/editais/13128863000190/2025/40 |
-| MMC MOVEIS CORPORATIVO LTDA em Barra dos Coqueiros | 2025 | R$ 294 mil | R$ 66,21 | programa pedagógico (projetos, kits) | 106 unidade × R$ 350,00: outro item (+11 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| TRIATIVA COMERCIO SERVICOS E CONSULTORIA LTDA em Barra dos Coqueiros | 2025 | R$ 275 mil | R$ 61,86 | programa pedagógico (projetos, kits) | 32 unidade × R$ 2 mil: livro paradidático e literatura (+8 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| PROSPERITY COMERCIO E SERVICOS LTDA em Barra dos Coqueiros | 2025 | R$ 168 mil | R$ 37,92 | programa pedagógico (projetos, kits) | 279 outra × R$ 249,00: equipamento ou consumo (+4 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| ANDHEUS COMERCIO DE EQUIPAMENTOS LTDA em Barra dos Coqueiros | 2025 | R$ 111 mil | R$ 25,07 | programa pedagógico (projetos, kits) | 12 unidade × R$ 7 mil: outro item (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| MF COMERCIO EMPREENDIMENTOS E SERVICOS LTDA em Barra dos Coqueiros | 2025 | R$ 109 mil | R$ 24,50 | programa pedagógico (projetos, kits) | 287 unidade × R$ 379,00: outro item | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| MARFLEX MOBILIARIOS CORPORATIVOS LTDA em Barra dos Coqueiros | 2025 | R$ 104 mil | R$ 23,34 | programa pedagógico (projetos, kits) | 200 unidade × R$ 277,00: equipamento ou consumo (+2 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| PEROLA MOVEIS FABRICACAO DE MOVEIS LTDA em Barra dos Coqueiros | 2025 | R$ 97 mil | R$ 21,90 | programa pedagógico (projetos, kits) | 200 unidade × R$ 300,00: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| PLAYRIO PARQUES INFANTIL LTDA em Barra dos Coqueiros | 2025 | R$ 72 mil | R$ 16,22 | programa pedagógico (projetos, kits) | 78 unidade × R$ 600,00: outro item (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| empresa individual em Barra dos Coqueiros | 2025 | R$ 65 mil | R$ 14,68 | programa pedagógico (projetos, kits) | 38 unidade × R$ 680,00: outro item (+5 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| VIA NACIONAL COMERCIO DE BRINQUEDOS EIRELI em Barra dos Coqueiros | 2025 | R$ 53 mil | R$ 11,99 | programa pedagógico (projetos, kits) | 10 unidade × R$ 3 mil: outro item (+2 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| AM MOREIRA GONÇALVES E CIA LTDA em Barra dos Coqueiros | 2025 | R$ 50 mil | R$ 11,35 | programa pedagógico (projetos, kits) | 7 unidade × R$ 7 mil: outro item | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| AM TECNOLOGIA COMERCIO E SERVICOS LTDA em Barra dos Coqueiros | 2025 | R$ 48 mil | R$ 10,88 | programa pedagógico (projetos, kits) | 34 unidade × R$ 1 mil: outro item | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| ALLOY COMERCIO DE MAQUINAS E EQUIPAMENTOS LTDA em Barra dos Coqueiros | 2025 | R$ 47 mil | R$ 10,54 | programa pedagógico (projetos, kits) | 24 unidade × R$ 2 mil: outro item | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| GLOBAL COMERCIO DE VARIEDADES LTDA em Barra dos Coqueiros | 2025 | R$ 30 mil | R$ 6,77 | programa pedagógico (projetos, kits) | 15 unidade × R$ 2 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| GR DISTRIBUIDORA LTDA em Barra dos Coqueiros | 2025 | R$ 25 mil | R$ 5,57 | programa pedagógico (projetos, kits) | 29 unidade × R$ 852,00: outro item | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| G & J REPRESENTACAO LTDA em Barra dos Coqueiros | 2025 | R$ 24 mil | R$ 5,33 | programa pedagógico (projetos, kits) | 30 unidade × R$ 480,00: outro item (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| PUBLIX EMPREENDIMENTOS COMERCIAIS LTDA em Barra dos Coqueiros | 2025 | R$ 16 mil | R$ 3,57 | programa pedagógico (projetos, kits) | 7 unidade × R$ 2 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| ARAGAO COMERCIO DE MOVEIS LTDA em Barra dos Coqueiros | 2025 | R$ 15 mil | R$ 3,34 | programa pedagógico (projetos, kits) | 37 unidade × R$ 400,65: equipamento ou consumo | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| RYJO PLASTIC DO BRASIL INDUSTRIA E COMERCIO PRODUTOS PLASTICOS LTDA em Barra dos Coqueiros | 2025 | R$ 13 mil | R$ 2,93 | programa pedagógico (projetos, kits) | 10 unidade × R$ 1 mil: outro item (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| SJ MOVEIS PLANEJADOS E MAO DE OBRA ESPECIALIZADA LTDA em Barra dos Coqueiros | 2025 | R$ 12 mil | R$ 2,69 | programa pedagógico (projetos, kits) | 23 unidade × R$ 405,00: outro item (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| ORTHOVIDA COMERCIO E PRODUCAO INDUSTRIAL LTDA em Barra dos Coqueiros | 2025 | R$ 12 mil | R$ 2,60 | programa pedagógico (projetos, kits) | 10 unidade × R$ 578,00: outro item (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| SOUL DISTRIBUIDORA DE PRODUTOS E EQUIPAMENTOS INDUSTRIAIS LTDA em Barra dos Coqueiros | 2025 | R$ 11 mil | R$ 2,37 | programa pedagógico (projetos, kits) | 8 unidade × R$ 700,00: outro item (+1 itens) | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
-| AK INOVACOES LTDA em Barra dos Coqueiros | 2025 | R$ 9 mil | R$ 1,93 | programa pedagógico (projetos, kits) | 5 unidade × R$ 2 mil: outro item | Pregão - Eletrônico | sim | FORNECIMENTO DE MOBILIÁRIO, EQUIPAMENTOS, BRINQUEDOS E MATERIAIS/EQUIPAMENTOS PEDAGÓGICOS, DESTINADOS À REPOSIÇÃO E ATENDIMENTO DAS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICIPIO DE BARRA DOS COQUEIROS/SE,… | https://pncp.gov.br/app/editais/13128863000190/2025/128 |
 | pessoa física em Barra dos Coqueiros | 2025 | R$ 4 mil | R$ 0,86 | material didático e sistema de ensino | 72 unidade × R$ 33,00: outro item (+1 itens) | Dispensa | — | Aquisição de material infanto juvenis confeccionados artesanalmente para o “Projeto Mascote da Leitura” a ser desenvolvido na Escola Municipal Maria Raimunda de Oliveira Rezende, através da Secretaria Municipal de Educaç… | https://pncp.gov.br/app/editais/13128863000190/2025/127 |
 | CURSOS NO PODER EXECUTIVO E LEGISLATIVO LTDA em Barra dos Coqueiros | 2025 | R$ 3 mil | R$ 0,61 | formação e acompanhamento | 3 unidade × R$ 900,00: outro item | Inexigibilidade | — | A PRESENTE CONTRATAÇÃO TEM POR OBJETO A REALIZAÇÃO DE 3 (TRÊS) INSCRIÇÕES DE SERVIDORES DA SECRETARIA MUNICIPAL DE EDUCAÇÃO DA PREFEITURA MUNICIPAL DE BARRA DOS COQUEIROS/SE NO 49º CURSO DE APRIMORAMENTO DE AGENTES PÚBLI… | https://pncp.gov.br/app/editais/13128863000190/2025/174 |
 | RAMOS BRASIL DISTRIBUIDORA LTDA em Barra dos Coqueiros | 2026 | R$ 1,7 mi | R$ 390,32 | material didático e sistema de ensino | 400 kit × R$ 520,00: livro didático, apostila e sistema de ensino (+8 itens) | Inexigibilidade | — | AQUISIÇAO DE KIT DE LIVROS DIDÁTICOS PARA APOIO EDUCACIONAL COM OBJETIVO DE MELHORAR O DESEMPENHO EDUCACIONAL DOS ESTUDANTES DOS 1 AOS 9 ANOS DO ENSINO FUNDAMENTAL DA REDE MUNICIPAL DE EDUCAÇAO DO MUNICIPIO DE BARRA DOS … | https://pncp.gov.br/app/editais/13128863000190/2026/91 |
@@ -3357,7 +3071,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Canhoba
 
-8 contratos, R$ 2,4 mi, 824 matrículas na rede municipal; 5 fornecedores.
+7 contratos, R$ 1,7 mi, 824 matrículas na rede municipal; 5 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -3365,7 +3079,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | TOTH SERVICOS EM TECNOLOGIA LTDA em Canhoba | 2025 | R$ 49 mil | R$ 59,27 | software de gestão escolar | 12 outra × R$ 4 mil: plataforma e licença digital (+1 itens) | Dispensa | — | LOCAÇÃO DE SOFTWARE (LICENÇA DE USO) DE GESTÃO ESCOLAR, DIÁRIO DE CLASSE ELETRÔNICO E APLICATIVO DO ALUNO, DESTINADOS A ATENDER OS PROFESSORES, SECRETÁRIOS, SUPERVISORES E DEMAIS FUNCIONÁRIOS DA SECRETARIA MUNICIPAL DE E… | https://pncp.gov.br/app/editais/13115381000104/2025/51 |
 | INSTITUTO MUNICIPAL DE ADMINISTRAÇÃO PÚBLICA - IMAP em Canhoba | 2025 | R$ 26 mil | R$ 32,04 | software de gestão escolar | 12 outra × R$ 2 mil: outro item | Dispensa | — | ONTRATAÇÃO DE EMPRESA VISANDO O LICENCIAMENTO DE USO DE SOFTWARE COM SERVIÇOS DE INSTALAÇÃO, CONSULTORIA DE IMPLANTAÇÃO, CUSTOMIZAÇÃO, PARAMETRIZAÇÃO, TREINAMENTO, SUPORTE E SERVIÇO DE MANUTENÇÃO CORRETIVA E EVOLUTIVA DE… | https://pncp.gov.br/app/editais/13115381000104/2025/38 |
 | empresa individual em Canhoba | 2026 | R$ 734 mil | R$ 890,49 | material didático e sistema de ensino | 100 outra × R$ 296,00: outro item (+171 itens) | Pregão - Eletrônico | sim | AQUISIÇÃO DE MATERIAL DIDÁTICO PEDAGÓGICO DESTINADO PARA ATENDER A DEMANDA DESTE MUNICÍPIO. | https://pncp.gov.br/app/editais/13115381000104/2026/3 |
-| empresa individual em Canhoba | 2026 | R$ 734 mil | R$ 890,49 | material didático e sistema de ensino | 100 outra × R$ 296,00: outro item (+171 itens) | Pregão - Eletrônico | sim | [LICITANET] - AQUISIÇÃO DE MATERIAL DIDÁTICO PEDAGÓGICO DESTINADO PARA ATENDER A DEMANDA DESTE MUNICÍPIO. | https://pncp.gov.br/app/editais/13115381000104/2026/6 |
 | FAHIS CONSULTORIA LTDA em Canhoba | 2026 | R$ 647 mil | R$ 784,69 | software de gestão escolar | 9 mês × R$ 65 mil: plataforma e licença digital (+1 itens) | Dispensa | sim | PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DE PLATAFORMA WEB QUANTO AO ACOMPANHAMENTO INDIVIDUALIZADO DE ESTUDANTES NEURODIVERGENTES (TEA, TDAH, DISLEXIA, DISCALCULIA, ENTRE OUTROS) | https://pncp.gov.br/app/editais/13115381000104/2026/38 |
 | empresa individual em Canhoba | 2026 | R$ 100 mil | R$ 121,66 | material escolar (consumo) | 840 unidade × R$ 22,00: equipamento ou consumo (+14 itens) | Pregão - Eletrônico | sim | AQUISIÇÃO DE MATERIAL ESCOLAR PARA DISTRIBUIÇÃO AOS EDUCANDOS DA REDE MUNICIPAL DE ENSINO, CONFORME ESPECIFICAÇÕES DESCRITAS NO TERMO DE REFERÊNCIA. | https://pncp.gov.br/app/editais/13115381000104/2026/5 |
 | FAHIS CONSULTORIA LTDA em Canhoba | 2026 | R$ 50 mil | R$ 60,68 | programa pedagógico (projetos, kits) | 1 unidade × R$ 50 mil: outro item | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DURANTE A REALIZAÇÃO DE PALESTRANTES, PLANEJAMENTO E ORGANIZAÇÃO DO DIÁLOGO FORMATIVO E PLANEJAMENTO EDUCACIONAL – JORNADA PEDAGÓGICA 2026, INCLUINDO OS INSUM… | https://pncp.gov.br/app/editais/13115381000104/2026/48 |
@@ -3386,14 +3099,13 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Capela
 
-17 contratos, R$ 14,1 mi, 5.393 matrículas na rede municipal; 8 fornecedores.
+16 contratos, R$ 12,5 mi, 5.393 matrículas na rede municipal; 8 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Capela | 2024 | R$ 62 mil | R$ 11,52 | material didático e sistema de ensino | 250 kit × R$ 165,00: livro didático, apostila e sistema de ensino (+3 itens) | Inexigibilidade | — | [LICITANET] - Aquisição de material didático, para atender as necessidades da educação Infantil e ensino fundamental, em apoio as Escolas Municipais do Ensino Público. | https://pncp.gov.br/app/editais/13119961000161/2024/5 |
 | empresa individual em Capela | 2024 | R$ 10 mil | R$ 1,95 | formação e acompanhamento | 1 mês × R$ 10 mil: formação de professores | Dispensa | — | [LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS PARA REALIZAÇÃO DA FORMAÇÃO CONTINUADA: “FUNDEB, CENSO ESCOLAR e PLANEJAMENTO DA GESTÃO – 2024”, PARA ATENDER AS NECESSIDADES DO MUNICÍPIO DE CA… | https://pncp.gov.br/app/editais/13119961000161/2024/14 |
 | PAPER & CO DORES LTDA em Capela | 2025 | R$ 1,7 mi | R$ 307,09 | material escolar (consumo) | 9.000 unidade × R$ 70,00: equipamento ou consumo (+26 itens) | Pregão - Eletrônico | sim | [LICITANET] - SISTEMA DE REGISTRO DE PREÇOS, visando a contratação futura e eventual de empresa para aquisição de material escolar visando formulação de Kits, para os alunos matriculados na rede municipal de ensino de Ca… | https://pncp.gov.br/app/editais/13119961000161/2025/31 |
-| PAPER & CO DORES LTDA em Capela | 2025 | R$ 1,7 mi | R$ 307,09 | material escolar (consumo) | 9.000 unidade × R$ 70,00: equipamento ou consumo (+26 itens) | Pregão - Eletrônico | sim | SISTEMA DE REGISTRO DE PREÇOS, visando a contratação futura e eventual de empresa para aquisição de material escolar visando formulação de Kits, para os alunos matriculados na rede municipal de ensino de Capela/SE, visan… | https://pncp.gov.br/app/editais/13119961000161/2025/70 |
 | SISTEMA DE AVALIACAO MONITORAMENTO E INTERVENCAO LTDA em Capela | 2025 | R$ 1,6 mi | R$ 294,58 | software de gestão escolar | 2.389 unidade × R$ 665,00: outro item | Pregão - Eletrônico | sim | [LICITANET] - Registro de preços para futura e eventual contratação de empresa especializada para prestação de serviços de assessoria em gestão da aprendizagem no âmbito do Município de Capela/SE, abrangendo o levantamen… | https://pncp.gov.br/app/editais/13119961000161/2025/126 |
 | empresa individual em Capela | 2025 | R$ 1,2 mi | R$ 229,61 | material didático e sistema de ensino | 475 unidade × R$ 319,90: livro paradidático e literatura (+12 itens) | Inexigibilidade | — | Contratação de empresa para fornecimento de livros para educação básica, fundamental I e II. | https://pncp.gov.br/app/editais/13119961000161/2025/128 |
 | empresa individual em Capela | 2025 | R$ 1,0 mi | R$ 187,27 | material didático e sistema de ensino | 510 unidade × R$ 209,00: livro paradidático e literatura (+12 itens) | Inexigibilidade | — | Aquisição de material didático, para atender as necessidades da educação Infantil e ensino fundamental, em apoio as Escolas Municipais do Ensino Público, conforme projeto básico/termo de referência. | https://pncp.gov.br/app/editais/13119961000161/2025/42 |
@@ -3643,7 +3355,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Laranjeiras
 
-60 contratos, R$ 33,4 mi, 7.745 matrículas na rede municipal; 43 fornecedores.
+43 contratos, R$ 29,4 mi, 7.745 matrículas na rede municipal; 29 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -3654,43 +3366,26 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | VANDER COSTA CUNHA E ASSOCIADOS em Laranjeiras | 2024 | R$ 96 mil | R$ 12,40 | formação e acompanhamento | 12 mês × R$ 8 mil: outro item | Inexigibilidade | — | Contratação de empresa para prestação de serviços de assessoria, consultoria e acompanhamento das ações da Secretaria Municipal de Educação com intuito de promover a melhoria na qualidade de educação do município de Lara… | https://pncp.gov.br/app/editais/13120613000295/2024/22 |
 | empresa individual em Laranjeiras | 2025 | R$ 8,4 mi | R$ 1 mil | material didático e sistema de ensino | 50.250 unidade × R$ 27,00: equipamento ou consumo (+227 itens) | Pregão - Eletrônico | sim | Sistema de Registro de Preços para futuro e eventual fornecimento de material de expediente e didático, visando atender as demandas da Prefeitura Municipal (Secretarias) e demais órgãos participantes, conforme especifica… | https://pncp.gov.br/app/editais/13120613000104/2025/35 |
 | INOVE CONSULTORIA E COMERCIO LTDA em Laranjeiras | 2025 | R$ 2,8 mi | R$ 366,17 | material didático e sistema de ensino | 1 unidade × R$ 2,8 mi: outro item | Inexigibilidade | — | Contratação de empresa especializada para aquisição de Projeto Didático Pedagógico “Coleção Novo Mundo” para alfabetização de jovens e adultos da rede municipal de ensino de Laranjeiras/SE. | https://pncp.gov.br/app/editais/13120613000295/2025/32 |
-| MOVEPLAST INDUSTRIA DE MOVEIS LTDA em Laranjeiras | 2025 | R$ 2,4 mi | R$ 313,21 | material didático e sistema de ensino | 2.250 unidade × R$ 238,18: equipamento ou consumo (+9 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
 | INOVE CONSULTORIA E COMERCIO LTDA em Laranjeiras | 2025 | R$ 803 mil | R$ 103,63 | avaliação, simulado e questões | 1 unidade × R$ 803 mil: outro item | Inexigibilidade | — | Contratação do projeto pedagógico prepara somos educação com o objetivo de melhorias do processo de ensino e aprendizagem, com foco nas avaliações externas realizadas pelo Governo do Estado de Sergipe e do Governo Federa… | https://pncp.gov.br/app/editais/13120613000295/2025/31 |
 | GRÁFICA REIS LTDA em Laranjeiras | 2025 | R$ 734 mil | R$ 94,74 | programa pedagógico (projetos, kits) | 10.000 kit × R$ 24,40: outro item (+3 itens) | Pregão - Eletrônico | sim | Sistema de Registro de Preços para futura fornecimento de kit escolar, visando atender as demandas da Secretaria Municipal de Educação, conforme especificações e detalhamentos constantes do Anexo I – Termo de Referência … | https://pncp.gov.br/app/editais/13120613000104/2025/8 |
 | ALMEIDA COMERCIO E SERVIÇO GRAFICO çtda em Laranjeiras | 2025 | R$ 576 mil | R$ 74,40 | material didático e sistema de ensino | 7.632 unidade × R$ 27,09: outro item (+12 itens) | Pregão - Eletrônico | sim | Sistema de Registro de Preços para futuro e eventual fornecimento de material de expediente e didático, visando atender as demandas da Prefeitura Municipal (Secretarias) e demais órgãos participantes, conforme especifica… | https://pncp.gov.br/app/editais/13120613000104/2025/35 |
 | SERUNICUUM CONSULTORIA E ASSESSORIA EM SAUDE, EDUCACAO, ARTE E CULTURA LTDA em Laranjeiras | 2025 | R$ 540 mil | R$ 69,72 | formação e acompanhamento | 12 hora × R$ 41 mil: outro item (+1 itens) | Inexigibilidade | — | Contratação de empresa especializada para a realização de diversas ações de formação continuada para os agentes de educação da rede municipal de ensino de Laranjeiras/SE | https://pncp.gov.br/app/editais/13120613000295/2025/35 |
 | PNK COMERCIO DE BOLSAS LTDA em Laranjeiras | 2025 | R$ 471 mil | R$ 60,86 | material didático e sistema de ensino | 7.500 unidade × R$ 62,85: equipamento ou consumo | Pregão - Eletrônico | sim | Sistema de Registro de Preços para futuro e eventual fornecimento de material de expediente e didático, visando atender as demandas da Prefeitura Municipal (Secretarias) e demais órgãos participantes, conforme especifica… | https://pncp.gov.br/app/editais/13120613000104/2025/35 |
 | empresa individual em Laranjeiras | 2025 | R$ 441 mil | R$ 56,91 | programa pedagógico (projetos, kits) | 10.000 kit × R$ 44,08: outro item | Pregão - Eletrônico | sim | Sistema de Registro de Preços para futura fornecimento de kit escolar, visando atender as demandas da Secretaria Municipal de Educação, conforme especificações e detalhamentos constantes do Anexo I – Termo de Referência … | https://pncp.gov.br/app/editais/13120613000104/2025/8 |
-| ARAGAO COMERCIO DE MOVEIS LTDA em Laranjeiras | 2025 | R$ 294 mil | R$ 37,99 | material didático e sistema de ensino | 750 unidade × R$ 220,00: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-| GR Distribuidora LTDA em Laranjeiras | 2025 | R$ 289 mil | R$ 37,35 | material didático e sistema de ensino | 263 unidade × R$ 390,00: outro item (+7 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
 | MH CONSULTORIA E REPRESENTACOES LTDA em Laranjeiras | 2025 | R$ 240 mil | R$ 30,99 | formação e acompanhamento | 12 mês × R$ 20 mil: outro item | Inexigibilidade | — | contratação de empresa para Prestação de serviços na área de consultoria especializada ao sistema Municipal de educação, incluindo uma Formação Continuada, Equipe Técnica, Conselheiros Municipais, outros profissionais da… | https://pncp.gov.br/app/editais/13120613000295/2025/24 |
-| TECH MOVEIS E EQUIPAMENTOS PARA ESCRITORIO E ESCOLA EIRELI em Laranjeiras | 2025 | R$ 240 mil | R$ 30,92 | material didático e sistema de ensino | 60 unidade × R$ 3 mil: equipamento ou consumo (+4 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-| PEROLA MOVEIS FABRICACAO DE MOVEIS LTDA em Laranjeiras | 2025 | R$ 230 mil | R$ 29,69 | material didático e sistema de ensino | 150 unidade × R$ 849,99: equipamento ou consumo (+3 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
 | empresa individual em Laranjeiras | 2025 | R$ 150 mil | R$ 19,35 | material didático e sistema de ensino | 144 unidade × R$ 140,00: outro item (+36 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de brinquedos didático-pedagógicos para as creches e pré-escolas do município de Laranjeiras-SE, conforme especificações e detalhamentos con… | https://pncp.gov.br/app/editais/13120613000104/2025/53 |
-| MMC MOVEIS CORPORATIVO LTDA em Laranjeiras | 2025 | R$ 135 mil | R$ 17,49 | material didático e sistema de ensino | 50 unidade × R$ 895,00: equipamento ou consumo (+5 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-| CH3 ELETRO E ELETRONICOS LTDA em Laranjeiras | 2025 | R$ 92 mil | R$ 11,83 | material didático e sistema de ensino | 29 unidade × R$ 2 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-| PROSPERITY COMERCIO E SERVICOS LTDA em Laranjeiras | 2025 | R$ 88 mil | R$ 11,38 | material didático e sistema de ensino | 46 unidade × R$ 977,60: outro item (+2 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
 | MF COMERCIO EMPREENDIMENTO E SERVIÇOS em Laranjeiras | 2025 | R$ 83 mil | R$ 10,75 | material didático e sistema de ensino | 7.568 outra × R$ 11,00: equipamento ou consumo | Pregão - Eletrônico | sim | Sistema de Registro de Preços para futuro e eventual fornecimento de material de expediente e didático, visando atender as demandas da Prefeitura Municipal (Secretarias) e demais órgãos participantes, conforme especifica… | https://pncp.gov.br/app/editais/13120613000104/2025/35 |
-| M & J REFRIGERACAO LTDA em Laranjeiras | 2025 | R$ 67 mil | R$ 8,68 | material didático e sistema de ensino | 27 unidade × R$ 2 mil: outro item (+2 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-| SENA E PRATES LTDA em Laranjeiras | 2025 | R$ 60 mil | R$ 7,78 | material didático e sistema de ensino | 50 unidade × R$ 780,00: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
 | GADITA COMERCIO DE PRODUTOS PERMANENTES E DE CONSUMOS LTDA em Laranjeiras | 2025 | R$ 58 mil | R$ 7,44 | programa pedagógico (projetos, kits) | 50 unidade × R$ 880,00: outro item (+3 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material permanente para a prática pedagógica das salas de atendimento educacional especializado das Escolas da Rede Municipal de Ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/55 |
 | CH3 ELETRO E ELETRONICOS LTDA em Laranjeiras | 2025 | R$ 56 mil | R$ 7,23 | programa pedagógico (projetos, kits) | 15 unidade × R$ 3 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material permanente para a prática pedagógica das salas de atendimento educacional especializado das Escolas da Rede Municipal de Ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/55 |
 | empresa individual em Laranjeiras | 2025 | R$ 54 mil | R$ 6,95 | material didático e sistema de ensino | 500 unidade × R$ 40,00: outro item (+10 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material didático/pedagógico para atendimento às metas do Programa Escola em Tempo Integra do município de Laranjeiras-SE, conforme espec… | https://pncp.gov.br/app/editais/13120613000104/2025/54 |
 | VRR DE SOUZA DISTRIBUIDORA DE ARTIGOS DE ESCRITORIO L em Laranjeiras | 2025 | R$ 50 mil | R$ 6,50 | programa pedagógico (projetos, kits) | 21 unidade × R$ 699,99: outro item (+5 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material permanente para a prática pedagógica das salas de atendimento educacional especializado das Escolas da Rede Municipal de Ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/55 |
-| ELLOELLA DISTRIBUIDORA LTDA em Laranjeiras | 2025 | R$ 44 mil | R$ 5,64 | material didático e sistema de ensino | 40 unidade × R$ 519,36: outro item (+3 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
 | empresa individual em Laranjeiras | 2025 | R$ 38 mil | R$ 4,97 | programa pedagógico (projetos, kits) | 10 unidade × R$ 3 mil: outro item (+1 itens) | Dispensa | — | [LICITANET] - Sistema de Registro de Preços para aquisição de material pedagógico para atender às necessidades da Secretaria Municipal de Educação do município de Laranjeiras, Estado de Sergipe, conforme anexo I – Termo … | https://pncp.gov.br/app/editais/13120613000104/2025/27 |
 | ARMARINHO CARVALHO & SOUZA LTDA em Laranjeiras | 2025 | R$ 38 mil | R$ 4,94 | material didático e sistema de ensino | 100 unidade × R$ 83,66: outro item (+18 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material didático/pedagógico para atendimento às metas do Programa Escola em Tempo Integra do município de Laranjeiras-SE, conforme espec… | https://pncp.gov.br/app/editais/13120613000104/2025/54 |
-| empresa individual em Laranjeiras | 2025 | R$ 31 mil | R$ 4,05 | material didático e sistema de ensino | 40 unidade × R$ 645,00: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
 | KNERD DISTRIBUIDORA LTDA em Laranjeiras | 2025 | R$ 22 mil | R$ 2,79 | programa pedagógico (projetos, kits) | 27 unidade × R$ 800,00: equipamento ou consumo | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material permanente para a prática pedagógica das salas de atendimento educacional especializado das Escolas da Rede Municipal de Ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/55 |
 | GLOBALIZAR ASSESSORIA E CONSULTORIA EDUCACIONAL LTDA em Laranjeiras | 2025 | R$ 20 mil | R$ 2,58 | programa pedagógico (projetos, kits) | 1 unidade × R$ 20 mil: outro item | Inexigibilidade | — | Contratação de empresa para prestação de serviço de consultoria, planejamento, organização e desenvolvimento da Jornada Pedagógica de 17 a 19 de fevereiro de 2025, com coordenação e realização de todas as palestras, dinâ… | https://pncp.gov.br/app/editais/13120613000295/2025/18 |
-| SOUL DISTRIBUIDORA DE PRODUTOS E EQUIPAMENTOS INDUSTRIAIS LTDA em Laranjeiras | 2025 | R$ 18 mil | R$ 2,26 | material didático e sistema de ensino | 20 unidade × R$ 877,00: outro item | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
 | ACS EMPREENDIMENTOS LTDA em Laranjeiras | 2025 | R$ 17 mil | R$ 2,26 | material didático e sistema de ensino | 300 unidade × R$ 22,90: outro item (+23 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material didático/pedagógico para atendimento às metas do Programa Escola em Tempo Integra do município de Laranjeiras-SE, conforme espec… | https://pncp.gov.br/app/editais/13120613000104/2025/54 |
-| TEM DE TUDO COMÉRCIO EM GERAL LTDA em Laranjeiras | 2025 | R$ 15 mil | R$ 1,88 | material didático e sistema de ensino | 50 unidade × R$ 160,00: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-| ORTHOVIDA COMERCIO E PRODUCAO INDUSTRIAL LTDA em Laranjeiras | 2025 | R$ 14 mil | R$ 1,86 | material didático e sistema de ensino | 200 unidade × R$ 40,00: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
 | LICITEC DISTRIBUIDORA LTDA em Laranjeiras | 2025 | R$ 14 mil | R$ 1,78 | material didático e sistema de ensino | 60 unidade × R$ 210,00: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de brinquedos didático-pedagógicos para as creches e pré-escolas do município de Laranjeiras-SE, conforme especificações e detalhamentos con… | https://pncp.gov.br/app/editais/13120613000104/2025/53 |
 | empresa individual em Laranjeiras | 2025 | R$ 14 mil | R$ 1,78 | programa pedagógico (projetos, kits) | 8 unidade × R$ 2 mil: equipamento ou consumo | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material permanente para a prática pedagógica das salas de atendimento educacional especializado das Escolas da Rede Municipal de Ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/55 |
-| ITABAIANA MADEIRA PREMIUM LTDA em Laranjeiras | 2025 | R$ 12 mil | R$ 1,58 | material didático e sistema de ensino | 30 unidade × R$ 409,00: outro item | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
-| FISIOLIFE SOLUCOES MEDICAS E HOSPITALARES LTDA em Laranjeiras | 2025 | R$ 8 mil | R$ 1,08 | material didático e sistema de ensino | 8 unidade × R$ 1 mil: outro item | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futura e eventual aquisição de mobiliário adaptado, bem como mobiliário para sala de aula, sala de leitura e refeitório das unidades escolares da rede municipal de ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/49 |
 | empresa individual em Laranjeiras | 2025 | R$ 6 mil | R$ 0,83 | programa pedagógico (projetos, kits) | 8 unidade × R$ 800,00: equipamento ou consumo | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material permanente para a prática pedagógica das salas de atendimento educacional especializado das Escolas da Rede Municipal de Ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/55 |
 | ELLOELLA DISTRIBUIDORA LTDA em Laranjeiras | 2025 | R$ 5 mil | R$ 0,59 | programa pedagógico (projetos, kits) | 42 unidade × R$ 83,93: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de material permanente para a prática pedagógica das salas de atendimento educacional especializado das Escolas da Rede Municipal de Ensino … | https://pncp.gov.br/app/editais/13120613000104/2025/55 |
 | MF COMERCIO EMPREENDIMENTOS E SERVICOS LTDA em Laranjeiras | 2025 | R$ 4 mil | R$ 0,52 | material didático e sistema de ensino | 32 unidade × R$ 52,00: outro item (+2 itens) | Pregão - Eletrônico | sim | [LICITANET] - Sistema de Registro de Preços para futuro e eventual fornecimento de brinquedos didático-pedagógicos para as creches e pré-escolas do município de Laranjeiras-SE, conforme especificações e detalhamentos con… | https://pncp.gov.br/app/editais/13120613000104/2025/53 |
@@ -3718,20 +3413,11 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Malhador
 
-10 contratos, R$ 3,5 mi, 1.831 matrículas na rede municipal; 9 fornecedores.
+1 contratos, R$ 3,2 mi, 1.831 matrículas na rede municipal; 1 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | COMERCIO E SERVICO GRAFICO SAO PEDRO LTDA em Malhador | 2025 | R$ 3,2 mi | R$ 2 mil | material escolar (consumo) | 3.200 kit × R$ 521,88: outro item (+1 itens) | Pregão - Eletrônico | sim | [LICITANET] - O presente Pregão Eletrônico tem por objeto o Registro de Preços para futura e eventual aquisição de kits escolares, destinados à doação aos alunos da rede municipal de ensino, visando ao atendimento das ne… | https://pncp.gov.br/app/editais/13104757000177/2025/16 |
-| ARAGAO COMERCIO DE MOVEIS LTDA em Malhador | 2025 | R$ 103 mil | R$ 56,34 | formação e acompanhamento | 225 unidade × R$ 195,00: livro paradidático e literatura (+4 itens) | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
-| SOUL DISTRIBUIDORA DE PRODUTOS E EQUIPAMENTOS INDUSTRIAIS LTDA em Malhador | 2025 | R$ 86 mil | R$ 46,72 | formação e acompanhamento | 15 unidade × R$ 5 mil: outro item (+1 itens) | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
-| ROKA ASSISTANCE COMERCIO E SERVICOS LTDA em Malhador | 2025 | R$ 50 mil | R$ 27,03 | formação e acompanhamento | 15 unidade × R$ 3 mil: outro item | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
-| ECOMERCIO AR CONDICIONADOS LTDA. em Malhador | 2025 | R$ 40 mil | R$ 21,79 | formação e acompanhamento | 5 unidade × R$ 5 mil: outro item (+1 itens) | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
-| COSTA PEREIRA EMPREENDIMENTOS LTDA em Malhador | 2025 | R$ 36 mil | R$ 19,66 | formação e acompanhamento | 20 unidade × R$ 2 mil: equipamento ou consumo | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
-| empresa individual em Malhador | 2025 | R$ 18 mil | R$ 10,05 | formação e acompanhamento | 10 unidade × R$ 1 mil: equipamento ou consumo (+2 itens) | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
-| ELLOELLA DISTRIBUIDORA LTDA em Malhador | 2025 | R$ 10 mil | R$ 5,73 | formação e acompanhamento | 15 unidade × R$ 280,00: outro item (+2 itens) | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
-| MICROFORT INFORMATICA LTDA em Malhador | 2025 | R$ 7 mil | R$ 3,60 | formação e acompanhamento | 1 unidade × R$ 7 mil: outro item | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
-| empresa individual em Malhador | 2025 | R$ 5 mil | R$ 2,95 | formação e acompanhamento | 2 unidade × R$ 3 mil: outro item | Pregão - Eletrônico | — | [LICITANET] - O presente Edital tem por objeto a aquisição de mobiliários, equipamentos e materiais permanentes destinados às unidades da Rede Municipal de Ensino de Malhador/SE, visando atender às necessidades do Progra… | https://pncp.gov.br/app/editais/13104757000177/2025/9 |
 
 ### Muribeca
 

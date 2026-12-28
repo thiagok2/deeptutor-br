@@ -23,8 +23,8 @@ Onde o EduTrilha está: Maceió/AL. Leitura a partir dos contratos do PNCP; não
 **Complementa (5)**:
 
 - VAGGON ACELERADORA PROFISSIONAL LTDA em Paraíba: R$ 22,0 mi em 9 redes; plataforma e licença digital: Plataforma de software para gerenciamento integrado dos processos…; o EduTrilha ainda não tem rede em Paraíba.
-- HALYA TECNOLOGIAS EDUCACIONAIS E SOLUCOES EMPRESARIAIS LTDA em Paraíba: R$ 13,7 mi em 2 redes; robótica e laboratório maker: KIT DE ROBÓTICA EDUCACIONAL - 6º ANO Caderno…; o EduTrilha ainda não tem rede em Paraíba.
 - EDUK.AI LTDA em Paraíba: R$ 9,8 mi em 1 rede; software de gestão escolar: Banco de material ditático + implementação de ia…; o EduTrilha ainda não tem rede em Paraíba.
+- HALYA TECNOLOGIAS EDUCACIONAIS E SOLUCOES EMPRESARIAIS LTDA em Paraíba: R$ 6,9 mi em 2 redes; robótica e laboratório maker: KIT DE ROBÓTICA EDUCACIONAL - 6º ANO Caderno…; o EduTrilha ainda não tem rede em Paraíba.
 - REDENET COMERCIO, SERVIÇOS DE TECNLOGIA LIMITADA - ME em Paraíba: R$ 2,6 mi em 13 redes; software de gestão escolar: Lote único - software educação; o EduTrilha ainda não tem rede em Paraíba.
 - SISAEDUC SISTEMAS LTDA em Paraíba: R$ 191 mil em 10 redes; software de gestão escolar: Cessão de direito de uso do sistema de…; o EduTrilha ainda não tem rede em Paraíba.
 

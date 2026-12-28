@@ -1,14 +1,14 @@
-# Fornecedores presentes em vários estados do Nordeste (141 a 150 de 225)
+# Fornecedores presentes em vários estados do Nordeste (141 a 150 de 297)
 
-141. **LAGUNA ESPORTE LTDA** (concorre com o EduTrilha; material didático 42%, programa/kits 37%): 4 estados, R$ 203 mil no total. Por estado: PE R$ 81 mil em 2 redes; RN R$ 73 mil em 2 redes; PB R$ 43 mil em 2 redes; SE R$ 6 mil em 1 rede.
-142. **HERBY VISION BRASIL - TECNOLOGIA EM EDUCACAO LTDA** (complementa com o EduTrilha; software de gestão escolar 57%, avaliação 24%): 2 estados, R$ 199 mil no total. Por estado: PB R$ 127 mil em 2 redes; AL R$ 72 mil em 1 rede.
-143. **3TECNOS TECNOLOGIA LTDA** (complementa com o EduTrilha; software de gestão escolar 100%): 2 estados, R$ 199 mil no total. Por estado: AL R$ 186 mil em 1 rede; SE R$ 13 mil em 1 rede.
-144. **VRR DE SOUZA DISTRIBUIDORA DE ARTIGOS DE ESCRITORIO EIRELI** (concorre com o EduTrilha; programa/kits 88%, software de gestão escolar 12%): 2 estados, R$ 195 mil no total. Por estado: PE R$ 145 mil em 2 redes; SE R$ 50 mil em 1 rede.
-145. **M3. BUSINESS GROUP LTDA** (concorre com o EduTrilha; material didático 81%, programa/kits 19%): 2 estados, R$ 190 mil no total. Por estado: PE R$ 139 mil em 11 redes; PB R$ 51 mil em 3 redes.
-146. **MAAT SOLUÇÕES LTDA** (não se cruza com o EduTrilha; material escolar (consumo) 53%, robótica e equipamento 38%): 2 estados, R$ 185 mil no total. Por estado: PE R$ 169 mil em 2 redes; RN R$ 16 mil em 1 rede.
-147. **ERGON DESENVOLVIMENTO DE SISTEMAS DE INFORMATICA** (complementa com o EduTrilha; software de gestão escolar 100%): 2 estados, R$ 184 mil no total. Por estado: AL R$ 153 mil em 1 rede; PB R$ 31 mil em 1 rede.
-148. **MEGA BOLSAS LTDA** (não se cruza com o EduTrilha; material escolar (consumo) 100%): 2 estados, R$ 178 mil no total. Por estado: PB R$ 120 mil em 1 rede; SE R$ 58 mil em 1 rede.
-149. **SUPER SERVICE MARKETING EIRELI** (concorre com o EduTrilha; material didático 98%, programa/kits 2%): 3 estados, R$ 173 mil no total. Por estado: PE R$ 98 mil em 2 redes; AL R$ 72 mil em 1 rede; PB R$ 3 mil em 1 rede.
-150. **MAX ESCOLAR LTDA** (não se cruza com o EduTrilha; material escolar (consumo) 80%, material didático 20%): 3 estados, R$ 169 mil no total. Por estado: PB R$ 85 mil em 1 rede; RN R$ 49 mil em 1 rede; PE R$ 35 mil em 1 rede.
+141. **VANGUARDA INFORMATICA LTDA** (concorre com o EduTrilha; plataforma 89%, programa/kits 11%): 2 estados, R$ 657 mil no total. Por estado: PE R$ 583 mil em 1 rede; PB R$ 74 mil em 1 rede.
+142. **ACS EMPREENDIMENTOS LTDA** (concorre com o EduTrilha; material didático 77%, material escolar (consumo) 16%): 3 estados, R$ 636 mil no total. Por estado: SE R$ 594 mil em 12 redes; BA R$ 33 mil em 1 rede; AL R$ 10 mil em 1 rede.
+143. **VANINHA UTILIDADES LTDA** (concorre com o EduTrilha; formação 65%, programa/kits 24%): 4 estados, R$ 603 mil no total. Por estado: PE R$ 259 mil em 2 redes; BA R$ 177 mil em 2 redes; PB R$ 155 mil em 2 redes; RN R$ 12 mil em 2 redes.
+144. **VTPRINT OUTDOOR E GRAFICA LTDA** (concorre com o EduTrilha; material didático 93%, programa/kits 7%): 2 estados, R$ 597 mil no total. Por estado: PE R$ 558 mil em 1 rede; BA R$ 39 mil em 1 rede.
+145. **EDITORA E GRÁFICA NA ESCOLA LTDA** (concorre com o EduTrilha; material didático 81%, software de gestão escolar 11%): 2 estados, R$ 550 mil no total. Por estado: RN R$ 335 mil em 4 redes; PB R$ 215 mil em 2 redes.
+146. **RB COMUNICAÇÃO VISUAL EIRELI** (concorre com o EduTrilha; material didático 58%, programa/kits 40%): 3 estados, R$ 541 mil no total. Por estado: PE R$ 322 mil em 2 redes; BA R$ 212 mil em 3 redes; PB R$ 7 mil em 1 rede.
+147. **RIBEIRO APOIO ADMINISTRATIVO E COMERCIO LTDA.** (concorre com o EduTrilha; plataforma 99%, software de gestão escolar 1%): 2 estados, R$ 512 mil no total. Por estado: BA R$ 508 mil em 1 rede; SE R$ 4 mil em 1 rede.
+148. **HERBY VISION BRASIL - TECNOLOGIA EM EDUCACAO LTDA** (concorre com o EduTrilha; software de gestão escolar 48%, plataforma 40%): 3 estados, R$ 511 mil no total. Por estado: BA R$ 311 mil em 1 rede; PB R$ 127 mil em 2 redes; AL R$ 72 mil em 1 rede.
+149. **PAPELARIA CAJAZEIRAS LTDA** (não se cruza com o EduTrilha; material escolar (consumo) 67%, programa/kits 19%): 2 estados, R$ 508 mil no total. Por estado: PB R$ 504 mil em 7 redes; RN R$ 4 mil em 1 rede.
+150. **ZAPIER GRAFICA E EDITORA LTDA** (concorre com o EduTrilha; material didático 88%, programa/kits 12%): 2 estados, R$ 507 mil no total. Por estado: PE R$ 445 mil em 1 rede; PB R$ 62 mil em 1 rede.
 
-Fonte: PNCP 2023–2026, valor homologado ou contratado, redes municipais e secretarias estaduais. Estados na base: Pernambuco (PE), Paraíba (PB), Alagoas (AL), Rio Grande do Norte (RN), Sergipe (SE). Mesmo fornecedor = mesma raiz de CNPJ ou mesmo nome; empresa individual não é cruzada entre estados. Ficha de cada fornecedor em cada estado: <UF>-fNNN.md.
+Fonte: PNCP 2023–2026, valor homologado ou contratado, redes municipais e secretarias estaduais. Estados na base: Pernambuco (PE), Paraíba (PB), Alagoas (AL), Rio Grande do Norte (RN), Sergipe (SE), Bahia (BA). Mesmo fornecedor = mesma raiz de CNPJ ou mesmo nome; empresa individual não é cruzada entre estados. Ficha de cada fornecedor em cada estado: <UF>-fNNN.md.

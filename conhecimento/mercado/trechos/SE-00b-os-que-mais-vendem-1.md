@@ -9,7 +9,7 @@
 | VOX TECNOLOGIA E SERVIÇOS LTDA (SE) | 1 | R$ 21,0 mi | plataforma e conteúdo digital: Formação de corpo docente | pregão 100% | R$ 618,57 | concorre |
 | NOVARE SOLUCOES EM MOBILIARIO LTDA (SE) | 1 | R$ 13,1 mi | equipamento ou consumo: Equipamentos para laboratorio - laboratorio de biologia,para laboratório,demais… | pregão 100% | — | concorre |
 | empresa individual SE-1 (SE) | 1 | R$ 8,4 mi | material didático e sistema de ensino: Kit Maleta Menina Escolar Infantil para pintura, contendo… | pregão 100% | R$ 1 mil | concorre |
-| MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA (SE) | 4 | R$ 7,7 mi | plataforma e conteúdo digital: Mala escolar com carrinho ensino infantil | dispensa 97% | R$ 24,50 | concorre |
+| MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA (SE) | 3 | R$ 7,6 mi | plataforma e conteúdo digital: Mala escolar com carrinho ensino infantil | dispensa 98% | R$ 18,10 | concorre |
 
 
 Os que mais vendem em Sergipe (SE): os 15 maiores por valor e os 10 presentes em mais redes. Fonte: PNCP 2023–2026, valor homologado ou contratado. Relação: concorre = a maior parte das vendas é o que o EduTrilha oferece (formação, material didático, avaliação e questões, plataforma, programa pedagógico); complementa = vende sobretudo robótica, software de gestão ou cursos para alunos; não se cruza = distribuidor ou outra área. Detalhe (produtos, como entra, relação): ficha de cada fornecedor (SE-fNNN.md).

@@ -1,6 +1,6 @@
 # Especialista em oportunidade: Paraíba (PB)
 
-> **Base interna da equipe do EduTrilha.** Não é para o gestor da rede. Responde: quem compra o quê, quem vende para várias redes (concorrentes), o que se vende e por quanto, quem perdeu dinheiro com o VAAR e o ICMS educacional, e onde o EduTrilha cabe e a que preço. Gerado em 27/12/2026 por `specs/20261225-1800-mercado-pe-se-pb-rn/scripts/especialista_mercado.py --uf PB`. Regenerar quando chegar compra nova. Como ler e regras: [README.md](README.md).
+> **Base interna da equipe do EduTrilha.** Não é para o gestor da rede. Responde: quem compra o quê, quem vende para várias redes (concorrentes), o que se vende e por quanto, quem perdeu dinheiro com o VAAR e o ICMS educacional, e onde o EduTrilha cabe e a que preço. Gerado em 28/12/2026 por `specs/20261225-1800-mercado-pe-se-pb-rn/scripts/especialista_mercado.py --uf PB`. Regenerar quando chegar compra nova. Como ler e regras: [README.md](README.md).
 
 **Fato** é número com fonte e ano. **Leitura** (marcada com 💡) é interpretação ou hipótese para conversar, não dado.
 
@@ -16,15 +16,17 @@ Filtro do que é educação (o que ficou fora da soma, por camada):
 | Camada | Linhas | Valor |
 |---|---|---|
 | comprado por unidade de outra área (saúde, assistência, cultura…) | 40 | R$ 872,7 mi |
-| ok | 1122 | R$ 463,6 mi |
+| ok | 1118 | R$ 456,0 mi |
 | software de outra área (saúde, tributos, folha…) | 729 | R$ 57,2 mi |
 | objeto não é solução educacional (show, hotel, buffet, aluguel, serviço jurídico) | 156 | R$ 17,4 mi |
 | valor fora do comum (mais de R$ 3.000 por aluno da rede): a conferir | 3 | R$ 8,6 mi |
-| serviço administrativo ou de outra área (contábil, licitação, RH, convênios, engenharia, energia) | 50 | R$ 7,0 mi |
+| serviço administrativo ou de outra área (contábil, licitação, RH, convênios, engenharia, energia) | 54 | R$ 7,0 mi |
+| compra repetida no PNCP (mesma empresa, rede, ano e valor): contada uma vez | 1 | R$ 6,8 mi |
+| mobiliário (mesa, cadeira, armário): não é solução educacional | 4 | R$ 782 mil |
 | unidade genérica e objeto sem menção à educação | 7 | R$ 92 mil |
-| sem valor homologado (aberta, sem resultado ou cancelada) | 782 | — |
+| sem valor homologado (aberta, sem resultado ou cancelada) | 777 | — |
 
-**Entram nas contas: 1118 linhas de 2023 a 2026, R$ 463,5 mi** (R$ 333,8 mi das prefeituras e R$ 129,7 mi da secretaria estadual).
+**Entram nas contas: 1114 linhas de 2023 a 2026, R$ 455,9 mi** (R$ 326,2 mi das prefeituras e R$ 129,7 mi da secretaria estadual).
 
 Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir no link):
 
@@ -38,8 +40,8 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 
 **Fatos**
 
-- Prefeituras de PB, compras de educação no PNCP: 2023: R$ 2,2 mi (13 redes); 2024: R$ 66,7 mi (75 redes); 2025: R$ 163,9 mi (104 redes); 2026: R$ 101,0 mi (99 redes).
-- No que o EduTrilha oferece (formação, material didático, avaliação e questões, plataforma, programa pedagógico): 2023: R$ 2,0 mi; 2024: R$ 59,6 mi; 2025: R$ 101,2 mi; 2026: R$ 76,3 mi.
+- Prefeituras de PB, compras de educação no PNCP: 2023: R$ 2,2 mi (13 redes); 2024: R$ 66,7 mi (75 redes); 2025: R$ 156,6 mi (104 redes); 2026: R$ 100,6 mi (99 redes).
+- No que o EduTrilha oferece (formação, material didático, avaliação e questões, plataforma, programa pedagógico): 2023: R$ 2,0 mi; 2024: R$ 59,6 mi; 2025: R$ 100,8 mi; 2026: R$ 75,9 mi.
 - Sem disputa (dispensa ou inexigibilidade): 32% do valor nessas categorias.
 
 - VAAR: em 2025, 87 de 223 redes ficaram sem; 73 perderam o VAAR que já recebiam em algum ano de 2024 a 2027; 20 não estão habilitadas para 2027.
@@ -55,14 +57,14 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 
 | Esfera | 2023 | 2024 | 2025 | 2026 | Total |
 |---|---|---|---|---|---|
-| Prefeituras | R$ 2,2 mi | R$ 66,7 mi | R$ 163,9 mi | R$ 101,0 mi | R$ 333,8 mi |
+| Prefeituras | R$ 2,2 mi | R$ 66,7 mi | R$ 156,6 mi | R$ 100,6 mi | R$ 326,2 mi |
 | Secretaria estadual | R$ 30,9 mi | R$ 58,4 mi | R$ 15,0 mi | R$ 25,5 mi | R$ 129,7 mi |
 
 ### As 30 redes que mais compraram (2023–2026)
 
 | Rede | Matrículas | 2023 | 2024 | 2025 | 2026 | Total | R$ por aluno/ano (média 2024–26) |
 |---|---|---|---|---|---|---|---|
-| Catolé do Rocha | 3.524 | — | R$ 5,5 mi | R$ 19,8 mi | R$ 7,0 mi | R$ 32,4 mi | R$ 3 mil |
+| Catolé do Rocha | 3.524 | — | R$ 5,5 mi | R$ 12,9 mi | R$ 7,0 mi | R$ 25,5 mi | R$ 2 mil |
 | São Bento | 9.542 | — | R$ 4,7 mi | R$ 12,5 mi | R$ 3,2 mi | R$ 20,4 mi | R$ 711,80 |
 | São João do Rio do Peixe | 3.633 | — | R$ 4,1 mi | R$ 11,9 mi | R$ 3,5 mi | R$ 19,4 mi | R$ 2 mil |
 | Queimadas | 8.690 | — | R$ 9,2 mi | R$ 300 mil | R$ 6,1 mi | R$ 15,6 mi | R$ 598,72 |
@@ -72,7 +74,7 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 | Mari | 3.629 | — | R$ 3,6 mi | R$ 5,7 mi | — | R$ 9,3 mi | R$ 853,21 |
 | Esperança | 5.614 | — | R$ 503 mil | R$ 1,9 mi | R$ 6,1 mi | R$ 8,5 mi | R$ 505,02 |
 | Itaporanga | 2.062 | — | R$ 4,5 mi | R$ 2,9 mi | — | R$ 7,4 mi | R$ 1 mil |
-| Santa Luzia | 1.900 | — | — | R$ 3,4 mi | R$ 3,4 mi | R$ 6,8 mi | R$ 1 mil |
+| Santa Luzia | 1.900 | — | — | R$ 3,0 mi | R$ 3,4 mi | R$ 6,4 mi | R$ 1 mil |
 | Cuité | 2.739 | — | R$ 1,5 mi | R$ 3,6 mi | R$ 1,3 mi | R$ 6,4 mi | R$ 774,29 |
 | Baía da Traição | 2.090 | — | — | R$ 2,0 mi | R$ 4,2 mi | R$ 6,2 mi | R$ 984,30 |
 | Santa Rita | 13.452 | — | R$ 49 mil | R$ 2,7 mi | R$ 2,9 mi | R$ 5,7 mi | R$ 140,29 |
@@ -114,7 +116,7 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 
 ## 3. Quem vende para várias redes (concorrentes)
 
-**Fato**: 560 fornecedores com CNPJ venderam; 124 venderam para 2 redes ou mais. Ordem: número de redes, depois valor. Empresa com nome de pessoa aparece como "empresa individual", sem CNPJ.
+**Fato**: 558 fornecedores com CNPJ venderam; 123 venderam para 2 redes ou mais. Ordem: número de redes, depois valor. Empresa com nome de pessoa aparece como "empresa individual", sem CNPJ.
 
 | Fornecedor | CNPJ | Redes | Valor | Compras | Anos | O que vende (valor) | Sem disputa | Ata ou adesão | Maiores clientes |
 |---|---|---|---|---|---|---|---|---|---|
@@ -174,7 +176,7 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 
 **plataforma e conteúdo digital** (R$ 16,3 mi; os 3 maiores têm 46%): CIP SOLUCOES LTDA R$ 4,4 mi (1 rede: São Bento); PRIME SOLUCOES LTDA R$ 1,8 mi (1 rede: São Bento); FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI R$ 1,4 mi (2 redes: Alhandra, Santana dos Garrotes); DIDATIKOS - EDUCACAO E TECNOLOGIA LTDA R$ 1,3 mi (1 rede: São Bento); empresa individual R$ 1,2 mi (1 rede: São Bento); ATIVA LABORATORIOS CRIATIVOS EDUCACIONAIS LTDA R$ 1,1 mi (1 rede: Sousa); INSPIRE SOLUCOES COMERCIAIS E REPRESENTACOES LTDA R$ 732 mil (1 rede: Cuité); INGLES FACIL EXPRESS LTDA R$ 715 mil (2 redes: Baraúna, Imaculada).
 
-**programa pedagógico (projetos, kits)** (R$ 84,9 mi; os 3 maiores têm 47%): CIP SOLUCOES LTDA R$ 26,1 mi (12 redes: Aparecida, Baraúna, Baía da Traição…); FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI R$ 8,6 mi (10 redes: Alcantil, Catolé do Rocha, Diamante…); PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA R$ 5,2 mi (5 redes: Alagoa Grande, Mamanguape, Soledade…); FUTURA CONSULTORIA E SERVICOS EIRELI R$ 2,9 mi (4 redes: Catolé do Rocha, Guarabira, Juru…); MÁXIMA DISTRIBUIDORA EDUCACIONAL LTDA R$ 2,8 mi (1 rede: Secretaria estadual); empresa individual R$ 2,5 mi (1 rede: Catolé do Rocha); AGS COMERCIO E SERVIÇOS LTDA R$ 2,4 mi (1 rede: Santa Rita); CRIATIVAEDU LTDA R$ 2,0 mi (2 redes: Baía da Traição, Pilar).
+**programa pedagógico (projetos, kits)** (R$ 84,1 mi; os 3 maiores têm 47%): CIP SOLUCOES LTDA R$ 26,1 mi (12 redes: Aparecida, Baraúna, Baía da Traição…); FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI R$ 8,6 mi (10 redes: Alcantil, Catolé do Rocha, Diamante…); PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA R$ 5,2 mi (5 redes: Alagoa Grande, Mamanguape, Soledade…); FUTURA CONSULTORIA E SERVICOS EIRELI R$ 2,9 mi (4 redes: Catolé do Rocha, Guarabira, Juru…); MÁXIMA DISTRIBUIDORA EDUCACIONAL LTDA R$ 2,8 mi (1 rede: Secretaria estadual); empresa individual R$ 2,5 mi (1 rede: Catolé do Rocha); AGS COMERCIO E SERVIÇOS LTDA R$ 2,4 mi (1 rede: Santa Rita); CRIATIVAEDU LTDA R$ 2,0 mi (2 redes: Baía da Traição, Pilar).
 
 ## 4. O que se vende
 
@@ -183,10 +185,10 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 | Tipo (em negrito: o EduTrilha oferece) | 2023 | 2024 | 2025 | 2026 | 2026 contra 2024 | Redes que compraram em 2025–26 | R$ por aluno em 2025 (mediana de quem comprou) | Sem disputa |
 |---|---|---|---|---|---|---|---|---|
 | **material didático e sistema de ensino** | R$ 1,7 mi | R$ 21,1 mi | R$ 38,1 mi | R$ 46,5 mi | +120% | 86 | R$ 175,51 | 39% |
-| **programa pedagógico (projetos, kits)** | R$ 118 mil | R$ 17,5 mi | R$ 40,0 mi | R$ 22,0 mi | +25% | 78 | R$ 168,33 | 24% |
-| software de gestão escolar | R$ 113 mil | R$ 4,4 mi | R$ 39,4 mi | R$ 14,1 mi | +221% | 55 | R$ 73,93 | 38% |
+| **programa pedagógico (projetos, kits)** | R$ 118 mil | R$ 17,5 mi | R$ 39,7 mi | R$ 21,6 mi | +23% | 77 | R$ 161,59 | 24% |
+| software de gestão escolar | R$ 113 mil | R$ 4,4 mi | R$ 39,3 mi | R$ 14,1 mi | +221% | 55 | R$ 73,93 | 38% |
 | **formação e acompanhamento** | R$ 156 mil | R$ 15,4 mi | R$ 5,5 mi | R$ 3,5 mi | -78% | 52 | R$ 46,18 | 48% |
-| robótica e equipamento | R$ 0,00 | R$ 814 mil | R$ 16,8 mi | R$ 5,7 mi | +598% | 21 | R$ 28,49 | 26% |
+| robótica e equipamento | R$ 0,00 | R$ 814 mil | R$ 10,0 mi | R$ 5,7 mi | +598% | 21 | R$ 28,49 | 36% |
 | **plataforma e conteúdo digital** | R$ 0,00 | R$ 3,5 mi | R$ 11,4 mi | R$ 1,4 mi | -61% | 19 | R$ 56,31 | 13% |
 | material escolar (consumo) | R$ 47 mil | R$ 1,3 mi | R$ 6,2 mi | R$ 4,8 mi | +264% | 38 | R$ 53,20 | 15% |
 | **avaliação, simulado e questões** | R$ 8 mil | R$ 2,0 mi | R$ 6,1 mi | R$ 3,0 mi | +50% | 15 | R$ 198,04 | 14% |
@@ -205,7 +207,6 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 | João Pessoa | 2025 | R$ 9,8 mi | software de gestão escolar | EDUK.AI LTDA | Inexigibilidade | Contratação tem por objeto a CONTRATAÇÃO DIRETA DE EMPRESA ESPECIALIZADA NO FORNECIMENTO DE SOLUÇÃO TECNOLÓGICA DE INTELIGÊNCIA ARTIFICIAL D… | https://pncp.gov.br/app/editais/06068960000170/2025/21 |
 | São João do Rio do Peixe | 2025 | R$ 8,4 mi | software de gestão escolar | VAGGON ACELERADORA PROFISSIONAL LTDA | Pregão - Eletrônico | [Portal de Compras Públicas] - Contratação de plataforma de software para gerenciamento integrado dos processos de concessão e acompanhament… | https://pncp.gov.br/app/editais/08924029000171/2025/53 |
 | Catolé do Rocha | 2025 | R$ 6,8 mi | robótica e equipamento | HALYA TECNOLOGIAS EDUCACIONAIS E SOLUCOES EMPRESARIAIS LTDA | Pregão - Eletrônico | Registro de Preços para eventual contratação de empresa especializada em fornecimento de Kit de Robótica Educacional para atender as demanda… | https://pncp.gov.br/app/editais/09067562000127/2025/169 |
-| Catolé do Rocha | 2025 | R$ 6,8 mi | robótica e equipamento | HALYA TECNOLOGIAS EDUCACIONAIS E SOLUCOES EMPRESARIAIS LTDA | Pregão - Eletrônico | [Portal de Compras Públicas] - Registro de Preços para eventual contratação de empresa especializada em fornecimento de Kit de Robótica Educ… | https://pncp.gov.br/app/editais/09067562000127/2025/171 |
 | Queimadas | 2026 | R$ 5,1 mi | material didático e sistema de ensino | IMEDIATA LABEL LTDA | Pregão - Eletrônico | [LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS EM PRODUÇÃO DE MATERIAL DIDÁTICO-PEDAGÓGICO DA COLEÇÃO LYCEUM … | https://pncp.gov.br/app/editais/08742264000122/2026/8 |
 | Pombal | 2026 | R$ 4,5 mi | software de gestão escolar | CIP SOLUCOES LTDA | Pregão - Eletrônico | [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A IMPLANTAÇÃO DE AMBIENTE TECNOLÓGICO DE EDUCAÇÃO CIENTÍFICA, EM ME… | https://pncp.gov.br/app/editais/08948697000139/2026/86 |
 | Monteiro | 2025 | R$ 4,4 mi | programa pedagógico (projetos, kits) | CIP SOLUCOES LTDA | Pregão - Eletrônico | Sistema de registro de preço para eventual contração de empresa visando a implantação de ambiente tecnológico de educação científica com met… | https://pncp.gov.br/app/editais/09073628000191/2025/84 |
@@ -216,6 +217,7 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 | São José da Lagoa Tapada | 2025 | R$ 2,9 mi | programa pedagógico (projetos, kits) | CIP SOLUCOES LTDA | Pregão - Eletrônico | [Portal de Compras Públicas] - Contratação de empresa para implantação de Projeto de Educação Científica com Metodologias Ativas, com a util… | https://pncp.gov.br/app/editais/08999682000108/2025/26 |
 | São João do Rio do Peixe | 2024 | R$ 2,9 mi | formação e acompanhamento | ATIVA LABORATORIOS CRIATIVOS EDUCACIONAIS LTDA | Pregão - Eletrônico | [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE LABORATÓRIOS DE APRENDIZAGEM CRIATIVA MAKER E CAPACITAÇÃO DOS PRO… | https://pncp.gov.br/app/editais/08924029000171/2024/20 |
 | Paulista | 2025 | R$ 2,9 mi | programa pedagógico (projetos, kits) | CIP SOLUCOES LTDA | Pregão - Eletrônico | [Portal de Compras Públicas] - REGISTRO DE PREÇOS para futura e eventual implantação de Projeto de Educação Tecnológica com Metodologias Ati… | https://pncp.gov.br/app/editais/08945727000153/2025/20 |
+| Secretaria estadual | 2025 | R$ 2,8 mi | programa pedagógico (projetos, kits) | MÁXIMA DISTRIBUIDORA EDUCACIONAL LTDA | Pregão - Eletrônico | AQUISIÇÃO DE MATERIAIS PEDAGÓGICOS COMPLEMENTARES PARA COMPOR BIBLIOTECAS INCLUSIVAS PARA AS SALAS DE RECURSOS MULTIFUNCIONAIS DO ATENDIMENT… | https://pncp.gov.br/app/editais/08778250000169/2025/92 |
 
 ### Preço unitário por produto (itens das compras que entraram)
 
@@ -231,7 +233,7 @@ Produto lido na descrição de cada item (papelaria, buffet, equipamento e alugu
 | kit pedagógico do aluno | unidade | 12 | 7 | R$ 381,80 / R$ 592,00 / R$ 7 mil | Kit do Aluno – 3 anos (em maleta) |
 | kit pedagógico do aluno | kit | 10 | 7 | R$ 581,75 / R$ 7 mil / R$ 7 mil | DESCRIÇÃO DO ITEMKIT EDUCAÇÃO INCLUSIVA, COMPOSTO POR MATERIAIS PEDAGÓ |
 | livro didático, apostila e sistema de ensino | unidade | 377 | 36 | R$ 79,50 / R$ 169,90 / R$ 299,90 | Livro didático |
-| livro didático, apostila e sistema de ensino | kit | 82 | 11 | R$ 469,00 / R$ 524,00 / R$ 850,00 | NOVO  LENDO  VOCÊ  FICA  SABENDO  LETRAMENTO  E ALFABETIZAÇÃO 1º ano - |
+| livro didático, apostila e sistema de ensino | kit | 76 | 11 | R$ 468,25 / R$ 518,00 / R$ 760,85 | Leio, Escrevo e Calculo - Lingua Portuguesa 1 Ano - * Leio, Escrevo e  |
 | livro paradidático e literatura | unidade | 479 | 62 | R$ 70,00 / R$ 230,00 / R$ 520,00 | Lote 1 - LIVRO INTERAGINDO ENTRELINHAS KIDS 1º ANO, FORMATO ABERTO 27, |
 | livro paradidático e literatura | kit | 213 | 23 | R$ 338,55 / R$ 474,00 / R$ 560,50 | Lote 1 - COLEÇÃO SISTEMA AVALIA – 8 ANO - PROFESSOR: COMPOSTO POR 01 L |
 | plataforma e licença digital | unidade | 96 | 23 | R$ 207,00 / R$ 242,00 / R$ 590,00 | LOTE 02 - ENSINO FUNDAMENTAL - ACERTA BRASIL PLUS - 3 ANO - LiNGUA POR |
@@ -438,7 +440,7 @@ As 30 redes que mais deixam de ganhar (distância até a média do estado, em R$
 
 **Parâmetros de preço (fatos do próprio mercado)**
 
-- Quanto uma rede de PB que compra gasta por aluno por ano no que o EduTrilha oferece (2024–26, média dos anos com compra): 25% até R$ 110,43, metade até R$ 258,43, 75% até R$ 591,41 (133 redes).
+- Quanto uma rede de PB que compra gasta por aluno por ano no que o EduTrilha oferece (2024–26, média dos anos com compra): 25% até R$ 109,61, metade até R$ 258,43, 75% até R$ 591,41 (133 redes).
 - Teto da dispensa por valor (Lei 14.133, art. 75, II), maior valor visto em PB em 2026: R$ 65 mil. Abaixo dele a rede compra direto, com três orçamentos, sem licitação.
 - Preço unitário de referência por produto: seção 4 (livro, kit, licença, hora de formação, avaliação).
 
@@ -449,7 +451,7 @@ As 30 redes que mais deixam de ganhar (distância até a média do estado, em R$
 | pregão ou concorrência | R$ 84,1 mi | 35% |
 | pregão por ata de registro de preço ou adesão | R$ 78,2 mi | 33% |
 | inexigibilidade: fornecedor exclusivo (art. 74, I) | R$ 41,5 mi | 17% |
-| inexigibilidade: outra | R$ 16,2 mi | 7% |
+| inexigibilidade: outra | R$ 15,5 mi | 6% |
 | inexigibilidade: notória especialização ou treinamento (art. 74, III) | R$ 12,3 mi | 5% |
 | dispensa por valor (art. 75, II) | R$ 6,0 mi | 3% |
 | dispensa: instituição sem fins lucrativos, pesquisa ou ensino (art. 75, XV) | R$ 765 mil | 0% |
@@ -461,66 +463,66 @@ Ordem: dinheiro em jogo por ano = VAAR estimado que a rede deixa de receber (mé
 
 | Rede | Matrículas | VAAR perdido/ano (est.) | ICMS até a média/ano | Sem VAAR em 2027 | Ideb anos iniciais | O que comprou 2024–26 (maiores) | Principal fornecedor no que o EduTrilha oferece | Faixa de preço/ano | R$ por aluno/ano que cabe na dispensa | 💡 Retorno |
 |---|---|---|---|---|---|---|---|---|---|---|
-| João Pessoa | 76.947 | R$ 12,2 mi | R$ 463 mil | — | 5,7 (2025, abaixo do Brasil) | software de gestão escolar R$ 12,0 mi; robótica e equipamento R$ 587 mil; programa pedagógico (projetos, kits) R$ 78 mil | empresa individual | R$ 8,5 mi a R$ 19,9 mi | R$ 0,85 | 0,6× |
+| João Pessoa | 76.947 | R$ 12,2 mi | R$ 463 mil | — | 5,7 (2025, abaixo do Brasil) | software de gestão escolar R$ 12,0 mi; robótica e equipamento R$ 587 mil; programa pedagógico (projetos, kits) R$ 78 mil | empresa individual | R$ 8,4 mi a R$ 19,9 mi | R$ 0,85 | 0,6× |
 | Campina Grande | 36.050 | R$ 5,9 mi | R$ 634 mil | — | 6,0 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 267 mil; plataforma e conteúdo digital R$ 150 mil; formação e acompanhamento R$ 108 mil | ALEA COMERCIAL LTDA | R$ 4,0 mi a R$ 9,3 mi | R$ 1,81 | 0,7× |
 | Santa Rita | 13.452 | R$ 4,9 mi | R$ 1,0 mi | — | 4,5 (2025, abaixo do Brasil) | programa pedagógico (projetos, kits) R$ 2,9 mi; avaliação, simulado e questões R$ 2,7 mi; formação e acompanhamento R$ 49 mil | RAMOS BRASIL DISTRIBUIDORA LTDA | R$ 1,5 mi a R$ 3,5 mi | R$ 4,86 | 1,7× |
-| Bayeux | 7.709 | R$ 2,8 mi | R$ 1,0 mi | — | 5,0 (2025, abaixo do Brasil) | software de gestão escolar R$ 1,3 mi; programa pedagógico (projetos, kits) R$ 831 mil | DELTA ELETROMOVEIS LTDA | R$ 851 mil a R$ 2,0 mi | R$ 8,47 | 1,9× |
-| Sapé | 6.518 | R$ 2,4 mi | R$ 962 mil | — | 5,0 (2025, abaixo do Brasil) | software de gestão escolar R$ 2,9 mi; programa pedagógico (projetos, kits) R$ 156 mil; formação e acompanhamento R$ 150 mil | FUNDACAO DE APOIO CIENTIFICO E TECNOLOGICO DO TOCANTINS | R$ 720 mil a R$ 1,7 mi | R$ 10,02 | 2,0× |
-| Alagoa Grande | 4.011 | R$ 1,5 mi | R$ 973 mil | — | 5,4 (2025, abaixo do Brasil) | programa pedagógico (projetos, kits) R$ 2,7 mi; software de gestão escolar R$ 1,6 mi | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | R$ 443 mil a R$ 1,0 mi | R$ 16,28 | 2,4× |
-| Baía da Traição | 2.090 | R$ 1,2 mi | R$ 897 mil | sim | 5,5 (2025, abaixo do Brasil) | programa pedagógico (projetos, kits) R$ 3,4 mi; material didático e sistema de ensino R$ 2,8 mi | CRIATIVAEDU LTDA | R$ 231 mil a R$ 540 mil | R$ 31,25 | 3,9× |
-| São Bento | 9.542 | R$ 1,5 mi | R$ 618 mil | — | 6,3 (2025, acima do Brasil) | plataforma e conteúdo digital R$ 9,7 mi; material didático e sistema de ensino R$ 4,7 mi; programa pedagógico (projetos, kits) R$ 3,2 mi | CIP SOLUCOES LTDA | R$ 1,1 mi a R$ 2,5 mi | R$ 6,84 | 0,8× |
-| Cuité de Mamanguape | 1.519 | R$ 557 mil | R$ 1,3 mi | — | 5,5 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 168 mil a R$ 393 mil | R$ 43,00 | 4,6× |
-| Cajazeiras | 8.238 | R$ 1,3 mi | R$ 390 mil | — | 6,3 (2025, acima do Brasil) | material didático e sistema de ensino R$ 6,6 mi; programa pedagógico (projetos, kits) R$ 2,2 mi; material escolar (consumo) R$ 1,3 mi | BM COMERCIO E SERVICOS LTDA | R$ 910 mil a R$ 2,1 mi | R$ 7,93 | 0,8× |
-| Itabaiana | 2.465 | R$ 903 mil | R$ 769 mil | — | 5,8 (2025, abaixo do Brasil) | formação e acompanhamento R$ 26 mil; programa pedagógico (projetos, kits) R$ 24 mil; plataforma e conteúdo digital R$ 16 mil | empresa individual | R$ 272 mil a R$ 637 mil | R$ 26,49 | 2,6× |
-| Pedras de Fogo | 6.058 | R$ 929 mil | R$ 741 mil | — | 5,9 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 669 mil a R$ 1,6 mi | R$ 10,78 | 1,1× |
-| Jacaraú | 2.941 | R$ 743 mil | R$ 729 mil | sim | 5,7 (2025, abaixo do Brasil) | software de gestão escolar R$ 36 mil | — | R$ 325 mil a R$ 760 mil | R$ 22,21 | 1,9× |
-| Nova Olinda | 1.202 | R$ 440 mil | R$ 983 mil | — | 6,0 (2025, abaixo do Brasil) | software de gestão escolar R$ 317 mil; formação e acompanhamento R$ 155 mil; material didático e sistema de ensino R$ 55 mil | empresa individual | R$ 133 mil a R$ 311 mil | R$ 54,33 | 4,6× |
-| Natuba | 2.100 | R$ 770 mil | R$ 634 mil | — | 5,3 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 712 mil | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | R$ 232 mil a R$ 543 mil | R$ 31,10 | 2,6× |
-| Fagundes | 1.592 | R$ 583 mil | R$ 732 mil | — | 5,4 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 176 mil a R$ 411 mil | R$ 41,02 | 3,2× |
-| Itaporanga | 2.062 | R$ 322 mil | R$ 963 mil | — | 5,6 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 3,3 mi; formação e acompanhamento R$ 2,5 mi; avaliação, simulado e questões R$ 1,5 mi | FFX SOLUÇÕES LTDA | R$ 228 mil a R$ 533 mil | R$ 31,67 | 2,4× |
-| São Sebastião de Lagoa de Roça | 1.461 | R$ 860 mil | R$ 414 mil | sim | 5,9 (2025, abaixo do Brasil) | material escolar (consumo) R$ 121 mil; formação e acompanhamento R$ 72 mil; software de gestão escolar R$ 43 mil | SERVICO NACIONAL DE APRENDIZAGEM INDUSTRIAL SENAI | R$ 161 mil a R$ 378 mil | R$ 44,70 | 3,4× |
-| Lucena | 2.486 | R$ 387 mil | R$ 821 mil | — | 5,0 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 275 mil a R$ 642 mil | R$ 26,27 | 1,9× |
-| São Vicente do Seridó | 1.929 | R$ 881 mil | R$ 324 mil | sim | 5,7 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 122 mil; formação e acompanhamento R$ 48 mil | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA | R$ 213 mil a R$ 499 mil | R$ 33,86 | 2,4× |
+| Bayeux | 7.709 | R$ 2,8 mi | R$ 1,0 mi | — | 5,0 (2025, abaixo do Brasil) | software de gestão escolar R$ 1,3 mi; programa pedagógico (projetos, kits) R$ 831 mil | DELTA ELETROMOVEIS LTDA | R$ 845 mil a R$ 2,0 mi | R$ 8,47 | 1,9× |
+| Sapé | 6.518 | R$ 2,4 mi | R$ 962 mil | — | 5,0 (2025, abaixo do Brasil) | software de gestão escolar R$ 2,9 mi; programa pedagógico (projetos, kits) R$ 156 mil; formação e acompanhamento R$ 150 mil | FUNDACAO DE APOIO CIENTIFICO E TECNOLOGICO DO TOCANTINS | R$ 714 mil a R$ 1,7 mi | R$ 10,02 | 2,0× |
+| Alagoa Grande | 4.011 | R$ 1,5 mi | R$ 973 mil | — | 5,4 (2025, abaixo do Brasil) | programa pedagógico (projetos, kits) R$ 2,7 mi; software de gestão escolar R$ 1,6 mi | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | R$ 440 mil a R$ 1,0 mi | R$ 16,28 | 2,4× |
+| Baía da Traição | 2.090 | R$ 1,2 mi | R$ 897 mil | sim | 5,5 (2025, abaixo do Brasil) | programa pedagógico (projetos, kits) R$ 3,4 mi; material didático e sistema de ensino R$ 2,8 mi | CRIATIVAEDU LTDA | R$ 229 mil a R$ 540 mil | R$ 31,25 | 3,9× |
+| São Bento | 9.542 | R$ 1,5 mi | R$ 618 mil | — | 6,3 (2025, acima do Brasil) | plataforma e conteúdo digital R$ 9,7 mi; material didático e sistema de ensino R$ 4,7 mi; programa pedagógico (projetos, kits) R$ 3,2 mi | CIP SOLUCOES LTDA | R$ 1,0 mi a R$ 2,5 mi | R$ 6,84 | 0,8× |
+| Cuité de Mamanguape | 1.519 | R$ 557 mil | R$ 1,3 mi | — | 5,5 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 166 mil a R$ 393 mil | R$ 43,00 | 4,6× |
+| Cajazeiras | 8.238 | R$ 1,3 mi | R$ 390 mil | — | 6,3 (2025, acima do Brasil) | material didático e sistema de ensino R$ 6,6 mi; programa pedagógico (projetos, kits) R$ 2,2 mi; material escolar (consumo) R$ 1,3 mi | BM COMERCIO E SERVICOS LTDA | R$ 903 mil a R$ 2,1 mi | R$ 7,93 | 0,8× |
+| Itabaiana | 2.465 | R$ 903 mil | R$ 769 mil | — | 5,8 (2025, abaixo do Brasil) | formação e acompanhamento R$ 26 mil; programa pedagógico (projetos, kits) R$ 24 mil; plataforma e conteúdo digital R$ 16 mil | empresa individual | R$ 270 mil a R$ 637 mil | R$ 26,49 | 2,6× |
+| Pedras de Fogo | 6.058 | R$ 929 mil | R$ 741 mil | — | 5,9 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 664 mil a R$ 1,6 mi | R$ 10,78 | 1,1× |
+| Jacaraú | 2.941 | R$ 743 mil | R$ 729 mil | sim | 5,7 (2025, abaixo do Brasil) | software de gestão escolar R$ 36 mil | — | R$ 322 mil a R$ 760 mil | R$ 22,21 | 1,9× |
+| Nova Olinda | 1.202 | R$ 440 mil | R$ 983 mil | — | 6,0 (2025, abaixo do Brasil) | software de gestão escolar R$ 317 mil; formação e acompanhamento R$ 155 mil; material didático e sistema de ensino R$ 55 mil | empresa individual | R$ 132 mil a R$ 311 mil | R$ 54,33 | 4,6× |
+| Natuba | 2.100 | R$ 770 mil | R$ 634 mil | — | 5,3 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 712 mil | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | R$ 230 mil a R$ 543 mil | R$ 31,10 | 2,6× |
+| Fagundes | 1.592 | R$ 583 mil | R$ 732 mil | — | 5,4 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 174 mil a R$ 411 mil | R$ 41,02 | 3,2× |
+| Itaporanga | 2.062 | R$ 322 mil | R$ 963 mil | — | 5,6 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 3,3 mi; formação e acompanhamento R$ 2,5 mi; avaliação, simulado e questões R$ 1,5 mi | FFX SOLUÇÕES LTDA | R$ 226 mil a R$ 533 mil | R$ 31,67 | 2,4× |
+| São Sebastião de Lagoa de Roça | 1.461 | R$ 860 mil | R$ 414 mil | sim | 5,9 (2025, abaixo do Brasil) | material escolar (consumo) R$ 121 mil; formação e acompanhamento R$ 72 mil; software de gestão escolar R$ 43 mil | SERVICO NACIONAL DE APRENDIZAGEM INDUSTRIAL SENAI | R$ 160 mil a R$ 378 mil | R$ 44,70 | 3,4× |
+| Lucena | 2.486 | R$ 387 mil | R$ 821 mil | — | 5,0 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 272 mil a R$ 642 mil | R$ 26,27 | 1,9× |
+| São Vicente do Seridó | 1.929 | R$ 881 mil | R$ 324 mil | sim | 5,7 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 122 mil; formação e acompanhamento R$ 48 mil | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA | R$ 211 mil a R$ 499 mil | R$ 33,86 | 2,4× |
 | Alcantil | 1.127 | R$ 413 mil | R$ 742 mil | — | 5,9 (2025, abaixo do Brasil) | formação e acompanhamento R$ 896 mil; material didático e sistema de ensino R$ 850 mil; robótica e equipamento R$ 238 mil | BRITANICA EDUCACIONAL BRASIL LTDA | R$ 124 mil a R$ 291 mil | R$ 57,95 | 4,0× |
 | São José do Bonfim | 543 | R$ 0,00 | R$ 1,1 mi | — | 6,3 (2025, acima do Brasil) | nada no PNCP | — | R$ 60 mil a R$ 140 mil | R$ 120,28 | 8,1× |
-| Itatuba | 1.702 | R$ 114 mil | R$ 1,0 mi | — | 5,3 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 1,9 mi; avaliação, simulado e questões R$ 139 mil; formação e acompanhamento R$ 44 mil | GOMES&SILVA ASSESSORIA E COMERCIO DE LIVROS LTDA | R$ 188 mil a R$ 440 mil | R$ 38,37 | 2,6× |
-| Santana dos Garrotes | 1.021 | R$ 200 mil | R$ 940 mil | — | 5,2 (2025, abaixo do Brasil) | formação e acompanhamento R$ 64 mil; plataforma e conteúdo digital R$ 50 mil | empresa individual | R$ 113 mil a R$ 264 mil | R$ 63,97 | 4,3× |
+| Itatuba | 1.702 | R$ 114 mil | R$ 1,0 mi | — | 5,3 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 1,9 mi; avaliação, simulado e questões R$ 139 mil; formação e acompanhamento R$ 44 mil | GOMES&SILVA ASSESSORIA E COMERCIO DE LIVROS LTDA | R$ 187 mil a R$ 440 mil | R$ 38,37 | 2,6× |
+| Santana dos Garrotes | 1.021 | R$ 200 mil | R$ 940 mil | — | 5,2 (2025, abaixo do Brasil) | formação e acompanhamento R$ 64 mil; plataforma e conteúdo digital R$ 50 mil | empresa individual | R$ 112 mil a R$ 264 mil | R$ 63,97 | 4,3× |
 | Pedro Régis | 1.073 | R$ 59 mil | R$ 1,1 mi | — | 5,4 (2025, abaixo do Brasil) | material escolar (consumo) R$ 85 mil | — | R$ 118 mil a R$ 277 mil | R$ 60,87 | 4,1× |
-| São Mamede | 1.040 | R$ 381 mil | R$ 729 mil | — | 6,5 (2025, acima do Brasil) | nada no PNCP | — | R$ 115 mil a R$ 269 mil | R$ 62,80 | 4,1× |
-| Boqueirão | 2.386 | R$ 136 mil | R$ 974 mil | — | 6,0 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 263 mil a R$ 617 mil | R$ 27,37 | 1,8× |
-| Juazeirinho | 3.130 | R$ 464 mil | R$ 632 mil | — | 5,3 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 136 mil | ABC CULTURAL EDITORA LTDA | R$ 346 mil a R$ 809 mil | R$ 20,87 | 1,4× |
-| Araruna | 3.103 | R$ 261 mil | R$ 806 mil | — | 5,5 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 343 mil a R$ 802 mil | R$ 21,05 | 1,3× |
-| Pirpirituba | 1.347 | R$ 95 mil | R$ 962 mil | — | 5,0 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 149 mil a R$ 348 mil | R$ 48,49 | 3,0× |
-| Caaporã | 3.989 | R$ 0,00 | R$ 1,0 mi | — | 4,6 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 441 mil a R$ 1,0 mi | R$ 16,37 | 1,0× |
+| São Mamede | 1.040 | R$ 381 mil | R$ 729 mil | — | 6,5 (2025, acima do Brasil) | nada no PNCP | — | R$ 114 mil a R$ 269 mil | R$ 62,80 | 4,1× |
+| Boqueirão | 2.386 | R$ 136 mil | R$ 974 mil | — | 6,0 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 262 mil a R$ 617 mil | R$ 27,37 | 1,8× |
+| Juazeirinho | 3.130 | R$ 464 mil | R$ 632 mil | — | 5,3 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 136 mil | ABC CULTURAL EDITORA LTDA | R$ 343 mil a R$ 809 mil | R$ 20,87 | 1,4× |
+| Araruna | 3.103 | R$ 261 mil | R$ 806 mil | — | 5,5 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 340 mil a R$ 802 mil | R$ 21,05 | 1,3× |
+| Pirpirituba | 1.347 | R$ 95 mil | R$ 962 mil | — | 5,0 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 148 mil a R$ 348 mil | R$ 48,49 | 3,0× |
+| Caaporã | 3.989 | R$ 0,00 | R$ 1,0 mi | — | 4,6 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 437 mil a R$ 1,0 mi | R$ 16,37 | 1,0× |
 | São José do Brejo do Cruz | 562 | R$ 206 mil | R$ 821 mil | — | 4,7 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 62 mil a R$ 145 mil | R$ 116,21 | 7,1× |
-| Massaranduba | 2.000 | R$ 286 mil | R$ 733 mil | — | 5,2 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 221 mil a R$ 517 mil | R$ 32,66 | 2,0× |
-| Cuitegi | 1.254 | R$ 0,00 | R$ 991 mil | — | 5,1 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 138 mil a R$ 324 mil | R$ 52,08 | 3,1× |
+| Massaranduba | 2.000 | R$ 286 mil | R$ 733 mil | — | 5,2 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 219 mil a R$ 517 mil | R$ 32,66 | 2,0× |
+| Cuitegi | 1.254 | R$ 0,00 | R$ 991 mil | — | 5,1 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 137 mil a R$ 324 mil | R$ 52,08 | 3,1× |
 | Areia de Baraúnas | 329 | R$ 9 mil | R$ 978 mil | — | 5,5 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 36 mil a R$ 85 mil | R$ 198,51 | 11,6× |
-| Serra da Raiz | 678 | R$ 20 mil | R$ 962 mil | — | 6,0 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 75 mil a R$ 175 mil | R$ 96,33 | 5,6× |
-| Aparecida | 1.271 | R$ 748 mil | R$ 221 mil | sim | 6,4 (2025, acima do Brasil) | programa pedagógico (projetos, kits) R$ 2,2 mi; software de gestão escolar R$ 2,0 mi; material didático e sistema de ensino R$ 1,2 mi | CIP SOLUCOES LTDA | R$ 140 mil a R$ 328 mil | R$ 51,38 | 3,0× |
-| Esperança | 5.614 | R$ 959 mil | R$ 2 mil | — | 6,4 (2025, acima do Brasil) | programa pedagógico (projetos, kits) R$ 3,6 mi; material didático e sistema de ensino R$ 3,5 mi; software de gestão escolar R$ 723 mil | PEDAGOGICA DISTRIBUIDORA DE LIVROS & SERVICOS EDUCACIONAIS LTDA | R$ 620 mil a R$ 1,5 mi | R$ 11,63 | 0,7× |
-| Juripiranga | 1.918 | R$ 362 mil | R$ 593 mil | — | 5,9 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 1,5 mi | CENTRO DE FORMAÇÃO E CAPACITAÇÃO DE PROFISSIONAIS EM EDUCAÇÃO LTDA | R$ 212 mil a R$ 496 mil | R$ 34,05 | 1,9× |
-| Soledade | 2.470 | R$ 189 mil | R$ 747 mil | — | 5,9 (2025, abaixo do Brasil) | programa pedagógico (projetos, kits) R$ 730 mil; formação e acompanhamento R$ 275 mil; avaliação, simulado e questões R$ 200 mil | APFORM INDUSTRIA E COMERCIO DE MOVEIS LTDA | R$ 273 mil a R$ 638 mil | R$ 26,44 | 1,5× |
-| Caldas Brandão | 1.124 | R$ 0,00 | R$ 935 mil | — | 6,1 (2025, na média do Brasil) | material didático e sistema de ensino R$ 354 mil | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI | R$ 124 mil a R$ 290 mil | R$ 58,10 | 3,2× |
-| Cruz do Espírito Santo | 2.826 | R$ 351 mil | R$ 569 mil | — | 4,4 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 312 mil a R$ 730 mil | R$ 23,11 | 1,3× |
-| Gurinhém | 3.127 | R$ 0,00 | R$ 909 mil | — | 4,5 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 800 mil | FOCO PROJETOS EDUCACIONAIS E COMÉRCIO VAREJISTA DE MOVEIS LTDA | R$ 345 mil a R$ 808 mil | R$ 20,89 | 1,1× |
+| Serra da Raiz | 678 | R$ 20 mil | R$ 962 mil | — | 6,0 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 74 mil a R$ 175 mil | R$ 96,33 | 5,6× |
+| Aparecida | 1.271 | R$ 748 mil | R$ 221 mil | sim | 6,4 (2025, acima do Brasil) | programa pedagógico (projetos, kits) R$ 2,2 mi; software de gestão escolar R$ 2,0 mi; material didático e sistema de ensino R$ 1,2 mi | CIP SOLUCOES LTDA | R$ 139 mil a R$ 328 mil | R$ 51,38 | 3,0× |
+| Esperança | 5.614 | R$ 959 mil | R$ 2 mil | — | 6,4 (2025, acima do Brasil) | programa pedagógico (projetos, kits) R$ 3,6 mi; material didático e sistema de ensino R$ 3,5 mi; software de gestão escolar R$ 723 mil | PEDAGOGICA DISTRIBUIDORA DE LIVROS & SERVICOS EDUCACIONAIS LTDA | R$ 615 mil a R$ 1,5 mi | R$ 11,63 | 0,7× |
+| Juripiranga | 1.918 | R$ 362 mil | R$ 593 mil | — | 5,9 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 1,5 mi | CENTRO DE FORMAÇÃO E CAPACITAÇÃO DE PROFISSIONAIS EM EDUCAÇÃO LTDA | R$ 210 mil a R$ 496 mil | R$ 34,05 | 1,9× |
+| Soledade | 2.470 | R$ 189 mil | R$ 747 mil | — | 5,9 (2025, abaixo do Brasil) | programa pedagógico (projetos, kits) R$ 309 mil; formação e acompanhamento R$ 275 mil; avaliação, simulado e questões R$ 200 mil | empresa individual | R$ 271 mil a R$ 638 mil | R$ 26,44 | 1,5× |
+| Caldas Brandão | 1.124 | R$ 0,00 | R$ 935 mil | — | 6,1 (2025, na média do Brasil) | material didático e sistema de ensino R$ 354 mil | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI | R$ 123 mil a R$ 290 mil | R$ 58,10 | 3,2× |
+| Cruz do Espírito Santo | 2.826 | R$ 351 mil | R$ 569 mil | — | 4,4 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 310 mil a R$ 730 mil | R$ 23,11 | 1,3× |
+| Gurinhém | 3.127 | R$ 0,00 | R$ 909 mil | — | 4,5 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 800 mil | FOCO PROJETOS EDUCACIONAIS E COMÉRCIO VAREJISTA DE MOVEIS LTDA | R$ 343 mil a R$ 808 mil | R$ 20,89 | 1,1× |
 | Santo André | 410 | R$ 28 mil | R$ 873 mil | — | 5,4 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 45 mil a R$ 106 mil | R$ 159,29 | 8,5× |
-| São José dos Ramos | 1.549 | R$ 0,00 | R$ 900 mil | — | 6,0 (2025, abaixo do Brasil) | software de gestão escolar R$ 1,7 mi | — | R$ 171 mil a R$ 400 mil | R$ 42,16 | 2,2× |
-| Piancó | 1.318 | R$ 76 mil | R$ 820 mil | — | 5,1 (2025, abaixo do Brasil) | programa pedagógico (projetos, kits) R$ 1,4 mi; material didático e sistema de ensino R$ 310 mil | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI | R$ 146 mil a R$ 341 mil | R$ 49,55 | 2,6× |
-| Alhandra | 3.755 | R$ 0,00 | R$ 893 mil | — | 5,2 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 1,8 mi; plataforma e conteúdo digital R$ 1,6 mi; programa pedagógico (projetos, kits) R$ 1,1 mi | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS LTDA | R$ 415 mil a R$ 970 mil | R$ 17,39 | 0,9× |
+| São José dos Ramos | 1.549 | R$ 0,00 | R$ 900 mil | — | 6,0 (2025, abaixo do Brasil) | software de gestão escolar R$ 1,7 mi | — | R$ 170 mil a R$ 400 mil | R$ 42,16 | 2,2× |
+| Piancó | 1.318 | R$ 76 mil | R$ 820 mil | — | 5,1 (2025, abaixo do Brasil) | programa pedagógico (projetos, kits) R$ 1,4 mi; material didático e sistema de ensino R$ 310 mil | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI | R$ 144 mil a R$ 341 mil | R$ 49,55 | 2,6× |
+| Alhandra | 3.755 | R$ 0,00 | R$ 893 mil | — | 5,2 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 1,8 mi; plataforma e conteúdo digital R$ 1,6 mi; programa pedagógico (projetos, kits) R$ 1,1 mi | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS LTDA | R$ 412 mil a R$ 970 mil | R$ 17,39 | 0,9× |
 | Parari | 225 | R$ 0,00 | R$ 885 mil | — | 6,8 (2025, acima do Brasil) | nada no PNCP | — | R$ 25 mil a R$ 58 mil | R$ 290,27 | 15,2× |
-| Riachão do Bacamarte | 1.322 | R$ 228 mil | R$ 645 mil | — | 5,0 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 146 mil a R$ 342 mil | R$ 49,40 | 2,6× |
-| Sobrado | 1.697 | R$ 286 mil | R$ 580 mil | — | 6,4 (2025, acima do Brasil) | material didático e sistema de ensino R$ 250 mil | empresa individual | R$ 187 mil a R$ 439 mil | R$ 38,49 | 2,0× |
-| Bananeiras | 3.551 | R$ 395 mil | R$ 470 mil | — | 6,1 (2025, na média do Brasil) | nada no PNCP | — | R$ 392 mil a R$ 918 mil | R$ 18,39 | 0,9× |
-| Cachoeira dos Índios | 1.426 | R$ 174 mil | R$ 678 mil | — | 5,5 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 198 mil; material escolar (consumo) R$ 100 mil; software de gestão escolar R$ 60 mil | AIR88 COMERCIO E SERVICOS DE LIVROS E EDUCACAO LTDA | R$ 157 mil a R$ 369 mil | R$ 45,80 | 2,3× |
-| Santa Inês | 405 | R$ 89 mil | R$ 757 mil | sim | 5,2 (2025, abaixo do Brasil) | formação e acompanhamento R$ 130 mil | MECA REALIZACOES LTDA | R$ 45 mil a R$ 105 mil | R$ 161,26 | 8,1× |
-| Cacimbas | 1.749 | R$ 0,00 | R$ 835 mil | — | 5,3 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 857 mil; material escolar (consumo) R$ 49 mil | EFATA SOLUCOES LTDA | R$ 193 mil a R$ 452 mil | R$ 37,34 | 1,8× |
-| Mato Grosso | 805 | R$ 0,00 | R$ 824 mil | — | 6,6 (2025, acima do Brasil) | material didático e sistema de ensino R$ 148 mil; software de gestão escolar R$ 135 mil; programa pedagógico (projetos, kits) R$ 124 mil | empresa individual | R$ 89 mil a R$ 208 mil | R$ 81,13 | 4,0× |
-| Barra de Santa Rosa | 2.252 | R$ 139 mil | R$ 671 mil | — | 6,0 (2025, abaixo do Brasil) | software de gestão escolar R$ 38 mil | — | R$ 249 mil a R$ 582 mil | R$ 29,00 | 1,4× |
-| Bom Jesus | 721 | R$ 264 mil | R$ 539 mil | — | 6,1 (2025, na média do Brasil) | programa pedagógico (projetos, kits) R$ 62 mil; formação e acompanhamento R$ 60 mil; avaliação, simulado e questões R$ 34 mil | empresa individual | R$ 80 mil a R$ 186 mil | R$ 90,58 | 4,3× |
-| Santa Cecília | 1.378 | R$ 0,00 | R$ 796 mil | — | 6,0 (2025, abaixo do Brasil) | programa pedagógico (projetos, kits) R$ 318 mil; formação e acompanhamento R$ 56 mil | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS LTDA | R$ 152 mil a R$ 356 mil | R$ 47,39 | 2,2× |
-| Remígio | 2.875 | R$ 389 mil | R$ 397 mil | — | 5,7 (2025, abaixo do Brasil) | avaliação, simulado e questões R$ 1,6 mi | EDITORA E DISTRIBUIDORA DIVERTOTECA LTDA | R$ 317 mil a R$ 743 mil | R$ 22,72 | 1,1× |
-| Juarez Távora | 1.327 | R$ 0,00 | R$ 784 mil | — | 6,0 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 147 mil a R$ 343 mil | R$ 49,22 | 2,3× |
+| Riachão do Bacamarte | 1.322 | R$ 228 mil | R$ 645 mil | — | 5,0 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 145 mil a R$ 342 mil | R$ 49,40 | 2,6× |
+| Sobrado | 1.697 | R$ 286 mil | R$ 580 mil | — | 6,4 (2025, acima do Brasil) | material didático e sistema de ensino R$ 250 mil | empresa individual | R$ 186 mil a R$ 439 mil | R$ 38,49 | 2,0× |
+| Bananeiras | 3.551 | R$ 395 mil | R$ 470 mil | — | 6,1 (2025, na média do Brasil) | nada no PNCP | — | R$ 389 mil a R$ 918 mil | R$ 18,39 | 0,9× |
+| Cachoeira dos Índios | 1.426 | R$ 174 mil | R$ 678 mil | — | 5,5 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 198 mil; material escolar (consumo) R$ 100 mil; software de gestão escolar R$ 60 mil | AIR88 COMERCIO E SERVICOS DE LIVROS E EDUCACAO LTDA | R$ 156 mil a R$ 369 mil | R$ 45,80 | 2,3× |
+| Santa Inês | 405 | R$ 89 mil | R$ 757 mil | sim | 5,2 (2025, abaixo do Brasil) | formação e acompanhamento R$ 130 mil | MECA REALIZACOES LTDA | R$ 44 mil a R$ 105 mil | R$ 161,26 | 8,1× |
+| Cacimbas | 1.749 | R$ 0,00 | R$ 835 mil | — | 5,3 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 857 mil; material escolar (consumo) R$ 49 mil | EFATA SOLUCOES LTDA | R$ 192 mil a R$ 452 mil | R$ 37,34 | 1,8× |
+| Mato Grosso | 805 | R$ 0,00 | R$ 824 mil | — | 6,6 (2025, acima do Brasil) | material didático e sistema de ensino R$ 148 mil; software de gestão escolar R$ 135 mil; programa pedagógico (projetos, kits) R$ 124 mil | empresa individual | R$ 88 mil a R$ 208 mil | R$ 81,13 | 4,0× |
+| Barra de Santa Rosa | 2.252 | R$ 139 mil | R$ 671 mil | — | 6,0 (2025, abaixo do Brasil) | software de gestão escolar R$ 38 mil | — | R$ 247 mil a R$ 582 mil | R$ 29,00 | 1,4× |
+| Bom Jesus | 721 | R$ 264 mil | R$ 539 mil | — | 6,1 (2025, na média do Brasil) | programa pedagógico (projetos, kits) R$ 62 mil; formação e acompanhamento R$ 60 mil; avaliação, simulado e questões R$ 34 mil | empresa individual | R$ 79 mil a R$ 186 mil | R$ 90,58 | 4,3× |
+| Santa Cecília | 1.378 | R$ 0,00 | R$ 796 mil | — | 6,0 (2025, abaixo do Brasil) | programa pedagógico (projetos, kits) R$ 318 mil; formação e acompanhamento R$ 56 mil | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS LTDA | R$ 151 mil a R$ 356 mil | R$ 47,39 | 2,2× |
+| Remígio | 2.875 | R$ 389 mil | R$ 397 mil | — | 5,7 (2025, abaixo do Brasil) | avaliação, simulado e questões R$ 1,6 mi | EDITORA E DISTRIBUIDORA DIVERTOTECA LTDA | R$ 315 mil a R$ 743 mil | R$ 22,72 | 1,1× |
+| Juarez Távora | 1.327 | R$ 0,00 | R$ 784 mil | — | 6,0 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 145 mil a R$ 343 mil | R$ 49,22 | 2,3× |
 
 ## 7. Leituras para a conversa 💡
 
@@ -541,226 +543,226 @@ VAAR: ✓ recebeu (ou, em 2027, habilitada), · sem, na ordem 2023 2024 2025 202
 
 | Rede | Matrículas | Compras 2023 | Compras 2024 | Compras 2025 | Compras 2026 | Principal fornecedor | VAAR 23–27 | VAAR perdido/ano (est.) | ICMS até a média/ano | Ideb anos iniciais | Faixa de preço/ano (mercado) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Aguiar | 1.137 | — | — | — | — | — | ✓·✓·✓ | R$ 200 mil | R$ 0,00 | 6,6 (2025) | R$ 126 mil a R$ 294 mil |
-| Alagoa Grande | 4.011 | — | — | R$ 3,1 mi | R$ 1,2 mi | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | ····✓ | R$ 1,5 mi | R$ 973 mil | 5,4 (2025) | R$ 443 mil a R$ 1,0 mi |
-| Alagoa Nova | 3.448 | — | R$ 158 mil | R$ 274 mil | R$ 719 mil | SOMNUS CURSOS E CONSULTORIA LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,9 (2025) | R$ 381 mil a R$ 891 mil |
-| Alagoinha | 2.102 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 457 mil | 5,5 (2025) | R$ 232 mil a R$ 543 mil |
+| Aguiar | 1.137 | — | — | — | — | — | ✓·✓·✓ | R$ 200 mil | R$ 0,00 | 6,6 (2025) | R$ 125 mil a R$ 294 mil |
+| Alagoa Grande | 4.011 | — | — | R$ 3,1 mi | R$ 1,2 mi | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | ····✓ | R$ 1,5 mi | R$ 973 mil | 5,4 (2025) | R$ 440 mil a R$ 1,0 mi |
+| Alagoa Nova | 3.448 | — | R$ 158 mil | R$ 274 mil | R$ 719 mil | SOMNUS CURSOS E CONSULTORIA LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,9 (2025) | R$ 378 mil a R$ 891 mil |
+| Alagoinha | 2.102 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 457 mil | 5,5 (2025) | R$ 230 mil a R$ 543 mil |
 | Alcantil | 1.127 | — | R$ 1,2 mi | R$ 765 mil | R$ 578 mil | BRITANICA EDUCACIONAL BRASIL LTDA | ····✓ | R$ 413 mil | R$ 742 mil | 5,9 (2025) | R$ 124 mil a R$ 291 mil |
 | Algodão de Jandaíra | 598 | — | — | R$ 86 mil | — | EXIMIA CONSULTORIA LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 639 mil | 5,4 (2025) | R$ 66 mil a R$ 155 mil |
-| Alhandra | 3.755 | — | R$ 865 mil | R$ 3,3 mi | R$ 275 mil | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS LTDA | ·✓✓✓✓ | R$ 0,00 | R$ 893 mil | 5,2 (2025) | R$ 415 mil a R$ 970 mil |
+| Alhandra | 3.755 | — | R$ 865 mil | R$ 3,3 mi | R$ 275 mil | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS LTDA | ·✓✓✓✓ | R$ 0,00 | R$ 893 mil | 5,2 (2025) | R$ 412 mil a R$ 970 mil |
 | Amparo | 420 | — | R$ 31 mil | R$ 90 mil | R$ 70 mil | EDITORA E DISTRIBUIDORA DIVERTOTECA LTDA | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,7 (2023) | R$ 46 mil a R$ 109 mil |
-| Aparecida | 1.271 | — | R$ 75 mil | R$ 2,6 mi | R$ 2,9 mi | CIP SOLUCOES LTDA | ····· | R$ 748 mil | R$ 221 mil | 6,4 (2025) | R$ 140 mil a R$ 328 mil |
-| Arara | 1.552 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 684 mil | 5,5 (2025) | R$ 171 mil a R$ 401 mil |
-| Araruna | 3.103 | — | — | — | — | — | ✓···✓ | R$ 261 mil | R$ 806 mil | 5,5 (2025) | R$ 343 mil a R$ 802 mil |
-| Araçagi | 2.895 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 182 mil | 5,0 (2025) | R$ 320 mil a R$ 748 mil |
-| Areia | 3.527 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,2 (2025) | R$ 389 mil a R$ 911 mil |
+| Aparecida | 1.271 | — | R$ 75 mil | R$ 2,6 mi | R$ 2,9 mi | CIP SOLUCOES LTDA | ····· | R$ 748 mil | R$ 221 mil | 6,4 (2025) | R$ 139 mil a R$ 328 mil |
+| Arara | 1.552 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 684 mil | 5,5 (2025) | R$ 170 mil a R$ 401 mil |
+| Araruna | 3.103 | — | — | — | — | — | ✓···✓ | R$ 261 mil | R$ 806 mil | 5,5 (2025) | R$ 340 mil a R$ 802 mil |
+| Araçagi | 2.895 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 182 mil | 5,0 (2025) | R$ 317 mil a R$ 748 mil |
+| Areia | 3.527 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,2 (2025) | R$ 387 mil a R$ 911 mil |
 | Areia de Baraúnas | 329 | — | — | — | — | — | ✓··✓✓ | R$ 9 mil | R$ 978 mil | 5,5 (2025) | R$ 36 mil a R$ 85 mil |
-| Areial | 1.564 | R$ 25 mil | R$ 58 mil | — | — | — | ····✓ | R$ 573 mil | R$ 0,00 | 6,6 (2025) | R$ 173 mil a R$ 404 mil |
-| Aroeiras | 3.189 | — | R$ 23 mil | — | R$ 4,5 mi | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI | ·✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,6 (2025) | R$ 352 mil a R$ 824 mil |
-| Assunção | 947 | — | R$ 20 mil | R$ 24 mil | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,3 (2025) | R$ 105 mil a R$ 245 mil |
-| Bananeiras | 3.551 | — | — | — | — | — | ✓✓··✓ | R$ 395 mil | R$ 470 mil | 6,1 (2025) | R$ 392 mil a R$ 918 mil |
+| Areial | 1.564 | R$ 25 mil | R$ 58 mil | — | — | — | ····✓ | R$ 573 mil | R$ 0,00 | 6,6 (2025) | R$ 171 mil a R$ 404 mil |
+| Aroeiras | 3.189 | — | R$ 23 mil | — | R$ 4,5 mi | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI | ·✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,6 (2025) | R$ 350 mil a R$ 824 mil |
+| Assunção | 947 | — | R$ 20 mil | R$ 24 mil | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,3 (2025) | R$ 104 mil a R$ 245 mil |
+| Bananeiras | 3.551 | — | — | — | — | — | ✓✓··✓ | R$ 395 mil | R$ 470 mil | 6,1 (2025) | R$ 389 mil a R$ 918 mil |
 | Baraúna | 991 | — | — | R$ 1,8 mi | R$ 613 mil | CIP SOLUCOES LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,5 (2025) | R$ 109 mil a R$ 256 mil |
-| Barra de Santa Rosa | 2.252 | — | R$ 38 mil | — | — | — | ✓✓··✓ | R$ 139 mil | R$ 671 mil | 6,0 (2025) | R$ 249 mil a R$ 582 mil |
-| Barra de Santana | 1.321 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 576 mil | 6,6 (2025) | R$ 146 mil a R$ 341 mil |
-| Barra de São Miguel | 1.840 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 7,0 (2025) | R$ 203 mil a R$ 476 mil |
-| Bayeux | 7.709 | — | — | — | R$ 2,1 mi | DELTA ELETROMOVEIS LTDA | ····✓ | R$ 2,8 mi | R$ 1,0 mi | 5,0 (2025) | R$ 851 mil a R$ 2,0 mi |
-| Baía da Traição | 2.090 | — | — | R$ 2,0 mi | R$ 4,2 mi | CRIATIVAEDU LTDA | ····· | R$ 1,2 mi | R$ 897 mil | 5,5 (2025) | R$ 231 mil a R$ 540 mil |
-| Belém | 1.890 | — | R$ 98 mil | R$ 75 mil | — | empresa individual | ·✓✓✓✓ | R$ 0,00 | R$ 769 mil | 5,7 (2025) | R$ 209 mil a R$ 488 mil |
-| Belém do Brejo do Cruz | 1.217 | — | — | — | — | — | ····✓ | R$ 446 mil | R$ 309 mil | 5,9 (2025) | R$ 134 mil a R$ 315 mil |
-| Bernardino Batista | 1.292 | — | R$ 1,6 mi | R$ 2,5 mi | R$ 65 mil | CIP SOLUCOES LTDA | ✓✓··✓ | R$ 166 mil | R$ 0,00 | 7,2 (2025) | R$ 143 mil a R$ 334 mil |
-| Boa Ventura | 729 | — | — | R$ 318 mil | R$ 51 mil | empresa individual | ✓·✓✓✓ | R$ 0,00 | R$ 650 mil | 4,9 (2025) | R$ 81 mil a R$ 188 mil |
-| Boa Vista | 1.258 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 6,9 (2025) | R$ 139 mil a R$ 325 mil |
-| Bom Jesus | 721 | — | — | R$ 60 mil | R$ 96 mil | empresa individual | ····✓ | R$ 264 mil | R$ 539 mil | 6,1 (2025) | R$ 80 mil a R$ 186 mil |
-| Bom Sucesso | 670 | — | — | — | R$ 47 mil | — | ✓✓··✓ | R$ 138 mil | R$ 107 mil | 5,8 (2025) | R$ 74 mil a R$ 173 mil |
-| Bonito de Santa Fé | 1.762 | — | — | R$ 2,2 mi | — | GEMINI SOLUCOES PEDAGOGICAS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 365 mil | 5,7 (2025) | R$ 195 mil a R$ 455 mil |
-| Boqueirão | 2.386 | — | — | — | — | — | ✓✓··✓ | R$ 136 mil | R$ 974 mil | 6,0 (2025) | R$ 263 mil a R$ 617 mil |
-| Borborema | 720 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 4,1 (2025) | R$ 80 mil a R$ 186 mil |
-| Brejo do Cruz | 2.916 | — | R$ 1,1 mi | R$ 385 mil | R$ 296 mil | empresa individual | ✓✓✓✓✓ | R$ 0,00 | R$ 255 mil | 6,4 (2025) | R$ 322 mil a R$ 754 mil |
-| Brejo dos Santos | 830 | — | — | — | — | — | ✓✓·✓✓ | R$ 30 mil | R$ 297 mil | 5,2 (2025) | R$ 92 mil a R$ 214 mil |
-| Caaporã | 3.989 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 1,0 mi | 4,6 (2025) | R$ 441 mil a R$ 1,0 mi |
-| Cabaceiras | 1.281 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 8,5 (2025) | R$ 141 mil a R$ 331 mil |
-| Cabedelo | 7.747 | — | R$ 987 mil | R$ 462 mil | R$ 79 mil | RAMOS BRASIL DISTRIBUIDORA LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 422 mil | 6,6 (2025) | R$ 856 mil a R$ 2,0 mi |
-| Cachoeira dos Índios | 1.426 | — | — | R$ 62 mil | R$ 295 mil | AIR88 COMERCIO E SERVICOS DE LIVROS E EDUCACAO LTDA | ✓✓··✓ | R$ 174 mil | R$ 678 mil | 5,5 (2025) | R$ 157 mil a R$ 369 mil |
+| Barra de Santa Rosa | 2.252 | — | R$ 38 mil | — | — | — | ✓✓··✓ | R$ 139 mil | R$ 671 mil | 6,0 (2025) | R$ 247 mil a R$ 582 mil |
+| Barra de Santana | 1.321 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 576 mil | 6,6 (2025) | R$ 145 mil a R$ 341 mil |
+| Barra de São Miguel | 1.840 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 7,0 (2025) | R$ 202 mil a R$ 476 mil |
+| Bayeux | 7.709 | — | — | — | R$ 2,1 mi | DELTA ELETROMOVEIS LTDA | ····✓ | R$ 2,8 mi | R$ 1,0 mi | 5,0 (2025) | R$ 845 mil a R$ 2,0 mi |
+| Baía da Traição | 2.090 | — | — | R$ 2,0 mi | R$ 4,2 mi | CRIATIVAEDU LTDA | ····· | R$ 1,2 mi | R$ 897 mil | 5,5 (2025) | R$ 229 mil a R$ 540 mil |
+| Belém | 1.890 | — | R$ 98 mil | R$ 75 mil | — | empresa individual | ·✓✓✓✓ | R$ 0,00 | R$ 769 mil | 5,7 (2025) | R$ 207 mil a R$ 488 mil |
+| Belém do Brejo do Cruz | 1.217 | — | — | — | — | — | ····✓ | R$ 446 mil | R$ 309 mil | 5,9 (2025) | R$ 133 mil a R$ 315 mil |
+| Bernardino Batista | 1.292 | — | R$ 1,6 mi | R$ 2,5 mi | R$ 65 mil | CIP SOLUCOES LTDA | ✓✓··✓ | R$ 166 mil | R$ 0,00 | 7,2 (2025) | R$ 142 mil a R$ 334 mil |
+| Boa Ventura | 729 | — | — | R$ 318 mil | R$ 51 mil | empresa individual | ✓·✓✓✓ | R$ 0,00 | R$ 650 mil | 4,9 (2025) | R$ 80 mil a R$ 188 mil |
+| Boa Vista | 1.258 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 6,9 (2025) | R$ 138 mil a R$ 325 mil |
+| Bom Jesus | 721 | — | — | R$ 60 mil | R$ 96 mil | empresa individual | ····✓ | R$ 264 mil | R$ 539 mil | 6,1 (2025) | R$ 79 mil a R$ 186 mil |
+| Bom Sucesso | 670 | — | — | — | R$ 47 mil | — | ✓✓··✓ | R$ 138 mil | R$ 107 mil | 5,8 (2025) | R$ 73 mil a R$ 173 mil |
+| Bonito de Santa Fé | 1.762 | — | — | R$ 2,2 mi | — | GEMINI SOLUCOES PEDAGOGICAS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 365 mil | 5,7 (2025) | R$ 193 mil a R$ 455 mil |
+| Boqueirão | 2.386 | — | — | — | — | — | ✓✓··✓ | R$ 136 mil | R$ 974 mil | 6,0 (2025) | R$ 262 mil a R$ 617 mil |
+| Borborema | 720 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 4,1 (2025) | R$ 79 mil a R$ 186 mil |
+| Brejo do Cruz | 2.916 | — | R$ 1,1 mi | R$ 385 mil | R$ 296 mil | empresa individual | ✓✓✓✓✓ | R$ 0,00 | R$ 255 mil | 6,4 (2025) | R$ 320 mil a R$ 754 mil |
+| Brejo dos Santos | 830 | — | — | — | — | — | ✓✓·✓✓ | R$ 30 mil | R$ 297 mil | 5,2 (2025) | R$ 91 mil a R$ 214 mil |
+| Caaporã | 3.989 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 1,0 mi | 4,6 (2025) | R$ 437 mil a R$ 1,0 mi |
+| Cabaceiras | 1.281 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 8,5 (2025) | R$ 140 mil a R$ 331 mil |
+| Cabedelo | 7.747 | — | R$ 987 mil | R$ 462 mil | R$ 79 mil | RAMOS BRASIL DISTRIBUIDORA LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 422 mil | 6,6 (2025) | R$ 849 mil a R$ 2,0 mi |
+| Cachoeira dos Índios | 1.426 | — | — | R$ 62 mil | R$ 295 mil | AIR88 COMERCIO E SERVICOS DE LIVROS E EDUCACAO LTDA | ✓✓··✓ | R$ 174 mil | R$ 678 mil | 5,5 (2025) | R$ 156 mil a R$ 369 mil |
 | Cacimba de Areia | 555 | — | — | — | — | — | ·✓✓✓· | R$ 65 mil | R$ 0,00 | 5,8 (2025) | R$ 61 mil a R$ 143 mil |
-| Cacimba de Dentro | 2.324 | — | — | R$ 96 mil | — | FUTURA CONSULTORIA E SERVIÇOS EIRELI - ME | ✓··✓✓ | R$ 39 mil | R$ 0,00 | 5,7 (2025) | R$ 257 mil a R$ 601 mil |
-| Cacimbas | 1.749 | — | — | R$ 906 mil | — | EFATA SOLUCOES LTDA | ·✓✓✓✓ | R$ 0,00 | R$ 835 mil | 5,3 (2025) | R$ 193 mil a R$ 452 mil |
-| Caiçara | 1.178 | — | — | R$ 222 mil | — | ASSOCIACAO DE CUIDADOS MULTIPROFISSIONAIS DE SAUDE | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,2 (2025) | R$ 130 mil a R$ 304 mil |
-| Cajazeiras | 8.238 | — | R$ 600 mil | R$ 10,1 mi | R$ 57 mil | BM COMERCIO E SERVICOS LTDA | ✓✓··✓ | R$ 1,3 mi | R$ 390 mil | 6,3 (2025) | R$ 910 mil a R$ 2,1 mi |
+| Cacimba de Dentro | 2.324 | — | — | R$ 96 mil | — | FUTURA CONSULTORIA E SERVIÇOS EIRELI - ME | ✓··✓✓ | R$ 39 mil | R$ 0,00 | 5,7 (2025) | R$ 255 mil a R$ 601 mil |
+| Cacimbas | 1.749 | — | — | R$ 906 mil | — | EFATA SOLUCOES LTDA | ·✓✓✓✓ | R$ 0,00 | R$ 835 mil | 5,3 (2025) | R$ 192 mil a R$ 452 mil |
+| Caiçara | 1.178 | — | — | R$ 222 mil | — | ASSOCIACAO DE CUIDADOS MULTIPROFISSIONAIS DE SAUDE | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,2 (2025) | R$ 129 mil a R$ 304 mil |
+| Cajazeiras | 8.238 | — | R$ 600 mil | R$ 10,1 mi | R$ 57 mil | BM COMERCIO E SERVICOS LTDA | ✓✓··✓ | R$ 1,3 mi | R$ 390 mil | 6,3 (2025) | R$ 903 mil a R$ 2,1 mi |
 | Cajazeirinhas | 528 | — | — | — | — | — | ·✓··✓ | R$ 32 mil | R$ 0,00 | 6,6 (2025) | R$ 58 mil a R$ 136 mil |
-| Caldas Brandão | 1.124 | — | — | R$ 354 mil | — | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI | ·✓✓✓✓ | R$ 0,00 | R$ 935 mil | 6,1 (2025) | R$ 124 mil a R$ 290 mil |
-| Camalaú | 1.185 | — | R$ 55 mil | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 215 mil | 5,9 (2025) | R$ 131 mil a R$ 306 mil |
+| Caldas Brandão | 1.124 | — | — | R$ 354 mil | — | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI | ·✓✓✓✓ | R$ 0,00 | R$ 935 mil | 6,1 (2025) | R$ 123 mil a R$ 290 mil |
+| Camalaú | 1.185 | — | R$ 55 mil | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 215 mil | 5,9 (2025) | R$ 130 mil a R$ 306 mil |
 | Campina Grande | 36.050 | — | R$ 133 mil | R$ 274 mil | R$ 194 mil | ALEA COMERCIAL LTDA | ·✓··✓ | R$ 5,9 mi | R$ 634 mil | 6,0 (2025) | R$ 4,0 mi a R$ 9,3 mi |
-| Capim | 1.321 | — | — | — | — | — | ·✓✓✓✓ | R$ 0,00 | R$ 97 mil | 6,3 (2025) | R$ 146 mil a R$ 341 mil |
-| Caraúbas | 688 | — | — | R$ 129 mil | R$ 90 mil | empresa individual | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,7 (2025) | R$ 76 mil a R$ 178 mil |
-| Carrapateira | 677 | — | R$ 1,2 mi | — | — | empresa individual | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 7,1 (2025) | R$ 75 mil a R$ 175 mil |
-| Casserengue | 1.229 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 124 mil | 6,4 (2025) | R$ 136 mil a R$ 318 mil |
+| Capim | 1.321 | — | — | — | — | — | ·✓✓✓✓ | R$ 0,00 | R$ 97 mil | 6,3 (2025) | R$ 145 mil a R$ 341 mil |
+| Caraúbas | 688 | — | — | R$ 129 mil | R$ 90 mil | empresa individual | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,7 (2025) | R$ 75 mil a R$ 178 mil |
+| Carrapateira | 677 | — | R$ 1,2 mi | — | — | empresa individual | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 7,1 (2025) | R$ 74 mil a R$ 175 mil |
+| Casserengue | 1.229 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 124 mil | 6,4 (2025) | R$ 135 mil a R$ 318 mil |
 | Catingueira | 819 | — | — | — | R$ 330 mil | empresa individual | ·✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,2 (2025) | R$ 90 mil a R$ 212 mil |
-| Catolé do Rocha | 3.524 | — | R$ 5,5 mi | R$ 19,8 mi | R$ 7,0 mi | ATTIVA DISTRIBUIDORA DE LIVROS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 708 mil | 5,7 (2025) | R$ 389 mil a R$ 911 mil |
-| Caturité | 1.037 | — | — | — | — | — | ✓✓··✓ | R$ 182 mil | R$ 0,00 | 6,7 (2025) | R$ 115 mil a R$ 268 mil |
-| Conceição | 2.737 | R$ 876 mil | — | — | R$ 635 mil | FIXAR EDITORA LTDA | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,4 (2025) | R$ 302 mil a R$ 707 mil |
-| Condado | 934 | — | R$ 24 mil | R$ 38 mil | — | FREIRE DE ANDRADE SERVICOS LTDA | ✓✓··✓ | R$ 152 mil | R$ 575 mil | 5,1 (2025) | R$ 103 mil a R$ 241 mil |
-| Conde | 6.240 | — | R$ 102 mil | R$ 1,7 mi | R$ 490 mil | ARRECIFES INDUSTRIA E COMERCIO LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,4 (2025) | R$ 689 mil a R$ 1,6 mi |
-| Congo | 898 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 94 mil | 7,7 (2025) | R$ 99 mil a R$ 232 mil |
-| Coremas | 1.763 | — | — | — | R$ 246 mil | empresa individual | ·✓✓✓✓ | R$ 0,00 | R$ 496 mil | 5,6 (2025) | R$ 195 mil a R$ 456 mil |
+| Catolé do Rocha | 3.524 | — | R$ 5,5 mi | R$ 12,9 mi | R$ 7,0 mi | ATTIVA DISTRIBUIDORA DE LIVROS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 708 mil | 5,7 (2025) | R$ 386 mil a R$ 911 mil |
+| Caturité | 1.037 | — | — | — | — | — | ✓✓··✓ | R$ 182 mil | R$ 0,00 | 6,7 (2025) | R$ 114 mil a R$ 268 mil |
+| Conceição | 2.737 | R$ 876 mil | — | — | R$ 635 mil | FIXAR EDITORA LTDA | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,4 (2025) | R$ 300 mil a R$ 707 mil |
+| Condado | 934 | — | R$ 24 mil | R$ 38 mil | — | FREIRE DE ANDRADE SERVICOS LTDA | ✓✓··✓ | R$ 152 mil | R$ 575 mil | 5,1 (2025) | R$ 102 mil a R$ 241 mil |
+| Conde | 6.240 | — | R$ 102 mil | R$ 1,7 mi | R$ 490 mil | ARRECIFES INDUSTRIA E COMERCIO LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,4 (2025) | R$ 684 mil a R$ 1,6 mi |
+| Congo | 898 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 94 mil | 7,7 (2025) | R$ 98 mil a R$ 232 mil |
+| Coremas | 1.763 | — | — | — | R$ 246 mil | empresa individual | ·✓✓✓✓ | R$ 0,00 | R$ 496 mil | 5,6 (2025) | R$ 193 mil a R$ 456 mil |
 | Coxixola | 274 | — | — | — | — | — | ····· | R$ 161 mil | R$ 0,00 | 7,6 (2025) | R$ 30 mil a R$ 71 mil |
-| Cruz do Espírito Santo | 2.826 | — | — | — | — | — | ✓✓··✓ | R$ 351 mil | R$ 569 mil | 4,4 (2025) | R$ 312 mil a R$ 730 mil |
-| Cubati | 1.698 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 7,4 (2025) | R$ 188 mil a R$ 439 mil |
-| Cuitegi | 1.254 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 991 mil | 5,1 (2025) | R$ 138 mil a R$ 324 mil |
-| Cuité | 2.739 | — | R$ 1,5 mi | R$ 3,6 mi | R$ 1,3 mi | CIP SOLUCOES LTDA | ·✓✓✓✓ | R$ 0,00 | R$ 183 mil | 7,2 (2025) | R$ 302 mil a R$ 708 mil |
-| Cuité de Mamanguape | 1.519 | — | — | — | — | — | ····✓ | R$ 557 mil | R$ 1,3 mi | 5,5 (2025) | R$ 168 mil a R$ 393 mil |
-| Curral Velho | 487 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 464 mil | 6,7 (2025) | R$ 54 mil a R$ 126 mil |
-| Curral de Cima | 1.152 | — | — | R$ 1,3 mi | — | ABC CULTURAL EDITORA LTDA | ··✓✓✓ | R$ 0,00 | R$ 298 mil | 5,5 (2025) | R$ 127 mil a R$ 298 mil |
-| Damião | 1.008 | — | — | R$ 115 mil | R$ 119 mil | EDITORA LUNNA LTDA. | ··✓✓· | R$ 238 mil | R$ 457 mil | 6,0 (2025) | R$ 111 mil a R$ 260 mil |
-| Desterro | 1.211 | — | — | — | — | — | ✓·✓✓✓ | R$ 0,00 | R$ 715 mil | 5,3 (2025) | R$ 134 mil a R$ 313 mil |
-| Diamante | 787 | — | — | R$ 540 mil | — | EXIMIA CONSULTORIA LTDA | ✓·✓✓✓ | R$ 0,00 | R$ 676 mil | 5,3 (2025) | R$ 87 mil a R$ 203 mil |
-| Dona Inês | 1.785 | R$ 64 mil | R$ 751 mil | R$ 963 mil | R$ 655 mil | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS LTDA | ✓✓··✓ | R$ 278 mil | R$ 0,00 | 6,7 (2025) | R$ 197 mil a R$ 461 mil |
-| Duas Estradas | 606 | — | — | — | R$ 16 mil | CONSULTORIA FOCO E SOLUCOES EDUCACIONAIS LTDA | ·✓✓✓✓ | R$ 0,00 | R$ 679 mil | 6,0 (2025) | R$ 67 mil a R$ 157 mil |
+| Cruz do Espírito Santo | 2.826 | — | — | — | — | — | ✓✓··✓ | R$ 351 mil | R$ 569 mil | 4,4 (2025) | R$ 310 mil a R$ 730 mil |
+| Cubati | 1.698 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 7,4 (2025) | R$ 186 mil a R$ 439 mil |
+| Cuitegi | 1.254 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 991 mil | 5,1 (2025) | R$ 137 mil a R$ 324 mil |
+| Cuité | 2.739 | — | R$ 1,5 mi | R$ 3,6 mi | R$ 1,3 mi | CIP SOLUCOES LTDA | ·✓✓✓✓ | R$ 0,00 | R$ 183 mil | 7,2 (2025) | R$ 300 mil a R$ 708 mil |
+| Cuité de Mamanguape | 1.519 | — | — | — | — | — | ····✓ | R$ 557 mil | R$ 1,3 mi | 5,5 (2025) | R$ 166 mil a R$ 393 mil |
+| Curral Velho | 487 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 464 mil | 6,7 (2025) | R$ 53 mil a R$ 126 mil |
+| Curral de Cima | 1.152 | — | — | R$ 1,3 mi | — | ABC CULTURAL EDITORA LTDA | ··✓✓✓ | R$ 0,00 | R$ 298 mil | 5,5 (2025) | R$ 126 mil a R$ 298 mil |
+| Damião | 1.008 | — | — | R$ 115 mil | R$ 119 mil | EDITORA LUNNA LTDA. | ··✓✓· | R$ 238 mil | R$ 457 mil | 6,0 (2025) | R$ 110 mil a R$ 260 mil |
+| Desterro | 1.211 | — | — | — | — | — | ✓·✓✓✓ | R$ 0,00 | R$ 715 mil | 5,3 (2025) | R$ 133 mil a R$ 313 mil |
+| Diamante | 787 | — | — | R$ 540 mil | — | EXIMIA CONSULTORIA LTDA | ✓·✓✓✓ | R$ 0,00 | R$ 676 mil | 5,3 (2025) | R$ 86 mil a R$ 203 mil |
+| Dona Inês | 1.785 | R$ 64 mil | R$ 751 mil | R$ 963 mil | R$ 655 mil | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS LTDA | ✓✓··✓ | R$ 278 mil | R$ 0,00 | 6,7 (2025) | R$ 196 mil a R$ 461 mil |
+| Duas Estradas | 606 | — | — | — | R$ 16 mil | CONSULTORIA FOCO E SOLUCOES EDUCACIONAIS LTDA | ·✓✓✓✓ | R$ 0,00 | R$ 679 mil | 6,0 (2025) | R$ 66 mil a R$ 157 mil |
 | Emas | 581 | — | — | — | R$ 134 mil | empresa individual | ·✓··✓ | R$ 33 mil | R$ 131 mil | 6,4 (2025) | R$ 64 mil a R$ 150 mil |
-| Esperança | 5.614 | — | R$ 503 mil | R$ 1,9 mi | R$ 6,1 mi | PEDAGOGICA DISTRIBUIDORA DE LIVROS & SERVICOS EDUCACIONAIS LTDA | ✓✓··✓ | R$ 959 mil | R$ 2 mil | 6,4 (2025) | R$ 620 mil a R$ 1,5 mi |
-| Fagundes | 1.592 | — | — | — | — | — | ····✓ | R$ 583 mil | R$ 732 mil | 5,4 (2025) | R$ 176 mil a R$ 411 mil |
-| Frei Martinho | 441 | — | — | — | — | — | ✓✓··✓ | R$ 57 mil | R$ 372 mil | 6,0 (2025) | R$ 49 mil a R$ 114 mil |
-| Gado Bravo | 1.970 | — | R$ 250 mil | — | R$ 1,1 mi | IMEDIATA LABEL LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,5 (2025) | R$ 218 mil a R$ 509 mil |
-| Guarabira | 6.528 | — | R$ 662 mil | R$ 1,6 mi | R$ 139 mil | FUTURA CONSULTORIA E SERVICOS EIRELI | ✓✓✓✓✓ | R$ 0,00 | R$ 555 mil | 5,9 (2025) | R$ 721 mil a R$ 1,7 mi |
-| Gurinhém | 3.127 | — | — | — | R$ 800 mil | FOCO PROJETOS EDUCACIONAIS E COMÉRCIO VAREJISTA DE MOVEIS LTDA | ··✓✓✓ | R$ 0,00 | R$ 909 mil | 4,5 (2025) | R$ 345 mil a R$ 808 mil |
+| Esperança | 5.614 | — | R$ 503 mil | R$ 1,9 mi | R$ 6,1 mi | PEDAGOGICA DISTRIBUIDORA DE LIVROS & SERVICOS EDUCACIONAIS LTDA | ✓✓··✓ | R$ 959 mil | R$ 2 mil | 6,4 (2025) | R$ 615 mil a R$ 1,5 mi |
+| Fagundes | 1.592 | — | — | — | — | — | ····✓ | R$ 583 mil | R$ 732 mil | 5,4 (2025) | R$ 174 mil a R$ 411 mil |
+| Frei Martinho | 441 | — | — | — | — | — | ✓✓··✓ | R$ 57 mil | R$ 372 mil | 6,0 (2025) | R$ 48 mil a R$ 114 mil |
+| Gado Bravo | 1.970 | — | R$ 250 mil | — | R$ 1,1 mi | IMEDIATA LABEL LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,5 (2025) | R$ 216 mil a R$ 509 mil |
+| Guarabira | 6.528 | — | R$ 662 mil | R$ 1,6 mi | R$ 139 mil | FUTURA CONSULTORIA E SERVICOS EIRELI | ✓✓✓✓✓ | R$ 0,00 | R$ 555 mil | 5,9 (2025) | R$ 716 mil a R$ 1,7 mi |
+| Gurinhém | 3.127 | — | — | — | R$ 800 mil | FOCO PROJETOS EDUCACIONAIS E COMÉRCIO VAREJISTA DE MOVEIS LTDA | ··✓✓✓ | R$ 0,00 | R$ 909 mil | 4,5 (2025) | R$ 343 mil a R$ 808 mil |
 | Gurjão | 681 | — | — | — | R$ 142 mil | EDITORA AVANTE COMERCIO DE LIVROS E SERVICOS EDITORIAIS LTDA | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,6 (2025) | R$ 75 mil a R$ 176 mil |
 | Ibiara | 792 | — | — | — | — | — | ✓✓✓✓· | R$ 88 mil | R$ 399 mil | 5,7 (2025) | R$ 87 mil a R$ 205 mil |
 | Igaracy | 817 | — | — | — | R$ 384 mil | MCLS COMERCIO DE LIVROS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,6 (2025) | R$ 90 mil a R$ 211 mil |
-| Imaculada | 1.675 | — | R$ 396 mil | R$ 695 mil | — | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | ✓✓·✓· | R$ 280 mil | R$ 265 mil | 4,9 (2025) | R$ 185 mil a R$ 433 mil |
-| Ingá | 2.691 | — | R$ 2,0 mi | R$ 426 mil | — | FUNDACAO DE APOIO CIENTIFICO E TECNOLOGICO DO TOCANTINS | ·✓✓✓✓ | R$ 0,00 | R$ 626 mil | 5,4 (2025) | R$ 297 mil a R$ 695 mil |
-| Itabaiana | 2.465 | — | R$ 40 mil | R$ 26 mil | — | empresa individual | ····✓ | R$ 903 mil | R$ 769 mil | 5,8 (2025) | R$ 272 mil a R$ 637 mil |
-| Itaporanga | 2.062 | — | R$ 4,5 mi | R$ 2,9 mi | — | FFX SOLUÇÕES LTDA | ✓✓··✓ | R$ 322 mil | R$ 963 mil | 5,6 (2025) | R$ 228 mil a R$ 533 mil |
-| Itapororoca | 3.611 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,0 (2025) | R$ 399 mil a R$ 933 mil |
-| Itatuba | 1.702 | R$ 27 mil | R$ 16 mil | R$ 346 mil | R$ 1,8 mi | GOMES&SILVA ASSESSORIA E COMERCIO DE LIVROS LTDA | ✓✓✓·✓ | R$ 114 mil | R$ 1,0 mi | 5,3 (2025) | R$ 188 mil a R$ 440 mil |
-| Jacaraú | 2.941 | R$ 107 mil | R$ 36 mil | — | — | — | ✓✓··· | R$ 743 mil | R$ 729 mil | 5,7 (2025) | R$ 325 mil a R$ 760 mil |
-| Jericó | 1.292 | — | R$ 164 mil | R$ 1,7 mi | R$ 32 mil | empresa individual | ··✓✓✓ | R$ 0,00 | R$ 697 mil | 6,3 (2025) | R$ 143 mil a R$ 334 mil |
-| Joca Claudino | 1.023 | — | — | R$ 60 mil | R$ 761 mil | EDITORA E GRAFICA NAESCOLA LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,9 (2025) | R$ 113 mil a R$ 264 mil |
-| João Pessoa | 76.947 | — | R$ 2,0 mi | R$ 10,6 mi | — | empresa individual | ✓✓··✓ | R$ 12,2 mi | R$ 463 mil | 5,7 (2025) | R$ 8,5 mi a R$ 19,9 mi |
-| Juarez Távora | 1.327 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 784 mil | 6,0 (2025) | R$ 147 mil a R$ 343 mil |
-| Juazeirinho | 3.130 | — | — | R$ 110 mil | R$ 26 mil | ABC CULTURAL EDITORA LTDA | ✓✓··✓ | R$ 464 mil | R$ 632 mil | 5,3 (2025) | R$ 346 mil a R$ 809 mil |
-| Junco do Seridó | 1.055 | — | — | — | — | — | ✓✓✓✓· | R$ 245 mil | R$ 0,00 | 5,1 (2025) | R$ 117 mil a R$ 273 mil |
-| Juripiranga | 1.918 | R$ 755 mil | R$ 1,2 mi | R$ 338 mil | — | CENTRO DE FORMAÇÃO E CAPACITAÇÃO DE PROFISSIONAIS EM EDUCAÇÃO LTDA | ✓✓··✓ | R$ 362 mil | R$ 593 mil | 5,9 (2025) | R$ 212 mil a R$ 496 mil |
-| Juru | 1.503 | — | R$ 37 mil | R$ 393 mil | R$ 538 mil | FUTURA CONSULTORIA E SERVICOS EIRELI  - ME | ··✓✓✓ | R$ 0,00 | R$ 18 mil | 6,5 (2025) | R$ 166 mil a R$ 388 mil |
-| Lagoa | 666 | — | — | — | R$ 37 mil | EDITORA E GRAFICA NAESCOLA LTDA | ··✓✓✓ | R$ 0,00 | R$ 532 mil | 5,7 (2025) | R$ 74 mil a R$ 172 mil |
-| Lagoa Seca | 4.319 | — | — | R$ 136 mil | R$ 878 mil | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA | ··✓✓✓ | R$ 0,00 | R$ 344 mil | 6,0 (2025) | R$ 477 mil a R$ 1,1 mi |
-| Lagoa de Dentro | 1.775 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 586 mil | 5,1 (2025) | R$ 196 mil a R$ 459 mil |
+| Imaculada | 1.675 | — | R$ 396 mil | R$ 695 mil | — | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | ✓✓·✓· | R$ 280 mil | R$ 265 mil | 4,9 (2025) | R$ 184 mil a R$ 433 mil |
+| Ingá | 2.691 | — | R$ 2,0 mi | R$ 426 mil | — | FUNDACAO DE APOIO CIENTIFICO E TECNOLOGICO DO TOCANTINS | ·✓✓✓✓ | R$ 0,00 | R$ 626 mil | 5,4 (2025) | R$ 295 mil a R$ 695 mil |
+| Itabaiana | 2.465 | — | R$ 40 mil | R$ 26 mil | — | empresa individual | ····✓ | R$ 903 mil | R$ 769 mil | 5,8 (2025) | R$ 270 mil a R$ 637 mil |
+| Itaporanga | 2.062 | — | R$ 4,5 mi | R$ 2,9 mi | — | FFX SOLUÇÕES LTDA | ✓✓··✓ | R$ 322 mil | R$ 963 mil | 5,6 (2025) | R$ 226 mil a R$ 533 mil |
+| Itapororoca | 3.611 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,0 (2025) | R$ 396 mil a R$ 933 mil |
+| Itatuba | 1.702 | R$ 27 mil | R$ 16 mil | R$ 346 mil | R$ 1,8 mi | GOMES&SILVA ASSESSORIA E COMERCIO DE LIVROS LTDA | ✓✓✓·✓ | R$ 114 mil | R$ 1,0 mi | 5,3 (2025) | R$ 187 mil a R$ 440 mil |
+| Jacaraú | 2.941 | R$ 107 mil | R$ 36 mil | — | — | — | ✓✓··· | R$ 743 mil | R$ 729 mil | 5,7 (2025) | R$ 322 mil a R$ 760 mil |
+| Jericó | 1.292 | — | R$ 164 mil | R$ 1,7 mi | R$ 32 mil | empresa individual | ··✓✓✓ | R$ 0,00 | R$ 697 mil | 6,3 (2025) | R$ 142 mil a R$ 334 mil |
+| Joca Claudino | 1.023 | — | — | R$ 60 mil | R$ 761 mil | EDITORA E GRAFICA NAESCOLA LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,9 (2025) | R$ 112 mil a R$ 264 mil |
+| João Pessoa | 76.947 | — | R$ 2,0 mi | R$ 10,6 mi | — | empresa individual | ✓✓··✓ | R$ 12,2 mi | R$ 463 mil | 5,7 (2025) | R$ 8,4 mi a R$ 19,9 mi |
+| Juarez Távora | 1.327 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 784 mil | 6,0 (2025) | R$ 145 mil a R$ 343 mil |
+| Juazeirinho | 3.130 | — | — | R$ 110 mil | R$ 26 mil | ABC CULTURAL EDITORA LTDA | ✓✓··✓ | R$ 464 mil | R$ 632 mil | 5,3 (2025) | R$ 343 mil a R$ 809 mil |
+| Junco do Seridó | 1.055 | — | — | — | — | — | ✓✓✓✓· | R$ 245 mil | R$ 0,00 | 5,1 (2025) | R$ 116 mil a R$ 273 mil |
+| Juripiranga | 1.918 | R$ 755 mil | R$ 1,2 mi | R$ 338 mil | — | CENTRO DE FORMAÇÃO E CAPACITAÇÃO DE PROFISSIONAIS EM EDUCAÇÃO LTDA | ✓✓··✓ | R$ 362 mil | R$ 593 mil | 5,9 (2025) | R$ 210 mil a R$ 496 mil |
+| Juru | 1.503 | — | R$ 37 mil | R$ 393 mil | R$ 538 mil | FUTURA CONSULTORIA E SERVICOS EIRELI  - ME | ··✓✓✓ | R$ 0,00 | R$ 18 mil | 6,5 (2025) | R$ 165 mil a R$ 388 mil |
+| Lagoa | 666 | — | — | — | R$ 37 mil | EDITORA E GRAFICA NAESCOLA LTDA | ··✓✓✓ | R$ 0,00 | R$ 532 mil | 5,7 (2025) | R$ 73 mil a R$ 172 mil |
+| Lagoa Seca | 4.319 | — | — | R$ 136 mil | R$ 878 mil | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA | ··✓✓✓ | R$ 0,00 | R$ 344 mil | 6,0 (2025) | R$ 473 mil a R$ 1,1 mi |
+| Lagoa de Dentro | 1.775 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 586 mil | 5,1 (2025) | R$ 195 mil a R$ 459 mil |
 | Lastro | 592 | — | R$ 1,4 mi | R$ 267 mil | R$ 30 mil | CIP SOLUCOES LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,7 (2025) | R$ 65 mil a R$ 153 mil |
-| Livramento | 1.291 | — | — | — | — | — | ····✓ | R$ 473 mil | R$ 105 mil | 6,0 (2025) | R$ 143 mil a R$ 334 mil |
-| Logradouro | 815 | — | — | — | — | — | ····✓ | R$ 299 mil | R$ 0,00 | 5,6 (2025) | R$ 90 mil a R$ 211 mil |
-| Lucena | 2.486 | — | — | — | — | — | ✓✓··✓ | R$ 387 mil | R$ 821 mil | 5,0 (2025) | R$ 275 mil a R$ 642 mil |
-| Malta | 1.123 | — | R$ 341 mil | R$ 197 mil | — | MASTER BRINK BRINQUEDOS EDUCATIVOS LTDA | ····✓ | R$ 412 mil | R$ 227 mil | 5,9 (2025) | R$ 124 mil a R$ 290 mil |
-| Mamanguape | 5.505 | — | R$ 2,0 mi | R$ 2,3 mi | — | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 7,0 (2025) | R$ 608 mil a R$ 1,4 mi |
-| Manaíra | 1.643 | — | R$ 638 mil | — | R$ 180 mil | SOUZA & FANAIA COMERCIO DE LIVROS E SERVICOS EDITORIAIS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,3 (2025) | R$ 181 mil a R$ 425 mil |
-| Marcação | 1.655 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 439 mil | 4,1 (2025) | R$ 183 mil a R$ 428 mil |
-| Mari | 3.629 | — | R$ 3,6 mi | R$ 5,7 mi | — | GOMES&SILVA ASSESSORIA E COMERCIO DE LIVROS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 194 mil | 5,2 (2025) | R$ 401 mil a R$ 938 mil |
-| Marizópolis | 1.406 | — | R$ 60 mil | R$ 58 mil | — | INSTITUTO TECNOLOGICO E PROFISSIONALIZANTE INTEGRIS LTDA | ✓✓✓✓· | R$ 319 mil | R$ 0,00 | 5,7 (2025) | R$ 155 mil a R$ 363 mil |
-| Massaranduba | 2.000 | — | — | — | — | — | ✓✓··✓ | R$ 286 mil | R$ 733 mil | 5,2 (2025) | R$ 221 mil a R$ 517 mil |
-| Mataraca | 2.266 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,4 (2025) | R$ 250 mil a R$ 586 mil |
+| Livramento | 1.291 | — | — | — | — | — | ····✓ | R$ 473 mil | R$ 105 mil | 6,0 (2025) | R$ 142 mil a R$ 334 mil |
+| Logradouro | 815 | — | — | — | — | — | ····✓ | R$ 299 mil | R$ 0,00 | 5,6 (2025) | R$ 89 mil a R$ 211 mil |
+| Lucena | 2.486 | — | — | — | — | — | ✓✓··✓ | R$ 387 mil | R$ 821 mil | 5,0 (2025) | R$ 272 mil a R$ 642 mil |
+| Malta | 1.123 | — | R$ 341 mil | R$ 197 mil | — | MASTER BRINK BRINQUEDOS EDUCATIVOS LTDA | ····✓ | R$ 412 mil | R$ 227 mil | 5,9 (2025) | R$ 123 mil a R$ 290 mil |
+| Mamanguape | 5.505 | — | R$ 2,0 mi | R$ 2,3 mi | — | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 7,0 (2025) | R$ 603 mil a R$ 1,4 mi |
+| Manaíra | 1.643 | — | R$ 638 mil | — | R$ 180 mil | SOUZA & FANAIA COMERCIO DE LIVROS E SERVICOS EDITORIAIS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,3 (2025) | R$ 180 mil a R$ 425 mil |
+| Marcação | 1.655 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 439 mil | 4,1 (2025) | R$ 181 mil a R$ 428 mil |
+| Mari | 3.629 | — | R$ 3,6 mi | R$ 5,7 mi | — | GOMES&SILVA ASSESSORIA E COMERCIO DE LIVROS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 194 mil | 5,2 (2025) | R$ 398 mil a R$ 938 mil |
+| Marizópolis | 1.406 | — | R$ 60 mil | R$ 58 mil | — | INSTITUTO TECNOLOGICO E PROFISSIONALIZANTE INTEGRIS LTDA | ✓✓✓✓· | R$ 319 mil | R$ 0,00 | 5,7 (2025) | R$ 154 mil a R$ 363 mil |
+| Massaranduba | 2.000 | — | — | — | — | — | ✓✓··✓ | R$ 286 mil | R$ 733 mil | 5,2 (2025) | R$ 219 mil a R$ 517 mil |
+| Mataraca | 2.266 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,4 (2025) | R$ 248 mil a R$ 586 mil |
 | Matinhas | 918 | — | — | — | — | — | ✓··✓✓ | R$ 25 mil | R$ 0,00 | 6,1 (2025) | R$ 101 mil a R$ 237 mil |
-| Mato Grosso | 805 | — | R$ 50 mil | R$ 319 mil | R$ 38 mil | empresa individual | ·✓✓✓✓ | R$ 0,00 | R$ 824 mil | 6,6 (2025) | R$ 89 mil a R$ 208 mil |
-| Maturéia | 1.286 | — | — | — | R$ 355 mil | EDUCATIO SOLUCOES E SERVICOS EM EDUCACAO LTDA | ·✓✓✓✓ | R$ 0,00 | R$ 164 mil | 6,7 (2025) | R$ 142 mil a R$ 332 mil |
-| Mogeiro | 2.668 | — | — | R$ 689 mil | — | EDDAS BRASIL - EDITORA E DISTRIBUIDORA LTDA | ✓✓··✓ | R$ 382 mil | R$ 0,00 | 6,1 (2025) | R$ 295 mil a R$ 689 mil |
-| Montadas | 1.255 | — | — | — | — | — | ··✓·✓ | R$ 179 mil | R$ 0,00 | 6,5 (2025) | R$ 139 mil a R$ 324 mil |
-| Monte Horebe | 1.117 | R$ 34 mil | R$ 78 mil | — | R$ 162 mil | INNOVA EDUCACAO COMERCIO DE PRODUTOS EDUCACIONAIS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,3 (2025) | R$ 123 mil a R$ 289 mil |
-| Monteiro | 5.087 | — | — | R$ 4,6 mi | — | CIP SOLUCOES LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 7,0 (2025) | R$ 562 mil a R$ 1,3 mi |
-| Mulungu | 1.691 | — | — | — | R$ 911 mil | AL DISTRIBUIDORA E COMERCIO DE LIVROS LTDA | ··✓✓✓ | R$ 0,00 | R$ 459 mil | 5,7 (2025) | R$ 187 mil a R$ 437 mil |
-| Mãe d'Água | 577 | — | — | R$ 373 mil | R$ 288 mil | GRAFICA E PAPELARIA NOSSA SENHORA DO CARMO LTDA | ··✓✓✓ | R$ 0,00 | R$ 761 mil | 6,4 (2025) | R$ 64 mil a R$ 149 mil |
-| Natuba | 2.100 | R$ 49 mil | — | R$ 712 mil | — | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | ····✓ | R$ 770 mil | R$ 634 mil | 5,3 (2025) | R$ 232 mil a R$ 543 mil |
-| Nazarezinho | 1.068 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 515 mil | 6,2 (2025) | R$ 118 mil a R$ 276 mil |
-| Nova Floresta | 1.552 | — | — | R$ 148 mil | R$ 1,5 mi | CAVALCANTE SOUTO ARTIGOS DE PAPELARIA | ·✓··✓ | R$ 87 mil | R$ 0,00 | 5,8 (2025) | R$ 171 mil a R$ 401 mil |
-| Nova Olinda | 1.202 | — | R$ 55 mil | R$ 95 mil | R$ 427 mil | empresa individual | ····✓ | R$ 440 mil | R$ 983 mil | 6,0 (2025) | R$ 133 mil a R$ 311 mil |
-| Nova Palmeira | 641 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 7,5 (2025) | R$ 71 mil a R$ 166 mil |
-| Olho d'Água | 925 | — | — | — | — | — | ·✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,3 (2025) | R$ 102 mil a R$ 239 mil |
-| Olivedos | 677 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 518 mil | 6,3 (2025) | R$ 75 mil a R$ 175 mil |
+| Mato Grosso | 805 | — | R$ 50 mil | R$ 319 mil | R$ 38 mil | empresa individual | ·✓✓✓✓ | R$ 0,00 | R$ 824 mil | 6,6 (2025) | R$ 88 mil a R$ 208 mil |
+| Maturéia | 1.286 | — | — | — | R$ 355 mil | EDUCATIO SOLUCOES E SERVICOS EM EDUCACAO LTDA | ·✓✓✓✓ | R$ 0,00 | R$ 164 mil | 6,7 (2025) | R$ 141 mil a R$ 332 mil |
+| Mogeiro | 2.668 | — | — | R$ 689 mil | — | EDDAS BRASIL - EDITORA E DISTRIBUIDORA LTDA | ✓✓··✓ | R$ 382 mil | R$ 0,00 | 6,1 (2025) | R$ 292 mil a R$ 689 mil |
+| Montadas | 1.255 | — | — | — | — | — | ··✓·✓ | R$ 179 mil | R$ 0,00 | 6,5 (2025) | R$ 138 mil a R$ 324 mil |
+| Monte Horebe | 1.117 | R$ 34 mil | R$ 78 mil | — | R$ 162 mil | INNOVA EDUCACAO COMERCIO DE PRODUTOS EDUCACIONAIS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,3 (2025) | R$ 122 mil a R$ 289 mil |
+| Monteiro | 5.087 | — | — | R$ 4,6 mi | — | CIP SOLUCOES LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 7,0 (2025) | R$ 558 mil a R$ 1,3 mi |
+| Mulungu | 1.691 | — | — | — | R$ 911 mil | AL DISTRIBUIDORA E COMERCIO DE LIVROS LTDA | ··✓✓✓ | R$ 0,00 | R$ 459 mil | 5,7 (2025) | R$ 185 mil a R$ 437 mil |
+| Mãe d'Água | 577 | — | — | R$ 373 mil | R$ 288 mil | GRAFICA E PAPELARIA NOSSA SENHORA DO CARMO LTDA | ··✓✓✓ | R$ 0,00 | R$ 761 mil | 6,4 (2025) | R$ 63 mil a R$ 149 mil |
+| Natuba | 2.100 | R$ 49 mil | — | R$ 712 mil | — | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | ····✓ | R$ 770 mil | R$ 634 mil | 5,3 (2025) | R$ 230 mil a R$ 543 mil |
+| Nazarezinho | 1.068 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 515 mil | 6,2 (2025) | R$ 117 mil a R$ 276 mil |
+| Nova Floresta | 1.552 | — | — | R$ 148 mil | R$ 1,5 mi | CAVALCANTE SOUTO ARTIGOS DE PAPELARIA | ·✓··✓ | R$ 87 mil | R$ 0,00 | 5,8 (2025) | R$ 170 mil a R$ 401 mil |
+| Nova Olinda | 1.202 | — | R$ 55 mil | R$ 95 mil | R$ 427 mil | empresa individual | ····✓ | R$ 440 mil | R$ 983 mil | 6,0 (2025) | R$ 132 mil a R$ 311 mil |
+| Nova Palmeira | 641 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 7,5 (2025) | R$ 70 mil a R$ 166 mil |
+| Olho d'Água | 925 | — | — | — | — | — | ·✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,3 (2025) | R$ 101 mil a R$ 239 mil |
+| Olivedos | 677 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 518 mil | 6,3 (2025) | R$ 74 mil a R$ 175 mil |
 | Ouro Velho | 482 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,1 (2025) | R$ 53 mil a R$ 125 mil |
 | Parari | 225 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 885 mil | 6,8 (2025) | R$ 25 mil a R$ 58 mil |
-| Passagem | 442 | — | — | — | R$ 247 mil | empresa individual | ····✓ | R$ 162 mil | R$ 0,00 | 5,9 (2025) | R$ 49 mil a R$ 114 mil |
+| Passagem | 442 | — | — | — | R$ 247 mil | empresa individual | ····✓ | R$ 162 mil | R$ 0,00 | 5,9 (2025) | R$ 48 mil a R$ 114 mil |
 | Patos | 11.571 | — | R$ 40 mil | R$ 3,5 mi | R$ 6,8 mi | MICROTECNICA INFORMATICA LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 85 mil | 6,8 (2025) | R$ 1,3 mi a R$ 3,0 mi |
-| Paulista | 2.553 | — | — | R$ 3,0 mi | R$ 1,0 mi | CIP SOLUCOES LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 353 mil | 6,3 (2025) | R$ 282 mil a R$ 660 mil |
-| Pedra Branca | 785 | — | — | — | — | — | ·✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,0 (2025) | R$ 87 mil a R$ 203 mil |
-| Pedra Lavrada | 1.305 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 6,8 (2025) | R$ 144 mil a R$ 337 mil |
-| Pedras de Fogo | 6.058 | — | — | — | — | — | ✓✓··✓ | R$ 929 mil | R$ 741 mil | 5,9 (2025) | R$ 669 mil a R$ 1,6 mi |
+| Paulista | 2.553 | — | — | R$ 3,0 mi | R$ 1,0 mi | CIP SOLUCOES LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 353 mil | 6,3 (2025) | R$ 280 mil a R$ 660 mil |
+| Pedra Branca | 785 | — | — | — | — | — | ·✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,0 (2025) | R$ 86 mil a R$ 203 mil |
+| Pedra Lavrada | 1.305 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 6,8 (2025) | R$ 143 mil a R$ 337 mil |
+| Pedras de Fogo | 6.058 | — | — | — | — | — | ✓✓··✓ | R$ 929 mil | R$ 741 mil | 5,9 (2025) | R$ 664 mil a R$ 1,6 mi |
 | Pedro Régis | 1.073 | — | — | R$ 85 mil | — | — | ·✓··✓ | R$ 59 mil | R$ 1,1 mi | 5,4 (2025) | R$ 118 mil a R$ 277 mil |
-| Piancó | 1.318 | — | — | — | R$ 1,7 mi | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI | ·✓··✓ | R$ 76 mil | R$ 820 mil | 5,1 (2025) | R$ 146 mil a R$ 341 mil |
-| Picuí | 3.266 | — | R$ 52 mil | R$ 812 mil | — | ANTARES COMERCIO E REPRESENTAÇOES LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 571 mil | 6,6 (2025) | R$ 361 mil a R$ 844 mil |
-| Pilar | 2.177 | — | R$ 1,1 mi | — | R$ 1,6 mi | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI | ··✓✓✓ | R$ 0,00 | R$ 211 mil | 5,6 (2025) | R$ 240 mil a R$ 563 mil |
-| Pilões | 1.527 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 299 mil | 5,9 (2025) | R$ 169 mil a R$ 395 mil |
-| Pilõezinhos | 1.088 | — | — | — | R$ 66 mil | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 4,9 (2025) | R$ 120 mil a R$ 281 mil |
-| Pirpirituba | 1.347 | — | — | — | — | — | ✓✓··✓ | R$ 95 mil | R$ 962 mil | 5,0 (2025) | R$ 149 mil a R$ 348 mil |
-| Pitimbu | 3.326 | — | R$ 364 mil | — | — | EDITORA LUME LTDA | ✓✓··✓ | R$ 559 mil | R$ 85 mil | 5,6 (2025) | R$ 367 mil a R$ 860 mil |
-| Pocinhos | 3.576 | — | R$ 322 mil | R$ 1,6 mi | R$ 1,1 mi | PROJECT PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS LTDA | ··✓✓✓ | R$ 0,00 | R$ 537 mil | 6,3 (2025) | R$ 395 mil a R$ 924 mil |
-| Pombal | 4.577 | — | — | — | R$ 5,4 mi | empresa individual | ✓✓··✓ | R$ 764 mil | R$ 0,00 | 7,7 (2025) | R$ 505 mil a R$ 1,2 mi |
-| Poço Dantas | 1.360 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,6 (2025) | R$ 150 mil a R$ 351 mil |
-| Poço de José de Moura | 1.721 | — | R$ 253 mil | R$ 269 mil | R$ 77 mil | RENOVE LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,0 (2025) | R$ 190 mil a R$ 445 mil |
+| Piancó | 1.318 | — | — | — | R$ 1,7 mi | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI | ·✓··✓ | R$ 76 mil | R$ 820 mil | 5,1 (2025) | R$ 144 mil a R$ 341 mil |
+| Picuí | 3.266 | — | R$ 52 mil | R$ 812 mil | — | ANTARES COMERCIO E REPRESENTAÇOES LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 571 mil | 6,6 (2025) | R$ 358 mil a R$ 844 mil |
+| Pilar | 2.177 | — | R$ 1,1 mi | — | R$ 1,6 mi | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI | ··✓✓✓ | R$ 0,00 | R$ 211 mil | 5,6 (2025) | R$ 239 mil a R$ 563 mil |
+| Pilões | 1.527 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 299 mil | 5,9 (2025) | R$ 167 mil a R$ 395 mil |
+| Pilõezinhos | 1.088 | — | — | — | R$ 66 mil | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 4,9 (2025) | R$ 119 mil a R$ 281 mil |
+| Pirpirituba | 1.347 | — | — | — | — | — | ✓✓··✓ | R$ 95 mil | R$ 962 mil | 5,0 (2025) | R$ 148 mil a R$ 348 mil |
+| Pitimbu | 3.326 | — | R$ 364 mil | — | — | EDITORA LUME LTDA | ✓✓··✓ | R$ 559 mil | R$ 85 mil | 5,6 (2025) | R$ 365 mil a R$ 860 mil |
+| Pocinhos | 3.576 | — | R$ 322 mil | R$ 1,6 mi | R$ 1,1 mi | PROJECT PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS LTDA | ··✓✓✓ | R$ 0,00 | R$ 537 mil | 6,3 (2025) | R$ 392 mil a R$ 924 mil |
+| Pombal | 4.577 | — | — | — | R$ 5,4 mi | empresa individual | ✓✓··✓ | R$ 764 mil | R$ 0,00 | 7,7 (2025) | R$ 502 mil a R$ 1,2 mi |
+| Poço Dantas | 1.360 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,6 (2025) | R$ 149 mil a R$ 351 mil |
+| Poço de José de Moura | 1.721 | — | R$ 253 mil | R$ 269 mil | R$ 77 mil | RENOVE LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,0 (2025) | R$ 189 mil a R$ 445 mil |
 | Prata | 646 | — | — | — | R$ 253 mil | empresa individual | ··✓✓✓ | R$ 0,00 | R$ 37 mil | 5,9 (2025) | R$ 71 mil a R$ 167 mil |
-| Princesa Isabel | 2.517 | — | R$ 411 mil | R$ 896 mil | R$ 189 mil | INGRID ROBERTA MEDEIROS COSTA OUREM LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 8,1 (2025) | R$ 278 mil a R$ 650 mil |
-| Puxinanã | 3.455 | — | R$ 443 mil | R$ 776 mil | — | INSTITUTO ALPHA SOLUCOES LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,4 (2025) | R$ 382 mil a R$ 893 mil |
-| Queimadas | 8.690 | — | R$ 9,2 mi | R$ 300 mil | R$ 6,1 mi | IMEDIATA LABEL LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 8,5 (2025) | R$ 960 mil a R$ 2,2 mi |
-| Quixaba | 331 | — | — | — | — | — | ····✓ | R$ 121 mil | R$ 307 mil | 6,8 (2025) | R$ 37 mil a R$ 86 mil |
-| Remígio | 2.875 | — | — | — | R$ 1,6 mi | EDITORA E DISTRIBUIDORA DIVERTOTECA LTDA | ·✓··✓ | R$ 389 mil | R$ 397 mil | 5,7 (2025) | R$ 317 mil a R$ 743 mil |
-| Riacho de Santo Antônio | 469 | — | R$ 7 mil | R$ 24 mil | — | — | ·✓✓✓✓ | R$ 0,00 | R$ 381 mil | 6,2 (2025) | R$ 52 mil a R$ 121 mil |
-| Riacho dos Cavalos | 1.993 | — | — | — | — | — | ✓✓··✓ | R$ 185 mil | R$ 244 mil | 6,5 (2025) | R$ 220 mil a R$ 515 mil |
-| Riachão | 595 | — | — | R$ 73 mil | R$ 106 mil | OTTO SOLUCOES E PLANEJAMENTOS LTDA | ···✓✓ | R$ 137 mil | R$ 0,00 | 6,9 (2025) | R$ 66 mil a R$ 154 mil |
-| Riachão do Bacamarte | 1.322 | — | — | — | — | — | ✓✓··✓ | R$ 228 mil | R$ 645 mil | 5,0 (2025) | R$ 146 mil a R$ 342 mil |
-| Riachão do Poço | 1.029 | — | — | — | — | — | ·✓··✓ | R$ 162 mil | R$ 170 mil | 5,0 (2025) | R$ 114 mil a R$ 266 mil |
-| Rio Tinto | 3.287 | — | — | R$ 2,4 mi | R$ 2,3 mi | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,4 (2025) | R$ 363 mil a R$ 849 mil |
+| Princesa Isabel | 2.517 | — | R$ 411 mil | R$ 896 mil | R$ 189 mil | INGRID ROBERTA MEDEIROS COSTA OUREM LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 8,1 (2025) | R$ 276 mil a R$ 650 mil |
+| Puxinanã | 3.455 | — | R$ 443 mil | R$ 776 mil | — | INSTITUTO ALPHA SOLUCOES LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,4 (2025) | R$ 379 mil a R$ 893 mil |
+| Queimadas | 8.690 | — | R$ 9,2 mi | R$ 300 mil | R$ 6,1 mi | IMEDIATA LABEL LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 8,5 (2025) | R$ 953 mil a R$ 2,2 mi |
+| Quixaba | 331 | — | — | — | — | — | ····✓ | R$ 121 mil | R$ 307 mil | 6,8 (2025) | R$ 36 mil a R$ 86 mil |
+| Remígio | 2.875 | — | — | — | R$ 1,6 mi | EDITORA E DISTRIBUIDORA DIVERTOTECA LTDA | ·✓··✓ | R$ 389 mil | R$ 397 mil | 5,7 (2025) | R$ 315 mil a R$ 743 mil |
+| Riacho de Santo Antônio | 469 | — | R$ 7 mil | R$ 24 mil | — | — | ·✓✓✓✓ | R$ 0,00 | R$ 381 mil | 6,2 (2025) | R$ 51 mil a R$ 121 mil |
+| Riacho dos Cavalos | 1.993 | — | — | — | — | — | ✓✓··✓ | R$ 185 mil | R$ 244 mil | 6,5 (2025) | R$ 218 mil a R$ 515 mil |
+| Riachão | 595 | — | — | R$ 73 mil | R$ 106 mil | OTTO SOLUCOES E PLANEJAMENTOS LTDA | ···✓✓ | R$ 137 mil | R$ 0,00 | 6,9 (2025) | R$ 65 mil a R$ 154 mil |
+| Riachão do Bacamarte | 1.322 | — | — | — | — | — | ✓✓··✓ | R$ 228 mil | R$ 645 mil | 5,0 (2025) | R$ 145 mil a R$ 342 mil |
+| Riachão do Poço | 1.029 | — | — | — | — | — | ·✓··✓ | R$ 162 mil | R$ 170 mil | 5,0 (2025) | R$ 113 mil a R$ 266 mil |
+| Rio Tinto | 3.287 | — | — | R$ 2,4 mi | R$ 2,3 mi | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,4 (2025) | R$ 360 mil a R$ 849 mil |
 | Salgadinho | 528 | — | — | — | — | — | ····✓ | R$ 193 mil | R$ 0,00 | 6,8 (2025) | R$ 58 mil a R$ 136 mil |
-| Salgado de São Félix | 1.924 | — | R$ 260 mil | R$ 269 mil | R$ 207 mil | EDUCARE EDITORA E ATACADISTA DE LIVROS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 237 mil | 5,4 (2025) | R$ 212 mil a R$ 497 mil |
-| Santa Cecília | 1.378 | R$ 66 mil | R$ 374 mil | — | — | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS LTDA | ··✓✓✓ | R$ 0,00 | R$ 796 mil | 6,0 (2025) | R$ 152 mil a R$ 356 mil |
+| Salgado de São Félix | 1.924 | — | R$ 260 mil | R$ 269 mil | R$ 207 mil | EDUCARE EDITORA E ATACADISTA DE LIVROS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 237 mil | 5,4 (2025) | R$ 211 mil a R$ 497 mil |
+| Santa Cecília | 1.378 | R$ 66 mil | R$ 374 mil | — | — | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS LTDA | ··✓✓✓ | R$ 0,00 | R$ 796 mil | 6,0 (2025) | R$ 151 mil a R$ 356 mil |
 | Santa Cruz | 709 | — | — | — | — | — | ·✓✓✓· | R$ 172 mil | R$ 0,00 | 6,8 (2025) | R$ 78 mil a R$ 183 mil |
 | Santa Helena | 899 | — | R$ 1,0 mi | R$ 762 mil | R$ 278 mil | EDUCARE EDITORA E DISTRIBUIDORA DE LIVROS EIRELI | ·✓··✓ | R$ 76 mil | R$ 0,00 | 5,8 (2025) | R$ 99 mil a R$ 232 mil |
-| Santa Inês | 405 | — | — | — | R$ 130 mil | MECA REALIZACOES LTDA | ··✓✓· | R$ 89 mil | R$ 757 mil | 5,2 (2025) | R$ 45 mil a R$ 105 mil |
-| Santa Luzia | 1.900 | — | — | R$ 3,4 mi | R$ 3,4 mi | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 526 mil | 6,3 (2025) | R$ 210 mil a R$ 491 mil |
+| Santa Inês | 405 | — | — | — | R$ 130 mil | MECA REALIZACOES LTDA | ··✓✓· | R$ 89 mil | R$ 757 mil | 5,2 (2025) | R$ 44 mil a R$ 105 mil |
+| Santa Luzia | 1.900 | — | — | R$ 3,0 mi | R$ 3,4 mi | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 526 mil | 6,3 (2025) | R$ 208 mil a R$ 491 mil |
 | Santa Rita | 13.452 | — | R$ 49 mil | R$ 2,7 mi | R$ 2,9 mi | RAMOS BRASIL DISTRIBUIDORA LTDA | ····✓ | R$ 4,9 mi | R$ 1,0 mi | 4,5 (2025) | R$ 1,5 mi a R$ 3,5 mi |
-| Santa Teresinha | 605 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 228 mil | 6,1 (2023) | R$ 67 mil a R$ 156 mil |
+| Santa Teresinha | 605 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 228 mil | 6,1 (2023) | R$ 66 mil a R$ 156 mil |
 | Santana de Mangueira | 774 | — | — | — | — | — | ✓··✓✓ | R$ 12 mil | R$ 0,00 | 6,3 (2025) | R$ 85 mil a R$ 200 mil |
-| Santana dos Garrotes | 1.021 | — | — | R$ 114 mil | — | empresa individual | ✓✓··✓ | R$ 200 mil | R$ 940 mil | 5,2 (2025) | R$ 113 mil a R$ 264 mil |
+| Santana dos Garrotes | 1.021 | — | — | R$ 114 mil | — | empresa individual | ✓✓··✓ | R$ 200 mil | R$ 940 mil | 5,2 (2025) | R$ 112 mil a R$ 264 mil |
 | Santo André | 410 | — | — | — | — | — | ✓✓··✓ | R$ 28 mil | R$ 873 mil | 5,4 (2025) | R$ 45 mil a R$ 106 mil |
-| Sapé | 6.518 | — | R$ 150 mil | R$ 2,8 mi | R$ 208 mil | FUNDACAO DE APOIO CIENTIFICO E TECNOLOGICO DO TOCANTINS | ····✓ | R$ 2,4 mi | R$ 962 mil | 5,0 (2025) | R$ 720 mil a R$ 1,7 mi |
-| Serra Branca | 1.311 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 264 mil | 6,6 (2025) | R$ 145 mil a R$ 339 mil |
-| Serra Grande | 578 | — | — | R$ 256 mil | — | AL DISTRIBUIDORA E COMERCIO DE LIVROS LTDA | ··✓✓· | R$ 146 mil | R$ 0,00 | 6,5 (2025) | R$ 64 mil a R$ 149 mil |
-| Serra Redonda | 1.125 | — | — | — | R$ 2,6 mi | AIR88 COMERCIO E SERVICOS DE LIVROS E EDUCACAO LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 739 mil | 5,2 (2025) | R$ 124 mil a R$ 291 mil |
-| Serra da Raiz | 678 | — | — | — | — | — | ·✓·✓✓ | R$ 20 mil | R$ 962 mil | 6,0 (2025) | R$ 75 mil a R$ 175 mil |
-| Serraria | 838 | — | R$ 274 mil | R$ 232 mil | R$ 457 mil | MN COMERCIO VAREJISTA DE PRODUTOS LTDA | ···✓· | R$ 181 mil | R$ 0,00 | 5,5 (2025) | R$ 93 mil a R$ 217 mil |
-| Sertãozinho | 1.197 | — | — | — | R$ 574 mil | EDITORA TRATO EIRELI | ··✓✓✓ | R$ 0,00 | R$ 3 mil | 5,6 (2025) | R$ 132 mil a R$ 309 mil |
-| Sobrado | 1.697 | — | — | R$ 250 mil | — | empresa individual | ·✓··✓ | R$ 286 mil | R$ 580 mil | 6,4 (2025) | R$ 187 mil a R$ 439 mil |
-| Soledade | 2.470 | R$ 54 mil | R$ 450 mil | R$ 368 mil | R$ 557 mil | APFORM INDUSTRIA E COMERCIO DE MOVEIS LTDA | ·✓·✓✓ | R$ 189 mil | R$ 747 mil | 5,9 (2025) | R$ 273 mil a R$ 638 mil |
-| Solânea | 3.251 | — | — | R$ 568 mil | R$ 2,5 mi | EDUCATIO SOLUCOES E SERVICOS EM EDUCACAO LTDA | ✓✓··✓ | R$ 192 mil | R$ 97 mil | 5,5 (2025) | R$ 359 mil a R$ 840 mil |
+| Sapé | 6.518 | — | R$ 150 mil | R$ 2,8 mi | R$ 208 mil | FUNDACAO DE APOIO CIENTIFICO E TECNOLOGICO DO TOCANTINS | ····✓ | R$ 2,4 mi | R$ 962 mil | 5,0 (2025) | R$ 714 mil a R$ 1,7 mi |
+| Serra Branca | 1.311 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 264 mil | 6,6 (2025) | R$ 144 mil a R$ 339 mil |
+| Serra Grande | 578 | — | — | R$ 256 mil | — | AL DISTRIBUIDORA E COMERCIO DE LIVROS LTDA | ··✓✓· | R$ 146 mil | R$ 0,00 | 6,5 (2025) | R$ 63 mil a R$ 149 mil |
+| Serra Redonda | 1.125 | — | — | — | R$ 2,6 mi | AIR88 COMERCIO E SERVICOS DE LIVROS E EDUCACAO LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 739 mil | 5,2 (2025) | R$ 123 mil a R$ 291 mil |
+| Serra da Raiz | 678 | — | — | — | — | — | ·✓·✓✓ | R$ 20 mil | R$ 962 mil | 6,0 (2025) | R$ 74 mil a R$ 175 mil |
+| Serraria | 838 | — | R$ 274 mil | R$ 232 mil | R$ 457 mil | MN COMERCIO VAREJISTA DE PRODUTOS LTDA | ···✓· | R$ 181 mil | R$ 0,00 | 5,5 (2025) | R$ 92 mil a R$ 217 mil |
+| Sertãozinho | 1.197 | — | — | — | R$ 574 mil | EDITORA TRATO EIRELI | ··✓✓✓ | R$ 0,00 | R$ 3 mil | 5,6 (2025) | R$ 131 mil a R$ 309 mil |
+| Sobrado | 1.697 | — | — | R$ 250 mil | — | empresa individual | ·✓··✓ | R$ 286 mil | R$ 580 mil | 6,4 (2025) | R$ 186 mil a R$ 439 mil |
+| Soledade | 2.470 | R$ 54 mil | R$ 450 mil | R$ 368 mil | R$ 136 mil | empresa individual | ·✓·✓✓ | R$ 189 mil | R$ 747 mil | 5,9 (2025) | R$ 271 mil a R$ 638 mil |
+| Solânea | 3.251 | — | — | R$ 568 mil | R$ 2,5 mi | EDUCATIO SOLUCOES E SERVICOS EM EDUCACAO LTDA | ✓✓··✓ | R$ 192 mil | R$ 97 mil | 5,5 (2025) | R$ 356 mil a R$ 840 mil |
 | Sossêgo | 818 | — | — | R$ 734 mil | R$ 609 mil | CIP SOLUCOES LTDA | ····· | R$ 482 mil | R$ 235 mil | 6,2 (2025) | R$ 90 mil a R$ 211 mil |
-| Sousa | 5.791 | — | R$ 2,5 mi | R$ 1,4 mi | R$ 148 mil | MAIS CONSULTORIA E DISTRIBUIDORA DE LIVROS LTDAma | ✓✓✓✓✓ | R$ 0,00 | R$ 4 mil | 6,8 (2025) | R$ 640 mil a R$ 1,5 mi |
-| Sumé | 2.160 | — | R$ 140 mil | — | R$ 127 mil | SOUSA & APOLINARIO GRAFICA E EDITORA LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 439 mil | 6,6 (2025) | R$ 239 mil a R$ 558 mil |
+| Sousa | 5.791 | — | R$ 2,5 mi | R$ 1,4 mi | R$ 148 mil | MAIS CONSULTORIA E DISTRIBUIDORA DE LIVROS LTDAma | ✓✓✓✓✓ | R$ 0,00 | R$ 4 mil | 6,8 (2025) | R$ 635 mil a R$ 1,5 mi |
+| Sumé | 2.160 | — | R$ 140 mil | — | R$ 127 mil | SOUSA & APOLINARIO GRAFICA E EDITORA LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 439 mil | 6,6 (2025) | R$ 237 mil a R$ 558 mil |
 | São Bentinho | 690 | — | R$ 207 mil | R$ 149 mil | R$ 130 mil | SARTORI ASSESSORIA E CONSULTORIA LTDA | ···✓✓ | R$ 184 mil | R$ 0,00 | 6,5 (2025) | R$ 76 mil a R$ 178 mil |
-| São Bento | 9.542 | — | R$ 4,7 mi | R$ 12,5 mi | R$ 3,2 mi | CIP SOLUCOES LTDA | ✓✓··✓ | R$ 1,5 mi | R$ 618 mil | 6,3 (2025) | R$ 1,1 mi a R$ 2,5 mi |
-| São Domingos | 451 | — | — | — | — | — | ·✓✓✓✓ | R$ 0,00 | R$ 0,00 | 7,1 (2025) | R$ 50 mil a R$ 117 mil |
+| São Bento | 9.542 | — | R$ 4,7 mi | R$ 12,5 mi | R$ 3,2 mi | CIP SOLUCOES LTDA | ✓✓··✓ | R$ 1,5 mi | R$ 618 mil | 6,3 (2025) | R$ 1,0 mi a R$ 2,5 mi |
+| São Domingos | 451 | — | — | — | — | — | ·✓✓✓✓ | R$ 0,00 | R$ 0,00 | 7,1 (2025) | R$ 49 mil a R$ 117 mil |
 | São Domingos do Cariri | 473 | R$ 10 mil | R$ 145 mil | R$ 1,3 mi | R$ 73 mil | empresa individual | ·✓✓✓✓ | R$ 0,00 | R$ 0,00 | 8,0 (2025) | R$ 52 mil a R$ 122 mil |
 | São Francisco | 626 | — | — | — | R$ 737 mil | MAIS CONSULTORIA E DISTRIBUIDORA DE LIVROS LTDA | ···✓✓ | R$ 157 mil | R$ 0,00 | 7,5 (2025) | R$ 69 mil a R$ 162 mil |
-| São José da Lagoa Tapada | 1.165 | — | R$ 513 mil | R$ 3,5 mi | R$ 129 mil | CIP SOLUCOES LTDA | ✓✓✓✓· | R$ 140 mil | R$ 0,00 | 6,1 (2025) | R$ 129 mil a R$ 301 mil |
-| São José de Caiana | 1.068 | — | R$ 149 mil | R$ 718 mil | R$ 180 mil | FFX SOLUÇÕES LTDA | ✓✓··✓ | R$ 64 mil | R$ 135 mil | 6,7 (2025) | R$ 118 mil a R$ 276 mil |
-| São José de Espinharas | 548 | — | — | R$ 14 mil | — | PRONAI COMERCIO DE LIVROS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 541 mil | 6,2 (2025) | R$ 61 mil a R$ 142 mil |
-| São José de Piranhas | 3.145 | — | — | R$ 10 mil | R$ 57 mil | empresa individual | ✓✓✓✓✓ | R$ 0,00 | R$ 589 mil | 6,0 (2025) | R$ 347 mil a R$ 813 mil |
-| São José de Princesa | 405 | — | — | — | — | — | ····✓ | R$ 148 mil | R$ 0,00 | 4,2 (2011) | R$ 45 mil a R$ 105 mil |
+| São José da Lagoa Tapada | 1.165 | — | R$ 513 mil | R$ 3,5 mi | R$ 129 mil | CIP SOLUCOES LTDA | ✓✓✓✓· | R$ 140 mil | R$ 0,00 | 6,1 (2025) | R$ 128 mil a R$ 301 mil |
+| São José de Caiana | 1.068 | — | R$ 149 mil | R$ 718 mil | R$ 180 mil | FFX SOLUÇÕES LTDA | ✓✓··✓ | R$ 64 mil | R$ 135 mil | 6,7 (2025) | R$ 117 mil a R$ 276 mil |
+| São José de Espinharas | 548 | — | — | R$ 14 mil | — | PRONAI COMERCIO DE LIVROS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 541 mil | 6,2 (2025) | R$ 60 mil a R$ 142 mil |
+| São José de Piranhas | 3.145 | — | — | R$ 10 mil | R$ 57 mil | empresa individual | ✓✓✓✓✓ | R$ 0,00 | R$ 589 mil | 6,0 (2025) | R$ 345 mil a R$ 813 mil |
+| São José de Princesa | 405 | — | — | — | — | — | ····✓ | R$ 148 mil | R$ 0,00 | 4,2 (2011) | R$ 44 mil a R$ 105 mil |
 | São José do Bonfim | 543 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 1,1 mi | 6,3 (2025) | R$ 60 mil a R$ 140 mil |
 | São José do Brejo do Cruz | 562 | — | — | — | — | — | ····✓ | R$ 206 mil | R$ 821 mil | 4,7 (2025) | R$ 62 mil a R$ 145 mil |
-| São José do Sabugi | 743 | — | — | — | R$ 65 mil | empresa individual | ··✓✓✓ | R$ 0,00 | R$ 707 mil | 6,7 (2025) | R$ 82 mil a R$ 192 mil |
-| São José dos Cordeiros | 540 | — | — | — | — | — | ·✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,2 (2025) | R$ 60 mil a R$ 140 mil |
-| São José dos Ramos | 1.549 | — | — | R$ 1,7 mi | — | — | ··✓✓✓ | R$ 0,00 | R$ 900 mil | 6,0 (2025) | R$ 171 mil a R$ 400 mil |
-| São João do Cariri | 768 | — | R$ 44 mil | R$ 53 mil | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 402 mil | 5,5 (2025) | R$ 85 mil a R$ 198 mil |
-| São João do Rio do Peixe | 3.633 | — | R$ 4,1 mi | R$ 11,9 mi | R$ 3,5 mi | CIP SOLUCOES LTDA | ··✓✓✓ | R$ 0,00 | R$ 101 mil | 6,3 (2025) | R$ 401 mil a R$ 939 mil |
+| São José do Sabugi | 743 | — | — | — | R$ 65 mil | empresa individual | ··✓✓✓ | R$ 0,00 | R$ 707 mil | 6,7 (2025) | R$ 81 mil a R$ 192 mil |
+| São José dos Cordeiros | 540 | — | — | — | — | — | ·✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,2 (2025) | R$ 59 mil a R$ 140 mil |
+| São José dos Ramos | 1.549 | — | — | R$ 1,7 mi | — | — | ··✓✓✓ | R$ 0,00 | R$ 900 mil | 6,0 (2025) | R$ 170 mil a R$ 400 mil |
+| São João do Cariri | 768 | — | R$ 44 mil | R$ 53 mil | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 402 mil | 5,5 (2025) | R$ 84 mil a R$ 198 mil |
+| São João do Rio do Peixe | 3.633 | — | R$ 4,1 mi | R$ 11,9 mi | R$ 3,5 mi | CIP SOLUCOES LTDA | ··✓✓✓ | R$ 0,00 | R$ 101 mil | 6,3 (2025) | R$ 398 mil a R$ 939 mil |
 | São João do Tigre | 782 | — | — | — | — | — | ·✓✓✓✓ | R$ 0,00 | R$ 491 mil | 4,5 (2025) | R$ 86 mil a R$ 202 mil |
-| São Mamede | 1.040 | — | — | — | — | — | ····✓ | R$ 381 mil | R$ 729 mil | 6,5 (2025) | R$ 115 mil a R$ 269 mil |
-| São Miguel de Taipu | 1.410 | — | — | R$ 244 mil | R$ 423 mil | ANTARES COMERCIO E REPRESENTAÇÕES LTDA | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,9 (2025) | R$ 156 mil a R$ 364 mil |
-| São Sebastião de Lagoa de Roça | 1.461 | — | R$ 72 mil | R$ 157 mil | R$ 43 mil | SERVICO NACIONAL DE APRENDIZAGEM INDUSTRIAL SENAI | ····· | R$ 860 mil | R$ 414 mil | 5,9 (2025) | R$ 161 mil a R$ 378 mil |
+| São Mamede | 1.040 | — | — | — | — | — | ····✓ | R$ 381 mil | R$ 729 mil | 6,5 (2025) | R$ 114 mil a R$ 269 mil |
+| São Miguel de Taipu | 1.410 | — | — | R$ 244 mil | R$ 423 mil | ANTARES COMERCIO E REPRESENTAÇÕES LTDA | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,9 (2025) | R$ 155 mil a R$ 364 mil |
+| São Sebastião de Lagoa de Roça | 1.461 | — | R$ 72 mil | R$ 157 mil | R$ 43 mil | SERVICO NACIONAL DE APRENDIZAGEM INDUSTRIAL SENAI | ····· | R$ 860 mil | R$ 414 mil | 5,9 (2025) | R$ 160 mil a R$ 378 mil |
 | São Sebastião do Umbuzeiro | 646 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,2 (2025) | R$ 71 mil a R$ 167 mil |
-| São Vicente do Seridó | 1.929 | — | — | R$ 170 mil | — | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA | ···✓· | R$ 881 mil | R$ 324 mil | 5,7 (2025) | R$ 213 mil a R$ 499 mil |
-| Tacima | 1.364 | R$ 78 mil | R$ 36 mil | R$ 744 mil | — | EDITORA LUNNA LTDA | ···✓✓ | R$ 287 mil | R$ 47 mil | 5,6 (2025) | R$ 151 mil a R$ 352 mil |
-| Taperoá | 2.302 | — | — | — | — | — | ·✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,8 (2025) | R$ 254 mil a R$ 595 mil |
-| Tavares | 2.064 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 6,4 (2025) | R$ 228 mil a R$ 533 mil |
-| Teixeira | 2.294 | — | R$ 195 mil | R$ 2,2 mi | R$ 1,2 mi | empresa individual | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,2 (2025) | R$ 253 mil a R$ 593 mil |
+| São Vicente do Seridó | 1.929 | — | — | R$ 170 mil | — | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA | ···✓· | R$ 881 mil | R$ 324 mil | 5,7 (2025) | R$ 211 mil a R$ 499 mil |
+| Tacima | 1.364 | R$ 78 mil | R$ 36 mil | R$ 744 mil | — | EDITORA LUNNA LTDA | ···✓✓ | R$ 287 mil | R$ 47 mil | 5,6 (2025) | R$ 150 mil a R$ 352 mil |
+| Taperoá | 2.302 | — | — | — | — | — | ·✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,8 (2025) | R$ 252 mil a R$ 595 mil |
+| Tavares | 2.064 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 6,4 (2025) | R$ 226 mil a R$ 533 mil |
+| Teixeira | 2.294 | — | R$ 195 mil | R$ 2,2 mi | R$ 1,2 mi | empresa individual | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,2 (2025) | R$ 251 mil a R$ 593 mil |
 | Tenório | 618 | — | — | — | — | — | ✓·✓✓✓ | R$ 0,00 | R$ 215 mil | 5,4 (2025) | R$ 68 mil a R$ 160 mil |
-| Triunfo | 2.700 | — | R$ 3,0 mi | R$ 56 mil | R$ 80 mil | CIP SOLUCOES LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 212 mil | 6,1 (2025) | R$ 298 mil a R$ 698 mil |
-| Uiraúna | 2.731 | — | R$ 68 mil | R$ 3,6 mi | R$ 772 mil | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,7 (2025) | R$ 302 mil a R$ 706 mil |
-| Umbuzeiro | 2.249 | R$ 47 mil | — | R$ 37 mil | R$ 17 mil | DISTRIBUIDORA DE LIVROS SIMOES LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,7 (2025) | R$ 248 mil a R$ 581 mil |
-| Vieirópolis | 777 | — | — | R$ 81 mil | R$ 136 mil | INSTITUTO TECNOLOGICO E PROFISSIONALIZANTE INTEGRIS LTDA | ··✓✓· | R$ 198 mil | R$ 0,00 | 5,4 (2025) | R$ 86 mil a R$ 201 mil |
+| Triunfo | 2.700 | — | R$ 3,0 mi | R$ 56 mil | R$ 80 mil | CIP SOLUCOES LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 212 mil | 6,1 (2025) | R$ 296 mil a R$ 698 mil |
+| Uiraúna | 2.731 | — | R$ 68 mil | R$ 3,6 mi | R$ 772 mil | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,7 (2025) | R$ 299 mil a R$ 706 mil |
+| Umbuzeiro | 2.249 | R$ 47 mil | — | R$ 37 mil | R$ 17 mil | DISTRIBUIDORA DE LIVROS SIMOES LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 6,7 (2025) | R$ 247 mil a R$ 581 mil |
+| Vieirópolis | 777 | — | — | R$ 81 mil | R$ 136 mil | INSTITUTO TECNOLOGICO E PROFISSIONALIZANTE INTEGRIS LTDA | ··✓✓· | R$ 198 mil | R$ 0,00 | 5,4 (2025) | R$ 85 mil a R$ 201 mil |
 | Vista Serrana | 674 | — | — | — | R$ 128 mil | FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI | ···✓✓ | R$ 84 mil | R$ 467 mil | 3,3 (2009) | R$ 74 mil a R$ 174 mil |
-| Várzea | 377 | — | — | — | R$ 628 mil | empresa individual | ✓✓✓✓· | R$ 98 mil | R$ 0,00 | 7,3 (2025) | R$ 42 mil a R$ 97 mil |
-| Zabelê | 478 | — | — | — | — | — | ✓✓··✓ | R$ 82 mil | R$ 0,00 | 6,2 (2025) | R$ 53 mil a R$ 124 mil |
-| Água Branca | 1.897 | — | — | R$ 622 mil | — | FIXAR EDITORA LTDA | ✓✓··✓ | R$ 187 mil | R$ 105 mil | 7,4 (2025) | R$ 209 mil a R$ 490 mil |
+| Várzea | 377 | — | — | — | R$ 628 mil | empresa individual | ✓✓✓✓· | R$ 98 mil | R$ 0,00 | 7,3 (2025) | R$ 41 mil a R$ 97 mil |
+| Zabelê | 478 | — | — | — | — | — | ✓✓··✓ | R$ 82 mil | R$ 0,00 | 6,2 (2025) | R$ 52 mil a R$ 124 mil |
+| Água Branca | 1.897 | — | — | R$ 622 mil | — | FIXAR EDITORA LTDA | ✓✓··✓ | R$ 187 mil | R$ 105 mil | 7,4 (2025) | R$ 208 mil a R$ 490 mil |

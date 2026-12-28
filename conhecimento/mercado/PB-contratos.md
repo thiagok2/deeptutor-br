@@ -1,10 +1,10 @@
 # Contratos de educação: Paraíba (PB)
 
-> **Base interna da equipe do EduTrilha.** Cada contrato que entrou nas contas de [PB.md](PB.md) (mesmo filtro do que é educação, mesma regra de pessoa física). Gerado em 27/12/2026 por `especialista_mercado.py --uf PB`.
+> **Base interna da equipe do EduTrilha.** Cada contrato que entrou nas contas de [PB.md](PB.md) (mesmo filtro do que é educação, mesma regra de pessoa física). Gerado em 28/12/2026 por `especialista_mercado.py --uf PB`.
 
 Valor é o homologado ou contratado (não o pago), por fornecedor dentro da compra. R$ por aluno = valor ÷ matrículas da rede municipal (só prefeituras). Item principal = o item de maior valor da compra, com quantidade × preço unitário homologado. Ata = registro de preço ou adesão a ata de outro ente.
 
-Total: 1118 contratos, R$ 463,5 mi.
+Total: 1114 contratos, R$ 455,9 mi.
 
 ## Por fornecedor
 
@@ -1010,16 +1010,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | GDA DISTRIBUIÇÃO LTDA. em Santa Helena | 2024 | R$ 838,00 | R$ 0,93 | material didático e sistema de ensino | 200 outra × R$ 4,19: equipamento ou consumo | Pregão - Eletrônico | sim | REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DIDATICO E EXPEDINETE DE FORMA PARCELADA, DE ACORDODO COM AS NECESSIDADES DO ENTE | https://pncp.gov.br/app/editais/08764284000102/2024/20 |
 | GDA DISTRIBUIÇÃO LTDA. em Serraria | 2024 | R$ 1 mil | R$ 1,75 | material didático e sistema de ensino | 200 unidade × R$ 7,35: outro item | Pregão - Eletrônico | — | [Portal de Compras Públicas] - Aquisições parceladas de materiais de expedientes e didáticos, destinados à manutenção dos programas, ações e atividades de todas as secretarias deste município. | https://pncp.gov.br/app/editais/08790172000118/2024/4 |
 
-### HALYA TECNOLOGIAS EDUCACIONAIS E SOLUCOES EMPRESARIAIS LTDA, CNPJ 35351017000178
-
-2 redes (Catolé do Rocha, Sossêgo); 3 contratos; R$ 13,7 mi; vende: robótica e equipamento R$ 13,7 mi; programa pedagógico (projetos, kits) R$ 55 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| HALYA TECNOLOGIAS EDUCACIONAIS E SOLUCOES EMPRESARIAIS LTDA em Catolé do Rocha | 2025 | R$ 6,8 mi | R$ 2 mil | robótica e equipamento | 340 kit × R$ 4 mil: livro didático, apostila e sistema de ensino (+6 itens) | Pregão - Eletrônico | sim | Registro de Preços para eventual contratação de empresa especializada em fornecimento de Kit de Robótica Educacional para atender as demandas de aulas práticas para os alunos matriculados na Rede Municipal de Ensino dest… | https://pncp.gov.br/app/editais/09067562000127/2025/169 |
-| HALYA TECNOLOGIAS EDUCACIONAIS E SOLUCOES EMPRESARIAIS LTDA em Catolé do Rocha | 2025 | R$ 6,8 mi | R$ 2 mil | robótica e equipamento | 340 kit × R$ 4 mil: livro didático, apostila e sistema de ensino (+6 itens) | Pregão - Eletrônico | — | [Portal de Compras Públicas] - Registro de Preços para eventual contratação de empresa especializada em fornecimento de Kit de Robótica Educacional para atender as demandas de aulas práticas para os alunos matriculados n… | https://pncp.gov.br/app/editais/09067562000127/2025/171 |
-| HALYA TECNOLOGIAS EDUCACIONAIS E SOLUCOES EMPRESARIAIS LTDA em Sossêgo | 2026 | R$ 55 mil | R$ 67,24 | programa pedagógico (projetos, kits) | 1 unidade × R$ 55 mil: livro paradidático e literatura | Dispensa | — | AQUISIÇÃO DE PROJETO DE SOLUÇÃO PEDAGÓGICA ARKAMAT - LABORATÓRIO MODULAR DE MATEMÁTICA PARA EDUCAÇÃO INFANTIL | https://pncp.gov.br/app/editais/01613663000144/2026/67 |
-
 ### ATTIVA DISTRIBUIDORA DE LIVROS LTDA, CNPJ 49613213000188
 
 2 redes (Catolé do Rocha, São João do Rio do Peixe); 5 contratos; R$ 9,1 mi; vende: material didático e sistema de ensino R$ 9,1 mi.
@@ -1031,6 +1021,15 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | ATTIVA DISTRIBUIDORA DE LIVROS LTDA em Catolé do Rocha | 2026 | R$ 2,3 mi | R$ 665,68 | material didático e sistema de ensino | 270 kit × R$ 524,00: livro didático, apostila e sistema de ensino (+41 itens) | Inexigibilidade | — | Aquisição de kits didáticos destinados a alunos e professores da Educação Infantil e anos finais do Ensino Fundamental da Rede Municipal de Educação deste Município | https://pncp.gov.br/app/editais/09067562000127/2026/55 |
 | ATTIVA DISTRIBUIDORA DE LIVROS LTDA em São João do Rio do Peixe | 2024 | R$ 1,1 mi | R$ 298,64 | material didático e sistema de ensino | 210 kit × R$ 484,50: livro paradidático e literatura (+31 itens) | Pregão - Eletrônico | — | [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE MATERIAL DIDÁTICO COMPLEMENTAR DESTINADOS AOS ALUNOS DA REDE MUNICIPAL DE ENSINO DE SÃO JOÃO DO RIO DO PEIXE/PB | https://pncp.gov.br/app/editais/08924029000171/2024/10 |
 | ATTIVA DISTRIBUIDORA DE LIVROS LTDA em São João do Rio do Peixe | 2026 | R$ 1,8 mi | R$ 508,30 | material didático e sistema de ensino | 230 kit × R$ 519,00: outro item (+67 itens) | Inexigibilidade | — | AQUISIÇÃO DE KITS DE MATERIAIS DIDÁTICOS SEMIESTRUTURADOS PARA ALUNOS E PROFESSORES DA REDE DE ENSINO MUNICIPAL, DE INTERESSE DA SECRETARIA DE EDUCAÇÃO DE SÃO JOÃO DO RIO DO PEIXE - PB | https://pncp.gov.br/app/editais/08924029000171/2026/12 |
+
+### HALYA TECNOLOGIAS EDUCACIONAIS E SOLUCOES EMPRESARIAIS LTDA, CNPJ 35351017000178
+
+2 redes (Catolé do Rocha, Sossêgo); 2 contratos; R$ 6,9 mi; vende: robótica e equipamento R$ 6,8 mi; programa pedagógico (projetos, kits) R$ 55 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| HALYA TECNOLOGIAS EDUCACIONAIS E SOLUCOES EMPRESARIAIS LTDA em Catolé do Rocha | 2025 | R$ 6,8 mi | R$ 2 mil | robótica e equipamento | 340 kit × R$ 4 mil: livro didático, apostila e sistema de ensino (+6 itens) | Pregão - Eletrônico | sim | Registro de Preços para eventual contratação de empresa especializada em fornecimento de Kit de Robótica Educacional para atender as demandas de aulas práticas para os alunos matriculados na Rede Municipal de Ensino dest… | https://pncp.gov.br/app/editais/09067562000127/2025/169 |
+| HALYA TECNOLOGIAS EDUCACIONAIS E SOLUCOES EMPRESARIAIS LTDA em Sossêgo | 2026 | R$ 55 mil | R$ 67,24 | programa pedagógico (projetos, kits) | 1 unidade × R$ 55 mil: livro paradidático e literatura | Dispensa | — | AQUISIÇÃO DE PROJETO DE SOLUÇÃO PEDAGÓGICA ARKAMAT - LABORATÓRIO MODULAR DE MATEMÁTICA PARA EDUCAÇÃO INFANTIL | https://pncp.gov.br/app/editais/01613663000144/2026/67 |
 
 ### AGS COMERCIO E SERVIÇOS LTDA, CNPJ 30712427000183
 
@@ -1362,15 +1361,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | VINVER TECNOLOGIA LTDA em Cacimba de Dentro | 2025 | R$ 46 mil | R$ 19,88 | software de gestão escolar | 12 outra × R$ 4 mil: outro item | Dispensa | — | CONTRATAÇÃO DE SERVIÇOS DE Sistema de gestão educacional, estatística com inteligência de dados e diário eletrônico especializado no sistema público de educação e alinhado com as novas normas da base nacional comum curri… | https://pncp.gov.br/app/editais/08929648000159/2025/19 |
 | VINVER TECNOLOGIA LTDA em Soledade | 2023 | R$ 54 mil | R$ 21,82 | software de gestão escolar | 12 outra × R$ 4 mil: outro item (+2 itens) | Dispensa | — | CONTRATAÇÃO DE EMPRESA PARA IMPLANTAÇÃO, LICENCIAMENTO, MANUTENÇÃO, ATENDIMENTO ONLINE E PRESENCIAL DE SISTEMA DE GESTÃO ESCOLAR PARA ATENDER AS NECESSIDADES DA SECRETARIA DE EDUCAÇÃO E CULTURA - SMEC | https://pncp.gov.br/app/editais/08919425000100/2023/4 |
-
-### empresa individual
-
-2 redes (Santa Luzia, Teixeira); 2 contratos; R$ 100 mil; vende: formação e acompanhamento R$ 54 mil; software de gestão escolar R$ 46 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Santa Luzia | 2025 | R$ 46 mil | R$ 24,00 | software de gestão escolar | 12 mês × R$ 4 mil: outro item | Dispensa | — | Contratação de empresa especializada em gestão documental para digitalização de documentos e processos, com utilização de mão-de-obra qualificada e própria, equipamentos (scaner) incluindo software de busca de documentos… | https://pncp.gov.br/app/editais/09090689000167/2025/59 |
-| empresa individual em Teixeira | 2024 | R$ 54 mil | R$ 23,54 | formação e acompanhamento | 12 mês × R$ 4 mil: outro item | Dispensa | — | [Portal de Compras Públicas] - Contratação de empresa especializada para prestação dos serviços técnicos, na organização do arquivo morto da Secretaria Municipal da Educação deste município, compreendendo a seleção, cata… | https://pncp.gov.br/app/editais/08883951000168/2024/93 |
 
 ### UNICA SANEANTES LTDA, CNPJ 43392983000161
 
@@ -1942,14 +1932,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | EDITORA CAMANO SA LTDA em São José da Lagoa Tapada | 2024 | R$ 436 mil | R$ 374,36 | material didático e sistema de ensino | 1.267 kit × R$ 132,00: equipamento ou consumo (+7 itens) | Pregão - Eletrônico | sim | [Portal de Compras Públicas] - Registro de Preços para Futura e eventual Registro de Preços para Futura e eventual Contratação de Empresa para Aquisição de material didático (Livro do aluno + kit dental) para atender a s… | https://pncp.gov.br/app/editais/08999682000108/2024/42 |
 
-### APFORM INDUSTRIA E COMERCIO DE MOVEIS LTDA, CNPJ 06198597000107
-
-1 rede (Soledade); 1 contratos; R$ 421 mil; vende: programa pedagógico (projetos, kits) R$ 421 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| APFORM INDUSTRIA E COMERCIO DE MOVEIS LTDA em Soledade | 2026 | R$ 421 mil | R$ 170,39 | programa pedagógico (projetos, kits) | 342 unidade × R$ 665,00: outro item (+4 itens) | Inexigibilidade | — | Aquisição de Mobiliario escolar visando atender as demandas da rede municipal de ensino , especialmente da educação infantil e fundamental, garantindo melhores condiçoes de ensino, segurança, ergonomia e adequação pedago… | https://pncp.gov.br/app/editais/08919425000100/2026/61 |
-
 ### REPREMIG REPRESENTACAO E COMERCIO DE MINAS GERAIS LTDA, CNPJ 65149197000251
 
 1 rede (Teixeira); 1 contratos; R$ 401 mil; vende: programa pedagógico (projetos, kits) R$ 401 mil.
@@ -1973,14 +1955,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | EDITORA VEM PASSAR SOLUCOES EDUCACIONAIS LTDA em Dona Inês | 2025 | R$ 363 mil | R$ 203,35 | material didático e sistema de ensino | 170 unidade × R$ 208,84: banco de questões, simulado e avaliação (+23 itens) | Inexigibilidade | — | Aquisição de livros de apoio didático para atender os alunos e professores | https://pncp.gov.br/app/editais/08782146000148/2025/118 |
-
-### INCOMEL - INDUSTRIA DE MOVEIS LTDA, CNPJ 08706350000180
-
-1 rede (Santa Luzia); 1 contratos; R$ 361 mil; vende: programa pedagógico (projetos, kits) R$ 361 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| INCOMEL - INDUSTRIA DE MOVEIS LTDA em Santa Luzia | 2025 | R$ 361 mil | R$ 190,00 | programa pedagógico (projetos, kits) | 150 unidade × R$ 725,00: equipamento ou consumo (+14 itens) | Inexigibilidade | — | Aquisição de Mobiliário Escolar e Administrativo para a estruturação dos ambientes de ensino e apoio pedagógico destinados ao atendimento da modalidade de Educação em Tempo Integral da Rede Municipal de Ensino de Santa L… | https://pncp.gov.br/app/editais/09090689000167/2025/104 |
 
 ### SOMNUS CURSOS E CONSULTORIA LTDA, CNPJ 36213090000146
 
@@ -3004,6 +2978,14 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | E & J INTELIGENCIA CONTABIL LTDA em São João do Rio do Peixe | 2025 | R$ 54 mil | R$ 14,86 | programa pedagógico (projetos, kits) | 12 mês × R$ 4 mil: outro item | Dispensa | — | Prestação dos Serviços educacionais de palestras, fiscalização de alunos nas escolas e estímulos pedagógicos e apoio administrativo visando a orientação governamental da Secretaria Municipal de Educação do município de S… | https://pncp.gov.br/app/editais/08924029000171/2025/35 |
+
+### empresa individual
+
+1 rede (Teixeira); 1 contratos; R$ 54 mil; vende: formação e acompanhamento R$ 54 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| empresa individual em Teixeira | 2024 | R$ 54 mil | R$ 23,54 | formação e acompanhamento | 12 mês × R$ 4 mil: outro item | Dispensa | — | [Portal de Compras Públicas] - Contratação de empresa especializada para prestação dos serviços técnicos, na organização do arquivo morto da Secretaria Municipal da Educação deste município, compreendendo a seleção, cata… | https://pncp.gov.br/app/editais/08883951000168/2024/93 |
 
 ### MIX POPULAR MM LTDA, CNPJ 19904871000168
 
@@ -5511,7 +5493,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Catolé do Rocha
 
-28 contratos, R$ 32,4 mi, 3.524 matrículas na rede municipal; 17 fornecedores.
+27 contratos, R$ 25,5 mi, 3.524 matrículas na rede municipal; 17 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -5524,7 +5506,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Catolé do Rocha | 2024 | R$ 99 mil | R$ 27,97 | material didático e sistema de ensino | 550 outra × R$ 80,00: outro item (+3 itens) | Pregão - Eletrônico | — | Contratação de empresa para prestação de serviços gráficos (diários escolares, fichas em geral, crachás, convites, panfletos, históricos escolares, reprodução de materiais pedagógicos, literários, didáticos e cognitivo, … | https://pncp.gov.br/app/editais/09067562000127/2024/42 |
 | PRISCILLA A ALMEIDA SERVIÇOS em Catolé do Rocha | 2024 | R$ 52 mil | R$ 14,76 | formação e acompanhamento | 10 mês × R$ 2 mil: outro item (+2 itens) | Dispensa | — | Consultoria em gestão, educação permanente/continuada e monitoramento em saúde, aos profissionais das equipes de Atenção Primária a Saúde (APS) deste município | https://pncp.gov.br/app/editais/09067562000127/2024/37 |
 | HALYA TECNOLOGIAS EDUCACIONAIS E SOLUCOES EMPRESARIAIS LTDA em Catolé do Rocha | 2025 | R$ 6,8 mi | R$ 2 mil | robótica e equipamento | 340 kit × R$ 4 mil: livro didático, apostila e sistema de ensino (+6 itens) | Pregão - Eletrônico | sim | Registro de Preços para eventual contratação de empresa especializada em fornecimento de Kit de Robótica Educacional para atender as demandas de aulas práticas para os alunos matriculados na Rede Municipal de Ensino dest… | https://pncp.gov.br/app/editais/09067562000127/2025/169 |
-| HALYA TECNOLOGIAS EDUCACIONAIS E SOLUCOES EMPRESARIAIS LTDA em Catolé do Rocha | 2025 | R$ 6,8 mi | R$ 2 mil | robótica e equipamento | 340 kit × R$ 4 mil: livro didático, apostila e sistema de ensino (+6 itens) | Pregão - Eletrônico | — | [Portal de Compras Públicas] - Registro de Preços para eventual contratação de empresa especializada em fornecimento de Kit de Robótica Educacional para atender as demandas de aulas práticas para os alunos matriculados n… | https://pncp.gov.br/app/editais/09067562000127/2025/171 |
 | ATTIVA DISTRIBUIDORA DE LIVROS LTDA em Catolé do Rocha | 2025 | R$ 2,1 mi | R$ 609,58 | material didático e sistema de ensino | 280 kit × R$ 540,00: livro didático, apostila e sistema de ensino (+37 itens) | Inexigibilidade | — | Aquisição de kits didáticos destinados a alunos e professores da Educação Infantil e anos finais do Ensino Fundamental da Rede Municipal de Educação deste Município | https://pncp.gov.br/app/editais/09067562000127/2025/125 |
 | empresa individual em Catolé do Rocha | 2025 | R$ 1,2 mi | R$ 338,63 | programa pedagógico (projetos, kits) | 4 unidade × R$ 118 mil: equipamento ou consumo (+3 itens) | Pregão - Eletrônico | — | Aquisição de itens e materiais pedagógicos para a criação de salas ambiente com laboratórios de ciências, geografia e matemática, destinado a Secretaria Municipal de Educação deste Município, devido ao fracasso do Pregão… | https://pncp.gov.br/app/editais/09067562000127/2025/152 |
 | CASA DE LETRAS EDITORA E GRAFICA LTDA em Catolé do Rocha | 2025 | R$ 853 mil | R$ 242,18 | material didático e sistema de ensino | 150 kit × R$ 625,81: outro item (+14 itens) | Inexigibilidade | sim | Adesão a Ata de Registro de Preços 07/2024 do CINDESP, para aquisição de Projetos/Kits pedagógicos paradidáticos, para atender as demandas da Secretaria Municipal de Esudcação deste Município | https://pncp.gov.br/app/editais/09067562000127/2025/175 |
@@ -6591,15 +6572,13 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Santa Luzia
 
-18 contratos, R$ 6,8 mi, 1.900 matrículas na rede municipal; 14 fornecedores.
+16 contratos, R$ 6,4 mi, 1.900 matrículas na rede municipal; 13 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | ATIVA LABORATORIOS CRIATIVOS EDUCACIONAIS LTDA em Santa Luzia | 2025 | R$ 1,4 mi | R$ 762,91 | robótica e equipamento | 1 unidade × R$ 1,4 mi: livro didático, apostila e sistema de ensino (+1 itens) | Inexigibilidade | — | Contratação de Empresa para fornecimento de Laboratórios de Aprendizagem Criativa Maker e Capacitação dos Professores destinados a Rede Municipal de Ensino de Santa Luzia - PB | https://pncp.gov.br/app/editais/09090689000167/2025/125 |
 | SYSVALE SOFTGROUP TECNOLOGIA LTDA em Santa Luzia | 2025 | R$ 1,4 mi | R$ 753,09 | software de gestão escolar | 1 outra × R$ 300 mil: outro item (+25 itens) | Pregão - Eletrônico | — | [Portal de Compras Públicas] - Contratação de empresa especializada em sistemas de informatização da saúde pública, para fornecer licenças de uso particular de um sistema de gestão integrado de saúde adaptado para plataf… | https://pncp.gov.br/app/editais/09090689000167/2025/109 |
-| INCOMEL - INDUSTRIA DE MOVEIS LTDA em Santa Luzia | 2025 | R$ 361 mil | R$ 190,00 | programa pedagógico (projetos, kits) | 150 unidade × R$ 725,00: equipamento ou consumo (+14 itens) | Inexigibilidade | — | Aquisição de Mobiliário Escolar e Administrativo para a estruturação dos ambientes de ensino e apoio pedagógico destinados ao atendimento da modalidade de Educação em Tempo Integral da Rede Municipal de Ensino de Santa L… | https://pncp.gov.br/app/editais/09090689000167/2025/104 |
 | DALBERTO CONSULTORIA E ASSESSORIA LTDA em Santa Luzia | 2025 | R$ 68 mil | R$ 35,80 | software de gestão escolar | 12 mês × R$ 6 mil: plataforma e licença digital | Inexigibilidade | — | Contrafação de empresa especializada para prestação dos serviços educacionais, disponibilização de Acompanhamento Técnico, Assessoria e Consultoria resolutiva, através de licença de uso de plataforma online/sistema de ge… | https://pncp.gov.br/app/editais/09090689000167/2025/62 |
-| empresa individual em Santa Luzia | 2025 | R$ 46 mil | R$ 24,00 | software de gestão escolar | 12 mês × R$ 4 mil: outro item | Dispensa | — | Contratação de empresa especializada em gestão documental para digitalização de documentos e processos, com utilização de mão-de-obra qualificada e própria, equipamentos (scaner) incluindo software de busca de documentos… | https://pncp.gov.br/app/editais/09090689000167/2025/59 |
 | ASPEPB- ASSOCIACAO DOS PROTADORES DE EPILEPSIA DO ESTADO DA PARAIBA em Santa Luzia | 2025 | R$ 25 mil | R$ 13,16 | formação e acompanhamento | 1 outra × R$ 25 mil: outro item | Inexigibilidade | — | Contratação de pessoa jurídica especializada para a prestação de serviços técnicos de Treinamento e Aperfeiçoamento de Pessoal, com foco na capacitação em Educação e Primeiros Socorros, destinados aos profissionais da Re… | https://pncp.gov.br/app/editais/09090689000167/2025/110 |
 | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA em Santa Luzia | 2026 | R$ 845 mil | R$ 444,65 | material didático e sistema de ensino | 200 unidade × R$ 147,70: equipamento ou consumo (+35 itens) | Pregão - Eletrônico | — | Aquisição de projeto transdisciplinar em material didático-pedagógico de educação tecnológica para atender a demanda da Secretaria Municipal de Educação do município de Santa Luzia/PB, destinado aos estudantes do Ensino … | https://pncp.gov.br/app/editais/09090689000167/2026/97 |
 | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA em Santa Luzia | 2026 | R$ 644 mil | R$ 338,94 | software de gestão escolar | 200 unidade × R$ 221,00: livro paradidático e literatura (+35 itens) | Pregão - Eletrônico | — | Aquisição de sistema integrado de ensino com a finalidade de promoção e acompanhamento da recomposição das aprendizagens e preparação para as avaliações externas em Língua Portuguesa e Matemática, destinado aos estudante… | https://pncp.gov.br/app/editais/09090689000167/2026/96 |
@@ -6752,7 +6731,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Soledade
 
-15 contratos, R$ 1,4 mi, 2.470 matrículas na rede municipal; 10 fornecedores.
+14 contratos, R$ 1,0 mi, 2.470 matrículas na rede municipal; 9 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -6766,7 +6745,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | DALBERTO CONSULTORIA E ASSESSORIA LTDA em Soledade | 2025 | R$ 48 mil | R$ 19,43 | software de gestão escolar | 1 outra × R$ 48 mil: outro item | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA PARA PROJETO DE EDUCAÇÃO INFANTIL DE 51 A 100 ALUNOS NOVOS NO EXERCÍCIO CORRENTE, PLANO DE CAPACITAÇÃO E ASSISTÊNCIA TÉCNICA ESPECIALIZADA PARA SERVIDORES DA SECRETARIA DE EDUCAÇÃO RESPONSÁVEIS DA … | https://pncp.gov.br/app/editais/08919425000100/2025/72 |
 | empresa individual em Soledade | 2025 | R$ 42 mil | R$ 17,00 | software de gestão escolar | 12 mês × R$ 2 mil: outro item (+1 itens) | Dispensa | — | CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS TÉCNICOS ADMINISTRATIVOS PRESENCIAIS NO PRÉDIO DO CENTRO ADMINISTRATIVO DA PREFEITURA MUNICIPAL DE SOLEDADE NA PRESTAÇÃO DE SERVIÇOS ENVIO E ACOMPANHAMENTO DO SIOPE (SIST… | https://pncp.gov.br/app/editais/08919425000100/2025/50 |
 | CAVALCANTE SOUTO ARTIGOS DE PAPELARIA EIRELI em Soledade | 2025 | R$ 28 mil | R$ 11,17 | material escolar (consumo) | 2.753 unidade × R$ 7,97: outro item (+2 itens) | Dispensa | — | CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE KITS ESCOLARES PARA DISTRIBUIÇÃO COM ALUNOS DA REDE MUNICIPAL DE ENSINO | https://pncp.gov.br/app/editais/08919425000100/2025/22 |
-| APFORM INDUSTRIA E COMERCIO DE MOVEIS LTDA em Soledade | 2026 | R$ 421 mil | R$ 170,39 | programa pedagógico (projetos, kits) | 342 unidade × R$ 665,00: outro item (+4 itens) | Inexigibilidade | — | Aquisição de Mobiliario escolar visando atender as demandas da rede municipal de ensino , especialmente da educação infantil e fundamental, garantindo melhores condiçoes de ensino, segurança, ergonomia e adequação pedago… | https://pncp.gov.br/app/editais/08919425000100/2026/61 |
 | CAVALCANTE SOUTO ARTIGOS DE PAPELARIA EIRELI em Soledade | 2026 | R$ 59 mil | R$ 23,72 | programa pedagógico (projetos, kits) | 1 unidade × R$ 59 mil: outro item | Dispensa | — | CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE KIT ESCOLARES PARA DISTRIBUIÇÃO NA REDE MUNICIPAL DE ENSINO DO MUNICÍPIO DE SOLEDADE - PB | https://pncp.gov.br/app/editais/08919425000100/2026/1 |
 | empresa individual em Soledade | 2026 | R$ 36 mil | R$ 14,57 | software de gestão escolar | 9 mês × R$ 2 mil: outro item (+1 itens) | Dispensa | — | CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS TÉCNICOS ADMINISTRATIVOS PRESENCIAIS NO PRÉDIO DO CENTRO ADMINISTRATIVO DA PREFEITURA MUNICIPAL DE SOLEDADE NA PRESTAÇÃO DE SERVIÇOS ENVIO E ACOMPANHAMENTO DO SIOPE (SIST… | https://pncp.gov.br/app/editais/08919425000100/2026/38 |
 | empresa individual em Soledade | 2026 | R$ 25 mil | R$ 10,12 | formação e acompanhamento | 1 unidade × R$ 25 mil: outro item | Dispensa | — | CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS PARA A SECRETARIA MUNICIPAL DE EDUCAÇÃO DE TREINAMENTO "INTEGRANDO COMPETÊNCIAS" - PROGRAMA DE DESENVOLVIMENTO EMOCIONAL VOLTADO À LIDERANÇA, VISÃO SISTÊMICA E COMUNICAÇÃ… | https://pncp.gov.br/app/editais/08919425000100/2026/8 |

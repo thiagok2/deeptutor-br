@@ -7,8 +7,8 @@
 5. **VAGGON ACELERADORA PROFISSIONAL LTDA**: R$ 22,0 mi, 9 redes (software de gestão 100%), sem disputa 27%
 6. **FOCO PROJETOS EDUCACIONAIS E COMERCIO VAREJISTA DE MOVEIS EIRELI**: R$ 19,9 mi, 25 redes (material didático 50%, programa/kits 43%), sem disputa 37%
 7. **FUNDACAO DE APOIO CIENTIFICO E TECNOLOGICO DO TOCANTINS**: R$ 18,9 mi, 3 redes (formação 100%), sem disputa 100%
-8. **HALYA TECNOLOGIAS EDUCACIONAIS E SOLUCOES EMPRESARIAIS LTDA**: R$ 13,7 mi, 2 redes (robótica 100%, programa/kits 0%), sem disputa 0%
-9. **PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA**: R$ 11,7 mi, 8 redes (material didático 46%, programa/kits 44%), sem disputa 48%
-10. **FUNDACAO GETULIO VARGAS**: R$ 10,6 mi, 1 rede (formação 100%), sem disputa 100%
+8. **PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA**: R$ 11,7 mi, 8 redes (material didático 46%, programa/kits 44%), sem disputa 48%
+9. **FUNDACAO GETULIO VARGAS**: R$ 10,6 mi, 1 rede (formação 100%), sem disputa 100%
+10. **CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA**: R$ 10,4 mi, 14 redes (material didático 63%, software de gestão 32%), sem disputa 35%
 
 Fonte: PNCP 2023–2026, valor homologado ou contratado (não o pago), redes municipais e secretaria estadual de Paraíba. [D] = concorrente direto do EduTrilha; [A] = distribuidor ou adjacente. Sem disputa = inexigibilidade ou dispensa. Ficha de cada fornecedor: PB-concorrencia.md; contrato a contrato: PB-contratos.md.

@@ -7,7 +7,7 @@
 5. **VOX TECNOLOGIA E SERVIÇOS LTDA**: R$ 21,0 mi, 1 rede (plataforma 100%), sem disputa 0%
 6. **NOVARE SOLUCOES EM MOBILIARIO LTDA**: R$ 13,1 mi, 1 rede (material didático 64%, robótica 36%), sem disputa 0%
 7. **empresa individual SE-1**: R$ 8,4 mi, 1 rede (material didático 100%), sem disputa 0%
-8. **MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA**: R$ 7,7 mi, 4 redes (plataforma 97%, programa/kits 1%), sem disputa 97%
+8. **MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA**: R$ 7,6 mi, 3 redes (plataforma 98%, material didático 1%), sem disputa 98%
 9. **NEXON TECNOLOGIA LTDA**: R$ 7,3 mi, 1 rede (software de gestão 100%), sem disputa 100%
 10. **TK COMERCIO E SERVICOS LTDA - MATRIZ**: R$ 6,9 mi, 1 rede (material didático 100%), sem disputa 0%
 

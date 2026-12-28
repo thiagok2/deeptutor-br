@@ -1,11 +1,11 @@
 # Concorrentes diretos em Alagoas (1 a 10) (AL, concorrência)
 
-1. **LEARNING SET LTDA**: 10 redes, R$ 48,9 mi (formação 94%, programa/kits 6%), sem disputa 100%
+1. **LEARNING SET LTDA**: 10 redes, R$ 47,7 mi (formação 94%, programa/kits 6%), sem disputa 100%
 2. **empresa individual AL-1**: 8 redes, R$ 16,8 mi (material didático 90%, avaliação 6%), sem disputa 87%
-3. **THEP - INOVACAO SUSTENTAVEL LTDA**: 6 redes, R$ 14,6 mi (programa/kits 71%, formação 29%), sem disputa 100%
+3. **THEP - INOVACAO SUSTENTAVEL LTDA**: 6 redes, R$ 14,0 mi (programa/kits 74%, formação 26%), sem disputa 100%
 4. **ESPIRAL EDITORA E DISTRIBUIDORA DE LIVROS UNIPESSOAL LTDA**: 5 redes, R$ 19,0 mi (material didático 100%), sem disputa 64%
 5. **INNOV SOLUCOES EDUCATIVAS LTDA**: 5 redes, R$ 14,5 mi (formação 83%, software de gestão 15%), sem disputa 83%
-6. **PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA**: 5 redes, R$ 11,7 mi (programa/kits 85%, material didático 15%), sem disputa 17%
+6. **PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA**: 5 redes, R$ 10,1 mi (programa/kits 83%, material didático 17%), sem disputa 20%
 7. **ROCHA E SANTOS CONSULTORIA E ASSESSORIA EM GESTAO PUBLICA LTDA**: 5 redes, R$ 792 mil (formação 100%), sem disputa 100%
 8. **ALFA E BETO**: 4 redes, R$ 3,7 mi (material didático 100%), sem disputa 100%
 9. **COMERCIAL E CONVENIENCIA  BMF LTDA**: 4 redes, R$ 24 mil (material didático 71%, programa/kits 29%), sem disputa 29%

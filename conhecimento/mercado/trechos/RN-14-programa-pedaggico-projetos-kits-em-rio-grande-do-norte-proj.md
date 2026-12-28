@@ -7,10 +7,10 @@
 5. **ALEA COMERCIAL LTDA**: R$ 1,1 mi, 1 rede, sem disputa 0%
 6. **POLO-TECNOLOGIA EM EDUCACAO LTDA**: R$ 840 mil, 2 redes, sem disputa 69%
 7. **empresa individual RN-4**: R$ 575 mil, 5 redes, sem disputa 19%
-8. **empresa individual RN-7**: R$ 564 mil, 1 rede, sem disputa 0%
+8. **empresa individual RN-6**: R$ 564 mil, 1 rede, sem disputa 0%
 9. **empresa individual RN-9**: R$ 503 mil, 1 rede, sem disputa 0%
 10. **INSTITUTO PANAMERICANO DE SAUDE- IPAS**: R$ 494 mil, 1 rede, sem disputa 0%
 
-**Fato (RN, programa pedagógico (projetos, kits))**: R$ 36,3 mi em 379 contratos, 101 redes compradoras, 235 fornecedores; os 3 maiores têm 52%; sem disputa (inexigibilidade ou dispensa) 57%; R$ por aluno da rede por contrato: mediana R$ 12,77.
+**Fato (RN, programa pedagógico (projetos, kits))**: R$ 36,2 mi em 366 contratos, 100 redes compradoras, 224 fornecedores; os 3 maiores têm 53%; sem disputa (inexigibilidade ou dispensa) 57%; R$ por aluno da rede por contrato: mediana R$ 13,21.
 
 Fonte: PNCP 2023–2026, valor homologado ou contratado (não o pago), redes municipais e secretaria estadual de Rio Grande do Norte. [D] = concorrente direto do EduTrilha; [A] = distribuidor ou adjacente. Sem disputa = inexigibilidade ou dispensa. Ficha de cada fornecedor: RN-concorrencia.md; contrato a contrato: RN-contratos.md.

@@ -1,7 +1,7 @@
 # plataforma e conteúdo digital em Sergipe (plataforma digital, conteúdo digital, licença, aplicativo): quem domina é VOX TECNOLOGIA E SERVIÇOS LTDA, MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA, CAGEC - CAMARA DE ASSESSORIA, GESTAO, ENGENHARIA E CONSULTORIA LTDA (SE, concorrência)
 
 1. **VOX TECNOLOGIA E SERVIÇOS LTDA**: R$ 21,0 mi, 1 rede, sem disputa 0%
-2. **MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA**: R$ 7,4 mi, 1 rede, sem disputa 97%
+2. **MF COMERCIO EMPREENDIMENTOS E SERVIÇOS LTDA**: R$ 7,4 mi, 1 rede, sem disputa 98%
 3. **CAGEC - CAMARA DE ASSESSORIA, GESTAO, ENGENHARIA E CONSULTORIA LTDA**: R$ 491 mil, 1 rede, sem disputa 100%
 4. **EMOS TECNOLOGIA CONSULTORIA E TREINAMENTOS LTDA**: R$ 280 mil, 1 rede, sem disputa 100%
 5. **SANTA CLARA DESENVOLVIMENTO DE SOFTWARE LTDA**: R$ 187 mil, 1 rede, sem disputa 100%

@@ -1,9 +1,9 @@
 # Maior valor em Paraíba (11 a 20) (PB, concorrência)
 
-11. **CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA**: R$ 10,4 mi, 14 redes (material didático 63%, software de gestão 32%), sem disputa 35%
-12. **EDUK.AI LTDA**: R$ 9,8 mi, 1 rede (software de gestão 100%), sem disputa 100%
-13. **ATTIVA DISTRIBUIDORA DE LIVROS LTDA**: R$ 9,1 mi, 2 redes (material didático 100%), sem disputa 69%
-14. **IMEDIATA LABEL LTDA**: R$ 7,5 mi, 3 redes (material didático 100%), sem disputa 0%
+11. **EDUK.AI LTDA**: R$ 9,8 mi, 1 rede (software de gestão 100%), sem disputa 100%
+12. **ATTIVA DISTRIBUIDORA DE LIVROS LTDA**: R$ 9,1 mi, 2 redes (material didático 100%), sem disputa 69%
+13. **IMEDIATA LABEL LTDA**: R$ 7,5 mi, 3 redes (material didático 100%), sem disputa 0%
+14. **HALYA TECNOLOGIAS EDUCACIONAIS E SOLUCOES EMPRESARIAIS LTDA**: R$ 6,9 mi, 2 redes (robótica 99%, programa/kits 1%), sem disputa 1%
 15. **GOMES&SILVA ASSESSORIA E COMERCIO DE LIVROS LTDA**: R$ 6,5 mi, 3 redes (material didático 82%, avaliação 18%), sem disputa 100%
 16. **FUTURA CONSULTORIA E SERVICOS EIRELI**: R$ 5,6 mi, 8 redes (programa/kits 52%, formação 48%), sem disputa 100%
 17. **ATIVA LABORATORIOS CRIATIVOS EDUCACIONAIS LTDA**: R$ 5,4 mi, 3 redes (formação 53%, robótica 27%), sem disputa 27%

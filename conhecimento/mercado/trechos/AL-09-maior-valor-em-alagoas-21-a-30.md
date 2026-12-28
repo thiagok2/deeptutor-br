@@ -1,7 +1,7 @@
 # Maior valor em Alagoas (21 a 30) (AL, concorrência)
 
-21. **EXPACER EDUCACAO EMPREENDEDORA LTDA**: R$ 6,1 mi, 2 redes (programa/kits 90%, material didático 10%), sem disputa 100%
-22. **PLANOS EDITORA DE LIVROS LTDA**: R$ 5,8 mi, 1 rede (material didático 100%), sem disputa 0%
+21. **PLANOS EDITORA DE LIVROS LTDA**: R$ 5,8 mi, 1 rede (material didático 100%), sem disputa 0%
+22. **ANDRI SOLUCOES COMERCIO DE SUPRIMENTOS LTDA**: R$ 5,7 mi, 1 rede (material didático 100%), sem disputa 0%
 23. **APRENDER MAIS DISTRIBUIDORA DE LIVROS LTDA**: R$ 5,3 mi, 3 redes (material didático 100%), sem disputa 75%
 24. **DSOP EDUCAÇÃO FINANCEIRA LTDA**: R$ 5,0 mi, 2 redes (material didático 100%), sem disputa 100%
 25. **FUTURA SOLUCOES EDUCACIONAIS LTDA**: R$ 3,9 mi, 2 redes (programa/kits 73%, material didático 27%), sem disputa 100%

@@ -6,7 +6,7 @@
 4. **INOVE CONSULTORIA E COMERCIO LTDA**: R$ 803 mil, 1 rede, sem disputa 100%
 5. **PRIORITY - AUDITORIA, CONSULTORIA E TREINAMENTOS LTDA**: R$ 156 mil, 1 rede, sem disputa 100%
 6. **WLS SERVICOS E COMERCIO LTDA**: R$ 28 mil, 1 rede, sem disputa 60%
-7. **empresa individual SE-42**: R$ 25 mil, 1 rede, sem disputa 100%
+7. **empresa individual SE-40**: R$ 25 mil, 1 rede, sem disputa 100%
 
 **Fato (SE, avaliação, simulado e questões)**: R$ 58,8 mi em 11 contratos, 6 redes compradoras, 7 fornecedores; os 3 maiores têm 98%; sem disputa (inexigibilidade ou dispensa) 98%; R$ por aluno da rede por contrato: mediana R$ 40,02.
 

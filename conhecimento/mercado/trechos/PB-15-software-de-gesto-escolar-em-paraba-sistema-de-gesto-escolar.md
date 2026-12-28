@@ -11,6 +11,6 @@
 9. **GLOBAL COMERCIO DE VARIEDADES LTDA**: R$ 1,6 mi, 1 rede, sem disputa 0%
 10. **SOGO TECNOLOGIA E SERVICOS S/A**: R$ 1,5 mi, 4 redes, sem disputa 59%
 
-**Fato (PB, software de gestão escolar)**: R$ 59,9 mi em 102 contratos, 62 redes compradoras, 50 fornecedores; os 3 maiores têm 61%; sem disputa (inexigibilidade ou dispensa) 40%; R$ por aluno da rede por contrato: mediana R$ 26,85.
+**Fato (PB, software de gestão escolar)**: R$ 59,9 mi em 101 contratos, 62 redes compradoras, 49 fornecedores; os 3 maiores têm 61%; sem disputa (inexigibilidade ou dispensa) 40%; R$ por aluno da rede por contrato: mediana R$ 27,00.
 
 Fonte: PNCP 2023–2026, valor homologado ou contratado (não o pago), redes municipais e secretaria estadual de Paraíba. [D] = concorrente direto do EduTrilha; [A] = distribuidor ou adjacente. Sem disputa = inexigibilidade ou dispensa. Ficha de cada fornecedor: PB-concorrencia.md; contrato a contrato: PB-contratos.md.

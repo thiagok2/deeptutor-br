@@ -11,6 +11,6 @@
 9. **empresa individual SE-12**: R$ 450 mil, 2 redes, sem disputa 100%
 10. **VANDER COSTA CUNHA E ASSOCIADOS**: R$ 358 mil, 1 rede, sem disputa 100%
 
-**Fato (SE, formação e acompanhamento)**: R$ 21,3 mi em 122 contratos, 31 redes compradoras, 94 fornecedores; os 3 maiores têm 47%; sem disputa (inexigibilidade ou dispensa) 91%; R$ por aluno da rede por contrato: mediana R$ 12,00.
+**Fato (SE, formação e acompanhamento)**: R$ 20,9 mi em 113 contratos, 30 redes compradoras, 85 fornecedores; os 3 maiores têm 48%; sem disputa (inexigibilidade ou dispensa) 93%; R$ por aluno da rede por contrato: mediana R$ 11,92.
 
 Fonte: PNCP 2023–2026, valor homologado ou contratado (não o pago), redes municipais e secretaria estadual de Sergipe. [D] = concorrente direto do EduTrilha; [A] = distribuidor ou adjacente. Sem disputa = inexigibilidade ou dispensa. Ficha de cada fornecedor: SE-concorrencia.md; contrato a contrato: SE-contratos.md.

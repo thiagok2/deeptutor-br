@@ -1,6 +1,6 @@
 # Especialista em oportunidade: Rio Grande do Norte (RN)
 
-> **Base interna da equipe do EduTrilha.** Não é para o gestor da rede. Responde: quem compra o quê, quem vende para várias redes (concorrentes), o que se vende e por quanto, quem perdeu dinheiro com o VAAR e o ICMS educacional, e onde o EduTrilha cabe e a que preço. Gerado em 27/12/2026 por `specs/20261225-1800-mercado-pe-se-pb-rn/scripts/especialista_mercado.py --uf RN`. Regenerar quando chegar compra nova. Como ler e regras: [README.md](README.md).
+> **Base interna da equipe do EduTrilha.** Não é para o gestor da rede. Responde: quem compra o quê, quem vende para várias redes (concorrentes), o que se vende e por quanto, quem perdeu dinheiro com o VAAR e o ICMS educacional, e onde o EduTrilha cabe e a que preço. Gerado em 28/12/2026 por `specs/20261225-1800-mercado-pe-se-pb-rn/scripts/especialista_mercado.py --uf RN`. Regenerar quando chegar compra nova. Como ler e regras: [README.md](README.md).
 
 **Fato** é número com fonte e ano. **Leitura** (marcada com 💡) é interpretação ou hipótese para conversar, não dado.
 
@@ -15,16 +15,18 @@ Filtro do que é educação (o que ficou fora da soma, por camada):
 
 | Camada | Linhas | Valor |
 |---|---|---|
-| ok | 1297 | R$ 281,3 mi |
+| ok | 1281 | R$ 280,9 mi |
 | software de outra área (saúde, tributos, folha…) | 1025 | R$ 183,0 mi |
 | comprado por unidade de outra área (saúde, assistência, cultura…) | 220 | R$ 32,7 mi |
 | objeto não é solução educacional (show, hotel, buffet, aluguel, serviço jurídico) | 231 | R$ 22,0 mi |
-| serviço administrativo ou de outra área (contábil, licitação, RH, convênios, engenharia, energia) | 57 | R$ 7,6 mi |
+| serviço administrativo ou de outra área (contábil, licitação, RH, convênios, engenharia, energia) | 58 | R$ 7,6 mi |
 | valor fora do comum (mais de R$ 3.000 por aluno da rede): a conferir | 1 | R$ 3,3 mi |
+| fornecedor é banco (boleto, cartão, pagamento ou registro errado no PNCP) | 2 | R$ 231 mil |
+| mobiliário (mesa, cadeira, armário): não é solução educacional | 14 | R$ 158 mil |
 | unidade genérica e objeto sem menção à educação | 1 | R$ 38 mil |
-| sem valor homologado (aberta, sem resultado ou cancelada) | 303 | — |
+| sem valor homologado (aberta, sem resultado ou cancelada) | 302 | — |
 
-**Entram nas contas: 1297 linhas de 2023 a 2026, R$ 281,3 mi** (R$ 163,0 mi das prefeituras e R$ 118,3 mi da secretaria estadual).
+**Entram nas contas: 1281 linhas de 2023 a 2026, R$ 280,9 mi** (R$ 162,6 mi das prefeituras e R$ 118,3 mi da secretaria estadual).
 
 Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir no link):
 
@@ -36,8 +38,8 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 
 **Fatos**
 
-- Prefeituras de RN, compras de educação no PNCP: 2023: R$ 728 mil (10 redes); 2024: R$ 29,8 mi (77 redes); 2025: R$ 72,7 mi (107 redes); 2026: R$ 59,9 mi (111 redes).
-- No que o EduTrilha oferece (formação, material didático, avaliação e questões, plataforma, programa pedagógico): 2023: R$ 112 mil; 2024: R$ 18,1 mi; 2025: R$ 54,5 mi; 2026: R$ 47,1 mi.
+- Prefeituras de RN, compras de educação no PNCP: 2023: R$ 728 mil (10 redes); 2024: R$ 29,8 mi (77 redes); 2025: R$ 72,5 mi (107 redes); 2026: R$ 59,6 mi (111 redes).
+- No que o EduTrilha oferece (formação, material didático, avaliação e questões, plataforma, programa pedagógico): 2023: R$ 112 mil; 2024: R$ 18,1 mi; 2025: R$ 54,5 mi; 2026: R$ 46,9 mi.
 - Sem disputa (dispensa ou inexigibilidade): 59% do valor nessas categorias.
 
 - VAAR: em 2025, 74 de 167 redes ficaram sem; 61 perderam o VAAR que já recebiam em algum ano de 2024 a 2027; 24 não estão habilitadas para 2027.
@@ -53,7 +55,7 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 
 | Esfera | 2023 | 2024 | 2025 | 2026 | Total |
 |---|---|---|---|---|---|
-| Prefeituras | R$ 728 mil | R$ 29,8 mi | R$ 72,7 mi | R$ 59,9 mi | R$ 163,0 mi |
+| Prefeituras | R$ 728 mil | R$ 29,8 mi | R$ 72,5 mi | R$ 59,6 mi | R$ 162,6 mi |
 | Secretaria estadual | R$ 0,00 | R$ 0,00 | R$ 58,7 mi | R$ 59,6 mi | R$ 118,3 mi |
 
 ### As 30 redes que mais compraram (2023–2026)
@@ -69,7 +71,7 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 | Extremoz | 9.991 | R$ 47 mil | R$ 109 mil | R$ 3,8 mi | R$ 959 mil | R$ 4,9 mi | R$ 163,49 |
 | São Gonçalo do Amarante | 13.089 | — | — | R$ 750 mil | R$ 3,8 mi | R$ 4,6 mi | R$ 115,98 |
 | Natal | 54.645 | — | R$ 3,9 mi | R$ 90 mil | R$ 239 mil | R$ 4,3 mi | R$ 25,98 |
-| Mossoró | 18.991 | R$ 481 mil | R$ 2,2 mi | R$ 1,3 mi | R$ 119 mil | R$ 4,1 mi | R$ 63,64 |
+| Mossoró | 18.991 | R$ 481 mil | R$ 2,2 mi | R$ 1,2 mi | R$ 119 mil | R$ 4,0 mi | R$ 61,06 |
 | Macaíba | 8.213 | — | R$ 227 mil | R$ 1,1 mi | R$ 2,4 mi | R$ 3,7 mi | R$ 151,24 |
 | Apodi | 2.761 | — | — | — | R$ 3,1 mi | R$ 3,1 mi | R$ 371,79 |
 | Carnaúba dos Dantas | 1.188 | — | R$ 373 mil | R$ 692 mil | R$ 1,9 mi | R$ 2,9 mi | R$ 821,83 |
@@ -79,8 +81,8 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 | Ceará-Mirim | 9.851 | R$ 46 mil | R$ 1,8 mi | R$ 106 mil | R$ 221 mil | R$ 2,2 mi | R$ 73,11 |
 | Ielmo Marinho | 2.569 | R$ 29 mil | — | R$ 1,7 mi | R$ 368 mil | R$ 2,1 mi | R$ 268,39 |
 | Canguaretama | 5.823 | — | R$ 1,5 mi | R$ 552 mil | — | R$ 2,1 mi | R$ 117,47 |
-| Serra Caiada | 2.505 | — | R$ 199 mil | R$ 1,3 mi | R$ 511 mil | R$ 2,0 mi | R$ 268,80 |
 | Baía Formosa | 1.311 | — | — | R$ 264 mil | R$ 1,7 mi | R$ 2,0 mi | R$ 503,43 |
+| Serra Caiada | 2.505 | — | R$ 199 mil | R$ 1,3 mi | R$ 427 mil | R$ 1,9 mi | R$ 257,62 |
 | Currais Novos | 4.214 | — | R$ 243 mil | R$ 635 mil | R$ 1,0 mi | R$ 1,9 mi | R$ 150,00 |
 | Santo Antônio | 2.072 | — | — | R$ 703 mil | R$ 1,2 mi | R$ 1,9 mi | R$ 301,68 |
 | Janduís | 924 | — | R$ 1,0 mi | R$ 546 mil | R$ 193 mil | R$ 1,8 mi | R$ 638,07 |
@@ -105,7 +107,7 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 
 ## 3. Quem vende para várias redes (concorrentes)
 
-**Fato**: 535 fornecedores com CNPJ venderam; 143 venderam para 2 redes ou mais. Ordem: número de redes, depois valor. Empresa com nome de pessoa aparece como "empresa individual", sem CNPJ.
+**Fato**: 522 fornecedores com CNPJ venderam; 141 venderam para 2 redes ou mais. Ordem: número de redes, depois valor. Empresa com nome de pessoa aparece como "empresa individual", sem CNPJ.
 
 | Fornecedor | CNPJ | Redes | Valor | Compras | Anos | O que vende (valor) | Sem disputa | Ata ou adesão | Maiores clientes |
 |---|---|---|---|---|---|---|---|---|---|
@@ -121,8 +123,8 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 | PAPELARIA SANTA DULCE LTDA | 19210207000119 | 11 | R$ 652 mil | 14 | 2024–2026 | material escolar (consumo) R$ 553 mil; programa pedagógico (projetos, kits) R$ 100 mil | 24% | 8 | Ipanguaçu, Jucurutu, Serra Caiada, Caicó |
 | FEELING COMERCIO E SERVICOS LTDA | 13578203000101 | 10 | R$ 20,0 mi | 12 | 2024–2026 | programa pedagógico (projetos, kits) R$ 11,4 mi; robótica e equipamento R$ 4,0 mi; material didático e sistema de ensino R$ 3,7 mi | 100% | 1 | Nova Cruz, Natal, Touros, Vera Cruz |
 | EDITORA LUME LTDA | 37569205000100 | 10 | R$ 6,4 mi | 13 | 2024–2026 | material didático e sistema de ensino R$ 6,4 mi | 100% | 0 | Touros, Ceará-Mirim, Apodi, Caraúbas |
-| empresa individual | — | 10 | R$ 575 mil | 19 | 2024–2026 | material escolar (consumo) R$ 279 mil; programa pedagógico (projetos, kits) R$ 175 mil; material didático e sistema de ensino R$ 67 mil | 52% | 8 | José da Penha, Riacho da Cruz, Portalegre, Apodi |
 | empresa individual | — | 9 | R$ 7,4 mi | 13 | 2024–2026 | material didático e sistema de ensino R$ 3,7 mi; avaliação, simulado e questões R$ 3,4 mi; software de gestão escolar R$ 208 mil | 100% | 0 | Extremoz, Currais Novos, Ielmo Marinho, Vera Cruz |
+| empresa individual | — | 9 | R$ 542 mil | 18 | 2024–2026 | material escolar (consumo) R$ 279 mil; programa pedagógico (projetos, kits) R$ 143 mil; material didático e sistema de ensino R$ 67 mil | 49% | 8 | José da Penha, Riacho da Cruz, Portalegre, Apodi |
 | ACADEMIA DE ROBÓTICA LTDA | 39715650000159 | 8 | R$ 973 mil | 9 | 2024–2026 | robótica e equipamento R$ 797 mil; material didático e sistema de ensino R$ 176 mil | 39% | 3 | João Câmara, Goianinha, Serra Negra do Norte, São Francisco do Oeste |
 | empresa individual | — | 8 | R$ 175 mil | 11 | 2024–2026 | programa pedagógico (projetos, kits) R$ 113 mil; material didático e sistema de ensino R$ 59 mil; formação e acompanhamento R$ 4 mil | 69% | 2 | Marcelino Vieira, Lajes, Coronel João Pessoa, Pau dos Ferros |
 | empresa individual | — | 7 | R$ 645 mil | 11 | 2024–2026 | programa pedagógico (projetos, kits) R$ 575 mil; material didático e sistema de ensino R$ 49 mil; material escolar (consumo) R$ 21 mil | 19% | 5 | Jucurutu, Tenente Laurentino Cruz, Carnaúba dos Dantas, São Paulo do Potengi |
@@ -165,7 +167,7 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 
 **plataforma e conteúdo digital** (R$ 4,9 mi; os 3 maiores têm 43%): FUTURA SOLUCOES EDUCACIONAIS LTDA R$ 942 mil (1 rede: Passa e Fica); INTEGRATIVA ASSESSORIA E FORMACOES LTDA R$ 630 mil (1 rede: Poço Branco); empresa individual R$ 567 mil (1 rede: Apodi); B2W INFORMATICA LTDA R$ 520 mil (1 rede: Apodi); EDITORA CONTEUDO DIGITAL LTDA R$ 436 mil (1 rede: Janduís); empresa individual R$ 427 mil (2 redes: Lagoa Nova, Portalegre); GRAFICA E EDITORA POSIGRAF LTDA R$ 401 mil (4 redes: Coronel Ezequiel, Pau dos Ferros, Portalegre…); BELVEDERE EDITORA E CURSOS DE IDIOMAS LTDA R$ 231 mil (1 rede: Lagoa Nova).
 
-**programa pedagógico (projetos, kits)** (R$ 36,5 mi; os 3 maiores têm 52%): FEELING COMERCIO E SERVICOS LTDA R$ 11,4 mi (3 redes: Felipe Guerra, Nova Cruz, Vera Cruz); NALINHA CONFECCOES E TECNOLOGIA TEXTIL LTDA R$ 3,9 mi (1 rede: Passa e Fica); PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA R$ 3,8 mi (9 redes: Extremoz, Florânia, João Dias…); FOCO PROJETOS EDUCACIONAIS E COMÉRCIO VAREJISTA DE MÓVEIS EIRELLI R$ 1,8 mi (1 rede: Passa e Fica); ALEA COMERCIAL LTDA R$ 1,1 mi (1 rede: Mossoró); POLO-TECNOLOGIA EM EDUCACAO LTDA R$ 840 mil (2 redes: Serrinha dos Pintos, São Gonçalo do Amarante); empresa individual R$ 575 mil (5 redes: Arês, Jucurutu, Lagoa Nova…); empresa individual R$ 564 mil (1 rede: Extremoz).
+**programa pedagógico (projetos, kits)** (R$ 36,3 mi; os 3 maiores têm 52%): FEELING COMERCIO E SERVICOS LTDA R$ 11,4 mi (3 redes: Felipe Guerra, Nova Cruz, Vera Cruz); NALINHA CONFECCOES E TECNOLOGIA TEXTIL LTDA R$ 3,9 mi (1 rede: Passa e Fica); PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA R$ 3,8 mi (9 redes: Extremoz, Florânia, João Dias…); FOCO PROJETOS EDUCACIONAIS E COMÉRCIO VAREJISTA DE MÓVEIS EIRELLI R$ 1,8 mi (1 rede: Passa e Fica); ALEA COMERCIAL LTDA R$ 1,1 mi (1 rede: Mossoró); POLO-TECNOLOGIA EM EDUCACAO LTDA R$ 840 mil (2 redes: Serrinha dos Pintos, São Gonçalo do Amarante); empresa individual R$ 575 mil (5 redes: Arês, Jucurutu, Lagoa Nova…); empresa individual R$ 564 mil (1 rede: Extremoz).
 
 ## 4. O que se vende
 
@@ -174,8 +176,8 @@ Valores fora do comum (fora da soma; quase sempre erro de digitação, conferir 
 | Tipo (em negrito: o EduTrilha oferece) | 2023 | 2024 | 2025 | 2026 | 2026 contra 2024 | Redes que compraram em 2025–26 | R$ por aluno em 2025 (mediana de quem comprou) | Sem disputa |
 |---|---|---|---|---|---|---|---|---|
 | **material didático e sistema de ensino** | R$ 8 mil | R$ 7,0 mi | R$ 26,3 mi | R$ 26,3 mi | +274% | 63 | R$ 87,42 | 53% |
-| **programa pedagógico (projetos, kits)** | R$ 4 mil | R$ 6,4 mi | R$ 15,4 mi | R$ 14,7 mi | +130% | 96 | R$ 32,55 | 57% |
-| software de gestão escolar | R$ 98 mil | R$ 3,0 mi | R$ 14,9 mi | R$ 8,1 mi | +172% | 72 | R$ 34,88 | 43% |
+| **programa pedagógico (projetos, kits)** | R$ 4 mil | R$ 6,4 mi | R$ 15,4 mi | R$ 14,6 mi | +128% | 95 | R$ 32,55 | 57% |
+| software de gestão escolar | R$ 98 mil | R$ 3,0 mi | R$ 14,7 mi | R$ 8,1 mi | +169% | 71 | R$ 35,20 | 43% |
 | **formação e acompanhamento** | R$ 101 mil | R$ 2,0 mi | R$ 4,7 mi | R$ 3,4 mi | +66% | 84 | R$ 16,58 | 91% |
 | material escolar (consumo) | R$ 501 mil | R$ 3,6 mi | R$ 1,7 mi | R$ 2,9 mi | -19% | 33 | R$ 46,77 | 18% |
 | **avaliação, simulado e questões** | R$ 0,00 | R$ 1,6 mi | R$ 6,6 mi | R$ 446 mil | -72% | 18 | R$ 41,59 | 80% |
@@ -227,7 +229,7 @@ Produto lido na descrição de cada item (papelaria, buffet, equipamento e alugu
 | livro didático, apostila e sistema de ensino | aluno | 9 | 1 | R$ 259,00 / R$ 259,00 / R$ 259,00 | Livro didático da Coleção Brasil Plural – 1º Ano |
 | livro paradidático e literatura | unidade | 403 | 45 | R$ 39,00 / R$ 110,00 / R$ 438,00 | Livro: Cirandar, Vivências e Experiências na Educação Infantil |
 | livro paradidático e literatura | kit | 112 | 19 | R$ 144,95 / R$ 299,90 / R$ 859,00 | Kit – Livro de Língua Portuguesa e Matemática para apoiar à recomposiç |
-| plataforma e licença digital | unidade | 110 | 19 | R$ 438,40 / R$ 752,60 / R$ 2 mil | Lote 1 - Happy English - Teacher’s book – Livro do Professor Baseado e |
+| plataforma e licença digital | unidade | 109 | 18 | R$ 437,79 / R$ 752,60 / R$ 2 mil | Lote 1 - Happy English - Teacher’s book – Livro do Professor Baseado e |
 | plataforma e licença digital | mês | 57 | 21 | R$ 2 mil / R$ 4 mil / R$ 6 mil | Lote 1 - Cessão de Direito de Uso de Aplicativo Mobile Integrado de At |
 | plataforma e licença digital | kit | 8 | 4 | R$ 170,43 / R$ 915,74 / R$ 936,93 | Livro educação inclusiva - Volume 1 – Coleção: Meu Mundo Extraordinári |
 | plataforma e licença digital | hora | 6 | 2 | R$ 419,20 / R$ 469,85 / R$ 520,50 | Oficina: Gestão de Resultados: Plataformas digitais: análise e planeja |
@@ -421,7 +423,7 @@ As 30 redes que mais deixam de ganhar (distância até a média do estado, em R$
 
 **Parâmetros de preço (fatos do próprio mercado)**
 
-- Quanto uma rede de RN que compra gasta por aluno por ano no que o EduTrilha oferece (2024–26, média dos anos com compra): 25% até R$ 42,83, metade até R$ 104,60, 75% até R$ 225,29 (118 redes).
+- Quanto uma rede de RN que compra gasta por aluno por ano no que o EduTrilha oferece (2024–26, média dos anos com compra): 25% até R$ 42,83, metade até R$ 104,60, 75% até R$ 218,71 (118 redes).
 - Teto da dispensa por valor (Lei 14.133, art. 75, II), maior valor visto em RN em 2026: R$ 70 mil. Abaixo dele a rede compra direto, com três orçamentos, sem licitação.
 - Preço unitário de referência por produto: seção 4 (livro, kit, licença, hora de formação, avaliação).
 
@@ -431,8 +433,8 @@ As 30 redes que mais deixam de ganhar (distância até a média do estado, em R$
 |---|---|---|
 | inexigibilidade: fornecedor exclusivo (art. 74, I) | R$ 54,8 mi | 46% |
 | pregão por ata de registro de preço ou adesão | R$ 38,2 mi | 32% |
-| pregão ou concorrência | R$ 11,1 mi | 9% |
-| dispensa por valor (art. 75, II) | R$ 8,1 mi | 7% |
+| pregão ou concorrência | R$ 11,0 mi | 9% |
+| dispensa por valor (art. 75, II) | R$ 8,0 mi | 7% |
 | inexigibilidade: notória especialização ou treinamento (art. 74, III) | R$ 5,5 mi | 5% |
 | inexigibilidade: outra | R$ 1,1 mi | 1% |
 | dispensa: outra | R$ 739 mil | 1% |
@@ -447,7 +449,7 @@ Ordem: dinheiro em jogo por ano = VAAR estimado que a rede deixa de receber (mé
 | Natal | 54.645 | R$ 5,3 mi | R$ 0,00 | — | 4,8 (2025, abaixo do Brasil) | robótica e equipamento R$ 3,9 mi; formação e acompanhamento R$ 350 mil; programa pedagógico (projetos, kits) R$ 52 mil | WT Distribuidora EIRELI | R$ 2,3 mi a R$ 5,7 mi | R$ 1,27 | 0,9× |
 | Parnamirim | 24.139 | R$ 3,6 mi | R$ 0,00 | — | 5,1 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 25 mil; formação e acompanhamento R$ 4 mil; plataforma e conteúdo digital R$ 3 mil | pessoa física | R$ 1,0 mi a R$ 2,5 mi | R$ 2,88 | 1,4× |
 | Macaíba | 8.213 | R$ 2,9 mi | R$ 0,00 | — | 4,9 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 2,4 mi; avaliação, simulado e questões R$ 1,1 mi; formação e acompanhamento R$ 227 mil | GOMES & SILVA ASSESSORIA E COMERCIO DE LIVROS LTDA | R$ 352 mil a R$ 859 mil | R$ 8,47 | 3,4× |
-| Mossoró | 18.991 | R$ 2,8 mi | R$ 0,00 | — | 6,1 (2025, na média do Brasil) | material escolar (consumo) R$ 2,1 mi; programa pedagógico (projetos, kits) R$ 1,1 mi; software de gestão escolar R$ 265 mil | ALEA COMERCIAL LTDA | R$ 813 mil a R$ 2,0 mi | R$ 3,66 | 1,4× |
+| Mossoró | 18.991 | R$ 2,8 mi | R$ 0,00 | — | 6,1 (2025, na média do Brasil) | material escolar (consumo) R$ 2,1 mi; programa pedagógico (projetos, kits) R$ 1,1 mi; software de gestão escolar R$ 118 mil | ALEA COMERCIAL LTDA | R$ 813 mil a R$ 2,0 mi | R$ 3,66 | 1,4× |
 | Santa Cruz | 3.985 | R$ 1,4 mi | R$ 201 mil | — | 4,8 (2025, abaixo do Brasil) | programa pedagógico (projetos, kits) R$ 696 mil; material didático e sistema de ensino R$ 477 mil; software de gestão escolar R$ 306 mil | DIDATICOS EDITORA LTDA | R$ 171 mil a R$ 417 mil | R$ 17,46 | 3,9× |
 | São Vicente | 732 | R$ 420 mil | R$ 1,1 mi | sim | 5,6 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 31 mil a R$ 77 mil | R$ 95,04 | 19,3× |
 | Pedra Grande | 847 | R$ 302 mil | R$ 1,1 mi | — | 5,0 (2025, abaixo do Brasil) | nada no PNCP | — | R$ 36 mil a R$ 89 mil | R$ 82,14 | 16,1× |
@@ -489,7 +491,7 @@ Ordem: dinheiro em jogo por ano = VAAR estimado que a rede deixa de receber (mé
 | Nísia Floresta | 6.043 | R$ 769 mil | R$ 0,00 | — | 5,5 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 11,2 mi; software de gestão escolar R$ 702 mil; cursos para alunos (profissionalizante, preparatório) R$ 660 mil | ECO COMERCIO E SERVICOS LTDA | R$ 259 mil a R$ 632 mil | R$ 11,51 | 1,2× |
 | Lajes | 1.563 | R$ 254 mil | R$ 494 mil | — | 5,4 (2025, abaixo do Brasil) | software de gestão escolar R$ 273 mil; programa pedagógico (projetos, kits) R$ 114 mil; material escolar (consumo) R$ 105 mil | empresa individual | R$ 67 mil a R$ 163 mil | R$ 44,51 | 4,6× |
 | José da Penha | 805 | R$ 0,00 | R$ 748 mil | — | 5,9 (2025, abaixo do Brasil) | material escolar (consumo) R$ 164 mil; material didático e sistema de ensino R$ 138 mil; avaliação, simulado e questões R$ 106 mil | empresa individual | R$ 34 mil a R$ 84 mil | R$ 86,42 | 8,9× |
-| Pendências | 1.521 | R$ 0,00 | R$ 729 mil | — | 5,1 (2025, abaixo do Brasil) | material escolar (consumo) R$ 83 mil; programa pedagógico (projetos, kits) R$ 67 mil; software de gestão escolar R$ 53 mil | DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA | R$ 65 mil a R$ 159 mil | R$ 45,74 | 4,6× |
+| Pendências | 1.521 | R$ 0,00 | R$ 729 mil | — | 5,1 (2025, abaixo do Brasil) | material escolar (consumo) R$ 83 mil; software de gestão escolar R$ 53 mil; formação e acompanhamento R$ 2 mil | UNDIME - UNIAO DOS DIRIGENTES MUNIC. DE EDUCAÇÃO D | R$ 65 mil a R$ 159 mil | R$ 45,74 | 4,6× |
 | São Francisco do Oeste | 720 | R$ 0,00 | R$ 728 mil | — | 5,7 (2025, abaixo do Brasil) | material didático e sistema de ensino R$ 265 mil; software de gestão escolar R$ 33 mil; formação e acompanhamento R$ 7 mil | ACADEMIA DE ROBOTICA LTDA | R$ 31 mil a R$ 75 mil | R$ 96,63 | 9,7× |
 | Ipueira | 295 | R$ 0,00 | R$ 727 mil | — | 7,3 (2025, acima do Brasil) | programa pedagógico (projetos, kits) R$ 14 mil; formação e acompanhamento R$ 10 mil | PRONAI COMERCIO DE LIVROS LTDA | R$ 13 mil a R$ 31 mil | R$ 235,84 | 23,6× |
 | Acari | 1.210 | R$ 0,00 | R$ 714 mil | — | 6,4 (2025, acima do Brasil) | formação e acompanhamento R$ 62 mil; robótica e equipamento R$ 55 mil; material didático e sistema de ensino R$ 36 mil | CENTRO DE AÇÃO COMUNITÁRIA DE ENTIDADES ORGANIZACIONAIS | R$ 52 mil a R$ 127 mil | R$ 57,50 | 5,6× |
@@ -530,7 +532,7 @@ VAAR: ✓ recebeu (ou, em 2027, habilitada), · sem, na ordem 2023 2024 2025 202
 | Almino Afonso | 371 | — | R$ 54 mil | R$ 53 mil | R$ 10 mil | empresa individual | ✓✓✓✓✓ | R$ 0,00 | R$ 941 mil | 6,5 (2025) | R$ 16 mil a R$ 39 mil |
 | Alto do Rodrigues | 2.290 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 458 mil | 6,3 (2025) | R$ 98 mil a R$ 240 mil |
 | Angicos | 1.109 | — | — | — | R$ 180 mil | empresa individual | ✓✓✓✓✓ | R$ 0,00 | R$ 431 mil | 4,5 (2025) | R$ 47 mil a R$ 116 mil |
-| Antônio Martins | 823 | — | R$ 21 mil | — | R$ 222 mil | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 4,4 (2025) | R$ 35 mil a R$ 86 mil |
+| Antônio Martins | 823 | — | R$ 21 mil | — | R$ 189 mil | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 4,4 (2025) | R$ 35 mil a R$ 86 mil |
 | Apodi | 2.761 | — | — | — | R$ 3,1 mi | EDITORA LUME LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 421 mil | 5,9 (2025) | R$ 118 mil a R$ 289 mil |
 | Areia Branca | 2.861 | — | — | R$ 1,0 mi | R$ 329 mil | PH Comércio e Serviços LTDA | ✓✓··✓ | R$ 298 mil | R$ 367 mil | 5,1 (2025) | R$ 123 mil a R$ 299 mil |
 | Arês | 2.448 | — | R$ 22 mil | R$ 37 mil | R$ 19 mil | DANDARA SPORT LTDA | ✓···✓ | R$ 80 mil | R$ 545 mil | 4,8 (2025) | R$ 105 mil a R$ 256 mil |
@@ -585,7 +587,7 @@ VAAR: ✓ recebeu (ou, em 2027, habilitada), · sem, na ordem 2023 2024 2025 202
 | Jardim de Piranhas | 2.398 | — | R$ 27 mil | R$ 48 mil | R$ 62 mil | empresa individual | ✓✓··✓ | R$ 168 mil | R$ 22 mil | 5,1 (2025) | R$ 103 mil a R$ 251 mil |
 | Jardim do Seridó | 1.017 | — | R$ 13 mil | R$ 418 mil | R$ 431 mil | EDICOES IPDH-GRAFICA, EDITORA E SERVICOS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 783 mil | 6,2 (2025) | R$ 44 mil a R$ 106 mil |
 | Jaçanã | 1.227 | — | — | R$ 52 mil | R$ 65 mil | empresa individual | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 6,6 (2025) | R$ 53 mil a R$ 128 mil |
-| José da Penha | 805 | — | R$ 46 mil | R$ 220 mil | R$ 366 mil | empresa individual | ··✓✓✓ | R$ 0,00 | R$ 748 mil | 5,9 (2025) | R$ 34 mil a R$ 84 mil |
+| José da Penha | 805 | — | R$ 46 mil | R$ 220 mil | R$ 307 mil | empresa individual | ··✓✓✓ | R$ 0,00 | R$ 748 mil | 5,9 (2025) | R$ 34 mil a R$ 84 mil |
 | João Câmara | 5.031 | — | R$ 271 mil | R$ 46 mil | R$ 382 mil | FOUR TECH SUPRIMENTOS PARA IMPRESSAO E INFORMATICA LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 4,6 (2025) | R$ 215 mil a R$ 526 mil |
 | João Dias | 417 | — | — | R$ 195 mil | R$ 10 mil | J & D ARTIGOS ESPORTIVOS LTDA - ME | ✓✓✓✓✓ | R$ 0,00 | R$ 0,00 | 4,6 (2025) | R$ 18 mil a R$ 44 mil |
 | Jucurutu | 2.057 | R$ 4 mil | R$ 103 mil | R$ 525 mil | R$ 643 mil | empresa individual | ✓✓✓·✓ | R$ 337 mil | R$ 572 mil | 5,5 (2025) | R$ 88 mil a R$ 215 mil |
@@ -609,7 +611,7 @@ VAAR: ✓ recebeu (ou, em 2027, habilitada), · sem, na ordem 2023 2024 2025 202
 | Montanhas | 1.807 | — | R$ 37 mil | — | R$ 326 mil | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | ✓✓✓✓✓ | R$ 0,00 | R$ 257 mil | 5,4 (2025) | R$ 77 mil a R$ 189 mil |
 | Monte Alegre | 4.120 | — | — | R$ 86 mil | R$ 544 mil | empresa individual | ·✓✓✓✓ | R$ 0,00 | R$ 0,00 | 5,0 (2025) | R$ 176 mil a R$ 431 mil |
 | Monte das Gameleiras | 617 | — | — | R$ 18 mil | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 125 mil | 5,5 (2025) | R$ 26 mil a R$ 65 mil |
-| Mossoró | 18.991 | R$ 481 mil | R$ 2,2 mi | R$ 1,3 mi | R$ 119 mil | ALEA COMERCIAL LTDA | ✓✓··✓ | R$ 2,8 mi | R$ 0,00 | 6,1 (2025) | R$ 813 mil a R$ 2,0 mi |
+| Mossoró | 18.991 | R$ 481 mil | R$ 2,2 mi | R$ 1,2 mi | R$ 119 mil | ALEA COMERCIAL LTDA | ✓✓··✓ | R$ 2,8 mi | R$ 0,00 | 6,1 (2025) | R$ 813 mil a R$ 2,0 mi |
 | Natal | 54.645 | — | R$ 3,9 mi | R$ 90 mil | R$ 239 mil | WT Distribuidora EIRELI | ✓✓··✓ | R$ 5,3 mi | R$ 0,00 | 4,8 (2025) | R$ 2,3 mi a R$ 5,7 mi |
 | Nova Cruz | 4.151 | — | R$ 2,1 mi | R$ 2,1 mi | R$ 7,5 mi | FEELING COMERCIO E SERVICOS LTDA | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,0 (2025) | R$ 178 mil a R$ 434 mil |
 | Nísia Floresta | 6.043 | — | R$ 364 mil | R$ 10,4 mi | R$ 1,8 mi | ECO COMERCIO E SERVICOS LTDA | ·✓··✓ | R$ 769 mil | R$ 0,00 | 5,5 (2025) | R$ 259 mil a R$ 632 mil |
@@ -628,7 +630,7 @@ VAAR: ✓ recebeu (ou, em 2027, habilitada), · sem, na ordem 2023 2024 2025 202
 | Pedra Preta | 455 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 215 mil | 4,8 (2025) | R$ 19 mil a R$ 48 mil |
 | Pedro Avelino | 895 | — | R$ 57 mil | R$ 14 mil | R$ 566 mil | empresa individual | ··✓✓✓ | R$ 0,00 | R$ 793 mil | 5,1 (2025) | R$ 38 mil a R$ 94 mil |
 | Pedro Velho | 3.333 | — | — | R$ 60 mil | R$ 262 mil | DISTRIBUIDORA DE LIVROS SIMOES LTDA | ····✓ | R$ 1,2 mi | R$ 0,00 | 3,5 (2025) | R$ 143 mil a R$ 349 mil |
-| Pendências | 1.521 | — | R$ 83 mil | R$ 54 mil | R$ 68 mil | DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA | ·✓✓✓✓ | R$ 0,00 | R$ 729 mil | 5,1 (2025) | R$ 65 mil a R$ 159 mil |
+| Pendências | 1.521 | — | R$ 83 mil | R$ 54 mil | R$ 378,00 | UNDIME - UNIAO DOS DIRIGENTES MUNIC. DE EDUCAÇÃO D | ·✓✓✓✓ | R$ 0,00 | R$ 729 mil | 5,1 (2025) | R$ 65 mil a R$ 159 mil |
 | Pilões | 334 | — | — | — | — | — | ·✓··✓ | R$ 59 mil | R$ 801 mil | 6,1 (2025) | R$ 14 mil a R$ 35 mil |
 | Portalegre | 1.189 | — | R$ 214 mil | R$ 379 mil | R$ 384 mil | GRAFICA E EDITORA POSIGRAF LTDA | ✓✓✓✓· | R$ 284 mil | R$ 0,00 | 5,3 (2025) | R$ 51 mil a R$ 124 mil |
 | Porto do Mangue | 1.033 | — | — | — | — | — | ✓✓✓·✓ | R$ 164 mil | R$ 918 mil | 5,0 (2025) | R$ 44 mil a R$ 108 mil |
@@ -643,13 +645,13 @@ VAAR: ✓ recebeu (ou, em 2027, habilitada), · sem, na ordem 2023 2024 2025 202
 | Rodolfo Fernandes | 664 | — | — | — | — | — | ··✓✓✓ | R$ 0,00 | R$ 865 mil | 5,8 (2025) | R$ 28 mil a R$ 69 mil |
 | Ruy Barbosa | 578 | — | R$ 18 mil | R$ 189 mil | R$ 200 mil | empresa individual | ✓✓✓✓· | R$ 140 mil | R$ 872 mil | 6,4 (2025) | R$ 25 mil a R$ 60 mil |
 | Santa Cruz | 3.985 | — | R$ 493 mil | R$ 1,0 mi | R$ 72 mil | DIDATICOS EDITORA LTDA | ····✓ | R$ 1,4 mi | R$ 201 mil | 4,8 (2025) | R$ 171 mil a R$ 417 mil |
-| Santa Maria | 981 | — | — | — | R$ 130 mil | — | ✓✓··✓ | R$ 80 mil | R$ 0,00 | 4,7 (2025) | R$ 42 mil a R$ 103 mil |
+| Santa Maria | 981 | — | — | — | R$ 115 mil | — | ✓✓··✓ | R$ 80 mil | R$ 0,00 | 4,7 (2025) | R$ 42 mil a R$ 103 mil |
 | Santana do Matos | 1.402 | — | — | R$ 49 mil | — | — | ✓·✓✓✓ | R$ 0,00 | R$ 705 mil | 4,5 (2025) | R$ 60 mil a R$ 147 mil |
 | Santana do Seridó | 291 | — | — | R$ 94 mil | R$ 8 mil | GRAFICA E EDITORA POSIGRAF LTDA | ····✓ | R$ 104 mil | R$ 182 mil | 6,4 (2025) | R$ 12 mil a R$ 30 mil |
 | Santo Antônio | 2.072 | — | — | R$ 703 mil | R$ 1,2 mi | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA | ✓···· | R$ 117 mil | R$ 0,00 | 4,5 (2025) | R$ 89 mil a R$ 217 mil |
 | Senador Elói de Souza | 942 | — | — | R$ 111 mil | R$ 59 mil | empresa individual | ····✓ | R$ 336 mil | R$ 1,0 mi | 4,4 (2025) | R$ 40 mil a R$ 99 mil |
 | Senador Georgino Avelino | 884 | — | — | R$ 22 mil | — | empresa individual | ··✓✓✓ | R$ 0,00 | R$ 0,00 | 5,0 (2025) | R$ 38 mil a R$ 92 mil |
-| Serra Caiada | 2.505 | — | R$ 199 mil | R$ 1,3 mi | R$ 511 mil | empresa individual | ✓✓✓✓✓ | R$ 0,00 | R$ 177 mil | 4,9 (2025) | R$ 107 mil a R$ 262 mil |
+| Serra Caiada | 2.505 | — | R$ 199 mil | R$ 1,3 mi | R$ 427 mil | empresa individual | ✓✓✓✓✓ | R$ 0,00 | R$ 177 mil | 4,9 (2025) | R$ 107 mil a R$ 262 mil |
 | Serra Negra do Norte | 794 | — | R$ 260 mil | R$ 538 mil | R$ 572 mil | FRACTAL - INDUSTRIA COMERCIO E SERVICOS LTDA | ····· | R$ 456 mil | R$ 244 mil | 5,0 (2025) | R$ 34 mil a R$ 83 mil |
 | Serra de São Bento | 814 | — | — | — | — | — | ✓✓✓✓✓ | R$ 0,00 | R$ 71 mil | 6,5 (2025) | R$ 35 mil a R$ 85 mil |
 | Serra do Mel | 2.751 | — | R$ 23 mil | R$ 11,3 mi | R$ 2,1 mi | EFATA SOLUCOES LTDA | ✓✓·✓✓ | R$ 109 mil | R$ 0,00 | 5,7 (2025) | R$ 118 mil a R$ 288 mil |

@@ -22,7 +22,7 @@ Onde o EduTrilha está: Maceió/AL. Leitura a partir dos contratos do PNCP; não
 - empresa individual PE-4 em Pernambuco: R$ 3,6 mi em 12 redes; formação e acompanhamento: Realização de 400 (quatrocentos) inscrições no evento 5º…; o EduTrilha ainda não tem rede em Pernambuco.
 - UNICA SANEANTES LTDA em Pernambuco: R$ 916 mil em 13 redes; material didático e sistema de ensino: Fita adesiva dupla face); o EduTrilha ainda não tem rede em Pernambuco.
 - M3. BUSINESS GROUP LTDA em Pernambuco: R$ 139 mil em 11 redes; equipamento ou consumo: Lápis comum nº 02 de 1ª qualidade cx…; o EduTrilha ainda não tem rede em Pernambuco.
-- RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Pernambuco: R$ 128 mil em 13 redes; material didático e sistema de ensino: Quadro de aviso em cortiça medindo 1,20x0,90m …; o EduTrilha ainda não tem rede em Pernambuco.
+- RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Pernambuco: R$ 126 mil em 12 redes; material didático e sistema de ensino: Quadro de aviso em cortiça medindo 1,20x0,90m …; o EduTrilha ainda não tem rede em Pernambuco.
 
 **Complementa (1)**:
 

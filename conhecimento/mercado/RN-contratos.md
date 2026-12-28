@@ -1,10 +1,10 @@
 # Contratos de educação: Rio Grande do Norte (RN)
 
-> **Base interna da equipe do EduTrilha.** Cada contrato que entrou nas contas de [RN.md](RN.md) (mesmo filtro do que é educação, mesma regra de pessoa física). Gerado em 27/12/2026 por `especialista_mercado.py --uf RN`.
+> **Base interna da equipe do EduTrilha.** Cada contrato que entrou nas contas de [RN.md](RN.md) (mesmo filtro do que é educação, mesma regra de pessoa física). Gerado em 28/12/2026 por `especialista_mercado.py --uf RN`.
 
 Valor é o homologado ou contratado (não o pago), por fornecedor dentro da compra. R$ por aluno = valor ÷ matrículas da rede municipal (só prefeituras). Item principal = o item de maior valor da compra, com quantidade × preço unitário homologado. Ata = registro de preço ou adesão a ata de outro ente.
 
-Total: 1297 contratos, R$ 281,3 mi.
+Total: 1281 contratos, R$ 280,9 mi.
 
 ## Por fornecedor
 
@@ -466,11 +466,30 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### empresa individual
 
-10 redes (Antônio Martins, Apodi, José da Penha, João Dias, Luís Gomes, Major Sales, Marcelino Vieira, Pau dos Ferros, Portalegre, Riacho da Cruz); 19 contratos; R$ 575 mil; vende: material escolar (consumo) R$ 279 mil; programa pedagógico (projetos, kits) R$ 175 mil; material didático e sistema de ensino R$ 67 mil; plataforma e conteúdo digital R$ 46 mil; robótica e equipamento R$ 7 mil.
+9 redes (Baía Formosa, Currais Novos, Extremoz, Goianinha, Ielmo Marinho, Pedro Avelino, Serra Caiada, Serra Negra do Norte, Vera Cruz); 13 contratos; R$ 7,4 mi; vende: material didático e sistema de ensino R$ 3,7 mi; avaliação, simulado e questões R$ 3,4 mi; software de gestão escolar R$ 208 mil; programa pedagógico (projetos, kits) R$ 64 mil.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Antônio Martins | 2026 | R$ 33 mil | R$ 39,57 | programa pedagógico (projetos, kits) | 3 unidade × R$ 2 mil: plataforma e licença digital (+15 itens) | Dispensa | — | Aquisição de mobiliários, brinquedos recreativos e playgrounds destinados à manutenção e estruturação dos ambientes escolares da Secretaria Municipal de Educação, visando proporcionar melhores condições de ensino, recrea… | https://pncp.gov.br/app/editais/06079538000110/2026/2 |
+| empresa individual em Baía Formosa | 2026 | R$ 208 mil | R$ 158,66 | software de gestão escolar | 100 unidade × R$ 520,00: equipamento ou consumo (+3 itens) | Inexigibilidade | — | Aquisição de material didático complementar SAEB que atenda as novas matrizes do SAEB, para alunos do Ensino Fundamental anos iniciais de 1º ao 4º ano do ensino municipal da Educação de Baia Formosa/RN, contendo platafor… | https://pncp.gov.br/app/editais/08161341000150/2026/20 |
+| empresa individual em Currais Novos | 2025 | R$ 492 mil | R$ 116,87 | material didático e sistema de ensino | 348 unidade × R$ 480,00: livro paradidático e literatura (+2 itens) | Inexigibilidade | — | Solicitação de abertura de processo de contratação direta, por inexigibilidade de licitação, para a aquisição de livros didáticos da coleção Acerta Brasil – Mega, da Editora Ática, destinados aos 2º, 5º e 9º anos do Ensi… | https://pncp.gov.br/app/editais/08109126000100/2025/134 |
+| empresa individual em Currais Novos | 2026 | R$ 747 mil | R$ 177,18 | material didático e sistema de ensino | 367 unidade × R$ 480,00: livro didático, apostila e sistema de ensino (+4 itens) | Inexigibilidade | — | Aquisição de livros didáticos por meio de processo de Inexigibilidade da coleção Acerta Brasil – Plus destinados aos alunos do 1º, 4º e 8º anos do Ensino Fundamental da editora ÁTICA e livros didáticos da coleção “Prosin… | https://pncp.gov.br/app/editais/08109126000100/2026/312 |
+| empresa individual em Extremoz | 2025 | R$ 2,4 mi | R$ 245,02 | avaliação, simulado e questões | 1.000 unidade × R$ 480,00: outro item (+5 itens) | Inexigibilidade | — | Aquisição de Material Pedagógico de Língua Portuguesa e Matemática - Livros Preparatórios do SAEB - para os alunos do ensino fundamental do 5° e 9° ano do Município de Extremoz/RN, da Coleção Acerta Brasil com formação d… | https://pncp.gov.br/app/editais/08204497000171/2025/153 |
+| empresa individual em Goianinha | 2024 | R$ 25 mil | R$ 4,09 | material didático e sistema de ensino | 3 unidade × R$ 3 mil: outro item (+17 itens) | Dispensa | — | Contratação de empresa especializada na aquisição de Brinquedos Didáticos Pedagógicos, para suprir as necessidades das escolas que atendem a modalidade de ensino em TEMPO INTEGRAL através da Secretaria Municipal de Educa… | https://pncp.gov.br/app/editais/08162687000173/2024/245 |
+| empresa individual em Goianinha | 2026 | R$ 661 mil | R$ 107,61 | material didático e sistema de ensino | 520 unidade × R$ 480,00: outro item (+2 itens) | Inexigibilidade | — | Contratação de empresa especializada na aquisição de material didático complementar – Coleção Acerta Brasil da Editora Ática S.A. para implementação de solução educacional destinada a apoiar as escolas municipais do ENSI… | https://pncp.gov.br/app/editais/08162687000173/2026/105 |
+| empresa individual em Goianinha | 2026 | R$ 64 mil | R$ 10,42 | programa pedagógico (projetos, kits) | 800 outra × R$ 45,00: outro item (+1 itens) | Dispensa | — | Contratação de prestação de serviços para confecção de BOLSAS e COPOS TÉRMICOS personalizados para os profissionais da educação que participarão da Jornada Pedagógica 2026, com o tema "A C.H.A.V.E. DO ENCANTAMENTO". | https://pncp.gov.br/app/editais/08162687000173/2026/13 |
+| empresa individual em Goianinha | 2026 | R$ 52 mil | R$ 8,49 | material didático e sistema de ensino | 40 unidade × R$ 220,00: outro item (+22 itens) | Dispensa | — | Contratação de empresa especializada na aquisição Brinquedos Didático Pedagógicos para atender as necessidades das Instituições que atendem a Educação Infantil – Pré-Escola através da Secretaria Municipal de Educação. | https://pncp.gov.br/app/editais/08162687000173/2026/129 |
+| empresa individual em Ielmo Marinho | 2025 | R$ 840 mil | R$ 326,79 | avaliação, simulado e questões | 251 kit × R$ 480,00: livro paradidático e literatura (+8 itens) | Inexigibilidade | — | 1.1. AQUISIÇÃO DE KIT DE LIVROS DIDÁTICOS DA COLEÇÃO ACERTA BRASIL – MEGA, DA EDITORA ÁTICA, COM O OBJETIVO DE MELHORAR A PROFICIÊNCIA EM LÍNGUA PORTUGUESA E MATEMÁTICA DO ENSINO FUNDAMENTAL ANOS INICIAIS E FINAIS. OS MA… | https://pncp.gov.br/app/editais/08004525000107/2025/162 |
+| empresa individual em Pedro Avelino | 2026 | R$ 151 mil | R$ 168,49 | avaliação, simulado e questões | 80 unidade × R$ 520,00: outro item (+4 itens) | Inexigibilidade | — | Aquisição do Projeto Acerta Brasil que tem por objetivo a progressão da aprendizagem e a avaliação dos estudantes das escolas da rede pública de ensino, tendo com respaldo na BNCC e a matriz de referência do SAEB, a expe… | https://pncp.gov.br/app/editais/08294654000187/2026/37 |
+| empresa individual em Serra Caiada | 2025 | R$ 672 mil | R$ 268,26 | material didático e sistema de ensino | 230 unidade × R$ 480,00: outro item (+8 itens) | Inexigibilidade | — | Aquisição de ferramentas e recursos didáticos e pedagógicos para os anos iniciais e finais do ensino fundamental da Rede Municipal de Ensino de Serra Caiada/RN | https://pncp.gov.br/app/editais/08078412000156/2025/77 |
+| empresa individual em Serra Negra do Norte | 2024 | R$ 228 mil | R$ 286,70 | material didático e sistema de ensino | 92 unidade × R$ 420,00: outro item (+8 itens) | Inexigibilidade | — | Contratação direta de empresa para a aquisição de material didático pedagógico para ser desenvolvido na recuperação de aprendizagem dos alunos e fortalecimento do ensino integral no município. | https://pncp.gov.br/app/editais/08096372000175/2024/48 |
+| empresa individual em Vera Cruz | 2024 | R$ 806 mil | R$ 327,94 | material didático e sistema de ensino | 230 unidade × R$ 420,00: outro item (+8 itens) | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA AQUISIÇÃO DE MATERIAL DIDÁTICO SUPLEMENTAR PARA A REDE MUNICIPAL DE ENSINO PARA O ANO LETIVO 2024- AQUISIÇÃO DE MATERIAL ESTRUTURADO COM RECURSOS PARA A REVISÃO E O APROFUNDAMENTO … | https://pncp.gov.br/app/editais/08362915000159/2024/28 |
+
+### empresa individual
+
+9 redes (Apodi, José da Penha, João Dias, Luís Gomes, Major Sales, Marcelino Vieira, Pau dos Ferros, Portalegre, Riacho da Cruz); 18 contratos; R$ 542 mil; vende: material escolar (consumo) R$ 279 mil; programa pedagógico (projetos, kits) R$ 143 mil; material didático e sistema de ensino R$ 67 mil; plataforma e conteúdo digital R$ 46 mil; robótica e equipamento R$ 7 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Apodi | 2026 | R$ 46 mil | R$ 16,84 | plataforma e conteúdo digital | 15 unidade × R$ 3 mil: equipamento ou consumo | Pregão - Eletrônico | sim | GARANTIR A INCLUSÃO E O LETRAMENTO DIGITAL AOS ALUNOS DA REDE MUNICIPAL DE ENSINO POR MEIO DE AULAS EM LABORATÓRIOS DE INFORMÁTICA | https://pncp.gov.br/app/editais/08349011000193/2026/6 |
 | empresa individual em José da Penha | 2024 | R$ 46 mil | R$ 56,73 | material escolar (consumo) | 700 unidade × R$ 15,33: outro item (+13 itens) | Dispensa | — | AQUISIÇÃO DE MATERIAL ESCOLAR PARA ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE EDUCAÇÃO | https://pncp.gov.br/app/editais/08357642000154/2024/5 |
 | empresa individual em José da Penha | 2025 | R$ 53 mil | R$ 66,26 | material escolar (consumo) | 700 unidade × R$ 18,58: outro item (+14 itens) | Dispensa | — | AQUISIÇÃO DE MATERIAL ESCOLAR PARA ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE EDUCAÇÃO | https://pncp.gov.br/app/editais/08357642000154/2025/5 |
@@ -489,26 +508,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Portalegre | 2026 | R$ 4 mil | R$ 3,19 | material escolar (consumo) | 1.400 unidade × R$ 1,70: outro item (+2 itens) | Pregão - Eletrônico | sim | [Portal de Compras Públicas] - Registro de preços para aquisição de kits escolares a serem destinados aos alunos e professores da Rede Municipal de Ensino de Portalegre/RN. | https://pncp.gov.br/app/editais/08358053000190/2026/149 |
 | empresa individual em Riacho da Cruz | 2024 | R$ 121 mil | R$ 259,07 | programa pedagógico (projetos, kits) | 3.500 unidade × R$ 9,85: outro item (+38 itens) | Pregão - Eletrônico | sim | REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAL ESCOLAR DESTINADO AO ATENDIMENTO DE KITS PEDAGÓGICOS PARA A REDE PÚBLICA MUNICIPAL DE ENSINO, CONFORME TERMO DE REFERÊNCIA ANEXO AOS AUTOS | https://pncp.gov.br/app/editais/06073752000169/2024/91 |
 | empresa individual em Riacho da Cruz | 2024 | R$ 17 mil | R$ 35,67 | material escolar (consumo) | 320 unidade × R$ 30,00: outro item (+2 itens) | Dispensa | — | AQUISIÇÃO DE MOCHILAS E BOLSAS VISANDO ATENDER A DEMANDA DA REDE MUNICIPAL DE ENSINO. | https://pncp.gov.br/app/editais/06073752000169/2024/13 |
-
-### empresa individual
-
-9 redes (Baía Formosa, Currais Novos, Extremoz, Goianinha, Ielmo Marinho, Pedro Avelino, Serra Caiada, Serra Negra do Norte, Vera Cruz); 13 contratos; R$ 7,4 mi; vende: material didático e sistema de ensino R$ 3,7 mi; avaliação, simulado e questões R$ 3,4 mi; software de gestão escolar R$ 208 mil; programa pedagógico (projetos, kits) R$ 64 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Baía Formosa | 2026 | R$ 208 mil | R$ 158,66 | software de gestão escolar | 100 unidade × R$ 520,00: equipamento ou consumo (+3 itens) | Inexigibilidade | — | Aquisição de material didático complementar SAEB que atenda as novas matrizes do SAEB, para alunos do Ensino Fundamental anos iniciais de 1º ao 4º ano do ensino municipal da Educação de Baia Formosa/RN, contendo platafor… | https://pncp.gov.br/app/editais/08161341000150/2026/20 |
-| empresa individual em Currais Novos | 2025 | R$ 492 mil | R$ 116,87 | material didático e sistema de ensino | 348 unidade × R$ 480,00: livro paradidático e literatura (+2 itens) | Inexigibilidade | — | Solicitação de abertura de processo de contratação direta, por inexigibilidade de licitação, para a aquisição de livros didáticos da coleção Acerta Brasil – Mega, da Editora Ática, destinados aos 2º, 5º e 9º anos do Ensi… | https://pncp.gov.br/app/editais/08109126000100/2025/134 |
-| empresa individual em Currais Novos | 2026 | R$ 747 mil | R$ 177,18 | material didático e sistema de ensino | 367 unidade × R$ 480,00: livro didático, apostila e sistema de ensino (+4 itens) | Inexigibilidade | — | Aquisição de livros didáticos por meio de processo de Inexigibilidade da coleção Acerta Brasil – Plus destinados aos alunos do 1º, 4º e 8º anos do Ensino Fundamental da editora ÁTICA e livros didáticos da coleção “Prosin… | https://pncp.gov.br/app/editais/08109126000100/2026/312 |
-| empresa individual em Extremoz | 2025 | R$ 2,4 mi | R$ 245,02 | avaliação, simulado e questões | 1.000 unidade × R$ 480,00: outro item (+5 itens) | Inexigibilidade | — | Aquisição de Material Pedagógico de Língua Portuguesa e Matemática - Livros Preparatórios do SAEB - para os alunos do ensino fundamental do 5° e 9° ano do Município de Extremoz/RN, da Coleção Acerta Brasil com formação d… | https://pncp.gov.br/app/editais/08204497000171/2025/153 |
-| empresa individual em Goianinha | 2024 | R$ 25 mil | R$ 4,09 | material didático e sistema de ensino | 3 unidade × R$ 3 mil: outro item (+17 itens) | Dispensa | — | Contratação de empresa especializada na aquisição de Brinquedos Didáticos Pedagógicos, para suprir as necessidades das escolas que atendem a modalidade de ensino em TEMPO INTEGRAL através da Secretaria Municipal de Educa… | https://pncp.gov.br/app/editais/08162687000173/2024/245 |
-| empresa individual em Goianinha | 2026 | R$ 661 mil | R$ 107,61 | material didático e sistema de ensino | 520 unidade × R$ 480,00: outro item (+2 itens) | Inexigibilidade | — | Contratação de empresa especializada na aquisição de material didático complementar – Coleção Acerta Brasil da Editora Ática S.A. para implementação de solução educacional destinada a apoiar as escolas municipais do ENSI… | https://pncp.gov.br/app/editais/08162687000173/2026/105 |
-| empresa individual em Goianinha | 2026 | R$ 64 mil | R$ 10,42 | programa pedagógico (projetos, kits) | 800 outra × R$ 45,00: outro item (+1 itens) | Dispensa | — | Contratação de prestação de serviços para confecção de BOLSAS e COPOS TÉRMICOS personalizados para os profissionais da educação que participarão da Jornada Pedagógica 2026, com o tema "A C.H.A.V.E. DO ENCANTAMENTO". | https://pncp.gov.br/app/editais/08162687000173/2026/13 |
-| empresa individual em Goianinha | 2026 | R$ 52 mil | R$ 8,49 | material didático e sistema de ensino | 40 unidade × R$ 220,00: outro item (+22 itens) | Dispensa | — | Contratação de empresa especializada na aquisição Brinquedos Didático Pedagógicos para atender as necessidades das Instituições que atendem a Educação Infantil – Pré-Escola através da Secretaria Municipal de Educação. | https://pncp.gov.br/app/editais/08162687000173/2026/129 |
-| empresa individual em Ielmo Marinho | 2025 | R$ 840 mil | R$ 326,79 | avaliação, simulado e questões | 251 kit × R$ 480,00: livro paradidático e literatura (+8 itens) | Inexigibilidade | — | 1.1. AQUISIÇÃO DE KIT DE LIVROS DIDÁTICOS DA COLEÇÃO ACERTA BRASIL – MEGA, DA EDITORA ÁTICA, COM O OBJETIVO DE MELHORAR A PROFICIÊNCIA EM LÍNGUA PORTUGUESA E MATEMÁTICA DO ENSINO FUNDAMENTAL ANOS INICIAIS E FINAIS. OS MA… | https://pncp.gov.br/app/editais/08004525000107/2025/162 |
-| empresa individual em Pedro Avelino | 2026 | R$ 151 mil | R$ 168,49 | avaliação, simulado e questões | 80 unidade × R$ 520,00: outro item (+4 itens) | Inexigibilidade | — | Aquisição do Projeto Acerta Brasil que tem por objetivo a progressão da aprendizagem e a avaliação dos estudantes das escolas da rede pública de ensino, tendo com respaldo na BNCC e a matriz de referência do SAEB, a expe… | https://pncp.gov.br/app/editais/08294654000187/2026/37 |
-| empresa individual em Serra Caiada | 2025 | R$ 672 mil | R$ 268,26 | material didático e sistema de ensino | 230 unidade × R$ 480,00: outro item (+8 itens) | Inexigibilidade | — | Aquisição de ferramentas e recursos didáticos e pedagógicos para os anos iniciais e finais do ensino fundamental da Rede Municipal de Ensino de Serra Caiada/RN | https://pncp.gov.br/app/editais/08078412000156/2025/77 |
-| empresa individual em Serra Negra do Norte | 2024 | R$ 228 mil | R$ 286,70 | material didático e sistema de ensino | 92 unidade × R$ 420,00: outro item (+8 itens) | Inexigibilidade | — | Contratação direta de empresa para a aquisição de material didático pedagógico para ser desenvolvido na recuperação de aprendizagem dos alunos e fortalecimento do ensino integral no município. | https://pncp.gov.br/app/editais/08096372000175/2024/48 |
-| empresa individual em Vera Cruz | 2024 | R$ 806 mil | R$ 327,94 | material didático e sistema de ensino | 230 unidade × R$ 420,00: outro item (+8 itens) | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA AQUISIÇÃO DE MATERIAL DIDÁTICO SUPLEMENTAR PARA A REDE MUNICIPAL DE ENSINO PARA O ANO LETIVO 2024- AQUISIÇÃO DE MATERIAL ESTRUTURADO COM RECURSOS PARA A REVISÃO E O APROFUNDAMENTO … | https://pncp.gov.br/app/editais/08362915000159/2024/28 |
 
 ### ACADEMIA DE ROBÓTICA LTDA, CNPJ 39715650000159
 
@@ -1668,15 +1667,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Nísia Floresta | 2024 | R$ 3 mil | R$ 0,47 | programa pedagógico (projetos, kits) | 3 unidade × R$ 217,95: outro item (+6 itens) | Dispensa | — | Aquisição de Equipamentos e Materiais Pedagógicos, destinado a atender ao Projeto Habilitando, reabilitando de forma afetiva, educacional e social do Centro de Atendimento Educacional Especializado (CAEE), que atende aos… | https://pncp.gov.br/app/editais/08167306000149/2024/29 |
 | empresa individual em São Paulo do Potengi | 2025 | R$ 19 mil | R$ 7,27 | programa pedagógico (projetos, kits) | 40 unidade × R$ 74,00: outro item (+7 itens) | Dispensa | — | aquisição de Jogos pedagógicos destinados a atender as necessidades da Escola Municipal Paulina Nunes de Queiroz no Município de São Paulo do Potengi-RN | https://pncp.gov.br/app/editais/08079774000161/2025/84 |
 
-### DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA, CNPJ 40876269000150
-
-2 redes (Pendências, Portalegre); 2 contratos; R$ 20 mil; vende: programa pedagógico (projetos, kits) R$ 15 mil; material escolar (consumo) R$ 5 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Pendências | 2026 | R$ 15 mil | R$ 9,97 | programa pedagógico (projetos, kits) | 4 unidade × R$ 4 mil: outro item | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
-| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Portalegre | 2026 | R$ 5 mil | R$ 4,39 | material escolar (consumo) | 1.100 outra × R$ 4,75: equipamento ou consumo | Pregão - Eletrônico | sim | [Portal de Compras Públicas] - Registro de preços para aquisição de kits escolares a serem destinados aos alunos e professores da Rede Municipal de Ensino de Portalegre/RN. | https://pncp.gov.br/app/editais/08358053000190/2026/149 |
-
 ### empresa individual
 
 2 redes (João Dias, Serrinha dos Pintos); 3 contratos; R$ 19 mil; vende: programa pedagógico (projetos, kits) R$ 19 mil.
@@ -1714,15 +1704,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | CENTRO MUSICAL IVAIPORA LTDA em Passa e Fica | 2024 | R$ 460,00 | R$ 0,18 | programa pedagógico (projetos, kits) | 2 unidade × R$ 89,00: outro item (+2 itens) | Pregão - Eletrônico | sim | Solicitamos desta Comissão a abertura do processo licitatório pra contratação de empresa especializada no fornecimento de instrumentos musicais para montagem de um Projeto Educacional da Secretaria Municipal de Educação … | https://pncp.gov.br/app/editais/08144982000105/2024/48 |
 | CENTRO MUSICAL IVAIPORA LTDA em Tangará | 2026 | R$ 7 mil | R$ 3,00 | programa pedagógico (projetos, kits) | 10 unidade × R$ 686,00: outro item | Pregão - Eletrônico | sim | Aquisição de instrumentos musicais para as oficinas de música das escolas municipais vinculadas à Secretaria Municipal de Educação de Tangará/RN, destinados à promoção de atividades pedagógicas, culturais e socioeducativ… | https://pncp.gov.br/app/editais/08159089000145/2026/63 |
 | CENTRO MUSICAL IVAIPORA LTDA em Tangará | 2026 | R$ 7 mil | R$ 3,00 | programa pedagógico (projetos, kits) | 10 unidade × R$ 686,00: outro item | Pregão - Eletrônico | sim | [Portal de Compras Públicas] - Aquisição de instrumentos musicais para as oficinas de música das escolas municipais vinculadas à Secretaria Municipal de Educação de Tangará/RN, destinados à promoção de atividades pedagóg… | https://pncp.gov.br/app/editais/08159089000145/2026/70 |
-
-### Floripa Sol Comercio e Serviços Ltda, CNPJ 11590017000162
-
-2 redes (Jucurutu, Pendências); 2 contratos; R$ 14 mil; vende: programa pedagógico (projetos, kits) R$ 14 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| Floripa Sol Comercio e Serviços Ltda em Jucurutu | 2026 | R$ 655,20 | R$ 0,32 | programa pedagógico (projetos, kits) | 14 unidade × R$ 46,80: outro item | Dispensa | — | AQUISIÇÃO DE MATERIAIS LÚDICOS, PEDAGÓGICOS E TERAPÊUTICOS DESTINADOS ÀS AÇÕES DA SAÚDE E DA EDUCAÇÃO DO MUNICÍPIO DE JUCURUTU/RN, NOS TERMOS DO EDITAL DO PREGÃO ELETRÔNICO Nº 013/2026 – ITENS DESERTOS E FRACASSADOS | https://pncp.gov.br/app/editais/08095283000104/2026/84 |
-| Floripa Sol Comercio e Serviços Ltda em Pendências | 2026 | R$ 13 mil | R$ 8,54 | programa pedagógico (projetos, kits) | 4 unidade × R$ 2 mil: equipamento ou consumo (+2 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
 
 ### empresa individual
 
@@ -2287,14 +2268,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Coronel João Pessoa | 2026 | R$ 75 mil | R$ 103,29 | programa pedagógico (projetos, kits) | 42 unidade × R$ 280,00: outro item (+54 itens) | Pregão - Eletrônico | — | REGISTRO DE PREÇOS para futura aquisição fracionada de MATERIAIS ESPORTIVOS, PEDAGÓGICOS (JOGOS E BRINQUEDOS PEDAGÓGICOS), E PEÇAS PARA MANUTENÇÃO DE INSTRUMENTOS MUSICAIS, destinados a atender as necessidades das secret… | https://pncp.gov.br/app/editais/08355471000124/2026/3 |
 | empresa individual em Coronel João Pessoa | 2026 | R$ 75 mil | R$ 103,29 | programa pedagógico (projetos, kits) | 42 unidade × R$ 280,00: outro item (+54 itens) | Pregão - Eletrônico | sim | REGISTRO DE PREÇOS para futura aquisição fracionada de materiais esportivos, pedagógicos (jogos e brinquedos pedagógicos), e peças para manutenção de instrumentos musicais, destinados a atender as necessidades das secret… | https://pncp.gov.br/app/editais/08355471000124/2026/23 |
 
-### CAIXA ECONOMICA FEDERAL, CNPJ 00360305000104
-
-1 rede (Mossoró); 1 contratos; R$ 147 mil; vende: software de gestão escolar R$ 147 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| CAIXA ECONOMICA FEDERAL em Mossoró | 2025 | R$ 147 mil | R$ 7,74 | software de gestão escolar | 12 outra × R$ 12 mil: outro item | Inexigibilidade | — | Contratação de empresa especializada para emissão, gestão e administração de cartões de crédito destinados à execução do Programa de Apoio ao Estudante (PAE), que concede incentivo financeiro educacional na modalidade de… | https://pncp.gov.br/app/editais/30035964000136/2025/7 |
-
 ### STONE EDITORA E COMERCIO EM GERAL LTDA, CNPJ 51432495000169
 
 1 rede (Lagoa Nova); 2 contratos; R$ 137 mil; vende: formação e acompanhamento R$ 137 mil.
@@ -2525,14 +2498,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | REDIGINDO PREPARATORIO LTDA em Felipe Guerra | 2025 | R$ 36 mil | R$ 41,81 | cursos para alunos (profissionalizante, preparatório) | 6 mês × R$ 6 mil: outro item | Inexigibilidade | — | Contratação de profissional especializado para a prestação de serviços educacionais voltados ao planejamento, organização e ministração de curso preparatório nas disciplinas de Língua Portuguesa e Redação, com foco nos c… | https://pncp.gov.br/app/editais/08349086000174/2025/33 |
 | REDIGINDO PREPARATORIO LTDA em Felipe Guerra | 2026 | R$ 48 mil | R$ 55,75 | cursos para alunos (profissionalizante, preparatório) | 6 mês × R$ 8 mil: outro item | Inexigibilidade | — | Contratação de profissional especializado para a prestação de serviços educacionais voltados ao planejamento, organização e ministração de curso preparatório nas disciplinas de Língua Portuguesa e Redação, com foco nos c… | https://pncp.gov.br/app/editais/08349086000174/2026/62 |
-
-### BANCO DO BRASIL S/A, CNPJ 00000000000191
-
-1 rede (Serra Caiada); 1 contratos; R$ 84 mil; vende: software de gestão escolar R$ 84 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| BANCO DO BRASIL S/A em Serra Caiada | 2026 | R$ 84 mil | R$ 33,53 | software de gestão escolar | 12 mês × R$ 7 mil: equipamento ou consumo | Dispensa | — | Contratação de empresa para prestação dos serviços de disponibilização de solução tecnológica em ambiente web, com fornecimento de licença de uso na modalidade Software as a Service (SaaS), compreendendo os serviços de i… | https://pncp.gov.br/app/editais/08078412000156/2026/80 |
 
 ### COMERCIAL SATURNO E SERVIÇOS EIRELLI - ME, CNPJ 29140323000162
 
@@ -3235,14 +3200,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### empresa individual
 
-1 rede (José da Penha); 1 contratos; R$ 42 mil; vende: programa pedagógico (projetos, kits) R$ 42 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em José da Penha | 2026 | R$ 42 mil | R$ 52,37 | programa pedagógico (projetos, kits) | 1 unidade × R$ 28 mil: outro item (+5 itens) | Dispensa | — | Aquisição de mobiliários pedagógicos destinados ao atendimento das necessidades da Sala de Atendimento Educacional Especializado (AEE), visando promover o desenvolvimento cognitivo, motor, social e pedagógico dos usuário… | https://pncp.gov.br/app/editais/08357642000154/2026/51 |
-
-### empresa individual
-
 1 rede (Passagem); 1 contratos; R$ 42 mil; vende: programa pedagógico (projetos, kits) R$ 42 mil.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
@@ -3898,22 +3855,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### empresa individual
 
-1 rede (Santa Maria); 1 contratos; R$ 14 mil; vende: software de gestão escolar R$ 14 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Santa Maria | 2026 | R$ 14 mil | R$ 14,68 | software de gestão escolar | 12 mês × R$ 1 mil: equipamento ou consumo | Dispensa | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO, IMPLANTAÇÃO, LICENCIAMENTO, HOSPEDAGEM, MANUTENÇÃO, SUPORTE TÉCNICO E ATUALIZAÇÃO DE SOLUÇÃO TECNOLÓGICA INTEGRADA DE GESTÃO DOCUMENTAL E TRAMITAÇÃO ELETRÔNICA DE D… | https://pncp.gov.br/app/editais/01612438000193/2026/21 |
-
-### empresa individual
-
-1 rede (José da Penha); 1 contratos; R$ 14 mil; vende: programa pedagógico (projetos, kits) R$ 14 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em José da Penha | 2026 | R$ 14 mil | R$ 17,69 | programa pedagógico (projetos, kits) | 1 unidade × R$ 3 mil: outro item (+11 itens) | Dispensa | — | Aquisição de mobiliários pedagógicos destinados ao atendimento das necessidades da Sala de Atendimento Educacional Especializado (AEE), visando promover o desenvolvimento cognitivo, motor, social e pedagógico dos usuário… | https://pncp.gov.br/app/editais/08357642000154/2026/51 |
-
-### empresa individual
-
 1 rede (Martins); 1 contratos; R$ 14 mil; vende: programa pedagógico (projetos, kits) R$ 14 mil.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
@@ -3999,14 +3940,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Paraú | 2025 | R$ 11 mil | R$ 33,06 | material escolar (consumo) | 130 unidade × R$ 24,90: outro item (+12 itens) | Dispensa | — | AQUISIÇÃO DE MATERIAL ESCOLAR PARA COMPOR KITS ESCOLARES, DESTINADO A ATENDER AOS ALUNOS DO ENSINO INFANTIL E FUNDAMENTAL I E II DAS UNIDADES ESCOLARES DA REDE MUNICIPAL DE ENSINO DO MUNICIPIO DE PARAU/RN. | https://pncp.gov.br/app/editais/08084691000160/2025/17 |
-
-### GQS ELETROS E EQUIPAMENTOS LTDA - EPP, CNPJ 11427407000116
-
-1 rede (Pendências); 1 contratos; R$ 11 mil; vende: programa pedagógico (projetos, kits) R$ 11 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| GQS ELETROS E EQUIPAMENTOS LTDA - EPP em Pendências | 2026 | R$ 11 mil | R$ 7,20 | programa pedagógico (projetos, kits) | 8 unidade × R$ 870,92: outro item (+2 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
 
 ### SSC SOLUCOES EM FORNECIMENTO DE MERCADORIAS LTDA, CNPJ 93577427000138
 
@@ -4185,14 +4118,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Itajá | 2026 | R$ 8 mil | R$ 7,05 | programa pedagógico (projetos, kits) | 1 outra × R$ 8 mil: outro item | Inexigibilidade | — | A realização do Arraiá da Educação integra a programação oficial dos Festejos de Emancipação Política do Município de Itajá/RN – Edição 2026, constituindo-se em importante ação de valorização da cultura popular nordestin… | https://pncp.gov.br/app/editais/01612395000146/2026/40 |
 
-### MIX POPULAR MM LTDA, CNPJ 19904871000168
-
-1 rede (Pendências); 1 contratos; R$ 8 mil; vende: programa pedagógico (projetos, kits) R$ 8 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| MIX POPULAR MM LTDA em Pendências | 2026 | R$ 8 mil | R$ 5,08 | programa pedagógico (projetos, kits) | 3 unidade × R$ 1 mil: outro item (+3 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
-
 ### empresa individual
 
 1 rede (Riacho da Cruz); 1 contratos; R$ 8 mil; vende: programa pedagógico (projetos, kits) R$ 8 mil.
@@ -4249,14 +4174,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | JUSINFO LTDA em Paraú | 2025 | R$ 7 mil | R$ 21,32 | robótica e equipamento | 8 unidade × R$ 900,89: equipamento ou consumo | Dispensa | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA AQUISIÇÃO DE TABLETS DESTINADO PARA SORTEIO ENTRE OS ALUNOS DO ENSINO FUNDAMENTAL DA ESCOLA MUNICIPAL PADRE AMARO DO MUNICIPIO DE PARAU/RN | https://pncp.gov.br/app/editais/08084691000160/2025/63 |
 
-### JE ATACADO LTDA, CNPJ 18748767000169
-
-1 rede (Pendências); 1 contratos; R$ 7 mil; vende: programa pedagógico (projetos, kits) R$ 7 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| JE ATACADO LTDA em Pendências | 2026 | R$ 7 mil | R$ 4,73 | programa pedagógico (projetos, kits) | 5 unidade × R$ 506,44: outro item (+3 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
-
 ### empresa individual
 
 1 rede (Tibau); 1 contratos; R$ 7 mil; vende: robótica e equipamento R$ 7 mil.
@@ -4312,14 +4229,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Poço Branco | 2026 | R$ 6 mil | R$ 3,30 | programa pedagógico (projetos, kits) | 2 unidade × R$ 3 mil: outro item | Dispensa | — | Aquisição de kit de sonorização profissional para atender às necessidades da Secretaria Municipal de Educação, garantindo suporte técnico às atividades pedagógicas, administrativas, culturais e institucionais desenvolvid… | https://pncp.gov.br/app/editais/08311904000140/2026/58 |
-
-### GPB SOLUCOES EMPRESARIAS LTDA, CNPJ 57927269000135
-
-1 rede (Pendências); 1 contratos; R$ 6 mil; vende: programa pedagógico (projetos, kits) R$ 6 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| GPB SOLUCOES EMPRESARIAS LTDA em Pendências | 2026 | R$ 6 mil | R$ 4,13 | programa pedagógico (projetos, kits) | 20 unidade × R$ 197,49: outro item (+1 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
 
 ### A & T COMERCIAL LTDA, CNPJ 59755150000158
 
@@ -4393,6 +4302,14 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | GLEIEDSON SANTOS DE SOUSA em Felipe Guerra | 2026 | R$ 5 mil | R$ 6,28 | programa pedagógico (projetos, kits) | 20 unidade × R$ 180,53: outro item (+2 itens) | Pregão - Eletrônico | sim | Formação de Ata de Registro de Preços para futura e eventual contratação de empresa especializada visando à aquisição de materiais esportivos, recreativos e pedagógicos, destinados ao atendimento das necessidades das uni… | https://pncp.gov.br/app/editais/08349086000174/2026/72 |
+
+### DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA, CNPJ 40876269000150
+
+1 rede (Portalegre); 1 contratos; R$ 5 mil; vende: material escolar (consumo) R$ 5 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Portalegre | 2026 | R$ 5 mil | R$ 4,39 | material escolar (consumo) | 1.100 outra × R$ 4,75: equipamento ou consumo | Pregão - Eletrônico | sim | [Portal de Compras Públicas] - Registro de preços para aquisição de kits escolares a serem destinados aos alunos e professores da Rede Municipal de Ensino de Portalegre/RN. | https://pncp.gov.br/app/editais/08358053000190/2026/149 |
 
 ### empresa individual
 
@@ -4573,14 +4490,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em José da Penha | 2025 | R$ 4 mil | R$ 4,72 | robótica e equipamento | 4 unidade × R$ 950,00: equipamento ou consumo | Pregão - Eletrônico | sim | Aquisição de bicicletas e tablets para premiação de alunos do PRÊMIO EDUCACIONAL ANDRESSA CAROLINE FONTES na categoria Aluno Nota 10 e computadores notebooks em parte para premiação do referido programa e também para uso… | https://pncp.gov.br/app/editais/08357642000154/2025/78 |
 
-### INOVA COMERCIO E SOLUCOES LTDA, CNPJ 52702874000194
-
-1 rede (Pendências); 1 contratos; R$ 4 mil; vende: programa pedagógico (projetos, kits) R$ 4 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| INOVA COMERCIO E SOLUCOES LTDA em Pendências | 2026 | R$ 4 mil | R$ 2,47 | programa pedagógico (projetos, kits) | 5 unidade × R$ 650,00: outro item (+1 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
-
 ### empresa individual
 
 1 rede (Serrinha dos Pintos); 1 contratos; R$ 4 mil; vende: programa pedagógico (projetos, kits) R$ 4 mil.
@@ -4644,14 +4553,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | DLS COMERCIO LTDA em Lagoa Nova | 2026 | R$ 3 mil | R$ 1,22 | programa pedagógico (projetos, kits) | 1 kit × R$ 3 mil: outro item | Pregão - Eletrônico | — | [Portal de Compras Públicas] - Aquisição de equipamentos de informática destinados a atender às necessidades operacionais, pedagógicas e administrativas das unidades escolares da rede municipal de ensino: EDUCAÇÃO INFANT… | https://pncp.gov.br/app/editais/08182313000110/2026/67 |
-
-### GMC DISTRIBUIDORA HOSPITALAR LTDA, CNPJ 01545179000125
-
-1 rede (Pendências); 1 contratos; R$ 3 mil; vende: programa pedagógico (projetos, kits) R$ 3 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| GMC DISTRIBUIDORA HOSPITALAR LTDA em Pendências | 2026 | R$ 3 mil | R$ 2,02 | programa pedagógico (projetos, kits) | 4 unidade × R$ 769,49: outro item | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
 
 ### empresa individual
 
@@ -4924,22 +4825,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### empresa individual
 
-1 rede (José da Penha); 1 contratos; R$ 1 mil; vende: programa pedagógico (projetos, kits) R$ 1 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em José da Penha | 2026 | R$ 1 mil | R$ 1,43 | programa pedagógico (projetos, kits) | 1 unidade × R$ 1 mil: outro item | Dispensa | — | Aquisição de mobiliários pedagógicos destinados ao atendimento das necessidades da Sala de Atendimento Educacional Especializado (AEE), visando promover o desenvolvimento cognitivo, motor, social e pedagógico dos usuário… | https://pncp.gov.br/app/editais/08357642000154/2026/51 |
-
-### NOVA COMPANY LTDA, CNPJ 63720770000129
-
-1 rede (José da Penha); 1 contratos; R$ 1 mil; vende: programa pedagógico (projetos, kits) R$ 1 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| NOVA COMPANY LTDA em José da Penha | 2026 | R$ 1 mil | R$ 1,39 | programa pedagógico (projetos, kits) | 1 unidade × R$ 1 mil: outro item | Dispensa | — | Aquisição de mobiliários pedagógicos destinados ao atendimento das necessidades da Sala de Atendimento Educacional Especializado (AEE), visando promover o desenvolvimento cognitivo, motor, social e pedagógico dos usuário… | https://pncp.gov.br/app/editais/08357642000154/2026/51 |
-
-### empresa individual
-
 1 rede (Parnamirim); 1 contratos; R$ 1 mil; vende: programa pedagógico (projetos, kits) R$ 1 mil.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
@@ -4994,6 +4879,14 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Carnaúba dos Dantas | 2026 | R$ 660,00 | R$ 0,56 | material didático e sistema de ensino | 100 unidade × R$ 6,60: outro item | Pregão - Eletrônico | sim | REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO DE MATERIAIS DIDÁTICOS, PEDAGÓGICOS E AVIAMENTOS PARA SUPORTE ÀS AÇÕES DA EDUCAÇÃO MUNICIPAL E ESCOLAS MUNICIPAIS | https://pncp.gov.br/app/editais/08088254000115/2026/4 |
+
+### Floripa Sol Comercio e Serviços Ltda, CNPJ 11590017000162
+
+1 rede (Jucurutu); 1 contratos; R$ 655,20; vende: programa pedagógico (projetos, kits) R$ 655,20.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| Floripa Sol Comercio e Serviços Ltda em Jucurutu | 2026 | R$ 655,20 | R$ 0,32 | programa pedagógico (projetos, kits) | 14 unidade × R$ 46,80: outro item | Dispensa | — | AQUISIÇÃO DE MATERIAIS LÚDICOS, PEDAGÓGICOS E TERAPÊUTICOS DESTINADOS ÀS AÇÕES DA SAÚDE E DA EDUCAÇÃO DO MUNICÍPIO DE JUCURUTU/RN, NOS TERMOS DO EDITAL DO PREGÃO ELETRÔNICO Nº 013/2026 – ITENS DESERTOS E FRACASSADOS | https://pncp.gov.br/app/editais/08095283000104/2026/84 |
 
 ### BEEHAVE ISNTITUTE LTDA, CNPJ 42346431000154
 
@@ -5110,14 +5003,13 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Antônio Martins
 
-5 contratos, R$ 243 mil, 823 matrículas na rede municipal; 4 fornecedores.
+4 contratos, R$ 210 mil, 823 matrículas na rede municipal; 3 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | SIG SOFTWARE & CONSULTORIA EM TECNOLOGIA DA INFORMACAO LTDA em Antônio Martins | 2024 | R$ 21 mil | R$ 25,52 | software de gestão escolar | 10 outra × R$ 2 mil: equipamento ou consumo | Dispensa | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS CONTINUADOS DE SUSTENTAÇÃO, MANUNTEÇÃO, SUPORTE TÉCNICO E HOSPEDAGEM E MIGRAÇÃO DE DADOS DO SISTEMA INTEGRADO DE GESTÃO DE EDUCAÇÃO-SIGEDUC, SOLUÇÃO DESENVOLV… | https://pncp.gov.br/app/editais/08348989000130/2024/2 |
 | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA em Antônio Martins | 2026 | R$ 82 mil | R$ 99,35 | software de gestão escolar | 80 unidade × R$ 197,50: livro didático, apostila e sistema de ensino (+11 itens) | Inexigibilidade | — | Contratação de empresa especializada para fornecimento do Projeto Pedagógico "REVER - Recomposição e Acompanhamento das Aprendizagens", composto por material didático, formação pedagógica e plataforma digital, destinado … | https://pncp.gov.br/app/editais/06079538000110/2026/5 |
 | CENTRO DE FORMACAO E CAPACITACAO DE PROFISSIONAIS EM EDUCACAO LTDA em Antônio Martins | 2026 | R$ 81 mil | R$ 98,42 | programa pedagógico (projetos, kits) | 3 unidade × R$ 27 mil: equipamento ou consumo | Inexigibilidade | — | Aquisição de 03 (três) unidades do Projeto Educacional "Incluir, Brincar e Educar Vale Mais - Brinquedoteca", composto por solução pedagógica integrada com mobiliário, equipamentos recreativos, acervo bibliográfico e jog… | https://pncp.gov.br/app/editais/06079538000110/2026/4 |
-| D F DE S SILVA LTDA em Antônio Martins | 2026 | R$ 33 mil | R$ 39,57 | programa pedagógico (projetos, kits) | 3 unidade × R$ 2 mil: plataforma e licença digital (+15 itens) | Dispensa | — | Aquisição de mobiliários, brinquedos recreativos e playgrounds destinados à manutenção e estruturação dos ambientes escolares da Secretaria Municipal de Educação, visando proporcionar melhores condições de ensino, recrea… | https://pncp.gov.br/app/editais/06079538000110/2026/2 |
 | PRONAI COMÉRCIO DE LIVROS LTDA em Antônio Martins | 2026 | R$ 27 mil | R$ 32,44 | material didático e sistema de ensino | 3 kit × R$ 9 mil: equipamento ou consumo | Dispensa | — | Aquisição de 03 (três) unidades do Kit Pedagógico "Brincar e Incluir", composto por materiais didáticos, lúdicos e inclusivos, destinados ao atendimento das necessidades da Secretaria Municipal de Educação e do Fundo Mun… | https://pncp.gov.br/app/editais/06079538000110/2026/1 |
 
 ### Apodi
@@ -5927,7 +5819,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### José da Penha
 
-24 contratos, R$ 632 mil, 805 matrículas na rede municipal; 9 fornecedores.
+20 contratos, R$ 573 mil, 805 matrículas na rede municipal; 8 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -5946,15 +5838,11 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | GRAFICA E EDITORA POSIGRAF LTDA em José da Penha | 2026 | R$ 133 mil | R$ 164,62 | material didático e sistema de ensino | 90 unidade × R$ 111,00: livro paradidático e literatura (+15 itens) | Inexigibilidade | — | Aquisição de livros didáticos integrados destinados ao atendimento dos estudantes da Educação Infantil e do Ensino Fundamental da Rede Pública Municipal de Ensino de José da Penha, visando ao fortalecimento do processo d… | https://pncp.gov.br/app/editais/08357642000154/2026/46 |
 | empresa individual em José da Penha | 2026 | R$ 65 mil | R$ 80,21 | material escolar (consumo) | 600 unidade × R$ 25,00: outro item (+14 itens) | Dispensa | — | Aquisição de material escolar para atender as necessidades da Secretaria Municipal de Educação. | https://pncp.gov.br/app/editais/08357642000154/2026/6 |
 | empresa individual em José da Penha | 2026 | R$ 56 mil | R$ 69,60 | avaliação, simulado e questões | 1.080 hora × R$ 51,88: banco de questões, simulado e avaliação | Dispensa | — | Contratação de empresa para Realizar serviços educacionais preparatórios por meio de professores com habilitação e experiência na área docente para ministrar aulas de cursinho preparatório para SAEB e IF, atendendo o qua… | https://pncp.gov.br/app/editais/08357642000154/2026/34 |
-| empresa individual em José da Penha | 2026 | R$ 42 mil | R$ 52,37 | programa pedagógico (projetos, kits) | 1 unidade × R$ 28 mil: outro item (+5 itens) | Dispensa | — | Aquisição de mobiliários pedagógicos destinados ao atendimento das necessidades da Sala de Atendimento Educacional Especializado (AEE), visando promover o desenvolvimento cognitivo, motor, social e pedagógico dos usuário… | https://pncp.gov.br/app/editais/08357642000154/2026/51 |
 | AGIR SOLUCOES EDUCACIONAIS E COMUNICACAO LTDA em José da Penha | 2026 | R$ 27 mil | R$ 34,06 | formação e acompanhamento | 12 mês × R$ 2 mil: outro item | Dispensa | — | Serviço de assessoria técnica, pedagógica e educacional para implementação e monitoramento de Educação em Tempo Integral, Pacto pela Alfabetização, programas educacionais e demais demandas institucionais de cunho educaci… | https://pncp.gov.br/app/editais/08357642000154/2026/37 |
-| empresa individual em José da Penha | 2026 | R$ 14 mil | R$ 17,69 | programa pedagógico (projetos, kits) | 1 unidade × R$ 3 mil: outro item (+11 itens) | Dispensa | — | Aquisição de mobiliários pedagógicos destinados ao atendimento das necessidades da Sala de Atendimento Educacional Especializado (AEE), visando promover o desenvolvimento cognitivo, motor, social e pedagógico dos usuário… | https://pncp.gov.br/app/editais/08357642000154/2026/51 |
 | empresa individual em José da Penha | 2026 | R$ 10 mil | R$ 12,92 | formação e acompanhamento | 1 outra × R$ 2 mil: outro item (+7 itens) | Dispensa | — | Serviços de palestra, treinamento e oficinas temáticas para professores da Rede Municipal de Ensino de José da Penha - RN. | https://pncp.gov.br/app/editais/08357642000154/2026/44 |
 | empresa individual em José da Penha | 2026 | R$ 7 mil | R$ 8,70 | programa pedagógico (projetos, kits) | 1 outra × R$ 3 mil: outro item (+3 itens) | Dispensa | — | Serviços de treinamento e oficinas temáticas durante a Jornada Pedagógica do Município de José da Penha/RN. | https://pncp.gov.br/app/editais/08357642000154/2026/7 |
 | UNIAO BRASILEIRA DE DIVULGACAO DE LIVROS LTDA em José da Penha | 2026 | R$ 5 mil | R$ 6,19 | material didático e sistema de ensino | 13 unidade × R$ 98,00: livro paradidático e literatura (+12 itens) | Dispensa | — | Aquisição de conjunto bibliotecário didático escolar completo, cesta básica cultural, material destinado a educação infantil e fundamental. | https://pncp.gov.br/app/editais/08357642000154/2026/57 |
 | empresa individual em José da Penha | 2026 | R$ 4 mil | R$ 5,28 | robótica e equipamento | 2 unidade × R$ 2 mil: equipamento ou consumo | Dispensa | — | Aquisição de tablets destinados à premiação dos alunos contemplados na categoria “Aluno Nota 10” do Prêmio Educacional Andressa Caroline Fontes, promovido pela Secretaria Municipal de Educação do Município de José da Pen… | https://pncp.gov.br/app/editais/08357642000154/2026/74 |
-| empresa individual em José da Penha | 2026 | R$ 1 mil | R$ 1,43 | programa pedagógico (projetos, kits) | 1 unidade × R$ 1 mil: outro item | Dispensa | — | Aquisição de mobiliários pedagógicos destinados ao atendimento das necessidades da Sala de Atendimento Educacional Especializado (AEE), visando promover o desenvolvimento cognitivo, motor, social e pedagógico dos usuário… | https://pncp.gov.br/app/editais/08357642000154/2026/51 |
-| NOVA COMPANY LTDA em José da Penha | 2026 | R$ 1 mil | R$ 1,39 | programa pedagógico (projetos, kits) | 1 unidade × R$ 1 mil: outro item | Dispensa | — | Aquisição de mobiliários pedagógicos destinados ao atendimento das necessidades da Sala de Atendimento Educacional Especializado (AEE), visando promover o desenvolvimento cognitivo, motor, social e pedagógico dos usuário… | https://pncp.gov.br/app/editais/08357642000154/2026/51 |
 
 ### João Câmara
 
@@ -6303,7 +6191,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Mossoró
 
-11 contratos, R$ 4,1 mi, 18.991 matrículas na rede municipal; 10 fornecedores.
+10 contratos, R$ 4,0 mi, 18.991 matrículas na rede municipal; 9 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -6313,7 +6201,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | J DE M MELO COMERCIO E SERVICOS em Mossoró | 2024 | R$ 39 mil | R$ 2,05 | robótica e equipamento | 25 unidade × R$ 1 mil: equipamento ou consumo (+1 itens) | Dispensa | — | [Portal de Compras Públicas] - O objeto da presente dispensa é a escolha da proposta mais vantajosa para a Contratação de empresa para o fornecimento de Tablets e E-reader para premiação da Feira de Ciências da Rede Muni… | https://pncp.gov.br/app/editais/08348971000139/2024/117 |
 | SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL - SENAC - AR/RN em Mossoró | 2024 | R$ 32 mil | R$ 1,70 | cursos para alunos (profissionalizante, preparatório) | 1 outra × R$ 8 mil: outro item (+4 itens) | Dispensa | — | Contratação da empresa Serviço Nacional de Aprendizagem Comercial (SENAC), para ministrar cursos de qualificação profissional que serão ofertados às famílias atendidas pelo Projeto Técnico Social no Residencial Mossoró I… | https://pncp.gov.br/app/editais/51471127000120/2024/3 |
 | ALEA COMERCIAL LTDA em Mossoró | 2025 | R$ 1,1 mi | R$ 59,99 | programa pedagógico (projetos, kits) | 4.830 kit × R$ 59,00: outro item (+7 itens) | Pregão - Eletrônico | sim | [Portal de Compras Públicas] - Formação de Ata de Registro de Preços para futura e eventual aquisição de Kit Escolar Material Escolar para os alunos matriculados na Rede Municipal de Ensino de Mossoró/RN. | https://pncp.gov.br/app/editais/08348971000139/2025/99 |
-| CAIXA ECONOMICA FEDERAL em Mossoró | 2025 | R$ 147 mil | R$ 7,74 | software de gestão escolar | 12 outra × R$ 12 mil: outro item | Inexigibilidade | — | Contratação de empresa especializada para emissão, gestão e administração de cartões de crédito destinados à execução do Programa de Apoio ao Estudante (PAE), que concede incentivo financeiro educacional na modalidade de… | https://pncp.gov.br/app/editais/30035964000136/2025/7 |
 | AUTENTIC CERTIFICADORA DIGITAL LTDA em Mossoró | 2025 | R$ 10 mil | R$ 0,52 | plataforma e conteúdo digital | 100 unidade × R$ 99,00: equipamento ou consumo | Dispensa | — | [Portal de Compras Públicas] - O objeto da presente dispensa é a escolha da proposta mais vantajosa para a Contratação de empresa para o fornecimento de Certificado Digital e-CNPJ para equipamento de servidor do tipo A1,… | https://pncp.gov.br/app/editais/08348971000139/2025/87 |
 | ARTE MUSICAL DISTRIBUIDORA DE INSTRUMENTOS MUSICAIS LTDA em Mossoró | 2025 | R$ 7 mil | R$ 0,39 | material didático e sistema de ensino | 10 unidade × R$ 498,55: outro item (+3 itens) | Dispensa | — | [Portal de Compras Públicas] - O objeto da presente dispensa é a escolha da proposta mais vantajosa para a aquisição de material didático-musical (instrumentos musicais, partituras, equipamentos de áudio, entre outros) p… | https://pncp.gov.br/app/editais/08348971000139/2025/61 |
 | NP TECNOLOGIA E GESTAO DE DADOS LTDA em Mossoró | 2026 | R$ 118 mil | R$ 6,20 | software de gestão escolar | 4 unidade × R$ 29 mil: plataforma e licença digital | Inexigibilidade | — | Contratação de licença de uso da plataforma Banco de Preços – Plano Ultra, compreendendo o licenciamento de solução tecnológica proprietária, em ambiente web (Software as a Service – SaaS), destinada à realização de pesq… | https://pncp.gov.br/app/editais/30035964000136/2026/3 |
@@ -6555,7 +6442,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Pendências
 
-14 contratos, R$ 205 mil, 1.521 matrículas na rede municipal; 11 fornecedores.
+6 contratos, R$ 137 mil, 1.521 matrículas na rede municipal; 3 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -6564,14 +6451,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | UNDIME - UNIAO DOS DIRIGENTES MUNIC. DE EDUCAÇÃO D em Pendências | 2025 | R$ 500,00 | R$ 0,33 | formação e acompanhamento | 2 unidade × R$ 250,00: outro item | Inexigibilidade | — | Pagamento da taxa de inscrição, referente à participação da Secretária Municipal de Educação e Presidente do Conselho Municipal de Educação no Seminário promovido pela UNDIME/RN e UNCME/RN, a ser realizado no dia 28 de m… | https://pncp.gov.br/app/editais/08122657000133/2025/34 |
 | UNDIME - UNIAO DOS DIRIGENTES MUNIC. DE EDUCAÇÃO D em Pendências | 2025 | R$ 500,00 | R$ 0,33 | formação e acompanhamento | 1 unidade × R$ 500,00: outro item | Inexigibilidade | — | Pagamento de inscrição no valor de R$ 500,00 (quinhentos reais), destinada à participação de membros da Secretaria de Educação e da Gestora Municipal no evento 5ª UNDIME/RN em Movimento, que ocorrerá entre os dias 18 e 2… | https://pncp.gov.br/app/editais/08122657000133/2025/72 |
 | UNDIME - UNIAO DOS DIRIGENTES MUNIC. DE EDUCAÇÃO D em Pendências | 2025 | R$ 250,00 | R$ 0,16 | formação e acompanhamento | 1 unidade × R$ 250,00: outro item | Inexigibilidade | — | Pagamento da taxa de inscrição, referente à participação de membro do Conselho Municipal de Educação no Seminário promovido pela UNDIME/RN e UNCME/RN, a ser realizado no dia 28 de maio de 2025, no Centro Municipal de Ref… | https://pncp.gov.br/app/editais/08122657000133/2025/35 |
-| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Pendências | 2026 | R$ 15 mil | R$ 9,97 | programa pedagógico (projetos, kits) | 4 unidade × R$ 4 mil: outro item | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
-| Floripa Sol RN Comércio e Serviços Ltda em Pendências | 2026 | R$ 13 mil | R$ 8,54 | programa pedagógico (projetos, kits) | 4 unidade × R$ 2 mil: equipamento ou consumo (+2 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
-| GQS ELETROS E EQUIPAMENTOS LTDA - EPP em Pendências | 2026 | R$ 11 mil | R$ 7,20 | programa pedagógico (projetos, kits) | 8 unidade × R$ 870,92: outro item (+2 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
-| MIX POPULAR MM LTDA em Pendências | 2026 | R$ 8 mil | R$ 5,08 | programa pedagógico (projetos, kits) | 3 unidade × R$ 1 mil: outro item (+3 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
-| JE ATACADO LTDA em Pendências | 2026 | R$ 7 mil | R$ 4,73 | programa pedagógico (projetos, kits) | 5 unidade × R$ 506,44: outro item (+3 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
-| GPB SOLUCOES EMPRESARIAS LTDA em Pendências | 2026 | R$ 6 mil | R$ 4,13 | programa pedagógico (projetos, kits) | 20 unidade × R$ 197,49: outro item (+1 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
-| INOVA COMERCIO E SOLUCOES LTDA em Pendências | 2026 | R$ 4 mil | R$ 2,47 | programa pedagógico (projetos, kits) | 5 unidade × R$ 650,00: outro item (+1 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
-| GMC DISTRIBUIDORA HOSPITALAR LTDA em Pendências | 2026 | R$ 3 mil | R$ 2,02 | programa pedagógico (projetos, kits) | 4 unidade × R$ 769,49: outro item | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos, eletrodomésticos, materiais permanentes, recursos terapêuticos, pedagógicos e lúdicos, destinados à estruturação, organização e pleno funcionamento do CENTRO DE TERAPIAS CUIDAR, vi… | https://pncp.gov.br/app/editais/08122657000133/2026/91 |
 | UNDIME - UNIAO DOS DIRIGENTES MUNIC. DE EDUCAÇÃO D em Pendências | 2026 | R$ 378,00 | R$ 0,25 | formação e acompanhamento | 1 unidade × R$ 378,00: outro item | Inexigibilidade | — | Pagamento de 01 (uma) inscrição para participação de Marione de Souza Ramos, Secretária Municipal de Educação e Desporto de Pendências/RN, no Seminário de Planeja-mento dos Dirigentes Municipais de Educação – Ações e Est… | https://pncp.gov.br/app/editais/08122657000133/2026/104 |
 
 ### Portalegre
@@ -6751,12 +6630,11 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Santa Maria
 
-2 contratos, R$ 130 mil, 981 matrículas na rede municipal; 2 fornecedores.
+1 contratos, R$ 115 mil, 981 matrículas na rede municipal; 1 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | TOP DOWN CONSULTORIA LTDA em Santa Maria | 2026 | R$ 115 mil | R$ 117,42 | software de gestão escolar | 12 mês × R$ 4 mil: plataforma e licença digital (+5 itens) | Inexigibilidade | — | CONTRATAÇÃO DE PESSOA JURÍDICA PARA FORNECIMENTO DE CESSÃO DE DIREITO DE USO DE SISTEMAS INTEGRADOS PARA GESTÃO PÚBLICA, HOSPEDAGEM E PRESTAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS DE MANUTENÇÃO PREVENTIVA, CORRETIVA, EVO… | https://pncp.gov.br/app/editais/01612438000193/2026/11 |
-| empresa individual em Santa Maria | 2026 | R$ 14 mil | R$ 14,68 | software de gestão escolar | 12 mês × R$ 1 mil: equipamento ou consumo | Dispensa | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO, IMPLANTAÇÃO, LICENCIAMENTO, HOSPEDAGEM, MANUTENÇÃO, SUPORTE TÉCNICO E ATUALIZAÇÃO DE SOLUÇÃO TECNOLÓGICA INTEGRADA DE GESTÃO DOCUMENTAL E TRAMITAÇÃO ELETRÔNICA DE D… | https://pncp.gov.br/app/editais/01612438000193/2026/21 |
 
 ### Santana do Matos
 
@@ -6833,7 +6711,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Serra Caiada
 
-19 contratos, R$ 2,0 mi, 2.505 matrículas na rede municipal; 10 fornecedores.
+18 contratos, R$ 1,9 mi, 2.505 matrículas na rede municipal; 9 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -6849,7 +6727,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Serra Caiada | 2025 | R$ 50 mil | R$ 19,91 | cursos para alunos (profissionalizante, preparatório) | 1.050 outra × R$ 47,50: outro item | Dispensa | — | Contratação de empresa especializada em aulas preparatórias para o processo seletivo do IFRN – Cursos Técnicos de Nível Médio na Forma Integrada – para alunos da Rede Municipal de Ensino de Serra Caiada/RN. | https://pncp.gov.br/app/editais/08078412000156/2025/50 |
 | URANIA PLANETARIOS E OBSERVATORIOS LTDA em Serra Caiada | 2025 | R$ 30 mil | R$ 12,06 | plataforma e conteúdo digital | 4 outra × R$ 7 mil: equipamento ou consumo | Inexigibilidade | — | Contratação de serviço de locação de planetário digital móvel com realização de oficinas astronômicas para a Rede Municipal de Ensino de Serra Caiada/RN. | https://pncp.gov.br/app/editais/08078412000156/2025/49 |
 | empresa individual em Serra Caiada | 2026 | R$ 134 mil | R$ 53,46 | material didático e sistema de ensino | 50 unidade × R$ 590,00: formação de professores (+5 itens) | Inexigibilidade | — | Contratação de pessoa jurídica para fornecimento de material didático de arte-música destinado à etapa de Educação Infantil da Rede Municipal de Ensino de Serra Caiada/RN. | https://pncp.gov.br/app/editais/08078412000156/2026/47 |
-| BANCO DO BRASIL S/A em Serra Caiada | 2026 | R$ 84 mil | R$ 33,53 | software de gestão escolar | 12 mês × R$ 7 mil: equipamento ou consumo | Dispensa | — | Contratação de empresa para prestação dos serviços de disponibilização de solução tecnológica em ambiente web, com fornecimento de licença de uso na modalidade Software as a Service (SaaS), compreendendo os serviços de i… | https://pncp.gov.br/app/editais/08078412000156/2026/80 |
 | LUME CENTRO INTEGRADO DE SAUDE E FORMACAO LTDA em Serra Caiada | 2026 | R$ 61 mil | R$ 24,35 | formação e acompanhamento | 3 outra × R$ 20 mil: outro item | Dispensa | — | Contratação de empresa especializada para realização de curso relativo à educação especial inclusiva, junto à Secretaria Municipal de Educação do Município de Serra Caiada/RN. | https://pncp.gov.br/app/editais/08078412000156/2026/59 |
 | empresa individual em Serra Caiada | 2026 | R$ 61 mil | R$ 24,31 | formação e acompanhamento | 7 outra × R$ 9 mil: formação de professores | Dispensa | — | Contratação de empresa especializada para execução de formação continuada no campo da EDUCAÇÃO INTEGRAL, junto à Secretaria Municipal de Educação do Município de Serra Caiada/RN. | https://pncp.gov.br/app/editais/08078412000156/2026/48 |
 | empresa individual em Serra Caiada | 2026 | R$ 59 mil | R$ 23,36 | programa pedagógico (projetos, kits) | 1 outra × R$ 59 mil: formação de professores | Dispensa | — | Contratação de empresa especializada para realização dos serviços de planejamento, organização e execução da Jornada Pedagógica 2026, junto à Secretaria Municipal de Educação do Município de Serra Caiada/RN. | https://pncp.gov.br/app/editais/08078412000156/2026/4 |

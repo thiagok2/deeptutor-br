@@ -1,10 +1,10 @@
 # Contratos de educação: Pernambuco (PE)
 
-> **Base interna da equipe do EduTrilha.** Cada contrato que entrou nas contas de [PE.md](PE.md) (mesmo filtro do que é educação, mesma regra de pessoa física). Gerado em 27/12/2026 por `especialista_mercado.py --uf PE`.
+> **Base interna da equipe do EduTrilha.** Cada contrato que entrou nas contas de [PE.md](PE.md) (mesmo filtro do que é educação, mesma regra de pessoa física). Gerado em 28/12/2026 por `especialista_mercado.py --uf PE`.
 
 Valor é o homologado ou contratado (não o pago), por fornecedor dentro da compra. R$ por aluno = valor ÷ matrículas da rede municipal (só prefeituras). Item principal = o item de maior valor da compra, com quantidade × preço unitário homologado. Ata = registro de preço ou adesão a ata de outro ente.
 
-Total: 1504 contratos, R$ 806,9 mi.
+Total: 1474 contratos, R$ 798,1 mi.
 
 ## Por fornecedor
 
@@ -126,26 +126,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | UNICA SANEANTES LTDA em São Caitano | 2026 | R$ 5 mil | R$ 0,96 | material didático e sistema de ensino | 150 outra × R$ 13,89: equipamento ou consumo (+15 itens) | Pregão - Eletrônico | sim | Registro de Preços para a aquisição parcelada de materiais de expediente, didáticos e permanentes complementares, destinados às Secretarias vinculadas à Prefeitura Municipal de São Caetano/PE, bem como ao Fundo Municipal… | https://pncp.gov.br/app/editais/10091585000156/2026/4 |
 | UNICA SANEANTES LTDA em Tupanatinga | 2024 | R$ 505 mil | R$ 117,35 | material didático e sistema de ensino | 6.000 outra × R$ 7,18: equipamento ou consumo (+44 itens) | Pregão - Eletrônico | sim | Registro de preços para eventual aquisição de material didático e expediente para o Fundo Municipal de Educação. | https://pncp.gov.br/app/editais/31748757000191/2024/4 |
 
-### RPS DISTRIBUIDORA DE PRODUTOS LIMITADA, CNPJ 02889655000198
-
-13 redes (Aliança, Altinho, Bonito, Cabo de Santo Agostinho, Caetés, Capoeiras, Glória do Goitá, Itambé, Jaqueira, Lagoa dos Gatos, Pedra, São Caitano, Vertente do Lério); 13 contratos; R$ 128 mil; vende: programa pedagógico (projetos, kits) R$ 77 mil; material didático e sistema de ensino R$ 49 mil; software de gestão escolar R$ 2 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Aliança | 2025 | R$ 18 mil | R$ 3,59 | material didático e sistema de ensino | 144 unidade × R$ 124,50: outro item | Pregão - Eletrônico | sim | Formalização de Ata de Registro de Preços visando a Aquisição parcelada de Materiais de Expediente, didático e papelaria, com vistas a atender as Secretarias Municipais da Aliança – PE, o Fundo Municipal de Assistência S… | https://pncp.gov.br/app/editais/10164028000118/2025/16 |
-| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Altinho | 2026 | R$ 4 mil | R$ 1,91 | material didático e sistema de ensino | 40 unidade × R$ 103,99: outro item | Pregão - Eletrônico | sim | Registro de Preços para futura e eventual aquisição parcelada de materiais de expediente e materiais didáticos, destinados ao atendimento das necessidades das Secretarias vinculadas à Prefeitura Municipal, bem como do Fu… | https://pncp.gov.br/app/editais/10091502000129/2026/13 |
-| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Bonito | 2026 | R$ 1 mil | R$ 0,21 | material didático e sistema de ensino | 800 unidade × R$ 1,40: outro item | Pregão - Eletrônico | — | Pregão Eletrônico para aquisição de MATERIAIS DE EXPEDIENTE E MATERIAIS DIDÁTICOS destinados ao atendimento das necessidades das escolas da Rede Pública Municipal de Ensino e dos setores administrativos da Secretaria Mun… | https://pncp.gov.br/app/editais/10121515000101/2026/23 |
-| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Cabo de Santo Agostinho | 2025 | R$ 2 mil | R$ 0,07 | software de gestão escolar | 5 unidade × R$ 388,95: outro item | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Caetés | 2026 | R$ 230,00 | R$ 0,05 | material didático e sistema de ensino | 100 outra × R$ 2,30: outro item | Pregão - Eletrônico | — | Aquisição parcelada de materiais didáticos e de expediente destinados ao atendimento das demandas do Ensino Integral e da realização do Desfile Cívico do Município de Caetés/PE. | https://pncp.gov.br/app/editais/10131720000140/2026/27 |
-| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Capoeiras | 2026 | R$ 10 mil | R$ 3,12 | material didático e sistema de ensino | 200 unidade × R$ 26,00: outro item (+1 itens) | Pregão - Eletrônico | sim | Registro de preços para eventual aquisição de material de expediente e didático para atender as necessidades de diversas secretarias do Município de Capoeiras - PE | https://pncp.gov.br/app/editais/11256088000123/2026/12 |
-| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Glória do Goitá | 2025 | R$ 15 mil | R$ 3,62 | programa pedagógico (projetos, kits) | 19 unidade × R$ 449,90: outro item (+1 itens) | Pregão - Eletrônico | — | Contratação de empresa para fornecimento, na forma parcelada, de material permanente, do tipo: equipamentos de multimídia, objetivando ofertar todo apoio logístico necessário aos eventos, atividades pedagógicas e/ou admi… | https://pncp.gov.br/app/editais/36375808000109/2025/14 |
-| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Itambé | 2026 | R$ 3 mil | R$ 0,66 | material didático e sistema de ensino | 3.000 unidade × R$ 0,87: outro item (+1 itens) | Pregão - Eletrônico | sim | Formalização de Ata Registro de preços para futura e eventual Contratação de empresa especializada na aquisição parcelada de materiais de expediente e didático, destinados as diversas Secretarias da Prefeitura, do Fundo … | https://pncp.gov.br/app/editais/10150050000109/2026/9 |
-| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Jaqueira | 2026 | R$ 126,40 | R$ 0,06 | programa pedagógico (projetos, kits) | 8 unidade × R$ 15,80: outro item | Pregão - Eletrônico | — | AQUISIÇÃO DE EQUIPAMENTOS DE INFORMÁTICA DESTINADOS AO ATENDIMENTO DAS DEMANDAS ADMINISTRATIVAS E PEDAGÓGICAS DO FUNDO MUNICIPAL DE EDUCAÇÃO, VISANDO À MODERNIZAÇÃO TECNOLÓGICA DAS UNIDADES ESCOLARES E SETORES ADMINISTRA… | https://pncp.gov.br/app/editais/30609545000160/2026/1 |
-| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Lagoa dos Gatos | 2025 | R$ 44 mil | R$ 18,73 | programa pedagógico (projetos, kits) | 10 unidade × R$ 3 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | REGISTRO DE PREÇO PARA AQUISIÇÃO DE ITENS DE INFORMÁTICA, COMPREENDENDO IMPRESSORAS MULTIFUNCIONAIS E RETROPROJETORES, destinados a suprir as necessidades administrativas e pedagógicas da Secretaria Municipal de Educação… | https://pncp.gov.br/app/editais/11480848000181/2025/21 |
-| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Pedra | 2026 | R$ 18 mil | R$ 6,52 | programa pedagógico (projetos, kits) | 2.400 unidade × R$ 3,11: outro item (+2 itens) | Pregão - Eletrônico | sim | [Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE MATERIAL ESCOLAR E PEDAGOGICOS PARA OS ALUNOS E PROFESSORES DAS ESCOLAS MUNICIPAIS DE PEDRA, CONFORME CONDIÇÕES, Q… | https://pncp.gov.br/app/editais/10106227000170/2026/39 |
-| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em São Caitano | 2025 | R$ 13 mil | R$ 2,62 | material didático e sistema de ensino | 1.950 unidade × R$ 6,80: outro item | Pregão - Eletrônico | sim | Registro de Preços para a aquisição parcelada de materiais de expediente, didáticos e permanentes, destinados às Secretarias vinculadas à Prefeitura Municipal de São Caetano/PE, bem como ao Fundo Municipal de Saúde e ao … | https://pncp.gov.br/app/editais/10091585000156/2025/58 |
-| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Vertente do Lério | 2026 | R$ 104,40 | R$ 0,06 | programa pedagógico (projetos, kits) | 1 unidade × R$ 104,40: outro item | Pregão - Eletrônico | sim | Registro de Preços para contratação de empresa visando o fornecimento parcelado de materiais, mobiliários, equipamentos e demais bens permanentes destinados às atividades pedagógicas, recreativas, administrativas e de ap… | https://pncp.gov.br/app/editais/31055800000133/2026/10 |
-
 ### empresa individual
 
 12 redes (Bom Jardim, Cachoeirinha, Catende, Frei Miguelinho, João Alfredo, Lagoa de Itaenga, Rio Formoso, Santa Filomena, Tabira, Vertente do Lério, Vicência, Água Preta); 24 contratos; R$ 3,6 mi; vende: formação e acompanhamento R$ 2,4 mi; software de gestão escolar R$ 848 mil; avaliação, simulado e questões R$ 264 mil; programa pedagógico (projetos, kits) R$ 39 mil.
@@ -176,6 +156,25 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Vertente do Lério | 2026 | R$ 120 mil | R$ 73,22 | formação e acompanhamento | 1 unidade × R$ 120 mil: outro item | Inexigibilidade | — | Inscrição de 150 (cento e cinquenta) servidores da Secretaria Municipal de Educação de Vertente do Lério no "8º Congresso SICAP Soluções", tema "Da secretaria à sala de aula: Gestão Educacional que conecta liderança, pro… | https://pncp.gov.br/app/editais/31055800000133/2026/9 |
 | empresa individual em Vicência | 2025 | R$ 264 mil | R$ 63,29 | avaliação, simulado e questões | 1 unidade × R$ 264 mil: outro item | Pregão - Eletrônico | — | Contratação de empresa especializada no fornecimento de Sistema de Diário de Classe Eletrônico e Sistema de Avaliações Diagnósticas, visando atender às demandas da Secretaria Municipal de Educação, Cultura e Esportes do … | https://pncp.gov.br/app/editais/10168235000140/2025/39 |
 | empresa individual em Água Preta | 2024 | R$ 160 mil | R$ 44,00 | formação e acompanhamento | 200 unidade × R$ 800,00: outro item | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA REALIZAÇÃO DO 1° CONGRESSO EDUCACIONAL, DESTINADOS A PARTICIPAÇÃO DE PROFESSORES DA REDE MUNICIPAL DE EDUCAÇÃO DO MUNICIPIO DA AGUA PRETA-PE. | https://pncp.gov.br/app/editais/10183929000157/2024/85 |
+
+### RPS DISTRIBUIDORA DE PRODUTOS LIMITADA, CNPJ 02889655000198
+
+12 redes (Aliança, Altinho, Bonito, Caetés, Capoeiras, Glória do Goitá, Itambé, Jaqueira, Lagoa dos Gatos, Pedra, São Caitano, Vertente do Lério); 12 contratos; R$ 126 mil; vende: programa pedagógico (projetos, kits) R$ 77 mil; material didático e sistema de ensino R$ 49 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Aliança | 2025 | R$ 18 mil | R$ 3,59 | material didático e sistema de ensino | 144 unidade × R$ 124,50: outro item | Pregão - Eletrônico | sim | Formalização de Ata de Registro de Preços visando a Aquisição parcelada de Materiais de Expediente, didático e papelaria, com vistas a atender as Secretarias Municipais da Aliança – PE, o Fundo Municipal de Assistência S… | https://pncp.gov.br/app/editais/10164028000118/2025/16 |
+| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Altinho | 2026 | R$ 4 mil | R$ 1,91 | material didático e sistema de ensino | 40 unidade × R$ 103,99: outro item | Pregão - Eletrônico | sim | Registro de Preços para futura e eventual aquisição parcelada de materiais de expediente e materiais didáticos, destinados ao atendimento das necessidades das Secretarias vinculadas à Prefeitura Municipal, bem como do Fu… | https://pncp.gov.br/app/editais/10091502000129/2026/13 |
+| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Bonito | 2026 | R$ 1 mil | R$ 0,21 | material didático e sistema de ensino | 800 unidade × R$ 1,40: outro item | Pregão - Eletrônico | — | Pregão Eletrônico para aquisição de MATERIAIS DE EXPEDIENTE E MATERIAIS DIDÁTICOS destinados ao atendimento das necessidades das escolas da Rede Pública Municipal de Ensino e dos setores administrativos da Secretaria Mun… | https://pncp.gov.br/app/editais/10121515000101/2026/23 |
+| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Caetés | 2026 | R$ 230,00 | R$ 0,05 | material didático e sistema de ensino | 100 outra × R$ 2,30: outro item | Pregão - Eletrônico | — | Aquisição parcelada de materiais didáticos e de expediente destinados ao atendimento das demandas do Ensino Integral e da realização do Desfile Cívico do Município de Caetés/PE. | https://pncp.gov.br/app/editais/10131720000140/2026/27 |
+| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Capoeiras | 2026 | R$ 10 mil | R$ 3,12 | material didático e sistema de ensino | 200 unidade × R$ 26,00: outro item (+1 itens) | Pregão - Eletrônico | sim | Registro de preços para eventual aquisição de material de expediente e didático para atender as necessidades de diversas secretarias do Município de Capoeiras - PE | https://pncp.gov.br/app/editais/11256088000123/2026/12 |
+| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Glória do Goitá | 2025 | R$ 15 mil | R$ 3,62 | programa pedagógico (projetos, kits) | 19 unidade × R$ 449,90: outro item (+1 itens) | Pregão - Eletrônico | — | Contratação de empresa para fornecimento, na forma parcelada, de material permanente, do tipo: equipamentos de multimídia, objetivando ofertar todo apoio logístico necessário aos eventos, atividades pedagógicas e/ou admi… | https://pncp.gov.br/app/editais/36375808000109/2025/14 |
+| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Itambé | 2026 | R$ 3 mil | R$ 0,66 | material didático e sistema de ensino | 3.000 unidade × R$ 0,87: outro item (+1 itens) | Pregão - Eletrônico | sim | Formalização de Ata Registro de preços para futura e eventual Contratação de empresa especializada na aquisição parcelada de materiais de expediente e didático, destinados as diversas Secretarias da Prefeitura, do Fundo … | https://pncp.gov.br/app/editais/10150050000109/2026/9 |
+| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Jaqueira | 2026 | R$ 126,40 | R$ 0,06 | programa pedagógico (projetos, kits) | 8 unidade × R$ 15,80: outro item | Pregão - Eletrônico | — | AQUISIÇÃO DE EQUIPAMENTOS DE INFORMÁTICA DESTINADOS AO ATENDIMENTO DAS DEMANDAS ADMINISTRATIVAS E PEDAGÓGICAS DO FUNDO MUNICIPAL DE EDUCAÇÃO, VISANDO À MODERNIZAÇÃO TECNOLÓGICA DAS UNIDADES ESCOLARES E SETORES ADMINISTRA… | https://pncp.gov.br/app/editais/30609545000160/2026/1 |
+| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Lagoa dos Gatos | 2025 | R$ 44 mil | R$ 18,73 | programa pedagógico (projetos, kits) | 10 unidade × R$ 3 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | REGISTRO DE PREÇO PARA AQUISIÇÃO DE ITENS DE INFORMÁTICA, COMPREENDENDO IMPRESSORAS MULTIFUNCIONAIS E RETROPROJETORES, destinados a suprir as necessidades administrativas e pedagógicas da Secretaria Municipal de Educação… | https://pncp.gov.br/app/editais/11480848000181/2025/21 |
+| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Pedra | 2026 | R$ 18 mil | R$ 6,52 | programa pedagógico (projetos, kits) | 2.400 unidade × R$ 3,11: outro item (+2 itens) | Pregão - Eletrônico | sim | [Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE MATERIAL ESCOLAR E PEDAGOGICOS PARA OS ALUNOS E PROFESSORES DAS ESCOLAS MUNICIPAIS DE PEDRA, CONFORME CONDIÇÕES, Q… | https://pncp.gov.br/app/editais/10106227000170/2026/39 |
+| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em São Caitano | 2025 | R$ 13 mil | R$ 2,62 | material didático e sistema de ensino | 1.950 unidade × R$ 6,80: outro item | Pregão - Eletrônico | sim | Registro de Preços para a aquisição parcelada de materiais de expediente, didáticos e permanentes, destinados às Secretarias vinculadas à Prefeitura Municipal de São Caetano/PE, bem como ao Fundo Municipal de Saúde e ao … | https://pncp.gov.br/app/editais/10091585000156/2025/58 |
+| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Vertente do Lério | 2026 | R$ 104,40 | R$ 0,06 | programa pedagógico (projetos, kits) | 1 unidade × R$ 104,40: outro item | Pregão - Eletrônico | sim | Registro de Preços para contratação de empresa visando o fornecimento parcelado de materiais, mobiliários, equipamentos e demais bens permanentes destinados às atividades pedagógicas, recreativas, administrativas e de ap… | https://pncp.gov.br/app/editais/31055800000133/2026/10 |
 
 ### PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA, CNPJ 01146871000180
 
@@ -278,14 +277,13 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### EDITORA TRATO LTDA, CNPJ 39954004000144
 
-9 redes (Amaraji, Cachoeirinha, Catende, Chã Grande, Inajá, Mirandiba, Palmares, Panelas, Paulista); 15 contratos; R$ 8,6 mi; vende: material didático e sistema de ensino R$ 5,2 mi; programa pedagógico (projetos, kits) R$ 3,4 mi.
+9 redes (Amaraji, Cachoeirinha, Catende, Chã Grande, Inajá, Mirandiba, Palmares, Panelas, Paulista); 14 contratos; R$ 8,0 mi; vende: material didático e sistema de ensino R$ 5,2 mi; programa pedagógico (projetos, kits) R$ 2,9 mi.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | EDITORA TRATO LTDA em Amaraji | 2026 | R$ 600 mil | R$ 213,07 | material didático e sistema de ensino | 2.500 unidade × R$ 240,00: livro didático, apostila e sistema de ensino | Inexigibilidade | — | AQUISIÇÃO DE LIVROS DA COLEÇÃO “AMARAJI/PE – VALORIZAÇÃO CULTURAL, HISTÓRICA E GEOGRÁFICA”, DESTINADOS AOS ALUNOS E PROFESSORES DO ENSINO FUNDAMENTAL DA REDE MUNICIPAL DE ENSINO DE AMARAJI – PE. | https://pncp.gov.br/app/editais/31030116000105/2026/12 |
 | EDITORA TRATO LTDA em Cachoeirinha | 2026 | R$ 1,0 mi | R$ 429,52 | material didático e sistema de ensino | 2.100 unidade × R$ 240,00: livro didático, apostila e sistema de ensino (+3 itens) | Pregão - Eletrônico | sim | Registro de Preços de solução pedagógica para o fortalecimento das práticas de educação inclusiva e aquisição de material didático-pedagógico destinado ao ensino da história, da cultura, da geografia e da identidade do M… | https://pncp.gov.br/app/editais/22890557000188/2026/28 |
 | EDITORA TRATO LTDA em Catende | 2026 | R$ 554 mil | R$ 132,84 | programa pedagógico (projetos, kits) | 1.800 kit × R$ 285,00: livro didático, apostila e sistema de ensino (+1 itens) | Pregão - Eletrônico | — | CONTRATAÇÃO DE EMPRESA PARA FUTURA AQUISIÇÃO DE PROJETO PEDAGOGICO: EDUCAÇÃO PROMOVENDO CIDADANIA: CIDADE MAIS SORRIDENTE, DESTINADOS AOS ALUNOS E PROFESSORES DO ENSINO FUNDAMENTAL NOS INICIAIS DA REDE MUNICIPAL DE ENSIN… | https://pncp.gov.br/app/editais/10186138000180/2026/33 |
-| EDITORA TRATO LTDA em Catende | 2026 | R$ 554 mil | R$ 132,84 | programa pedagógico (projetos, kits) | 1.800 kit × R$ 285,00: livro didático, apostila e sistema de ensino (+1 itens) | Pregão - Eletrônico | — | CONTRATAÇÃO DE EMPRESA PARA FUTURA AQUISIÇÃO DE PROJETO PEDAGOGICO: EDUCAÇÃO PROMOVENDO CIDADANIA: CIDADE MAIS SORRIDENTE, DESTINADOS AOS ALUNOS E PROFESSORES DO ENSINO FUNDAMENTAL NOS INICIAIS DA REDE MUNICIPAL DE ENSIN… | https://pncp.gov.br/app/editais/10186138000180/2026/36 |
 | EDITORA TRATO LTDA em Chã Grande | 2024 | R$ 28,00 | R$ 0,01 | material didático e sistema de ensino | 1 unidade × R$ 7,00: livro paradidático e literatura (+3 itens) | Pregão - Eletrônico | sim | [LICITANET] - Registro de preços por item, consignado em Ata, pelo prazo de 12 (doze) meses, para eventual e futura Aquisição dos livros Chã Grande, minha história, minha gente - valorização cultural, histórica e geográf… | https://pncp.gov.br/app/editais/30005980000186/2024/21 |
 | EDITORA TRATO LTDA em Inajá | 2024 | R$ 336 mil | R$ 88,03 | material didático e sistema de ensino | 2.000 unidade × R$ 168,00: livro paradidático e literatura | Pregão - Eletrônico | sim | [Portal de Compras Públicas] - Registro de preços para futura aquisição do livro VALORIZAÇÃO CULTURAL, HISTÓRICA E GEOGRAFICA: DO MUNICIPIO DE INAJÁ – PE, DESTINADO AOS ALUNOS E PROFESSORES DO ENSINO FUNDAMENTAL DA REDE … | https://pncp.gov.br/app/editais/10106219000123/2024/6 |
 | EDITORA TRATO LTDA em Mirandiba | 2025 | R$ 500 mil | R$ 194,05 | programa pedagógico (projetos, kits) | 900 kit × R$ 240,00: livro didático, apostila e sistema de ensino (+3 itens) | Pregão - Eletrônico | sim | Registro de preços, pelo prazo de 12 (doze) meses, para eventual aquisição de materiais pedagógicos para Escolas da Rede Municipal de Ensino, conforme especificações, quantidades e condições estabelecidas no Termo de Ref… | https://pncp.gov.br/app/editais/11043312000107/2025/125 |
@@ -297,24 +295,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | EDITORA TRATO LTDA em Panelas | 2025 | R$ 405 mil | R$ 81,80 | programa pedagógico (projetos, kits) | 1 kit × R$ 405 mil: outro item | Inexigibilidade | — | Aquisição do Projeto Pedagógico: "Educação Promovendo Cidadania: Cidade Mais Sorridente", destinado aos alunos e professores do Ensino Fundamental (anos iniciais) da Rede Municipal de Ensino de Panelas/PE, conforme espec… | https://pncp.gov.br/app/editais/10215176000114/2025/83 |
 | EDITORA TRATO LTDA em Panelas | 2025 | R$ 248 mil | R$ 49,99 | programa pedagógico (projetos, kits) | 1 kit × R$ 248 mil: outro item | Inexigibilidade | — | Aquisição do Projeto Pedagógico: "Educação Promovendo Cidadania: Cidade Mais Sorridente", destinado aos alunos e professores do Ensino Infantil da Rede Municipal de Ensino de Panelas/PE, conforme especificações e condiçõ… | https://pncp.gov.br/app/editais/10215176000114/2025/63 |
 | EDITORA TRATO LTDA em Paulista | 2026 | R$ 493 mil | R$ 23,35 | material didático e sistema de ensino | 2.053 unidade × R$ 240,00: outro item | Inexigibilidade | — | 1.1. Contratação de pessoa jurídica especializada no fornecimento de materiais didáticos complementares impressos voltados à promoção da saúde bucal, destinados aos alunos do 1º ano do Ensino Fundamental (Anos Iniciais) … | https://pncp.gov.br/app/editais/10408839000117/2026/56 |
-
-### DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA, CNPJ 40876269000150
-
-9 redes (Bonito, Caetés, Carpina, Caruaru, Catende, Itambé, Pedra, Salgueiro, Verdejante); 11 contratos; R$ 1,7 mi; vende: programa pedagógico (projetos, kits) R$ 1,1 mi; material didático e sistema de ensino R$ 375 mil; formação e acompanhamento R$ 243 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Bonito | 2026 | R$ 10 mil | R$ 1,81 | material didático e sistema de ensino | 720 unidade × R$ 7,09: outro item (+5 itens) | Pregão - Eletrônico | — | Pregão Eletrônico para aquisição de MATERIAIS DE EXPEDIENTE E MATERIAIS DIDÁTICOS destinados ao atendimento das necessidades das escolas da Rede Pública Municipal de Ensino e dos setores administrativos da Secretaria Mun… | https://pncp.gov.br/app/editais/10121515000101/2026/23 |
-| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Caetés | 2026 | R$ 851 mil | R$ 179,29 | programa pedagógico (projetos, kits) | 1.142 kit × R$ 257,88: outro item (+4 itens) | Pregão - Eletrônico | — | Contratação de empresa para aquisição de kits pedagógicos, previamente montados e embalados pela empresa contratada, destinados aos alunos e professores da Rede Pública Municipal de Ensino de Caetés/PE. | https://pncp.gov.br/app/editais/10131720000140/2026/39 |
-| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Caetés | 2026 | R$ 237 mil | R$ 49,85 | formação e acompanhamento | 40 outra × R$ 1 mil: equipamento ou consumo (+70 itens) | Pregão - Eletrônico | sim | Registro de Preços para aquisição de materiais esportivos destinados ao atendimento das atividades esportivas, educacionais, recreativas e de treinamento desenvolvidas pela Administração Pública Municipal de Caetés/PE | https://pncp.gov.br/app/editais/10131720000140/2026/18 |
-| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Caetés | 2026 | R$ 159 mil | R$ 33,45 | material didático e sistema de ensino | 1.500 outra × R$ 22,40: equipamento ou consumo (+79 itens) | Pregão - Eletrônico | — | Aquisição parcelada de materiais didáticos e de expediente destinados ao atendimento das demandas do Ensino Integral e da realização do Desfile Cívico do Município de Caetés/PE. | https://pncp.gov.br/app/editais/10131720000140/2026/27 |
-| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Carpina | 2026 | R$ 72 mil | R$ 9,13 | programa pedagógico (projetos, kits) | 32 unidade × R$ 888,00: outro item (+15 itens) | Pregão - Eletrônico | — | Contratação de empresa especializada para fornecimento de mobiliários, eletrodomésticos, equipamentos, utensílios de cozinha, materiais pedagógicos, brinquedos educativos e itens recreativos destinados à equipagem de uni… | https://pncp.gov.br/app/editais/59593430000107/2026/13 |
-| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Caruaru | 2026 | R$ 135 mil | R$ 2,76 | programa pedagógico (projetos, kits) | 3.167 unidade × R$ 23,27: outro item (+2 itens) | Pregão - Eletrônico | sim | Registro de preços visando à eventual e futura contratação de empresas especializadas para fornecimento de materiais de apoio pedagógico agrupados em kits, para atender as necessidades da Secretaria de Educação e Esporte… | https://pncp.gov.br/app/editais/10091536000113/2026/213 |
-| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Catende | 2026 | R$ 35 mil | R$ 8,37 | programa pedagógico (projetos, kits) | 2.000 unidade × R$ 12,47: outro item (+1 itens) | Pregão - Eletrônico | sim | Aquisição de Kit Escolar, Estojo e Mochila para distribuição aos alunos da Rede Municipal de Ensino de Catende/PE | https://pncp.gov.br/app/editais/10186138000180/2026/19 |
-| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Itambé | 2026 | R$ 64 mil | R$ 15,99 | material didático e sistema de ensino | 500 outra × R$ 21,94: equipamento ou consumo (+24 itens) | Pregão - Eletrônico | sim | Formalização de Ata Registro de preços para futura e eventual Contratação de empresa especializada na aquisição parcelada de materiais de expediente e didático, destinados as diversas Secretarias da Prefeitura, do Fundo … | https://pncp.gov.br/app/editais/10150050000109/2026/9 |
-| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Pedra | 2026 | R$ 28 mil | R$ 9,87 | programa pedagógico (projetos, kits) | 720 unidade × R$ 12,62: equipamento ou consumo (+12 itens) | Pregão - Eletrônico | sim | [Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE MATERIAL ESCOLAR E PEDAGOGICOS PARA OS ALUNOS E PROFESSORES DAS ESCOLAS MUNICIPAIS DE PEDRA, CONFORME CONDIÇÕES, Q… | https://pncp.gov.br/app/editais/10106227000170/2026/39 |
-| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Salgueiro | 2026 | R$ 142 mil | R$ 17,71 | material didático e sistema de ensino | 3.200 unidade × R$ 15,72: equipamento ou consumo (+14 itens) | Pregão - Eletrônico | sim | O objeto da presente licitação é a Formação de Ata de Registro de Preços para eventual aquisição de materiais de expediente e didáticos para Fundo de Educação do Município de Salgueiro/PE, conforme condições constantes n… | https://pncp.gov.br/app/editais/11361243000171/2026/81 |
-| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Verdejante | 2026 | R$ 7 mil | R$ 4,37 | formação e acompanhamento | 10 unidade × R$ 314,10: outro item (+9 itens) | Pregão - Eletrônico | sim | Registro de preços para eventual e futura contratação de empresa especializada no fornecimento de materiais esportivos, destinados ao atendimento das necessidades da Secretaria Municipal de Educação e Esporte, visando su… | https://pncp.gov.br/app/editais/11348570000193/2026/28 |
 
 ### MARKET - COMERCIO DE MERCADORIAS EM GERAL LTDA, CNPJ 24486986000209
 
@@ -348,6 +328,23 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | DAGEAL - COMÉRCIO DE MATERIAL DE ESCRITÓRIO LTDA em Lagoa dos Gatos | 2025 | R$ 2 mil | R$ 0,71 | material didático e sistema de ensino | 2.126 unidade × R$ 0,61: outro item (+1 itens) | Pregão - Eletrônico | sim | REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAL DE EXPEDIENTE E MATERIAL DIDÁTICO, visando atender as necessidades das Secretarias Municipais de Administração, Agricultura, Juventude, Infraestrutura, Finanças e Políticas P… | https://pncp.gov.br/app/editais/10192854000170/2025/20 |
 | DAGEAL - COMÉRCIO DE MATERIAL DE ESCRITÓRIO LTDA em São Caitano | 2025 | R$ 25 mil | R$ 4,95 | material didático e sistema de ensino | 710 outra × R$ 8,77: outro item (+7 itens) | Pregão - Eletrônico | sim | Registro de Preços para a aquisição parcelada de materiais de expediente, didáticos e permanentes, destinados às Secretarias vinculadas à Prefeitura Municipal de São Caetano/PE, bem como ao Fundo Municipal de Saúde e ao … | https://pncp.gov.br/app/editais/10091585000156/2025/58 |
 | DAGEAL - COMÉRCIO DE MATERIAL DE ESCRITÓRIO LTDA em Tupanatinga | 2024 | R$ 80 mil | R$ 18,57 | material didático e sistema de ensino | 1.500 unidade × R$ 49,47: equipamento ou consumo (+3 itens) | Pregão - Eletrônico | sim | Registro de preços para eventual aquisição de material didático e expediente para o Fundo Municipal de Educação. | https://pncp.gov.br/app/editais/31748757000191/2024/3 |
+
+### DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA, CNPJ 40876269000150
+
+8 redes (Bonito, Caetés, Caruaru, Catende, Itambé, Pedra, Salgueiro, Verdejante); 10 contratos; R$ 1,7 mi; vende: programa pedagógico (projetos, kits) R$ 1,0 mi; material didático e sistema de ensino R$ 375 mil; formação e acompanhamento R$ 243 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Bonito | 2026 | R$ 10 mil | R$ 1,81 | material didático e sistema de ensino | 720 unidade × R$ 7,09: outro item (+5 itens) | Pregão - Eletrônico | — | Pregão Eletrônico para aquisição de MATERIAIS DE EXPEDIENTE E MATERIAIS DIDÁTICOS destinados ao atendimento das necessidades das escolas da Rede Pública Municipal de Ensino e dos setores administrativos da Secretaria Mun… | https://pncp.gov.br/app/editais/10121515000101/2026/23 |
+| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Caetés | 2026 | R$ 851 mil | R$ 179,29 | programa pedagógico (projetos, kits) | 1.142 kit × R$ 257,88: outro item (+4 itens) | Pregão - Eletrônico | — | Contratação de empresa para aquisição de kits pedagógicos, previamente montados e embalados pela empresa contratada, destinados aos alunos e professores da Rede Pública Municipal de Ensino de Caetés/PE. | https://pncp.gov.br/app/editais/10131720000140/2026/39 |
+| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Caetés | 2026 | R$ 237 mil | R$ 49,85 | formação e acompanhamento | 40 outra × R$ 1 mil: equipamento ou consumo (+70 itens) | Pregão - Eletrônico | sim | Registro de Preços para aquisição de materiais esportivos destinados ao atendimento das atividades esportivas, educacionais, recreativas e de treinamento desenvolvidas pela Administração Pública Municipal de Caetés/PE | https://pncp.gov.br/app/editais/10131720000140/2026/18 |
+| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Caetés | 2026 | R$ 159 mil | R$ 33,45 | material didático e sistema de ensino | 1.500 outra × R$ 22,40: equipamento ou consumo (+79 itens) | Pregão - Eletrônico | — | Aquisição parcelada de materiais didáticos e de expediente destinados ao atendimento das demandas do Ensino Integral e da realização do Desfile Cívico do Município de Caetés/PE. | https://pncp.gov.br/app/editais/10131720000140/2026/27 |
+| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Caruaru | 2026 | R$ 135 mil | R$ 2,76 | programa pedagógico (projetos, kits) | 3.167 unidade × R$ 23,27: outro item (+2 itens) | Pregão - Eletrônico | sim | Registro de preços visando à eventual e futura contratação de empresas especializadas para fornecimento de materiais de apoio pedagógico agrupados em kits, para atender as necessidades da Secretaria de Educação e Esporte… | https://pncp.gov.br/app/editais/10091536000113/2026/213 |
+| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Catende | 2026 | R$ 35 mil | R$ 8,37 | programa pedagógico (projetos, kits) | 2.000 unidade × R$ 12,47: outro item (+1 itens) | Pregão - Eletrônico | sim | Aquisição de Kit Escolar, Estojo e Mochila para distribuição aos alunos da Rede Municipal de Ensino de Catende/PE | https://pncp.gov.br/app/editais/10186138000180/2026/19 |
+| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Itambé | 2026 | R$ 64 mil | R$ 15,99 | material didático e sistema de ensino | 500 outra × R$ 21,94: equipamento ou consumo (+24 itens) | Pregão - Eletrônico | sim | Formalização de Ata Registro de preços para futura e eventual Contratação de empresa especializada na aquisição parcelada de materiais de expediente e didático, destinados as diversas Secretarias da Prefeitura, do Fundo … | https://pncp.gov.br/app/editais/10150050000109/2026/9 |
+| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Pedra | 2026 | R$ 28 mil | R$ 9,87 | programa pedagógico (projetos, kits) | 720 unidade × R$ 12,62: equipamento ou consumo (+12 itens) | Pregão - Eletrônico | sim | [Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE MATERIAL ESCOLAR E PEDAGOGICOS PARA OS ALUNOS E PROFESSORES DAS ESCOLAS MUNICIPAIS DE PEDRA, CONFORME CONDIÇÕES, Q… | https://pncp.gov.br/app/editais/10106227000170/2026/39 |
+| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Salgueiro | 2026 | R$ 142 mil | R$ 17,71 | material didático e sistema de ensino | 3.200 unidade × R$ 15,72: equipamento ou consumo (+14 itens) | Pregão - Eletrônico | sim | O objeto da presente licitação é a Formação de Ata de Registro de Preços para eventual aquisição de materiais de expediente e didáticos para Fundo de Educação do Município de Salgueiro/PE, conforme condições constantes n… | https://pncp.gov.br/app/editais/11361243000171/2026/81 |
+| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Verdejante | 2026 | R$ 7 mil | R$ 4,37 | formação e acompanhamento | 10 unidade × R$ 314,10: outro item (+9 itens) | Pregão - Eletrônico | sim | Registro de preços para eventual e futura contratação de empresa especializada no fornecimento de materiais esportivos, destinados ao atendimento das necessidades da Secretaria Municipal de Educação e Esporte, visando su… | https://pncp.gov.br/app/editais/11348570000193/2026/28 |
 
 ### DIONAL DISTRIBUIDORA DE PRODUTOS LTDA, CNPJ 40061199000182
 
@@ -457,19 +454,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Ibimirim | 2026 | R$ 7 mil | R$ 2,06 | programa pedagógico (projetos, kits) | 92 unidade × R$ 75,70: outro item | Pregão - Eletrônico | — | Aquisição de materiais pedagógicos para atender as necessidades da Secretaria Municipal de Educação de Ibimirim - PE. | https://pncp.gov.br/app/editais/11156248000162/2026/7 |
 | empresa individual em Ipojuca | 2026 | R$ 546 mil | R$ 26,13 | formação e acompanhamento | 70 unidade × R$ 8 mil: outro item | Pregão - Eletrônico | — | Aquisição de Baú com 88 jogos pedagógicos para alfabetização – Educação Infantil e Ensino Fundamental Anos Iniciais. | https://pncp.gov.br/app/editais/11294386000108/2026/89 |
 
-### BJ SERVICOS E PARTICIPACOES LTDA, CNPJ 15316424000137
-
-6 redes (Altinho, Cabo de Santo Agostinho, Cachoeirinha, Canhotinho, Itambé, Timbaúba); 6 contratos; R$ 319 mil; vende: robótica e equipamento R$ 127 mil; material didático e sistema de ensino R$ 90 mil; programa pedagógico (projetos, kits) R$ 76 mil; software de gestão escolar R$ 25 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| BJ SERVICOS E PARTICIPACOES LTDA em Altinho | 2026 | R$ 21 mil | R$ 9,46 | material didático e sistema de ensino | 1.050 unidade × R$ 12,60: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | Registro de Preços para futura e eventual aquisição parcelada de materiais de expediente e materiais didáticos, destinados ao atendimento das necessidades das Secretarias vinculadas à Prefeitura Municipal, bem como do Fu… | https://pncp.gov.br/app/editais/10091502000129/2026/13 |
-| BJ SERVICOS E PARTICIPACOES LTDA em Cabo de Santo Agostinho | 2025 | R$ 25 mil | R$ 0,89 | software de gestão escolar | 52 unidade × R$ 225,00: plataforma e licença digital (+2 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| BJ SERVICOS E PARTICIPACOES LTDA em Cachoeirinha | 2025 | R$ 76 mil | R$ 31,72 | programa pedagógico (projetos, kits) | 30 unidade × R$ 3 mil: equipamento ou consumo | Pregão - Eletrônico | — | AQUISIÇÃO DE MATERIAIS PERMANENTES DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DAS ESCOLAS MUNICIPAIS E DE TEMPO INTEGRAL, VINCULADA AO FUNDO MUNICIPAL DE EDUCAÇÃO DE CACHOEIRINHA/PE – FME, VISANDO GARANTIR A ADEQUADA INF… | https://pncp.gov.br/app/editais/22890557000188/2025/23 |
-| BJ SERVICOS E PARTICIPACOES LTDA em Canhotinho | 2025 | R$ 127 mil | R$ 33,17 | robótica e equipamento | 40 unidade × R$ 3 mil: equipamento ou consumo | Pregão - Eletrônico | sim | REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE EQUIPAMENTOS DE INFORMÁTICA (COMPUTADORES, NOTEBOOKS, TABLETS, IMPRESSORAS A3, ETC.) ÁUDIO VISUAL (MICROFONES, MESAS DE SOM, PROJETORES PARA AUDITÓRIOS,… | https://pncp.gov.br/app/editais/31126397000196/2025/12 |
-| BJ SERVICOS E PARTICIPACOES LTDA em Itambé | 2025 | R$ 30 mil | R$ 7,38 | material didático e sistema de ensino | 2.000 unidade × R$ 14,75: equipamento ou consumo | Pregão - Eletrônico | sim | Formalização de Ata Registro de Preços visando aquisição de materiais didático e expediente destinados as diversas Secretarias da Prefeitura, do Fundo Municipal de Assistência Social, Fundo Municipal de Educação e Fundo … | https://pncp.gov.br/app/editais/10150050000109/2025/6 |
-| BJ SERVICOS E PARTICIPACOES LTDA em Timbaúba | 2026 | R$ 40 mil | R$ 8,43 | material didático e sistema de ensino | 11.770 unidade × R$ 3,40: outro item | Pregão - Eletrônico | sim | a Formalização de Ata de Registro de Preços para Aquisição de Itens de Expediente e Didáticos, destinados a compor Kits que serão distribuídos a Professores e Alunos da rede Municipal de Ensino de Timbaúba | https://pncp.gov.br/app/editais/11361904000169/2026/3 |
-
 ### SAPIENS DISTRIBUIDORA E DISSEMINADORA DE CULTURA EIRELI, CNPJ 10709003000152
 
 5 redes (Glória do Goitá, Lajedo, Paudalho, Saloá, Vitória de Santo Antão); 6 contratos; R$ 10,6 mi; vende: programa pedagógico (projetos, kits) R$ 4,6 mi; avaliação, simulado e questões R$ 4,3 mi; material didático e sistema de ensino R$ 1,7 mi.
@@ -563,6 +547,18 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Capoeiras | 2025 | R$ 46 mil | R$ 14,63 | software de gestão escolar | 1 unidade × R$ 46 mil: plataforma e licença digital | Dispensa | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NOS SERVIÇOS DE LICENÇA DE USO DO SOFTWARE DE GESTÃO ESCOLAR COM OS SEGUINTES MÓDULOS: SECRETÁRIA ESCOLAR, DIÁRIO DE CLASSE ELETRÔNICO, ACOMPANHAMENTO PEDAGÓGICO, CONTROLE ELETRÔNICO … | https://pncp.gov.br/app/editais/11256088000123/2025/18 |
 | empresa individual em Frei Miguelinho | 2026 | R$ 53 mil | R$ 28,28 | software de gestão escolar | 12 mês × R$ 4 mil: plataforma e licença digital | Dispensa | — | Contratação de empresa especializada para prestação de serviços de consultoria em gestão educacional, com implantação, disponibilização e suporte de sistema informatizado de gestão escolar e monitoramento pedagógico, inc… | https://pncp.gov.br/app/editais/11361854000110/2026/41 |
 | empresa individual em São Caitano | 2025 | R$ 60 mil | R$ 11,83 | software de gestão escolar | 1 unidade × R$ 60 mil: equipamento ou consumo | Dispensa | — | Contratação de empresa especializada na locação de software de gestão escolar, para atender a demanda da Secretaria Municipal de Educação de São Caetano/PE. | https://pncp.gov.br/app/editais/10091585000156/2025/34 |
+
+### BJ SERVICOS E PARTICIPACOES LTDA, CNPJ 15316424000137
+
+5 redes (Altinho, Cachoeirinha, Canhotinho, Itambé, Timbaúba); 5 contratos; R$ 294 mil; vende: robótica e equipamento R$ 127 mil; material didático e sistema de ensino R$ 90 mil; programa pedagógico (projetos, kits) R$ 76 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| BJ SERVICOS E PARTICIPACOES LTDA em Altinho | 2026 | R$ 21 mil | R$ 9,46 | material didático e sistema de ensino | 1.050 unidade × R$ 12,60: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | Registro de Preços para futura e eventual aquisição parcelada de materiais de expediente e materiais didáticos, destinados ao atendimento das necessidades das Secretarias vinculadas à Prefeitura Municipal, bem como do Fu… | https://pncp.gov.br/app/editais/10091502000129/2026/13 |
+| BJ SERVICOS E PARTICIPACOES LTDA em Cachoeirinha | 2025 | R$ 76 mil | R$ 31,72 | programa pedagógico (projetos, kits) | 30 unidade × R$ 3 mil: equipamento ou consumo | Pregão - Eletrônico | — | AQUISIÇÃO DE MATERIAIS PERMANENTES DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DAS ESCOLAS MUNICIPAIS E DE TEMPO INTEGRAL, VINCULADA AO FUNDO MUNICIPAL DE EDUCAÇÃO DE CACHOEIRINHA/PE – FME, VISANDO GARANTIR A ADEQUADA INF… | https://pncp.gov.br/app/editais/22890557000188/2025/23 |
+| BJ SERVICOS E PARTICIPACOES LTDA em Canhotinho | 2025 | R$ 127 mil | R$ 33,17 | robótica e equipamento | 40 unidade × R$ 3 mil: equipamento ou consumo | Pregão - Eletrônico | sim | REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE EQUIPAMENTOS DE INFORMÁTICA (COMPUTADORES, NOTEBOOKS, TABLETS, IMPRESSORAS A3, ETC.) ÁUDIO VISUAL (MICROFONES, MESAS DE SOM, PROJETORES PARA AUDITÓRIOS,… | https://pncp.gov.br/app/editais/31126397000196/2025/12 |
+| BJ SERVICOS E PARTICIPACOES LTDA em Itambé | 2025 | R$ 30 mil | R$ 7,38 | material didático e sistema de ensino | 2.000 unidade × R$ 14,75: equipamento ou consumo | Pregão - Eletrônico | sim | Formalização de Ata Registro de Preços visando aquisição de materiais didático e expediente destinados as diversas Secretarias da Prefeitura, do Fundo Municipal de Assistência Social, Fundo Municipal de Educação e Fundo … | https://pncp.gov.br/app/editais/10150050000109/2025/6 |
+| BJ SERVICOS E PARTICIPACOES LTDA em Timbaúba | 2026 | R$ 40 mil | R$ 8,43 | material didático e sistema de ensino | 11.770 unidade × R$ 3,40: outro item | Pregão - Eletrônico | sim | a Formalização de Ata de Registro de Preços para Aquisição de Itens de Expediente e Didáticos, destinados a compor Kits que serão distribuídos a Professores e Alunos da rede Municipal de Ensino de Timbaúba | https://pncp.gov.br/app/editais/11361904000169/2026/3 |
 
 ### empresa individual
 
@@ -727,17 +723,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | IRINEU E BARROS LTDA em Pesqueira | 2026 | R$ 70 mil | R$ 8,64 | formação e acompanhamento | 1 outra × R$ 70 mil: outro item | Inexigibilidade | — | O objeto dos serviços propostos consiste na contratação de palestrante de notória especialização, rossandro klinjey, para a realização de palestra magna presencial na solenidade oficial de abertura do ano letivo de 2026 … | https://pncp.gov.br/app/editais/06074663000137/2026/5 |
 | IRINEU E BARROS LTDA em Surubim | 2025 | R$ 70 mil | R$ 10,97 | formação e acompanhamento | 1 unidade × R$ 70 mil: outro item | Inexigibilidade | — | Contratação de empresa para prestação dos serviços de palestra educacional e motivacional do palestrante Rossandro Klinjey, a ser realizado no dia 06 de fevereiro de 2025, para o corpo docente da rede de ensino do municí… | https://pncp.gov.br/app/editais/11361862000166/2025/248 |
 
-### empresa individual
-
-4 redes (Cachoeirinha, Carpina, Paudalho, Vertente do Lério); 4 contratos; R$ 229 mil; vende: programa pedagógico (projetos, kits) R$ 229 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Cachoeirinha | 2025 | R$ 66 mil | R$ 27,45 | programa pedagógico (projetos, kits) | 800 unidade × R$ 29,00: outro item (+5 itens) | Pregão - Eletrônico | — | AQUISIÇÃO DE MATERIAIS PERMANENTES DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DAS ESCOLAS MUNICIPAIS E DE TEMPO INTEGRAL, VINCULADA AO FUNDO MUNICIPAL DE EDUCAÇÃO DE CACHOEIRINHA/PE – FME, VISANDO GARANTIR A ADEQUADA INF… | https://pncp.gov.br/app/editais/22890557000188/2025/23 |
-| empresa individual em Carpina | 2026 | R$ 71 mil | R$ 8,95 | programa pedagógico (projetos, kits) | 200 unidade × R$ 225,00: outro item (+3 itens) | Pregão - Eletrônico | — | Contratação de empresa especializada para fornecimento de mobiliários, eletrodomésticos, equipamentos, utensílios de cozinha, materiais pedagógicos, brinquedos educativos e itens recreativos destinados à equipagem de uni… | https://pncp.gov.br/app/editais/59593430000107/2026/13 |
-| empresa individual em Paudalho | 2026 | R$ 66 mil | R$ 7,92 | programa pedagógico (projetos, kits) | 17 unidade × R$ 949,98: outro item (+10 itens) | Pregão - Eletrônico | — | AQUISIÇÃO DE MATERIAIS DIVERSOS, INCLUINDO MOBILIÁRIOS, BRINQUEDOS, UTENSÍLIOS DE COZINHA E ELETRODOMÉSTICOS, DESTINADOS À MANUTENÇÃO, ORGANIZAÇÃO E MELHORIA DAS ATIVIDADES PEDAGÓGICAS, ADMINISTRATIVAS E DE CUIDADO DAS C… | https://pncp.gov.br/app/editais/29355454000167/2026/42 |
-| empresa individual em Vertente do Lério | 2026 | R$ 26 mil | R$ 16,01 | programa pedagógico (projetos, kits) | 24 unidade × R$ 489,99: equipamento ou consumo (+9 itens) | Pregão - Eletrônico | sim | Registro de Preços para contratação de empresa visando o fornecimento parcelado de materiais, mobiliários, equipamentos e demais bens permanentes destinados às atividades pedagógicas, recreativas, administrativas e de ap… | https://pncp.gov.br/app/editais/31055800000133/2026/10 |
-
 ### FERREIRA SOTER - TREINAMENTO E DESENVOLVIMENTO PROFISSIONAL, CNPJ 47630228000129
 
 4 redes (Chã Grande, Frei Miguelinho, Jataúba, Tacaimbó); 4 contratos; R$ 184 mil; vende: formação e acompanhamento R$ 175 mil; software de gestão escolar R$ 9 mil.
@@ -773,17 +758,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | SANDERSON DA COSTA QUEIROZ LTDA em São José do Belmonte | 2024 | R$ 18 mil | R$ 3,58 | software de gestão escolar | 8 outra × R$ 2 mil: equipamento ou consumo | Dispensa | — | Contratação de Pessoa Jurídica para o fornecimento de serviços relacionados a hospedagem, manutenção, assessoramento e suporte operacional do site institucional (carta de serviços, portal de transparecia e sistema de ate… | https://pncp.gov.br/app/editais/35445824000150/2024/25 |
 | SANDERSON DA COSTA QUEIROZ LTDA em São José do Belmonte | 2026 | R$ 45 mil | R$ 8,77 | software de gestão escolar | 12 mês × R$ 2 mil: equipamento ou consumo (+2 itens) | Dispensa | — | Contratação de Serviços de Implantação, manutenção, customização, assessoramento, hospedagem e suporte de Site Institucional, Portal da Transparência integrado ao Remessa e Sistema contábil, Ouvidoria, E-Sic, Carta de Se… | https://pncp.gov.br/app/editais/10280055000156/2026/3 |
 | SANDERSON DA COSTA QUEIROZ LTDA em São José do Belmonte | 2026 | R$ 8 mil | R$ 1,52 | software de gestão escolar | 12 mês × R$ 650,00: equipamento ou consumo | Dispensa | — | Contratação de Serviços de Implantação, manutenção, customização, assessoramento, hospedagem e suporte de Site Institucional, Portal da Transparência integrado ao Remessa e Sistema contábil, Ouvidoria, E-Sic, Carta de Se… | https://pncp.gov.br/app/editais/10280055000156/2026/4 |
-
-### 3P DISTRIBUIDORA E COMÉRCIO DE INFORMATICA LTDA ME, CNPJ 11957607000180
-
-4 redes (Cabo de Santo Agostinho, Itapissuma, Paulista, Vertente do Lério); 4 contratos; R$ 103 mil; vende: programa pedagógico (projetos, kits) R$ 81 mil; material didático e sistema de ensino R$ 15 mil; software de gestão escolar R$ 6 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| 3P DISTRIBUIDORA E COMÉRCIO DE INFORMATICA LTDA ME em Cabo de Santo Agostinho | 2025 | R$ 6 mil | R$ 0,23 | software de gestão escolar | 5 unidade × R$ 1 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| 3P DISTRIBUIDORA E COMÉRCIO DE INFORMATICA LTDA ME em Itapissuma | 2026 | R$ 55 mil | R$ 14,01 | programa pedagógico (projetos, kits) | 64 unidade × R$ 662,48: outro item (+1 itens) | Pregão - Eletrônico | sim | CONTRATAÇÃO DE EMPRESA POR SOLICITAÇÃO DA SECRETARIA DE DE EDUCAÇÃO PARA AQUISIÇÃO DE EQUIPAMENTOS ELETRONICOS E DE INFORMÁTICA, PARA ATENDER ÀS NECESSIDADES ADMINISTRATIVAS E PEDAGÓGICAS DA SECRETARIA, MEDIANTE SISTEMA … | https://pncp.gov.br/app/editais/08637399000128/2026/8 |
-| 3P DISTRIBUIDORA E COMÉRCIO DE INFORMATICA LTDA ME em Paulista | 2024 | R$ 15 mil | R$ 0,72 | material didático e sistema de ensino | 121 unidade × R$ 116,00: outro item (+1 itens) | Pregão - Eletrônico | sim | 1.1. O objeto da presente licitação é o registro de preço consignado em ata para futura e eventual aquisição de eletroeletrônicos, destinados às premiações das Olimpíadas Maker, Olimpíada Brasileira de Astronomia, Ciênci… | https://pncp.gov.br/app/editais/10408839000117/2024/74 |
-| 3P DISTRIBUIDORA E COMÉRCIO DE INFORMATICA LTDA ME em Vertente do Lério | 2025 | R$ 26 mil | R$ 16,15 | programa pedagógico (projetos, kits) | 26 unidade × R$ 599,97: outro item (+1 itens) | Pregão - Eletrônico | sim | Registro de preço visando a aquisição de equipamentos e materiais de informática, destinados a suprir as necessidades da Secretaria Municipal de Educação de Vertente do Lério/PE, visando garantir o pleno funcionamento da… | https://pncp.gov.br/app/editais/31055800000133/2025/22 |
 
 ### INSTITUTO DE APOIO A FUNDACAO UNIVERSIDADE DE PERNAMBUCO - IAUPE, CNPJ 03507661000104
 
@@ -831,21 +805,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | ARRECIFES INDUSTRIA E COMERCIO LTDA em Limoeiro | 2026 | R$ 1,6 mi | R$ 283,49 | programa pedagógico (projetos, kits) | 2.386 unidade × R$ 98,42: equipamento ou consumo (+24 itens) | Pregão - Eletrônico | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM FORNECIMENTO DE KIT ESCOLAR, VISANDO ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE EDUCAÇÃO E ESPORTES DE LIMOEIRO-PE, PARA O ANO LETIVO DE 2027. | https://pncp.gov.br/app/editais/30773502000116/2026/22 |
 | ARRECIFES INDUSTRIA E COMERCIO LTDA em Paudalho | 2025 | R$ 2,2 mi | R$ 262,38 | material escolar (consumo) | 3.790 unidade × R$ 89,35: equipamento ou consumo (+26 itens) | Pregão - Eletrônico | — | Aquisição De Kits Escolares Destinados À Distribuição Aos Alunos Da Rede Municipal De Ensino Do Município De Paudalho/PE. | https://pncp.gov.br/app/editais/29355454000167/2025/57 |
 
-### INSTITUTO BRASILEIRO PRO-CIDADANIA, CNPJ 00460831000146
-
-3 redes (Belo Jardim, Cabo de Santo Agostinho, Recife); 8 contratos; R$ 4,6 mi; vende: formação e acompanhamento R$ 4,5 mi; programa pedagógico (projetos, kits) R$ 99 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| INSTITUTO BRASILEIRO PRO-CIDADANIA em Belo Jardim | 2026 | R$ 8 mil | R$ 0,79 | formação e acompanhamento | 3 unidade × R$ 3 mil: outro item | Inexigibilidade | — | Capacitar servidores da Secretaria de Educação, Esportes e Tecnologia por meio da participação no 18º Seminário Nacional “Ouvidores & Ouvidorias” e 8º Seminário Internacional “Ouvidores, Defensorías del Pueblo & Ombudsma… | https://pncp.gov.br/app/editais/10260222000105/2026/261 |
-| INSTITUTO BRASILEIRO PRO-CIDADANIA em Cabo de Santo Agostinho | 2026 | R$ 251 mil | R$ 8,97 | formação e acompanhamento | 850 unidade × R$ 295,00: outro item | Inexigibilidade | — | Contratação de empresa especializada para promover ação estruturante de formação continuada por ocasião da Abertura do Ano Letivo de 2026, evento institucional que marcará oficialmente o início das atividades pedagógicas… | https://pncp.gov.br/app/editais/11294402000162/2026/6 |
-| INSTITUTO BRASILEIRO PRO-CIDADANIA em Recife | 2024 | R$ 650 mil | R$ 6,84 | formação e acompanhamento | 660 unidade × R$ 985,00: outro item | Inexigibilidade | — | SEMINÁRIO REGIONAL “ESCOLA? PRESENTE” – ABORDANDO O TEMA “BEM-ESTAR: LIDERANÇA, SAÚDE NO TRABALHO E QUALIDADE DE VIDA” NOS DIAS 16 E 17 E DEZEMBRO DE 2024. | https://pncp.gov.br/app/editais/10565000000192/2024/791 |
-| INSTITUTO BRASILEIRO PRO-CIDADANIA em Recife | 2024 | R$ 650 mil | R$ 6,84 | formação e acompanhamento | 660 unidade × R$ 985,00: outro item | Inexigibilidade | — | SEMINÁRIO REGIONAL “ESCOLA? PRESENTE” – ABORDANDO O TEMA “BEM-ESTAR: LIDERANÇA, SAÚDE NO TRABALHO E QUALIDADE DE VIDA” NOS DIAS 16 E 17 E DEZEMBRO DE 2024. | https://pncp.gov.br/app/editais/10565000000192/2024/792 |
-| INSTITUTO BRASILEIRO PRO-CIDADANIA em Recife | 2025 | R$ 1,5 mi | R$ 16,21 | formação e acompanhamento | 7.000 unidade × R$ 220,00: outro item | Inexigibilidade | — | 19º SEMINÁRIO DA REGIÃO METROPOLITANA DO RECIFE “ESCOLA? PRESENTE” – CUJO TEMA CONSISTE: “EDUCAÇÃO DO RECIFE: ESCOLAS QUE PROMOVEM SONHOS E APRENDIZAGENS QUE ABREM CAMINHOS”. | https://pncp.gov.br/app/editais/10565000000192/2025/1284 |
-| INSTITUTO BRASILEIRO PRO-CIDADANIA em Recife | 2025 | R$ 682 mil | R$ 7,18 | formação e acompanhamento | 1.000 unidade × R$ 682,00: outro item | Inexigibilidade | — | CONTRATAÇÃO DO INSTITUTO BRASILEIRO PRÓ-CIDADANIA, PARA A AQUISIÇÃO DE 1.000 (HUM MIL) INSCRIÇÕES DE SERVIDORES DA SECRETARIA DE EDUCAÇÃO DO RECIFE NO 18° SEMINÁRIO DA REGIÃO METROPOLITANA DO RECIFE “ESCOLA? PRESENTE” – … | https://pncp.gov.br/app/editais/10565000000192/2025/1203 |
-| INSTITUTO BRASILEIRO PRO-CIDADANIA em Recife | 2026 | R$ 700 mil | R$ 7,37 | formação e acompanhamento | 1.000 unidade × R$ 700,00: outro item | Inexigibilidade | — | CONTRATAÇÃO DE INSTITUIÇÃO ESPECIALIZADA PARA A REALIZAÇÃO DO 22º SEMINÁRIO DA REGIÃO METROPOLITANA DO RECIFE “ESCOLA? PRESENTE, COM A ABORDAGEM DO TEMA “BEM ESTAR PARA LIDERAR: PROMOÇÃO DA CULTURA DO CUIDADO NO AMBIENTE… | https://pncp.gov.br/app/editais/10565000000192/2026/943 |
-| INSTITUTO BRASILEIRO PRO-CIDADANIA em Recife | 2026 | R$ 99 mil | R$ 1,04 | programa pedagógico (projetos, kits) | 100 unidade × R$ 990,00: outro item | Inexigibilidade | — | 30º SEMINÁRIO NACIONAL “ESCOLA? PRESENTE”, COM O TEMA “DESAFIOS E POSSIBILIDADES DO ACOMPANHAMENTO E MONITORAMENTO PEDAGÓGICO”, A SER REALIZADO EM 21 DE AGOSTO DE 2026, EM RECIFE/PE. | https://pncp.gov.br/app/editais/10565000000192/2026/651 |
-
 ### VOLSKI CULTURAL LTDA, CNPJ 03920811000107
 
 3 redes (Barreiros, Carpina, Chã Grande); 3 contratos; R$ 4,1 mi; vende: material didático e sistema de ensino R$ 4,1 mi.
@@ -865,6 +824,20 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | LJS SISTEMAS E SOLUCOES EM INFORMATICA LTDA em Caruaru | 2025 | R$ 2,6 mi | R$ 53,92 | software de gestão escolar | 1 unidade × R$ 2,6 mi: equipamento ou consumo | Pregão - Eletrônico | sim | Registro de Preços para a eventual e futura contratação de empresa especializada na prestação de serviços de cessão de uso em regime de software como serviço (SaaS), de solução integrada de plataforma educacional compost… | https://pncp.gov.br/app/editais/10091536000113/2025/201 |
 | LJS SISTEMAS E SOLUCOES EM INFORMATICA LTDA em Olinda | 2026 | R$ 65 mil | R$ 2,59 | software de gestão escolar | 1 outra × R$ 65 mil: outro item | Dispensa | — | Contratacao de empresa especializada na prestacao de servicos para a cessao de direito de uso de sistema de gestao da Educacao relativo a padronizacao e integralizacao de Rede Municipal de Educacao de Olinda PE bem como … | https://pncp.gov.br/app/editais/10404184000109/2026/1 |
 | LJS SISTEMAS E SOLUCOES EM INFORMATICA LTDA em Vitória de Santo Antão | 2026 | R$ 1,3 mi | R$ 92,20 | software de gestão escolar | 12 mês × R$ 109 mil: plataforma e licença digital (+1 itens) | Dispensa | — | Contratação de empresa especializada para prestação de serviços de cessão de uso, em regime de Software como Serviço (SaaS), de solução integrada de plataforma educacional ( Ambiente Virtual de Aprendizagem-AVA e portal … | https://pncp.gov.br/app/editais/11049855000123/2026/126 |
+
+### INSTITUTO BRASILEIRO PRO-CIDADANIA, CNPJ 00460831000146
+
+3 redes (Belo Jardim, Cabo de Santo Agostinho, Recife); 7 contratos; R$ 3,9 mi; vende: formação e acompanhamento R$ 3,8 mi; programa pedagógico (projetos, kits) R$ 99 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| INSTITUTO BRASILEIRO PRO-CIDADANIA em Belo Jardim | 2026 | R$ 8 mil | R$ 0,79 | formação e acompanhamento | 3 unidade × R$ 3 mil: outro item | Inexigibilidade | — | Capacitar servidores da Secretaria de Educação, Esportes e Tecnologia por meio da participação no 18º Seminário Nacional “Ouvidores & Ouvidorias” e 8º Seminário Internacional “Ouvidores, Defensorías del Pueblo & Ombudsma… | https://pncp.gov.br/app/editais/10260222000105/2026/261 |
+| INSTITUTO BRASILEIRO PRO-CIDADANIA em Cabo de Santo Agostinho | 2026 | R$ 251 mil | R$ 8,97 | formação e acompanhamento | 850 unidade × R$ 295,00: outro item | Inexigibilidade | — | Contratação de empresa especializada para promover ação estruturante de formação continuada por ocasião da Abertura do Ano Letivo de 2026, evento institucional que marcará oficialmente o início das atividades pedagógicas… | https://pncp.gov.br/app/editais/11294402000162/2026/6 |
+| INSTITUTO BRASILEIRO PRO-CIDADANIA em Recife | 2024 | R$ 650 mil | R$ 6,84 | formação e acompanhamento | 660 unidade × R$ 985,00: outro item | Inexigibilidade | — | SEMINÁRIO REGIONAL “ESCOLA? PRESENTE” – ABORDANDO O TEMA “BEM-ESTAR: LIDERANÇA, SAÚDE NO TRABALHO E QUALIDADE DE VIDA” NOS DIAS 16 E 17 E DEZEMBRO DE 2024. | https://pncp.gov.br/app/editais/10565000000192/2024/791 |
+| INSTITUTO BRASILEIRO PRO-CIDADANIA em Recife | 2025 | R$ 1,5 mi | R$ 16,21 | formação e acompanhamento | 7.000 unidade × R$ 220,00: outro item | Inexigibilidade | — | 19º SEMINÁRIO DA REGIÃO METROPOLITANA DO RECIFE “ESCOLA? PRESENTE” – CUJO TEMA CONSISTE: “EDUCAÇÃO DO RECIFE: ESCOLAS QUE PROMOVEM SONHOS E APRENDIZAGENS QUE ABREM CAMINHOS”. | https://pncp.gov.br/app/editais/10565000000192/2025/1284 |
+| INSTITUTO BRASILEIRO PRO-CIDADANIA em Recife | 2025 | R$ 682 mil | R$ 7,18 | formação e acompanhamento | 1.000 unidade × R$ 682,00: outro item | Inexigibilidade | — | CONTRATAÇÃO DO INSTITUTO BRASILEIRO PRÓ-CIDADANIA, PARA A AQUISIÇÃO DE 1.000 (HUM MIL) INSCRIÇÕES DE SERVIDORES DA SECRETARIA DE EDUCAÇÃO DO RECIFE NO 18° SEMINÁRIO DA REGIÃO METROPOLITANA DO RECIFE “ESCOLA? PRESENTE” – … | https://pncp.gov.br/app/editais/10565000000192/2025/1203 |
+| INSTITUTO BRASILEIRO PRO-CIDADANIA em Recife | 2026 | R$ 700 mil | R$ 7,37 | formação e acompanhamento | 1.000 unidade × R$ 700,00: outro item | Inexigibilidade | — | CONTRATAÇÃO DE INSTITUIÇÃO ESPECIALIZADA PARA A REALIZAÇÃO DO 22º SEMINÁRIO DA REGIÃO METROPOLITANA DO RECIFE “ESCOLA? PRESENTE, COM A ABORDAGEM DO TEMA “BEM ESTAR PARA LIDERAR: PROMOÇÃO DA CULTURA DO CUIDADO NO AMBIENTE… | https://pncp.gov.br/app/editais/10565000000192/2026/943 |
+| INSTITUTO BRASILEIRO PRO-CIDADANIA em Recife | 2026 | R$ 99 mil | R$ 1,04 | programa pedagógico (projetos, kits) | 100 unidade × R$ 990,00: outro item | Inexigibilidade | — | 30º SEMINÁRIO NACIONAL “ESCOLA? PRESENTE”, COM O TEMA “DESAFIOS E POSSIBILIDADES DO ACOMPANHAMENTO E MONITORAMENTO PEDAGÓGICO”, A SER REALIZADO EM 21 DE AGOSTO DE 2026, EM RECIFE/PE. | https://pncp.gov.br/app/editais/10565000000192/2026/651 |
 
 ### EDITORA E DISTRIBUIDORA DIVERTOTECA LTDA, CNPJ 19329015000126
 
@@ -1037,18 +1010,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### empresa individual
 
-3 redes (Arcoverde, Bom Jardim, Vertente do Lério); 5 contratos; R$ 182 mil; vende: software de gestão escolar R$ 96 mil; formação e acompanhamento R$ 72 mil; plataforma e conteúdo digital R$ 14 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Arcoverde | 2024 | R$ 14 mil | R$ 1,90 | plataforma e conteúdo digital | 91.000 unidade × R$ 0,15: outro item | Dispensa | — | PRESTAÇÃO DE SERVIÇOS DE DIGITALIZAÇÃO DE PROCESSOS FÍSICOS E DOCUMENTOS EM ANDAMENTO E ARQUIVADOS, COM MÍDIA DIGITAL PARA A GUARDA DE DOCUMENTOS DA SECRETARIA MUNICIPAL DE EDUCAÇÃO. | https://pncp.gov.br/app/editais/19470663000106/2024/17 |
-| empresa individual em Bom Jardim | 2025 | R$ 60 mil | R$ 12,06 | software de gestão escolar | 12 mês × R$ 5 mil: equipamento ou consumo | Dispensa | — | CONTRATAÇÃO DE EMPRESA PARA A PRESTAÇÃO DE SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO COM VIÉS NA DISPONIBILIZAÇÃO DE SOLUÇÃO DE SISTEMAS VOLTADOS PARA GESTÃO ADMINISTRATIVA, COMPREENDENDO LICENCIAMENTO DE USO, IMPLANTAÇÃO, TR… | https://pncp.gov.br/app/editais/10293074000117/2025/85 |
-| empresa individual em Bom Jardim | 2025 | R$ 36 mil | R$ 7,24 | software de gestão escolar | 12 mês × R$ 3 mil: equipamento ou consumo | Dispensa | — | CONTRATAÇÃO DE EMPRESA PARA A PRESTAÇÃO DE SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO COM VIÉS NA DISPONIBILIZAÇÃO DE SOLUÇÃO DE SISTEMAS VOLTADOS PARA GESTÃO ADMINISTRATIVA , COMPREENDENDO LICENCIAMENTO DE USO , IMPLANTAÇÃO, … | https://pncp.gov.br/app/editais/30391653000100/2025/19 |
-| empresa individual em Vertente do Lério | 2025 | R$ 36 mil | R$ 21,96 | formação e acompanhamento | 1 unidade × R$ 36 mil: outro item | Dispensa | — | CONTRATAÇÃO DE SERVIÇOS TÉCNICOS DE ASSESSORIA E CONSULTORIA ADMINISTRATIVA, PARA MODERNIZAÇÃO E ORIENTAÇÃO DO SETOR DE COMPRAS DO FUNDO MUNICIPAL DE EDUCAÇÃO DE VERTENTE DO LÉRIO/PE. | https://pncp.gov.br/app/editais/31055800000133/2025/5 |
-| empresa individual em Vertente do Lério | 2025 | R$ 36 mil | R$ 21,96 | formação e acompanhamento | 1 unidade × R$ 36 mil: outro item | Dispensa | — | CONTRATAÇÃO DE SERVIÇOS TÉCNICOS DE ASSESSORIA E CONSULTORIA ADMINISTRATIVA, PARA A MODERNIZAÇÃO E ORIENTAÇÃO NO SETOR DE COMPRAS DO FUNDO MUNICIPAL DE EDUCAÇÃO DE DE VERTENTE DO LÉRIO/PE. | https://pncp.gov.br/app/editais/31055800000133/2025/13 |
-
-### empresa individual
-
 3 redes (Jataúba, Pombos, Vitória de Santo Antão); 3 contratos; R$ 180 mil; vende: programa pedagógico (projetos, kits) R$ 180 mil.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
@@ -1076,6 +1037,16 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Camocim de São Félix | 2025 | R$ 53 mil | R$ 22,14 | programa pedagógico (projetos, kits) | 1 unidade × R$ 53 mil: outro item | Dispensa | — | Contratação de empresa especializada na prestação de serviços para realização da Jornada Pedagógica de Abertura do Ano Letivo para profissionais da rede municipal de ensino, com o tema: “Educação integrada e transformado… | https://pncp.gov.br/app/editais/10766129000169/2025/6 |
 | empresa individual em João Alfredo | 2024 | R$ 50 mil | R$ 12,18 | programa pedagógico (projetos, kits) | 1 outra × R$ 50 mil: outro item | Dispensa | — | Contratação de empresa especializada em serviço de apoio à realização das atividades de culminância do PROJETO PEDAGÓGICO de FESTIVIDADES JUNINAS NA REDE MUNICIPAL DE ENSINO - Luiz Gonzaga: Canta, conta e encanta o Norde… | https://pncp.gov.br/app/editais/30754400000153/2024/13 |
 | empresa individual em Palmares | 2026 | R$ 62 mil | R$ 8,79 | formação e acompanhamento | 1 outra × R$ 62 mil: formação de professores | Dispensa | — | FORMAÇÃO CONTINUADA DESTINADA AOS PROFISSIONAIS DE APOIO DA EDUCAÇÃO ESPECIAL DA REDE MUNICIPAL DE ENSINO DOS PALMARES/PE, COM CARGA HORÁRIA DE 180 HORAS/AULAS | https://pncp.gov.br/app/editais/19608720000162/2026/14 |
+
+### empresa individual
+
+3 redes (Cachoeirinha, Paudalho, Vertente do Lério); 3 contratos; R$ 158 mil; vende: programa pedagógico (projetos, kits) R$ 158 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| empresa individual em Cachoeirinha | 2025 | R$ 66 mil | R$ 27,45 | programa pedagógico (projetos, kits) | 800 unidade × R$ 29,00: outro item (+5 itens) | Pregão - Eletrônico | — | AQUISIÇÃO DE MATERIAIS PERMANENTES DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DAS ESCOLAS MUNICIPAIS E DE TEMPO INTEGRAL, VINCULADA AO FUNDO MUNICIPAL DE EDUCAÇÃO DE CACHOEIRINHA/PE – FME, VISANDO GARANTIR A ADEQUADA INF… | https://pncp.gov.br/app/editais/22890557000188/2025/23 |
+| empresa individual em Paudalho | 2026 | R$ 66 mil | R$ 7,92 | programa pedagógico (projetos, kits) | 17 unidade × R$ 949,98: outro item (+10 itens) | Pregão - Eletrônico | — | AQUISIÇÃO DE MATERIAIS DIVERSOS, INCLUINDO MOBILIÁRIOS, BRINQUEDOS, UTENSÍLIOS DE COZINHA E ELETRODOMÉSTICOS, DESTINADOS À MANUTENÇÃO, ORGANIZAÇÃO E MELHORIA DAS ATIVIDADES PEDAGÓGICAS, ADMINISTRATIVAS E DE CUIDADO DAS C… | https://pncp.gov.br/app/editais/29355454000167/2026/42 |
+| empresa individual em Vertente do Lério | 2026 | R$ 26 mil | R$ 16,01 | programa pedagógico (projetos, kits) | 24 unidade × R$ 489,99: equipamento ou consumo (+9 itens) | Pregão - Eletrônico | sim | Registro de Preços para contratação de empresa visando o fornecimento parcelado de materiais, mobiliários, equipamentos e demais bens permanentes destinados às atividades pedagógicas, recreativas, administrativas e de ap… | https://pncp.gov.br/app/editais/31055800000133/2026/10 |
 
 ### OUTLET HOME OFFICE PALMARES LTDA, CNPJ 52699545000131
 
@@ -1106,6 +1077,16 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | REFINAR EMPRESARIAL ASSESSORIA EM CONTROLES ADMINISTRATIVOS LTDA em Afogados da Ingazeira | 2026 | R$ 73 mil | R$ 11,38 | programa pedagógico (projetos, kits) | 10 unidade × R$ 6 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | — | [LICITANET] - Aquisição de materiais de informática, equipamentos, eletrodomésticos, eletroeletrônicos e mobiliário, destinados ao atendimento das necessidades operacionais, administrativas e pedagógicas das escolas da R… | https://pncp.gov.br/app/editais/13069525000125/2026/19 |
 | REFINAR EMPRESARIAL ASSESSORIA EM CONTROLES ADMINISTRATIVOS LTDA em Paudalho | 2026 | R$ 25 mil | R$ 3,00 | programa pedagógico (projetos, kits) | 1 unidade × R$ 7 mil: outro item (+6 itens) | Pregão - Eletrônico | — | AQUISIÇÃO DE MATERIAIS DIVERSOS, INCLUINDO MOBILIÁRIOS, BRINQUEDOS, UTENSÍLIOS DE COZINHA E ELETRODOMÉSTICOS, DESTINADOS À MANUTENÇÃO, ORGANIZAÇÃO E MELHORIA DAS ATIVIDADES PEDAGÓGICAS, ADMINISTRATIVAS E DE CUIDADO DAS C… | https://pncp.gov.br/app/editais/29355454000167/2026/42 |
 | REFINAR EMPRESARIAL ASSESSORIA EM CONTROLES ADMINISTRATIVOS LTDA em Vertente do Lério | 2026 | R$ 3 mil | R$ 2,06 | programa pedagógico (projetos, kits) | 3 unidade × R$ 739,99: outro item (+2 itens) | Pregão - Eletrônico | sim | Registro de Preços para contratação de empresa visando o fornecimento parcelado de materiais, mobiliários, equipamentos e demais bens permanentes destinados às atividades pedagógicas, recreativas, administrativas e de ap… | https://pncp.gov.br/app/editais/31055800000133/2026/10 |
+
+### 3P DISTRIBUIDORA E COMÉRCIO DE INFORMATICA LTDA ME, CNPJ 11957607000180
+
+3 redes (Itapissuma, Paulista, Vertente do Lério); 3 contratos; R$ 97 mil; vende: programa pedagógico (projetos, kits) R$ 81 mil; material didático e sistema de ensino R$ 15 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| 3P DISTRIBUIDORA E COMÉRCIO DE INFORMATICA LTDA ME em Itapissuma | 2026 | R$ 55 mil | R$ 14,01 | programa pedagógico (projetos, kits) | 64 unidade × R$ 662,48: outro item (+1 itens) | Pregão - Eletrônico | sim | CONTRATAÇÃO DE EMPRESA POR SOLICITAÇÃO DA SECRETARIA DE DE EDUCAÇÃO PARA AQUISIÇÃO DE EQUIPAMENTOS ELETRONICOS E DE INFORMÁTICA, PARA ATENDER ÀS NECESSIDADES ADMINISTRATIVAS E PEDAGÓGICAS DA SECRETARIA, MEDIANTE SISTEMA … | https://pncp.gov.br/app/editais/08637399000128/2026/8 |
+| 3P DISTRIBUIDORA E COMÉRCIO DE INFORMATICA LTDA ME em Paulista | 2024 | R$ 15 mil | R$ 0,72 | material didático e sistema de ensino | 121 unidade × R$ 116,00: outro item (+1 itens) | Pregão - Eletrônico | sim | 1.1. O objeto da presente licitação é o registro de preço consignado em ata para futura e eventual aquisição de eletroeletrônicos, destinados às premiações das Olimpíadas Maker, Olimpíada Brasileira de Astronomia, Ciênci… | https://pncp.gov.br/app/editais/10408839000117/2024/74 |
+| 3P DISTRIBUIDORA E COMÉRCIO DE INFORMATICA LTDA ME em Vertente do Lério | 2025 | R$ 26 mil | R$ 16,15 | programa pedagógico (projetos, kits) | 26 unidade × R$ 599,97: outro item (+1 itens) | Pregão - Eletrônico | sim | Registro de preço visando a aquisição de equipamentos e materiais de informática, destinados a suprir as necessidades da Secretaria Municipal de Educação de Vertente do Lério/PE, visando garantir o pleno funcionamento da… | https://pncp.gov.br/app/editais/31055800000133/2025/22 |
 
 ### pessoa física
 
@@ -1530,6 +1511,17 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | MAAT SOLUÇÕES LTDA em Escada | 2025 | R$ 71 mil | R$ 10,60 | robótica e equipamento | 16 unidade × R$ 3 mil: outro item (+3 itens) | Pregão - Eletrônico | sim | REGISTRO DE PREÇOS POR ITEM, CONSIGNADO EM ATA, PELO PRAZO DE 12 (DOZE) MESES, PARA EVENTUAL AQUISIÇÃO PARCELADA DE EQUIPAMENTOS, PEÇAS E SUPRIMENTOS PARA O LABORATÓRIO DE CIÊNCIAS, PARA ATENDER AS DEMANDAS DA ESCOLA DE … | https://pncp.gov.br/app/editais/26896517000102/2025/2 |
 | MAAT SOLUÇÕES LTDA em Ferreiros | 2026 | R$ 98 mil | R$ 64,67 | material escolar (consumo) | 1 kit × R$ 64 mil: outro item (+1 itens) | Pregão - Eletrônico | — | Contratação de empresa especializada para o fornecimento de kits escolares completos, que atenderão aos alunos da educação infantil, ensino fundamental anos iniciais e finais e professor, visando atender as necessidades … | https://pncp.gov.br/app/editais/11361870000102/2026/77 |
 
+### empresa individual
+
+2 redes (Bom Jardim, Vertente do Lério); 4 contratos; R$ 168 mil; vende: software de gestão escolar R$ 96 mil; formação e acompanhamento R$ 72 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| empresa individual em Bom Jardim | 2025 | R$ 60 mil | R$ 12,06 | software de gestão escolar | 12 mês × R$ 5 mil: equipamento ou consumo | Dispensa | — | CONTRATAÇÃO DE EMPRESA PARA A PRESTAÇÃO DE SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO COM VIÉS NA DISPONIBILIZAÇÃO DE SOLUÇÃO DE SISTEMAS VOLTADOS PARA GESTÃO ADMINISTRATIVA, COMPREENDENDO LICENCIAMENTO DE USO, IMPLANTAÇÃO, TR… | https://pncp.gov.br/app/editais/10293074000117/2025/85 |
+| empresa individual em Bom Jardim | 2025 | R$ 36 mil | R$ 7,24 | software de gestão escolar | 12 mês × R$ 3 mil: equipamento ou consumo | Dispensa | — | CONTRATAÇÃO DE EMPRESA PARA A PRESTAÇÃO DE SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO COM VIÉS NA DISPONIBILIZAÇÃO DE SOLUÇÃO DE SISTEMAS VOLTADOS PARA GESTÃO ADMINISTRATIVA , COMPREENDENDO LICENCIAMENTO DE USO , IMPLANTAÇÃO, … | https://pncp.gov.br/app/editais/30391653000100/2025/19 |
+| empresa individual em Vertente do Lério | 2025 | R$ 36 mil | R$ 21,96 | formação e acompanhamento | 1 unidade × R$ 36 mil: outro item | Dispensa | — | CONTRATAÇÃO DE SERVIÇOS TÉCNICOS DE ASSESSORIA E CONSULTORIA ADMINISTRATIVA, PARA MODERNIZAÇÃO E ORIENTAÇÃO DO SETOR DE COMPRAS DO FUNDO MUNICIPAL DE EDUCAÇÃO DE VERTENTE DO LÉRIO/PE. | https://pncp.gov.br/app/editais/31055800000133/2025/5 |
+| empresa individual em Vertente do Lério | 2025 | R$ 36 mil | R$ 21,96 | formação e acompanhamento | 1 unidade × R$ 36 mil: outro item | Dispensa | — | CONTRATAÇÃO DE SERVIÇOS TÉCNICOS DE ASSESSORIA E CONSULTORIA ADMINISTRATIVA, PARA A MODERNIZAÇÃO E ORIENTAÇÃO NO SETOR DE COMPRAS DO FUNDO MUNICIPAL DE EDUCAÇÃO DE DE VERTENTE DO LÉRIO/PE. | https://pncp.gov.br/app/editais/31055800000133/2025/13 |
+
 ### ROCHA & MAMEDE LTDA, CNPJ 56970615000103
 
 2 redes (Calumbi, Tabira); 2 contratos; R$ 167 mil; vende: formação e acompanhamento R$ 167 mil.
@@ -1574,15 +1566,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | ARENA ESPORTES LTDA em Belo Jardim | 2026 | R$ 15 mil | R$ 1,43 | programa pedagógico (projetos, kits) | 25 unidade × R$ 74,68: outro item (+21 itens) | Pregão - Eletrônico | sim | Registro de preços para eventual aquisição de materiais esportivos e pedagógicos visando promover o desenvolvimento integral dos estudantes da Autarquia Educacional de Belo Jardim, incentivando a prática esportiva e ativ… | https://pncp.gov.br/app/editais/11464153000106/2026/17 |
 | ARENA ESPORTES LTDA em Caruaru | 2026 | R$ 130 mil | R$ 2,65 | formação e acompanhamento | 488 unidade × R$ 54,55: outro item (+20 itens) | Pregão - Eletrônico | sim | Registro de Preços para eventual e futura aquisição de MATERIAIS ESPORTIVOS, RECREATIVOS, DE PREMIAÇÃO E DE APOIO À PRÁTICA DE ATIVIDADES FÍSICAS, ESPORTIVAS E AQUÁTICAS, destinados ao atendimento das necessidades da Sec… | https://pncp.gov.br/app/editais/10091536000113/2026/229 |
-
-### VRR DE SOUZA DISTRIBUIDORA DE ARTIGOS DE ESCRITORIO EIRELI, CNPJ 35458953000182
-
-2 redes (Cabo de Santo Agostinho, Itapissuma); 2 contratos; R$ 145 mil; vende: programa pedagógico (projetos, kits) R$ 122 mil; software de gestão escolar R$ 23 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| VRR DE SOUZA DISTRIBUIDORA DE ARTIGOS DE ESCRITORIO EIRELI em Cabo de Santo Agostinho | 2025 | R$ 23 mil | R$ 0,82 | software de gestão escolar | 52 unidade × R$ 268,89: outro item (+2 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| VRR DE SOUZA DISTRIBUIDORA DE ARTIGOS DE ESCRITORIO EIRELI em Itapissuma | 2025 | R$ 122 mil | R$ 31,10 | programa pedagógico (projetos, kits) | 150 unidade × R$ 542,99: outro item (+2 itens) | Pregão - Eletrônico | — | CONTRATAÇÃO DE EMPRESA POR SOLICITAÇÃO DA SECRETARIA DE EDUCAÇÃO PARA AQUISIÇÃO DE EQUIPAMENTOS E MATERIAIS PERMANENTES DESTINADOS ÀS UNIDADES DE ENSINO DA REDE MUNICIPAL, VISANDO À MELHORIA DA INFRAESTRUTURA ESCOLAR E A… | https://pncp.gov.br/app/editais/08637399000128/2025/64 |
 
 ### CENTRAL DE CONCURSOS DO VALE SAO FRANCISCO LTDA, CNPJ 17764041000157
 
@@ -1868,15 +1851,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | EMGESA EMPRESA DE GERENCIAMENTO DE SOBRESSALENTES E AUTOMACAO LTDA em Belo Jardim | 2026 | R$ 1 mil | R$ 0,13 | programa pedagógico (projetos, kits) | 8 outra × R$ 164,90: outro item | Pregão - Eletrônico | sim | Registro de preços para eventual aquisição de materiais esportivos e pedagógicos visando promover o desenvolvimento integral dos estudantes da Autarquia Educacional de Belo Jardim, incentivando a prática esportiva e ativ… | https://pncp.gov.br/app/editais/11464153000106/2026/17 |
 | EMGESA EMPRESA DE GERENCIAMENTO DE SOBRESSALENTES E AUTOMACAO LTDA em São Bento do Una | 2026 | R$ 36 mil | R$ 4,54 | programa pedagógico (projetos, kits) | 14 unidade × R$ 596,99: equipamento ou consumo (+10 itens) | Pregão - Eletrônico | — | [Portal de Compras Públicas] - Contratação de empresa para fornecimento de brindes educativos e corporativos destinados aos alunos destaque e professores dos projetos pedagógicos vivenciados durante o ano letivo desta Re… | https://pncp.gov.br/app/editais/31045140000100/2026/14 |
 
-### MAXLICITE SOLUÇÕES COMERCIAIS, CNPJ 39537400000176
-
-2 redes (Cabo de Santo Agostinho, Goiana); 2 contratos; R$ 35 mil; vende: programa pedagógico (projetos, kits) R$ 26 mil; software de gestão escolar R$ 9 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| MAXLICITE SOLUÇÕES COMERCIAIS em Cabo de Santo Agostinho | 2025 | R$ 9 mil | R$ 0,33 | software de gestão escolar | 5 unidade × R$ 2 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| MAXLICITE SOLUÇÕES COMERCIAIS em Goiana | 2026 | R$ 26 mil | R$ 2,40 | programa pedagógico (projetos, kits) | 500 unidade × R$ 51,00: outro item | Pregão - Eletrônico | sim | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA, ATRAVÉS DO SISTEMA DE REGISTRO DE PREÇOS, PARA FUTURO E EVENTUAL FORNECIMENTO DE UTENSÍLIOS DE COZINHA DESTINADOS A SUPRIR AS DEMANDAS NA REDE MUNICIPAL DE ENSINO, NO ÂMBITO DA SECRE… | https://pncp.gov.br/app/editais/53391177000122/2026/5 |
-
 ### SPINELI COMÉRCIO E SERVIÇOS LTDA, CNPJ 07119892000193
 
 2 redes (Chã Grande, Timbaúba); 2 contratos; R$ 31 mil; vende: material didático e sistema de ensino R$ 31 mil; material escolar (consumo) R$ 210,00.
@@ -1903,15 +1877,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | SA & CIA ARTIGOS ESPORTIVOS LTDA em Belo Jardim | 2026 | R$ 9 mil | R$ 0,86 | programa pedagógico (projetos, kits) | 30 outra × R$ 159,00: equipamento ou consumo (+2 itens) | Pregão - Eletrônico | sim | Registro de preços para eventual aquisição de materiais esportivos e pedagógicos visando promover o desenvolvimento integral dos estudantes da Autarquia Educacional de Belo Jardim, incentivando a prática esportiva e ativ… | https://pncp.gov.br/app/editais/11464153000106/2026/17 |
 | SA & CIA ARTIGOS ESPORTIVOS LTDA em Caruaru | 2026 | R$ 19 mil | R$ 0,38 | formação e acompanhamento | 240 unidade × R$ 31,00: outro item (+3 itens) | Pregão - Eletrônico | sim | Registro de Preços para eventual e futura aquisição de MATERIAIS ESPORTIVOS, RECREATIVOS, DE PREMIAÇÃO E DE APOIO À PRÁTICA DE ATIVIDADES FÍSICAS, ESPORTIVAS E AQUÁTICAS, destinados ao atendimento das necessidades da Sec… | https://pncp.gov.br/app/editais/10091536000113/2026/229 |
-
-### SJS EQUIPAMENTOS LTDA, CNPJ 48462984000159
-
-2 redes (Cabo de Santo Agostinho, Cachoeirinha); 2 contratos; R$ 26 mil; vende: programa pedagógico (projetos, kits) R$ 21 mil; software de gestão escolar R$ 6 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| SJS EQUIPAMENTOS LTDA em Cabo de Santo Agostinho | 2025 | R$ 6 mil | R$ 0,20 | software de gestão escolar | 5 unidade × R$ 1 mil: equipamento ou consumo | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| SJS EQUIPAMENTOS LTDA em Cachoeirinha | 2025 | R$ 21 mil | R$ 8,55 | programa pedagógico (projetos, kits) | 11 unidade × R$ 2 mil: equipamento ou consumo | Pregão - Eletrônico | — | AQUISIÇÃO DE MATERIAIS PERMANENTES DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DAS ESCOLAS MUNICIPAIS E DE TEMPO INTEGRAL, VINCULADA AO FUNDO MUNICIPAL DE EDUCAÇÃO DE CACHOEIRINHA/PE – FME, VISANDO GARANTIR A ADEQUADA INF… | https://pncp.gov.br/app/editais/22890557000188/2025/23 |
 
 ### LAB VISION - COMERCIO DE PRODUTOS LABORATORIAIS LTDA, CNPJ 35257760000163
 
@@ -2051,14 +2016,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | BRINK MOBIL EQUIP. EDUCACIONAIS LTDA - FILIAL MS em Jaboatão dos Guararapes | 2023 | R$ 7,0 mi | R$ 118,18 | programa pedagógico (projetos, kits) | 243.832 unidade × R$ 5,00: outro item (+20 itens) | Pregão - Eletrônico | sim | REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE KIT ESCOLAR PARA OS ALUNOS DA EDUCAÇÃO INFANTIL, ENSINO FUNDAMENTAL ANOS INICIAIS, ANOS FINAIS E EJA, PARA O BIÊNIO 2024 E 2025, OBJETIVANDO O ATENDIMENTO DAS NECESS… | https://pncp.gov.br/app/editais/10377679000196/2023/66 |
-
-### CEJOM COMERCIO E SERVICOS LTDA, CNPJ 39882029000180
-
-1 rede (Cabo de Santo Agostinho); 1 contratos; R$ 6,7 mi; vende: programa pedagógico (projetos, kits) R$ 6,7 mi.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| CEJOM COMERCIO E SERVICOS LTDA em Cabo de Santo Agostinho | 2025 | R$ 6,7 mi | R$ 239,64 | programa pedagógico (projetos, kits) | 500 unidade × R$ 6 mil: outro item (+10 itens) | Inexigibilidade | sim | ADESÃO DE ATA DE REGISTRO DE PREÇOS Nº016/2024 DO CONSÓRCIO PÚBLICO INTERMUNICIPAL MULTIFINALITÁRIO DO ALTO DO RIO PARDO - COMAR, visando à futura aquisição de mobiliário escolar e administrativo destinado às unidades da… | https://pncp.gov.br/app/editais/11294402000162/2025/231 |
 
 ### PROTECNUS REPRESENTACOES E DISTRIBUICAO DE PRODUTOS E SERVICOS EDUCACIONAIS, CONSULTORIA E TECNOLOGIA LTDA, CNPJ 44664527000196
 
@@ -3133,14 +3090,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Exu | 2025 | R$ 260 mil | R$ 54,19 | programa pedagógico (projetos, kits) | 50 unidade × R$ 809,80: outro item (+164 itens) | Pregão - Eletrônico | — | [LICITANET] - AQUISIÇÃO DE MATERIAIS PEDAGÓGICOS EDUCATIVOS DESTINADOS AO USO NAS ESCOLAS E CRECHES MUNICIPAIS E NO NÚCLEO DE ATENDIMENTO EDUCACIONAL ESPECIALIZADO | https://pncp.gov.br/app/editais/11040870000100/2025/105 |
 | empresa individual em Exu | 2025 | R$ 53 mil | R$ 11,06 | programa pedagógico (projetos, kits) | 30 outra × R$ 340,75: equipamento ou consumo (+30 itens) | Pregão - Eletrônico | — | [LICITANET] - AQUISIÇÃO DE MATERIAL PEDAGÓGICO PARA ATENDER AS NECESSIDADES DA EMETI BÁRBARA DE ALENCAR, UNIDADE ESCOLAR PERTENCENTE À SECRETARIA MUNICIPAL DE EDUCAÇÃO DE EXU-PE | https://pncp.gov.br/app/editais/11040870000100/2025/89 |
 
-### FAZ & PRONTO LTDA, CNPJ 50380448000156
-
-1 rede (Belo Jardim); 1 contratos; R$ 310 mil; vende: formação e acompanhamento R$ 310 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| FAZ & PRONTO LTDA em Belo Jardim | 2026 | R$ 310 mil | R$ 29,44 | formação e acompanhamento | 18 unidade × R$ 5 mil: outro item (+14 itens) | Pregão - Eletrônico | sim | Eventual aquisição de mobiliário e contratação de empresas especializadas na execução de serviços de marmoraria, marcenaria e serralheria, com fornecimento de todos os materiais necessários, destinados à confecção de peç… | https://pncp.gov.br/app/editais/11464153000106/2026/28 |
-
 ### empresa individual
 
 1 rede (Afrânio); 1 contratos; R$ 303 mil; vende: material didático e sistema de ensino R$ 303 mil.
@@ -3652,6 +3601,14 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Paudalho | 2026 | R$ 125 mil | R$ 15,07 | material didático e sistema de ensino | 2.000 unidade × R$ 55,00: livro paradidático e literatura (+1 itens) | Inexigibilidade | — | AQUISIÇÃO DE LIVROS LITERÁRIOS: “MARIA E O MUNDO MÁGICO”, DE AUTORIA [autor], DESTINADOS AOS ESTUDANTES DA REDE MUNICIPAL DE ENSINO. | https://pncp.gov.br/app/editais/29355454000167/2026/21 |
 
+### VRR DE SOUZA DISTRIBUIDORA DE ARTIGOS DE ESCRITORIO EIRELI, CNPJ 35458953000182
+
+1 rede (Itapissuma); 1 contratos; R$ 122 mil; vende: programa pedagógico (projetos, kits) R$ 122 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| VRR DE SOUZA DISTRIBUIDORA DE ARTIGOS DE ESCRITORIO EIRELI em Itapissuma | 2025 | R$ 122 mil | R$ 31,10 | programa pedagógico (projetos, kits) | 150 unidade × R$ 542,99: outro item (+2 itens) | Pregão - Eletrônico | — | CONTRATAÇÃO DE EMPRESA POR SOLICITAÇÃO DA SECRETARIA DE EDUCAÇÃO PARA AQUISIÇÃO DE EQUIPAMENTOS E MATERIAIS PERMANENTES DESTINADOS ÀS UNIDADES DE ENSINO DA REDE MUNICIPAL, VISANDO À MELHORIA DA INFRAESTRUTURA ESCOLAR E A… | https://pncp.gov.br/app/editais/08637399000128/2025/64 |
+
 ### GLOBAL COMERCIO DE VARIEDADES LTDA, CNPJ 42376992000104
 
 1 rede (Quixaba); 1 contratos; R$ 119 mil; vende: material didático e sistema de ensino R$ 119 mil.
@@ -3815,14 +3772,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | I & J SERVICOS DE CONSULTORIA EM T.I. LTDA em João Alfredo | 2025 | R$ 48 mil | R$ 11,70 | formação e acompanhamento | 12 outra × R$ 4 mil: outro item | Dispensa | — | CONTRATAÇÃO DE SERVIÇOS TÉCNICOS DE ASSESSORIA E CONSULTORIA ADMINISTRATIVA, INCLUINDO SISTEMA, PARA MODERNIZAÇÃO E ORIENTAÇÃO DO SETOR DE COMPRAS DO FUNDO MUNICIPAL DE EDUCAÇÃO DE JOÃO ALFREDO/PE | https://pncp.gov.br/app/editais/30754400000153/2025/4 |
 | I & J SERVICOS DE CONSULTORIA EM T.I. LTDA em João Alfredo | 2026 | R$ 52 mil | R$ 12,57 | formação e acompanhamento | 12 outra × R$ 4 mil: outro item | Dispensa | — | Contratação de empresa para assessoria na prestação de serviços técnicos da padronização de compras públicas com sistema incluso, que traga especificação baseada em CATMAT e/ou outras definições que se façam necessárias … | https://pncp.gov.br/app/editais/30754400000153/2026/15 |
-
-### DTA INDUSTRIA E COMERCIO LTDA, CNPJ 29889263000185
-
-1 rede (Carpina); 1 contratos; R$ 99 mil; vende: programa pedagógico (projetos, kits) R$ 99 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| DTA INDUSTRIA E COMERCIO LTDA em Carpina | 2026 | R$ 99 mil | R$ 12,51 | programa pedagógico (projetos, kits) | 36 unidade × R$ 2 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | — | Contratação de empresa especializada para fornecimento de mobiliários, eletrodomésticos, equipamentos, utensílios de cozinha, materiais pedagógicos, brinquedos educativos e itens recreativos destinados à equipagem de uni… | https://pncp.gov.br/app/editais/59593430000107/2026/13 |
 
 ### GRÁFICA MONTEIRO LTDA EPP, CNPJ 10679967000103
 
@@ -4020,15 +3969,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | DATAGOV INFORMATICA LTDA em Vertente do Lério | 2025 | R$ 76 mil | R$ 46,36 | programa pedagógico (projetos, kits) | 23 unidade × R$ 3 mil: equipamento ou consumo | Pregão - Eletrônico | sim | Registro de preço visando a aquisição de equipamentos e materiais de informática, destinados a suprir as necessidades da Secretaria Municipal de Educação de Vertente do Lério/PE, visando garantir o pleno funcionamento da… | https://pncp.gov.br/app/editais/31055800000133/2025/22 |
 
-### MICROLIVE SOLUCOES RENOVAVEIS LTDA, CNPJ 22673368000153
-
-1 rede (Lagoa do Carro); 2 contratos; R$ 76 mil; vende: software de gestão escolar R$ 76 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| MICROLIVE SOLUCOES RENOVAVEIS LTDA em Lagoa do Carro | 2025 | R$ 54 mil | R$ 20,45 | software de gestão escolar | 12 unidade × R$ 4 mil: equipamento ou consumo | Dispensa | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇO DE CESSÃO DE LICENÇA DE USO INDIVIDUAL DE SOFTWARE DE PORTAL DA TRANSPARÊNCIA, E-SIC (SISTEMA ELETRÔNICO DE INFORMAÇÃO AO CIDADÃO), OUVIDORIA MUNICIPAL, CART… | https://pncp.gov.br/app/editais/40893778000191/2025/18 |
-| MICROLIVE SOLUCOES RENOVAVEIS LTDA em Lagoa do Carro | 2025 | R$ 22 mil | R$ 8,18 | software de gestão escolar | 12 unidade × R$ 2 mil: outro item | Dispensa | — | CONTRATAÇÃO DE SERVIÇOS DE AQUISIÇÃO DE SOFTWARE ESPECIALIZADO PARA DIGITALIZAÇÃO DE DOCUMENTOS, COM O INTUITO DE FORNECER A AUTOMAÇÃO DE PROCESSOS DE DIGITALIZAÇÃO E GESTÃO DE DOCUMENTOS FÍSICOS, AUMENTANDO A EFICIÊNCIA… | https://pncp.gov.br/app/editais/30957190000109/2025/10 |
-
 ### FCN COMUNICACAO E PALESTRAS LTDA, CNPJ 52276673000172
 
 1 rede (Casinhas); 1 contratos; R$ 75 mil; vende: formação e acompanhamento R$ 75 mil.
@@ -4036,14 +3976,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | FCN COMUNICACAO E PALESTRAS LTDA em Casinhas | 2026 | R$ 75 mil | R$ 28,74 | formação e acompanhamento | 1 outra × R$ 75 mil: outro item | Inexigibilidade | — | Contratação de empresa especializada para prestação de serviços de apresentação de palestra ministrada pelo palestrante Fabrício Carpinejar, destinada aos professores da rede de ensino, como atividade de abertura do ano … | https://pncp.gov.br/app/editais/01618704000195/2026/177 |
-
-### ALL INOX INDUSTRIA DE MOVEIS E EQUIPAMENTOS LTDA, CNPJ 40988759000149
-
-1 rede (Belo Jardim); 1 contratos; R$ 74 mil; vende: formação e acompanhamento R$ 74 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| ALL INOX INDUSTRIA DE MOVEIS E EQUIPAMENTOS LTDA em Belo Jardim | 2026 | R$ 74 mil | R$ 7,07 | formação e acompanhamento | 20 unidade × R$ 3 mil: outro item (+1 itens) | Pregão - Eletrônico | sim | Eventual aquisição de mobiliário e contratação de empresas especializadas na execução de serviços de marmoraria, marcenaria e serralheria, com fornecimento de todos os materiais necessários, destinados à confecção de peç… | https://pncp.gov.br/app/editais/11464153000106/2026/28 |
 
 ### BARBOSA & OLIVEIRA CONSULTORIA EM GESTAO PUBLICA LTDA, CNPJ 13771960000105
 
@@ -4514,6 +4446,14 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Feira Nova | 2024 | R$ 55 mil | R$ 18,25 | formação e acompanhamento | 210 unidade × R$ 89,00: livro didático, apostila e sistema de ensino (+7 itens) | Dispensa | — | Contratação de empresa que forneça formação continuada (palestra, oficinas, etc.) para junto aos professores da educação infantil, anos inicias e finais, incluindo a logística, com a temática "CUIDAR DE SI", visando aten… | https://pncp.gov.br/app/editais/30743974000126/2024/13 |
 
+### MICROLIVE SOLUCOES RENOVAVEIS LTDA, CNPJ 22673368000153
+
+1 rede (Lagoa do Carro); 1 contratos; R$ 54 mil; vende: software de gestão escolar R$ 54 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| MICROLIVE SOLUCOES RENOVAVEIS LTDA em Lagoa do Carro | 2025 | R$ 54 mil | R$ 20,45 | software de gestão escolar | 12 unidade × R$ 4 mil: equipamento ou consumo | Dispensa | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇO DE CESSÃO DE LICENÇA DE USO INDIVIDUAL DE SOFTWARE DE PORTAL DA TRANSPARÊNCIA, E-SIC (SISTEMA ELETRÔNICO DE INFORMAÇÃO AO CIDADÃO), OUVIDORIA MUNICIPAL, CART… | https://pncp.gov.br/app/editais/40893778000191/2025/18 |
+
 ### DISTRIBUIDORA DE LIVROS SIMOES LTDA, CNPJ 08586059000115
 
 1 rede (Vertente do Lério); 1 contratos; R$ 54 mil; vende: programa pedagógico (projetos, kits) R$ 54 mil.
@@ -4813,14 +4753,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### empresa individual
 
-1 rede (Palmares); 1 contratos; R$ 45 mil; vende: plataforma e conteúdo digital R$ 45 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Palmares | 2026 | R$ 45 mil | R$ 6,38 | plataforma e conteúdo digital | 90.000 outra × R$ 0,50: outro item | Dispensa | — | Contratação de Empresa para execução do Serviço de Gerenciamento Eletrônico e Digitalização de Documentos, com a gravação das imagens em formato PDF ou TIFF, com resolução mínima de 300 dpi para atender as necessidades d… | https://pncp.gov.br/app/editais/19608720000162/2026/19 |
-
-### empresa individual
-
 1 rede (Ribeirão); 1 contratos; R$ 45 mil; vende: formação e acompanhamento R$ 45 mil.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
@@ -4834,14 +4766,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | OLIVEIRA SOLUCOES EDUCACIONAIS LTDA em São José do Egito | 2026 | R$ 44 mil | R$ 10,17 | material didático e sistema de ensino | 5 kit × R$ 9 mil: equipamento ou consumo | Pregão - Eletrônico | — | [Portal de Compras Públicas] - Aquisição imediata e urgente de Kits Didáticos, destinados aos Alunos da Rede Pública de Ensino, alinhadas às diretrizes da Base Nacional Comum Curricular (BNCC), visando atender a Secretar… | https://pncp.gov.br/app/editais/11354180000126/2026/92 |
-
-### empresa individual
-
-1 rede (Sanharó); 1 contratos; R$ 44 mil; vende: plataforma e conteúdo digital R$ 44 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Sanharó | 2026 | R$ 44 mil | R$ 14,21 | plataforma e conteúdo digital | 75.000 unidade × R$ 0,59: livro paradidático e literatura | Dispensa | — | Contratação de empresa especializada para a prestação de serviços comuns de digitalização de acervos físicos do Fundo Municipal de Educação de Sanharó/PE | https://pncp.gov.br/app/editais/44988742000142/2026/26 |
 
 ### PUBLIX EMPREENDIMENTOS COMERCIAIS LTDA, CNPJ 57059013000153
 
@@ -5230,14 +5154,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | SEVENTEC COMERCIO LTDA em Terra Nova | 2025 | R$ 32 mil | R$ 18,63 | programa pedagógico (projetos, kits) | 9 unidade × R$ 4 mil: equipamento ou consumo | Pregão - Eletrônico | — | CONTRATAÇÃO DE FORNECEDOR PARA AQUISIÇÃO E FORNECIMENTO DE MATERIAIS PERMANENTES, INCLUINDO MOBILIÁRIO ESCOLAR, EQUIPAMENTOS DE INFORMÁTICA E RECURSOS PEDAGÓGICOS, DESTINADOS ÀS UNIDADES ESCOLARES DA REDE MUNICIPAL DE EN… | https://pncp.gov.br/app/editais/06092748000148/2025/3 |
 
-### empresa individual
-
-1 rede (Cabo de Santo Agostinho); 1 contratos; R$ 32 mil; vende: software de gestão escolar R$ 32 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Cabo de Santo Agostinho | 2025 | R$ 32 mil | R$ 1,13 | software de gestão escolar | 39 unidade × R$ 810,00: equipamento ou consumo | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-
 ### JR COMERCIO E SERVIÇOS LTDA, CNPJ 41245327000100
 
 1 rede (Ibimirim); 1 contratos; R$ 31 mil; vende: material didático e sistema de ensino R$ 31 mil.
@@ -5253,14 +5169,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | SOCIEDADE ESPORTIVA PANELENSE em Panelas | 2025 | R$ 30 mil | R$ 6,11 | formação e acompanhamento | 11 mês × R$ 3 mil: equipamento ou consumo | Inexigibilidade | — | A locação de um imóvel para a realização de eventos, palestras, capacitações e atividades diversificadas desta Secretaria Municipal de Educação, pelo período de 11 (onze) meses. | https://pncp.gov.br/app/editais/10215176000114/2025/42 |
-
-### empresa individual
-
-1 rede (Panelas); 1 contratos; R$ 30 mil; vende: plataforma e conteúdo digital R$ 30 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Panelas | 2025 | R$ 30 mil | R$ 6,11 | plataforma e conteúdo digital | 12 unidade × R$ 3 mil: outro item | Dispensa | — | Contratação de empresa especializada para prestação de serviços de digitalização de documentos em formato PDF com resolução mínima de 200 DPI (pontos por polegada em impressão gráfica), gerenciamento eletrônico e organiz… | https://pncp.gov.br/app/editais/10215176000114/2025/120 |
 
 ### PLENA DISTRIBUIDORA DE PRODUTOS LTDA, CNPJ 12981310000113
 
@@ -5293,14 +5201,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | AKELLY CONSULTORIA LTDA em Belo Jardim | 2025 | R$ 30 mil | R$ 2,85 | software de gestão escolar | 6 unidade × R$ 5 mil: outro item | Inexigibilidade | — | Prestação de serviços especializados em captação de recursos, gestão de convênios e prestação de contas na área da EDUCAÇÃO, com atuação no Sistema Integrado de Monitoramento, Execução e Controle (SIMEC). | https://pncp.gov.br/app/editais/10260222000105/2025/66 |
-
-### empresa individual
-
-1 rede (São José do Egito); 1 contratos; R$ 30 mil; vende: software de gestão escolar R$ 30 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em São José do Egito | 2024 | R$ 30 mil | R$ 6,86 | software de gestão escolar | 2 unidade × R$ 15 mil: outro item | Dispensa | — | Contratação de empresa especializada em gestão documental para digitalização de documentos e processos, com utilização de mão-de-obra qualificada e própria, equipamentos (scaner) incluindo software de busca de documentos… | https://pncp.gov.br/app/editais/11354180000126/2024/18 |
 
 ### empresa individual
 
@@ -5454,6 +5354,14 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | GOIA INDUSTRIA DE TENDAS LTDA em Lagoa Grande | 2026 | R$ 26 mil | R$ 5,46 | programa pedagógico (projetos, kits) | 11 unidade × R$ 2 mil: outro item | Pregão - Eletrônico | sim | Registro de Preços para futura e eventual aquisição de tendas piramidais de quatro águas, medindo 5 x 5 metros, com estrutura em aço galvanizado e cobertura em lona de PVC laminado reforçada, destinadas ao atendimento da… | https://pncp.gov.br/app/editais/30524889000177/2026/13 |
 
+### MAXLICITE SOLUÇÕES COMERCIAIS, CNPJ 39537400000176
+
+1 rede (Goiana); 1 contratos; R$ 26 mil; vende: programa pedagógico (projetos, kits) R$ 26 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| MAXLICITE SOLUÇÕES COMERCIAIS em Goiana | 2026 | R$ 26 mil | R$ 2,40 | programa pedagógico (projetos, kits) | 500 unidade × R$ 51,00: outro item | Pregão - Eletrônico | sim | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA, ATRAVÉS DO SISTEMA DE REGISTRO DE PREÇOS, PARA FUTURO E EVENTUAL FORNECIMENTO DE UTENSÍLIOS DE COZINHA DESTINADOS A SUPRIR AS DEMANDAS NA REDE MUNICIPAL DE ENSINO, NO ÂMBITO DA SECRE… | https://pncp.gov.br/app/editais/53391177000122/2026/5 |
+
 ### MELIM COMERCIAL LTDA ME, CNPJ 49608132000190
 
 1 rede (São Caitano); 1 contratos; R$ 25 mil; vende: material didático e sistema de ensino R$ 25 mil.
@@ -5477,14 +5385,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | JM COMERCIO LTDA em Belo Jardim | 2026 | R$ 25 mil | R$ 2,35 | programa pedagógico (projetos, kits) | 12 unidade × R$ 790,00: outro item (+5 itens) | Pregão - Eletrônico | sim | Registro de preços para eventual aquisição de materiais esportivos e pedagógicos visando promover o desenvolvimento integral dos estudantes da Autarquia Educacional de Belo Jardim, incentivando a prática esportiva e ativ… | https://pncp.gov.br/app/editais/11464153000106/2026/17 |
-
-### empresa individual
-
-1 rede (Cabo de Santo Agostinho); 1 contratos; R$ 24 mil; vende: software de gestão escolar R$ 24 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Cabo de Santo Agostinho | 2025 | R$ 24 mil | R$ 0,87 | software de gestão escolar | 5 unidade × R$ 2 mil: outro item (+3 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
 
 ### empresa individual
 
@@ -5621,6 +5521,14 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Brejão | 2026 | R$ 22 mil | R$ 10,42 | software de gestão escolar | 12 mês × R$ 2 mil: outro item | Dispensa | — | CONSTITUI OBJETO DA PRESENTE DISPENSA DE LICITACAO PRESTACAO DE SERVICOS DE ASSESSORIA, REFERENTE AOS PROGRAMAS DA EDUCACAO E LANCAMENTO NOS SISTEMAS DE PRESTACAO DE CONTAS- FISICO E ON-LINE, VIA SISTEMA DE GESTAO: SOLUC… | https://pncp.gov.br/app/editais/10131076000100/2026/21 |
+
+### SJS EQUIPAMENTOS LTDA, CNPJ 48462984000159
+
+1 rede (Cachoeirinha); 1 contratos; R$ 21 mil; vende: programa pedagógico (projetos, kits) R$ 21 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| SJS EQUIPAMENTOS LTDA em Cachoeirinha | 2025 | R$ 21 mil | R$ 8,55 | programa pedagógico (projetos, kits) | 11 unidade × R$ 2 mil: equipamento ou consumo | Pregão - Eletrônico | — | AQUISIÇÃO DE MATERIAIS PERMANENTES DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DAS ESCOLAS MUNICIPAIS E DE TEMPO INTEGRAL, VINCULADA AO FUNDO MUNICIPAL DE EDUCAÇÃO DE CACHOEIRINHA/PE – FME, VISANDO GARANTIR A ADEQUADA INF… | https://pncp.gov.br/app/editais/22890557000188/2025/23 |
 
 ### SAUDENORD COMERCIO HOSPITALAR LTDA, CNPJ 62077080000130
 
@@ -6178,14 +6086,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Lagoa dos Gatos | 2025 | R$ 11 mil | R$ 4,53 | material escolar (consumo) | 2.800 unidade × R$ 3,78: outro item | Pregão - Eletrônico | — | AQUISIÇÃO DE MATERIAL ESCOLAR PARA A COMPOSIÇÃO DE KITS DESTINADOS AOS ALUNOS DA REDE MUNICIPAL, A FIM DE ATENDER ÀS DEMANDAS DO FUNDO MUNICIPAL DE EDUCAÇÃO DA LAGOA DOS GATOS/PE. | https://pncp.gov.br/app/editais/11480848000181/2025/4 |
 
-### LICITAX COMERCIO E CONSULTORIA LTDA, CNPJ 53867026000106
-
-1 rede (Cabo de Santo Agostinho); 1 contratos; R$ 11 mil; vende: software de gestão escolar R$ 11 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| LICITAX COMERCIO E CONSULTORIA LTDA em Cabo de Santo Agostinho | 2025 | R$ 11 mil | R$ 0,38 | software de gestão escolar | 13 unidade × R$ 809,00: equipamento ou consumo | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-
 ### empresa individual
 
 1 rede (Palmares); 1 contratos; R$ 10 mil; vende: software de gestão escolar R$ 10 mil.
@@ -6486,14 +6386,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### empresa individual
 
-1 rede (Carpina); 1 contratos; R$ 5 mil; vende: programa pedagógico (projetos, kits) R$ 5 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Carpina | 2026 | R$ 5 mil | R$ 0,69 | programa pedagógico (projetos, kits) | 400 unidade × R$ 7,50: outro item (+4 itens) | Pregão - Eletrônico | — | Contratação de empresa especializada para fornecimento de mobiliários, eletrodomésticos, equipamentos, utensílios de cozinha, materiais pedagógicos, brinquedos educativos e itens recreativos destinados à equipagem de uni… | https://pncp.gov.br/app/editais/59593430000107/2026/13 |
-
-### empresa individual
-
 1 rede (Belo Jardim); 1 contratos; R$ 5 mil; vende: programa pedagógico (projetos, kits) R$ 5 mil.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
@@ -6614,28 +6506,11 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### empresa individual
 
-1 rede (Belo Jardim); 2 contratos; R$ 4 mil; vende: plataforma e conteúdo digital R$ 3 mil; programa pedagógico (projetos, kits) R$ 1 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Belo Jardim | 2025 | R$ 3 mil | R$ 0,26 | plataforma e conteúdo digital | 1 unidade × R$ 3 mil: equipamento ou consumo | Dispensa | — | A presente contratação tem por objetivo atender às demandas da Secretaria Municipal de Educação, Esportes e Tecnologia por meio da aquisição de um scanner, destinado à digitalização de documentos administrativos e instit… | https://pncp.gov.br/app/editais/10260222000105/2025/406 |
-| empresa individual em Belo Jardim | 2026 | R$ 1 mil | R$ 0,11 | programa pedagógico (projetos, kits) | 10 unidade × R$ 120,00: equipamento ou consumo | Dispensa | — | A presente contratação tem por finalidade atender às necessidades da Secretaria de Educação, Esportes e Tecnologia, por meio da aquisição de carregador Lenovo 65W 20V 3.25A, visando assegurar o adequado funcionamento dos… | https://pncp.gov.br/app/editais/10260222000105/2026/329 |
-
-### empresa individual
-
 1 rede (Belo Jardim); 1 contratos; R$ 4 mil; vende: avaliação, simulado e questões R$ 4 mil.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | empresa individual em Belo Jardim | 2026 | R$ 4 mil | R$ 0,37 | avaliação, simulado e questões | 2 unidade × R$ 2 mil: outro item | Pregão - Eletrônico | sim | Eventual registro de preços para aquisição de simuladores e kit de maquiagem para simulação realista com o objetivo de atender às necessidades institucionais da Autarquia Educacional do Belo Jardim – AEB, no tocante ao C… | https://pncp.gov.br/app/editais/11464153000106/2026/7 |
-
-### STAR RUM INFORMÁTICA LTDA, CNPJ 34806377000154
-
-1 rede (Cabo de Santo Agostinho); 1 contratos; R$ 4 mil; vende: software de gestão escolar R$ 4 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| STAR RUM INFORMÁTICA LTDA em Cabo de Santo Agostinho | 2025 | R$ 4 mil | R$ 0,14 | software de gestão escolar | 5 unidade × R$ 760,00: plataforma e licença digital | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
 
 ### empresa individual
 
@@ -6653,14 +6528,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | GW COMERCIO DE PRODUTOS HOSPITALARES LTDA em Belo Jardim | 2026 | R$ 4 mil | R$ 0,36 | formação e acompanhamento | 10 unidade × R$ 149,00: outro item (+6 itens) | Pregão - Eletrônico | sim | Eventual Aquisição de Equipamentos e Insumos Laboratoriais, para atender as necessidades do curso de Medicina, a ser implantado na Autarquia Educacional do Belo Jardim - PE. | https://pncp.gov.br/app/editais/11464153000106/2026/46 |
-
-### COMERCIAL VANGUARDEIRA LTDA, CNPJ 10942831000136
-
-1 rede (Cabo de Santo Agostinho); 1 contratos; R$ 4 mil; vende: software de gestão escolar R$ 4 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| COMERCIAL VANGUARDEIRA LTDA em Cabo de Santo Agostinho | 2025 | R$ 4 mil | R$ 0,13 | software de gestão escolar | 5 unidade × R$ 743,58: outro item | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
 
 ### CAMPINA SAUDE CENTER COMERCIO DE ARTIGOS MEDICOS LTDA, CNPJ 39324410000123
 
@@ -6830,14 +6697,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | SC INSTRUMENTOS MUSICAIS E ACESS LTDA em Glória do Goitá | 2025 | R$ 3 mil | R$ 0,63 | programa pedagógico (projetos, kits) | 1 unidade × R$ 3 mil: outro item | Pregão - Eletrônico | — | Contratação de empresa para fornecimento, na forma parcelada, de material permanente, do tipo: equipamentos de multimídia, objetivando ofertar todo apoio logístico necessário aos eventos, atividades pedagógicas e/ou admi… | https://pncp.gov.br/app/editais/36375808000109/2025/14 |
 
-### DIGITALPAR INFORMATICA LTDA, CNPJ 18861730000142
-
-1 rede (Cabo de Santo Agostinho); 1 contratos; R$ 2 mil; vende: software de gestão escolar R$ 2 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| DIGITALPAR INFORMATICA LTDA em Cabo de Santo Agostinho | 2025 | R$ 2 mil | R$ 0,09 | software de gestão escolar | 5 unidade × R$ 498,87: equipamento ou consumo | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-
 ### BOING COMERCIO ATACADISTA DE MATERIAIS LTDA, CNPJ 21189579000152
 
 1 rede (Tupanatinga); 1 contratos; R$ 2 mil; vende: material didático e sistema de ensino R$ 2 mil.
@@ -6991,14 +6850,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | INDÚSTRIA E COMÉRCIO DE COLCHÕES ORTHOVIDA LTDA em Terra Nova | 2025 | R$ 1 mil | R$ 0,85 | programa pedagógico (projetos, kits) | 50 unidade × R$ 29,00: outro item | Pregão - Eletrônico | — | CONTRATAÇÃO DE FORNECEDOR PARA AQUISIÇÃO E FORNECIMENTO DE MATERIAIS PERMANENTES, INCLUINDO MOBILIÁRIO ESCOLAR, EQUIPAMENTOS DE INFORMÁTICA E RECURSOS PEDAGÓGICOS, DESTINADOS ÀS UNIDADES ESCOLARES DA REDE MUNICIPAL DE EN… | https://pncp.gov.br/app/editais/06092748000148/2025/3 |
 
-### RT TECH GO TECNOLOGIA E EQUIPAMENTOS DE INFORMATICA LTDA, CNPJ 32683730000120
-
-1 rede (Cabo de Santo Agostinho); 1 contratos; R$ 1 mil; vende: software de gestão escolar R$ 1 mil.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| RT TECH GO TECNOLOGIA E EQUIPAMENTOS DE INFORMATICA LTDA em Cabo de Santo Agostinho | 2025 | R$ 1 mil | R$ 0,05 | software de gestão escolar | 4 unidade × R$ 359,00: outro item | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-
 ### empresa individual
 
 1 rede (Araripina); 1 contratos; R$ 1 mil; vende: programa pedagógico (projetos, kits) R$ 1 mil.
@@ -7038,6 +6889,14 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | WALDIR DE ASSIS LEMOS DE OLIVEIRA - LTDA em Belo Jardim | 2026 | R$ 1 mil | R$ 0,12 | avaliação, simulado e questões | 3 unidade × R$ 426,00: outro item | Pregão - Eletrônico | sim | Eventual registro de preços para aquisição de simuladores e kit de maquiagem para simulação realista com o objetivo de atender às necessidades institucionais da Autarquia Educacional do Belo Jardim – AEB, no tocante ao C… | https://pncp.gov.br/app/editais/11464153000106/2026/7 |
+
+### empresa individual
+
+1 rede (Belo Jardim); 1 contratos; R$ 1 mil; vende: programa pedagógico (projetos, kits) R$ 1 mil.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| empresa individual em Belo Jardim | 2026 | R$ 1 mil | R$ 0,11 | programa pedagógico (projetos, kits) | 10 unidade × R$ 120,00: equipamento ou consumo | Dispensa | — | A presente contratação tem por finalidade atender às necessidades da Secretaria de Educação, Esportes e Tecnologia, por meio da aquisição de carregador Lenovo 65W 20V 3.25A, visando assegurar o adequado funcionamento dos… | https://pncp.gov.br/app/editais/10260222000105/2026/329 |
 
 ### empresa individual
 
@@ -7271,14 +7130,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | GM TECNOLOGIA E INFORMAÇÃO EPP em Salgueiro | 2025 | R$ 0,01 | R$ 0,00 | software de gestão escolar | 1 unidade × R$ 0,01: equipamento ou consumo | Inexigibilidade | — | Contratação de solução tecnológica, sob a forma de cessão de uso não onerosa, com sítio de internet próprio, hospedagem em servidor com link dedicado, manutenção preventiva e corretiva, treinamento técnico continuado, su… | https://pncp.gov.br/app/editais/11361243000171/2025/30 |
 
-### BANCO DO BRASIL S.A, CNPJ 00000000000191
-
-1 rede (Recife); 1 contratos; R$ 0,00; vende: plataforma e conteúdo digital R$ 0,00.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| BANCO DO BRASIL S.A em Recife | 2026 | R$ 0,00 | R$ 0,00 | plataforma e conteúdo digital | 1 unidade × R$ 0,00: outro item | Inexigibilidade | — | CONTRATAÇÃO DIRETA POR INEXEGIBILIDADE DE LICITAÇÃO VISANDO A CONTRATAÇÃO DO BANCO DO BRASIL S.A. PARA ABERTURA, MANUTENÇÃO E MOVIMENTAÇÃO DE CONTAS VINCULADAS AOS RECURSOS REPASSADOS ÀS UNIDADES EXECUTORAS ESCOLARES (UE… | https://pncp.gov.br/app/editais/10565000000192/2026/523 |
-
 ### INSTITUTO IGEDUC, CNPJ 23418768000185
 
 1 rede (Belo Jardim); 1 contratos; R$ 0,00; vende: programa pedagógico (projetos, kits) R$ 0,00.
@@ -7458,11 +7309,10 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Arcoverde
 
-5 contratos, R$ 5,1 mi, 7.172 matrículas na rede municipal; 5 fornecedores.
+4 contratos, R$ 5,0 mi, 7.172 matrículas na rede municipal; 4 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
-| empresa individual em Arcoverde | 2024 | R$ 14 mil | R$ 1,90 | plataforma e conteúdo digital | 91.000 unidade × R$ 0,15: outro item | Dispensa | — | PRESTAÇÃO DE SERVIÇOS DE DIGITALIZAÇÃO DE PROCESSOS FÍSICOS E DOCUMENTOS EM ANDAMENTO E ARQUIVADOS, COM MÍDIA DIGITAL PARA A GUARDA DE DOCUMENTOS DA SECRETARIA MUNICIPAL DE EDUCAÇÃO. | https://pncp.gov.br/app/editais/19470663000106/2024/17 |
 | MOVEPLAST INDUSTRIA DE MOVEIS LTDA em Arcoverde | 2025 | R$ 2,3 mi | R$ 317,90 | programa pedagógico (projetos, kits) | 1 unidade × R$ 2,3 mi: outro item | Pregão - Eletrônico | — | REGISTRO DE PREÇOS para Contratação de empresa especializada para o fornecimento de móveis escolares destinados a salas de aula, ambientes administrativos e pedagógicos DO MUNICÍPIO DE ARCOVERDE. | https://pncp.gov.br/app/editais/19470663000106/2025/10 |
 | PEDAGOGICA DISTRIBUIDORA DE LIVROS & SERVIÇOS EDUCACIONAIS EIRELI em Arcoverde | 2025 | R$ 2,2 mi | R$ 304,29 | material didático e sistema de ensino | 888 kit × R$ 298,00: banco de questões, simulado e avaliação (+16 itens) | Pregão - Eletrônico | — | REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DIDÁTICOS DESTINADOS À REDE MUNICIPAL DE ENSINO DO MUNICÍPIO DE ARCOVERDE. | https://pncp.gov.br/app/editais/19470663000106/2025/5 |
 | BM COMERCIO E SERVICOS LTDA em Arcoverde | 2025 | R$ 390 mil | R$ 54,43 | material didático e sistema de ensino | 670 kit × R$ 256,00: plataforma e licença digital (+2 itens) | Pregão - Eletrônico | — | REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DIDÁTICOS DESTINADOS À REDE MUNICIPAL DE ENSINO DO MUNICÍPIO DE ARCOVERDE. | https://pncp.gov.br/app/editais/19470663000106/2025/5 |
@@ -7482,7 +7332,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Belo Jardim
 
-163 contratos, R$ 16,6 mi, 10.536 matrículas na rede municipal; 89 fornecedores.
+160 contratos, R$ 16,2 mi, 10.536 matrículas na rede municipal; 87 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -7534,7 +7384,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Belo Jardim | 2025 | R$ 5 mil | R$ 0,47 | formação e acompanhamento | 1 unidade × R$ 5 mil: outro item | Inexigibilidade | — | Capacitar os servidores da Secretaria de Educação, Esportes e Tecnologia por meio da participação no Curso da Nova Lei de Licitações e a Gestão de Contratos Administrativos, voltados à atualização, aperfeiçoamento e dese… | https://pncp.gov.br/app/editais/10260222000105/2025/396 |
 | pessoa física em Belo Jardim | 2025 | R$ 4 mil | R$ 0,39 | programa pedagógico (projetos, kits) | 1 unidade × R$ 4 mil: outro item | Inexigibilidade | — | Contratação de profissional educacional visando a realização da abertura do semestre, cujo objeto é a contratação de palestrante visando a participação na semana pedagógica dos professores que vão ministrar aulas no segu… | https://pncp.gov.br/app/editais/11464153000106/2025/25 |
 | ARSIT TECNOLOGIA E TELECOM LTDA em Belo Jardim | 2025 | R$ 3 mil | R$ 0,30 | formação e acompanhamento | 8 unidade × R$ 400,01: outro item | Pregão - Eletrônico | sim | Eventual registro de preços para a aquisição de eletrodomésticos, bem como equipamentos de Tecnologia de Informação e Comunicação – TIC, para atender as necessidades do curso de Medicina, a ser implantado nesta Autarquia… | https://pncp.gov.br/app/editais/11464153000106/2025/21 |
-| empresa individual em Belo Jardim | 2025 | R$ 3 mil | R$ 0,26 | plataforma e conteúdo digital | 1 unidade × R$ 3 mil: equipamento ou consumo | Dispensa | — | A presente contratação tem por objetivo atender às demandas da Secretaria Municipal de Educação, Esportes e Tecnologia por meio da aquisição de um scanner, destinado à digitalização de documentos administrativos e instit… | https://pncp.gov.br/app/editais/10260222000105/2025/406 |
 | SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL SENAC em Belo Jardim | 2025 | R$ 2 mil | R$ 0,18 | formação e acompanhamento | 10 unidade × R$ 189,00: outro item | Inexigibilidade | — | Ingressos para o 21° Congresso Internacional de Inovação na Educação | https://pncp.gov.br/app/editais/10260222000105/2025/343 |
 | REALIZE EVENTOS CIENTIFICOS E EDITORA LTDA em Belo Jardim | 2025 | R$ 2 mil | R$ 0,16 | formação e acompanhamento | 2 unidade × R$ 458,00: outro item (+1 itens) | Inexigibilidade | — | Inscrição no XI Congresso Nacional de Educação (CONEDU). | https://pncp.gov.br/app/editais/10260222000105/2025/336 |
 | pessoa física em Belo Jardim | 2025 | R$ 945,00 | R$ 0,09 | formação e acompanhamento | 1 unidade × R$ 945,00: outro item | Dispensa | — | Bolo destinado ao curso de Pedagogia. | https://pncp.gov.br/app/editais/11464153000106/2025/56 |
@@ -7552,11 +7401,9 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | ASSOCIACAO CULTURAL TEOLOGICA DO NORDESTE em Belo Jardim | 2026 | R$ 415 mil | R$ 39,39 | formação e acompanhamento | 472 unidade × R$ 879,23: outro item | Inexigibilidade | — | Contratação de empresa especializada para realização de capacitação e formação continuada dos profissionais de Apoio da Educação Inclusiva – AEI da Rede Municipal de Ensino de Belo Jardim-PE, com conteúdos, metodologia e… | https://pncp.gov.br/app/editais/10260222000105/2026/374 |
 | LAWARE TECH SOLUCOES LTDA em Belo Jardim | 2026 | R$ 372 mil | R$ 35,31 | plataforma e conteúdo digital | 24 unidade × R$ 16 mil: outro item | Inexigibilidade | — | Consultoria especializada em governança e processos de gestão educacional, com plataformas próprias de apoio, para a Secretaria Municipal de Educação, Esportes e Tecnologia, nas frentes de Gestão do Programa Dinheiro Dir… | https://pncp.gov.br/app/editais/10260222000105/2026/464 |
 | DATAX BUSINESS INTELIGENCE TREINAMENTOS LTDA em Belo Jardim | 2026 | R$ 357 mil | R$ 33,92 | formação e acompanhamento | 24 unidade × R$ 15 mil: outro item | Inexigibilidade | — | Contratação de assessoria técnica especializada para fortalecer o planejamento, a administração orçamentária e financeira e a gestão baseada em dados da Secretaria Municipal de Educação, Esportes e Tecnologia, por meio d… | https://pncp.gov.br/app/editais/10260222000105/2026/453 |
-| FAZ & PRONTO LTDA em Belo Jardim | 2026 | R$ 310 mil | R$ 29,44 | formação e acompanhamento | 18 unidade × R$ 5 mil: outro item (+14 itens) | Pregão - Eletrônico | sim | Eventual aquisição de mobiliário e contratação de empresas especializadas na execução de serviços de marmoraria, marcenaria e serralheria, com fornecimento de todos os materiais necessários, destinados à confecção de peç… | https://pncp.gov.br/app/editais/11464153000106/2026/28 |
 | DATAX BUSINESS INTELIGENCE TREINAMENTOS LTDA em Belo Jardim | 2026 | R$ 107 mil | R$ 10,13 | formação e acompanhamento | 12 unidade × R$ 9 mil: outro item | Inexigibilidade | — | Contratar consultoria técnica especializada para apoiar a Secretaria Municipal de Educação de Belo Jardim no aprimoramento da gestão educacional, por meio do planejamento estratégico, do controle e monitoramento orçament… | https://pncp.gov.br/app/editais/10260222000105/2026/23 |
 | LSI SERVICOS EDUCACIONAIS LTDA em Belo Jardim | 2026 | R$ 85 mil | R$ 8,07 | programa pedagógico (projetos, kits) | 1 unidade × R$ 85 mil: outro item | Inexigibilidade | — | A presente contratação tem por finalidade promover o fortalecimento das práticas de gestão educacional e pedagógica da Rede Municipal de Ensino, por meio da contratação de assessoria técnica especializada para realização… | https://pncp.gov.br/app/editais/10260222000105/2026/444 |
 | FENIX DISTRIBUIDORA DE PRODUTOS HOSPITALARES E MEDICAMENTOS LTDA em Belo Jardim | 2026 | R$ 77 mil | R$ 7,35 | formação e acompanhamento | 20 unidade × R$ 195,00: outro item (+79 itens) | Pregão - Eletrônico | sim | Eventual Aquisição de Equipamentos e Insumos Laboratoriais, para atender as necessidades do curso de Medicina, a ser implantado na Autarquia Educacional do Belo Jardim - PE. | https://pncp.gov.br/app/editais/11464153000106/2026/46 |
-| ALL INOX INDUSTRIA DE MOVEIS E EQUIPAMENTOS LTDA em Belo Jardim | 2026 | R$ 74 mil | R$ 7,07 | formação e acompanhamento | 20 unidade × R$ 3 mil: outro item (+1 itens) | Pregão - Eletrônico | sim | Eventual aquisição de mobiliário e contratação de empresas especializadas na execução de serviços de marmoraria, marcenaria e serralheria, com fornecimento de todos os materiais necessários, destinados à confecção de peç… | https://pncp.gov.br/app/editais/11464153000106/2026/28 |
 | EXITO DISTRIBUIDORA E COMERCIO DE LIVROS LTDA em Belo Jardim | 2026 | R$ 72 mil | R$ 6,86 | material didático e sistema de ensino | 1 unidade × R$ 72 mil: livro didático, apostila e sistema de ensino | Pregão - Eletrônico | sim | Eventual Registro de preços para aquisição de livros destinado aos 02 (dois) primeiros anos do curso de direito, a ser implantado nesta Autarquia Educacional do Belo Jardim – AEB. | https://pncp.gov.br/app/editais/11464153000106/2026/3 |
 | ASSOCIACAO CULTURAL TEOLOGICA DO NORDESTE em Belo Jardim | 2026 | R$ 70 mil | R$ 6,64 | formação e acompanhamento | 1 unidade × R$ 70 mil: outro item | Inexigibilidade | — | Contratação de empresa especializada para a prestação de serviços de Formação Continuada destinada aos profissionais de Auxiliar de Desenvolvimento Infantil da Rede Municipal de Ensino de Belo Jardim/PE. | https://pncp.gov.br/app/editais/10260222000105/2026/304 |
 | empresa individual em Belo Jardim | 2026 | R$ 65 mil | R$ 6,19 | material didático e sistema de ensino | 3.000 unidade × R$ 14,50: outro item (+1 itens) | Dispensa | — | Minidicionários pedagógicos e de referência, destinados ao fortalecimento das práticas de leitura, escrita e pesquisa nas escolas da rede municipal. | https://pncp.gov.br/app/editais/10260222000105/2026/63 |
@@ -7753,14 +7600,13 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Cabo de Santo Agostinho
 
-36 contratos, R$ 92,6 mi, 27.943 matrículas na rede municipal; 29 fornecedores.
+22 contratos, R$ 85,7 mi, 27.943 matrículas na rede municipal; 17 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | CURTY CARVALHAL COMERCIO E SERVICOS LTDA em Cabo de Santo Agostinho | 2025 | R$ 12,3 mi | R$ 440,21 | programa pedagógico (projetos, kits) | 11.545 kit × R$ 436,26: equipamento ou consumo (+5 itens) | Inexigibilidade | sim | Adesão de Ata de Registro de Preços Nº06/2024 do CONSÓRCIO INTERMUNICIPAL DO SERTÃO DE ALAGOAS-CONISA, para Aquisição de Kit Escolar de uso cotidiano, destinados aos alunos e professores da rede municipal de ensino | https://pncp.gov.br/app/editais/11294402000162/2025/172 |
 | ELEVA CAPACITACAO E REPRESENTACAO EDUCACIONAL LTDA em Cabo de Santo Agostinho | 2025 | R$ 11,2 mi | R$ 400,43 | material didático e sistema de ensino | 3.381 unidade × R$ 410,00: livro didático, apostila e sistema de ensino (+17 itens) | Pregão - Eletrônico | — | Registro de Preços para futura e eventual contratação de empresa especializada no fornecimento de materiais didáticos destinados ao Ensino Fundamental – anos iniciais e finais (1º ao 9º ano) –, estruturados em conformida… | https://pncp.gov.br/app/editais/11294402000162/2025/243 |
 | ELEVA CAPACITACAO E REPRESENTACAO EDUCACIONAL LTDA em Cabo de Santo Agostinho | 2025 | R$ 9,7 mi | R$ 346,17 | material didático e sistema de ensino | 2.205 unidade × R$ 410,00: livro didático, apostila e sistema de ensino (+35 itens) | Pregão - Eletrônico | — | Contratação de empresa especializada em fornecimento de materiais didáticos para o Ensino Fundamental (anos iniciais e finais – 1º ao 9º ano), em conformidade com a Base Nacional Comum Curricular (BNCC) objetivando a mel… | https://pncp.gov.br/app/editais/11294402000162/2025/60 |
-| CEJOM COMERCIO E SERVICOS LTDA em Cabo de Santo Agostinho | 2025 | R$ 6,7 mi | R$ 239,64 | programa pedagógico (projetos, kits) | 500 unidade × R$ 6 mil: outro item (+10 itens) | Inexigibilidade | sim | ADESÃO DE ATA DE REGISTRO DE PREÇOS Nº016/2024 DO CONSÓRCIO PÚBLICO INTERMUNICIPAL MULTIFINALITÁRIO DO ALTO DO RIO PARDO - COMAR, visando à futura aquisição de mobiliário escolar e administrativo destinado às unidades da… | https://pncp.gov.br/app/editais/11294402000162/2025/231 |
 | IPESPE INST DE PESQUISAS SOCIAIS POLITICAS E ECONOMICAS em Cabo de Santo Agostinho | 2025 | R$ 4,6 mi | R$ 163,66 | plataforma e conteúdo digital | 13.167 unidade × R$ 189,90: plataforma e licença digital (+6 itens) | Inexigibilidade | — | Contratação de serviços técnicos especializados para atender as exigências da política nacional de educação PNED, relacionado à capacitação dos professores em letramento digital e no uso adequado de recursos educacionais… | https://pncp.gov.br/app/editais/11294402000162/2025/136 |
 | AGORA EU CONSIGO TECNOLOGIAS DE INCLUSÃO SOCIAL LTDA em Cabo de Santo Agostinho | 2025 | R$ 4,3 mi | R$ 153,14 | software de gestão escolar | 1.935 unidade × R$ 2 mil: plataforma e licença digital (+2 itens) | Pregão - Eletrônico | — | O presente Termo de Referência tem por objetivo o Registro de Preço para eventual contratação de empresa especializada no fornecimento de solução tecnológica integrada de Comunicação Alternativa e Aumentativa (CAA), incl… | https://pncp.gov.br/app/editais/11294402000162/2025/161 |
 | EFINCK TREINAMENTOS EDUCACIONAIS LTDA em Cabo de Santo Agostinho | 2025 | R$ 3,7 mi | R$ 132,23 | software de gestão escolar | 40 unidade × R$ 11 mil: outro item (+15 itens) | Pregão - Eletrônico | sim | Registro de Preços para eventual aquisição de Kits Pedagógicos para a implantação e implementação do PROJETO PONTO DE VIRADA (Educação Financeira e Empreendedorismo) para os alunos, bem como para a Formação e Capacitação… | https://pncp.gov.br/app/editais/11294402000162/2025/234 |
@@ -7775,19 +7621,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | MARKET - COMERCIO DE MERCADORIAS EM GERAL LTDA em Cabo de Santo Agostinho | 2025 | R$ 369 mil | R$ 13,21 | material escolar (consumo) | 3.238 kit × R$ 89,29: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | Contratação de empresa especializada no fornecimento de Kits escolares para atendimento as demandas da Secretaria Municipal de Educação da Prefeitura do Cabo de Santo Agostinho/PE. | https://pncp.gov.br/app/editais/11294402000162/2025/16 |
 | IPESPE INST DE PESQUISAS SOCIAIS POLITICAS E ECONOMICAS em Cabo de Santo Agostinho | 2025 | R$ 288 mil | R$ 10,29 | formação e acompanhamento | 250 hora × R$ 315,00: outro item (+4 itens) | Inexigibilidade | — | Contratação de empresa de Assessoria Educacional para Secretaria Municipal da Educação, visando sanar dificuldades relacionadas à falta de capacitação e atualização dos servidores públicos, o que compromete a eficiência … | https://pncp.gov.br/app/editais/11294402000162/2025/137 |
 | VDL EMPREENDIMENTOS E SERVICOS LTDA em Cabo de Santo Agostinho | 2025 | R$ 57 mil | R$ 2,06 | programa pedagógico (projetos, kits) | 200 outra × R$ 56,00: outro item (+15 itens) | Dispensa | — | Contratação de empresa especializada na prestação de serviços gráficos para atender às demandas da Secretaria Municipal de Educação do Cabo de Santo Agostinho, compreendendo a confecção e fornecimento de materiais instit… | https://pncp.gov.br/app/editais/11294402000162/2025/130 |
-| empresa individual em Cabo de Santo Agostinho | 2025 | R$ 32 mil | R$ 1,13 | software de gestão escolar | 39 unidade × R$ 810,00: equipamento ou consumo | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| BJ SERVICOS E PARTICIPACOES LTDA em Cabo de Santo Agostinho | 2025 | R$ 25 mil | R$ 0,89 | software de gestão escolar | 52 unidade × R$ 225,00: plataforma e licença digital (+2 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| empresa individual em Cabo de Santo Agostinho | 2025 | R$ 24 mil | R$ 0,87 | software de gestão escolar | 5 unidade × R$ 2 mil: outro item (+3 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| VRR DE SOUZA DISTRIBUIDORA DE ARTIGOS DE ESCRITORIO EIRELI em Cabo de Santo Agostinho | 2025 | R$ 23 mil | R$ 0,82 | software de gestão escolar | 52 unidade × R$ 268,89: outro item (+2 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| LICITAX COMERCIO E CONSULTORIA LTDA em Cabo de Santo Agostinho | 2025 | R$ 11 mil | R$ 0,38 | software de gestão escolar | 13 unidade × R$ 809,00: equipamento ou consumo | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| MAXLICITE SOLUÇÕES COMERCIAIS em Cabo de Santo Agostinho | 2025 | R$ 9 mil | R$ 0,33 | software de gestão escolar | 5 unidade × R$ 2 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| 3P DISTRIBUIDORA E COMÉRCIO DE INFORMATICA LTDA ME em Cabo de Santo Agostinho | 2025 | R$ 6 mil | R$ 0,23 | software de gestão escolar | 5 unidade × R$ 1 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| SJS EQUIPAMENTOS LTDA em Cabo de Santo Agostinho | 2025 | R$ 6 mil | R$ 0,20 | software de gestão escolar | 5 unidade × R$ 1 mil: equipamento ou consumo | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| STAR RUM INFORMÁTICA LTDA em Cabo de Santo Agostinho | 2025 | R$ 4 mil | R$ 0,14 | software de gestão escolar | 5 unidade × R$ 760,00: plataforma e licença digital | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| COMERCIAL VANGUARDEIRA LTDA em Cabo de Santo Agostinho | 2025 | R$ 4 mil | R$ 0,13 | software de gestão escolar | 5 unidade × R$ 743,58: outro item | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| DIGITALPAR INFORMATICA LTDA em Cabo de Santo Agostinho | 2025 | R$ 2 mil | R$ 0,09 | software de gestão escolar | 5 unidade × R$ 498,87: equipamento ou consumo | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Cabo de Santo Agostinho | 2025 | R$ 2 mil | R$ 0,07 | software de gestão escolar | 5 unidade × R$ 388,95: outro item | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
-| RT TECH GO TECNOLOGIA E EQUIPAMENTOS DE INFORMATICA LTDA em Cabo de Santo Agostinho | 2025 | R$ 1 mil | R$ 0,05 | software de gestão escolar | 4 unidade × R$ 359,00: outro item | Pregão - Eletrônico | — | Aquisição de mobiliários, equipamentos de informática, equipamentos permanentes diversos e licenças de uso, para equipar espaços pedagógicos com a estrutura necessária para promover a Qualificação Profissional, Digital e… | https://pncp.gov.br/app/editais/11294402000162/2025/205 |
 | CONSUMA COMERCIAL LTDA em Cabo de Santo Agostinho | 2026 | R$ 10,3 mi | R$ 367,83 | software de gestão escolar | 480 unidade × R$ 3 mil: outro item (+15 itens) | Pregão - Eletrônico | sim | Registro de preço para prestação de serviços de Hospedagem em Servidor dedicado (Pure On-Premises) com Sistema de Gestão contemplando uma solução interferométrica com fornecimento, instalação, configuração, gerenciamento… | https://pncp.gov.br/app/editais/11294402000162/2026/54 |
 | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA em Cabo de Santo Agostinho | 2026 | R$ 9,7 mi | R$ 346,55 | material didático e sistema de ensino | 5.030 unidade × R$ 860,00: outro item (+2 itens) | Pregão - Eletrônico | — | Contratação de empresa especializada para o fornecimento de materiais lúdico-pedagógicos , com a finalidade de suprir a necessidade de recursos didáticos adequados, interativos e alinhados às faixas etárias atendidas pel… | https://pncp.gov.br/app/editais/11294402000162/2026/78 |
 | ASSINCO INFORMÁTICA LTDA em Cabo de Santo Agostinho | 2026 | R$ 6,3 mi | R$ 225,74 | material didático e sistema de ensino | 48 outra × R$ 58 mil: plataforma e licença digital (+5 itens) | Pregão - Eletrônico | sim | Tem por objeto o registro de preços para futura e eventual contratação de empresa especializada na implantação, estruturação e gestão integrada de polos tecnológicos (TDICs e Cultura Maker), compreendendo o fornecimento … | https://pncp.gov.br/app/editais/11294402000162/2026/51 |
@@ -7957,7 +7790,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Carpina
 
-31 contratos, R$ 20,0 mi, 7.903 matrículas na rede municipal; 16 fornecedores.
+27 contratos, R$ 19,7 mi, 7.903 matrículas na rede municipal; 14 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -7982,16 +7815,12 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | INSTITUTO DE APOIO A FUNDACAO UNIVERSIDADE DE PERNAMBUCO - IAUPE em Carpina | 2026 | R$ 1,3 mi | R$ 159,25 | formação e acompanhamento | 606 unidade × R$ 2 mil: outro item | Inexigibilidade | — | CONTRATAÇÃO DE INSTITUIÇÃO ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE CAPACITAÇÃO DE CUIDADORES INFANTIS DA REDE MUNICIPAL DE ENSINO DO MUNICÍPIO DE CARPINA/PE, MEDIANTE FORNECIMENTO DE 606 (SEISCENTAS E SEIS) INSCRIÇÕE… | https://pncp.gov.br/app/editais/59593430000107/2026/11 |
 | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA em Carpina | 2026 | R$ 860 mil | R$ 108,79 | programa pedagógico (projetos, kits) | 488 unidade × R$ 890,00: equipamento ou consumo (+1 itens) | Inexigibilidade | — | AQUISIÇÃO DE PROJETO PEDAGÓGICO ESTRUTURADO COM SUPORTE ADAPTATIVO E TECNOLOGIA, COMPOSTO PELAS COLEÇÕES “LÓGICO PICCOLO – PORTUGUÊS” E “LÓGICO PICCOLO – MATEMÁTICA”, VOLTADAS, AO ATENDIMENTO PEDAGÓGICO DOS ANOS INICIAIS… | https://pncp.gov.br/app/editais/59593430000107/2026/9 |
 | INSTITUTO DE APOIO A FUNDACAO UNIVERSIDADE DE PERNAMBUCO - IAUPE em Carpina | 2026 | R$ 360 mil | R$ 45,55 | formação e acompanhamento | 450 unidade × R$ 800,00: outro item | Inexigibilidade | — | CONTRATAÇÃO DE INSTITUIÇÃO ESPECIALIZADA EM CAPACITAÇÃO, TREINAMENTO E DESENVOLVIMENTO PROFISSIONAL, PARA A REALIZAÇÃO DA CAPACITAÇÃO CONTINUADA DOS PROFISSIONAIS DA EDUCAÇÃO DAS ESCOLAS MUNICIPAIS DO MUNICÍPIO DE CARPIN… | https://pncp.gov.br/app/editais/59593430000107/2026/4 |
-| DTA INDUSTRIA E COMERCIO LTDA em Carpina | 2026 | R$ 99 mil | R$ 12,51 | programa pedagógico (projetos, kits) | 36 unidade × R$ 2 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | — | Contratação de empresa especializada para fornecimento de mobiliários, eletrodomésticos, equipamentos, utensílios de cozinha, materiais pedagógicos, brinquedos educativos e itens recreativos destinados à equipagem de uni… | https://pncp.gov.br/app/editais/59593430000107/2026/13 |
-| DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Carpina | 2026 | R$ 72 mil | R$ 9,13 | programa pedagógico (projetos, kits) | 32 unidade × R$ 888,00: outro item (+15 itens) | Pregão - Eletrônico | — | Contratação de empresa especializada para fornecimento de mobiliários, eletrodomésticos, equipamentos, utensílios de cozinha, materiais pedagógicos, brinquedos educativos e itens recreativos destinados à equipagem de uni… | https://pncp.gov.br/app/editais/59593430000107/2026/13 |
-| empresa individual em Carpina | 2026 | R$ 71 mil | R$ 8,95 | programa pedagógico (projetos, kits) | 200 unidade × R$ 225,00: outro item (+3 itens) | Pregão - Eletrônico | — | Contratação de empresa especializada para fornecimento de mobiliários, eletrodomésticos, equipamentos, utensílios de cozinha, materiais pedagógicos, brinquedos educativos e itens recreativos destinados à equipagem de uni… | https://pncp.gov.br/app/editais/59593430000107/2026/13 |
 | EDITORA SSB LTDA em Carpina | 2026 | R$ 65 mil | R$ 8,17 | software de gestão escolar | 197 unidade × R$ 295,00: livro didático, apostila e sistema de ensino (+1 itens) | Pregão - Eletrônico | — | A aquisição de material pedagógico para utilização nas unidades educacionais da rede de ensino do município de carpina/pe, com acesso à plataforma digital e disponibilização de recursos tecnológicos de apoio (tablets em … | https://pncp.gov.br/app/editais/59593430000107/2026/3 |
 | SYNACT + GESTAO E TECNOLOGIA LTDA em Carpina | 2026 | R$ 52 mil | R$ 6,58 | plataforma e conteúdo digital | 12 unidade × R$ 4 mil: outro item | Dispensa | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS TÉCNICOS CONTINUADOS DE GESTÃO INTEGRADA DO CONSUMO DE COMBUSTÍVEIS DA FROTA DO FUNDO MUNICIPAL DE EDUCAÇÃO DE CARPINA COMPREENDENDO, COMO MEIOS NECESSÁRI… | https://pncp.gov.br/app/editais/59593430000107/2026/29 |
 | empresa individual em Carpina | 2026 | R$ 46 mil | R$ 5,82 | software de gestão escolar | 12 unidade × R$ 4 mil: outro item | Dispensa | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE LICENÇA DE USO DE PLATAFORMA TECNOLÓGICA, EM MODELO SOFTWARE COMO SERVIÇO (SAAS), DESTINADA À AVALIAÇÃO DIAGNÓSTICA E AO ACOMPANHAMENTO PEDAGÓGICO DOS ESTUDANTES … | https://pncp.gov.br/app/editais/59593430000107/2026/22 |
 | empresa individual em Carpina | 2026 | R$ 42 mil | R$ 5,31 | formação e acompanhamento | 1 unidade × R$ 42 mil: outro item | Dispensa | — | CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS DE NATUREZA PREDOMINANTEMENTE INTELECTUAL, DESTINADOS À REALIZAÇÃO DE DIAGNÓSTICO GLOBAL INTEGRADO DA EDUCAÇÃO MUNICIPAL DE CARPINA/ PE E À ESTRUT… | https://pncp.gov.br/app/editais/59593430000107/2026/21 |
 | TABS ASSESSORIA CONTABIL EM GESTÃO PÚBLICA EIRELI em Carpina | 2026 | R$ 34 mil | R$ 4,25 | software de gestão escolar | 12 unidade × R$ 3 mil: outro item | Dispensa | — | CONTRATAÇÃO DE SERVIÇOS ESPECIALIZADOS DE CONSULTORIA E ASSESSORIA TÉCNICA NA ÁREA DE RECURSOS HUMANOS, INCLUINDO INSTALAÇÃO DE SOFTWARE DE PROCESSAMENTO DE FOLHA DE PAGAMENTOS E ADEQUAÇÃO DE ROTINAS INERENTES AO SETOR P… | https://pncp.gov.br/app/editais/11097342000198/2026/20 |
 | empresa individual em Carpina | 2026 | R$ 30 mil | R$ 3,84 | software de gestão escolar | 12 unidade × R$ 3 mil: outro item | Dispensa | — | CONTRATAÇÃO DIRETA a CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE CESSÃO DE LICENÇA DE USO DE SOFTWARE, CONTEMPLANDO PORTAL INSTITUCIONAL, PORTAL DA TRANSPARÊNCIA E E-SIC (SISTEMA ELETRÔNICO DE INFO… | https://pncp.gov.br/app/editais/03078786000158/2026/2 |
-| empresa individual em Carpina | 2026 | R$ 5 mil | R$ 0,69 | programa pedagógico (projetos, kits) | 400 unidade × R$ 7,50: outro item (+4 itens) | Pregão - Eletrônico | — | Contratação de empresa especializada para fornecimento de mobiliários, eletrodomésticos, equipamentos, utensílios de cozinha, materiais pedagógicos, brinquedos educativos e itens recreativos destinados à equipagem de uni… | https://pncp.gov.br/app/editais/59593430000107/2026/13 |
 
 ### Caruaru
 
@@ -8083,7 +7912,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Catende
 
-11 contratos, R$ 4,0 mi, 4.173 matrículas na rede municipal; 11 fornecedores.
+10 contratos, R$ 3,5 mi, 4.173 matrículas na rede municipal; 10 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -8093,7 +7922,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | EDITORA DIGITAL BRASIL SUDESTE LTDA em Catende | 2026 | R$ 1,4 mi | R$ 323,96 | material didático e sistema de ensino | 470 unidade × R$ 127,80: livro paradidático e literatura (+25 itens) | Pregão - Eletrônico | — | Aquisição de Projeto Transdisciplinar em Material Didático-Pedagógico de Educação Tecnológica para atender a demanda da Rede Municipal de Educação de Catende-PE. | https://pncp.gov.br/app/editais/10186138000180/2026/22 |
 | CONSULTARE ATACADISTA DE LIVROS E SERVICOS LTDA em Catende | 2026 | R$ 610 mil | R$ 146,18 | programa pedagógico (projetos, kits) | 5 unidade × R$ 122 mil: outro item | Pregão - Eletrônico | — | Aquisição de Projeto Pedagógico de Ensino Multidisciplinar em Terceira Dimensão para atender as demandas dos estudantes dos anos iniciais e finais da Rede de ensino público do Município de Catende – PE | https://pncp.gov.br/app/editais/10186138000180/2026/23 |
 | EDITORA TRATO EIRELI em Catende | 2026 | R$ 554 mil | R$ 132,84 | programa pedagógico (projetos, kits) | 1.800 kit × R$ 285,00: livro didático, apostila e sistema de ensino (+1 itens) | Pregão - Eletrônico | — | CONTRATAÇÃO DE EMPRESA PARA FUTURA AQUISIÇÃO DE PROJETO PEDAGOGICO: EDUCAÇÃO PROMOVENDO CIDADANIA: CIDADE MAIS SORRIDENTE, DESTINADOS AOS ALUNOS E PROFESSORES DO ENSINO FUNDAMENTAL NOS INICIAIS DA REDE MUNICIPAL DE ENSIN… | https://pncp.gov.br/app/editais/10186138000180/2026/33 |
-| EDITORA TRATO LTDA em Catende | 2026 | R$ 554 mil | R$ 132,84 | programa pedagógico (projetos, kits) | 1.800 kit × R$ 285,00: livro didático, apostila e sistema de ensino (+1 itens) | Pregão - Eletrônico | — | CONTRATAÇÃO DE EMPRESA PARA FUTURA AQUISIÇÃO DE PROJETO PEDAGOGICO: EDUCAÇÃO PROMOVENDO CIDADANIA: CIDADE MAIS SORRIDENTE, DESTINADOS AOS ALUNOS E PROFESSORES DO ENSINO FUNDAMENTAL NOS INICIAIS DA REDE MUNICIPAL DE ENSIN… | https://pncp.gov.br/app/editais/10186138000180/2026/36 |
 | KOPU B2B LTDA em Catende | 2026 | R$ 205 mil | R$ 49,13 | programa pedagógico (projetos, kits) | 2.000 unidade × R$ 32,50: equipamento ou consumo (+3 itens) | Pregão - Eletrônico | sim | Aquisição de Kit Escolar, Estojo e Mochila para distribuição aos alunos da Rede Municipal de Ensino de Catende/PE | https://pncp.gov.br/app/editais/10186138000180/2026/19 |
 | E&M COMERCIO DE MATERIAIS DE CONSTRUÇÃO em Catende | 2026 | R$ 102 mil | R$ 24,54 | programa pedagógico (projetos, kits) | 2.000 unidade × R$ 18,72: outro item (+24 itens) | Pregão - Eletrônico | sim | Aquisição de Kit Escolar, Estojo e Mochila para distribuição aos alunos da Rede Municipal de Ensino de Catende/PE | https://pncp.gov.br/app/editais/10186138000180/2026/19 |
 | DISTRIBUIDORA DE PRODUTOS AGRESTE MERIDIONAL LTDA em Catende | 2026 | R$ 35 mil | R$ 8,37 | programa pedagógico (projetos, kits) | 2.000 unidade × R$ 12,47: outro item (+1 itens) | Pregão - Eletrônico | sim | Aquisição de Kit Escolar, Estojo e Mochila para distribuição aos alunos da Rede Municipal de Ensino de Catende/PE | https://pncp.gov.br/app/editais/10186138000180/2026/19 |
@@ -8678,7 +8506,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Lagoa do Carro
 
-16 contratos, R$ 1,4 mi, 2.641 matrículas na rede municipal; 11 fornecedores.
+15 contratos, R$ 1,4 mi, 2.641 matrículas na rede municipal; 11 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -8688,7 +8516,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | MICROLIVE SOLUCOES RENOVAVEIS LTDA em Lagoa do Carro | 2025 | R$ 54 mil | R$ 20,45 | software de gestão escolar | 12 unidade × R$ 4 mil: equipamento ou consumo | Dispensa | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇO DE CESSÃO DE LICENÇA DE USO INDIVIDUAL DE SOFTWARE DE PORTAL DA TRANSPARÊNCIA, E-SIC (SISTEMA ELETRÔNICO DE INFORMAÇÃO AO CIDADÃO), OUVIDORIA MUNICIPAL, CART… | https://pncp.gov.br/app/editais/40893778000191/2025/18 |
 | empresa individual em Lagoa do Carro | 2025 | R$ 36 mil | R$ 13,63 | formação e acompanhamento | 12 unidade × R$ 3 mil: outro item | Dispensa | — | PRESTAÇÃO DE SERVIÇOS DE ASSESSORIA E CONSULTORIA NA ÁREA DE LICITAÇÕES E CONTRATOS, PARA APOIAR TODOS OS PROCEDIMENTOS ADMINISTRATIVOS NAS CON-TRATAÇÕES PÚBLICAS DO FUNDO MUNICIPAL DE EDUCAÇÃO DE LAGOA DO CARRO/PE. | https://pncp.gov.br/app/editais/30957190000109/2025/4 |
 | GOVTECNO LTDA em Lagoa do Carro | 2025 | R$ 35 mil | R$ 13,18 | software de gestão escolar | 12 unidade × R$ 1 mil: outro item (+1 itens) | Dispensa | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS NA LOCAÇÃO DE SOFTWARE DE SISTEMAS ESTRUTURANTES E INTEGRADOS DE GESTÃO PÚBLICA ENVOLVENDO SOFTWARE DE CONTABILIDADE E SOFTWARE PARA FOLHA DE PAGAMENTO, A FIM… | https://pncp.gov.br/app/editais/30957190000109/2025/30 |
-| MICROLIVE SOLUCOES RENOVAVEIS LTDA em Lagoa do Carro | 2025 | R$ 22 mil | R$ 8,18 | software de gestão escolar | 12 unidade × R$ 2 mil: outro item | Dispensa | — | CONTRATAÇÃO DE SERVIÇOS DE AQUISIÇÃO DE SOFTWARE ESPECIALIZADO PARA DIGITALIZAÇÃO DE DOCUMENTOS, COM O INTUITO DE FORNECER A AUTOMAÇÃO DE PROCESSOS DE DIGITALIZAÇÃO E GESTÃO DE DOCUMENTOS FÍSICOS, AUMENTANDO A EFICIÊNCIA… | https://pncp.gov.br/app/editais/30957190000109/2025/10 |
 | empresa individual em Lagoa do Carro | 2025 | R$ 15 mil | R$ 5,60 | material didático e sistema de ensino | 2.000 unidade × R$ 7,40: equipamento ou consumo | Pregão - Eletrônico | — | Contratação De Empresa Para Fornecimento De Material Didático Para Atender As Necessidades Da Secretaria De Educação E Demais Unidades Escolares Da Rede Pública Municipal De Lagoa Do Carro/PE. | https://pncp.gov.br/app/editais/30957190000109/2025/16 |
 | empresa individual em Lagoa do Carro | 2025 | R$ 13 mil | R$ 5,00 | software de gestão escolar | 120 unidade × R$ 110,00: outro item | Dispensa | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE INSTALAÇÃO, MANUTENÇÃO E EMISSÃO DE RELATÓRIO DE FREQUÊNCIA DO SOFTWARE PONTO DIGITAL X PARA A SECRETARIA MUNICIPAL DE EDUCAÇÃO E DEMAIS UNIDADES ADMINISTR… | https://pncp.gov.br/app/editais/30957190000109/2025/40 |
 | C & G TOMBAMENTO PATRIMONIAL LTDA em Lagoa do Carro | 2025 | R$ 12 mil | R$ 4,54 | software de gestão escolar | 12 unidade × R$ 1 mil: outro item | Dispensa | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE CONSULTORIA, EXECUÇÃO E ORIENTAÇÃO EM GESTÃO PATRIMONIAL, COM LOCAÇÃO DE SOFTWARE DE PATRIMÔNIO PARA ACOMPANHAMENTO NA ORGANIZAÇÃO, PLANEJAMENTO E CONTROLE… | https://pncp.gov.br/app/editais/30957190000109/2025/34 |
@@ -8866,7 +8693,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Palmares
 
-21 contratos, R$ 18,7 mi, 7.055 matrículas na rede municipal; 10 fornecedores.
+20 contratos, R$ 18,7 mi, 7.055 matrículas na rede municipal; 10 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -8890,11 +8717,10 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Palmares | 2026 | R$ 1,0 mi | R$ 143,73 | formação e acompanhamento | 1 outra × R$ 1,0 mi: outro item | Inexigibilidade | — | Prestação de serviços de Consultoria e Assessoria Técnica especializados para implementação do Programa Cultura do Cuidado – Liderança Amorosa e Gestão Psicossocial na Educação, com foco na saúde emocional, na prevenção … | https://pncp.gov.br/app/editais/19608720000162/2026/4 |
 | empresa individual em Palmares | 2026 | R$ 870 mil | R$ 123,38 | formação e acompanhamento | 1 outra × R$ 870 mil: formação de professores | Inexigibilidade | — | Contratação da empresa C S. C. da Nóbrega – Assessoria Educacional EIRELI – EPP, CNPJ nº 19.653.164/0001-46, para planejamento técnico-pedagógico, coordenação, execução e acompanhamento do Programa de Formação Continuada… | https://pncp.gov.br/app/editais/19608720000162/2026/2 |
 | empresa individual em Palmares | 2026 | R$ 62 mil | R$ 8,79 | formação e acompanhamento | 1 outra × R$ 62 mil: formação de professores | Dispensa | — | FORMAÇÃO CONTINUADA DESTINADA AOS PROFISSIONAIS DE APOIO DA EDUCAÇÃO ESPECIAL DA REDE MUNICIPAL DE ENSINO DOS PALMARES/PE, COM CARGA HORÁRIA DE 180 HORAS/AULAS | https://pncp.gov.br/app/editais/19608720000162/2026/14 |
-| empresa individual em Palmares | 2026 | R$ 45 mil | R$ 6,38 | plataforma e conteúdo digital | 90.000 outra × R$ 0,50: outro item | Dispensa | — | Contratação de Empresa para execução do Serviço de Gerenciamento Eletrônico e Digitalização de Documentos, com a gravação das imagens em formato PDF ou TIFF, com resolução mínima de 300 dpi para atender as necessidades d… | https://pncp.gov.br/app/editais/19608720000162/2026/19 |
 
 ### Panelas
 
-13 contratos, R$ 3,8 mi, 4.951 matrículas na rede municipal; 9 fornecedores.
+12 contratos, R$ 3,7 mi, 4.951 matrículas na rede municipal; 9 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -8905,7 +8731,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Panelas | 2025 | R$ 48 mil | R$ 9,70 | formação e acompanhamento | 12 unidade × R$ 4 mil: outro item | Dispensa | — | Contratação de empresa para prestação de serviços técnicos especializados de consultoria e assessoria ao setor patrimonial da secretaria municipal de educação. | https://pncp.gov.br/app/editais/10215176000114/2025/117 |
 | empresa individual em Panelas | 2025 | R$ 36 mil | R$ 7,27 | plataforma e conteúdo digital | 12 outra × R$ 3 mil: outro item | Dispensa | — | Contratação de empresa especializada em prestação de serviço de consultoria no acompanhamento e gerenciamento de convênios e similares da educação do município de Panelas/PE como também, operacionalização dos convênios e… | https://pncp.gov.br/app/editais/10215176000114/2025/115 |
 | SOCIEDADE ESPORTIVA PANELENSE em Panelas | 2025 | R$ 30 mil | R$ 6,11 | formação e acompanhamento | 11 mês × R$ 3 mil: equipamento ou consumo | Inexigibilidade | — | A locação de um imóvel para a realização de eventos, palestras, capacitações e atividades diversificadas desta Secretaria Municipal de Educação, pelo período de 11 (onze) meses. | https://pncp.gov.br/app/editais/10215176000114/2025/42 |
-| empresa individual em Panelas | 2025 | R$ 30 mil | R$ 6,11 | plataforma e conteúdo digital | 12 unidade × R$ 3 mil: outro item | Dispensa | — | Contratação de empresa especializada para prestação de serviços de digitalização de documentos em formato PDF com resolução mínima de 200 DPI (pontos por polegada em impressão gráfica), gerenciamento eletrônico e organiz… | https://pncp.gov.br/app/editais/10215176000114/2025/120 |
 | SINDICATO DOS TRABALHADORES RURAIS AGRICULTORES E AGRICULTORAS FAMILIARES DE PANELAS/PE em Panelas | 2025 | R$ 30 mil | R$ 6,06 | formação e acompanhamento | 12 mês × R$ 2 mil: equipamento ou consumo | Inexigibilidade | — | A locação de um imóvel não residencial para realização de eventos, palestras, capacitações e atividades do Ensino Fundamental diversificadas, localizado na Avenida Dom Moura, n° 16, Centro, Panelas/PE, pelo período de 12… | https://pncp.gov.br/app/editais/10215176000114/2025/38 |
 | pessoa física em Panelas | 2025 | R$ 22 mil | R$ 4,44 | programa pedagógico (projetos, kits) | 11 mês × R$ 2 mil: equipamento ou consumo | Inexigibilidade | — | Locação de um espaço físico com piscina e campo de futebol localizado na Rua João Cavalcante, Vila de Cruzes, Panelas/PE, a fim de proporcionar atividades pedagógicas diversificadas e voltadas aos estudantes deste municí… | https://pncp.gov.br/app/editais/10215176000114/2025/53 |
 | TORRES & MOURA CONSULTORIA E EMPREENDIMENTOS LTDA em Panelas | 2026 | R$ 64 mil | R$ 12,97 | formação e acompanhamento | 12 outra × R$ 5 mil: outro item | Dispensa | — | Contratação de empresa especializada para prestação de serviços técnicos de curadoria cultural, planejamento criativo, coordenação executiva e desenvolvimento de ações estratégicas para implantação, estruturação e fortal… | https://pncp.gov.br/app/editais/10215176000114/2026/72 |
@@ -9086,14 +8911,13 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Recife
 
-50 contratos, R$ 75,7 mi, 94.975 matrículas na rede municipal; 29 fornecedores.
+48 contratos, R$ 75,1 mi, 94.975 matrículas na rede municipal; 28 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | MASTER INDUSTRIA E COMERCIO LTDA em Recife | 2024 | R$ 24,6 mi | R$ 258,86 | programa pedagógico (projetos, kits) | 34.439 unidade × R$ 282,98: outro item (+7 itens) | Pregão - Eletrônico | sim | KIT ESCOLAR DO ALUNO | https://pncp.gov.br/app/editais/10565000000192/2024/745 |
 | FUNDACAO CENTRO DE POLITICAS PUBLICAS E AVALIACAO DA EDUCACAO - FUNDACAO CAED em Recife | 2024 | R$ 8,4 mi | R$ 87,97 | avaliação, simulado e questões | 1 unidade × R$ 8,4 mi: outro item | Dispensa | — | CONTRATAÇÃO DE INSTITUIÇÃO ESPECIALIZADA PARA A REALIZAÇÃO DO PLANEJAMENTO, DESENVOLVIMENTO, APLICAÇÃO, ANÁLISE ESTATÍSTICA E DISSEMINAÇÃO DOS RESULTADOS DAS AVALIAÇÕES EXTERNAS, PREVISTAS NO SISTEMA DE AVALIAÇÃO DA EDUC… | https://pncp.gov.br/app/editais/10565000000192/2024/881 |
 | INSTITUTO BRASILEIRO PRO-CIDADANIA em Recife | 2024 | R$ 650 mil | R$ 6,84 | formação e acompanhamento | 660 unidade × R$ 985,00: outro item | Inexigibilidade | — | SEMINÁRIO REGIONAL “ESCOLA? PRESENTE” – ABORDANDO O TEMA “BEM-ESTAR: LIDERANÇA, SAÚDE NO TRABALHO E QUALIDADE DE VIDA” NOS DIAS 16 E 17 E DEZEMBRO DE 2024. | https://pncp.gov.br/app/editais/10565000000192/2024/791 |
-| INSTITUTO BRASILEIRO PRO-CIDADANIA em Recife | 2024 | R$ 650 mil | R$ 6,84 | formação e acompanhamento | 660 unidade × R$ 985,00: outro item | Inexigibilidade | — | SEMINÁRIO REGIONAL “ESCOLA? PRESENTE” – ABORDANDO O TEMA “BEM-ESTAR: LIDERANÇA, SAÚDE NO TRABALHO E QUALIDADE DE VIDA” NOS DIAS 16 E 17 E DEZEMBRO DE 2024. | https://pncp.gov.br/app/editais/10565000000192/2024/792 |
 | CABRUM RODUCOES ARTISTICAS  LTDA em Recife | 2024 | R$ 40 mil | R$ 0,42 | formação e acompanhamento | 1 unidade × R$ 40 mil: outro item | Dispensa | — | LABORATORO DE FORMAÇÃO DE PROFESSORES NA MUSICALIZAÇÃO INFANTIL | https://pncp.gov.br/app/editais/10565000000192/2024/362 |
 | UNILER DIGITAL LTDA em Recife | 2024 | R$ 540,14 | R$ 0,01 | material didático e sistema de ensino | 2 unidade × R$ 105,00: livro paradidático e literatura (+4 itens) | Dispensa | — | LIVROS PARADIDÁTICOS | https://pncp.gov.br/app/editais/10565000000192/2024/363 |
 | FUNDACAO CENTRO DE POLITICAS PUBLICAS E AVALIACAO DA EDUCACAO - FUNDACAO CAED em Recife | 2025 | R$ 7,5 mi | R$ 78,70 | avaliação, simulado e questões | 1 unidade × R$ 2,9 mi: outro item (+3 itens) | Dispensa | — | DISPENSADE LICITAÇÃO Nº 04/2025, VISANDO À CONTRATAÇÃO DE INSTITUIÇÃO ESPECIALIZADA PARA A REALIZAÇÃO DOPLANEJAMENTO, DESENVOLVIMENTO, APLICAÇÃO, ANÁLISE ESTATÍSTICA E DISSEMINAÇÃO DOS RESULTADOS DASAVALIAÇÕES EXTERNAS, … | https://pncp.gov.br/app/editais/10565000000192/2025/1187 |
@@ -9139,7 +8963,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Recife | 2026 | R$ 3 mil | R$ 0,03 | formação e acompanhamento | 1 unidade × R$ 3 mil: outro item | Inexigibilidade | — | OFICINA , NO DIAS 07 E 08/02/2026, OFICINA DE FORMAÇÃO DA EQUIPE PADAGÓGICA DA ESCOLA DE FREVO - ENCRUZILHADA, CONF. O SAC 0872387 / 2026 E TERMO INEX 5335/ 2026 GGACF / FCCR. SEI 17.008087/2026-21 | https://pncp.gov.br/app/editais/11508942000100/2026/4901 |
 | INSTITUTO LUIZ MARIO MOUTINHO LTDA em Recife | 2026 | R$ 2 mil | R$ 0,02 | formação e acompanhamento | 1 unidade × R$ 2 mil: outro item | Inexigibilidade | — | INSCRIÇÃO DE 01 (UM) SERVIDOR LOTADO NA SECRETARIA DE EDUCAÇÃO (SEDUC) NO CURSO PRESENCIAL INTITULADO "CURSO PRÁTICO EM LEILÕES IMOBILIÁRIOS", COM CARGA HORÁRIA TOTAL DE 20 (VINTE) HORAS-AULA | https://pncp.gov.br/app/editais/10565000000192/2026/769 |
 | AR 19 CERTIFICACAO DIGITAL SERVICOS LTDA em Recife | 2026 | R$ 349,00 | R$ 0,00 | plataforma e conteúdo digital | 1 unidade × R$ 349,00: outro item | Dispensa | — | AQUISIÇÃO DE CERTIFICADO DIGITAL, NA MODALIDADE TOKEN (TIPO A3), DESTINADO AO SECRETÁRIO EXECUTIVO DE INFRAESTRUTURA DA SECRETARIA DE EDUCAÇÃO - (SEDUC/SEINFRA), O SENHOR GEORGE DA MOTA PASSOS NETO | https://pncp.gov.br/app/editais/10565000000192/2026/954 |
-| BANCO DO BRASIL S.A em Recife | 2026 | R$ 0,00 | R$ 0,00 | plataforma e conteúdo digital | 1 unidade × R$ 0,00: outro item | Inexigibilidade | — | CONTRATAÇÃO DIRETA POR INEXEGIBILIDADE DE LICITAÇÃO VISANDO A CONTRATAÇÃO DO BANCO DO BRASIL S.A. PARA ABERTURA, MANUTENÇÃO E MOVIMENTAÇÃO DE CONTAS VINCULADAS AOS RECURSOS REPASSADOS ÀS UNIDADES EXECUTORAS ESCOLARES (UE… | https://pncp.gov.br/app/editais/10565000000192/2026/523 |
 
 ### Ribeirão
 
@@ -9205,7 +9028,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Sanharó
 
-14 contratos, R$ 4,2 mi, 3.115 matrículas na rede municipal; 9 fornecedores.
+13 contratos, R$ 4,2 mi, 3.115 matrículas na rede municipal; 9 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -9218,7 +9041,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | empresa individual em Sanharó | 2026 | R$ 413 mil | R$ 132,60 | programa pedagógico (projetos, kits) | 38 unidade × R$ 5 mil: equipamento ou consumo (+4 itens) | Pregão - Eletrônico | sim | [Portal de Compras Públicas] - Registro de Preços para futura e eventual aquisição de equipamentos de informática, visando atender às demandas de infraestrutura tecnológica, modernização administrativa e suporte às ativi… | https://pncp.gov.br/app/editais/44988742000142/2026/29 |
 | COGTECH TECNOLOGIAS E SERVICOS EDUCACIONAIS LTDA em Sanharó | 2026 | R$ 223 mil | R$ 71,56 | software de gestão escolar | 9 mês × R$ 14 mil: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | [Portal de Compras Públicas] - Contratação de empresa especializada para fornecimento, implantação e licenciamento de plataforma educacional integrada, contemplando sistema de avaliação educacional, software de comunicaç… | https://pncp.gov.br/app/editais/44988742000142/2026/25 |
 | GRÁFICA MONTEIRO LTDA EPP em Sanharó | 2026 | R$ 98 mil | R$ 31,58 | programa pedagógico (projetos, kits) | 50.000 unidade × R$ 0,36: banco de questões, simulado e avaliação (+9 itens) | Pregão - Eletrônico | — | [Portal de Compras Públicas] - Contratação de empresa especializada para o fornecimento, de forma parcelada, de materiais gráficos destinados ao atendimento das necessidades administrativas, pedagógicas e institucionais … | https://pncp.gov.br/app/editais/44988742000142/2026/33 |
-| empresa individual em Sanharó | 2026 | R$ 44 mil | R$ 14,21 | plataforma e conteúdo digital | 75.000 unidade × R$ 0,59: livro paradidático e literatura | Dispensa | — | Contratação de empresa especializada para a prestação de serviços comuns de digitalização de acervos físicos do Fundo Municipal de Educação de Sanharó/PE | https://pncp.gov.br/app/editais/44988742000142/2026/26 |
 | OUTLET HOME OFFICE PALMARES LTDA em Sanharó | 2026 | R$ 38 mil | R$ 12,33 | programa pedagógico (projetos, kits) | 30 unidade × R$ 955,00: equipamento ou consumo (+1 itens) | Pregão - Eletrônico | sim | [Portal de Compras Públicas] - Registro de Preços para futura e eventual aquisição de equipamentos de informática, visando atender às demandas de infraestrutura tecnológica, modernização administrativa e suporte às ativi… | https://pncp.gov.br/app/editais/44988742000142/2026/29 |
 | MEGA SUBLIMACAO LTDA em Sanharó | 2026 | R$ 18 mil | R$ 5,89 | programa pedagógico (projetos, kits) | 50 unidade × R$ 248,00: outro item (+1 itens) | Pregão - Eletrônico | — | [Portal de Compras Públicas] - Contratação de empresa especializada para o fornecimento, de forma parcelada, de materiais gráficos destinados ao atendimento das necessidades administrativas, pedagógicas e institucionais … | https://pncp.gov.br/app/editais/44988742000142/2026/33 |
 | RB COMUNICACAO VISUAL LTDA em Sanharó | 2026 | R$ 6 mil | R$ 1,95 | programa pedagógico (projetos, kits) | 50 unidade × R$ 76,00: outro item (+1 itens) | Pregão - Eletrônico | — | [Portal de Compras Públicas] - Contratação de empresa especializada para o fornecimento, de forma parcelada, de materiais gráficos destinados ao atendimento das necessidades administrativas, pedagógicas e institucionais … | https://pncp.gov.br/app/editais/44988742000142/2026/33 |
@@ -9455,11 +9277,10 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### São José do Egito
 
-13 contratos, R$ 3,0 mi, 4.375 matrículas na rede municipal; 11 fornecedores.
+12 contratos, R$ 2,9 mi, 4.375 matrículas na rede municipal; 11 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
-| empresa individual em São José do Egito | 2024 | R$ 30 mil | R$ 6,86 | software de gestão escolar | 2 unidade × R$ 15 mil: outro item | Dispensa | — | Contratação de empresa especializada em gestão documental para digitalização de documentos e processos, com utilização de mão-de-obra qualificada e própria, equipamentos (scaner) incluindo software de busca de documentos… | https://pncp.gov.br/app/editais/11354180000126/2024/18 |
 | SOGO TECNOLOGIA E SERVICOS S/A em São José do Egito | 2025 | R$ 474 mil | R$ 108,28 | software de gestão escolar | 1 unidade × R$ 474 mil: outro item | Inexigibilidade | sim | Adesão à Ata de Registro de Preços nº 026/2024 (Pregão Eletrônico nº 005/2024 - Processo Administrativo nº 008/2024) da Prefeitura Municipal de Lagarto - SE, cujo objeto é Contratação de Empresa Especializada para presta… | https://pncp.gov.br/app/editais/11354180000126/2025/39 |
 | VYCMA TECHNOLOGIES S/A em São José do Egito | 2025 | R$ 389 mil | R$ 88,82 | plataforma e conteúdo digital | 523 unidade × R$ 491,00: outro item (+4 itens) | Pregão - Eletrônico | — | [Portal de Compras Públicas] - Contratação de Empresa Especializada para prestação de serviços de Consultoria, Assessoria, Acompanhamento, Formação e Certificação Transversalizada dos Professores, Material Pedagógico par… | https://pncp.gov.br/app/editais/11354180000126/2025/42 |
 | CRIATIVA IMPORTS LTDA em São José do Egito | 2025 | R$ 113 mil | R$ 25,83 | robótica e equipamento | 36 unidade × R$ 550,00: outro item (+16 itens) | Pregão - Eletrônico | — | [Portal de Compras Públicas] - Aquisição urgente e emergencial de Equipamentos, Mobiliários, Material de Consumo, Laboratório de Robótica e Ciência, Material Esportivo e Biblioteca Móvel para o Programa do Governo Federa… | https://pncp.gov.br/app/editais/11354180000126/2025/26 |

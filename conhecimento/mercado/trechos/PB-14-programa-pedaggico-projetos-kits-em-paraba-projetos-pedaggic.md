@@ -11,6 +11,6 @@
 9. **MICROTECNICA INFORMATICA LTDA**: R$ 2,0 mi, 1 rede, sem disputa 0%
 10. **empresa individual PB-2**: R$ 1,7 mi, 1 rede, sem disputa 3%
 
-**Fato (PB, programa pedagógico (projetos, kits))**: R$ 84,9 mi em 254 contratos, 88 redes compradoras, 162 fornecedores; os 3 maiores têm 47%; sem disputa (inexigibilidade ou dispensa) 24%; R$ por aluno da rede por contrato: mediana R$ 32,44.
+**Fato (PB, programa pedagógico (projetos, kits))**: R$ 84,1 mi em 252 contratos, 87 redes compradoras, 160 fornecedores; os 3 maiores têm 47%; sem disputa (inexigibilidade ou dispensa) 24%; R$ por aluno da rede por contrato: mediana R$ 31,97.
 
 Fonte: PNCP 2023–2026, valor homologado ou contratado (não o pago), redes municipais e secretaria estadual de Paraíba. [D] = concorrente direto do EduTrilha; [A] = distribuidor ou adjacente. Sem disputa = inexigibilidade ou dispensa. Ficha de cada fornecedor: PB-concorrencia.md; contrato a contrato: PB-contratos.md.

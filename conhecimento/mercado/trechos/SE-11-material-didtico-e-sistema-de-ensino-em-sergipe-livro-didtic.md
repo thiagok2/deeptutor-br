@@ -11,6 +11,6 @@
 9. **EDIÇÕES IPDH - GRAFICA, EDITORA E SERVIÇOS LTDA**: R$ 4,7 mi, 1 rede, sem disputa 100%
 10. **INTERDISCIPLINAR EDUCACIONAL LTDA**: R$ 3,3 mi, 1 rede, sem disputa 100%
 
-**Fato (SE, material didático e sistema de ensino)**: R$ 141,9 mi em 187 contratos, 36 redes compradoras, 122 fornecedores; os 3 maiores têm 40%; sem disputa (inexigibilidade ou dispensa) 49%; R$ por aluno da rede por contrato: mediana R$ 28,41.
+**Fato (SE, material didático e sistema de ensino)**: R$ 137,1 mi em 169 contratos, 36 redes compradoras, 106 fornecedores; os 3 maiores têm 41%; sem disputa (inexigibilidade ou dispensa) 51%; R$ por aluno da rede por contrato: mediana R$ 34,52.
 
 Fonte: PNCP 2023–2026, valor homologado ou contratado (não o pago), redes municipais e secretaria estadual de Sergipe. [D] = concorrente direto do EduTrilha; [A] = distribuidor ou adjacente. Sem disputa = inexigibilidade ou dispensa. Ficha de cada fornecedor: SE-concorrencia.md; contrato a contrato: SE-contratos.md.

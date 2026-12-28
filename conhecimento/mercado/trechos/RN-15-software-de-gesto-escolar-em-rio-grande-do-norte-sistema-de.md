@@ -11,6 +11,6 @@
 9. **empresa individual RN-3**: R$ 399 mil, 2 redes, sem disputa 14%
 10. **GR8 SERVIÇOS T.I LTDA**: R$ 390 mil, 1 rede, sem disputa 100%
 
-**Fato (RN, software de gestão escolar)**: R$ 47,8 mi em 190 contratos, 86 redes compradoras, 77 fornecedores; os 3 maiores têm 74%; sem disputa (inexigibilidade ou dispensa) 69%; R$ por aluno da rede por contrato: mediana R$ 25,83.
+**Fato (RN, software de gestão escolar)**: R$ 47,6 mi em 187 contratos, 86 redes compradoras, 74 fornecedores; os 3 maiores têm 75%; sem disputa (inexigibilidade ou dispensa) 69%; R$ por aluno da rede por contrato: mediana R$ 26,46.
 
 Fonte: PNCP 2023–2026, valor homologado ou contratado (não o pago), redes municipais e secretaria estadual de Rio Grande do Norte. [D] = concorrente direto do EduTrilha; [A] = distribuidor ou adjacente. Sem disputa = inexigibilidade ou dispensa. Ficha de cada fornecedor: RN-concorrencia.md; contrato a contrato: RN-contratos.md.

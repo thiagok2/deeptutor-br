@@ -1,10 +1,10 @@
 # Contratos de educação: Alagoas (AL)
 
-> **Base interna da equipe do EduTrilha.** Cada contrato que entrou nas contas de [AL.md](AL.md) (mesmo filtro do que é educação, mesma regra de pessoa física). Gerado em 27/12/2026 por `especialista_mercado.py --uf AL`.
+> **Base interna da equipe do EduTrilha.** Cada contrato que entrou nas contas de [AL.md](AL.md) (mesmo filtro do que é educação, mesma regra de pessoa física). Gerado em 28/12/2026 por `especialista_mercado.py --uf AL`.
 
 Valor é o homologado ou contratado (não o pago), por fornecedor dentro da compra. R$ por aluno = valor ÷ matrículas da rede municipal (só prefeituras). Item principal = o item de maior valor da compra, com quantidade × preço unitário homologado. Ata = registro de preço ou adesão a ata de outro ente.
 
-Total: 402 contratos, R$ 450,7 mi.
+Total: 397 contratos, R$ 436,0 mi.
 
 ## Por fornecedor
 
@@ -12,7 +12,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### LEARNING SET LTDA, CNPJ 36223628000101
 
-9 redes (Barra de São Miguel, Coruripe, Pilar, Porto Real do Colégio, Pão de Açúcar, Rio Largo, Satuba, São Miguel dos Campos, São Sebastião); 16 contratos; R$ 47,9 mi; vende: formação e acompanhamento R$ 46,1 mi; programa pedagógico (projetos, kits) R$ 1,8 mi.
+9 redes (Barra de São Miguel, Coruripe, Pilar, Porto Real do Colégio, Pão de Açúcar, Rio Largo, Satuba, São Miguel dos Campos, São Sebastião); 15 contratos; R$ 46,7 mi; vende: formação e acompanhamento R$ 44,9 mi; programa pedagógico (projetos, kits) R$ 1,8 mi.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -28,7 +28,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | LEARNING SET LTDA em Rio Largo | 2025 | R$ 2,0 mi | R$ 113,68 | formação e acompanhamento | 1 unidade × R$ 2,0 mi: formação de professores | Inexigibilidade | — | CONTRATAÇÃO DE SERVIÇOS DE ASSESSORAMENTO PEDAGÓGICO E FORMAÇÃO CONTINUADA. | https://pncp.gov.br/app/editais/12200168000120/2025/309 |
 | LEARNING SET LTDA em Rio Largo | 2026 | R$ 9,2 mi | R$ 515,37 | formação e acompanhamento | 1 unidade × R$ 9,2 mi: formação de professores | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM PRESTAÇÃO DE SERVIÇOS DE FORMAÇÃO CONTINUADA PARA PROFESSORES E DEMAIS SERVIDORES DA REDE DE ENSINO DO MUNICÍPIO DE RIO LARGO | https://pncp.gov.br/app/editais/12200168000120/2026/30 |
 | LEARNING SET LTDA em Satuba | 2024 | R$ 1,2 mi | R$ 273,41 | formação e acompanhamento | 1 unidade × R$ 1,2 mi: outro item | Inexigibilidade | — | Contratação de instituição especializada em formação/capacitação para professores /coordenadores e equipe técnica da Secretaria Municipal de Educação do Município de Satuba/AL. | https://pncp.gov.br/app/editais/12200333000143/2024/22 |
-| LEARNING SET LTDA em Satuba | 2024 | R$ 1,2 mi | R$ 273,41 | formação e acompanhamento | 1 outra × R$ 1,2 mi: outro item | Inexigibilidade | sim | Contratação de empresa especializada em formação/capacitação para servidores, equipe técnica e alunos do 8º ano da Escola Municipal Josefa Silva Costa e da Secretaria Municipal de Educação do Município de Satuba/AL. | https://pncp.gov.br/app/editais/12200333000143/2024/53 |
 | LEARNING SET LTDA em São Miguel dos Campos | 2026 | R$ 1,3 mi | R$ 136,79 | formação e acompanhamento | 1 unidade × R$ 1,3 mi: formação de professores | Inexigibilidade | — | CONTRATAÇÃO DIRETA, POR INEXIGIBILIDADE DE LICITAÇÃO, PARA EXECUÇÃO DO PROGRAMA DE FORMAÇÃO CONTINUADA PARA OS PROFISSIONAIS DA EDUCAÇÃO – JORNADA PEDAGÓGICA 2026 | https://pncp.gov.br/app/editais/12264222000109/2026/7 |
 | LEARNING SET LTDA em São Sebastião | 2025 | R$ 470 mil | R$ 69,84 | formação e acompanhamento | 1 outra × R$ 470 mil: formação de professores | Inexigibilidade | — | Execução de Formação Continuada aos Servidores Ligados a Rede pública de Ensino do Município de São Sebastião/AL, com foco visando ao fortalecimento da gestão escolar e pedagógica, à melhoria dos processos administrativo… | https://pncp.gov.br/app/editais/12247631000199/2025/35 |
 | LEARNING SET LTDA em São Sebastião | 2026 | R$ 1,5 mi | R$ 221,29 | formação e acompanhamento | 1 outra × R$ 1,5 mi: formação de professores | Inexigibilidade | — | execução de Programa de Formação Continuada destinado aos profissionais da Rede Pública Municipal de Ensino de São Sebastião/AL. | https://pncp.gov.br/app/editais/12247631000199/2026/46 |
@@ -55,7 +54,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### THEP - INOVACAO SUSTENTAVEL LTDA, CNPJ 35428971000111
 
-6 redes (Campo Alegre, Canapi, Porto Real do Colégio, São Sebastião, Teotônio Vilela, União dos Palmares); 11 contratos; R$ 14,6 mi; vende: programa pedagógico (projetos, kits) R$ 10,4 mi; formação e acompanhamento R$ 4,2 mi.
+6 redes (Campo Alegre, Canapi, Porto Real do Colégio, São Sebastião, Teotônio Vilela, União dos Palmares); 10 contratos; R$ 14,0 mi; vende: programa pedagógico (projetos, kits) R$ 10,4 mi; formação e acompanhamento R$ 3,6 mi.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -65,7 +64,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | THEP - INOVACAO SUSTENTAVEL LTDA em Canapi | 2025 | R$ 732 mil | R$ 120,71 | programa pedagógico (projetos, kits) | 570 outra × R$ 1 mil: outro item | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA PARA REALIZAR A JORNADA PEDAGÓGICA NO MUNICÍPIO DE CANAPI/AL. | https://pncp.gov.br/app/editais/12367892000142/2025/39 |
 | THEP - INOVACAO SUSTENTAVEL LTDA em Canapi | 2025 | R$ 283 mil | R$ 46,59 | formação e acompanhamento | 220 outra × R$ 1 mil: formação de professores | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM CAPACITAÇÃO PARA PROFESSORES/ COORDENADORES E EQUIPE TÉCNICA DA SECRETARIA MUNICIPAL DE EDUCAÇÃO DO MUNICÍPIO DE CANAPI/AL. | https://pncp.gov.br/app/editais/12367892000142/2025/64 |
 | THEP - INOVACAO SUSTENTAVEL LTDA em Porto Real do Colégio | 2025 | R$ 553 mil | R$ 173,98 | formação e acompanhamento | 1 unidade × R$ 553 mil: outro item | Inexigibilidade | — | [LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE CAPACITAÇÃO DE PESSOAL MEDIANTE REALIZAÇÃO DE WORKSHOP BLINDAGEM EMOCIONAL, DESTINADO AOS PROFISSIONAIS DA REDE MUNICIPAL DE ENSINO DO MUNI… | https://pncp.gov.br/app/editais/12207429000133/2025/23 |
-| THEP - INOVACAO SUSTENTAVEL LTDA em Porto Real do Colégio | 2025 | R$ 553 mil | R$ 173,98 | formação e acompanhamento | 1 outra × R$ 553 mil: outro item | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE CAPACITAÇÃO DE PESSOAL MEDIANTE REALIZAÇÃO DE WORKSHOP BLINDAGEM EMOCIONAL, DESTINADO AOS PROFISSIONAIS DA REDE MUNICIPAL DE ENSINO DO MUNICIPIO DE PORTO… | https://pncp.gov.br/app/editais/12207429000133/2025/163 |
 | THEP - INOVACAO SUSTENTAVEL LTDA em São Sebastião | 2026 | R$ 2,4 mi | R$ 357,13 | programa pedagógico (projetos, kits) | 1.340 participante × R$ 2 mil: outro item | Inexigibilidade | — | realização da Jornada Pedagógica destinada aos profissionais da rede municipal de ensino, visando atender às necessidades da Secretaria Municipal de Educação – SEMED do Município de São Sebastião/AL. | https://pncp.gov.br/app/editais/12247631000199/2026/26 |
 | THEP - INOVACAO SUSTENTAVEL LTDA em Teotônio Vilela | 2025 | R$ 2,6 mi | R$ 186,28 | programa pedagógico (projetos, kits) | 1 outra × R$ 2,6 mi: outro item | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE REALIZAÇÃO DE FORMAÇÃO JORNADA PEDAGÓGICA | https://pncp.gov.br/app/editais/30499841000156/2025/11 |
 | THEP - INOVACAO SUSTENTAVEL LTDA em Teotônio Vilela | 2026 | R$ 2,8 mi | R$ 199,86 | programa pedagógico (projetos, kits) | 1 outra × R$ 2,8 mi: outro item | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE REALIZAÇÃO DE FORMAÇÃO JORNADA PEDAGÓGICA, SOB O TEMA “CONECTA + EDUCAÇÃO: SABERES, PESSOAS E PRÁTICAS QUE TRANSFORMAM”. | https://pncp.gov.br/app/editais/30499841000156/2026/6 |
@@ -99,7 +97,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA, CNPJ 01146871000180
 
-5 redes (Canapi, Coruripe, Jacaré dos Homens, Palmeira dos Índios, Rio Largo); 7 contratos; R$ 11,7 mi; vende: programa pedagógico (projetos, kits) R$ 10,0 mi; material didático e sistema de ensino R$ 1,7 mi.
+5 redes (Canapi, Coruripe, Jacaré dos Homens, Palmeira dos Índios, Rio Largo); 6 contratos; R$ 10,1 mi; vende: programa pedagógico (projetos, kits) R$ 8,4 mi; material didático e sistema de ensino R$ 1,7 mi.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -108,7 +106,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA em Jacaré dos Homens | 2024 | R$ 251 mil | R$ 138,15 | programa pedagógico (projetos, kits) | 1 unidade × R$ 125 mil: livro paradidático e literatura (+1 itens) | Inexigibilidade | — | Aquisição de Material para Projetos Pedagógicos, para ser trabalhado no Ensino Infantil da Rede Municipal de Educação e Esportes de Jacaré dos Homens/AL. | https://pncp.gov.br/app/editais/12250999000106/2024/22 |
 | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA em Palmeira dos Índios | 2025 | R$ 125 mil | R$ 12,29 | material didático e sistema de ensino | 7 unidade × R$ 18 mil: livro paradidático e literatura | Inexigibilidade | — | Contratação Direta por inexigibilidade licitação de PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA, inscrito no CNPJ n° 01.146.871/0001-80, que tem como objeto o fornecimento de bens de consumo duráveis ou semi, com intuito … | https://pncp.gov.br/app/editais/12356879000198/2025/127 |
 | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA em Rio Largo | 2024 | R$ 1,6 mi | R$ 91,82 | programa pedagógico (projetos, kits) | 14 unidade × R$ 45 mil: livro didático, apostila e sistema de ensino (+4 itens) | Pregão - Eletrônico | sim | Aqusição de Materiais Ludicos e Pedagogicos | https://pncp.gov.br/app/editais/12200168000120/2024/240 |
-| PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA em Rio Largo | 2024 | R$ 1,6 mi | R$ 91,82 | programa pedagógico (projetos, kits) | 1 unidade × R$ 1,6 mi: outro item | Pregão - Eletrônico | sim | AQUISIÇÃO DE MATERIAIS LÚDICOS E PEDAGÓGICOS, COM VISTA A ATENDER A SECRETARIA MUNICIPAL DE EDUCAÇÃO | https://pncp.gov.br/app/editais/12200168000120/2024/309 |
 | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA em Rio Largo | 2025 | R$ 5,9 mi | R$ 333,50 | programa pedagógico (projetos, kits) | 42 unidade × R$ 50 mil: livro didático, apostila e sistema de ensino (+7 itens) | Pregão - Eletrônico | sim | Registro de preço para aquisição de materiais lúdicos e pedagógicos | https://pncp.gov.br/app/editais/12200168000120/2025/253 |
 
 ### ELLOELLA DISTRIBUIDORA LTDA, CNPJ 53571459000101
@@ -138,7 +135,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### ASSOCIAÇÃO A2F SOCIAL E CONSULTORIA-INSTITUTO SUPERAR, CNPJ 43435258000123
 
-4 redes (Marechal Deodoro, Rio Largo, São Miguel dos Campos, Taquarana); 8 contratos; R$ 32,0 mi; vende: cursos para alunos (profissionalizante, preparatório) R$ 18,9 mi; formação e acompanhamento R$ 11,2 mi; programa pedagógico (projetos, kits) R$ 1,9 mi.
+4 redes (Marechal Deodoro, Rio Largo, São Miguel dos Campos, Taquarana); 7 contratos; R$ 26,4 mi; vende: cursos para alunos (profissionalizante, preparatório) R$ 18,9 mi; formação e acompanhamento R$ 5,6 mi; programa pedagógico (projetos, kits) R$ 1,9 mi.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -148,7 +145,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | ASSOCIAÇÃO A2F SOCIAL E CONSULTORIA-INSTITUTO SUPERAR em Rio Largo | 2025 | R$ 1,9 mi | R$ 106,61 | programa pedagógico (projetos, kits) | 1 unidade × R$ 1,9 mi: formação de professores | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O DESENVOLVIMENTO E EXECUÇÃO DE OFICINAS PEDAGÓGICAS VOLTATDAS AO PÚBLICO DO PROGRAMA ESCOLA EM TEMPO INTEGRAL NA REDE MUNICIPAL DE ENSINO. | https://pncp.gov.br/app/editais/12200168000120/2025/304 |
 | ASSOCIAÇÃO A2F SOCIAL E CONSULTORIA-INSTITUTO SUPERAR em Rio Largo | 2026 | R$ 6 mil | R$ 0,34 | formação e acompanhamento | 1 outra × R$ 6 mil: outro item | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA PARA MINISTRAR CURSO PRESENCIAL PARA TRINAMENTO E APERFEIÇOAMENTO PROFISSIONAL PARA OS ANUNOS DO EJA DA REDE DE ENSINO DE RIO LARGO. | https://pncp.gov.br/app/editais/12200168000120/2026/68 |
 | ASSOCIAÇÃO A2F SOCIAL E CONSULTORIA-INSTITUTO SUPERAR em São Miguel dos Campos | 2025 | R$ 5,6 mi | R$ 607,58 | formação e acompanhamento | 1.500 unidade × R$ 3 mil: outro item (+1 itens) | Dispensa | — | CONTRATAÇÃO DE PESSOA JURÍDICA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE FORMAÇÃO PEDAGÓGICA (EJA PROFISSIONALIZANTE E PÓS GRADUAÇÃO), DIRECIONADOS PARA ALUNOS E PROFESSORES DA EJA E SERVIDORES DA REDE MUNICIPAL DE ENSIN… | https://pncp.gov.br/app/editais/12264222000109/2025/107 |
-| ASSOCIAÇÃO A2F SOCIAL E CONSULTORIA-INSTITUTO SUPERAR em São Miguel dos Campos | 2025 | R$ 5,6 mi | R$ 607,58 | formação e acompanhamento | 1 unidade × R$ 5,6 mi: formação de professores | Inexigibilidade | — | PRESTAÇÃO DE SERVIÇOS DE FORMAÇÃO PEDAGÓGICA (EJA PROFISSIONALIZANTE E PÓS GRADUAÇÃO), DIRECIONADOS PARA ALUNOS E PROFESSORES DA EJA E SERVIDORES DA REDE MUNICIPAL DE ENSINO DE SÃO MIGUEL DOS CAMPOS. | https://pncp.gov.br/app/editais/12264222000109/2025/114 |
 | ASSOCIAÇÃO A2F SOCIAL E CONSULTORIA-INSTITUTO SUPERAR em Taquarana | 2025 | R$ 2,9 mi | R$ 549,56 | cursos para alunos (profissionalizante, preparatório) | 1.140 outra × R$ 2 mil: outro item (+1 itens) | Inexigibilidade | — | Contratação de instituição para prestação de Serviços de Capacitação Profissional destinados aos alunos da Educação de Jovens e Adultos e Formação a nível de Especialização para Professores da EJA, Coordenadores, Diretor… | https://pncp.gov.br/app/editais/12207445000126/2025/51 |
 
 ### ALFA E BETO, CNPJ 08458084000113
@@ -696,15 +692,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | ELEVA CAPACITAÇÃO E REPRESENTAÇÃO EDUCACIONAL em Rio Largo | 2026 | R$ 7,4 mi | R$ 416,09 | material didático e sistema de ensino | 1 unidade × R$ 7,4 mi: livro paradidático e literatura | Inexigibilidade | — | AQUISIÇÃO DE LIVROS DIDÁTICOS, QUE ATENDERAM OS ALUNOS DA EDUCAÇÃO INFANTIL (05 ANOS); ANOS INICIAIS DO ENSINO FUNDAMENTAL (1º AO 5° ANO) E DO 6° ANO DO ENSINO FUNDAMENTAL, BEM COMO OS SEUS RESPECTIVOS PROFESSORES A "COL… | https://pncp.gov.br/app/editais/12200168000120/2026/140 |
 | ELEVA CAPACITAÇÃO E REPRESENTAÇÃO EDUCACIONAL em Rio Largo | 2026 | R$ 6,0 mi | R$ 337,21 | material didático e sistema de ensino | 1 unidade × R$ 6,0 mi: outro item | Inexigibilidade | — | AQUISIÇÃO DE LIVROS DIDÁTICOS PARA OS ALUNOS DO 1º ANO AO 9º ANO DO ENSINO FUNDAMENTAL. | https://pncp.gov.br/app/editais/12200168000120/2026/52 |
 
-### ANDRI SOLUCOES COMERCIO DE SUPRIMENTOS LTDA, CNPJ 20729334000108
-
-1 rede (Rio Largo); 2 contratos; R$ 11,4 mi; vende: material didático e sistema de ensino R$ 11,4 mi.
-
-| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| ANDRI SOLUCOES COMERCIO DE SUPRIMENTOS LTDA em Rio Largo | 2024 | R$ 5,7 mi | R$ 318,69 | material didático e sistema de ensino | 7.081 unidade × R$ 379,98: outro item (+3 itens) | Pregão - Eletrônico | — | Aquisição de Kits Didáticos Pedagógicos | https://pncp.gov.br/app/editais/12200168000120/2024/257 |
-| ANDRI SOLUCOES COMERCIO DE SUPRIMENTOS LTDA em Rio Largo | 2024 | R$ 5,7 mi | R$ 318,69 | material didático e sistema de ensino | 1 unidade × R$ 5,7 mi: kit pedagógico do aluno | Pregão - Eletrônico | sim | AQUISIÇÃO DE KIT DIDÁTICOS PEDAGÓGICOS PARA ATENDER AS NECESSIDADES DO MUNICÍPIO | https://pncp.gov.br/app/editais/12200168000120/2024/305 |
-
 ### INSTITUTO DE DESENVOLVIMENTO EDUCACIONAL E SOCIAL DO NORDESTE, CNPJ 11812816000136
 
 1 rede (Pão de Açúcar); 3 contratos; R$ 7,5 mi; vende: formação e acompanhamento R$ 7,5 mi.
@@ -731,6 +718,14 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 |---|---|---|---|---|---|---|---|---|---|
 | PLANOS EDITORA DE LIVROS LTDA em Maceió | 2026 | R$ 3,9 mi | R$ 65,74 | material didático e sistema de ensino | 3.735 unidade × R$ 59,95: livro didático, apostila e sistema de ensino (+26 itens) | Pregão - Eletrônico | sim | Registro de preços para fornecimento de livros de literatura infantil, destinados à composição do mini acervo para as crianças da Educação Infantil da Rede Municipal de Ensino de Maceió. | https://pncp.gov.br/app/editais/26981455000129/2026/68 |
 | PLANOS EDITORA DE LIVROS LTDA em Maceió | 2026 | R$ 1,9 mi | R$ 31,47 | material didático e sistema de ensino | 2.182 unidade × R$ 200,00: livro paradidático e literatura (+6 itens) | Pregão - Eletrônico | sim | Registro de Preços para futura e eventual aquisição de livros de literatura infanto-juvenil e livros didáticos, destinados à composição de mini acervos para os estudantes do Ensino Fundamental da Rede Municipal de Ensino… | https://pncp.gov.br/app/editais/26981455000129/2026/69 |
+
+### ANDRI SOLUCOES COMERCIO DE SUPRIMENTOS LTDA, CNPJ 20729334000108
+
+1 rede (Rio Largo); 1 contratos; R$ 5,7 mi; vende: material didático e sistema de ensino R$ 5,7 mi.
+
+| Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| ANDRI SOLUCOES COMERCIO DE SUPRIMENTOS LTDA em Rio Largo | 2024 | R$ 5,7 mi | R$ 318,69 | material didático e sistema de ensino | 7.081 unidade × R$ 379,98: outro item (+3 itens) | Pregão - Eletrônico | — | Aquisição de Kits Didáticos Pedagógicos | https://pncp.gov.br/app/editais/12200168000120/2024/257 |
 
 ### EDUBOOK DISTRIBUIDORA LTDA, CNPJ 64778852000197
 
@@ -2431,7 +2426,7 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Porto Real do Colégio
 
-9 contratos, R$ 3,9 mi, 3.176 matrículas na rede municipal; 8 fornecedores.
+8 contratos, R$ 3,4 mi, 3.176 matrículas na rede municipal; 7 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -2439,7 +2434,6 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 | RODRIGUES E LUZ LTDA em Porto Real do Colégio | 2024 | R$ 445 mil | R$ 140,26 | formação e acompanhamento | 1 unidade × R$ 445 mil: formação de professores | Inexigibilidade | — | [LICITANET] - CONTRATAÇÃO DE INSTITUIÇÃO PARA PRESTAÇÃO DE SERVIÇOS DE CAPACITAÇÃO DOS PROFISSIONAIS DA REDE MUNICIPAL DE ENSINO DO MUNICÍPIO DE PORTO REAL DO COLÉGIO/AL. | https://pncp.gov.br/app/editais/12207429000133/2024/56 |
 | SOCIEDADE EDUCACIONAL IMPULSA BRASIL LTDA em Porto Real do Colégio | 2025 | R$ 1,4 mi | R$ 436,09 | software de gestão escolar | 1 unidade × R$ 1,4 mi: plataforma e licença digital | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA PARALICENÇA DE USO, NO MODELO SAAS – SOFTWARE ASA SERVICE, DA PLATAFORMA EDUCACIONALIMPULSA, COM ACESSO ÁS TRILHAS FORMATIVASEXCLUSIVAS, DASHBOARDS DE APRENDIZAGEM,RELATÓRIOS ANALÍTICOS, GAMIFICAÇÃ… | https://pncp.gov.br/app/editais/12207429000133/2025/143 |
 | THEP - INOVACAO SUSTENTAVEL LTDA em Porto Real do Colégio | 2025 | R$ 553 mil | R$ 173,98 | formação e acompanhamento | 1 unidade × R$ 553 mil: outro item | Inexigibilidade | — | [LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE CAPACITAÇÃO DE PESSOAL MEDIANTE REALIZAÇÃO DE WORKSHOP BLINDAGEM EMOCIONAL, DESTINADO AOS PROFISSIONAIS DA REDE MUNICIPAL DE ENSINO DO MUNI… | https://pncp.gov.br/app/editais/12207429000133/2025/23 |
-| THEP INOVACAO SUSTENTAVEL LTDA em Porto Real do Colégio | 2025 | R$ 553 mil | R$ 173,98 | formação e acompanhamento | 1 outra × R$ 553 mil: outro item | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE CAPACITAÇÃO DE PESSOAL MEDIANTE REALIZAÇÃO DE WORKSHOP BLINDAGEM EMOCIONAL, DESTINADO AOS PROFISSIONAIS DA REDE MUNICIPAL DE ENSINO DO MUNICIPIO DE PORTO… | https://pncp.gov.br/app/editais/12207429000133/2025/163 |
 | RPS DISTRIBUIDORA DE PRODUTOS LIMITADA em Porto Real do Colégio | 2025 | R$ 31 mil | R$ 9,72 | programa pedagógico (projetos, kits) | 10 unidade × R$ 482,65: equipamento ou consumo (+22 itens) | Dispensa | — | Contratação de empresa para aquisição de material pedagógico para as salas de recursos multifuncionais da Secretaria Municipal de Educação. | https://pncp.gov.br/app/editais/31207342000100/2025/11 |
 | BRASIL BRAILLE INFORMATICA - LTDA em Porto Real do Colégio | 2025 | R$ 7 mil | R$ 2,08 | programa pedagógico (projetos, kits) | 10 unidade × R$ 380,00: outro item (+1 itens) | Dispensa | — | Contratação de empresa para aquisição de material pedagógico para as salas de recursos multifuncionais da Secretaria Municipal de Educação. | https://pncp.gov.br/app/editais/31207342000100/2025/11 |
 | COMERCIAL E CONVENIENCIA BMF LTDA em Porto Real do Colégio | 2025 | R$ 6 mil | R$ 1,93 | programa pedagógico (projetos, kits) | 10 unidade × R$ 300,00: outro item (+4 itens) | Dispensa | — | Contratação de empresa para aquisição de material pedagógico para as salas de recursos multifuncionais da Secretaria Municipal de Educação. | https://pncp.gov.br/app/editais/31207342000100/2025/11 |
@@ -2474,17 +2468,15 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Rio Largo
 
-39 contratos, R$ 98,9 mi, 17.811 matrículas na rede municipal; 20 fornecedores.
+37 contratos, R$ 91,6 mi, 17.811 matrículas na rede municipal; 19 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | ASSOCIAÇÃO A2F SOCIAL E CONSULTORIA-INSTITUTO SUPERAR em Rio Largo | 2024 | R$ 8,9 mi | R$ 501,19 | cursos para alunos (profissionalizante, preparatório) | 1.800 hora × R$ 3 mil: outro item (+1 itens) | Inexigibilidade | — | O presente instrumento tem por objeto a Contratação de empresa para ministrar Curso presencial para Treinamento e Aperfeiçoamento Profissional para alunos do EJA e dos profissionais da rede de ensino de Rio Largo, onde s… | https://pncp.gov.br/app/editais/12200168000120/2024/50 |
 | LEARNING SET SERVIÇOS DE PSICOLOGIA LTDA em Rio Largo | 2024 | R$ 8,3 mi | R$ 463,52 | formação e acompanhamento | 1 unidade × R$ 8,3 mi: formação de professores | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM PRESTAÇÃO DE SERVIÇOS DE FORMAÇÃO CONTINUADA PARA PROFESSORES E DEMAIS REDES DE ENSINO DO MUNICÍPIO DE RIO LARGO. | https://pncp.gov.br/app/editais/12200168000120/2024/357 |
 | ANDRI SOLUCOES COMERCIO DE SUPRIMENTOS LTDA em Rio Largo | 2024 | R$ 5,7 mi | R$ 318,69 | material didático e sistema de ensino | 7.081 unidade × R$ 379,98: outro item (+3 itens) | Pregão - Eletrônico | — | Aquisição de Kits Didáticos Pedagógicos | https://pncp.gov.br/app/editais/12200168000120/2024/257 |
-| ANDRI SOLUCOES COMERCIO DE SUPRIMENTOS EIRELI-EPP em Rio Largo | 2024 | R$ 5,7 mi | R$ 318,69 | material didático e sistema de ensino | 1 unidade × R$ 5,7 mi: kit pedagógico do aluno | Pregão - Eletrônico | sim | AQUISIÇÃO DE KIT DIDÁTICOS PEDAGÓGICOS PARA ATENDER AS NECESSIDADES DO MUNICÍPIO | https://pncp.gov.br/app/editais/12200168000120/2024/305 |
 | empresa individual em Rio Largo | 2024 | R$ 1,7 mi | R$ 96,09 | material didático e sistema de ensino | 1 unidade × R$ 1,7 mi: livro paradidático e literatura | Inexigibilidade | — | AQUISIÇÃO DE LIVROS DIDÁTICOS "COLEÇÃO MAIS SABER", SOLICITADO PELA SECRETARIA MUNICIPAL DE EDUCAÇÃO DO MUNICÍPIO DE RIO LARGO/AL. | https://pncp.gov.br/app/editais/12200168000120/2024/276 |
 | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA em Rio Largo | 2024 | R$ 1,6 mi | R$ 91,82 | programa pedagógico (projetos, kits) | 14 unidade × R$ 45 mil: livro didático, apostila e sistema de ensino (+4 itens) | Pregão - Eletrônico | sim | Aqusição de Materiais Ludicos e Pedagogicos | https://pncp.gov.br/app/editais/12200168000120/2024/240 |
-| PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA em Rio Largo | 2024 | R$ 1,6 mi | R$ 91,82 | programa pedagógico (projetos, kits) | 1 unidade × R$ 1,6 mi: outro item | Pregão - Eletrônico | sim | AQUISIÇÃO DE MATERIAIS LÚDICOS E PEDAGÓGICOS, COM VISTA A ATENDER A SECRETARIA MUNICIPAL DE EDUCAÇÃO | https://pncp.gov.br/app/editais/12200168000120/2024/309 |
 | ELEVA CAPACITAÇÃO E REPRESENTAÇÃO EDUCACIONAL em Rio Largo | 2024 | R$ 433 mil | R$ 24,30 | material didático e sistema de ensino | 541 unidade × R$ 800,00: livro didático, apostila e sistema de ensino | Inexigibilidade | — | O presente Termo de Referência tem por objeto a contratação de empresa especializada para fornecimento de livro didático para a modalidade Educação de Jovens e Adultos, por meio de contratação direta. Inexigibilidade de … | https://pncp.gov.br/app/editais/12200168000120/2024/208 |
 | PAE EDITORA E DISTRIBUIDORA DE LIVROS LTDA em Rio Largo | 2025 | R$ 5,9 mi | R$ 333,50 | programa pedagógico (projetos, kits) | 42 unidade × R$ 50 mil: livro didático, apostila e sistema de ensino (+7 itens) | Pregão - Eletrônico | sim | Registro de preço para aquisição de materiais lúdicos e pedagógicos | https://pncp.gov.br/app/editais/12200168000120/2025/253 |
 | SISTEMA DE AVALIAÇÃO MONITORAMENTO E INTERVENÇÃO LTDA em Rio Largo | 2025 | R$ 5,8 mi | R$ 325,31 | formação e acompanhamento | 1 unidade × R$ 5,8 mi: outro item | Inexigibilidade | — | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM PRSTAÇÃO DE SERVIÇOS DE GESTÃO DA APRENDIZAGEM ATRÁVES DO SISTEMA DE AVALIAÇÃO E MONITORAMENTO EDUCACIONAL. | https://pncp.gov.br/app/editais/12200168000120/2025/301 |
@@ -2543,14 +2535,13 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### Satuba
 
-11 contratos, R$ 14,3 mi, 4.403 matrículas na rede municipal; 7 fornecedores.
+10 contratos, R$ 13,1 mi, 4.403 matrículas na rede municipal; 7 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | INSTITUTO LER MAIS ENSINO EM LEITURA LTDA em Satuba | 2024 | R$ 5,9 mi | R$ 1 mil | material didático e sistema de ensino | 200 unidade × R$ 29 mil: livro paradidático e literatura | Inexigibilidade | — | Aquisição de Livros Didáticos para crianças do segundo período da educação infantil, matriculados na rede de ensino do Município de Satuba/AL. | https://pncp.gov.br/app/editais/12200333000143/2024/18 |
 | ESPIRAL EDITORA E DISTRIBUIDORA DE LIVROS UNIPESSOAL LTDA em Satuba | 2024 | R$ 2,0 mi | R$ 458,35 | material didático e sistema de ensino | 590 unidade × R$ 569,12: livro didático, apostila e sistema de ensino (+13 itens) | Inexigibilidade | sim | Contratação de empresa especializada para aquisição de material didático, referente ao PROJETO RECOMPOSIÇÃO DIDÁTICA DO 3º AO 9º ANO, destinados aos alunos matriculados na Rede de Ensino do Município de Satuba/AL. | https://pncp.gov.br/app/editais/12200333000143/2024/85 |
 | LEARNING SET LTDA em Satuba | 2024 | R$ 1,2 mi | R$ 273,41 | formação e acompanhamento | 1 unidade × R$ 1,2 mi: outro item | Inexigibilidade | — | Contratação de instituição especializada em formação/capacitação para professores /coordenadores e equipe técnica da Secretaria Municipal de Educação do Município de Satuba/AL. | https://pncp.gov.br/app/editais/12200333000143/2024/22 |
-| LEARNING SET LTDA em Satuba | 2024 | R$ 1,2 mi | R$ 273,41 | formação e acompanhamento | 1 outra × R$ 1,2 mi: outro item | Inexigibilidade | sim | Contratação de empresa especializada em formação/capacitação para servidores, equipe técnica e alunos do 8º ano da Escola Municipal Josefa Silva Costa e da Secretaria Municipal de Educação do Município de Satuba/AL. | https://pncp.gov.br/app/editais/12200333000143/2024/53 |
 | INSTITUTO LER MAIS ENSINO EM LEITURA LTDA em Satuba | 2024 | R$ 29 mil | R$ 6,69 | material didático e sistema de ensino | 180 unidade × R$ 147,39: livro paradidático e literatura (+1 itens) | Inexigibilidade | sim | Aquisição de Livros Didáticos para crianças do período da educação infantil, matriculados na rede de ensino do Município de Satuba/AL. | https://pncp.gov.br/app/editais/12200333000143/2024/46 |
 | INSTITUTO ALFA E BETO em Satuba | 2025 | R$ 1,9 mi | R$ 429,77 | material didático e sistema de ensino | 3 unidade × R$ 114 mil: outro item (+10 itens) | Inexigibilidade | sim | Aquisição de Material didático para alunos do 1 e 2 ano, matriculados na rede de ensino do Município de Satuba/AL. | https://pncp.gov.br/app/editais/12200333000143/2025/31 |
 | PEDAGOGICA DISTRIBUIDORA DE LIVROS & SERVICOS EDUCACIONAIS LTDA em Satuba | 2025 | R$ 365 mil | R$ 82,88 | material didático e sistema de ensino | 420 unidade × R$ 445,00: outro item (+1 itens) | Inexigibilidade | sim | Aquisição de Material didático para os alunos do 5º e 9º ano, matriculados na rede de ensino do Município de Satuba/AL. | https://pncp.gov.br/app/editais/12200333000143/2025/26 |
@@ -2585,12 +2576,11 @@ Ordem: número de redes atendidas, depois valor. "empresa individual" junta só 
 
 ### São Miguel dos Campos
 
-12 contratos, R$ 26,8 mi, 9.178 matrículas na rede municipal; 10 fornecedores.
+11 contratos, R$ 21,3 mi, 9.178 matrículas na rede municipal; 10 fornecedores.
 
 | Fornecedor em rede | Ano | Valor | R$ por aluno | Tipo | Item principal (qtd × preço unitário) | Modalidade | Ata | Objeto | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | INSTITUTO SUPERAR em São Miguel dos Campos | 2025 | R$ 5,6 mi | R$ 607,58 | formação e acompanhamento | 1.500 unidade × R$ 3 mil: outro item (+1 itens) | Dispensa | — | CONTRATAÇÃO DE PESSOA JURÍDICA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE FORMAÇÃO PEDAGÓGICA (EJA PROFISSIONALIZANTE E PÓS GRADUAÇÃO), DIRECIONADOS PARA ALUNOS E PROFESSORES DA EJA E SERVIDORES DA REDE MUNICIPAL DE ENSIN… | https://pncp.gov.br/app/editais/12264222000109/2025/107 |
-| INSTITUTO SUPERAR em São Miguel dos Campos | 2025 | R$ 5,6 mi | R$ 607,58 | formação e acompanhamento | 1 unidade × R$ 5,6 mi: formação de professores | Inexigibilidade | — | PRESTAÇÃO DE SERVIÇOS DE FORMAÇÃO PEDAGÓGICA (EJA PROFISSIONALIZANTE E PÓS GRADUAÇÃO), DIRECIONADOS PARA ALUNOS E PROFESSORES DA EJA E SERVIDORES DA REDE MUNICIPAL DE ENSINO DE SÃO MIGUEL DOS CAMPOS. | https://pncp.gov.br/app/editais/12264222000109/2025/114 |
 | INNOV SOLUÇÕES EDUCATIVAS LTDA em São Miguel dos Campos | 2026 | R$ 5,5 mi | R$ 598,82 | formação e acompanhamento | 1 unidade × R$ 5,5 mi: formação de professores | Inexigibilidade | — | Contratação de empresa especializada para a execução do serviço de Formação Continuada, Consultoria em aprendizagem, Alfabetização, Avaliação e Rendimento Escolar para o ano letivo de 2026 de interesse da Secretaria Muni… | https://pncp.gov.br/app/editais/12264222000109/2026/52 |
 | EXPACER EDUCAÇÃO EMPREENDEDORA LTDA em São Miguel dos Campos | 2026 | R$ 5,5 mi | R$ 595,39 | programa pedagógico (projetos, kits) | 1 unidade × R$ 5,5 mi: outro item | Inexigibilidade | — | CONTRATAÇÃO DIRETA, POR INEXIGIBILIDADE DE LICITAÇÃO, PARA A APLICAÇÃO DO PROGRAMA DE EMPREENDEDORISMO E INTELIGÊNCIA EMOCIONAL NAS ESCOLAS DA REDE MUNICIPAL DO MUNICÍPIO DE SÃO MIGUEL DOS CAMPOS/AL | https://pncp.gov.br/app/editais/12264222000109/2026/22 |
 | DELTA CULTURAL SISTEMAS DIDÁTICOS LTDA em São Miguel dos Campos | 2026 | R$ 1,7 mi | R$ 187,71 | material didático e sistema de ensino | 1 unidade × R$ 1,7 mi: outro item | Inexigibilidade | — | Contratação de empresa especializada no fornecimento de box composto por Coleção Turma da Mônica no Combate à Dengue, Zika e Chikungunya, destinados às Campanhas Informativas de ações preventivas nas unidades escolares d… | https://pncp.gov.br/app/editais/12264222000109/2026/29 |
